@@ -30760,3 +30760,26 @@ IT 쪽에서 일해요=Pracuję w IT
 불 끄고 가세요=Proszę wyłączyć światła, kiedy wyjdziesz
 모르는 거 있으면 물어보세요=Zapytaj mnie, czy jest coś, czego nie wiesz
 같이 일하게 돼서 기뻐요=Cieszę się, że mogę z tobą pracować
+
+# --- 대화 134: 메신저 자주 쓰는 말 16 (2026-11-29) ---
+체크인 몇 시부터예요=O której godzinie odbywa się zameldowanie?
+늦게 체크아웃해도 돼요=Czy mogę się wymeldować później?
+밤늦게 도착할 것 같아요=Myślę, że przyjadę późno w nocy
+비행기가 늦어져서 늦게 도착해요=Mój lot jest opóźniony, więc przyjadę późno
+짐 먼저 맡길 수 있어요=Czy mogę najpierw zostawić bagaż?
+체크아웃 후에 짐 맡길 수 있어요=Czy mogę zostawić bagaż po wymeldowaniu?
+문 비밀번호 알려 주세요=Proszę podać kod do drzwi
+열쇠는 어디 있어요=Gdzie jest klucz?
+건물 입구를 못 찾겠어요=Nie mogę znaleźć wejścia do budynku
+몇 호예요=Jaki jest numer pokoju?
+수건 더 주실 수 있어요=Czy mógłbym dostać więcej ręczników?
+휴지가 없어요=Nie ma papieru toaletowego
+에어컨 리모컨이 어디 있어요=Gdzie jest pilot do klimatyzatora?
+세탁기 써도 돼요=Czy mogę korzystać z pralki?
+근처에 편의점 있어요=Czy w pobliżu znajduje się sklep spożywczy?
+근처에 맛집 추천해 주세요=Proszę o polecenie dobrej restauracji w pobliżu
+하루 더 묵을 수 있어요=Czy mogę zostać jeszcze jedną noc?
+방이 깨끗하고 좋았어요=Pokój był czysty i ładny
+잘 지내다 갑니다=Dziękuję, miło spędziłem czas
+열쇠는 방에 두고 나왔어요=Zostawiłem klucz w pokoju
+물건을 두고 왔어요=Zostawiłem coś po sobie

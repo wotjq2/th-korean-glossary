@@ -45707,3 +45707,26 @@ IT 쪽에서 일해요=Saya bekerja di bidang TI
 불 끄고 가세요=Harap matikan lampu saat Anda pergi
 모르는 거 있으면 물어보세요=Tanyakan kepada saya jika ada sesuatu yang Anda tidak tahu
 같이 일하게 돼서 기뻐요=Saya senang bisa bekerja sama dengan Anda
+
+# --- 대화 134: 메신저 자주 쓰는 말 16 (2026-11-29) ---
+체크인 몇 시부터예요=Jam berapa check-in?
+늦게 체크아웃해도 돼요=Bisakah saya check out terlambat?
+밤늦게 도착할 것 같아요=Saya pikir saya akan tiba larut malam
+비행기가 늦어져서 늦게 도착해요=Penerbanganku tertunda, jadi aku akan datang terlambat
+짐 먼저 맡길 수 있어요=Bolehkah saya menitipkan barang bawaan saya dulu?
+체크아웃 후에 짐 맡길 수 있어요=Bisakah saya meninggalkan bagasi saya setelah check out?
+문 비밀번호 알려 주세요=Tolong beritahu saya kode pintunya
+열쇠는 어디 있어요=Dimana kuncinya?
+건물 입구를 못 찾겠어요=Saya tidak dapat menemukan pintu masuk gedung
+몇 호예요=Berapa nomor kamarnya?
+수건 더 주실 수 있어요=Bisakah saya minta lebih banyak handuk?
+휴지가 없어요=Tidak ada tisu toilet
+에어컨 리모컨이 어디 있어요=Dimana remote ACnya?
+세탁기 써도 돼요=Bisakah saya menggunakan mesin cuci?
+근처에 편의점 있어요=Apakah ada toko serba ada di dekat sini?
+근처에 맛집 추천해 주세요=Harap rekomendasikan restoran bagus di dekatnya
+하루 더 묵을 수 있어요=Bolehkah aku menginap satu malam lagi?
+방이 깨끗하고 좋았어요=Ruangan itu bersih dan bagus
+잘 지내다 갑니다=Terima kasih, pengalaman menginap saya menyenangkan
+열쇠는 방에 두고 나왔어요=Saya meninggalkan kunci di kamar
+물건을 두고 왔어요=Saya meninggalkan sesuatu

@@ -55491,3 +55491,25 @@ IT 쪽에서 일해요=yo trabajo en TI
 불 끄고 가세요=Por favor apaga las luces cuando te vayas.
 모르는 거 있으면 물어보세요=Pregúntame si hay algo que no sepas
 같이 일하게 돼서 기뻐요=Me alegro de trabajar contigo
+
+# --- 대화 134: 메신저 자주 쓰는 말 16 (2026-11-29) ---
+체크인 몇 시부터예요=¿A qué hora es el check-in?
+밤늦게 도착할 것 같아요=Creo que llegaré tarde en la noche.
+비행기가 늦어져서 늦게 도착해요=Mi vuelo está retrasado, así que llegaré tarde.
+짐 먼저 맡길 수 있어요=¿Puedo dejar mi equipaje primero?
+체크아웃 후에 짐 맡길 수 있어요=¿Puedo dejar mi equipaje después del check out?
+문 비밀번호 알려 주세요=Por favor dime el código de la puerta.
+열쇠는 어디 있어요=¿Dónde está la clave?
+건물 입구를 못 찾겠어요=No encuentro la entrada del edificio.
+몇 호예요=¿Cuál es el número de la habitación?
+수건 더 주실 수 있어요=¿Podría darme más toallas?
+휴지가 없어요=no hay papel higienico
+에어컨 리모컨이 어디 있어요=¿Dónde está el control remoto del aire acondicionado?
+세탁기 써도 돼요=¿Puedo usar la lavadora?
+근처에 편의점 있어요=¿Hay una tienda de conveniencia cerca?
+근처에 맛집 추천해 주세요=Por favor recomiende un buen restaurante cercano.
+하루 더 묵을 수 있어요=¿Puedo quedarme una noche más?
+방이 깨끗하고 좋았어요=La habitación estaba limpia y bonita.
+잘 지내다 갑니다=Gracias, tuve una agradable estancia.
+열쇠는 방에 두고 나왔어요=Dejé la llave en la habitación
+물건을 두고 왔어요=dejé algo atrás

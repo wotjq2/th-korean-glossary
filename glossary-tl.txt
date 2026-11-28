@@ -14408,3 +14408,26 @@ IT 쪽에서 일해요=Nagtatrabaho ako sa IT
 불 끄고 가세요=Mangyaring patayin ang mga ilaw kapag umalis ka
 모르는 거 있으면 물어보세요=Tanungin mo ako kung mayroon kang hindi alam
 같이 일하게 돼서 기뻐요=Natutuwa akong makatrabaho ka
+
+# --- 대화 134: 메신저 자주 쓰는 말 16 (2026-11-29) ---
+체크인 몇 시부터예요=Anong oras ang check-in?
+늦게 체크아웃해도 돼요=Maaari ba akong mag-check out nang huli?
+밤늦게 도착할 것 같아요=Gabi na yata ako dadating
+비행기가 늦어져서 늦게 도착해요=Delayed ang flight ko, kaya late na ako darating
+짐 먼저 맡길 수 있어요=Pwede ko bang iwan muna ang bagahe ko?
+체크아웃 후에 짐 맡길 수 있어요=Maaari ko bang iwan ang aking bagahe pagkatapos mag-check out?
+문 비밀번호 알려 주세요=Mangyaring sabihin sa akin ang code ng pinto
+열쇠는 어디 있어요=Nasaan ang susi?
+건물 입구를 못 찾겠어요=Hindi ko mahanap ang entrance ng building
+몇 호예요=Ano ang room number?
+수건 더 주실 수 있어요=Maaari ba akong magkaroon ng higit pang mga tuwalya?
+휴지가 없어요=Walang toilet paper
+에어컨 리모컨이 어디 있어요=Nasaan ang remote ng aircon?
+세탁기 써도 돼요=Maaari ko bang gamitin ang washing machine?
+근처에 편의점 있어요=May malapit bang convenience store?
+근처에 맛집 추천해 주세요=Mangyaring magrekomenda ng magandang restaurant sa malapit
+하루 더 묵을 수 있어요=Maaari ba akong manatili ng isang gabi?
+방이 깨끗하고 좋았어요=Malinis at maganda ang kwarto
+잘 지내다 갑니다=Salamat, naging maganda ang pananatili ko
+열쇠는 방에 두고 나왔어요=Naiwan ko ang susi sa kwarto
+물건을 두고 왔어요=May naiwan ako

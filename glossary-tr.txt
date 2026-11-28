@@ -24840,3 +24840,26 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 불 끄고 가세요=Lütfen çıkarken ışıkları kapatın
 모르는 거 있으면 물어보세요=Bilmediğin bir şey varsa bana sor
 같이 일하게 돼서 기뻐요=seninle çalışmaktan mutluyum
+
+# --- 대화 134: 메신저 자주 쓰는 말 16 (2026-11-29) ---
+체크인 몇 시부터예요=Giriş saati kaçta?
+늦게 체크아웃해도 돼요=Geç check-out yapabilir miyim?
+밤늦게 도착할 것 같아요=Sanırım gece geç geleceğim
+비행기가 늦어져서 늦게 도착해요=Uçağım ertelendi, bu yüzden geç varacağım
+짐 먼저 맡길 수 있어요=Önce bagajımı bırakabilir miyim?
+체크아웃 후에 짐 맡길 수 있어요=Çıkış yaptıktan sonra bagajımı bırakabilir miyim?
+문 비밀번호 알려 주세요=Lütfen bana kapı kodunu söyle
+열쇠는 어디 있어요=Anahtar nerede?
+건물 입구를 못 찾겠어요=Bina girişini bulamıyorum
+몇 호예요=Oda numarası nedir?
+수건 더 주실 수 있어요=Daha fazla havlu alabilir miyim?
+휴지가 없어요=Tuvalet kağıdı yok
+에어컨 리모컨이 어디 있어요=Klimanın kumandası nerede?
+세탁기 써도 돼요=Çamaşır makinesini kullanabilir miyim?
+근처에 편의점 있어요=Yakınlarda bir market var mı?
+근처에 맛집 추천해 주세요=Lütfen yakınlarda iyi bir restoran önerin
+하루 더 묵을 수 있어요=Bir gece daha kalabilir miyim?
+방이 깨끗하고 좋았어요=Oda temiz ve güzeldi
+잘 지내다 갑니다=Teşekkür ederim, güzel bir konaklama geçirdim
+열쇠는 방에 두고 나왔어요=Anahtarı odada bıraktım
+물건을 두고 왔어요=Arkamda bir şey bıraktım
