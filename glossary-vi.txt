@@ -48530,3 +48530,27 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 스쿨버스 몇 시에 와요=Xe buýt của trường đến lúc mấy giờ?
 알려 주셔서 감사합니다=Cảm ơn bạn đã cho tôi biết
 선생님 항상 감사합니다=Cảm ơn thầy luôn nhé
+
+# --- 대화 133: 메신저 자주 쓰는 말 15 (2026-11-29) ---
+내일 몇 시까지 출근해요=Ngày mai tôi nên đến làm việc lúc mấy giờ?
+오늘은 일찍 퇴근해도 돼요=Hôm nay bạn có thể tan làm sớm
+오늘 쉬어도 돼요=Bạn có thể nghỉ hôm nay
+아프면 쉬세요=Hãy nghỉ ngơi nếu bạn bị ốm
+이거 내일까지 해 주세요=Vui lòng hoàn thành việc này trước ngày mai
+이거 먼저 해 주세요=Hãy làm điều này trước
+다시 해 주세요=Xin vui lòng làm lại
+잘했어요=Bạn đã làm rất tốt
+회의 자료 보내 주세요=Vui lòng gửi cho tôi tài liệu cuộc họp
+보고서 확인했어요=Tôi đã kiểm tra báo cáo
+수정할 부분 있어요=Có một số phần cần sửa lại
+손님 오시면 연락 주세요=Vui lòng cho tôi biết khi khách hàng đến
+재고 확인해 주세요=Vui lòng kiểm tra kho hàng
+주문 들어왔어요=Chúng tôi đã nhận được một đơn đặt hàng
+오늘 매출 얼마예요=Doanh thu ngày hôm nay là bao nhiêu?
+월급날이 언제예요=Ngày trả lương là khi nào?
+다음 주 근무표 보내 드릴게요=Tôi sẽ gửi cho bạn lịch làm việc tuần tới
+교대 시간 바꿀 수 있어요=Chúng ta có thể đổi ca được không?
+문 잠그고 가세요=Vui lòng khóa cửa khi bạn rời đi
+불 끄고 가세요=Vui lòng tắt đèn khi bạn rời đi
+모르는 거 있으면 물어보세요=Hãy hỏi tôi nếu có điều gì bạn chưa biết
+같이 일하게 돼서 기뻐요=Tôi rất vui khi được làm việc với bạn

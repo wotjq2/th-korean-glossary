@@ -31896,3 +31896,27 @@ IT 쪽에서 일해요=Ich arbeite in der IT
 스쿨버스 몇 시에 와요=Um wie viel Uhr kommt der Schulbus?
 알려 주셔서 감사합니다=Vielen Dank, dass Sie mich informiert haben
 선생님 항상 감사합니다=Vielen Dank immer, Lehrer
+
+# --- 대화 133: 메신저 자주 쓰는 말 15 (2026-11-29) ---
+내일 몇 시까지 출근해요=Um wie viel Uhr soll ich morgen zur Arbeit kommen?
+오늘은 일찍 퇴근해도 돼요=Sie können heute früher von der Arbeit gehen
+오늘 쉬어도 돼요=Sie können sich heute frei nehmen
+이거 내일까지 해 주세요=Bitte beenden Sie dies bis morgen
+이거 먼저 해 주세요=Bitte tun Sie dies zuerst
+다시 해 주세요=Bitte machen Sie es noch einmal
+잘했어요=Du hast gute Arbeit geleistet
+회의 자료 보내 주세요=Bitte senden Sie mir die Sitzungsunterlagen zu
+보고서 확인했어요=Ich habe den Bericht überprüft
+수정할 부분 있어요=Es gibt einige Teile zu überarbeiten
+이대로 진행해 주세요=Bitte machen Sie so weiter, wie es ist
+손님 오시면 연락 주세요=Bitte geben Sie mir Bescheid, wenn der Kunde eintrifft
+재고 확인해 주세요=Bitte überprüfen Sie den Lagerbestand
+주문 들어왔어요=Wir haben eine Bestellung bekommen
+오늘 매출 얼마예요=Wie hoch waren die heutigen Verkäufe?
+월급날이 언제예요=Wann ist Zahltag?
+다음 주 근무표 보내 드릴게요=Ich schicke Ihnen den Arbeitsplan für die nächste Woche
+교대 시간 바꿀 수 있어요=Können wir die Schicht wechseln?
+문 잠그고 가세요=Bitte schließen Sie die Tür ab, wenn Sie gehen
+불 끄고 가세요=Bitte schalten Sie das Licht aus, wenn Sie gehen
+모르는 거 있으면 물어보세요=Fragen Sie mich, wenn Sie etwas nicht wissen
+같이 일하게 돼서 기뻐요=Ich freue mich, mit Ihnen zusammenzuarbeiten
