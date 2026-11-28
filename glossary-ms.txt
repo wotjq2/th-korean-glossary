@@ -18565,3 +18565,19 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 한국에 있는 가족이 보고 싶어=Saya rindu keluarga saya di Korea
 태국 음식이 입에 맞아=Saya suka rasa makanan Thai
 아직 매운 건 잘 못 먹어=Saya masih tidak boleh mengendalikan makanan pedas dengan baik
+
+# --- 대화 137: 메신저 자주 쓰는 말 19 (2026-11-29) ---
+접속했어=Adakah anda dalam talian?
+지금 게임 중이야=Saya sedang bermain permainan sekarang
+같은 팀 하자=Mari kita berada dalam pasukan yang sama
+초대 보냈어=Saya menghantar jemputan kepada anda
+인터넷이 끊겼어=Internet saya terputus
+이겼다=Kami menang
+또 졌어=Kami kalah lagi
+아이템 줄게=Saya akan memberikan anda satu item
+처음 해 봐=Ini kali pertama saya bermain
+규칙을 몰라=Saya tidak tahu peraturan
+이 게임 재밌어=Permainan ini menyeronokkan
+몇 시에 들어와=Pukul berapa anda akan berada dalam talian?
+오늘은 그만할래=Saya akan berhenti untuk hari ini
+내일 또 하자=Esok kita main lagi
