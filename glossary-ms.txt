@@ -18598,3 +18598,16 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 태국어 학원 다녀=Saya pergi ke sekolah bahasa Thai
 오토바이 타는 거 무서워=Saya takut naik motor
 헬멧 꼭 써=Pastikan memakai topi keledar
+
+# --- 대화 139: 메신저 자주 쓰는 말 21 (2026-11-29) ---
+프롬프트페이 돼요=Bolehkah saya membayar dengan PromptPay?
+계좌로 보내 줄게=Saya akan hantar ke akaun bank anda
+얼마 보내면 돼=Berapa banyak yang perlu saya hantar?
+이체 수수료 있어요=Adakah terdapat bayaran pemindahan?
+카드 잃어버렸어=Saya kehilangan kad saya
+은행 앱이 안 돼=Apl perbankan saya tidak berfungsi
+돈 좀 빌려줄 수 있어=Bolehkah anda meminjamkan saya wang?
+영수증 사진 보내 줘=Hantarkan gambar resit kepada saya
+계산이 잘못된 것 같아요=Saya rasa rang undang-undang itu salah
+현금밖에 없어요=Saya hanya ada wang tunai
+잔액이 부족해요=Baki saya terlalu rendah

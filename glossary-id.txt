@@ -45800,3 +45800,16 @@ IT 쪽에서 일해요=Saya bekerja di bidang TI
 태국어 학원 다녀=Saya bersekolah di sekolah bahasa Thailand
 오토바이 타는 거 무서워=Aku takut mengendarai sepeda motor
 헬멧 꼭 써=Pastikan untuk memakai helm
+
+# --- 대화 139: 메신저 자주 쓰는 말 21 (2026-11-29) ---
+프롬프트페이 돼요=Bisakah saya membayar dengan PromptPay?
+계좌로 보내 줄게=Saya akan mengirimkannya ke rekening bank Anda
+얼마 보내면 돼=Berapa banyak yang harus saya kirim?
+이체 수수료 있어요=Apakah ada biaya transfer?
+카드 잃어버렸어=Saya kehilangan kartu saya
+은행 앱이 안 돼=Aplikasi perbankan saya tidak berfungsi
+돈 좀 빌려줄 수 있어=Bisakah Anda meminjamkan saya uang?
+영수증 사진 보내 줘=Kirimkan saya foto tanda terimanya
+계산이 잘못된 것 같아요=Saya pikir RUU itu salah
+현금밖에 없어요=Saya hanya punya uang tunai
+잔액이 부족해요=Saldo saya terlalu rendah

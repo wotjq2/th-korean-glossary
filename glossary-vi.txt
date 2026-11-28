@@ -48645,3 +48645,16 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 태국어 학원 다녀=Tôi đến trường dạy tiếng Thái
 오토바이 타는 거 무서워=Tôi sợ đi xe máy
 헬멧 꼭 써=Hãy chắc chắn để đội mũ bảo hiểm
+
+# --- 대화 139: 메신저 자주 쓰는 말 21 (2026-11-29) ---
+프롬프트페이 돼요=Tôi có thể thanh toán bằng NhắcPay không?
+계좌로 보내 줄게=Tôi sẽ gửi nó vào tài khoản ngân hàng của bạn
+얼마 보내면 돼=Tôi nên gửi bao nhiêu?
+이체 수수료 있어요=Có phí chuyển nhượng không?
+카드 잃어버렸어=Tôi bị mất thẻ
+은행 앱이 안 돼=Ứng dụng ngân hàng của tôi không hoạt động
+돈 좀 빌려줄 수 있어=Bạn có thể cho tôi mượn một ít tiền được không?
+영수증 사진 보내 줘=Gửi cho tôi ảnh biên nhận
+계산이 잘못된 것 같아요=Tôi nghĩ hóa đơn sai
+현금밖에 없어요=Tôi chỉ có tiền mặt
+잔액이 부족해요=Số dư của tôi quá thấp

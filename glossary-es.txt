@@ -55578,3 +55578,16 @@ IT 쪽에서 일해요=yo trabajo en TI
 태국어 학원 다녀=voy a una escuela de idioma tailandés
 오토바이 타는 거 무서워=tengo miedo de andar en moto
 헬멧 꼭 써=Asegúrate de usar un casco
+
+# --- 대화 139: 메신저 자주 쓰는 말 21 (2026-11-29) ---
+프롬프트페이 돼요=¿Puedo pagar con PromptPay?
+계좌로 보내 줄게=Te lo enviaré a tu cuenta bancaria.
+얼마 보내면 돼=¿Cuanto debo enviar?
+이체 수수료 있어요=¿Hay una tarifa de transferencia?
+카드 잃어버렸어=perdi mi tarjeta
+은행 앱이 안 돼=Mi aplicación bancaria no funciona
+돈 좀 빌려줄 수 있어=¿Puedes prestarme algo de dinero?
+영수증 사진 보내 줘=Envíame una foto del recibo.
+계산이 잘못된 것 같아요=creo que la factura esta mal
+현금밖에 없어요=solo tengo efectivo
+잔액이 부족해요=Mi saldo es demasiado bajo

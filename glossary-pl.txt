@@ -30854,3 +30854,15 @@ IT 쪽에서 일해요=Pracuję w IT
 태국어 학원 다녀=Chodzę do szkoły języka tajskiego
 오토바이 타는 거 무서워=Boję się jeździć na motocyklu
 헬멧 꼭 써=Pamiętaj, aby nosić kask
+
+# --- 대화 139: 메신저 자주 쓰는 말 21 (2026-11-29) ---
+프롬프트페이 돼요=Czy mogę zapłacić za pomocą PromptPay?
+계좌로 보내 줄게=Wyślę to na Twoje konto bankowe
+얼마 보내면 돼=Ile mam wysłać?
+이체 수수료 있어요=Czy jest opłata za transfer?
+카드 잃어버렸어=Zgubiłem kartę
+은행 앱이 안 돼=Moja aplikacja bankowa nie działa
+돈 좀 빌려줄 수 있어=Czy możesz mi pożyczyć trochę pieniędzy?
+영수증 사진 보내 줘=Wyślij mi zdjęcie rachunku
+현금밖에 없어요=Mam tylko gotówkę
+잔액이 부족해요=Moje saldo jest zbyt niskie

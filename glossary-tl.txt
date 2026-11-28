@@ -14498,3 +14498,16 @@ IT 쪽에서 일해요=Nagtatrabaho ako sa IT
 90일 신고 했어=Ginawa mo ba ang iyong 90-araw na ulat?
 오토바이 타는 거 무서워=Takot akong sumakay ng motor
 헬멧 꼭 써=Siguraduhing magsuot ng helmet
+
+# --- 대화 139: 메신저 자주 쓰는 말 21 (2026-11-29) ---
+프롬프트페이 돼요=Maaari ba akong magbayad gamit ang PromptPay?
+계좌로 보내 줄게=Ipapadala ko ito sa iyong bank account
+얼마 보내면 돼=Magkano ang dapat kong ipadala?
+이체 수수료 있어요=May transfer fee ba?
+카드 잃어버렸어=Nawala yung card ko
+은행 앱이 안 돼=Ang aking banking app ay hindi gumagana
+돈 좀 빌려줄 수 있어=Maaari mo ba akong pahiram ng pera?
+영수증 사진 보내 줘=Padalhan ako ng larawan ng resibo
+계산이 잘못된 것 같아요=Sa tingin ko mali ang bill
+현금밖에 없어요=May cash lang ako
+잔액이 부족해요=Masyadong mababa ang balanse ko

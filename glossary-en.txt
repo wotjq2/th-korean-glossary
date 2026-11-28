@@ -60448,3 +60448,16 @@ IT 쪽에서 일해요=I work in IT
 태국어 학원 다녀=I go to a Thai language school
 오토바이 타는 거 무서워=I'm scared of riding a motorbike
 헬멧 꼭 써=Make sure to wear a helmet
+
+# --- 대화 139: 메신저 자주 쓰는 말 21 (2026-11-29) ---
+프롬프트페이 돼요=Can I pay with PromptPay?
+계좌로 보내 줄게=I'll send it to your bank account
+얼마 보내면 돼=How much should I send?
+이체 수수료 있어요=Is there a transfer fee?
+카드 잃어버렸어=I lost my card
+은행 앱이 안 돼=My banking app isn't working
+돈 좀 빌려줄 수 있어=Can you lend me some money?
+영수증 사진 보내 줘=Send me a photo of the receipt
+계산이 잘못된 것 같아요=I think the bill is wrong
+현금밖에 없어요=I only have cash
+잔액이 부족해요=My balance is too low

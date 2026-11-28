@@ -32013,3 +32013,16 @@ IT 쪽에서 일해요=Ich arbeite in der IT
 태국어 학원 다녀=Ich gehe auf eine Thai-Sprachschule
 오토바이 타는 거 무서워=Ich habe Angst vor dem Motorradfahren
 헬멧 꼭 써=Tragen Sie unbedingt einen Helm
+
+# --- 대화 139: 메신저 자주 쓰는 말 21 (2026-11-29) ---
+프롬프트페이 돼요=Kann ich mit PromptPay bezahlen?
+계좌로 보내 줄게=Ich überweise es auf Ihr Bankkonto
+얼마 보내면 돼=Wie viel soll ich senden?
+이체 수수료 있어요=Gibt es eine Ablösesumme?
+카드 잃어버렸어=Ich habe meine Karte verloren
+은행 앱이 안 돼=Meine Banking-App funktioniert nicht
+돈 좀 빌려줄 수 있어=Kannst du mir etwas Geld leihen?
+영수증 사진 보내 줘=Schicken Sie mir ein Foto der Quittung
+계산이 잘못된 것 같아요=Ich denke, die Rechnung ist falsch
+현금밖에 없어요=Ich habe nur Bargeld
+잔액이 부족해요=Mein Guthaben ist zu niedrig

@@ -24933,3 +24933,16 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 태국어 학원 다녀=Tayland dil okuluna gidiyorum
 오토바이 타는 거 무서워=Motosiklete binmekten korkuyorum
 헬멧 꼭 써=Kask taktığınızdan emin olun
+
+# --- 대화 139: 메신저 자주 쓰는 말 21 (2026-11-29) ---
+프롬프트페이 돼요=PromptPay ile ödeme yapabilir miyim?
+계좌로 보내 줄게=Banka hesabınıza göndereceğim
+얼마 보내면 돼=Ne kadar göndermeliyim?
+이체 수수료 있어요=Transfer ücreti var mı?
+카드 잃어버렸어=kartımı kaybettim
+은행 앱이 안 돼=Bankacılık uygulamam çalışmıyor
+돈 좀 빌려줄 수 있어=Bana biraz borç verebilir misin?
+영수증 사진 보내 줘=Bana makbuzun fotoğrafını gönder
+계산이 잘못된 것 같아요=Tasarının yanlış olduğunu düşünüyorum
+현금밖에 없어요=Sadece nakit param var
+잔액이 부족해요=Bakiyem çok düşük
