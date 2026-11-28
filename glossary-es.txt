@@ -55426,3 +55426,20 @@ IT 쪽에서 일해요=yo trabajo en TI
 입금 확인 부탁드려요=Por favor confirme mi pago
 답장 기다릴게요=esperaré tu respuesta
 그럼 그때 뵐게요=Nos vemos entonces
+
+# --- 대화 131: 메신저 자주 쓰는 말 13 (2026-11-29) ---
+어디쯤 오셨어요=¿Dónde estás ahora?
+저 정문 앞에 있어요=Estoy frente a la puerta principal.
+저 길 건너편에 있어요=Estoy al otro lado del camino
+지금 내려갈게요=Estoy bajando ahora
+1분만 기다려 주세요=Por favor espera un minuto
+조금만 기다려 주세요=por favor espera un poco
+트렁크 좀 열어 주세요=Por favor abre el maletero
+고속도로로 가 주세요=Por favor tome la autopista
+핀 위치가 틀렸어요=La ubicación del pin es incorrecta
+초인종 누르지 마세요=Por favor no toques el timbre
+음식이 아직 안 왔어요=Mi comida aún no ha llegado
+음료가 쏟아졌어요=la bebida se derramo
+현금으로 드릴게요=pagaré en efectivo
+잔돈 없어요=No tengo monedas ni billetes pequeños.
+감사합니다 조심히 가세요=Gracias, que tengas un buen viaje.

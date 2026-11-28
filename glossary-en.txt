@@ -60286,3 +60286,21 @@ IT 쪽에서 일해요=I work in IT
 입금 확인 부탁드려요=Please confirm my payment
 답장 기다릴게요=I'll wait for your reply
 그럼 그때 뵐게요=See you then
+
+# --- 대화 131: 메신저 자주 쓰는 말 13 (2026-11-29) ---
+어디쯤 오셨어요=Where are you now?
+저 정문 앞에 있어요=I'm in front of the main gate
+저 길 건너편에 있어요=I'm on the other side of the road
+지금 내려갈게요=I'm coming down now
+1분만 기다려 주세요=Please wait one minute
+조금만 기다려 주세요=Please wait a little
+트렁크 좀 열어 주세요=Please open the trunk
+고속도로로 가 주세요=Please take the expressway
+핀 위치가 틀렸어요=The pin location is wrong
+초인종 누르지 마세요=Please don't ring the doorbell
+음식이 아직 안 왔어요=My food hasn't arrived yet
+주문한 거랑 달라요=This is different from what I ordered
+음료가 쏟아졌어요=The drink spilled
+현금으로 드릴게요=I'll pay in cash
+잔돈 없어요=I do not have coins or small bills
+감사합니다 조심히 가세요=Thank you, have a safe trip

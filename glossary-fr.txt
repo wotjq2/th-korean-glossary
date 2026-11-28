@@ -55198,3 +55198,21 @@ IT 쪽에서 일해요=Je travaille dans l'informatique
 입금했어요=j'ai effectué le paiement
 입금 확인 부탁드려요=Veuillez confirmer mon paiement
 답장 기다릴게요=j'attendrai ta réponse
+
+# --- 대화 131: 메신저 자주 쓰는 말 13 (2026-11-29) ---
+어디쯤 오셨어요=Où es-tu en ce moment?
+저 정문 앞에 있어요=Je suis devant la porte principale
+저 길 건너편에 있어요=je suis de l'autre côté de la route
+지금 내려갈게요=Je descends maintenant
+1분만 기다려 주세요=Veuillez patienter une minute
+조금만 기다려 주세요=S'il te plaît, attends un peu
+트렁크 좀 열어 주세요=Veuillez ouvrir le coffre
+고속도로로 가 주세요=Veuillez prendre l'autoroute
+핀 위치가 틀렸어요=L'emplacement de la broche est erroné
+초인종 누르지 마세요=S'il te plaît, ne sonne pas à la porte
+음식이 아직 안 왔어요=Ma nourriture n'est pas encore arrivée
+주문한 거랑 달라요=C'est différent de ce que j'ai commandé
+음료가 쏟아졌어요=La boisson s'est renversée
+현금으로 드릴게요=je paierai en espèces
+잔돈 없어요=Je n'ai ni pièces ni petits billets
+감사합니다 조심히 가세요=Merci, bon voyage

@@ -18444,3 +18444,21 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 입금했어요=Saya telah membuat pembayaran
 입금 확인 부탁드려요=Sila sahkan pembayaran saya
 답장 기다릴게요=Saya akan menunggu jawapan anda
+
+# --- 대화 131: 메신저 자주 쓰는 말 13 (2026-11-29) ---
+어디쯤 오셨어요=Di manakah anda sekarang?
+저 정문 앞에 있어요=Saya di hadapan pintu pagar utama
+저 길 건너편에 있어요=Saya di seberang jalan
+지금 내려갈게요=Saya akan turun sekarang
+1분만 기다려 주세요=Sila tunggu satu minit
+조금만 기다려 주세요=Sila tunggu sebentar
+트렁크 좀 열어 주세요=Tolong buka batangnya
+고속도로로 가 주세요=Sila ambil lebuh raya
+핀 위치가 틀렸어요=Lokasi pin adalah salah
+초인종 누르지 마세요=Tolong jangan tekan loceng pintu
+음식이 아직 안 왔어요=Makanan saya belum sampai lagi
+주문한 거랑 달라요=Ini berbeza dengan apa yang saya pesan
+음료가 쏟아졌어요=Minuman itu tertumpah
+현금으로 드릴게요=Saya akan bayar secara tunai
+잔돈 없어요=Saya tidak mempunyai syiling atau bil kecil
+감사합니다 조심히 가세요=Terima kasih, selamat pergi
