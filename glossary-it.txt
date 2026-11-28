@@ -27921,3 +27921,23 @@ IT 쪽에서 일해요=Lavoro nel settore informatico
 음료가 쏟아졌어요=La bevanda si è rovesciata
 현금으로 드릴게요=Pagherò in contanti
 감사합니다 조심히 가세요=Grazie, fai buon viaggio
+
+# --- 대화 132: 메신저 자주 쓰는 말 14 (2026-11-29) ---
+아이가 아파서 오늘 결석해요=Mio figlio è malato e sarà assente oggi
+오늘 조금 일찍 데리러 갈게요=Oggi andrò a prendere mio figlio un po' presto
+오늘 조금 늦게 데리러 가요=Andrò a prendere mio figlio un po' tardi oggi
+할머니가 데리러 가실 거예요=La nonna verrà a prendere mio figlio
+수업 몇 시에 끝나요=A che ora finisce la lezione?
+숙제가 뭐예요=Quali sono i compiti?
+내일 수업 있어요=C'è lezione domani?
+방학이 언제예요=Quando iniziano le vacanze scolastiche?
+상담 가능할까요=Posso avere una consulenza?
+우리 아이 학교에서 잘 지내요=Mio figlio va bene a scuola?
+친구들이랑 잘 지내요=Mio figlio va d'accordo con gli amici?
+아이가 학교 가기 싫어해요=Mio figlio non vuole andare a scuola
+아이가 다쳤어요=Mio figlio si è fatto male?
+급식비는 얼마예요=Quanto costa il pranzo scolastico?
+학비 보냈어요=Ho inviato la tassa scolastica
+스쿨버스 몇 시에 와요=A che ora arriva lo scuolabus?
+알려 주셔서 감사합니다=Grazie per avermelo fatto sapere
+선생님 항상 감사합니다=Grazie sempre, insegnante

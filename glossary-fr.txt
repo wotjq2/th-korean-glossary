@@ -55216,3 +55216,23 @@ IT 쪽에서 일해요=Je travaille dans l'informatique
 현금으로 드릴게요=je paierai en espèces
 잔돈 없어요=Je n'ai ni pièces ni petits billets
 감사합니다 조심히 가세요=Merci, bon voyage
+
+# --- 대화 132: 메신저 자주 쓰는 말 14 (2026-11-29) ---
+아이가 아파서 오늘 결석해요=Mon enfant est malade et sera absent aujourd'hui
+오늘 조금 일찍 데리러 갈게요=Je vais chercher mon enfant un peu plus tôt aujourd'hui
+오늘 조금 늦게 데리러 가요=Je viendrai chercher mon enfant un peu tard aujourd'hui
+할머니가 데리러 가실 거예요=Grand-mère viendra chercher mon enfant
+수업 몇 시에 끝나요=À quelle heure finit le cours ?
+숙제가 뭐예요=C'est quoi les devoirs ?
+내일 수업 있어요=Y a-t-il cours demain ?
+방학이 언제예요=Quand commencent les vacances scolaires ?
+상담 가능할까요=Puis-je obtenir une consultation ?
+우리 아이 학교에서 잘 지내요=Mon enfant réussit-il bien à l'école ?
+친구들이랑 잘 지내요=Mon enfant s'entend-il avec ses amis ?
+아이가 학교 가기 싫어해요=Mon enfant ne veut pas aller à l'école
+아이가 다쳤어요=Mon enfant a-t-il été blessé ?
+급식비는 얼마예요=À combien s’élèvent les frais de restauration scolaire ?
+학비 보냈어요=J'ai envoyé les frais de scolarité
+스쿨버스 몇 시에 와요=A quelle heure arrive le bus scolaire ?
+알려 주셔서 감사합니다=Merci de me l'avoir fait savoir
+선생님 항상 감사합니다=Merci toujours, professeur

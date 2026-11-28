@@ -18462,3 +18462,23 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 현금으로 드릴게요=Saya akan bayar secara tunai
 잔돈 없어요=Saya tidak mempunyai syiling atau bil kecil
 감사합니다 조심히 가세요=Terima kasih, selamat pergi
+
+# --- 대화 132: 메신저 자주 쓰는 말 14 (2026-11-29) ---
+아이가 아파서 오늘 결석해요=Anak saya sakit dan akan tidak hadir hari ini
+오늘 조금 일찍 데리러 갈게요=Saya akan mengambil anak saya awal sedikit hari ini
+오늘 조금 늦게 데리러 가요=Saya akan mengambil anak saya lewat sedikit hari ini
+할머니가 데리러 가실 거예요=Nenek akan mengambil anak saya
+수업 몇 시에 끝나요=Pukul berapa kelas tamat?
+숙제가 뭐예요=Apakah kerja rumah?
+내일 수업 있어요=Esok ada kelas ke?
+방학이 언제예요=Bilakah cuti sekolah bermula?
+상담 가능할까요=Bolehkah saya mendapatkan konsultasi?
+우리 아이 학교에서 잘 지내요=Adakah anak saya berjaya di sekolah?
+친구들이랑 잘 지내요=Adakah anak saya bergaul dengan rakan-rakan?
+아이가 학교 가기 싫어해요=Anak saya tidak mahu pergi ke sekolah
+아이가 다쳤어요=Adakah anak saya cedera?
+급식비는 얼마예요=Berapakah yuran makan tengah hari sekolah?
+학비 보냈어요=Saya hantar yuran sekolah
+스쿨버스 몇 시에 와요=Pukul berapa bas sekolah datang?
+알려 주셔서 감사합니다=Terima kasih kerana memberitahu saya
+선생님 항상 감사합니다=Terima kasih selalu, cikgu

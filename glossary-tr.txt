@@ -24793,3 +24793,23 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 현금으로 드릴게요=Nakit ödeyeceğim
 잔돈 없어요=Madeni param ya da küçük banknotlarım yok
 감사합니다 조심히 가세요=Teşekkür ederim, güvenli yolculuklar
+
+# --- 대화 132: 메신저 자주 쓰는 말 14 (2026-11-29) ---
+아이가 아파서 오늘 결석해요=Çocuğum hasta ve bugün yok olacak
+오늘 조금 일찍 데리러 갈게요=Bugün çocuğumu biraz erken alacağım
+오늘 조금 늦게 데리러 가요=Bugün çocuğumu biraz geç alacağım
+할머니가 데리러 가실 거예요=Büyükanne çocuğumu alacak
+수업 몇 시에 끝나요=Ders saat kaçta bitiyor?
+숙제가 뭐예요=Ev ödevi nedir?
+내일 수업 있어요=Yarın ders var mı?
+방학이 언제예요=Okul tatili ne zaman başlıyor?
+상담 가능할까요=Konsültasyon alabilir miyim?
+우리 아이 학교에서 잘 지내요=Çocuğum okulda başarılı mı?
+친구들이랑 잘 지내요=Çocuğum arkadaşlarıyla anlaşabiliyor mu?
+아이가 학교 가기 싫어해요=Çocuğum okula gitmek istemiyor
+아이가 다쳤어요=Çocuğum yaralandı mı?
+급식비는 얼마예요=Okul öğle yemeği ücreti ne kadar?
+학비 보냈어요=Okul ücretini gönderdim
+스쿨버스 몇 시에 와요=Okul otobüsü saat kaçta geliyor?
+알려 주셔서 감사합니다=Bana haber verdiğin için teşekkür ederim
+선생님 항상 감사합니다=Her zaman teşekkür ederim öğretmenim
