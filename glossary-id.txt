@@ -48068,3 +48068,24 @@ IT 쪽에서 일해요=Saya bekerja di bidang TI
 한국에 산 지 얼마나 됐어요=Berapa lama Anda tinggal di Korea?
 사귄 지 얼마나 됐어=Sudah berapa lama kamu berkencan?
 결혼한 지 얼마나 됐어요=Sudah berapa lama Anda menikah?
+
+# --- 대화 171: 메신저 자주 쓰는 말 51 (고르기 ~ㄹ래요?·견주기) (2026-11-29) ---
+어느 게 더 나아=Mana yang lebih baik?
+어느 게 더 나아요=Mana yang lebih baik?
+이게 더 싸요=Yang ini lebih murah
+이게 더 예뻐=Yang ini lebih cantik
+이게 더 예뻐요=Yang ini lebih cantik
+둘 다 괜찮아=Keduanya baik-baik saja
+둘 다 괜찮아요=Keduanya baik-baik saja
+어디 갈래=Kemana kamu ingin pergi?
+어디 갈래요=Kemana kamu ingin pergi?
+뭐 볼래=Apa yang ingin kamu tonton?
+뭐 볼래요=Apa yang ingin Anda tonton?
+언제 갈래=Kapan kamu ingin pergi?
+언제 갈래요=Kapan Anda ingin pergi?
+커피 드실래요 차 드실래요=Apakah Anda ingin kopi atau teh?
+집에서 먹을래 나가서 먹을래=Apakah Anda ingin makan di rumah atau keluar?
+나는 아무 데나 좋아=Aku baik-baik saja di mana pun
+저는 아무 데나 좋아요=Aku baik-baik saja di mana pun
+골라 주세요=Silakan pilih untuk saya
+추천해 줄래=Bisakah Anda merekomendasikan sesuatu?

@@ -57712,3 +57712,20 @@ IT 쪽에서 일해요=Je travaille dans l'informatique
 한국에 산 지 얼마나 됐어요=Depuis combien de temps vivez-vous en Corée ?
 사귄 지 얼마나 됐어=Depuis combien de temps êtes-vous en couple ?
 결혼한 지 얼마나 됐어요=Depuis combien de temps es-tu marié ?
+
+# --- 대화 171: 메신저 자주 쓰는 말 51 (고르기 ~ㄹ래요?·견주기) (2026-11-29) ---
+이게 더 싸요=Celui-ci est moins cher
+이게 더 예뻐=Celui-là est plus joli
+이게 더 예뻐요=Celui-là est plus joli
+둘 다 괜찮아=L'un ou l'autre est bien
+둘 다 괜찮아요=L'un ou l'autre est bien
+어디 갈래=Où veux-tu aller ?
+어디 갈래요=Où veux-tu aller ?
+뭐 볼래=Que veux-tu regarder ?
+언제 갈래=Quand veux-tu y aller ?
+언제 갈래요=Quand souhaites-tu y aller ?
+커피 마실래 차 마실래=Voulez-vous du café ou du thé?
+커피 드실래요 차 드실래요=Souhaitez-vous du café ou du thé ?
+집에서 먹을래 나가서 먹을래=Voulez-vous manger à la maison ou sortir ?
+골라 주세요=S'il vous plaît, choisissez pour moi
+추천해 줄래=Pouvez-vous recommander quelque chose ?

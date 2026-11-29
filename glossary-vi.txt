@@ -50963,3 +50963,24 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 한국에 산 지 얼마나 됐어요=Bạn sống ở Hàn Quốc bao lâu rồi?
 사귄 지 얼마나 됐어=Bạn đã hẹn hò được bao lâu rồi?
 결혼한 지 얼마나 됐어요=Bạn đã kết hôn được bao lâu rồi?
+
+# --- 대화 171: 메신저 자주 쓰는 말 51 (고르기 ~ㄹ래요?·견주기) (2026-11-29) ---
+어느 게 더 나아=Cái nào tốt hơn?
+어느 게 더 나아요=Cái nào tốt hơn?
+이게 더 싸요=Cái này rẻ hơn
+이게 더 예뻐=Cái này đẹp hơn
+이게 더 예뻐요=Cái này đẹp hơn
+둘 다 괜찮아=Một trong hai đều ổn
+둘 다 괜찮아요=Một trong hai đều ổn
+어디 갈래=Bạn muốn đi đâu?
+어디 갈래요=Bạn muốn đi đâu?
+뭐 볼래=Bạn muốn xem gì?
+뭐 볼래요=Bạn muốn xem gì?
+언제 갈래=Khi nào bạn muốn đi?
+언제 갈래요=Khi nào bạn muốn đi?
+커피 마실래 차 마실래=Bạn muốn cà phê hay trà?
+집에서 먹을래 나가서 먹을래=Bạn muốn ăn ở nhà hay đi chơi?
+나는 아무 데나 좋아=Tôi ổn với bất cứ nơi nào
+저는 아무 데나 좋아요=Tôi ổn với bất cứ nơi nào
+골라 주세요=Hãy chọn cho tôi
+추천해 줄래=Bạn có thể giới thiệu điều gì đó không?
