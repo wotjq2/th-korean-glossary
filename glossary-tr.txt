@@ -25023,3 +25023,25 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 화상 입었어=yandım
 허리 아파=Sırtım ağrıyor
 잠을 못 자서 머리 아파=Uyuyamadığım için başım ağrıyor
+
+# --- 대화 144: 메신저 자주 쓰는 말 26 (2026-11-29) ---
+이거 좀 들어 줄래=Bunu benim için tutar mısın?
+문 좀 열어 줘=Lütfen kapıyı aç
+자리 좀 맡아 줘=Lütfen benim için bir yer ayırın
+충전 좀 해도 돼=Telefonumu şarj edebilir miyim?
+펜 좀 빌려줄래=Bir kalem ödünç alabilir miyim?
+화장실 좀 다녀올게=Çabuk tuvalete gideceğim
+이거 좀 버려 줘=Lütfen bunu atın
+창문 좀 닫아 줘=Lütfen pencereyi kapatın
+불 좀 켜 줘=Lütfen ışığı aç
+불 좀 꺼 줘=Lütfen ışığı kapat
+소리 좀 줄여 줘=Lütfen sesi kısın
+소리 좀 키워 줘=Lütfen sesi açın
+사진 좀 찍어 줘=Lütfen benim için bir fotoğraf çek
+이것 좀 봐 줘=Lütfen şuna bir göz atın
+같이 가 줄래=Benimle gelir misin?
+마중 나와 줄 수 있어=Geldiğimde beni karşılamaya gelebilir misin?
+데리러 와 줘=lütfen gelip beni al
+태워 줄 수 있어=Beni gezdirebilir misin?
+번역 좀 해 줄래=Bunu benim için tercüme edebilir misin?
+대신 말해 줄래=Benim için onlara söyler misin?

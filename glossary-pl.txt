@@ -30940,3 +30940,25 @@ IT 쪽에서 일해요=Pracuję w IT
 알레르기 있어=Mam alergię
 허리 아파=Bolą mnie plecy
 잠을 못 자서 머리 아파=Boli mnie głowa, bo nie mogę spać
+
+# --- 대화 144: 메신저 자주 쓰는 말 26 (2026-11-29) ---
+이거 좀 들어 줄래=Możesz to dla mnie potrzymać?
+문 좀 열어 줘=Proszę otworzyć drzwi
+잠깐 짐 좀 봐 줄래=Czy możesz przez chwilę popilnować mojej torby?
+충전 좀 해도 돼=Czy mogę naładować telefon?
+펜 좀 빌려줄래=Czy mogę pożyczyć długopis?
+화장실 좀 다녀올게=Pójdę szybko do łazienki
+이거 좀 버려 줘=Proszę to wyrzucić
+창문 좀 닫아 줘=Proszę zamknąć okno
+불 좀 켜 줘=Proszę włączyć światło
+불 좀 꺼 줘=Proszę wyłączyć światło
+소리 좀 줄여 줘=Proszę zmniejszyć głośność
+소리 좀 키워 줘=Proszę zwiększyć głośność
+사진 좀 찍어 줘=Proszę, zrób mi zdjęcie
+이것 좀 봐 줘=Proszę, spójrz na to
+같이 가 줄래=pójdziesz ze mną?
+마중 나와 줄 수 있어=Czy możesz się ze mną spotkać, kiedy przyjadę?
+데리러 와 줘=Proszę, przyjedź po mnie
+태워 줄 수 있어=Czy możesz mnie podwieźć?
+번역 좀 해 줄래=Czy możesz mi to przetłumaczyć?
+대신 말해 줄래=Możesz mi je opowiedzieć?

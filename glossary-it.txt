@@ -28151,3 +28151,26 @@ IT 쪽에서 일해요=Lavoro nel settore informatico
 화상 입었어=Mi sono bruciato
 허리 아파=Mi fa male la schiena
 잠을 못 자서 머리 아파=Ho mal di testa perché non riuscivo a dormire
+
+# --- 대화 144: 메신저 자주 쓰는 말 26 (2026-11-29) ---
+이거 좀 들어 줄래=Puoi tenermi questo?
+문 좀 열어 줘=Per favore, apri la porta
+자리 좀 맡아 줘=Per favore, tienimi un posto
+잠깐 짐 좀 봐 줄래=Puoi guardare la mia borsa per un momento?
+충전 좀 해도 돼=Posso caricare il mio telefono?
+펜 좀 빌려줄래=Posso prendere in prestito una penna?
+화장실 좀 다녀올게=Vado velocemente in bagno
+이거 좀 버려 줘=Per favore buttalo via
+창문 좀 닫아 줘=Per favore chiudi la finestra
+불 좀 켜 줘=Per favore, accendi la luce
+불 좀 꺼 줘=Per favore, spegni la luce
+소리 좀 줄여 줘=Per favore abbassa il volume
+소리 좀 키워 줘=Per favore alza il volume
+사진 좀 찍어 줘=Per favore, fammi una foto
+이것 좀 봐 줘=Per favore, dai un'occhiata a questo
+같이 가 줄래=Verrai con me?
+마중 나와 줄 수 있어=Puoi venirmi a trovare quando arrivo?
+데리러 와 줘=Per favore, vieni a prendermi
+태워 줄 수 있어=Puoi darmi un passaggio?
+번역 좀 해 줄래=Puoi tradurmi questo?
+대신 말해 줄래=Puoi raccontarmeli?

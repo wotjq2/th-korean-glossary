@@ -18679,3 +18679,24 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 벌레한테 물렸어=Saya telah digigit oleh pepijat
 허리 아파=Sakit pinggang saya
 잠을 못 자서 머리 아파=Saya sakit kepala kerana tidak dapat tidur
+
+# --- 대화 144: 메신저 자주 쓰는 말 26 (2026-11-29) ---
+이거 좀 들어 줄래=Bolehkah anda memegang ini untuk saya?
+문 좀 열어 줘=Tolong buka pintu
+잠깐 짐 좀 봐 줄래=Boleh awak tengok beg saya sekejap?
+충전 좀 해도 돼=Bolehkah saya mengecas telefon saya?
+펜 좀 빌려줄래=Bolehkah saya meminjam pen?
+화장실 좀 다녀올게=Saya akan pergi ke bilik air cepat
+창문 좀 닫아 줘=Tolong tutup tingkap
+불 좀 켜 줘=Sila hidupkan lampu
+불 좀 꺼 줘=Tolong tutup lampu
+소리 좀 줄여 줘=Sila kecilkan kelantangan
+소리 좀 키워 줘=Sila kuatkan kelantangan
+사진 좀 찍어 줘=Sila ambil gambar untuk saya
+이것 좀 봐 줘=Sila lihat ini
+같이 가 줄래=Adakah anda akan pergi dengan saya?
+마중 나와 줄 수 있어=Bolehkah anda datang menemui saya apabila saya tiba?
+데리러 와 줘=Sila datang menjemput saya
+태워 줄 수 있어=Bolehkah anda memberi saya tumpangan?
+번역 좀 해 줄래=Bolehkah anda terjemahkan ini untuk saya?
+대신 말해 줄래=Bolehkah anda memberitahu mereka untuk saya?

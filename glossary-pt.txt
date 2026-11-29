@@ -30051,3 +30051,26 @@ IT 쪽에서 일해요=Eu trabalho em TI
 화상 입었어=Eu me queimei
 허리 아파=Minhas costas doem
 잠을 못 자서 머리 아파=Estou com dor de cabeça porque não consegui dormir
+
+# --- 대화 144: 메신저 자주 쓰는 말 26 (2026-11-29) ---
+이거 좀 들어 줄래=Você pode segurar isso para mim?
+문 좀 열어 줘=Por favor, abra a porta
+자리 좀 맡아 줘=Por favor, mantenha um assento para mim
+잠깐 짐 좀 봐 줄래=Você pode cuidar da minha bolsa por um momento?
+충전 좀 해도 돼=Posso carregar meu telefone?
+펜 좀 빌려줄래=Posso pegar uma caneta emprestada?
+화장실 좀 다녀올게=Vou ao banheiro rapidamente
+이거 좀 버려 줘=Por favor, jogue isso fora
+창문 좀 닫아 줘=Por favor feche a janela
+불 좀 켜 줘=Por favor, acenda a luz
+불 좀 꺼 줘=Por favor apague a luz
+소리 좀 줄여 줘=Por favor abaixe o volume
+소리 좀 키워 줘=Por favor, aumente o volume
+사진 좀 찍어 줘=Por favor, tire uma foto para mim
+이것 좀 봐 줘=Por favor, dê uma olhada nisso
+같이 가 줄래=Você vai comigo?
+마중 나와 줄 수 있어=Você pode vir me encontrar quando eu chegar?
+데리러 와 줘=Por favor, venha me buscar
+태워 줄 수 있어=Você pode me dar uma carona?
+번역 좀 해 줄래=Você pode traduzir isso para mim?
+대신 말해 줄래=Você pode contar para mim?
