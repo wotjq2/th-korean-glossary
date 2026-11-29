@@ -48712,3 +48712,25 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 세뱃돈 받았어=Tôi đã nhận được tiền năm mới
 불꽃놀이 보러 가자=Hãy đi xem pháo hoa
 카운트다운 같이 하자=Hãy cùng đếm ngược nhé
+
+# --- 대화 143: 메신저 자주 쓰는 말 25 (2026-11-29) ---
+넘어졌어=Tôi ngã xuống
+발목 삐었어=Tôi bị bong gân mắt cá chân
+손 베였어=Tôi cắt tay
+피가 안 멈춰=Máu sẽ không ngừng chảy
+멍 들었어=Tôi bị bầm tím
+붓기가 안 빠져=Vết sưng sẽ không giảm
+약국 어디 있어=Hiệu thuốc ở đâu?
+진통제 있어=Bạn có thuốc giảm đau nào không?
+머리가 깨질 것 같아=Đầu tôi đang đập thình thịch
+토할 것 같아=Tôi cảm thấy muốn nôn mửa
+오한이 나=Tôi cảm thấy ớn lạnh
+기침이 안 멈춰=Tôi không thể ngừng ho
+코가 막혔어=Mũi của tôi bị nghẹt
+콧물이 나=Tôi bị sổ mũi
+목이 부었어=Cổ họng tôi sưng tấy
+알레르기 있어=Tôi bị dị ứng
+벌레한테 물렸어=Tôi bị bọ cắn
+화상 입었어=tôi bị bỏng
+허리 아파=lưng tôi đau
+잠을 못 자서 머리 아파=Tôi đau đầu vì không thể ngủ được

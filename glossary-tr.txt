@@ -25001,3 +25001,25 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 세뱃돈 받았어=Yılbaşı parasını aldım
 불꽃놀이 보러 가자=Haydi havai fişekleri görmeye gidelim
 카운트다운 같이 하자=Geri sayımı birlikte yapalım
+
+# --- 대화 143: 메신저 자주 쓰는 말 25 (2026-11-29) ---
+넘어졌어=düştüm
+발목 삐었어=Ayak bileğimi burktum
+손 베였어=elimi kestim
+피가 안 멈춰=Kanama durmayacak
+멍 들었어=Bir morluğum var
+붓기가 안 빠져=Şişlik inmeyecek
+약국 어디 있어=Eczane nerede?
+밴드 있어=Yapışkan bandajınız var mı?
+진통제 있어=Ağrı kesicin var mı?
+머리가 깨질 것 같아=kafam zonkluyor
+오한이 나=Ürperdim
+기침이 안 멈춰=Öksürmeyi durduramıyorum
+코가 막혔어=burnum tıkalı
+콧물이 나=Burnum akıyor
+목이 부었어=Boğazım şişti
+알레르기 있어=alerjim var
+벌레한테 물렸어=Bir böcek tarafından ısırıldım
+화상 입었어=yandım
+허리 아파=Sırtım ağrıyor
+잠을 못 자서 머리 아파=Uyuyamadığım için başım ağrıyor

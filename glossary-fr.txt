@@ -55424,3 +55424,26 @@ IT 쪽에서 일해요=Je travaille dans l'informatique
 세뱃돈 받았어=J'ai reçu l'argent du Nouvel An
 불꽃놀이 보러 가자=Allons voir le feu d'artifice
 카운트다운 같이 하자=Faisons le compte à rebours ensemble
+
+# --- 대화 143: 메신저 자주 쓰는 말 25 (2026-11-29) ---
+넘어졌어=je suis tombé
+발목 삐었어=Je me suis luxé la cheville
+손 베였어=je me suis coupé la main
+피가 안 멈춰=Le saignement ne s'arrêtera pas
+멍 들었어=J'ai un bleu
+붓기가 안 빠져=Le gonflement ne diminuera pas
+약국 어디 있어=Où est la pharmacie ?
+밴드 있어=Avez-vous un pansement adhésif ?
+진통제 있어=Avez-vous des analgésiques ?
+머리가 깨질 것 같아=J'ai la tête qui bat
+토할 것 같아=J'ai envie de vomir
+오한이 나=J'ai la chair de poule
+기침이 안 멈춰=Je ne peux pas arrêter de tousser
+코가 막혔어=J'ai le nez bouché
+콧물이 나=J'ai le nez qui coule
+목이 부었어=Ma gorge est enflée
+알레르기 있어=j'ai des allergies
+벌레한테 물렸어=J'ai été piqué par un bug
+화상 입었어=je me suis brûlé
+허리 아파=Mon dos me fait mal
+잠을 못 자서 머리 아파=J'ai mal à la tête parce que je n'arrive pas à dormir
