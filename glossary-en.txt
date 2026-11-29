@@ -62739,3 +62739,15 @@ IT 쪽에서 일해요=I work in IT
 나눠서 내요=Let's split the bill
 잘 먹었어 고마워=Thanks, I really enjoyed the meal
 잘 먹었습니다 감사합니다=Thank you, I enjoyed the meal
+
+# --- 대화 162: 메신저 자주 쓰는 말 42 (되묻기·번역기로 말할 때) (2026-11-29) ---
+이해했어요=Did you understand?
+무슨 뜻인지 알겠어=I see what you mean
+무슨 뜻인지 알겠어요=I see what you mean
+번역기라서 이상할 수도 있어요=It's a translation app, so it might sound strange
+번역이 이상하면 말해 주세요=Please tell me if the translation is strange
+한국어 잘 못해요=I'm not good at Korean
+영어 조금 할 줄 알아요=I can speak a little English
+글로 써 주세요=Please write it down
+쉽게 말해 주세요=Please say it in simple words
+짧게 말해 주세요=Please keep it short

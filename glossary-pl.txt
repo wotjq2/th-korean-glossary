@@ -32972,3 +32972,15 @@ IT 쪽에서 일해요=Pracuję w IT
 나눠서 내요=Podzielmy rachunek
 잘 먹었어 고마워=Dziękuję, naprawdę podobał mi się posiłek
 잘 먹었습니다 감사합니다=Dziękuję, smakował mi posiłek
+
+# --- 대화 162: 메신저 자주 쓰는 말 42 (되묻기·번역기로 말할 때) (2026-11-29) ---
+이해했어요=Czy zrozumiałeś?
+무슨 뜻인지 알겠어=Rozumiem, co masz na myśli
+무슨 뜻인지 알겠어요=Rozumiem, co masz na myśli
+번역기라서 이상할 수도 있어요=To aplikacja do tłumaczenia, więc może to zabrzmieć dziwnie
+번역이 이상하면 말해 주세요=Proszę, powiedz mi, czy tłumaczenie jest dziwne
+한국어 잘 못해요=Nie jestem dobry z koreańskiego
+영어 조금 할 줄 알아요=Mówię trochę po angielsku
+글로 써 주세요=Proszę to zapisać
+쉽게 말해 주세요=Proszę to powiedzieć prostymi słowami
+짧게 말해 주세요=Proszę, żeby było krótko

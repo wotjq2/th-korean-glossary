@@ -50741,3 +50741,15 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 나눠서 내요=Hãy chia hóa đơn
 잘 먹었어 고마워=Cảm ơn, tôi rất thích bữa ăn
 잘 먹었습니다 감사합니다=Cảm ơn bạn, tôi rất thích bữa ăn
+
+# --- 대화 162: 메신저 자주 쓰는 말 42 (되묻기·번역기로 말할 때) (2026-11-29) ---
+이해했어요=Bạn có hiểu không?
+무슨 뜻인지 알겠어=Tôi hiểu ý bạn
+무슨 뜻인지 알겠어요=Tôi hiểu ý bạn
+번역기라서 이상할 수도 있어요=Đây là một ứng dụng dịch thuật nên nghe có vẻ lạ
+번역이 이상하면 말해 주세요=Xin vui lòng cho tôi biết nếu bản dịch có lạ
+한국어 잘 못해요=Tôi không giỏi tiếng Hàn
+영어 조금 할 줄 알아요=tôi có thể nói được một chút tiếng anh
+글로 써 주세요=Hãy viết nó ra
+쉽게 말해 주세요=Hãy nói bằng những lời đơn giản
+짧게 말해 주세요=Làm ơn giữ nó ngắn gọn

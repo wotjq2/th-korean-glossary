@@ -57490,3 +57490,15 @@ IT 쪽에서 일해요=Je travaille dans l'informatique
 나눠서 내요=Partageons la facture
 잘 먹었어 고마워=Merci, j'ai vraiment apprécié le repas
 잘 먹었습니다 감사합니다=Merci, j'ai apprécié le repas
+
+# --- 대화 162: 메신저 자주 쓰는 말 42 (되묻기·번역기로 말할 때) (2026-11-29) ---
+이해했어요=Avez-vous compris ?
+무슨 뜻인지 알겠어=Je vois ce que tu veux dire
+무슨 뜻인지 알겠어요=Je vois ce que tu veux dire
+번역기라서 이상할 수도 있어요=C'est une application de traduction, donc ça peut paraître étrange
+번역이 이상하면 말해 주세요=S'il vous plaît dites-moi si la traduction est étrange
+한국어 잘 못해요=je ne suis pas bon en coréen
+영어 조금 할 줄 알아요=Je peux parler un peu anglais
+글로 써 주세요=S'il vous plaît, écrivez-le
+쉽게 말해 주세요=S'il te plaît, dis-le avec des mots simples
+짧게 말해 주세요=S'il vous plaît, soyez bref

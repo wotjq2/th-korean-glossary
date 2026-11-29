@@ -30198,3 +30198,15 @@ IT 쪽에서 일해요=Lavoro nel settore informatico
 나눠서 내요=Dividiamo il conto
 잘 먹었어 고마워=Grazie, mi è piaciuto molto il pasto
 잘 먹었습니다 감사합니다=Grazie, mi è piaciuto il pasto
+
+# --- 대화 162: 메신저 자주 쓰는 말 42 (되묻기·번역기로 말할 때) (2026-11-29) ---
+이해했어요=Hai capito?
+무슨 뜻인지 알겠어=Capisco cosa intendi
+무슨 뜻인지 알겠어요=Capisco cosa intendi
+번역기라서 이상할 수도 있어요=È un'app di traduzione, quindi potrebbe sembrare strano
+번역이 이상하면 말해 주세요=Per favore dimmi se la traduzione è strana
+한국어 잘 못해요=Non sono bravo in coreano
+영어 조금 할 줄 알아요=Posso parlare un po' di inglese
+글로 써 주세요=Per favore, scrivilo
+쉽게 말해 주세요=Per favore, dillo in parole semplici
+짧게 말해 주세요=Per favore, sii breve

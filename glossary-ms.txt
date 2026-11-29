@@ -20654,3 +20654,15 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 나눠서 내요=Mari kita bahagikan bil
 잘 먹었어 고마워=Terima kasih, saya sangat menikmati hidangan itu
 잘 먹었습니다 감사합니다=Terima kasih, saya menikmati hidangan itu
+
+# --- 대화 162: 메신저 자주 쓰는 말 42 (되묻기·번역기로 말할 때) (2026-11-29) ---
+이해했어요=Adakah anda faham?
+무슨 뜻인지 알겠어=Saya nampak apa yang awak maksudkan
+무슨 뜻인지 알겠어요=Saya nampak apa yang awak maksudkan
+번역기라서 이상할 수도 있어요=Ia adalah aplikasi terjemahan, jadi ia mungkin kedengaran pelik
+번역이 이상하면 말해 주세요=Tolong beritahu saya jika terjemahannya pelik
+한국어 잘 못해요=Saya tidak pandai bahasa Korea
+영어 조금 할 줄 알아요=Saya boleh bercakap sedikit bahasa Inggeris
+글로 써 주세요=Sila tuliskannya
+쉽게 말해 주세요=Tolong sebutkan dengan kata-kata yang mudah
+짧게 말해 주세요=Sila pendekkan

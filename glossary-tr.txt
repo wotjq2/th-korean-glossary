@@ -26993,3 +26993,15 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 나눠서 내요=Hesabı bölelim
 잘 먹었어 고마워=Teşekkürler, yemekten gerçekten keyif aldım
 잘 먹었습니다 감사합니다=Teşekkür ederim, yemeğin tadını çıkardım
+
+# --- 대화 162: 메신저 자주 쓰는 말 42 (되묻기·번역기로 말할 때) (2026-11-29) ---
+이해했어요=Anladın mı?
+무슨 뜻인지 알겠어=Ne demek istediğini anlıyorum
+무슨 뜻인지 알겠어요=Ne demek istediğini anlıyorum
+번역기라서 이상할 수도 있어요=Bu bir çeviri uygulaması olduğundan garip gelebilir
+번역이 이상하면 말해 주세요=Çevirinin tuhaf olup olmadığını lütfen bana bildirin
+한국어 잘 못해요=Korecede iyi değilim
+영어 조금 할 줄 알아요=Biraz İngilizce konuşabiliyorum
+글로 써 주세요=Lütfen bunu yazın
+쉽게 말해 주세요=Lütfen basit kelimelerle söyleyin
+짧게 말해 주세요=Lütfen kısa tutun
