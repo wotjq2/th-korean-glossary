@@ -51149,3 +51149,15 @@ TV가 안 나와요=TV không hoạt động
 저는 여행 왔어요=Tôi đến đây trong một chuyến đi
 저는 일 때문에 왔어요=Tôi ở đây vì công việc
 저는 한국에서 왔어요=Tôi đến từ Hàn Quốc
+
+# --- 대화 180: 메신저 자주 쓰는 말 60 (상대에게 묻기·말 배우기) (2026-11-29) ---
+너는 어디 살아=Bạn sống ở đâu?
+가족은 어디 살아요=Gia đình bạn sống ở đâu?
+회사가 어디예요=Nơi làm việc của bạn ở đâu?
+학교 어디 다녀요=Bạn học trường nào?
+한국 드라마 좋아해요=Bạn có thích phim truyền hình Hàn Quốc không?
+한국 노래 좋아해요=Bạn có thích những bài hát Hàn Quốc không?
+한국어 가르쳐 줄까=Tôi dạy bạn tiếng Hàn nhé?
+한국어 가르쳐 드릴까요=Tôi dạy bạn tiếng Hàn nhé?
+이건 태국어로 뭐라고 해요=Nói câu này trong Tiếng Thái như thế nào?
+이건 한국어로 뭐라고 해=Nói câu này trong Tiếng Hàn Quốc như thế nào?

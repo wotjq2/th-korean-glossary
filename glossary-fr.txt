@@ -57893,3 +57893,14 @@ TV가 안 나와요=La télé ne fonctionne pas
 저는 여행 왔어요=je suis ici en voyage
 저는 일 때문에 왔어요=je suis ici pour le travail
 저는 한국에서 왔어요=je viens de Corée
+
+# --- 대화 180: 메신저 자주 쓰는 말 60 (상대에게 묻기·말 배우기) (2026-11-29) ---
+너는 어디 살아=Où  habites-tu?
+가족은 어디 살아요=Où habite ta famille ?
+회사가 어디예요=Où est votre lieu de travail ?
+학교 어디 다녀요=Dans quelle école vas-tu ?
+한국 드라마 좋아해요=Aimez-vous les drames coréens?
+한국 노래 좋아해요=Aimez-vous les chansons coréennes?
+한국어 가르쳐 줄까=Dois-je vous apprendre le coréen ?
+한국어 가르쳐 드릴까요=Dois-je vous apprendre le coréen ?
+이건 한국어로 뭐라고 해=Comment dit-on cela en coréen?
