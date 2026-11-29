@@ -51282,3 +51282,20 @@ TV가 안 나와요=TV không hoạt động
 씻고 나서 전화할게=Tôi sẽ gọi cho bạn sau khi tôi tắm rửa xong
 일 끝나고 만나자=Hãy gặp nhau sau giờ làm việc
 일 끝나고 만나요=Hãy gặp nhau sau giờ làm việc
+
+# --- 대화 187: 메신저 자주 쓰는 말 67 (~해야겠다·깜빡·늦잠) (2026-11-29) ---
+이제 자야겠다=Bây giờ tôi nên đi ngủ
+이제 자야겠어요=Bây giờ tôi nên đi ngủ
+빨리 가야겠다=Tôi nên nhanh lên và đi
+운동해야겠다=Tôi nên bắt đầu tập luyện
+다이어트해야겠다=Tôi cần phải ăn kiêng
+좀 쉬어야겠다=Tôi cần nghỉ ngơi một chút
+좀 쉬어야겠어요=Tôi cần nghỉ ngơi một chút
+병원 가 봐야겠어=Tôi nghĩ tôi nên đi khám bác sĩ
+병원 가 봐야겠어요=Tôi nghĩ tôi nên đi khám bác sĩ
+다시 해 봐야겠어=Tôi sẽ phải thử lại
+물어봐야겠다=Tôi sẽ phải hỏi
+다 먹어 버렸어=Tôi đã ăn hết
+벌써 다 팔렸어요=Nó đã được bán hết rồi
+깜빡하고 안 가져왔어=Tôi quên mang theo
+깜빡하고 안 가져왔어요=Tôi quên mang theo
