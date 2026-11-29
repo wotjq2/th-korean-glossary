@@ -47809,3 +47809,24 @@ IT 쪽에서 일해요=Saya bekerja di bidang TI
 병원 가 보세요=Anda harus pergi menemui dokter
 괜찮아질 거야=Anda akan segera merasa lebih baik
 괜찮아질 거예요=Anda akan segera merasa lebih baik
+
+# --- 대화 160: 메신저 자주 쓰는 말 40 (짧은 대답) (2026-11-29) ---
+물론이에요=Tentu saja
+그럼요=Tentu saja
+그런 것 같아=Saya kira demikian
+그런 것 같아요=Saya kira demikian
+아닌 것 같아=saya kira tidak demikian
+아닌 것 같아요=saya kira tidak demikian
+아무거나 괜찮아=Saya baik-baik saja dengan apa pun
+아무거나 괜찮아요=Saya baik-baik saja dengan apa pun
+알아서 해 주세요=Silakan lakukan apa pun yang menurut Anda terbaik
+편한 대로 해=Lakukan apa pun yang paling mudah bagi Anda
+편하신 대로 하세요=Silakan lakukan apa pun yang paling mudah bagi Anda
+좋을 것 같아=Saya pikir itu bagus
+좋을 것 같아요=Saya pikir itu bagus
+나쁘지 않네요=Itu tidak buruk
+역시 최고야=Kamu yang terbaik, seperti biasa
+역시 최고예요=Kamu yang terbaik, seperti biasa
+그건 좀 아닌 것 같아=Menurutku itu kurang tepat
+아마 그럴 거야=Itu mungkin benar
+아마 그럴 거예요=Itu mungkin benar

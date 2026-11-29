@@ -57454,3 +57454,23 @@ IT 쪽에서 일해요=Je travaille dans l'informatique
 병원 가 보세요=Tu devrais aller voir un médecin
 괜찮아질 거야=Tu te sentiras mieux bientôt
 괜찮아질 거예요=Tu te sentiras mieux bientôt
+
+# --- 대화 160: 메신저 자주 쓰는 말 40 (짧은 대답) (2026-11-29) ---
+물론이에요=Bien sûr
+그럼요=Bien sûr
+그런 것 같아=Je pense que oui
+그런 것 같아요=Je pense que oui
+아닌 것 같아=Je ne pense pas
+아닌 것 같아요=Je ne pense pas
+알아서 해 주세요=S'il te plaît, fais ce que tu penses être le mieux
+편한 대로 해=Faites ce qui est le plus simple pour vous
+편하신 대로 하세요=S'il vous plaît, faites ce qui est le plus simple pour vous
+좋을 것 같아=je pense que ce serait bien
+좋을 것 같아요=je pense que ce serait bien
+나쁘지 않네요=Ce n'est pas mal
+역시 최고야=Tu es le meilleur, comme toujours
+역시 최고예요=Tu es le meilleur, comme toujours
+맞는 말이야=C'est vrai
+맞는 말이에요=C'est vrai
+아마 그럴 거야=C'est probablement vrai
+아마 그럴 거예요=C'est probablement vrai

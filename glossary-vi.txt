@@ -50705,3 +50705,25 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 많이 아파=Nó có đau nhiều không?
 괜찮아질 거야=Bạn sẽ sớm cảm thấy tốt hơn
 괜찮아질 거예요=Bạn sẽ sớm cảm thấy tốt hơn
+
+# --- 대화 160: 메신저 자주 쓰는 말 40 (짧은 대답) (2026-11-29) ---
+물론이에요=Tất nhiên rồi
+그럼요=Tất nhiên rồi
+그런 것 같아=tôi nghĩ vậy
+그런 것 같아요=tôi nghĩ vậy
+아닌 것 같아=Tôi không nghĩ vậy
+아닌 것 같아요=Tôi không nghĩ vậy
+아무거나 괜찮아=Tôi ổn với bất cứ điều gì
+아무거나 괜찮아요=Tôi ổn với bất cứ điều gì
+알아서 해 주세요=Hãy làm những gì bạn cho là tốt nhất
+편한 대로 해=Làm bất cứ điều gì dễ dàng nhất cho bạn
+편하신 대로 하세요=Hãy làm bất cứ điều gì dễ dàng nhất cho bạn
+좋을 것 같아=Tôi nghĩ điều đó sẽ tốt
+좋을 것 같아요=Tôi nghĩ điều đó sẽ tốt
+그게 좋겠다=Điều đó sẽ tốt
+그게 좋겠어요=Điều đó sẽ tốt
+나쁘지 않네요=Điều đó không tệ
+역시 최고야=Bạn là người giỏi nhất, như mọi khi
+역시 최고예요=Bạn là người giỏi nhất, như mọi khi
+그건 아니야=Điều đó không đúng
+그건 아니에요=Điều đó không đúng

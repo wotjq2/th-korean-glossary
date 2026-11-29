@@ -30165,3 +30165,21 @@ IT 쪽에서 일해요=Lavoro nel settore informatico
 약 드셨어요=Hai preso la medicina?
 괜찮아질 거야=Ti sentirai meglio presto
 괜찮아질 거예요=Ti sentirai meglio presto
+
+# --- 대화 160: 메신저 자주 쓰는 말 40 (짧은 대답) (2026-11-29) ---
+그런 것 같아=credo di si
+그런 것 같아요=credo di si
+아닌 것 같아=Non credo
+아닌 것 같아요=Non credo
+알아서 해 주세요=Per favore, fai quello che ritieni sia meglio
+편한 대로 해=Fai quello che ti è più facile
+편하신 대로 하세요=Per favore, fai quello che ti è più facile
+좋을 것 같아=Penso che sarebbe bello
+좋을 것 같아요=Penso che sarebbe bello
+나쁘지 않네요=Non è male
+역시 최고야=Sei il migliore, come sempre
+역시 최고예요=Sei il migliore, come sempre
+아마 그럴 거야=Probabilmente è vero
+아마 그럴 거예요=Probabilmente è vero
+그럴 리가 없어=Non può essere
+그럴 리가 없어요=Non può essere

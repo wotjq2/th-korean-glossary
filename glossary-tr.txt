@@ -26956,3 +26956,25 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 약 드셨어요=İlacını aldın mı?
 괜찮아질 거야=Yakında daha iyi hissedeceksin
 괜찮아질 거예요=Yakında daha iyi hissedeceksin
+
+# --- 대화 160: 메신저 자주 쓰는 말 40 (짧은 대답) (2026-11-29) ---
+물론이에요=Elbette
+그럼요=Elbette
+그런 것 같아=Bence de
+그런 것 같아요=Bence de
+아닌 것 같아=Öyle düşünmüyorum
+아닌 것 같아요=Öyle düşünmüyorum
+아무거나 괜찮아=her şeyle iyiyim
+아무거나 괜찮아요=her şeyle iyiyim
+알아서 해 주세요=Lütfen en iyi olduğunu düşündüğünüz şeyi yapın
+편한 대로 해=Senin için en kolay olanı yap
+편하신 대로 하세요=Lütfen sizin için en kolay olanı yapın
+좋을 것 같아=Bence bu iyi olurdu
+좋을 것 같아요=Bence bu iyi olurdu
+그게 좋겠다=Bu iyi olurdu
+그게 좋겠어요=Bu iyi olurdu
+나쁘지 않네요=Bu fena değil
+역시 최고야=Her zamanki gibi en iyisisin
+역시 최고예요=Her zamanki gibi en iyisisin
+아마 그럴 거야=Muhtemelen doğrudur
+아마 그럴 거예요=Muhtemelen doğrudur
