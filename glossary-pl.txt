@@ -30888,3 +30888,19 @@ IT 쪽에서 일해요=Pracuję w IT
 화상 회의로 해도 될까요=Czy możemy to zrobić poprzez rozmowę wideo?
 회의록 공유 드릴게요=Udostępnię notatki ze spotkań
 앞으로 잘 부탁드립니다=Nie mogę się doczekać współpracy z Tobą
+
+# --- 대화 141: 메신저 자주 쓰는 말 23 (2026-11-29) ---
+오늘 미세먼지 심해=Zanieczyszczenie powietrza jest dziś złe
+마스크 꼭 써=Koniecznie noś maseczkę
+공기가 안 좋아=Jakość powietrza jest zła
+비 그치면 갈게=Pójdę, gdy przestanie padać
+비 다 맞았어=Zmoczyłem się w deszczu
+모기 너무 많아=Jest tak wiele komarów
+모기약 있어=Czy masz środek odstraszający komary?
+그늘에 있어=Pozostań w cieniu
+땀이 너무 나=Bardzo się pocę
+에어컨 틀어 줄래=Czy możesz włączyć klimatyzację?
+에어컨 너무 추워=Klimatyzacja jest za zimna
+에어컨 좀 꺼 줘=Proszę wyłączyć klimatyzator
+선풍기 틀어=Włącz wentylator
+요즘 우기라서 비가 자주 와=Ostatnio często pada deszcz, ponieważ jest pora deszczowa
