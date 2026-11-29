@@ -32238,3 +32238,26 @@ IT 쪽에서 일해요=Eu trabalho em TI
 오늘 춥네요=Está frio hoje
 사람 많네=Há muitas pessoas
 사람 많네요=Há muitas pessoas
+
+# --- 대화 168: 메신저 자주 쓰는 말 48 (경험 ~해 본 적 있어요?·~잖아요·~거든요) (2026-11-29) ---
+태국 가 본 적 있어=Você já esteve na Tailândia?
+태국 가 본 적 있어요=Você já esteve na Tailândia?
+한국 음식 먹어 본 적 있어=Você já experimentou comida coreana?
+여기 와 본 적 있어=Você já esteve aqui antes?
+여기 와 본 적 있어요=Você já esteve aqui antes?
+여기 처음이에요=É minha primeira vez aqui
+여기 처음 와 봤어=Esta é a primeira vez que venho aqui
+가 본 적 없어=Eu nunca estive lá
+가 본 적 없어요=Eu nunca estive lá
+먹어 본 적 없어=Eu nunca tentei
+먹어 본 적 없어요=Eu nunca tentei
+해 본 적 없어=Eu nunca fiz isso antes
+해 본 적 없어요=Eu nunca fiz isso antes
+어제 말했잖아=Eu te disse ontem
+괜찮다고 했잖아=Eu te disse que está tudo bem
+괜찮다고 했잖아요=Eu te disse que está tudo bem
+그러니까 내가 뭐랬어=Veja, o que eu te disse
+오늘 약속 있거든=É porque eu tenho planos para hoje
+오늘 약속 있거든요=É porque eu tenho planos para hoje
+지금 좀 바쁘거든=É porque estou um pouco ocupado agora
+지금 좀 바쁘거든요=É porque estou um pouco ocupado agora
