@@ -27539,3 +27539,17 @@ TV가 안 나와요=TV çalışmıyor
 벌써 다 팔렸어요=Zaten tükendi
 깜빡하고 안 가져왔어=getirmeyi unuttum
 깜빡하고 안 가져왔어요=getirmeyi unuttum
+
+# --- 대화 188: 메신저 자주 쓰는 말 68 (내가 할게요) (2026-11-29) ---
+제가 해 드릴게요=bunu senin için yapacağım
+내가 가져갈게=onu getireceğim
+제가 가져갈게요=onu getireceğim
+내가 데리러 갈게=seni almaya geleceğim
+제가 데리러 갈게요=seni almaya geleceğim
+내가 예약할게=Rezervasyonu yapacağım
+제가 예약할게요=Rezervasyonu yapacağım
+내가 물어볼게=soracağım
+제가 물어볼게요=soracağım
+제가 계산할게요=ödeyeceğim
+내가 연락해 볼게=İletişime geçip kontrol edeceğim
+제가 연락해 볼게요=İletişime geçip kontrol edeceğim

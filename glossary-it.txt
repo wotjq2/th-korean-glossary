@@ -30751,3 +30751,18 @@ TV가 안 나와요=La TV non funziona
 벌써 다 팔렸어요=È già esaurito
 깜빡하고 안 가져왔어=Ho dimenticato di portarlo
 깜빡하고 안 가져왔어요=Ho dimenticato di portarlo
+
+# --- 대화 188: 메신저 자주 쓰는 말 68 (내가 할게요) (2026-11-29) ---
+내가 가져갈게=Lo porterò
+제가 가져갈게요=Lo porterò
+내가 데리러 갈게=Verrò a prenderti
+제가 데리러 갈게요=Verrò a prenderti
+내가 알아볼게=Lo esaminerò
+제가 알아볼게요=Lo esaminerò
+내가 예약할게=Effettuerò la prenotazione
+제가 예약할게요=Effettuerò la prenotazione
+내가 물어볼게=Lo chiederò
+제가 물어볼게요=Lo chiederò
+제가 계산할게요=Pagherò
+내가 연락해 볼게=Mi metterò in contatto e controllerò
+제가 연락해 볼게요=Mi metterò in contatto e controllerò
