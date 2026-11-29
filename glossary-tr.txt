@@ -24946,3 +24946,25 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 
 # --- 서술 키 고침 2 (2026-11-29) ---
 한국 가 봤어=Kore'ye gittin mi?
+
+# --- 대화 140: 메신저 자주 쓰는 말 22 (2026-11-29) ---
+회신 부탁드립니다=Cevabınızı sabırsızlıkla bekliyorum
+내일까지 보내 드리겠습니다=Yarına kadar sana göndereceğim
+가능한 날짜 알려 주세요=Lütfen hangi tarihlerin sizin için uygun olduğunu bana bildirin
+계약서 보내 드렸습니다=Sana sözleşmeyi gönderdim
+서명해서 보내 주세요=Lütfen imzalayıp geri gönderin
+주문 수량을 바꾸고 싶어요=Sipariş miktarını değiştirmek istiyorum
+납기를 맞출 수 있어요=Teslimat tarihine yetişebilir misiniz?
+샘플 받았습니다=Örneği aldım
+품질이 좋네요=Kalitesi iyi
+불량품이 있어요=Bazı kusurlu öğeler var
+자세한 내용은 전화로 말씀드릴게요=Detayları telefonda anlatacağım
+연락 주셔서 감사합니다=Benimle iletişime geçtiğiniz için teşekkür ederim
+말씀하신 대로 하겠습니다=dediğin gibi yapacağım
+오늘 중으로 처리하겠습니다=Bugün onunla ilgileneceğim
+담당자를 바꿔 주실 수 있어요=Beni sorumlu kişiyle bağlantıya geçirebilir misiniz?
+제가 담당자입니다=Sorumlu kişi benim
+다음 주에 미팅 가능하세요=Gelecek hafta bir toplantı için müsait misiniz?
+화상 회의로 해도 될까요=Bunu görüntülü aramayla yapabilir miyiz?
+회의록 공유 드릴게요=Toplantı notlarını paylaşacağım
+앞으로 잘 부탁드립니다=sizinle çalışmayı sabırsızlıkla bekliyorum

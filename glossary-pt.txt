@@ -29973,3 +29973,25 @@ IT 쪽에서 일해요=Eu trabalho em TI
 계산이 잘못된 것 같아요=Acho que a conta está errada
 현금밖에 없어요=Eu só tenho dinheiro
 잔액이 부족해요=Meu saldo está muito baixo
+
+# --- 대화 140: 메신저 자주 쓰는 말 22 (2026-11-29) ---
+회신 부탁드립니다=Aguardo sua resposta
+내일까지 보내 드리겠습니다=Te envio até amanhã
+가능한 날짜 알려 주세요=Por favor, deixe-me saber quais datas funcionam para você
+견적서 받았습니다=recebi a cotação
+계약서 보내 드렸습니다=te enviei o contrato
+서명해서 보내 주세요=Por favor assine e envie de volta
+주문 수량을 바꾸고 싶어요=Gostaria de alterar a quantidade do pedido
+납기를 맞출 수 있어요=Você consegue cumprir a data de entrega?
+샘플 받았습니다=recebi a amostra
+품질이 좋네요=A qualidade é boa
+불량품이 있어요=Existem alguns itens com defeito
+자세한 내용은 전화로 말씀드릴게요=Vou explicar os detalhes por telefone
+연락 주셔서 감사합니다=Obrigado por entrar em contato comigo
+말씀하신 대로 하겠습니다=Eu farei como você disse
+오늘 중으로 처리하겠습니다=Eu vou cuidar disso hoje
+담당자를 바꿔 주실 수 있어요=Você poderia me colocar em contato com o responsável?
+다음 주에 미팅 가능하세요=Você está disponível para uma reunião na próxima semana?
+화상 회의로 해도 될까요=Podemos fazer isso por videochamada?
+회의록 공유 드릴게요=Vou compartilhar as notas da reunião
+앞으로 잘 부탁드립니다=Estou ansioso para trabalhar com você

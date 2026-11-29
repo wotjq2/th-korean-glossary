@@ -48660,3 +48660,23 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 
 # --- 서술 키 고침 2 (2026-11-29) ---
 한국 가 봤어=Bạn đã đến Hàn Quốc chưa?
+
+# --- 대화 140: 메신저 자주 쓰는 말 22 (2026-11-29) ---
+회신 부탁드립니다=Tôi mong chờ câu trả lời của bạn
+내일까지 보내 드리겠습니다=Tôi sẽ gửi nó cho bạn vào ngày mai
+가능한 날짜 알려 주세요=Vui lòng cho tôi biết ngày nào phù hợp với bạn
+견적서 받았습니다=Tôi đã nhận được báo giá
+계약서 보내 드렸습니다=Tôi đã gửi cho bạn hợp đồng
+서명해서 보내 주세요=Vui lòng ký tên và gửi lại
+주문 수량을 바꾸고 싶어요=Tôi muốn thay đổi số lượng đặt hàng
+납기를 맞출 수 있어요=Bạn có thể đáp ứng ngày giao hàng?
+샘플 받았습니다=Tôi đã nhận được mẫu
+불량품이 있어요=Có một số mặt hàng bị lỗi
+자세한 내용은 전화로 말씀드릴게요=Tôi sẽ giải thích chi tiết qua điện thoại
+연락 주셔서 감사합니다=Cảm ơn bạn đã liên hệ với tôi
+말씀하신 대로 하겠습니다=Tôi sẽ làm như bạn nói
+오늘 중으로 처리하겠습니다=Tôi sẽ lo việc đó hôm nay
+담당자를 바꿔 주실 수 있어요=Bạn có thể giúp tôi liên lạc với người phụ trách được không?
+화상 회의로 해도 될까요=Chúng ta có thể làm điều đó bằng cuộc gọi video không?
+회의록 공유 드릴게요=Tôi sẽ chia sẻ ghi chú cuộc họp
+앞으로 잘 부탁드립니다=Tôi mong được làm việc với bạn
