@@ -57928,3 +57928,18 @@ IT 쪽에서 일해요=yo trabajo en TI
 싫으면 안 해도 돼=No tienes que hacerlo si no quieres
 싫으면 안 하셔도 돼요=No tienes que hacerlo si no quieres
 도착하면 전화해=Llámame cuando llegues
+
+# --- 대화 173: 메신저 자주 쓰는 말 53 (~줘서 고마워요·~해서 미안해요) (2026-11-29) ---
+연락해 줘서 고마워=Gracias por contactarte
+생각해 줘서 고마워=Gracias por pensar en mi
+기다려 주셔서 감사합니다=gracias por esperar
+이해해 주셔서 감사합니다=Gracias por entender
+초대해 주셔서 감사합니다=Gracias por invitarme
+기다리게 해서 죄송해요=Lo siento por hacerte esperar
+늦게 연락해서 미안=Perdón por responderte tarde
+걱정시켜서 미안해=Perdón por hacerte preocupar
+걱정시켜서 죄송해요=Lamento haberte preocupado
+귀찮게 해서 미안해=Perdón por molestarte
+귀찮게 해서 죄송해요=lo siento por molestarte
+말 안 해서 미안=Perdón por no decírtelo
+불편하게 해서 죄송해요=Lamento las molestias

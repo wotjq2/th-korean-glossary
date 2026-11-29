@@ -51005,3 +51005,19 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 싫으면 안 해도 돼=Bạn không cần phải làm vậy nếu bạn không muốn
 싫으면 안 하셔도 돼요=Bạn không cần phải làm vậy nếu bạn không muốn
 도착하면 전화해=Hãy gọi cho tôi khi bạn đến đó
+
+# --- 대화 173: 메신저 자주 쓰는 말 53 (~줘서 고마워요·~해서 미안해요) (2026-11-29) ---
+연락해 줘서 고마워=Cảm ơn vì đã liên lạc
+생각해 줘서 고마워=Cảm ơn vì đã nghĩ đến tôi
+기다려 주셔서 감사합니다=Cảm ơn bạn đã chờ đợi
+이해해 주셔서 감사합니다=Cảm ơn bạn đã hiểu
+초대해 주셔서 감사합니다=Cảm ơn bạn đã mời tôi
+기다리게 해서 죄송해요=Tôi xin lỗi vì đã để bạn phải chờ đợi
+늦게 연락해서 미안=Xin lỗi vì đã trả lời bạn muộn
+늦게 연락드려서 죄송해요=Tôi xin lỗi vì đã quay lại với bạn muộn
+걱정시켜서 미안해=Xin lỗi vì đã làm bạn lo lắng
+걱정시켜서 죄송해요=Tôi xin lỗi vì đã làm bạn lo lắng
+귀찮게 해서 미안해=Xin lỗi vì đã làm phiền bạn
+귀찮게 해서 죄송해요=Tôi xin lỗi vì đã làm phiền bạn
+말 안 해서 미안=Xin lỗi vì đã không nói cho bạn biết
+불편하게 해서 죄송해요=Tôi xin lỗi vì sự bất tiện này

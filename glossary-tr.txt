@@ -27260,3 +27260,19 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 싫으면 안 해도 돼=Eğer istemiyorsan yapmak zorunda değilsin
 싫으면 안 하셔도 돼요=Eğer istemiyorsan yapmak zorunda değilsin
 도착하면 전화해=Oraya varınca beni ara
+
+# --- 대화 173: 메신저 자주 쓰는 말 53 (~줘서 고마워요·~해서 미안해요) (2026-11-29) ---
+연락해 줘서 고마워=İletişime geçtiğiniz için teşekkürler
+생각해 줘서 고마워=Beni düşündüğün için teşekkürler
+기다려 주셔서 감사합니다=Beklediğiniz için teşekkür ederiz
+이해해 주셔서 감사합니다=Anlayışınız için teşekkür ederiz
+초대해 주셔서 감사합니다=Beni davet ettiğin için teşekkür ederim
+기다리게 해서 죄송해요=seni beklettiğim için özür dilerim
+늦게 연락해서 미안=Size geç döndüğüm için özür dilerim
+늦게 연락드려서 죄송해요=Size geç döndüğüm için özür dilerim
+걱정시켜서 미안해=Seni endişelendirdiğim için özür dilerim
+걱정시켜서 죄송해요=Seni endişelendirdiğim için üzgünüm
+귀찮게 해서 미안해=Seni rahatsız ettiğim için özür dilerim
+귀찮게 해서 죄송해요=seni rahatsız ettiğim için özür dilerim
+말 안 해서 미안=sana söylemediğim için özür dilerim
+불편하게 해서 죄송해요=rahatsızlıktan dolayı özür dilerim

@@ -34430,3 +34430,19 @@ IT 쪽에서 일해요=Ich arbeite in der IT
 싫으면 안 해도 돼=Das musst du nicht, wenn du nicht willst
 싫으면 안 하셔도 돼요=Das musst du nicht, wenn du nicht willst
 도착하면 전화해=Rufen Sie mich an, wenn Sie dort sind
+
+# --- 대화 173: 메신저 자주 쓰는 말 53 (~줘서 고마워요·~해서 미안해요) (2026-11-29) ---
+연락해 줘서 고마워=Vielen Dank für Ihre Kontaktaufnahme
+생각해 줘서 고마워=Danke, dass du an mich gedacht hast
+기다려 주셔서 감사합니다=Vielen Dank fürs Warten
+이해해 주셔서 감사합니다=Vielen Dank für Ihr Verständnis
+초대해 주셔서 감사합니다=Vielen Dank für die Einladung
+기다리게 해서 죄송해요=Es tut mir leid, dass ich Sie warten ließ
+늦게 연락해서 미안=Tut mir leid, dass ich mich erst spät bei Ihnen melde
+늦게 연락드려서 죄송해요=Es tut mir leid, dass ich mich so spät bei Ihnen melde
+걱정시켜서 미안해=Tut mir leid, dass ich Ihnen Sorgen mache
+걱정시켜서 죄송해요=Es tut mir leid, dass ich Ihnen Sorgen gemacht habe
+귀찮게 해서 미안해=Tut mir leid, dass ich Sie störe
+귀찮게 해서 죄송해요=Es tut mir leid, dass ich dich störe
+말 안 해서 미안=Tut mir leid, dass ich es dir nicht gesagt habe
+불편하게 해서 죄송해요=Es tut mir leid für die Unannehmlichkeiten

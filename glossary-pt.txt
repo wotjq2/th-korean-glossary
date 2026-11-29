@@ -32352,3 +32352,19 @@ IT 쪽에서 일해요=Eu trabalho em TI
 싫으면 안 해도 돼=Você não precisa se não quiser
 싫으면 안 하셔도 돼요=Você não precisa se não quiser
 도착하면 전화해=Me ligue quando chegar lá
+
+# --- 대화 173: 메신저 자주 쓰는 말 53 (~줘서 고마워요·~해서 미안해요) (2026-11-29) ---
+연락해 줘서 고마워=Obrigado por entrar em contato
+생각해 줘서 고마워=Obrigado por pensar em mim
+기다려 주셔서 감사합니다=Obrigado por esperar
+이해해 주셔서 감사합니다=Obrigado pela compreensão
+초대해 주셔서 감사합니다=Obrigado por me convidar
+기다리게 해서 죄송해요=Me desculpe por fazer você esperar
+늦게 연락해서 미안=Desculpe por voltar para você tarde
+늦게 연락드려서 죄송해요=Me desculpe por voltar para você tarde
+걱정시켜서 미안해=Desculpe por fazer você se preocupar
+걱정시켜서 죄송해요=Me desculpe por fazer você se preocupar
+귀찮게 해서 미안해=Desculpe por incomodar você
+귀찮게 해서 죄송해요=Me desculpe por incomodar você
+말 안 해서 미안=Desculpe por não te contar
+불편하게 해서 죄송해요=Sinto muito pelo inconveniente

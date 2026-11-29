@@ -20915,3 +20915,18 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 싫으면 안 해도 돼=Anda tidak perlu jika anda tidak mahu
 싫으면 안 하셔도 돼요=Anda tidak perlu jika anda tidak mahu
 도착하면 전화해=Hubungi saya apabila anda tiba di sana
+
+# --- 대화 173: 메신저 자주 쓰는 말 53 (~줘서 고마워요·~해서 미안해요) (2026-11-29) ---
+연락해 줘서 고마워=Terima kasih kerana menghubungi
+생각해 줘서 고마워=Terima kasih kerana memikirkan saya
+기다려 주셔서 감사합니다=Terima kasih kerana menunggu
+이해해 주셔서 감사합니다=Terima kasih kerana memahami
+초대해 주셔서 감사합니다=Terima kasih kerana menjemput saya
+기다리게 해서 죄송해요=Saya minta maaf kerana membuat awak menunggu
+늦게 연락해서 미안=Maaf kerana lambat menghubungi awak
+걱정시켜서 미안해=Maaf sebab buat awak risau
+걱정시켜서 죄송해요=Saya minta maaf kerana membuat awak risau
+귀찮게 해서 미안해=Maaf kerana mengganggu awak
+귀찮게 해서 죄송해요=Saya minta maaf kerana mengganggu awak
+말 안 해서 미안=Maaf kerana tidak memberitahu anda
+불편하게 해서 죄송해요=Saya minta maaf atas kesulitan
