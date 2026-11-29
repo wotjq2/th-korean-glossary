@@ -27553,3 +27553,17 @@ TV가 안 나와요=TV çalışmıyor
 제가 계산할게요=ödeyeceğim
 내가 연락해 볼게=İletişime geçip kontrol edeceğim
 제가 연락해 볼게요=İletişime geçip kontrol edeceğim
+
+# --- 대화 189: 메신저 자주 쓰는 말 69 (높임·업무 인사) (2026-11-29) ---
+잘 주무셨어요=İyi uyudun mu?
+편히 쉬세요=Lütfen iyi dinlenin
+항상 건강하세요=Lütfen her zaman sağlıklı kalın
+다음에 또 뵐게요=bir dahaki sefere seni tekrar göreceğim
+연락 기다리겠습니다=Cevabınızı bekliyor olacağım
+확인 부탁드려요=Lütfen kontrol edin
+답변 부탁드립니다=Bir yanıt verirseniz sevinirim
+도움이 필요하시면 말씀하세요=Yardıma ihtiyacın olursa lütfen bana söyle
+문의드릴 게 있어요=sormam gereken bir soru var
+시간 내 주셔서 감사합니다=Zaman ayırdığınız için teşekkür ederiz
+양해 부탁드립니다=Anlayışınız için teşekkür ederiz
+즐거운 주말 되세요=Harika bir hafta sonu geçirin

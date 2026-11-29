@@ -30766,3 +30766,17 @@ TV가 안 나와요=La TV non funziona
 제가 계산할게요=Pagherò
 내가 연락해 볼게=Mi metterò in contatto e controllerò
 제가 연락해 볼게요=Mi metterò in contatto e controllerò
+
+# --- 대화 189: 메신저 자주 쓰는 말 69 (높임·업무 인사) (2026-11-29) ---
+잘 주무셨어요=Avete dormito bene?
+편히 쉬세요=Per favore, riposati bene
+항상 건강하세요=Per favore, rimani sempre in salute
+다음에 또 뵐게요=Ci rivedremo la prossima volta
+연락 기다리겠습니다=Aspetterò la tua risposta
+확인 부탁드려요=Per favore controllalo
+답변 부탁드립니다=Gradirei una risposta
+도움이 필요하시면 말씀하세요=Per favore dimmi se hai bisogno di aiuto
+문의드릴 게 있어요=Ho una domanda da porre
+시간 내 주셔서 감사합니다=Grazie per il tuo tempo
+양해 부탁드립니다=Grazie per la comprensione
+즐거운 주말 되세요=Buon fine settimana
