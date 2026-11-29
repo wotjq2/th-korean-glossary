@@ -33495,3 +33495,24 @@ TV가 안 나와요=Telewizor nie działa
 봉투 하나 주세요=Proszę, daj mi torbę
 얼음 좀 주세요=Proszę, daj mi trochę lodu
 휴지 좀 주세요=Proszę, daj mi chusteczki
+
+# --- 대화 186: 메신저 자주 쓰는 말 66 (때 ~ㄹ 때·~고 나서·~기 전에) (2026-11-29) ---
+심심할 때 연락해=Skontaktuj się, gdy się nudzisz
+시간 날 때 연락해=Odezwij się, gdy będziesz mieć chwilę czasu
+시간 날 때 연락 주세요=Proszę o kontakt, gdy będziesz miał chwilę czasu
+필요할 때 말해=Powiedz mi, kiedy tego potrzebujesz
+한국 오면 연락해=Skontaktuj się, jeśli przyjedziesz do Korei
+한국 오시면 연락 주세요=Jeśli przyjedziesz do Korei, skontaktuj się z nami
+태국 오면 연락해=Skontaktuj się, jeśli przyjedziesz do Tajlandii
+집에 올 때 우유 좀 사 와=Kup trochę mleka w drodze do domu
+나갈 때 문 잠가=Zamykaj drzwi, kiedy wychodzisz
+밥 먹고 나서 연락할게=Odezwę się po zjedzeniu
+밥 먹고 연락할게요=Odezwę się po zjedzeniu
+자기 전에 연락할게=Napiszę do ciebie zanim pójdę spać
+출발하기 전에 연락해=Daj mi znać, zanim wyjdziesz
+출발하기 전에 연락 주세요=Proszę dać mi znać zanim wyjdziesz
+도착하기 전에 전화해 줘=Zadzwoń do mnie, zanim tu dotrzesz
+먹기 전에 사진 찍자=Zróbmy zdjęcie przed jedzeniem
+씻고 나서 전화할게=Zadzwonię do ciebie, jak się umyję
+일 끝나고 만나자=Spotkajmy się po pracy
+일 끝나고 만나요=Spotkajmy się po pracy
