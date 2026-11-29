@@ -33360,3 +33360,26 @@ TV가 안 나와요=Telewizor nie działa
 나는 커피 안 마셔=Nie piję kawy
 저는 술 안 마셔요=Nie piję alkoholu
 저는 담배 안 피워요=Nie palę
+
+# --- 대화 179: 메신저 자주 쓰는 말 59 (제 소개 저는 ~) (2026-11-29) ---
+저는 태국에 살아요=Mieszkam w Tajlandii
+저는 방콕에 살아요=Mieszkam w Bangkoku
+나는 태국에 살아=Mieszkam w Tajlandii
+저는 회사원이에요=Jestem pracownikiem biurowym
+저는 혼자 살아요=Mieszkam sam
+나는 혼자 살아=Mieszkam sam
+저는 결혼했어요=Jestem żonaty
+저는 아직 결혼 안 했어요=Nie jestem jeszcze żonaty
+저는 아이가 있어요=Mam dzieci
+저는 아이가 없어요=Nie mam dzieci
+저는 태국어 배우고 있어요=Uczę się tajskiego
+나는 태국어 배우고 있어=Uczę się tajskiego
+저는 한국어 가르쳐요=Uczę koreańskiego
+저는 여기서 일해요=Pracuję tutaj
+저는 한국 회사에서 일해요=Pracuję w koreańskiej firmie
+저는 태국 음식 좋아해요=Lubię tajskie jedzenie
+저는 태국이 좋아요=Lubię Tajlandię
+저는 여기가 처음이에요=To mój pierwszy raz tutaj
+저는 여행 왔어요=Jestem tu na wycieczce
+저는 일 때문에 왔어요=Jestem tu do pracy
+저는 한국에서 왔어요=Jestem z Korei

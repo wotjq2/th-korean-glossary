@@ -21035,3 +21035,26 @@ TV가 안 나와요=TV tidak berfungsi
 나는 커피 안 마셔=Saya tidak minum kopi
 저는 술 안 마셔요=Saya tidak minum alkohol
 저는 담배 안 피워요=Saya tidak merokok
+
+# --- 대화 179: 메신저 자주 쓰는 말 59 (제 소개 저는 ~) (2026-11-29) ---
+저는 태국에 살아요=Saya tinggal di Thailand
+저는 방콕에 살아요=Saya tinggal di Bangkok
+나는 태국에 살아=Saya tinggal di Thailand
+저는 회사원이에요=Saya seorang pekerja pejabat
+저는 혼자 살아요=Saya tinggal sendiri
+나는 혼자 살아=Saya tinggal sendiri
+저는 결혼했어요=saya dah kahwin
+저는 아직 결혼 안 했어요=Saya belum berkahwin lagi
+저는 아이가 있어요=Saya mempunyai anak
+저는 아이가 없어요=Saya tidak mempunyai anak
+저는 태국어 배우고 있어요=Saya sedang belajar bahasa Thai
+나는 태국어 배우고 있어=Saya sedang belajar bahasa Thai
+저는 한국어 가르쳐요=Saya mengajar bahasa Korea
+저는 여기서 일해요=Saya bekerja di sini
+저는 한국 회사에서 일해요=Saya bekerja di sebuah syarikat Korea
+저는 태국 음식 좋아해요=Saya suka makanan Thai
+저는 태국이 좋아요=Saya suka Thailand
+저는 여기가 처음이에요=Ini kali pertama saya ke sini
+저는 여행 왔어요=Saya di sini dalam perjalanan
+저는 일 때문에 왔어요=Saya di sini untuk kerja
+저는 한국에서 왔어요=Saya dari Korea

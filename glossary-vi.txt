@@ -51126,3 +51126,26 @@ TV가 안 나와요=TV không hoạt động
 나는 커피 안 마셔=Tôi không uống cà phê
 저는 술 안 마셔요=Tôi không uống rượu
 저는 담배 안 피워요=tôi không hút thuốc
+
+# --- 대화 179: 메신저 자주 쓰는 말 59 (제 소개 저는 ~) (2026-11-29) ---
+저는 태국에 살아요=Tôi sống ở Thái Lan
+저는 방콕에 살아요=Tôi sống ở Băng Cốc
+나는 태국에 살아=Tôi sống ở Thái Lan
+저는 회사원이에요=tôi là nhân viên văn phòng
+저는 혼자 살아요=tôi sống một mình
+나는 혼자 살아=tôi sống một mình
+저는 결혼했어요=tôi đã kết hôn
+저는 아직 결혼 안 했어요=Tôi chưa kết hôn
+저는 아이가 있어요=Tôi có con
+저는 아이가 없어요=Tôi không có con
+저는 태국어 배우고 있어요=Tôi đang học tiếng Thái
+나는 태국어 배우고 있어=Tôi đang học tiếng Thái
+저는 한국어 가르쳐요=Tôi dạy tiếng Hàn
+저는 여기서 일해요=tôi làm việc ở đây
+저는 한국 회사에서 일해요=Tôi làm việc ở công ty Hàn Quốc
+저는 태국 음식 좋아해요=Tôi thích đồ ăn Thái
+저는 태국이 좋아요=Tôi thích Thái Lan
+저는 여기가 처음이에요=Đây là lần đầu tiên tôi đến đây
+저는 여행 왔어요=Tôi đến đây trong một chuyến đi
+저는 일 때문에 왔어요=Tôi ở đây vì công việc
+저는 한국에서 왔어요=Tôi đến từ Hàn Quốc
