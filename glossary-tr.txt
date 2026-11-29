@@ -27276,3 +27276,21 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 귀찮게 해서 죄송해요=seni rahatsız ettiğim için özür dilerim
 말 안 해서 미안=sana söylemediğim için özür dilerim
 불편하게 해서 죄송해요=rahatsızlıktan dolayı özür dilerim
+
+# --- 대화 174: 메신저 자주 쓰는 말 54 (~어때요?·~ㄹ 수 있어요?) (2026-11-29) ---
+이거 어때요=Buna ne dersiniz?
+이 옷 어때요=Bu kıyafetler bana yakışıyor mu?
+맛 어때요=Tadı nasıl?
+몸은 좀 어때=Sağlığınız şimdi daha iyi mi?
+몸은 좀 어때요=Sağlığınız şimdi daha iyi mi?
+거기 날씨 어때=Orada hava nasıl?
+거기 날씨 어때요=Orada hava nasıl?
+일은 어때요=İş nasıl gidiyor?
+지금 올 수 있어=Şimdi gelebilir misin?
+지금 올 수 있어요=Şimdi gelebilir misin?
+내일 올 수 있어=Yarın gelebilir misin?
+내일 올 수 있어요=Yarın gelebilir misin?
+도와주실 수 있어요=Bana yardım edebilir misin?
+여기서 내려 줄 수 있어요=Beni buraya bırakabilir misin?
+좀 더 빨리 갈 수 있어요=Biraz daha hızlı gidebilir misin?
+좀 천천히 가 주세요=Lütfen biraz daha yavaş sürün

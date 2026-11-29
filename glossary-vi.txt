@@ -51021,3 +51021,23 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 귀찮게 해서 죄송해요=Tôi xin lỗi vì đã làm phiền bạn
 말 안 해서 미안=Xin lỗi vì đã không nói cho bạn biết
 불편하게 해서 죄송해요=Tôi xin lỗi vì sự bất tiện này
+
+# --- 대화 174: 메신저 자주 쓰는 말 54 (~어때요?·~ㄹ 수 있어요?) (2026-11-29) ---
+이거 어때요=Thế còn cái này thì sao?
+이 옷 어때요=Những bộ quần áo này có đẹp với tôi không?
+몸은 좀 어때=Hiện tại sức khỏe của bạn đã khá hơn chưa?
+몸은 좀 어때요=Hiện tại sức khỏe của bạn đã khá hơn chưa?
+거기 날씨 어때=Thời tiết ở đó thế nào?
+거기 날씨 어때요=Thời tiết ở đó thế nào?
+거기 어때=Ở đó thế nào?
+거기 어때요=Ở đó thế nào?
+새 집 어때=Chỗ ở mới của bạn thế nào?
+일은 어때요=Công việc thế nào rồi?
+지금 올 수 있어=Bạn có thể đến bây giờ được không?
+지금 올 수 있어요=Bạn có thể đến bây giờ được không?
+내일 올 수 있어=Ngày mai bạn có thể đến được không?
+내일 올 수 있어요=Ngày mai bạn có thể đến được không?
+도와주실 수 있어요=Bạn có thể giúp tôi được không?
+여기서 내려 줄 수 있어요=Bạn có thể thả tôi xuống đây được không?
+좀 더 빨리 갈 수 있어요=Bạn có thể đi nhanh hơn một chút được không?
+좀 천천히 가 주세요=Xin hãy lái xe chậm lại một chút

@@ -48125,3 +48125,24 @@ IT 쪽에서 일해요=Saya bekerja di bidang TI
 귀찮게 해서 죄송해요=Aku minta maaf karena mengganggumu
 말 안 해서 미안=Maaf karena tidak memberitahumu
 불편하게 해서 죄송해요=Saya minta maaf atas ketidaknyamanan ini
+
+# --- 대화 174: 메신저 자주 쓰는 말 54 (~어때요?·~ㄹ 수 있어요?) (2026-11-29) ---
+이거 어때요=Bagaimana dengan yang ini?
+이 옷 어때요=Apakah pakaian ini terlihat bagus untukku?
+맛 어때요=Bagaimana rasanya?
+몸은 좀 어때=Apakah kesehatan Anda lebih baik sekarang?
+몸은 좀 어때요=Apakah kesehatan Anda lebih baik sekarang?
+거기 날씨 어때=Bagaimana cuaca di sana?
+거기 날씨 어때요=Bagaimana cuaca di sana?
+거기 어때=Bagaimana disana?
+거기 어때요=Bagaimana disana?
+새 집 어때=Bagaimana tempat barumu?
+일은 어때요=Bagaimana kabar pekerjaannya?
+지금 올 수 있어=Bisakah kamu datang sekarang?
+지금 올 수 있어요=Bisakah kamu datang sekarang?
+내일 올 수 있어=Bisakah kamu datang besok?
+내일 올 수 있어요=Bisakah kamu datang besok?
+도와주실 수 있어요=Bisakah Anda membantu saya?
+여기서 내려 줄 수 있어요=Bisakah kamu mengantarku ke sini?
+좀 더 빨리 갈 수 있어요=Bisakah kamu pergi lebih cepat?
+좀 천천히 가 주세요=Harap mengemudi sedikit lebih lambat

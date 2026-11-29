@@ -32368,3 +32368,11 @@ IT 쪽에서 일해요=Eu trabalho em TI
 귀찮게 해서 죄송해요=Me desculpe por incomodar você
 말 안 해서 미안=Desculpe por não te contar
 불편하게 해서 죄송해요=Sinto muito pelo inconveniente
+
+# --- 대화 174: 메신저 자주 쓰는 말 54 (~어때요?·~ㄹ 수 있어요?) (2026-11-29) ---
+이 옷 어때요=Essas roupas ficam bem em mim?
+맛 어때요=Qual é o gosto?
+몸은 좀 어때=Sua saúde está melhor agora?
+몸은 좀 어때요=Sua saúde está melhor agora?
+내일 올 수 있어=Você pode vir amanhã?
+도와주실 수 있어요=Você poderia me ajudar?
