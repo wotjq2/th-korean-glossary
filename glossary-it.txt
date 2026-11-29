@@ -28200,3 +28200,19 @@ IT 쪽에서 일해요=Lavoro nel settore informatico
 머리 스타일 바꿨어=Ho cambiato la mia pettinatura
 살 좀 빼야겠어=Ho bisogno di perdere peso
 요즘 운동 시작했어=Ho iniziato ad allenarmi di recente
+
+# --- 대화 147: 메신저 자주 쓰는 말 29 (2026-11-29) ---
+전화 잘못 거셨어요=Hai il numero sbagliato
+잘 안 들려요=Non ti sento bene
+다시 걸게요=Ti richiamerò
+문자로 보내 주세요=Si prega di inviarlo tramite SMS
+지금 운전 중이야=Sto guidando proprio adesso
+회의 중이라 나중에 전화할게=Sono in riunione, ti chiamo più tardi
+지금 통화 못 해=Non posso parlare adesso
+전화 왔었네=Mi hai chiamato prima
+전화했었어=Mi hai chiamato?
+배터리 없어서 꺼졌어=Il mio telefono è morto perché la batteria è scarica
+신호가 약해=Il segnale è debole
+끊겼어=La chiamata è stata interrotta
+스피커폰으로 해 줘=Per favore, mettilo in vivavoce
+영상 통화로 바꿀까=Dovremmo passare alla videochiamata?

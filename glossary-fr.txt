@@ -55496,3 +55496,19 @@ IT 쪽에서 일해요=Je travaille dans l'informatique
 화장 안 했어=je ne me maquille pas
 살 좀 빼야겠어=J'ai besoin de perdre du poids
 요즘 운동 시작했어=J'ai commencé à m'entraîner récemment
+
+# --- 대화 147: 메신저 자주 쓰는 말 29 (2026-11-29) ---
+전화 잘못 거셨어요=Vous avez le mauvais numéro
+잘 안 들려요=Je ne t'entends pas bien
+다시 걸게요=je te rappellerai
+문자로 보내 주세요=Merci de l'envoyer par SMS
+지금 운전 중이야=je conduis en ce moment
+회의 중이라 나중에 전화할게=Je suis en réunion, je t'appellerai plus tard
+지금 통화 못 해=Je ne peux pas parler maintenant
+전화 왔었네=Tu m'as appelé plus tôt
+전화했었어=Tu m'as appelé ?
+배터리 없어서 꺼졌어=Mon téléphone est mort parce que la batterie était épuisée
+신호가 약해=Le signal est faible
+끊겼어=L'appel a été coupé
+스피커폰으로 해 줘=S'il vous plaît, mettez-le sur haut-parleur
+영상 통화로 바꿀까=Faut-il passer à l'appel vidéo ?

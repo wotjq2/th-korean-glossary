@@ -30101,3 +30101,19 @@ IT 쪽에서 일해요=Eu trabalho em TI
 머리 스타일 바꿨어=Eu mudei meu penteado
 살 좀 빼야겠어=Eu preciso perder um pouco de peso
 요즘 운동 시작했어=Comecei a malhar recentemente
+
+# --- 대화 147: 메신저 자주 쓰는 말 29 (2026-11-29) ---
+전화 잘못 거셨어요=Você tem o número errado
+잘 안 들려요=Eu não consigo te ouvir bem
+다시 걸게요=Eu te ligo de volta
+문자로 보내 주세요=Por favor envie por mensagem
+지금 운전 중이야=Estou dirigindo agora
+회의 중이라 나중에 전화할게=Estou em uma reunião, te ligo mais tarde
+지금 통화 못 해=Eu não posso falar agora
+전화 왔었네=Você me ligou mais cedo
+전화했었어=Você me ligou?
+배터리 없어서 꺼졌어=Meu telefone morreu porque a bateria acabou
+신호가 약해=O sinal está fraco
+끊겼어=A chamada foi cortada
+스피커폰으로 해 줘=Por favor coloque no viva-voz
+영상 통화로 바꿀까=Devemos mudar para videochamada?

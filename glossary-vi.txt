@@ -48782,3 +48782,16 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 화장 안 했어=Tôi không trang điểm
 살 좀 빼야겠어=Tôi cần giảm cân
 요즘 운동 시작했어=Gần đây tôi đã bắt đầu tập thể dục
+
+# --- 대화 147: 메신저 자주 쓰는 말 29 (2026-11-29) ---
+전화 잘못 거셨어요=Bạn nhầm số rồi
+다시 걸게요=Tôi sẽ gọi lại cho bạn
+지금 운전 중이야=Bây giờ tôi đang lái xe
+회의 중이라 나중에 전화할게=Tôi đang họp, tôi sẽ gọi cho bạn sau
+지금 통화 못 해=Tôi không thể nói chuyện lúc này
+전화 왔었네=Bạn đã gọi cho tôi trước đó
+전화했었어=Bạn đã gọi cho tôi phải không?
+배터리 없어서 꺼졌어=Điện thoại của tôi chết vì hết pin
+끊겼어=Cuộc gọi bị cắt
+스피커폰으로 해 줘=Vui lòng đặt nó trên loa ngoài
+영상 통화로 바꿀까=Chúng ta có nên chuyển sang gọi video không?

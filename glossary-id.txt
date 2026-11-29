@@ -45940,3 +45940,19 @@ IT 쪽에서 일해요=Saya bekerja di bidang TI
 화장 안 했어=Saya tidak memakai riasan
 살 좀 빼야겠어=Saya perlu menurunkan berat badan
 요즘 운동 시작했어=Saya mulai berolahraga baru-baru ini
+
+# --- 대화 147: 메신저 자주 쓰는 말 29 (2026-11-29) ---
+전화 잘못 거셨어요=Anda salah nomor
+잘 안 들려요=Aku tidak bisa mendengarmu dengan baik
+다시 걸게요=Aku akan meneleponmu kembali
+문자로 보내 주세요=Silakan kirimkan melalui SMS
+지금 운전 중이야=Saya sedang mengemudi sekarang
+회의 중이라 나중에 전화할게=Saya sedang rapat, saya akan menelepon Anda nanti
+지금 통화 못 해=Saya tidak bisa bicara sekarang
+전화 왔었네=Anda menelepon saya sebelumnya
+전화했었어=Apakah kamu meneleponku?
+배터리 없어서 꺼졌어=Ponselku mati karena baterainya habis
+신호가 약해=Sinyalnya lemah
+끊겼어=Panggilannya terputus
+스피커폰으로 해 줘=Silakan letakkan di speaker ponsel
+영상 통화로 바꿀까=Haruskah kita beralih ke panggilan video?

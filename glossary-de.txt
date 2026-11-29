@@ -32155,3 +32155,19 @@ IT 쪽에서 일해요=Ich arbeite in der IT
 화장 안 했어=Ich trage kein Make-up
 살 좀 빼야겠어=Ich muss etwas abnehmen
 요즘 운동 시작했어=Ich habe vor kurzem angefangen zu trainieren
+
+# --- 대화 147: 메신저 자주 쓰는 말 29 (2026-11-29) ---
+전화 잘못 거셨어요=Du hast die falsche Nummer
+잘 안 들려요=Ich kann dich nicht gut hören
+다시 걸게요=Ich rufe Sie zurück
+문자로 보내 주세요=Bitte senden Sie es per SMS
+지금 운전 중이야=Ich fahre gerade
+회의 중이라 나중에 전화할게=Ich bin in einer Besprechung, ich rufe dich später an
+지금 통화 못 해=Ich kann im Moment nicht reden
+전화 왔었네=Du hast mich vorhin angerufen
+전화했었어=Hast du mich angerufen?
+배터리 없어서 꺼졌어=Mein Telefon ist kaputt gegangen, weil der Akku leer war
+신호가 약해=Das Signal ist schwach
+끊겼어=Der Anruf wurde unterbrochen
+스피커폰으로 해 줘=Bitte stellen Sie es auf die Freisprecheinrichtung
+영상 통화로 바꿀까=Sollten wir auf Videoanrufe umsteigen?
