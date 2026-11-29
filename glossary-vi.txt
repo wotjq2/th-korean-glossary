@@ -50592,3 +50592,27 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 내일 일찍 일어나야 돼요=Ngày mai tôi phải dậy sớm
 내일 다시 얘기해요=Hãy nói chuyện lại vào ngày mai
 조만간 봐요=Hãy gặp nhau sớm nhé
+
+# --- 대화 156: 메신저 자주 쓰는 말 36 (바람·응원 말) (2026-11-29) ---
+재밌게 놀다 와=Vui vẻ ở ngoài kia nhé
+즐거운 시간 보내=chúc bạn có thời gian vui vẻ
+즐거운 시간 보내세요=chúc bạn có thời gian vui vẻ
+조심히 다녀와=Hãy cẩn thận và trở về an toàn nhé
+여행 즐겁게 해=Tận hưởng chuyến đi của bạn
+사진 예쁘다=Thật là một bức ảnh đẹp
+사진 고마워=Cảm ơn vì bức ảnh
+거기 어디야=Nơi đó là ở đâu?
+거기 어디예요=Nơi đó là ở đâu?
+나도 가고 싶어요=tôi cũng muốn đi
+나도 먹고 싶다=Tôi cũng muốn ăn nó
+나도 먹고 싶어요=Tôi cũng muốn ăn nó
+나도 데려가=Đưa tôi đi cùng bạn
+생일 축하해 행복한 하루 보내=Chúc mừng sinh nhật, chúc một ngày vui vẻ
+생일 축하해요 행복한 하루 보내세요=Chúc mừng sinh nhật, chúc một ngày vui vẻ
+좋은 주말 보내=Chúc bạn một ngày cuối tuần vui vẻ
+좋은 주말 보내세요=Chúc bạn một ngày cuối tuần vui vẻ
+좋은 밤 보내=Chúc bạn ngủ ngon
+잘될 거야 걱정 마=Sẽ ổn thôi, đừng lo lắng
+잘될 거예요 걱정 마세요=Sẽ ổn thôi, đừng lo lắng
+시험 잘 보세요=Chúc may mắn trong kỳ thi của bạn
+아프지 마세요=Làm ơn đừng để bị ốm
