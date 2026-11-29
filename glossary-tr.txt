@@ -27449,3 +27449,25 @@ TV가 안 나와요=TV çalışmıyor
 병원에 있어=hastanedeyim
 병원에 있어요=hastanedeyim
 호텔이에요=oteldeyim
+
+# --- 대화 183: 메신저 자주 쓰는 말 63 (계획 ~려고 해요·~기로 했어요·~ㄹ까 봐) (2026-11-29) ---
+내일 가려고 해요=yarın gitmeyi planlıyorum
+내일 가려고 해=yarın gitmeyi planlıyorum
+이거 사려고 해요=Bunu satın almayı planlıyorum
+태국어 배우려고 해요=Tayca öğrenmeyi planlıyorum
+이사하려고 해요=taşınmayı planlıyorum
+이사하려고 해=taşınmayı planlıyorum
+여행 가려고 해요=Bir seyahate çıkmayı planlıyorum
+한국에 가려고 해요=Kore'ye gitmeyi planlıyorum
+오늘은 집에 있으려고 해=Bugün evde kalmayı planlıyorum
+오늘은 일찍 자려고 해요=Bu gece erken yatmayı planlıyorum
+가기로 했어=gitmeye karar verdim
+가기로 했어요=gitmeye karar verdim
+안 가기로 했어=gitmemeye karar verdim
+안 가기로 했어요=gitmemeye karar verdim
+내일 만나기로 했어=yarın buluşmaya karar verdik
+내일 만나기로 했어요=yarın buluşmaya karar verdik
+여기서 만나기로 했어요=Burada buluşmak üzere sözleştik
+늦을까 봐 걱정했어=Geç kalacağımdan endişelendim
+늦을까 봐 걱정했어요=Geç kalacağımdan endişelendim
+비 올까 봐 우산 가져왔어=Yağmur yağarsa diye bir şemsiye getirdim

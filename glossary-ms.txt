@@ -21112,3 +21112,17 @@ TV가 안 나와요=TV tidak berfungsi
 병원에 있어=Saya di hospital
 병원에 있어요=Saya di hospital
 호텔이에요=Saya di hotel
+
+# --- 대화 183: 메신저 자주 쓰는 말 63 (계획 ~려고 해요·~기로 했어요·~ㄹ까 봐) (2026-11-29) ---
+내일 가려고 해요=Saya bercadang untuk pergi esok
+내일 가려고 해=Saya bercadang untuk pergi esok
+이거 사려고 해요=Saya bercadang untuk membeli ini
+이사하려고 해=Saya bercadang untuk berpindah
+여행 가려고 해요=Saya bercadang untuk pergi melancong
+한국에 가려고 해요=Saya bercadang untuk pergi ke Korea
+오늘은 집에 있으려고 해=Saya bercadang untuk tinggal di rumah hari ini
+가기로 했어요=Saya memutuskan untuk pergi
+안 가기로 했어=Saya memutuskan untuk tidak pergi
+여기서 만나기로 했어요=Kami bersetuju untuk berjumpa di sini
+비 올까 봐 우산 가져왔어=Saya membawa payung sekiranya hujan
+잊어버릴까 봐 적어 놨어요=Saya menulisnya supaya saya tidak lupa

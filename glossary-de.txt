@@ -34629,3 +34629,27 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 병원에 있어=Ich bin im Krankenhaus
 병원에 있어요=Ich bin im Krankenhaus
 호텔이에요=Ich bin im Hotel
+
+# --- 대화 183: 메신저 자주 쓰는 말 63 (계획 ~려고 해요·~기로 했어요·~ㄹ까 봐) (2026-11-29) ---
+내일 가려고 해요=Ich habe vor, morgen zu gehen
+내일 가려고 해=Ich habe vor, morgen zu gehen
+이거 사려고 해요=Ich habe vor, das zu kaufen
+태국어 배우려고 해요=Ich habe vor, Thailändisch zu lernen
+이사하려고 해요=Ich habe vor, umzuziehen
+이사하려고 해=Ich habe vor, umzuziehen
+여행 가려고 해요=Ich habe vor, eine Reise zu machen
+한국에 가려고 해요=Ich habe vor, nach Korea zu gehen
+오늘은 집에 있으려고 해=Ich habe vor, heute zu Hause zu bleiben
+오늘은 일찍 자려고 해요=Ich habe vor, heute Abend früh zu Bett zu gehen
+가기로 했어=Ich beschloss zu gehen
+가기로 했어요=Ich beschloss zu gehen
+안 가기로 했어=Ich beschloss, nicht zu gehen
+안 가기로 했어요=Ich beschloss, nicht zu gehen
+내일 만나기로 했어=Wir beschlossen, uns morgen zu treffen
+내일 만나기로 했어요=Wir beschlossen, uns morgen zu treffen
+여기서 만나기로 했어요=Wir haben vereinbart, uns hier zu treffen
+늦을까 봐 걱정했어=Ich hatte Angst, ich würde zu spät kommen
+늦을까 봐 걱정했어요=Ich hatte Angst, ich würde zu spät kommen
+비 올까 봐 우산 가져왔어=Für den Fall, dass es regnet, habe ich einen Regenschirm mitgebracht
+잊어버릴까 봐 적어 놨어=Ich habe es aufgeschrieben, damit ich es nicht vergesse
+잊어버릴까 봐 적어 놨어요=Ich habe es aufgeschrieben, damit ich es nicht vergesse

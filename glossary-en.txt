@@ -63221,3 +63221,27 @@ TV가 안 나와요=The TV isn't working
 병원에 있어=I'm at the hospital
 병원에 있어요=I'm at the hospital
 호텔이에요=I'm at the hotel
+
+# --- 대화 183: 메신저 자주 쓰는 말 63 (계획 ~려고 해요·~기로 했어요·~ㄹ까 봐) (2026-11-29) ---
+내일 가려고 해요=I'm planning to go tomorrow
+내일 가려고 해=I'm planning to go tomorrow
+이거 사려고 해요=I'm planning to buy this
+태국어 배우려고 해요=I'm planning to learn Thai
+이사하려고 해요=I'm planning to move
+이사하려고 해=I'm planning to move
+여행 가려고 해요=I'm planning to go on a trip
+한국에 가려고 해요=I'm planning to go to Korea
+오늘은 집에 있으려고 해=I'm planning to stay home today
+오늘은 일찍 자려고 해요=I'm planning to go to bed early tonight
+가기로 했어=I decided to go
+가기로 했어요=I decided to go
+안 가기로 했어=I decided not to go
+안 가기로 했어요=I decided not to go
+내일 만나기로 했어=We decided to meet tomorrow
+내일 만나기로 했어요=We decided to meet tomorrow
+여기서 만나기로 했어요=We agreed to meet here
+늦을까 봐 걱정했어=I was worried I'd be late
+늦을까 봐 걱정했어요=I was worried I'd be late
+비 올까 봐 우산 가져왔어=I brought an umbrella in case it rains
+잊어버릴까 봐 적어 놨어=I wrote it down so I wouldn't forget
+잊어버릴까 봐 적어 놨어요=I wrote it down so I wouldn't forget

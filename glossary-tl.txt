@@ -16977,3 +16977,26 @@ TV가 안 나와요=Hindi gumagana ang TV
 병원에 있어=Nasa ospital ako
 병원에 있어요=nasa ospital ako
 호텔이에요=Nasa hotel ako
+
+# --- 대화 183: 메신저 자주 쓰는 말 63 (계획 ~려고 해요·~기로 했어요·~ㄹ까 봐) (2026-11-29) ---
+내일 가려고 해요=Balak kong pumunta bukas
+내일 가려고 해=Balak kong pumunta bukas
+이거 사려고 해요=Balak kong bilhin ito
+태국어 배우려고 해요=Nagpaplano akong mag-aral ng Thai
+이사하려고 해요=Balak kong lumipat
+이사하려고 해=Balak kong lumipat
+여행 가려고 해요=Balak kong mag-trip
+한국에 가려고 해요=Balak kong pumunta ng Korea
+오늘은 일찍 자려고 해요=Balak kong matulog ng maaga ngayong gabi
+가기로 했어=Nagpasya akong pumunta
+가기로 했어요=Nagpasya akong pumunta
+안 가기로 했어=Nagpasya akong hindi pumunta
+안 가기로 했어요=Nagpasya akong hindi pumunta
+내일 만나기로 했어=Nagpasya kaming magkita bukas
+내일 만나기로 했어요=Nagpasya kaming magkita bukas
+여기서 만나기로 했어요=Napagkasunduan naming magkita dito
+늦을까 봐 걱정했어=Nag-aalala ako na baka ma-late ako
+늦을까 봐 걱정했어요=Nag-aalala ako na baka ma-late ako
+비 올까 봐 우산 가져왔어=Nagdala ako ng payong kung sakaling umulan
+잊어버릴까 봐 적어 놨어=Isinulat ko ito para hindi ko makalimutan
+잊어버릴까 봐 적어 놨어요=Isinulat ko ito para hindi ko makalimutan
