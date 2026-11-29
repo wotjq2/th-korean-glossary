@@ -32515,3 +32515,24 @@ TV가 안 나와요=A TV não está funcionando
 좋았겠다=Isso deve ter sido legal
 재밌었겠다=Deve ter sido divertido
 맛있었겠다=Deve ter sido delicioso
+
+# --- 대화 182: 메신저 자주 쓰는 말 62 (어디·얼마나 됐는지 답하기) (2026-11-29) ---
+다 됐어요=Está tudo feito
+방금 끝났어=acabei de terminar
+방금 끝났어요=acabei de terminar
+이제 막 시작했어=Eu acabei de começar
+아직 안 끝났어=Ainda não terminou
+아직 안 끝났어요=Ainda não terminou
+집 앞이야=Estou na frente da minha casa
+집 앞이에요=Estou na frente da minha casa
+회사야=estou no escritório
+회사예요=estou no escritório
+가는 길이야=estou a caminho
+가는 길이에요=estou a caminho
+버스 안이야=Estou no ônibus
+지하철 안이야=Estou no metrô
+택시 안이야=Estou em um táxi
+택시 안이에요=Estou em um táxi
+병원에 있어=estou no hospital
+병원에 있어요=estou no hospital
+호텔이에요=estou no hotel

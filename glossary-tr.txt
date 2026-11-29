@@ -27428,3 +27428,24 @@ TV가 안 나와요=TV çalışmıyor
 아팠구나=Ah, hastaydın
 피곤했구나=Ah, yorulmuştun
 몰랐구나=Ah, bilmiyordun
+
+# --- 대화 182: 메신저 자주 쓰는 말 62 (어디·얼마나 됐는지 답하기) (2026-11-29) ---
+다 됐어요=Hepsi bitti
+방금 끝났어=yeni bitirdim
+방금 끝났어요=yeni bitirdim
+이제 막 시작했어=yeni başladım
+아직 안 끝났어=Henüz bitmedi
+아직 안 끝났어요=Henüz bitmedi
+집 앞이야=evimin önündeyim
+집 앞이에요=evimin önündeyim
+회사야=ofisteyim
+회사예요=ofisteyim
+가는 길이야=yoldayım
+가는 길이에요=yoldayım
+버스 안이야=otobüsteyim
+지하철 안이야=metrodayım
+택시 안이야=Taksideyim
+택시 안이에요=Taksideyim
+병원에 있어=hastanedeyim
+병원에 있어요=hastanedeyim
+호텔이에요=oteldeyim

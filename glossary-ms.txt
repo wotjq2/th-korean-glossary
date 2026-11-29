@@ -21092,3 +21092,23 @@ TV가 안 나와요=TV tidak berfungsi
 피곤했구나=Oh, awak penat
 재밌었겠다=Itu pasti menyeronokkan
 맛있었겠다=Itu pasti sedap
+
+# --- 대화 182: 메신저 자주 쓰는 말 62 (어디·얼마나 됐는지 답하기) (2026-11-29) ---
+방금 끝났어=Saya baru sahaja selesai
+방금 끝났어요=Saya baru sahaja selesai
+이제 막 시작했어=Saya baru mula
+아직 안 끝났어=Belum habis lagi
+아직 안 끝났어요=Belum habis lagi
+집 앞이야=Saya berada di hadapan rumah saya
+집 앞이에요=Saya berada di hadapan rumah saya
+회사야=Saya di pejabat
+회사예요=Saya di pejabat
+가는 길이야=Saya dalam perjalanan
+가는 길이에요=Saya dalam perjalanan
+버스 안이야=Saya dalam bas
+지하철 안이야=Saya berada di kereta bawah tanah
+택시 안이야=Saya dalam teksi
+택시 안이에요=Saya dalam teksi
+병원에 있어=Saya di hospital
+병원에 있어요=Saya di hospital
+호텔이에요=Saya di hotel

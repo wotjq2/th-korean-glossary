@@ -63200,3 +63200,24 @@ TV가 안 나와요=The TV isn't working
 좋았겠다=That must have been nice
 재밌었겠다=That must have been fun
 맛있었겠다=That must have been delicious
+
+# --- 대화 182: 메신저 자주 쓰는 말 62 (어디·얼마나 됐는지 답하기) (2026-11-29) ---
+다 됐어요=It's all done
+방금 끝났어=I just finished
+방금 끝났어요=I just finished
+이제 막 시작했어=I just started
+아직 안 끝났어=It's not finished yet
+아직 안 끝났어요=It's not finished yet
+집 앞이야=I'm in front of my house
+집 앞이에요=I'm in front of my house
+회사야=I'm at the office
+회사예요=I'm at the office
+가는 길이야=I'm on the way
+가는 길이에요=I'm on the way
+버스 안이야=I'm on the bus
+지하철 안이야=I'm on the subway
+택시 안이야=I'm in a taxi
+택시 안이에요=I'm in a taxi
+병원에 있어=I'm at the hospital
+병원에 있어요=I'm at the hospital
+호텔이에요=I'm at the hotel

@@ -30636,3 +30636,22 @@ TV가 안 나와요=La TV non funziona
 좋았겠다=Dev'essere stato carino
 재밌었겠다=Deve essere stato divertente
 맛있었겠다=Deve essere stato delizioso
+
+# --- 대화 182: 메신저 자주 쓰는 말 62 (어디·얼마나 됐는지 답하기) (2026-11-29) ---
+다 됐어요=È tutto fatto
+방금 끝났어=Ho appena finito
+방금 끝났어요=Ho appena finito
+이제 막 시작했어=Ho appena iniziato
+아직 안 끝났어=Non è ancora finito
+아직 안 끝났어요=Non è ancora finito
+집 앞이야=Sono davanti a casa mia
+집 앞이에요=Sono davanti a casa mia
+회사야=Sono in ufficio
+회사예요=Sono in ufficio
+버스 안이야=Sono sull'autobus
+지하철 안이야=Sono in metropolitana
+택시 안이야=Sono in un taxi
+택시 안이에요=Sono in un taxi
+병원에 있어=Sono all'ospedale
+병원에 있어요=Sono all'ospedale
+호텔이에요=Sono in albergo

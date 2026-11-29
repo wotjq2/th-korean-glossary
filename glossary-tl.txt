@@ -16956,3 +16956,24 @@ TV가 안 나와요=Hindi gumagana ang TV
 아팠구나=Oh, nagkasakit ka
 피곤했구나=Oh, pagod ka
 맛있었겠다=Masarap siguro yun
+
+# --- 대화 182: 메신저 자주 쓰는 말 62 (어디·얼마나 됐는지 답하기) (2026-11-29) ---
+다 됐어요=Tapos na lahat
+방금 끝났어=katatapos ko lang
+방금 끝났어요=katatapos ko lang
+이제 막 시작했어=kakasimula ko lang
+아직 안 끝났어=Hindi pa tapos
+아직 안 끝났어요=Hindi pa tapos
+집 앞이야=Nasa harap na ako ng bahay ko
+집 앞이에요=Nasa harap na ako ng bahay ko
+회사야=nasa office ako
+회사예요=nasa office ako
+가는 길이야=on the way na ako
+가는 길이에요=on the way na ako
+버스 안이야=Nasa bus ako
+지하철 안이야=Nasa subway ako
+택시 안이야=Nasa taxi ako
+택시 안이에요=Nasa taxi ako
+병원에 있어=Nasa ospital ako
+병원에 있어요=nasa ospital ako
+호텔이에요=Nasa hotel ako

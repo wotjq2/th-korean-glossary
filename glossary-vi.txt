@@ -51183,3 +51183,24 @@ TV가 안 나와요=TV không hoạt động
 피곤했구나=Ồ, bạn đã mệt mỏi
 몰랐구나=Ồ, bạn đã không biết
 맛있었겠다=Chắc là ngon lắm đó
+
+# --- 대화 182: 메신저 자주 쓰는 말 62 (어디·얼마나 됐는지 답하기) (2026-11-29) ---
+다 됐어요=Mọi chuyện đã xong rồi
+방금 끝났어=tôi vừa xong
+방금 끝났어요=tôi vừa xong
+이제 막 시작했어=tôi mới bắt đầu
+아직 안 끝났어=Nó vẫn chưa kết thúc
+아직 안 끝났어요=Nó vẫn chưa kết thúc
+집 앞이야=Tôi đang ở trước nhà tôi
+집 앞이에요=Tôi đang ở trước nhà tôi
+회사야=tôi đang ở văn phòng
+회사예요=tôi đang ở văn phòng
+가는 길이야=tôi đang trên đường
+가는 길이에요=tôi đang trên đường
+버스 안이야=tôi đang ở trên xe buýt
+지하철 안이야=tôi đang ở trên tàu điện ngầm
+택시 안이야=Tôi đang ở trên taxi
+택시 안이에요=Tôi đang ở trên taxi
+병원에 있어=tôi đang ở bệnh viện
+병원에 있어요=tôi đang ở bệnh viện
+호텔이에요=tôi đang ở khách sạn
