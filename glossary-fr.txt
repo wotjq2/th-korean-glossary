@@ -57474,3 +57474,19 @@ IT 쪽에서 일해요=Je travaille dans l'informatique
 맞는 말이에요=C'est vrai
 아마 그럴 거야=C'est probablement vrai
 아마 그럴 거예요=C'est probablement vrai
+
+# --- 대화 161: 메신저 자주 쓰는 말 41 (밥·커피) (2026-11-29) ---
+배 안 고파요=je n'ai pas faim
+같이 밥 먹을래요=Voulez-vous manger ensemble ?
+아무거나 먹자=Mangeons n'importe quoi
+매운 거 먹을 수 있어요=Pouvez-vous manger de la nourriture épicée ?
+나 매운 거 못 먹어=Je ne peux pas manger de nourriture épicée
+저 매운 거 못 먹어요=Je ne peux pas manger de nourriture épicée
+이거 드셔 보세요=S'il vous plaît, goûtez ceci
+한 입 먹어 봐=Manger une bouchée
+너무 맛있다=C'est tellement délicieux
+배달 시킬까요=Doit-on commander la livraison ?
+나눠서 내자=Partageons la facture
+나눠서 내요=Partageons la facture
+잘 먹었어 고마워=Merci, j'ai vraiment apprécié le repas
+잘 먹었습니다 감사합니다=Merci, j'ai apprécié le repas

@@ -26978,3 +26978,18 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 역시 최고예요=Her zamanki gibi en iyisisin
 아마 그럴 거야=Muhtemelen doğrudur
 아마 그럴 거예요=Muhtemelen doğrudur
+
+# --- 대화 161: 메신저 자주 쓰는 말 41 (밥·커피) (2026-11-29) ---
+배 안 고파요=aç değilim
+아무거나 먹자=Hadi her şeyi yiyelim
+매운 거 먹을 수 있어요=Baharatlı yiyecekler yiyebilir misin?
+나 매운 거 못 먹어=Baharatlı yemek yiyemiyorum
+저 매운 거 못 먹어요=Baharatlı yemek yiyemiyorum
+이거 드셔 보세요=Lütfen şunu tadın
+한 입 먹어 봐=Bir ısırık al
+너무 맛있다=Çok lezzetli
+배달 시킬까요=Teslimat siparişi vermeli miyiz?
+나눠서 내자=Hesabı bölelim
+나눠서 내요=Hesabı bölelim
+잘 먹었어 고마워=Teşekkürler, yemekten gerçekten keyif aldım
+잘 먹었습니다 감사합니다=Teşekkür ederim, yemeğin tadını çıkardım

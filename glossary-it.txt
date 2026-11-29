@@ -30183,3 +30183,18 @@ IT 쪽에서 일해요=Lavoro nel settore informatico
 아마 그럴 거예요=Probabilmente è vero
 그럴 리가 없어=Non può essere
 그럴 리가 없어요=Non può essere
+
+# --- 대화 161: 메신저 자주 쓰는 말 41 (밥·커피) (2026-11-29) ---
+배 안 고파요=Non ho fame
+같이 밥 먹을래요=Vuoi mangiare insieme?
+매운 거 먹을 수 있어요=Puoi mangiare cibo piccante?
+나 매운 거 못 먹어=Non posso mangiare cibo piccante
+저 매운 거 못 먹어요=Non posso mangiare cibo piccante
+이거 드셔 보세요=Per favore, assaggia questo
+한 입 먹어 봐=Prendi un boccone
+너무 맛있다=È così delizioso
+배달 시킬까요=Dovremmo ordinare la consegna?
+나눠서 내자=Dividiamo il conto
+나눠서 내요=Dividiamo il conto
+잘 먹었어 고마워=Grazie, mi è piaciuto molto il pasto
+잘 먹었습니다 감사합니다=Grazie, mi è piaciuto il pasto

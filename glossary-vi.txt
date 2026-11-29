@@ -50727,3 +50727,17 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 역시 최고예요=Bạn là người giỏi nhất, như mọi khi
 그건 아니야=Điều đó không đúng
 그건 아니에요=Điều đó không đúng
+
+# --- 대화 161: 메신저 자주 쓰는 말 41 (밥·커피) (2026-11-29) ---
+배 안 고파요=Tôi không đói
+같이 밥 먹을래요=Bạn có muốn ăn cùng nhau không?
+매운 거 먹을 수 있어요=Bạn có thể ăn thức ăn cay?
+나 매운 거 못 먹어=Tôi không thể ăn đồ cay
+저 매운 거 못 먹어요=Tôi không thể ăn đồ cay
+이거 드셔 보세요=Mời bạn nếm thử món này
+너무 맛있다=Nó rất ngon
+배달 시킬까요=Chúng ta có nên đặt hàng giao hàng không?
+나눠서 내자=Hãy chia hóa đơn
+나눠서 내요=Hãy chia hóa đơn
+잘 먹었어 고마워=Cảm ơn, tôi rất thích bữa ăn
+잘 먹었습니다 감사합니다=Cảm ơn bạn, tôi rất thích bữa ăn
