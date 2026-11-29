@@ -50863,3 +50863,26 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 수영할 줄 알아요=Bạn có biết bơi không?
 오토바이 탈 줄 알아=Bạn có thể đi xe máy không?
 오토바이 탈 줄 알아요=Bạn có thể đi xe máy không?
+
+# --- 대화 167: 메신저 자주 쓰는 말 47 (약속 ~ㄹ게요·하지 마세요·~네요) (2026-11-29) ---
+약속할게요=tôi hứa
+꼭 갈게=Tôi chắc chắn sẽ đến
+꼭 갈게요=Tôi chắc chắn sẽ đến
+꼭 연락할게=Tôi chắc chắn sẽ liên lạc
+꼭 연락할게요=Tôi chắc chắn sẽ liên lạc
+조심할게=tôi sẽ cẩn thận
+조심할게요=tôi sẽ cẩn thận
+금방 끝낼게=Tôi sẽ hoàn thành nó nhanh chóng
+금방 끝낼게요=Tôi sẽ hoàn thành nó nhanh chóng
+늦지 마=Đừng đến muộn
+늦지 마세요=Xin đừng đến muộn
+잊지 마세요=Xin đừng quên
+무리하지 마세요=Xin đừng lạm dụng nó
+화내지 마세요=Xin đừng tức giận
+가지 마=đừng đi
+가지 마세요=Làm ơn đừng đi
+말하지 마세요=Xin đừng nói cho ai biết
+오늘 덥네요=Hôm nay trời nóng
+오늘 춥네요=Hôm nay trời lạnh
+사람 많네=Có rất nhiều người
+사람 많네요=Có rất nhiều người

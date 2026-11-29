@@ -20776,3 +20776,27 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 수영할 줄 알아요=awak boleh berenang?
 오토바이 탈 줄 알아=Bolehkah anda menunggang motosikal?
 오토바이 탈 줄 알아요=Bolehkah anda menunggang motosikal?
+
+# --- 대화 167: 메신저 자주 쓰는 말 47 (약속 ~ㄹ게요·하지 마세요·~네요) (2026-11-29) ---
+약속할게요=saya janji
+꼭 갈게=Saya pasti akan datang
+꼭 갈게요=Saya pasti akan datang
+꼭 연락할게=Saya pasti akan berhubung
+꼭 연락할게요=Saya pasti akan berhubung
+조심할게=Saya akan berhati-hati
+조심할게요=Saya akan berhati-hati
+금방 끝낼게=Saya akan menyelesaikannya dengan cepat
+금방 끝낼게요=Saya akan menyelesaikannya dengan cepat
+늦지 마=Jangan lambat
+늦지 마세요=Tolong jangan lambat
+잊지 마세요=Tolong jangan lupa
+무리하지 마세요=Tolong jangan berlebihan
+화내지 마세요=Tolong jangan marah
+가지 마=jangan pergi
+가지 마세요=Tolong jangan pergi
+말하지 마세요=Tolong jangan beritahu sesiapa
+날씨 좋네=Cuaca bagus
+날씨 좋네요=Cuaca bagus
+오늘 덥네요=Panas hari ni
+오늘 춥네요=Sejuk hari ini
+사람 많네=orang ramai
