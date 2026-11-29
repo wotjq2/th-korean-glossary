@@ -51041,3 +51041,25 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 여기서 내려 줄 수 있어요=Bạn có thể thả tôi xuống đây được không?
 좀 더 빨리 갈 수 있어요=Bạn có thể đi nhanh hơn một chút được không?
 좀 천천히 가 주세요=Xin hãy lái xe chậm lại một chút
+
+# --- 대화 175: 메신저 자주 쓰는 말 55 (때 말 + 질문) (2026-11-29) ---
+오늘 시간 있어요=Hôm nay tôi có thời gian
+내일 바빠=Ngày mai tôi bận
+내일 바빠요=Ngày mai tôi bận
+이번 주말에 바빠=Cuối tuần này tôi bận
+이번 주말에 바빠요=Cuối tuần này tôi bận
+다음 주에 시간 돼=Tôi có thời gian vào tuần tới
+다음 주에 시간 돼요=Tôi có thời gian vào tuần tới
+오늘 저녁에 뭐 해=Tối nay bạn đang làm gì?
+오늘 저녁에 뭐 해요=Tối nay bạn đang làm gì?
+퇴근하고 뭐 해=Bạn đang làm gì sau giờ làm việc?
+퇴근하고 뭐 해요=Bạn đang làm gì sau giờ làm việc?
+아침 먹었어요=tôi đã ăn sáng
+점심 뭐 먹었어=Bạn đã ăn gì cho bữa trưa?
+저녁 뭐 먹었어=Bạn đã ăn gì cho bữa tối?
+저녁 같이 먹을래=Bạn có muốn ăn tối cùng nhau không?
+저녁 같이 먹을래요=Bạn có muốn ăn tối cùng nhau không?
+점심 같이 먹어요=Hãy cùng nhau ăn trưa nhé
+내일 아침에 전화할게=Tôi sẽ gọi cho bạn vào sáng mai
+내일 아침에 연락드릴게요=Tôi sẽ liên lạc với bạn vào sáng mai
+이따 저녁에 봐=Hẹn gặp bạn tối nay

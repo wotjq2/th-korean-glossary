@@ -48146,3 +48146,25 @@ IT 쪽에서 일해요=Saya bekerja di bidang TI
 여기서 내려 줄 수 있어요=Bisakah kamu mengantarku ke sini?
 좀 더 빨리 갈 수 있어요=Bisakah kamu pergi lebih cepat?
 좀 천천히 가 주세요=Harap mengemudi sedikit lebih lambat
+
+# --- 대화 175: 메신저 자주 쓰는 말 55 (때 말 + 질문) (2026-11-29) ---
+오늘 시간 있어요=Saya punya waktu hari ini
+내일 바빠=Aku sibuk besok
+내일 바빠요=Aku sibuk besok
+이번 주말에 바빠=Aku sibuk akhir pekan ini
+이번 주말에 바빠요=Aku sibuk akhir pekan ini
+다음 주에 시간 돼=Saya punya waktu minggu depan
+다음 주에 시간 돼요=Saya punya waktu minggu depan
+오늘 저녁에 뭐 해=Apa yang kamu lakukan malam ini?
+오늘 저녁에 뭐 해요=Apa yang kamu lakukan malam ini?
+퇴근하고 뭐 해=Apa yang kamu lakukan setelah bekerja?
+퇴근하고 뭐 해요=Apa yang kamu lakukan setelah bekerja?
+아침 먹었어요=Saya sudah sarapan
+점심 뭐 먹었어=Apa yang kamu makan untuk makan siang?
+저녁 뭐 먹었어=Apa yang kamu makan untuk makan malam?
+저녁 같이 먹을래=Apakah Anda ingin makan malam bersama?
+저녁 같이 먹을래요=Apakah Anda ingin makan malam bersama?
+점심 같이 먹어요=Mari kita makan siang bersama
+내일 아침에 전화할게=Aku akan meneleponmu besok pagi
+내일 아침에 연락드릴게요=Saya akan menghubungi Anda besok pagi
+이따 저녁에 봐=Sampai jumpa malam ini

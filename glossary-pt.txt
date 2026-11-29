@@ -32376,3 +32376,25 @@ IT 쪽에서 일해요=Eu trabalho em TI
 몸은 좀 어때요=Sua saúde está melhor agora?
 내일 올 수 있어=Você pode vir amanhã?
 도와주실 수 있어요=Você poderia me ajudar?
+
+# --- 대화 175: 메신저 자주 쓰는 말 55 (때 말 + 질문) (2026-11-29) ---
+오늘 시간 있어요=Eu tenho tempo hoje
+내일 바빠=Estou ocupado amanhã
+내일 바빠요=Estou ocupado amanhã
+이번 주말에 바빠=Estou ocupado neste fim de semana
+이번 주말에 바빠요=Estou ocupado neste fim de semana
+다음 주에 시간 돼=Eu tenho tempo na próxima semana
+다음 주에 시간 돼요=Eu tenho tempo na próxima semana
+오늘 저녁에 뭐 해=O que você está fazendo esta noite?
+오늘 저녁에 뭐 해요=O que você está fazendo esta noite?
+퇴근하고 뭐 해=O que você está fazendo depois do trabalho?
+퇴근하고 뭐 해요=O que você está fazendo depois do trabalho?
+아침 먹었어요=eu tomei café da manhã
+점심 뭐 먹었어=O que você almoçou?
+저녁 뭐 먹었어=O que você comeu no jantar?
+저녁 같이 먹을래=Você quer jantar juntos?
+저녁 같이 먹을래요=Você gostaria de jantar juntos?
+점심 같이 먹어요=Vamos almoçar juntos
+내일 아침에 전화할게=Eu te ligo amanhã de manhã
+내일 아침에 연락드릴게요=Entrarei em contato com você amanhã de manhã
+이따 저녁에 봐=Vejo você esta noite

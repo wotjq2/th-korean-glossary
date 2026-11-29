@@ -27294,3 +27294,25 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 여기서 내려 줄 수 있어요=Beni buraya bırakabilir misin?
 좀 더 빨리 갈 수 있어요=Biraz daha hızlı gidebilir misin?
 좀 천천히 가 주세요=Lütfen biraz daha yavaş sürün
+
+# --- 대화 175: 메신저 자주 쓰는 말 55 (때 말 + 질문) (2026-11-29) ---
+오늘 시간 있어요=bugün vaktim var
+내일 바빠=yarın meşgulüm
+내일 바빠요=yarın meşgulüm
+이번 주말에 바빠=Bu hafta sonu meşgulüm
+이번 주말에 바빠요=Bu hafta sonu meşgulüm
+다음 주에 시간 돼=Gelecek hafta zamanım var
+다음 주에 시간 돼요=Gelecek hafta zamanım var
+오늘 저녁에 뭐 해=Bu akşam ne yapıyorsun?
+오늘 저녁에 뭐 해요=Bu akşam ne yapıyorsun?
+퇴근하고 뭐 해=İşten sonra ne yapıyorsun?
+퇴근하고 뭐 해요=İşten sonra ne yapıyorsun?
+아침 먹었어요=kahvaltı yaptım
+점심 뭐 먹었어=Öğle yemeğinde ne yedin?
+저녁 뭐 먹었어=Akşam yemeğinde ne yedin?
+저녁 같이 먹을래=Birlikte akşam yemeği yemek ister misin?
+저녁 같이 먹을래요=Birlikte akşam yemeği yemek ister misiniz?
+점심 같이 먹어요=Birlikte öğle yemeği yiyelim
+내일 아침에 전화할게=seni yarın sabah arayacağım
+내일 아침에 연락드릴게요=yarın sabah seninle iletişime geçeceğim
+이따 저녁에 봐=Bu akşam görüşürüz

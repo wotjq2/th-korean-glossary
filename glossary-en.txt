@@ -63054,3 +63054,25 @@ IT 쪽에서 일해요=I work in IT
 여기서 내려 줄 수 있어요=Can you drop me off here?
 좀 더 빨리 갈 수 있어요=Can you go a little faster?
 좀 천천히 가 주세요=Please drive a little slower
+
+# --- 대화 175: 메신저 자주 쓰는 말 55 (때 말 + 질문) (2026-11-29) ---
+오늘 시간 있어요=I have time today
+내일 바빠=I'm busy tomorrow
+내일 바빠요=I'm busy tomorrow
+이번 주말에 바빠=I'm busy this weekend
+이번 주말에 바빠요=I'm busy this weekend
+다음 주에 시간 돼=I have time next week
+다음 주에 시간 돼요=I have time next week
+오늘 저녁에 뭐 해=What are you doing this evening?
+오늘 저녁에 뭐 해요=What are you doing this evening?
+퇴근하고 뭐 해=What are you doing after work?
+퇴근하고 뭐 해요=What are you doing after work?
+아침 먹었어요=I had breakfast
+점심 뭐 먹었어=What did you have for lunch?
+저녁 뭐 먹었어=What did you have for dinner?
+저녁 같이 먹을래=Do you want to have dinner together?
+저녁 같이 먹을래요=Would you like to have dinner together?
+점심 같이 먹어요=Let's have lunch together
+내일 아침에 전화할게=I'll call you tomorrow morning
+내일 아침에 연락드릴게요=I'll contact you tomorrow morning
+이따 저녁에 봐=See you this evening

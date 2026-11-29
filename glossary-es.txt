@@ -57960,3 +57960,24 @@ IT 쪽에서 일해요=yo trabajo en TI
 여기서 내려 줄 수 있어요=¿Puedes dejarme aquí?
 좀 더 빨리 갈 수 있어요=¿Puedes ir un poco más rápido?
 좀 천천히 가 주세요=Por favor conduce un poco más despacio.
+
+# --- 대화 175: 메신저 자주 쓰는 말 55 (때 말 + 질문) (2026-11-29) ---
+오늘 시간 있어요=tengo tiempo hoy
+내일 바빠=estoy ocupado mañana
+내일 바빠요=estoy ocupado mañana
+이번 주말에 바빠=estoy ocupado este fin de semana
+이번 주말에 바빠요=estoy ocupado este fin de semana
+다음 주에 시간 돼=tengo tiempo la semana que viene
+다음 주에 시간 돼요=tengo tiempo la semana que viene
+오늘 저녁에 뭐 해=¿Qué haces esta noche?
+오늘 저녁에 뭐 해요=¿Qué haces esta noche?
+퇴근하고 뭐 해=¿Qué haces después del trabajo?
+퇴근하고 뭐 해요=¿Qué haces después del trabajo?
+아침 먹었어요=desayuné
+점심 뭐 먹었어=¿Qué almorzaste?
+저녁 뭐 먹었어=¿Qué cenaste?
+저녁 같이 먹을래=¿Quieres cenar juntos?
+저녁 같이 먹을래요=¿Les gustaría cenar juntos?
+점심 같이 먹어요=almorcemos juntos
+내일 아침에 전화할게=Te llamaré mañana por la mañana
+내일 아침에 연락드릴게요=Me pondré en contacto contigo mañana por la mañana.
