@@ -16880,3 +16880,23 @@ TV가 안 나와요=Hindi gumagana ang TV
 언제 고쳐 줄 수 있어요=Kailan mo ito maaayos?
 오늘 고칠 수 있어요=Maaari ba itong ayusin ngayon?
 사람 좀 보내 주세요=Mangyaring magpadala ng isang tao
+
+# --- 대화 178: 메신저 자주 쓰는 말 58 (좋아하는 것·취미) (2026-11-29) ---
+나는 여행하는 거 좋아해=Gusto kong maglakbay
+저는 여행하는 거 좋아해요=Gusto kong maglakbay
+나는 요리하는 거 좋아해=Gusto ko magluto
+저는 요리하는 거 좋아해요=Gusto ko magluto
+나는 사진 찍는 거 좋아해=Gusto kong kumuha ng mga larawan
+저는 사진 찍는 거 좋아해요=Gusto kong kumuha ng mga larawan
+나는 영화 보는 거 좋아해=Mahilig akong manood ng mga pelikula
+저는 영화 보는 거 좋아해요=Mahilig akong manood ng mga pelikula
+나는 노래 듣는 거 좋아해=Gusto kong makinig ng musika
+저는 노래 듣는 거 좋아해요=Gusto kong makinig ng musika
+저는 책 읽는 거 좋아해요=Mahilig akong magbasa ng mga libro
+쉬는 날에 뭐 해=Ano ang ginagawa mo sa iyong mga araw na walang pasok?
+쉬는 날에 뭐 해요=Ano ang ginagawa mo sa iyong mga araw na walang pasok?
+저는 매운 음식 좋아해요=Gusto ko ng maanghang na pagkain
+저는 단 거 좋아해요=Gusto ko ng mga matatamis na bagay
+나는 커피 안 마셔=Hindi ako umiinom ng kape
+저는 술 안 마셔요=Hindi ako umiinom ng alak
+저는 담배 안 피워요=Hindi ako naninigarilyo

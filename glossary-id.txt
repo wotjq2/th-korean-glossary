@@ -48201,3 +48201,27 @@ TV가 안 나와요=TVnya tidak berfungsi
 언제 고쳐 줄 수 있어요=Kapan Anda bisa memperbaikinya?
 오늘 고칠 수 있어요=Bisakah itu diperbaiki hari ini?
 사람 좀 보내 주세요=Tolong kirimkan seseorang
+
+# --- 대화 178: 메신저 자주 쓰는 말 58 (좋아하는 것·취미) (2026-11-29) ---
+나는 여행하는 거 좋아해=Saya suka bepergian
+저는 여행하는 거 좋아해요=Saya suka bepergian
+나는 요리하는 거 좋아해=Saya suka memasak
+저는 요리하는 거 좋아해요=Saya suka memasak
+나는 운동하는 거 좋아해=Saya suka berolahraga
+저는 운동하는 거 좋아해요=Saya suka berolahraga
+나는 사진 찍는 거 좋아해=Saya suka memotret
+저는 사진 찍는 거 좋아해요=Saya suka memotret
+나는 영화 보는 거 좋아해=Saya suka menonton film
+저는 영화 보는 거 좋아해요=Saya suka menonton film
+나는 노래 듣는 거 좋아해=Saya suka mendengarkan musik
+저는 노래 듣는 거 좋아해요=Saya suka mendengarkan musik
+저는 책 읽는 거 좋아해요=Saya suka membaca buku
+나는 집에 있는 거 좋아해=Saya suka tinggal di rumah
+저는 집에 있는 거 좋아해요=Saya suka tinggal di rumah
+쉬는 날에 뭐 해=Apa yang kamu lakukan di hari liburmu?
+쉬는 날에 뭐 해요=Apa yang kamu lakukan di hari liburmu?
+저는 매운 음식 좋아해요=Saya suka makanan pedas
+저는 단 거 좋아해요=Saya suka hal-hal manis
+나는 커피 안 마셔=Saya tidak minum kopi
+저는 술 안 마셔요=Saya tidak minum alkohol
+저는 담배 안 피워요=Saya tidak merokok
