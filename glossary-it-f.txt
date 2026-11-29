@@ -7,12 +7,14 @@
 피곤해=Sono stanca
 배불러=Sono piena
 바빠=Sono occupata
+집에 잘 들어갔어=Sono tornata a casa sana e salva
 나는 아무 때나 괜찮아=Sono libera in qualsiasi momento
 이걸로 할게요=Prendo questo
 저는 채식주의자예요=Sono vegetariana
 배불러요=Sono piena
 방 보러 왔어요=Sono venuta a vedere la stanza
 외로워=Mi sento sola
+화났어=Sono arrabbiata
 질투 나=Sono gelosa
 차였어=Sono stata scaricata
 대학생이에요=Sono una studentessa universitaria
@@ -245,7 +247,6 @@
 술 마셨어=Ho bevuto alcolici
 조금 취했어=Sono un po' ubriaca
 쇼핑했어=Sono andata a fare shopping
-한국 가 봤어=Sono stata in Corea
 월요일이 싫어=Odio i lunedì
 졸업했어=Mi sono laureata
 화 풀었어=Non sono più arrabbiata
@@ -288,3 +289,4 @@
 휴가 냈어=Mi sono presa una pausa dal lavoro
 일어났어요=Sono sveglia adesso
 출발했어=Me ne sono appena andata
+여기 생활에 적응했어=Mi sono abituata alla vita qui

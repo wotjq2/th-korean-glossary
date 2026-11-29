@@ -7,6 +7,7 @@
 배불러=estoy llena
 심심해=estoy aburrida
 바빠=estoy ocupada
+집에 잘 들어갔어=Llegué a casa sana y salva
 감기 걸렸어=tengo un resfriado
 나 여기 있어=Estoy por aquí
 봉투 필요 없어요=No necesito un bolso
@@ -18,6 +19,7 @@
 어지러워요=Me siento mareada
 우울해=Me siento deprimida
 외로워=Me siento sola
+화났어=estoy enojada
 진심이야=Estoy siendo sincera
 회의 중이에요=Estoy en una reunión
 조금 늦어질 것 같습니다=Creo que se retrasará un poco.
@@ -59,7 +61,9 @@
 스트레스 받아=Estoy estresada
 기운이 없어=No tengo energía
 개운하다=Me siento renovada
+애인 있어요=Estoy en una relación.
 나 싱글이야=estoy soltera
+질투했어=Estaba celosa
 평일에는 바빠=Estoy ocupada los días de semana.
 매일 해요=Lo hago todos los días
 짐을 잃어버렸어요=Perdí mi equipaje
@@ -248,3 +252,8 @@
 길 잃었어=Estoy perdida
 좀 취했어=Estoy un poco borracha
 일어났어요=Estoy despierta ahora
+열쇠를 잃어버렸어요=Perdí mi llave
+가는 길을 모르겠어요=No sé cómo llegar
+서울에 살아=Vivo en Seúl
+카드 잃어버렸어=Perdí mi tarjeta
+계산이 잘못된 것 같아요=Creo que la factura está mal.

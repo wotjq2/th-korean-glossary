@@ -8,6 +8,7 @@
 피곤해=Je suis fatiguée
 배불러=je suis rassasiée
 바빠=je suis occupée
+집에 잘 들어갔어=Je suis rentrée chez moi saine et sauve
 저는 채식주의자예요=Je suis végétarienne
 배불러요=je suis rassasiée
 방 보러 왔어요=Je suis venue voir la chambre
@@ -35,6 +36,7 @@
 스트레스 받아=Je suis stressée
 개운하다=Je me sens rafraîchie
 소고기 안 먹어요=Je ne mange pas de bœuf
+질투했어=J'étais jalouse
 평일에는 바빠=Je suis occupée en semaine
 변비가 있어요=Je suis constipée
 강아지 예방접종 하러 왔어요=Je suis venue faire vacciner mon chien
@@ -59,8 +61,6 @@
 오늘은 너무 바빴어=J’étais très occupée aujourd’hui.
 언어 공부하는 것을 좋아합니다=J’aime apprendre les langues.
 지금은 바빠서 못 가=Je suis trop occupée pour y aller.
-미안해요=Je suis désolée.
-정말 죄송합니다=Je suis vraiment désolée.
 엄마, 미안해요=Je suis désolée, Mère.
 죄송합니다, 어머니=Je suis désolée, Mère.
 미안하다고 했잖아=J'ai dit que je suis désolée.
@@ -69,7 +69,6 @@
 방해해서 죄송합니다=Je suis désolée de vous interrompre.
 우연히 옛날 친구를 만났어=J'ai rencontré une vieille amie par hasard.
 나 유괴 당한 적 있어=J'ai été kidnappée.
-충격이야=Je suis choquée.
 가게에 갔어요=Je suis allée au magasin.
 죄송하지만, 무슨 말인지 모르겠어요=Je suis désolée, mais je ne comprends pas.
 죄송하지만, 이해하지 못하겠어요=Je suis désolée, mais je ne comprends pas.
@@ -147,11 +146,8 @@
 마음이 편안하다=Je me sens détendue.
 나는 다치고 싶지 않았다=Je ne voulais pas être blessée.
 내가 캐나다 사람인 것이 자랑스럽다=Je suis fière d'être Canadienne.
-저는 영업사원입니다=Je suis vendeuse.
 나는 교사가 아니다=Je ne suis pas enseignante.
 나는 선생님이 아니다=Je ne suis pas enseignante.
-나는 위험하다=Je suis dangereuse.
-힘들지 않다=Je ne suis pas fatiguée.
 나는 은행에 갔다=Je suis allée à la banque.
 틀림없어=J'en suis absolument sûre !
 빨간불에 멈췄어=Je me suis arrêtée au feu rouge.
@@ -282,3 +278,4 @@
 길 잃었어=je suis perdue
 앞에 도착했어=Je suis arrivée au front
 일어났어요=Je suis réveillée maintenant
+여기 생활에 적응했어=Je me suis habituée à la vie ici
