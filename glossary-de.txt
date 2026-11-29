@@ -34364,3 +34364,24 @@ IT 쪽에서 일해요=Ich arbeite in der IT
 바쁘니까 나중에 얘기하자=Ich bin beschäftigt, also lass uns später reden
 추우니까 따뜻하게 입어=Es ist kalt, also zieh dich warm an
 더우니까 물 많이 마셔=Es ist heiß, also viel Wasser trinken
+
+# --- 대화 170: 메신저 자주 쓰는 말 50 (지금 ~하는 중이에요·~ㄴ 지 얼마나 됐어요?) (2026-11-29) ---
+지금 준비하는 중이야=Ich mache mich jetzt fertig
+지금 준비하는 중이에요=Ich mache mich jetzt fertig
+지금 기다리는 중이야=Ich warte gerade
+지금 기다리는 중이에요=Ich warte gerade
+지금 회의 중이야=Ich bin gerade in einer Besprechung
+지금 회의 중이에요=Ich bin gerade in einer Besprechung
+지금 수업 중이야=Ich bin gerade im Unterricht
+지금 수업 중이에요=Ich bin gerade im Unterricht
+지금 쉬는 중이야=Ich mache gerade eine Pause
+지금 쉬는 중이에요=Ich mache gerade eine Pause
+지금 쇼핑 중이야=Ich bin gerade einkaufen
+지금 쇼핑 중이에요=Ich bin gerade einkaufen
+뭐 하는 중이야=Was machst du gerade?
+뭐 하는 중이에요=Was machst du gerade?
+여기 온 지 얼마나 됐어=Wie lange bist du schon hier?
+여기 온 지 얼마나 됐어요=Wie lange bist du schon hier?
+한국에 산 지 얼마나 됐어요=Wie lange leben Sie schon in Korea?
+사귄 지 얼마나 됐어=Wie lange seid ihr schon zusammen?
+결혼한 지 얼마나 됐어요=Wie lange sind Sie schon verheiratet?

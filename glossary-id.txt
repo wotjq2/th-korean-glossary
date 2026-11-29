@@ -48045,3 +48045,26 @@ IT 쪽에서 일해요=Saya bekerja di bidang TI
 바쁘니까 나중에 얘기하자=Saya sibuk, jadi mari kita bicara lagi nanti
 추우니까 따뜻하게 입어=Cuacanya dingin, jadi kenakan pakaian yang hangat
 더우니까 물 많이 마셔=Cuacanya panas, jadi minumlah banyak air
+
+# --- 대화 170: 메신저 자주 쓰는 말 50 (지금 ~하는 중이에요·~ㄴ 지 얼마나 됐어요?) (2026-11-29) ---
+지금 준비하는 중이야=Saya sedang bersiap-siap sekarang
+지금 준비하는 중이에요=Saya sedang bersiap-siap sekarang
+지금 기다리는 중이야=Saya sedang menunggu sekarang
+지금 기다리는 중이에요=Saya sedang menunggu sekarang
+지금 회의 중이야=Aku sedang rapat sekarang
+지금 회의 중이에요=Aku sedang rapat sekarang
+지금 수업 중이야=Aku di kelas sekarang
+지금 수업 중이에요=Aku di kelas sekarang
+지금 쉬는 중이야=Aku sedang istirahat sekarang
+지금 쉬는 중이에요=Aku sedang istirahat sekarang
+지금 쇼핑 중이야=Saya sedang berbelanja sekarang
+지금 쇼핑 중이에요=Saya sedang berbelanja sekarang
+지금 공부하는 중이야=Saya sedang belajar sekarang
+지금 공부하는 중이에요=Saya sedang belajar sekarang
+뭐 하는 중이야=Kamu sedang apa sekarang?
+뭐 하는 중이에요=Kamu sedang apa sekarang?
+여기 온 지 얼마나 됐어=Sudah berapa lama kamu di sini?
+여기 온 지 얼마나 됐어요=Sudah berapa lama kamu di sini?
+한국에 산 지 얼마나 됐어요=Berapa lama Anda tinggal di Korea?
+사귄 지 얼마나 됐어=Sudah berapa lama kamu berkencan?
+결혼한 지 얼마나 됐어요=Sudah berapa lama Anda menikah?

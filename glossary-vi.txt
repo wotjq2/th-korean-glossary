@@ -50940,3 +50940,26 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 바쁘니까 나중에 얘기하자=Tôi đang bận nên nói chuyện sau nhé
 추우니까 따뜻하게 입어=Trời lạnh rồi nhớ mặc ấm nhé
 더우니까 물 많이 마셔=Trời nóng nên uống nhiều nước nhé
+
+# --- 대화 170: 메신저 자주 쓰는 말 50 (지금 ~하는 중이에요·~ㄴ 지 얼마나 됐어요?) (2026-11-29) ---
+지금 준비하는 중이야=Bây giờ tôi đang chuẩn bị
+지금 준비하는 중이에요=Bây giờ tôi đang chuẩn bị
+지금 기다리는 중이야=Tôi đang đợi ngay bây giờ
+지금 기다리는 중이에요=Tôi đang đợi ngay bây giờ
+지금 회의 중이야=Bây giờ tôi đang họp
+지금 회의 중이에요=Bây giờ tôi đang họp
+지금 수업 중이야=Bây giờ tôi đang ở trong lớp
+지금 수업 중이에요=Bây giờ tôi đang ở trong lớp
+지금 쉬는 중이야=Bây giờ tôi đang nghỉ ngơi
+지금 쉬는 중이에요=Bây giờ tôi đang nghỉ ngơi
+지금 쇼핑 중이야=Bây giờ tôi đang đi mua sắm
+지금 쇼핑 중이에요=Bây giờ tôi đang đi mua sắm
+지금 공부하는 중이야=bây giờ tôi đang học
+지금 공부하는 중이에요=bây giờ tôi đang học
+뭐 하는 중이야=Bạn đang làm gì thế?
+뭐 하는 중이에요=Bạn đang làm gì thế?
+여기 온 지 얼마나 됐어=Bạn đã ở đây bao lâu rồi?
+여기 온 지 얼마나 됐어요=Bạn đã ở đây bao lâu rồi?
+한국에 산 지 얼마나 됐어요=Bạn sống ở Hàn Quốc bao lâu rồi?
+사귄 지 얼마나 됐어=Bạn đã hẹn hò được bao lâu rồi?
+결혼한 지 얼마나 됐어요=Bạn đã kết hôn được bao lâu rồi?
