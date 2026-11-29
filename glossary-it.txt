@@ -30615,3 +30615,24 @@ TV가 안 나와요=La TV non funziona
 한국어 가르쳐 드릴까요=Devo insegnarti il coreano?
 이건 태국어로 뭐라고 해요=Come si dice in Tailandese?
 이건 한국어로 뭐라고 해=Come si dice in Coreano?
+
+# --- 대화 181: 메신저 자주 쓰는 말 61 (맞장구 ~지?·~죠?·~구나·~겠다) (2026-11-29) ---
+맛있지=È delizioso, vero?
+맛있죠=È delizioso, vero?
+재밌지=È divertente, vero?
+재밌죠=È divertente, vero?
+덥죠=Fa caldo, vero?
+춥죠=Fa freddo, vero?
+피곤하지=Devi essere stanco, vero?
+피곤하죠=Devi essere stanco, vero?
+배고프죠=Devi avere fame, vero?
+기억나지=Ti ricordi, vero?
+기억나죠=Ti ricordi, vero?
+바빴구나=Oh, eri occupato
+아팠구나=Oh, eri malato
+피곤했구나=Oh, eri stanco
+몰랐구나=Oh, non lo sapevi
+좋았겠구나=Dev'essere stato carino
+좋았겠다=Dev'essere stato carino
+재밌었겠다=Deve essere stato divertente
+맛있었겠다=Deve essere stato delizioso

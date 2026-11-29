@@ -27410,3 +27410,21 @@ TV가 안 나와요=TV çalışmıyor
 한국어 가르쳐 드릴까요=Sana Korece öğreteyim mi?
 이건 태국어로 뭐라고 해요=Bunu Tayca da nasıl dersiniz?
 이건 한국어로 뭐라고 해=Bunu Korece da nasıl dersiniz?
+
+# --- 대화 181: 메신저 자주 쓰는 말 61 (맞장구 ~지?·~죠?·~구나·~겠다) (2026-11-29) ---
+맛있지=Çok lezzetli, değil mi?
+맛있죠=Çok lezzetli, değil mi?
+재밌지=Eğlenceli, değil mi?
+재밌죠=Eğlenceli, değil mi?
+덥죠=Çok sıcak, değil mi?
+춥지=Hava soğuk değil mi?
+춥죠=Hava soğuk değil mi?
+힘들지=Zor, değil mi?
+힘들죠=Zor, değil mi?
+피곤하지=Yorgun olmalısın, değil mi?
+피곤하죠=Yorgun olmalısın, değil mi?
+배고프죠=Aç olmalısın, değil mi?
+바빴구나=Ah, meşguldün
+아팠구나=Ah, hastaydın
+피곤했구나=Ah, yorulmuştun
+몰랐구나=Ah, bilmiyordun

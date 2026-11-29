@@ -48259,3 +48259,21 @@ TV가 안 나와요=TVnya tidak berfungsi
 한국어 가르쳐 드릴까요=Haruskah aku mengajarimu bahasa Korea?
 이건 태국어로 뭐라고 해요=Bagaimana Anda mengatakan ini dalam bahasa Thailand?
 이건 한국어로 뭐라고 해=Bagaimana kamu mengatakan ini dalam bahasa Korea?
+
+# --- 대화 181: 메신저 자주 쓰는 말 61 (맞장구 ~지?·~죠?·~구나·~겠다) (2026-11-29) ---
+맛있지=Enak sekali, bukan?
+맛있죠=Enak sekali, bukan?
+예쁘지=Cantik sekali, bukan?
+예쁘죠=Cantik sekali, bukan?
+재밌지=Menyenangkan sekali, bukan?
+재밌죠=Menyenangkan sekali, bukan?
+덥죠=Panas sekali, bukan?
+춥죠=Dingin, bukan?
+피곤하지=Anda pasti lelah, bukan?
+피곤하죠=Anda pasti lelah, bukan?
+배고프죠=Anda pasti lapar, bukan?
+기억나지=Anda ingat, kan?
+기억나죠=Anda ingat, kan?
+바빴구나=Oh, kamu sedang sibuk
+피곤했구나=Oh, kamu lelah
+재밌었겠다=Itu pasti menyenangkan

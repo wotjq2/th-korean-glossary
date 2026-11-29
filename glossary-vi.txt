@@ -51161,3 +51161,25 @@ TV가 안 나와요=TV không hoạt động
 한국어 가르쳐 드릴까요=Tôi dạy bạn tiếng Hàn nhé?
 이건 태국어로 뭐라고 해요=Nói câu này trong Tiếng Thái như thế nào?
 이건 한국어로 뭐라고 해=Nói câu này trong Tiếng Hàn Quốc như thế nào?
+
+# --- 대화 181: 메신저 자주 쓰는 말 61 (맞장구 ~지?·~죠?·~구나·~겠다) (2026-11-29) ---
+맛있지=Nó ngon phải không?
+맛있죠=Nó ngon phải không?
+예쁘지=Nó đẹp phải không?
+예쁘죠=Nó đẹp phải không?
+재밌지=Thật là vui phải không?
+재밌죠=Thật là vui phải không?
+덥죠=Trời nóng quá phải không?
+춥지=Trời lạnh phải không?
+춥죠=Trời lạnh phải không?
+힘들지=Thật khó phải không?
+힘들죠=Thật khó phải không?
+피곤하지=Chắc cậu mệt lắm phải không?
+피곤하죠=Chắc cậu mệt lắm phải không?
+배고프죠=Chắc hẳn bạn đang đói phải không?
+기억나지=Bạn nhớ, phải không?
+기억나죠=Bạn nhớ, phải không?
+바빴구나=Ồ, bạn bận
+피곤했구나=Ồ, bạn đã mệt mỏi
+몰랐구나=Ồ, bạn đã không biết
+맛있었겠다=Chắc là ngon lắm đó

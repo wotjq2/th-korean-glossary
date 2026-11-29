@@ -33395,3 +33395,27 @@ TV가 안 나와요=Telewizor nie działa
 한국어 가르쳐 드릴까요=Mam cię nauczyć koreańskiego?
 이건 태국어로 뭐라고 해요=Jak to powiedzieć po tajsku?
 이건 한국어로 뭐라고 해=Jak to powiedzieć po koreańsku?
+
+# --- 대화 181: 메신저 자주 쓰는 말 61 (맞장구 ~지?·~죠?·~구나·~겠다) (2026-11-29) ---
+맛있지=To pyszne, prawda?
+맛있죠=To pyszne, prawda?
+예쁘지=To ładne, prawda?
+예쁘죠=To ładne, prawda?
+재밌지=To zabawne, prawda?
+재밌죠=To zabawne, prawda?
+덥죠=Jest gorąco, prawda?
+춥죠=Jest zimno, prawda?
+힘들지=To trudne, prawda?
+힘들죠=To trudne, prawda?
+피곤하지=Musisz być zmęczony, prawda?
+피곤하죠=Musisz być zmęczony, prawda?
+배고프죠=Pewnie jesteś głodny, prawda?
+기억나지=Pamiętasz, prawda?
+기억나죠=Pamiętasz, prawda?
+바빴구나=Och, byłeś zajęty
+아팠구나=Oj, byłeś chory
+피곤했구나=Och, byłeś zmęczony
+몰랐구나=Och, nie wiedziałeś
+좋았겠구나=To musiało być miłe
+좋았겠다=To musiało być miłe
+맛있었겠다=To musiało być pyszne

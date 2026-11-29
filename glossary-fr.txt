@@ -57904,3 +57904,27 @@ TV가 안 나와요=La télé ne fonctionne pas
 한국어 가르쳐 줄까=Dois-je vous apprendre le coréen ?
 한국어 가르쳐 드릴까요=Dois-je vous apprendre le coréen ?
 이건 한국어로 뭐라고 해=Comment dit-on cela en coréen?
+
+# --- 대화 181: 메신저 자주 쓰는 말 61 (맞장구 ~지?·~죠?·~구나·~겠다) (2026-11-29) ---
+맛있지=C'est délicieux, n'est-ce pas ?
+맛있죠=C'est délicieux, n'est-ce pas ?
+예쁘지=C'est joli, n'est-ce pas ?
+예쁘죠=C'est joli, n'est-ce pas ?
+재밌지=C'est amusant, n'est-ce pas ?
+재밌죠=C'est amusant, n'est-ce pas ?
+덥죠=Il fait chaud, n'est-ce pas ?
+춥지=Il fait froid, n'est-ce pas ?
+춥죠=Il fait froid, n'est-ce pas ?
+힘들지=C'est dur, n'est-ce pas ?
+힘들죠=C'est dur, n'est-ce pas ?
+피곤하지=Tu dois être fatigué, non ?
+피곤하죠=Tu dois être fatigué, non ?
+배고프죠=Tu dois avoir faim, non ?
+바빴구나=Oh, tu étais occupé
+아팠구나=Oh, tu étais malade
+피곤했구나=Oh, tu étais fatigué
+몰랐구나=Oh, tu ne savais pas
+좋았겠구나=Ça devait être sympa
+좋았겠다=Ça devait être sympa
+재밌었겠다=Ça a dû être amusant
+맛있었겠다=ça devait être délicieux

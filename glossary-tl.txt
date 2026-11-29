@@ -16934,3 +16934,25 @@ TV가 안 나와요=Hindi gumagana ang TV
 한국어 가르쳐 드릴까요=Tuturuan ba kita ng Korean?
 이건 태국어로 뭐라고 해요=Paano mo ito nasasabi sa Thai?
 이건 한국어로 뭐라고 해=Paano mo ito nasasabi sa Korean?
+
+# --- 대화 181: 메신저 자주 쓰는 말 61 (맞장구 ~지?·~죠?·~구나·~겠다) (2026-11-29) ---
+맛있지=Ang sarap di ba?
+맛있죠=Ang sarap di ba?
+예쁘지=Ito ay maganda, hindi ba?
+예쁘죠=Ito ay maganda, hindi ba?
+재밌지=Ang saya naman diba?
+재밌죠=Ang saya naman diba?
+덥죠=Ang init, di ba?
+춥지=Ang lamig, di ba?
+춥죠=Ang lamig, di ba?
+힘들지=Ang hirap, di ba?
+힘들죠=Ang hirap, di ba?
+피곤하지=Pagod ka siguro no?
+피곤하죠=Pagod ka siguro no?
+배고프죠=Siguradong gutom ka na diba?
+기억나지=Naaalala mo, tama?
+기억나죠=Naaalala mo, tama?
+바빴구나=Oh, naging abala ka
+아팠구나=Oh, nagkasakit ka
+피곤했구나=Oh, pagod ka
+맛있었겠다=Masarap siguro yun
