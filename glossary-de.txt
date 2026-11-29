@@ -34488,3 +34488,27 @@ IT 쪽에서 일해요=Ich arbeite in der IT
 내일 아침에 전화할게=Ich rufe dich morgen früh an
 내일 아침에 연락드릴게요=Ich melde mich morgen früh bei Ihnen
 이따 저녁에 봐=Wir sehen uns heute Abend
+
+# --- 대화 176: 메신저 자주 쓰는 말 56 (~ㄴ 것 같아요·~ㄹ 줄 몰랐어요) (2026-11-29) ---
+감기 걸린 것 같아=Ich glaube, ich habe mich erkältet
+감기 걸린 것 같아요=Ich glaube, ich habe mich erkältet
+길을 잃은 것 같아=Ich glaube, ich bin verloren
+뭔가 잘못된 것 같아=Ich denke, dass etwas nicht stimmt
+뭔가 잘못된 것 같아요=Ich denke, dass etwas nicht stimmt
+잘못 온 것 같아=Ich glaube, ich bin am falschen Ort gelandet
+잘못 온 것 같아요=Ich glaube, ich bin am falschen Ort gelandet
+고장 난 것 같아=Ich glaube, es ist kaputt
+고장 난 것 같아요=Ich glaube, es ist kaputt
+잃어버린 것 같아=Ich glaube, ich habe es verloren
+잃어버린 것 같아요=Ich glaube, ich habe es verloren
+놓고 온 것 같아=Ich glaube, ich habe es zurückgelassen
+놓고 온 것 같아요=Ich glaube, ich habe es zurückgelassen
+지갑을 놓고 온 것 같아요=Ich glaube, ich habe mein Portemonnaie zurückgelassen
+휴대폰을 놓고 온 것 같아요=Ich glaube, ich habe mein Telefon zurückgelassen
+그런 줄 몰랐어=Das wusste ich nicht
+그런 줄 몰랐어요=Das wusste ich nicht
+이렇게 비쌀 줄 몰랐어=Ich wusste nicht, dass es so teuer sein würde
+이렇게 맛있을 줄 몰랐어=Ich wusste nicht, dass es so lecker sein würde
+이렇게 맛있을 줄 몰랐어요=Ich wusste nicht, dass es so lecker sein würde
+이렇게 더울 줄 몰랐어=Ich wusste nicht, dass es so heiß sein würde
+벌써 끝난 줄 몰랐어=Ich wusste nicht, dass es schon vorbei war

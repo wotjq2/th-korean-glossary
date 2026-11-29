@@ -16846,3 +16846,25 @@ IT 쪽에서 일해요=Nagtatrabaho ako sa IT
 내일 아침에 전화할게=Tatawagan kita bukas ng umaga
 내일 아침에 연락드릴게요=Kokontakin kita bukas ng umaga
 이따 저녁에 봐=Magkita-kita tayo ngayong gabi
+
+# --- 대화 176: 메신저 자주 쓰는 말 56 (~ㄴ 것 같아요·~ㄹ 줄 몰랐어요) (2026-11-29) ---
+감기 걸린 것 같아=Nilalamig yata ako
+감기 걸린 것 같아요=Nilalamig yata ako
+길을 잃은 것 같아=Naliligaw yata ako
+뭔가 잘못된 것 같아=May mali yata
+뭔가 잘못된 것 같아요=May mali yata
+잘못 온 것 같아=Maling lugar yata ang narating ko
+잘못 온 것 같아요=Maling lugar yata ang narating ko
+고장 난 것 같아=Sira na yata
+고장 난 것 같아요=Sira na yata
+놓고 온 것 같아=Iniwan ko yata
+놓고 온 것 같아요=Iniwan ko yata
+지갑을 놓고 온 것 같아요=Naiwan yata yung wallet ko
+휴대폰을 놓고 온 것 같아요=Naiwan ko yata ang phone ko
+그런 줄 몰랐어=Hindi ko alam yun
+그런 줄 몰랐어요=Hindi ko alam yun
+이렇게 비쌀 줄 몰랐어=Hindi ko alam na magiging ganito kamahal
+이렇게 맛있을 줄 몰랐어=Hindi ko alam na magiging ganito kasarap
+이렇게 맛있을 줄 몰랐어요=Hindi ko alam na magiging ganito kasarap
+이렇게 더울 줄 몰랐어=Hindi ko alam na magiging ganito kainit
+벌써 끝난 줄 몰랐어=Hindi ko alam na tapos na pala

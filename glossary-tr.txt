@@ -27316,3 +27316,27 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 내일 아침에 전화할게=seni yarın sabah arayacağım
 내일 아침에 연락드릴게요=yarın sabah seninle iletişime geçeceğim
 이따 저녁에 봐=Bu akşam görüşürüz
+
+# --- 대화 176: 메신저 자주 쓰는 말 56 (~ㄴ 것 같아요·~ㄹ 줄 몰랐어요) (2026-11-29) ---
+감기 걸린 것 같아=Sanırım üşüttüm
+감기 걸린 것 같아요=Sanırım üşüttüm
+길을 잃은 것 같아=Sanırım kayboldum
+뭔가 잘못된 것 같아=Sanırım bir şeyler yanlış
+뭔가 잘못된 것 같아요=Sanırım bir şeyler yanlış
+잘못 온 것 같아=Sanırım yanlış yere geldim
+잘못 온 것 같아요=Sanırım yanlış yere geldim
+고장 난 것 같아=Sanırım kırıldı
+고장 난 것 같아요=Sanırım kırıldı
+잃어버린 것 같아=Sanırım onu kaybettim
+잃어버린 것 같아요=Sanırım onu kaybettim
+놓고 온 것 같아=Sanırım onu geride bıraktım
+놓고 온 것 같아요=Sanırım onu geride bıraktım
+지갑을 놓고 온 것 같아요=Sanırım cüzdanımı geride bıraktım
+휴대폰을 놓고 온 것 같아요=Sanırım telefonumu geride bıraktım
+그런 줄 몰랐어=bunu bilmiyordum
+그런 줄 몰랐어요=bunu bilmiyordum
+이렇게 비쌀 줄 몰랐어=Bu kadar pahalı olacağını bilmiyordum
+이렇게 맛있을 줄 몰랐어=Bu kadar lezzetli olacağını bilmiyordum
+이렇게 맛있을 줄 몰랐어요=Bu kadar lezzetli olacağını bilmiyordum
+이렇게 더울 줄 몰랐어=Bu kadar sıcak olacağını bilmiyordum
+벌써 끝난 줄 몰랐어=Zaten bittiğini bilmiyordum

@@ -51063,3 +51063,27 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 내일 아침에 전화할게=Tôi sẽ gọi cho bạn vào sáng mai
 내일 아침에 연락드릴게요=Tôi sẽ liên lạc với bạn vào sáng mai
 이따 저녁에 봐=Hẹn gặp bạn tối nay
+
+# --- 대화 176: 메신저 자주 쓰는 말 56 (~ㄴ 것 같아요·~ㄹ 줄 몰랐어요) (2026-11-29) ---
+감기 걸린 것 같아=Tôi nghĩ tôi bị cảm lạnh
+감기 걸린 것 같아요=Tôi nghĩ tôi bị cảm lạnh
+길을 잃은 것 같아=Tôi nghĩ tôi bị lạc
+뭔가 잘못된 것 같아=Tôi nghĩ có gì đó không ổn
+뭔가 잘못된 것 같아요=Tôi nghĩ có gì đó không ổn
+잘못 온 것 같아=Tôi nghĩ tôi đã đến nhầm chỗ
+잘못 온 것 같아요=Tôi nghĩ tôi đã đến nhầm chỗ
+고장 난 것 같아=Tôi nghĩ nó bị hỏng
+고장 난 것 같아요=Tôi nghĩ nó bị hỏng
+잃어버린 것 같아=Tôi nghĩ tôi đã đánh mất nó
+잃어버린 것 같아요=Tôi nghĩ tôi đã đánh mất nó
+놓고 온 것 같아=Tôi nghĩ tôi đã bỏ nó lại
+놓고 온 것 같아요=Tôi nghĩ tôi đã bỏ nó lại
+지갑을 놓고 온 것 같아요=Tôi nghĩ tôi đã để quên ví của mình
+휴대폰을 놓고 온 것 같아요=Tôi nghĩ tôi đã để quên điện thoại
+그런 줄 몰랐어=Tôi đã không biết điều đó
+그런 줄 몰랐어요=Tôi đã không biết điều đó
+이렇게 비쌀 줄 몰랐어=Tôi không biết nó sẽ đắt thế này
+이렇게 맛있을 줄 몰랐어=Tôi không biết nó sẽ ngon thế này
+이렇게 맛있을 줄 몰랐어요=Tôi không biết nó sẽ ngon thế này
+이렇게 더울 줄 몰랐어=Tôi không biết nó sẽ nóng thế này
+벌써 끝난 줄 몰랐어=Tôi không biết nó đã kết thúc rồi
