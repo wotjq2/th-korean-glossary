@@ -48089,3 +48089,24 @@ IT 쪽에서 일해요=Saya bekerja di bidang TI
 저는 아무 데나 좋아요=Aku baik-baik saja di mana pun
 골라 주세요=Silakan pilih untuk saya
 추천해 줄래=Bisakah Anda merekomendasikan sesuatu?
+
+# --- 대화 172: 메신저 자주 쓰는 말 52 (말 꺼내기 ~는데요·조건 ~면) (2026-11-29) ---
+궁금한 게 있는데요=Saya punya pertanyaan
+죄송한데요=Permisi
+괜찮으면 같이 가요=Jika tidak apa-apa, ayo pergi bersama
+괜찮으면 같이 가자=Jika tidak apa-apa, ayo pergi bersama
+배고픈데 뭐 먹을까=Aku lapar, apa yang harus kita makan?
+시간 있는데 만날래=Saya punya waktu, apakah Anda ingin bertemu?
+나 지금 집인데=Saya di rumah sekarang
+필요하면 말해=Beritahu aku jika kamu butuh sesuatu
+필요하면 말씀하세요=Tolong beritahu saya jika Anda butuh sesuatu
+궁금하면 물어봐=Tanyakan kepada saya apakah Anda penasaran
+궁금한 거 있으면 물어보세요=Silakan bertanya jika Anda memiliki pertanyaan
+모르면 물어봐=Tanyakan kepada saya jika Anda tidak tahu
+힘들면 말해 주세요=Tolong beritahu saya jika itu terlalu sulit bagi Anda
+피곤하면 쉬어=Jika kamu lelah, istirahatlah
+피곤하면 쉬세요=Jika kamu lelah, silakan istirahat
+배고프면 먹어=Makanlah jika Anda lapar
+싫으면 안 해도 돼=Anda tidak perlu melakukannya jika Anda tidak mau
+싫으면 안 하셔도 돼요=Anda tidak perlu melakukannya jika Anda tidak mau
+도착하면 전화해=Hubungi saya ketika Anda sampai di sana

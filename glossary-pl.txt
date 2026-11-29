@@ -33219,3 +33219,26 @@ IT 쪽에서 일해요=Pracuję w IT
 집에서 먹을래 나가서 먹을래=Chcesz zjeść w domu czy wyjść?
 골라 주세요=Proszę, wybierz za mnie
 추천해 줄래=Czy możesz coś polecić?
+
+# --- 대화 172: 메신저 자주 쓰는 말 52 (말 꺼내기 ~는데요·조건 ~면) (2026-11-29) ---
+궁금한 게 있는데요=Mam pytanie
+부탁이 있는데요=Mam do ciebie prośbę
+부탁이 있는데=Mam do ciebie prośbę
+죄송한데요=Przepraszam
+괜찮으면 같이 가요=Jeśli nie masz nic przeciwko, chodźmy razem
+괜찮으면 같이 가자=Jeśli nie masz nic przeciwko, chodźmy razem
+배고픈데 뭐 먹을까=Jestem głodny, co powinniśmy zjeść?
+시간 있는데 만날래=Mam czas, chcesz się spotkać?
+나 지금 집인데=Jestem teraz w domu
+필요하면 말해=Powiedz mi, jeśli będziesz czegoś potrzebować
+필요하면 말씀하세요=Proszę, powiedz mi, jeśli czegoś potrzebujesz
+궁금하면 물어봐=Zapytaj mnie, jeśli jesteś ciekawy
+궁금한 거 있으면 물어보세요=Proszę pytać, jeśli masz jakieś pytania
+모르면 물어봐=Zapytaj mnie, jeśli nie wiesz
+힘들면 말해 주세요=Proszę, powiedz mi, czy jest to dla ciebie za trudne
+피곤하면 쉬어=Jeśli jesteś zmęczony, odpocznij
+피곤하면 쉬세요=Jeśli jesteś zmęczony, odpocznij
+배고프면 먹어=Jedz, jeśli jesteś głodny
+싫으면 안 해도 돼=Nie musisz, jeśli nie chcesz
+싫으면 안 하셔도 돼요=Nie musisz, jeśli nie chcesz
+도착하면 전화해=Zadzwoń do mnie, kiedy tam dotrzesz

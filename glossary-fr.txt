@@ -57729,3 +57729,26 @@ IT 쪽에서 일해요=Je travaille dans l'informatique
 집에서 먹을래 나가서 먹을래=Voulez-vous manger à la maison ou sortir ?
 골라 주세요=S'il vous plaît, choisissez pour moi
 추천해 줄래=Pouvez-vous recommander quelque chose ?
+
+# --- 대화 172: 메신저 자주 쓰는 말 52 (말 꺼내기 ~는데요·조건 ~면) (2026-11-29) ---
+궁금한 게 있는데요=J'ai une question
+부탁이 있는데요=J'ai une faveur à demander
+부탁이 있는데=J'ai une faveur à demander
+죄송한데요=Excusez-moi
+괜찮으면 같이 가요=Si tout va bien, allons-y ensemble
+괜찮으면 같이 가자=Si tout va bien, allons-y ensemble
+배고픈데 뭐 먹을까=J'ai faim, que doit-on manger ?
+시간 있는데 만날래=J'ai le temps, tu veux qu'on se rencontre ?
+나 지금 집인데=je suis à la maison en ce moment
+필요하면 말해=Dis-moi si tu as besoin de quelque chose
+필요하면 말씀하세요=S'il te plaît, dis-moi si tu as besoin de quelque chose
+궁금하면 물어봐=Demande-moi si tu es curieux
+궁금한 거 있으면 물어보세요=S'il vous plaît demander si vous avez des questions
+모르면 물어봐=Demande-moi si tu ne sais pas
+힘들면 말해 주세요=S'il te plaît, dis-moi si c'est trop dur pour toi
+피곤하면 쉬어=Si tu es fatigué, repose-toi
+피곤하면 쉬세요=Si vous êtes fatigué, reposez-vous s'il vous plaît
+배고프면 먹어=Mangez si vous avez faim
+싫으면 안 해도 돼=Tu n'es pas obligé si tu ne veux pas
+싫으면 안 하셔도 돼요=Tu n'es pas obligé si tu ne veux pas
+도착하면 전화해=Appelle-moi quand tu y seras

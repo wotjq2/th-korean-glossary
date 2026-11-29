@@ -27239,3 +27239,24 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 저는 아무 데나 좋아요=Her yerle iyiyim
 골라 주세요=Lütfen benim için seç
 추천해 줄래=Bir şey tavsiye edebilir misin?
+
+# --- 대화 172: 메신저 자주 쓰는 말 52 (말 꺼내기 ~는데요·조건 ~면) (2026-11-29) ---
+궁금한 게 있는데요=Bir sorum var
+죄송한데요=Affedersin
+괜찮으면 같이 가요=Sorun olmazsa birlikte gidelim
+괜찮으면 같이 가자=Sorun olmazsa birlikte gidelim
+배고픈데 뭐 먹을까=Açım, ne yiyelim?
+시간 있는데 만날래=Zamanım var, buluşmak ister misin?
+나 지금 집인데=şu an evdeyim
+필요하면 말해=Bir şeye ihtiyacın olursa söyle bana
+필요하면 말씀하세요=Bir şeye ihtiyacın olursa lütfen bana söyle
+궁금하면 물어봐=Merak ediyorsan bana sor
+궁금한 거 있으면 물어보세요=Sorularınız varsa lütfen sorun
+모르면 물어봐=Bilmiyorsan bana sor
+힘들면 말해 주세요=Senin için çok mu zorsa lütfen söyle bana
+피곤하면 쉬어=Yorulduysan biraz dinlen
+피곤하면 쉬세요=Eğer yorgunsan lütfen dinlen
+배고프면 먹어=Açsan ye
+싫으면 안 해도 돼=Eğer istemiyorsan yapmak zorunda değilsin
+싫으면 안 하셔도 돼요=Eğer istemiyorsan yapmak zorunda değilsin
+도착하면 전화해=Oraya varınca beni ara

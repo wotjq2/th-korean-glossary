@@ -20893,3 +20893,25 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 집에서 먹을래 나가서 먹을래=Adakah anda mahu makan di rumah atau keluar?
 골라 주세요=Sila pilih untuk saya
 추천해 줄래=Bolehkah anda mengesyorkan sesuatu?
+
+# --- 대화 172: 메신저 자주 쓰는 말 52 (말 꺼내기 ~는데요·조건 ~면) (2026-11-29) ---
+궁금한 게 있는데요=Saya ada soalan
+부탁이 있는데요=Saya ada satu kebaikan untuk ditanya
+부탁이 있는데=Saya ada satu kebaikan untuk ditanya
+괜찮으면 같이 가요=Kalau tak apa, jom kita pergi sama-sama
+괜찮으면 같이 가자=Kalau tak apa, jom kita pergi sama-sama
+배고픈데 뭐 먹을까=Saya lapar, apa yang perlu kita makan?
+시간 있는데 만날래=Saya ada masa, awak nak jumpa tak?
+나 지금 집인데=Saya ada di rumah sekarang
+필요하면 말해=Beritahu saya jika anda memerlukan apa-apa
+필요하면 말씀하세요=Tolong beritahu saya jika anda memerlukan apa-apa
+궁금하면 물어봐=Tanya saya jika anda ingin tahu
+궁금한 거 있으면 물어보세요=Sila tanya jika anda mempunyai sebarang soalan
+모르면 물어봐=Tanya saya jika anda tidak tahu
+힘들면 말해 주세요=Tolong beritahu saya jika ia terlalu sukar untuk anda
+피곤하면 쉬어=Jika anda penat, berehatlah
+피곤하면 쉬세요=Jika anda penat, sila berehat
+배고프면 먹어=Makan jika anda lapar
+싫으면 안 해도 돼=Anda tidak perlu jika anda tidak mahu
+싫으면 안 하셔도 돼요=Anda tidak perlu jika anda tidak mahu
+도착하면 전화해=Hubungi saya apabila anda tiba di sana

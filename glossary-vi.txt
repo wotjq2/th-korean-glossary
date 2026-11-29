@@ -50984,3 +50984,24 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 저는 아무 데나 좋아요=Tôi ổn với bất cứ nơi nào
 골라 주세요=Hãy chọn cho tôi
 추천해 줄래=Bạn có thể giới thiệu điều gì đó không?
+
+# --- 대화 172: 메신저 자주 쓰는 말 52 (말 꺼내기 ~는데요·조건 ~면) (2026-11-29) ---
+궁금한 게 있는데요=Tôi có một câu hỏi
+부탁이 있는데요=Tôi có chuyện muốn nhờ
+부탁이 있는데=Tôi có chuyện muốn nhờ
+죄송한데요=Xin lỗi
+괜찮으면 같이 가요=Nếu được thì chúng ta cùng đi nhé
+괜찮으면 같이 가자=Nếu được thì chúng ta cùng đi nhé
+배고픈데 뭐 먹을까=Tôi đói, chúng ta nên ăn gì?
+시간 있는데 만날래=Tôi có thời gian, bạn có muốn gặp không?
+필요하면 말해=Hãy cho tôi biết nếu bạn cần bất cứ điều gì
+필요하면 말씀하세요=Xin vui lòng cho tôi biết nếu bạn cần bất cứ điều gì
+궁금하면 물어봐=Hãy hỏi tôi nếu bạn tò mò
+궁금한 거 있으면 물어보세요=Vui lòng hỏi nếu bạn có bất kỳ câu hỏi nào
+모르면 물어봐=Hãy hỏi tôi nếu bạn không biết
+피곤하면 쉬어=Nếu bạn mệt mỏi, hãy nghỉ ngơi một chút
+피곤하면 쉬세요=Nếu mệt thì hãy nghỉ ngơi nhé
+배고프면 먹어=Ăn nếu bạn đói
+싫으면 안 해도 돼=Bạn không cần phải làm vậy nếu bạn không muốn
+싫으면 안 하셔도 돼요=Bạn không cần phải làm vậy nếu bạn không muốn
+도착하면 전화해=Hãy gọi cho tôi khi bạn đến đó

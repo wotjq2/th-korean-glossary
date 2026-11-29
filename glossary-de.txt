@@ -34408,3 +34408,25 @@ IT 쪽에서 일해요=Ich arbeite in der IT
 저는 아무 데나 좋아요=Mir geht es überall gut
 골라 주세요=Bitte wählen Sie für mich
 추천해 줄래=Können Sie etwas empfehlen?
+
+# --- 대화 172: 메신저 자주 쓰는 말 52 (말 꺼내기 ~는데요·조건 ~면) (2026-11-29) ---
+궁금한 게 있는데요=Ich habe eine Frage
+부탁이 있는데요=Ich muss Sie um einen Gefallen bitten
+부탁이 있는데=Ich muss Sie um einen Gefallen bitten
+괜찮으면 같이 가요=Wenn alles in Ordnung ist, gehen wir zusammen
+괜찮으면 같이 가자=Wenn alles in Ordnung ist, gehen wir zusammen
+배고픈데 뭐 먹을까=Ich habe Hunger, was sollen wir essen?
+시간 있는데 만날래=Ich habe Zeit, möchtest du dich treffen?
+나 지금 집인데=Ich bin gerade zu Hause
+필요하면 말해=Sagen Sie mir, wenn Sie etwas brauchen
+필요하면 말씀하세요=Bitte sagen Sie mir, wenn Sie etwas brauchen
+궁금하면 물어봐=Fragen Sie mich, wenn Sie neugierig sind
+궁금한 거 있으면 물어보세요=Bitte fragen Sie, wenn Sie Fragen haben
+모르면 물어봐=Fragen Sie mich, wenn Sie es nicht wissen
+힘들면 말해 주세요=Bitte sagen Sie mir, ob es zu schwer für Sie ist
+피곤하면 쉬어=Wenn Sie müde sind, ruhen Sie sich etwas aus
+피곤하면 쉬세요=Wenn Sie müde sind, ruhen Sie sich bitte aus
+배고프면 먹어=Essen Sie, wenn Sie hungrig sind
+싫으면 안 해도 돼=Das musst du nicht, wenn du nicht willst
+싫으면 안 하셔도 돼요=Das musst du nicht, wenn du nicht willst
+도착하면 전화해=Rufen Sie mich an, wenn Sie dort sind

@@ -30440,3 +30440,26 @@ IT 쪽에서 일해요=Lavoro nel settore informatico
 저는 아무 데나 좋아요=Sto bene ovunque
 골라 주세요=Per favore, scegli per me
 추천해 줄래=Puoi consigliarmi qualcosa?
+
+# --- 대화 172: 메신저 자주 쓰는 말 52 (말 꺼내기 ~는데요·조건 ~면) (2026-11-29) ---
+궁금한 게 있는데요=Ho una domanda
+부탁이 있는데요=Ho un favore da chiederti
+부탁이 있는데=Ho un favore da chiederti
+죄송한데요=Mi scusi
+괜찮으면 같이 가요=Se va bene, andiamo insieme
+괜찮으면 같이 가자=Se va bene, andiamo insieme
+배고픈데 뭐 먹을까=Ho fame, cosa dobbiamo mangiare?
+시간 있는데 만날래=Ho tempo, vuoi incontrarci?
+나 지금 집인데=Sono a casa adesso
+필요하면 말해=Dimmi se hai bisogno di qualcosa
+필요하면 말씀하세요=Per favore dimmi se hai bisogno di qualcosa
+궁금하면 물어봐=Chiedimi se sei curioso
+궁금한 거 있으면 물어보세요=Per favore chiedi se hai domande
+모르면 물어봐=Chiedimelo se non lo sai
+힘들면 말해 주세요=Per favore dimmi se è troppo difficile per te
+피곤하면 쉬어=Se sei stanco, riposati un po'
+피곤하면 쉬세요=Se sei stanco, per favore riposati
+배고프면 먹어=Mangia se hai fame
+싫으면 안 해도 돼=Non devi farlo se non vuoi
+싫으면 안 하셔도 돼요=Non devi farlo se non vuoi
+도착하면 전화해=Chiamami quando arrivi

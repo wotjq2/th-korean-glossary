@@ -57905,3 +57905,26 @@ IT 쪽에서 일해요=yo trabajo en TI
 저는 아무 데나 좋아요=Estoy bien en cualquier lugar
 골라 주세요=Por favor elige por mi
 추천해 줄래=¿Puedes recomendar algo?
+
+# --- 대화 172: 메신저 자주 쓰는 말 52 (말 꺼내기 ~는데요·조건 ~면) (2026-11-29) ---
+궁금한 게 있는데요=Tengo una pregunta
+부탁이 있는데요=tengo un favor que pedir
+부탁이 있는데=tengo un favor que pedir
+죄송한데요=Disculpe
+괜찮으면 같이 가요=Si está bien, vayamos juntos.
+괜찮으면 같이 가자=Si está bien, vayamos juntos.
+배고픈데 뭐 먹을까=Tengo hambre, ¿qué debemos comer?
+시간 있는데 만날래=Tengo tiempo, ¿quieres conocernos?
+나 지금 집인데=estoy en casa ahora mismo
+필요하면 말해=Dime si necesitas algo
+필요하면 말씀하세요=Por favor dime si necesitas algo
+궁금하면 물어봐=Pregúntame si tienes curiosidad
+궁금한 거 있으면 물어보세요=Por favor pregunte si tiene alguna pregunta
+모르면 물어봐=Pregúntame si no lo sabes
+힘들면 말해 주세요=Por favor dime si es demasiado difícil para ti
+피곤하면 쉬어=Si estás cansado, descansa un poco.
+피곤하면 쉬세요=Si estás cansado, por favor descansa.
+배고프면 먹어=Come si tienes hambre
+싫으면 안 해도 돼=No tienes que hacerlo si no quieres
+싫으면 안 하셔도 돼요=No tienes que hacerlo si no quieres
+도착하면 전화해=Llámame cuando llegues
