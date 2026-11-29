@@ -27005,3 +27005,25 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 글로 써 주세요=Lütfen bunu yazın
 쉽게 말해 주세요=Lütfen basit kelimelerle söyleyin
 짧게 말해 주세요=Lütfen kısa tutun
+
+# --- 대화 163: 메신저 자주 쓰는 말 43 (부탁 ~줄래?·~해도 돼) (2026-11-29) ---
+이거 좀 봐 줄래=Şuna bir bakabilir misin?
+이거 좀 봐 주실래요=Şuna bir bakabilir misiniz?
+나 좀 도와줄래=Bana yardım eder misiniz?
+저 좀 도와주실래요=Bana yardım edebilir misin?
+문 좀 열어 줄래=Kapıyı açabilir misin?
+잠깐 기다려 줄래=Bir dakika bekleyebilir misin?
+잠깐 기다려 주실래요=Bir dakika bekleyebilir misin?
+이것 좀 들어 주세요=Lütfen bunu benim için tut
+나 좀 데리러 와 줄래=Beni almaya gelebilir misin?
+저 좀 데리러 와 주세요=lütfen gelip beni al
+역까지 데려다줄래=Beni istasyona götürebilir misin?
+집까지 데려다줄게=seni eve götüreceğim
+집까지 데려다드릴게요=seni eve götüreceğim
+이거 좀 빌려주세요=Lütfen bunu bana ödünç ver
+충전기 좀 빌려줄래=Telefonunun şarj cihazını ödünç alabilir miyim?
+충전기 좀 빌려주세요=Lütfen bana telefon şarj cihazını ödünç ver
+나 대신 해 줄래=Benim için yapabilir misin?
+천천히 해도 돼=Zamanını alabilirsin
+천천히 하셔도 돼요=Zamanını alabilirsin
+나중에 하셔도 돼요=Daha sonra yapabilirsin

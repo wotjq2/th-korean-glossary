@@ -32103,3 +32103,25 @@ IT 쪽에서 일해요=Eu trabalho em TI
 글로 써 주세요=Por favor, escreva
 쉽게 말해 주세요=Por favor, diga isso em palavras simples
 짧게 말해 주세요=Por favor, seja breve
+
+# --- 대화 163: 메신저 자주 쓰는 말 43 (부탁 ~줄래?·~해도 돼) (2026-11-29) ---
+이거 좀 봐 줄래=Você pode dar uma olhada nisso?
+이거 좀 봐 주실래요=Você poderia dar uma olhada nisso?
+나 좀 도와줄래=Pode me ajudar?
+저 좀 도와주실래요=Você poderia me ajudar?
+문 좀 열어 줄래=Você pode abrir a porta?
+잠깐 기다려 줄래=Você pode esperar um momento?
+잠깐 기다려 주실래요=Você poderia esperar um momento?
+이것 좀 들어 주세요=Por favor, segure isso para mim
+나 좀 데리러 와 줄래=Você pode vir me buscar?
+저 좀 데리러 와 주세요=Por favor, venha me buscar
+역까지 데려다줄래=Você pode me levar até a estação?
+집까지 데려다줄게=Eu vou te levar para casa
+집까지 데려다드릴게요=Eu vou te levar para casa
+이거 좀 빌려주세요=Por favor me empreste isso
+충전기 좀 빌려줄래=Posso pegar emprestado o carregador do seu telefone?
+충전기 좀 빌려주세요=Por favor me empreste o carregador do seu telefone
+나 대신 해 줄래=Você pode fazer isso por mim?
+천천히 해도 돼=Você pode levar o seu tempo
+천천히 하셔도 돼요=Você pode levar o seu tempo
+나중에 하셔도 돼요=Você pode fazer isso mais tarde

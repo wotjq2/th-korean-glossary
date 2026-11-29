@@ -16572,3 +16572,23 @@ IT 쪽에서 일해요=Nagtatrabaho ako sa IT
 글로 써 주세요=Mangyaring isulat ito
 쉽게 말해 주세요=Mangyaring sabihin ito sa mga simpleng salita
 짧게 말해 주세요=Mangyaring panatilihin itong maikli
+
+# --- 대화 163: 메신저 자주 쓰는 말 43 (부탁 ~줄래?·~해도 돼) (2026-11-29) ---
+이거 좀 봐 줄래=Maaari mo bang tingnan ito?
+나 좀 도와줄래=Maaari mo ba akong tulungan?
+저 좀 도와주실래요=Maaari mo ba akong tulungan?
+문 좀 열어 줄래=Maaari mo bang buksan ang pinto?
+잠깐 기다려 줄래=Maaari ka bang maghintay ng ilang sandali?
+잠깐 기다려 주실래요=Maaari ka bang maghintay ng ilang sandali?
+이것 좀 들어 주세요=Mangyaring hawakan ito para sa akin
+나 좀 데리러 와 줄래=Pwede mo ba akong sunduin?
+저 좀 데리러 와 주세요=Halika sunduin mo ako
+역까지 데려다줄래=Maaari mo ba akong dalhin sa istasyon?
+집까지 데려다줄게=Iuuwi na kita
+집까지 데려다드릴게요=Iuuwi na kita
+충전기 좀 빌려줄래=Maaari ko bang hiramin ang iyong charger ng telepono?
+충전기 좀 빌려주세요=Pahiram sa akin ng charger ng iyong telepono
+나 대신 해 줄래=Maaari mo bang gawin ito para sa akin?
+천천히 해도 돼=Maaari kang maglaan ng iyong oras
+천천히 하셔도 돼요=Maaari kang maglaan ng iyong oras
+나중에 하셔도 돼요=Maaari mo itong gawin mamaya

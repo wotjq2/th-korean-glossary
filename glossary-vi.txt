@@ -50753,3 +50753,24 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 글로 써 주세요=Hãy viết nó ra
 쉽게 말해 주세요=Hãy nói bằng những lời đơn giản
 짧게 말해 주세요=Làm ơn giữ nó ngắn gọn
+
+# --- 대화 163: 메신저 자주 쓰는 말 43 (부탁 ~줄래?·~해도 돼) (2026-11-29) ---
+이거 좀 봐 줄래=Bạn có thể xem cái này được không?
+나 좀 도와줄래=Bạn có thể giúp tôi được không?
+저 좀 도와주실래요=Bạn có thể giúp tôi được không?
+문 좀 열어 줄래=Bạn có thể mở cửa được không?
+잠깐 기다려 줄래=Bạn có thể đợi một lát được không?
+잠깐 기다려 주실래요=Bạn có thể đợi một lát được không?
+이것 좀 들어 주세요=Hãy giữ cái này hộ tôi
+나 좀 데리러 와 줄래=Bạn có thể đến đón tôi được không?
+저 좀 데리러 와 주세요=Làm ơn đến đón tôi
+역까지 데려다줄래=Bạn có thể đưa tôi đến nhà ga được không?
+집까지 데려다줄게=Tôi sẽ đưa bạn về nhà
+집까지 데려다드릴게요=Tôi sẽ đưa bạn về nhà
+이거 좀 빌려주세요=Làm ơn cho tôi mượn cái này
+충전기 좀 빌려줄래=Tôi có thể mượn bộ sạc điện thoại của bạn được không?
+충전기 좀 빌려주세요=Vui lòng cho tôi mượn bộ sạc điện thoại của bạn
+나 대신 해 줄래=Bạn có thể làm điều đó cho tôi được không?
+천천히 해도 돼=Bạn có thể dành thời gian
+천천히 하셔도 돼요=Bạn có thể dành thời gian
+나중에 하셔도 돼요=Bạn có thể làm điều đó sau

@@ -20666,3 +20666,24 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 글로 써 주세요=Sila tuliskannya
 쉽게 말해 주세요=Tolong sebutkan dengan kata-kata yang mudah
 짧게 말해 주세요=Sila pendekkan
+
+# --- 대화 163: 메신저 자주 쓰는 말 43 (부탁 ~줄래?·~해도 돼) (2026-11-29) ---
+이거 좀 봐 줄래=Bolehkah anda melihat ini?
+나 좀 도와줄래=Bolehkah anda membantu saya?
+저 좀 도와주실래요=Bolehkah anda membantu saya?
+문 좀 열어 줄래=Bolehkah anda membuka pintu?
+잠깐 기다려 줄래=Boleh tunggu sekejap?
+잠깐 기다려 주실래요=Bolehkah anda tunggu sebentar?
+이것 좀 들어 주세요=Tolong pegang ini untuk saya
+나 좀 데리러 와 줄래=Boleh awak datang jemput saya?
+저 좀 데리러 와 주세요=Sila datang menjemput saya
+역까지 데려다줄래=Bolehkah anda membawa saya ke stesen?
+집까지 데려다줄게=Saya akan bawa awak pulang
+집까지 데려다드릴게요=Saya akan bawa awak pulang
+이거 좀 빌려주세요=Tolong pinjamkan saya ini
+충전기 좀 빌려줄래=Bolehkah saya meminjam pengecas telefon anda?
+충전기 좀 빌려주세요=Tolong pinjamkan saya pengecas telefon anda
+나 대신 해 줄래=Bolehkah anda melakukannya untuk saya?
+천천히 해도 돼=Anda boleh mengambil masa anda
+천천히 하셔도 돼요=Anda boleh mengambil masa anda
+나중에 하셔도 돼요=Anda boleh melakukannya kemudian
