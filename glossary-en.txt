@@ -63262,3 +63262,20 @@ TV가 안 나와요=The TV isn't working
 내릴 곳을 지나쳤어요=I missed my stop
 돈이 모자라요=I don't have enough money
 배터리가 다 됐어요=My phone battery is dead
+
+# --- 대화 185: 메신저 자주 쓰는 말 65 (부탁 ~해 주세요) (2026-11-29) ---
+빨리 해 주세요=Please do it quickly
+에어컨 좀 켜 주세요=Please turn on the air conditioner
+에어컨 좀 약하게 해 주세요=Please turn the air conditioner down a little
+문 좀 닫아 주세요=Please close the door
+줄 서 주세요=Please wait in line
+이거 버려 주세요=Please throw this away
+이거 바꿔 주세요=Please exchange this for me
+이거 환불해 주세요=Please give me a refund for this
+전화 좀 해 주세요=Please give me a call
+메시지 남겨 주세요=Please leave a message
+주소 좀 알려 주세요=Please tell me the address
+여기 좀 적어 주세요=Please write it down here
+봉투 하나 주세요=Please give me a bag
+얼음 좀 주세요=Please give me some ice
+휴지 좀 주세요=Please give me some tissues

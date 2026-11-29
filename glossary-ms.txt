@@ -21142,3 +21142,19 @@ TV가 안 나와요=TV tidak berfungsi
 내릴 곳을 지나쳤어요=Saya terlepas perhentian saya
 돈이 모자라요=Saya tidak mempunyai wang yang cukup
 배터리가 다 됐어요=Bateri telefon saya mati
+
+# --- 대화 185: 메신저 자주 쓰는 말 65 (부탁 ~해 주세요) (2026-11-29) ---
+빨리 해 주세요=Tolong buat cepat
+에어컨 좀 켜 주세요=Sila hidupkan penghawa dingin
+에어컨 좀 약하게 해 주세요=Sila matikan penghawa dingin sedikit
+문 좀 닫아 주세요=Tolong tutup pintu
+줄 서 주세요=Sila tunggu dalam barisan
+이거 바꿔 주세요=Tolong tukarkan ini untuk saya
+이거 환불해 주세요=Tolong berikan saya bayaran balik untuk ini
+전화 좀 해 주세요=Sila hubungi saya
+메시지 남겨 주세요=Sila tinggalkan mesej
+주소 좀 알려 주세요=Tolong beritahu saya alamatnya
+여기 좀 적어 주세요=Sila tulis di sini
+봉투 하나 주세요=Tolong berikan saya beg
+얼음 좀 주세요=Tolong beri saya ais
+휴지 좀 주세요=Tolong beri saya tisu

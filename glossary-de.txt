@@ -34670,3 +34670,20 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 내릴 곳을 지나쳤어요=Ich habe meine Haltestelle verpasst
 돈이 모자라요=Ich habe nicht genug Geld
 배터리가 다 됐어요=Der Akku meines Telefons ist leer
+
+# --- 대화 185: 메신저 자주 쓰는 말 65 (부탁 ~해 주세요) (2026-11-29) ---
+빨리 해 주세요=Bitte machen Sie es schnell
+에어컨 좀 켜 주세요=Bitte schalten Sie die Klimaanlage ein
+에어컨 좀 약하게 해 주세요=Bitte drehen Sie die Klimaanlage etwas herunter
+문 좀 닫아 주세요=Bitte schließen Sie die Tür
+줄 서 주세요=Bitte warten Sie in der Schlange
+이거 버려 주세요=Bitte werfen Sie das weg
+이거 바꿔 주세요=Bitte tauschen Sie dies für mich aus
+이거 환불해 주세요=Bitte geben Sie mir dafür eine Rückerstattung
+전화 좀 해 주세요=Bitte rufen Sie mich an
+메시지 남겨 주세요=Bitte hinterlassen Sie eine Nachricht
+주소 좀 알려 주세요=Bitte teilen Sie mir die Adresse mit
+여기 좀 적어 주세요=Bitte schreiben Sie es hier auf
+봉투 하나 주세요=Bitte gib mir eine Tasche
+얼음 좀 주세요=Bitte gib mir etwas Eis
+휴지 좀 주세요=Bitte geben Sie mir ein paar Taschentücher

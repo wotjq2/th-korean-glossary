@@ -30696,3 +30696,20 @@ TV가 안 나와요=La TV non funziona
 내릴 곳을 지나쳤어요=Ho mancato la mia fermata
 돈이 모자라요=Non ho abbastanza soldi
 배터리가 다 됐어요=La batteria del mio telefono è scarica
+
+# --- 대화 185: 메신저 자주 쓰는 말 65 (부탁 ~해 주세요) (2026-11-29) ---
+빨리 해 주세요=Per favore, fallo velocemente
+에어컨 좀 켜 주세요=Per favore accendi l'aria condizionata
+에어컨 좀 약하게 해 주세요=Per favore, abbassa un po' il condizionatore
+문 좀 닫아 주세요=Per favore chiudi la porta
+줄 서 주세요=Si prega di attendere in fila
+이거 버려 주세요=Per favore buttalo via
+이거 바꿔 주세요=Per favore, scambia questo con me
+이거 환불해 주세요=Per favore, dammi un rimborso per questo
+전화 좀 해 주세요=Per favore, chiamami
+메시지 남겨 주세요=Per favore lascia un messaggio
+주소 좀 알려 주세요=Per favore dimmi l'indirizzo
+여기 좀 적어 주세요=Per favore, scrivilo qui
+봉투 하나 주세요=Per favore, dammi una borsa
+얼음 좀 주세요=Per favore, dammi del ghiaccio
+휴지 좀 주세요=Per favore, dammi dei fazzoletti
