@@ -33321,3 +33321,16 @@ IT 쪽에서 일해요=Pracuję w IT
 이렇게 맛있을 줄 몰랐어요=Nie wiedziałam, że to będzie takie pyszne
 이렇게 더울 줄 몰랐어=Nie wiedziałem, że będzie tak gorąco
 벌써 끝난 줄 몰랐어=Nie wiedziałem, że to już koniec
+
+# --- 대화 177: 메신저 자주 쓰는 말 57 (고장·안 돼요) (2026-11-29) ---
+결제가 안 돼요=Płatność nie przechodzi
+화장실 물이 안 내려가요=Toaleta nie spłukuje się
+TV가 안 나와요=Telewizor nie działa
+리모컨이 안 돼요=Pilot nie działa
+소리가 안 나요=Nie ma dźwięku
+천장에서 물이 새요=Z sufitu wycieka woda
+세탁기가 안 돼요=Pralka nie działa
+방에 열쇠를 두고 나왔어요=Zostawiłem klucz w pokoju
+언제 고쳐 줄 수 있어요=Kiedy możesz to naprawić?
+오늘 고칠 수 있어요=Czy da się to naprawić dzisiaj?
+사람 좀 보내 주세요=Proszę kogoś przysłać

@@ -32420,3 +32420,15 @@ IT 쪽에서 일해요=Eu trabalho em TI
 이렇게 맛있을 줄 몰랐어요=Eu não sabia que seria tão delicioso
 이렇게 더울 줄 몰랐어=Eu não sabia que seria tão quente
 벌써 끝난 줄 몰랐어=Eu não sabia que já tinha acabado
+
+# --- 대화 177: 메신저 자주 쓰는 말 57 (고장·안 돼요) (2026-11-29) ---
+결제가 안 돼요=O pagamento não está sendo processado
+화장실 물이 안 내려가요=O vaso sanitário não dá descarga
+TV가 안 나와요=A TV não está funcionando
+리모컨이 안 돼요=O controle remoto não está funcionando
+소리가 안 나요=Não há som
+천장에서 물이 새요=A água está vazando do teto
+세탁기가 안 돼요=A máquina de lavar não está funcionando
+방에 열쇠를 두고 나왔어요=Deixei minha chave no quarto
+언제 고쳐 줄 수 있어요=Quando você pode consertar isso?
+사람 좀 보내 주세요=Por favor, envie alguém

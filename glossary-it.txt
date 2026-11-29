@@ -30543,3 +30543,14 @@ IT 쪽에서 일해요=Lavoro nel settore informatico
 이렇게 맛있을 줄 몰랐어요=Non sapevo che sarebbe stato così delizioso
 이렇게 더울 줄 몰랐어=Non sapevo che facesse così caldo
 벌써 끝난 줄 몰랐어=Non sapevo che fosse già finita
+
+# --- 대화 177: 메신저 자주 쓰는 말 57 (고장·안 돼요) (2026-11-29) ---
+TV가 안 나와요=La TV non funziona
+리모컨이 안 돼요=Il telecomando non funziona
+소리가 안 나요=Non c'è suono
+천장에서 물이 새요=Perde acqua dal soffitto
+세탁기가 안 돼요=La lavatrice non funziona
+방에 열쇠를 두고 나왔어요=Ho lasciato la chiave nella stanza
+언제 고쳐 줄 수 있어요=Quando puoi risolverlo?
+오늘 고칠 수 있어요=Si può sistemare oggi?
+사람 좀 보내 주세요=Per favore manda qualcuno

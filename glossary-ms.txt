@@ -20997,3 +20997,15 @@ IT 쪽에서 일해요=Saya bekerja dalam IT
 이렇게 맛있을 줄 몰랐어요=Saya tidak tahu ia akan menjadi ini lazat
 이렇게 더울 줄 몰랐어=Saya tidak tahu ia akan menjadi sepanas ini
 벌써 끝난 줄 몰랐어=Saya tidak tahu ia sudah berakhir
+
+# --- 대화 177: 메신저 자주 쓰는 말 57 (고장·안 돼요) (2026-11-29) ---
+결제가 안 돼요=Pembayaran tidak berjaya
+화장실 물이 안 내려가요=Tandas tidak akan siram
+TV가 안 나와요=TV tidak berfungsi
+리모컨이 안 돼요=Alat kawalan jauh tidak berfungsi
+소리가 안 나요=Tiada bunyi
+천장에서 물이 새요=Air bocor dari siling
+세탁기가 안 돼요=Mesin basuh tidak berfungsi
+언제 고쳐 줄 수 있어요=Bilakah anda boleh membetulkannya?
+오늘 고칠 수 있어요=Bolehkah ia diperbaiki hari ini?
+사람 좀 보내 주세요=Sila hantar seseorang

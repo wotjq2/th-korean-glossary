@@ -34512,3 +34512,16 @@ IT 쪽에서 일해요=Ich arbeite in der IT
 이렇게 맛있을 줄 몰랐어요=Ich wusste nicht, dass es so lecker sein würde
 이렇게 더울 줄 몰랐어=Ich wusste nicht, dass es so heiß sein würde
 벌써 끝난 줄 몰랐어=Ich wusste nicht, dass es schon vorbei war
+
+# --- 대화 177: 메신저 자주 쓰는 말 57 (고장·안 돼요) (2026-11-29) ---
+결제가 안 돼요=Die Zahlung wird nicht ausgeführt
+화장실 물이 안 내려가요=Die Toilettenspülung funktioniert nicht
+TV가 안 나와요=Der Fernseher funktioniert nicht
+리모컨이 안 돼요=Die Fernbedienung funktioniert nicht
+소리가 안 나요=Es ist kein Ton zu hören
+천장에서 물이 새요=Wasser tritt aus der Decke aus
+세탁기가 안 돼요=Die Waschmaschine funktioniert nicht
+방에 열쇠를 두고 나왔어요=Ich habe meinen Schlüssel im Zimmer gelassen
+언제 고쳐 줄 수 있어요=Wann können Sie das Problem beheben?
+오늘 고칠 수 있어요=Kann es heute behoben werden?
+사람 좀 보내 주세요=Bitte schicken Sie jemanden

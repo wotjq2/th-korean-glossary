@@ -27340,3 +27340,16 @@ IT 쪽에서 일해요=BT'de çalışıyorum
 이렇게 맛있을 줄 몰랐어요=Bu kadar lezzetli olacağını bilmiyordum
 이렇게 더울 줄 몰랐어=Bu kadar sıcak olacağını bilmiyordum
 벌써 끝난 줄 몰랐어=Zaten bittiğini bilmiyordum
+
+# --- 대화 177: 메신저 자주 쓰는 말 57 (고장·안 돼요) (2026-11-29) ---
+결제가 안 돼요=Ödeme gerçekleşmiyor
+화장실 물이 안 내려가요=Tuvalet sifonu çekilmiyor
+TV가 안 나와요=TV çalışmıyor
+리모컨이 안 돼요=Uzaktan kumanda çalışmıyor
+소리가 안 나요=Ses yok
+천장에서 물이 새요=Tavandan su sızıyor
+세탁기가 안 돼요=Çamaşır makinesi çalışmıyor
+방에 열쇠를 두고 나왔어요=Anahtarımı odada bıraktım
+언제 고쳐 줄 수 있어요=Ne zaman düzeltebilirsin?
+오늘 고칠 수 있어요=Bugün düzeltilebilir mi?
+사람 좀 보내 주세요=Lütfen birini gönder

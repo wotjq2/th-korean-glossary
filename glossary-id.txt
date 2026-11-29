@@ -48189,3 +48189,15 @@ IT 쪽에서 일해요=Saya bekerja di bidang TI
 이렇게 맛있을 줄 몰랐어=Aku tidak menyangka akan selezat ini
 이렇게 맛있을 줄 몰랐어요=Aku tidak menyangka akan selezat ini
 이렇게 더울 줄 몰랐어=Aku tidak menyangka akan sepanas ini
+
+# --- 대화 177: 메신저 자주 쓰는 말 57 (고장·안 돼요) (2026-11-29) ---
+결제가 안 돼요=Pembayarannya tidak berhasil
+TV가 안 나와요=TVnya tidak berfungsi
+리모컨이 안 돼요=Kendali jarak jauh tidak berfungsi
+소리가 안 나요=Tidak ada suara
+천장에서 물이 새요=Air bocor dari langit-langit
+세탁기가 안 돼요=Mesin cuci tidak berfungsi
+방에 열쇠를 두고 나왔어요=Aku meninggalkan kunciku di kamar
+언제 고쳐 줄 수 있어요=Kapan Anda bisa memperbaikinya?
+오늘 고칠 수 있어요=Bisakah itu diperbaiki hari ini?
+사람 좀 보내 주세요=Tolong kirimkan seseorang

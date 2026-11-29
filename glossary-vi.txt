@@ -51087,3 +51087,16 @@ IT 쪽에서 일해요=Tôi làm việc trong lĩnh vực CNTT
 이렇게 맛있을 줄 몰랐어요=Tôi không biết nó sẽ ngon thế này
 이렇게 더울 줄 몰랐어=Tôi không biết nó sẽ nóng thế này
 벌써 끝난 줄 몰랐어=Tôi không biết nó đã kết thúc rồi
+
+# --- 대화 177: 메신저 자주 쓰는 말 57 (고장·안 돼요) (2026-11-29) ---
+결제가 안 돼요=Việc thanh toán không được thực hiện
+화장실 물이 안 내려가요=Nhà vệ sinh sẽ không xả nước
+TV가 안 나와요=TV không hoạt động
+리모컨이 안 돼요=Điều khiển từ xa không hoạt động
+소리가 안 나요=Không có âm thanh
+천장에서 물이 새요=Nước đang rỉ ra từ trần nhà
+세탁기가 안 돼요=Máy giặt không hoạt động
+방에 열쇠를 두고 나왔어요=Tôi để chìa khóa trong phòng
+언제 고쳐 줄 수 있어요=Khi nào bạn có thể sửa nó?
+오늘 고칠 수 있어요=Hôm nay có thể sửa được không?
+사람 좀 보내 주세요=Xin vui lòng gửi ai đó

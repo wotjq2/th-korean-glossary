@@ -63100,3 +63100,16 @@ IT 쪽에서 일해요=I work in IT
 이렇게 맛있을 줄 몰랐어요=I didn't know it would be this delicious
 이렇게 더울 줄 몰랐어=I didn't know it would be this hot
 벌써 끝난 줄 몰랐어=I didn't know it was already over
+
+# --- 대화 177: 메신저 자주 쓰는 말 57 (고장·안 돼요) (2026-11-29) ---
+결제가 안 돼요=The payment isn't going through
+화장실 물이 안 내려가요=The toilet won't flush
+TV가 안 나와요=The TV isn't working
+리모컨이 안 돼요=The remote control isn't working
+소리가 안 나요=There's no sound
+천장에서 물이 새요=Water is leaking from the ceiling
+세탁기가 안 돼요=The washing machine isn't working
+방에 열쇠를 두고 나왔어요=I left my key in the room
+언제 고쳐 줄 수 있어요=When can you fix it?
+오늘 고칠 수 있어요=Can it be fixed today?
+사람 좀 보내 주세요=Please send someone
