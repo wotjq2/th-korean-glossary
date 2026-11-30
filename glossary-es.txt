@@ -58244,3 +58244,12 @@ TV가 안 나와요=El televisor no funciona
 시간 내 주셔서 감사합니다=Gracias por tu tiempo
 양해 부탁드립니다=Gracias por tu comprensión
 즐거운 주말 되세요=Que tengas un gran fin de semana.
+
+# --- 대화 190: 메신저 자주 쓰는 말 70 (거리·걸리는 시간·만나러 가는 중) (2026-11-30) ---
+자니=¿Estás dormido?
+택시로 얼마나 걸려요=¿Cuánto tiempo se tarda en taxi?
+걸어서 얼마나 걸려요=¿Cuánto tiempo se tarda a pie?
+거기서 기다려=Espera ahí
+거기서 기다려 주세요=Por favor espera ahí
+내가 그쪽으로 갈게=voy a ir a ti
+제가 그쪽으로 갈게요=voy a ir a ti

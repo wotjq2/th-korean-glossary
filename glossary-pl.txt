@@ -33562,3 +33562,13 @@ TV가 안 나와요=Telewizor nie działa
 시간 내 주셔서 감사합니다=Dziękuję za poświęcony czas
 양해 부탁드립니다=Dziękuję za zrozumienie
 즐거운 주말 되세요=Miłego weekendu
+
+# --- 대화 190: 메신저 자주 쓰는 말 70 (거리·걸리는 시간·만나러 가는 중) (2026-11-30) ---
+자니=Czy śpisz?
+택시로 얼마나 걸려요=Ile czasu zajmuje taksówka?
+걸어서 얼마나 걸려요=Ile czasu zajmuje pieszo?
+조금만 더 가면 돼=To tylko trochę dalej
+조금만 더 가면 돼요=To tylko trochę dalej
+거기서 기다려=Poczekaj tam
+내가 그쪽으로 갈게=Przyjdę do ciebie
+제가 그쪽으로 갈게요=Przyjdę do ciebie

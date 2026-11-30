@@ -27567,3 +27567,12 @@ TV가 안 나와요=TV çalışmıyor
 시간 내 주셔서 감사합니다=Zaman ayırdığınız için teşekkür ederiz
 양해 부탁드립니다=Anlayışınız için teşekkür ederiz
 즐거운 주말 되세요=Harika bir hafta sonu geçirin
+
+# --- 대화 190: 메신저 자주 쓰는 말 70 (거리·걸리는 시간·만나러 가는 중) (2026-11-30) ---
+자니=Uyuyor musun?
+택시로 얼마나 걸려요=Taksiyle yolculuk ne kadar sürer?
+걸어서 얼마나 걸려요=Yürüyerek ne kadar sürüyor?
+거기서 기다려=Orada bekle
+거기서 기다려 주세요=Lütfen orada bekleyin
+내가 그쪽으로 갈게=yanına geleceğim
+제가 그쪽으로 갈게요=yanına geleceğim
