@@ -21234,3 +21234,16 @@ TV가 안 나와요=TV tidak berfungsi
 거기서 기다려 주세요=Sila tunggu di sana
 내가 그쪽으로 갈게=Saya akan datang kepada anda
 제가 그쪽으로 갈게요=Saya akan datang kepada anda
+
+# --- 대화 191: 메신저 자주 쓰는 말 71 (~해서 기뻐요·아쉬워요·다행이에요) (2026-11-30) ---
+네가 있어서 다행이야=Saya sangat gembira saya mempunyai awak
+당신이 있어서 다행이에요=Saya sangat gembira saya mempunyai awak
+무사해서 다행이야=Saya gembira anda selamat
+무사해서 다행이에요=Saya gembira anda selamat
+괜찮아서 다행이에요=Saya gembira awak okey
+안 다쳐서 다행이야=Saya gembira anda tidak cedera
+안 다쳐서 다행이에요=Saya gembira anda tidak cedera
+같이 있어서 좋아=Saya gembira dapat bersama awak
+같이 있어서 좋아요=Saya gembira dapat bersama awak
+연락 와서 기뻐요=Saya gembira mendengar daripada anda
+연락 와서 기뻐=Saya gembira mendengar daripada anda

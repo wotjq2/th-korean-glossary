@@ -58253,3 +58253,23 @@ TV가 안 나와요=El televisor no funciona
 거기서 기다려 주세요=Por favor espera ahí
 내가 그쪽으로 갈게=voy a ir a ti
 제가 그쪽으로 갈게요=voy a ir a ti
+
+# --- 대화 191: 메신저 자주 쓰는 말 71 (~해서 기뻐요·아쉬워요·다행이에요) (2026-11-30) ---
+같이 해서 즐거웠어요=Fue divertido hacerlo juntos.
+같이 해서 즐거웠어=Fue divertido hacerlo juntos.
+도와줄 수 있어서 기뻐요=Me alegro de poder ayudar
+도와줄 수 있어서 기뻐=Me alegro de poder ayudar
+못 가서 아쉬워요=Es una pena que no pude ir.
+못 가서 아쉬워=Es una pena que no pude ir.
+못 만나서 아쉬워=Es una lástima que no pudimos encontrarnos.
+못 만나서 아쉬워요=Es una lástima que no pudimos encontrarnos.
+네가 있어서 다행이야=Estoy tan feliz de tenerte
+당신이 있어서 다행이에요=Estoy tan feliz de tenerte
+무사해서 다행이야=Me alegro que estés a salvo
+무사해서 다행이에요=Me alegro que estés a salvo
+안 다쳐서 다행이야=Me alegro que no te lastimaras
+안 다쳐서 다행이에요=Me alegro que no te lastimaras
+같이 있어서 좋아=estoy feliz de estar contigo
+같이 있어서 좋아요=estoy feliz de estar contigo
+연락 와서 기뻐요=Estoy feliz de saber de ti
+연락 와서 기뻐=Estoy feliz de saber de ti

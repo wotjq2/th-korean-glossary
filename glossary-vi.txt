@@ -51338,3 +51338,20 @@ TV가 안 나와요=TV không hoạt động
 거기서 기다려 주세요=Xin vui lòng đợi ở đó
 내가 그쪽으로 갈게=Tôi sẽ đến chỗ bạn
 제가 그쪽으로 갈게요=Tôi sẽ đến chỗ bạn
+
+# --- 대화 191: 메신저 자주 쓰는 말 71 (~해서 기뻐요·아쉬워요·다행이에요) (2026-11-30) ---
+도와줄 수 있어서 기뻐요=Tôi rất vui vì có thể giúp được
+도와줄 수 있어서 기뻐=Tôi rất vui vì có thể giúp được
+못 가서 아쉬워요=Thật tiếc là tôi không thể đi được
+못 가서 아쉬워=Thật tiếc là tôi không thể đi được
+네가 있어서 다행이야=Tôi rất vui vì có bạn
+당신이 있어서 다행이에요=Tôi rất vui vì có bạn
+무사해서 다행이야=Tôi mừng vì bạn an toàn
+무사해서 다행이에요=Tôi mừng vì bạn an toàn
+괜찮아서 다행이에요=Tôi mừng vì bạn ổn
+안 다쳐서 다행이야=Tôi mừng vì bạn không bị thương
+안 다쳐서 다행이에요=Tôi mừng vì bạn không bị thương
+같이 있어서 좋아=Tôi rất vui khi được ở bên bạn
+같이 있어서 좋아요=Tôi rất vui khi được ở bên bạn
+연락 와서 기뻐요=Tôi rất vui khi được nghe từ bạn
+연락 와서 기뻐=Tôi rất vui khi được nghe từ bạn

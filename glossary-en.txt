@@ -63360,3 +63360,24 @@ TV가 안 나와요=The TV isn't working
 거기서 기다려 주세요=Please wait there
 내가 그쪽으로 갈게=I'll come over to you
 제가 그쪽으로 갈게요=I'll come over to you
+
+# --- 대화 191: 메신저 자주 쓰는 말 71 (~해서 기뻐요·아쉬워요·다행이에요) (2026-11-30) ---
+같이 해서 즐거웠어요=It was fun doing it together
+같이 해서 즐거웠어=It was fun doing it together
+도와줄 수 있어서 기뻐요=I'm glad I could help
+도와줄 수 있어서 기뻐=I'm glad I could help
+못 가서 아쉬워요=It's a pity I couldn't go
+못 가서 아쉬워=It's a pity I couldn't go
+못 만나서 아쉬워=It's a pity we couldn't meet
+못 만나서 아쉬워요=It's a pity we couldn't meet
+네가 있어서 다행이야=I'm so glad I have you
+당신이 있어서 다행이에요=I'm so glad I have you
+무사해서 다행이야=I'm glad you're safe
+무사해서 다행이에요=I'm glad you're safe
+괜찮아서 다행이에요=I'm glad you're okay
+안 다쳐서 다행이야=I'm glad you didn't get hurt
+안 다쳐서 다행이에요=I'm glad you didn't get hurt
+같이 있어서 좋아=I'm happy to be with you
+같이 있어서 좋아요=I'm happy to be with you
+연락 와서 기뻐요=I'm happy to hear from you
+연락 와서 기뻐=I'm happy to hear from you

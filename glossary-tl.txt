@@ -17106,3 +17106,18 @@ TV가 안 나와요=Hindi gumagana ang TV
 거기서 기다려 주세요=Maghintay ka diyan
 내가 그쪽으로 갈게=lalapit ako sayo
 제가 그쪽으로 갈게요=lalapit ako sayo
+
+# --- 대화 191: 메신저 자주 쓰는 말 71 (~해서 기뻐요·아쉬워요·다행이에요) (2026-11-30) ---
+도와줄 수 있어서 기뻐요=Natutuwa akong nakakatulong ako
+도와줄 수 있어서 기뻐=Natutuwa akong nakakatulong ako
+네가 있어서 다행이야=I'm so glad na meron ako sayo
+당신이 있어서 다행이에요=I'm so glad na meron ako sayo
+무사해서 다행이야=Natutuwa akong ligtas ka
+무사해서 다행이에요=Natutuwa akong ligtas ka
+괜찮아서 다행이에요=I'm glad okay ka na
+안 다쳐서 다행이야=Masaya ako na hindi ka nasaktan
+안 다쳐서 다행이에요=Masaya ako na hindi ka nasaktan
+같이 있어서 좋아=Masaya akong kasama ka
+같이 있어서 좋아요=Masaya akong kasama ka
+연락 와서 기뻐요=Masaya akong marinig mula sa iyo
+연락 와서 기뻐=Masaya akong marinig mula sa iyo
