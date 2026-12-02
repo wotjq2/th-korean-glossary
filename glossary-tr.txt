@@ -28410,3 +28410,19 @@ TV가 안 나와요=TV çalışmıyor
 마트 문 닫았어=Süpermarket kapalı
 또 필요한 거 있어=Başka bir şeye ihtiyacınız var mı?
 영수증 챙겨 와=Makbuzunu getir
+
+# --- 대화 236: 메신저 자주 쓰는 말 116 (격식 ~겠습니다·반응) (2026-12-02) ---
+확인하겠습니다=kontrol edeceğim
+확인 후 연락드리겠습니다=Kontrol edip size geri döneceğim
+잘 알겠습니다=Anladım
+기다리겠습니다=Bekleyeceğim
+늦지 않도록 하겠습니다=Geç kalmamaya dikkat edeceğim
+다음부터 조심하겠습니다=Bundan sonra daha dikkatli olacağım
+최대한 빨리 처리하겠습니다=En kısa sürede ilgileneceğim
+그렇게 하시죠=Haydi bunu yapalım
+시작하시죠=Hadi başlayalım
+완전 내 스타일이야=Bu tamamen benim tarzım
+어이없네요=Bu çok saçma
+웃겨 죽겠어=Gülmekten ölüyorum
+기대돼요=Bunu sabırsızlıkla bekliyorum
+아까워요=Ne israf
