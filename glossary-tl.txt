@@ -17341,3 +17341,19 @@ TV가 안 나와요=Hindi gumagana ang TV
 너무 짜지 않아요=Hindi ba masyadong maalat?
 너무 맵지 않아요=Hindi ba masyadong maanghang?
 좀 시끄럽지 않아요=Hindi ba medyo maingay?
+
+# --- 대화 207: 메신저 자주 쓰는 말 87 (아까·나중에·요즘) (2026-12-02) ---
+아까 전화했었어=Tinawagan kita kanina
+아까 전화했었어요=Tinawagan kita kanina
+조금 전에 출발했어요=Umalis ako kanina
+나중에 알려 줄게=Balitaan kita mamaya
+나중에 알려 드릴게요=Balitaan kita mamaya
+아까부터 기다렸어=Kanina pa ako naghihintay
+아까부터 기다렸어요=Kanina pa ako naghihintay
+요즘 많이 바빠=Busy talaga ako lately
+요즘 많이 바빠요=Busy talaga ako lately
+요즘 잠을 잘 못 자요=Hindi ako nakatulog ng maayos nitong mga nakaraang araw
+요즘 살쪘어=Tumaba ako lately
+요즘 운동해요=Nag-eehersisyo ako lately
+요즘 뭐 하고 지내=Ano ang pinagkakaabalahan mo lately?
+요즘 뭐 하고 지내요=Ano ang pinagkakaabalahan mo lately?

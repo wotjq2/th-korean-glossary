@@ -21474,3 +21474,18 @@ TV가 안 나와요=TV tidak berfungsi
 너무 짜지 않아요=Tidakkah ia terlalu masin?
 너무 맵지 않아요=Tidakkah terlalu pedas?
 좀 시끄럽지 않아요=Tidakkah ia agak bising?
+
+# --- 대화 207: 메신저 자주 쓰는 말 87 (아까·나중에·요즘) (2026-12-02) ---
+아까 전화했었어=Saya telefon awak tadi
+아까 전화했었어요=Saya telefon awak tadi
+조금 전에 출발했어요=Saya pergi sebentar tadi
+나중에 알려 줄게=Saya akan memberitahu anda kemudian
+아까부터 기다렸어=Saya telah menunggu untuk seketika
+아까부터 기다렸어요=Saya telah menunggu untuk seketika
+요즘 많이 바빠=Saya sangat sibuk sejak kebelakangan ini
+요즘 많이 바빠요=Saya sangat sibuk sejak kebelakangan ini
+요즘 잠을 잘 못 자요=Saya tidak tidur lena sejak kebelakangan ini
+요즘 살쪘어=Berat badan saya bertambah sejak kebelakangan ini
+요즘 운동해요=Saya telah bersenam sejak kebelakangan ini
+요즘 뭐 하고 지내=Apa yang anda lakukan kebelakangan ini?
+요즘 뭐 하고 지내요=Apa yang anda lakukan kebelakangan ini?

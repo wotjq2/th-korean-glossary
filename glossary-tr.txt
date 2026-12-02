@@ -27827,3 +27827,18 @@ TV가 안 나와요=TV çalışmıyor
 너무 짜지 않아요=Çok tuzlu değil mi?
 너무 맵지 않아요=Çok baharatlı değil mi?
 좀 시끄럽지 않아요=Biraz gürültülü değil mi?
+
+# --- 대화 207: 메신저 자주 쓰는 말 87 (아까·나중에·요즘) (2026-12-02) ---
+아까 전화했었어=seni daha önce aradım
+아까 전화했었어요=seni daha önce aradım
+나중에 알려 줄게=Daha sonra sana haber vereceğim
+나중에 알려 드릴게요=Daha sonra sana haber vereceğim
+아까부터 기다렸어=Bir süredir bekliyorum
+아까부터 기다렸어요=Bir süredir bekliyorum
+요즘 많이 바빠=Son zamanlarda gerçekten meşguldüm
+요즘 많이 바빠요=Son zamanlarda gerçekten meşguldüm
+요즘 잠을 잘 못 자요=son zamanlarda pek iyi uyuyamadım
+요즘 살쪘어=Son zamanlarda kilo aldım
+요즘 운동해요=Son zamanlarda egzersiz yapıyorum
+요즘 뭐 하고 지내=Son zamanlarda neler yaptın?
+요즘 뭐 하고 지내요=Son zamanlarda neler yaptın?

@@ -63625,3 +63625,19 @@ TV가 안 나와요=The TV isn't working
 너무 짜지 않아요=Isn't it too salty?
 너무 맵지 않아요=Isn't it too spicy?
 좀 시끄럽지 않아요=Isn't it a bit noisy?
+
+# --- 대화 207: 메신저 자주 쓰는 말 87 (아까·나중에·요즘) (2026-12-02) ---
+아까 전화했었어=I called you earlier
+아까 전화했었어요=I called you earlier
+조금 전에 출발했어요=I left a little while ago
+나중에 알려 줄게=I'll let you know later
+나중에 알려 드릴게요=I'll let you know later
+아까부터 기다렸어=I've been waiting for a while
+아까부터 기다렸어요=I've been waiting for a while
+요즘 많이 바빠=I've been really busy lately
+요즘 많이 바빠요=I've been really busy lately
+요즘 잠을 잘 못 자요=I haven't been sleeping well lately
+요즘 살쪘어=I've gained weight lately
+요즘 운동해요=I've been exercising lately
+요즘 뭐 하고 지내=What have you been up to lately?
+요즘 뭐 하고 지내요=What have you been up to lately?

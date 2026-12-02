@@ -51581,3 +51581,19 @@ TV가 안 나와요=TV không hoạt động
 너무 짜지 않아요=Có phải nó quá mặn không?
 너무 맵지 않아요=Có phải cay quá không?
 좀 시끄럽지 않아요=Có phải nó hơi ồn ào không?
+
+# --- 대화 207: 메신저 자주 쓰는 말 87 (아까·나중에·요즘) (2026-12-02) ---
+아까 전화했었어=Tôi đã gọi cho bạn trước đó
+아까 전화했었어요=Tôi đã gọi cho bạn trước đó
+조금 전에 출발했어요=Tôi đã rời đi cách đây ít lâu
+나중에 알려 줄게=Tôi sẽ cho bạn biết sau
+나중에 알려 드릴게요=Tôi sẽ cho bạn biết sau
+아까부터 기다렸어=Tôi đã đợi một lúc rồi
+아까부터 기다렸어요=Tôi đã đợi một lúc rồi
+요즘 많이 바빠=Gần đây tôi thực sự bận rộn
+요즘 많이 바빠요=Gần đây tôi thực sự bận rộn
+요즘 잠을 잘 못 자요=Gần đây tôi ngủ không được ngon giấc
+요즘 살쪘어=Gần đây tôi đã tăng cân
+요즘 운동해요=Gần đây tôi đã tập thể dục
+요즘 뭐 하고 지내=Gần đây bạn đã làm gì?
+요즘 뭐 하고 지내요=Gần đây bạn đã làm gì?

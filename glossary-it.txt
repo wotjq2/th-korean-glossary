@@ -31038,3 +31038,19 @@ TV가 안 나와요=La TV non funziona
 너무 짜지 않아요=Non è troppo salato?
 너무 맵지 않아요=Non è troppo piccante?
 좀 시끄럽지 않아요=Non è un po' rumoroso?
+
+# --- 대화 207: 메신저 자주 쓰는 말 87 (아까·나중에·요즘) (2026-12-02) ---
+아까 전화했었어=Ti ho chiamato prima
+아까 전화했었어요=Ti ho chiamato prima
+조금 전에 출발했어요=Me ne sono andato poco fa
+나중에 알려 줄게=Ti farò sapere più tardi
+나중에 알려 드릴게요=Ti farò sapere più tardi
+아까부터 기다렸어=Sto aspettando da un po'
+아까부터 기다렸어요=Sto aspettando da un po'
+요즘 많이 바빠=Sono stato molto occupato ultimamente
+요즘 많이 바빠요=Sono stato molto occupato ultimamente
+요즘 잠을 잘 못 자요=Non ho dormito bene ultimamente
+요즘 살쪘어=Ho guadagnato peso ultimamente
+요즘 운동해요=Mi sono allenato ultimamente
+요즘 뭐 하고 지내=Cosa hai fatto ultimamente?
+요즘 뭐 하고 지내요=Cosa hai fatto ultimamente?
