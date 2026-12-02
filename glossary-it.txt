@@ -31319,3 +31319,16 @@ TV가 안 나와요=La TV non funziona
 안 와도 돼요=Non devi venire
 안 사도 돼요=Non devi comprarlo
 아무리 바빠도 밥은 먹어=Non importa quanto sei occupato, assicurati di mangiare
+
+# --- 대화 226: 메신저 자주 쓰는 말 106 (사정 말하기 ~아서·~다가·~자마자) (2026-12-02) ---
+알람이 안 울려서 늦었어요=La mia sveglia non ha suonato, quindi ero in ritardo
+알람이 안 울려서 늦었어=La mia sveglia non ha suonato, quindi ero in ritardo
+비가 와서 못 갔어요=Non potevo andare perché pioveva
+버스를 놓쳐서 늦었어요=Ho perso l'autobus, quindi ero in ritardo
+자다가 깼어=Mi sono svegliato nel cuore della notte
+오다가 넘어졌어=Sono caduto mentre venivo qui
+가다가 생각났어=Mi sono ricordato lungo la strada
+영화 보다가 잠들었어=Mi sono addormentato guardando un film
+일하다가 다쳤어요=Mi sono fatto male al lavoro
+집에 오자마자 잤어=Sono andato a letto non appena sono tornato a casa
+도착하자마자 연락했어요=Ti ho contattato appena sono arrivato

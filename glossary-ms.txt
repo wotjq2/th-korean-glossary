@@ -21753,3 +21753,16 @@ TV가 안 나와요=TV tidak berfungsi
 안 와도 돼요=Anda tidak perlu datang
 안 사도 돼요=Anda tidak perlu membelinya
 아무리 바빠도 밥은 먹어=Tidak kira sesibuk mana pun anda, pastikan anda makan
+
+# --- 대화 226: 메신저 자주 쓰는 말 106 (사정 말하기 ~아서·~다가·~자마자) (2026-12-02) ---
+알람이 안 울려서 늦었어요=Penggera saya tidak berbunyi, jadi saya lambat
+알람이 안 울려서 늦었어=Penggera saya tidak berbunyi, jadi saya lambat
+비가 와서 못 갔어요=Saya tidak dapat pergi kerana hujan
+버스를 놓쳐서 늦었어요=Saya ketinggalan bas, jadi saya lambat
+자다가 깼어=Saya terjaga di tengah malam
+오다가 넘어졌어=Saya jatuh dalam perjalanan ke sini
+가다가 생각났어=Saya teringat dalam perjalanan
+영화 보다가 잠들었어=Saya tertidur menonton wayang
+일하다가 다쳤어요=Saya cedera di tempat kerja
+집에 오자마자 잤어=Saya pergi tidur sebaik sahaja saya pulang
+도착하자마자 연락했어요=Saya menghubungi anda sebaik sahaja saya tiba

@@ -28104,3 +28104,16 @@ TV가 안 나와요=TV çalışmıyor
 안 와도 돼=Gelmek zorunda değilsin
 안 와도 돼요=Gelmek zorunda değilsin
 아무리 바빠도 밥은 먹어=Ne kadar meşgul olursanız olun, yemek yediğinizden emin olun.
+
+# --- 대화 226: 메신저 자주 쓰는 말 106 (사정 말하기 ~아서·~다가·~자마자) (2026-12-02) ---
+알람이 안 울려서 늦었어요=Alarmım çalmadı o yüzden geç kaldım
+알람이 안 울려서 늦었어=Alarmım çalmadı o yüzden geç kaldım
+비가 와서 못 갔어요=yağmur yağdığı için gidemedim
+버스를 놓쳐서 늦었어요=Otobüsü kaçırdım o yüzden geç kaldım
+자다가 깼어=Gecenin ortasında uyandım
+오다가 넘어졌어=buraya gelirken düştüm
+가다가 생각났어=Yolda hatırladım
+영화 보다가 잠들었어=Film izlerken uyuyakaldım
+일하다가 다쳤어요=İş yerinde yaralandım
+집에 오자마자 잤어=Eve gelir gelmez yattım
+도착하자마자 연락했어요=Gelir gelmez sizinle iletişime geçtim

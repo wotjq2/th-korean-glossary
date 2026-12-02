@@ -35280,3 +35280,16 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 안 와도 돼요=Du musst nicht kommen
 안 사도 돼요=Sie müssen es nicht kaufen
 아무리 바빠도 밥은 먹어=Egal wie beschäftigt Sie sind, stellen Sie sicher, dass Sie essen
+
+# --- 대화 226: 메신저 자주 쓰는 말 106 (사정 말하기 ~아서·~다가·~자마자) (2026-12-02) ---
+알람이 안 울려서 늦었어요=Da mein Wecker nicht klingelte, kam ich zu spät
+알람이 안 울려서 늦었어=Da mein Wecker nicht klingelte, kam ich zu spät
+비가 와서 못 갔어요=Ich konnte nicht gehen, weil es geregnet hat
+버스를 놓쳐서 늦었어요=Ich habe den Bus verpasst, also war ich zu spät
+자다가 깼어=Ich bin mitten in der Nacht aufgewacht
+오다가 넘어졌어=Ich bin auf dem Weg hierher gestürzt
+가다가 생각났어=Ich erinnerte mich unterwegs
+영화 보다가 잠들었어=Ich bin beim Anschauen eines Films eingeschlafen
+일하다가 다쳤어요=Ich wurde bei der Arbeit verletzt
+집에 오자마자 잤어=Ich ging sofort zu Bett, als ich nach Hause kam
+도착하자마자 연락했어요=Ich habe Sie sofort nach meiner Ankunft kontaktiert
