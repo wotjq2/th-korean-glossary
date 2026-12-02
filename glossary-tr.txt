@@ -30076,3 +30076,19 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 아직 잠이 덜 깼어=Henüz tam olarak uyanık değilim
 몇 시에 자요=Saat kaçta yatarsın?
 몇 시에 일어나요=Ne zaman kalkarsınız?
+
+# --- 대화 272: 메신저 자주 쓰는 말 152 (미리 해 둔 일 ~아 놨어요) (2026-12-02) ---
+예약해 놨어요=Rezervasyon yaptırdım
+표 사 놨어=Biletleri zaten aldım
+표 사 놨어요=Biletleri zaten aldım
+문 열어 놨어=kapıyı açık bıraktım
+문 열어 놨어요=kapıyı açık bıraktım
+에어컨 켜 놨어=klimayı açtım
+다 준비해 놨어=Herşeyim hazır
+다 준비해 놨어요=Herşeyim hazır
+미리 말해 놓을게=Bunu önceden belirteceğim
+미리 말해 둘게요=Bunu önceden belirteceğim
+냉장고에 넣어 놨어=buzdolabına koydum
+냉장고에 넣어 놨어요=buzdolabına koydum
+책상 위에 놔뒀어=Onu masanın üzerine bıraktım
+번호 저장해 놨어요=Numaranı kaydettim

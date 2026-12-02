@@ -60618,3 +60618,23 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 아직 잠이 덜 깼어=Je ne suis pas encore complètement réveillé
 몇 시에 자요=A quelle heure vas-tu te coucher ?
 몇 시에 일어나요=À quelle heure vous levez-vous?
+
+# --- 대화 272: 메신저 자주 쓰는 말 152 (미리 해 둔 일 ~아 놨어요) (2026-12-02) ---
+예약해 놨어요=J'ai fait une réservation
+표 사 놨어=J'ai déjà acheté les billets
+표 사 놨어요=J'ai déjà acheté les billets
+밥 해 놨어=J'ai cuisiné de la nourriture pour toi
+밥 해 놨어요=J'ai cuisiné de la nourriture pour toi
+문 열어 놨어=J'ai laissé la porte ouverte
+문 열어 놨어요=J'ai laissé la porte ouverte
+에어컨 켜 놨어=J'ai allumé le climatiseur
+짐 싸 놨어요=J'ai fait mes valises
+다 준비해 놨어=J'ai tout prêt
+다 준비해 놨어요=J'ai tout prêt
+미리 말해 놓을게=je le mentionnerai à l'avance
+미리 말해 둘게요=je le mentionnerai à l'avance
+냉장고에 넣어 놨어=je l'ai mis au frigo
+냉장고에 넣어 놨어요=je l'ai mis au frigo
+책상 위에 놔뒀어=Je l'ai laissé sur le bureau
+저장해 놨어=je l'ai sauvegardé
+번호 저장해 놨어요=J'ai enregistré ton numéro

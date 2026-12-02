@@ -23669,3 +23669,22 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 아직 잠이 덜 깼어=Saya belum terjaga sepenuhnya
 몇 시에 자요=pukul berapa nak tidur?
 몇 시에 일어나요=Pukul berapa awak bangun?
+
+# --- 대화 272: 메신저 자주 쓰는 말 152 (미리 해 둔 일 ~아 놨어요) (2026-12-02) ---
+예약해 놨어요=Saya telah membuat tempahan
+표 사 놨어=Saya sudah membeli tiket
+표 사 놨어요=Saya sudah membeli tiket
+밥 해 놨어=Saya dah masakkan makanan untuk awak
+밥 해 놨어요=Saya dah masakkan makanan untuk awak
+문 열어 놨어=Saya biarkan pintu terbuka
+문 열어 놨어요=Saya biarkan pintu terbuka
+에어컨 켜 놨어=Saya menghidupkan penghawa dingin
+짐 싸 놨어요=Saya telah mengemas beg saya
+다 준비해 놨어=Saya sudah sediakan semuanya
+다 준비해 놨어요=Saya sudah sediakan semuanya
+미리 말해 놓을게=Saya akan menyebutnya lebih awal
+미리 말해 둘게요=Saya akan menyebutnya lebih awal
+냉장고에 넣어 놨어=Saya masukkan ke dalam peti ais
+냉장고에 넣어 놨어요=Saya masukkan ke dalam peti ais
+책상 위에 놔뒀어=Saya tinggalkan di atas meja
+번호 저장해 놨어요=Saya simpan nombor awak

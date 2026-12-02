@@ -37286,3 +37286,24 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 아직 잠이 덜 깼어=Ich bin noch nicht ganz wach
 몇 시에 자요=Wann gehst du ins Bett?
 몇 시에 일어나요=Um wieviel Uhr weckst du auf?
+
+# --- 대화 272: 메신저 자주 쓰는 말 152 (미리 해 둔 일 ~아 놨어요) (2026-12-02) ---
+예약해 놨어요=Ich habe eine Reservierung vorgenommen
+표 사 놨어=Ich habe die Tickets bereits gekauft
+표 사 놨어요=Ich habe die Tickets bereits gekauft
+밥 해 놨어=Ich habe Essen für dich gekocht
+밥 해 놨어요=Ich habe Essen für dich gekocht
+문 열어 놨어=Ich habe die Tür offen gelassen
+문 열어 놨어요=Ich habe die Tür offen gelassen
+에어컨 켜 놨어=Ich habe die Klimaanlage eingeschaltet
+짐 싸 놨어요=Ich habe meine Koffer gepackt
+다 준비해 놨어=Ich habe alles vorbereitet
+다 준비해 놨어요=Ich habe alles vorbereitet
+미리 말해 놓을게=Ich werde es im Voraus erwähnen
+미리 말해 둘게요=Ich werde es im Voraus erwähnen
+냉장고에 넣어 놨어=Ich habe es in den Kühlschrank gestellt
+냉장고에 넣어 놨어요=Ich habe es in den Kühlschrank gestellt
+책상 위에 놔뒀어=Ich habe es auf dem Schreibtisch liegen lassen
+메모해 놨어요=Ich habe es aufgeschrieben
+저장해 놨어=Ich habe es gespeichert
+번호 저장해 놨어요=Ich habe deine Nummer gespeichert

@@ -53835,3 +53835,23 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 아직 잠이 덜 깼어=Tôi vẫn chưa hoàn toàn tỉnh táo
 몇 시에 자요=Bạn đi ngủ lúc mấy giờ?
 몇 시에 일어나요=Bạn thức dậy lúc mấy giờ?
+
+# --- 대화 272: 메신저 자주 쓰는 말 152 (미리 해 둔 일 ~아 놨어요) (2026-12-02) ---
+예약해 놨어요=Tôi đã đặt chỗ
+표 사 놨어=Tôi đã mua vé rồi
+표 사 놨어요=Tôi đã mua vé rồi
+밥 해 놨어=Tôi đã nấu đồ ăn cho bạn
+밥 해 놨어요=Tôi đã nấu đồ ăn cho bạn
+문 열어 놨어=Tôi để cửa mở
+문 열어 놨어요=Tôi để cửa mở
+에어컨 켜 놨어=Tôi bật điều hòa
+다 준비해 놨어=Tôi đã chuẩn bị sẵn mọi thứ
+다 준비해 놨어요=Tôi đã chuẩn bị sẵn mọi thứ
+미리 말해 놓을게=Tôi sẽ đề cập đến nó trước
+미리 말해 둘게요=Tôi sẽ đề cập đến nó trước
+냉장고에 넣어 놨어=Tôi để nó trong tủ lạnh
+냉장고에 넣어 놨어요=Tôi để nó trong tủ lạnh
+책상 위에 놔뒀어=Tôi để nó trên bàn
+메모해 놨어요=Tôi đã viết nó ra
+저장해 놨어=Tôi đã lưu nó
+번호 저장해 놨어요=Tôi đã lưu số của bạn
