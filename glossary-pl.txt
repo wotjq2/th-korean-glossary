@@ -36076,3 +36076,19 @@ TV가 안 나와=Telewizor nie działa
 알림이 안 와요=Nie otrzymuję powiadomień
 번역이 이상하게 나와요=Tłumaczenie wychodzi dziwnie
 QR 코드 보내 주세요=Proszę o przesłanie kodu QR
+
+# --- 대화 270: 메신저 자주 쓰는 말 150 (마음 말하기) (2026-12-02) ---
+요즘 좀 외로워=Ostatnio czuję się trochę samotny
+요즘 좀 외로워요=Ostatnio czuję się trochę samotny
+너무 설레=Jestem bardzo podekscytowany
+너무 설레요=Jestem bardzo podekscytowany
+마음이 편해졌어요=Czuję się teraz swobodnie
+마음이 편해졌어=Czuję się teraz swobodnie
+마음이 아파요=To łamie mi serce
+너무 감동이에요=Jestem bardzo wzruszony
+기분이 이상해=Czuję się dziwnie
+기분이 묘해요=Mam dziwne przeczucie
+아무렇지 않아=Nie przeszkadza mi to
+아무렇지 않아요=Nie przeszkadza mi to
+속이 후련해=Czuję ulgę
+속이 후련해요=Czuję ulgę

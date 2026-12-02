@@ -30051,3 +30051,19 @@ TV가 안 나와=TV çalışmıyor
 알림이 안 와요=Bildirim almıyorum
 번역이 이상하게 나와요=Çeviri tuhaf çıkıyor
 QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
+
+# --- 대화 270: 메신저 자주 쓰는 말 150 (마음 말하기) (2026-12-02) ---
+요즘 좀 외로워=Son zamanlarda biraz yalnız hissediyorum
+요즘 좀 외로워요=Son zamanlarda biraz yalnız hissediyorum
+마음이 편해졌어요=artık kendimi rahat hissediyorum
+마음이 편해졌어=artık kendimi rahat hissediyorum
+마음이 아파요=Kalbimi kırıyor
+너무 감동이에요=çok etkilendim
+기분이 이상해=tuhaf hissediyorum
+기분이 묘해요=içimde garip bir his var
+신경 쓰여=Bu beni rahatsız ediyor
+신경 쓰여요=Bu beni rahatsız ediyor
+아무렇지 않아=Bu beni rahatsız etmiyor
+아무렇지 않아요=Bu beni rahatsız etmiyor
+속이 후련해=rahatlamış hissediyorum
+속이 후련해요=rahatlamış hissediyorum

@@ -23647,3 +23647,19 @@ TV가 안 나와=TV tidak berfungsi
 알림이 안 와요=Saya tidak mendapat pemberitahuan
 번역이 이상하게 나와요=Terjemahannya keluar pelik
 QR 코드 보내 주세요=Sila hantar kod QR kepada saya
+
+# --- 대화 270: 메신저 자주 쓰는 말 150 (마음 말하기) (2026-12-02) ---
+요즘 좀 외로워=Saya berasa agak sunyi sejak kebelakangan ini
+요즘 좀 외로워요=Saya berasa agak sunyi sejak kebelakangan ini
+마음이 편해졌어요=Saya rasa tenang sekarang
+마음이 편해졌어=Saya rasa tenang sekarang
+마음이 아파요=Ia menghancurkan hati saya
+너무 감동이에요=Saya sangat terharu
+기분이 이상해=saya rasa pelik
+기분이 묘해요=Saya ada perasaan pelik
+신경 쓰여=Ia mengganggu saya
+신경 쓰여요=Ia mengganggu saya
+아무렇지 않아=Ia tidak mengganggu saya
+아무렇지 않아요=Ia tidak mengganggu saya
+속이 후련해=Saya rasa lega
+속이 후련해요=Saya rasa lega

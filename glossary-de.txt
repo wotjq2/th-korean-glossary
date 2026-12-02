@@ -37261,3 +37261,19 @@ TV가 안 나와=Der Fernseher funktioniert nicht
 소리가 안 나와요=Es ist kein Ton zu hören
 번역이 이상하게 나와요=Die Übersetzung fällt seltsam aus
 QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
+
+# --- 대화 270: 메신저 자주 쓰는 말 150 (마음 말하기) (2026-12-02) ---
+요즘 좀 외로워=Ich fühle mich in letzter Zeit etwas einsam
+요즘 좀 외로워요=Ich fühle mich in letzter Zeit etwas einsam
+너무 설레=Ich bin so aufgeregt
+너무 설레요=Ich bin so aufgeregt
+마음이 아파요=Es bricht mir das Herz
+너무 감동이에요=Ich bin so berührt
+기분이 이상해=Ich fühle mich seltsam
+기분이 묘해요=Ich habe ein seltsames Gefühl
+신경 쓰여=Es stört mich
+신경 쓰여요=Es stört mich
+아무렇지 않아=Es stört mich nicht
+아무렇지 않아요=Es stört mich nicht
+속이 후련해=Ich fühle mich erleichtert
+속이 후련해요=Ich fühle mich erleichtert

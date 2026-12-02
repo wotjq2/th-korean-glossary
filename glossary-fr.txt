@@ -60591,3 +60591,21 @@ TV가 안 나와=La télé ne fonctionne pas
 알림이 안 와요=Je ne reçois pas de notifications
 번역이 이상하게 나와요=La traduction est étrange
 QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
+
+# --- 대화 270: 메신저 자주 쓰는 말 150 (마음 말하기) (2026-12-02) ---
+요즘 좀 외로워=Je me sens un peu seul ces derniers temps
+요즘 좀 외로워요=Je me sens un peu seul ces derniers temps
+너무 설레=Je suis vraiment enthousiaste
+너무 설레요=Je suis vraiment enthousiaste
+마음이 편해졌어요=Je me sens à l'aise maintenant
+마음이 편해졌어=Je me sens à l'aise maintenant
+마음이 아파요=Ça me brise le coeur
+너무 감동이에요=je suis tellement touché
+기분이 이상해=je me sens étrange
+기분이 묘해요=J'ai un sentiment étrange
+신경 쓰여=Ça me dérange
+신경 쓰여요=Ça me dérange
+아무렇지 않아=Cela ne me dérange pas
+아무렇지 않아요=Cela ne me dérange pas
+속이 후련해=je me sens soulagé
+속이 후련해요=je me sens soulagé

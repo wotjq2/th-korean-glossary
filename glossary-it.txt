@@ -33319,3 +33319,21 @@ TV가 안 나와=La TV non funziona
 알림이 안 와요=Non ricevo notifiche
 번역이 이상하게 나와요=La traduzione risulta strana
 QR 코드 보내 주세요=Per favore, inviami il codice QR
+
+# --- 대화 270: 메신저 자주 쓰는 말 150 (마음 말하기) (2026-12-02) ---
+요즘 좀 외로워=Mi sento un po' solo ultimamente
+요즘 좀 외로워요=Mi sento un po' solo ultimamente
+너무 설레=Sono così emozionato
+너무 설레요=Sono così emozionato
+마음이 편해졌어요=Mi sento a mio agio adesso
+마음이 편해졌어=Mi sento a mio agio adesso
+마음이 아파요=Mi si spezza il cuore
+너무 감동이에요=Sono così commosso
+기분이 이상해=Mi sento strano
+기분이 묘해요=Ho una strana sensazione
+신경 쓰여=Mi dà fastidio
+신경 쓰여요=Mi dà fastidio
+아무렇지 않아=Non mi dà fastidio
+아무렇지 않아요=Non mi dà fastidio
+속이 후련해=Mi sento sollevato
+속이 후련해요=Mi sento sollevato
