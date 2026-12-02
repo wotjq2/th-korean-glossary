@@ -35470,6 +35470,11 @@ IT 쪽에서 일해=Pracuję w IT
 오 재밌겠어=Och, to brzmi zabawnie
 오 귀여워=Och, taki słodki
 
+# --- 대화 252: 메신저 자주 쓰는 말 132 (다음엔 꼭·잊지 않을게요) (2026-12-02) ---
+다음엔 꼭 갈게요=Na pewno pojadę następnym razem
+다음엔 꼭 갈게=Na pewno pojadę następnym razem
+잊지 않을게요=Nie zapomnę
+
 # --- 대화 251: 메신저 자주 쓰는 말 131 (반말: 해요체로만 있던 줄 4/4) (2026-12-02) ---
 와 멋있어=Wow, to wspaniale
 와 맛있겠어=Wow, to wygląda smakowicie
@@ -35648,7 +35653,7 @@ TV가 안 나와=Telewizor nie działa
 나 내일 쉬어=Jutro mam dzień wolny
 오늘 몇 시에 와=O której dzisiaj przyjdziesz?
 배달 아직 안 왔어=Dostawa jeszcze nie nadeszła
-신발 신고 들어와도 돼=Możesz zachować buty
+신발 신고 들어와도 돼=Można przyjść w butach
 소리가 잘 안 들려=Nie słyszę cię dobrze
 파일 보냈어=Wysłałem plik
 못 받았어=Nie otrzymałem tego
@@ -35717,8 +35722,3 @@ TV가 안 나와=Telewizor nie działa
 이번 달 월세 보냈어=Wysłałem czynsz za ten miesiąc
 서류 뭐 필요해=Jakich dokumentów potrzebuję?
 에어컨 청소 언제 해=Kiedy klimatyzacja będzie czyszczona?
-
-# --- 대화 252: 메신저 자주 쓰는 말 132 (다음엔 꼭·잊지 않을게요) (2026-12-02) ---
-다음엔 꼭 갈게요=Na pewno pojadę następnym razem
-다음엔 꼭 갈게=Na pewno pojadę następnym razem
-잊지 않을게요=Nie zapomnę

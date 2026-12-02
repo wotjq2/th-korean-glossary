@@ -50303,6 +50303,11 @@ IT 쪽에서 일해=Saya bekerja di bidang TI
 오 부러워=Oh, aku iri padamu
 오 재밌겠어=Oh, kedengarannya menyenangkan
 
+# --- 대화 252: 메신저 자주 쓰는 말 132 (다음엔 꼭·잊지 않을게요) (2026-12-02) ---
+다음엔 꼭 갈게요=Saya pasti akan pergi lain kali
+다음엔 꼭 갈게=Saya pasti akan pergi lain kali
+잊지 않을게요=saya tidak akan lupa
+
 # --- 대화 251: 메신저 자주 쓰는 말 131 (반말: 해요체로만 있던 줄 4/4) (2026-12-02) ---
 와 맛있겠어=Wah, kelihatannya enak
 와 부러워=Wah, aku iri padamu
@@ -50477,7 +50482,7 @@ TV가 안 나와=TVnya tidak berfungsi
 나 내일 쉬어=Saya mempunyai hari libur besok
 오늘 몇 시에 와=Jam berapa kamu datang hari ini?
 배달 아직 안 왔어=Pengirimannya belum tiba
-신발 신고 들어와도 돼=Anda bisa tetap memakai sepatu Anda
+신발 신고 들어와도 돼=Anda bisa masuk dengan memakai sepatu
 소리가 잘 안 들려=Aku tidak bisa mendengarmu dengan baik
 파일 보냈어=Saya mengirim filenya
 지금은 좀 어려워=Agak sulit saat ini
@@ -50541,8 +50546,3 @@ TV가 안 나와=TVnya tidak berfungsi
 이번 달 월세 보냈어=Saya mengirimkan uang sewa bulan ini
 서류 뭐 필요해=Dokumen apa yang saya perlukan?
 에어컨 청소 언제 해=Kapan AC akan dibersihkan?
-
-# --- 대화 252: 메신저 자주 쓰는 말 132 (다음엔 꼭·잊지 않을게요) (2026-12-02) ---
-다음엔 꼭 갈게요=Saya pasti akan pergi lain kali
-다음엔 꼭 갈게=Saya pasti akan pergi lain kali
-잊지 않을게요=saya tidak akan lupa

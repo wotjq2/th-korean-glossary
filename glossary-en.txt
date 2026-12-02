@@ -65359,6 +65359,11 @@ IT 쪽에서 일해=I work in IT
 오 재밌겠어=Oh, that sounds fun
 오 귀여워=Oh, so cute
 
+# --- 대화 252: 메신저 자주 쓰는 말 132 (다음엔 꼭·잊지 않을게요) (2026-12-02) ---
+다음엔 꼭 갈게요=I'll definitely go next time
+다음엔 꼭 갈게=I'll definitely go next time
+잊지 않을게요=I won't forget
+
 # --- 대화 251: 메신저 자주 쓰는 말 131 (반말: 해요체로만 있던 줄 4/4) (2026-12-02) ---
 와 멋있어=Wow, that's awesome
 와 맛있겠어=Wow, that looks delicious
@@ -65551,7 +65556,7 @@ TV가 안 나와=The TV isn't working
 나 내일 쉬어=I have the day off tomorrow
 오늘 몇 시에 와=What time are you coming today?
 배달 아직 안 왔어=The delivery hasn't come yet
-신발 신고 들어와도 돼=You can keep your shoes on
+신발 신고 들어와도 돼=You can come in with your shoes on
 소리가 잘 안 들려=I can't hear you well
 파일 보냈어=I sent the file
 못 받았어=I didn't receive it
@@ -65622,8 +65627,3 @@ TV가 안 나와=The TV isn't working
 이번 달 월세 보냈어=I sent this month's rent
 서류 뭐 필요해=What documents do I need?
 에어컨 청소 언제 해=When will the air conditioner be cleaned?
-
-# --- 대화 252: 메신저 자주 쓰는 말 132 (다음엔 꼭·잊지 않을게요) (2026-12-02) ---
-다음엔 꼭 갈게요=I'll definitely go next time
-다음엔 꼭 갈게=I'll definitely go next time
-잊지 않을게요=I won't forget
