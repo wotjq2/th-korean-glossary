@@ -51722,3 +51722,18 @@ TV가 안 나와요=TV không hoạt động
 울 뻔했어=Tôi gần như đã khóc
 진작 말하지=Lẽ ra bạn nên nói với tôi sớm hơn
 진작 말하지 그랬어요=Lẽ ra bạn nên nói với tôi sớm hơn
+
+# --- 대화 216: 메신저 자주 쓰는 말 96 (처음·몇 번·자주) (2026-12-02) ---
+처음 먹어 봐요=Đây là lần đầu tiên tôi ăn món này
+처음 먹어 봐=Đây là lần đầu tiên tôi ăn món này
+처음 와 봤어요=Đây là lần đầu tiên tôi đến đây
+처음 와 봤어=Đây là lần đầu tiên tôi đến đây
+한 번도 안 가 봤어요=Tôi chưa bao giờ đến đó
+한 번도 안 가 봤어=Tôi chưa bao giờ đến đó
+아직 못 먹어 봤어요=Tôi chưa thử nó
+아직 못 가 봤어=Tôi chưa đến đó
+두 번째예요=Đây là lần thứ hai của tôi
+몇 번 가 봤어요=Tôi đã đến đó vài lần
+여기 자주 와요=Bạn có đến đây thường xuyên không?
+저 여기 자주 와요=Tôi đến đây thường xuyên
+가끔 와요=Thỉnh thoảng tôi đến đây
