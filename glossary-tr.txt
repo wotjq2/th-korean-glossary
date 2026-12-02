@@ -27640,3 +27640,18 @@ TV가 안 나와요=TV çalışmıyor
 나중에 갚을게요=Sana daha sonra geri ödeyeceğim
 이번엔 내가 낼게=Bu sefer ödeyeceğim
 이번엔 제가 낼게요=Bu sefer ödeyeceğim
+
+# --- 대화 195: 메신저 자주 쓰는 말 75 (~ㄹ 수도 있어요·~ㄹ지도 몰라요) (2026-12-02) ---
+못 갈 수도 있어=gidemeyebilirim
+못 갈 수도 있어요=gidemeyebilirim
+비 올 수도 있어=Yağmur yağabilir
+비 올 수도 있어요=Yağmur yağabilir
+시간이 더 걸릴 수도 있어요=Daha uzun sürebilir
+내일 갈 수도 있어=yarın gidebilirim
+늦을지도 몰라=geç kalabilirim
+못 갈지도 몰라요=gidemeyebilirim
+잘 모를 수도 있어요=iyi bilmiyor olabilirim
+틀릴 수도 있어요=yanılıyor olabilirim
+번역이 틀릴 수도 있어요=Çeviri hatalı olabilir
+문이 닫혔을 수도 있어요=Dükkan zaten kapalı olabilir
+벌써 끝났을 수도 있어=Zaten bitmiş olabilir

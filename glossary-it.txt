@@ -30853,3 +30853,17 @@ TV가 안 나와요=La TV non funziona
 나중에 갚을게요=Ti ripagherò più tardi
 이번엔 내가 낼게=Pagherò questa volta
 이번엔 제가 낼게요=Pagherò questa volta
+
+# --- 대화 195: 메신저 자주 쓰는 말 75 (~ㄹ 수도 있어요·~ㄹ지도 몰라요) (2026-12-02) ---
+비 올 수도 있어=Potrebbe piovere
+비 올 수도 있어요=Potrebbe piovere
+바뀔 수도 있어요=Potrebbe cambiare
+시간이 더 걸릴 수도 있어요=Potrebbe volerci più tempo
+내일 갈 수도 있어=Potrei andare domani
+늦을지도 몰라=Potrei essere in ritardo
+못 갈지도 몰라요=Potrei non riuscire ad andare
+잘 모를 수도 있어요=Potrei non saperlo bene
+틀릴 수도 있어요=Potrei sbagliarmi
+번역이 틀릴 수도 있어요=La traduzione potrebbe essere sbagliata
+문이 닫혔을 수도 있어요=Il negozio potrebbe essere già chiuso
+벌써 끝났을 수도 있어=Potrebbe essere già finito

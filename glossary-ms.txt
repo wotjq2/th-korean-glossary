@@ -21293,3 +21293,19 @@ TV가 안 나와요=TV tidak berfungsi
 나중에 갚을게요=Nanti saya bayar balik
 이번엔 내가 낼게=Saya akan bayar kali ini
 이번엔 제가 낼게요=Saya akan bayar kali ini
+
+# --- 대화 195: 메신저 자주 쓰는 말 75 (~ㄹ 수도 있어요·~ㄹ지도 몰라요) (2026-12-02) ---
+못 갈 수도 있어=Saya mungkin tidak dapat pergi
+못 갈 수도 있어요=Saya mungkin tidak dapat pergi
+비 올 수도 있어=Mungkin hujan
+비 올 수도 있어요=Mungkin hujan
+바뀔 수도 있어요=Ia mungkin berubah
+시간이 더 걸릴 수도 있어요=Ia mungkin mengambil masa yang lebih lama
+내일 갈 수도 있어=Saya mungkin pergi esok
+늦을지도 몰라=Saya mungkin lambat
+못 갈지도 몰라요=Saya mungkin tidak dapat pergi
+잘 모를 수도 있어요=Saya mungkin tidak mengenalinya dengan baik
+틀릴 수도 있어요=Saya mungkin salah
+번역이 틀릴 수도 있어요=Terjemahan mungkin salah
+문이 닫혔을 수도 있어요=Kedai mungkin sudah tutup
+벌써 끝났을 수도 있어=Ia mungkin sudah berakhir

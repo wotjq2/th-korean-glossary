@@ -33633,3 +33633,14 @@ TV가 안 나와요=Telewizor nie działa
 나중에 갚을게=Zapłacę ci później
 나중에 갚을게요=Zapłacę ci później
 이번엔 내가 낼게=Tym razem zapłacę
+
+# --- 대화 195: 메신저 자주 쓰는 말 75 (~ㄹ 수도 있어요·~ㄹ지도 몰라요) (2026-12-02) ---
+늦을 수도 있어=Mogę się spóźnić
+늦을 수도 있어요=Mogę się spóźnić
+비 올 수도 있어=Może padać
+비 올 수도 있어요=Może padać
+시간이 더 걸릴 수도 있어요=To może potrwać dłużej
+내일 갈 수도 있어=Może pójdę jutro
+틀릴 수도 있어요=Mogę się mylić
+번역이 틀릴 수도 있어요=Tłumaczenie może być błędne
+문이 닫혔을 수도 있어요=Sklep może być już zamknięty

@@ -51400,3 +51400,16 @@ TV가 안 나와요=TV không hoạt động
 나중에 갚을게=Tôi sẽ trả lại cho bạn sau
 나중에 갚을게요=Tôi sẽ trả lại cho bạn sau
 이번엔 내가 낼게=Lần này tôi sẽ trả
+
+# --- 대화 195: 메신저 자주 쓰는 말 75 (~ㄹ 수도 있어요·~ㄹ지도 몰라요) (2026-12-02) ---
+늦을 수도 있어=tôi có thể bị trễ
+늦을 수도 있어요=tôi có thể bị trễ
+비 올 수도 있어=Trời có thể mưa
+비 올 수도 있어요=Trời có thể mưa
+바뀔 수도 있어요=Nó có thể thay đổi
+시간이 더 걸릴 수도 있어요=Có thể mất nhiều thời gian hơn
+내일 갈 수도 있어=Tôi có thể đi vào ngày mai
+틀릴 수도 있어요=Tôi có thể sai
+번역이 틀릴 수도 있어요=Bản dịch có thể sai
+문이 닫혔을 수도 있어요=Cửa hàng có thể đã đóng cửa
+벌써 끝났을 수도 있어=Có thể nó đã kết thúc rồi
