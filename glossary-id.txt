@@ -51124,3 +51124,16 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 그냥 농담한 거야=Saya hanya bercanda
 도와주려고 한 것뿐이에요=Saya hanya berusaha membantu
 할 일을 했을 뿐이에요=Saya baru saja melakukan pekerjaan saya
+
+# --- 대화 288: 메신저 자주 쓰는 말 168 (~는 게 낫겠어·~더라도) (2026-12-02) ---
+내일 가는 게 낫겠어=Lebih baik berangkat besok
+내일 가는 게 낫겠어요=Lebih baik berangkat besok
+택시 타는 게 낫겠어요=Lebih baik naik taksi
+택시 타는 게 낫겠다=Sebaiknya kita naik taksi
+전화하는 게 낫겠어요=Akan lebih baik untuk menelepon
+미리 예약하는 게 낫겠어요=Akan lebih baik untuk memesan terlebih dahulu
+늦더라도 꼭 와=Walaupun kamu terlambat, pastikan kamu datang
+늦더라도 꼭 오세요=Meski terlambat, pastikan untuk datang
+비싸더라도 살 거예요=Saya akan membelinya meskipun harganya mahal
+힘들더라도 조금만 참아=Meski sulit, mohon bersabarlah sedikit lebih lama
+무슨 일이 있더라도 연락해=Apa pun yang terjadi, hubungi saya

@@ -54053,3 +54053,16 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 그냥 농담한 거야=tôi chỉ đùa thôi
 도와주려고 한 것뿐이에요=Tôi chỉ cố gắng giúp đỡ
 할 일을 했을 뿐이에요=Tôi chỉ đang làm công việc của mình
+
+# --- 대화 288: 메신저 자주 쓰는 말 168 (~는 게 낫겠어·~더라도) (2026-12-02) ---
+내일 가는 게 낫겠어=Tốt hơn là nên đi vào ngày mai
+내일 가는 게 낫겠어요=Tốt hơn là nên đi vào ngày mai
+택시 타는 게 낫겠다=Tốt hơn chúng ta nên đi taxi
+그냥 집에 있는 게 낫겠어=Sẽ tốt hơn nếu cứ ở nhà
+전화하는 게 낫겠어요=Sẽ tốt hơn nếu gọi
+미리 예약하는 게 낫겠어요=Sẽ tốt hơn nếu đặt trước
+늦더라도 꼭 와=Dù có muộn cũng hãy nhớ đến nhé
+늦더라도 꼭 오세요=Dù có muộn cũng hãy nhớ đến nhé
+비싸더라도 살 거예요=Tôi sẽ mua nó ngay cả khi nó đắt
+힘들더라도 조금만 참아=Dù có khó khăn hãy cố gắng thêm một chút nữa nhé
+무슨 일이 있더라도 연락해=Dù có chuyện gì xảy ra hãy liên hệ với tôi

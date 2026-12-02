@@ -60981,3 +60981,17 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 그냥 농담한 거야=solo estaba bromeando
 도와주려고 한 것뿐이에요=solo estaba tratando de ayudar
 할 일을 했을 뿐이에요=solo estaba haciendo mi trabajo
+
+# --- 대화 288: 메신저 자주 쓰는 말 168 (~는 게 낫겠어·~더라도) (2026-12-02) ---
+내일 가는 게 낫겠어=Sería mejor ir mañana
+내일 가는 게 낫겠어요=Sería mejor ir mañana
+택시 타는 게 낫겠어요=Sería mejor tomar un taxi.
+택시 타는 게 낫겠다=Será mejor que tomemos un taxi.
+그냥 집에 있는 게 낫겠어=Sería mejor quedarse en casa
+전화하는 게 낫겠어요=Sería mejor llamar
+미리 예약하는 게 낫겠어요=Sería mejor reservar con antelación.
+늦더라도 꼭 와=Incluso si llegas tarde, asegúrate de venir.
+늦더라도 꼭 오세요=Incluso si llegas tarde, por favor asegúrate de venir.
+비싸더라도 살 거예요=Lo compraré aunque sea caro.
+힘들더라도 조금만 참아=Aunque sea difícil, por favor aguanta un poco más.
+무슨 일이 있더라도 연락해=Pase lo que pase, contáctame

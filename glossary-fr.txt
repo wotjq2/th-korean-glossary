@@ -60842,3 +60842,16 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 그냥 농담한 거야=je plaisantais juste
 도와주려고 한 것뿐이에요=J'essayais seulement d'aider
 할 일을 했을 뿐이에요=Je faisais juste mon travail
+
+# --- 대화 288: 메신저 자주 쓰는 말 168 (~는 게 낫겠어·~더라도) (2026-12-02) ---
+내일 가는 게 낫겠어=Il vaudrait mieux y aller demain
+내일 가는 게 낫겠어요=Il vaudrait mieux y aller demain
+택시 타는 게 낫겠다=Nous ferions mieux de prendre un taxi
+그냥 집에 있는 게 낫겠어=Il vaudrait mieux rester à la maison
+전화하는 게 낫겠어요=Il vaudrait mieux appeler
+미리 예약하는 게 낫겠어요=Il vaudrait mieux réserver à l'avance
+늦더라도 꼭 와=Même si tu es en retard, assure-toi de venir
+늦더라도 꼭 오세요=Même si vous êtes en retard, assurez-vous de venir
+비싸더라도 살 거예요=je l'achèterai même si c'est cher
+힘들더라도 조금만 참아=Même si c'est dur, s'il te plaît, endure un peu plus longtemps
+무슨 일이 있더라도 연락해=Quoi qu'il arrive, contactez-moi
