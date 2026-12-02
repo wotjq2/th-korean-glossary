@@ -28065,3 +28065,10 @@ TV가 안 나와요=TV çalışmıyor
 못 받았어요=onu almadım
 다시 보내 줄래=Tekrar gönderebilir misin?
 다시 보내 주세요=Lütfen tekrar gönderin
+
+# --- 대화 223: 메신저 자주 쓰는 말 103 (부드럽게 거절하기) (2026-12-02) ---
+지금은 좀 어려워요=şu sıralar biraz zor
+그건 좀 힘들 것 같아요=Bu biraz zor olabilir
+오늘은 안 될 것 같아=Bugün yapabileceğimi sanmıyorum
+오늘은 안 될 것 같아요=Bugün yapabileceğimi sanmıyorum
+저는 빠질게요=Bu sefer katılmayacağım

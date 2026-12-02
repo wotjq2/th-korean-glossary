@@ -17562,3 +17562,12 @@ TV가 안 나와요=Hindi gumagana ang TV
 못 받았어요=Hindi ko natanggap
 다시 보내 줄래=Maaari mo bang ipadala ito muli?
 다시 보내 주세요=Mangyaring ipadala ito muli
+
+# --- 대화 223: 메신저 자주 쓰는 말 103 (부드럽게 거절하기) (2026-12-02) ---
+지금은 좀 어려워요=Medyo mahirap ngayon
+그건 좀 힘들 것 같아요=Maaaring medyo mahirap iyon
+오늘은 안 될 것 같아=Hindi yata ako makakaabot ngayon
+오늘은 안 될 것 같아요=Hindi yata ako makakaabot ngayon
+저는 빠질게요=Hindi ako sasali this time
+이번엔 패스할게=I'll skip it this time
+이번엔 패스할게요=I'll skip it this time

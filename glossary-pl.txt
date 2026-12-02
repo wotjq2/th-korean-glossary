@@ -34052,3 +34052,12 @@ TV가 안 나와요=Telewizor nie działa
 못 받았어요=Nie otrzymałem tego
 다시 보내 줄래=Czy możesz wysłać to jeszcze raz?
 다시 보내 주세요=Proszę o przesłanie go ponownie
+
+# --- 대화 223: 메신저 자주 쓰는 말 103 (부드럽게 거절하기) (2026-12-02) ---
+지금은 좀 어려워요=Teraz jest trochę trudno
+그건 좀 힘들 것 같아요=To może być trochę trudne
+오늘은 안 될 것 같아=Chyba dzisiaj nie dam rady
+오늘은 안 될 것 같아요=Chyba dzisiaj nie dam rady
+저는 빠질게요=Tym razem nie dołączę
+이번엔 패스할게=Tym razem to pominę
+이번엔 패스할게요=Tym razem to pominę

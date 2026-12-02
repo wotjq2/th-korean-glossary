@@ -58738,3 +58738,12 @@ TV가 안 나와요=El televisor no funciona
 못 받았어요=no lo recibí
 다시 보내 줄래=¿Puedes enviarlo de nuevo?
 다시 보내 주세요=Por favor envíalo de nuevo
+
+# --- 대화 223: 메신저 자주 쓰는 말 103 (부드럽게 거절하기) (2026-12-02) ---
+지금은 좀 어려워요=Es un poco difícil ahora
+그건 좀 힘들 것 같아요=eso puede ser un poco dificil
+오늘은 안 될 것 같아=No creo que pueda hacerlo hoy
+오늘은 안 될 것 같아요=No creo que pueda hacerlo hoy
+저는 빠질게요=No me uniré esta vez
+이번엔 패스할게=Me lo saltaré esta vez
+이번엔 패스할게요=Me lo saltaré esta vez
