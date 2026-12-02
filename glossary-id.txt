@@ -51156,3 +51156,17 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 다시 한번 설명해 주실 수 있을까요=Bisakah Anda menjelaskannya sekali lagi?
 영수증 받을 수 있을까요=Bisakah saya mendapatkan tanda terima?
 창가 자리로 바꿀 수 있을까요=Bisakah saya pindah ke tempat duduk dekat jendela?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Maaf karena mengirim pesan larut malam
+밤늦게 죄송해요=Aku minta maaf karena menghubungimu larut malam
+아침 일찍 미안해요=Maaf karena mengirim pesan pagi-pagi sekali
+자는데 깨웠어=Apakah aku membangunkanmu?
+자는데 깨웠어요=Apakah aku membangunkanmu?
+바쁜데 미안해=Maaf mengganggumu ketika kamu sedang sibuk
+바쁘신데 죄송해요=Maaf mengganggumu ketika kamu sedang sibuk
+갑자기 연락해서 미안해=Maaf karena menghubungimu tiba-tiba
+갑자기 연락드려서 죄송해요=Maaf karena menghubungimu tiba-tiba
+답장 안 해도 돼=Anda tidak perlu membalas
+답장 안 하셔도 돼요=Anda tidak perlu membalas
+시간 날 때 답장 주세요=Silakan balas ketika Anda punya waktu

@@ -61014,3 +61014,16 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 다시 한번 설명해 주실 수 있을까요=¿Podrías explicarlo una vez más?
 영수증 받을 수 있을까요=¿Podría obtener un recibo?
 창가 자리로 바꿀 수 있을까요=¿Puedo cambiarme a un asiento junto a la ventana?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Perdón por enviar mensajes tan tarde en la noche.
+밤늦게 죄송해요=Lamento contactarte tan tarde en la noche.
+자는데 깨웠어=¿Te desperté?
+자는데 깨웠어요=¿Te desperté?
+바쁜데 미안해=Perdón por molestarte cuando estás ocupado
+바쁘신데 죄송해요=Perdón por molestarte cuando estás ocupado
+갑자기 연락해서 미안해=Perdón por contactarte tan de repente.
+갑자기 연락드려서 죄송해요=Perdón por contactarte tan de repente.
+답장 안 해도 돼=no tienes que responder
+답장 안 하셔도 돼요=No necesitas responder
+시간 날 때 답장 주세요=Por favor responde cuando tengas tiempo

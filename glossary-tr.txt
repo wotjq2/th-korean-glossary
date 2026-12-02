@@ -30327,3 +30327,17 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 다시 한번 설명해 주실 수 있을까요=Bir kez daha açıklayabilir misiniz?
 영수증 받을 수 있을까요=Makbuz alabilir miyim?
 창가 자리로 바꿀 수 있을까요=Pencere koltuğuna geçebilir miyim?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Gece geç saatte mesaj attığım için özür dilerim
+밤늦게 죄송해요=Gece bu kadar geç saatte seninle iletişime geçtiğim için özür dilerim
+아침 일찍 미안해요=Sabahın erken saatlerinde mesaj attığım için özür dilerim
+자는데 깨웠어=Seni uyandırdım mı?
+자는데 깨웠어요=Seni uyandırdım mı?
+바쁜데 미안해=Meşgulken seni rahatsız ettiğim için özür dilerim
+바쁘신데 죄송해요=Meşgulken seni rahatsız ettiğim için özür dilerim
+갑자기 연락해서 미안해=Aniden seninle iletişime geçtiğim için özür dilerim
+갑자기 연락드려서 죄송해요=Aniden seninle iletişime geçtiğim için özür dilerim
+답장 안 해도 돼=Cevap vermek zorunda değilsin
+답장 안 하셔도 돼요=Cevap vermene gerek yok
+시간 날 때 답장 주세요=Lütfen vaktiniz olduğunda cevap verin

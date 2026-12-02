@@ -37532,3 +37532,17 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 다시 한번 설명해 주실 수 있을까요=Könnten Sie es noch einmal erklären?
 영수증 받을 수 있을까요=Könnte ich eine Quittung bekommen?
 창가 자리로 바꿀 수 있을까요=Könnte ich auf einen Fensterplatz wechseln?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Tut mir leid, dass ich so spät in der Nacht noch eine Nachricht hinterlassen habe
+밤늦게 죄송해요=Es tut mir leid, dass ich Sie so spät abends kontaktiert habe
+아침 일찍 미안해요=Tut mir leid, dass ich so früh am Morgen eine Nachricht hinterlassen habe
+자는데 깨웠어=Habe ich dich geweckt?
+자는데 깨웠어요=Habe ich dich geweckt?
+바쁜데 미안해=Tut mir leid, dass ich Sie störe, wenn Sie beschäftigt sind
+바쁘신데 죄송해요=Tut mir leid, dass ich Sie störe, wenn Sie beschäftigt sind
+갑자기 연락해서 미안해=Es tut mir leid, dass ich Sie so plötzlich kontaktiert habe
+갑자기 연락드려서 죄송해요=Es tut mir leid, dass ich Sie so plötzlich kontaktiert habe
+답장 안 해도 돼=Sie müssen nicht antworten
+답장 안 하셔도 돼요=Sie müssen nicht antworten
+시간 날 때 답장 주세요=Bitte antworten Sie, wenn Sie Zeit haben

@@ -23915,3 +23915,17 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 다시 한번 설명해 주실 수 있을까요=Bolehkah anda menjelaskannya sekali lagi?
 영수증 받을 수 있을까요=Bolehkah saya mendapatkan resit?
 창가 자리로 바꿀 수 있을까요=Bolehkah saya menukar ke tempat duduk tingkap?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Maaf kerana menghantar mesej pada lewat malam
+밤늦게 죄송해요=Saya minta maaf kerana menghubungi awak pada lewat malam
+아침 일찍 미안해요=Maaf kerana menghantar mesej pada awal pagi
+자는데 깨웠어=Adakah saya membangunkan awak?
+자는데 깨웠어요=Adakah saya membangunkan awak?
+바쁜데 미안해=Maaf mengganggu anda semasa anda sibuk
+바쁘신데 죄송해요=Maaf mengganggu anda semasa anda sibuk
+갑자기 연락해서 미안해=Maaf kerana menghubungi anda secara tiba-tiba
+갑자기 연락드려서 죄송해요=Maaf kerana menghubungi anda secara tiba-tiba
+답장 안 해도 돼=Anda tidak perlu membalas
+답장 안 하셔도 돼요=Anda tidak perlu membalas
+시간 날 때 답장 주세요=Sila balas apabila anda mempunyai masa

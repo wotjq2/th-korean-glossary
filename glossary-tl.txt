@@ -19795,3 +19795,15 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 다시 한번 설명해 주실 수 있을까요=Maaari mo bang ipaliwanag ito muli?
 영수증 받을 수 있을까요=Maaari ba akong makakuha ng resibo?
 창가 자리로 바꿀 수 있을까요=Maaari ba akong lumipat sa isang upuan sa bintana?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Paumanhin sa pagmemensahe nang gabing-gabi
+밤늦게 죄송해요=Ikinalulungkot ko ang pakikipag-ugnay sa iyo nang gabing-gabi
+아침 일찍 미안해요=Paumanhin sa pagmemensahe nang madaling araw
+자는데 깨웠어=Ginising ba kita?
+자는데 깨웠어요=Ginising ba kita?
+바쁘신데 죄송해요=Sorry kung abala ka kapag busy ka
+갑자기 연락해서 미안해=Sorry sa biglaang pagkontak ko sayo
+갑자기 연락드려서 죄송해요=Sorry sa biglaang pagkontak ko sayo
+답장 안 해도 돼=Hindi mo kailangang sumagot
+시간 날 때 답장 주세요=Mangyaring tumugon kapag mayroon kang oras

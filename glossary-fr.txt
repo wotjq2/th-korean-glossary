@@ -60876,3 +60876,17 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 다시 한번 설명해 주실 수 있을까요=Pourriez-vous l'expliquer une fois de plus ?
 영수증 받을 수 있을까요=Puis-je avoir un reçu ?
 창가 자리로 바꿀 수 있을까요=Puis-je changer pour un siège près de la fenêtre ?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Désolé d'avoir envoyé un message si tard dans la nuit
+밤늦게 죄송해요=Je suis désolé de vous avoir contacté si tard dans la nuit
+아침 일찍 미안해요=Désolé d'avoir envoyé un message si tôt le matin
+자는데 깨웠어=Est-ce que je t'ai réveillé ?
+자는데 깨웠어요=Est-ce que je t'ai réveillé ?
+바쁜데 미안해=Désolé de te déranger quand tu es occupé
+바쁘신데 죄송해요=Désolé de te déranger quand tu es occupé
+갑자기 연락해서 미안해=Désolé de vous avoir contacté si soudainement
+갑자기 연락드려서 죄송해요=Désolé de vous avoir contacté si soudainement
+답장 안 해도 돼=Tu n'es pas obligé de répondre
+답장 안 하셔도 돼요=Vous n'avez pas besoin de répondre
+시간 날 때 답장 주세요=Merci de répondre quand vous aurez le temps

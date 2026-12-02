@@ -36351,3 +36351,16 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 다시 한번 설명해 주실 수 있을까요=Czy mógłbyś to wyjaśnić jeszcze raz?
 영수증 받을 수 있을까요=Czy mógłbym dostać pokwitowanie?
 창가 자리로 바꿀 수 있을까요=Czy mógłbym zmienić miejsce na miejsce przy oknie?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Przepraszam za wiadomość o tak późnej porze
+밤늦게 죄송해요=Przepraszam, że kontaktuję się z Tobą tak późno w nocy
+자는데 깨웠어=Czy cię obudziłem?
+자는데 깨웠어요=Czy cię obudziłem?
+바쁜데 미안해=Przepraszam, że przeszkadzam, kiedy jesteś zajęty
+바쁘신데 죄송해요=Przepraszam, że przeszkadzam, kiedy jesteś zajęty
+갑자기 연락해서 미안해=Przepraszam, że tak nagle się z Tobą skontaktowałem
+갑자기 연락드려서 죄송해요=Przepraszam, że tak nagle się z Tobą skontaktowałem
+답장 안 해도 돼=Nie musisz odpowiadać
+답장 안 하셔도 돼요=Nie musisz odpowiadać
+시간 날 때 답장 주세요=Proszę o odpowiedź, gdy będziesz miał czas

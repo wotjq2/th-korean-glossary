@@ -54087,3 +54087,16 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 다시 한번 설명해 주실 수 있을까요=Bạn có thể giải thích nó một lần nữa được không?
 영수증 받을 수 있을까요=Tôi có thể nhận được biên lai không?
 창가 자리로 바꿀 수 있을까요=Tôi có thể đổi sang chỗ ngồi gần cửa sổ được không?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Xin lỗi vì nhắn tin lúc đêm khuya
+밤늦게 죄송해요=Tôi xin lỗi vì đã liên lạc với bạn vào đêm khuya như vậy
+아침 일찍 미안해요=Xin lỗi vì đã nhắn tin vào sáng sớm thế này
+자는데 깨웠어=Tôi có đánh thức bạn dậy không?
+자는데 깨웠어요=Tôi có đánh thức bạn dậy không?
+바쁜데 미안해=Xin lỗi đã làm phiền bạn khi bạn bận
+바쁘신데 죄송해요=Xin lỗi đã làm phiền bạn khi bạn bận
+갑자기 연락해서 미안해=Xin lỗi vì đã liên lạc với bạn đột ngột như vậy
+갑자기 연락드려서 죄송해요=Xin lỗi vì đã liên lạc với bạn đột ngột như vậy
+답장 안 하셔도 돼요=Bạn không cần phải trả lời
+시간 날 때 답장 주세요=Hãy trả lời khi bạn có thời gian

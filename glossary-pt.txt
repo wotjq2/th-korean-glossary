@@ -35494,3 +35494,15 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 다시 한번 설명해 주실 수 있을까요=Você poderia explicar mais uma vez?
 영수증 받을 수 있을까요=Posso obter um recibo?
 창가 자리로 바꿀 수 있을까요=Posso mudar para um assento na janela?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Desculpe por enviar mensagens tão tarde da noite
+밤늦게 죄송해요=Sinto muito por entrar em contato com você tão tarde da noite
+자는데 깨웠어=Eu te acordei?
+자는데 깨웠어요=Eu te acordei?
+바쁜데 미안해=Desculpe incomodá-lo quando você está ocupado
+바쁘신데 죄송해요=Desculpe incomodá-lo quando você está ocupado
+갑자기 연락해서 미안해=Desculpe por entrar em contato com você tão de repente
+갑자기 연락드려서 죄송해요=Desculpe por entrar em contato com você tão de repente
+답장 안 하셔도 돼요=Você não precisa responder
+시간 날 때 답장 주세요=Por favor responda quando tiver tempo

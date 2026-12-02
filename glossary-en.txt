@@ -66302,3 +66302,17 @@ QR 코드 보내 주세요=Please send me the QR code
 다시 한번 설명해 주실 수 있을까요=Could you explain it once more?
 영수증 받을 수 있을까요=Could I get a receipt?
 창가 자리로 바꿀 수 있을까요=Could I change to a window seat?
+
+# --- 대화 291: 메신저 자주 쓰는 말 171 (메시지 예의) (2026-12-02) ---
+밤늦게 미안해=Sorry for messaging so late at night
+밤늦게 죄송해요=I'm sorry for contacting you so late at night
+아침 일찍 미안해요=Sorry for messaging so early in the morning
+자는데 깨웠어=Did I wake you up?
+자는데 깨웠어요=Did I wake you up?
+바쁜데 미안해=Sorry to bother you when you're busy
+바쁘신데 죄송해요=Sorry to bother you when you're busy
+갑자기 연락해서 미안해=Sorry for contacting you so suddenly
+갑자기 연락드려서 죄송해요=Sorry for contacting you so suddenly
+답장 안 해도 돼=You don't have to reply
+답장 안 하셔도 돼요=You don't need to reply
+시간 날 때 답장 주세요=Please reply when you have time
