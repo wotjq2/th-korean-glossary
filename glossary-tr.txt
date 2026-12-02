@@ -30158,3 +30158,16 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 어떻게 그럴 수가 있어요=Bunu nasıl yapabildin?
 놀라게 해서 미안해=Seni şaşırttığım için özür dilerim
 놀라게 해서 미안해요=Seni şaşırttığım için özür dilerim
+
+# --- 대화 278: 메신저 자주 쓰는 말 158 (내 거·이거 말고) (2026-12-02) ---
+제 거예요=Bu benim
+내 거야=Bu benim
+이거 제 거 아니에요=Bu benim değil
+이거 내 거 아니야=Bu benim değil
+어느 게 제 거예요=Hangisi benim?
+어느 게 내 거야=Hangisi benim?
+이거 말고 저거요=Bu değil, o değil
+이거 말고 저거=Bu değil, o değil
+그거 어디서 샀어=Bunu nereden aldın?
+그거 어디서 샀어요=Bunu nereden aldın?
+그거 얼마 줬어=Bunun için ne kadar ödedin?

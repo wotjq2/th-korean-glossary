@@ -37373,3 +37373,15 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 어떻게 그럴 수가 있어요=Wie konntest du das tun?
 놀라게 해서 미안해=Tut mir leid, dass ich Sie überrascht habe
 놀라게 해서 미안해요=Tut mir leid, dass ich Sie überrascht habe
+
+# --- 대화 278: 메신저 자주 쓰는 말 158 (내 거·이거 말고) (2026-12-02) ---
+제 거예요=Es ist meins
+내 거야=Es ist meins
+이거 제 거 아니에요=Das ist nicht meins
+이거 내 거 아니야=Das ist nicht meins
+어느 게 제 거예요=Welches ist meins?
+어느 게 내 거야=Welches ist meins?
+아까 그거요=Der von früher
+그거 어디서 샀어=Wo hast du das gekauft?
+그거 어디서 샀어요=Wo hast du das gekauft?
+그거 얼마 줬어=Wie viel hast du dafür bezahlt?

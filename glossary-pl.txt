@@ -36187,3 +36187,16 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 놀라게 해서 미안해=Przepraszam, że cię zaskoczyłem
 놀라게 해서 미안해요=Przepraszam, że cię zaskoczyłem
 간 떨어질 뻔했어=Byłem bardzo zaskoczony
+
+# --- 대화 278: 메신저 자주 쓰는 말 158 (내 거·이거 말고) (2026-12-02) ---
+제 거예요=To jest moje
+내 거야=To jest moje
+이거 제 거 아니에요=To nie jest moje
+이거 내 거 아니야=To nie jest moje
+어느 게 제 거예요=Który jest mój?
+어느 게 내 거야=Który jest mój?
+이거랑 같은 거 있어요=Czy masz taki sam jak ten?
+이거 말고 저거요=Nie ten, tamten
+이거 말고 저거=Nie ten, tamten
+아까 그거요=Ten z wcześniej
+그거 얼마 줬어=Ile za to zapłaciłeś?

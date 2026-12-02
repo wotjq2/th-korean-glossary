@@ -53921,3 +53921,17 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 놀라게 해서 미안해=Xin lỗi vì đã làm bạn ngạc nhiên
 놀라게 해서 미안해요=Xin lỗi vì đã làm bạn ngạc nhiên
 간 떨어질 뻔했어=Tôi đã rất giật mình
+
+# --- 대화 278: 메신저 자주 쓰는 말 158 (내 거·이거 말고) (2026-12-02) ---
+제 거예요=nó là của tôi
+내 거야=nó là của tôi
+이거 제 거 아니에요=Đây không phải của tôi
+이거 내 거 아니야=Đây không phải của tôi
+어느 게 제 거예요=Cái nào là của tôi?
+어느 게 내 거야=Cái nào là của tôi?
+이거랑 같은 거 있어요=Bạn có cái nào giống cái này không?
+이거 말고 저거요=Không phải cái này, cái kia
+이거 말고 저거=Không phải cái này, cái kia
+그거 어디서 샀어=Bạn mua cái đó ở đâu thế?
+그거 어디서 샀어요=Bạn mua cái đó ở đâu thế?
+그거 얼마 줬어=Bạn đã trả bao nhiêu cho việc đó?

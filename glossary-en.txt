@@ -66123,3 +66123,18 @@ QR 코드 보내 주세요=Please send me the QR code
 놀라게 해서 미안해=Sorry for surprising you
 놀라게 해서 미안해요=Sorry for surprising you
 간 떨어질 뻔했어=I was so startled
+
+# --- 대화 278: 메신저 자주 쓰는 말 158 (내 거·이거 말고) (2026-12-02) ---
+제 거예요=It's mine
+내 거야=It's mine
+이거 제 거 아니에요=This isn't mine
+이거 내 거 아니야=This isn't mine
+어느 게 제 거예요=Which one is mine?
+어느 게 내 거야=Which one is mine?
+이거랑 같은 거 있어요=Do you have the same one as this?
+이거 말고 저거요=Not this one, that one
+이거 말고 저거=Not this one, that one
+아까 그거요=The one from earlier
+그거 어디서 샀어=Where did you buy that?
+그거 어디서 샀어요=Where did you buy that?
+그거 얼마 줬어=How much did you pay for that?

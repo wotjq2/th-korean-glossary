@@ -33432,3 +33432,13 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 어떻게 그럴 수가 있어요=Come hai potuto farlo?
 놀라게 해서 미안해=Mi dispiace per averti sorpreso
 놀라게 해서 미안해요=Mi dispiace per averti sorpreso
+
+# --- 대화 278: 메신저 자주 쓰는 말 158 (내 거·이거 말고) (2026-12-02) ---
+제 거예요=È mio
+내 거야=È mio
+이거 제 거 아니에요=Questo non è mio
+이거 내 거 아니야=Questo non è mio
+어느 게 제 거예요=Qual è il mio?
+어느 게 내 거야=Qual è il mio?
+아까 그거요=Quello di prima
+그거 얼마 줬어=Quanto l'hai pagato?
