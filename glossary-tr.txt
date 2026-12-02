@@ -28129,3 +28129,17 @@ TV가 안 나와요=TV çalışmıyor
 시험 잘 봤어요=sınavımda iyiydim
 내일 시험이야=yarın sınavım var
 내일 시험이에요=yarın sınavım var
+
+# --- 대화 228: 메신저 자주 쓰는 말 108 (~ㄹ지 모르겠어요·~는지 알아요?) (2026-12-02) ---
+갈 수 있을지 모르겠어=Gidebileceğimden emin değilim
+갈 수 있을지 모르겠어요=Gidebileceğimden emin değilim
+뭐라고 해야 할지 모르겠어=Ne diyeceğimi bilmiyorum
+뭐라고 해야 할지 모르겠어요=Ne diyeceğimi bilmiyorum
+뭘 사야 할지 모르겠어=Ne alacağımı bilmiyorum
+어디서 내려야 할지 모르겠어요=Nerede ineceğimi bilmiyorum
+갈까 말까 고민 중이야=Gidip gitmeyeceğimden emin değilim
+어디 있는지 알아=Nerede olduğunu biliyor musun?
+어디 있는지 알아요=Nerede olduğunu biliyor musun?
+몇 시에 여는지 알아요=Saat kaçta açılacağını biliyor musun?
+몇 시에 닫는지 알아요=Kaçta kapandığını biliyor musun?
+누군지 알아=Kim olduğunu biliyor musun?

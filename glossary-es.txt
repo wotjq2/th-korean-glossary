@@ -58804,3 +58804,18 @@ TV가 안 나와요=El televisor no funciona
 시험 잘 본 것 같아=creo que me fue bien en el examen
 내일 시험이야=tengo un examen mañana
 내일 시험이에요=tengo un examen mañana
+
+# --- 대화 228: 메신저 자주 쓰는 말 108 (~ㄹ지 모르겠어요·~는지 알아요?) (2026-12-02) ---
+갈 수 있을지 모르겠어=No estoy seguro si puedo ir
+갈 수 있을지 모르겠어요=No estoy seguro si puedo ir
+맞는지 모르겠어요=No estoy seguro si esto es correcto
+뭐라고 해야 할지 모르겠어=no se que decir
+뭐라고 해야 할지 모르겠어요=no se que decir
+뭘 사야 할지 모르겠어=no se que comprar
+어디서 내려야 할지 모르겠어요=no se donde bajar
+갈까 말까 고민 중이야=No estoy seguro si ir o no
+어디 있는지 알아=¿Sabes dónde está?
+어디 있는지 알아요=¿Sabes dónde está?
+몇 시에 여는지 알아요=¿Sabes a qué hora abre?
+몇 시에 닫는지 알아요=¿Sabes a qué hora cierra?
+누군지 알아=¿Sabes quién es?

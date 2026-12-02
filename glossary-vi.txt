@@ -51879,3 +51879,18 @@ TV가 안 나와요=TV không hoạt động
 시험 잘 본 것 같아=Tôi nghĩ tôi đã làm tốt bài kiểm tra
 내일 시험이야=Ngày mai tôi có bài kiểm tra
 내일 시험이에요=Ngày mai tôi có bài kiểm tra
+
+# --- 대화 228: 메신저 자주 쓰는 말 108 (~ㄹ지 모르겠어요·~는지 알아요?) (2026-12-02) ---
+갈 수 있을지 모르겠어=Tôi không chắc mình có thể đi được không
+갈 수 있을지 모르겠어요=Tôi không chắc mình có thể đi được không
+맞는지 모르겠어요=Tôi không chắc điều này có đúng không
+뭐라고 해야 할지 모르겠어=Tôi không biết phải nói gì
+뭐라고 해야 할지 모르겠어요=Tôi không biết phải nói gì
+뭘 사야 할지 모르겠어=Tôi không biết nên mua gì
+어디서 내려야 할지 모르겠어요=Tôi không biết phải xuống ở đâu
+갈까 말까 고민 중이야=Tôi không chắc có nên đi hay không
+어디 있는지 알아=Bạn có biết nó ở đâu không?
+어디 있는지 알아요=Bạn có biết nó ở đâu không?
+몇 시에 여는지 알아요=Bạn có biết mấy giờ nó mở cửa không?
+몇 시에 닫는지 알아요=Bạn có biết mấy giờ nó đóng cửa không?
+누군지 알아=Bạn có biết đó là ai không?

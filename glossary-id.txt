@@ -48973,3 +48973,17 @@ TV가 안 나와요=TVnya tidak berfungsi
 시험 잘 본 것 같아=Saya pikir saya mengerjakan ujian dengan baik
 내일 시험이야=Saya ada ujian besok
 내일 시험이에요=Saya ada ujian besok
+
+# --- 대화 228: 메신저 자주 쓰는 말 108 (~ㄹ지 모르겠어요·~는지 알아요?) (2026-12-02) ---
+갈 수 있을지 모르겠어=Saya tidak yakin apakah saya bisa pergi
+갈 수 있을지 모르겠어요=Saya tidak yakin apakah saya bisa pergi
+뭐라고 해야 할지 모르겠어=Saya tidak tahu harus berkata apa
+뭐라고 해야 할지 모르겠어요=Saya tidak tahu harus berkata apa
+뭘 사야 할지 모르겠어=Saya tidak tahu harus membeli apa
+어디서 내려야 할지 모르겠어요=Saya tidak tahu harus turun ke mana
+갈까 말까 고민 중이야=Saya tidak yakin apakah akan pergi atau tidak
+어디 있는지 알아=Tahukah kamu dimana itu?
+어디 있는지 알아요=Tahukah kamu dimana itu?
+몇 시에 여는지 알아요=Tahukah kamu jam berapa bukanya?
+몇 시에 닫는지 알아요=Tahukah kamu jam berapa tutup?
+누군지 알아=Tahukah kamu siapa orangnya?

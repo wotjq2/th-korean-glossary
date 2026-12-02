@@ -34117,3 +34117,18 @@ TV가 안 나와요=Telewizor nie działa
 시험 잘 본 것 같아=Myślę, że dobrze wypadłem na egzaminie
 내일 시험이야=Jutro mam egzamin
 내일 시험이에요=Jutro mam egzamin
+
+# --- 대화 228: 메신저 자주 쓰는 말 108 (~ㄹ지 모르겠어요·~는지 알아요?) (2026-12-02) ---
+갈 수 있을지 모르겠어=Nie jestem pewien, czy mogę iść
+갈 수 있을지 모르겠어요=Nie jestem pewien, czy mogę iść
+맞는지 모르겠어요=Nie jestem pewien, czy to prawda
+뭐라고 해야 할지 모르겠어=Nie wiem co powiedzieć
+뭐라고 해야 할지 모르겠어요=Nie wiem co powiedzieć
+뭘 사야 할지 모르겠어=Nie wiem co kupić
+어디서 내려야 할지 모르겠어요=Nie wiem gdzie wysiąść
+갈까 말까 고민 중이야=Nie jestem pewien, czy iść, czy nie
+어디 있는지 알아=Czy wiesz gdzie to jest?
+어디 있는지 알아요=Czy wiesz gdzie to jest?
+몇 시에 여는지 알아요=Czy wiesz o której godzinie jest otwarte?
+몇 시에 닫는지 알아요=Czy wiesz o której godzinie zamykają?
+누군지 알아=Czy wiesz, kto to jest?
