@@ -65643,3 +65643,15 @@ TV가 안 나와=The TV isn't working
 일 때문에 늦었어요=I was late because of work
 차 때문에 늦었어=I was late because of traffic
 감기 때문에 못 나가요=I can't go out because of my cold
+
+# --- 대화 255: 메신저 자주 쓰는 말 135 (견주기 ~만큼·~보다·~처럼) (2026-12-02) ---
+생각만큼 안 비싸요=It's not as expensive as I thought
+생각보다 맛있어요=It's tastier than I expected
+생각보다 멀어요=It's farther than I thought
+생각보다 가까워요=It's closer than I thought
+어제보다 덜 더워=It's not as hot as yesterday
+어제보다 더 추워요=It's colder than yesterday
+한국보다 싸요=It's cheaper than in Korea
+한국보다 더워요=It's hotter than Korea
+한국 음식만큼 매워요=It's as spicy as Korean food
+진짜 한국 사람처럼 말하네요=You speak just like a Korean

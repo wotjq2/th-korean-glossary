@@ -23324,3 +23324,15 @@ TV가 안 나와=TV tidak berfungsi
 일 때문에 늦었어요=Saya lambat kerana kerja
 차 때문에 늦었어=Saya lewat kerana kesesakan lalu lintas
 감기 때문에 못 나가요=Saya tidak boleh keluar kerana selsema saya
+
+# --- 대화 255: 메신저 자주 쓰는 말 135 (견주기 ~만큼·~보다·~처럼) (2026-12-02) ---
+생각만큼 안 비싸요=Ia tidaklah semahal yang saya sangkakan
+생각보다 맛있어요=Ia lebih sedap daripada yang saya jangkakan
+생각보다 멀어요=Ia lebih jauh daripada yang saya fikirkan
+생각보다 가까워요=Ia lebih dekat daripada yang saya fikirkan
+어제보다 덜 더워=Ia tidak panas seperti semalam
+어제보다 더 추워요=Ia lebih sejuk daripada semalam
+한국보다 싸요=Ia lebih murah berbanding di Korea
+한국보다 더워요=Ia lebih panas daripada Korea
+한국 음식만큼 매워요=Rasanya pedas seperti makanan Korea
+진짜 한국 사람처럼 말하네요=Anda bercakap seperti orang Korea

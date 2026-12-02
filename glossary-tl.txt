@@ -19212,3 +19212,15 @@ TV가 안 나와=Hindi gumagana ang TV
 일 때문에 늦었어요=Na-late ako dahil sa trabaho
 차 때문에 늦었어=Na-late ako dahil traffic
 감기 때문에 못 나가요=Hindi ako makalabas dahil sa lamig ko
+
+# --- 대화 255: 메신저 자주 쓰는 말 135 (견주기 ~만큼·~보다·~처럼) (2026-12-02) ---
+생각만큼 안 비싸요=Hindi naman kasing mahal ng inaakala ko
+생각보다 맛있어요=Ito ay mas masarap kaysa sa inaasahan ko
+생각보다 멀어요=Mas malayo pa sa inaakala ko
+생각보다 가까워요=Mas malapit ito sa inaakala ko
+어제보다 덜 더워=Hindi kasing init kahapon
+어제보다 더 추워요=Mas malamig kaysa kahapon
+한국보다 싸요=Ito ay mas mura kaysa sa Korea
+한국보다 더워요=Mas mainit pa sa Korea
+한국 음식만큼 매워요=Maanghang ito gaya ng Korean food
+진짜 한국 사람처럼 말하네요=Parang Korean ang pagsasalita mo

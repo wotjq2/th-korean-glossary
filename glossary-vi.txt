@@ -53486,3 +53486,14 @@ TV가 안 나와=TV không hoạt động
 덕분에 잘 해결됐어요=Nhờ có bạn mà mọi chuyện đã thành công
 차 때문에 늦었어=Tôi đến muộn vì tắc đường
 감기 때문에 못 나가요=Tôi không thể ra ngoài vì cảm lạnh
+
+# --- 대화 255: 메신저 자주 쓰는 말 135 (견주기 ~만큼·~보다·~처럼) (2026-12-02) ---
+생각만큼 안 비싸요=Nó không đắt như tôi nghĩ
+생각보다 맛있어요=Nó ngon hơn tôi mong đợi
+생각보다 멀어요=Nó xa hơn tôi nghĩ
+생각보다 가까워요=Nó gần hơn tôi nghĩ
+어제보다 덜 더워=Trời không nóng như hôm qua
+어제보다 더 추워요=Trời lạnh hơn hôm qua
+한국보다 더워요=Nóng hơn Hàn Quốc
+한국 음식만큼 매워요=Nó cay như đồ ăn Hàn Quốc
+진짜 한국 사람처럼 말하네요=Bạn nói giống người hàn quốc quá

@@ -35746,3 +35746,15 @@ TV가 안 나와=Telewizor nie działa
 일 때문에 늦었어요=Spóźniłem się z powodu pracy
 차 때문에 늦었어=Spóźniłem się z powodu ruchu
 감기 때문에 못 나가요=Nie mogę wyjść z powodu przeziębienia
+
+# --- 대화 255: 메신저 자주 쓰는 말 135 (견주기 ~만큼·~보다·~처럼) (2026-12-02) ---
+생각만큼 안 비싸요=To nie jest tak drogie, jak myślałem
+생각보다 맛있어요=Jest smaczniejsze, niż się spodziewałem
+생각보다 멀어요=To dalej niż myślałem
+생각보다 가까워요=Jest bliżej niż myślałem
+어제보다 덜 더워=Nie jest tak gorąco jak wczoraj
+어제보다 더 추워요=Jest zimniej niż wczoraj
+한국보다 싸요=Jest taniej niż w Korei
+한국보다 더워요=Jest goręcej niż w Korei
+한국 음식만큼 매워요=Jest tak ostre jak koreańskie jedzenie
+진짜 한국 사람처럼 말하네요=Mówisz zupełnie jak Koreańczyk
