@@ -37600,3 +37600,15 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 잘할 수 있을까요=Glaubst du, ich kann es gut machen?
 맛있을까=Glaubst du, es wird gut schmecken?
 이거 어울릴까=Glaubst du, das wird mir passen?
+
+# --- 대화 303: 메신저 자주 쓰는 말 183 (끝내 결국 ~었어) (2026-12-02) ---
+결국 늦었어=Am Ende kam ich zu spät
+결국 늦었어요=Am Ende kam ich zu spät
+결국 못 갔어=Am Ende konnte ich nicht gehen
+결국 못 갔어요=Am Ende konnte ich nicht gehen
+결국 헤어졌어요=Wir haben uns am Ende getrennt
+결국 취소됐어요=Am Ende wurde es abgesagt
+결국 다 먹었어=Am Ende habe ich alles gegessen
+결국 비 왔어=Am Ende regnete es
+결국 해냈어=Endlich habe ich es geschafft
+참다가 울고 말았어=Ich habe versucht, es zurückzuhalten, aber am Ende habe ich geweint

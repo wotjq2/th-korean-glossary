@@ -51224,3 +51224,15 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 잘할 수 있을까요=Apakah menurut Anda saya bisa melakukannya dengan baik?
 맛있을까=Apakah menurut Anda rasanya enak?
 이거 어울릴까=Apakah menurutmu ini cocok untukku?
+
+# --- 대화 303: 메신저 자주 쓰는 말 183 (끝내 결국 ~었어) (2026-12-02) ---
+결국 늦었어=Saya akhirnya terlambat
+결국 늦었어요=Saya akhirnya terlambat
+결국 샀어요=Saya akhirnya membelinya
+결국 헤어졌어요=Kami putus pada akhirnya
+결국 취소됐어요=Itu dibatalkan pada akhirnya
+결국 다 먹었어=Saya akhirnya memakan semuanya
+결국 비 왔어=Akhirnya turun hujan
+결국 해냈어=Saya akhirnya melakukannya
+참다가 울고 말았어=Aku mencoba menahannya, tapi akhirnya aku menangis
+또 잠들고 말았어=Saya akhirnya tertidur lagi

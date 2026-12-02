@@ -33670,3 +33670,17 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 잘할 수 있을까요=Pensi che posso farlo bene?
 맛있을까=Pensi che avrà un buon sapore?
 이거 어울릴까=Pensi che questo mi andrà bene?
+
+# --- 대화 303: 메신저 자주 쓰는 말 183 (끝내 결국 ~었어) (2026-12-02) ---
+결국 늦었어=Alla fine sono arrivato in ritardo
+결국 늦었어요=Alla fine sono arrivato in ritardo
+결국 샀어=Ho finito per comprarlo
+결국 샀어요=Ho finito per comprarlo
+결국 못 갔어=Alla fine non potevo andare
+결국 못 갔어요=Alla fine non potevo andare
+결국 헤어졌어요=Alla fine ci siamo lasciati
+결국 취소됐어요=Alla fine è stato cancellato
+결국 다 먹었어=Ho finito per mangiare tutto
+결국 비 왔어=Alla fine ha piovuto
+결국 해냈어=Alla fine ce l'ho fatta
+참다가 울고 말았어=Ho provato a trattenermi, ma ho finito per piangere

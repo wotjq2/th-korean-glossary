@@ -54156,3 +54156,17 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 잘할 수 있을까=Bạn có nghĩ tôi có thể làm tốt việc đó không?
 잘할 수 있을까요=Bạn có nghĩ tôi có thể làm tốt việc đó không?
 맛있을까=Bạn có nghĩ nó sẽ ngon không?
+
+# --- 대화 303: 메신저 자주 쓰는 말 183 (끝내 결국 ~었어) (2026-12-02) ---
+결국 늦었어=Cuối cùng tôi đã đến muộn
+결국 늦었어요=Cuối cùng tôi đã đến muộn
+결국 샀어요=Cuối cùng tôi đã mua nó
+결국 못 갔어=Cuối cùng tôi không thể đi được
+결국 못 갔어요=Cuối cùng tôi không thể đi được
+결국 헤어졌어요=Cuối cùng chúng tôi đã chia tay
+결국 취소됐어요=Cuối cùng nó đã bị hủy bỏ
+결국 다 먹었어=Cuối cùng tôi đã ăn hết
+결국 비 왔어=Cuối cùng trời đã mưa
+결국 해냈어=Cuối cùng tôi đã làm được
+참다가 울고 말았어=Tôi đã cố gắng kìm nén nhưng cuối cùng lại bật khóc
+또 잠들고 말았어=Cuối cùng tôi lại ngủ quên

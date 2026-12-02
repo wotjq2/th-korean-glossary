@@ -66374,3 +66374,18 @@ QR 코드 보내 주세요=Please send me the QR code
 잘할 수 있을까요=Do you think I can do it well?
 맛있을까=Do you think it'll taste good?
 이거 어울릴까=Do you think this will suit me?
+
+# --- 대화 303: 메신저 자주 쓰는 말 183 (끝내 결국 ~었어) (2026-12-02) ---
+결국 늦었어=I ended up being late
+결국 늦었어요=I ended up being late
+결국 샀어=I ended up buying it
+결국 샀어요=I ended up buying it
+결국 못 갔어=In the end, I couldn't go
+결국 못 갔어요=In the end, I couldn't go
+결국 헤어졌어요=We broke up in the end
+결국 취소됐어요=It got canceled in the end
+결국 다 먹었어=I ended up eating it all
+결국 비 왔어=It ended up raining
+결국 해냈어=I finally did it
+참다가 울고 말았어=I tried to hold it in, but I ended up crying
+또 잠들고 말았어=I ended up falling asleep again

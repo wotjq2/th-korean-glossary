@@ -35562,3 +35562,18 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 잘할 수 있을까=Você acha que posso fazer isso bem?
 잘할 수 있을까요=Você acha que posso fazer isso bem?
 맛있을까=Você acha que vai ficar gostoso?
+
+# --- 대화 303: 메신저 자주 쓰는 말 183 (끝내 결국 ~었어) (2026-12-02) ---
+결국 늦었어=acabei me atrasando
+결국 늦었어요=acabei me atrasando
+결국 샀어=acabei comprando
+결국 샀어요=acabei comprando
+결국 못 갔어=No final, eu não pude ir
+결국 못 갔어요=No final, eu não pude ir
+결국 헤어졌어요=Nós terminamos no final
+결국 취소됐어요=No final foi cancelado
+결국 다 먹었어=acabei comendo tudo
+결국 비 왔어=Acabou chovendo
+결국 해냈어=Eu finalmente consegui
+참다가 울고 말았어=Tentei segurar, mas acabei chorando
+또 잠들고 말았어=Acabei adormecendo de novo
