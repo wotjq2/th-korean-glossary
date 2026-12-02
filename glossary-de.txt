@@ -35569,3 +35569,16 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 교환되나요=Kann ich es umtauschen?
 무료인가요=Ist es kostenlos?
 이거 새 거인가요=Ist das neu?
+
+# --- 대화 235: 메신저 자주 쓰는 말 115 (장보기 부탁) (2026-12-02) ---
+장 보러 갈 건데 뭐 필요해=Ich gehe einkaufen, brauchst du etwas?
+장 보러 가요=Ich gehe einkaufen
+우유 떨어졌어=Wir haben keine Milch mehr
+휴지 떨어졌어=Wir haben kein Toilettenpapier mehr
+휴지 좀 사 와=Kaufen Sie unterwegs Toilettenpapier
+계란 있어=Haben wir Eier?
+물 좀 사 와 줄래=Kannst du unterwegs etwas Wasser kaufen?
+마트 들렀다 갈게=Unterwegs schaue ich beim Supermarkt vorbei
+마트 문 닫았어=Der Supermarkt ist geschlossen
+또 필요한 거 있어=Brauchen Sie noch etwas?
+영수증 챙겨 와=Bringen Sie die Quittung mit

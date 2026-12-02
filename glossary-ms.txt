@@ -22046,3 +22046,16 @@ TV가 안 나와요=TV tidak berfungsi
 교환되나요=Bolehkah saya menukarnya?
 무료인가요=Adakah ia percuma?
 이거 새 거인가요=Adakah ini baru?
+
+# --- 대화 235: 메신저 자주 쓰는 말 115 (장보기 부탁) (2026-12-02) ---
+장 보러 갈 건데 뭐 필요해=Saya akan pergi membeli-belah runcit, adakah anda memerlukan apa-apa?
+장 보러 가요=Saya akan pergi membeli-belah runcit
+우유 떨어졌어=Kami kehabisan susu
+휴지 떨어졌어=Kami kehabisan kertas tandas
+휴지 좀 사 와=Beli beberapa kertas tandas dalam perjalanan
+계란 있어=Adakah kita mempunyai telur?
+물 좀 사 와 줄래=Bolehkah anda membeli air dalam perjalanan anda?
+마트 들렀다 갈게=Saya akan singgah ke pasaraya dalam perjalanan
+마트 문 닫았어=Pasaraya tutup
+또 필요한 거 있어=Adakah anda memerlukan apa-apa lagi?
+영수증 챙겨 와=Bawa resit

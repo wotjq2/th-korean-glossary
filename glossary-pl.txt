@@ -34381,3 +34381,16 @@ TV가 안 나와요=Telewizor nie działa
 환불되나요=Czy mogę otrzymać zwrot pieniędzy?
 교환되나요=Czy mogę to wymienić?
 무료인가요=Czy to jest bezpłatne?
+
+# --- 대화 235: 메신저 자주 쓰는 말 115 (장보기 부탁) (2026-12-02) ---
+장 보러 갈 건데 뭐 필요해=Idę na zakupy spożywcze, potrzebujesz czegoś?
+장 보러 가요=Idę na zakupy spożywcze
+우유 떨어졌어=Skończyło nam się mleko
+휴지 떨어졌어=Skończył nam się papier toaletowy
+휴지 좀 사 와=Kup po drodze trochę papieru toaletowego
+계란 있어=Czy mamy jajka?
+물 좀 사 와 줄래=Czy możesz po drodze kupić trochę wody?
+마트 들렀다 갈게=Po drodze zatrzymam się w supermarkecie
+마트 문 닫았어=Supermarket jest zamknięty
+또 필요한 거 있어=Czy potrzebujesz czegoś jeszcze?
+영수증 챙겨 와=Przynieś pokwitowanie

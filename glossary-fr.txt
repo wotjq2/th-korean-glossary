@@ -58897,3 +58897,16 @@ TV가 안 나와요=La télé ne fonctionne pas
 교환되나요=Puis-je l'échanger ?
 무료인가요=Est-ce gratuit ?
 이거 새 거인가요=Est-ce nouveau ?
+
+# --- 대화 235: 메신저 자주 쓰는 말 115 (장보기 부탁) (2026-12-02) ---
+장 보러 갈 건데 뭐 필요해=Je vais faire les courses, as-tu besoin de quelque chose ?
+장 보러 가요=je vais faire les courses
+우유 떨어졌어=Nous n'avons plus de lait
+휴지 떨어졌어=Nous n'avons plus de papier toilette
+휴지 좀 사 와=Achetez du papier toilette en chemin
+계란 있어=Avons-nous des œufs ?
+물 좀 사 와 줄래=Pouvez-vous acheter de l'eau en chemin ?
+마트 들렀다 갈게=Je m'arrêterai au supermarché en chemin
+마트 문 닫았어=Le supermarché est fermé
+또 필요한 거 있어=Avez-vous besoin d'autre chose ?
+영수증 챙겨 와=Apportez le reçu

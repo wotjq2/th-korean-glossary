@@ -31614,3 +31614,17 @@ TV가 안 나와요=La TV non funziona
 환불되나요=Posso ottenere un rimborso?
 교환되나요=Posso scambiarlo?
 무료인가요=È gratuito?
+
+# --- 대화 235: 메신저 자주 쓰는 말 115 (장보기 부탁) (2026-12-02) ---
+장 보러 갈 건데 뭐 필요해=Vado a fare la spesa, ti serve qualcosa?
+장 보러 가요=Vado a fare la spesa
+우유 떨어졌어=Abbiamo finito il latte
+휴지 떨어졌어=Abbiamo finito la carta igienica
+휴지 좀 사 와=Compra della carta igienica lungo la strada
+계란 있어=Abbiamo le uova?
+물 좀 사 와 줄래=Puoi comprare dell'acqua mentre vai?
+마트 들렀다 갈게=Mi fermerò al supermercato lungo la strada
+마트 문 닫았어=Il supermercato è chiuso
+또 필요한 거 있어=Hai bisogno di qualcos'altro?
+그것만 사 오면 돼=Devi solo comprarlo
+영수증 챙겨 와=Porta la ricevuta

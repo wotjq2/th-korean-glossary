@@ -52142,3 +52142,16 @@ TV가 안 나와요=TV không hoạt động
 교환되나요=Tôi có thể trao đổi nó được không?
 무료인가요=Nó có miễn phí không?
 이거 새 거인가요=Cái này có mới không?
+
+# --- 대화 235: 메신저 자주 쓰는 말 115 (장보기 부탁) (2026-12-02) ---
+장 보러 갈 건데 뭐 필요해=Tôi đang đi mua đồ tạp hóa, bạn có cần gì không?
+장 보러 가요=Tôi đang đi mua hàng tạp hóa
+우유 떨어졌어=Chúng tôi hết sữa rồi
+휴지 떨어졌어=Chúng tôi hết giấy vệ sinh rồi
+휴지 좀 사 와=Mua một ít giấy vệ sinh trên đường đi
+계란 있어=Chúng ta có trứng không?
+물 좀 사 와 줄래=Bạn có thể mua một ít nước trên đường đi không?
+마트 들렀다 갈게=Tôi sẽ ghé qua siêu thị trên đường
+마트 문 닫았어=Siêu thị đóng cửa
+또 필요한 거 있어=Bạn có cần gì khác không?
+영수증 챙겨 와=Mang theo biên nhận

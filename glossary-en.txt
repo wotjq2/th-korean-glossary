@@ -64222,3 +64222,17 @@ TV가 안 나와요=The TV isn't working
 교환되나요=Can I exchange it?
 무료인가요=Is it free?
 이거 새 거인가요=Is this new?
+
+# --- 대화 235: 메신저 자주 쓰는 말 115 (장보기 부탁) (2026-12-02) ---
+장 보러 갈 건데 뭐 필요해=I'm going grocery shopping, do you need anything?
+장 보러 가요=I'm going grocery shopping
+우유 떨어졌어=We're out of milk
+휴지 떨어졌어=We're out of toilet paper
+휴지 좀 사 와=Buy some toilet paper on your way
+계란 있어=Do we have eggs?
+물 좀 사 와 줄래=Can you buy some water on your way?
+마트 들렀다 갈게=I'll stop by the supermarket on the way
+마트 문 닫았어=The supermarket is closed
+또 필요한 거 있어=Do you need anything else?
+그것만 사 오면 돼=You only need to buy that
+영수증 챙겨 와=Bring the receipt

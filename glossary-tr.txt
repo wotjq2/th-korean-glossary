@@ -28397,3 +28397,16 @@ TV가 안 나와요=TV çalışmıyor
 교환되나요=Değiştirebilir miyim?
 무료인가요=Ücretsiz mi?
 이거 새 거인가요=Bu yeni mi?
+
+# --- 대화 235: 메신저 자주 쓰는 말 115 (장보기 부탁) (2026-12-02) ---
+장 보러 갈 건데 뭐 필요해=Market alışverişine gidiyorum, bir şeye ihtiyacın var mı?
+장 보러 가요=Market alışverişine gidiyorum
+우유 떨어졌어=Sütümüz bitti
+휴지 떨어졌어=Tuvalet kağıdımız bitti
+휴지 좀 사 와=Yolda biraz tuvalet kağıdı al
+계란 있어=Yumurtamız var mı?
+물 좀 사 와 줄래=Yolda biraz su alabilir misin?
+마트 들렀다 갈게=Yolda süpermarkete uğrayacağım
+마트 문 닫았어=Süpermarket kapalı
+또 필요한 거 있어=Başka bir şeye ihtiyacınız var mı?
+영수증 챙겨 와=Makbuzunu getir
