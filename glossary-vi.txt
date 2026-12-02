@@ -53951,3 +53951,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 많이 먹어서 그런지 졸려요=Tôi buồn ngủ, có lẽ vì tôi ăn nhiều
 많이 먹어서 그런지 졸려=Tôi buồn ngủ, có lẽ vì tôi ăn nhiều
 오랜만이라서 그런지 어색하네요=Cảm thấy hơi khó xử, có lẽ vì lâu quá rồi
+
+# --- 대화 280: 메신저 자주 쓰는 말 160 (~ㄴ 김에·~ㄹ 겸) (2026-12-02) ---
+나온 김에 장 보고 갈게=Vì tôi đã ra ngoài nên trên đường đi tôi sẽ đi mua đồ tạp hóa
+나온 김에 장 보고 갈게요=Vì tôi đã ra ngoài nên trên đường đi tôi sẽ đi mua đồ tạp hóa
+간 김에 사 올게=Tôi sẽ mua nó khi tôi ở đó
+간 김에 사 올게요=Tôi sẽ mua nó khi tôi ở đó
+말 나온 김에 물어볼게요=Vì chúng ta đang nói về chủ đề này, hãy để tôi hỏi bạn một điều
+온 김에 밥 먹고 가=Vì bạn ở đây, hãy ở lại và ăn
+온 김에 밥 먹고 가요=Vì bạn đã ở đây nên hãy ở lại và ăn nhé
+운동도 할 겸 걸어왔어요=Tôi đi bộ tới đây, một phần để tập thể dục
+구경도 할 겸 같이 가요=Hãy đi cùng nhau và chúng ta cũng có thể nhìn xung quanh
+바람도 쐴 겸 나가자=Hãy ra ngoài và tận hưởng không khí trong lành

@@ -60733,3 +60733,16 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 많이 먹어서 그런지 졸려요=J'ai sommeil, peut-être parce que j'ai beaucoup mangé
 많이 먹어서 그런지 졸려=J'ai sommeil, peut-être parce que j'ai beaucoup mangé
 오랜만이라서 그런지 어색하네요=C'est un peu gênant, peut-être parce que ça fait si longtemps
+
+# --- 대화 280: 메신저 자주 쓰는 말 160 (~ㄴ 김에·~ㄹ 겸) (2026-12-02) ---
+나온 김에 장 보고 갈게=Comme je suis déjà sorti, je ferai quelques courses en chemin
+나온 김에 장 보고 갈게요=Comme je suis déjà sorti, je ferai quelques courses en chemin
+간 김에 사 올게=Je l'achèterai pendant que j'y suis
+간 김에 사 올게요=Je l'achèterai pendant que j'y suis
+말 나온 김에 물어볼게요=Puisque nous sommes sur le sujet, laissez-moi vous demander quelque chose
+온 김에 밥 먹고 가=Puisque tu es là, reste et mange
+온 김에 밥 먹고 가요=Puisque tu es là, s'il te plaît, reste et mange
+가는 김에 이것도 버려 줘=Jetez ça aussi sur votre chemin
+운동도 할 겸 걸어왔어요=J'ai marché ici, en partie pour faire de l'exercice
+구경도 할 겸 같이 가요=Allons-y ensemble, et nous pourrons aussi regarder autour de nous
+바람도 쐴 겸 나가자=Sortons et prenons l'air

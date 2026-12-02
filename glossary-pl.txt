@@ -36215,3 +36215,13 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 날씨 때문인지 기분이 처져요=Może to ta pogoda, ale czuję się przygnębiony
 많이 먹어서 그런지 졸려요=Jestem śpiący, może dlatego, że dużo jadłem
 많이 먹어서 그런지 졸려=Jestem śpiący, może dlatego, że dużo jadłem
+
+# --- 대화 280: 메신저 자주 쓰는 말 160 (~ㄴ 김에·~ㄹ 겸) (2026-12-02) ---
+나온 김에 장 보고 갈게=Ponieważ już wyszedłem, po drodze zrobię zakupy spożywcze
+나온 김에 장 보고 갈게요=Ponieważ już wyszedłem, po drodze zrobię zakupy spożywcze
+간 김에 사 올게=Kupię, póki tam będę
+간 김에 사 올게요=Kupię, póki tam będę
+말 나온 김에 물어볼게요=Skoro już jesteśmy przy tym temacie, pozwól, że cię o coś zapytam
+온 김에 밥 먹고 가요=Skoro tu jesteś, proszę zostań i zjedz
+구경도 할 겸 같이 가요=Chodźmy razem i też możemy się rozejrzeć
+바람도 쐴 겸 나가자=Wyjdźmy na zewnątrz i zaczerpnijmy świeżego powietrza

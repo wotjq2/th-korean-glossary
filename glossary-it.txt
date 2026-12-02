@@ -33458,3 +33458,16 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 많이 먹어서 그런지 졸려요=Ho sonno, forse perché ho mangiato tanto
 많이 먹어서 그런지 졸려=Ho sonno, forse perché ho mangiato tanto
 오랜만이라서 그런지 어색하네요=È un po' imbarazzante, forse perché è passato così tanto tempo
+
+# --- 대화 280: 메신저 자주 쓰는 말 160 (~ㄴ 김에·~ㄹ 겸) (2026-12-02) ---
+나온 김에 장 보고 갈게=Dato che sono già fuori, farò la spesa lungo la strada
+나온 김에 장 보고 갈게요=Dato che sono già fuori, farò la spesa lungo la strada
+간 김에 사 올게=Lo comprerò mentre sono lì
+간 김에 사 올게요=Lo comprerò mentre sono lì
+말 나온 김에 물어볼게요=Visto che siamo in tema, lascia che ti chieda una cosa
+온 김에 밥 먹고 가=Dato che sei qui, resta e mangia
+온 김에 밥 먹고 가요=Visto che sei qui, per favore resta e mangia
+가는 김에 이것도 버려 줘=Butta via anche questo per la tua strada
+운동도 할 겸 걸어왔어요=Ho camminato qui, in parte per fare esercizio
+구경도 할 겸 같이 가요=Andiamo insieme e possiamo anche guardarci intorno
+바람도 쐴 겸 나가자=Usciamo a prendere una boccata d'aria fresca

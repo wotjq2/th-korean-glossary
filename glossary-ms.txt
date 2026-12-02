@@ -23783,3 +23783,15 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 많이 먹어서 그런지 졸려요=Saya mengantuk, mungkin kerana saya makan banyak
 많이 먹어서 그런지 졸려=Saya mengantuk, mungkin kerana saya makan banyak
 오랜만이라서 그런지 어색하네요=Rasanya agak janggal, mungkin sebab dah lama sangat
+
+# --- 대화 280: 메신저 자주 쓰는 말 160 (~ㄴ 김에·~ㄹ 겸) (2026-12-02) ---
+나온 김에 장 보고 갈게=Memandangkan saya sudah keluar, saya akan membeli-belah runcit dalam perjalanan
+나온 김에 장 보고 갈게요=Memandangkan saya sudah keluar, saya akan membeli-belah runcit dalam perjalanan
+간 김에 사 올게=Saya akan membelinya sementara saya di sana
+간 김에 사 올게요=Saya akan membelinya sementara saya di sana
+말 나온 김에 물어볼게요=Memandangkan kita mengenai perkara ini, izinkan saya bertanya sesuatu
+온 김에 밥 먹고 가=Memandangkan awak di sini, tinggal dan makan
+온 김에 밥 먹고 가요=Memandangkan awak ada di sini, sila tinggal dan makan
+운동도 할 겸 걸어왔어요=Saya berjalan di sini, sebahagiannya untuk senaman
+구경도 할 겸 같이 가요=Mari kita pergi bersama-sama, dan kita boleh melihat sekeliling juga
+바람도 쐴 겸 나가자=Jom keluar cari udara segar
