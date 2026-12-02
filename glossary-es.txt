@@ -58717,3 +58717,24 @@ TV가 안 나와요=El televisor no funciona
 신발 벗어 주세요=Por favor, quítese sus zapatos
 뭐 드실래요=¿Qué te gustaría?
 초대해 주셔서 감사해요=Gracias por invitarme
+
+# --- 대화 222: 메신저 자주 쓰는 말 102 (폰·메시지 확인) (2026-12-02) ---
+폰이 꺼졌어=mi telefono apagado
+폰이 꺼졌어요=mi telefono apagado
+배터리 별로 없어=Mi bateria esta baja
+배터리 별로 없어요=Mi bateria esta baja
+충전기 있어요=¿Tienes un cargador?
+데이터 다 썼어요=He usado todos mis datos
+전화가 자꾸 끊겨=La llamada se sigue cortando
+전화가 자꾸 끊겨요=La llamada se sigue cortando
+소리가 잘 안 들려요=no puedo escucharte bien
+메시지 확인했어요=Revisé tu mensaje
+메시지 확인했어=Revisé tu mensaje
+읽었는데 답장을 못 했어=Lo leí pero no pude responder
+읽었는데 답장을 못 했어요=Lo leí pero no pude responder
+파일 보냈어요=envié el archivo
+사진 보냈어=envié la foto
+사진 보냈어요=envié la foto
+못 받았어요=no lo recibí
+다시 보내 줄래=¿Puedes enviarlo de nuevo?
+다시 보내 주세요=Por favor envíalo de nuevo

@@ -48886,3 +48886,24 @@ TV가 안 나와요=TVnya tidak berfungsi
 신발 신고 들어와도 돼요=Anda bisa tetap memakai sepatu Anda
 뭐 드실래요=Anda mau pesan apa?
 초대해 주셔서 감사해요=Terima kasih telah mengundang saya
+
+# --- 대화 222: 메신저 자주 쓰는 말 102 (폰·메시지 확인) (2026-12-02) ---
+폰이 꺼졌어=Ponselku dimatikan
+폰이 꺼졌어요=Ponselku dimatikan
+배터리 별로 없어=Baterai saya lemah
+배터리 별로 없어요=Baterai saya lemah
+충전기 있어요=Apakah Anda memiliki pengisi daya?
+데이터 다 썼어=Aku sudah menggunakan semua dataku
+데이터 다 썼어요=Aku sudah menggunakan semua dataku
+전화가 자꾸 끊겨=Panggilannya terus terputus
+전화가 자꾸 끊겨요=Panggilannya terus terputus
+소리가 잘 안 들려요=Aku tidak bisa mendengarmu dengan baik
+메시지 확인했어요=Saya memeriksa pesan Anda
+메시지 확인했어=Saya memeriksa pesan Anda
+읽었는데 답장을 못 했어=Aku membacanya tapi tidak sempat membalas
+읽었는데 답장을 못 했어요=Aku membacanya tapi tidak sempat membalas
+파일 보냈어요=Saya mengirim filenya
+사진 보냈어=Saya mengirim fotonya
+사진 보냈어요=Saya mengirim fotonya
+다시 보내 줄래=Bisakah Anda mengirimkannya lagi?
+다시 보내 주세요=Silakan kirim lagi

@@ -63850,3 +63850,25 @@ TV가 안 나와요=The TV isn't working
 신발 신고 들어와도 돼요=You can keep your shoes on
 뭐 드실래요=What would you like to have?
 초대해 주셔서 감사해요=Thank you for inviting me
+
+# --- 대화 222: 메신저 자주 쓰는 말 102 (폰·메시지 확인) (2026-12-02) ---
+폰이 꺼졌어=My phone turned off
+폰이 꺼졌어요=My phone turned off
+배터리 별로 없어=My battery is low
+배터리 별로 없어요=My battery is low
+충전기 있어요=Do you have a charger?
+데이터 다 썼어=I've used up all my data
+데이터 다 썼어요=I've used up all my data
+전화가 자꾸 끊겨=The call keeps getting cut off
+전화가 자꾸 끊겨요=The call keeps getting cut off
+소리가 잘 안 들려요=I can't hear you well
+메시지 확인했어요=I checked your message
+메시지 확인했어=I checked your message
+읽었는데 답장을 못 했어=I read it but didn't get to reply
+읽었는데 답장을 못 했어요=I read it but didn't get to reply
+파일 보냈어요=I sent the file
+사진 보냈어=I sent the photo
+사진 보냈어요=I sent the photo
+못 받았어요=I didn't receive it
+다시 보내 줄래=Can you send it again?
+다시 보내 주세요=Please send it again

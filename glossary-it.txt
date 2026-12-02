@@ -31256,3 +31256,25 @@ TV가 안 나와요=La TV non funziona
 신발 신고 들어와도 돼요=Puoi tenere le scarpe
 뭐 드실래요=Cosa ti piacerebbe avere?
 초대해 주셔서 감사해요=Grazie per avermi invitato
+
+# --- 대화 222: 메신저 자주 쓰는 말 102 (폰·메시지 확인) (2026-12-02) ---
+폰이 꺼졌어=Il mio telefono è spento
+폰이 꺼졌어요=Il mio telefono è spento
+배터리 별로 없어=La mia batteria è scarica
+배터리 별로 없어요=La mia batteria è scarica
+충전기 있어요=Hai un caricabatterie?
+데이터 다 썼어=Ho esaurito tutti i miei dati
+데이터 다 썼어요=Ho esaurito tutti i miei dati
+전화가 자꾸 끊겨=La chiamata continua a essere interrotta
+전화가 자꾸 끊겨요=La chiamata continua a essere interrotta
+소리가 잘 안 들려요=Non ti sento bene
+메시지 확인했어요=Ho controllato il tuo messaggio
+메시지 확인했어=Ho controllato il tuo messaggio
+읽었는데 답장을 못 했어=L'ho letto ma non sono riuscito a rispondere
+읽었는데 답장을 못 했어요=L'ho letto ma non sono riuscito a rispondere
+파일 보냈어요=Ho inviato il file
+사진 보냈어=Ho inviato la foto
+사진 보냈어요=Ho inviato la foto
+못 받았어요=Non l'ho ricevuto
+다시 보내 줄래=Puoi inviarlo di nuovo?
+다시 보내 주세요=Per favore, invialo di nuovo

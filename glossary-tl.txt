@@ -17542,3 +17542,23 @@ TV가 안 나와요=Hindi gumagana ang TV
 신발 신고 들어와도 돼요=Maaari mong panatilihin ang iyong sapatos
 뭐 드실래요=Ano ang gusto mong magkaroon?
 초대해 주셔서 감사해요=Salamat sa pag-imbita sa akin
+
+# --- 대화 222: 메신저 자주 쓰는 말 102 (폰·메시지 확인) (2026-12-02) ---
+폰이 꺼졌어=Naka-off ang phone ko
+폰이 꺼졌어요=Naka-off ang phone ko
+배터리 별로 없어=Mahina na ang baterya ko
+배터리 별로 없어요=Mahina na ang baterya ko
+충전기 있어요=May charger ka ba?
+데이터 다 썼어=Inubos ko na lahat ng data ko
+데이터 다 썼어요=Inubos ko na lahat ng data ko
+소리가 잘 안 들려요=Hindi kita marinig ng maayos
+메시지 확인했어요=Tinignan ko yung message mo
+메시지 확인했어=Tinignan ko yung message mo
+읽었는데 답장을 못 했어=Binasa ko pero hindi ko sinagot
+읽었는데 답장을 못 했어요=Binasa ko pero hindi ko sinagot
+파일 보냈어요=Ipinadala ko ang file
+사진 보냈어=Ipinadala ko ang larawan
+사진 보냈어요=Ipinadala ko ang larawan
+못 받았어요=Hindi ko natanggap
+다시 보내 줄래=Maaari mo bang ipadala ito muli?
+다시 보내 주세요=Mangyaring ipadala ito muli

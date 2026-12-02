@@ -51793,3 +51793,24 @@ TV가 안 나와요=TV không hoạt động
 신발 신고 들어와도 돼요=Bạn có thể giữ đôi giày của bạn
 뭐 드실래요=Bạn muốn có gì?
 초대해 주셔서 감사해요=Cảm ơn bạn đã mời tôi
+
+# --- 대화 222: 메신저 자주 쓰는 말 102 (폰·메시지 확인) (2026-12-02) ---
+폰이 꺼졌어=Điện thoại của tôi đã tắt
+폰이 꺼졌어요=Điện thoại của tôi đã tắt
+배터리 별로 없어=Pin của tôi yếu
+배터리 별로 없어요=Pin của tôi yếu
+충전기 있어요=Bạn có bộ sạc không?
+데이터 다 썼어=Tôi đã sử dụng hết dữ liệu của mình
+데이터 다 썼어요=Tôi đã sử dụng hết dữ liệu của mình
+전화가 자꾸 끊겨=Cuộc gọi liên tục bị cắt
+전화가 자꾸 끊겨요=Cuộc gọi liên tục bị cắt
+메시지 확인했어요=Tôi đã kiểm tra tin nhắn của bạn
+메시지 확인했어=Tôi đã kiểm tra tin nhắn của bạn
+읽었는데 답장을 못 했어=Mình đọc rồi nhưng không thấy trả lời
+읽었는데 답장을 못 했어요=Mình đọc rồi nhưng không thấy trả lời
+파일 보냈어요=Tôi đã gửi tập tin
+사진 보냈어=Tôi đã gửi bức ảnh
+사진 보냈어요=Tôi đã gửi bức ảnh
+못 받았어요=Tôi đã không nhận được nó
+다시 보내 줄래=Bạn có thể gửi lại được không?
+다시 보내 주세요=Vui lòng gửi lại

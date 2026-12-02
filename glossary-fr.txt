@@ -58545,3 +58545,25 @@ TV가 안 나와요=La télé ne fonctionne pas
 신발 신고 들어와도 돼요=Vous pouvez garder vos chaussures
 뭐 드실래요=Que souhaitez-vous avoir?
 초대해 주셔서 감사해요=Merci de m'avoir invité
+
+# --- 대화 222: 메신저 자주 쓰는 말 102 (폰·메시지 확인) (2026-12-02) ---
+폰이 꺼졌어=Mon téléphone s'est éteint
+폰이 꺼졌어요=Mon téléphone s'est éteint
+배터리 별로 없어=Ma batterie est faible
+배터리 별로 없어요=Ma batterie est faible
+충전기 있어요=As-tu un chargeur ?
+데이터 다 썼어=J'ai utilisé toutes mes données
+데이터 다 썼어요=J'ai utilisé toutes mes données
+전화가 자꾸 끊겨=L'appel continue d'être coupé
+전화가 자꾸 끊겨요=L'appel continue d'être coupé
+소리가 잘 안 들려요=Je ne t'entends pas bien
+메시지 확인했어요=J'ai vérifié ton message
+메시지 확인했어=J'ai vérifié ton message
+읽었는데 답장을 못 했어=Je l'ai lu mais je n'ai pas pu répondre
+읽었는데 답장을 못 했어요=Je l'ai lu mais je n'ai pas pu répondre
+파일 보냈어요=j'ai envoyé le fichier
+사진 보냈어=j'ai envoyé la photo
+사진 보냈어요=j'ai envoyé la photo
+못 받았어요=je ne l'ai pas reçu
+다시 보내 줄래=Pouvez-vous l'envoyer à nouveau ?
+다시 보내 주세요=S'il vous plaît envoyez-le à nouveau

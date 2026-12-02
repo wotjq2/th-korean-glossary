@@ -21690,3 +21690,24 @@ TV가 안 나와요=TV tidak berfungsi
 신발 신고 들어와도 돼요=Anda boleh menyimpan kasut anda
 뭐 드실래요=Apa yang anda ingin miliki?
 초대해 주셔서 감사해요=Terima kasih kerana menjemput saya
+
+# --- 대화 222: 메신저 자주 쓰는 말 102 (폰·메시지 확인) (2026-12-02) ---
+폰이 꺼졌어=Telefon saya dimatikan
+폰이 꺼졌어요=Telefon saya dimatikan
+배터리 별로 없어=Bateri saya lemah
+배터리 별로 없어요=Bateri saya lemah
+충전기 있어요=Adakah anda mempunyai pengecas?
+데이터 다 썼어요=Saya telah menggunakan semua data saya
+전화가 자꾸 끊겨=Panggilan terus terputus
+전화가 자꾸 끊겨요=Panggilan terus terputus
+소리가 잘 안 들려요=Saya tidak boleh mendengar anda dengan baik
+메시지 확인했어요=Saya menyemak mesej anda
+메시지 확인했어=Saya menyemak mesej anda
+읽었는데 답장을 못 했어=Saya membacanya tetapi tidak sempat membalas
+읽었는데 답장을 못 했어요=Saya membacanya tetapi tidak sempat membalas
+파일 보냈어요=Saya menghantar fail
+사진 보냈어=Saya menghantar foto itu
+사진 보냈어요=Saya menghantar foto itu
+못 받았어요=Saya tidak menerimanya
+다시 보내 줄래=Bolehkah anda menghantarnya lagi?
+다시 보내 주세요=Sila hantar semula

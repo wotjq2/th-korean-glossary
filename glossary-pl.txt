@@ -34030,3 +34030,25 @@ TV가 안 나와요=Telewizor nie działa
 신발 신고 들어와도 돼요=Możesz zachować buty
 뭐 드실래요=Co chciałby Pan zamówić?
 초대해 주셔서 감사해요=Dziękuję za zaproszenie
+
+# --- 대화 222: 메신저 자주 쓰는 말 102 (폰·메시지 확인) (2026-12-02) ---
+폰이 꺼졌어=Mój telefon się wyłączył
+폰이 꺼졌어요=Mój telefon się wyłączył
+배터리 별로 없어=Moja bateria jest słaba
+배터리 별로 없어요=Moja bateria jest słaba
+충전기 있어요=Czy masz ładowarkę?
+데이터 다 썼어=Zużyłem wszystkie dane
+데이터 다 썼어요=Zużyłem wszystkie dane
+전화가 자꾸 끊겨=Połączenie jest ciągle zrywane
+전화가 자꾸 끊겨요=Połączenie jest ciągle zrywane
+소리가 잘 안 들려요=Nie słyszę cię dobrze
+메시지 확인했어요=Sprawdziłem Twoją wiadomość
+메시지 확인했어=Sprawdziłem Twoją wiadomość
+읽었는데 답장을 못 했어=Przeczytałem, ale nie zdążyłem odpowiedzieć
+읽었는데 답장을 못 했어요=Przeczytałem, ale nie zdążyłem odpowiedzieć
+파일 보냈어요=Wysłałem plik
+사진 보냈어=Wysłałem zdjęcie
+사진 보냈어요=Wysłałem zdjęcie
+못 받았어요=Nie otrzymałem tego
+다시 보내 줄래=Czy możesz wysłać to jeszcze raz?
+다시 보내 주세요=Proszę o przesłanie go ponownie

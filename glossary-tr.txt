@@ -28043,3 +28043,25 @@ TV가 안 나와요=TV çalışmıyor
 신발 벗어 주세요=Ayakkabılarınızı çıkartın
 뭐 드실래요=Ne almak isterdiniz?
 초대해 주셔서 감사해요=Beni davet ettiğin için teşekkür ederim
+
+# --- 대화 222: 메신저 자주 쓰는 말 102 (폰·메시지 확인) (2026-12-02) ---
+폰이 꺼졌어=telefonum kapandı
+폰이 꺼졌어요=telefonum kapandı
+배터리 별로 없어=Pilim zayıf
+배터리 별로 없어요=Pilim zayıf
+충전기 있어요=Şarj aletin var mı?
+데이터 다 썼어=Tüm verilerimi kullandım
+데이터 다 썼어요=Tüm verilerimi kullandım
+전화가 자꾸 끊겨=Arama sürekli kesiliyor
+전화가 자꾸 끊겨요=Arama sürekli kesiliyor
+소리가 잘 안 들려요=seni iyi duyamıyorum
+메시지 확인했어요=Mesajını kontrol ettim
+메시지 확인했어=Mesajını kontrol ettim
+읽었는데 답장을 못 했어=okudum ama cevap yazamadım
+읽었는데 답장을 못 했어요=okudum ama cevap yazamadım
+파일 보냈어요=dosyayı gönderdim
+사진 보냈어=fotoğrafı gönderdim
+사진 보냈어요=fotoğrafı gönderdim
+못 받았어요=onu almadım
+다시 보내 줄래=Tekrar gönderebilir misin?
+다시 보내 주세요=Lütfen tekrar gönderin
