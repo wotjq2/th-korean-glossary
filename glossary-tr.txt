@@ -30198,3 +30198,15 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 운동도 할 겸 걸어왔어요=Kısmen egzersiz yapmak için buraya yürüdüm
 구경도 할 겸 같이 가요=Hadi birlikte gidelim, biz de etrafa bakabiliriz
 바람도 쐴 겸 나가자=Hadi dışarı çıkıp biraz temiz hava alalım
+
+# --- 대화 281: 메신저 자주 쓰는 말 161 (겸손한 대답 ~기는요) (2026-12-02) ---
+잘하기는=Hayır, o kadar iyi değilim
+고맙기는요=Bana teşekkür etmene gerek yok
+고맙기는=Bana teşekkür etmene gerek yok
+미안하기는요=Özür dilemeye gerek yok
+미안하기는=Özür dilemene gerek yok
+바쁘기는요=hiç meşgul değilim
+제가 뭘요=Hiçbir şey değildi
+내가 뭘=Hiçbir şey değildi
+뭘 이런 걸 다 사 왔어요=Gerçekten hiçbir şey satın almanıza gerek yoktu
+뭘 이런 걸 다 사 왔어=Gerçekten hiçbir şey satın almanıza gerek yoktu

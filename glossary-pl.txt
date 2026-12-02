@@ -36225,3 +36225,17 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 온 김에 밥 먹고 가요=Skoro tu jesteś, proszę zostań i zjedz
 구경도 할 겸 같이 가요=Chodźmy razem i też możemy się rozejrzeć
 바람도 쐴 겸 나가자=Wyjdźmy na zewnątrz i zaczerpnijmy świeżego powietrza
+
+# --- 대화 281: 메신저 자주 쓰는 말 161 (겸손한 대답 ~기는요) (2026-12-02) ---
+잘하기는요=Wcale nie, nie jestem aż tak dobry
+잘하기는=Nie, nie jestem aż tak dobry
+고맙기는요=Nie musisz mi dziękować
+고맙기는=Nie musisz mi dziękować
+예쁘기는요=Och, wcale nie jestem ładna
+미안하기는요=Nie ma potrzeby przepraszać
+미안하기는=Nie ma potrzeby przepraszać
+바쁘기는요=Wcale nie jestem zajęty
+제가 뭘요=To było nic
+내가 뭘=To było nic
+뭘 이런 걸 다 사 왔어요=Naprawdę nie musiałeś nic kupować
+뭘 이런 걸 다 사 왔어=Naprawdę nie musiałeś nic kupować
