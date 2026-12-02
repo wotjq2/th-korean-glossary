@@ -28597,3 +28597,15 @@ TV가 안 나와요=TV çalışmıyor
 회원권 얼마예요=Üyelik ücreti ne kadar?
 제가 운이 없으면 어떡해요=Ya şanslı değilsem?
 공항버스 몇 시에 출발해요=Havaalanı otobüsü saat kaçta kalkıyor?
+
+# --- 대화 238: 메신저 자주 쓰는 말 118 (~려고 했는데·~고 싶었어·~아 버렸어) (2026-12-02) ---
+안 그래도 전화하려고 했는데=Tam da seni aramak üzereydim
+안 그래도 연락하려고 했어요=Tam da seninle iletişime geçmek üzereydim
+가려고 했는데 못 갔어=Gidecektim ama gidemedim
+말하려고 했는데 깜빡했어=Sana söyleyecektim ama unuttum
+말하려고 했는데 깜빡했어요=Sana söyleyecektim ama unuttum
+자려고 했는데 잠이 안 와=Uyumaya çalıştım ama uyuyamıyorum
+같이 가고 싶었어=seninle gitmek istedim
+같이 가고 싶었어요=seninle gitmek istedim
+그 말 하고 싶었어=söylemek istediğim buydu
+깜빡 잠들어 버렸어=Yanlışlıkla uykuya daldım

@@ -59102,3 +59102,13 @@ TV가 안 나와요=La télé ne fonctionne pas
 회원권 얼마예요=Combien coûte l’adhésion ?
 제가 운이 없으면 어떡해요=Et si je n'ai pas de chance ?
 공항버스 몇 시에 출발해요=À quelle heure part le bus de l’aéroport ?
+
+# --- 대화 238: 메신저 자주 쓰는 말 118 (~려고 했는데·~고 싶었어·~아 버렸어) (2026-12-02) ---
+안 그래도 전화하려고 했는데=J'étais sur le point de t'appeler
+안 그래도 연락하려고 했어요=J'étais sur le point de te contacter
+가려고 했는데 못 갔어=J'allais y aller, mais je ne pouvais pas
+말하려고 했는데 깜빡했어=Je voulais te le dire, mais j'ai oublié
+말하려고 했는데 깜빡했어요=Je voulais te le dire, mais j'ai oublié
+자려고 했는데 잠이 안 와=J'ai essayé de dormir, mais je n'arrive pas à m'endormir
+같이 가고 싶었어=je voulais aller avec toi
+같이 가고 싶었어요=je voulais aller avec toi

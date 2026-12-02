@@ -64438,3 +64438,18 @@ TV가 안 나와요=The TV isn't working
 회원권 얼마예요=How much does the membership cost?
 제가 운이 없으면 어떡해요=What if I'm not lucky?
 공항버스 몇 시에 출발해요=What time does the airport bus leave?
+
+# --- 대화 238: 메신저 자주 쓰는 말 118 (~려고 했는데·~고 싶었어·~아 버렸어) (2026-12-02) ---
+안 그래도 전화하려고 했는데=I was just about to call you
+안 그래도 연락하려고 했어요=I was just about to contact you
+가려고 했는데 못 갔어=I was going to go, but I couldn't
+말하려고 했는데 깜빡했어=I meant to tell you, but I forgot
+말하려고 했는데 깜빡했어요=I meant to tell you, but I forgot
+자려고 했는데 잠이 안 와=I tried to sleep, but I can't fall asleep
+같이 가고 싶었어=I wanted to go with you
+같이 가고 싶었어요=I wanted to go with you
+그 말 하고 싶었어=That's what I wanted to say
+다 써 버렸어=I used it all up
+늦잠 자 버렸어=I overslept
+늦잠 자 버렸어요=I overslept
+깜빡 잠들어 버렸어=I accidentally fell asleep

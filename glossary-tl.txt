@@ -18088,3 +18088,16 @@ TV가 안 나와요=Hindi gumagana ang TV
 회원권 얼마예요=Magkano ang halaga ng membership?
 제가 운이 없으면 어떡해요=Paano kung hindi ako swertehin?
 공항버스 몇 시에 출발해요=Anong oras umaalis ang airport bus?
+
+# --- 대화 238: 메신저 자주 쓰는 말 118 (~려고 했는데·~고 싶었어·~아 버렸어) (2026-12-02) ---
+안 그래도 전화하려고 했는데=Tatawagan lang sana kita
+말하려고 했는데 깜빡했어=Gusto ko sana sabihin sayo pero nakalimutan ko
+말하려고 했는데 깜빡했어요=Gusto ko sana sabihin sayo pero nakalimutan ko
+자려고 했는데 잠이 안 와=Sinubukan kong matulog, pero hindi ako makatulog
+같이 가고 싶었어=Gusto kong sumama sa iyo
+같이 가고 싶었어요=Gusto kong sumama sa iyo
+그 말 하고 싶었어=Yun ang gusto kong sabihin
+다 써 버렸어=Inubos ko lahat
+늦잠 자 버렸어=overslept ako
+늦잠 자 버렸어요=overslept ako
+깜빡 잠들어 버렸어=Hindi sinasadyang nakatulog ako

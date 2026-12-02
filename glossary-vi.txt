@@ -52346,3 +52346,15 @@ TV가 안 나와요=TV không hoạt động
 회원권 얼마예요=Chi phí thành viên là bao nhiêu?
 제가 운이 없으면 어떡해요=Nếu tôi không may mắn thì sao?
 공항버스 몇 시에 출발해요=Xe buýt sân bay khởi hành lúc mấy giờ?
+
+# --- 대화 238: 메신저 자주 쓰는 말 118 (~려고 했는데·~고 싶었어·~아 버렸어) (2026-12-02) ---
+안 그래도 전화하려고 했는데=Tôi vừa định gọi cho bạn
+안 그래도 연락하려고 했어요=Tôi vừa định liên lạc với bạn
+가려고 했는데 못 갔어=Tôi định đi nhưng tôi không thể
+말하려고 했는데 깜빡했어=Tôi định nói với bạn nhưng tôi quên mất
+말하려고 했는데 깜빡했어요=Tôi định nói với bạn nhưng tôi quên mất
+자려고 했는데 잠이 안 와=Tôi cố ngủ nhưng không tài nào ngủ được
+같이 가고 싶었어=Tôi muốn đi cùng bạn
+같이 가고 싶었어요=Tôi muốn đi cùng bạn
+그 말 하고 싶었어=Đó là điều tôi muốn nói
+깜빡 잠들어 버렸어=Tôi vô tình ngủ quên

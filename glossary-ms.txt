@@ -22244,3 +22244,17 @@ TV가 안 나와요=TV tidak berfungsi
 회원권 얼마예요=Berapakah kos keahlian?
 제가 운이 없으면 어떡해요=Bagaimana jika saya tidak bernasib baik?
 공항버스 몇 시에 출발해요=Pukul berapa bas lapangan terbang bertolak?
+
+# --- 대화 238: 메신저 자주 쓰는 말 118 (~려고 했는데·~고 싶었어·~아 버렸어) (2026-12-02) ---
+안 그래도 전화하려고 했는데=Saya baru sahaja hendak menghubungi awak
+안 그래도 연락하려고 했어요=Saya baru sahaja hendak menghubungi awak
+가려고 했는데 못 갔어=Saya akan pergi, tetapi saya tidak dapat
+말하려고 했는데 깜빡했어=Saya ingin memberitahu anda, tetapi saya terlupa
+말하려고 했는데 깜빡했어요=Saya ingin memberitahu anda, tetapi saya terlupa
+자려고 했는데 잠이 안 와=Saya cuba untuk tidur, tetapi saya tidak boleh tidur
+같이 가고 싶었어=Saya mahu pergi dengan awak
+같이 가고 싶었어요=Saya mahu pergi dengan awak
+그 말 하고 싶었어=Itulah yang saya ingin katakan
+늦잠 자 버렸어=saya terlebih tidur
+늦잠 자 버렸어요=saya terlebih tidur
+깜빡 잠들어 버렸어=Saya secara tidak sengaja tertidur
