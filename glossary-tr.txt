@@ -30027,3 +30027,16 @@ TV가 안 나와=TV çalışmıyor
 비 올 테니까 우산 챙기세요=Yağmur yağacak, bu yüzden lütfen bir şemsiye alın
 길 막힐 테니까 일찍 출발하자=Trafik kötü olacak, o yüzden erken çıkalım
 배고플 테니까 먼저 먹어=Aç olmalısın, o yüzden önce yemek ye
+
+# --- 대화 268: 메신저 자주 쓰는 말 148 (맛 말하기) (2026-12-02) ---
+좀 달아=Biraz tatlı
+좀 느끼해요=Biraz yağlı
+느끼해=Bu yağlı
+담백해요=Hafif ve temiz tadı var
+고소해요=Fındıklı ve lezzetli bir tadı var
+좀 셔요=Biraz ekşi
+바삭바삭해요=Güzel ve çıtırdır
+싱거우면 소금 넣어=Eğer yumuşaksa biraz tuz ekleyin
+냄새가 좀 이상해요=Biraz tuhaf kokuyor
+한국 맛이 나요=Tadı Kore yemeği gibi
+엄마가 해 준 맛이에요=Tadı annemin yemeklerine benziyor

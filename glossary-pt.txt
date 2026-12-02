@@ -35181,3 +35181,20 @@ TV가 안 나와=A TV não está funcionando
 비 올 테니까 우산 챙기세요=Vai chover, então por favor leve um guarda-chuva
 길 막힐 테니까 일찍 출발하자=O trânsito estará ruim, então vamos sair mais cedo
 배고플 테니까 먼저 먹어=Você deve estar com fome, então coma primeiro
+
+# --- 대화 268: 메신저 자주 쓰는 말 148 (맛 말하기) (2026-12-02) ---
+좀 짜요=É um pouco salgado
+좀 짜=É um pouco salgado
+좀 달아=É um pouco doce
+좀 느끼해요=É um pouco gorduroso
+느끼해=É gorduroso
+담백해요=Tem um sabor leve e limpo
+고소해요=Tem um gosto de nozes e saboroso
+새콤달콤해요=É doce e azedo
+좀 셔요=É um pouco azedo
+쫄깃쫄깃해요=É bom e mastigável
+바삭바삭해요=É bom e crocante
+싱거우면 소금 넣어=Se estiver sem graça, adicione um pouco de sal
+냄새가 좀 이상해요=Cheira um pouco estranho
+한국 맛이 나요=Tem gosto de comida coreana
+엄마가 해 준 맛이에요=Tem gosto de comida da minha mãe

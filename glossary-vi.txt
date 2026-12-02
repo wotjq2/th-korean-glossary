@@ -53782,3 +53782,19 @@ TV가 안 나와=TV không hoạt động
 비 올 테니까 우산 챙기세요=Trời sắp mưa nên hãy mang theo ô nhé
 길 막힐 테니까 일찍 출발하자=Giao thông sẽ tệ nên hãy khởi hành sớm nhé
 배고플 테니까 먼저 먹어=Chắc cậu đói rồi nên ăn trước nhé
+
+# --- 대화 268: 메신저 자주 쓰는 말 148 (맛 말하기) (2026-12-02) ---
+좀 짜요=Nó hơi mặn
+좀 짜=Nó hơi mặn
+좀 달아=Nó hơi ngọt một chút
+느끼해=Nó nhờn
+담백해요=Nó có vị nhẹ và sạch
+고소해요=Nó có vị hạt dẻ và thơm ngon
+새콤달콤해요=Nó có vị ngọt và chua
+좀 셔요=Nó hơi chua
+쫄깃쫄깃해요=Nó ngon và dai
+바삭바삭해요=Nó đẹp và giòn
+싱거우면 소금 넣어=Nếu nhạt thì thêm chút muối
+냄새가 좀 이상해요=Nó có mùi hơi lạ
+한국 맛이 나요=Nó có vị như đồ ăn Hàn Quốc
+엄마가 해 준 맛이에요=Nó có vị như mẹ tôi nấu

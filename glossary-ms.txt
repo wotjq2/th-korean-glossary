@@ -23624,3 +23624,15 @@ TV가 안 나와=TV tidak berfungsi
 비 올 테니까 우산 챙기세요=Ia akan hujan, jadi sila ambil payung
 길 막힐 테니까 일찍 출발하자=Trafik akan teruk, jadi mari kita bertolak awal
 배고플 테니까 먼저 먹어=Mesti awak lapar, makan dulu
+
+# --- 대화 268: 메신저 자주 쓰는 말 148 (맛 말하기) (2026-12-02) ---
+좀 달아=Agak manis
+느끼해=Ia berminyak
+담백해요=Rasanya ringan dan bersih
+좀 셔요=Agak masam
+쫄깃쫄깃해요=Sedap dan kenyal
+바삭바삭해요=Sedap dan rangup
+싱거우면 소금 넣어=Jika hambar, masukkan sedikit garam
+냄새가 좀 이상해요=Baunya agak pelik
+한국 맛이 나요=Rasanya seperti makanan Korea
+엄마가 해 준 맛이에요=Sedapnya masakan mak
