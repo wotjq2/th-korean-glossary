@@ -21720,3 +21720,19 @@ TV가 안 나와요=TV tidak berfungsi
 저는 빠질게요=Saya tidak akan menyertai kali ini
 이번엔 패스할게=Saya akan melangkaunya kali ini
 이번엔 패스할게요=Saya akan melangkaunya kali ini
+
+# --- 대화 224: 메신저 자주 쓰는 말 104 (챙기는 말 ~ㄹ 텐데·어떡하지?) (2026-12-02) ---
+피곤할 텐데 푹 쉬어=Anda mungkin penat, jadi berehatlah
+피곤하실 텐데 푹 쉬세요=Anda mungkin penat, jadi berehatlah
+바쁠 텐데 고마워=Saya tahu awak sibuk, jadi terima kasih
+바쁘실 텐데 감사해요=Saya tahu awak sibuk, jadi terima kasih banyak-banyak
+추울 텐데 따뜻하게 입어=Ia akan menjadi sejuk, jadi berpakaian hangat
+추울 텐데 따뜻하게 입으세요=Ia akan menjadi sejuk, jadi berpakaian hangat
+배고플 텐데 먼저 먹어=Anda mungkin lapar, jadi makan dulu
+늦었는데 조심히 가=Sudah lewat, jadi pulang dengan selamat
+힘들 텐데 괜찮아=Ini mungkin sukar untuk anda. awak okay tak?
+늦을 것 같은데 어떡하지=Saya rasa saya akan lambat, apa yang perlu saya lakukan?
+지갑을 두고 왔는데 어떡해=Saya meninggalkan dompet saya, apa yang perlu saya lakukan?
+길을 잃었는데 어떡하죠=Saya sesat, apa yang perlu saya lakukan?
+이제 어떡하지=Apa yang saya buat sekarang?
+어떡하면 좋아요=Apa yang patut saya buat?

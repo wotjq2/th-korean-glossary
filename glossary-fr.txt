@@ -58576,3 +58576,19 @@ TV가 안 나와요=La télé ne fonctionne pas
 저는 빠질게요=Je ne rejoindrai pas cette fois
 이번엔 패스할게=Je vais l'ignorer cette fois
 이번엔 패스할게요=Je vais l'ignorer cette fois
+
+# --- 대화 224: 메신저 자주 쓰는 말 104 (챙기는 말 ~ㄹ 텐데·어떡하지?) (2026-12-02) ---
+피곤할 텐데 푹 쉬어=Vous êtes probablement fatigué, alors reposez-vous
+피곤하실 텐데 푹 쉬세요=Vous êtes probablement fatigué, alors reposez-vous
+바쁠 텐데 고마워=Je sais que tu es occupé, alors merci
+바쁘실 텐데 감사해요=Je sais que tu es occupé, alors merci beaucoup
+추울 텐데 따뜻하게 입어=Il fera froid, alors habille-toi chaudement
+추울 텐데 따뜻하게 입으세요=Il fera froid, alors habille-toi chaudement
+배고플 텐데 먼저 먹어=Vous avez probablement faim, alors allez-y et mangez d'abord
+늦었는데 조심히 가=Il est tard, alors rentre à la maison en toute sécurité
+힘들 텐데 괜찮아=C'est probablement difficile pour vous. Êtes-vous d'accord?
+늦을 것 같은데 어떡하지=Je pense que je vais être en retard, que dois-je faire ?
+지갑을 두고 왔는데 어떡해=J'ai oublié mon portefeuille, que dois-je faire ?
+길을 잃었는데 어떡하죠=Je suis perdu, que dois-je faire ?
+이제 어떡하지=Que dois-je faire maintenant ?
+어떡하면 좋아요=Que dois-je faire?

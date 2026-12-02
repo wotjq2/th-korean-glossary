@@ -51823,3 +51823,18 @@ TV가 안 나와요=TV không hoạt động
 저는 빠질게요=Lần này tôi sẽ không tham gia
 이번엔 패스할게=Tôi sẽ bỏ qua lần này
 이번엔 패스할게요=Tôi sẽ bỏ qua lần này
+
+# --- 대화 224: 메신저 자주 쓰는 말 104 (챙기는 말 ~ㄹ 텐데·어떡하지?) (2026-12-02) ---
+피곤할 텐데 푹 쉬어=Chắc cậu mệt rồi nên nghỉ ngơi đi
+피곤하실 텐데 푹 쉬세요=Chắc cậu mệt rồi nên nghỉ ngơi đi
+바쁘실 텐데 감사해요=Tôi biết bạn đang bận, vì vậy cảm ơn bạn rất nhiều
+추울 텐데 따뜻하게 입어=Trời lạnh rồi nhớ mặc ấm nhé
+추울 텐데 따뜻하게 입으세요=Trời lạnh rồi nhớ mặc ấm nhé
+배고플 텐데 먼저 먹어=Có lẽ bạn đang đói nên cứ ăn trước đi
+늦었는데 조심히 가=Muộn rồi nên về nhà an toàn nhé
+힘들 텐데 괜찮아=Điều này có lẽ khó khăn với bạn. Bạn có ổn không?
+늦을 것 같은데 어떡하지=Tôi nghĩ tôi sẽ đến muộn, tôi nên làm gì?
+지갑을 두고 왔는데 어떡해=Tôi để quên ví, tôi phải làm sao?
+길을 잃었는데 어떡하죠=Tôi bị lạc, tôi phải làm gì?
+이제 어떡하지=Tôi phải làm gì bây giờ?
+어떡하면 좋아요=Tôi nên làm gì?

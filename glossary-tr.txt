@@ -28072,3 +28072,19 @@ TV가 안 나와요=TV çalışmıyor
 오늘은 안 될 것 같아=Bugün yapabileceğimi sanmıyorum
 오늘은 안 될 것 같아요=Bugün yapabileceğimi sanmıyorum
 저는 빠질게요=Bu sefer katılmayacağım
+
+# --- 대화 224: 메신저 자주 쓰는 말 104 (챙기는 말 ~ㄹ 텐데·어떡하지?) (2026-12-02) ---
+피곤할 텐데 푹 쉬어=Muhtemelen yorgunsun, o yüzden biraz dinlen
+피곤하실 텐데 푹 쉬세요=Muhtemelen yorgunsun, o yüzden biraz dinlen
+바쁠 텐데 고마워=Meşgul olduğunu biliyorum, o yüzden teşekkür ederim
+바쁘실 텐데 감사해요=Meşgul olduğunu biliyorum, bu yüzden çok teşekkür ederim
+추울 텐데 따뜻하게 입어=Hava soğuk olacak, bu yüzden kalın giyinin
+추울 텐데 따뜻하게 입으세요=Hava soğuk olacak, bu yüzden kalın giyinin
+배고플 텐데 먼저 먹어=Muhtemelen açsın, o yüzden devam et ve önce yemek ye
+늦었는데 조심히 가=Geç oldu, bu yüzden eve sağ salim dön
+힘들 텐데 괜찮아=Bu muhtemelen sizin için zordur. İyi misin?
+늦을 것 같은데 어떡하지=Sanırım geç kalacağım, ne yapmalıyım?
+지갑을 두고 왔는데 어떡해=Cüzdanımı geride bıraktım, ne yapmalıyım?
+길을 잃었는데 어떡하죠=Kayboldum, ne yapmalıyım?
+이제 어떡하지=Şimdi ne yapacağım?
+어떡하면 좋아요=Ne yapmalıyım?
