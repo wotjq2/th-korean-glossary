@@ -49526,3 +49526,11 @@ TV가 안 나와요=TVnya tidak berfungsi
 엄마가 보고 싶어 해=Ibu merindukanmu
 부모님 댁에 가요=Aku akan pergi ke rumah orang tuaku
 고향에 다녀왔어요=Saya kembali ke kampung halaman saya
+
+# --- 대화 245: 메신저 자주 쓰는 말 125 (운동했어?) (2026-12-02) ---
+오늘 운동했어=Apakah kamu berolahraga hari ini?
+헬스 갔다 왔어=Saya baru saja kembali dari gym
+헬스 갔다 왔어요=Saya baru saja kembali dari gym
+요가 하러 가요=Aku akan pergi ke yoga
+근육통 있어=Otot-ototku sakit
+아침에 달리기 했어요=Aku pergi lari pagi ini

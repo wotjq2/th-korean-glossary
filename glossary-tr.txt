@@ -28688,3 +28688,12 @@ TV가 안 나와요=TV çalışmıyor
 아내가 요리했어요=Eşim yemek yaptı
 부모님 댁에 가요=ailemin evine gidiyorum
 고향에 다녀왔어요=Memleketime geri döndüm
+
+# --- 대화 245: 메신저 자주 쓰는 말 125 (운동했어?) (2026-12-02) ---
+오늘 운동했어=Bugün çalıştın mı?
+헬스 갔다 왔어=Spor salonundan yeni döndüm
+헬스 갔다 왔어요=Spor salonundan yeni döndüm
+요가 하러 가요=Yogaya gidiyorum
+많이 걸었어=çok yürüdüm
+근육통 있어=Kaslarım ağrıyor
+아침에 달리기 했어요=Bu sabah koşuya çıktım
