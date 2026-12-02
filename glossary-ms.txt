@@ -21429,3 +21429,26 @@ TV가 안 나와요=TV tidak berfungsi
 왜 안 먹어=Kenapa awak tak makan?
 왜 안 자=Kenapa awak tak tidur?
 왜 이렇게 늦게 왔어=Kenapa awak lambat sangat?
+
+# --- 대화 204: 메신저 자주 쓰는 말 84 (짐작·겪은 일 ~나 봐요·~더라고요) (2026-12-02) ---
+비 오나 봐=Nampak macam hujan
+비 오나 봐요=Nampak macam hujan
+밖에 추운가 봐=Nampak sejuk di luar
+고장 났나 봐=Nampak macam dah rosak
+고장 났나 봐요=Nampak macam dah rosak
+내가 잘못 봤나 봐=Saya rasa saya salah melihatnya
+제가 잘못 알았나 봐요=Saya rasa saya salah faham
+배터리 다 됐나 봐=Nampaknya bateri saya sudah mati
+길을 잘못 들었나 봐요=Saya rasa kita tersalah pusing
+바쁜가 봐=Anda kelihatan sibuk
+바쁜가 봐요=Anda kelihatan sibuk
+많이 바빴나 봐요=Nampaknya awak sangat sibuk
+맛있더라=Ia adalah lazat
+사람 엄청 많더라=Terdapat begitu ramai orang
+사람 엄청 많더라고요=Terdapat begitu ramai orang
+생각보다 비싸더라=Ia lebih mahal daripada yang saya fikirkan
+생각보다 비싸더라고요=Ia lebih mahal daripada yang saya fikirkan
+생각보다 괜찮더라=Ia lebih baik daripada yang saya jangkakan
+생각보다 괜찮더라고요=Ia lebih baik daripada yang saya jangkakan
+거기 좋더라=Ia sangat bagus di sana
+거기 좋더라고요=Ia sangat bagus di sana

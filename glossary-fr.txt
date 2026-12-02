@@ -58281,3 +58281,26 @@ TV가 안 나와요=La télé ne fonctionne pas
 왜 안 먹어=Pourquoi tu ne manges pas ?
 왜 안 자=Pourquoi tu ne dors pas ?
 왜 이렇게 늦게 왔어=Pourquoi es-tu si en retard ?
+
+# --- 대화 204: 메신저 자주 쓰는 말 84 (짐작·겪은 일 ~나 봐요·~더라고요) (2026-12-02) ---
+비 오나 봐=On dirait qu'il pleut
+비 오나 봐요=On dirait qu'il pleut
+고장 났나 봐=On dirait que c'est cassé
+고장 났나 봐요=On dirait que c'est cassé
+내가 잘못 봤나 봐=Je pense que j'ai mal vu
+제가 잘못 알았나 봐요=je crois que j'ai mal compris
+배터리 다 됐나 봐=On dirait que ma batterie est morte
+길을 잘못 들었나 봐요=Je pense que nous avons pris un mauvais chemin
+바쁜가 봐=Tu as l'air occupé
+바쁜가 봐요=Tu as l'air occupé
+많이 바빴나 봐요=Il semble que tu étais très occupé
+맛있더라=C'était délicieux
+맛있더라고요=C'était délicieux
+사람 엄청 많더라=Il y avait tellement de monde
+사람 엄청 많더라고요=Il y avait tellement de monde
+생각보다 비싸더라=C'était plus cher que je ne le pensais
+생각보다 비싸더라고요=C'était plus cher que je ne le pensais
+생각보다 괜찮더라=C'était mieux que ce à quoi je m'attendais
+생각보다 괜찮더라고요=C'était mieux que ce à quoi je m'attendais
+거기 좋더라=C'était vraiment sympa là-bas
+거기 좋더라고요=C'était vraiment sympa là-bas

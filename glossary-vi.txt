@@ -51537,3 +51537,25 @@ TV가 안 나와요=TV không hoạt động
 왜 안 먹어=Tại sao bạn không ăn?
 왜 안 자=Tại sao bạn không ngủ?
 왜 이렇게 늦게 왔어=Tại sao bạn đến muộn vậy?
+
+# --- 대화 204: 메신저 자주 쓰는 말 84 (짐작·겪은 일 ~나 봐요·~더라고요) (2026-12-02) ---
+비 오나 봐=Có vẻ như trời đang mưa
+비 오나 봐요=Có vẻ như trời đang mưa
+밖에 추운가 봐=Bên ngoài có vẻ lạnh
+고장 났나 봐=Có vẻ như nó bị hỏng
+고장 났나 봐요=Có vẻ như nó bị hỏng
+내가 잘못 봤나 봐=Tôi nghĩ tôi đã nhìn nhầm
+제가 잘못 알았나 봐요=Tôi nghĩ tôi đã hiểu lầm
+배터리 다 됐나 봐=Có vẻ như pin của tôi đã hết
+길을 잘못 들었나 봐요=Tôi nghĩ chúng ta đã rẽ sai hướng
+바쁜가 봐=Bạn có vẻ bận rộn
+바쁜가 봐요=Bạn có vẻ bận rộn
+많이 바빴나 봐요=Có vẻ như bạn rất bận rộn
+맛있더라=Nó rất ngon
+맛있더라고요=Nó rất ngon
+사람 엄청 많더라=Có rất nhiều người
+사람 엄청 많더라고요=Có rất nhiều người
+생각보다 비싸더라=Nó đắt hơn tôi nghĩ
+생각보다 비싸더라고요=Nó đắt hơn tôi nghĩ
+생각보다 괜찮더라=Nó tốt hơn tôi mong đợi
+생각보다 괜찮더라고요=Nó tốt hơn tôi mong đợi
