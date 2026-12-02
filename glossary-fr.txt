@@ -58207,3 +58207,18 @@ TV가 안 나와요=La télé ne fonctionne pas
 소매치기 조심하세요=Attention aux pickpockets
 가방 조심하세요=Gardez un œil sur votre sac
 사기 조심하세요=Attention aux arnaques
+
+# --- 대화 199: 메신저 자주 쓰는 말 79 (태국 생활) (2026-12-02) ---
+그랩 불러 줄까=Dois-je réserver un Grab pour vous ?
+그랩 불러 드릴까요=Dois-je réserver un Grab pour vous ?
+오토바이 택시 타고 갈게=Je prendrai un taxi moto
+툭툭 타 볼래=Voulez-vous essayer un tuk-tuk?
+편의점 들렀다 갈게=Je m'arrêterai au dépanneur en chemin
+편의점 들렀다 갈게요=Je m'arrêterai au dépanneur en chemin
+마사지 받으러 갈래요=Voudriez-vous aller vous faire masser ?
+야시장 갈래=Voulez-vous aller au marché nocturne?
+야시장 갈래요=Aimeriez-vous aller au marché nocturne?
+쇼핑몰 가자=Allons au centre commercial
+수영장 갈래=Voulez-vous aller à la piscine?
+더워서 밖에 못 나가겠어=Il fait trop chaud pour sortir
+에어컨 너무 세요=Le climatiseur est trop puissant

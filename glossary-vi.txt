@@ -51463,3 +51463,17 @@ TV가 안 나와요=TV không hoạt động
 소매치기 조심하세요=Cẩn thận với những kẻ móc túi
 가방 조심하세요=Để mắt đến túi của bạn
 사기 조심하세요=Cảnh giác với những trò lừa đảo
+
+# --- 대화 199: 메신저 자주 쓰는 말 79 (태국 생활) (2026-12-02) ---
+그랩 불러 줄까=Tôi có nên đặt xe Grab cho bạn không?
+그랩 불러 드릴까요=Tôi đặt xe Grab cho bạn nhé?
+오토바이 택시 타고 갈게=Tôi sẽ đi xe ôm
+툭툭 타 볼래=Bạn có muốn thử đi xe tuk-tuk không?
+편의점 들렀다 갈게=Tôi sẽ ghé qua cửa hàng tiện lợi trên đường
+편의점 들렀다 갈게요=Tôi sẽ ghé qua cửa hàng tiện lợi trên đường
+야시장 갈래=Bạn có muốn đi chợ đêm không?
+야시장 갈래요=Bạn có muốn đi chợ đêm không?
+쇼핑몰 가자=Chúng ta hãy đi đến trung tâm mua sắm
+수영장 갈래=Bạn có muốn đi đến hồ bơi không?
+더워서 밖에 못 나가겠어=Trời quá nóng để ra ngoài
+에어컨 너무 세요=Máy điều hòa quá mạnh

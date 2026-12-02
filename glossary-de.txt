@@ -34889,3 +34889,15 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 소매치기 조심하세요=Achten Sie auf Taschendiebe
 가방 조심하세요=Behalten Sie Ihre Tasche im Auge
 사기 조심하세요=Achten Sie auf Betrug
+
+# --- 대화 199: 메신저 자주 쓰는 말 79 (태국 생활) (2026-12-02) ---
+그랩 불러 줄까=Soll ich einen Grab für Sie buchen?
+그랩 불러 드릴까요=Soll ich einen Grab für Sie buchen?
+오토바이 택시 타고 갈게=Ich nehme ein Motorradtaxi
+툭툭 타 볼래=Möchten Sie ein Tuk-Tuk ausprobieren?
+야시장 갈래=Möchten Sie auf den Nachtmarkt gehen?
+야시장 갈래요=Möchten Sie auf den Nachtmarkt gehen?
+쇼핑몰 가자=Lass uns ins Einkaufszentrum gehen
+수영장 갈래=Willst du ins Schwimmbad gehen?
+더워서 밖에 못 나가겠어=Es ist zu heiß, um nach draußen zu gehen
+에어컨 너무 세요=Die Klimaanlage ist zu stark
