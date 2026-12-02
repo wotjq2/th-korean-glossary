@@ -37653,3 +37653,18 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 너만 믿어=Ich zähle auf dich
 나만 몰랐어=War ich der Einzige, der es nicht wusste?
 주말에만 시간 있어요=Ich habe nur am Wochenende Zeit
+
+# --- 대화 307: 메신저 자주 쓰는 말 187 (~ㄹ 시간이야) (2026-12-02) ---
+잘 시간이야=Es ist Zeit fürs Bett
+잘 시간이에요=Es ist Zeit, ins Bett zu gehen
+일어날 시간이야=Es ist Zeit aufzustehen
+밥 먹을 시간이에요=Es ist Zeit zu essen
+이제 갈 시간이야=Jetzt ist es Zeit zu gehen
+이제 가야 할 시간이에요=Es ist Zeit für mich, jetzt zu gehen
+쉴 때가 됐어요=Es ist Zeit, eine Pause zu machen
+퇴근할 시간이에요=Es ist Zeit, von der Arbeit zu gehen
+약 먹을 시간이야=Es ist Zeit, Ihre Medizin einzunehmen
+약 드실 시간이에요=Es ist Zeit, Ihre Medizin einzunehmen
+숙제할 시간이야=Es ist Zeit, deine Hausaufgaben zu machen
+시간 다 됐어요=Die Zeit ist abgelaufen
+출발할 시간이에요=Es ist Zeit zu gehen

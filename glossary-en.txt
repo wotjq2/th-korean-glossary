@@ -66431,3 +66431,18 @@ QR 코드 보내 주세요=Please send me the QR code
 너만 믿어=I'm counting on you
 나만 몰랐어=Was I the only one who didn't know?
 주말에만 시간 있어요=I only have time on weekends
+
+# --- 대화 307: 메신저 자주 쓰는 말 187 (~ㄹ 시간이야) (2026-12-02) ---
+잘 시간이야=It's time for bed
+잘 시간이에요=It's time to go to bed
+일어날 시간이야=It's time to get up
+밥 먹을 시간이에요=It's time to eat
+이제 갈 시간이야=It's time to go now
+이제 가야 할 시간이에요=It's time for me to go now
+쉴 때가 됐어요=It's time to take a break
+퇴근할 시간이에요=It's time to get off work
+약 먹을 시간이야=It's time to take your medicine
+약 드실 시간이에요=It's time to take your medicine
+숙제할 시간이야=It's time to do your homework
+시간 다 됐어요=Time's up
+출발할 시간이에요=It's time to leave

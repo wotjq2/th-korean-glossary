@@ -51274,3 +51274,17 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 물만 주세요=Tolong, air saja
 너만 믿어=Aku mengandalkanmu
 주말에만 시간 있어요=Saya hanya punya waktu di akhir pekan
+
+# --- 대화 307: 메신저 자주 쓰는 말 187 (~ㄹ 시간이야) (2026-12-02) ---
+잘 시간이야=Sudah waktunya tidur
+잘 시간이에요=Saatnya tidur
+일어날 시간이야=Saatnya untuk bangun
+밥 먹을 시간이에요=Saatnya makan
+이제 갈 시간이야=Saatnya berangkat sekarang
+이제 가야 할 시간이에요=Sudah waktunya bagi saya untuk pergi sekarang
+퇴근할 시간이에요=Saatnya pulang kerja
+약 먹을 시간이야=Sudah waktunya untuk minum obat Anda
+약 드실 시간이에요=Sudah waktunya untuk minum obat Anda
+숙제할 시간이야=Saatnya mengerjakan pekerjaan rumah Anda
+시간 다 됐어요=Waktunya habis
+출발할 시간이에요=Sudah waktunya untuk pergi

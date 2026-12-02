@@ -61137,3 +61137,15 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 너만 믿어=cuento contigo
 나만 몰랐어=¿Era yo el único que no lo sabía?
 주말에만 시간 있어요=solo tengo tiempo los fines de semana
+
+# --- 대화 307: 메신저 자주 쓰는 말 187 (~ㄹ 시간이야) (2026-12-02) ---
+잘 시간이야=es hora de acostarse
+일어날 시간이야=es hora de levantarse
+밥 먹을 시간이에요=es hora de comer
+이제 갈 시간이야=Es hora de irse ahora
+이제 가야 할 시간이에요=Es hora de que me vaya ahora
+쉴 때가 됐어요=Es hora de tomar un descanso
+퇴근할 시간이에요=Es hora de salir del trabajo
+숙제할 시간이야=Es hora de hacer tu tarea
+시간 다 됐어요=Se acabó el tiempo
+출발할 시간이에요=es hora de irse

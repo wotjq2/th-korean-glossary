@@ -54209,3 +54209,18 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 이것만 하고 갈게요=Tôi sẽ làm xong việc này và đi
 너만 믿어=Tôi đang trông cậy vào bạn
 주말에만 시간 있어요=Tôi chỉ có thời gian vào cuối tuần
+
+# --- 대화 307: 메신저 자주 쓰는 말 187 (~ㄹ 시간이야) (2026-12-02) ---
+잘 시간이야=Đã đến giờ đi ngủ
+잘 시간이에요=Đã đến giờ đi ngủ
+일어날 시간이야=Đã đến lúc phải thức dậy
+밥 먹을 시간이에요=Đã đến giờ ăn
+이제 갈 시간이야=Giờ là lúc phải đi
+이제 가야 할 시간이에요=Đã đến lúc tôi phải đi bây giờ
+쉴 때가 됐어요=Đã đến lúc phải nghỉ ngơi
+퇴근할 시간이에요=Đã đến lúc tan làm
+약 먹을 시간이야=Đã đến giờ uống thuốc
+약 드실 시간이에요=Đã đến giờ uống thuốc
+숙제할 시간이야=Đã đến lúc làm bài tập về nhà của bạn
+시간 다 됐어요=Hết giờ rồi
+출발할 시간이에요=Đã đến lúc phải rời đi

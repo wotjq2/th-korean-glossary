@@ -30449,3 +30449,18 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 물만 주세요=Sadece su lütfen
 나만 몰랐어=Bilmeyen tek kişi ben miydim?
 주말에만 시간 있어요=Sadece hafta sonları zamanım var
+
+# --- 대화 307: 메신저 자주 쓰는 말 187 (~ㄹ 시간이야) (2026-12-02) ---
+잘 시간이야=Yatma zamanı geldi
+잘 시간이에요=Yatma zamanı geldi
+일어날 시간이야=Kalkma zamanı geldi
+밥 먹을 시간이에요=Yemek zamanı geldi
+이제 갈 시간이야=Artık gitme zamanı
+이제 가야 할 시간이에요=artık gitme zamanım geldi
+쉴 때가 됐어요=Biraz ara vermenin zamanı geldi
+퇴근할 시간이에요=İşten ayrılma zamanı geldi
+약 먹을 시간이야=İlacını almanın zamanı geldi
+약 드실 시간이에요=İlacını almanın zamanı geldi
+숙제할 시간이야=Ödevini yapma zamanı
+시간 다 됐어요=Zaman doldu
+출발할 시간이에요=ayrılma zamanı geldi
