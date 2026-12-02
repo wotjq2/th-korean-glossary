@@ -60638,3 +60638,16 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 책상 위에 놔뒀어=Je l'ai laissé sur le bureau
 저장해 놨어=je l'ai sauvegardé
 번호 저장해 놨어요=J'ai enregistré ton numéro
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=Tu veux au moins prendre un café ?
+전화라도 해 줘=Appelle-moi au moins
+연락이라도 해 줘=S'il te plaît, contacte-moi au moins
+문자라도 보내 줘=Envoyez-moi au moins un message
+조금이라도 먹어=Mangez au moins un peu
+조금이라도 드세요=S'il te plaît, mange au moins un peu
+모르는 척해=Fais comme si tu ne savais pas
+모르는 척했어=J'ai fait semblant de ne pas savoir
+자는 척했어=J'ai fait semblant de dormir
+못 본 척해 줘=S'il te plaît, fais comme si tu ne l'avais pas vu
+아픈 척하지 마=Arrête de faire semblant d'être malade

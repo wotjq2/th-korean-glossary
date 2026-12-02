@@ -60777,3 +60777,16 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 책상 위에 놔뒀어=lo dejé en el escritorio
 저장해 놨어=lo guardé
 번호 저장해 놨어요=Guardé tu número
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=¿Quieres al menos tomar un café?
+전화라도 해 줘=Al menos llámame
+연락이라도 해 줘=Por favor al menos contactame
+문자라도 보내 줘=Al menos envíame un mensaje.
+조금이라도 먹어=Come al menos un poco
+조금이라도 드세요=Por favor come al menos un poco.
+모르는 척해=Finge que no lo sabes
+모르는 척했어=Fingí no saber
+자는 척했어=fingí estar dormido
+못 본 척해 줘=Por favor finge que no lo viste
+아픈 척하지 마=Deja de fingir que estás enfermo

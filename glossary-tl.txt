@@ -19567,3 +19567,15 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 책상 위에 놔뒀어=Iniwan ko ito sa desk
 저장해 놨어=Iniligtas ko ito
 번호 저장해 놨어요=Sinave ko number mo
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=Gusto mo bang uminom man lang ng kape?
+전화라도 해 줘=At least tawagan mo ako
+문자라도 보내 줘=Magpadala man lang sa akin ng mensahe
+조금이라도 먹어=Kumain ng kahit kaunti
+조금이라도 드세요=Mangyaring kumain ng kahit kaunti
+모르는 척해=Magkunwaring hindi mo alam
+모르는 척했어=Nagkunwari akong walang alam
+자는 척했어=Nagkunwari akong tulog
+못 본 척해 줘=Mangyaring magpanggap na hindi mo ito nakita
+아픈 척하지 마=Itigil ang pagpapanggap na may sakit

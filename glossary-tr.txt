@@ -30092,3 +30092,16 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 냉장고에 넣어 놨어요=buzdolabına koydum
 책상 위에 놔뒀어=Onu masanın üzerine bıraktım
 번호 저장해 놨어요=Numaranı kaydettim
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=En azından bir kahve içmek ister misin?
+전화라도 해 줘=En azından beni ara
+연락이라도 해 줘=Lütfen en azından benimle iletişime geçin
+문자라도 보내 줘=En azından bana bir mesaj gönder
+조금이라도 먹어=En azından biraz yiyin
+조금이라도 드세요=Lütfen en azından biraz yiyin
+모르는 척해=Bilmiyormuş gibi yap
+모르는 척했어=bilmiyormuş gibi yaptım
+자는 척했어=Uyuyormuş gibi yaptım
+못 본 척해 줘=Lütfen görmemiş gibi davranın
+아픈 척하지 마=Hasta gibi davranmayı bırak

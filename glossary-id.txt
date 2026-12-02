@@ -50930,3 +50930,16 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 메모해 놨어요=Saya menuliskannya
 저장해 놨어=Saya menyimpannya
 번호 저장해 놨어요=Aku sudah menyimpan nomormu
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=Apakah Anda ingin setidaknya minum kopi?
+전화라도 해 줘=Setidaknya telepon aku
+연락이라도 해 줘=Setidaknya tolong hubungi aku
+문자라도 보내 줘=Setidaknya kirimi aku pesan
+조금이라도 먹어=Makanlah setidaknya sedikit
+조금이라도 드세요=Silakan makan setidaknya sedikit
+모르는 척해=Berpura-puralah Anda tidak tahu
+모르는 척했어=Aku pura-pura tidak tahu
+자는 척했어=Aku berpura-pura tertidur
+못 본 척해 줘=Silakan berpura-pura Anda tidak melihatnya
+아픈 척하지 마=Berhentilah berpura-pura sakit

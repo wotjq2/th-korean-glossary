@@ -37307,3 +37307,16 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 메모해 놨어요=Ich habe es aufgeschrieben
 저장해 놨어=Ich habe es gespeichert
 번호 저장해 놨어요=Ich habe deine Nummer gespeichert
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=Willst du wenigstens einen Kaffee trinken?
+전화라도 해 줘=Rufen Sie mich wenigstens an
+연락이라도 해 줘=Bitte kontaktieren Sie mich zumindest
+문자라도 보내 줘=Schicken Sie mir wenigstens eine Nachricht
+조금이라도 먹어=Iss wenigstens ein bisschen
+조금이라도 드세요=Bitte essen Sie wenigstens etwas
+모르는 척해=Tu so, als wüsstest du es nicht
+모르는 척했어=Ich tat so, als wüsste ich es nicht
+자는 척했어=Ich tat so, als würde ich schlafen
+못 본 척해 줘=Bitte tun Sie so, als hätten Sie es nicht gesehen
+아픈 척하지 마=Hören Sie auf, so zu tun, als wären Sie krank

@@ -66056,3 +66056,16 @@ QR 코드 보내 주세요=Please send me the QR code
 메모해 놨어요=I wrote it down
 저장해 놨어=I saved it
 번호 저장해 놨어요=I saved your number
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=Do you want to at least get a coffee?
+전화라도 해 줘=At least give me a call
+연락이라도 해 줘=Please at least contact me
+문자라도 보내 줘=At least send me a message
+조금이라도 먹어=Eat at least a little
+조금이라도 드세요=Please eat at least a little
+모르는 척해=Pretend you don't know
+모르는 척했어=I pretended not to know
+자는 척했어=I pretended to be asleep
+못 본 척해 줘=Please pretend you didn't see it
+아픈 척하지 마=Stop pretending to be sick

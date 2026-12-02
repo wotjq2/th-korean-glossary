@@ -33366,3 +33366,16 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 냉장고에 넣어 놨어요=L'ho messo in frigo
 책상 위에 놔뒀어=L'ho lasciato sulla scrivania
 번호 저장해 놨어요=Ho salvato il tuo numero
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=Vuoi almeno prendere un caffè?
+전화라도 해 줘=Almeno chiamami
+연락이라도 해 줘=Per favore almeno contattami
+문자라도 보내 줘=Almeno mandami un messaggio
+조금이라도 먹어=Mangia almeno un po'
+조금이라도 드세요=Per favore, mangiane almeno un po'
+모르는 척해=Fai finta di non saperlo
+모르는 척했어=Ho fatto finta di non sapere
+자는 척했어=Ho fatto finta di dormire
+못 본 척해 줘=Per favore fai finta di non averlo visto
+아픈 척하지 마=Smettila di fingere di essere malato

@@ -53855,3 +53855,16 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 메모해 놨어요=Tôi đã viết nó ra
 저장해 놨어=Tôi đã lưu nó
 번호 저장해 놨어요=Tôi đã lưu số của bạn
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=Bạn có muốn ít nhất là uống một ly cà phê không?
+전화라도 해 줘=Ít nhất hãy gọi cho tôi
+연락이라도 해 줘=Ít nhất hãy liên hệ với tôi
+문자라도 보내 줘=Ít nhất hãy gửi cho tôi một tin nhắn
+조금이라도 먹어=Ăn ít nhất một chút
+조금이라도 드세요=Hãy ăn ít nhất một chút
+모르는 척해=Giả vờ như bạn không biết
+모르는 척했어=Tôi giả vờ như không biết
+자는 척했어=Tôi giả vờ ngủ
+못 본 척해 줘=Hãy giả vờ như bạn không nhìn thấy nó
+아픈 척하지 마=Đừng giả vờ ốm nữa

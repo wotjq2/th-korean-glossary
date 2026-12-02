@@ -36120,3 +36120,16 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 냉장고에 넣어 놨어요=Włożyłem to do lodówki
 책상 위에 놔뒀어=Zostawiłem to na biurku
 메모해 놨어요=Zapisałem to
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=Chcesz chociaż napić się kawy?
+전화라도 해 줘=Przynajmniej zadzwoń do mnie
+연락이라도 해 줘=Proszę chociaż o kontakt
+문자라도 보내 줘=Przynajmniej wyślij mi wiadomość
+조금이라도 먹어=Zjedz chociaż trochę
+조금이라도 드세요=Proszę, zjedz chociaż trochę
+모르는 척해=Udawaj, że nie wiesz
+모르는 척했어=Udawałem, że nie wiem
+자는 척했어=Udawałem, że śpię
+못 본 척해 줘=Proszę, udawaj, że tego nie widziałeś
+아픈 척하지 마=Przestań udawać, że jesteś chory

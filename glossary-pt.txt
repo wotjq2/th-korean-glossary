@@ -35255,3 +35255,16 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 책상 위에 놔뒀어=deixei na mesa
 저장해 놨어=eu salvei
 번호 저장해 놨어요=Salvei seu número
+
+# --- 대화 273: 메신저 자주 쓰는 말 153 (~라도·~ㄹ 리가 없어·~ㄴ 척) (2026-12-02) ---
+커피라도 마실래=Quer pelo menos tomar um café?
+전화라도 해 줘=Pelo menos me ligue
+연락이라도 해 줘=Por favor, pelo menos entre em contato comigo
+문자라도 보내 줘=Pelo menos me mande uma mensagem
+조금이라도 먹어=Coma pelo menos um pouco
+조금이라도 드세요=Por favor coma pelo menos um pouco
+모르는 척해=Finja que você não sabe
+모르는 척했어=Eu fingi não saber
+자는 척했어=Eu fingi estar dormindo
+못 본 척해 줘=Por favor, finja que você não viu
+아픈 척하지 마=Pare de fingir que está doente
