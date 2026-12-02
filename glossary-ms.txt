@@ -22258,3 +22258,16 @@ TV가 안 나와요=TV tidak berfungsi
 늦잠 자 버렸어=saya terlebih tidur
 늦잠 자 버렸어요=saya terlebih tidur
 깜빡 잠들어 버렸어=Saya secara tidak sengaja tertidur
+
+# --- 대화 239: 메신저 자주 쓰는 말 119 (전한 말 ~자고·~냐고·~라고 했어요) (2026-12-02) ---
+내일 만나자고 했어=Kami kata kami akan berjumpa esok
+같이 가자고 했어요=Saya cadangkan kita pergi bersama
+언제 오냐고 물어봤어=Saya bertanya bila awak akan datang
+괜찮냐고 물어봤어요=Saya bertanya sama ada ia baik-baik saja
+기다리라고 했어=Saya diberitahu untuk menunggu
+먼저 가라고 했어요=Saya disuruh pergi dahulu
+전화하라고 했어=Saya diberitahu untuk menelefon
+조심하라고 했잖아=Saya memberitahu anda untuk berhati-hati
+일찍 자라고 했잖아=Saya suruh awak tidur awal
+뭐라고 물어봤어요=Apa yang awak tanya?
+뭐라고 대답했어=Apa yang awak cakap balik?

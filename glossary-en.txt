@@ -64453,3 +64453,16 @@ TV가 안 나와요=The TV isn't working
 늦잠 자 버렸어=I overslept
 늦잠 자 버렸어요=I overslept
 깜빡 잠들어 버렸어=I accidentally fell asleep
+
+# --- 대화 239: 메신저 자주 쓰는 말 119 (전한 말 ~자고·~냐고·~라고 했어요) (2026-12-02) ---
+내일 만나자고 했어=We said we'd meet tomorrow
+같이 가자고 했어요=I suggested we go together
+언제 오냐고 물어봤어=I asked when you're coming
+괜찮냐고 물어봤어요=I asked if it was okay
+기다리라고 했어=I was told to wait
+먼저 가라고 했어요=I was told to go ahead first
+전화하라고 했어=I was told to call
+조심하라고 했잖아=I told you to be careful
+일찍 자라고 했잖아=I told you to go to bed early
+뭐라고 물어봤어요=What did you ask?
+뭐라고 대답했어=What did you say back?
