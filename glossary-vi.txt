@@ -51747,3 +51747,16 @@ TV가 안 나와요=TV không hoạt động
 저는 고양이 키워요=Tôi có một con mèo
 강아지 사진 보여 줄게=Tôi sẽ cho bạn xem ảnh con chó của tôi
 고양이 너무 귀여워요=Con mèo của bạn thật dễ thương
+
+# --- 대화 218: 메신저 자주 쓰는 말 98 (일정 묻기·답하기) (2026-12-02) ---
+언제 끝나=Khi nào nó kết thúc?
+오늘 몇 시에 퇴근해요=Hôm nay mấy giờ bạn tan làm?
+오늘 몇 시에 퇴근해=Hôm nay mấy giờ bạn tan làm?
+주말에 일해요=Bạn có làm việc vào cuối tuần không?
+내일 쉬어요=Ngày mai bạn được nghỉ à?
+내일 쉬어=Ngày mai bạn được nghỉ à?
+오늘 일찍 끝나요=Hôm nay bạn xong việc sớm à?
+저 내일 쉬어요=Ngày mai tôi được nghỉ
+저 오늘 일찍 끝나요=Hôm nay tôi xong sớm
+오늘 늦게 끝나요=Hôm nay tôi xong việc muộn
+오늘 몇 시에 와요=Hôm nay mấy giờ bạn đến?

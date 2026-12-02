@@ -63802,3 +63802,16 @@ TV가 안 나와요=The TV isn't working
 저는 고양이 키워요=I have a cat
 강아지 사진 보여 줄게=I'll show you a picture of my dog
 고양이 너무 귀여워요=Your cat is so cute
+
+# --- 대화 218: 메신저 자주 쓰는 말 98 (일정 묻기·답하기) (2026-12-02) ---
+언제 끝나=When does it finish?
+오늘 몇 시에 퇴근해요=What time do you get off work today?
+오늘 몇 시에 퇴근해=What time do you get off work today?
+주말에 일해요=Do you work on weekends?
+내일 쉬어요=Do you have the day off tomorrow?
+내일 쉬어=Do you have the day off tomorrow?
+오늘 일찍 끝나요=Do you finish early today?
+저 내일 쉬어요=I have the day off tomorrow
+저 오늘 일찍 끝나요=I finish early today
+오늘 늦게 끝나요=I finish late today
+오늘 몇 시에 와요=What time are you coming today?

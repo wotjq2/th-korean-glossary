@@ -33987,3 +33987,16 @@ TV가 안 나와요=Telewizor nie działa
 저는 고양이 키워요=Mam kota
 강아지 사진 보여 줄게=Pokażę ci zdjęcie mojego psa
 고양이 너무 귀여워요=Twój kot jest taki słodki
+
+# --- 대화 218: 메신저 자주 쓰는 말 98 (일정 묻기·답하기) (2026-12-02) ---
+언제 끝나=Kiedy to się kończy?
+오늘 몇 시에 퇴근해요=O której godzinie dzisiaj wychodzisz z pracy?
+오늘 몇 시에 퇴근해=O której godzinie dzisiaj wychodzisz z pracy?
+주말에 일해요=Czy pracujesz w weekendy?
+내일 쉬어요=Czy jutro masz dzień wolny?
+내일 쉬어=Czy jutro masz dzień wolny?
+오늘 일찍 끝나요=Czy kończysz dzisiaj wcześniej?
+저 내일 쉬어요=Jutro mam dzień wolny
+저 오늘 일찍 끝나요=Dziś kończę wcześniej
+오늘 늦게 끝나요=Dzisiaj kończę późno
+오늘 몇 시에 와요=O której dzisiaj przyjdziesz?

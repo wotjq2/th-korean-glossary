@@ -31210,3 +31210,16 @@ TV가 안 나와요=La TV non funziona
 저는 고양이 키워요=Ho un gatto
 강아지 사진 보여 줄게=Ti mostrerò una foto del mio cane
 고양이 너무 귀여워요=Il tuo gatto è così carino
+
+# --- 대화 218: 메신저 자주 쓰는 말 98 (일정 묻기·답하기) (2026-12-02) ---
+언제 끝나=Quando finisce?
+오늘 몇 시에 퇴근해요=A che ora esci dal lavoro oggi?
+오늘 몇 시에 퇴근해=A che ora esci dal lavoro oggi?
+주말에 일해요=Lavori nei fine settimana?
+내일 쉬어요=Hai il giorno libero domani?
+내일 쉬어=Hai il giorno libero domani?
+오늘 일찍 끝나요=Finisci presto oggi?
+저 내일 쉬어요=Domani ho il giorno libero
+저 오늘 일찍 끝나요=Finisco presto oggi
+오늘 늦게 끝나요=Finisco tardi oggi
+오늘 몇 시에 와요=A che ora vieni oggi?
