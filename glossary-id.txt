@@ -48571,3 +48571,19 @@ TV가 안 나와요=TVnya tidak berfungsi
 쇼핑몰 가자=Ayo pergi ke mal
 수영장 갈래=Apakah Anda ingin pergi ke kolam renang?
 더워서 밖에 못 나가겠어=Terlalu panas untuk pergi keluar
+
+# --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
+본 지 오래됐다=Sudah lama sekali sejak terakhir kali kita bertemu
+못 본 지 오래됐어요=Sudah lama sekali sejak terakhir kali kita bertemu
+연락한 지 오래됐네=Sudah lama sejak terakhir kali kita berbicara
+연락한 지 오래됐네요=Sudah lama sejak terakhir kali kita berbicara
+한국 간 지 오래됐어요=Sudah lama sejak saya pergi ke Korea
+오랜만에 연락하네=Sudah lama sejak kita berbicara
+오랜만에 만나서 좋았어=Senang bertemu denganmu setelah sekian lama
+오랜만에 만나서 좋았어요=Senang bertemu denganmu setelah sekian lama
+오랜만에 한국 음식 먹었어=Saya makan makanan Korea untuk pertama kalinya setelah sekian lama
+언제부터 아팠어요=Sejak kapan kamu sakit?
+언제까지 있어요=Berapa lama kamu tinggal?
+언제까지 태국에 있어요=Berapa lama Anda tinggal di Thailand?
+언제 한국 가요=Kapan kamu pergi ke Korea?
+언제 돌아가요=Kapan kamu akan kembali?

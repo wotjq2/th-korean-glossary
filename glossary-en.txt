@@ -63512,3 +63512,20 @@ TV가 안 나와요=The TV isn't working
 수영장 갈래=Do you want to go to the pool?
 더워서 밖에 못 나가겠어=It's too hot to go outside
 에어컨 너무 세요=The air conditioner is too strong
+
+# --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
+본 지 오래됐다=It's been a long time since we last met
+못 본 지 오래됐어요=It's been a long time since we last met
+연락한 지 오래됐네=It's been a while since we last talked
+연락한 지 오래됐네요=It's been a while since we last talked
+한국 간 지 오래됐어요=It's been a long time since I went to Korea
+운동한 지 오래됐어=It's been a long time since I worked out
+오랜만에 연락하네=It's been a while since we talked
+오랜만에 만나서 좋았어=It was great to see you after so long
+오랜만에 만나서 좋았어요=It was great to see you after so long
+오랜만에 한국 음식 먹었어=I had Korean food for the first time in a while
+언제부터 아팠어요=Since when have you been sick?
+언제까지 있어요=How long are you staying?
+언제까지 태국에 있어요=How long are you staying in Thailand?
+언제 한국 가요=When are you going to Korea?
+언제 돌아가요=When are you going back?

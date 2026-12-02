@@ -30931,3 +30931,17 @@ TV가 안 나와요=La TV non funziona
 수영장 갈래=Vuoi andare in piscina?
 더워서 밖에 못 나가겠어=Fa troppo caldo per uscire
 에어컨 너무 세요=Il condizionatore è troppo potente
+
+# --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
+본 지 오래됐다=È passato molto tempo dall'ultima volta che ci siamo incontrati
+못 본 지 오래됐어요=È passato molto tempo dall'ultima volta che ci siamo incontrati
+연락한 지 오래됐네=È passato un po' dall'ultima volta che abbiamo parlato
+연락한 지 오래됐네요=È passato un po' dall'ultima volta che abbiamo parlato
+오랜만에 만나서 좋았어=È stato bello rivederti dopo così tanto tempo
+오랜만에 만나서 좋았어요=È stato bello rivederti dopo così tanto tempo
+오랜만에 한국 음식 먹었어=Ho mangiato cibo coreano per la prima volta dopo un po'
+언제부터 아팠어요=Da quando sei malato?
+언제까지 있어요=Per quanto tempo si ferma?
+언제까지 태국에 있어요=Quanto tempo rimarrai in Tailandia?
+언제 한국 가요=Quando andrai in Corea?
+언제 돌아가요=Quando tornerai?

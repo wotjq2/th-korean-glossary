@@ -51477,3 +51477,20 @@ TV가 안 나와요=TV không hoạt động
 수영장 갈래=Bạn có muốn đi đến hồ bơi không?
 더워서 밖에 못 나가겠어=Trời quá nóng để ra ngoài
 에어컨 너무 세요=Máy điều hòa quá mạnh
+
+# --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
+본 지 오래됐다=Đã lâu lắm rồi kể từ lần cuối chúng ta gặp nhau
+못 본 지 오래됐어요=Đã lâu lắm rồi kể từ lần cuối chúng ta gặp nhau
+연락한 지 오래됐네=Đã lâu rồi kể từ lần cuối chúng ta nói chuyện
+연락한 지 오래됐네요=Đã lâu rồi kể từ lần cuối chúng ta nói chuyện
+한국 간 지 오래됐어요=Lâu lắm rồi tôi mới đến Hàn Quốc
+운동한 지 오래됐어=Đã lâu lắm rồi tôi mới tập luyện
+오랜만에 연락하네=Đã được một thời gian kể từ khi chúng ta nói chuyện
+오랜만에 만나서 좋았어=Thật tuyệt khi được gặp lại bạn sau một thời gian dài
+오랜만에 만나서 좋았어요=Thật tuyệt khi được gặp lại bạn sau một thời gian dài
+오랜만에 한국 음식 먹었어=Tôi đã ăn đồ ăn Hàn Quốc lần đầu tiên sau một thời gian
+언제부터 아팠어요=Bạn bị bệnh từ khi nào?
+언제까지 있어요=Bạn sẽ ở lại bao lâu?
+언제까지 태국에 있어요=Bạn ở lại Thái Lan bao lâu?
+언제 한국 가요=Khi nào bạn đi Hàn Quốc?
+언제 돌아가요=Khi nào bạn quay lại?
