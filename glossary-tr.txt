@@ -30422,3 +30422,17 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 여기 같이 있으면 좋을 텐데=Keşke burada benimle olsaydın
 날씨가 좋았으면 좋았을 텐데=Hava güzel olsaydı güzel olurdu
 진작 말씀하시지 그러셨어요=Bana daha önce söylemeliydin
+
+# --- 대화 305: 메신저 자주 쓰는 말 185 (~ㄹ 수가 없어·~ㄹ래야 ~ㄹ 수가 없어) (2026-12-02) ---
+믿을 수가 없어=buna inanamıyorum
+믿을 수가 없어요=buna inanamıyorum
+참을 수가 없어요=Artık dayanamıyorum
+잠을 잘 수가 없어요=uyuyamıyorum
+너무 더워서 잠을 잘 수가 없어=Hava o kadar sıcak ki uyuyamıyorum
+너무 시끄러워서 집중할 수가 없어=O kadar gürültülü ki konsantre olamıyorum
+웃음을 참을 수가 없었어=Gülmeyi bırakamadım
+잊을래야 잊을 수가 없어요=Denesem bile unutamıyorum
+잊을 수가 없어=Bunu unutamıyorum
+이해할 수가 없어요=anlayamıyorum
+연락할 수가 없었어요=seninle iletişime geçemedim
+더 이상 기다릴 수가 없어=Daha fazla bekleyemem

@@ -33697,3 +33697,17 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 여기 같이 있으면 좋을 텐데=Vorrei che tu fossi qui con me
 날씨가 좋았으면 좋았을 텐데=Sarebbe stato bello se il tempo fosse stato bello
 진작 말씀하시지 그러셨어요=Avresti dovuto dirmelo prima
+
+# --- 대화 305: 메신저 자주 쓰는 말 185 (~ㄹ 수가 없어·~ㄹ래야 ~ㄹ 수가 없어) (2026-12-02) ---
+믿을 수가 없어=Non posso crederci
+믿을 수가 없어요=Non posso crederci
+참을 수가 없어요=Non ne posso più
+잠을 잘 수가 없어요=Non riesco a dormire
+너무 더워서 잠을 잘 수가 없어=Fa così caldo che non riesco a dormire
+너무 시끄러워서 집중할 수가 없어=È così rumoroso che non riesco a concentrarmi
+웃음을 참을 수가 없었어=Non potevo smettere di ridere
+잊을래야 잊을 수가 없어요=Non posso dimenticarlo anche se ci provo
+잊을 수가 없어=Non posso dimenticarlo
+이해할 수가 없어요=Non riesco a capirlo
+연락할 수가 없었어요=Non ho potuto contattarti
+더 이상 기다릴 수가 없어=Non posso più aspettare

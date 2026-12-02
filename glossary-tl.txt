@@ -19883,3 +19883,15 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 여기 같이 있으면 좋을 텐데=Sana nandito ka kasama ko
 날씨가 좋았으면 좋았을 텐데=Buti sana kung maganda ang panahon
 진작 말씀하시지 그러셨어요=Dapat sinabi mo sa akin ng mas maaga
+
+# --- 대화 305: 메신저 자주 쓰는 말 185 (~ㄹ 수가 없어·~ㄹ래야 ~ㄹ 수가 없어) (2026-12-02) ---
+믿을 수가 없어=Hindi ako makapaniwala
+믿을 수가 없어요=Hindi ako makapaniwala
+참을 수가 없어요=Hindi ko na matiis
+잠을 잘 수가 없어요=hindi ako makatulog
+너무 더워서 잠을 잘 수가 없어=Sobrang init kaya hindi ako makatulog
+너무 시끄러워서 집중할 수가 없어=Sobrang ingay kaya hindi ako makapagconcentrate
+웃음을 참을 수가 없었어=Hindi ko napigilang tumawa
+잊을래야 잊을 수가 없어요=Hindi ko ito makakalimutan kahit na subukan ko
+연락할 수가 없었어요=Hindi kita makontak
+더 이상 기다릴 수가 없어=Hindi na ako makapaghintay

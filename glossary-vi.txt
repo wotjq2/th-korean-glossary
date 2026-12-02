@@ -54183,3 +54183,17 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 여기 같이 있으면 좋을 텐데=Tôi ước gì bạn ở đây với tôi
 날씨가 좋았으면 좋았을 텐데=Sẽ thật tuyệt nếu thời tiết tốt
 진작 말씀하시지 그러셨어요=Lẽ ra bạn nên nói với tôi sớm hơn
+
+# --- 대화 305: 메신저 자주 쓰는 말 185 (~ㄹ 수가 없어·~ㄹ래야 ~ㄹ 수가 없어) (2026-12-02) ---
+믿을 수가 없어=Tôi không thể tin được
+믿을 수가 없어요=Tôi không thể tin được
+참을 수가 없어요=Tôi không thể chịu đựng được nữa
+잠을 잘 수가 없어요=tôi không thể ngủ được
+너무 더워서 잠을 잘 수가 없어=Trời nóng quá không ngủ được
+너무 시끄러워서 집중할 수가 없어=Ồn ào quá, tôi không thể tập trung được
+웃음을 참을 수가 없었어=Tôi không thể ngừng cười
+잊을래야 잊을 수가 없어요=Tôi không thể quên nó ngay cả khi tôi cố gắng
+잊을 수가 없어=Tôi không thể quên nó
+이해할 수가 없어요=Tôi không thể hiểu được nó
+연락할 수가 없었어요=Tôi không thể liên lạc với bạn
+더 이상 기다릴 수가 없어=Tôi không thể đợi lâu hơn được nữa
