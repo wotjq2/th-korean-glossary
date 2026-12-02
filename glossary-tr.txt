@@ -30171,3 +30171,18 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 그거 어디서 샀어=Bunu nereden aldın?
 그거 어디서 샀어요=Bunu nereden aldın?
 그거 얼마 줬어=Bunun için ne kadar ödedin?
+
+# --- 대화 279: 메신저 자주 쓰는 말 159 (뜻밖의 까닭 ~는 바람에·~아서 그런지) (2026-12-02) ---
+차가 막히는 바람에 늦었어요=Trafiğe takılıp kaldığım için geç kaldım
+차 막히는 바람에 늦었어=Trafiğe takılıp kaldığım için geç kaldım
+폰이 꺼지는 바람에 연락을 못 했어요=Telefonum kapalı olduğundan sana ulaşamadım
+폰이 꺼지는 바람에 연락 못 했어=Telefonum kapalı olduğundan sana ulaşamadım
+늦잠 자는 바람에 버스를 놓쳤어요=Uyuyakaldım ve otobüsü kaçırdım
+늦잠 자는 바람에 버스 놓쳤어=Uyuyakaldım ve otobüsü kaçırdım
+비가 오는 바람에 못 갔어요=yağmur yağdığı için gidemedim
+갑자기 일이 생기는 바람에 못 갔어요=Aniden bir şey oldu, o yüzden gidemedim
+피곤해서 그런지 머리가 아파요=Belki yorgun olduğumdan başım ağrıyor
+피곤해서 그런지 머리 아파=Belki yorgun olduğumdan başım ağrıyor
+날씨 때문인지 기분이 처져요=Belki hava yüzündendir ama moralim bozuk
+많이 먹어서 그런지 졸려요=Uykum var belki de çok yediğim için
+많이 먹어서 그런지 졸려=Uykum var belki de çok yediğim için

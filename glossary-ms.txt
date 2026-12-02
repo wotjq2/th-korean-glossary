@@ -23767,3 +23767,19 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 그거 어디서 샀어=Di mana anda membeli itu?
 그거 어디서 샀어요=Di mana anda membeli itu?
 그거 얼마 줬어=Berapa banyak yang anda bayar untuk itu?
+
+# --- 대화 279: 메신저 자주 쓰는 말 159 (뜻밖의 까닭 ~는 바람에·~아서 그런지) (2026-12-02) ---
+차가 막히는 바람에 늦었어요=Saya lambat kerana terperangkap dalam kesesakan
+차 막히는 바람에 늦었어=Saya lambat kerana terperangkap dalam kesesakan
+폰이 꺼지는 바람에 연락을 못 했어요=Telefon saya dimatikan, jadi saya tidak dapat menghubungi anda
+폰이 꺼지는 바람에 연락 못 했어=Telefon saya dimatikan, jadi saya tidak dapat menghubungi anda
+늦잠 자는 바람에 버스를 놓쳤어요=Saya terlebih tidur dan terlepas bas
+늦잠 자는 바람에 버스 놓쳤어=Saya terlebih tidur dan terlepas bas
+비가 오는 바람에 못 갔어요=Saya tidak dapat pergi kerana hujan
+갑자기 일이 생기는 바람에 못 갔어요=Sesuatu tiba-tiba datang, jadi saya tidak dapat pergi
+피곤해서 그런지 머리가 아파요=Mungkin kerana penat, saya sakit kepala
+피곤해서 그런지 머리 아파=Mungkin kerana penat, saya sakit kepala
+날씨 때문인지 기분이 처져요=Mungkin sebab cuaca, tapi saya rasa down
+많이 먹어서 그런지 졸려요=Saya mengantuk, mungkin kerana saya makan banyak
+많이 먹어서 그런지 졸려=Saya mengantuk, mungkin kerana saya makan banyak
+오랜만이라서 그런지 어색하네요=Rasanya agak janggal, mungkin sebab dah lama sangat

@@ -36200,3 +36200,18 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 이거 말고 저거=Nie ten, tamten
 아까 그거요=Ten z wcześniej
 그거 얼마 줬어=Ile za to zapłaciłeś?
+
+# --- 대화 279: 메신저 자주 쓰는 말 159 (뜻밖의 까닭 ~는 바람에·~아서 그런지) (2026-12-02) ---
+차가 막히는 바람에 늦었어요=Spóźniłem się, bo utknąłem w korku
+차 막히는 바람에 늦었어=Spóźniłem się, bo utknąłem w korku
+폰이 꺼지는 바람에 연락을 못 했어요=Telefon mi się wyłączył, więc nie mogłam się z Tobą skontaktować
+폰이 꺼지는 바람에 연락 못 했어=Telefon mi się wyłączył, więc nie mogłam się z Tobą skontaktować
+늦잠 자는 바람에 버스를 놓쳤어요=Zaspałem i spóźniłem się na autobus
+늦잠 자는 바람에 버스 놓쳤어=Zaspałem i spóźniłem się na autobus
+비가 오는 바람에 못 갔어요=Nie mogłem iść, bo padał deszcz
+갑자기 일이 생기는 바람에 못 갔어요=Coś nagle wypadło i nie mogłem iść
+피곤해서 그런지 머리가 아파요=Może dlatego, że jestem zmęczony, boli mnie głowa
+피곤해서 그런지 머리 아파=Może dlatego, że jestem zmęczony, boli mnie głowa
+날씨 때문인지 기분이 처져요=Może to ta pogoda, ale czuję się przygnębiony
+많이 먹어서 그런지 졸려요=Jestem śpiący, może dlatego, że dużo jadłem
+많이 먹어서 그런지 졸려=Jestem śpiący, może dlatego, że dużo jadłem

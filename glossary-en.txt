@@ -66138,3 +66138,19 @@ QR 코드 보내 주세요=Please send me the QR code
 그거 어디서 샀어=Where did you buy that?
 그거 어디서 샀어요=Where did you buy that?
 그거 얼마 줬어=How much did you pay for that?
+
+# --- 대화 279: 메신저 자주 쓰는 말 159 (뜻밖의 까닭 ~는 바람에·~아서 그런지) (2026-12-02) ---
+차가 막히는 바람에 늦었어요=I was late because I got stuck in traffic
+차 막히는 바람에 늦었어=I was late because I got stuck in traffic
+폰이 꺼지는 바람에 연락을 못 했어요=My phone turned off, so I couldn't contact you
+폰이 꺼지는 바람에 연락 못 했어=My phone turned off, so I couldn't contact you
+늦잠 자는 바람에 버스를 놓쳤어요=I overslept and missed the bus
+늦잠 자는 바람에 버스 놓쳤어=I overslept and missed the bus
+비가 오는 바람에 못 갔어요=I couldn't go because it rained
+갑자기 일이 생기는 바람에 못 갔어요=Something suddenly came up, so I couldn't go
+피곤해서 그런지 머리가 아파요=Maybe because I'm tired, I have a headache
+피곤해서 그런지 머리 아파=Maybe because I'm tired, I have a headache
+날씨 때문인지 기분이 처져요=Maybe it's the weather, but I feel down
+많이 먹어서 그런지 졸려요=I'm sleepy, maybe because I ate a lot
+많이 먹어서 그런지 졸려=I'm sleepy, maybe because I ate a lot
+오랜만이라서 그런지 어색하네요=It feels a bit awkward, maybe because it's been so long

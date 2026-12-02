@@ -37385,3 +37385,18 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 그거 어디서 샀어=Wo hast du das gekauft?
 그거 어디서 샀어요=Wo hast du das gekauft?
 그거 얼마 줬어=Wie viel hast du dafür bezahlt?
+
+# --- 대화 279: 메신저 자주 쓰는 말 159 (뜻밖의 까닭 ~는 바람에·~아서 그런지) (2026-12-02) ---
+차가 막히는 바람에 늦었어요=Ich kam zu spät, weil ich im Stau feststeckte
+차 막히는 바람에 늦었어=Ich kam zu spät, weil ich im Stau feststeckte
+폰이 꺼지는 바람에 연락을 못 했어요=Da mein Telefon ausgeschaltet ist, konnte ich Sie nicht kontaktieren
+폰이 꺼지는 바람에 연락 못 했어=Da mein Telefon ausgeschaltet ist, konnte ich Sie nicht kontaktieren
+늦잠 자는 바람에 버스를 놓쳤어요=Ich habe verschlafen und den Bus verpasst
+늦잠 자는 바람에 버스 놓쳤어=Ich habe verschlafen und den Bus verpasst
+비가 오는 바람에 못 갔어요=Ich konnte nicht gehen, weil es geregnet hat
+갑자기 일이 생기는 바람에 못 갔어요=Plötzlich passierte etwas dazwischen, sodass ich nicht gehen konnte
+피곤해서 그런지 머리가 아파요=Vielleicht weil ich müde bin, habe ich Kopfschmerzen
+피곤해서 그런지 머리 아파=Vielleicht weil ich müde bin, habe ich Kopfschmerzen
+날씨 때문인지 기분이 처져요=Vielleicht liegt es am Wetter, aber ich fühle mich deprimiert
+많이 먹어서 그런지 졸려요=Ich bin müde, vielleicht weil ich viel gegessen habe
+많이 먹어서 그런지 졸려=Ich bin müde, vielleicht weil ich viel gegessen habe

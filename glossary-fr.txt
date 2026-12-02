@@ -60717,3 +60717,19 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 그거 어디서 샀어=Où as-tu acheté ça ?
 그거 어디서 샀어요=Où as-tu acheté ça ?
 그거 얼마 줬어=Combien as-tu payé pour ça ?
+
+# --- 대화 279: 메신저 자주 쓰는 말 159 (뜻밖의 까닭 ~는 바람에·~아서 그런지) (2026-12-02) ---
+차가 막히는 바람에 늦었어요=J'étais en retard parce que j'étais coincé dans les embouteillages
+차 막히는 바람에 늦었어=J'étais en retard parce que j'étais coincé dans les embouteillages
+폰이 꺼지는 바람에 연락을 못 했어요=Mon téléphone s'est éteint, donc je n'ai pas pu te contacter
+폰이 꺼지는 바람에 연락 못 했어=Mon téléphone s'est éteint, donc je n'ai pas pu te contacter
+늦잠 자는 바람에 버스를 놓쳤어요=J'ai dormi trop longtemps et j'ai raté le bus
+늦잠 자는 바람에 버스 놓쳤어=J'ai dormi trop longtemps et j'ai raté le bus
+비가 오는 바람에 못 갔어요=Je ne pouvais pas y aller parce qu'il pleuvait
+갑자기 일이 생기는 바람에 못 갔어요=Quelque chose est arrivé soudainement, donc je ne pouvais pas y aller
+피곤해서 그런지 머리가 아파요=Peut-être parce que je suis fatigué, j'ai mal à la tête
+피곤해서 그런지 머리 아파=Peut-être parce que je suis fatigué, j'ai mal à la tête
+날씨 때문인지 기분이 처져요=C'est peut-être la météo, mais je me sens déprimé
+많이 먹어서 그런지 졸려요=J'ai sommeil, peut-être parce que j'ai beaucoup mangé
+많이 먹어서 그런지 졸려=J'ai sommeil, peut-être parce que j'ai beaucoup mangé
+오랜만이라서 그런지 어색하네요=C'est un peu gênant, peut-être parce que ça fait si longtemps
