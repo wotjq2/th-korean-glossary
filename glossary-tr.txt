@@ -27683,3 +27683,25 @@ TV가 안 나와요=TV çalışmıyor
 새 직장 구했어=Yeni bir iş buldum
 새 직장 구했어요=Yeni bir iş buldum
 일 구하고 있어요=iş arıyorum
+
+# --- 대화 198: 메신저 자주 쓰는 말 78 (권하기 ~는 게 좋겠어요·조심하세요) (2026-12-02) ---
+일찍 가는 게 좋겠어요=Erken gitmek daha iyi olur
+일찍 가는 게 좋겠어=Erken gitmek daha iyi olur
+택시 타는 게 좋겠어=Taksiye binmek daha iyi olur
+택시 타는 게 좋겠어요=Taksiye binmek daha iyi olur
+병원 가는 게 좋겠어요=Hastaneye gitmelisin
+병원 가는 게 좋겠어=Hastaneye gitmelisin
+우산 가져가는 게 좋겠어=Bir şemsiye almalısın
+우산 가져가는 게 좋겠어요=Bir şemsiye almalısın
+예약하는 게 좋겠어요=Rezervasyon yaptırsanız daha iyi olur
+좀 쉬는 게 좋겠어요=Biraz dinlenmelisin
+좀 쉬는 게 좋겠어=Biraz dinlenmelisin
+물어보는 게 좋겠어요=Sorsan daha iyi olur
+내일 하는 게 좋겠어=yarın yapsak daha iyi olur
+밤에 혼자 다니지 마세요=Geceleri yalnız dolaşmayın
+밤에 혼자 다니지 마=Geceleri yalnız dolaşmayın
+수돗물 마시지 마세요=Musluk suyunu içmeyin
+길거리 음식 조심하세요=Sokak yemeklerine dikkat
+소매치기 조심하세요=Yankesicilere dikkat edin
+가방 조심하세요=Çantanıza göz kulak olun
+사기 조심하세요=Dolandırıcılıklara dikkat edin

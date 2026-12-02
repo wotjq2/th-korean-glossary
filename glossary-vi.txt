@@ -51441,3 +51441,25 @@ TV가 안 나와요=TV không hoạt động
 새 직장 구했어=Tôi đã tìm được một công việc mới
 새 직장 구했어요=Tôi đã tìm được một công việc mới
 일 구하고 있어요=Tôi đang tìm một công việc
+
+# --- 대화 198: 메신저 자주 쓰는 말 78 (권하기 ~는 게 좋겠어요·조심하세요) (2026-12-02) ---
+일찍 가는 게 좋겠어요=Sẽ tốt hơn nếu đi sớm
+일찍 가는 게 좋겠어=Sẽ tốt hơn nếu đi sớm
+택시 타는 게 좋겠어=Sẽ tốt hơn nếu đi taxi
+택시 타는 게 좋겠어요=Sẽ tốt hơn nếu đi taxi
+병원 가는 게 좋겠어요=Bạn nên đến bệnh viện
+병원 가는 게 좋겠어=Bạn nên đến bệnh viện
+우산 가져가는 게 좋겠어=Bạn nên mang theo một chiếc ô
+우산 가져가는 게 좋겠어요=Bạn nên mang theo một chiếc ô
+예약하는 게 좋겠어요=Sẽ tốt hơn nếu đặt chỗ trước
+좀 쉬는 게 좋겠어요=Bạn nên nghỉ ngơi một chút
+좀 쉬는 게 좋겠어=Bạn nên nghỉ ngơi một chút
+물어보는 게 좋겠어요=Sẽ tốt hơn nếu hỏi
+내일 하는 게 좋겠어=Sẽ tốt hơn nếu làm điều đó vào ngày mai
+밤에 혼자 다니지 마세요=Đừng đi loanh quanh một mình vào ban đêm
+밤에 혼자 다니지 마=Đừng đi loanh quanh một mình vào ban đêm
+수돗물 마시지 마세요=Đừng uống nước máy
+길거리 음식 조심하세요=Cẩn thận với thức ăn đường phố
+소매치기 조심하세요=Cẩn thận với những kẻ móc túi
+가방 조심하세요=Để mắt đến túi của bạn
+사기 조심하세요=Cảnh giác với những trò lừa đảo

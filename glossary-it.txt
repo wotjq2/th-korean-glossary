@@ -30895,3 +30895,25 @@ TV가 안 나와요=La TV non funziona
 새 직장 구했어=Ho trovato un nuovo lavoro
 새 직장 구했어요=Ho trovato un nuovo lavoro
 일 구하고 있어요=Sto cercando un lavoro
+
+# --- 대화 198: 메신저 자주 쓰는 말 78 (권하기 ~는 게 좋겠어요·조심하세요) (2026-12-02) ---
+일찍 가는 게 좋겠어요=Sarebbe meglio andare presto
+일찍 가는 게 좋겠어=Sarebbe meglio andare presto
+택시 타는 게 좋겠어=Sarebbe meglio prendere un taxi
+택시 타는 게 좋겠어요=Sarebbe meglio prendere un taxi
+병원 가는 게 좋겠어요=Dovresti andare all'ospedale
+병원 가는 게 좋겠어=Dovresti andare all'ospedale
+우산 가져가는 게 좋겠어=Dovresti prendere un ombrello
+우산 가져가는 게 좋겠어요=Dovresti prendere un ombrello
+예약하는 게 좋겠어요=Sarebbe meglio prenotare
+좀 쉬는 게 좋겠어요=Dovresti riposarti un po'
+좀 쉬는 게 좋겠어=Dovresti riposarti un po'
+물어보는 게 좋겠어요=Sarebbe meglio chiedere
+내일 하는 게 좋겠어=Sarebbe meglio farlo domani
+밤에 혼자 다니지 마세요=Non andare in giro da solo di notte
+밤에 혼자 다니지 마=Non andare in giro da solo di notte
+수돗물 마시지 마세요=Non bere l'acqua del rubinetto
+길거리 음식 조심하세요=Fai attenzione al cibo di strada
+소매치기 조심하세요=Attenzione ai borseggiatori
+가방 조심하세요=Tieni d'occhio la tua borsa
+사기 조심하세요=Attenzione alle truffe
