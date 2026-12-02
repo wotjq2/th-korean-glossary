@@ -49490,3 +49490,14 @@ TV가 안 나와요=TVnya tidak berfungsi
 좋기는 한데 너무 멀어요=Itu bagus, tapi itu terlalu jauh
 그런 적 없어요=Saya belum pernah melakukan itu
 한 번도 그런 적 없어=Saya belum pernah melakukan itu
+
+# --- 대화 242: 메신저 자주 쓰는 말 122 (생각 말하기·솔직히·둘 중) (2026-12-02) ---
+제 생각엔 괜찮은 것 같아요=Menurutku tidak apa-apa
+제 생각은 달라요=Saya melihatnya secara berbeda
+저도 같은 생각이에요=Saya berpikir dengan cara yang sama
+나도 같은 생각이야=Saya berpikir dengan cara yang sama
+솔직히 별로예요=Sejujurnya, itu tidak terlalu bagus
+솔직히 별로야=Sejujurnya, itu tidak terlalu bagus
+솔직히 말하면 좀 비싸요=Sejujurnya, ini agak mahal
+어느 쪽이 더 나아요=Mana yang lebih baik?
+상관없어요 둘 다 괜찮아요=Tidak masalah, keduanya baik-baik saja

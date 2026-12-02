@@ -59156,3 +59156,15 @@ TV가 안 나와요=La télé ne fonctionne pas
 가고 싶기는 한데 시간이 없어요=Je veux y aller, mais je n'ai pas le temps
 좋기는 한데 너무 멀어요=C'est sympa, mais c'est trop loin
 한 번도 그런 적 없어=Je n'ai jamais fait ça une seule fois
+
+# --- 대화 242: 메신저 자주 쓰는 말 122 (생각 말하기·솔직히·둘 중) (2026-12-02) ---
+제 생각엔 괜찮은 것 같아요=je pense que c'est bien
+제 생각은 달라요=je le vois différemment
+저도 같은 생각이에요=je pense de la même façon
+나도 같은 생각이야=je pense de la même façon
+솔직히 별로예요=Honnêtement, ce n'est pas génial
+솔직히 별로야=Honnêtement, ce n'est pas génial
+솔직히 좋아요=Honnêtement, j'aime ça
+솔직히 말하면 좀 비싸요=Pour être honnête, c'est un peu cher
+둘 다 별로예요=Ni l'un ni l'autre n'est génial
+상관없어요 둘 다 괜찮아요=Ce n'est pas grave, les deux vont bien
