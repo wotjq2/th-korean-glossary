@@ -19537,3 +19537,13 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 신경 쓰여요=Iniistorbo ako nito
 아무렇지 않아=Hindi ito nakakaabala sa akin
 아무렇지 않아요=Hindi ito nakakaabala sa akin
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+꿈에 네가 나왔어=napanaginipan kita
+푹 잤어요=Ang sarap talaga ng tulog ko
+늦게 잤어=late na ako natulog
+늦게 잤어요=late na ako natulog
+졸려 죽겠어=inaantok na ako
+아직 잠이 덜 깼어=Hindi pa ako ganap na gising
+몇 시에 자요=Anong oras ka matutulog?
+몇 시에 일어나요=Anong oras ka bumangon?

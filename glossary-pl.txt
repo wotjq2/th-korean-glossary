@@ -36092,3 +36092,12 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 아무렇지 않아요=Nie przeszkadza mi to
 속이 후련해=Czuję ulgę
 속이 후련해요=Czuję ulgę
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+푹 잤어요=Spałem naprawdę dobrze
+늦게 잤어=Poszedłem spać późno
+늦게 잤어요=Poszedłem spać późno
+졸려 죽겠어=Jestem taki śpiący
+아직 잠이 덜 깼어=Jeszcze nie jestem w pełni obudzony
+몇 시에 자요=O której godzinie idziesz spać?
+몇 시에 일어나요=O której godzinie wstajesz?

@@ -37277,3 +37277,12 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 아무렇지 않아요=Es stört mich nicht
 속이 후련해=Ich fühle mich erleichtert
 속이 후련해요=Ich fühle mich erleichtert
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+꿈에 네가 나왔어=Ich habe von dir geträumt
+푹 잤어요=Ich habe wirklich gut geschlafen
+늦게 잤어=Ich bin spät zu Bett gegangen
+늦게 잤어요=Ich bin spät zu Bett gegangen
+아직 잠이 덜 깼어=Ich bin noch nicht ganz wach
+몇 시에 자요=Wann gehst du ins Bett?
+몇 시에 일어나요=Um wieviel Uhr weckst du auf?

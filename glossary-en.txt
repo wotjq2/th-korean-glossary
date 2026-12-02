@@ -66025,3 +66025,13 @@ QR 코드 보내 주세요=Please send me the QR code
 아무렇지 않아요=It doesn't bother me
 속이 후련해=I feel relieved
 속이 후련해요=I feel relieved
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+꿈에 네가 나왔어=I dreamed about you
+푹 잤어요=I slept really well
+늦게 잤어=I went to bed late
+늦게 잤어요=I went to bed late
+졸려 죽겠어=I'm so sleepy
+아직 잠이 덜 깼어=I'm not fully awake yet
+몇 시에 자요=What time do you go to bed?
+몇 시에 일어나요=What time do you get up?

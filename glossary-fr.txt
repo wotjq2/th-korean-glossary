@@ -60609,3 +60609,12 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 아무렇지 않아요=Cela ne me dérange pas
 속이 후련해=je me sens soulagé
 속이 후련해요=je me sens soulagé
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+꿈에 네가 나왔어=j'ai rêvé de toi
+늦게 잤어=Je me suis couché tard
+늦게 잤어요=Je me suis couché tard
+졸려 죽겠어=j'ai tellement sommeil
+아직 잠이 덜 깼어=Je ne suis pas encore complètement réveillé
+몇 시에 자요=A quelle heure vas-tu te coucher ?
+몇 시에 일어나요=À quelle heure vous levez-vous?

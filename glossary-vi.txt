@@ -53827,3 +53827,11 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 아무렇지 않아요=Nó không làm phiền tôi
 속이 후련해=Tôi cảm thấy nhẹ nhõm
 속이 후련해요=Tôi cảm thấy nhẹ nhõm
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+늦게 잤어=tôi đi ngủ muộn
+늦게 잤어요=tôi đi ngủ muộn
+졸려 죽겠어=tôi buồn ngủ quá
+아직 잠이 덜 깼어=Tôi vẫn chưa hoàn toàn tỉnh táo
+몇 시에 자요=Bạn đi ngủ lúc mấy giờ?
+몇 시에 일어나요=Bạn thức dậy lúc mấy giờ?

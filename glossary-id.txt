@@ -50902,3 +50902,10 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 아무렇지 않아요=Itu tidak mengganggu saya
 속이 후련해=Saya merasa lega
 속이 후련해요=Saya merasa lega
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+늦게 잤어=Saya pergi tidur larut malam
+늦게 잤어요=Saya pergi tidur larut malam
+아직 잠이 덜 깼어=Aku belum sepenuhnya bangun
+몇 시에 자요=Jam berapa kamu pergi tidur?
+몇 시에 일어나요=Jam berapa kamu bangun?

@@ -33337,3 +33337,13 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 아무렇지 않아요=Non mi dà fastidio
 속이 후련해=Mi sento sollevato
 속이 후련해요=Mi sento sollevato
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+꿈에 네가 나왔어=Ti ho sognato
+푹 잤어요=Ho dormito davvero bene
+늦게 잤어=Sono andato a letto tardi
+늦게 잤어요=Sono andato a letto tardi
+졸려 죽겠어=Ho così sonno
+아직 잠이 덜 깼어=Non sono ancora del tutto sveglio
+몇 시에 자요=A che ora vai a letto?
+몇 시에 일어나요=A che ora ti alzi?

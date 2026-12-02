@@ -30067,3 +30067,12 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 아무렇지 않아요=Bu beni rahatsız etmiyor
 속이 후련해=rahatlamış hissediyorum
 속이 후련해요=rahatlamış hissediyorum
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+꿈에 네가 나왔어=seni hayal ettim
+푹 잤어요=Gerçekten iyi uyudum
+늦게 잤어=geç yattım
+늦게 잤어요=geç yattım
+아직 잠이 덜 깼어=Henüz tam olarak uyanık değilim
+몇 시에 자요=Saat kaçta yatarsın?
+몇 시에 일어나요=Ne zaman kalkarsınız?

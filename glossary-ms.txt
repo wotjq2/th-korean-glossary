@@ -23663,3 +23663,9 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 아무렇지 않아요=Ia tidak mengganggu saya
 속이 후련해=Saya rasa lega
 속이 후련해요=Saya rasa lega
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+푹 잤어요=Saya tidur dengan nyenyak
+아직 잠이 덜 깼어=Saya belum terjaga sepenuhnya
+몇 시에 자요=pukul berapa nak tidur?
+몇 시에 일어나요=Pukul berapa awak bangun?

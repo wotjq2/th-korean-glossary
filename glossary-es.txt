@@ -60749,3 +60749,11 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 아무렇지 않아요=no me molesta
 속이 후련해=me siento aliviado
 속이 후련해요=me siento aliviado
+
+# --- 대화 271: 메신저 자주 쓰는 말 151 (잠) (2026-12-02) ---
+꿈에 네가 나왔어=soñé contigo
+늦게 잤어=me fui a la cama tarde
+늦게 잤어요=me fui a la cama tarde
+아직 잠이 덜 깼어=todavía no estoy completamente despierto
+몇 시에 자요=¿A qué hora te acuestas?
+몇 시에 일어나요=¿A qué hora te levantas?
