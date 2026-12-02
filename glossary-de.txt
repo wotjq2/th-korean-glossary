@@ -35169,3 +35169,12 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 여기 자주 와요=Kommen Sie oft hierher?
 저 여기 자주 와요=Ich komme oft hierher
 가끔 와요=Ich komme manchmal hierher
+
+# --- 대화 217: 메신저 자주 쓰는 말 97 (반려동물) (2026-12-02) ---
+고양이 밥 줬어=Hast du die Katze gefüttert?
+강아지 키우세요=Hast du einen Hund?
+고양이 키우세요=Hast du eine Katze?
+저는 강아지 키워요=Ich habe einen Hund
+저는 고양이 키워요=ich habe eine Katze
+강아지 사진 보여 줄게=Ich zeige Ihnen ein Bild von meinem Hund
+고양이 너무 귀여워요=Deine Katze ist so süß

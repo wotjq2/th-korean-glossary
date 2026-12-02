@@ -27989,3 +27989,13 @@ TV가 안 나와요=TV çalışmıyor
 여기 자주 와요=Buraya sık sık gelir misin?
 저 여기 자주 와요=buraya sık sık gelirim
 가끔 와요=Bazen buraya geliyorum
+
+# --- 대화 217: 메신저 자주 쓰는 말 97 (반려동물) (2026-12-02) ---
+강아지 산책 갔다 올게=Köpeği yürüyüşe çıkaracağım
+고양이 밥 줬어=Kediyi besledin mi?
+강아지 키우세요=Köpeğin var mı?
+고양이 키우세요=Kedin var mı?
+저는 강아지 키워요=bir köpeğim var
+저는 고양이 키워요=bir kedim var
+강아지 사진 보여 줄게=sana köpeğimin resmini göstereceğim
+고양이 너무 귀여워요=Kedin çok tatlı

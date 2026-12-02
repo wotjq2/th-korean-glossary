@@ -31200,3 +31200,13 @@ TV가 안 나와요=La TV non funziona
 여기 자주 와요=Vieni qui spesso?
 저 여기 자주 와요=Vengo qui spesso
 가끔 와요=Vengo qui a volte
+
+# --- 대화 217: 메신저 자주 쓰는 말 97 (반려동물) (2026-12-02) ---
+강아지 산책 갔다 올게=Vado a portare il cane a fare una passeggiata
+고양이 밥 줬어=Hai dato da mangiare al gatto?
+강아지 키우세요=Hai un cane?
+고양이 키우세요=Hai un gatto?
+저는 강아지 키워요=Ho un cane
+저는 고양이 키워요=Ho un gatto
+강아지 사진 보여 줄게=Ti mostrerò una foto del mio cane
+고양이 너무 귀여워요=Il tuo gatto è così carino

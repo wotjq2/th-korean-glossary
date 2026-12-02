@@ -63792,3 +63792,13 @@ TV가 안 나와요=The TV isn't working
 여기 자주 와요=Do you come here often?
 저 여기 자주 와요=I come here often
 가끔 와요=I come here sometimes
+
+# --- 대화 217: 메신저 자주 쓰는 말 97 (반려동물) (2026-12-02) ---
+강아지 산책 갔다 올게=I'm going to take the dog for a walk
+고양이 밥 줬어=Did you feed the cat?
+강아지 키우세요=Do you have a dog?
+고양이 키우세요=Do you have a cat?
+저는 강아지 키워요=I have a dog
+저는 고양이 키워요=I have a cat
+강아지 사진 보여 줄게=I'll show you a picture of my dog
+고양이 너무 귀여워요=Your cat is so cute

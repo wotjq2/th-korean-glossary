@@ -17488,3 +17488,10 @@ TV가 안 나와요=Hindi gumagana ang TV
 여기 자주 와요=Madalas ka bang pumunta dito?
 저 여기 자주 와요=Madalas akong pumupunta dito
 가끔 와요=Pumupunta ako dito minsan
+
+# --- 대화 217: 메신저 자주 쓰는 말 97 (반려동물) (2026-12-02) ---
+고양이 밥 줬어=Pinakain mo ba ang pusa?
+저는 강아지 키워요=may aso ako
+저는 고양이 키워요=may pusa ako
+강아지 사진 보여 줄게=Ipapakita ko sa iyo ang larawan ng aking aso
+고양이 너무 귀여워요=Ang cute ng pusa mo

@@ -48830,3 +48830,12 @@ TV가 안 나와요=TVnya tidak berfungsi
 여기 자주 와요=Apakah kamu sering datang ke sini?
 저 여기 자주 와요=Saya sering datang ke sini
 가끔 와요=Saya kadang-kadang datang ke sini
+
+# --- 대화 217: 메신저 자주 쓰는 말 97 (반려동물) (2026-12-02) ---
+고양이 밥 줬어=Apakah Anda memberi makan kucing itu?
+강아지 키우세요=Apakah Anda punya anjing?
+고양이 키우세요=Apakah kamu punya kucing?
+저는 강아지 키워요=Saya punya seekor anjing
+저는 고양이 키워요=Saya punya kucing
+강아지 사진 보여 줄게=Saya akan menunjukkan gambar anjing saya
+고양이 너무 귀여워요=Kucingmu lucu sekali
