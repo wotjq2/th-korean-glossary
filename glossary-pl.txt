@@ -36163,3 +36163,16 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 요즘은 거의 안 해=Obecnie prawie tego nie robię
 습관이 됐어요=Stało się to nawykiem
 버릇이야=To po prostu mój nawyk
+
+# --- 대화 276: 메신저 자주 쓰는 말 156 (~면 해 줘) (2026-12-02) ---
+가능하면 오늘 보내 주세요=Jeśli to możliwe, proszę o przesłanie go jeszcze dzisiaj
+될 수 있으면 일찍 와=Przyjdź wcześniej, jeśli możesz
+될 수 있으면 일찍 오세요=Proszę, przyjdź wcześniej, jeśli możesz
+시간 되면 와=Przyjdź, jeśli masz czas
+시간 되면 오세요=Proszę, przyjdź, jeśli masz czas
+시간 되면 전화해=Zadzwoń do mnie, kiedy będziesz miał czas
+싫으면 말해=Powiedz mi, jeśli nie chcesz
+싫으면 말해 주세요=Proszę, powiedz mi, jeśli nie chcesz
+모르면 물어보세요=Zapytaj mnie, jeśli nie wiesz
+늦으면 연락해=Daj mi znać, jeśli zamierzasz się spóźnić
+늦으면 연락 주세요=Proszę dać mi znać, jeśli się spóźnisz

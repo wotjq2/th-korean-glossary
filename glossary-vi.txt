@@ -53897,3 +53897,16 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 요즘은 거의 안 가요=dạo này tôi ít đến đó
 습관이 됐어요=Nó đã trở thành một thói quen
 버릇이야=Đó chỉ là thói quen của tôi
+
+# --- 대화 276: 메신저 자주 쓰는 말 156 (~면 해 줘) (2026-12-02) ---
+가능하면 오늘 보내 주세요=Hãy gửi nó ngay hôm nay nếu có thể
+될 수 있으면 일찍 와=Hãy đến sớm nếu bạn có thể
+될 수 있으면 일찍 오세요=Hãy đến sớm nếu có thể
+시간 되면 와=Hãy đến nếu bạn có thời gian
+시간 되면 오세요=Hãy đến nếu bạn có thời gian
+시간 되면 전화해=Hãy gọi cho tôi khi bạn có thời gian
+싫으면 말해=Hãy nói với tôi nếu bạn không muốn
+싫으면 말해 주세요=Hãy nói với tôi nếu bạn không muốn
+모르면 물어보세요=Hãy hỏi tôi nếu bạn không biết
+늦으면 연락해=Hãy cho tôi biết nếu bạn sẽ đến muộn
+늦으면 연락 주세요=Vui lòng cho tôi biết nếu bạn đến muộn

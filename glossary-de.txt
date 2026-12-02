@@ -37350,3 +37350,16 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 요즘은 거의 안 해=Heutzutage mache ich es kaum noch
 습관이 됐어요=Es ist zur Gewohnheit geworden
 버릇이야=Es ist einfach eine Gewohnheit von mir
+
+# --- 대화 276: 메신저 자주 쓰는 말 156 (~면 해 줘) (2026-12-02) ---
+가능하면 오늘 보내 주세요=Bitte senden Sie es möglichst noch heute
+될 수 있으면 일찍 와=Kommen Sie früh, wenn Sie können
+될 수 있으면 일찍 오세요=Bitte kommen Sie möglichst früh
+시간 되면 와=Kommen Sie, wenn Sie Zeit haben
+시간 되면 오세요=Bitte kommen Sie, wenn Sie Zeit haben
+시간 되면 전화해=Rufen Sie mich an, wenn Sie Zeit haben
+싫으면 말해=Sag es mir, wenn du nicht willst
+싫으면 말해 주세요=Bitte sagen Sie es mir, wenn Sie nicht möchten
+모르면 물어보세요=Bitte fragen Sie mich, wenn Sie es nicht wissen
+늦으면 연락해=Sagen Sie mir Bescheid, wenn Sie zu spät kommen
+늦으면 연락 주세요=Bitte lassen Sie mich wissen, wenn Sie zu spät kommen

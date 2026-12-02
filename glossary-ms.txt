@@ -23729,3 +23729,16 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 요즘은 거의 안 해=Saya jarang melakukannya hari ini
 습관이 됐어요=Sudah menjadi kebiasaan
 버릇이야=Itu hanya kebiasaan saya
+
+# --- 대화 276: 메신저 자주 쓰는 말 156 (~면 해 줘) (2026-12-02) ---
+가능하면 오늘 보내 주세요=Sila hantar hari ini jika boleh
+될 수 있으면 일찍 와=Datang awal kalau boleh
+될 수 있으면 일찍 오세요=Sila datang awal jika boleh
+시간 되면 와=Datanglah kalau ada masa
+시간 되면 오세요=Sila datang jika ada masa
+시간 되면 전화해=Hubungi saya bila ada masa
+싫으면 말해=Beritahu saya jika anda tidak mahu
+싫으면 말해 주세요=Tolong beritahu saya jika anda tidak mahu
+모르면 물어보세요=Sila tanya saya jika anda tidak tahu
+늦으면 연락해=Beritahu saya jika anda akan lewat
+늦으면 연락 주세요=Sila beritahu saya jika anda akan lewat

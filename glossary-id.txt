@@ -50973,3 +50973,16 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 요즘은 거의 안 해=Saya jarang melakukannya akhir-akhir ini
 습관이 됐어요=Itu sudah menjadi kebiasaan
 버릇이야=Itu hanya kebiasaanku
+
+# --- 대화 276: 메신저 자주 쓰는 말 156 (~면 해 줘) (2026-12-02) ---
+가능하면 오늘 보내 주세요=Silakan kirimkan hari ini jika memungkinkan
+될 수 있으면 일찍 와=Datanglah lebih awal jika Anda bisa
+될 수 있으면 일찍 오세요=Silakan datang lebih awal jika Anda bisa
+시간 되면 와=Datanglah jika Anda punya waktu
+시간 되면 오세요=Silakan datang jika Anda punya waktu
+시간 되면 전화해=Hubungi saya ketika Anda punya waktu
+싫으면 말해=Katakan padaku jika kamu tidak mau
+싫으면 말해 주세요=Tolong beritahu saya jika Anda tidak mau
+모르면 물어보세요=Silakan bertanya kepada saya jika Anda tidak tahu
+늦으면 연락해=Beri tahu saya jika Anda akan terlambat
+늦으면 연락 주세요=Tolong beri tahu saya jika Anda akan terlambat

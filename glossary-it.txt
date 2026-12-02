@@ -33409,3 +33409,16 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 요즘은 거의 안 해=Difficilmente lo faccio in questi giorni
 습관이 됐어요=È diventata un'abitudine
 버릇이야=È solo una mia abitudine
+
+# --- 대화 276: 메신저 자주 쓰는 말 156 (~면 해 줘) (2026-12-02) ---
+가능하면 오늘 보내 주세요=Per favore, invialo oggi, se possibile
+될 수 있으면 일찍 와=Vieni presto se puoi
+될 수 있으면 일찍 오세요=Per favore, vieni presto se puoi
+시간 되면 와=Vieni se hai tempo
+시간 되면 오세요=Per favore, vieni se hai tempo
+시간 되면 전화해=Chiamami quando hai tempo
+싫으면 말해=Dimmi se non vuoi
+싫으면 말해 주세요=Per favore dimmi se non vuoi
+모르면 물어보세요=Per favore chiedimi se non lo sai
+늦으면 연락해=Fammi sapere se farai tardi
+늦으면 연락 주세요=Per favore, fammi sapere se farai tardi

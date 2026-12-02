@@ -60820,3 +60820,16 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 요즘은 거의 안 해=Casi no lo hago estos días
 습관이 됐어요=se ha convertido en un hábito
 버릇이야=Es sólo un hábito mío
+
+# --- 대화 276: 메신저 자주 쓰는 말 156 (~면 해 줘) (2026-12-02) ---
+가능하면 오늘 보내 주세요=Por favor envíelo hoy si es posible.
+될 수 있으면 일찍 와=Ven temprano si puedes
+될 수 있으면 일찍 오세요=Por favor ven temprano si puedes
+시간 되면 와=Ven si tienes tiempo
+시간 되면 오세요=Por favor ven si tienes tiempo
+시간 되면 전화해=Llámame cuando tengas tiempo
+싫으면 말해=Dime si no quieres
+싫으면 말해 주세요=Por favor dime si no quieres
+모르면 물어보세요=Por favor pregúntame si no lo sabes
+늦으면 연락해=Avísame si vas a llegar tarde
+늦으면 연락 주세요=Por favor avíseme si llegará tarde

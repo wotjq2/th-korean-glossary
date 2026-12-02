@@ -60681,3 +60681,16 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 요즘은 거의 안 해=Je le fais à peine ces jours-ci
 습관이 됐어요=C'est devenu une habitude
 버릇이야=C'est juste une de mes habitudes
+
+# --- 대화 276: 메신저 자주 쓰는 말 156 (~면 해 줘) (2026-12-02) ---
+가능하면 오늘 보내 주세요=Veuillez l'envoyer aujourd'hui si possible
+될 수 있으면 일찍 와=Venez tôt si vous le pouvez
+될 수 있으면 일찍 오세요=S'il vous plaît, venez tôt si vous le pouvez
+시간 되면 와=Viens si tu as le temps
+시간 되면 오세요=S'il te plaît, viens si tu as le temps
+시간 되면 전화해=Appelle-moi quand tu as le temps
+싫으면 말해=Dis-moi si tu ne veux pas
+싫으면 말해 주세요=S'il te plaît, dis-moi si tu ne veux pas
+모르면 물어보세요=S'il vous plaît, demandez-moi si vous ne savez pas
+늦으면 연락해=Dis-moi si tu vas être en retard
+늦으면 연락 주세요=S'il te plaît, fais-moi savoir si tu seras en retard
