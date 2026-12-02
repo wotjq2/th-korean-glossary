@@ -35801,3 +35801,26 @@ TV가 안 나와=Telewizor nie działa
 잊어버리자=Zapomnijmy o tym
 없던 일로 해요=Udawajmy, że to się nigdy nie wydarzyło
 자주 보자=Widujmy się często
+
+# --- 대화 258: 메신저 자주 쓰는 말 138 (보고 온 말 ~던데·~더라) (2026-12-02) ---
+괜찮던데요=Wydawało mi się to w porządku
+괜찮던데=Wydawało mi się to w porządku
+생각보다 괜찮던데=Było lepiej niż się spodziewałem
+생각보다 괜찮던데요=Było lepiej niż się spodziewałem
+사람 많던데=Było dużo ludzi
+사람 많던데요=Było dużo ludzi
+거기 문 닫았던데=Kiedy poszedłem, było zamknięte
+거기 문 닫았던데요=Kiedy poszedłem, było zamknięte
+아까 보니까 바쁘던데=Wcześniej wyglądałeś na zajętego
+그 사람 착하던데=Ta osoba wydawała się miła
+그분 친절하시던데요=Ta osoba była bardzo miła
+생각보다 멀더라=Było dalej niż myślałem
+생각보다 멀더라고요=Było dalej niż myślałem
+생각보다 쉽더라=To było łatwiejsze niż myślałem
+생각보다 쉽더라고요=To było łatwiejsze niż myślałem
+생각보다 어렵더라=To było trudniejsze, niż myślałem
+생각보다 어렵더라고요=To było trudniejsze, niż myślałem
+밖에 춥던데=Na zewnątrz było zimno
+밖에 춥더라고요=Na zewnątrz było zimno
+밖에 비 오던데=Na zewnątrz padał deszcz
+밖에 비 오더라고요=Na zewnątrz padał deszcz

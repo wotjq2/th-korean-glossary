@@ -33044,3 +33044,25 @@ TV가 안 나와=La TV non funziona
 잊어버리자=Dimentichiamolo
 없던 일로 해요=Facciamo finta che non sia mai successo
 자주 보자=Vediamoci spesso
+
+# --- 대화 258: 메신저 자주 쓰는 말 138 (보고 온 말 ~던데·~더라) (2026-12-02) ---
+생각보다 괜찮던데=Era meglio di quanto mi aspettassi
+생각보다 괜찮던데요=Era meglio di quanto mi aspettassi
+사람 많던데=C'erano molte persone
+사람 많던데요=C'erano molte persone
+거기 문 닫았던데=Era chiuso quando sono andato
+거기 문 닫았던데요=Era chiuso quando sono andato
+잘 어울리던데=Ti stava bene
+잘 어울리던데요=Ti stava bene
+아까 보니까 바쁘던데=Sembravi occupato prima
+그분 친절하시던데요=Quella persona è stata molto gentile
+생각보다 멀더라=Era più lontano di quanto pensassi
+생각보다 멀더라고요=Era più lontano di quanto pensassi
+생각보다 쉽더라=È stato più facile di quanto pensassi
+생각보다 쉽더라고요=È stato più facile di quanto pensassi
+생각보다 어렵더라=È stato più difficile di quanto pensassi
+생각보다 어렵더라고요=È stato più difficile di quanto pensassi
+밖에 춥던데=Fuori faceva freddo
+밖에 춥더라고요=Fuori faceva freddo
+밖에 비 오던데=Fuori pioveva
+밖에 비 오더라고요=Fuori pioveva

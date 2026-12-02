@@ -50620,3 +50620,25 @@ TV가 안 나와=TVnya tidak berfungsi
 우리끼리 비밀로 하자=Mari kita simpan ini di antara kita
 잊어버리자=Mari kita lupakan saja
 자주 보자=Mari kita sering bertemu
+
+# --- 대화 258: 메신저 자주 쓰는 말 138 (보고 온 말 ~던데·~더라) (2026-12-02) ---
+괜찮던데요=Tampaknya baik-baik saja bagi saya
+괜찮던데=Tampaknya baik-baik saja bagi saya
+생각보다 괜찮던데=Itu lebih baik dari yang saya harapkan
+생각보다 괜찮던데요=Itu lebih baik dari yang saya harapkan
+사람 많던데=Ada banyak orang
+사람 많던데요=Ada banyak orang
+거기 문 닫았던데=Itu ditutup ketika saya pergi
+거기 문 닫았던데요=Itu ditutup ketika saya pergi
+잘 어울리던데=Itu sangat cocok untukmu
+잘 어울리던데요=Itu sangat cocok untukmu
+아까 보니까 바쁘던데=Tadi kamu terlihat sibuk
+그 사람 착하던데=Orang itu sepertinya baik
+생각보다 멀더라=Itu lebih jauh dari yang kukira
+생각보다 멀더라고요=Itu lebih jauh dari yang kukira
+생각보다 쉽더라=Itu lebih mudah dari yang saya kira
+생각보다 쉽더라고요=Itu lebih mudah dari yang saya kira
+생각보다 어렵더라=Itu lebih sulit dari yang saya kira
+생각보다 어렵더라고요=Itu lebih sulit dari yang saya kira
+밖에 비 오던데=Di luar sedang hujan
+밖에 비 오더라고요=Di luar sedang hujan

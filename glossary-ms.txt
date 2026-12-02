@@ -23376,3 +23376,27 @@ TV가 안 나와=TV tidak berfungsi
 잊어버리자=Mari kita lupakannya
 없던 일로 해요=Mari kita berpura-pura ia tidak pernah berlaku
 자주 보자=Mari kita sering berjumpa
+
+# --- 대화 258: 메신저 자주 쓰는 말 138 (보고 온 말 ~던데·~더라) (2026-12-02) ---
+맛있던데요=Rasanya sedap bagi saya
+맛있던데=Rasanya sedap bagi saya
+괜찮던데요=Ia kelihatan baik kepada saya
+괜찮던데=Ia kelihatan baik kepada saya
+생각보다 괜찮던데=Ia lebih baik daripada yang saya jangkakan
+생각보다 괜찮던데요=Ia lebih baik daripada yang saya jangkakan
+사람 많던데=Terdapat ramai orang
+사람 많던데요=Terdapat ramai orang
+거기 문 닫았던데=Ia ditutup semasa saya pergi
+거기 문 닫았던데요=Ia ditutup semasa saya pergi
+잘 어울리던데=Ia sesuai dengan anda
+잘 어울리던데요=Ia sesuai dengan anda
+아까 보니까 바쁘던데=Awak nampak sibuk tadi
+그분 친절하시던데요=Orang itu sangat baik
+생각보다 멀더라=Ia lebih jauh daripada yang saya fikirkan
+생각보다 멀더라고요=Ia lebih jauh daripada yang saya fikirkan
+생각보다 쉽더라=Ia lebih mudah daripada yang saya fikirkan
+생각보다 쉽더라고요=Ia lebih mudah daripada yang saya fikirkan
+생각보다 어렵더라=Ia lebih sukar daripada yang saya fikirkan
+생각보다 어렵더라고요=Ia lebih sukar daripada yang saya fikirkan
+밖에 비 오던데=Hujan turun di luar
+밖에 비 오더라고요=Hujan turun di luar
