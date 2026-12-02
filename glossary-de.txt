@@ -34902,6 +34902,20 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 더워서 밖에 못 나가겠어=Es ist zu heiß, um nach draußen zu gehen
 에어컨 너무 세요=Die Klimaanlage ist zu stark
 
+# --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
+옷 예뻐요=Deine Kleidung ist hübsch
+그 옷 잘 어울려=Das Outfit steht dir großartig
+그 옷 잘 어울려요=Das Outfit steht dir großartig
+얼굴 좋아 보여=Du siehst gut aus
+얼굴 좋아 보여요=Du siehst gut aus
+피곤해 보여=Du siehst müde aus
+피곤해 보여요=Du siehst müde aus
+오늘 예뻐 보여요=Du siehst heute hübsch aus
+오늘 멋있어 보여요=Du siehst heute großartig aus
+살 빠진 것 같아=Du scheinst abgenommen zu haben
+목소리 좋네요=Du hast eine schöne Stimme
+사진 잘 받네요=Auf Fotos siehst du gut aus
+
 # --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
 본 지 오래됐다=Es ist lange her, seit wir uns das letzte Mal trafen
 못 본 지 오래됐어요=Es ist lange her, seit wir uns das letzte Mal trafen
@@ -34918,17 +34932,3 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 언제까지 태국에 있어요=Wie lange bleiben Sie in Thailand?
 언제 한국 가요=Wann gehst du nach Korea?
 언제 돌아가요=Wann gehst du zurück?
-
-# --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
-옷 예뻐요=Deine Kleidung ist hübsch
-그 옷 잘 어울려=Das Outfit steht dir großartig
-그 옷 잘 어울려요=Das Outfit steht dir großartig
-얼굴 좋아 보여=Du siehst gut aus
-얼굴 좋아 보여요=Du siehst gut aus
-피곤해 보여=Du siehst müde aus
-피곤해 보여요=Du siehst müde aus
-오늘 예뻐 보여요=Du siehst heute hübsch aus
-오늘 멋있어 보여요=Du siehst heute großartig aus
-살 빠진 것 같아=Du scheinst abgenommen zu haben
-목소리 좋네요=Du hast eine schöne Stimme
-사진 잘 받네요=Auf Fotos siehst du gut aus

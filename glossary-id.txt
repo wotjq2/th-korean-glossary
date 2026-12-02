@@ -48572,6 +48572,20 @@ TV가 안 나와요=TVnya tidak berfungsi
 수영장 갈래=Apakah Anda ingin pergi ke kolam renang?
 더워서 밖에 못 나가겠어=Terlalu panas untuk pergi keluar
 
+# --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
+옷 예뻐요=Pakaianmu cantik
+그 옷 잘 어울려=Pakaian itu terlihat bagus untukmu
+그 옷 잘 어울려요=Pakaian itu terlihat bagus untukmu
+나 머리 잘랐어=Saya potong rambut
+피곤해 보여=Anda terlihat lelah
+피곤해 보여요=Anda terlihat lelah
+오늘 예뻐 보여요=Kamu terlihat cantik hari ini
+오늘 멋있어 보여요=Kamu tampak hebat hari ini
+살 빠진 것 같아=Tampaknya berat badan Anda turun
+웃는 게 예뻐요=Kamu mempunyai senyuman yang cantik
+목소리 좋네요=Anda memiliki suara yang bagus
+사진 잘 받네요=Kamu terlihat bagus di foto
+
 # --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
 본 지 오래됐다=Sudah lama sekali sejak terakhir kali kita bertemu
 못 본 지 오래됐어요=Sudah lama sekali sejak terakhir kali kita bertemu
@@ -48587,17 +48601,3 @@ TV가 안 나와요=TVnya tidak berfungsi
 언제까지 태국에 있어요=Berapa lama Anda tinggal di Thailand?
 언제 한국 가요=Kapan kamu pergi ke Korea?
 언제 돌아가요=Kapan kamu akan kembali?
-
-# --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
-옷 예뻐요=Pakaianmu cantik
-그 옷 잘 어울려=Pakaian itu terlihat bagus untukmu
-그 옷 잘 어울려요=Pakaian itu terlihat bagus untukmu
-나 머리 잘랐어=Saya potong rambut
-피곤해 보여=Anda terlihat lelah
-피곤해 보여요=Anda terlihat lelah
-오늘 예뻐 보여요=Kamu terlihat cantik hari ini
-오늘 멋있어 보여요=Kamu tampak hebat hari ini
-살 빠진 것 같아=Tampaknya berat badan Anda turun
-웃는 게 예뻐요=Kamu mempunyai senyuman yang cantik
-목소리 좋네요=Anda memiliki suara yang bagus
-사진 잘 받네요=Kamu terlihat bagus di foto

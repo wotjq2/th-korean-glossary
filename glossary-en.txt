@@ -63513,6 +63513,22 @@ TV가 안 나와요=The TV isn't working
 더워서 밖에 못 나가겠어=It's too hot to go outside
 에어컨 너무 세요=The air conditioner is too strong
 
+# --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
+옷 예뻐요=Your clothes are pretty
+그 옷 잘 어울려=That outfit looks great on you
+그 옷 잘 어울려요=That outfit looks great on you
+나 머리 잘랐어=I got a haircut
+얼굴 좋아 보여=You look well
+얼굴 좋아 보여요=You look well
+피곤해 보여=You look tired
+피곤해 보여요=You look tired
+오늘 예뻐 보여요=You look pretty today
+오늘 멋있어 보여요=You look great today
+살 빠진 것 같아=You seem to have lost weight
+웃는 게 예뻐요=You have a pretty smile
+목소리 좋네요=You have a nice voice
+사진 잘 받네요=You look good in photos
+
 # --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
 본 지 오래됐다=It's been a long time since we last met
 못 본 지 오래됐어요=It's been a long time since we last met
@@ -63529,19 +63545,3 @@ TV가 안 나와요=The TV isn't working
 언제까지 태국에 있어요=How long are you staying in Thailand?
 언제 한국 가요=When are you going to Korea?
 언제 돌아가요=When are you going back?
-
-# --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
-옷 예뻐요=Your clothes are pretty
-그 옷 잘 어울려=That outfit looks great on you
-그 옷 잘 어울려요=That outfit looks great on you
-나 머리 잘랐어=I got a haircut
-얼굴 좋아 보여=You look well
-얼굴 좋아 보여요=You look well
-피곤해 보여=You look tired
-피곤해 보여요=You look tired
-오늘 예뻐 보여요=You look pretty today
-오늘 멋있어 보여요=You look great today
-살 빠진 것 같아=You seem to have lost weight
-웃는 게 예뻐요=You have a pretty smile
-목소리 좋네요=You have a nice voice
-사진 잘 받네요=You look good in photos

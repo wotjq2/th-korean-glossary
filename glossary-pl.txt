@@ -33710,21 +33710,6 @@ TV가 안 나와요=Telewizor nie działa
 더워서 밖에 못 나가겠어=Jest za gorąco, żeby wyjść na zewnątrz
 에어컨 너무 세요=Klimatyzator jest zbyt mocny
 
-# --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
-본 지 오래됐다=Minęło dużo czasu od naszego ostatniego spotkania
-못 본 지 오래됐어요=Minęło dużo czasu od naszego ostatniego spotkania
-연락한 지 오래됐네=Minęło trochę czasu odkąd ostatni raz rozmawialiśmy
-연락한 지 오래됐네요=Minęło trochę czasu odkąd ostatni raz rozmawialiśmy
-한국 간 지 오래됐어요=Minęło dużo czasu, odkąd pojechałem do Korei
-오랜만에 연락하네=Minęło trochę czasu odkąd rozmawialiśmy
-오랜만에 만나서 좋았어=Wspaniale było Cię zobaczyć po tak długim czasie
-오랜만에 만나서 좋았어요=Wspaniale było Cię zobaczyć po tak długim czasie
-오랜만에 한국 음식 먹었어=Po raz pierwszy od jakiegoś czasu jadłem koreańskie jedzenie
-언제까지 있어요=Jak długo zostajesz?
-언제까지 태국에 있어요=Jak długo zostajesz w Tajlandii?
-언제 한국 가요=Kiedy jedziesz do Korei?
-언제 돌아가요=Kiedy wracasz?
-
 # --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
 옷 예뻐요=Twoje ubrania są ładne
 그 옷 잘 어울려=Ten strój wygląda na Tobie świetnie
@@ -33739,3 +33724,18 @@ TV가 안 나와요=Telewizor nie działa
 웃는 게 예뻐요=Masz ładny uśmiech
 목소리 좋네요=Masz ładny głos
 사진 잘 받네요=Dobrze wyglądasz na zdjęciach
+
+# --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
+본 지 오래됐다=Minęło dużo czasu od naszego ostatniego spotkania
+못 본 지 오래됐어요=Minęło dużo czasu od naszego ostatniego spotkania
+연락한 지 오래됐네=Minęło trochę czasu odkąd ostatni raz rozmawialiśmy
+연락한 지 오래됐네요=Minęło trochę czasu odkąd ostatni raz rozmawialiśmy
+한국 간 지 오래됐어요=Minęło dużo czasu, odkąd pojechałem do Korei
+오랜만에 연락하네=Minęło trochę czasu odkąd rozmawialiśmy
+오랜만에 만나서 좋았어=Wspaniale było Cię zobaczyć po tak długim czasie
+오랜만에 만나서 좋았어요=Wspaniale było Cię zobaczyć po tak długim czasie
+오랜만에 한국 음식 먹었어=Po raz pierwszy od jakiegoś czasu jadłem koreańskie jedzenie
+언제까지 있어요=Jak długo zostajesz?
+언제까지 태국에 있어요=Jak długo zostajesz w Tajlandii?
+언제 한국 가요=Kiedy jedziesz do Korei?
+언제 돌아가요=Kiedy wracasz?

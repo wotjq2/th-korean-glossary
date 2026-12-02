@@ -21375,18 +21375,6 @@ TV가 안 나와요=TV tidak berfungsi
 더워서 밖에 못 나가겠어=Ia terlalu panas untuk pergi ke luar
 에어컨 너무 세요=Penghawa dingin terlalu kuat
 
-# --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
-연락한 지 오래됐네=Sudah agak lama sejak kali terakhir kita bercakap
-연락한 지 오래됐네요=Sudah agak lama sejak kali terakhir kita bercakap
-오랜만에 연락하네=Sudah agak lama kita tidak berbual
-오랜만에 만나서 좋았어=Seronok dapat jumpa awak selepas sekian lama
-오랜만에 만나서 좋았어요=Seronok dapat jumpa awak selepas sekian lama
-오랜만에 한국 음식 먹었어=Saya mempunyai makanan Korea untuk kali pertama dalam beberapa ketika
-언제부터 아팠어요=Sejak bila awak sakit?
-언제까지 있어요=Berapa lama anda tinggal?
-언제까지 태국에 있어요=Berapa lama anda tinggal di Thailand?
-언제 한국 가요=Bila nak pergi Korea?
-
 # --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
 그 옷 잘 어울려=Pakaian itu kelihatan hebat pada anda
 그 옷 잘 어울려요=Pakaian itu kelihatan hebat pada anda
@@ -21399,3 +21387,15 @@ TV가 안 나와요=TV tidak berfungsi
 웃는 게 예뻐요=Anda mempunyai senyuman yang cantik
 목소리 좋네요=Anda mempunyai suara yang bagus
 사진 잘 받네요=Anda kelihatan baik dalam foto
+
+# --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
+연락한 지 오래됐네=Sudah agak lama sejak kali terakhir kita bercakap
+연락한 지 오래됐네요=Sudah agak lama sejak kali terakhir kita bercakap
+오랜만에 연락하네=Sudah agak lama kita tidak berbual
+오랜만에 만나서 좋았어=Seronok dapat jumpa awak selepas sekian lama
+오랜만에 만나서 좋았어요=Seronok dapat jumpa awak selepas sekian lama
+오랜만에 한국 음식 먹었어=Saya mempunyai makanan Korea untuk kali pertama dalam beberapa ketika
+언제부터 아팠어요=Sejak bila awak sakit?
+언제까지 있어요=Berapa lama anda tinggal?
+언제까지 태국에 있어요=Berapa lama anda tinggal di Thailand?
+언제 한국 가요=Bila nak pergi Korea?
