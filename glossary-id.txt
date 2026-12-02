@@ -50662,3 +50662,22 @@ TV가 안 나와=TVnya tidak berfungsi
 아이가 깨지 않게 조용히 해 주세요=Harap diam agar bayi tidak terbangun
 안 늦도록 할게요=Saya akan berusaha untuk tidak terlambat
 다시는 안 그러도록 할게요=Saya akan memastikan hal itu tidak terjadi lagi
+
+# --- 대화 260: 메신저 자주 쓰는 말 140 (~면서·~ㄹ 때마다·~ㄹ 정도로) (2026-12-02) ---
+밥 먹으면서 얘기해요=Mari kita bicara sambil makan
+밥 먹으면서 얘기하자=Mari kita bicara sambil makan
+걸으면서 얘기하자=Mari kita bicara sambil berjalan
+운전하면서 전화하지 마=Jangan berbicara di telepon saat mengemudi
+운전하면서 전화하지 마세요=Tolong jangan berbicara di telepon saat mengemudi
+일하면서 공부하고 있어요=Aku belajar sambil bekerja
+음악 들으면서 일해요=Saya mendengarkan musik sambil bekerja
+볼 때마다 웃겨=Itu membuatku tertawa setiap kali melihatnya
+볼 때마다 웃겨요=Itu membuatku tertawa setiap kali melihatnya
+올 때마다 길을 잃어요=Saya tersesat setiap kali saya datang ke sini
+갈 때마다 사람이 많아요=Itu ramai setiap kali saya pergi
+만날 때마다 반가워요=Senang bertemu denganmu
+죽을 정도로 피곤해=Saya sangat lelah
+죽을 만큼 피곤해요=Saya sangat lelah
+눈물 날 정도로 웃었어=Aku tertawa terbahak-bahak hingga menangis
+믿을 수 없을 정도로 싸요=Ini sangat murah
+걸어갈 수 있을 정도로 가까워요=Cukup dekat untuk berjalan kaki

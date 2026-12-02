@@ -35844,3 +35844,24 @@ TV가 안 나와=Telewizor nie działa
 아이가 깨지 않게 조용히 해 주세요=Prosimy o ciszę, aby dziecko się nie obudziło
 안 늦도록 할게요=Postaram się nie spóźnić
 다시는 안 그러도록 할게요=Dopilnuję, żeby to się więcej nie powtórzyło
+
+# --- 대화 260: 메신저 자주 쓰는 말 140 (~면서·~ㄹ 때마다·~ㄹ 정도로) (2026-12-02) ---
+밥 먹으면서 얘기해요=Porozmawiajmy przy posiłku
+밥 먹으면서 얘기하자=Porozmawiajmy przy posiłku
+걸으면서 얘기하자=Porozmawiajmy podczas spaceru
+운전하면서 전화하지 마=Nie rozmawiaj przez telefon podczas jazdy
+운전하면서 전화하지 마세요=Proszę nie rozmawiać przez telefon podczas jazdy
+일하면서 공부하고 있어요=Studiuję pracując
+음악 들으면서 일해요=Pracując, słucham muzyki
+볼 때마다 웃겨=Śmieszy mnie to za każdym razem, gdy to widzę
+볼 때마다 웃겨요=Śmieszy mnie to za każdym razem, gdy to widzę
+올 때마다 길을 잃어요=Gubię się za każdym razem, gdy tu przychodzę
+갈 때마다 사람이 많아요=Za każdym razem, gdy idę, jest tłoczno
+만날 때마다 반가워요=Zawsze miło cię widzieć
+죽을 정도로 피곤해=Jestem bardzo zmęczony
+죽을 만큼 피곤해요=Jestem bardzo zmęczony
+배가 터질 정도로 먹었어=Jadłem, aż byłem całkowicie najedzony
+눈물 날 정도로 웃었어=Śmiałem się tak mocno, że płakałem
+믿을 수 없을 정도로 싸요=Jest niewiarygodnie tani
+말이 안 나올 정도로 예뻐요=To jest tak piękne, że brak mi słów
+걸어갈 수 있을 정도로 가까워요=Jest wystarczająco blisko, żeby iść pieszo

@@ -53582,3 +53582,20 @@ TV가 안 나와=TV không hoạt động
 아이가 깨지 않게 조용히 해 주세요=Xin hãy im lặng để em bé không thức dậy
 안 늦도록 할게요=Tôi sẽ cố gắng không đến muộn
 다시는 안 그러도록 할게요=Tôi sẽ đảm bảo điều đó không xảy ra lần nữa
+
+# --- 대화 260: 메신저 자주 쓰는 말 140 (~면서·~ㄹ 때마다·~ㄹ 정도로) (2026-12-02) ---
+걸으면서 얘기하자=Hãy nói chuyện trong khi chúng ta đi bộ
+운전하면서 전화하지 마=Không nói chuyện điện thoại khi đang lái xe
+운전하면서 전화하지 마세요=Vui lòng không nói chuyện điện thoại khi đang lái xe
+음악 들으면서 일해요=Tôi nghe nhạc trong khi làm việc
+볼 때마다 웃겨=Nó làm tôi cười mỗi khi nhìn thấy nó
+볼 때마다 웃겨요=Nó làm tôi cười mỗi khi nhìn thấy nó
+올 때마다 길을 잃어요=Tôi lạc lối mỗi lần đến đây
+갈 때마다 사람이 많아요=Lần nào đi cũng đông
+만날 때마다 반가워요=Thật vui khi được gặp bạn
+죽을 정도로 피곤해=Tôi vô cùng mệt mỏi
+죽을 만큼 피곤해요=Tôi vô cùng mệt mỏi
+배가 터질 정도로 먹었어=Tôi đã ăn cho đến khi no hoàn toàn
+믿을 수 없을 정도로 싸요=Nó rẻ đến mức không thể tin được
+말이 안 나올 정도로 예뻐요=Đẹp quá không nói nên lời
+걸어갈 수 있을 정도로 가까워요=Nó đủ gần để đi bộ
