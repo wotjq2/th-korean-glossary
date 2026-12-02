@@ -61124,3 +61124,16 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 이해할 수가 없어요=no puedo entenderlo
 연락할 수가 없었어요=no pude contactarte
 더 이상 기다릴 수가 없어=no puedo esperar más
+
+# --- 대화 306: 메신저 자주 쓰는 말 186 (대신·~만) (2026-12-02) ---
+내가 대신 해 줄게=lo haré en tu lugar
+커피 대신 차 마실래요=Tomaré té en lugar de café.
+오늘 대신 내일 만나요=Nos vemos mañana en lugar de hoy
+하나만 주세요=Solo uno por favor
+한 번만 더 말해 줄래=¿Puedes decirlo una vez más?
+5분만 더 잘게=Dormiré sólo cinco minutos más
+조금만 더 있다가 갈게=Me quedaré un poco más y luego me iré.
+물만 주세요=Solo agua por favor
+너만 믿어=cuento contigo
+나만 몰랐어=¿Era yo el único que no lo sabía?
+주말에만 시간 있어요=solo tengo tiempo los fines de semana

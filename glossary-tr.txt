@@ -30436,3 +30436,16 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 이해할 수가 없어요=anlayamıyorum
 연락할 수가 없었어요=seninle iletişime geçemedim
 더 이상 기다릴 수가 없어=Daha fazla bekleyemem
+
+# --- 대화 306: 메신저 자주 쓰는 말 186 (대신·~만) (2026-12-02) ---
+제가 대신 갈게요=senin yerine ben gideceğim
+커피 대신 차 마실래요=Kahve yerine çay içeceğim
+오늘 대신 내일 만나요=Bugün değil yarın buluşalım
+하나만 주세요=Sadece bir tane lütfen
+한 번만 더 말해 줄래=Bir kez daha söyleyebilir misin?
+5분만 더 잘게=Sadece beş dakika daha uyuyacağım
+조금만 더 있다가 갈게=Biraz daha kalıp sonra gideceğim
+이것만 하고 갈게요=Bunu bitirip gideceğim
+물만 주세요=Sadece su lütfen
+나만 몰랐어=Bilmeyen tek kişi ben miydim?
+주말에만 시간 있어요=Sadece hafta sonları zamanım var

@@ -66416,3 +66416,18 @@ QR 코드 보내 주세요=Please send me the QR code
 이해할 수가 없어요=I can't understand it
 연락할 수가 없었어요=I couldn't contact you
 더 이상 기다릴 수가 없어=I can't wait any longer
+
+# --- 대화 306: 메신저 자주 쓰는 말 186 (대신·~만) (2026-12-02) ---
+제가 대신 갈게요=I'll go instead of you
+내가 대신 해 줄게=I'll do it in your place
+커피 대신 차 마실래요=I'll have tea instead of coffee
+오늘 대신 내일 만나요=Let's meet tomorrow instead of today
+하나만 주세요=Just one, please
+한 번만 더 말해 줄래=Can you say it just one more time?
+5분만 더 잘게=I'll sleep just five more minutes
+조금만 더 있다가 갈게=I'll stay a little longer and then go
+이것만 하고 갈게요=I'll just finish this and go
+물만 주세요=Just water, please
+너만 믿어=I'm counting on you
+나만 몰랐어=Was I the only one who didn't know?
+주말에만 시간 있어요=I only have time on weekends

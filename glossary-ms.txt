@@ -24024,3 +24024,14 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 이해할 수가 없어요=Saya tidak dapat memahaminya
 연락할 수가 없었어요=Saya tidak dapat menghubungi anda
 더 이상 기다릴 수가 없어=Saya tidak sabar lagi
+
+# --- 대화 306: 메신저 자주 쓰는 말 186 (대신·~만) (2026-12-02) ---
+내가 대신 해 줄게=Saya akan buat di tempat awak
+커피 대신 차 마실래요=Saya akan minum teh dan bukannya kopi
+오늘 대신 내일 만나요=Esok kita jumpa bukan hari ini
+하나만 주세요=Hanya satu, tolong
+한 번만 더 말해 줄래=Bolehkah anda mengatakannya sekali lagi?
+조금만 더 있다가 갈게=Saya akan tinggal sedikit lagi dan kemudian pergi
+이것만 하고 갈게요=Saya hanya akan menyelesaikan ini dan pergi
+물만 주세요=Hanya air, tolong
+주말에만 시간 있어요=Saya hanya mempunyai masa pada hujung minggu

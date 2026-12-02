@@ -51261,3 +51261,16 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 이해할 수가 없어요=Saya tidak dapat memahaminya
 연락할 수가 없었어요=Aku tidak bisa menghubungimu
 더 이상 기다릴 수가 없어=Saya tidak bisa menunggu lebih lama lagi
+
+# --- 대화 306: 메신저 자주 쓰는 말 186 (대신·~만) (2026-12-02) ---
+내가 대신 해 줄게=Aku akan melakukannya menggantikanmu
+커피 대신 차 마실래요=Saya akan minum teh daripada kopi
+오늘 대신 내일 만나요=Mari kita bertemu besok, bukan hari ini
+하나만 주세요=Tolong satu saja
+한 번만 더 말해 줄래=Bisakah kamu mengatakannya sekali lagi?
+5분만 더 잘게=Aku akan tidur lima menit lagi
+조금만 더 있다가 갈게=Saya akan tinggal lebih lama dan kemudian pergi
+이것만 하고 갈게요=Aku akan menyelesaikan ini dan pergi
+물만 주세요=Tolong, air saja
+너만 믿어=Aku mengandalkanmu
+주말에만 시간 있어요=Saya hanya punya waktu di akhir pekan

@@ -36461,3 +36461,17 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 이해할 수가 없어요=Nie mogę tego zrozumieć
 연락할 수가 없었어요=Nie mogłem się z tobą skontaktować
 더 이상 기다릴 수가 없어=Nie mogę już dłużej czekać
+
+# --- 대화 306: 메신저 자주 쓰는 말 186 (대신·~만) (2026-12-02) ---
+제가 대신 갈게요=Pójdę zamiast ciebie
+커피 대신 차 마실래요=Zamiast kawy napiję się herbaty
+오늘 대신 내일 만나요=Spotkajmy się jutro zamiast dzisiaj
+하나만 주세요=Tylko jeden, proszę
+한 번만 더 말해 줄래=Możesz to powiedzieć jeszcze raz?
+5분만 더 잘게=Pośpię jeszcze tylko pięć minut
+조금만 더 있다가 갈게=Zostanę jeszcze trochę i potem pójdę
+이것만 하고 갈게요=Po prostu to skończę i pójdę
+물만 주세요=Tylko wodę, proszę
+너만 믿어=Liczę na ciebie
+나만 몰랐어=Czy tylko ja nie wiedziałem?
+주말에만 시간 있어요=Mam czas tylko w weekendy
