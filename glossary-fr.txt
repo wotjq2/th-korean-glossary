@@ -58384,3 +58384,15 @@ TV가 안 나와요=La télé ne fonctionne pas
 도착하면 연락 주세요=S'il vous plaît laissez-moi savoir quand vous arrivez
 주차하고 갈게요=Je vais me garer et ensuite je viens
 먼저 들어가 있을게요=j'entrerai en premier
+
+# --- 대화 211: 메신저 자주 쓰는 말 91 (칭찬 받았을 때) (2026-12-02) ---
+과찬이세요=Tu me flattes
+아니에요 아직 멀었어요=Pas du tout, j'ai encore un long chemin à parcourir
+다 덕분이에요=C'est tout grâce à toi
+네 덕분이야=C'est tout grâce à toi
+그렇게 말해 줘서 고마워=Merci d'avoir dit ça
+그렇게 말해 주셔서 감사해요=Merci d'avoir dit ça
+칭찬 감사해요=Merci pour le compliment
+부끄러워요=je suis gêné
+쑥스럽네=je me sens timide
+쑥스럽네요=je me sens timide

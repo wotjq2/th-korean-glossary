@@ -31098,3 +31098,15 @@ TV가 안 나와요=La TV non funziona
 도착하면 연락 주세요=Per favore, fammi sapere quando arrivi
 주차하고 갈게요=Parcheggio e poi vengo
 먼저 들어가 있을게요=Entrerò per primo
+
+# --- 대화 211: 메신저 자주 쓰는 말 91 (칭찬 받았을 때) (2026-12-02) ---
+과찬이세요=Mi lusinghi
+아니에요 아직 멀었어요=Niente affatto, ho ancora molta strada da fare
+다 덕분이에요=È tutto grazie a te
+네 덕분이야=È tutto grazie a te
+그렇게 말해 줘서 고마워=Grazie per averlo detto
+그렇게 말해 주셔서 감사해요=Grazie per averlo detto
+칭찬 감사해요=Grazie per il complimento
+부끄러워요=Sono imbarazzato
+쑥스럽네=Mi sento timido
+쑥스럽네요=Mi sento timido

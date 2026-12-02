@@ -17394,3 +17394,13 @@ TV가 안 나와요=Hindi gumagana ang TV
 도착하면 연락 주세요=Mangyaring ipaalam sa akin kapag dumating ka
 주차하고 갈게요=Magpapa-park ako tapos sasama
 먼저 들어가 있을게요=papasok muna ako
+
+# --- 대화 211: 메신저 자주 쓰는 말 91 (칭찬 받았을 때) (2026-12-02) ---
+과찬이세요=Nambobola mo ako
+아니에요 아직 멀었어요=Hindi naman, malayo pa ang lalakbayin ko
+다 덕분이에요=Ito ay lahat salamat sa iyo
+네 덕분이야=Ito ay lahat salamat sa iyo
+그렇게 말해 줘서 고마워=Salamat sa pagsasabi niyan
+그렇게 말해 주셔서 감사해요=Salamat sa pagsasabi niyan
+칭찬 감사해요=Salamat sa papuri
+부끄러워요=nahihiya ako

@@ -27884,3 +27884,14 @@ TV가 안 나와요=TV çalışmıyor
 도착하면 연락 주세요=Lütfen geldiğinde bana haber ver
 주차하고 갈게요=Park edeceğim ve sonra geleceğim
 먼저 들어가 있을게요=İlk ben gireceğim
+
+# --- 대화 211: 메신저 자주 쓰는 말 91 (칭찬 받았을 때) (2026-12-02) ---
+아니에요 아직 멀었어요=Hiç de değil, daha gidecek çok yolum var
+다 덕분이에요=Hepsi senin sayende
+네 덕분이야=Hepsi senin sayende
+그렇게 말해 줘서 고마워=Bunu söylediğin için teşekkürler
+그렇게 말해 주셔서 감사해요=Bunu söylediğin için teşekkür ederim
+칭찬 감사해요=İltifatın için teşekkür ederim
+부끄러워요=utanıyorum
+쑥스럽네=Utangaç hissediyorum
+쑥스럽네요=Utangaç hissediyorum
