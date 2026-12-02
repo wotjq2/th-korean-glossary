@@ -33724,3 +33724,18 @@ TV가 안 나와요=Telewizor nie działa
 언제까지 태국에 있어요=Jak długo zostajesz w Tajlandii?
 언제 한국 가요=Kiedy jedziesz do Korei?
 언제 돌아가요=Kiedy wracasz?
+
+# --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
+옷 예뻐요=Twoje ubrania są ładne
+그 옷 잘 어울려=Ten strój wygląda na Tobie świetnie
+그 옷 잘 어울려요=Ten strój wygląda na Tobie świetnie
+얼굴 좋아 보여=Wyglądasz dobrze
+얼굴 좋아 보여요=Wyglądasz dobrze
+피곤해 보여=Wyglądasz na zmęczonego
+피곤해 보여요=Wyglądasz na zmęczonego
+오늘 예뻐 보여요=Ładnie dzisiaj wyglądasz
+오늘 멋있어 보여요=Wyglądasz dzisiaj świetnie
+살 빠진 것 같아=Wygląda na to, że schudłeś
+웃는 게 예뻐요=Masz ładny uśmiech
+목소리 좋네요=Masz ładny głos
+사진 잘 받네요=Dobrze wyglądasz na zdjęciach

@@ -51494,3 +51494,17 @@ TV가 안 나와요=TV không hoạt động
 언제까지 태국에 있어요=Bạn ở lại Thái Lan bao lâu?
 언제 한국 가요=Khi nào bạn đi Hàn Quốc?
 언제 돌아가요=Khi nào bạn quay lại?
+
+# --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
+옷 예뻐요=Quần áo của bạn đẹp quá
+그 옷 잘 어울려=Bộ trang phục đó trông rất hợp với bạn
+그 옷 잘 어울려요=Bộ trang phục đó trông rất hợp với bạn
+얼굴 좋아 보여=bạn trông ổn
+얼굴 좋아 보여요=bạn trông ổn
+피곤해 보여=Bạn trông mệt mỏi
+피곤해 보여요=Bạn trông mệt mỏi
+오늘 예뻐 보여요=Hôm nay trông bạn thật xinh đẹp
+오늘 멋있어 보여요=Hôm nay bạn trông thật tuyệt
+살 빠진 것 같아=Có vẻ như bạn đã giảm cân
+웃는 게 예뻐요=Bạn có nụ cười đẹp
+목소리 좋네요=Bạn có một giọng nói hay
