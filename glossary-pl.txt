@@ -36330,3 +36330,12 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 비싸더라도 살 거예요=Kupię, nawet jeśli będzie drogi
 힘들더라도 조금만 참아=Nawet jeśli jest to trudne, proszę, wytrzymaj trochę dłużej
 무슨 일이 있더라도 연락해=Bez względu na to, co się stanie, skontaktuj się ze mną
+
+# --- 대화 289: 메신저 자주 쓰는 말 169 (달라진 것 ~더니) (2026-12-02) ---
+아침엔 춥더니 지금은 덥네=Rano było zimno, ale teraz jest gorąco
+아침엔 춥더니 지금은 덥네요=Rano było zimno, ale teraz jest gorąco
+어제는 괜찮더니 오늘은 아파요=Wczoraj było wszystko w porządku, ale dziś boli
+열심히 하더니 결국 해냈네요=Tak ciężko pracowałeś i w końcu ci się to udało
+열심히 하더니 결국 해냈네=Tak ciężko pracowałeś i w końcu ci się to udało
+비 오더니 추워졌어요=Padało, a potem zrobiło się zimno
+연락이 없더니 갑자기 왜=Nigdy się ze mną nie skontaktowałeś, więc dlaczego nagle?

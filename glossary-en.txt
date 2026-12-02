@@ -66281,3 +66281,12 @@ QR 코드 보내 주세요=Please send me the QR code
 비싸더라도 살 거예요=I'll buy it even if it's expensive
 힘들더라도 조금만 참아=Even if it's hard, please endure a little longer
 무슨 일이 있더라도 연락해=No matter what happens, contact me
+
+# --- 대화 289: 메신저 자주 쓰는 말 169 (달라진 것 ~더니) (2026-12-02) ---
+아침엔 춥더니 지금은 덥네=It was cold this morning but now it's hot
+아침엔 춥더니 지금은 덥네요=It was cold this morning but now it's hot
+어제는 괜찮더니 오늘은 아파요=It was fine yesterday, but today it hurts
+열심히 하더니 결국 해냈네요=You worked so hard and finally did it
+열심히 하더니 결국 해냈네=You worked so hard and finally did it
+비 오더니 추워졌어요=It rained and then it got cold
+연락이 없더니 갑자기 왜=You never contacted me, so why all of a sudden?

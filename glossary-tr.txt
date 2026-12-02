@@ -30306,3 +30306,12 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 비싸더라도 살 거예요=pahalı da olsa alırım
 힘들더라도 조금만 참아=Zor da olsa lütfen biraz daha dayanın
 무슨 일이 있더라도 연락해=Ne olursa olsun bana ulaşın
+
+# --- 대화 289: 메신저 자주 쓰는 말 169 (달라진 것 ~더니) (2026-12-02) ---
+아침엔 춥더니 지금은 덥네=Bu sabah hava soğuktu ama şimdi sıcak
+아침엔 춥더니 지금은 덥네요=Bu sabah hava soğuktu ama şimdi sıcak
+어제는 괜찮더니 오늘은 아파요=Dün iyiydi ama bugün acıyor
+열심히 하더니 결국 해냈네요=Çok çalıştın ve sonunda başardın
+열심히 하더니 결국 해냈네=Çok çalıştın ve sonunda başardın
+비 오더니 추워졌어요=Yağmur yağdı, ardından hava soğudu
+연락이 없더니 갑자기 왜=Benimle hiç iletişime geçmedin, peki neden birdenbire?

@@ -33582,3 +33582,12 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 비싸더라도 살 거예요=Lo comprerò anche se costa caro
 힘들더라도 조금만 참아=Anche se è difficile, per favore resisti ancora un po'
 무슨 일이 있더라도 연락해=Qualunque cosa accada, contattami
+
+# --- 대화 289: 메신저 자주 쓰는 말 169 (달라진 것 ~더니) (2026-12-02) ---
+아침엔 춥더니 지금은 덥네=Faceva freddo stamattina ma ora fa caldo
+아침엔 춥더니 지금은 덥네요=Faceva freddo stamattina ma ora fa caldo
+어제는 괜찮더니 오늘은 아파요=Ieri andava bene, ma oggi fa male
+열심히 하더니 결국 해냈네요=Hai lavorato così duramente e alla fine ce l'hai fatta
+열심히 하더니 결국 해냈네=Hai lavorato così duramente e alla fine ce l'hai fatta
+비 오더니 추워졌어요=Ha piovuto e poi ha fatto freddo
+연락이 없더니 갑자기 왜=Non mi hai mai contattato, quindi perché all'improvviso?

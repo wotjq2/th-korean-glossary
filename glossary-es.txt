@@ -60995,3 +60995,10 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 비싸더라도 살 거예요=Lo compraré aunque sea caro.
 힘들더라도 조금만 참아=Aunque sea difícil, por favor aguanta un poco más.
 무슨 일이 있더라도 연락해=Pase lo que pase, contáctame
+
+# --- 대화 289: 메신저 자주 쓰는 말 169 (달라진 것 ~더니) (2026-12-02) ---
+아침엔 춥더니 지금은 덥네=Hacía frío esta mañana pero ahora hace calor.
+아침엔 춥더니 지금은 덥네요=Hacía frío esta mañana pero ahora hace calor.
+어제는 괜찮더니 오늘은 아파요=Ayer estuvo bien, pero hoy duele.
+비 오더니 추워졌어요=Llovió y luego hizo frío.
+연락이 없더니 갑자기 왜=Nunca me contactaste, entonces ¿por qué de repente?

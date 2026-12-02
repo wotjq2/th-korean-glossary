@@ -54066,3 +54066,12 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 비싸더라도 살 거예요=Tôi sẽ mua nó ngay cả khi nó đắt
 힘들더라도 조금만 참아=Dù có khó khăn hãy cố gắng thêm một chút nữa nhé
 무슨 일이 있더라도 연락해=Dù có chuyện gì xảy ra hãy liên hệ với tôi
+
+# --- 대화 289: 메신저 자주 쓰는 말 169 (달라진 것 ~더니) (2026-12-02) ---
+아침엔 춥더니 지금은 덥네=Sáng nay trời lạnh nhưng bây giờ trời nóng
+아침엔 춥더니 지금은 덥네요=Sáng nay trời lạnh nhưng bây giờ trời nóng
+어제는 괜찮더니 오늘은 아파요=Hôm qua thì ổn nhưng hôm nay thì đau
+열심히 하더니 결국 해냈네요=Bạn đã làm việc rất chăm chỉ và cuối cùng đã làm được
+열심히 하더니 결국 해냈네=Bạn đã làm việc rất chăm chỉ và cuối cùng đã làm được
+비 오더니 추워졌어요=Trời mưa rồi trời trở lạnh
+연락이 없더니 갑자기 왜=Bạn chưa bao giờ liên lạc với tôi, vậy tại sao đột nhiên?

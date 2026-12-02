@@ -51137,3 +51137,10 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 비싸더라도 살 거예요=Saya akan membelinya meskipun harganya mahal
 힘들더라도 조금만 참아=Meski sulit, mohon bersabarlah sedikit lebih lama
 무슨 일이 있더라도 연락해=Apa pun yang terjadi, hubungi saya
+
+# --- 대화 289: 메신저 자주 쓰는 말 169 (달라진 것 ~더니) (2026-12-02) ---
+아침엔 춥더니 지금은 덥네=Tadi pagi dingin, tapi sekarang panas
+아침엔 춥더니 지금은 덥네요=Tadi pagi dingin, tapi sekarang panas
+어제는 괜찮더니 오늘은 아파요=Kemarin baik-baik saja, tapi hari ini menyakitkan
+비 오더니 추워졌어요=Hujan turun dan kemudian menjadi dingin
+연락이 없더니 갑자기 왜=Kamu tidak pernah menghubungiku, jadi kenapa tiba-tiba?

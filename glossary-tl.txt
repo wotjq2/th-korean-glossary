@@ -19775,3 +19775,12 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 비싸더라도 살 거예요=Bibili ako kahit mahal
 힘들더라도 조금만 참아=Kahit mahirap, magtiis ka pa ng kaunti
 무슨 일이 있더라도 연락해=Anuman ang mangyari, makipag-ugnayan sa akin
+
+# --- 대화 289: 메신저 자주 쓰는 말 169 (달라진 것 ~더니) (2026-12-02) ---
+아침엔 춥더니 지금은 덥네=Malamig kaninang umaga pero mainit ngayon
+아침엔 춥더니 지금은 덥네요=Malamig kaninang umaga pero mainit ngayon
+어제는 괜찮더니 오늘은 아파요=Okay lang kahapon, pero masakit ngayon
+열심히 하더니 결국 해냈네요=Nagtrabaho ka nang husto at sa wakas ay nagawa mo ito
+열심히 하더니 결국 해냈네=Nagtrabaho ka nang husto at sa wakas ay nagawa mo ito
+비 오더니 추워졌어요=Umulan tapos nanlamig
+연락이 없더니 갑자기 왜=Hindi mo naman ako kinontak, bakit biglaan?

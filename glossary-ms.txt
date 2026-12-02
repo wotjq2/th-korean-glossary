@@ -23896,3 +23896,10 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 비싸더라도 살 거예요=Saya akan membelinya walaupun ia mahal
 힘들더라도 조금만 참아=Walaupun sukar, sila bertahan sedikit lagi
 무슨 일이 있더라도 연락해=Tidak kira apa yang berlaku, hubungi saya
+
+# --- 대화 289: 메신저 자주 쓰는 말 169 (달라진 것 ~더니) (2026-12-02) ---
+아침엔 춥더니 지금은 덥네=Pagi tadi sejuk tapi sekarang panas
+아침엔 춥더니 지금은 덥네요=Pagi tadi sejuk tapi sekarang panas
+어제는 괜찮더니 오늘은 아파요=Semalam baik, tapi hari ini sakit
+비 오더니 추워졌어요=Hujan turun kemudian menjadi sejuk
+연락이 없더니 갑자기 왜=Awak tidak pernah menghubungi saya, jadi kenapa tiba-tiba?
