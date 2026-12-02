@@ -60580,3 +60580,14 @@ TV가 안 나와=La télé ne fonctionne pas
 냄새가 좀 이상해요=Ça sent un peu étrange
 한국 맛이 나요=Ça a le goût de la cuisine coréenne
 엄마가 해 준 맛이에요=Ça a le goût de la cuisine de ma mère
+
+# --- 대화 269: 메신저 자주 쓰는 말 149 (인터넷·폰·앱이 안 될 때) (2026-12-02) ---
+인터넷 너무 느려=Internet est vraiment lent
+인터넷 안 돼=Internet ne fonctionne pas
+와이파이가 자꾸 끊겨요=Le Wi-Fi continue de se déconnecter
+폰 화면이 깨졌어=L'écran de mon téléphone est fissuré
+저장 공간이 부족해요=Je manque d'espace de stockage
+소리가 안 나와요=Il n'y a pas de son
+알림이 안 와요=Je ne reçois pas de notifications
+번역이 이상하게 나와요=La traduction est étrange
+QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR

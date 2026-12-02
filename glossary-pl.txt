@@ -36065,3 +36065,14 @@ TV가 안 나와=Telewizor nie działa
 냄새가 좀 이상해요=Pachnie trochę dziwnie
 한국 맛이 나요=Smakuje jak koreańskie jedzenie
 엄마가 해 준 맛이에요=Smakuje jak kuchnia mojej mamy
+
+# --- 대화 269: 메신저 자주 쓰는 말 149 (인터넷·폰·앱이 안 될 때) (2026-12-02) ---
+인터넷 너무 느려=Internet jest naprawdę powolny
+인터넷 안 돼=Internet nie działa
+와이파이가 자꾸 끊겨요=Wi-Fi ciągle się rozłącza
+폰 화면이 깨졌어=Ekran mojego telefonu jest pęknięty
+저장 공간이 부족해요=Kończy mi się miejsce do przechowywania
+소리가 안 나와요=Nie ma dźwięku
+알림이 안 와요=Nie otrzymuję powiadomień
+번역이 이상하게 나와요=Tłumaczenie wychodzi dziwnie
+QR 코드 보내 주세요=Proszę o przesłanie kodu QR
