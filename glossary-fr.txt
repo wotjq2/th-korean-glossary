@@ -58878,3 +58878,22 @@ TV가 안 나와요=La télé ne fonctionne pas
 저 지금 역 앞이에요=je suis devant la gare
 여기 처음 와 봤어요=C'est la première fois que je viens ici
 아직 못 가 봤어요=Je n'y suis pas encore allé
+
+# --- 대화 234: 메신저 자주 쓰는 말 114 (공손한 물음 ~나요?·~ㄴ가요?) (2026-12-02) ---
+언제 오나요=Quand viens-tu ?
+언제 도착하나요=Quand arrivera-t-il ?
+몇 시에 끝나나요=A quelle heure ça se termine ?
+몇 시에 여나요=À quelle heure ouvrez-vous ?
+어디 있나요=Où est-il?
+여기 앉아도 되나요=Puis-je m'asseoir ici ?
+사진 찍어도 되나요=Puis-je prendre une photo ?
+카드 되나요=Prends-tu des cartes ?
+배달 되나요=Livrez-vous ?
+예약 되나요=Puis-je faire une réservation ?
+아직 있나요=Est-il toujours disponible ?
+다른 색도 있나요=L'avez-vous dans d'autres couleurs ?
+할인되나요=Y a-t-il une réduction ?
+환불되나요=Puis-je obtenir un remboursement ?
+교환되나요=Puis-je l'échanger ?
+무료인가요=Est-ce gratuit ?
+이거 새 거인가요=Est-ce nouveau ?

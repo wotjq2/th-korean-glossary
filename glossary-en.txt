@@ -64201,3 +64201,24 @@ TV가 안 나와요=The TV isn't working
 저 지금 역 앞이에요=I'm in front of the station
 여기 처음 와 봤어요=This is my first time coming here
 아직 못 가 봤어요=I haven't been there yet
+
+# --- 대화 234: 메신저 자주 쓰는 말 114 (공손한 물음 ~나요?·~ㄴ가요?) (2026-12-02) ---
+괜찮나요=Is that okay?
+언제 오나요=When are you coming?
+언제 도착하나요=When will it arrive?
+몇 시에 끝나나요=What time does it end?
+몇 시에 여나요=What time do you open?
+어디 있나요=Where is it?
+얼마인가요=How much is it?
+여기 앉아도 되나요=May I sit here?
+사진 찍어도 되나요=May I take a picture?
+카드 되나요=Do you take cards?
+배달 되나요=Do you deliver?
+예약 되나요=Can I make a reservation?
+아직 있나요=Is it still available?
+다른 색도 있나요=Do you have it in other colors?
+할인되나요=Is there a discount?
+환불되나요=Can I get a refund?
+교환되나요=Can I exchange it?
+무료인가요=Is it free?
+이거 새 거인가요=Is this new?

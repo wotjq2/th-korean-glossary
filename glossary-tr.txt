@@ -28377,3 +28377,23 @@ TV가 안 나와요=TV çalışmıyor
 저 지금 역 앞이에요=İstasyonun önündeyim
 여기 처음 와 봤어요=Buraya ilk defa geliyorum
 아직 못 가 봤어요=henüz oraya gitmedim
+
+# --- 대화 234: 메신저 자주 쓰는 말 114 (공손한 물음 ~나요?·~ㄴ가요?) (2026-12-02) ---
+괜찮나요=Sorun değil mi?
+언제 오나요=Ne zaman geliyorsun?
+언제 도착하나요=Ne zaman gelecek?
+몇 시에 끝나나요=Saat kaçta bitiyor?
+몇 시에 여나요=Saat kaçta açılıyorsun?
+어디 있나요=Nerede?
+여기 앉아도 되나요=Buraya oturabilir miyim?
+사진 찍어도 되나요=Fotoğraf çekebilir miyim?
+카드 되나요=Kart alıyor musun?
+배달 되나요=Teslimat yapıyor musun?
+예약 되나요=Rezervasyon yapabilir miyim?
+아직 있나요=Hala mevcut mu?
+다른 색도 있나요=Başka renkleri de var mı?
+할인되나요=İndirim var mı?
+환불되나요=Geri ödeme alabilir miyim?
+교환되나요=Değiştirebilir miyim?
+무료인가요=Ücretsiz mi?
+이거 새 거인가요=Bu yeni mi?

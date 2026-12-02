@@ -17869,3 +17869,19 @@ TV가 안 나와요=Hindi gumagana ang TV
 저 지금 역 앞이에요=Nasa harap na ako ng station
 여기 처음 와 봤어요=First time kong pumunta dito
 아직 못 가 봤어요=Hindi pa ako nakakapunta dun
+
+# --- 대화 234: 메신저 자주 쓰는 말 114 (공손한 물음 ~나요?·~ㄴ가요?) (2026-12-02) ---
+괜찮나요=Okay lang ba yun?
+몇 시에 끝나나요=Anong oras ito matatapos?
+몇 시에 여나요=Anong oras ka magbubukas?
+얼마인가요=Magkano ito?
+여기 앉아도 되나요=Pwede ba akong umupo dito?
+사진 찍어도 되나요=Maaari ba akong magpa-picture?
+카드 되나요=Kumuha ka ba ng mga card?
+배달 되나요=nagdedeliver ka ba?
+예약 되나요=Maaari ba akong magpareserba?
+다른 색도 있나요=Mayroon ka ba nito sa iba pang mga kulay?
+할인되나요=may discount ba?
+환불되나요=Maaari ba akong makakuha ng refund?
+교환되나요=Pwede ko bang ipagpalit?
+무료인가요=Libre ba ito?

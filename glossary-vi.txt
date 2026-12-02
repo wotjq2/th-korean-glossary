@@ -52121,3 +52121,24 @@ TV가 안 나와요=TV không hoạt động
 저 지금 역 앞이에요=Tôi đang ở trước nhà ga
 여기 처음 와 봤어요=Đây là lần đầu tiên tôi đến đây
 아직 못 가 봤어요=Tôi chưa đến đó
+
+# --- 대화 234: 메신저 자주 쓰는 말 114 (공손한 물음 ~나요?·~ㄴ가요?) (2026-12-02) ---
+괜찮나요=Điều đó có ổn không?
+언제 오나요=Khi nào bạn đến?
+언제 도착하나요=Khi nào nó sẽ đến?
+몇 시에 끝나나요=Mấy giờ nó kết thúc?
+몇 시에 여나요=Bạn mở cửa lúc mấy giờ?
+어디 있나요=Nó đâu rồi?
+얼마인가요=Nó là bao nhiêu?
+여기 앉아도 되나요=Tôi có thể ngồi đây được không?
+사진 찍어도 되나요=Tôi có thể chụp ảnh được không?
+카드 되나요=Bạn có lấy thẻ không?
+배달 되나요=Bạn có giao hàng không?
+예약 되나요=Tôi có thể đặt chỗ được không?
+아직 있나요=Nó vẫn còn có sẵn?
+다른 색도 있나요=Bạn có nó với màu sắc khác không?
+할인되나요=Có giảm giá không?
+환불되나요=Tôi có thể được hoàn lại tiền không?
+교환되나요=Tôi có thể trao đổi nó được không?
+무료인가요=Nó có miễn phí không?
+이거 새 거인가요=Cái này có mới không?

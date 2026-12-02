@@ -22028,3 +22028,21 @@ TV가 안 나와요=TV tidak berfungsi
 저 지금 역 앞이에요=Saya di hadapan stesen
 여기 처음 와 봤어요=Ini kali pertama saya datang ke sini
 아직 못 가 봤어요=Saya belum ke sana lagi
+
+# --- 대화 234: 메신저 자주 쓰는 말 114 (공손한 물음 ~나요?·~ㄴ가요?) (2026-12-02) ---
+언제 오나요=Bila awak nak datang?
+언제 도착하나요=Bilakah ia akan tiba?
+몇 시에 끝나나요=Pukul berapa ia tamat?
+몇 시에 여나요=Pukul berapa anda buka?
+여기 앉아도 되나요=Boleh saya duduk di sini?
+사진 찍어도 되나요=Boleh saya ambil gambar?
+카드 되나요=Adakah anda mengambil kad?
+배달 되나요=Adakah anda menghantar?
+예약 되나요=Bolehkah saya membuat tempahan?
+아직 있나요=Adakah ia masih tersedia?
+다른 색도 있나요=Adakah anda mempunyainya dalam warna lain?
+할인되나요=Adakah terdapat diskaun?
+환불되나요=Bolehkah saya mendapatkan bayaran balik?
+교환되나요=Bolehkah saya menukarnya?
+무료인가요=Adakah ia percuma?
+이거 새 거인가요=Adakah ini baru?
