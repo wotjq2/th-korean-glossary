@@ -23477,3 +23477,19 @@ TV가 안 나와=TV tidak berfungsi
 뚝 그쳐=Berhenti menangis sekarang
 조심해서 놀아=Berhati-hati semasa anda bermain
 간식 먹을래=Adakah anda mahu makanan ringan?
+
+# --- 대화 263: 메신저 자주 쓰는 말 143 (~나 할까?·또) (2026-12-02) ---
+커피나 마실까=Bolehkah kita minum kopi?
+영화나 볼까=Adakah kita menonton filem?
+밥이나 먹자=Mari kita ambil sesuatu untuk dimakan
+산책이나 할까=Adakah kita pergi berjalan-jalan?
+잠이나 자야겠다=Lebih baik saya tidur sahaja
+또 늦었어=Awak lambat lagi ke?
+또 비 와=Hujan turun lagi
+또 비 와요=Hujan turun lagi
+또 잊어버렸어=saya lupa lagi
+또 잊어버렸어요=saya lupa lagi
+또 왜=Apa pula kali ini?
+또 먹어=Awak makan lagi?
+또 샀어=Anda membeli satu lagi?
+또 왔어요=Saya kembali lagi

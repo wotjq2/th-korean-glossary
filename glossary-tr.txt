@@ -29893,3 +29893,19 @@ TV가 안 나와=TV çalışmıyor
 울지 마 괜찮아=Ağlama, sorun değil
 뚝 그쳐=Ağlamayı bırak artık
 조심해서 놀아=Oynarken dikkatli olun
+
+# --- 대화 263: 메신저 자주 쓰는 말 143 (~나 할까?·또) (2026-12-02) ---
+커피나 마실까=Bir kahve içelim mi?
+커피나 한잔해요=Hadi bir kahve içelim
+영화나 볼까=Film izleyelim mi?
+밥이나 먹자=Hadi yiyecek bir şeyler alalım
+산책이나 할까=Yürüyüşe çıkalım mı?
+잠이나 자야겠다=Biraz uyusam iyi olur
+또 늦었어=Yine mi geç kaldın?
+또 비 와=Yine yağmur yağıyor
+또 비 와요=Yine yağmur yağıyor
+또 잊어버렸어=yine unuttum
+또 잊어버렸어요=yine unuttum
+또 먹어=Yine yemek mi yiyorsun?
+또 샀어=Başka bir tane mi aldın?
+또 왔어요=tekrar geri döndüm

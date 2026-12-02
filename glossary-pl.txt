@@ -35902,3 +35902,19 @@ TV가 안 나와=Telewizor nie działa
 울지 마 괜찮아=Nie płacz, jest w porządku
 뚝 그쳐=Przestań już płakać
 조심해서 놀아=Zachowaj ostrożność podczas gry
+
+# --- 대화 263: 메신저 자주 쓰는 말 143 (~나 할까?·또) (2026-12-02) ---
+커피나 마실까=Może napijemy się kawy?
+커피나 한잔해요=Napijmy się kawy
+영화나 볼까=Obejrzymy film?
+밥이나 먹자=Po prostu zjedzmy coś
+산책이나 할까=Pójdziemy na spacer?
+잠이나 자야겠다=Lepiej po prostu się prześpię
+또 늦었어=Znowu się spóźniłeś?
+또 비 와=Znowu pada deszcz
+또 비 와요=Znowu pada deszcz
+또 잊어버렸어=Znowu zapomniałem
+또 잊어버렸어요=Znowu zapomniałem
+또 먹어=Znowu jesz?
+또 샀어=Kupiłeś kolejny?
+또 왔어요=Znowu wróciłem
