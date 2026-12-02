@@ -51171,3 +51171,22 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 답장 안 하셔도 돼요=Anda tidak perlu membalas
 천천히 답장해=Jangan terburu-buru, balas bila Anda bisa
 시간 날 때 답장 주세요=Silakan balas ketika Anda punya waktu
+
+# --- 대화 300: 메신저 자주 쓰는 말 180 (~지 않아도 돼·~ㄹ 필요 없어) (2026-12-02) ---
+안 오셔도 돼요=Anda tidak perlu datang
+걱정 안 하셔도 돼요=Anda tidak perlu khawatir
+걱정할 필요 없어요=Tidak perlu khawatir
+돈 안 내도 돼요=Anda tidak perlu membayar
+지금 안 해도 돼=Anda tidak perlu melakukannya sekarang
+서두르지 않아도 돼요=Anda tidak perlu terburu-buru
+서두를 필요 없어=Tidak perlu terburu-buru
+미안해하지 않아도 돼요=Anda tidak perlu merasa menyesal
+미안해할 필요 없어=Tidak perlu merasa menyesal
+선물 안 사 와도 돼=Anda tidak perlu membawa hadiah
+그렇게까지 안 해도 돼요=Anda tidak perlu melakukan banyak hal
+안 기다려도 돼=Anda tidak perlu menunggu saya
+기다릴 필요 없어요=Tidak perlu menunggu
+데리러 안 와도 돼요=Kamu tidak perlu datang menjemputku
+예약 안 해도 돼요=Anda tidak perlu reservasi
+신발 안 벗어도 돼요=Anda tidak perlu melepas sepatu Anda
+현금 없어도 돼요=Anda tidak membutuhkan uang tunai

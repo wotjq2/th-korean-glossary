@@ -30342,3 +30342,21 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 답장 안 하셔도 돼요=Cevap vermene gerek yok
 천천히 답장해=Acele etmeyin, müsait olduğunuzda cevap verin
 시간 날 때 답장 주세요=Lütfen vaktiniz olduğunda cevap verin
+
+# --- 대화 300: 메신저 자주 쓰는 말 180 (~지 않아도 돼·~ㄹ 필요 없어) (2026-12-02) ---
+안 오셔도 돼요=Gelmek zorunda değilsin
+걱정 안 하셔도 돼요=Endişelenmene gerek yok
+걱정할 필요 없어요=Endişelenmeye gerek yok
+돈 안 내도 돼요=Ödemek zorunda değilsin
+지금 안 해도 돼=Bunu şimdi yapmak zorunda değilsin
+서두르지 않아도 돼요=Acele etmenize gerek yok
+서두를 필요 없어=Acele etmeye gerek yok
+미안해하지 않아도 돼요=Üzgün hissetmene gerek yok
+미안해할 필요 없어=Üzgün hissetmene gerek yok
+선물 안 사 와도 돼=Hediye getirmene gerek yok
+그렇게까지 안 해도 돼요=Bu kadar şey yapmana gerek yok
+기다릴 필요 없어요=Beklemeye gerek yok
+데리러 안 와도 돼요=gelip beni almana gerek yok
+예약 안 해도 돼요=Rezervasyona ihtiyacınız yok
+신발 안 벗어도 돼요=Ayakkabılarını çıkarmana gerek yok
+현금 없어도 돼요=Nakit paraya ihtiyacın yok

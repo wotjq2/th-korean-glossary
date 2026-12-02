@@ -37547,3 +37547,22 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 답장 안 하셔도 돼요=Sie müssen nicht antworten
 천천히 답장해=Keine Eile, antworten Sie, wann immer Sie können
 시간 날 때 답장 주세요=Bitte antworten Sie, wenn Sie Zeit haben
+
+# --- 대화 300: 메신저 자주 쓰는 말 180 (~지 않아도 돼·~ㄹ 필요 없어) (2026-12-02) ---
+안 오셔도 돼요=Du musst nicht kommen
+걱정 안 해도 돼=Sie müssen sich keine Sorgen machen
+걱정 안 하셔도 돼요=Sie brauchen sich keine Sorgen zu machen
+걱정할 필요 없어요=Es besteht kein Grund zur Sorge
+돈 안 내도 돼요=Sie müssen nicht bezahlen
+지금 안 해도 돼=Du musst es jetzt nicht tun
+서두르지 않아도 돼요=Sie müssen sich nicht beeilen
+서두를 필요 없어=Es besteht kein Grund zur Eile
+미안해하지 않아도 돼요=Du brauchst kein Mitleid zu haben
+선물 안 사 와도 돼=Sie müssen kein Geschenk mitbringen
+그렇게까지 안 해도 돼요=Sie müssen nicht so viel tun
+안 기다려도 돼=Du musst nicht auf mich warten
+기다릴 필요 없어요=Es besteht kein Grund zu warten
+데리러 안 와도 돼요=Du musst mich nicht abholen
+예약 안 해도 돼요=Sie benötigen keine Reservierung
+신발 안 벗어도 돼요=Sie müssen Ihre Schuhe nicht ausziehen
+현금 없어도 돼요=Sie brauchen kein Bargeld

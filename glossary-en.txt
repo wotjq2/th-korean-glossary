@@ -66317,3 +66317,23 @@ QR 코드 보내 주세요=Please send me the QR code
 답장 안 하셔도 돼요=You don't need to reply
 천천히 답장해=No rush, reply when you can
 시간 날 때 답장 주세요=Please reply when you have time
+
+# --- 대화 300: 메신저 자주 쓰는 말 180 (~지 않아도 돼·~ㄹ 필요 없어) (2026-12-02) ---
+안 오셔도 돼요=You don't have to come
+걱정 안 해도 돼=You don't have to worry
+걱정 안 하셔도 돼요=You don't need to worry
+걱정할 필요 없어요=There's no need to worry
+돈 안 내도 돼요=You don't have to pay
+지금 안 해도 돼=You don't have to do it now
+서두르지 않아도 돼요=You don't have to hurry
+서두를 필요 없어=There's no need to hurry
+미안해하지 않아도 돼요=You don't need to feel sorry
+미안해할 필요 없어=There's no need to feel sorry
+선물 안 사 와도 돼=You don't have to bring a gift
+그렇게까지 안 해도 돼요=You don't have to do that much
+안 기다려도 돼=You don't have to wait for me
+기다릴 필요 없어요=There's no need to wait
+데리러 안 와도 돼요=You don't have to come pick me up
+예약 안 해도 돼요=You don't need a reservation
+신발 안 벗어도 돼요=You don't have to take off your shoes
+현금 없어도 돼요=You don't need cash

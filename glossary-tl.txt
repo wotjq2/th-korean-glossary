@@ -19808,3 +19808,22 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 답장 안 해도 돼=Hindi mo kailangang sumagot
 천천히 답장해=Huwag magmadali, tumugon kung maaari mo
 시간 날 때 답장 주세요=Mangyaring tumugon kapag mayroon kang oras
+
+# --- 대화 300: 메신저 자주 쓰는 말 180 (~지 않아도 돼·~ㄹ 필요 없어) (2026-12-02) ---
+안 오셔도 돼요=Hindi mo kailangang sumama
+걱정 안 하셔도 돼요=Hindi mo kailangang mag-alala
+걱정할 필요 없어요=Hindi na kailangang mag-alala
+돈 안 내도 돼요=Hindi mo kailangang magbayad
+지금 안 해도 돼=Hindi mo na kailangang gawin ito ngayon
+서두르지 않아도 돼요=Hindi mo kailangang magmadali
+서두를 필요 없어=Hindi na kailangang magmadali
+미안해하지 않아도 돼요=Hindi mo kailangang magsorry
+미안해할 필요 없어=Hindi na kailangang mag-sorry
+선물 안 사 와도 돼=Hindi mo kailangang magdala ng regalo
+그렇게까지 안 해도 돼요=Hindi mo kailangang gawin iyon
+안 기다려도 돼=Hindi mo na ako kailangang hintayin
+기다릴 필요 없어요=Hindi na kailangang maghintay
+데리러 안 와도 돼요=Hindi mo kailangang sunduin ako
+예약 안 해도 돼요=Hindi mo kailangan ng reserbasyon
+신발 안 벗어도 돼요=Hindi mo kailangang tanggalin ang iyong sapatos
+현금 없어도 돼요=Hindi mo kailangan ng cash

@@ -60891,3 +60891,22 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 답장 안 하셔도 돼요=Vous n'avez pas besoin de répondre
 천천히 답장해=Pas de précipitation, réponds quand tu peux
 시간 날 때 답장 주세요=Merci de répondre quand vous aurez le temps
+
+# --- 대화 300: 메신저 자주 쓰는 말 180 (~지 않아도 돼·~ㄹ 필요 없어) (2026-12-02) ---
+안 오셔도 돼요=Tu n'es pas obligé de venir
+걱정 안 해도 돼=Tu n'as pas à t'inquiéter
+걱정 안 하셔도 돼요=Tu n'as pas besoin de t'inquiéter
+걱정할 필요 없어요=Il n'y a pas lieu de s'inquiéter
+돈 안 내도 돼요=Vous n'avez pas à payer
+지금 안 해도 돼=Tu n'es pas obligé de le faire maintenant
+서두르지 않아도 돼요=Tu n'as pas besoin de te dépêcher
+서두를 필요 없어=Il n'y a pas besoin de se dépêcher
+미안해하지 않아도 돼요=Tu n'as pas besoin de te sentir désolé
+미안해할 필요 없어=Il n'y a pas besoin de se sentir désolé
+선물 안 사 와도 돼=Vous n'êtes pas obligé d'apporter un cadeau
+그렇게까지 안 해도 돼요=Tu n'as pas besoin de faire grand-chose
+안 기다려도 돼=Tu n'as pas à m'attendre
+기다릴 필요 없어요=Il n'y a pas besoin d'attendre
+데리러 안 와도 돼요=Tu n'es pas obligé de venir me chercher
+예약 안 해도 돼요=Vous n'avez pas besoin de réservation
+현금 없어도 돼요=Vous n'avez pas besoin d'argent

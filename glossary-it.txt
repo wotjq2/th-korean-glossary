@@ -33617,3 +33617,23 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 답장 안 하셔도 돼요=Non è necessario rispondere
 천천히 답장해=Nessuna fretta, rispondi quando puoi
 시간 날 때 답장 주세요=Per favore rispondi quando hai tempo
+
+# --- 대화 300: 메신저 자주 쓰는 말 180 (~지 않아도 돼·~ㄹ 필요 없어) (2026-12-02) ---
+안 오셔도 돼요=Non devi venire
+걱정 안 해도 돼=Non devi preoccuparti
+걱정 안 하셔도 돼요=Non devi preoccuparti
+걱정할 필요 없어요=Non c'è bisogno di preoccuparsi
+돈 안 내도 돼요=Non devi pagare
+지금 안 해도 돼=Non devi farlo adesso
+서두르지 않아도 돼요=Non devi avere fretta
+서두를 필요 없어=Non c'è bisogno di avere fretta
+미안해하지 않아도 돼요=Non devi dispiacerti
+미안해할 필요 없어=Non c'è bisogno di dispiacersi
+선물 안 사 와도 돼=Non devi portare un regalo
+그렇게까지 안 해도 돼요=Non devi fare così tanto
+안 기다려도 돼=Non devi aspettarmi
+기다릴 필요 없어요=Non c'è bisogno di aspettare
+데리러 안 와도 돼요=Non devi venirmi a prendere
+예약 안 해도 돼요=Non è necessaria la prenotazione
+신발 안 벗어도 돼요=Non devi toglierti le scarpe
+현금 없어도 돼요=Non hai bisogno di contanti
