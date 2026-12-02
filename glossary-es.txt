@@ -58626,3 +58626,27 @@ TV가 안 나와요=El televisor no funciona
 괜찮대요=me dijeron que esta bien
 품절이래=me dijeron que esta agotado
 품절이래요=me dijeron que esta agotado
+
+# --- 대화 215: 메신저 자주 쓰는 말 95 (아쉬움·아찔 ~ㄹ걸·~ㄹ 뻔했어요) (2026-12-02) ---
+일찍 올걸=debería haber venido antes
+일찍 올걸 그랬어요=debería haber venido antes
+우산 가져올걸=debería haber traído un paraguas
+우산 가져올걸 그랬어요=debería haber traído un paraguas
+미리 말할걸=debería habértelo dicho antes
+미리 말할걸 그랬어요=debería habértelo dicho antes
+그냥 집에 있을걸=debería haberme quedado en casa
+더 살걸=debería haber comprado más
+사진 찍을걸=debería haber tomado una foto
+늦을 뻔했어=casi llego tarde
+늦을 뻔했어요=casi llego tarde
+넘어질 뻔했어=casi me caigo
+넘어질 뻔했어요=casi me caigo
+잊어버릴 뻔했어=casi lo olvido
+잊어버릴 뻔했어요=casi lo olvido
+큰일 날 뻔했어=Algo terrible casi sucede
+큰일 날 뻔했어요=Algo terrible casi sucede
+버스 놓칠 뻔했어=Casi pierdo el autobús
+비행기 놓칠 뻔했어요=Casi pierdo mi vuelo
+울 뻔했어=casi lloro
+진작 말하지=Deberías haberme dicho antes
+진작 말하지 그랬어요=Deberías haberme dicho antes

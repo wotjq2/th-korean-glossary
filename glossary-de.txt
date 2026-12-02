@@ -35131,3 +35131,27 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 안 된대요=Mir wurde gesagt, dass das nicht möglich sei
 품절이래=Mir wurde gesagt, dass es ausverkauft ist
 품절이래요=Mir wurde gesagt, dass es ausverkauft ist
+
+# --- 대화 215: 메신저 자주 쓰는 말 95 (아쉬움·아찔 ~ㄹ걸·~ㄹ 뻔했어요) (2026-12-02) ---
+일찍 올걸=Ich hätte früher kommen sollen
+일찍 올걸 그랬어요=Ich hätte früher kommen sollen
+우산 가져올걸=Ich hätte einen Regenschirm mitbringen sollen
+우산 가져올걸 그랬어요=Ich hätte einen Regenschirm mitbringen sollen
+미리 말할걸=Ich hätte es dir früher sagen sollen
+미리 말할걸 그랬어요=Ich hätte es dir früher sagen sollen
+그냥 집에 있을걸=Ich hätte einfach zu Hause bleiben sollen
+더 살걸=Ich hätte mehr kaufen sollen
+사진 찍을걸=Ich hätte ein Foto machen sollen
+늦을 뻔했어=Ich war fast zu spät
+늦을 뻔했어요=Ich war fast zu spät
+넘어질 뻔했어=Ich wäre fast gestürzt
+넘어질 뻔했어요=Ich wäre fast gestürzt
+잊어버릴 뻔했어=Ich hätte es fast vergessen
+잊어버릴 뻔했어요=Ich hätte es fast vergessen
+큰일 날 뻔했어=Fast wäre etwas Schreckliches passiert
+큰일 날 뻔했어요=Fast wäre etwas Schreckliches passiert
+버스 놓칠 뻔했어=Ich hätte den Bus fast verpasst
+비행기 놓칠 뻔했어요=Ich hätte meinen Flug fast verpasst
+울 뻔했어=Ich hätte fast geweint
+진작 말하지=Du hättest es mir früher sagen sollen
+진작 말하지 그랬어요=Du hättest es mir früher sagen sollen

@@ -27951,3 +27951,27 @@ TV가 안 나와요=TV çalışmıyor
 안 된대요=Bunun mümkün olmadığı söylendi
 품절이래=Bana tükendiği söylendi
 품절이래요=Bana tükendiği söylendi
+
+# --- 대화 215: 메신저 자주 쓰는 말 95 (아쉬움·아찔 ~ㄹ걸·~ㄹ 뻔했어요) (2026-12-02) ---
+일찍 올걸=daha erken gelmeliydim
+일찍 올걸 그랬어요=daha erken gelmeliydim
+우산 가져올걸=Bir şemsiye getirmeliydim
+우산 가져올걸 그랬어요=Bir şemsiye getirmeliydim
+미리 말할걸=sana daha önce söylemeliydim
+미리 말할걸 그랬어요=sana daha önce söylemeliydim
+그냥 집에 있을걸=Evde kalmalıydım
+더 살걸=Daha fazlasını satın almalıydım
+사진 찍을걸=Bir fotoğraf çekmeliydim
+늦을 뻔했어=neredeyse geç kalacaktım
+늦을 뻔했어요=neredeyse geç kalacaktım
+넘어질 뻔했어=neredeyse düşüyordum
+넘어질 뻔했어요=neredeyse düşüyordum
+잊어버릴 뻔했어=Neredeyse unutuyordum
+잊어버릴 뻔했어요=Neredeyse unutuyordum
+큰일 날 뻔했어=Neredeyse korkunç bir şey oldu
+큰일 날 뻔했어요=Neredeyse korkunç bir şey oldu
+버스 놓칠 뻔했어=Neredeyse otobüsü kaçırıyordum
+비행기 놓칠 뻔했어요=Neredeyse uçuşumu kaçırıyordum
+울 뻔했어=neredeyse ağlıyordum
+진작 말하지=Bana daha önce söylemeliydin
+진작 말하지 그랬어요=Bana daha önce söylemeliydin

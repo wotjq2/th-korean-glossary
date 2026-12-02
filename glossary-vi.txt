@@ -51698,3 +51698,27 @@ TV가 안 나와요=TV không hoạt động
 안 된대요=Tôi đã nói rằng điều đó là không thể
 품절이래=Tôi được bảo là nó đã bán hết
 품절이래요=Tôi được bảo là nó đã bán hết
+
+# --- 대화 215: 메신저 자주 쓰는 말 95 (아쉬움·아찔 ~ㄹ걸·~ㄹ 뻔했어요) (2026-12-02) ---
+일찍 올걸=Lẽ ra tôi nên đến sớm hơn
+일찍 올걸 그랬어요=Lẽ ra tôi nên đến sớm hơn
+우산 가져올걸=Lẽ ra tôi nên mang theo một chiếc ô
+우산 가져올걸 그랬어요=Lẽ ra tôi nên mang theo một chiếc ô
+미리 말할걸=Lẽ ra tôi nên nói với bạn sớm hơn
+미리 말할걸 그랬어요=Lẽ ra tôi nên nói với bạn sớm hơn
+그냥 집에 있을걸=Lẽ ra tôi nên ở nhà
+더 살걸=Lẽ ra tôi nên mua thêm
+사진 찍을걸=Lẽ ra tôi nên chụp một bức ảnh
+늦을 뻔했어=Tôi gần như đã muộn
+늦을 뻔했어요=Tôi gần như đã muộn
+넘어질 뻔했어=Tôi gần như ngã
+넘어질 뻔했어요=Tôi gần như ngã
+잊어버릴 뻔했어=Tôi gần như quên mất
+잊어버릴 뻔했어요=Tôi gần như quên mất
+큰일 날 뻔했어=Một điều gì đó khủng khiếp gần như đã xảy ra
+큰일 날 뻔했어요=Một điều gì đó khủng khiếp gần như đã xảy ra
+버스 놓칠 뻔했어=Tôi gần như lỡ chuyến xe buýt
+비행기 놓칠 뻔했어요=Tôi suýt lỡ chuyến bay
+울 뻔했어=Tôi gần như đã khóc
+진작 말하지=Lẽ ra bạn nên nói với tôi sớm hơn
+진작 말하지 그랬어요=Lẽ ra bạn nên nói với tôi sớm hơn

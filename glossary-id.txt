@@ -48791,3 +48791,27 @@ TV가 안 나와요=TVnya tidak berfungsi
 안 된대요=Saya diberitahu itu tidak mungkin
 품절이래=Saya diberitahu bahwa itu terjual habis
 품절이래요=Saya diberitahu bahwa itu terjual habis
+
+# --- 대화 215: 메신저 자주 쓰는 말 95 (아쉬움·아찔 ~ㄹ걸·~ㄹ 뻔했어요) (2026-12-02) ---
+일찍 올걸=Seharusnya aku datang lebih awal
+일찍 올걸 그랬어요=Seharusnya aku datang lebih awal
+우산 가져올걸=Seharusnya aku membawa payung
+우산 가져올걸 그랬어요=Seharusnya aku membawa payung
+미리 말할걸=Seharusnya aku memberitahumu lebih awal
+미리 말할걸 그랬어요=Seharusnya aku memberitahumu lebih awal
+그냥 집에 있을걸=Seharusnya aku tetap di rumah saja
+더 살걸=Saya seharusnya membeli lebih banyak
+사진 찍을걸=Seharusnya aku mengambil fotonya
+늦을 뻔했어=Saya hampir terlambat
+늦을 뻔했어요=Saya hampir terlambat
+넘어질 뻔했어=Saya hampir jatuh
+넘어질 뻔했어요=Saya hampir jatuh
+잊어버릴 뻔했어=Saya hampir lupa
+잊어버릴 뻔했어요=Saya hampir lupa
+큰일 날 뻔했어=Sesuatu yang buruk hampir terjadi
+큰일 날 뻔했어요=Sesuatu yang buruk hampir terjadi
+버스 놓칠 뻔했어=Saya hampir ketinggalan bus
+비행기 놓칠 뻔했어요=Saya hampir ketinggalan pesawat
+울 뻔했어=Saya hampir menangis
+진작 말하지=Seharusnya kamu memberitahuku lebih awal
+진작 말하지 그랬어요=Seharusnya kamu memberitahuku lebih awal
