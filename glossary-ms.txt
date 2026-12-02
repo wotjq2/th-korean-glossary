@@ -23456,3 +23456,24 @@ TV가 안 나와=TV tidak berfungsi
 그래도 밥은 먹어야지=Anda masih perlu makan sesuatu
 약은 먹어야지=Anda perlu makan ubat anda
 물어봐야지=Saya perlu bertanya
+
+# --- 대화 262: 메신저 자주 쓰는 말 142 (아이에게 하는 말) (2026-12-02) ---
+숙제 다 했어=Adakah anda telah menyiapkan kerja rumah anda?
+이 닦고 자=Berus gigi sebelum tidur
+밥 다 먹어=Habiskan makanan anda
+편식하지 마=Jangan jadi pemilih makan
+골고루 먹어=Jangan pilih-pilih dan makan sedikit sahaja
+텔레비전 그만 봐=Berhenti menonton TV
+게임 그만해=Berhenti bermain permainan
+핸드폰 그만 봐=Letakkan telefon anda
+방 좀 치워=kemas bilik awak
+위험해 하지 마=Itu bahaya, jangan buat
+엄마 말 들어=Dengar cakap mak awak
+아빠 말 들어=Dengar cakap ayah awak
+학교에서 뭐 했어=Apa yang awak buat di sekolah?
+오늘 학교 어땠어=Bagaimana keadaan sekolah hari ini?
+친구랑 싸웠어=Adakah anda bergaduh dengan rakan anda?
+울지 마 괜찮아=Jangan menangis, tidak mengapa
+뚝 그쳐=Berhenti menangis sekarang
+조심해서 놀아=Berhati-hati semasa anda bermain
+간식 먹을래=Adakah anda mahu makanan ringan?

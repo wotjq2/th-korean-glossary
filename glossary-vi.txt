@@ -53618,3 +53618,22 @@ TV가 안 나와=TV không hoạt động
 그래도 밥은 먹어야지=Bạn vẫn phải ăn gì đó
 약은 먹어야지=Bạn cần phải uống thuốc
 물어봐야지=Tôi sẽ phải hỏi
+
+# --- 대화 262: 메신저 자주 쓰는 말 142 (아이에게 하는 말) (2026-12-02) ---
+숙제 다 했어=Bạn đã làm xong bài tập về nhà chưa?
+이 닦고 자=Đánh răng trước khi đi ngủ
+편식하지 마=Đừng là người kén ăn
+골고루 먹어=Đừng kén chọn và ăn mỗi thứ một ít
+텔레비전 그만 봐=Ngừng xem TV
+게임 그만해=Dừng chơi game
+핸드폰 그만 봐=Đặt điện thoại của bạn xuống
+방 좀 치워=Dọn dẹp phòng của bạn
+위험해 하지 마=Nguy hiểm lắm đừng làm
+엄마 말 들어=Hãy nghe lời mẹ của bạn
+아빠 말 들어=Hãy nghe lời bố của bạn
+학교에서 뭐 했어=Bạn đã làm gì ở trường?
+오늘 학교 어땠어=Hôm nay ở trường thế nào?
+친구랑 싸웠어=Bạn đã đánh nhau với bạn của bạn?
+울지 마 괜찮아=Đừng khóc, không sao đâu
+조심해서 놀아=Hãy cẩn thận trong khi bạn chơi
+간식 먹을래=Bạn có muốn ăn nhẹ không?

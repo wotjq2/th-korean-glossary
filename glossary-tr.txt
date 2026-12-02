@@ -29875,3 +29875,21 @@ TV가 안 나와=TV çalışmıyor
 그래도 밥은 먹어야지=Hala bir şeyler yemelisin
 약은 먹어야지=İlacını almalısın
 물어봐야지=sormam gerekecek
+
+# --- 대화 262: 메신저 자주 쓰는 말 142 (아이에게 하는 말) (2026-12-02) ---
+숙제 다 했어=Ödevini bitirdin mi?
+이 닦고 자=Yatmadan önce dişlerinizi fırçalayın
+편식하지 마=Seçici bir yiyici olmayın
+골고루 먹어=Seçici olmayın ve her şeyden biraz yiyin
+게임 그만해=Oyun oynamayı bırak
+핸드폰 그만 봐=Telefonunuzu yere bırakın
+방 좀 치워=Odanı temizle
+위험해 하지 마=Bu çok tehlikeli, yapma
+엄마 말 들어=Anneni dinle
+아빠 말 들어=Babanın sözünü dinle
+학교에서 뭐 했어=Okulda ne yaptın?
+오늘 학교 어땠어=Bugün okul nasıldı?
+친구랑 싸웠어=Arkadaşınla kavga mı ettin?
+울지 마 괜찮아=Ağlama, sorun değil
+뚝 그쳐=Ağlamayı bırak artık
+조심해서 놀아=Oynarken dikkatli olun

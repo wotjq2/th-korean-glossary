@@ -35884,3 +35884,21 @@ TV가 안 나와=Telewizor nie działa
 그래도 밥은 먹어야지=Nadal musisz coś zjeść
 약은 먹어야지=Musisz wziąć lekarstwo
 물어봐야지=Będę musiał zapytać
+
+# --- 대화 262: 메신저 자주 쓰는 말 142 (아이에게 하는 말) (2026-12-02) ---
+숙제 다 했어=Skończyłeś swoją pracę domową?
+이 닦고 자=Umyj zęby przed snem
+밥 다 먹어=Dokończ jedzenie
+편식하지 마=Nie bądź wybredny
+골고루 먹어=Nie bądź wybredny i zjedz wszystkiego po trochu
+텔레비전 그만 봐=Przestań oglądać telewizję
+게임 그만해=Przestań grać w gry
+방 좀 치워=Posprzątaj swój pokój
+위험해 하지 마=To niebezpieczne, nie rób tego
+엄마 말 들어=Posłuchaj swojej mamy
+아빠 말 들어=Posłuchaj swojego taty
+학교에서 뭐 했어=Co robiłeś w szkole?
+오늘 학교 어땠어=Jak było dzisiaj w szkole?
+울지 마 괜찮아=Nie płacz, jest w porządku
+뚝 그쳐=Przestań już płakać
+조심해서 놀아=Zachowaj ostrożność podczas gry
