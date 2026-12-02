@@ -66069,3 +66069,18 @@ QR 코드 보내 주세요=Please send me the QR code
 자는 척했어=I pretended to be asleep
 못 본 척해 줘=Please pretend you didn't see it
 아픈 척하지 마=Stop pretending to be sick
+
+# --- 대화 274: 메신저 자주 쓰는 말 154 (~까지·~부터) (2026-12-02) ---
+내일까지 보내 주세요=Please send it by tomorrow
+내일까지 보내 줘=Send it to me by tomorrow
+몇 시까지 와야 돼=What time do I need to come by?
+금요일까지 할게요=I'll have it done by Friday
+이번 주까지 끝내야 돼요=I have to finish it by the end of this week
+언제까지 해야 돼요=When do I need to do it by?
+언제까지 해야 돼=When do I need to do it by?
+오늘까지예요=The deadline is today
+다음 주부터 바빠요=I'll be busy from next week
+월요일부터 출근해요=I start work on Monday
+아침부터 아무것도 못 먹었어=I haven't eaten anything since morning
+아침부터 바빴어요=I've been busy since the morning
+어제부터 머리가 아파요=I've had a headache since yesterday

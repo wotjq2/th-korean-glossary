@@ -60651,3 +60651,18 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 자는 척했어=J'ai fait semblant de dormir
 못 본 척해 줘=S'il te plaît, fais comme si tu ne l'avais pas vu
 아픈 척하지 마=Arrête de faire semblant d'être malade
+
+# --- 대화 274: 메신저 자주 쓰는 말 154 (~까지·~부터) (2026-12-02) ---
+내일까지 보내 주세요=Merci de l'envoyer d'ici demain
+내일까지 보내 줘=Envoie-le-moi d'ici demain
+몇 시까지 와야 돼=À quelle heure dois-je passer ?
+금요일까지 할게요=je l'aurai fait d'ici vendredi
+이번 주까지 끝내야 돼요=Je dois le terminer d'ici la fin de cette semaine
+언제까지 해야 돼요=Quand dois-je le faire avant ?
+언제까지 해야 돼=Quand dois-je le faire avant ?
+오늘까지예요=La date limite est aujourd'hui
+다음 주부터 바빠요=je serai occupé à partir de la semaine prochaine
+월요일부터 출근해요=Je commence à travailler lundi
+아침부터 아무것도 못 먹었어=je n'ai rien mangé depuis le matin
+아침부터 바빴어요=Je suis occupé depuis le matin
+어제부터 머리가 아파요=j'ai mal à la tête depuis hier

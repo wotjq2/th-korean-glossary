@@ -33379,3 +33379,18 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 자는 척했어=Ho fatto finta di dormire
 못 본 척해 줘=Per favore fai finta di non averlo visto
 아픈 척하지 마=Smettila di fingere di essere malato
+
+# --- 대화 274: 메신저 자주 쓰는 말 154 (~까지·~부터) (2026-12-02) ---
+내일까지 보내 주세요=Per favore, mandamelo entro domani
+내일까지 보내 줘=Mandamelo entro domani
+몇 시까지 와야 돼=A che ora devo passare?
+금요일까지 할게요=Lo farò entro venerdì
+이번 주까지 끝내야 돼요=Devo finirlo entro la fine di questa settimana
+언제까지 해야 돼요=Entro quando devo farlo?
+언제까지 해야 돼=Entro quando devo farlo?
+오늘까지예요=La scadenza è oggi
+다음 주부터 바빠요=Sarò occupato dalla prossima settimana
+월요일부터 출근해요=Lunedì comincio a lavorare
+아침부터 아무것도 못 먹었어=Non mangio niente da stamattina
+아침부터 바빴어요=Sono stato occupato fin dalla mattina
+어제부터 머리가 아파요=Ho mal di testa da ieri
