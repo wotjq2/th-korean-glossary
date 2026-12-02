@@ -54170,3 +54170,16 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 결국 해냈어=Cuối cùng tôi đã làm được
 참다가 울고 말았어=Tôi đã cố gắng kìm nén nhưng cuối cùng lại bật khóc
 또 잠들고 말았어=Cuối cùng tôi lại ngủ quên
+
+# --- 대화 304: 메신저 자주 쓰는 말 184 (아쉬움 ~았으면 좋았을 텐데) (2026-12-02) ---
+미리 말해 줬으면 좋았을 텐데=Sẽ tốt hơn nếu bạn nói trước với tôi
+미리 말씀해 주셨으면 좋았을 텐데요=Sẽ tốt hơn nếu bạn nói trước với tôi
+같이 갔으면 좋았을 텐데=Sẽ thật tuyệt nếu chúng ta đi cùng nhau
+너도 왔으면 좋았을 텐데=Tôi ước gì bạn cũng đến
+알았으면 안 갔을 거야=Nếu biết thì tôi đã không đi
+알았으면 안 샀을 거예요=Nếu biết thì tôi đã không mua
+돈이 많으면 좋을 텐데=Sẽ thật tuyệt nếu có nhiều tiền
+시간이 더 있으면 좋을 텐데=Tôi ước tôi có nhiều thời gian hơn
+여기 같이 있으면 좋을 텐데=Tôi ước gì bạn ở đây với tôi
+날씨가 좋았으면 좋았을 텐데=Sẽ thật tuyệt nếu thời tiết tốt
+진작 말씀하시지 그러셨어요=Lẽ ra bạn nên nói với tôi sớm hơn

@@ -61098,3 +61098,15 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 결국 비 왔어=termino lloviendo
 결국 해냈어=finalmente lo hice
 참다가 울고 말았어=Traté de contenerlo, pero terminé llorando.
+
+# --- 대화 304: 메신저 자주 쓰는 말 184 (아쉬움 ~았으면 좋았을 텐데) (2026-12-02) ---
+미리 말해 줬으면 좋았을 텐데=Hubiera sido bueno si me lo hubieras dicho con antelación.
+미리 말씀해 주셨으면 좋았을 텐데요=Hubiera sido mejor si me lo hubieras dicho con antelación.
+같이 갔으면 좋았을 텐데=Hubiera sido bueno si hubiésemos ido juntos.
+너도 왔으면 좋았을 텐데=Ojalá hubieras venido tú también
+알았으면 안 갔을 거야=Si lo hubiera sabido no habría ido
+돈이 많으면 좋을 텐데=Sería bueno tener mucho dinero.
+시간이 더 있으면 좋을 텐데=Ojalá tuviera más tiempo
+여기 같이 있으면 좋을 텐데=Ojalá estuvieras aquí conmigo
+날씨가 좋았으면 좋았을 텐데=Hubiera sido bueno si el clima hubiera sido bueno.
+진작 말씀하시지 그러셨어요=Deberías haberme dicho antes

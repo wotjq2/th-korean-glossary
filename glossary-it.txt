@@ -33684,3 +33684,16 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 결국 비 왔어=Alla fine ha piovuto
 결국 해냈어=Alla fine ce l'ho fatta
 참다가 울고 말았어=Ho provato a trattenermi, ma ho finito per piangere
+
+# --- 대화 304: 메신저 자주 쓰는 말 184 (아쉬움 ~았으면 좋았을 텐데) (2026-12-02) ---
+미리 말해 줬으면 좋았을 텐데=Sarebbe stato carino se me lo avessi detto in anticipo
+미리 말씀해 주셨으면 좋았을 텐데요=Sarebbe stato meglio se me lo avessi detto in anticipo
+같이 갔으면 좋았을 텐데=Sarebbe stato carino se fossimo andati insieme
+너도 왔으면 좋았을 텐데=Vorrei che fossi venuto anche tu
+알았으면 안 갔을 거야=Se lo avessi saputo non sarei andato
+알았으면 안 샀을 거예요=Se lo avessi saputo non lo avrei comprato
+돈이 많으면 좋을 텐데=Sarebbe bello avere un sacco di soldi
+시간이 더 있으면 좋을 텐데=Vorrei avere più tempo
+여기 같이 있으면 좋을 텐데=Vorrei che tu fossi qui con me
+날씨가 좋았으면 좋았을 텐데=Sarebbe stato bello se il tempo fosse stato bello
+진작 말씀하시지 그러셨어요=Avresti dovuto dirmelo prima
