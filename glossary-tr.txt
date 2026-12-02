@@ -30148,3 +30148,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 모르면 물어보세요=Lütfen bilmiyorsanız bana sorun
 늦으면 연락해=Geç kalacaksan bana haber ver
 늦으면 연락 주세요=Geç kalacaksanız lütfen bana bildirin
+
+# --- 대화 277: 메신저 자주 쓰는 말 157 (놀람 설마·~다니) (2026-12-02) ---
+벌써 일 년이 지났다니=Bir yıl geçtiğine inanamıyorum
+그걸 혼자 다 했다니 대단해요=Bütün bunları tek başına yaptığına inanamıyorum, bu harika
+설마 벌써 다 먹었어=Sakın bana hepsini yediğini söyleme?
+설마 잊어버린 거야=Gerçekten unuttun mu?
+설마 아니겠지=Kesinlikle doğru değil
+어떻게 그럴 수가 있어요=Bunu nasıl yapabildin?
+놀라게 해서 미안해=Seni şaşırttığım için özür dilerim
+놀라게 해서 미안해요=Seni şaşırttığım için özür dilerim

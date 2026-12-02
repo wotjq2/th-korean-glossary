@@ -36176,3 +36176,14 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 모르면 물어보세요=Zapytaj mnie, jeśli nie wiesz
 늦으면 연락해=Daj mi znać, jeśli zamierzasz się spóźnić
 늦으면 연락 주세요=Proszę dać mi znać, jeśli się spóźnisz
+
+# --- 대화 277: 메신저 자주 쓰는 말 157 (놀람 설마·~다니) (2026-12-02) ---
+벌써 일 년이 지났다니=Nie mogę uwierzyć, że minął już rok
+그걸 혼자 다 했다니 대단해요=Nie mogę uwierzyć, że zrobiłeś to wszystko sam, to niesamowite
+설마 벌써 다 먹었어=Nie mów, że już wszystko zjadłeś?
+설마 잊어버린 거야=Naprawdę o tym zapomniałeś?
+설마 아니겠지=Z pewnością to nieprawda
+어떻게 그럴 수가 있어요=Jak mogłeś to zrobić?
+놀라게 해서 미안해=Przepraszam, że cię zaskoczyłem
+놀라게 해서 미안해요=Przepraszam, że cię zaskoczyłem
+간 떨어질 뻔했어=Byłem bardzo zaskoczony

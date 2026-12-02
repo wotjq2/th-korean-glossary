@@ -33422,3 +33422,13 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 모르면 물어보세요=Per favore chiedimi se non lo sai
 늦으면 연락해=Fammi sapere se farai tardi
 늦으면 연락 주세요=Per favore, fammi sapere se farai tardi
+
+# --- 대화 277: 메신저 자주 쓰는 말 157 (놀람 설마·~다니) (2026-12-02) ---
+벌써 일 년이 지났다니=Non posso credere che sia già passato un anno
+그걸 혼자 다 했다니 대단해요=Non posso credere che tu abbia fatto tutto questo da solo, è fantastico
+설마 벌써 다 먹었어=Non dirmi che hai già mangiato tutto?
+설마 잊어버린 거야=Te ne sei davvero dimenticato?
+설마 아니겠지=Sicuramente non è vero
+어떻게 그럴 수가 있어요=Come hai potuto farlo?
+놀라게 해서 미안해=Mi dispiace per averti sorpreso
+놀라게 해서 미안해요=Mi dispiace per averti sorpreso

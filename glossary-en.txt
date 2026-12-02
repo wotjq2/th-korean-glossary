@@ -66112,3 +66112,14 @@ QR 코드 보내 주세요=Please send me the QR code
 모르면 물어보세요=Please ask me if you don't know
 늦으면 연락해=Let me know if you're going to be late
 늦으면 연락 주세요=Please let me know if you'll be late
+
+# --- 대화 277: 메신저 자주 쓰는 말 157 (놀람 설마·~다니) (2026-12-02) ---
+벌써 일 년이 지났다니=I can't believe a year has passed already
+그걸 혼자 다 했다니 대단해요=I can't believe you did all that by yourself, that's amazing
+설마 벌써 다 먹었어=Don't tell me you already ate it all?
+설마 잊어버린 거야=Did you really forget it?
+설마 아니겠지=Surely it's not true
+어떻게 그럴 수가 있어요=How could you do that?
+놀라게 해서 미안해=Sorry for surprising you
+놀라게 해서 미안해요=Sorry for surprising you
+간 떨어질 뻔했어=I was so startled

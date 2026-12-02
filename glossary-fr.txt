@@ -60694,3 +60694,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 모르면 물어보세요=S'il vous plaît, demandez-moi si vous ne savez pas
 늦으면 연락해=Dis-moi si tu vas être en retard
 늦으면 연락 주세요=S'il te plaît, fais-moi savoir si tu seras en retard
+
+# --- 대화 277: 메신저 자주 쓰는 말 157 (놀람 설마·~다니) (2026-12-02) ---
+벌써 일 년이 지났다니=Je ne peux pas croire qu'un an s'est déjà écoulé
+그걸 혼자 다 했다니 대단해요=Je ne peux pas croire que tu as fait tout ça tout seul, c'est incroyable
+설마 벌써 다 먹었어=Ne me dis pas que tu as déjà tout mangé ?
+설마 잊어버린 거야=L'as-tu vraiment oublié ?
+설마 아니겠지=Ce n'est sûrement pas vrai
+어떻게 그럴 수가 있어요=Comment as-tu pu faire ça ?
+놀라게 해서 미안해=Désolé de t'avoir surpris
+놀라게 해서 미안해요=Désolé de t'avoir surpris

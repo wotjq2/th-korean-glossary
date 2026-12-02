@@ -50986,3 +50986,14 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 모르면 물어보세요=Silakan bertanya kepada saya jika Anda tidak tahu
 늦으면 연락해=Beri tahu saya jika Anda akan terlambat
 늦으면 연락 주세요=Tolong beri tahu saya jika Anda akan terlambat
+
+# --- 대화 277: 메신저 자주 쓰는 말 157 (놀람 설마·~다니) (2026-12-02) ---
+벌써 일 년이 지났다니=Aku tidak percaya satu tahun telah berlalu
+그걸 혼자 다 했다니 대단해요=Saya tidak percaya Anda melakukan semua itu sendirian, itu luar biasa
+설마 벌써 다 먹었어=Jangan bilang kamu sudah makan semuanya?
+설마 잊어버린 거야=Apakah kamu benar-benar melupakannya?
+설마 아니겠지=Tentunya itu tidak benar
+어떻게 그럴 수가 있어요=Bagaimana kamu bisa melakukan itu?
+놀라게 해서 미안해=Maaf telah mengejutkanmu
+놀라게 해서 미안해요=Maaf telah mengejutkanmu
+간 떨어질 뻔했어=Saya sangat terkejut

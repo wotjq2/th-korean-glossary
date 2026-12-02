@@ -37363,3 +37363,13 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 모르면 물어보세요=Bitte fragen Sie mich, wenn Sie es nicht wissen
 늦으면 연락해=Sagen Sie mir Bescheid, wenn Sie zu spät kommen
 늦으면 연락 주세요=Bitte lassen Sie mich wissen, wenn Sie zu spät kommen
+
+# --- 대화 277: 메신저 자주 쓰는 말 157 (놀람 설마·~다니) (2026-12-02) ---
+벌써 일 년이 지났다니=Ich kann nicht glauben, dass schon ein Jahr vergangen ist
+그걸 혼자 다 했다니 대단해요=Ich kann nicht glauben, dass du das alles alleine geschafft hast, das ist erstaunlich
+설마 벌써 다 먹었어=Sag mir nicht, dass du schon alles gegessen hast?
+설마 잊어버린 거야=Hast du es wirklich vergessen?
+설마 아니겠지=Sicher ist es nicht wahr
+어떻게 그럴 수가 있어요=Wie konntest du das tun?
+놀라게 해서 미안해=Tut mir leid, dass ich Sie überrascht habe
+놀라게 해서 미안해요=Tut mir leid, dass ich Sie überrascht habe

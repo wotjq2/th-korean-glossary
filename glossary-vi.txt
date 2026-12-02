@@ -53910,3 +53910,14 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 모르면 물어보세요=Hãy hỏi tôi nếu bạn không biết
 늦으면 연락해=Hãy cho tôi biết nếu bạn sẽ đến muộn
 늦으면 연락 주세요=Vui lòng cho tôi biết nếu bạn đến muộn
+
+# --- 대화 277: 메신저 자주 쓰는 말 157 (놀람 설마·~다니) (2026-12-02) ---
+벌써 일 년이 지났다니=Tôi không thể tin được một năm đã trôi qua
+그걸 혼자 다 했다니 대단해요=Tôi không thể tin được là bạn đã tự mình làm tất cả những điều đó, thật tuyệt vời
+설마 벌써 다 먹었어=Đừng nói với tôi là cậu đã ăn hết rồi nhé?
+설마 잊어버린 거야=Bạn đã thực sự quên nó?
+설마 아니겠지=Chắc chắn đó không phải là sự thật
+어떻게 그럴 수가 있어요=Làm thế nào bạn có thể làm điều đó?
+놀라게 해서 미안해=Xin lỗi vì đã làm bạn ngạc nhiên
+놀라게 해서 미안해요=Xin lỗi vì đã làm bạn ngạc nhiên
+간 떨어질 뻔했어=Tôi đã rất giật mình
