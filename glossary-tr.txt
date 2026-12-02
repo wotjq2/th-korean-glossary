@@ -30464,3 +30464,12 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 숙제할 시간이야=Ödevini yapma zamanı
 시간 다 됐어요=Zaman doldu
 출발할 시간이에요=ayrılma zamanı geldi
+
+# --- 대화 308: 메신저 자주 쓰는 말 188 (방금·이따가·금방) (2026-12-02) ---
+방금 보낸 거 봤어=Az önce ne gönderdiğimi gördün mü?
+방금 뭐라고 했어=Az önce ne dedin?
+이따가 다시 연락할게요=Seninle daha sonra tekrar iletişime geçeceğim
+좀 있다가 다시 해 볼게요=birazdan tekrar deneyeceğim
+곧 시작해요=Yakında başlıyor
+방금 전화했었어=az önce seni aradım
+방금 밥 먹었어요=az önce yedim

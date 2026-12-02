@@ -36490,3 +36490,12 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 숙제할 시간이야=Czas odrobić pracę domową
 시간 다 됐어요=Czas minął
 출발할 시간이에요=Czas odejść
+
+# --- 대화 308: 메신저 자주 쓰는 말 188 (방금·이따가·금방) (2026-12-02) ---
+방금 보낸 거 봤어=Widziałeś co właśnie wysłałem?
+방금 뭐라고 했어=Co właśnie powiedziałeś?
+이따가 다시 연락할게요=Skontaktuję się z Tobą ponownie później
+좀 있다가 다시 해 볼게요=Spróbuję ponownie za chwilę
+곧 시작해요=Zaraz się zacznie
+방금 전화했었어=Właśnie do ciebie zadzwoniłem
+방금 밥 먹었어요=Właśnie zjadłem

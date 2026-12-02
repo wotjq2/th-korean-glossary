@@ -35634,3 +35634,13 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 숙제할 시간이야=É hora de fazer sua lição de casa
 시간 다 됐어요=Acabou o tempo
 출발할 시간이에요=É hora de sair
+
+# --- 대화 308: 메신저 자주 쓰는 말 188 (방금·이따가·금방) (2026-12-02) ---
+방금 보낸 거 봤어=Você viu o que acabei de enviar?
+방금 뭐라고 했어=O que você acabou de dizer?
+이따가 다시 연락할게요=Entrarei em contato com você novamente mais tarde
+좀 있다가 다시 해 볼게요=Vou tentar novamente daqui a pouco
+금방 끝나요=Isso será feito em breve
+곧 시작해요=Vai começar em breve
+방금 전화했었어=Acabei de ligar para você
+방금 밥 먹었어요=acabei de comer

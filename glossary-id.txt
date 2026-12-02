@@ -51288,3 +51288,13 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 숙제할 시간이야=Saatnya mengerjakan pekerjaan rumah Anda
 시간 다 됐어요=Waktunya habis
 출발할 시간이에요=Sudah waktunya untuk pergi
+
+# --- 대화 308: 메신저 자주 쓰는 말 188 (방금·이따가·금방) (2026-12-02) ---
+방금 보낸 거 봤어=Apakah Anda melihat apa yang baru saja saya kirimkan?
+방금 뭐라고 했어=Apa yang baru saja kamu katakan?
+이따가 다시 연락할게요=Saya akan menghubungi Anda lagi nanti
+좀 있다가 갈게=Aku akan masuk sebentar
+좀 있다가 다시 해 볼게요=Saya akan mencoba lagi sebentar lagi
+곧 시작해요=Ini akan segera dimulai
+방금 전화했었어=Aku baru saja meneleponmu
+방금 밥 먹었어요=Saya baru saja makan

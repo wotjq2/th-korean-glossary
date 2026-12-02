@@ -66446,3 +66446,14 @@ QR 코드 보내 주세요=Please send me the QR code
 숙제할 시간이야=It's time to do your homework
 시간 다 됐어요=Time's up
 출발할 시간이에요=It's time to leave
+
+# --- 대화 308: 메신저 자주 쓰는 말 188 (방금·이따가·금방) (2026-12-02) ---
+방금 보낸 거 봤어=Did you see what I just sent?
+방금 뭐라고 했어=What did you just say?
+이따가 다시 연락할게요=I'll contact you again later
+좀 있다가 갈게=I'll go in a bit
+좀 있다가 다시 해 볼게요=I'll try again in a bit
+금방 끝나요=It'll be done soon
+곧 시작해요=It's starting soon
+방금 전화했었어=I just called you
+방금 밥 먹었어요=I just ate

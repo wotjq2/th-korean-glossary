@@ -24050,3 +24050,12 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 숙제할 시간이야=Sudah tiba masanya untuk membuat kerja rumah anda
 시간 다 됐어요=Masa sudah tamat
 출발할 시간이에요=Sudah tiba masanya untuk pergi
+
+# --- 대화 308: 메신저 자주 쓰는 말 188 (방금·이따가·금방) (2026-12-02) ---
+방금 보낸 거 봤어=Adakah anda melihat apa yang saya hantar?
+방금 뭐라고 했어=Apa yang awak cakap tadi?
+이따가 다시 연락할게요=Nanti saya hubungi awak semula
+좀 있다가 다시 해 볼게요=Saya akan cuba lagi sebentar lagi
+곧 시작해요=Ia akan bermula tidak lama lagi
+방금 전화했었어=Saya baru panggil awak
+방금 밥 먹었어요=Saya baru makan

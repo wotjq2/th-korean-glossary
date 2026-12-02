@@ -54224,3 +54224,13 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 숙제할 시간이야=Đã đến lúc làm bài tập về nhà của bạn
 시간 다 됐어요=Hết giờ rồi
 출발할 시간이에요=Đã đến lúc phải rời đi
+
+# --- 대화 308: 메신저 자주 쓰는 말 188 (방금·이따가·금방) (2026-12-02) ---
+방금 보낸 거 봤어=Bạn có thấy những gì tôi vừa gửi không?
+방금 뭐라고 했어=Bạn vừa nói gì thế?
+이따가 다시 연락할게요=Tôi sẽ liên lạc lại với bạn sau
+좀 있다가 다시 해 볼게요=Tôi sẽ thử lại sau một lát
+금방 끝나요=Nó sẽ được thực hiện sớm thôi
+곧 시작해요=Nó sắp bắt đầu rồi
+방금 전화했었어=Tôi vừa gọi cho bạn
+방금 밥 먹었어요=tôi vừa ăn
