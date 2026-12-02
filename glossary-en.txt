@@ -63601,3 +63601,17 @@ TV가 안 나와요=The TV isn't working
 생각보다 괜찮더라고요=It was better than I expected
 거기 좋더라=It was really nice there
 거기 좋더라고요=It was really nice there
+
+# --- 대화 205: 메신저 자주 쓰는 말 85 (~기 싫어·~밖에 없어요) (2026-12-02) ---
+가기 싫어=I don't want to go
+가기 싫어요=I don't want to go
+오늘 아무것도 하기 싫어=I don't feel like doing anything today
+일어나기 싫어=I don't want to get up
+집에 가기 싫어=I don't want to go home
+카드밖에 없어요=I can only pay by card
+이것밖에 없어요=This is all we have
+조금밖에 못 먹었어=I could only eat a little
+한 시간밖에 못 잤어=I only slept for an hour
+영어밖에 못 해요=I can only speak English
+한국어밖에 못 해요=I can only speak Korean
+이거 하나밖에 안 남았어요=This is the last one left

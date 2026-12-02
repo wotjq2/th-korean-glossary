@@ -51559,3 +51559,17 @@ TV가 안 나와요=TV không hoạt động
 생각보다 비싸더라고요=Nó đắt hơn tôi nghĩ
 생각보다 괜찮더라=Nó tốt hơn tôi mong đợi
 생각보다 괜찮더라고요=Nó tốt hơn tôi mong đợi
+
+# --- 대화 205: 메신저 자주 쓰는 말 85 (~기 싫어·~밖에 없어요) (2026-12-02) ---
+가기 싫어=tôi không muốn đi
+가기 싫어요=tôi không muốn đi
+오늘 아무것도 하기 싫어=Hôm nay tôi không muốn làm gì cả
+일어나기 싫어=Tôi không muốn thức dậy
+집에 가기 싫어=Tôi không muốn về nhà
+카드밖에 없어요=Tôi chỉ có thể thanh toán bằng thẻ
+이것밖에 없어요=Đây là tất cả những gì chúng tôi có
+조금밖에 못 먹었어=Tôi chỉ có thể ăn một chút
+한 시간밖에 못 잤어=Tôi chỉ ngủ có một giờ
+영어밖에 못 해요=Tôi chỉ có thể nói tiếng Anh
+한국어밖에 못 해요=Tôi chỉ có thể nói tiếng Hàn
+이거 하나밖에 안 남았어요=Đây là cái cuối cùng còn lại
