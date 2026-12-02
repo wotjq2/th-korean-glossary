@@ -19706,3 +19706,20 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 아마 맞을 거예요=Malamang tama iyon
 아마 안 될 거야=Malamang hindi ito gagana
 아마 안 될 거예요=Malamang hindi ito gagana
+
+# --- 대화 284: 메신저 자주 쓰는 말 164 (아무 ~도·전혀·별로) (2026-12-02) ---
+아무도 없어요=Walang tao dito
+아무도 없어=Walang tao dito
+아무 데도 안 갔어=Wala akong pinuntahan
+아무 데도 안 갔어요=Wala akong pinuntahan
+아무 말도 안 했어=Wala akong sinabi
+아무 말도 안 했어요=Wala akong sinabi
+전혀 안 아파요=Hindi naman masakit
+전혀 안 아파=Hindi naman masakit
+별로 안 비싸요=Hindi naman ganoon kamahal
+별로 안 매워요=Hindi naman ganoon kaanghang
+별로 안 매워=Hindi naman ganoon kaanghang
+별로 안 멀어요=Hindi naman ganoon kalayo
+별로 안 멀어=Hindi naman ganoon kalayo
+별로 안 바빠요=Hindi naman ako ganoon ka-busy
+별로 배 안 고파=Hindi naman ako ganoon kagutom

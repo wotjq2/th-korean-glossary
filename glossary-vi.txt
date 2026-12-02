@@ -53999,3 +53999,21 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 그거 비쌀걸요=Chắc đắt lắm
 아마 안 될 거야=Có lẽ nó sẽ không hoạt động
 아마 안 될 거예요=Có lẽ nó sẽ không hoạt động
+
+# --- 대화 284: 메신저 자주 쓰는 말 164 (아무 ~도·전혀·별로) (2026-12-02) ---
+아무것도 못 먹었어요=Tôi không thể ăn bất cứ thứ gì
+아무도 없어요=Không có ai ở đây
+아무도 없어=Không có ai ở đây
+아무 데도 안 갔어=Tôi đã không đi đâu cả
+아무 데도 안 갔어요=Tôi đã không đi đâu cả
+아무 말도 안 했어=Tôi không nói gì cả
+아무 말도 안 했어요=Tôi không nói gì cả
+전혀 안 아파요=Nó không đau chút nào
+전혀 안 아파=Nó không đau chút nào
+별로 안 비싸요=Nó không đắt đến thế
+별로 안 매워요=Nó không cay đến thế
+별로 안 매워=Nó không cay đến thế
+별로 안 멀어요=Nó không xa đến thế
+별로 안 멀어=Nó không xa đến thế
+별로 안 바빠요=Tôi không bận đến thế
+별로 배 안 고파=Tôi không đói lắm

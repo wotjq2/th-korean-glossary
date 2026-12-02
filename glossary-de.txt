@@ -37447,3 +37447,21 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 그거 비쌀걸요=Das ist wahrscheinlich teuer
 아마 안 될 거야=Es wird wahrscheinlich nicht funktionieren
 아마 안 될 거예요=Es wird wahrscheinlich nicht funktionieren
+
+# --- 대화 284: 메신저 자주 쓰는 말 164 (아무 ~도·전혀·별로) (2026-12-02) ---
+아무것도 못 먹었어요=Ich konnte nichts essen
+아무도 없어요=Hier ist niemand
+아무도 없어=Hier ist niemand
+아무 데도 안 갔어=Ich bin nirgendwo hingegangen
+아무 데도 안 갔어요=Ich bin nirgendwo hingegangen
+아무 말도 안 했어=Ich habe nichts gesagt
+아무 말도 안 했어요=Ich habe nichts gesagt
+전혀 몰랐어요=Ich hatte überhaupt keine Ahnung
+전혀 몰랐어=Ich hatte überhaupt keine Ahnung
+전혀 안 아파요=Es tut überhaupt nicht weh
+전혀 안 아파=Es tut überhaupt nicht weh
+별로 안 비싸요=Es ist nicht so teuer
+별로 안 매워요=Es ist nicht so scharf
+별로 안 매워=Es ist nicht so scharf
+별로 안 바빠요=Ich bin nicht so beschäftigt
+별로 배 안 고파=Ich bin nicht so hungrig

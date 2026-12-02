@@ -23827,3 +23827,21 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 지금 가면 늦을걸=Jika anda pergi sekarang, anda mungkin akan terlambat
 아마 안 될 거야=Ia mungkin tidak akan berfungsi
 아마 안 될 거예요=Ia mungkin tidak akan berfungsi
+
+# --- 대화 284: 메신저 자주 쓰는 말 164 (아무 ~도·전혀·별로) (2026-12-02) ---
+아무것도 못 먹었어요=Saya tidak boleh makan apa-apa
+아무도 없어요=Tiada sesiapa di sini
+아무도 없어=Tiada sesiapa di sini
+아무 데도 안 갔어=Saya tidak pergi ke mana-mana
+아무 데도 안 갔어요=Saya tidak pergi ke mana-mana
+아무 말도 안 했어=Saya tidak berkata apa-apa
+아무 말도 안 했어요=Saya tidak berkata apa-apa
+전혀 안 아파요=Ia tidak menyakitkan sama sekali
+전혀 안 아파=Ia tidak menyakitkan sama sekali
+별로 안 비싸요=Ia tidak begitu mahal
+별로 안 매워요=Ia tidak begitu pedas
+별로 안 매워=Ia tidak begitu pedas
+별로 안 멀어요=Ia tidak begitu jauh
+별로 안 멀어=Ia tidak begitu jauh
+별로 안 바빠요=Saya tidak begitu sibuk
+별로 배 안 고파=Saya tidak begitu lapar

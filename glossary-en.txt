@@ -66207,3 +66207,23 @@ QR 코드 보내 주세요=Please send me the QR code
 아마 맞을 거예요=That's probably correct
 아마 안 될 거야=It probably won't work
 아마 안 될 거예요=It probably won't work
+
+# --- 대화 284: 메신저 자주 쓰는 말 164 (아무 ~도·전혀·별로) (2026-12-02) ---
+아무것도 못 먹었어요=I couldn't eat anything
+아무도 없어요=There's nobody here
+아무도 없어=There's nobody here
+아무 데도 안 갔어=I didn't go anywhere
+아무 데도 안 갔어요=I didn't go anywhere
+아무 말도 안 했어=I didn't say anything
+아무 말도 안 했어요=I didn't say anything
+전혀 몰랐어요=I had no idea at all
+전혀 몰랐어=I had no idea at all
+전혀 안 아파요=It doesn't hurt at all
+전혀 안 아파=It doesn't hurt at all
+별로 안 비싸요=It's not that expensive
+별로 안 매워요=It's not that spicy
+별로 안 매워=It's not that spicy
+별로 안 멀어요=It's not that far
+별로 안 멀어=It's not that far
+별로 안 바빠요=I'm not that busy
+별로 배 안 고파=I'm not that hungry

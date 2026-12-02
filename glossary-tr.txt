@@ -30235,3 +30235,23 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 그거 비쌀걸요=Bu muhtemelen pahalıdır
 아마 안 될 거야=Muhtemelen işe yaramayacak
 아마 안 될 거예요=Muhtemelen işe yaramayacak
+
+# --- 대화 284: 메신저 자주 쓰는 말 164 (아무 ~도·전혀·별로) (2026-12-02) ---
+아무것도 못 먹었어요=Hiçbir şey yiyemedim
+아무도 없어요=Burada kimse yok
+아무도 없어=Burada kimse yok
+아무 데도 안 갔어=hiçbir yere gitmedim
+아무 데도 안 갔어요=hiçbir yere gitmedim
+아무 말도 안 했어=hiçbir şey söylemedim
+아무 말도 안 했어요=hiçbir şey söylemedim
+전혀 몰랐어요=hiç bir fikrim yoktu
+전혀 몰랐어=hiç bir fikrim yoktu
+전혀 안 아파요=Hiç acımıyor
+전혀 안 아파=Hiç acımıyor
+별로 안 비싸요=O kadar pahalı değil
+별로 안 매워요=O kadar baharatlı değil
+별로 안 매워=O kadar baharatlı değil
+별로 안 멀어요=O kadar uzak değil
+별로 안 멀어=O kadar uzak değil
+별로 안 바빠요=O kadar meşgul değilim
+별로 배 안 고파=O kadar aç değilim
