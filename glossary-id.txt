@@ -48521,3 +48521,17 @@ TV가 안 나와요=TVnya tidak berfungsi
 이제 집에 왔어요=Saya baru saja sampai di rumah
 이제 끝났어=Ini akhirnya berakhir
 이제 끝났어요=Ini akhirnya berakhir
+
+# --- 대화 197: 메신저 자주 쓰는 말 77 (일·쉬는 날·직장) (2026-12-02) ---
+오늘 야근해=Aku bekerja lembur malam ini
+오늘 야근해요=Aku bekerja lembur malam ini
+내일 출근 안 해=Saya tidak bekerja besok
+내일 출근 안 해요=Saya tidak bekerja besok
+오늘 일 어땠어=Bagaimana pekerjaan hari ini?
+오늘 일 어땠어요=Bagaimana pekerjaan hari ini?
+월급날이야=Ini hari gajian
+일 그만뒀어=Saya berhenti dari pekerjaan saya
+일 그만뒀어요=Saya berhenti dari pekerjaan saya
+새 직장 구했어=Saya menemukan pekerjaan baru
+새 직장 구했어요=Saya menemukan pekerjaan baru
+일 구하고 있어요=Saya sedang mencari pekerjaan

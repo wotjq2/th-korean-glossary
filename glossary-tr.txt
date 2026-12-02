@@ -27669,3 +27669,17 @@ TV가 안 나와요=TV çalışmıyor
 이제 집에 왔어요=eve yeni geldim
 이제 끝났어=Nihayet bitti
 이제 끝났어요=Nihayet bitti
+
+# --- 대화 197: 메신저 자주 쓰는 말 77 (일·쉬는 날·직장) (2026-12-02) ---
+오늘 야근해=Bu gece geç saatlere kadar çalışıyorum
+오늘 야근해요=Bu gece geç saatlere kadar çalışıyorum
+내일 출근 안 해=yarın çalışmıyorum
+내일 출근 안 해요=yarın çalışmıyorum
+오늘 일 어땠어=Bugün iş nasıldı?
+오늘 일 어땠어요=Bugün iş nasıldı?
+월급날이야=Bugün maaş günü
+일 그만뒀어=işimden ayrıldım
+일 그만뒀어요=işimden ayrıldım
+새 직장 구했어=Yeni bir iş buldum
+새 직장 구했어요=Yeni bir iş buldum
+일 구하고 있어요=iş arıyorum

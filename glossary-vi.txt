@@ -51427,3 +51427,17 @@ TV가 안 나와요=TV không hoạt động
 이제 집에 왔어요=tôi vừa về nhà
 이제 끝났어=Cuối cùng cũng kết thúc
 이제 끝났어요=Cuối cùng cũng kết thúc
+
+# --- 대화 197: 메신저 자주 쓰는 말 77 (일·쉬는 날·직장) (2026-12-02) ---
+오늘 야근해=Tối nay tôi làm việc muộn
+오늘 야근해요=Tối nay tôi làm việc muộn
+내일 출근 안 해=Ngày mai tôi không làm việc
+내일 출근 안 해요=Ngày mai tôi không làm việc
+오늘 일 어땠어=Hôm nay công việc thế nào?
+오늘 일 어땠어요=Hôm nay công việc thế nào?
+월급날이야=Đó là ngày lĩnh lương
+일 그만뒀어=Tôi bỏ việc
+일 그만뒀어요=Tôi bỏ việc
+새 직장 구했어=Tôi đã tìm được một công việc mới
+새 직장 구했어요=Tôi đã tìm được một công việc mới
+일 구하고 있어요=Tôi đang tìm một công việc

@@ -30881,3 +30881,17 @@ TV가 안 나와요=La TV non funziona
 이제 집에 왔어요=Sono appena tornato a casa
 이제 끝났어=Finalmente è finita
 이제 끝났어요=Finalmente è finita
+
+# --- 대화 197: 메신저 자주 쓰는 말 77 (일·쉬는 날·직장) (2026-12-02) ---
+오늘 야근해=Lavorerò fino a tardi stasera
+오늘 야근해요=Lavorerò fino a tardi stasera
+내일 출근 안 해=Domani non lavoro
+내일 출근 안 해요=Domani non lavoro
+오늘 일 어땠어=Com'è andato il lavoro oggi?
+오늘 일 어땠어요=Com'è andato il lavoro oggi?
+월급날이야=È il giorno della paga
+일 그만뒀어=Ho lasciato il mio lavoro
+일 그만뒀어요=Ho lasciato il mio lavoro
+새 직장 구했어=Ho trovato un nuovo lavoro
+새 직장 구했어요=Ho trovato un nuovo lavoro
+일 구하고 있어요=Sto cercando un lavoro
