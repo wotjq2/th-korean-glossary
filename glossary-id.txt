@@ -50732,3 +50732,24 @@ TV가 안 나와=TVnya tidak berfungsi
 또 먹어=Kamu makan lagi?
 또 샀어=Anda membeli yang lain?
 또 왔어요=Saya kembali lagi
+
+# --- 대화 264: 메신저 자주 쓰는 말 144 (~ㄴ 줄 알았어요) (2026-12-02) ---
+자는 줄 알았어요=Saya pikir kamu sedang tidur
+자는 줄 알았어=Saya pikir kamu sedang tidur
+화난 줄 알았어요=Saya pikir kamu marah
+화난 줄 알았어=Saya pikir kamu marah
+농담인 줄 알았어요=Saya pikir itu hanya lelucon
+농담인 줄 알았어=Saya pikir itu hanya lelucon
+다 끝난 줄 알았어=Saya pikir semuanya sudah berakhir
+벌써 간 줄 알았어요=Saya pikir kamu sudah pergi
+벌써 간 줄 알았어=Saya pikir kamu sudah pergi
+한국 사람인 줄 알았어요=Saya pikir kamu orang Korea
+한국 사람인 줄 알았어=Saya pikir kamu orang Korea
+태국 사람인 줄 알았어요=Saya pikir Anda orang Thailand
+더 비싼 줄 알았어요=Saya pikir itu akan lebih mahal
+안 오는 줄 알았어요=Saya pikir kamu tidak akan datang
+안 오는 줄 알았어=Saya pikir kamu tidak akan datang
+잊어버린 줄 알았어=Saya pikir kamu lupa
+더 어린 줄 알았어요=Saya pikir kamu lebih muda
+잃어버린 줄 알았어요=Saya pikir saya telah kehilangannya
+잃어버린 줄 알았어=Saya pikir saya telah kehilangannya
