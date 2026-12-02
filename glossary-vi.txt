@@ -52452,3 +52452,13 @@ TV가 안 나와요=TV không hoạt động
 서류 뭐 필요해요=Tôi cần những tài liệu gì?
 에어컨 청소 언제 해요=Khi nào máy điều hòa sẽ được vệ sinh?
 인터넷 설치해 주세요=Vui lòng cài đặt internet
+
+# --- 대화 247: 메신저 자주 쓰는 말 127 (회사 일) (2026-12-02) ---
+회의 끝났어요=Cuộc họp kết thúc
+보고서 보냈어요=Tôi đã gửi báo cáo
+다음 주에 출장 가요=Tôi sẽ đi công tác vào tuần tới
+오늘 반차예요=Hôm nay tôi xin nghỉ nửa ngày
+오늘 회식 있어요=Tối nay chúng ta có bữa tối nhóm
+야근할 것 같아요=Tôi nghĩ tôi sẽ phải làm việc muộn
+월요일에 봬요=Hẹn gặp bạn vào thứ Hai
+수고 많으셨어요=Cảm ơn bạn đã làm việc chăm chỉ

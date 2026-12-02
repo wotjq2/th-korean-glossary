@@ -28707,3 +28707,15 @@ TV가 안 나와요=TV çalışmıyor
 월세 좀 깎아 줄 수 있어요=Kirayı biraz düşürebilir misin?
 에어컨 청소 언제 해요=Klima ne zaman temizlenecek?
 인터넷 설치해 주세요=Lütfen interneti kurun
+
+# --- 대화 247: 메신저 자주 쓰는 말 127 (회사 일) (2026-12-02) ---
+회의 끝났어요=Toplantı bitti
+보고서 보냈어요=Raporu gönderdim
+오늘 재택근무해요=bugün evden çalışıyorum
+다음 주에 출장 가요=Gelecek hafta bir iş gezisine çıkıyorum
+오늘 반차예요=Bugün yarım gün izin alıyorum
+오늘 회식 있어요=Bu akşam takım yemeğimiz var
+야근할 것 같아요=Sanırım geç saatlere kadar çalışmam gerekecek
+월요일에 봬요=Pazartesi görüşürüz
+수고 많으셨어요=Emekleriniz için teşekkür ederiz
+먼저 퇴근하겠습니다=İlk önce işten çıkacağım

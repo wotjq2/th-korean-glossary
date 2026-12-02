@@ -31937,3 +31937,15 @@ TV가 안 나와요=La TV non funziona
 서류 뭐 필요해요=Di quali documenti ho bisogno?
 에어컨 청소 언제 해요=Quando verrà pulito il condizionatore?
 인터넷 설치해 주세요=Per favore installa Internet
+
+# --- 대화 247: 메신저 자주 쓰는 말 127 (회사 일) (2026-12-02) ---
+회의 끝났어요=L'incontro è finito
+보고서 보냈어요=Ho inviato il rapporto
+오늘 재택근무해요=Oggi lavoro da casa
+다음 주에 출장 가요=La prossima settimana andrò in viaggio d'affari
+오늘 반차예요=Mi prendo mezza giornata libera oggi
+오늘 회식 있어요=Stasera abbiamo una cena di squadra
+야근할 것 같아요=Penso che dovrò lavorare fino a tardi
+월요일에 봬요=Ci vediamo lunedì
+수고 많으셨어요=Grazie per il tuo duro lavoro
+먼저 퇴근하겠습니다=Lascerò prima il lavoro
