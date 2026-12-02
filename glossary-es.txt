@@ -60397,3 +60397,14 @@ TV가 안 나와=El televisor no funciona
 많이 좋아졌어=Ha mejorado mucho
 날씨가 추워졌어=se ha puesto frio
 이제 익숙해졌어요=ya me he acostumbrado
+
+# --- 대화 254: 메신저 자주 쓰는 말 134 (~는 동안·덕분에·때문에) (2026-12-02) ---
+자는 동안 전화 왔었어=¿Alguien llamó mientras dormía?
+없는 동안 고마웠어=Gracias por todo mientras estuve fuera
+기다리는 동안 커피 마실게요=tomaré un café mientras espero
+태국에 있는 동안 많이 배웠어요=Aprendí mucho mientras estuve en Tailandia.
+덕분에 잘 해결됐어요=Gracias a ti todo salió bien.
+비 때문에 못 갔어=No pude ir por la lluvia.
+일 때문에 늦었어요=Llegué tarde por culpa del trabajo
+차 때문에 늦었어=Llegué tarde por el tráfico
+감기 때문에 못 나가요=No puedo salir por mi resfriado.

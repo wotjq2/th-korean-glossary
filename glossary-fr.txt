@@ -60240,3 +60240,14 @@ TV가 안 나와=La télé ne fonctionne pas
 # --- 대화 253: 메신저 자주 쓰는 말 133 (~게 됐어요·~아졌어요·늘었어요) (2026-12-02) ---
 많이 좋아졌어=C'est devenu beaucoup mieux
 이제 익숙해졌어요=Je m'y suis habitué maintenant
+
+# --- 대화 254: 메신저 자주 쓰는 말 134 (~는 동안·덕분에·때문에) (2026-12-02) ---
+자는 동안 전화 왔었어=Est-ce que quelqu'un a appelé pendant que je dormais ?
+없는 동안 고마웠어=Merci pour tout pendant mon absence
+기다리는 동안 커피 마실게요=je vais prendre un café en attendant
+태국에 있는 동안 많이 배웠어요=J'ai beaucoup appris pendant mon séjour en Thaïlande
+덕분에 잘 해결됐어요=Grâce à toi tout s'est bien passé
+비 때문에 못 갔어=Je ne pouvais pas y aller à cause de la pluie
+일 때문에 늦었어요=J'étais en retard à cause du travail
+차 때문에 늦었어=J'étais en retard à cause du trafic
+감기 때문에 못 나가요=Je ne peux pas sortir à cause de mon rhume
