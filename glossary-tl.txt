@@ -19843,3 +19843,21 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 잊어버리면 안 돼요=Hindi mo dapat kalimutan
 밤에 혼자 다니면 안 돼요=Hindi ka dapat lumabas mag-isa sa gabi
 아프면 안 돼=Huwag magkasakit
+
+# --- 대화 302: 메신저 자주 쓰는 말 182 (걱정 섞인 물음 ~ㄹ까?) (2026-12-02) ---
+괜찮을까=Magiging okay ba?
+괜찮을까요=Sa tingin mo ba magiging okay?
+늦지 않을까=Hindi ba tayo mahuhuli?
+늦지 않을까요=Hindi ba tayo mahuhuli?
+좋아할까=Sa tingin mo magugustuhan nila ito?
+좋아할까요=Sa tingin mo magugustuhan nila ito?
+비 올까=Sa tingin mo uulan?
+비 올까요=Sa tingin mo uulan?
+너무 비싸지 않을까=Hindi ba ito ay masyadong mahal?
+문 열었을까=Sa tingin mo ba bukas ito ngayon?
+아직 안 닫았을까요=Sa tingin mo ba bukas pa ito?
+제시간에 도착할 수 있을까=Sa tingin mo makakarating tayo doon sa tamang oras?
+잘할 수 있을까=Sa tingin mo kaya ko itong gawin ng maayos?
+잘할 수 있을까요=Sa tingin mo kaya ko itong gawin ng maayos?
+맛있을까=Sa tingin mo ba magiging masarap ito?
+이거 어울릴까=Sa tingin mo ba ito ay babagay sa akin?

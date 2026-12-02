@@ -23967,3 +23967,21 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 밤에 혼자 다니면 안 돼요=Anda tidak sepatutnya keluar seorang diri pada waktu malam
 아프면 안 돼=jangan sakit
 무리하면 안 돼요=Anda tidak sepatutnya berlebihan
+
+# --- 대화 302: 메신저 자주 쓰는 말 182 (걱정 섞인 물음 ~ㄹ까?) (2026-12-02) ---
+괜찮을까=Adakah ia akan baik-baik saja?
+괜찮을까요=Adakah anda fikir ia akan baik-baik saja?
+늦지 않을까=Takkan kita lambat?
+늦지 않을까요=Takkan kita lambat?
+좋아할까=Adakah anda fikir mereka akan menyukainya?
+좋아할까요=Adakah anda fikir mereka akan menyukainya?
+비 올까=Adakah anda fikir ia akan hujan?
+비 올까요=Adakah anda fikir ia akan hujan?
+너무 비싸지 않을까=Takkan mahal sangat?
+문 열었을까=Adakah anda fikir ia dibuka sekarang?
+아직 안 닫았을까요=Adakah anda fikir ia masih dibuka?
+제시간에 도착할 수 있을까=Adakah anda fikir kita boleh sampai ke sana tepat pada masanya?
+잘할 수 있을까=Adakah anda fikir saya boleh melakukannya dengan baik?
+잘할 수 있을까요=Adakah anda fikir saya boleh melakukannya dengan baik?
+맛있을까=Adakah anda fikir ia akan rasa sedap?
+이거 어울릴까=Adakah anda fikir ini akan sesuai dengan saya?

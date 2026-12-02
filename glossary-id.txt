@@ -51206,3 +51206,21 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 밤에 혼자 다니면 안 돼요=Anda tidak boleh keluar sendirian di malam hari
 아프면 안 돼=Jangan sakit
 무리하면 안 돼요=Anda tidak boleh berlebihan
+
+# --- 대화 302: 메신저 자주 쓰는 말 182 (걱정 섞인 물음 ~ㄹ까?) (2026-12-02) ---
+괜찮을까=Apakah akan baik-baik saja?
+괜찮을까요=Apakah menurut Anda semuanya akan baik-baik saja?
+늦지 않을까=Bukankah kita akan terlambat?
+늦지 않을까요=Bukankah kita akan terlambat?
+좋아할까=Apakah menurut Anda mereka akan menyukainya?
+좋아할까요=Apakah menurut Anda mereka akan menyukainya?
+비 올까=Apakah menurut Anda akan turun hujan?
+비 올까요=Apakah menurut Anda akan turun hujan?
+너무 비싸지 않을까=Bukankah itu akan terlalu mahal?
+문 열었을까=Apakah menurut Anda itu terbuka sekarang?
+아직 안 닫았을까요=Apakah menurut Anda itu masih terbuka?
+제시간에 도착할 수 있을까=Apakah menurut Anda kita bisa sampai di sana tepat waktu?
+잘할 수 있을까=Apakah menurut Anda saya bisa melakukannya dengan baik?
+잘할 수 있을까요=Apakah menurut Anda saya bisa melakukannya dengan baik?
+맛있을까=Apakah menurut Anda rasanya enak?
+이거 어울릴까=Apakah menurutmu ini cocok untukku?

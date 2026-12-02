@@ -66356,3 +66356,21 @@ QR 코드 보내 주세요=Please send me the QR code
 밤에 혼자 다니면 안 돼요=You shouldn't go out alone at night
 아프면 안 돼=Don't get sick
 무리하면 안 돼요=You shouldn't overdo it
+
+# --- 대화 302: 메신저 자주 쓰는 말 182 (걱정 섞인 물음 ~ㄹ까?) (2026-12-02) ---
+괜찮을까=Will it be okay?
+괜찮을까요=Do you think it'll be okay?
+늦지 않을까=Won't we be late?
+늦지 않을까요=Won't we be late?
+좋아할까=Do you think they'll like it?
+좋아할까요=Do you think they'll like it?
+비 올까=Do you think it'll rain?
+비 올까요=Do you think it'll rain?
+너무 비싸지 않을까=Won't it be too expensive?
+문 열었을까=Do you think it's open now?
+아직 안 닫았을까요=Do you think it's still open?
+제시간에 도착할 수 있을까=Do you think we can get there on time?
+잘할 수 있을까=Do you think I can do it well?
+잘할 수 있을까요=Do you think I can do it well?
+맛있을까=Do you think it'll taste good?
+이거 어울릴까=Do you think this will suit me?

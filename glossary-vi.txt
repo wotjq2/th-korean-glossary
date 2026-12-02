@@ -54139,3 +54139,20 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 밤에 혼자 다니면 안 돼요=Bạn không nên ra ngoài một mình vào ban đêm
 아프면 안 돼=Đừng để bị ốm
 무리하면 안 돼요=Bạn không nên lạm dụng nó
+
+# --- 대화 302: 메신저 자주 쓰는 말 182 (걱정 섞인 물음 ~ㄹ까?) (2026-12-02) ---
+괜찮을까=Liệu nó sẽ ổn chứ?
+괜찮을까요=Bạn có nghĩ nó sẽ ổn không?
+늦지 않을까=Chúng ta sẽ không đến muộn chứ?
+늦지 않을까요=Chúng ta sẽ không đến muộn chứ?
+좋아할까=Bạn có nghĩ họ sẽ thích nó không?
+좋아할까요=Bạn có nghĩ họ sẽ thích nó không?
+비 올까=Bạn có nghĩ trời sẽ mưa không?
+비 올까요=Bạn có nghĩ trời sẽ mưa không?
+너무 비싸지 않을까=Sẽ không quá đắt sao?
+문 열었을까=Bạn có nghĩ bây giờ nó đã mở cửa không?
+아직 안 닫았을까요=Bạn có nghĩ nó vẫn mở không?
+제시간에 도착할 수 있을까=Bạn có nghĩ chúng ta có thể đến đó đúng giờ không?
+잘할 수 있을까=Bạn có nghĩ tôi có thể làm tốt việc đó không?
+잘할 수 있을까요=Bạn có nghĩ tôi có thể làm tốt việc đó không?
+맛있을까=Bạn có nghĩ nó sẽ ngon không?

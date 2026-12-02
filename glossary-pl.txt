@@ -36403,3 +36403,19 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 밤에 혼자 다니면 안 돼요=Nie powinnaś wychodzić sama wieczorem
 아프면 안 돼=Nie choruj
 무리하면 안 돼요=Nie powinieneś przesadzać
+
+# --- 대화 302: 메신저 자주 쓰는 말 182 (걱정 섞인 물음 ~ㄹ까?) (2026-12-02) ---
+괜찮을까=Czy będzie dobrze?
+괜찮을까요=Myślisz, że będzie dobrze?
+늦지 않을까=Czy się nie spóźnimy?
+늦지 않을까요=Czy się nie spóźnimy?
+좋아할까=Myślisz, że im się to spodoba?
+좋아할까요=Myślisz, że im się to spodoba?
+비 올까=Czy myślisz, że będzie padać?
+비 올까요=Czy myślisz, że będzie padać?
+너무 비싸지 않을까=Czy nie będzie to zbyt drogie?
+문 열었을까=Myślisz, że jest teraz otwarte?
+아직 안 닫았을까요=Myślisz, że jest nadal otwarte?
+제시간에 도착할 수 있을까=Myślisz, że uda nam się dotrzeć na czas?
+맛있을까=Myślisz, że będzie smakować?
+이거 어울릴까=Myślisz, że to będzie mi odpowiadać?

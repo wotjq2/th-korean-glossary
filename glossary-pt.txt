@@ -35545,3 +35545,20 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 밤에 혼자 다니면 안 돼요=Você não deveria sair sozinho à noite
 아프면 안 돼=Não fique doente
 무리하면 안 돼요=Você não deve exagerar
+
+# --- 대화 302: 메신저 자주 쓰는 말 182 (걱정 섞인 물음 ~ㄹ까?) (2026-12-02) ---
+괜찮을까=Vai ficar tudo bem?
+괜찮을까요=Você acha que vai ficar tudo bem?
+늦지 않을까=Não vamos nos atrasar?
+늦지 않을까요=Não vamos nos atrasar?
+좋아할까=Você acha que eles vão gostar?
+좋아할까요=Você acha que eles vão gostar?
+비 올까=Você acha que vai chover?
+비 올까요=Você acha que vai chover?
+너무 비싸지 않을까=Não será muito caro?
+문 열었을까=Você acha que está aberto agora?
+아직 안 닫았을까요=Você acha que ainda está aberto?
+제시간에 도착할 수 있을까=Você acha que podemos chegar lá a tempo?
+잘할 수 있을까=Você acha que posso fazer isso bem?
+잘할 수 있을까요=Você acha que posso fazer isso bem?
+맛있을까=Você acha que vai ficar gostoso?

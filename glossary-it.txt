@@ -33655,3 +33655,18 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 밤에 혼자 다니면 안 돼요=Non dovresti uscire da solo la sera
 아프면 안 돼=Non ammalarti
 무리하면 안 돼요=Non dovresti esagerare
+
+# --- 대화 302: 메신저 자주 쓰는 말 182 (걱정 섞인 물음 ~ㄹ까?) (2026-12-02) ---
+괜찮을까요=Pensi che andrà tutto bene?
+늦지 않을까=Non faremo tardi?
+늦지 않을까요=Non faremo tardi?
+비 올까=Pensi che pioverà?
+비 올까요=Pensi che pioverà?
+너무 비싸지 않을까=Non sarà troppo costoso?
+문 열었을까=Pensi che sia aperto adesso?
+아직 안 닫았을까요=Pensi che sia ancora aperto?
+제시간에 도착할 수 있을까=Pensi che riusciremo ad arrivare in tempo?
+잘할 수 있을까=Pensi che posso farlo bene?
+잘할 수 있을까요=Pensi che posso farlo bene?
+맛있을까=Pensi che avrà un buon sapore?
+이거 어울릴까=Pensi che questo mi andrà bene?

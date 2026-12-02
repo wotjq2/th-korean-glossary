@@ -30378,3 +30378,20 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 잊어버리면 안 돼요=Unutmamalısın
 밤에 혼자 다니면 안 돼요=Geceleri yalnız dışarı çıkmamalısın
 무리하면 안 돼요=Aşırıya kaçmamalısın
+
+# --- 대화 302: 메신저 자주 쓰는 말 182 (걱정 섞인 물음 ~ㄹ까?) (2026-12-02) ---
+괜찮을까=İyi olacak mı?
+괜찮을까요=İyi olacağını mı düşünüyorsun?
+늦지 않을까=Geç kalmayacak mıyız?
+늦지 않을까요=Geç kalmayacak mıyız?
+좋아할까=Sizce bundan hoşlanacaklar mı?
+좋아할까요=Sizce bundan hoşlanacaklar mı?
+비 올까=Yağmur yağacağını mı düşünüyorsun?
+비 올까요=Yağmur yağacağını mı düşünüyorsun?
+너무 비싸지 않을까=Çok pahalı olmayacak mı?
+문 열었을까=Sizce şimdi açık mı?
+제시간에 도착할 수 있을까=Oraya zamanında varabileceğimizi düşünüyor musun?
+잘할 수 있을까=Sizce bunu iyi yapabilir miyim?
+잘할 수 있을까요=Sizce bunu iyi yapabilir miyim?
+맛있을까=Tadının güzel olacağını düşünüyor musun?
+이거 어울릴까=Sizce bu bana uyar mı?
