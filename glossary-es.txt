@@ -58397,6 +58397,20 @@ TV가 안 나와요=El televisor no funciona
 더워서 밖에 못 나가겠어=Hace demasiado calor para salir
 에어컨 너무 세요=El aire acondicionado es demasiado fuerte.
 
+# --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
+본 지 오래됐다=Ha pasado mucho tiempo desde la última vez que nos vimos.
+못 본 지 오래됐어요=Ha pasado mucho tiempo desde la última vez que nos vimos.
+연락한 지 오래됐네=Ha pasado un tiempo desde la última vez que hablamos.
+연락한 지 오래됐네요=Ha pasado un tiempo desde la última vez que hablamos.
+오랜만에 만나서 좋았어=Fue genial verte después de tanto tiempo.
+오랜만에 만나서 좋았어요=Fue genial verte después de tanto tiempo.
+오랜만에 한국 음식 먹었어=Comí comida coreana por primera vez en mucho tiempo.
+언제부터 아팠어요=¿Desde cuándo estás enfermo?
+언제까지 있어요=¿Por cuánto tiempo se hospeda?
+언제까지 태국에 있어요=¿Cuánto tiempo te quedarás en Tailandia?
+언제 한국 가요=¿Cuándo vas a Corea?
+언제 돌아가요=¿Cuándo vas a volver?
+
 # --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
 옷 예뻐요=tu ropa es bonita
 그 옷 잘 어울려=Ese outfit te queda genial
@@ -58411,17 +58425,3 @@ TV가 안 나와요=El televisor no funciona
 살 빠진 것 같아=Parece que has perdido peso
 웃는 게 예뻐요=tienes una linda sonrisa
 목소리 좋네요=tienes una linda voz
-
-# --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
-본 지 오래됐다=Ha pasado mucho tiempo desde la última vez que nos vimos.
-못 본 지 오래됐어요=Ha pasado mucho tiempo desde la última vez que nos vimos.
-연락한 지 오래됐네=Ha pasado un tiempo desde la última vez que hablamos.
-연락한 지 오래됐네요=Ha pasado un tiempo desde la última vez que hablamos.
-오랜만에 만나서 좋았어=Fue genial verte después de tanto tiempo.
-오랜만에 만나서 좋았어요=Fue genial verte después de tanto tiempo.
-오랜만에 한국 음식 먹었어=Comí comida coreana por primera vez en mucho tiempo.
-언제부터 아팠어요=¿Desde cuándo estás enfermo?
-언제까지 있어요=¿Por cuánto tiempo se hospeda?
-언제까지 태국에 있어요=¿Cuánto tiempo te quedarás en Tailandia?
-언제 한국 가요=¿Cuándo vas a Corea?
-언제 돌아가요=¿Cuándo vas a volver?

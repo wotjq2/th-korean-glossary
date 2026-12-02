@@ -32814,21 +32814,6 @@ TV가 안 나와요=A TV não está funcionando
 더워서 밖에 못 나가겠어=Está muito quente para sair
 에어컨 너무 세요=O ar condicionado é muito forte
 
-# --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
-옷 예뻐요=Suas roupas são lindas
-그 옷 잘 어울려=Essa roupa fica ótima em você
-그 옷 잘 어울려요=Essa roupa fica ótima em você
-나 머리 잘랐어=Eu cortei o cabelo
-얼굴 좋아 보여=Você parece bem
-얼굴 좋아 보여요=Você parece bem
-피곤해 보여=Você parece cansado
-피곤해 보여요=Você parece cansado
-오늘 멋있어 보여요=Você está ótimo hoje
-살 빠진 것 같아=Você parece ter perdido peso
-웃는 게 예뻐요=Você tem um sorriso lindo
-목소리 좋네요=Você tem uma bela voz
-사진 잘 받네요=Você fica bem nas fotos
-
 # --- 대화 200: 메신저 자주 쓰는 말 80 (오래간만·언제까지) (2026-12-02) ---
 본 지 오래됐다=Já faz muito tempo desde a última vez que nos conhecemos
 못 본 지 오래됐어요=Já faz muito tempo desde a última vez que nos conhecemos
@@ -32845,3 +32830,18 @@ TV가 안 나와요=A TV não está funcionando
 언제까지 태국에 있어요=Quanto tempo você vai ficar na Tailândia?
 언제 한국 가요=Quando você vai para a Coreia?
 언제 돌아가요=Quando você vai voltar?
+
+# --- 대화 201: 메신저 자주 쓰는 말 81 (겉모습 칭찬·안색) (2026-12-02) ---
+옷 예뻐요=Suas roupas são lindas
+그 옷 잘 어울려=Essa roupa fica ótima em você
+그 옷 잘 어울려요=Essa roupa fica ótima em você
+나 머리 잘랐어=Eu cortei o cabelo
+얼굴 좋아 보여=Você parece bem
+얼굴 좋아 보여요=Você parece bem
+피곤해 보여=Você parece cansado
+피곤해 보여요=Você parece cansado
+오늘 멋있어 보여요=Você está ótimo hoje
+살 빠진 것 같아=Você parece ter perdido peso
+웃는 게 예뻐요=Você tem um sorriso lindo
+목소리 좋네요=Você tem uma bela voz
+사진 잘 받네요=Você fica bem nas fotos
