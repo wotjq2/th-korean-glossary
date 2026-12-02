@@ -28641,3 +28641,14 @@ TV가 안 나와요=TV çalışmıyor
 자려고 했는데 잠이 안 와요=Uyumaya çalıştım ama uyuyamıyorum
 그 말 하고 싶었어요=söylemek istediğim buydu
 깜빡 잠들어 버렸어요=Yanlışlıkla uykuya daldım
+
+# --- 대화 241: 메신저 자주 쓰는 말 121 (~는 편이에요·~기는 한데·그런 적 없어요) (2026-12-02) ---
+저는 매운 거 잘 먹는 편이에요=Genellikle baharatlı yiyeceklerle başa çıkabilirim
+저는 일찍 자는 편이에요=Genellikle erken yatarım
+저는 말이 없는 편이에요=Genelde sessizimdir
+저는 잘 안 우는 편이에요=Genelde ağlamam
+여기는 싼 편이에요=Burada oldukça ucuz
+태국어는 좀 하는 편이에요=Biraz Tayca konuşuyorum
+맛있기는 한데 비싸요=Lezzetli ama pahalı
+가고 싶기는 한데 시간이 없어요=Gitmek istiyorum ama zamanım yok
+한 번도 그런 적 없어=Bunu bir kez bile yapmadım

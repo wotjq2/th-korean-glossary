@@ -35821,3 +35821,14 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 그 말 하고 싶었어요=Das wollte ich sagen
 다 써 버렸어요=Ich habe alles aufgebraucht
 깜빡 잠들어 버렸어요=Ich bin versehentlich eingeschlafen
+
+# --- 대화 241: 메신저 자주 쓰는 말 121 (~는 편이에요·~기는 한데·그런 적 없어요) (2026-12-02) ---
+저는 매운 거 잘 먹는 편이에요=Normalerweise komme ich mit scharfem Essen zurecht
+저는 일찍 자는 편이에요=Normalerweise gehe ich früh zu Bett
+저는 말이 없는 편이에요=Normalerweise bin ich ruhig
+저는 잘 안 우는 편이에요=Normalerweise weine ich nicht
+여기는 싼 편이에요=Hier ist es ziemlich günstig
+태국어는 좀 하는 편이에요=Ich spreche ein wenig Thai
+맛있기는 한데 비싸요=Es ist lecker, aber es ist teuer
+가고 싶기는 한데 시간이 없어요=Ich möchte gehen, aber ich habe keine Zeit
+좋기는 한데 너무 멀어요=Es ist schön, aber es ist zu weit
