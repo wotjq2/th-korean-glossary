@@ -37424,3 +37424,16 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 내가 뭘=Es war nichts
 뭘 이런 걸 다 사 왔어요=Man musste wirklich nichts kaufen
 뭘 이런 걸 다 사 왔어=Man musste wirklich nichts kaufen
+
+# --- 대화 282: 메신저 자주 쓰는 말 162 (들은 말 되묻기 ~ㄴ다면서?) (2026-12-02) ---
+이사 간다면서=Ich habe gehört, dass du umziehst, stimmt das?
+이사 가신다면서요=Ich habe gehört, dass du umziehst, stimmt das?
+결혼한다면서=Ich habe gehört, dass du heiraten willst, stimmt das?
+결혼하신다면서요=Ich habe gehört, dass du heiraten willst, stimmt das?
+한국 간다면서=Ich habe gehört, dass du nach Korea gehst, stimmt das?
+회사 그만뒀다면서=Ich habe gehört, dass Sie Ihren Job gekündigt haben, stimmt das?
+아프다면서=Ich habe gehört, dass du krank bist. Geht es dir gut?
+아프시다면서요=Ich habe gehört, dass du krank bist. Geht es dir gut?
+다 했다면서=Hast du nicht gesagt, dass du es geschafft hast?
+온다면서 왜 안 와=Du hast gesagt, dass du kommst, also warum bist du nicht hier?
+괜찮다면서요=Du hast gesagt, es sei in Ordnung

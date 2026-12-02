@@ -23809,3 +23809,14 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 내가 뭘=Ia bukan apa-apa
 뭘 이런 걸 다 사 왔어요=Anda benar-benar tidak perlu membeli apa-apa
 뭘 이런 걸 다 사 왔어=Anda benar-benar tidak perlu membeli apa-apa
+
+# --- 대화 282: 메신저 자주 쓰는 말 162 (들은 말 되묻기 ~ㄴ다면서?) (2026-12-02) ---
+결혼한다면서=Saya dengar awak akan berkahwin, adakah ia benar?
+결혼하신다면서요=Saya dengar awak akan berkahwin, adakah ia benar?
+한국 간다면서=Saya dengar awak akan ke Korea, betul ke?
+회사 그만뒀다면서=Saya dengar awak berhenti kerja, betul ke?
+아프다면서=Saya dengar awak sakit, awak okay?
+아프시다면서요=Saya dengar awak sakit, awak okay?
+다 했다면서=Bukankah anda berkata anda telah menyelesaikannya?
+온다면서 왜 안 와=Awak kata awak akan datang, jadi kenapa awak tidak ke sini?
+괜찮다면서요=Awak kata tak apa

@@ -60758,3 +60758,16 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 바쁘기는요=je ne suis pas occupé du tout
 제가 뭘요=Ce n'était rien
 내가 뭘=Ce n'était rien
+
+# --- 대화 282: 메신저 자주 쓰는 말 162 (들은 말 되묻기 ~ㄴ다면서?) (2026-12-02) ---
+이사 간다면서=J'ai entendu dire que tu déménageais, c'est vrai ?
+이사 가신다면서요=J'ai entendu dire que tu déménageais, c'est vrai ?
+결혼한다면서=J'ai entendu dire que tu te mariais, est-ce vrai ?
+결혼하신다면서요=J'ai entendu dire que tu te mariais, est-ce vrai ?
+한국 간다면서=J'ai entendu dire que tu allais en Corée, c'est vrai ?
+회사 그만뒀다면서=J'ai entendu dire que tu avais quitté ton travail, est-ce vrai ?
+아프다면서=J'ai entendu dire que tu étais malade, ça va ?
+아프시다면서요=J'ai entendu dire que tu étais malade, ça va ?
+다 했다면서=N'as-tu pas dit que tu l'avais terminé ?
+온다면서 왜 안 와=Tu as dit que tu venais, alors pourquoi n'es-tu pas là ?
+괜찮다면서요=Tu as dit que tout allait bien

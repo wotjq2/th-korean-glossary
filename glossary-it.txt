@@ -33485,3 +33485,16 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 내가 뭘=Non era niente
 뭘 이런 걸 다 사 왔어요=Non dovevi davvero comprare nulla
 뭘 이런 걸 다 사 왔어=Non dovevi davvero comprare nulla
+
+# --- 대화 282: 메신저 자주 쓰는 말 162 (들은 말 되묻기 ~ㄴ다면서?) (2026-12-02) ---
+이사 간다면서=Ho sentito che ti stai trasferendo, è vero?
+이사 가신다면서요=Ho sentito che ti stai trasferendo, è vero?
+결혼한다면서=Ho sentito che ti sposi, è vero?
+결혼하신다면서요=Ho sentito che ti sposi, è vero?
+한국 간다면서=Ho sentito che andrai in Corea, vero?
+회사 그만뒀다면서=Ho sentito che hai lasciato il lavoro, è vero?
+아프다면서=Ho sentito che eri malato, stai bene?
+아프시다면서요=Ho sentito che eri malato, stai bene?
+다 했다면서=Non hai detto che l'hai finito?
+온다면서 왜 안 와=Hai detto che saresti venuto, quindi perché non sei qui?
+괜찮다면서요=Hai detto che andava bene

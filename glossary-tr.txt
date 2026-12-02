@@ -30210,3 +30210,16 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 내가 뭘=Hiçbir şey değildi
 뭘 이런 걸 다 사 왔어요=Gerçekten hiçbir şey satın almanıza gerek yoktu
 뭘 이런 걸 다 사 왔어=Gerçekten hiçbir şey satın almanıza gerek yoktu
+
+# --- 대화 282: 메신저 자주 쓰는 말 162 (들은 말 되묻기 ~ㄴ다면서?) (2026-12-02) ---
+이사 간다면서=Taşındığını duydum, değil mi?
+이사 가신다면서요=Taşındığını duydum, değil mi?
+결혼한다면서=Evleneceğini duydum, doğru mu?
+결혼하신다면서요=Evleneceğini duydum, doğru mu?
+한국 간다면서=Kore'ye gideceğini duydum, değil mi?
+회사 그만뒀다면서=İşten ayrıldığını duydum, bu doğru mu?
+아프다면서=Hasta olduğunu duydum, iyi misin?
+아프시다면서요=Hasta olduğunu duydum, iyi misin?
+다 했다면서=Bitirdiğini söylememiş miydin?
+온다면서 왜 안 와=Geleceğini söylemiştin, neden burada değilsin?
+괜찮다면서요=Sorun olmadığını söyledin

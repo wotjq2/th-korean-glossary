@@ -66181,3 +66181,16 @@ QR 코드 보내 주세요=Please send me the QR code
 내가 뭘=It was nothing
 뭘 이런 걸 다 사 왔어요=You really didn't have to buy anything
 뭘 이런 걸 다 사 왔어=You really didn't have to buy anything
+
+# --- 대화 282: 메신저 자주 쓰는 말 162 (들은 말 되묻기 ~ㄴ다면서?) (2026-12-02) ---
+이사 간다면서=I heard you're moving, is that right?
+이사 가신다면서요=I heard you're moving, is that right?
+결혼한다면서=I heard you're getting married, is it true?
+결혼하신다면서요=I heard you're getting married, is it true?
+한국 간다면서=I heard you're going to Korea, is that right?
+회사 그만뒀다면서=I heard you quit your job, is that true?
+아프다면서=I heard you were sick, are you okay?
+아프시다면서요=I heard you were sick, are you okay?
+다 했다면서=Didn't you say you finished it?
+온다면서 왜 안 와=You said you were coming, so why aren't you here?
+괜찮다면서요=You said it was okay

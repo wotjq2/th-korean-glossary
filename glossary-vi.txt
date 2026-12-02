@@ -53977,3 +53977,16 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 내가 뭘=Không có gì cả
 뭘 이런 걸 다 사 왔어요=Bạn thực sự không cần phải mua bất cứ thứ gì
 뭘 이런 걸 다 사 왔어=Bạn thực sự không cần phải mua bất cứ thứ gì
+
+# --- 대화 282: 메신저 자주 쓰는 말 162 (들은 말 되묻기 ~ㄴ다면서?) (2026-12-02) ---
+이사 간다면서=Tôi nghe nói bạn sắp chuyển đi phải không?
+이사 가신다면서요=Tôi nghe nói bạn sắp chuyển đi phải không?
+결혼한다면서=Tôi nghe nói bạn sắp kết hôn, có đúng không?
+결혼하신다면서요=Tôi nghe nói bạn sắp kết hôn, có đúng không?
+한국 간다면서=Tôi nghe nói bạn sắp đi Hàn Quốc phải không?
+회사 그만뒀다면서=Tôi nghe nói bạn đã nghỉ việc, điều đó có đúng không?
+아프다면서=Tôi nghe nói bạn bị ốm, bạn có ổn không?
+아프시다면서요=Tôi nghe nói bạn bị ốm, bạn có ổn không?
+다 했다면서=Không phải cậu nói cậu đã làm xong rồi sao?
+온다면서 왜 안 와=Anh nói anh sẽ đến, vậy tại sao anh lại không ở đây?
+괜찮다면서요=Bạn đã nói là được rồi

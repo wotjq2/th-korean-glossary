@@ -60899,3 +60899,16 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 내가 뭘=no fue nada
 뭘 이런 걸 다 사 왔어요=Realmente no tenías que comprar nada.
 뭘 이런 걸 다 사 왔어=Realmente no tenías que comprar nada.
+
+# --- 대화 282: 메신저 자주 쓰는 말 162 (들은 말 되묻기 ~ㄴ다면서?) (2026-12-02) ---
+이사 간다면서=He oído que te estás mudando, ¿verdad?
+이사 가신다면서요=He oído que te estás mudando, ¿verdad?
+결혼한다면서=He oído que te vas a casar, ¿es verdad?
+결혼하신다면서요=He oído que te vas a casar, ¿es verdad?
+한국 간다면서=Escuché que vas a ir a Corea, ¿verdad?
+회사 그만뒀다면서=Escuché que renunciaste a tu trabajo, ¿es cierto?
+아프다면서=Escuché que estabas enferma, ¿estás bien?
+아프시다면서요=Escuché que estabas enferma, ¿estás bien?
+다 했다면서=¿No dijiste que lo terminaste?
+온다면서 왜 안 와=Dijiste que vendrías, ¿por qué no estás aquí?
+괜찮다면서요=Dijiste que estaba bien
