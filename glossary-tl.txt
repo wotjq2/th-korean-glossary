@@ -17284,3 +17284,15 @@ TV가 안 나와요=Hindi gumagana ang TV
 잘하실 거예요=Gagawin mong mabuti
 후회 안 할 거야=Hindi ka magsisisi
 후회 안 하실 거예요=Hindi ka magsisisi
+
+# --- 대화 203: 메신저 자주 쓰는 말 83 (왜 ~?) (2026-12-02) ---
+왜 안 와=Bakit hindi ka sumama?
+왜 안 와요=Bakit hindi ka sumama?
+왜 전화 안 했어=Bakit hindi ka tumawag?
+왜 화났어=bakit ka nagagalit?
+왜 화났어요=bakit ka nagagalit?
+왜 그랬어=Bakit mo ginawa yun?
+왜 그랬어요=Bakit mo ginawa yun?
+왜 안 먹어=Bakit hindi ka kumakain?
+왜 안 자=Bakit hindi ka natutulog?
+왜 이렇게 늦게 왔어=Bakit ka late?

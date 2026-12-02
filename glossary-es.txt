@@ -58442,3 +58442,18 @@ TV가 안 나와요=El televisor no funciona
 잘하실 거예요=lo harás bien
 후회 안 할 거야=no te arrepentirás
 후회 안 하실 거예요=no te arrepentirás
+
+# --- 대화 203: 메신저 자주 쓰는 말 83 (왜 ~?) (2026-12-02) ---
+왜 안 와=¿Por qué no vienes?
+왜 안 와요=¿Por qué no vienes?
+왜 늦었어=¿Por qué llegaste tarde?
+왜 늦었어요=¿Por qué llegaste tarde?
+왜 전화 안 했어=¿Por qué no llamaste?
+왜 화났어=¿Por qué estás enojado?
+왜 화났어요=¿Por qué estás enojado?
+왜 그랬어=¿Por qué hiciste eso?
+왜 그랬어요=¿Por qué hiciste eso?
+왜 웃어=¿Por qué te ríes?
+왜 안 먹어=¿Por qué no estás comiendo?
+왜 안 자=¿Por qué no estás durmiendo?
+왜 이렇게 늦게 왔어=¿Por qué llegas tan tarde?

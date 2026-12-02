@@ -27766,3 +27766,16 @@ TV가 안 나와요=TV çalışmıyor
 잘하실 거예요=İyi iş çıkaracaksın
 후회 안 할 거야=Pişman olmayacaksın
 후회 안 하실 거예요=Pişman olmayacaksın
+
+# --- 대화 203: 메신저 자주 쓰는 말 83 (왜 ~?) (2026-12-02) ---
+왜 안 와=Neden gelmiyorsun?
+왜 안 와요=Neden gelmiyorsun?
+왜 늦었어=Neden geciktin?
+왜 늦었어요=Neden geciktin?
+왜 전화 안 했어=Neden aramadın?
+왜 화났어=Neden kızgınsın?
+왜 화났어요=Neden kızgınsın?
+왜 웃어=Niye gülüyorsun?
+왜 안 먹어=Neden yemek yemiyorsun?
+왜 안 자=Neden uyumuyorsun?
+왜 이렇게 늦게 왔어=Neden bu kadar geciktin?

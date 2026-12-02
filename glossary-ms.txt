@@ -21416,3 +21416,16 @@ TV가 안 나와요=TV tidak berfungsi
 잘하실 거예요=Anda akan melakukannya dengan baik
 후회 안 할 거야=Anda tidak akan menyesal
 후회 안 하실 거예요=Anda tidak akan menyesal
+
+# --- 대화 203: 메신저 자주 쓰는 말 83 (왜 ~?) (2026-12-02) ---
+왜 안 와=Kenapa awak tak datang?
+왜 늦었어=Kenapa awak lambat?
+왜 늦었어요=Kenapa awak lambat?
+왜 전화 안 했어=Kenapa awak tak telefon?
+왜 화났어=kenapa awak marah?
+왜 화났어요=kenapa awak marah?
+왜 그랬어=Kenapa awak buat macam tu?
+왜 그랬어요=Kenapa awak buat macam tu?
+왜 안 먹어=Kenapa awak tak makan?
+왜 안 자=Kenapa awak tak tidur?
+왜 이렇게 늦게 왔어=Kenapa awak lambat sangat?

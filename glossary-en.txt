@@ -63562,3 +63562,18 @@ TV가 안 나와요=The TV isn't working
 잘하실 거예요=You'll do well
 후회 안 할 거야=You won't regret it
 후회 안 하실 거예요=You won't regret it
+
+# --- 대화 203: 메신저 자주 쓰는 말 83 (왜 ~?) (2026-12-02) ---
+왜 안 와=Why aren't you coming?
+왜 안 와요=Why aren't you coming?
+왜 늦었어=Why were you late?
+왜 늦었어요=Why were you late?
+왜 전화 안 했어=Why didn't you call?
+왜 화났어=Why are you angry?
+왜 화났어요=Why are you angry?
+왜 그랬어=Why did you do that?
+왜 그랬어요=Why did you do that?
+왜 웃어=Why are you laughing?
+왜 안 먹어=Why aren't you eating?
+왜 안 자=Why aren't you sleeping?
+왜 이렇게 늦게 왔어=Why are you so late?
