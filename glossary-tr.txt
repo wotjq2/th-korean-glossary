@@ -28143,3 +28143,19 @@ TV가 안 나와요=TV çalışmıyor
 몇 시에 여는지 알아요=Saat kaçta açılacağını biliyor musun?
 몇 시에 닫는지 알아요=Kaçta kapandığını biliyor musun?
 누군지 알아=Kim olduğunu biliyor musun?
+
+# --- 대화 229: 메신저 자주 쓰는 말 109 (선물·축하에 답하기·사과 받기·약속 되짚기) (2026-12-02) ---
+생일 축하해 줘서 고마워=Doğum günü dileklerin için teşekkürler
+생일 축하해 주셔서 감사해요=Doğum günü dilekleriniz için teşekkür ederim
+기억해 줘서 고마워=Hatırladığın için teşekkürler
+선물 잘 받았어=Hediyeni aldım, teşekkür ederim
+선물 잘 받았어요=Hediyeni aldım, teşekkür ederim
+선물 마음에 들어요=Hediyeyi seviyorum
+안 줘도 되는데=Bunu bana vermene gerek yoktu
+괜찮아 신경 쓰지 마=Sorun değil, endişelenme
+다음부터 조심해=Bir dahaki sefere dikkatli ol
+이번만 봐줄게=Seni bu seferlik affedeceğim
+됐어 잊어버려=Boşver, unut gitsin
+내일 약속 잊지 마=Yarınki planlarımızı unutmayın
+내일 몇 시였지=Yarın saat kaçtaydı?
+어디서 만나기로 했지=Nerede buluşacağımızı söylemiştik?

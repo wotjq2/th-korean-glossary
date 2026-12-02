@@ -34132,3 +34132,19 @@ TV가 안 나와요=Telewizor nie działa
 몇 시에 여는지 알아요=Czy wiesz o której godzinie jest otwarte?
 몇 시에 닫는지 알아요=Czy wiesz o której godzinie zamykają?
 누군지 알아=Czy wiesz, kto to jest?
+
+# --- 대화 229: 메신저 자주 쓰는 말 109 (선물·축하에 답하기·사과 받기·약속 되짚기) (2026-12-02) ---
+생일 축하해 줘서 고마워=Dziękuję za życzenia urodzinowe
+생일 축하해 주셔서 감사해요=Dziękuję za życzenia urodzinowe
+기억해 줘서 고마워=Dziękuję za pamięć
+선물 잘 받았어=Dostałem twój prezent, dziękuję
+선물 잘 받았어요=Dostałem twój prezent, dziękuję
+선물 마음에 들어요=Uwielbiam prezent
+안 줘도 되는데=Nie musiałeś mi tego dawać
+괜찮아 신경 쓰지 마=Wszystko w porządku, nie martw się o to
+다음부터 조심해=Bądź ostrożny następnym razem
+이번만 봐줄게=Wybaczę ci ten jeden raz
+됐어 잊어버려=Nieważne, zapomnij
+내일 약속 잊지 마=Nie zapomnij o naszych jutrzejszych planach
+내일 몇 시였지=Która była jutro godzina?
+어디서 만나기로 했지=Gdzie powiedzieliśmy, że się spotkamy?

@@ -48987,3 +48987,18 @@ TV가 안 나와요=TVnya tidak berfungsi
 몇 시에 여는지 알아요=Tahukah kamu jam berapa bukanya?
 몇 시에 닫는지 알아요=Tahukah kamu jam berapa tutup?
 누군지 알아=Tahukah kamu siapa orangnya?
+
+# --- 대화 229: 메신저 자주 쓰는 말 109 (선물·축하에 답하기·사과 받기·약속 되짚기) (2026-12-02) ---
+생일 축하해 줘서 고마워=Terima kasih atas ucapan selamat ulang tahunnya
+생일 축하해 주셔서 감사해요=Terima kasih atas ucapan selamat ulang tahunnya
+기억해 줘서 고마워=Terima kasih telah mengingatnya
+선물 잘 받았어=Aku menerima hadiahmu, terima kasih
+선물 잘 받았어요=Aku menerima hadiahmu, terima kasih
+선물 마음에 들어요=Saya suka hadiahnya
+안 줘도 되는데=Kamu tidak perlu memberiku ini
+괜찮아 신경 쓰지 마=Tidak apa-apa, jangan khawatir
+다음부터 조심해=Berhati-hatilah lain kali
+이번만 봐줄게=Aku akan memaafkanmu sekali ini saja
+내일 약속 잊지 마=Jangan lupakan rencana kita besok
+내일 몇 시였지=Jam berapa besok?
+어디서 만나기로 했지=Di mana kita bilang kita akan bertemu?
