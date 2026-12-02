@@ -33858,3 +33858,16 @@ TV가 안 나와요=Telewizor nie działa
 번호 잘못 눌렀어요=Wybrałem zły numer
 잘못 보냈어=Wysłałem przez pomyłkę
 잘못 보냈어요=Wysłałem przez pomyłkę
+
+# --- 대화 210: 메신저 자주 쓰는 말 90 (도착·기다릴게요) (2026-12-02) ---
+금방 도착해=Niedługo tam będę
+금방 도착해요=Niedługo tam będę
+지금 내려가요=Już schodzę
+지금 올라갈게요=Przyjdę teraz
+로비에서 기다릴게요=Poczekam w holu
+입구에서 기다릴게=Poczekam przy wejściu
+입구에서 기다릴게요=Poczekam przy wejściu
+밖에서 기다리고 있어요=Czekam na zewnątrz
+도착하면 연락 주세요=Proszę dać mi znać, kiedy przyjedziesz
+주차하고 갈게요=Zaparkuję i przyjadę
+먼저 들어가 있을게요=Wejdę pierwszy

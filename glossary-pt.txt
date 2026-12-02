@@ -32968,3 +32968,16 @@ TV가 안 나와요=A TV não está funcionando
 번호 잘못 눌렀어요=Eu disquei o número errado
 잘못 보냈어=enviei por engano
 잘못 보냈어요=enviei por engano
+
+# --- 대화 210: 메신저 자주 쓰는 말 90 (도착·기다릴게요) (2026-12-02) ---
+금방 도착해=Estarei lá em breve
+금방 도착해요=Estarei lá em breve
+지금 내려가요=Estou descendo agora
+지금 올라갈게요=Eu vou subir agora
+로비에서 기다릴게요=Vou esperar no saguão
+입구에서 기다릴게=vou esperar na entrada
+입구에서 기다릴게요=vou esperar na entrada
+밖에서 기다리고 있어요=Estou esperando lá fora
+도착하면 연락 주세요=Por favor me avise quando chegar
+주차하고 갈게요=Estaciono e depois venho
+먼저 들어가 있을게요=eu vou entrar primeiro

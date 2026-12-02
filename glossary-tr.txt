@@ -27871,3 +27871,16 @@ TV가 안 나와요=TV çalışmıyor
 번호 잘못 눌렀어요=Yanlış numarayı aradım
 잘못 보냈어=Yanlışlıkla gönderdim
 잘못 보냈어요=Yanlışlıkla gönderdim
+
+# --- 대화 210: 메신저 자주 쓰는 말 90 (도착·기다릴게요) (2026-12-02) ---
+금방 도착해=yakında orada olacağım
+금방 도착해요=yakında orada olacağım
+지금 내려가요=şimdi aşağı geliyorum
+지금 올라갈게요=şimdi yukarı geleceğim
+로비에서 기다릴게요=Lobide bekleyeceğim
+입구에서 기다릴게=Girişte bekleyeceğim
+입구에서 기다릴게요=Girişte bekleyeceğim
+밖에서 기다리고 있어요=dışarıda bekliyorum
+도착하면 연락 주세요=Lütfen geldiğinde bana haber ver
+주차하고 갈게요=Park edeceğim ve sonra geleceğim
+먼저 들어가 있을게요=İlk ben gireceğim

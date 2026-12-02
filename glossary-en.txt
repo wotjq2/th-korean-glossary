@@ -63672,3 +63672,16 @@ TV가 안 나와요=The TV isn't working
 번호 잘못 눌렀어요=I dialed the wrong number
 잘못 보냈어=I sent it by mistake
 잘못 보냈어요=I sent it by mistake
+
+# --- 대화 210: 메신저 자주 쓰는 말 90 (도착·기다릴게요) (2026-12-02) ---
+금방 도착해=I'll be there soon
+금방 도착해요=I'll be there soon
+지금 내려가요=I'm coming down now
+지금 올라갈게요=I'll come up now
+로비에서 기다릴게요=I'll wait in the lobby
+입구에서 기다릴게=I'll wait at the entrance
+입구에서 기다릴게요=I'll wait at the entrance
+밖에서 기다리고 있어요=I'm waiting outside
+도착하면 연락 주세요=Please let me know when you arrive
+주차하고 갈게요=I'll park and then come
+먼저 들어가 있을게요=I'll go in first

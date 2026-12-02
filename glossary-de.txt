@@ -35053,3 +35053,16 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 잘못 왔어요=Ich bin am falschen Ort angekommen
 잘못 보냈어=Ich habe es versehentlich gesendet
 잘못 보냈어요=Ich habe es versehentlich gesendet
+
+# --- 대화 210: 메신저 자주 쓰는 말 90 (도착·기다릴게요) (2026-12-02) ---
+금방 도착해=Ich werde bald da sein
+금방 도착해요=Ich werde bald da sein
+지금 내려가요=Ich komme jetzt runter
+지금 올라갈게요=Ich komme jetzt hoch
+로비에서 기다릴게요=Ich werde in der Lobby warten
+입구에서 기다릴게=Ich werde am Eingang warten
+입구에서 기다릴게요=Ich werde am Eingang warten
+밖에서 기다리고 있어요=Ich warte draußen
+도착하면 연락 주세요=Bitte geben Sie mir bei Ihrer Ankunft Bescheid
+주차하고 갈게요=Ich werde parken und dann kommen
+먼저 들어가 있을게요=Ich gehe zuerst rein

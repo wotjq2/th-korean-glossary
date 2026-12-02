@@ -51623,3 +51623,14 @@ TV가 안 나와요=TV không hoạt động
 번호 잘못 눌렀어요=Tôi gọi nhầm số
 잘못 보냈어=Tôi đã gửi nhầm
 잘못 보냈어요=Tôi đã gửi nhầm
+
+# --- 대화 210: 메신저 자주 쓰는 말 90 (도착·기다릴게요) (2026-12-02) ---
+지금 내려가요=Tôi sắp xuống bây giờ
+지금 올라갈게요=Tôi sẽ lên ngay bây giờ
+로비에서 기다릴게요=Tôi sẽ đợi ở sảnh
+입구에서 기다릴게=Tôi sẽ đợi ở lối vào
+입구에서 기다릴게요=Tôi sẽ đợi ở lối vào
+밖에서 기다리고 있어요=Tôi đang đợi ở ngoài
+도착하면 연락 주세요=Xin vui lòng cho tôi biết khi bạn đến
+주차하고 갈게요=Tôi sẽ đậu xe rồi tới
+먼저 들어가 있을게요=Tôi sẽ vào trước
