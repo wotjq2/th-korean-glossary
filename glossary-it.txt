@@ -31246,3 +31246,13 @@ TV가 안 나와요=La TV non funziona
 배달 왔어=Il cibo è qui
 매운 거 먹고 싶다=Ho voglia di qualcosa di piccante
 단 거 먹고 싶어=Ho voglia di qualcosa di dolce
+
+# --- 대화 221: 메신저 자주 쓰는 말 101 (놀러 와·집에 온 손님) (2026-12-02) ---
+우리 집에 놀러 오세요=Per favore, vieni a casa mia
+언제 놀러 올래=Quando vuoi venire?
+편하게 있어=Mettiti comodo
+편하게 계세요=Per favore, mettiti comodo
+신발 벗어 주세요=Per favore si tolga le scarpe
+신발 신고 들어와도 돼요=Puoi tenere le scarpe
+뭐 드실래요=Cosa ti piacerebbe avere?
+초대해 주셔서 감사해요=Grazie per avermi invitato
