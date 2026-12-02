@@ -58333,3 +58333,15 @@ TV가 안 나와요=El televisor no funciona
 번역이 틀릴 수도 있어요=La traducción puede estar equivocada.
 문이 닫혔을 수도 있어요=Es posible que la tienda ya esté cerrada.
 벌써 끝났을 수도 있어=Puede que ya haya terminado
+
+# --- 대화 196: 메신저 자주 쓰는 말 76 (벌써·아직·이제) (2026-12-02) ---
+벌써 끝났어요=ya se acabó
+아직 안 잤어=todavía estoy despierto
+아직 안 잤어요=todavía estoy despierto
+아직 일해요=todavía estoy trabajando
+아직 밖이야=todavía estoy fuera
+아직 밖이에요=todavía estoy fuera
+이제 집에 왔어=acabo de llegar a casa
+이제 집에 왔어요=acabo de llegar a casa
+이제 끝났어=finalmente ha terminado
+이제 끝났어요=finalmente ha terminado

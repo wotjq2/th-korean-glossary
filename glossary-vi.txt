@@ -51413,3 +51413,17 @@ TV가 안 나와요=TV không hoạt động
 번역이 틀릴 수도 있어요=Bản dịch có thể sai
 문이 닫혔을 수도 있어요=Cửa hàng có thể đã đóng cửa
 벌써 끝났을 수도 있어=Có thể nó đã kết thúc rồi
+
+# --- 대화 196: 메신저 자주 쓰는 말 76 (벌써·아직·이제) (2026-12-02) ---
+벌써 왔어=Tôi đã ở đây rồi
+벌써 왔어요=Tôi đã ở đây rồi
+벌써 끝났어요=Nó đã kết thúc rồi
+아직 안 잤어=tôi vẫn còn thức
+아직 안 잤어요=tôi vẫn còn thức
+아직 일해요=tôi vẫn đang làm việc
+아직 밖이야=tôi vẫn ở ngoài
+아직 밖이에요=tôi vẫn ở ngoài
+이제 집에 왔어=tôi vừa về nhà
+이제 집에 왔어요=tôi vừa về nhà
+이제 끝났어=Cuối cùng cũng kết thúc
+이제 끝났어요=Cuối cùng cũng kết thúc

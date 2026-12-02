@@ -63446,3 +63446,18 @@ TV가 안 나와요=The TV isn't working
 번역이 틀릴 수도 있어요=The translation might be wrong
 문이 닫혔을 수도 있어요=The shop might already be closed
 벌써 끝났을 수도 있어=It might already be over
+
+# --- 대화 196: 메신저 자주 쓰는 말 76 (벌써·아직·이제) (2026-12-02) ---
+벌써 왔어=I'm already here
+벌써 왔어요=I'm already here
+벌써 잤어=Did you go to sleep already?
+벌써 끝났어요=It's already over
+아직 안 잤어=I'm still awake
+아직 안 잤어요=I'm still awake
+아직 일해요=I'm still working
+아직 밖이야=I'm still out
+아직 밖이에요=I'm still out
+이제 집에 왔어=I just got home
+이제 집에 왔어요=I just got home
+이제 끝났어=It's finally over
+이제 끝났어요=It's finally over

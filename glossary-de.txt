@@ -34838,3 +34838,18 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 번역이 틀릴 수도 있어요=Die Übersetzung könnte falsch sein
 문이 닫혔을 수도 있어요=Möglicherweise ist der Shop bereits geschlossen
 벌써 끝났을 수도 있어=Es könnte schon vorbei sein
+
+# --- 대화 196: 메신저 자주 쓰는 말 76 (벌써·아직·이제) (2026-12-02) ---
+벌써 왔어=Ich bin schon hier
+벌써 왔어요=Ich bin schon hier
+벌써 잤어=Bist du schon schlafen gegangen?
+벌써 끝났어요=Es ist schon vorbei
+아직 안 잤어=Ich bin immer noch wach
+아직 안 잤어요=Ich bin immer noch wach
+아직 일해요=Ich arbeite immer noch
+아직 밖이야=Ich bin immer noch draußen
+아직 밖이에요=Ich bin immer noch draußen
+이제 집에 왔어=Ich bin gerade nach Hause gekommen
+이제 집에 왔어요=Ich bin gerade nach Hause gekommen
+이제 끝났어=Es ist endlich vorbei
+이제 끝났어요=Es ist endlich vorbei

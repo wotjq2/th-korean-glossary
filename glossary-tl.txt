@@ -17179,3 +17179,16 @@ TV가 안 나와요=Hindi gumagana ang TV
 번역이 틀릴 수도 있어요=Maaaring mali ang pagsasalin
 문이 닫혔을 수도 있어요=Maaaring sarado na ang tindahan
 벌써 끝났을 수도 있어=Baka tapos na
+
+# --- 대화 196: 메신저 자주 쓰는 말 76 (벌써·아직·이제) (2026-12-02) ---
+벌써 잤어=Natulog ka na ba?
+벌써 끝났어요=tapos na
+아직 안 잤어=Gising pa ako
+아직 안 잤어요=Gising pa ako
+아직 일해요=Nagtatrabaho pa ako
+아직 밖이야=nasa labas pa ako
+아직 밖이에요=nasa labas pa ako
+이제 집에 왔어=kakauwi ko lang
+이제 집에 왔어요=kakauwi ko lang
+이제 끝났어=Sa wakas tapos na
+이제 끝났어요=Sa wakas tapos na

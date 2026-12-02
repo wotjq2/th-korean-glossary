@@ -27655,3 +27655,17 @@ TV가 안 나와요=TV çalışmıyor
 번역이 틀릴 수도 있어요=Çeviri hatalı olabilir
 문이 닫혔을 수도 있어요=Dükkan zaten kapalı olabilir
 벌써 끝났을 수도 있어=Zaten bitmiş olabilir
+
+# --- 대화 196: 메신저 자주 쓰는 말 76 (벌써·아직·이제) (2026-12-02) ---
+벌써 왔어=ben zaten buradayım
+벌써 왔어요=ben zaten buradayım
+벌써 끝났어요=Zaten bitti
+아직 안 잤어=hala uyanığım
+아직 안 잤어요=hala uyanığım
+아직 일해요=hala çalışıyorum
+아직 밖이야=hala dışarıdayım
+아직 밖이에요=hala dışarıdayım
+이제 집에 왔어=eve yeni geldim
+이제 집에 왔어요=eve yeni geldim
+이제 끝났어=Nihayet bitti
+이제 끝났어요=Nihayet bitti

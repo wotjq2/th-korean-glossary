@@ -58160,3 +58160,14 @@ TV가 안 나와요=La télé ne fonctionne pas
 번역이 틀릴 수도 있어요=La traduction est peut-être fausse
 문이 닫혔을 수도 있어요=Le magasin est peut-être déjà fermé
 벌써 끝났을 수도 있어=C'est peut-être déjà fini
+
+# --- 대화 196: 메신저 자주 쓰는 말 76 (벌써·아직·이제) (2026-12-02) ---
+벌써 왔어=je suis déjà là
+벌써 왔어요=je suis déjà là
+벌써 끝났어요=C'est déjà fini
+아직 안 잤어=je suis toujours éveillé
+아직 안 잤어요=je suis toujours éveillé
+이제 집에 왔어=je viens de rentrer à la maison
+이제 집에 왔어요=je viens de rentrer à la maison
+이제 끝났어=C'est enfin fini
+이제 끝났어요=C'est enfin fini

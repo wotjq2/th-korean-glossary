@@ -21309,3 +21309,17 @@ TV가 안 나와요=TV tidak berfungsi
 번역이 틀릴 수도 있어요=Terjemahan mungkin salah
 문이 닫혔을 수도 있어요=Kedai mungkin sudah tutup
 벌써 끝났을 수도 있어=Ia mungkin sudah berakhir
+
+# --- 대화 196: 메신저 자주 쓰는 말 76 (벌써·아직·이제) (2026-12-02) ---
+벌써 왔어=Saya sudah berada di sini
+벌써 왔어요=Saya sudah berada di sini
+벌써 끝났어요=Ia sudah berakhir
+아직 안 잤어=Saya masih terjaga
+아직 안 잤어요=Saya masih terjaga
+아직 일해요=Saya masih bekerja
+아직 밖이야=Saya masih keluar
+아직 밖이에요=Saya masih keluar
+이제 집에 왔어=Saya baru pulang
+이제 집에 왔어요=Saya baru pulang
+이제 끝났어=Ia akhirnya berakhir
+이제 끝났어요=Ia akhirnya berakhir
