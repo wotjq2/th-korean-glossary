@@ -58317,3 +58317,13 @@ TV가 안 나와요=La télé ne fonctionne pas
 한 시간밖에 못 잤어=Je n'ai dormi qu'une heure
 영어밖에 못 해요=Je ne peux parler qu'anglais
 한국어밖에 못 해요=Je ne parle que coréen
+
+# --- 대화 206: 메신저 자주 쓰는 말 86 (동의 구하기 ~지 않아요?) (2026-12-02) ---
+좀 춥지 않아=Il ne fait pas un peu froid ?
+좀 춥지 않아요=Il ne fait pas un peu froid ?
+좀 비싸지 않아=C'est pas un peu cher ?
+좀 비싸지 않아요=C'est pas un peu cher ?
+이상하지 않아요=N'est-ce pas bizarre ?
+너무 짜지 않아요=C'est pas trop salé ?
+너무 맵지 않아요=N'est-ce pas trop épicé ?
+좀 시끄럽지 않아요=N'est-ce pas un peu bruyant ?

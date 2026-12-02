@@ -48664,3 +48664,12 @@ TV가 안 나와요=TVnya tidak berfungsi
 영어밖에 못 해요=Saya hanya bisa berbahasa Inggris
 한국어밖에 못 해요=Saya hanya bisa berbicara bahasa Korea
 이거 하나밖에 안 남았어요=Ini yang terakhir tersisa
+
+# --- 대화 206: 메신저 자주 쓰는 말 86 (동의 구하기 ~지 않아요?) (2026-12-02) ---
+좀 춥지 않아=Bukankah ini agak dingin?
+좀 춥지 않아요=Bukankah ini agak dingin?
+좀 비싸지 않아=Bukankah itu agak mahal?
+좀 비싸지 않아요=Bukankah itu agak mahal?
+이상하지 않아요=Bukankah itu aneh?
+너무 맵지 않아요=Bukankah itu terlalu pedas?
+좀 시끄럽지 않아요=Bukankah ini sedikit berisik?

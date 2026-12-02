@@ -27817,3 +27817,13 @@ TV가 안 나와요=TV çalışmıyor
 영어밖에 못 해요=Sadece İngilizce konuşabiliyorum
 한국어밖에 못 해요=Sadece Korece konuşabiliyorum
 이거 하나밖에 안 남았어요=Bu son kalan
+
+# --- 대화 206: 메신저 자주 쓰는 말 86 (동의 구하기 ~지 않아요?) (2026-12-02) ---
+좀 춥지 않아=Biraz soğuk değil mi?
+좀 춥지 않아요=Biraz soğuk değil mi?
+좀 비싸지 않아=Biraz pahalı değil mi?
+좀 비싸지 않아요=Biraz pahalı değil mi?
+이상하지 않아요=Bu tuhaf değil mi?
+너무 짜지 않아요=Çok tuzlu değil mi?
+너무 맵지 않아요=Çok baharatlı değil mi?
+좀 시끄럽지 않아요=Biraz gürültülü değil mi?

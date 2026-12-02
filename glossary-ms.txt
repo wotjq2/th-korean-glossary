@@ -21466,3 +21466,11 @@ TV가 안 나와요=TV tidak berfungsi
 영어밖에 못 해요=Saya hanya boleh berbahasa Inggeris
 한국어밖에 못 해요=Saya hanya boleh berbahasa Korea
 이거 하나밖에 안 남았어요=Ini adalah yang terakhir yang tinggal
+
+# --- 대화 206: 메신저 자주 쓰는 말 86 (동의 구하기 ~지 않아요?) (2026-12-02) ---
+좀 춥지 않아=Bukankah ia agak sejuk?
+좀 춥지 않아요=Bukankah ia agak sejuk?
+이상하지 않아요=Bukankah itu pelik?
+너무 짜지 않아요=Tidakkah ia terlalu masin?
+너무 맵지 않아요=Tidakkah terlalu pedas?
+좀 시끄럽지 않아요=Tidakkah ia agak bising?

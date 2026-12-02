@@ -51573,3 +51573,11 @@ TV가 안 나와요=TV không hoạt động
 영어밖에 못 해요=Tôi chỉ có thể nói tiếng Anh
 한국어밖에 못 해요=Tôi chỉ có thể nói tiếng Hàn
 이거 하나밖에 안 남았어요=Đây là cái cuối cùng còn lại
+
+# --- 대화 206: 메신저 자주 쓰는 말 86 (동의 구하기 ~지 않아요?) (2026-12-02) ---
+좀 비싸지 않아=Có phải nó hơi đắt không?
+좀 비싸지 않아요=Có phải nó hơi đắt không?
+이상하지 않아요=Điều đó không kỳ lạ sao?
+너무 짜지 않아요=Có phải nó quá mặn không?
+너무 맵지 않아요=Có phải cay quá không?
+좀 시끄럽지 않아요=Có phải nó hơi ồn ào không?

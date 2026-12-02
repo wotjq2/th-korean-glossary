@@ -35001,3 +35001,13 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 영어밖에 못 해요=Ich kann nur Englisch sprechen
 한국어밖에 못 해요=Ich kann nur Koreanisch sprechen
 이거 하나밖에 안 남았어요=Dies ist der letzte, der noch übrig ist
+
+# --- 대화 206: 메신저 자주 쓰는 말 86 (동의 구하기 ~지 않아요?) (2026-12-02) ---
+좀 춥지 않아=Ist es nicht ein bisschen kalt?
+좀 춥지 않아요=Ist es nicht ein bisschen kalt?
+좀 비싸지 않아=Ist es nicht etwas teuer?
+좀 비싸지 않아요=Ist es nicht etwas teuer?
+이상하지 않아요=Ist das nicht seltsam?
+너무 짜지 않아요=Ist es nicht zu salzig?
+너무 맵지 않아요=Ist es nicht zu scharf?
+좀 시끄럽지 않아요=Ist es nicht etwas laut?

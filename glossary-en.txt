@@ -63615,3 +63615,13 @@ TV가 안 나와요=The TV isn't working
 영어밖에 못 해요=I can only speak English
 한국어밖에 못 해요=I can only speak Korean
 이거 하나밖에 안 남았어요=This is the last one left
+
+# --- 대화 206: 메신저 자주 쓰는 말 86 (동의 구하기 ~지 않아요?) (2026-12-02) ---
+좀 춥지 않아=Isn't it a bit cold?
+좀 춥지 않아요=Isn't it a bit cold?
+좀 비싸지 않아=Isn't it a bit expensive?
+좀 비싸지 않아요=Isn't it a bit expensive?
+이상하지 않아요=Isn't that weird?
+너무 짜지 않아요=Isn't it too salty?
+너무 맵지 않아요=Isn't it too spicy?
+좀 시끄럽지 않아요=Isn't it a bit noisy?
