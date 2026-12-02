@@ -60833,3 +60833,12 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 누구든지 환영이에요=Tout le monde est le bienvenu
 몇 시든지 괜찮아요=À tout moment, c'est bien
 필요한 거 있으면 언제든지 말해=Si tu as besoin de quelque chose, dis-le-moi à tout moment
+
+# --- 대화 287: 메신저 자주 쓰는 말 167 (그냥 ~ㄴ 거예요·~ㄹ 뿐이에요) (2026-12-02) ---
+그냥 해 본 말이야=Je ne le pensais pas vraiment
+그냥 걱정돼서 그래=Je suis juste inquiet, c'est tout
+그냥 걱정돼서 그래요=Je suis juste inquiet, c'est tout
+그냥 생각나서 연락했어요=Je pensais à toi, alors je t'ai contacté
+그냥 농담한 거야=je plaisantais juste
+도와주려고 한 것뿐이에요=J'essayais seulement d'aider
+할 일을 했을 뿐이에요=Je faisais juste mon travail

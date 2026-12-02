@@ -36309,3 +36309,11 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 누구든지 환영이에요=Każdy jest mile widziany
 얼마든지 드세요=Proszę, masz tyle, ile chcesz
 필요한 거 있으면 언제든지 말해=Jeśli będziesz czegoś potrzebować, po prostu powiedz mi w każdej chwili
+
+# --- 대화 287: 메신저 자주 쓰는 말 167 (그냥 ~ㄴ 거예요·~ㄹ 뿐이에요) (2026-12-02) ---
+그냥 해 본 말이야=Naprawdę nie to miałem na myśli
+그냥 걱정돼서 그래=Po prostu się martwię, to wszystko
+그냥 걱정돼서 그래요=Po prostu się martwię, to wszystko
+그냥 생각나서 연락했어요=Myślałem o Tobie, więc się skontaktowałem
+그냥 농담한 거야=Tylko żartowałem
+할 일을 했을 뿐이에요=Po prostu wykonywałem swoją pracę

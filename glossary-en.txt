@@ -66258,3 +66258,12 @@ QR 코드 보내 주세요=Please send me the QR code
 몇 시든지 괜찮아요=Any time is fine
 얼마든지 드세요=Please have as much as you like
 필요한 거 있으면 언제든지 말해=If you need anything, just tell me anytime
+
+# --- 대화 287: 메신저 자주 쓰는 말 167 (그냥 ~ㄴ 거예요·~ㄹ 뿐이에요) (2026-12-02) ---
+그냥 해 본 말이야=I didn't really mean it
+그냥 걱정돼서 그래=I'm just worried, that's all
+그냥 걱정돼서 그래요=I'm just worried, that's all
+그냥 생각나서 연락했어요=I was thinking of you, so I got in touch
+그냥 농담한 거야=I was just joking
+도와주려고 한 것뿐이에요=I was only trying to help
+할 일을 했을 뿐이에요=I was just doing my job

@@ -51115,3 +51115,12 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 몇 시든지 괜찮아요=Kapan saja baik-baik saja
 얼마든지 드세요=Silakan makan sebanyak yang Anda suka
 필요한 거 있으면 언제든지 말해=Jika Anda butuh sesuatu, beri tahu saya kapan saja
+
+# --- 대화 287: 메신저 자주 쓰는 말 167 (그냥 ~ㄴ 거예요·~ㄹ 뿐이에요) (2026-12-02) ---
+그냥 해 본 말이야=Aku tidak sungguh-sungguh
+그냥 걱정돼서 그래=Aku hanya khawatir, itu saja
+그냥 걱정돼서 그래요=Aku hanya khawatir, itu saja
+그냥 생각나서 연락했어요=Aku sedang memikirkanmu, jadi aku menghubungimu
+그냥 농담한 거야=Saya hanya bercanda
+도와주려고 한 것뿐이에요=Saya hanya berusaha membantu
+할 일을 했을 뿐이에요=Saya baru saja melakukan pekerjaan saya

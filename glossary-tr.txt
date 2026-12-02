@@ -30283,3 +30283,12 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 누구든지 환영이에요=Herkes hoş karşılanır
 얼마든지 드세요=Lütfen istediğiniz kadar alın
 필요한 거 있으면 언제든지 말해=Bir şeye ihtiyacın olursa istediğin zaman söyle
+
+# --- 대화 287: 메신저 자주 쓰는 말 167 (그냥 ~ㄴ 거예요·~ㄹ 뿐이에요) (2026-12-02) ---
+그냥 해 본 말이야=gerçekten öyle demek istemedim
+그냥 걱정돼서 그래=Sadece endişeleniyorum, hepsi bu
+그냥 걱정돼서 그래요=Sadece endişeleniyorum, hepsi bu
+그냥 생각나서 연락했어요=Seni düşünüyordum, bu yüzden iletişime geçtim
+그냥 농담한 거야=sadece şaka yapıyordum
+도와주려고 한 것뿐이에요=sadece yardım etmeye çalışıyordum
+할 일을 했을 뿐이에요=Sadece işimi yapıyordum

@@ -60973,3 +60973,11 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 몇 시든지 괜찮아요=cualquier momento esta bien
 얼마든지 드세요=Por favor toma todo lo que quieras
 필요한 거 있으면 언제든지 말해=Si necesitas algo, dímelo en cualquier momento.
+
+# --- 대화 287: 메신저 자주 쓰는 말 167 (그냥 ~ㄴ 거예요·~ㄹ 뿐이에요) (2026-12-02) ---
+그냥 걱정돼서 그래=Sólo estoy preocupada, eso es todo.
+그냥 걱정돼서 그래요=Sólo estoy preocupada, eso es todo.
+그냥 생각나서 연락했어요=Estaba pensando en ti, así que me puse en contacto.
+그냥 농담한 거야=solo estaba bromeando
+도와주려고 한 것뿐이에요=solo estaba tratando de ayudar
+할 일을 했을 뿐이에요=solo estaba haciendo mi trabajo
