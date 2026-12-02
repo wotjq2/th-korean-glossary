@@ -27895,3 +27895,20 @@ TV가 안 나와요=TV çalışmıyor
 부끄러워요=utanıyorum
 쑥스럽네=Utangaç hissediyorum
 쑥스럽네요=Utangaç hissediyorum
+
+# --- 대화 212: 메신저 자주 쓰는 말 92 (~는 대로·~ㄹ 수밖에 없어요) (2026-12-02) ---
+도착하는 대로 연락할게=Gelir gelmez sizinle iletişime geçeceğim
+도착하는 대로 연락할게요=Gelir gelmez sizinle iletişime geçeceğim
+끝나는 대로 갈게=işim biter bitmez geleceğim
+끝나는 대로 갈게요=işim biter bitmez geleceğim
+확인하는 대로 알려 줄게=Kontrol eder etmez size haber vereceğim
+확인하는 대로 알려 드릴게요=Kontrol eder etmez size haber vereceğim
+일어나는 대로 전화할게=Uyanır uyanmaz seni arayacağım
+집에 가는 대로 보낼게요=Eve gider gitmez göndereceğim
+퇴근하는 대로 갈게=İşten sonra hemen geleceğim
+퇴근하는 대로 갈게요=İşten sonra hemen geleceğim
+받는 대로 연락 주세요=Lütfen alır almaz benimle iletişime geçin
+시간 나는 대로 연락할게요=Zamanım olduğunda seninle iletişime geçeceğim
+어쩔 수 없었어요=Başka seçeneğim yoktu
+기다릴 수밖에 없어요=Beklemekten başka çaremiz yok
+갈 수밖에 없어=Gitmekten başka seçeneğim yok

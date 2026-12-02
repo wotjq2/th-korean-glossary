@@ -63697,3 +63697,20 @@ TV가 안 나와요=The TV isn't working
 부끄러워요=I'm embarrassed
 쑥스럽네=I feel shy
 쑥스럽네요=I feel shy
+
+# --- 대화 212: 메신저 자주 쓰는 말 92 (~는 대로·~ㄹ 수밖에 없어요) (2026-12-02) ---
+도착하는 대로 연락할게=I'll contact you as soon as I arrive
+도착하는 대로 연락할게요=I'll contact you as soon as I arrive
+끝나는 대로 갈게=I'll come as soon as I'm done
+끝나는 대로 갈게요=I'll come as soon as I'm done
+확인하는 대로 알려 줄게=I'll let you know as soon as I check
+확인하는 대로 알려 드릴게요=I'll let you know as soon as I check
+일어나는 대로 전화할게=I'll call you as soon as I wake up
+집에 가는 대로 보낼게요=I'll send it as soon as I get home
+퇴근하는 대로 갈게=I'll come right after work
+퇴근하는 대로 갈게요=I'll come right after work
+받는 대로 연락 주세요=Please contact me as soon as you get it
+시간 나는 대로 연락할게요=I will contact you when I have time
+어쩔 수 없었어요=I had no other choice
+기다릴 수밖에 없어요=We have no choice but to wait
+갈 수밖에 없어=I have no choice but to go

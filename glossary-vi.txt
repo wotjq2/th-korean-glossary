@@ -51644,3 +51644,19 @@ TV가 안 나와요=TV không hoạt động
 그렇게 말해 주셔서 감사해요=Cảm ơn bạn đã nói điều đó
 칭찬 감사해요=Cảm ơn bạn đã khen ngợi
 부끄러워요=tôi xấu hổ
+
+# --- 대화 212: 메신저 자주 쓰는 말 92 (~는 대로·~ㄹ 수밖에 없어요) (2026-12-02) ---
+도착하는 대로 연락할게=Tôi sẽ liên lạc với bạn ngay khi tôi đến
+도착하는 대로 연락할게요=Tôi sẽ liên lạc với bạn ngay khi tôi đến
+끝나는 대로 갈게=Tôi sẽ đến ngay khi tôi xong việc
+끝나는 대로 갈게요=Tôi sẽ đến ngay khi tôi xong việc
+확인하는 대로 알려 줄게=Tôi sẽ cho bạn biết ngay khi tôi kiểm tra
+확인하는 대로 알려 드릴게요=Tôi sẽ cho bạn biết ngay khi tôi kiểm tra
+일어나는 대로 전화할게=Tôi sẽ gọi cho bạn ngay khi tôi thức dậy
+집에 가는 대로 보낼게요=Tôi sẽ gửi nó ngay khi tôi về đến nhà
+퇴근하는 대로 갈게=Tôi sẽ đến ngay sau giờ làm việc
+퇴근하는 대로 갈게요=Tôi sẽ đến ngay sau giờ làm việc
+받는 대로 연락 주세요=Hãy liên hệ với tôi ngay khi bạn nhận được nó
+시간 나는 대로 연락할게요=Tôi sẽ liên lạc với bạn khi có thời gian
+어쩔 수 없었어요=Tôi không có lựa chọn nào khác
+갈 수밖에 없어=Tôi không còn lựa chọn nào khác ngoài việc đi

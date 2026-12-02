@@ -21538,3 +21538,20 @@ TV가 안 나와요=TV tidak berfungsi
 부끄러워요=saya malu
 쑥스럽네=Saya berasa segan
 쑥스럽네요=Saya berasa segan
+
+# --- 대화 212: 메신저 자주 쓰는 말 92 (~는 대로·~ㄹ 수밖에 없어요) (2026-12-02) ---
+도착하는 대로 연락할게=Saya akan menghubungi anda sebaik sahaja saya tiba
+도착하는 대로 연락할게요=Saya akan menghubungi anda sebaik sahaja saya tiba
+끝나는 대로 갈게=Saya akan datang sebaik sahaja saya selesai
+끝나는 대로 갈게요=Saya akan datang sebaik sahaja saya selesai
+확인하는 대로 알려 줄게=Saya akan memberitahu anda sebaik sahaja saya menyemak
+확인하는 대로 알려 드릴게요=Saya akan memberitahu anda sebaik sahaja saya menyemak
+일어나는 대로 전화할게=Saya akan menghubungi awak sebaik sahaja saya bangun
+집에 가는 대로 보낼게요=Saya akan menghantarnya sebaik sahaja saya pulang
+퇴근하는 대로 갈게=Saya akan datang selepas kerja
+퇴근하는 대로 갈게요=Saya akan datang selepas kerja
+받는 대로 연락 주세요=Sila hubungi saya sebaik sahaja anda mendapatnya
+시간 나는 대로 연락할게요=Saya akan hubungi awak bila saya ada masa
+어쩔 수 없었어요=Saya tidak mempunyai pilihan lain
+기다릴 수밖에 없어요=Kami tiada pilihan selain menunggu
+갈 수밖에 없어=Saya tiada pilihan selain pergi

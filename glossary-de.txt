@@ -35078,3 +35078,20 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 부끄러워요=Es ist mir peinlich
 쑥스럽네=Ich fühle mich schüchtern
 쑥스럽네요=Ich fühle mich schüchtern
+
+# --- 대화 212: 메신저 자주 쓰는 말 92 (~는 대로·~ㄹ 수밖에 없어요) (2026-12-02) ---
+도착하는 대로 연락할게=Ich werde Sie kontaktieren, sobald ich ankomme
+도착하는 대로 연락할게요=Ich werde Sie kontaktieren, sobald ich ankomme
+끝나는 대로 갈게=Ich komme, sobald ich fertig bin
+끝나는 대로 갈게요=Ich komme, sobald ich fertig bin
+확인하는 대로 알려 줄게=Ich gebe Ihnen Bescheid, sobald ich nachgeschaut habe
+확인하는 대로 알려 드릴게요=Ich gebe Ihnen Bescheid, sobald ich nachgeschaut habe
+일어나는 대로 전화할게=Ich rufe dich an, sobald ich aufwache
+집에 가는 대로 보낼게요=Ich schicke es, sobald ich nach Hause komme
+퇴근하는 대로 갈게=Ich komme gleich nach der Arbeit
+퇴근하는 대로 갈게요=Ich komme gleich nach der Arbeit
+받는 대로 연락 주세요=Bitte kontaktieren Sie mich, sobald Sie es erhalten
+시간 나는 대로 연락할게요=Ich melde mich bei Ihnen, wenn ich Zeit habe
+어쩔 수 없었어요=Ich hatte keine andere Wahl
+기다릴 수밖에 없어요=Wir haben keine andere Wahl, als zu warten
+갈 수밖에 없어=Ich habe keine andere Wahl, als zu gehen
