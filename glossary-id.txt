@@ -48754,3 +48754,13 @@ TV가 안 나와요=TVnya tidak berfungsi
 어쩔 수 없었어요=Saya tidak punya pilihan lain
 기다릴 수밖에 없어요=Kami tidak punya pilihan selain menunggu
 갈 수밖에 없어=Saya tidak punya pilihan selain pergi
+
+# --- 대화 213: 메신저 자주 쓰는 말 93 (몸 상태 전하기) (2026-12-02) ---
+오늘 컨디션이 안 좋아=Aku sedang tidak enak badan hari ini
+오늘 컨디션이 안 좋아요=Aku sedang tidak enak badan hari ini
+감기 기운이 있어요=Aku merasa seperti terserang flu
+머리가 좀 아파=Saya sedikit sakit kepala
+어제 잠을 못 자서 피곤해=Aku lelah karena aku tidak bisa tidur tadi malam
+이제 괜찮아졌어=Saya baik-baik saja sekarang
+병원 다녀왔어요=Saya pergi menemui dokter
+푹 쉬면 나을 거예요=Anda akan menjadi lebih baik jika Anda beristirahat dengan baik

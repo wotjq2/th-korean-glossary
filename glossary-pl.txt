@@ -33900,3 +33900,14 @@ TV가 안 나와요=Telewizor nie działa
 어쩔 수 없었어요=Nie miałem innego wyboru
 기다릴 수밖에 없어요=Nie mamy innego wyjścia, jak tylko czekać
 갈 수밖에 없어=Nie mam innego wyjścia, jak tylko iść
+
+# --- 대화 213: 메신저 자주 쓰는 말 93 (몸 상태 전하기) (2026-12-02) ---
+오늘 컨디션이 안 좋아=Nie czuję się dzisiaj dobrze
+오늘 컨디션이 안 좋아요=Nie czuję się dzisiaj dobrze
+감기 기운이 있어요=Czuję się, jakbym dopadało mnie przeziębienie
+머리가 좀 아파=Trochę boli mnie głowa
+어제 잠을 못 자서 피곤해=Jestem zmęczony, bo nie mogłem spać ostatniej nocy
+이제 괜찮아졌어=Teraz mam się dobrze
+푹 쉬면 나을 거예요=Poprawisz się, jeśli dobrze odpoczniesz
+약 꼭 챙겨 먹어=Upewnij się, że wziąłeś lekarstwo
+약 꼭 챙겨 드세요=Upewnij się, że wziąłeś lekarstwo

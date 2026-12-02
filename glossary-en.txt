@@ -63714,3 +63714,15 @@ TV가 안 나와요=The TV isn't working
 어쩔 수 없었어요=I had no other choice
 기다릴 수밖에 없어요=We have no choice but to wait
 갈 수밖에 없어=I have no choice but to go
+
+# --- 대화 213: 메신저 자주 쓰는 말 93 (몸 상태 전하기) (2026-12-02) ---
+오늘 컨디션이 안 좋아=I'm not feeling well today
+오늘 컨디션이 안 좋아요=I'm not feeling well today
+감기 기운이 있어요=I feel like I'm coming down with a cold
+머리가 좀 아파=I have a bit of a headache
+어제 잠을 못 자서 피곤해=I'm tired because I couldn't sleep last night
+이제 괜찮아졌어=I'm okay now
+병원 다녀왔어요=I went to see a doctor
+푹 쉬면 나을 거예요=You'll get better if you get some good rest
+약 꼭 챙겨 먹어=Make sure you take your medicine
+약 꼭 챙겨 드세요=Make sure you take your medicine

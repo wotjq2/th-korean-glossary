@@ -58413,3 +58413,13 @@ TV가 안 나와요=La télé ne fonctionne pas
 어쩔 수 없었어요=Je n'avais pas d'autre choix
 기다릴 수밖에 없어요=Nous n'avons pas d'autre choix que d'attendre
 갈 수밖에 없어=Je n'ai pas d'autre choix que d'y aller
+
+# --- 대화 213: 메신저 자주 쓰는 말 93 (몸 상태 전하기) (2026-12-02) ---
+오늘 컨디션이 안 좋아=je ne me sens pas bien aujourd'hui
+오늘 컨디션이 안 좋아요=je ne me sens pas bien aujourd'hui
+감기 기운이 있어요=J'ai l'impression d'attraper un rhume
+머리가 좀 아파=j'ai un peu mal à la tête
+어제 잠을 못 자서 피곤해=Je suis fatigué parce que je n'ai pas pu dormir la nuit dernière
+이제 괜찮아졌어=je vais bien maintenant
+병원 다녀왔어요=je suis allé voir un médecin
+푹 쉬면 나을 거예요=Tu iras mieux si tu te reposes bien

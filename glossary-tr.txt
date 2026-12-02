@@ -27912,3 +27912,15 @@ TV가 안 나와요=TV çalışmıyor
 어쩔 수 없었어요=Başka seçeneğim yoktu
 기다릴 수밖에 없어요=Beklemekten başka çaremiz yok
 갈 수밖에 없어=Gitmekten başka seçeneğim yok
+
+# --- 대화 213: 메신저 자주 쓰는 말 93 (몸 상태 전하기) (2026-12-02) ---
+오늘 컨디션이 안 좋아=bugün kendimi iyi hissetmiyorum
+오늘 컨디션이 안 좋아요=bugün kendimi iyi hissetmiyorum
+감기 기운이 있어요=Soğuk algınlığına yakalanacakmışım gibi hissediyorum
+머리가 좀 아파=biraz başım ağrıyor
+어제 잠을 못 자서 피곤해=Yorgunum çünkü dün gece uyuyamadım
+이제 괜찮아졌어=şimdi iyiyim
+병원 다녀왔어요=Bir doktora görünmeye gittim
+푹 쉬면 나을 거예요=Biraz dinlenirsen daha iyi olursun
+약 꼭 챙겨 먹어=İlacınızı aldığınızdan emin olun
+약 꼭 챙겨 드세요=İlacınızı aldığınızdan emin olun

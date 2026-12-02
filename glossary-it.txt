@@ -31127,3 +31127,15 @@ TV가 안 나와요=La TV non funziona
 어쩔 수 없었어요=Non avevo altra scelta
 기다릴 수밖에 없어요=Non abbiamo altra scelta che aspettare
 갈 수밖에 없어=Non ho altra scelta che andare
+
+# --- 대화 213: 메신저 자주 쓰는 말 93 (몸 상태 전하기) (2026-12-02) ---
+오늘 컨디션이 안 좋아=Non mi sento bene oggi
+오늘 컨디션이 안 좋아요=Non mi sento bene oggi
+감기 기운이 있어요=Mi sento come se mi stesse venendo il raffreddore
+머리가 좀 아파=Ho un po' di mal di testa
+어제 잠을 못 자서 피곤해=Sono stanco perché stanotte non sono riuscito a dormire
+이제 괜찮아졌어=Sto bene adesso
+병원 다녀왔어요=Sono andato a vedere un dottore
+푹 쉬면 나을 거예요=Starai meglio se ti riposerai bene
+약 꼭 챙겨 먹어=Assicurati di prendere la medicina
+약 꼭 챙겨 드세요=Assicurati di prendere la medicina
