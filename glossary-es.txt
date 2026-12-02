@@ -58859,3 +58859,14 @@ TV가 안 나와요=El televisor no funciona
 천천히 드세요=Por favor tómate tu tiempo para comer.
 입에 맞아요=¿Te gusta el sabor?
 입에 안 맞아요=no es de mi gusto
+
+# --- 대화 232: 메신저 자주 쓰는 말 112 (~고 나서·~ㄹ 거면·~ㄹ 생각이에요) (2026-12-02) ---
+씻고 잘게=me lavaré y me iré a la cama
+샤워하고 전화할게=Te llamaré después de ducharme
+올 거면 미리 말해 줘=Si vienes avísame con antelación
+올 거면 미리 말해 주세요=Si vienes avísame con antelación
+갈 거면 같이 가자=Si vas, vamos juntos
+살 거면 지금 사=Si vas a comprarlo, cómpralo ahora.
+이번 주말엔 쉴 생각이야=Estoy planeando descansar este fin de semana.
+태국에 더 있을 생각이에요=Estoy planeando quedarme más tiempo en Tailandia.
+한국에 돌아갈 생각은 없어요=No tengo planes de volver a Corea.

@@ -28181,3 +28181,15 @@ TV가 안 나와요=TV çalışmıyor
 천천히 드세요=Lütfen yemek yemeye zaman ayırın
 입에 맞아요=Tadını beğendin mi?
 입에 안 맞아요=Benim zevkime göre değil
+
+# --- 대화 232: 메신저 자주 쓰는 말 112 (~고 나서·~ㄹ 거면·~ㄹ 생각이에요) (2026-12-02) ---
+씻고 잘게=Yıkanıp yatacağım
+샤워하고 전화할게=Duştan sonra seni arayacağım
+밥 먹고 연락할게=Yemekten sonra seninle iletişime geçeceğim
+올 거면 미리 말해 줘=Geleceksen önceden haber ver
+올 거면 미리 말해 주세요=Geleceksen lütfen önceden haber ver
+갈 거면 같이 가자=Gideceksen birlikte gidelim
+살 거면 지금 사=Alacaksan hemen al
+이번 주말엔 쉴 생각이야=Bu hafta sonu dinlenmeyi planlıyorum
+태국에 더 있을 생각이에요=Tayland'da daha uzun süre kalmayı planlıyorum
+한국에 돌아갈 생각은 없어요=Kore'ye dönme planım yok

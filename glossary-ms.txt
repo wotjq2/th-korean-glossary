@@ -21834,3 +21834,15 @@ TV가 안 나와요=TV tidak berfungsi
 천천히 드세요=Sila ambil masa anda makan
 입에 맞아요=Adakah anda suka rasa?
 입에 안 맞아요=Ia tidak menepati citarasa saya
+
+# --- 대화 232: 메신저 자주 쓰는 말 112 (~고 나서·~ㄹ 거면·~ㄹ 생각이에요) (2026-12-02) ---
+씻고 잘게=Saya akan mencuci dan pergi tidur
+샤워하고 전화할게=Saya akan hubungi awak selepas saya mandi
+밥 먹고 연락할게=Saya akan hubungi awak selepas saya makan
+올 거면 미리 말해 줘=Jika anda datang, beritahu saya lebih awal
+올 거면 미리 말해 주세요=Jika anda akan datang, sila beritahu saya lebih awal
+갈 거면 같이 가자=Kalau awak pergi, jom pergi sama-sama
+살 거면 지금 사=Jika anda ingin membelinya, belilah sekarang
+이번 주말엔 쉴 생각이야=Saya bercadang untuk berehat hujung minggu ini
+태국에 더 있을 생각이에요=Saya bercadang untuk tinggal di Thailand lebih lama
+한국에 돌아갈 생각은 없어요=Saya tidak bercadang untuk pulang ke Korea

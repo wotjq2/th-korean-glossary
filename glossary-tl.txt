@@ -17681,3 +17681,15 @@ TV가 안 나와요=Hindi gumagana ang TV
 천천히 드세요=Mangyaring maglaan ng oras sa pagkain
 입에 맞아요=Gusto mo ba ang lasa?
 입에 안 맞아요=Hindi ito sa aking panlasa
+
+# --- 대화 232: 메신저 자주 쓰는 말 112 (~고 나서·~ㄹ 거면·~ㄹ 생각이에요) (2026-12-02) ---
+씻고 잘게=Maghilamos na ako at matutulog na ako
+샤워하고 전화할게=Tatawagan kita pagkatapos kong magshower
+밥 먹고 연락할게=I'll contact you after kong kumain
+올 거면 미리 말해 줘=Kung pupunta ka, ipaalam sa akin nang maaga
+올 거면 미리 말해 주세요=Kung pupunta ka, mangyaring ipaalam sa akin nang maaga
+갈 거면 같이 가자=Kung pupunta ka, sabay tayo
+살 거면 지금 사=Kung bibilhin mo ito, bilhin mo na
+이번 주말엔 쉴 생각이야=Balak kong magpahinga ngayong weekend
+태국에 더 있을 생각이에요=Plano kong manatili sa Thailand nang mas matagal
+한국에 돌아갈 생각은 없어요=Wala akong planong bumalik sa Korea
