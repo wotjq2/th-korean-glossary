@@ -28117,3 +28117,15 @@ TV가 안 나와요=TV çalışmıyor
 일하다가 다쳤어요=İş yerinde yaralandım
 집에 오자마자 잤어=Eve gelir gelmez yattım
 도착하자마자 연락했어요=Gelir gelmez sizinle iletişime geçtim
+
+# --- 대화 227: 메신저 자주 쓰는 말 107 (여행 계획·시험) (2026-12-02) ---
+어디 가고 싶어=Nereye gitmek istiyorsun?
+같이 여행 가자=Birlikte bir geziye çıkalım
+같이 여행 가요=Birlikte bir geziye çıkalım
+숙소 예약했어=Kalacak bir yer ayırttım
+숙소 예약했어요=Kalacak bir yer ayırttım
+공항까지 어떻게 가=Havaalanına nasıl gidiyorsunuz?
+며칠 있을 거야=Kaç gün kalıyorsun?
+시험 잘 봤어요=sınavımda iyiydim
+내일 시험이야=yarın sınavım var
+내일 시험이에요=yarın sınavım var

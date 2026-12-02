@@ -31332,3 +31332,16 @@ TV가 안 나와요=La TV non funziona
 일하다가 다쳤어요=Mi sono fatto male al lavoro
 집에 오자마자 잤어=Sono andato a letto non appena sono tornato a casa
 도착하자마자 연락했어요=Ti ho contattato appena sono arrivato
+
+# --- 대화 227: 메신저 자주 쓰는 말 107 (여행 계획·시험) (2026-12-02) ---
+어디 가고 싶어=Dove vuoi andare?
+같이 여행 가자=Facciamo un viaggio insieme
+같이 여행 가요=Facciamo un viaggio insieme
+숙소 예약했어=Ho prenotato un posto dove stare
+숙소 예약했어요=Ho prenotato un posto dove stare
+공항까지 어떻게 가=Come arrivi all'aeroporto?
+며칠 있을 거야=Quanti giorni rimani?
+시험 잘 봤어요=Ho fatto bene l'esame
+시험 잘 본 것 같아=Penso di aver fatto bene l'esame
+내일 시험이야=Domani ho un esame
+내일 시험이에요=Domani ho un esame

@@ -51866,3 +51866,16 @@ TV가 안 나와요=TV không hoạt động
 일하다가 다쳤어요=Tôi bị thương ở nơi làm việc
 집에 오자마자 잤어=Tôi đi ngủ ngay khi về đến nhà
 도착하자마자 연락했어요=Tôi đã liên lạc với bạn ngay khi tôi đến
+
+# --- 대화 227: 메신저 자주 쓰는 말 107 (여행 계획·시험) (2026-12-02) ---
+어디 가고 싶어=Bạn muốn đi đâu?
+같이 여행 가자=Chúng ta hãy cùng nhau đi du lịch
+같이 여행 가요=Chúng ta hãy cùng nhau đi du lịch
+숙소 예약했어=Tôi đã đặt chỗ ở
+숙소 예약했어요=Tôi đã đặt chỗ ở
+공항까지 어떻게 가=Bạn đến sân bay bằng cách nào?
+며칠 있을 거야=Bạn ở lại bao nhiêu ngày?
+시험 잘 봤어요=Tôi đã làm tốt bài kiểm tra của mình
+시험 잘 본 것 같아=Tôi nghĩ tôi đã làm tốt bài kiểm tra
+내일 시험이야=Ngày mai tôi có bài kiểm tra
+내일 시험이에요=Ngày mai tôi có bài kiểm tra
