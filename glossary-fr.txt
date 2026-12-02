@@ -58355,3 +58355,19 @@ TV가 안 나와요=La télé ne fonctionne pas
 자느라 못 받았어=Je dormais, alors j'ai raté ton appel
 자느라 못 받았어요=Je dormais, alors j'ai raté ton appel
 운전하느라 못 봤어요=Je conduisais, donc je ne l'ai pas vu
+
+# --- 대화 209: 메신저 자주 쓰는 말 89 (맞아요?·잘못) (2026-12-02) ---
+여기 맞아요=Est-ce le bon endroit ?
+여기 맞아=Est-ce le bon endroit ?
+이 방향 맞아요=Est-ce la bonne façon ?
+이 버스 시내 가는 거 맞아요=Ce bus va-t-il au centre-ville ?
+주소 맞아요=L'adresse est-elle correcte ?
+제가 맞게 했어요=Est-ce que je l'ai bien fait ?
+내가 잘한 거 맞아=Ai-je fait la bonne chose ?
+오늘 맞지=C'est aujourd'hui, non ?
+내일 맞죠=C'est demain, non ?
+맞게 왔어요=Je suis arrivé au bon endroit
+잘못 왔어요=Je suis arrivé au mauvais endroit
+번호 잘못 눌렀어요=J'ai composé le mauvais numéro
+잘못 보냈어=Je l'ai envoyé par erreur
+잘못 보냈어요=Je l'ai envoyé par erreur

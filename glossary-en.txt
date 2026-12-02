@@ -63654,3 +63654,21 @@ TV가 안 나와요=The TV isn't working
 자느라 못 받았어=I was sleeping, so I missed your call
 자느라 못 받았어요=I was sleeping, so I missed your call
 운전하느라 못 봤어요=I was driving, so I didn't see it
+
+# --- 대화 209: 메신저 자주 쓰는 말 89 (맞아요?·잘못) (2026-12-02) ---
+여기 맞아요=Is this the right place?
+여기 맞아=Is this the right place?
+이거 맞아=Is this right?
+이거 맞아요=Is this right?
+이 방향 맞아요=Is this the right way?
+이 버스 시내 가는 거 맞아요=Does this bus go downtown?
+주소 맞아요=Is the address correct?
+제가 맞게 했어요=Did I do it right?
+내가 잘한 거 맞아=Did I do the right thing?
+오늘 맞지=It's today, right?
+내일 맞죠=It's tomorrow, right?
+맞게 왔어요=I came to the right place
+잘못 왔어요=I came to the wrong place
+번호 잘못 눌렀어요=I dialed the wrong number
+잘못 보냈어=I sent it by mistake
+잘못 보냈어요=I sent it by mistake

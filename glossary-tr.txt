@@ -27855,3 +27855,19 @@ TV가 안 나와요=TV çalışmıyor
 자느라 못 받았어=Uyuyordum, bu yüzden aramanı kaçırdım
 자느라 못 받았어요=Uyuyordum, bu yüzden aramanı kaçırdım
 운전하느라 못 봤어요=Araba kullanıyordum o yüzden göremedim
+
+# --- 대화 209: 메신저 자주 쓰는 말 89 (맞아요?·잘못) (2026-12-02) ---
+여기 맞아요=Burası doğru yer mi?
+여기 맞아=Burası doğru yer mi?
+이 방향 맞아요=Bu doğru yol mu?
+이 버스 시내 가는 거 맞아요=Bu otobüs şehir merkezine gidiyor mu?
+주소 맞아요=Adres doğru mu?
+제가 맞게 했어요=Doğru mu yaptım?
+내가 잘한 거 맞아=Doğru olanı mı yaptım?
+오늘 맞지=Bugün, değil mi?
+내일 맞죠=Yarın, değil mi?
+맞게 왔어요=Doğru yere geldim
+잘못 왔어요=yanlış yere geldim
+번호 잘못 눌렀어요=Yanlış numarayı aradım
+잘못 보냈어=Yanlışlıkla gönderdim
+잘못 보냈어요=Yanlışlıkla gönderdim

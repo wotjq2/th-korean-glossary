@@ -51607,3 +51607,19 @@ TV가 안 나와요=TV không hoạt động
 자느라 못 받았어=Tôi đang ngủ nên lỡ cuộc gọi của bạn
 자느라 못 받았어요=Tôi đang ngủ nên lỡ cuộc gọi của bạn
 운전하느라 못 봤어요=Mình đang lái xe nên không thấy
+
+# --- 대화 209: 메신저 자주 쓰는 말 89 (맞아요?·잘못) (2026-12-02) ---
+여기 맞아요=Đây có phải là nơi thích hợp không?
+여기 맞아=Đây có phải là nơi thích hợp không?
+이거 맞아=Điều này có đúng không?
+이거 맞아요=Điều này có đúng không?
+이 방향 맞아요=Đây có phải là cách đúng đắn?
+이 버스 시내 가는 거 맞아요=Xe buýt này có đi vào trung tâm thành phố không?
+주소 맞아요=Địa chỉ có đúng không?
+제가 맞게 했어요=Tôi đã làm đúng chứ?
+내가 잘한 거 맞아=Tôi đã làm điều đúng đắn phải không?
+맞게 왔어요=Tôi đã đến đúng nơi
+잘못 왔어요=Tôi đến nhầm chỗ
+번호 잘못 눌렀어요=Tôi gọi nhầm số
+잘못 보냈어=Tôi đã gửi nhầm
+잘못 보냈어요=Tôi đã gửi nhầm

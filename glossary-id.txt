@@ -48700,3 +48700,18 @@ TV가 안 나와요=TVnya tidak berfungsi
 자느라 못 받았어=Aku sedang tidur, jadi aku melewatkan panggilanmu
 자느라 못 받았어요=Aku sedang tidur, jadi aku melewatkan panggilanmu
 운전하느라 못 봤어요=Saya sedang mengemudi, jadi saya tidak melihatnya
+
+# --- 대화 209: 메신저 자주 쓰는 말 89 (맞아요?·잘못) (2026-12-02) ---
+여기 맞아요=Apakah ini tempat yang tepat?
+여기 맞아=Apakah ini tempat yang tepat?
+이 버스 시내 가는 거 맞아요=Apakah bus ini berangkat ke pusat kota?
+주소 맞아요=Apakah alamatnya benar?
+제가 맞게 했어요=Apakah saya melakukannya dengan benar?
+내가 잘한 거 맞아=Apakah saya melakukan hal yang benar?
+오늘 맞지=Ini hari ini, kan?
+내일 맞죠=Ini besok, kan?
+맞게 왔어요=Saya datang ke tempat yang tepat
+잘못 왔어요=Saya datang ke tempat yang salah
+번호 잘못 눌렀어요=Saya memutar nomor yang salah
+잘못 보냈어=Saya mengirimkannya secara tidak sengaja
+잘못 보냈어요=Saya mengirimkannya secara tidak sengaja

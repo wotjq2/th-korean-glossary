@@ -33842,3 +33842,19 @@ TV가 안 나와요=Telewizor nie działa
 자느라 못 받았어=Spałem, więc przegapiłem twój telefon
 자느라 못 받았어요=Spałem, więc przegapiłem twój telefon
 운전하느라 못 봤어요=Jechałem, więc tego nie widziałem
+
+# --- 대화 209: 메신저 자주 쓰는 말 89 (맞아요?·잘못) (2026-12-02) ---
+여기 맞아요=Czy to właściwe miejsce?
+여기 맞아=Czy to właściwe miejsce?
+이 방향 맞아요=Czy to właściwy sposób?
+이 버스 시내 가는 거 맞아요=Czy ten autobus jedzie do centrum?
+주소 맞아요=Czy adres jest poprawny?
+제가 맞게 했어요=Czy zrobiłem to dobrze?
+내가 잘한 거 맞아=Czy postąpiłem słusznie?
+오늘 맞지=To dzisiaj, prawda?
+내일 맞죠=To jutro, prawda?
+맞게 왔어요=Dotarłem we właściwe miejsce
+잘못 왔어요=Przyszedłem w złe miejsce
+번호 잘못 눌렀어요=Wybrałem zły numer
+잘못 보냈어=Wysłałem przez pomyłkę
+잘못 보냈어요=Wysłałem przez pomyłkę

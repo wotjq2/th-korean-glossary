@@ -32950,3 +32950,21 @@ TV가 안 나와요=A TV não está funcionando
 자느라 못 받았어=Eu estava dormindo, então perdi sua ligação
 자느라 못 받았어요=Eu estava dormindo, então perdi sua ligação
 운전하느라 못 봤어요=Eu estava dirigindo, então não vi
+
+# --- 대화 209: 메신저 자주 쓰는 말 89 (맞아요?·잘못) (2026-12-02) ---
+여기 맞아요=Este é o lugar certo?
+여기 맞아=Este é o lugar certo?
+이거 맞아=Isso está certo?
+이거 맞아요=Isso está certo?
+이 방향 맞아요=Este é o caminho certo?
+이 버스 시내 가는 거 맞아요=Esse ônibus vai para o centro?
+주소 맞아요=O endereço está correto?
+제가 맞게 했어요=Eu fiz certo?
+내가 잘한 거 맞아=Eu fiz a coisa certa?
+오늘 맞지=É hoje, certo?
+내일 맞죠=É amanhã, certo?
+맞게 왔어요=Eu vim ao lugar certo
+잘못 왔어요=Eu vim para o lugar errado
+번호 잘못 눌렀어요=Eu disquei o número errado
+잘못 보냈어=enviei por engano
+잘못 보냈어요=enviei por engano

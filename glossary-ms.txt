@@ -21501,3 +21501,18 @@ TV가 안 나와요=TV tidak berfungsi
 자느라 못 받았어=Saya sedang tidur, jadi saya terlepas panggilan awak
 자느라 못 받았어요=Saya sedang tidur, jadi saya terlepas panggilan awak
 운전하느라 못 봤어요=Saya sedang memandu, jadi saya tidak melihatnya
+
+# --- 대화 209: 메신저 자주 쓰는 말 89 (맞아요?·잘못) (2026-12-02) ---
+여기 맞아요=Adakah ini tempat yang betul?
+여기 맞아=Adakah ini tempat yang betul?
+이 방향 맞아요=Adakah ini cara yang betul?
+이 버스 시내 가는 거 맞아요=Adakah bas ini pergi ke pusat bandar?
+주소 맞아요=Adakah alamatnya betul?
+제가 맞게 했어요=Adakah saya melakukannya dengan betul?
+내가 잘한 거 맞아=Adakah saya melakukan perkara yang betul?
+내일 맞죠=Esok kan?
+맞게 왔어요=Saya datang ke tempat yang betul
+잘못 왔어요=Saya datang ke tempat yang salah
+번호 잘못 눌렀어요=Saya mendail nombor yang salah
+잘못 보냈어=Saya tersilap hantar
+잘못 보냈어요=Saya tersilap hantar
