@@ -35281,3 +35281,18 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 아침부터 아무것도 못 먹었어=Não comi nada desde manhã
 아침부터 바빴어요=Estou ocupado desde manhã
 어제부터 머리가 아파요=Estou com dor de cabeça desde ontem
+
+# --- 대화 275: 메신저 자주 쓰는 말 155 (늘 하는 일 보통·매일·~곤 해요) (2026-12-02) ---
+주말에는 보통 집에 있어요=Eu costumo ficar em casa nos finais de semana
+퇴근하고 보통 운동해요=Eu geralmente malho depois do trabalho
+아침은 보통 안 먹어요=Eu geralmente pulo o café da manhã
+아침은 보통 안 먹어=Eu geralmente pulo o café da manhã
+가끔 거기 가곤 해요=Eu vou lá de vez em quando
+매일 아침 커피 마셔요=Eu tomo café todas as manhãs
+매일 운동해요=Eu faço exercícios todos os dias
+일주일에 한 번 가요=vou uma vez por semana
+한 달에 한 번 만나요=Nos encontramos uma vez por mês
+요즘은 거의 안 가요=Quase não vou lá hoje em dia
+요즘은 거의 안 해=Eu dificilmente faço isso hoje em dia
+습관이 됐어요=Tornou-se um hábito
+버릇이야=É apenas um hábito meu

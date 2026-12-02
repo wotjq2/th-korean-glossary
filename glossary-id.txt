@@ -50958,3 +50958,18 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 아침부터 아무것도 못 먹었어=Saya belum makan apa pun sejak pagi
 아침부터 바빴어요=Aku sibuk sejak pagi
 어제부터 머리가 아파요=Saya sakit kepala sejak kemarin
+
+# --- 대화 275: 메신저 자주 쓰는 말 155 (늘 하는 일 보통·매일·~곤 해요) (2026-12-02) ---
+주말에는 보통 집에 있어요=Saya biasanya tinggal di rumah pada akhir pekan
+퇴근하고 보통 운동해요=Saya biasanya berolahraga setelah bekerja
+아침은 보통 안 먹어요=Saya biasanya melewatkan sarapan
+아침은 보통 안 먹어=Saya biasanya melewatkan sarapan
+가끔 거기 가곤 해요=Saya pergi ke sana dari waktu ke waktu
+매일 아침 커피 마셔요=Saya minum kopi setiap pagi
+매일 운동해요=Saya berolahraga setiap hari
+일주일에 한 번 가요=Saya pergi seminggu sekali
+한 달에 한 번 만나요=Kami bertemu sebulan sekali
+요즘은 거의 안 가요=Saya jarang pergi ke sana akhir-akhir ini
+요즘은 거의 안 해=Saya jarang melakukannya akhir-akhir ini
+습관이 됐어요=Itu sudah menjadi kebiasaan
+버릇이야=Itu hanya kebiasaanku
