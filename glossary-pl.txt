@@ -34693,3 +34693,12 @@ TV가 안 나와요=Telewizor nie działa
 많이 걸었어=Dużo chodziłem
 근육통 있어=Bolą mnie mięśnie
 아침에 달리기 했어요=Dziś rano poszłam pobiegać
+
+# --- 대화 246: 메신저 자주 쓰는 말 126 (월세·집·서류) (2026-12-02) ---
+월세 언제 내요=Kiedy płacę czynsz?
+이번 달 월세 보냈어요=Wysłałem czynsz za ten miesiąc
+보증금 돌려받을 수 있어요=Czy mogę odzyskać swój depozyt?
+여권 사본 보내 드릴게요=Wyślę ci kopię mojego paszportu
+서류 뭐 필요해요=Jakich dokumentów potrzebuję?
+에어컨 청소 언제 해요=Kiedy klimatyzacja będzie czyszczona?
+인터넷 설치해 주세요=Zainstaluj internet

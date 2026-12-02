@@ -28697,3 +28697,13 @@ TV가 안 나와요=TV çalışmıyor
 많이 걸었어=çok yürüdüm
 근육통 있어=Kaslarım ağrıyor
 아침에 달리기 했어요=Bu sabah koşuya çıktım
+
+# --- 대화 246: 메신저 자주 쓰는 말 126 (월세·집·서류) (2026-12-02) ---
+월세 언제 내요=Kirayı ne zaman ödeyeceğim?
+이번 달 월세 보냈어요=Bu ayın kirasını gönderdim
+보증금 돌려받을 수 있어요=Depozitomu geri alabilir miyim?
+여권 사본 보내 드릴게요=Sana pasaportumun bir kopyasını göndereceğim
+서류 뭐 필요해요=Hangi belgelere ihtiyacım var?
+월세 좀 깎아 줄 수 있어요=Kirayı biraz düşürebilir misin?
+에어컨 청소 언제 해요=Klima ne zaman temizlenecek?
+인터넷 설치해 주세요=Lütfen interneti kurun

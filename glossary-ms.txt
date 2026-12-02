@@ -22347,3 +22347,13 @@ TV가 안 나와요=TV tidak berfungsi
 요가 하러 가요=Saya akan pergi ke yoga
 근육통 있어=Otot saya sakit
 아침에 달리기 했어요=Saya pergi berlari pagi ini
+
+# --- 대화 246: 메신저 자주 쓰는 말 126 (월세·집·서류) (2026-12-02) ---
+월세 언제 내요=Bilakah saya membayar sewa?
+이번 달 월세 보냈어요=Saya hantar sewa bulan ini
+보증금 돌려받을 수 있어요=Bolehkah saya mendapatkan semula deposit saya?
+여권 사본 보내 드릴게요=Saya akan menghantar salinan pasport saya kepada anda
+서류 뭐 필요해요=Apakah dokumen yang saya perlukan?
+월세 좀 깎아 줄 수 있어요=Bolehkah anda menurunkan sedikit sewa?
+에어컨 청소 언제 해요=Bilakah penghawa dingin akan dibersihkan?
+인터넷 설치해 주세요=Sila pasang internet

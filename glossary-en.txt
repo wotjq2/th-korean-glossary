@@ -64549,3 +64549,13 @@ TV가 안 나와요=The TV isn't working
 많이 걸었어=I walked a lot
 근육통 있어=My muscles are sore
 아침에 달리기 했어요=I went for a run this morning
+
+# --- 대화 246: 메신저 자주 쓰는 말 126 (월세·집·서류) (2026-12-02) ---
+월세 언제 내요=When do I pay the rent?
+이번 달 월세 보냈어요=I sent this month's rent
+보증금 돌려받을 수 있어요=Can I get my deposit back?
+여권 사본 보내 드릴게요=I'll send you a copy of my passport
+서류 뭐 필요해요=What documents do I need?
+월세 좀 깎아 줄 수 있어요=Could you lower the rent a little?
+에어컨 청소 언제 해요=When will the air conditioner be cleaned?
+인터넷 설치해 주세요=Please install internet

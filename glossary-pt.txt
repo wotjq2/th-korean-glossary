@@ -33810,3 +33810,12 @@ TV가 안 나와요=A TV não está funcionando
 많이 걸었어=Eu andei muito
 근육통 있어=Meus músculos estão doloridos
 아침에 달리기 했어요=Fui correr esta manhã
+
+# --- 대화 246: 메신저 자주 쓰는 말 126 (월세·집·서류) (2026-12-02) ---
+월세 언제 내요=Quando devo pagar o aluguel?
+이번 달 월세 보냈어요=Enviei o aluguel deste mês
+보증금 돌려받을 수 있어요=Posso receber meu depósito de volta?
+여권 사본 보내 드릴게요=Vou te enviar uma cópia do meu passaporte
+서류 뭐 필요해요=Quais documentos eu preciso?
+에어컨 청소 언제 해요=Quando o ar condicionado será limpo?
+인터넷 설치해 주세요=Por favor instale a Internet
