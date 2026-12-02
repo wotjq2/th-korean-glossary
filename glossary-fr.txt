@@ -58342,3 +58342,16 @@ TV가 안 나와요=La télé ne fonctionne pas
 요즘 운동해요=J'ai fait de l'exercice ces derniers temps
 요즘 뭐 하고 지내=Qu’as-tu fait ces derniers temps ?
 요즘 뭐 하고 지내요=Qu’as-tu fait ces derniers temps ?
+
+# --- 대화 208: 메신저 자주 쓰는 말 88 (그래서·~느라 못 했어요) (2026-12-02) ---
+왜 안 왔어=Pourquoi n'es-tu pas venu ?
+왜 안 왔어요=Pourquoi n'es-tu pas venu ?
+왜 이렇게 늦었어=Pourquoi es-tu si en retard ?
+왜 그렇게 생각해요=Pourquoi pensez-vous cela ?
+그래서 늦었어=C'est pourquoi j'étais en retard
+그래서 못 갔어요=C'est pourquoi je ne pouvais pas y aller
+차가 막혀서 늦었어요=J'étais en retard à cause du trafic
+아파서 못 갔어요=Je ne pouvais pas y aller parce que j'étais malade
+자느라 못 받았어=Je dormais, alors j'ai raté ton appel
+자느라 못 받았어요=Je dormais, alors j'ai raté ton appel
+운전하느라 못 봤어요=Je conduisais, donc je ne l'ai pas vu

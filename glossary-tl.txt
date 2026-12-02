@@ -17357,3 +17357,14 @@ TV가 안 나와요=Hindi gumagana ang TV
 요즘 운동해요=Nag-eehersisyo ako lately
 요즘 뭐 하고 지내=Ano ang pinagkakaabalahan mo lately?
 요즘 뭐 하고 지내요=Ano ang pinagkakaabalahan mo lately?
+
+# --- 대화 208: 메신저 자주 쓰는 말 88 (그래서·~느라 못 했어요) (2026-12-02) ---
+왜 안 왔어=Bakit hindi ka dumating?
+왜 안 왔어요=Bakit hindi ka dumating?
+왜 이렇게 늦었어=Bakit ka late?
+왜 그렇게 생각해요=Bakit sa tingin mo?
+그래서 늦었어=Kaya lang na-late ako
+차가 막혀서 늦었어요=Na-late ako dahil sa traffic
+자느라 못 받았어=Natutulog ako, kaya na-miss ko ang tawag mo
+자느라 못 받았어요=Natutulog ako, kaya na-miss ko ang tawag mo
+운전하느라 못 봤어요=Nagda-drive ako kaya hindi ko nakita

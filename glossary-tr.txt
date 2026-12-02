@@ -27842,3 +27842,16 @@ TV가 안 나와요=TV çalışmıyor
 요즘 운동해요=Son zamanlarda egzersiz yapıyorum
 요즘 뭐 하고 지내=Son zamanlarda neler yaptın?
 요즘 뭐 하고 지내요=Son zamanlarda neler yaptın?
+
+# --- 대화 208: 메신저 자주 쓰는 말 88 (그래서·~느라 못 했어요) (2026-12-02) ---
+왜 안 왔어=Neden gelmedin?
+왜 안 왔어요=Neden gelmedin?
+왜 이렇게 늦었어=Neden bu kadar geciktin?
+왜 그렇게 생각해요=Neden böyle düşünüyorsun?
+그래서 늦었어=Bu yüzden geciktim
+그래서 못 갔어요=Bu yüzden gidemedim
+차가 막혀서 늦었어요=Trafikten dolayı geciktim
+아파서 못 갔어요=Hasta olduğum için gidemedim
+자느라 못 받았어=Uyuyordum, bu yüzden aramanı kaçırdım
+자느라 못 받았어요=Uyuyordum, bu yüzden aramanı kaçırdım
+운전하느라 못 봤어요=Araba kullanıyordum o yüzden göremedim

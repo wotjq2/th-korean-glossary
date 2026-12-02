@@ -63641,3 +63641,16 @@ TV가 안 나와요=The TV isn't working
 요즘 운동해요=I've been exercising lately
 요즘 뭐 하고 지내=What have you been up to lately?
 요즘 뭐 하고 지내요=What have you been up to lately?
+
+# --- 대화 208: 메신저 자주 쓰는 말 88 (그래서·~느라 못 했어요) (2026-12-02) ---
+왜 안 왔어=Why didn't you come?
+왜 안 왔어요=Why didn't you come?
+왜 이렇게 늦었어=Why are you so late?
+왜 그렇게 생각해요=Why do you think so?
+그래서 늦었어=That's why I was late
+그래서 못 갔어요=That's why I couldn't go
+차가 막혀서 늦었어요=I was late because of the traffic
+아파서 못 갔어요=I couldn't go because I was sick
+자느라 못 받았어=I was sleeping, so I missed your call
+자느라 못 받았어요=I was sleeping, so I missed your call
+운전하느라 못 봤어요=I was driving, so I didn't see it

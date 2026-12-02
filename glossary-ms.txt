@@ -21489,3 +21489,15 @@ TV가 안 나와요=TV tidak berfungsi
 요즘 운동해요=Saya telah bersenam sejak kebelakangan ini
 요즘 뭐 하고 지내=Apa yang anda lakukan kebelakangan ini?
 요즘 뭐 하고 지내요=Apa yang anda lakukan kebelakangan ini?
+
+# --- 대화 208: 메신저 자주 쓰는 말 88 (그래서·~느라 못 했어요) (2026-12-02) ---
+왜 안 왔어=Kenapa awak tak datang?
+왜 안 왔어요=Kenapa awak tak datang?
+왜 이렇게 늦었어=Kenapa awak lambat sangat?
+왜 그렇게 생각해요=Mengapa anda fikir begitu?
+그래서 늦었어=Sebab tu saya lambat
+그래서 못 갔어요=Itulah sebabnya saya tidak dapat pergi
+차가 막혀서 늦었어요=Saya lewat kerana kesesakan lalu lintas
+자느라 못 받았어=Saya sedang tidur, jadi saya terlepas panggilan awak
+자느라 못 받았어요=Saya sedang tidur, jadi saya terlepas panggilan awak
+운전하느라 못 봤어요=Saya sedang memandu, jadi saya tidak melihatnya
