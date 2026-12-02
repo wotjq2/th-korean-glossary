@@ -51144,3 +51144,15 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 어제는 괜찮더니 오늘은 아파요=Kemarin baik-baik saja, tapi hari ini menyakitkan
 비 오더니 추워졌어요=Hujan turun dan kemudian menjadi dingin
 연락이 없더니 갑자기 왜=Kamu tidak pernah menghubungiku, jadi kenapa tiba-tiba?
+
+# --- 대화 290: 메신저 자주 쓰는 말 170 (공손한 부탁 ~ㄹ 수 있을까요?) (2026-12-02) ---
+도와주실 수 있을까요=Bisakah Anda membantu saya?
+좀 깎아 주실 수 있을까요=Bisakah Anda memberi saya diskon?
+내일까지 될 수 있을까요=Bisakah itu selesai besok?
+오늘 예약할 수 있을까요=Bisakah saya membuat reservasi untuk hari ini?
+조금 일찍 와 주실 수 있을까요=Bisakah Anda datang lebih awal?
+사진 좀 찍어 주실 수 있을까요=Bisakah Anda mengambil fotonya untuk saya?
+천천히 말씀해 주실 수 있을까요=Bisakah Anda berbicara lebih lambat?
+다시 한번 설명해 주실 수 있을까요=Bisakah Anda menjelaskannya sekali lagi?
+영수증 받을 수 있을까요=Bisakah saya mendapatkan tanda terima?
+창가 자리로 바꿀 수 있을까요=Bisakah saya pindah ke tempat duduk dekat jendela?

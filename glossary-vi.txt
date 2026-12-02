@@ -54075,3 +54075,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 열심히 하더니 결국 해냈네=Bạn đã làm việc rất chăm chỉ và cuối cùng đã làm được
 비 오더니 추워졌어요=Trời mưa rồi trời trở lạnh
 연락이 없더니 갑자기 왜=Bạn chưa bao giờ liên lạc với tôi, vậy tại sao đột nhiên?
+
+# --- 대화 290: 메신저 자주 쓰는 말 170 (공손한 부탁 ~ㄹ 수 있을까요?) (2026-12-02) ---
+도와주실 수 있을까요=Bạn có thể giúp tôi được không?
+좀 깎아 주실 수 있을까요=Bạn có thể giảm giá cho tôi được không?
+내일까지 될 수 있을까요=Nó có thể được thực hiện vào ngày mai?
+오늘 예약할 수 있을까요=Tôi có thể đặt chỗ cho ngày hôm nay được không?
+조금 일찍 와 주실 수 있을까요=Bạn có thể đến sớm hơn một chút được không?
+사진 좀 찍어 주실 수 있을까요=Bạn có thể chụp ảnh cho tôi được không?
+천천히 말씀해 주실 수 있을까요=Bạn có thể nói chậm hơn một chút được không?
+다시 한번 설명해 주실 수 있을까요=Bạn có thể giải thích nó một lần nữa được không?
+영수증 받을 수 있을까요=Tôi có thể nhận được biên lai không?
+창가 자리로 바꿀 수 있을까요=Tôi có thể đổi sang chỗ ngồi gần cửa sổ được không?

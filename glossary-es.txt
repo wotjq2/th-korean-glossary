@@ -61002,3 +61002,15 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 어제는 괜찮더니 오늘은 아파요=Ayer estuvo bien, pero hoy duele.
 비 오더니 추워졌어요=Llovió y luego hizo frío.
 연락이 없더니 갑자기 왜=Nunca me contactaste, entonces ¿por qué de repente?
+
+# --- 대화 290: 메신저 자주 쓰는 말 170 (공손한 부탁 ~ㄹ 수 있을까요?) (2026-12-02) ---
+도와주실 수 있을까요=¿Podrías ayudarme?
+좀 깎아 주실 수 있을까요=¿Podrías hacerme un descuento?
+내일까지 될 수 있을까요=¿Se podría hacer para mañana?
+오늘 예약할 수 있을까요=¿Puedo hacer una reserva para hoy?
+조금 일찍 와 주실 수 있을까요=¿Podrías venir un poco antes?
+사진 좀 찍어 주실 수 있을까요=¿Podrías tomarme una foto?
+천천히 말씀해 주실 수 있을까요=¿Podrías hablar un poco más despacio?
+다시 한번 설명해 주실 수 있을까요=¿Podrías explicarlo una vez más?
+영수증 받을 수 있을까요=¿Podría obtener un recibo?
+창가 자리로 바꿀 수 있을까요=¿Puedo cambiarme a un asiento junto a la ventana?

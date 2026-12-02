@@ -30315,3 +30315,15 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 열심히 하더니 결국 해냈네=Çok çalıştın ve sonunda başardın
 비 오더니 추워졌어요=Yağmur yağdı, ardından hava soğudu
 연락이 없더니 갑자기 왜=Benimle hiç iletişime geçmedin, peki neden birdenbire?
+
+# --- 대화 290: 메신저 자주 쓰는 말 170 (공손한 부탁 ~ㄹ 수 있을까요?) (2026-12-02) ---
+도와주실 수 있을까요=Bana yardım edebilir misin?
+좀 깎아 주실 수 있을까요=Bana bir indirim yapman mümkün mü?
+내일까지 될 수 있을까요=Yarına kadar yapılabilir mi?
+오늘 예약할 수 있을까요=Bugün için rezervasyon yapabilir miyim?
+조금 일찍 와 주실 수 있을까요=Biraz daha erken gelebilir misin?
+사진 좀 찍어 주실 수 있을까요=Benim için bir fotoğraf çeker misin?
+천천히 말씀해 주실 수 있을까요=Biraz daha yavaş konuşabilir misin?
+다시 한번 설명해 주실 수 있을까요=Bir kez daha açıklayabilir misiniz?
+영수증 받을 수 있을까요=Makbuz alabilir miyim?
+창가 자리로 바꿀 수 있을까요=Pencere koltuğuna geçebilir miyim?
