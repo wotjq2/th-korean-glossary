@@ -23610,3 +23610,17 @@ TV가 안 나와=TV tidak berfungsi
 먹기 편하게 잘라 주세요=Tolong potong supaya senang nak makan
 가기 편한 곳으로 해요=Jom pilih tempat yang senang nak pergi
 가기 편한 데로 하자=Jom pilih tempat yang senang nak pergi
+
+# --- 대화 267: 메신저 자주 쓰는 말 147 (~ㄹ 테니까) (2026-12-02) ---
+내가 갈 테니까 기다려=Saya akan datang kepada anda, jadi tunggu di sana
+제가 갈 테니까 기다리세요=Saya akan datang kepada anda, jadi sila tunggu di sana
+내가 할 테니까 쉬어=Saya akan melakukannya, jadi awak berehat
+내가 살 테니까 먹고 싶은 거 골라=Saya bayar, jadi pilih apa sahaja yang awak nak makan
+금방 끝날 테니까 조금만 기다려=Ia akan selesai tidak lama lagi, jadi tunggu sebentar
+금방 끝날 테니까 조금만 기다려 주세요=Ia akan selesai tidak lama lagi, jadi sila tunggu sebentar
+내가 연락할 테니까 기다려=Saya akan menghubungi anda, jadi tunggu sahaja
+제가 연락드릴 테니까 기다려 주세요=Saya akan menghubungi anda, jadi sila tunggu
+비 올 테니까 우산 챙겨=Ia akan hujan, jadi ambil payung
+비 올 테니까 우산 챙기세요=Ia akan hujan, jadi sila ambil payung
+길 막힐 테니까 일찍 출발하자=Trafik akan teruk, jadi mari kita bertolak awal
+배고플 테니까 먼저 먹어=Mesti awak lapar, makan dulu

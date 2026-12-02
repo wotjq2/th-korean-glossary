@@ -60697,3 +60697,16 @@ TV가 안 나와=El televisor no funciona
 먹기 편하게 잘라 주세요=Por favor córtalo para que sea fácil de comer.
 가기 편한 곳으로 해요=Escojamos un lugar al que sea fácil llegar
 가기 편한 데로 하자=Escojamos un lugar al que sea fácil llegar
+
+# --- 대화 267: 메신저 자주 쓰는 말 147 (~ㄹ 테니까) (2026-12-02) ---
+내가 갈 테니까 기다려=Iré a ti, así que espera ahí.
+제가 갈 테니까 기다리세요=Iré a verte, así que espera allí.
+제가 할 테니까 쉬세요=Lo haré, así que por favor descansa.
+내가 살 테니까 먹고 싶은 거 골라=Yo pago, así que elige lo que quieras comer.
+금방 끝날 테니까 조금만 기다려=Estará listo pronto, así que espera un poco.
+금방 끝날 테니까 조금만 기다려 주세요=Estará listo pronto, así que espere un poco.
+내가 연락할 테니까 기다려=Me pondré en contacto contigo, así que espera.
+제가 연락드릴 테니까 기다려 주세요=Me pondré en contacto contigo, así que espera.
+비 올 테니까 우산 챙겨=Va a llover, así que llévate un paraguas.
+비 올 테니까 우산 챙기세요=Va a llover, así que por favor toma un paraguas.
+길 막힐 테니까 일찍 출발하자=El tráfico será malo, así que salgamos temprano.

@@ -30013,3 +30013,17 @@ TV가 안 나와=TV çalışmıyor
 먹기 편하게 잘라 주세요=Lütfen kes ki yemesi kolay olsun
 가기 편한 곳으로 해요=Ulaşılması kolay bir yer seçelim
 가기 편한 데로 하자=Ulaşılması kolay bir yer seçelim
+
+# --- 대화 267: 메신저 자주 쓰는 말 147 (~ㄹ 테니까) (2026-12-02) ---
+내가 갈 테니까 기다려=yanına geleceğim o yüzden orada bekle
+제가 갈 테니까 기다리세요=Sana geleceğim, o yüzden lütfen orada bekle
+제가 할 테니까 쉬세요=Bunu yapacağım, o yüzden lütfen dinlen
+내가 살 테니까 먹고 싶은 거 골라=Ben ödüyorum, o yüzden ne yemek istersen onu seç
+금방 끝날 테니까 조금만 기다려=Yakında tamamlanacak, o yüzden biraz bekle
+금방 끝날 테니까 조금만 기다려 주세요=Yakında tamamlanacak, lütfen biraz bekleyin
+내가 연락할 테니까 기다려=Seninle iletişime geçeceğim, o yüzden bekle
+제가 연락드릴 테니까 기다려 주세요=Sizinle iletişime geçeceğim, lütfen bekleyin
+비 올 테니까 우산 챙겨=Yağmur yağacak, o yüzden şemsiyeni al
+비 올 테니까 우산 챙기세요=Yağmur yağacak, bu yüzden lütfen bir şemsiye alın
+길 막힐 테니까 일찍 출발하자=Trafik kötü olacak, o yüzden erken çıkalım
+배고플 테니까 먼저 먹어=Aç olmalısın, o yüzden önce yemek ye

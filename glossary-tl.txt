@@ -19485,3 +19485,17 @@ TV가 안 나와=Hindi gumagana ang TV
 먹기 편하게 잘라 주세요=Paki-cut ito para madaling kainin
 가기 편한 곳으로 해요=Pumili tayo ng lugar na madaling puntahan
 가기 편한 데로 하자=Pumili tayo ng lugar na madaling puntahan
+
+# --- 대화 267: 메신저 자주 쓰는 말 147 (~ㄹ 테니까) (2026-12-02) ---
+내가 갈 테니까 기다려=Pupuntahan kita, kaya maghintay ka diyan
+제가 갈 테니까 기다리세요=Pupunta ako sa iyo, kaya mangyaring maghintay doon
+내가 할 테니까 쉬어=Ako na ang gagawa, kaya magpahinga ka na
+내가 살 테니까 먹고 싶은 거 골라=Ako ang nagbabayad, kaya pumili ka ng kahit anong gusto mong kainin
+금방 끝날 테니까 조금만 기다려=Malapit na itong matapos, kaya maghintay ng kaunti
+금방 끝날 테니까 조금만 기다려 주세요=Malapit na itong matapos, kaya mangyaring maghintay ng kaunti
+내가 연락할 테니까 기다려=I'll contact you, so wait lang
+제가 연락드릴 테니까 기다려 주세요=Makikipag-ugnayan ako sa iyo, kaya mangyaring maghintay
+비 올 테니까 우산 챙겨=Uulan kaya mag payong
+비 올 테니까 우산 챙기세요=Umuulan, kaya pakidala ng payong
+길 막힐 테니까 일찍 출발하자=Magiging masama ang traffic, kaya umalis na tayo ng maaga
+배고플 테니까 먼저 먹어=Gutom ka na siguro kaya kumain ka muna
