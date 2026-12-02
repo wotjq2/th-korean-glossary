@@ -21399,3 +21399,20 @@ TV가 안 나와요=TV tidak berfungsi
 웃는 게 예뻐요=Anda mempunyai senyuman yang cantik
 목소리 좋네요=Anda mempunyai suara yang bagus
 사진 잘 받네요=Anda kelihatan baik dalam foto
+
+# --- 대화 202: 메신저 자주 쓰는 말 82 (앞일 ~ㄹ 거예요) (2026-12-02) ---
+내일 비 올 거야=Esok nak hujan
+내일 비 올 거예요=Esok nak hujan
+금방 끝날 거예요=Ia akan berakhir tidak lama lagi
+금방 끝날 거야=Ia akan berakhir tidak lama lagi
+좋아할 거야=Anda akan menyukainya
+좋아할 거예요=Anda akan menyukainya
+재밌을 거야=Ia akan menjadi menyeronokkan
+재밌을 거예요=Ia akan menjadi menyeronokkan
+맛있을 거예요=Ia akan menjadi lazat
+맛있을 거야=Ia akan menjadi lazat
+깜짝 놀랄 거야=Anda akan terkejut
+잘할 거야=Anda akan melakukannya dengan baik
+잘하실 거예요=Anda akan melakukannya dengan baik
+후회 안 할 거야=Anda tidak akan menyesal
+후회 안 하실 거예요=Anda tidak akan menyesal

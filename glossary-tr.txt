@@ -27749,3 +27749,20 @@ TV가 안 나와요=TV çalışmıyor
 웃는 게 예뻐요=Çok güzel bir gülüşün var
 목소리 좋네요=Güzel bir sesin var
 사진 잘 받네요=Fotoğraflarda iyi görünüyorsun
+
+# --- 대화 202: 메신저 자주 쓰는 말 82 (앞일 ~ㄹ 거예요) (2026-12-02) ---
+내일 비 올 거야=Yarın yağmur yağacak
+내일 비 올 거예요=Yarın yağmur yağacak
+금방 끝날 거예요=Yakında bitecek
+금방 끝날 거야=Yakında bitecek
+좋아할 거야=Hoşuna gidecek
+좋아할 거예요=Hoşuna gidecek
+재밌을 거야=Eğlenceli olacak
+재밌을 거예요=Eğlenceli olacak
+맛있을 거예요=Lezzetli olacak
+맛있을 거야=Lezzetli olacak
+깜짝 놀랄 거야=Şaşıracaksınız
+잘할 거야=İyi iş çıkaracaksın
+잘하실 거예요=İyi iş çıkaracaksın
+후회 안 할 거야=Pişman olmayacaksın
+후회 안 하실 거예요=Pişman olmayacaksın
