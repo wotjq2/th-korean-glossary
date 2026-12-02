@@ -60392,3 +60392,8 @@ TV가 안 나와=El televisor no funciona
 이번 달 월세 보냈어=Envié el alquiler de este mes
 서류 뭐 필요해=¿Qué documentos necesito?
 에어컨 청소 언제 해=¿Cuándo se limpiará el aire acondicionado?
+
+# --- 대화 253: 메신저 자주 쓰는 말 133 (~게 됐어요·~아졌어요·늘었어요) (2026-12-02) ---
+많이 좋아졌어=Ha mejorado mucho
+날씨가 추워졌어=se ha puesto frio
+이제 익숙해졌어요=ya me he acostumbrado
