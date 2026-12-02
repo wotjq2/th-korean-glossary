@@ -23950,3 +23950,20 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 예약 안 해도 돼요=Anda tidak memerlukan tempahan
 신발 안 벗어도 돼요=Anda tidak perlu menanggalkan kasut anda
 현금 없어도 돼요=Anda tidak memerlukan wang tunai
+
+# --- 대화 301: 메신저 자주 쓰는 말 181 (하면 안 되는 것 ~면 안 돼요) (2026-12-02) ---
+여기서 담배 피우면 안 돼요=Anda tidak boleh merokok di sini
+여기 주차하면 안 돼요=Anda tidak boleh meletak kereta di sini
+만지면 안 돼=Jangan sentuh
+만지시면 안 돼요=Tolong jangan sentuh
+늦으면 안 돼요=Anda tidak boleh terlambat
+늦으면 안 돼=Jangan lambat
+이거 먹으면 안 돼=Awak tak patut makan ni
+사진 찍으면 안 돼요=Anda tidak dibenarkan mengambil gambar
+아무한테도 말하면 안 돼=Anda tidak boleh memberitahu sesiapa
+그러면 안 돼=Awak tak patut buat macam tu
+그러시면 안 돼요=Awak tak patut buat macam tu
+술 마시고 운전하면 안 돼=Jangan minum dan memandu
+밤에 혼자 다니면 안 돼요=Anda tidak sepatutnya keluar seorang diri pada waktu malam
+아프면 안 돼=jangan sakit
+무리하면 안 돼요=Anda tidak sepatutnya berlebihan

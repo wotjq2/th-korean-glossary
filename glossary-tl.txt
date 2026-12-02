@@ -19827,3 +19827,19 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 예약 안 해도 돼요=Hindi mo kailangan ng reserbasyon
 신발 안 벗어도 돼요=Hindi mo kailangang tanggalin ang iyong sapatos
 현금 없어도 돼요=Hindi mo kailangan ng cash
+
+# --- 대화 301: 메신저 자주 쓰는 말 181 (하면 안 되는 것 ~면 안 돼요) (2026-12-02) ---
+여기서 담배 피우면 안 돼요=Hindi ka maaaring manigarilyo dito
+여기 주차하면 안 돼요=Hindi ka makakaparada dito
+만지면 안 돼=Huwag mo itong hawakan
+만지시면 안 돼요=Mangyaring huwag hawakan ito
+늦으면 안 돼요=Hindi ka dapat ma-late
+늦으면 안 돼=Huwag ma-late
+이거 먹으면 안 돼=Hindi ka dapat kumain nito
+사진 찍으면 안 돼요=Hindi ka pinapayagang kumuha ng litrato
+아무한테도 말하면 안 돼=Hindi mo masasabi kahit kanino
+술 마시고 운전하면 안 돼=Huwag uminom at magmaneho
+포기하면 안 돼=Hindi ka dapat sumuko
+잊어버리면 안 돼요=Hindi mo dapat kalimutan
+밤에 혼자 다니면 안 돼요=Hindi ka dapat lumabas mag-isa sa gabi
+아프면 안 돼=Huwag magkasakit

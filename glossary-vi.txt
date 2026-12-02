@@ -54120,3 +54120,22 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 예약 안 해도 돼요=Bạn không cần đặt trước
 신발 안 벗어도 돼요=Bạn không cần phải cởi giày
 현금 없어도 돼요=Bạn không cần tiền mặt
+
+# --- 대화 301: 메신저 자주 쓰는 말 181 (하면 안 되는 것 ~면 안 돼요) (2026-12-02) ---
+여기서 담배 피우면 안 돼요=Bạn không thể hút thuốc ở đây
+여기 주차하면 안 돼요=Bạn không thể đậu xe ở đây
+만지면 안 돼=Đừng chạm vào nó
+만지시면 안 돼요=Làm ơn đừng chạm vào nó
+늦으면 안 돼요=Bạn không được đến muộn
+늦으면 안 돼=Đừng đến muộn
+이거 먹으면 안 돼=Bạn không nên ăn món này
+사진 찍으면 안 돼요=Bạn không được phép chụp ảnh
+아무한테도 말하면 안 돼=Bạn không thể nói với ai
+그러면 안 돼=Bạn không nên làm điều đó
+그러시면 안 돼요=Bạn không nên làm điều đó
+술 마시고 운전하면 안 돼=Đừng uống rượu và lái xe
+포기하면 안 돼=Bạn không được bỏ cuộc
+잊어버리면 안 돼요=Bạn không được quên
+밤에 혼자 다니면 안 돼요=Bạn không nên ra ngoài một mình vào ban đêm
+아프면 안 돼=Đừng để bị ốm
+무리하면 안 돼요=Bạn không nên lạm dụng nó

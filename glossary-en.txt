@@ -66337,3 +66337,22 @@ QR 코드 보내 주세요=Please send me the QR code
 예약 안 해도 돼요=You don't need a reservation
 신발 안 벗어도 돼요=You don't have to take off your shoes
 현금 없어도 돼요=You don't need cash
+
+# --- 대화 301: 메신저 자주 쓰는 말 181 (하면 안 되는 것 ~면 안 돼요) (2026-12-02) ---
+여기서 담배 피우면 안 돼요=You can't smoke here
+여기 주차하면 안 돼요=You can't park here
+만지면 안 돼=Don't touch it
+만지시면 안 돼요=Please don't touch it
+늦으면 안 돼요=You must not be late
+늦으면 안 돼=Don't be late
+이거 먹으면 안 돼=You shouldn't eat this
+사진 찍으면 안 돼요=You're not allowed to take photos
+아무한테도 말하면 안 돼=You can't tell anyone
+그러면 안 돼=You shouldn't do that
+그러시면 안 돼요=You shouldn't do that
+술 마시고 운전하면 안 돼=Don't drink and drive
+포기하면 안 돼=You must not give up
+잊어버리면 안 돼요=You must not forget
+밤에 혼자 다니면 안 돼요=You shouldn't go out alone at night
+아프면 안 돼=Don't get sick
+무리하면 안 돼요=You shouldn't overdo it

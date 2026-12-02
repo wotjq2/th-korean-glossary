@@ -33637,3 +33637,21 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 예약 안 해도 돼요=Non è necessaria la prenotazione
 신발 안 벗어도 돼요=Non devi toglierti le scarpe
 현금 없어도 돼요=Non hai bisogno di contanti
+
+# --- 대화 301: 메신저 자주 쓰는 말 181 (하면 안 되는 것 ~면 안 돼요) (2026-12-02) ---
+여기서 담배 피우면 안 돼요=Non puoi fumare qui
+여기 주차하면 안 돼요=Non puoi parcheggiare qui
+만지면 안 돼=Non toccarlo
+만지시면 안 돼요=Per favore, non toccarlo
+늦으면 안 돼요=Non devi arrivare in ritardo
+늦으면 안 돼=Non fare tardi
+이거 먹으면 안 돼=Non dovresti mangiarlo
+사진 찍으면 안 돼요=Non ti è permesso scattare foto
+아무한테도 말하면 안 돼=Non puoi dirlo a nessuno
+그러면 안 돼=Non dovresti farlo
+그러시면 안 돼요=Non dovresti farlo
+술 마시고 운전하면 안 돼=Non bere e guidare
+잊어버리면 안 돼요=Non devi dimenticare
+밤에 혼자 다니면 안 돼요=Non dovresti uscire da solo la sera
+아프면 안 돼=Non ammalarti
+무리하면 안 돼요=Non dovresti esagerare

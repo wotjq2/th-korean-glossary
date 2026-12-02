@@ -51190,3 +51190,19 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 예약 안 해도 돼요=Anda tidak perlu reservasi
 신발 안 벗어도 돼요=Anda tidak perlu melepas sepatu Anda
 현금 없어도 돼요=Anda tidak membutuhkan uang tunai
+
+# --- 대화 301: 메신저 자주 쓰는 말 181 (하면 안 되는 것 ~면 안 돼요) (2026-12-02) ---
+여기서 담배 피우면 안 돼요=Anda tidak bisa merokok di sini
+여기 주차하면 안 돼요=Anda tidak bisa parkir di sini
+만지면 안 돼=Jangan menyentuhnya
+만지시면 안 돼요=Tolong jangan menyentuhnya
+늦으면 안 돼요=Anda tidak boleh terlambat
+늦으면 안 돼=Jangan terlambat
+사진 찍으면 안 돼요=Anda tidak diperbolehkan mengambil foto
+아무한테도 말하면 안 돼=Anda tidak bisa memberi tahu siapa pun
+술 마시고 운전하면 안 돼=Jangan minum dan mengemudi
+포기하면 안 돼=Anda tidak boleh menyerah
+잊어버리면 안 돼요=Anda tidak boleh lupa
+밤에 혼자 다니면 안 돼요=Anda tidak boleh keluar sendirian di malam hari
+아프면 안 돼=Jangan sakit
+무리하면 안 돼요=Anda tidak boleh berlebihan

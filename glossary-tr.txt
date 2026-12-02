@@ -30360,3 +30360,21 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 예약 안 해도 돼요=Rezervasyona ihtiyacınız yok
 신발 안 벗어도 돼요=Ayakkabılarını çıkarmana gerek yok
 현금 없어도 돼요=Nakit paraya ihtiyacın yok
+
+# --- 대화 301: 메신저 자주 쓰는 말 181 (하면 안 되는 것 ~면 안 돼요) (2026-12-02) ---
+여기서 담배 피우면 안 돼요=Burada sigara içemezsin
+여기 주차하면 안 돼요=Buraya park edemezsin
+만지면 안 돼=Dokunma ona
+만지시면 안 돼요=Lütfen ona dokunmayın
+늦으면 안 돼요=Geç kalmamalısın
+늦으면 안 돼=Geç kalma
+이거 먹으면 안 돼=Bunu yememelisin
+사진 찍으면 안 돼요=Fotoğraf çekmenize izin verilmiyor
+아무한테도 말하면 안 돼=Kimseye söyleyemezsin
+그러면 안 돼=Bunu yapmamalısın
+그러시면 안 돼요=Bunu yapmamalısın
+술 마시고 운전하면 안 돼=İçki içmeyin ve araba kullanmayın
+포기하면 안 돼=Vazgeçmemelisin
+잊어버리면 안 돼요=Unutmamalısın
+밤에 혼자 다니면 안 돼요=Geceleri yalnız dışarı çıkmamalısın
+무리하면 안 돼요=Aşırıya kaçmamalısın

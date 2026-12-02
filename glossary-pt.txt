@@ -35526,3 +35526,22 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 예약 안 해도 돼요=Você não precisa de reserva
 신발 안 벗어도 돼요=Você não precisa tirar os sapatos
 현금 없어도 돼요=Você não precisa de dinheiro
+
+# --- 대화 301: 메신저 자주 쓰는 말 181 (하면 안 되는 것 ~면 안 돼요) (2026-12-02) ---
+여기서 담배 피우면 안 돼요=Você não pode fumar aqui
+여기 주차하면 안 돼요=Você não pode estacionar aqui
+만지면 안 돼=Não toque nisso
+만지시면 안 돼요=Por favor, não toque nisso
+늦으면 안 돼요=Você não deve se atrasar
+늦으면 안 돼=Não se atrase
+이거 먹으면 안 돼=Você não deveria comer isso
+사진 찍으면 안 돼요=Você não tem permissão para tirar fotos
+아무한테도 말하면 안 돼=Você não pode contar a ninguém
+그러면 안 돼=Você não deveria fazer isso
+그러시면 안 돼요=Você não deveria fazer isso
+술 마시고 운전하면 안 돼=Não beba e dirija
+포기하면 안 돼=Você não deve desistir
+잊어버리면 안 돼요=Você não deve esquecer
+밤에 혼자 다니면 안 돼요=Você não deveria sair sozinho à noite
+아프면 안 돼=Não fique doente
+무리하면 안 돼요=Você não deve exagerar

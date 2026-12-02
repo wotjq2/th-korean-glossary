@@ -60910,3 +60910,22 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 데리러 안 와도 돼요=Tu n'es pas obligé de venir me chercher
 예약 안 해도 돼요=Vous n'avez pas besoin de réservation
 현금 없어도 돼요=Vous n'avez pas besoin d'argent
+
+# --- 대화 301: 메신저 자주 쓰는 말 181 (하면 안 되는 것 ~면 안 돼요) (2026-12-02) ---
+여기서 담배 피우면 안 돼요=Tu ne peux pas fumer ici
+여기 주차하면 안 돼요=Vous ne pouvez pas vous garer ici
+만지면 안 돼=N'y touche pas
+만지시면 안 돼요=S'il te plaît, n'y touche pas
+늦으면 안 돼요=Tu ne dois pas être en retard
+늦으면 안 돼=Ne sois pas en retard
+이거 먹으면 안 돼=Tu ne devrais pas manger ça
+사진 찍으면 안 돼요=Vous n'êtes pas autorisé à prendre des photos
+아무한테도 말하면 안 돼=Tu ne peux le dire à personne
+그러면 안 돼=Tu ne devrais pas faire ça
+그러시면 안 돼요=Tu ne devrais pas faire ça
+술 마시고 운전하면 안 돼=Ne buvez pas et conduisez
+포기하면 안 돼=Tu ne dois pas abandonner
+잊어버리면 안 돼요=Il ne faut pas oublier
+밤에 혼자 다니면 안 돼요=Tu ne devrais pas sortir seul la nuit
+아프면 안 돼=Ne tombe pas malade
+무리하면 안 돼요=Tu ne devrais pas en faire trop
