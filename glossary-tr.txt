@@ -28664,3 +28664,15 @@ TV가 안 나와요=TV çalışmıyor
 어느 쪽이 더 나아요=Hangisi daha iyi?
 둘 다 별로예요=İkisi de harika değil
 상관없어요 둘 다 괜찮아요=Fark etmez ikisi de iyi
+
+# --- 대화 243: 메신저 자주 쓰는 말 123 (통화·연락 수단·여기 날씨) (2026-12-02) ---
+왜 답이 없어=Neden cevap vermiyorsun?
+지금 통화 가능해=Artık telefonda konuşabilir misin?
+지금 통화 가능해요=Artık telefonda konuşabilir misin?
+문자로 보내 줄래=Mesajla gönderebilir misin?
+라인으로 연락해요=LINE'da konuşalım
+여기 비 와=Burada yağmur yağıyor
+여기 비 와요=Burada yağmur yağıyor
+여기는 엄청 더워=Burası gerçekten çok sıcak
+한국은 지금 추워요=Şu anda Kore'de hava soğuk
+태국은 지금 더워요=Şu anda Tayland'da hava sıcak

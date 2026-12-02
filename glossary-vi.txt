@@ -52413,3 +52413,14 @@ TV가 안 나와요=TV không hoạt động
 솔직히 말하면 좀 비싸요=Thành thật mà nói thì nó hơi đắt
 어느 쪽이 더 나아요=Cái nào tốt hơn?
 상관없어요 둘 다 괜찮아요=Không sao cả, cả hai đều ổn
+
+# --- 대화 243: 메신저 자주 쓰는 말 123 (통화·연락 수단·여기 날씨) (2026-12-02) ---
+지금 통화 가능해=Bây giờ bạn có thể nói chuyện điện thoại được không?
+지금 통화 가능해요=Bây giờ bạn có thể nói chuyện điện thoại được không?
+문자로 보내 줄래=Bạn có thể gửi nó bằng văn bản được không?
+라인으로 연락해요=Hãy nói chuyện trên LINE
+여기 비 와=Ở đây đang mưa
+여기 비 와요=Ở đây đang mưa
+여기는 엄청 더워=Ở đây thực sự nóng
+한국은 지금 추워요=Ở Hàn Quốc bây giờ đang lạnh
+태국은 지금 더워요=Hiện tại ở Thái Lan đang rất nóng
