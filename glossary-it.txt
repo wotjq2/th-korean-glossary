@@ -32958,3 +32958,8 @@ TV가 안 나와=La TV non funziona
 이번 달 월세 보냈어=Ho inviato l'affitto di questo mese
 서류 뭐 필요해=Di quali documenti ho bisogno?
 에어컨 청소 언제 해=Quando verrà pulito il condizionatore?
+
+# --- 대화 252: 메신저 자주 쓰는 말 132 (다음엔 꼭·잊지 않을게요) (2026-12-02) ---
+다음엔 꼭 갈게요=Ci andrò sicuramente la prossima volta
+다음엔 꼭 갈게=Ci andrò sicuramente la prossima volta
+잊지 않을게요=Non lo dimenticherò

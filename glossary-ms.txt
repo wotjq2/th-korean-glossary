@@ -23298,3 +23298,8 @@ TV가 안 나와=TV tidak berfungsi
 이번 달 월세 보냈어=Saya hantar sewa bulan ini
 서류 뭐 필요해=Apakah dokumen yang saya perlukan?
 에어컨 청소 언제 해=Bilakah penghawa dingin akan dibersihkan?
+
+# --- 대화 252: 메신저 자주 쓰는 말 132 (다음엔 꼭·잊지 않을게요) (2026-12-02) ---
+다음엔 꼭 갈게요=Saya pasti akan pergi lain kali
+다음엔 꼭 갈게=Saya pasti akan pergi lain kali
+잊지 않을게요=Saya tidak akan lupa
