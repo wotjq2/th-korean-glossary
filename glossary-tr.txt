@@ -30223,3 +30223,15 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 다 했다면서=Bitirdiğini söylememiş miydin?
 온다면서 왜 안 와=Geleceğini söylemiştin, neden burada değilsin?
 괜찮다면서요=Sorun olmadığını söyledin
+
+# --- 대화 283: 메신저 자주 쓰는 말 163 (짐작 아마 ~ㄹ걸) (2026-12-02) ---
+아마 문 닫았을걸=Muhtemelen şu anda kapalıdır
+아마 문 닫았을걸요=Muhtemelen şu anda kapalıdır
+아마 괜찮을걸=Muhtemelen iyi olacak
+아마 괜찮을걸요=Muhtemelen iyi olacak
+거기 지금 사람 많을걸=Muhtemelen şu anda orası kalabalıktır
+지금 가면 늦을걸=Şimdi gidersen muhtemelen geç kalacaksın
+그거 비쌀걸=Bu muhtemelen pahalıdır
+그거 비쌀걸요=Bu muhtemelen pahalıdır
+아마 안 될 거야=Muhtemelen işe yaramayacak
+아마 안 될 거예요=Muhtemelen işe yaramayacak

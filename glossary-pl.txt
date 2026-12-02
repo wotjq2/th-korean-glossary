@@ -36252,3 +36252,15 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 다 했다면서=Nie mówiłeś, że już to skończyłeś?
 온다면서 왜 안 와=Mówiłeś, że przyjdziesz, więc dlaczego cię tu nie ma?
 괜찮다면서요=Powiedziałeś, że jest w porządku
+
+# --- 대화 283: 메신저 자주 쓰는 말 163 (짐작 아마 ~ㄹ걸) (2026-12-02) ---
+아마 문 닫았을걸=Prawdopodobnie jest już zamknięty
+아마 문 닫았을걸요=Prawdopodobnie jest już zamknięty
+아마 괜찮을걸=Prawdopodobnie będzie dobrze
+아마 괜찮을걸요=Prawdopodobnie będzie dobrze
+거기 지금 사람 많을걸=Pewnie jest tam teraz tłoczno
+지금 가면 늦을걸=Jeśli teraz pójdziesz, prawdopodobnie się spóźnisz
+그거 비쌀걸=To prawdopodobnie drogie
+그거 비쌀걸요=To prawdopodobnie drogie
+아마 안 될 거야=To prawdopodobnie nie zadziała
+아마 안 될 거예요=To prawdopodobnie nie zadziała

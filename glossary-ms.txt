@@ -23820,3 +23820,10 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 다 했다면서=Bukankah anda berkata anda telah menyelesaikannya?
 온다면서 왜 안 와=Awak kata awak akan datang, jadi kenapa awak tidak ke sini?
 괜찮다면서요=Awak kata tak apa
+
+# --- 대화 283: 메신저 자주 쓰는 말 163 (짐작 아마 ~ㄹ걸) (2026-12-02) ---
+아마 괜찮을걸=Ia mungkin akan baik-baik saja
+아마 괜찮을걸요=Ia mungkin akan baik-baik saja
+지금 가면 늦을걸=Jika anda pergi sekarang, anda mungkin akan terlambat
+아마 안 될 거야=Ia mungkin tidak akan berfungsi
+아마 안 될 거예요=Ia mungkin tidak akan berfungsi
