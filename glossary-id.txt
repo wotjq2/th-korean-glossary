@@ -50547,18 +50547,6 @@ TV가 안 나와=TVnya tidak berfungsi
 서류 뭐 필요해=Dokumen apa yang saya perlukan?
 에어컨 청소 언제 해=Kapan AC akan dibersihkan?
 
-# --- 대화 253: 메신저 자주 쓰는 말 133 (~게 됐어요·~아졌어요·늘었어요) (2026-12-02) ---
-태국에서 살게 됐어요=Saya akhirnya tinggal di Thailand
-같이 일하게 됐어요=Kami akan bekerja sama
-이사 가게 됐어=Aku harus pindah
-못 가게 됐어요=Ternyata saya tidak bisa pergi
-못 가게 됐어=Ternyata saya tidak bisa pergi
-한국에 돌아가게 됐어요=Aku akan kembali ke Korea
-이제 익숙해졌어요=Saya sudah terbiasa sekarang
-친해졌어=Kami sudah dekat
-태국어가 늘었어요=Bahasa Thailand saya sudah membaik
-한국어 많이 늘었네=Bahasa Korea Anda telah meningkat pesat
-
 # --- 대화 254: 메신저 자주 쓰는 말 134 (~는 동안·덕분에·때문에) (2026-12-02) ---
 자는 동안 전화 왔었어=Apakah ada yang menelepon saat saya sedang tidur?
 없는 동안 고마웠어=Terima kasih untuk segalanya selama aku pergi
@@ -50580,3 +50568,14 @@ TV가 안 나와=TVnya tidak berfungsi
 한국보다 더워요=Ini lebih panas dari Korea
 한국 음식만큼 매워요=Rasanya sama pedasnya dengan makanan Korea
 진짜 한국 사람처럼 말하네요=Anda berbicara seperti orang Korea
+
+# --- 대화 253: 메신저 자주 쓰는 말 133 (~게 됐어요·~아졌어요·늘었어요) (2026-12-02) ---
+태국에서 살게 됐어요=Saya akhirnya tinggal di Thailand
+같이 일하게 됐어요=Kami akan bekerja sama
+못 가게 됐어요=Ternyata saya tidak bisa pergi
+못 가게 됐어=Ternyata saya tidak bisa pergi
+한국에 돌아가게 됐어요=Aku akan kembali ke Korea
+이제 익숙해졌어요=Saya sudah terbiasa sekarang
+친해졌어=Kami menjadi teman baik
+태국어가 늘었어요=Bahasa Thailand saya sudah membaik
+한국어 많이 늘었네=Bahasa Korea Anda telah meningkat pesat

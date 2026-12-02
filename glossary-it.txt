@@ -32964,21 +32964,6 @@ TV가 안 나와=La TV non funziona
 서류 뭐 필요해=Di quali documenti ho bisogno?
 에어컨 청소 언제 해=Quando verrà pulito il condizionatore?
 
-# --- 대화 253: 메신저 자주 쓰는 말 133 (~게 됐어요·~아졌어요·늘었어요) (2026-12-02) ---
-태국에서 살게 됐어요=Alla fine ho vissuto in Tailandia
-같이 일하게 됐어요=Lavoreremo insieme
-이사 가게 됐어=dovrò trasferirmi
-못 가게 됐어요=Si scopre che non posso andare
-못 가게 됐어=Si scopre che non posso andare
-한국에 돌아가게 됐어요=Tornerò in Corea
-많이 좋아졌어=È migliorato molto
-날씨가 추워졌어=È diventato freddo
-날씨가 더워졌어요=È diventato caldo
-이제 익숙해졌어요=Mi sono abituato ormai
-친해졌어=Ci siamo avvicinati
-태국어가 늘었어요=Il mio tailandese è migliorato
-한국어 많이 늘었네=Il tuo coreano è migliorato molto
-
 # --- 대화 254: 메신저 자주 쓰는 말 134 (~는 동안·덕분에·때문에) (2026-12-02) ---
 자는 동안 전화 왔었어=Qualcuno ha chiamato mentre dormivo?
 없는 동안 고마웠어=Grazie per tutto mentre ero via
@@ -33001,3 +32986,18 @@ TV가 안 나와=La TV non funziona
 한국보다 더워요=Fa più caldo che in Corea
 한국 음식만큼 매워요=È piccante come il cibo coreano
 진짜 한국 사람처럼 말하네요=Parli proprio come un coreano
+
+# --- 대화 253: 메신저 자주 쓰는 말 133 (~게 됐어요·~아졌어요·늘었어요) (2026-12-02) ---
+태국에서 살게 됐어요=Alla fine ho vissuto in Tailandia
+같이 일하게 됐어요=Lavoreremo insieme
+이사 가게 됐어=Mi sto muovendo
+못 가게 됐어요=Si scopre che non posso andare
+못 가게 됐어=Si scopre che non posso andare
+한국에 돌아가게 됐어요=Tornerò in Corea
+많이 좋아졌어=È migliorato molto
+날씨가 추워졌어=È diventato freddo
+날씨가 더워졌어요=È diventato caldo
+이제 익숙해졌어요=Mi sono abituato ormai
+친해졌어=Siamo diventati buoni amici
+태국어가 늘었어요=Il mio tailandese è migliorato
+한국어 많이 늘었네=Il tuo coreano è migliorato molto

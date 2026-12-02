@@ -53463,21 +53463,6 @@ TV가 안 나와=TV không hoạt động
 서류 뭐 필요해=Tôi cần những tài liệu gì?
 에어컨 청소 언제 해=Khi nào máy điều hòa sẽ được vệ sinh?
 
-# --- 대화 253: 메신저 자주 쓰는 말 133 (~게 됐어요·~아졌어요·늘었어요) (2026-12-02) ---
-태국에서 살게 됐어요=Cuối cùng tôi đã sống ở Thái Lan
-같이 일하게 됐어요=Chúng ta sẽ làm việc cùng nhau
-못 가게 됐어요=Hóa ra tôi không thể đi
-못 가게 됐어=Hóa ra tôi không thể đi
-한국에 돌아가게 됐어요=Tôi sẽ quay lại Hàn Quốc
-좋아졌어요=Nó đã tốt hơn
-많이 좋아졌어=Mọi chuyện đã tốt hơn rất nhiều
-날씨가 추워졌어=Trời trở lạnh rồi
-날씨가 더워졌어요=Trời nóng lên
-이제 익숙해졌어요=Bây giờ tôi đã quen với nó rồi
-친해졌어=Chúng tôi đã đến gần
-태국어가 늘었어요=Tiếng Thái của tôi đã tiến bộ hơn
-한국어 많이 늘었네=Tiếng Hàn của bạn đã tiến bộ rất nhiều
-
 # --- 대화 254: 메신저 자주 쓰는 말 134 (~는 동안·덕분에·때문에) (2026-12-02) ---
 자는 동안 전화 왔었어=Có ai gọi khi tôi đang ngủ không?
 없는 동안 고마웠어=Cảm ơn vì tất cả mọi thứ khi tôi đi vắng
@@ -53497,3 +53482,19 @@ TV가 안 나와=TV không hoạt động
 한국보다 더워요=Nóng hơn Hàn Quốc
 한국 음식만큼 매워요=Nó cay như đồ ăn Hàn Quốc
 진짜 한국 사람처럼 말하네요=Bạn nói giống người hàn quốc quá
+
+# --- 대화 253: 메신저 자주 쓰는 말 133 (~게 됐어요·~아졌어요·늘었어요) (2026-12-02) ---
+태국에서 살게 됐어요=Cuối cùng tôi đã sống ở Thái Lan
+같이 일하게 됐어요=Chúng ta sẽ làm việc cùng nhau
+이사 가게 됐어=tôi đang di chuyển
+못 가게 됐어요=Hóa ra tôi không thể đi
+못 가게 됐어=Hóa ra tôi không thể đi
+한국에 돌아가게 됐어요=Tôi sẽ quay lại Hàn Quốc
+좋아졌어요=Nó đã tốt hơn
+많이 좋아졌어=Mọi chuyện đã tốt hơn rất nhiều
+날씨가 추워졌어=Trời trở lạnh rồi
+날씨가 더워졌어요=Trời nóng lên
+이제 익숙해졌어요=Bây giờ tôi đã quen với nó rồi
+친해졌어=Chúng tôi đã trở thành bạn tốt
+태국어가 늘었어요=Tiếng Thái của tôi đã tiến bộ hơn
+한국어 많이 늘었네=Tiếng Hàn của bạn đã tiến bộ rất nhiều

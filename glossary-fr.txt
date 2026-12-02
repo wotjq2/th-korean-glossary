@@ -60237,10 +60237,6 @@ TV가 안 나와=La télé ne fonctionne pas
 서류 뭐 필요해=De quels documents ai-je besoin ?
 에어컨 청소 언제 해=Quand le climatiseur sera-t-il nettoyé ?
 
-# --- 대화 253: 메신저 자주 쓰는 말 133 (~게 됐어요·~아졌어요·늘었어요) (2026-12-02) ---
-많이 좋아졌어=C'est devenu beaucoup mieux
-이제 익숙해졌어요=Je m'y suis habitué maintenant
-
 # --- 대화 254: 메신저 자주 쓰는 말 134 (~는 동안·덕분에·때문에) (2026-12-02) ---
 자는 동안 전화 왔었어=Est-ce que quelqu'un a appelé pendant que je dormais ?
 없는 동안 고마웠어=Merci pour tout pendant mon absence
@@ -60263,3 +60259,16 @@ TV가 안 나와=La télé ne fonctionne pas
 한국보다 더워요=Il fait plus chaud que la Corée
 한국 음식만큼 매워요=C'est aussi épicé que la cuisine coréenne
 진짜 한국 사람처럼 말하네요=Tu parles comme un coréen
+
+# --- 대화 253: 메신저 자주 쓰는 말 133 (~게 됐어요·~아졌어요·늘었어요) (2026-12-02) ---
+태국에서 살게 됐어요=J'ai fini par vivre en Thaïlande
+같이 일하게 됐어요=Nous allons travailler ensemble
+이사 가게 됐어=je déménage
+못 가게 됐어요=Il s'avère que je ne peux pas y aller
+못 가게 됐어=Il s'avère que je ne peux pas y aller
+한국에 돌아가게 됐어요=je retourne en Corée
+좋아졌어요=Ça s'est amélioré
+이제 익숙해졌어요=Je m'y suis habitué maintenant
+친해졌어=Nous sommes devenus de bons amis
+태국어가 늘었어요=Mon thaï s'est amélioré
+한국어 많이 늘었네=Votre coréen s'est beaucoup amélioré
