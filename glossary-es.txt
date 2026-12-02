@@ -58698,3 +58698,14 @@ TV가 안 나와요=El televisor no funciona
 반품할까 봐=Estoy pensando en devolverlo
 비싸게 샀어=Pagué demasiado por ello
 돈 다 썼어=Gasté todo mi dinero
+
+# --- 대화 220: 메신저 자주 쓰는 말 100 (시켜 먹기·먹고 싶은 것) (2026-12-02) ---
+뭐 시켜 먹을까=¿Qué debemos pedir para la entrega?
+뭐 시켜 먹을까요=¿Qué debemos pedir para la entrega?
+치킨 시킬까=¿Deberíamos pedir pollo frito?
+같이 시켜 먹자=pidamos comida juntos
+배달 왜 이렇게 늦어=La entrega está tardando mucho.
+배달 아직 안 왔어요=La entrega aún no ha llegado
+배달 왔어=la comida esta aqui
+매운 거 먹고 싶다=se me antoja algo picante
+단 거 먹고 싶어=se me antoja algo dulce

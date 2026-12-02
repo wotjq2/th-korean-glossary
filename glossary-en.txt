@@ -63827,3 +63827,14 @@ TV가 안 나와요=The TV isn't working
 싸게 샀어=I got it cheap
 비싸게 샀어=I paid too much for it
 돈 다 썼어=I spent all my money
+
+# --- 대화 220: 메신저 자주 쓰는 말 100 (시켜 먹기·먹고 싶은 것) (2026-12-02) ---
+뭐 시켜 먹을까=What should we order for delivery?
+뭐 시켜 먹을까요=What should we order for delivery?
+치킨 시킬까=Should we order fried chicken?
+같이 시켜 먹자=Let's order food together
+배달 왜 이렇게 늦어=The delivery is taking so long
+배달 아직 안 왔어요=The delivery hasn't come yet
+배달 왔어=The food is here
+매운 거 먹고 싶다=I'm craving something spicy
+단 거 먹고 싶어=I'm craving something sweet

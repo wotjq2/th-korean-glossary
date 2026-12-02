@@ -34011,3 +34011,12 @@ TV가 안 나와요=Telewizor nie działa
 싸게 샀어=Mam to tanio
 비싸게 샀어=Zapłaciłem za to zbyt dużo
 돈 다 썼어=Wydałem wszystkie pieniądze
+
+# --- 대화 220: 메신저 자주 쓰는 말 100 (시켜 먹기·먹고 싶은 것) (2026-12-02) ---
+뭐 시켜 먹을까=Co powinniśmy zamówić z dostawą?
+뭐 시켜 먹을까요=Co powinniśmy zamówić z dostawą?
+치킨 시킬까=Czy powinniśmy zamówić smażonego kurczaka?
+같이 시켜 먹자=Zamówmy razem jedzenie
+배달 왜 이렇게 늦어=Dostawa trwa tak długo
+배달 아직 안 왔어요=Dostawa jeszcze nie nadeszła
+배달 왔어=Jedzenie jest tutaj

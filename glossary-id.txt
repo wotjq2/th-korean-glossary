@@ -48864,3 +48864,13 @@ TV가 안 나와요=TVnya tidak berfungsi
 싸게 샀어=Saya mendapatkannya dengan harga murah
 비싸게 샀어=Saya membayar terlalu banyak untuk itu
 돈 다 썼어=Saya menghabiskan semua uang saya
+
+# --- 대화 220: 메신저 자주 쓰는 말 100 (시켜 먹기·먹고 싶은 것) (2026-12-02) ---
+뭐 시켜 먹을까=Apa yang harus kami pesan untuk pengiriman?
+뭐 시켜 먹을까요=Apa yang harus kami pesan untuk pengiriman?
+치킨 시킬까=Haruskah kita memesan ayam goreng?
+같이 시켜 먹자=Ayo pesan makanan bersama
+배달 왜 이렇게 늦어=Pengirimannya lama sekali
+배달 아직 안 왔어요=Pengirimannya belum tiba
+배달 왔어=Makanannya ada di sini
+단 거 먹고 싶어=Saya menginginkan sesuatu yang manis
