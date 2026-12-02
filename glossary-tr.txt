@@ -29817,3 +29817,22 @@ TV가 안 나와=TV çalışmıyor
 밖에 춥더라고요=Dışarısı soğuktu
 밖에 비 오던데=Dışarıda yağmur yağıyordu
 밖에 비 오더라고요=Dışarıda yağmur yağıyordu
+
+# --- 대화 259: 메신저 자주 쓰는 말 139 (~게·~도록) (2026-12-02) ---
+늦지 않게 와=Geç kalmadığınızdan emin olun
+늦지 않게 오세요=Lütfen geç kalmadığınızdan emin olun
+잊지 않게 알려 줘=Hatırlat ki unutmayayım
+잊지 않게 다시 알려 주세요=Lütfen tekrar hatırlat ki unutmayayım
+감기 안 걸리게 조심해=Soğuk algınlığına yakalanmamaya dikkat edin
+감기 안 걸리게 조심하세요=Soğuk algınlığına yakalanmamaya dikkat edin
+다치지 않게 조심해=Yaralanmamaya dikkat edin
+다치지 않게 조심하세요=Yaralanmamaya dikkat edin
+잘 들리게 크게 말해 주세요=Lütfen yüksek sesle konuş ki seni duyabileyim
+알아듣게 천천히 말해 주세요=Lütfen yavaş konuş ki anlayabileyim
+쉽게 설명해 주세요=Lütfen basitçe açıklayın
+쉽게 설명해 줘=Benim için basitçe açıkla
+달지 않게 해 주세요=Lütfen çok tatlı yapmayın
+아이가 깨지 않게 조용히 해 줘=Sessiz ol ki bebek uyanmasın
+아이가 깨지 않게 조용히 해 주세요=Lütfen sessiz olun ki bebek uyanmasın
+안 늦도록 할게요=Geç kalmamaya çalışacağım
+다시는 안 그러도록 할게요=Bunun bir daha olmayacağından emin olacağım

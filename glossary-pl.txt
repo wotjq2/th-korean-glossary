@@ -35824,3 +35824,23 @@ TV가 안 나와=Telewizor nie działa
 밖에 춥더라고요=Na zewnątrz było zimno
 밖에 비 오던데=Na zewnątrz padał deszcz
 밖에 비 오더라고요=Na zewnątrz padał deszcz
+
+# --- 대화 259: 메신저 자주 쓰는 말 139 (~게·~도록) (2026-12-02) ---
+늦지 않게 와=Upewnij się, że się nie spóźnisz
+늦지 않게 오세요=Upewnij się, że się nie spóźnisz
+잊지 않게 알려 줘=Przypomnij mi, żebym nie zapomniał
+잊지 않게 다시 알려 주세요=Proszę, przypomnij mi jeszcze raz, żebym nie zapomniał
+감기 안 걸리게 조심해=Uważaj, żeby się nie przeziębić
+감기 안 걸리게 조심하세요=Uważaj, żeby się nie przeziębić
+다치지 않게 조심해=Uważaj, żeby nie zrobić sobie krzywdy
+다치지 않게 조심하세요=Uważaj, żeby nie zrobić sobie krzywdy
+잘 들리게 크게 말해 주세요=Proszę mówić głośno, abym mógł Cię usłyszeć
+알아듣게 천천히 말해 주세요=Proszę mówić powoli, żebym zrozumiał
+쉽게 설명해 주세요=Proszę to wyjaśnić w prosty sposób
+쉽게 설명해 줘=Wyjaśnij mi to prosto
+짜지 않게 해 주세요=Proszę, żeby nie było zbyt słone
+달지 않게 해 주세요=Proszę, nie rób tego zbyt słodko
+아이가 깨지 않게 조용히 해 줘=Zachowaj ciszę, aby dziecko się nie obudziło
+아이가 깨지 않게 조용히 해 주세요=Prosimy o ciszę, aby dziecko się nie obudziło
+안 늦도록 할게요=Postaram się nie spóźnić
+다시는 안 그러도록 할게요=Dopilnuję, żeby to się więcej nie powtórzyło
