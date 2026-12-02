@@ -21282,3 +21282,14 @@ TV가 안 나와요=TV tidak berfungsi
 단체 사진 찍어요=Jom ambil gambar berkumpulan
 사진 단톡방에 올려 줘=Siarkan foto dalam sembang kumpulan
 사진 단톡방에 올려 주세요=Sila hantar foto dalam sembang kumpulan
+
+# --- 대화 194: 메신저 자주 쓰는 말 74 (돈 보내기·받기·나눠 내기) (2026-12-02) ---
+현금으로 줄게=Saya akan membayar anda secara tunai
+이체할게요=Saya akan menghantarnya melalui pindahan wang melalui bank
+송금했어=Saya telah memindahkan wang itu
+아직 안 들어왔어요=Ia belum masuk lagi
+다시 한번 확인해 볼게요=Saya akan semak semula
+나중에 갚을게=Nanti saya bayar balik
+나중에 갚을게요=Nanti saya bayar balik
+이번엔 내가 낼게=Saya akan bayar kali ini
+이번엔 제가 낼게요=Saya akan bayar kali ini

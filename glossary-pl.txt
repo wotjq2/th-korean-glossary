@@ -33623,3 +33623,13 @@ TV가 안 나와요=Telewizor nie działa
 단체 사진 찍어요=Zróbmy zdjęcie grupowe
 사진 단톡방에 올려 줘=Opublikuj zdjęcia na czacie grupowym
 사진 단톡방에 올려 주세요=Prosimy o zamieszczanie zdjęć na czacie grupowym
+
+# --- 대화 194: 메신저 자주 쓰는 말 74 (돈 보내기·받기·나눠 내기) (2026-12-02) ---
+현금으로 줄게=Zapłacę ci gotówką
+이체할게요=Wyślę przelewem bankowym
+송금했어=Przelałem pieniądze
+아직 안 들어왔어요=Jeszcze nie weszło
+다시 한번 확인해 볼게요=Sprawdzę ponownie
+나중에 갚을게=Zapłacę ci później
+나중에 갚을게요=Zapłacę ci później
+이번엔 내가 낼게=Tym razem zapłacę

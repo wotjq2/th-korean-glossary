@@ -63416,3 +63416,15 @@ TV가 안 나와요=The TV isn't working
 단체 사진 찍어요=Let's take a group photo
 사진 단톡방에 올려 줘=Post the photos in the group chat
 사진 단톡방에 올려 주세요=Please post the photos in the group chat
+
+# --- 대화 194: 메신저 자주 쓰는 말 74 (돈 보내기·받기·나눠 내기) (2026-12-02) ---
+현금으로 줄게=I'll pay you in cash
+이체할게요=I'll send it by bank transfer
+송금했어=I transferred the money
+아직 안 들어왔어요=It hasn't come in yet
+다시 한번 확인해 볼게요=I'll check again
+나중에 갚을게=I'll pay you back later
+나중에 갚을게요=I'll pay you back later
+이번엔 내가 낼게=I'll pay this time
+이번엔 제가 낼게요=I'll pay this time
+각자 내자=Let's each pay for ourselves

@@ -51390,3 +51390,13 @@ TV가 안 나와요=TV không hoạt động
 단체 사진 찍어요=Hãy chụp ảnh nhóm nhé
 사진 단톡방에 올려 줘=Đăng ảnh vào cuộc trò chuyện nhóm
 사진 단톡방에 올려 주세요=Vui lòng đăng ảnh vào cuộc trò chuyện nhóm
+
+# --- 대화 194: 메신저 자주 쓰는 말 74 (돈 보내기·받기·나눠 내기) (2026-12-02) ---
+현금으로 줄게=Tôi sẽ trả bạn bằng tiền mặt
+이체할게요=Tôi sẽ gửi nó bằng chuyển khoản ngân hàng
+송금했어=Tôi đã chuyển tiền
+아직 안 들어왔어요=Nó vẫn chưa vào
+다시 한번 확인해 볼게요=Tôi sẽ kiểm tra lại
+나중에 갚을게=Tôi sẽ trả lại cho bạn sau
+나중에 갚을게요=Tôi sẽ trả lại cho bạn sau
+이번엔 내가 낼게=Lần này tôi sẽ trả

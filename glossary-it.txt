@@ -30842,3 +30842,14 @@ TV가 안 나와요=La TV non funziona
 단체 사진 찍어요=Facciamo una foto di gruppo
 사진 단톡방에 올려 줘=Pubblica le foto nella chat di gruppo
 사진 단톡방에 올려 주세요=Per favore posta le foto nella chat di gruppo
+
+# --- 대화 194: 메신저 자주 쓰는 말 74 (돈 보내기·받기·나눠 내기) (2026-12-02) ---
+현금으로 줄게=Ti pagherò in contanti
+이체할게요=Lo invierò tramite bonifico bancario
+송금했어=Ho trasferito i soldi
+아직 안 들어왔어요=Non è ancora arrivato
+다시 한번 확인해 볼게요=Controllerò di nuovo
+나중에 갚을게=Ti ripagherò più tardi
+나중에 갚을게요=Ti ripagherò più tardi
+이번엔 내가 낼게=Pagherò questa volta
+이번엔 제가 낼게요=Pagherò questa volta

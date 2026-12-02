@@ -27629,3 +27629,14 @@ TV가 안 나와요=TV çalışmıyor
 단체 사진 찍자=Grup fotoğrafı çekelim
 단체 사진 찍어요=Grup fotoğrafı çekelim
 사진 단톡방에 올려 줘=Fotoğrafları grup sohbetine gönderin
+
+# --- 대화 194: 메신저 자주 쓰는 말 74 (돈 보내기·받기·나눠 내기) (2026-12-02) ---
+현금으로 줄게=Sana nakit ödeyeceğim
+이체할게요=Banka havalesiyle göndereceğim
+송금했어=parayı transfer ettim
+아직 안 들어왔어요=Henüz gelmedi
+다시 한번 확인해 볼게요=Tekrar kontrol edeceğim
+나중에 갚을게=Sana daha sonra geri ödeyeceğim
+나중에 갚을게요=Sana daha sonra geri ödeyeceğim
+이번엔 내가 낼게=Bu sefer ödeyeceğim
+이번엔 제가 낼게요=Bu sefer ödeyeceğim

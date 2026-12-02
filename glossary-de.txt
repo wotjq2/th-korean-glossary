@@ -34814,3 +34814,12 @@ TV가 안 나와요=Der Fernseher funktioniert nicht
 단체 사진 찍어요=Machen wir ein Gruppenfoto
 사진 단톡방에 올려 줘=Posten Sie die Fotos im Gruppenchat
 사진 단톡방에 올려 주세요=Bitte posten Sie die Fotos im Gruppenchat
+
+# --- 대화 194: 메신저 자주 쓰는 말 74 (돈 보내기·받기·나눠 내기) (2026-12-02) ---
+현금으로 줄게=Ich bezahle Sie in bar
+이체할게요=Ich versende es per Banküberweisung
+송금했어=Ich habe das Geld überwiesen
+아직 안 들어왔어요=Es ist noch nicht angekommen
+나중에 갚을게=Ich zahle es dir später zurück
+나중에 갚을게요=Ich zahle es dir später zurück
+이번엔 내가 낼게=Dieses Mal bezahle ich
