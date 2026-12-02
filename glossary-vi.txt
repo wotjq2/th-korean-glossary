@@ -53498,3 +53498,21 @@ TV가 안 나와=TV không hoạt động
 친해졌어=Chúng tôi đã trở thành bạn tốt
 태국어가 늘었어요=Tiếng Thái của tôi đã tiến bộ hơn
 한국어 많이 늘었네=Tiếng Hàn của bạn đã tiến bộ rất nhiều
+
+# --- 대화 256: 메신저 자주 쓰는 말 136 (~게 됐어요 (못 가게 됐어요·이사 가게 됐어요·어쩌다 이렇게 됐어?)) (2026-12-02) ---
+다음 달에 이사 가게 됐어요=Tôi sẽ chuyển đi vào tháng tới
+다음 달에 이사 가게 됐어=Tôi sẽ chuyển đi vào tháng tới
+한국 돌아가게 됐어=Tôi sẽ quay lại Hàn Quốc
+일이 생겨서 못 가게 됐어요=Có chuyện xảy ra nên tôi không thể đi được
+일이 생겨서 못 가게 됐어=Có chuyện xảy ra nên tôi không thể đi được
+어떻게 알게 됐어요=Làm thế nào bạn tìm ra?
+어떻게 알게 됐어=Làm thế nào bạn tìm ra?
+우연히 알게 됐어요=Tôi tình cờ biết được
+태국 음식 좋아하게 됐어요=Tôi bắt đầu thích đồ ăn Thái
+매운 거 잘 먹게 됐어요=Bây giờ tôi có thể ăn đồ cay
+이제 혼자 할 수 있게 됐어요=Bây giờ tôi có thể tự làm điều đó
+회사를 그만두게 됐어요=Tôi đang rời bỏ công việc của mình
+승진하게 됐어요=Tôi được thăng chức
+어쩌다 보니 그렇게 됐어=Nó chỉ xảy ra như vậy
+어쩌다 이렇게 됐어=Làm thế nào điều này xảy ra?
+어쩌다 이렇게 됐어요=Làm thế nào điều này xảy ra?
