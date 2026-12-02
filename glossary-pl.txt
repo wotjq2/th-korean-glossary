@@ -33601,3 +33601,25 @@ TV가 안 나와요=Telewizor nie działa
 주말에 만날 수 있어요=Czy możemy się spotkać w ten weekend?
 오늘 하루 수고했어 사랑해=Świetnie się dzisiaj spisałeś, kocham cię
 옆에 있어 줘서 고마워=Dziękuję, że jesteś przy mnie
+
+# --- 대화 193: 메신저 자주 쓰는 말 73 (여럿이 모일 때·단톡방) (2026-12-02) ---
+다들 어디야=Gdzie są wszyscy?
+다들 어디예요=Gdzie są wszyscy?
+몇 명 와=Ile osób przyjdzie?
+몇 명 와요=Ile osób przyjdzie?
+누구누구 와=Kto przyjdzie?
+누구누구 와요=Kto przyjdzie?
+나도 갈래요=Ja też chcę iść
+나 빼고 가=Idź beze mnie
+저 빼고 가세요=Proszę, idź beze mnie
+몇 시에 모여=O której godzinie się spotykamy?
+몇 시에 모여요=O której godzinie się spotykamy?
+어디서 모여=Gdzie się spotykamy?
+어디서 모여요=Gdzie się spotykamy?
+먼저 시작해=Śmiało, zacznij beze mnie
+먼저 시작하세요=Proszę, zacznijcie beze mnie
+나 좀 늦을 것 같아 먼저 먹어=Chyba trochę się spóźnię, śmiało, jedz
+단체 사진 찍자=Zróbmy zdjęcie grupowe
+단체 사진 찍어요=Zróbmy zdjęcie grupowe
+사진 단톡방에 올려 줘=Opublikuj zdjęcia na czacie grupowym
+사진 단톡방에 올려 주세요=Prosimy o zamieszczanie zdjęć na czacie grupowym

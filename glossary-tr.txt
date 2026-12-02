@@ -27606,3 +27606,26 @@ TV가 안 나와요=TV çalışmıyor
 나 보러 와=Gel beni gör
 오늘 하루 수고했어 사랑해=Bugün harika iş çıkardın, seni seviyorum
 옆에 있어 줘서 고마워=Yanımda olduğun için teşekkür ederim
+
+# --- 대화 193: 메신저 자주 쓰는 말 73 (여럿이 모일 때·단톡방) (2026-12-02) ---
+다들 어디야=Herkes nerede?
+다들 어디예요=Herkes nerede?
+몇 명 와=Kaç kişi geliyor?
+몇 명 와요=Kaç kişi geliyor?
+누구누구 와=Kim geliyor?
+누구누구 와요=Kim geliyor?
+나도 갈래요=ben de gitmek istiyorum
+나 빼고 가=Bensiz git
+저 빼고 가세요=Lütfen bensiz git
+몇 시에 모여=Saat kaçta buluşuyoruz?
+몇 시에 모여요=Saat kaçta buluşuyoruz?
+어디서 모여=Nerede buluşuyoruz?
+어디서 모여요=Nerede buluşuyoruz?
+먼저 시작해=Devam et ve bensiz başla
+먼저 시작하세요=Lütfen devam et ve bensiz başla
+나 좀 늦을 것 같아 먼저 먹어=Sanırım biraz geç kalacağım, devam et ve yemek ye
+다음에 또 모이자=Bir dahaki sefere tekrar bir araya gelelim
+다음에 또 모여요=Bir dahaki sefere tekrar bir araya gelelim
+단체 사진 찍자=Grup fotoğrafı çekelim
+단체 사진 찍어요=Grup fotoğrafı çekelim
+사진 단톡방에 올려 줘=Fotoğrafları grup sohbetine gönderin
