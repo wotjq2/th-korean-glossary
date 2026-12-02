@@ -37465,3 +37465,18 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 별로 안 매워=Es ist nicht so scharf
 별로 안 바빠요=Ich bin nicht so beschäftigt
 별로 배 안 고파=Ich bin nicht so hungrig
+
+# --- 대화 285: 메신저 자주 쓰는 말 165 (얼마나 ~ㄴ지 몰라·~ㄹ수록) (2026-12-02) ---
+얼마나 걱정했는지 몰라=Du hast keine Ahnung, wie besorgt ich war
+얼마나 걱정했는지 몰라요=Du hast keine Ahnung, wie besorgt ich war
+얼마나 맛있는지 몰라=Sie haben keine Ahnung, wie lecker es ist
+얼마나 기다렸는지 몰라=Du hast keine Ahnung, wie lange ich gewartet habe
+얼마나 보고 싶었는지 몰라=Du hast keine Ahnung, wie sehr ich dich vermisst habe
+얼마나 좋은지 몰라요=Sie haben keine Ahnung, wie gut es ist
+볼수록 예뻐요=Je mehr ich hinschaue, desto schöner wird es
+볼수록 예쁘다=Je mehr ich hinschaue, desto schöner wird es
+갈수록 더워져요=Es wird immer heißer
+빠를수록 좋아요=Je früher, desto besser
+빠를수록 좋아=Je früher, desto besser
+많을수록 좋아요=Je mehr, desto besser
+먹을수록 맛있어=Je mehr ich es esse, desto besser schmeckt es

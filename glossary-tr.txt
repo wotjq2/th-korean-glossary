@@ -30255,3 +30255,19 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 별로 안 멀어=O kadar uzak değil
 별로 안 바빠요=O kadar meşgul değilim
 별로 배 안 고파=O kadar aç değilim
+
+# --- 대화 285: 메신저 자주 쓰는 말 165 (얼마나 ~ㄴ지 몰라·~ㄹ수록) (2026-12-02) ---
+얼마나 걱정했는지 몰라=Ne kadar endişelendiğim hakkında hiçbir fikrin yok
+얼마나 걱정했는지 몰라요=Ne kadar endişelendiğim hakkında hiçbir fikrin yok
+얼마나 맛있는지 몰라=Ne kadar lezzetli olduğu hakkında hiçbir fikrin yok
+얼마나 기다렸는지 몰라=Ne kadar beklediğim hakkında hiçbir fikrin yok
+얼마나 보고 싶었는지 몰라=Seni ne kadar özlediğimi bilemezsin
+얼마나 좋은지 몰라요=Ne kadar iyi olduğu hakkında hiçbir fikrin yok
+볼수록 예뻐요=Ne kadar çok bakarsam o kadar güzelleşiyor
+볼수록 예쁘다=Ne kadar çok bakarsam o kadar güzelleşiyor
+갈수록 더워져요=Gittikçe daha sıcak oluyor
+갈수록 어려워요=Zorlaşmaya devam ediyor
+빠를수록 좋아요=Ne kadar erken olursa o kadar iyi
+빠를수록 좋아=Ne kadar erken olursa o kadar iyi
+많을수록 좋아요=Ne kadar çok olursa o kadar iyi
+먹을수록 맛있어=Ne kadar çok yersem tadı o kadar güzel oluyor

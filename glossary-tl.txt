@@ -19723,3 +19723,18 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 별로 안 멀어=Hindi naman ganoon kalayo
 별로 안 바빠요=Hindi naman ako ganoon ka-busy
 별로 배 안 고파=Hindi naman ako ganoon kagutom
+
+# --- 대화 285: 메신저 자주 쓰는 말 165 (얼마나 ~ㄴ지 몰라·~ㄹ수록) (2026-12-02) ---
+얼마나 걱정했는지 몰라=Hindi mo alam kung gaano ako nag-alala
+얼마나 걱정했는지 몰라요=Hindi mo alam kung gaano ako nag-alala
+얼마나 맛있는지 몰라=Wala kang ideya kung gaano ito kasarap
+얼마나 기다렸는지 몰라=Hindi mo alam kung gaano ako katagal naghintay
+얼마나 보고 싶었는지 몰라=Hindi mo alam kung gaano kita na-miss
+볼수록 예뻐요=Habang tumitingin ako, mas lalo itong gumaganda
+볼수록 예쁘다=Habang tumitingin ako, mas lalo itong gumaganda
+갈수록 더워져요=Lalong umiinit
+갈수록 어려워요=Ito ay patuloy na nagiging mahirap
+빠를수록 좋아요=Ang mas maaga, mas mabuti
+빠를수록 좋아=Ang mas maaga, mas mabuti
+많을수록 좋아요=Mas marami, mas mabuti
+먹을수록 맛있어=Habang kumakain ako, mas masarap ang lasa

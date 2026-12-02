@@ -36284,3 +36284,18 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 별로 안 멀어=To nie jest tak daleko
 별로 안 바빠요=Nie jestem aż tak zajęty
 별로 배 안 고파=Nie jestem aż tak głodny
+
+# --- 대화 285: 메신저 자주 쓰는 말 165 (얼마나 ~ㄴ지 몰라·~ㄹ수록) (2026-12-02) ---
+얼마나 걱정했는지 몰라=Nie masz pojęcia, jak bardzo się martwiłem
+얼마나 걱정했는지 몰라요=Nie masz pojęcia, jak bardzo się martwiłem
+얼마나 맛있는지 몰라=Nie masz pojęcia, jakie to pyszne
+얼마나 기다렸는지 몰라=Nie masz pojęcia, jak długo czekałem
+얼마나 보고 싶었는지 몰라=Nie masz pojęcia, jak bardzo za tobą tęskniłem
+얼마나 좋은지 몰라요=Nie masz pojęcia, jakie to dobre
+볼수록 예뻐요=Im więcej patrzę, tym robi się ładniej
+볼수록 예쁘다=Im więcej patrzę, tym robi się ładniej
+갈수록 더워져요=Robi się coraz goręcej
+빠를수록 좋아요=Im szybciej tym lepiej
+빠를수록 좋아=Im szybciej tym lepiej
+많을수록 좋아요=Im więcej, tym lepiej
+먹을수록 맛있어=Im więcej tego jem, tym lepiej smakuje

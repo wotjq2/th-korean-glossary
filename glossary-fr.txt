@@ -60804,3 +60804,19 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 별로 안 멀어=Ce n'est pas si loin
 별로 안 바빠요=je ne suis pas si occupé
 별로 배 안 고파=Je n'ai pas si faim
+
+# --- 대화 285: 메신저 자주 쓰는 말 165 (얼마나 ~ㄴ지 몰라·~ㄹ수록) (2026-12-02) ---
+얼마나 걱정했는지 몰라=Tu n'as aucune idée à quel point j'étais inquiet
+얼마나 걱정했는지 몰라요=Tu n'as aucune idée à quel point j'étais inquiet
+얼마나 맛있는지 몰라=Tu n'as aucune idée à quel point c'est délicieux
+얼마나 기다렸는지 몰라=Tu n'as aucune idée du temps que j'ai attendu
+얼마나 보고 싶었는지 몰라=Tu n'as aucune idée à quel point tu m'as manqué
+얼마나 좋은지 몰라요=Tu n'as aucune idée à quel point c'est bon
+볼수록 예뻐요=Plus je regarde, plus c'est joli
+볼수록 예쁘다=Plus je regarde, plus c'est joli
+갈수록 더워져요=Il fait de plus en plus chaud
+갈수록 어려워요=Ça devient de plus en plus difficile
+빠를수록 좋아요=Le plus tôt sera le mieux
+빠를수록 좋아=Le plus tôt sera le mieux
+많을수록 좋아요=Plus il y en a, mieux c'est
+먹을수록 맛있어=Plus j'en mange, meilleur c'est

@@ -51086,3 +51086,18 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 별로 안 멀어=Tidak terlalu jauh
 별로 안 바빠요=Saya tidak terlalu sibuk
 별로 배 안 고파=Aku tidak begitu lapar
+
+# --- 대화 285: 메신저 자주 쓰는 말 165 (얼마나 ~ㄴ지 몰라·~ㄹ수록) (2026-12-02) ---
+얼마나 걱정했는지 몰라=Anda tidak tahu betapa khawatirnya saya
+얼마나 걱정했는지 몰라요=Anda tidak tahu betapa khawatirnya saya
+얼마나 맛있는지 몰라=Anda tidak tahu betapa lezatnya itu
+얼마나 기다렸는지 몰라=Anda tidak tahu berapa lama saya menunggu
+얼마나 보고 싶었는지 몰라=Kamu tidak tahu betapa aku merindukanmu
+얼마나 좋은지 몰라요=Anda tidak tahu betapa bagusnya itu
+볼수록 예뻐요=Semakin saya melihatnya, semakin cantik jadinya
+볼수록 예쁘다=Semakin saya melihatnya, semakin cantik jadinya
+갈수록 더워져요=Semakin panas
+빠를수록 좋아요=Lebih cepat lebih baik
+빠를수록 좋아=Lebih cepat lebih baik
+많을수록 좋아요=Semakin banyak, semakin baik
+먹을수록 맛있어=Semakin banyak saya memakannya, semakin enak rasanya

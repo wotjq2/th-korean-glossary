@@ -66227,3 +66227,19 @@ QR 코드 보내 주세요=Please send me the QR code
 별로 안 멀어=It's not that far
 별로 안 바빠요=I'm not that busy
 별로 배 안 고파=I'm not that hungry
+
+# --- 대화 285: 메신저 자주 쓰는 말 165 (얼마나 ~ㄴ지 몰라·~ㄹ수록) (2026-12-02) ---
+얼마나 걱정했는지 몰라=You have no idea how worried I was
+얼마나 걱정했는지 몰라요=You have no idea how worried I was
+얼마나 맛있는지 몰라=You have no idea how delicious it is
+얼마나 기다렸는지 몰라=You have no idea how long I waited
+얼마나 보고 싶었는지 몰라=You have no idea how much I missed you
+얼마나 좋은지 몰라요=You have no idea how good it is
+볼수록 예뻐요=The more I look, the prettier it gets
+볼수록 예쁘다=The more I look, the prettier it gets
+갈수록 더워져요=It's getting hotter and hotter
+갈수록 어려워요=It keeps getting harder
+빠를수록 좋아요=The sooner, the better
+빠를수록 좋아=The sooner, the better
+많을수록 좋아요=The more, the better
+먹을수록 맛있어=The more I eat it, the better it tastes
