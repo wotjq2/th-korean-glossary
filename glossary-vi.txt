@@ -51838,3 +51838,19 @@ TV가 안 나와요=TV không hoạt động
 길을 잃었는데 어떡하죠=Tôi bị lạc, tôi phải làm gì?
 이제 어떡하지=Tôi phải làm gì bây giờ?
 어떡하면 좋아요=Tôi nên làm gì?
+
+# --- 대화 225: 메신저 자주 쓰는 말 105 (~하려면 어떻게 해요?·~어도 괜찮아요) (2026-12-02) ---
+거기 가려면 어떻게 해야 돼요=Làm thế nào để tôi đến đó?
+예약하려면 어떻게 해요=Làm cách nào để đặt chỗ?
+환불받으려면 어떻게 해요=Làm thế nào để tôi nhận được tiền hoàn lại?
+비자 연장하려면 어디로 가야 돼요=Tôi phải đến đâu để gia hạn visa?
+시내 가려면 몇 번 버스 타요=Tôi đi xe buýt số nào để đi vào trung tâm thành phố?
+태국어 배우려면 뭐가 좋아요=Cách tốt để học tiếng Thái là gì?
+비 와도 갈 거야=Tôi sẽ đi dù trời có mưa
+비 와도 갈 거예요=Tôi sẽ đi dù trời có mưa
+늦어도 괜찮아=Không sao đâu nếu bạn đến muộn
+늦어도 괜찮아요=Không sao đâu nếu bạn đến muộn
+조금 비싸도 괜찮아요=Cũng ổn thôi ngay cả khi nó đắt một chút
+안 와도 돼=Bạn không cần phải đến
+안 와도 돼요=Bạn không cần phải đến
+아무리 바빠도 밥은 먹어=Dù bận thế nào cũng phải ăn nhé

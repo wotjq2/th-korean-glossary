@@ -21736,3 +21736,20 @@ TV가 안 나와요=TV tidak berfungsi
 길을 잃었는데 어떡하죠=Saya sesat, apa yang perlu saya lakukan?
 이제 어떡하지=Apa yang saya buat sekarang?
 어떡하면 좋아요=Apa yang patut saya buat?
+
+# --- 대화 225: 메신저 자주 쓰는 말 105 (~하려면 어떻게 해요?·~어도 괜찮아요) (2026-12-02) ---
+거기 가려면 어떻게 해야 돼요=Bagaimana saya boleh ke sana?
+예약하려면 어떻게 해요=Bagaimana saya boleh membuat tempahan?
+환불받으려면 어떻게 해요=Bagaimana saya boleh mendapatkan bayaran balik?
+비자 연장하려면 어디로 가야 돼요=Di mana saya pergi untuk melanjutkan visa saya?
+시내 가려면 몇 번 버스 타요=Nombor bas yang manakah saya ambil untuk pergi ke pusat bandar?
+태국어 배우려면 뭐가 좋아요=Apakah cara yang baik untuk belajar bahasa Thai?
+비 와도 갈 거야=Saya akan pergi walaupun hujan
+비 와도 갈 거예요=Saya akan pergi walaupun hujan
+늦어도 괜찮아=Tidak mengapa jika anda lambat
+늦어도 괜찮아요=Tidak mengapa jika anda lambat
+조금 비싸도 괜찮아요=Boleh lah walaupun mahal sikit
+안 와도 돼=Anda tidak perlu datang
+안 와도 돼요=Anda tidak perlu datang
+안 사도 돼요=Anda tidak perlu membelinya
+아무리 바빠도 밥은 먹어=Tidak kira sesibuk mana pun anda, pastikan anda makan

@@ -28088,3 +28088,19 @@ TV가 안 나와요=TV çalışmıyor
 길을 잃었는데 어떡하죠=Kayboldum, ne yapmalıyım?
 이제 어떡하지=Şimdi ne yapacağım?
 어떡하면 좋아요=Ne yapmalıyım?
+
+# --- 대화 225: 메신저 자주 쓰는 말 105 (~하려면 어떻게 해요?·~어도 괜찮아요) (2026-12-02) ---
+거기 가려면 어떻게 해야 돼요=Oraya nasıl giderim?
+예약하려면 어떻게 해요=Nasıl rezervasyon yapabilirim?
+환불받으려면 어떻게 해요=Nasıl geri ödeme alabilirim?
+비자 연장하려면 어디로 가야 돼요=Vizemi uzatmak için nereye gitmeliyim?
+시내 가려면 몇 번 버스 타요=Şehir merkezine gitmek için hangi otobüs numarasını kullanmalıyım?
+태국어 배우려면 뭐가 좋아요=Tayca öğrenmenin iyi bir yolu nedir?
+비 와도 갈 거야=Yağmur yağsa da gideceğim
+비 와도 갈 거예요=Yağmur yağsa da gideceğim
+늦어도 괜찮아=Geç kalman sorun değil
+늦어도 괜찮아요=Geç kalman sorun değil
+조금 비싸도 괜찮아요=Biraz pahalı olsa da iyi
+안 와도 돼=Gelmek zorunda değilsin
+안 와도 돼요=Gelmek zorunda değilsin
+아무리 바빠도 밥은 먹어=Ne kadar meşgul olursanız olun, yemek yediğinizden emin olun.
