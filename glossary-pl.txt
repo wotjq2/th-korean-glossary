@@ -34000,3 +34000,14 @@ TV가 안 나와요=Telewizor nie działa
 저 오늘 일찍 끝나요=Dziś kończę wcześniej
 오늘 늦게 끝나요=Dzisiaj kończę późno
 오늘 몇 시에 와요=O której dzisiaj przyjdziesz?
+
+# --- 대화 219: 메신저 자주 쓰는 말 99 (살까 말까·산 얘기) (2026-12-02) ---
+이거 살까 말까=Mam to kupić czy nie?
+그냥 사=Po prostu kup to
+사지 마=Nie kupuj tego
+충동구매 했어=Kupiłem pod wpływem impulsu
+온라인으로 주문했어=Zamówiłem to przez internet
+반품할까 봐=Myślę o zwróceniu go
+싸게 샀어=Mam to tanio
+비싸게 샀어=Zapłaciłem za to zbyt dużo
+돈 다 썼어=Wydałem wszystkie pieniądze

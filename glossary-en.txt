@@ -63815,3 +63815,15 @@ TV가 안 나와요=The TV isn't working
 저 오늘 일찍 끝나요=I finish early today
 오늘 늦게 끝나요=I finish late today
 오늘 몇 시에 와요=What time are you coming today?
+
+# --- 대화 219: 메신저 자주 쓰는 말 99 (살까 말까·산 얘기) (2026-12-02) ---
+이거 살까 말까=Should I buy this or not?
+그냥 사=Just buy it
+사지 마=Don't buy it
+충동구매 했어=I bought it on impulse
+세일해서 샀어=I bought it because it was on sale
+온라인으로 주문했어=I ordered it online
+반품할까 봐=I'm thinking of returning it
+싸게 샀어=I got it cheap
+비싸게 샀어=I paid too much for it
+돈 다 썼어=I spent all my money

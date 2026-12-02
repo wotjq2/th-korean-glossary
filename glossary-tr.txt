@@ -28012,3 +28012,15 @@ TV가 안 나와요=TV çalışmıyor
 저 오늘 일찍 끝나요=bugün erken bitiriyorum
 오늘 늦게 끝나요=bugün geç bitiriyorum
 오늘 몇 시에 와요=Bugün saat kaçta geleceksin?
+
+# --- 대화 219: 메신저 자주 쓰는 말 99 (살까 말까·산 얘기) (2026-12-02) ---
+이거 살까 말까=Bunu satın almalı mıyım, almamalı mıyım?
+그냥 사=Sadece satın al
+사지 마=Satın almayın
+충동구매 했어=Bir dürtüyle satın aldım
+세일해서 샀어=İndirimde olduğu için aldım
+온라인으로 주문했어=İnternetten sipariş ettim
+반품할까 봐=iade etmeyi düşünüyorum
+싸게 샀어=Ucuza aldım
+비싸게 샀어=Bunun için çok fazla para ödedim
+돈 다 썼어=Bütün paramı harcadım

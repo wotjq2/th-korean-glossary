@@ -51760,3 +51760,15 @@ TV가 안 나와요=TV không hoạt động
 저 오늘 일찍 끝나요=Hôm nay tôi xong sớm
 오늘 늦게 끝나요=Hôm nay tôi xong việc muộn
 오늘 몇 시에 와요=Hôm nay mấy giờ bạn đến?
+
+# --- 대화 219: 메신저 자주 쓰는 말 99 (살까 말까·산 얘기) (2026-12-02) ---
+이거 살까 말까=Tôi có nên mua cái này hay không?
+그냥 사=Chỉ cần mua nó
+사지 마=Đừng mua nó
+충동구매 했어=Tôi đã mua nó một cách ngẫu hứng
+세일해서 샀어=Tôi mua nó vì nó đang được giảm giá
+온라인으로 주문했어=Tôi đã đặt hàng trực tuyến
+반품할까 봐=Tôi đang nghĩ đến việc trả lại nó
+싸게 샀어=Tôi mua nó rẻ
+비싸게 샀어=Tôi đã trả quá nhiều cho nó
+돈 다 썼어=Tôi đã tiêu hết tiền của mình

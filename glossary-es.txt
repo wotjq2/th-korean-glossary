@@ -58688,3 +58688,13 @@ TV가 안 나와요=El televisor no funciona
 저 오늘 일찍 끝나요=Termino temprano hoy
 오늘 늦게 끝나요=Termino tarde hoy
 오늘 몇 시에 와요=¿A qué hora vienes hoy?
+
+# --- 대화 219: 메신저 자주 쓰는 말 99 (살까 말까·산 얘기) (2026-12-02) ---
+이거 살까 말까=¿Debería comprar esto o no?
+그냥 사=solo cómpralo
+사지 마=no lo compres
+충동구매 했어=lo compré por impulso
+온라인으로 주문했어=Lo pedí en línea
+반품할까 봐=Estoy pensando en devolverlo
+비싸게 샀어=Pagué demasiado por ello
+돈 다 썼어=Gasté todo mi dinero
