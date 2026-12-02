@@ -33546,3 +33546,17 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 빠를수록 좋아=Prima è, meglio è
 많을수록 좋아요=Più sono, meglio è
 먹을수록 맛있어=Più lo mangio, più ha un sapore
+
+# --- 대화 286: 메신저 자주 쓰는 말 166 (~든지) (2026-12-02) ---
+언제든지 연락하세요=Per favore contattami in qualsiasi momento
+언제든지 와=Vieni quando vuoi
+언제든지 오세요=Per favore, vieni quando vuoi
+뭐든지 물어봐=Chiedimi qualsiasi cosa
+뭐든지 물어보세요=Sentiti libero di chiedermi qualsiasi cosa
+뭐든지 잘 먹어요=Mangio qualsiasi cosa
+뭐든지 잘 먹어=Mangio qualsiasi cosa
+어디든지 좋아=Va bene ovunque
+어디든지 괜찮아요=Per me va bene ovunque
+누구든지 환영이에요=Tutti sono i benvenuti
+얼마든지 드세요=Per favore, prendine quanto vuoi
+필요한 거 있으면 언제든지 말해=Se hai bisogno di qualcosa, dimmelo in qualsiasi momento

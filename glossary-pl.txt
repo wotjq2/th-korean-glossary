@@ -36299,3 +36299,13 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 빠를수록 좋아=Im szybciej tym lepiej
 많을수록 좋아요=Im więcej, tym lepiej
 먹을수록 맛있어=Im więcej tego jem, tym lepiej smakuje
+
+# --- 대화 286: 메신저 자주 쓰는 말 166 (~든지) (2026-12-02) ---
+언제든지 연락하세요=Proszę o kontakt w każdej chwili
+언제든지 와=Przyjdź o każdej porze
+언제든지 오세요=Proszę przyjść o każdej porze
+뭐든지 물어봐=Zapytaj mnie o cokolwiek
+어디든지 좋아=Gdziekolwiek jest dobrze
+누구든지 환영이에요=Każdy jest mile widziany
+얼마든지 드세요=Proszę, masz tyle, ile chcesz
+필요한 거 있으면 언제든지 말해=Jeśli będziesz czegoś potrzebować, po prostu powiedz mi w każdej chwili

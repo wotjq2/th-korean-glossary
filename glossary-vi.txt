@@ -54031,3 +54031,16 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 빠를수록 좋아=Càng sớm càng tốt
 많을수록 좋아요=Càng nhiều càng tốt
 먹을수록 맛있어=Càng ăn càng thấy ngon
+
+# --- 대화 286: 메신저 자주 쓰는 말 166 (~든지) (2026-12-02) ---
+언제든지 연락하세요=Hãy liên hệ với tôi bất cứ lúc nào
+언제든지 와=Hãy đến bất cứ lúc nào
+언제든지 오세요=Hãy đến bất cứ lúc nào
+뭐든지 물어봐=Hỏi tôi bất cứ điều gì
+뭐든지 물어보세요=Hãy hỏi tôi bất cứ điều gì
+뭐든지 잘 먹어요=Tôi ăn bất cứ thứ gì
+뭐든지 잘 먹어=Tôi ăn bất cứ thứ gì
+어디든지 괜찮아요=Đi đâu cũng được với tôi
+누구든지 환영이에요=Mọi người đều được chào đón
+몇 시든지 괜찮아요=Lúc nào cũng được
+필요한 거 있으면 언제든지 말해=Nếu bạn cần bất cứ điều gì, chỉ cần cho tôi biết bất cứ lúc nào

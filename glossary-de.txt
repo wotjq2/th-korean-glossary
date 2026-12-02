@@ -37480,3 +37480,14 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 빠를수록 좋아=Je früher, desto besser
 많을수록 좋아요=Je mehr, desto besser
 먹을수록 맛있어=Je mehr ich es esse, desto besser schmeckt es
+
+# --- 대화 286: 메신저 자주 쓰는 말 166 (~든지) (2026-12-02) ---
+언제든지 연락하세요=Bitte kontaktieren Sie mich jederzeit
+언제든지 와=Kommen Sie jederzeit
+언제든지 오세요=Bitte kommen Sie jederzeit
+뭐든지 물어보세요=Fühlen Sie sich frei, mich etwas zu fragen
+어디든지 좋아=Überall ist es in Ordnung
+어디든지 괜찮아요=Für mich ist alles in Ordnung
+누구든지 환영이에요=Jeder ist willkommen
+몇 시든지 괜찮아요=Jederzeit ist in Ordnung
+필요한 거 있으면 언제든지 말해=Wenn Sie etwas brauchen, sagen Sie es mir einfach jederzeit

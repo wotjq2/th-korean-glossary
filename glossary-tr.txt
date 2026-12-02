@@ -30271,3 +30271,15 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 빠를수록 좋아=Ne kadar erken olursa o kadar iyi
 많을수록 좋아요=Ne kadar çok olursa o kadar iyi
 먹을수록 맛있어=Ne kadar çok yersem tadı o kadar güzel oluyor
+
+# --- 대화 286: 메신저 자주 쓰는 말 166 (~든지) (2026-12-02) ---
+언제든지 연락하세요=Lütfen istediğiniz zaman benimle iletişime geçin
+언제든지 와=İstediğiniz zaman gelin
+언제든지 오세요=Lütfen istediğin zaman gel
+뭐든지 물어봐=Bana bir şey sor
+뭐든지 물어보세요=Bana herhangi bir şey sormaya çekinmeyin
+뭐든지 잘 먹어요=her şeyi yerim
+뭐든지 잘 먹어=her şeyi yerim
+누구든지 환영이에요=Herkes hoş karşılanır
+얼마든지 드세요=Lütfen istediğiniz kadar alın
+필요한 거 있으면 언제든지 말해=Bir şeye ihtiyacın olursa istediğin zaman söyle
