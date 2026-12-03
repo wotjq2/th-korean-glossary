@@ -38742,3 +38742,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 지나고 보니 좋은 추억이야=Rückblickend ist es eine gute Erinnerung
 일어나 보니 벌써 열 시였어=Als ich aufwachte, war es bereits zehn
 생각해 보니 그날이 내 생일이었네=Wenn ich darüber nachdenke, war dieser Tag mein Geburtstag
+
+# --- 대화 405: 메신저 자주 쓰는 말 285 (~려다가) (2026-12-03) ---
+나가려다가 비 와서 안 나갔어=Ich wollte gerade ausgehen, aber es regnete, also habe ich es nicht getan
+전화하려다가 늦어서 안 했어=Ich wollte gerade anrufen, aber es war spät, also habe ich es nicht getan
+말하려다가 참았어=Ich wollte es gerade sagen, hielt mich aber zurück
+자려다가 배고파서 라면 먹었어=Ich wollte schlafen, aber ich bekam Hunger und aß Ramen
+포기하려다가 다시 해 봤어=Ich wollte schon aufgeben, aber ich versuchte es noch einmal
+보내려다가 잘못 눌렀어=Ich wollte es verschicken, habe aber den falschen Knopf gedrückt
+가려다가 친구가 와서 못 갔어=Ich wollte gerade gehen, aber ein Freund kam, also konnte ich nicht

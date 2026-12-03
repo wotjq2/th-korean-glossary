@@ -52353,3 +52353,13 @@ ATM 어디 있어요=Dimana ATMnya?
 지나고 보니 좋은 추억이야=Melihat ke belakang, itu adalah kenangan yang bagus
 일어나 보니 벌써 열 시였어=Saat aku bangun, waktu sudah menunjukkan pukul sepuluh
 생각해 보니 그날이 내 생일이었네=Kalau dipikir-pikir, hari itu adalah hari ulang tahunku
+
+# --- 대화 405: 메신저 자주 쓰는 말 285 (~려다가) (2026-12-03) ---
+나가려다가 비 와서 안 나갔어=Tadinya aku mau keluar tapi hujan jadi tidak jadi
+전화하려다가 늦어서 안 했어=Tadinya aku akan menelepon tapi sudah larut jadi aku tidak menelepon
+사려다가 너무 비싸서 말았어=Tadinya saya akan membelinya tetapi harganya terlalu mahal jadi saya tidak membelinya
+말하려다가 참았어=Aku hendak mengatakannya tapi menahannya
+자려다가 배고파서 라면 먹었어=Aku hendak tidur tapi aku lapar dan makan ramen
+포기하려다가 다시 해 봤어=Aku hendak menyerah tapi aku mencoba lagi
+보내려다가 잘못 눌렀어=Saya hendak mengirimkannya tetapi menekan tombol yang salah
+가려다가 친구가 와서 못 갔어=Saya hendak pergi tetapi seorang teman datang jadi saya tidak bisa

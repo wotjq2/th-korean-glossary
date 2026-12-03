@@ -34826,3 +34826,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 지나고 보니 좋은 추억이야=Ripensandoci è un bel ricordo
 일어나 보니 벌써 열 시였어=Quando mi svegliai erano già le dieci
 생각해 보니 그날이 내 생일이었네=Ora che ci penso, quel giorno era il mio compleanno
+
+# --- 대화 405: 메신저 자주 쓰는 말 285 (~려다가) (2026-12-03) ---
+나가려다가 비 와서 안 나갔어=Stavo per uscire ma pioveva quindi non l'ho fatto
+전화하려다가 늦어서 안 했어=Stavo per chiamare ma era tardi quindi non l'ho fatto
+말하려다가 참았어=Stavo per dirlo ma mi sono trattenuto
+자려다가 배고파서 라면 먹었어=Stavo andando a dormire ma mi è venuta fame e ho mangiato ramen
+포기하려다가 다시 해 봤어=Stavo per arrendermi ma ci ho riprovato
+보내려다가 잘못 눌렀어=Stavo per inviarlo ma ho premuto il pulsante sbagliato
+가려다가 친구가 와서 못 갔어=Stavo per andarmene ma è venuto un amico e non ho potuto
