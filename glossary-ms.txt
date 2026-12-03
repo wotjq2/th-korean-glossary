@@ -25960,3 +25960,11 @@ ATM 어디 있어요=Di manakah ATM?
 다 먹고 말았어=Saya akhirnya makan semuanya
 비밀을 말하고 말았어=Saya akhirnya memberitahu rahsia itu
 깜빡 잠들고 말았어=Saya secara tidak sengaja tertidur
+
+# --- 대화 493: 메신저 자주 쓰는 말 373 (마침) (2026-12-03) ---
+마침 전화하려고 했어=Saya baru sahaja hendak menghubungi awak
+마침 나도 거기 가=Saya juga akan ke sana, secara kebetulan
+마침 배고팠는데=Saya baru sahaja berasa lapar
+마침 시간 있어=Nasib baik saya ada masa
+마침 비가 그쳤네=Hujan berhenti tepat pada masanya
+마침 거기 있었어=Saya kebetulan berada di sana

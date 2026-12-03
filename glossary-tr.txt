@@ -32379,3 +32379,11 @@ ATM 어디 있어요=ATM nerede?
 또 늦고 말았어=yine geç kaldım
 비밀을 말하고 말았어=Sonunda sırrı söyledim
 깜빡 잠들고 말았어=Yanlışlıkla uykuya daldım
+
+# --- 대화 493: 메신저 자주 쓰는 말 373 (마침) (2026-12-03) ---
+마침 전화하려고 했어=Tam da seni aramak üzereydim
+마침 나도 거기 가=Ben de tesadüfen oraya gidiyorum
+마침 배고팠는데=acıkmaya başlamıştım
+마침 시간 있어=Neyse ki zamanım var
+마침 비가 그쳤네=Yağmur tam zamanında durdu
+마침 거기 있었어=ben de oradaydım

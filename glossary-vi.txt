@@ -56142,3 +56142,12 @@ ATM 어디 있어요=ATM ở đâu?
 또 늦고 말았어=Cuối cùng tôi lại bị trễ nữa
 비밀을 말하고 말았어=Cuối cùng tôi đã nói ra bí mật
 깜빡 잠들고 말았어=Tôi vô tình ngủ quên
+
+# --- 대화 493: 메신저 자주 쓰는 말 373 (마침) (2026-12-03) ---
+마침 전화하려고 했어=Tôi vừa định gọi cho bạn
+마침 나도 거기 가=Tình cờ em cũng đi đến đó
+마침 배고팠는데=Tôi vừa mới đói
+마침 시간 있어=May mắn là tôi có thời gian
+마침 비가 그쳤네=Cơn mưa đã tạnh đúng lúc
+마침 그거 필요했어=Đó chính xác là những gì tôi cần
+마침 거기 있었어=Tôi tình cờ ở đó

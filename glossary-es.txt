@@ -63072,3 +63072,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 다 먹고 말았어=terminé comiéndolo todo
 비밀을 말하고 말았어=Terminé contando el secreto.
 깜빡 잠들고 말았어=accidentalmente me quedé dormido
+
+# --- 대화 493: 메신저 자주 쓰는 말 373 (마침) (2026-12-03) ---
+마침 전화하려고 했어=Estaba a punto de llamarte
+마침 나도 거기 가=Yo también voy allí, de casualidad.
+마침 시간 있어=Por suerte tengo tiempo
+마침 비가 그쳤네=La lluvia paró justo a tiempo
+마침 그거 필요했어=Eso es exactamente lo que necesitaba
+마침 거기 있었어=yo estaba allí
+마침 문 닫기 직전이었어=estaba a punto de cerrar
