@@ -53332,3 +53332,13 @@ ATM 어디 있어요=Dimana ATMnya?
 안 그래도 그 얘기 하려고 했어=Saya baru saja hendak membicarakan hal itu
 안 그래도 피곤한데=Aku sudah lelah seperti ini
 안 그래도 바쁜데 일이 또 생겼어=Saya sudah sibuk dan sekarang ada hal lain yang muncul
+
+# --- 대화 506: 메신저 자주 쓰는 말 386 (어떻게든·슬슬) (2026-12-04) ---
+어떻게든 해 볼게=Aku akan menemukan caranya, entah bagaimana caranya
+어떻게든 되겠지=Entah bagaimana, itu akan berhasil
+어떻게든 시간 내 볼게=Saya akan mencoba meluangkan waktu
+어떻게든 오늘 끝낼게=Saya akan menyelesaikannya hari ini dengan satu atau lain cara
+슬슬 배고프다=Aku mulai lapar
+슬슬 준비해=Mulailah bersiap-siap
+슬슬 추워지네=Ini mulai menjadi dingin
+이제 슬슬 자야겠다=Aku harus segera tidur
