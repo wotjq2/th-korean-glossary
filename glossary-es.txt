@@ -61866,3 +61866,13 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 셀카 찍자=tomemos una selfie
 다시 찍자=tomemos la foto otra vez
 배경 나오게 찍어 주세요=Por favor incluye el fondo en la foto.
+
+# --- 대화 371: 메신저 자주 쓰는 말 251 (마사지) (2026-12-03) ---
+좀 살살 해 주세요=Un poco más suave por favor
+거기 시원해요=ese lugar se siente bien
+어깨가 많이 뭉쳤어요=Mis hombros están muy rígidos.
+두 시간으로 해 주세요=dos horas por favor
+마사지 받으니까 살 것 같다=Me siento mucho mejor después del masaje.
+오일 마사지 해 주세요=quisiera un masaje con aceite por favor
+타이 마사지 받아 봤어=¿Has probado un masaje tailandés?
+목이랑 어깨 위주로 해 주세요=Por favor concéntrate en mi cuello y hombros.

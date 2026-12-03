@@ -54940,3 +54940,14 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 셀카 찍자=Hãy chụp ảnh tự sướng
 다시 찍자=Hãy chụp ảnh lại nhé
 배경 나오게 찍어 주세요=Vui lòng bao gồm nền trong ảnh
+
+# --- 대화 371: 메신저 자주 쓰는 말 251 (마사지) (2026-12-03) ---
+좀 살살 해 주세요=Xin hãy nhẹ nhàng hơn một chút
+어깨가 많이 뭉쳤어요=Vai của tôi thực sự cứng
+두 시간으로 해 주세요=Xin vui lòng hai giờ
+마사지 받으니까 살 것 같다=Tôi cảm thấy tốt hơn rất nhiều sau khi mát-xa
+오일 마사지 해 주세요=Tôi muốn được mát-xa bằng dầu
+타이 마사지 받아 봤어=Bạn đã thử massage kiểu Thái chưa?
+목이랑 어깨 위주로 해 주세요=Hãy tập trung vào cổ và vai của tôi
+간지러워요=Nó cù
+너무 아파요 좀 약하게 해 주세요=Đau quá, xin hãy nhẹ nhàng hơn

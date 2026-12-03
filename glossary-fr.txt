@@ -61734,3 +61734,15 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 셀카 찍자=Prenons un selfie
 다시 찍자=Reprenons la photo
 배경 나오게 찍어 주세요=Veuillez inclure l'arrière-plan dans la photo
+
+# --- 대화 371: 메신저 자주 쓰는 말 251 (마사지) (2026-12-03) ---
+좀 살살 해 주세요=Un peu plus doux s'il vous plaît
+거기 시원해요=Cet endroit fait du bien
+어깨가 많이 뭉쳤어요=Mes épaules sont vraiment raides
+두 시간으로 해 주세요=Deux heures s'il vous plaît
+마사지 받으니까 살 것 같다=Je me sens tellement mieux après le massage
+오일 마사지 해 주세요=J'aimerais un massage à l'huile s'il vous plaît
+타이 마사지 받아 봤어=Avez-vous essayé un massage thaïlandais ?
+목이랑 어깨 위주로 해 주세요=S'il te plaît, concentre-toi sur mon cou et mes épaules
+간지러워요=Ça chatouille
+너무 아파요 좀 약하게 해 주세요=Ça fait trop mal, s'il te plaît, vas-y plus doucement
