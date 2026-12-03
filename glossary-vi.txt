@@ -55564,3 +55564,14 @@ ATM 어디 있어요=ATM ở đâu?
 화난 줄 알았더니 아니었네=Tôi tưởng bạn đang tức giận nhưng bạn không hề
 집에 있는 줄 알았더니 밖이야=Tôi tưởng bạn đang ở nhà, bạn có ra ngoài không?
 다 된 줄 알았더니 하나 빠졌네=Tưởng mọi việc đã xong nhưng thiếu một điều
+
+# --- 대화 431: 메신저 자주 쓰는 말 311 (~기 나름이야) (2026-12-03) ---
+생각하기 나름이야=Nó phụ thuộc vào cách bạn nhìn nó
+하기 나름이에요=Nó phụ thuộc vào cách bạn làm điều đó
+노력하기 나름이야=Nó phụ thuộc vào việc bạn cố gắng thế nào
+쓰기 나름이야=Nó phụ thuộc vào cách bạn sử dụng nó
+보기 나름이지=Nó phụ thuộc vào cách bạn nhìn thấy nó
+그건 사람 나름이야=Điều đó tùy thuộc vào người
+가격은 크기 나름이에요=Giá cả phụ thuộc vào kích thước
+결과는 너 하기 나름이야=Kết quả là tùy thuộc vào bạn
+맛은 요리하기 나름이야=Hương vị phụ thuộc vào cách bạn nấu nó

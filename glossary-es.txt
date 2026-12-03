@@ -62500,3 +62500,14 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 매울 줄 알았더니 하나도 안 매워=Pensé que sería picante pero no es nada picante.
 집에 있는 줄 알았더니 밖이야=Pensé que estabas en casa, ¿estás fuera?
 다 된 줄 알았더니 하나 빠졌네=Pensé que ya estaba todo hecho pero falta una cosa.
+
+# --- 대화 431: 메신저 자주 쓰는 말 311 (~기 나름이야) (2026-12-03) ---
+생각하기 나름이야=Depende como lo mires
+하기 나름이에요=Depende de como lo hagas
+노력하기 나름이야=Depende de lo mucho que lo intentes
+쓰기 나름이야=Depende de como lo uses
+보기 나름이지=Depende como lo veas
+그건 사람 나름이야=eso depende de la persona
+가격은 크기 나름이에요=El precio depende del tamaño.
+결과는 너 하기 나름이야=El resultado depende de ti.
+맛은 요리하기 나름이야=El sabor depende de cómo lo cocines.

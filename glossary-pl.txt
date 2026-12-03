@@ -37831,3 +37831,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 화난 줄 알았더니 아니었네=Myślałam, że jesteś zły, ale tak nie było
 집에 있는 줄 알았더니 밖이야=Myślałem, że jesteś w domu, jesteś poza domem?
 다 된 줄 알았더니 하나 빠졌네=Myślałem, że już wszystko zostało zrobione, ale brakuje jednej rzeczy
+
+# --- 대화 431: 메신저 자주 쓰는 말 311 (~기 나름이야) (2026-12-03) ---
+생각하기 나름이야=To zależy od tego, jak na to spojrzeć
+하기 나름이에요=To zależy od tego, jak to zrobisz
+노력하기 나름이야=To zależy od tego, jak bardzo się starasz
+쓰기 나름이야=To zależy od tego, jak go używasz
+보기 나름이지=To zależy od tego, jak to widzisz
+그건 사람 나름이야=To zależy od osoby
+가격은 크기 나름이에요=Cena zależy od rozmiaru
+결과는 너 하기 나름이야=Wynik zależy od Ciebie
+맛은 요리하기 나름이야=Smak zależy od sposobu gotowania

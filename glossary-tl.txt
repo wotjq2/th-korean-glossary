@@ -21223,3 +21223,14 @@ ATM 어디 있어요=Nasaan ang ATM?
 화난 줄 알았더니 아니었네=Akala ko galit ka pero hindi pala
 집에 있는 줄 알았더니 밖이야=Akala ko nasa bahay ka, nasa labas ka ba?
 다 된 줄 알았더니 하나 빠졌네=Akala ko tapos na ang lahat pero isang bagay ang kulang
+
+# --- 대화 431: 메신저 자주 쓰는 말 311 (~기 나름이야) (2026-12-03) ---
+생각하기 나름이야=Depende ito sa kung paano mo ito titignan
+하기 나름이에요=Depende ito sa kung paano mo ito gagawin
+노력하기 나름이야=Ito ay depende sa kung gaano ka nagsisikap
+쓰기 나름이야=Depende ito sa kung paano mo ito ginagamit
+보기 나름이지=Depende ito sa kung paano mo ito nakikita
+그건 사람 나름이야=Depende yan sa tao
+가격은 크기 나름이에요=Ang presyo ay depende sa laki
+결과는 너 하기 나름이야=Ang resulta ay nasa iyo
+맛은 요리하기 나름이야=Ang lasa ay depende sa kung paano mo ito lutuin

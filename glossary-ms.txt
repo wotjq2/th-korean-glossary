@@ -25380,3 +25380,14 @@ ATM 어디 있어요=Di manakah ATM?
 화난 줄 알았더니 아니었네=Saya fikir awak marah tetapi tidak
 집에 있는 줄 알았더니 밖이야=Saya fikir anda berada di rumah, adakah anda keluar?
 다 된 줄 알았더니 하나 빠졌네=Saya fikir semuanya sudah selesai tetapi satu perkara yang hilang
+
+# --- 대화 431: 메신저 자주 쓰는 말 311 (~기 나름이야) (2026-12-03) ---
+생각하기 나름이야=Ia bergantung kepada bagaimana anda melihatnya
+하기 나름이에요=Ia bergantung kepada bagaimana anda melakukannya
+노력하기 나름이야=Ia bergantung pada seberapa keras anda mencuba
+쓰기 나름이야=Ia bergantung pada cara anda menggunakannya
+보기 나름이지=Ia bergantung pada bagaimana anda melihatnya
+그건 사람 나름이야=Itu bergantung pada orang itu
+가격은 크기 나름이에요=Harga bergantung pada saiz
+결과는 너 하기 나름이야=Keputusan terpulang kepada anda
+맛은 요리하기 나름이야=Rasa bergantung pada cara anda memasaknya

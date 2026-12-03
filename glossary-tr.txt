@@ -31796,3 +31796,14 @@ ATM 어디 있어요=ATM nerede?
 화난 줄 알았더니 아니었네=Kızgın olduğunu sanıyordum ama değildin
 집에 있는 줄 알았더니 밖이야=Evde olduğunu sanıyordum, dışarıda mısın?
 다 된 줄 알았더니 하나 빠졌네=Her şeyin bittiğini sanıyordum ama bir şey eksikti
+
+# --- 대화 431: 메신저 자주 쓰는 말 311 (~기 나름이야) (2026-12-03) ---
+생각하기 나름이야=Nasıl baktığına bağlı
+하기 나름이에요=Bu nasıl yaptığına bağlı
+노력하기 나름이야=Bu ne kadar çabaladığına bağlı
+쓰기 나름이야=Bu onu nasıl kullandığına bağlı
+보기 나름이지=Nasıl gördüğüne bağlı
+그건 사람 나름이야=Bu kişiye bağlı
+가격은 크기 나름이에요=Fiyat boyutuna bağlıdır
+결과는 너 하기 나름이야=Sonuç size kalmış
+맛은 요리하기 나름이야=Tadı nasıl pişirildiğine bağlıdır

@@ -37009,3 +37009,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 화난 줄 알았더니 아니었네=Eu pensei que você estava com raiva, mas você não estava
 집에 있는 줄 알았더니 밖이야=Achei que você estava em casa, saiu?
 다 된 줄 알았더니 하나 빠졌네=Eu pensei que estava tudo feito, mas falta uma coisa
+
+# --- 대화 431: 메신저 자주 쓰는 말 311 (~기 나름이야) (2026-12-03) ---
+생각하기 나름이야=Depende de como você olha para isso
+하기 나름이에요=Depende de como você faz isso
+노력하기 나름이야=Depende de quanto você tenta
+쓰기 나름이야=Depende de como você o usa
+보기 나름이지=Depende de como você vê isso
+그건 사람 나름이야=Isso depende da pessoa
+가격은 크기 나름이에요=O preço depende do tamanho
+결과는 너 하기 나름이야=O resultado depende de você
+맛은 요리하기 나름이야=O sabor depende de como você cozinha

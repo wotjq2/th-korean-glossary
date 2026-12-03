@@ -35103,3 +35103,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 화난 줄 알았더니 아니었네=Pensavo fossi arrabbiato ma non lo eri
 집에 있는 줄 알았더니 밖이야=Pensavo fossi a casa, sei fuori?
 다 된 줄 알았더니 하나 빠졌네=Pensavo fosse tutto finito ma manca una cosa
+
+# --- 대화 431: 메신저 자주 쓰는 말 311 (~기 나름이야) (2026-12-03) ---
+생각하기 나름이야=Dipende da come lo guardi
+하기 나름이에요=Dipende da come lo fai
+노력하기 나름이야=Dipende da quanto ci provi
+쓰기 나름이야=Dipende da come lo usi
+보기 나름이지=Dipende da come lo vedi
+그건 사람 나름이야=Dipende dalla persona
+가격은 크기 나름이에요=Il prezzo dipende dalla dimensione
+결과는 너 하기 나름이야=Il risultato dipende da te
+맛은 요리하기 나름이야=Il gusto dipende da come lo cucini

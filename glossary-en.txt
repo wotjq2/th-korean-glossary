@@ -67870,3 +67870,14 @@ ATM 어디 있어요=Where is an ATM?
 화난 줄 알았더니 아니었네=I thought you were angry but you weren't
 집에 있는 줄 알았더니 밖이야=I thought you were at home, are you out?
 다 된 줄 알았더니 하나 빠졌네=I thought it was all done but one thing is missing
+
+# --- 대화 431: 메신저 자주 쓰는 말 311 (~기 나름이야) (2026-12-03) ---
+생각하기 나름이야=It depends on how you look at it
+하기 나름이에요=It depends on how you do it
+노력하기 나름이야=It depends on how hard you try
+쓰기 나름이야=It depends on how you use it
+보기 나름이지=It depends on how you see it
+그건 사람 나름이야=That depends on the person
+가격은 크기 나름이에요=The price depends on the size
+결과는 너 하기 나름이야=The result is up to you
+맛은 요리하기 나름이야=The taste depends on how you cook it
