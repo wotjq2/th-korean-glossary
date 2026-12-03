@@ -21652,3 +21652,13 @@ ATM 어디 있어요=Nasaan ang ATM?
 혼자 먹으면 어때서=Ano bang masama kung kumain ng mag-isa?
 나이가 어때서=Ano ang kinalaman ng edad dito?
 싸면 어때서=Ano ang masama kung ito ay mura?
+
+# --- 대화 478: 메신저 자주 쓰는 말 358 (~면 되지·~면 되잖아) (2026-12-03) ---
+그냥 사면 되지=Mabibili mo na lang
+물어보면 되잖아=Pwede ka lang magtanong
+다시 하면 되지=Kaya lang natin ulit
+택시 타면 되잖아=Magta-taxi na lang tayo
+내일 하면 되지=Bukas na lang natin magagawa
+싫으면 안 하면 되지=Kung hindi mo gusto, huwag mo na lang gawin
+모르면 찾아보면 되잖아=Kung hindi mo alam, maaari mo lamang itong hanapin
+늦으면 전화하면 되지=Kung late ka, tawagan mo lang

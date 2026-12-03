@@ -68355,3 +68355,13 @@ ATM 어디 있어요=Where is an ATM?
 나이가 어때서=What does age have to do with it?
 싸면 어때서=What's wrong with it being cheap?
 좀 쉬면 어때서=What's wrong with resting a little?
+
+# --- 대화 478: 메신저 자주 쓰는 말 358 (~면 되지·~면 되잖아) (2026-12-03) ---
+그냥 사면 되지=You can just buy it
+물어보면 되잖아=You can just ask
+다시 하면 되지=We can just do it again
+택시 타면 되잖아=We can just take a taxi
+내일 하면 되지=We can just do it tomorrow
+싫으면 안 하면 되지=If you don't like it, just don't do it
+모르면 찾아보면 되잖아=If you don't know, you can just look it up
+늦으면 전화하면 되지=If you're late, just call

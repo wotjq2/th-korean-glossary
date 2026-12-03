@@ -35561,3 +35561,13 @@ ATM 어디 있어요=Dov'è un bancomat?
 혼자 먹으면 어때서=Cosa c'è di sbagliato nel mangiare da soli?
 나이가 어때서=Cosa c'entra l'età?
 싸면 어때서=Cosa c'è di sbagliato nel fatto che sia economico?
+
+# --- 대화 478: 메신저 자주 쓰는 말 358 (~면 되지·~면 되잖아) (2026-12-03) ---
+그냥 사면 되지=Puoi semplicemente comprarlo
+물어보면 되잖아=Puoi semplicemente chiedere
+다시 하면 되지=Possiamo farlo di nuovo
+택시 타면 되잖아=Possiamo semplicemente prendere un taxi
+내일 하면 되지=Possiamo farlo solo domani
+싫으면 안 하면 되지=Se non ti piace, semplicemente non farlo
+모르면 찾아보면 되잖아=Se non lo sai, puoi semplicemente cercarlo
+늦으면 전화하면 되지=Se sei in ritardo, chiama e basta
