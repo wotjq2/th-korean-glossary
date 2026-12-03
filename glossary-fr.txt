@@ -62747,3 +62747,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 할 수 없이 다시 샀어=Je n'avais pas d'autre choix que de l'acheter à nouveau
 참을 수밖에 없지=Nous devons juste le supporter
 먹을 수밖에 없었어=Je n'avais pas d'autre choix que de le manger
+
+# --- 대화 470: 메신저 자주 쓰는 말 350 (어찌나 ~던지) (2026-12-03) ---
+어찌나 춥던지=Il faisait incroyablement froid
+어찌나 웃기던지 계속 웃었어=C'était tellement drôle que j'ai continué à rire
+어찌나 많이 먹던지 놀랐어=Ils ont tellement mangé que j'ai été surpris
+어찌나 피곤하던지 바로 잤어=J'étais tellement fatigué que je me suis endormi tout de suite
+어찌나 사람이 많던지=Il y avait tellement de monde là-bas
+어찌나 빨리 걷던지 못 따라갔어=Ils marchaient si vite que je ne pouvais pas suivre
+어찌나 무섭던지 눈을 감았어=C'était tellement effrayant que j'ai fermé les yeux

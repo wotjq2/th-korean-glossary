@@ -25742,3 +25742,12 @@ ATM 어디 있어요=Di manakah ATM?
 늦을 수밖에 없어=Kita pasti akan terlambat
 참을 수밖에 없지=Kita hanya perlu bersabar dengannya
 먹을 수밖에 없었어=Saya tiada pilihan selain memakannya
+
+# --- 대화 470: 메신저 자주 쓰는 말 350 (어찌나 ~던지) (2026-12-03) ---
+어찌나 웃기던지 계속 웃었어=Ia sangat lucu sehingga saya terus ketawa
+어찌나 많이 먹던지 놀랐어=Mereka makan begitu banyak sehingga saya terkejut
+어찌나 피곤하던지 바로 잤어=Saya terlalu letih sehingga saya tertidur dengan segera
+어찌나 사람이 많던지=Terdapat begitu ramai orang di sana
+어찌나 예쁘던지=Ia benar-benar sangat cantik
+어찌나 빨리 걷던지 못 따라갔어=Mereka berjalan dengan laju sehingga saya tidak dapat mengejarnya
+어찌나 무섭던지 눈을 감았어=Ia sangat menakutkan sehingga saya menutup mata saya

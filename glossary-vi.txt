@@ -55930,3 +55930,12 @@ ATM 어디 있어요=ATM ở đâu?
 늦을 수밖에 없어=Chúng ta chắc chắn sẽ bị trễ
 참을 수밖에 없지=Chúng ta chỉ cần phải chịu đựng nó
 먹을 수밖에 없었어=Tôi không còn lựa chọn nào khác ngoài việc ăn nó
+
+# --- 대화 470: 메신저 자주 쓰는 말 350 (어찌나 ~던지) (2026-12-03) ---
+어찌나 춥던지=Trời cực kỳ lạnh
+어찌나 웃기던지 계속 웃었어=Buồn cười quá nên tôi cứ cười hoài
+어찌나 많이 먹던지 놀랐어=Họ ăn nhiều đến mức tôi rất ngạc nhiên
+어찌나 피곤하던지 바로 잤어=Tôi mệt quá nên ngủ ngay lập tức
+어찌나 예쁘던지=Nó thực sự rất đẹp
+어찌나 빨리 걷던지 못 따라갔어=Họ đi nhanh đến nỗi tôi không thể theo kịp
+어찌나 무섭던지 눈을 감았어=Thật đáng sợ đến nỗi tôi nhắm mắt lại

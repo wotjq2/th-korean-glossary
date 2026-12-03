@@ -39398,3 +39398,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 할 수 없이 다시 샀어=Mir blieb nichts anderes übrig, als es erneut zu kaufen
 참을 수밖에 없지=Wir müssen uns einfach damit abfinden
 먹을 수밖에 없었어=Mir blieb nichts anderes übrig, als es zu essen
+
+# --- 대화 470: 메신저 자주 쓰는 말 350 (어찌나 ~던지) (2026-12-03) ---
+어찌나 춥던지=Es war unglaublich kalt
+어찌나 웃기던지 계속 웃었어=Es war so lustig, dass ich immer wieder lachte
+어찌나 많이 먹던지 놀랐어=Sie haben so viel gegessen, dass ich überrascht war
+어찌나 피곤하던지 바로 잤어=Ich war so müde, dass ich sofort einschlief
+어찌나 사람이 많던지=Es waren so viele Leute da
+어찌나 빨리 걷던지 못 따라갔어=Sie gingen so schnell, dass ich nicht mithalten konnte
+어찌나 무섭던지 눈을 감았어=Es war so beängstigend, dass ich meine Augen schloss

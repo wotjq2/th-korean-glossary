@@ -35485,3 +35485,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 할 수 없이 다시 샀어=Non ho avuto altra scelta che comprarlo di nuovo
 참을 수밖에 없지=Dobbiamo solo sopportarlo
 먹을 수밖에 없었어=Non avevo altra scelta che mangiarlo
+
+# --- 대화 470: 메신저 자주 쓰는 말 350 (어찌나 ~던지) (2026-12-03) ---
+어찌나 춥던지=Faceva incredibilmente freddo
+어찌나 웃기던지 계속 웃었어=Era così divertente che continuavo a ridere
+어찌나 많이 먹던지 놀랐어=Hanno mangiato così tanto che sono rimasto sorpreso
+어찌나 피곤하던지 바로 잤어=Ero così stanco che mi sono addormentato subito
+어찌나 사람이 많던지=C'erano così tante persone lì
+어찌나 빨리 걷던지 못 따라갔어=Camminavano così velocemente che non riuscivo a stargli dietro
+어찌나 무섭던지 눈을 감았어=Era così spaventoso che ho chiuso gli occhi
