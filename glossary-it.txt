@@ -35092,3 +35092,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 어쩐지 싸더라=Non c'è da stupirsi che fosse economico
 어쩐지 기분이 좋아 보이더라=Non c'è da stupirsi che sembrassi così felice
 어쩐지 답장이 없더라=Non c'è da stupirsi che tu non abbia risposto
+
+# --- 대화 430: 메신저 자주 쓰는 말 310 (~ㄴ 줄 알았더니) (2026-12-03) ---
+끝난 줄 알았더니 아직이네=Pensavo fosse finita ma non lo è ancora
+쉬운 줄 알았더니 어렵네=Pensavo che sarebbe stato facile ma è difficile
+비쌀 줄 알았더니 싸네=Pensavo che sarebbe stato costoso ma è economico
+잠든 줄 알았더니 깨어 있었네=Pensavo che stessi dormendo ma eri sveglio
+멀 줄 알았더니 가깝네=Pensavo fosse lontano ma è vicino
+매울 줄 알았더니 하나도 안 매워=Pensavo che sarebbe stato piccante ma non lo è affatto
+화난 줄 알았더니 아니었네=Pensavo fossi arrabbiato ma non lo eri
+집에 있는 줄 알았더니 밖이야=Pensavo fossi a casa, sei fuori?
+다 된 줄 알았더니 하나 빠졌네=Pensavo fosse tutto finito ma manca una cosa

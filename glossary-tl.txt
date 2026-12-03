@@ -21213,3 +21213,13 @@ ATM 어디 있어요=Nasaan ang ATM?
 어쩐지 기분이 좋아 보이더라=No wonder mukha kang masaya
 어쩐지 답장이 없더라=No wonder hindi ka sumagot
 그래서 그랬구나=Kaya ayun
+
+# --- 대화 430: 메신저 자주 쓰는 말 310 (~ㄴ 줄 알았더니) (2026-12-03) ---
+끝난 줄 알았더니 아직이네=Akala ko tapos na pero hindi pa pala
+쉬운 줄 알았더니 어렵네=Akala ko magiging madali pero mahirap pala
+잠든 줄 알았더니 깨어 있었네=Akala ko tulog ka na pero gising ka pa pala
+멀 줄 알았더니 가깝네=Akala ko malayo pero malapit na
+매울 줄 알았더니 하나도 안 매워=Akala ko maanghang pero hindi naman pala
+화난 줄 알았더니 아니었네=Akala ko galit ka pero hindi pala
+집에 있는 줄 알았더니 밖이야=Akala ko nasa bahay ka, nasa labas ka ba?
+다 된 줄 알았더니 하나 빠졌네=Akala ko tapos na ang lahat pero isang bagay ang kulang

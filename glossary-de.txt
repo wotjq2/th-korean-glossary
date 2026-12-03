@@ -39014,3 +39014,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 어쩐지 기분이 좋아 보이더라=Kein Wunder, dass du so glücklich aussahst
 어쩐지 답장이 없더라=Kein Wunder, dass Sie nicht geantwortet haben
 그래서 그랬구나=Deshalb also
+
+# --- 대화 430: 메신저 자주 쓰는 말 310 (~ㄴ 줄 알았더니) (2026-12-03) ---
+끝난 줄 알았더니 아직이네=Ich dachte, es wäre vorbei, aber es ist noch nicht so weit
+쉬운 줄 알았더니 어렵네=Ich dachte, es wäre einfach, aber es ist schwer
+비쌀 줄 알았더니 싸네=Ich dachte, es wäre teuer, aber es ist billig
+잠든 줄 알았더니 깨어 있었네=Ich dachte, du schläfst, aber du warst wach
+멀 줄 알았더니 가깝네=Ich dachte, es wäre weit, aber es ist nah
+매울 줄 알았더니 하나도 안 매워=Ich dachte, es wäre scharf, aber es ist überhaupt nicht scharf
+화난 줄 알았더니 아니었네=Ich dachte, du wärst wütend, aber das warst du nicht
+집에 있는 줄 알았더니 밖이야=Ich dachte, du wärst zu Hause, bist du draußen?
+다 된 줄 알았더니 하나 빠졌네=Ich dachte, es wäre alles erledigt, aber eines fehlt

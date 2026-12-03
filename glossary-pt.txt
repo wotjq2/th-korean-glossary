@@ -36998,3 +36998,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 어쩐지 기분이 좋아 보이더라=Não admira que você parecesse tão feliz
 어쩐지 답장이 없더라=Não é à toa que você não respondeu
 그래서 그랬구나=Então é por isso
+
+# --- 대화 430: 메신저 자주 쓰는 말 310 (~ㄴ 줄 알았더니) (2026-12-03) ---
+끝난 줄 알았더니 아직이네=Eu pensei que tinha acabado, mas ainda não
+쉬운 줄 알았더니 어렵네=Eu pensei que seria fácil, mas é difícil
+비쌀 줄 알았더니 싸네=Achei que seria caro, mas é barato
+잠든 줄 알았더니 깨어 있었네=Eu pensei que você estava dormindo, mas você estava acordado
+멀 줄 알았더니 가깝네=Eu pensei que seria longe, mas está perto
+매울 줄 알았더니 하나도 안 매워=Eu pensei que seria picante, mas não é nada picante
+화난 줄 알았더니 아니었네=Eu pensei que você estava com raiva, mas você não estava
+집에 있는 줄 알았더니 밖이야=Achei que você estava em casa, saiu?
+다 된 줄 알았더니 하나 빠졌네=Eu pensei que estava tudo feito, mas falta uma coisa

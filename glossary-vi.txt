@@ -55555,3 +55555,12 @@ ATM 어디 있어요=ATM ở đâu?
 어쩐지 기분이 좋아 보이더라=Không có gì ngạc nhiên khi bạn trông rất hạnh phúc
 어쩐지 답장이 없더라=Chẳng trách bạn không trả lời
 그래서 그랬구나=Vì vậy đó là lý do tại sao
+
+# --- 대화 430: 메신저 자주 쓰는 말 310 (~ㄴ 줄 알았더니) (2026-12-03) ---
+끝난 줄 알았더니 아직이네=Tưởng đã xong nhưng chưa phải
+비쌀 줄 알았더니 싸네=Tưởng đắt mà lại rẻ
+잠든 줄 알았더니 깨어 있었네=Tôi tưởng bạn đang ngủ nhưng bạn đã thức
+매울 줄 알았더니 하나도 안 매워=Tưởng cay nhưng lại không cay chút nào
+화난 줄 알았더니 아니었네=Tôi tưởng bạn đang tức giận nhưng bạn không hề
+집에 있는 줄 알았더니 밖이야=Tôi tưởng bạn đang ở nhà, bạn có ra ngoài không?
+다 된 줄 알았더니 하나 빠졌네=Tưởng mọi việc đã xong nhưng thiếu một điều
