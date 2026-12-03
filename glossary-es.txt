@@ -63218,3 +63218,10 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 얼른 자=Vete a dormir ahora
 얼른 씻고 와=Ve y lávate rápido
 얼른 나아=Espero que te mejores pronto
+
+# --- 대화 508: 메신저 자주 쓰는 말 388 (그나마·적어도) (2026-12-04) ---
+그나마 날씨는 좋네=Al menos hace buen tiempo
+그나마 너라도 있어서 다행이야=Me alegro que al menos estés aquí
+적어도 연락은 해 줘=Al menos házmelo saber
+적어도 한 시간은 걸려=Tarda al menos una hora
+적어도 밥은 먹고 가=Al menos come algo antes de irte.

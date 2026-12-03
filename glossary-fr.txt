@@ -63102,3 +63102,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 얼른 자=Va dormir maintenant
 얼른 씻고 와=Va vite te laver
 얼른 나아=J'espère que tu iras mieux bientôt
+
+# --- 대화 508: 메신저 자주 쓰는 말 388 (그나마·적어도) (2026-12-04) ---
+그나마 다행이다=Au moins c'est un soulagement
+그나마 이게 제일 싸=C'est au moins le moins cher
+그나마 날씨는 좋네=Au moins il fait beau
+그나마 너라도 있어서 다행이야=Je suis content qu'au moins tu sois là
+적어도 연락은 해 줘=Fais-moi au moins savoir
+적어도 한 시간은 걸려=Cela prend au moins une heure
+적어도 미안하다고는 해야지=Tu devrais au moins dire désolé

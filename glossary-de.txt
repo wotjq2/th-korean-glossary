@@ -39747,3 +39747,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 얼른 먹어=Iss schnell auf
 얼른 자=Geh jetzt schlafen
 얼른 씻고 와=Geh und wasche dich schnell
+
+# --- 대화 508: 메신저 자주 쓰는 말 388 (그나마·적어도) (2026-12-04) ---
+그나마 다행이다=Zumindest ist das eine Erleichterung
+그나마 이게 제일 싸=Das ist zumindest das günstigste
+그나마 날씨는 좋네=Wenigstens ist das Wetter schön
+그나마 너라도 있어서 다행이야=Ich bin froh, dass du wenigstens hier bist
+적어도 연락은 해 줘=Lass es mich wenigstens wissen
+적어도 한 시간은 걸려=Es dauert mindestens eine Stunde
+적어도 밥은 먹고 가=Iss wenigstens etwas, bevor du gehst

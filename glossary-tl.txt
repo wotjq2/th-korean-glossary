@@ -21926,3 +21926,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 얼른 자=Matulog ka na
 얼른 씻고 와=Sige na at maghilamos ka na agad
 얼른 나아=Sana gumaling ka agad
+
+# --- 대화 508: 메신저 자주 쓰는 말 388 (그나마·적어도) (2026-12-04) ---
+그나마 다행이다=At least nakakagaan ng loob
+그나마 이게 제일 싸=Ito ang pinakamura kahit papaano
+그나마 날씨는 좋네=At least maganda ang panahon
+그나마 너라도 있어서 다행이야=Masaya ako at least nandito ka
+적어도 연락은 해 줘=At least ipaalam mo sa akin
+적어도 한 시간은 걸려=Ito ay tumatagal ng hindi bababa sa isang oras
+적어도 밥은 먹고 가=Kumain man lang bago ka umalis

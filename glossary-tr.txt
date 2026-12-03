@@ -32522,3 +32522,12 @@ ATM 어디 있어요=ATM nerede?
 얼른 먹어=Çabuk ye
 얼른 씻고 와=Git ve çabuk yıkan
 얼른 나아=Umarım yakında iyileşirsin
+
+# --- 대화 508: 메신저 자주 쓰는 말 388 (그나마·적어도) (2026-12-04) ---
+그나마 다행이다=En azından bu bir rahatlama oldu
+그나마 이게 제일 싸=En azından en ucuzu bu
+그나마 날씨는 좋네=En azından hava güzel
+그나마 너라도 있어서 다행이야=En azından burada olduğuna sevindim
+적어도 연락은 해 줘=En azından bana haber ver
+적어도 한 시간은 걸려=En az bir saat sürer
+적어도 밥은 먹고 가=En azından gitmeden önce bir şeyler ye

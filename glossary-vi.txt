@@ -56289,3 +56289,13 @@ ATM 어디 있어요=ATM ở đâu?
 얼른 자=Đi ngủ bây giờ
 얼른 씻고 와=Đi tắm rửa nhanh lên
 얼른 나아=Hy vọng bạn sẽ sớm khỏe lại
+
+# --- 대화 508: 메신저 자주 쓰는 말 388 (그나마·적어도) (2026-12-04) ---
+그나마 다행이다=Ít nhất đó cũng là một sự nhẹ nhõm
+그나마 이게 제일 싸=Ít nhất đây là cái rẻ nhất
+그나마 날씨는 좋네=Ít nhất thời tiết cũng đẹp
+그나마 너라도 있어서 다행이야=Tôi rất vui vì ít nhất bạn cũng ở đây
+적어도 연락은 해 줘=Ít nhất hãy cho tôi biết
+적어도 한 시간은 걸려=Phải mất ít nhất một giờ
+적어도 미안하다고는 해야지=Ít nhất bạn nên nói lời xin lỗi
+적어도 밥은 먹고 가=Ít nhất hãy ăn gì đó trước khi đi

@@ -53352,3 +53352,12 @@ ATM 어디 있어요=Dimana ATMnya?
 얼른 자=Tidurlah sekarang
 얼른 씻고 와=Pergi dan mandi dengan cepat
 얼른 나아=Semoga kamu segera membaik
+
+# --- 대화 508: 메신저 자주 쓰는 말 388 (그나마·적어도) (2026-12-04) ---
+그나마 다행이다=Setidaknya itu melegakan
+그나마 이게 제일 싸=Setidaknya ini yang termurah
+그나마 날씨는 좋네=Setidaknya cuacanya bagus
+그나마 너라도 있어서 다행이야=Aku senang setidaknya kamu ada di sini
+적어도 연락은 해 줘=Setidaknya beri tahu aku
+적어도 한 시간은 걸려=Dibutuhkan setidaknya satu jam
+적어도 밥은 먹고 가=Setidaknya makanlah sesuatu sebelum kamu pergi

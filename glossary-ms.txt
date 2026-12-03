@@ -26101,3 +26101,11 @@ ATM 어디 있어요=Di manakah ATM?
 얼른 자=Pergi tidur sekarang
 얼른 씻고 와=Pergi basuh cepat
 얼른 나아=Semoga awak cepat sembuh
+
+# --- 대화 508: 메신저 자주 쓰는 말 388 (그나마·적어도) (2026-12-04) ---
+그나마 다행이다=Sekurang-kurangnya itu melegakan
+그나마 이게 제일 싸=Ini adalah yang paling murah sekurang-kurangnya
+그나마 날씨는 좋네=Sekurang-kurangnya cuaca bagus
+그나마 너라도 있어서 다행이야=Saya gembira sekurang-kurangnya anda ada di sini
+적어도 한 시간은 걸려=Ia mengambil masa sekurang-kurangnya satu jam
+적어도 밥은 먹고 가=Sekurang-kurangnya makan sesuatu sebelum anda pergi
