@@ -20138,3 +20138,15 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 비 안 오면 갈게요=Kung hindi umuulan pupunta ako
 일 안 끝나면 못 가=Kung hindi ako makatapos ng trabaho hindi ako makakapunta
 안 바쁘면 잠깐 통화할 수 있어=Kung hindi ka busy pwede ba tayong mag usap sa phone saglit?
+
+# --- 대화 325: 메신저 자주 쓰는 말 205 (가정 나라면·~았으면 ~았을 거예요) (2026-12-03) ---
+나라면 택시 탈 거야=Kung ako yun, magta-taxi na lang ako
+나라면 그렇게 안 해=Kung ako sayo hindi ko gagawin yun
+제가 당신이라면 안 살 거예요=Kung ako sayo hindi ako bibili
+알았으면 안 왔을 거예요=Kung alam ko lang hindi na sana ako sasama
+일찍 출발했으면 안 늦었을 텐데=Kung umalis ako ng maaga hindi ako male-late
+네가 없었으면 큰일 날 뻔했어=Kung wala ka, ako ay nasa malaking problema
+시간이 있으면 도와줄 텐데=Kung may oras lang ako tutulungan kita
+돈이 많으면 여행 다닐 텐데=Kung marami akong pera maglalakbay ako
+한국에 있었으면 같이 갔을 텐데=Kung nasa Korea sana ako sumama sayo
+미리 말했으면 준비했을 거예요=Kung sinabi mo sa akin ng maaga ay naghanda ako

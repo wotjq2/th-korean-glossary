@@ -36712,3 +36712,13 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 비 안 오면 갈게요=Jeśli nie będzie padać, pojadę
 일 안 끝나면 못 가=Jeśli nie skończę pracy, nie mogę iść
 안 바쁘면 잠깐 통화할 수 있어=Jeśli nie jesteś zajęty, możemy porozmawiać przez telefon?
+
+# --- 대화 325: 메신저 자주 쓰는 말 205 (가정 나라면·~았으면 ~았을 거예요) (2026-12-03) ---
+나라면 택시 탈 거야=Gdybym to był ja, wziąłbym taksówkę
+나라면 그렇게 안 해=Gdybym był tobą, nie zrobiłbym tego
+알았으면 안 왔을 거예요=Gdybym wiedział, nie przyszedłbym
+일찍 출발했으면 안 늦었을 텐데=Gdybym wyszedł wcześniej, nie spóźniłbym się
+네가 없었으면 큰일 날 뻔했어=Bez Was miałbym duże kłopoty
+시간이 있으면 도와줄 텐데=Gdybym miał czas, pomogłbym ci
+돈이 많으면 여행 다닐 텐데=Gdybym miał dużo pieniędzy, podróżowałbym
+한국에 있었으면 같이 갔을 텐데=Gdybym był w Korei, pojechałbym z tobą

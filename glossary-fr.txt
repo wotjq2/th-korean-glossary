@@ -61236,3 +61236,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 비 안 오면 갈게요=S'il ne pleut pas, j'irai
 일 안 끝나면 못 가=Si je ne finis pas mon travail, je ne peux pas y aller
 안 바쁘면 잠깐 통화할 수 있어=Si vous n'êtes pas occupé, pouvons-nous parler un peu au téléphone ?
+
+# --- 대화 325: 메신저 자주 쓰는 말 205 (가정 나라면·~았으면 ~았을 거예요) (2026-12-03) ---
+나라면 그렇게 안 해=Si j'étais toi, je ne ferais pas ça
+알았으면 안 왔을 거예요=Si j'avais su, je ne serais pas venu
+일찍 출발했으면 안 늦었을 텐데=Si j'étais parti tôt, je ne serais pas en retard
+네가 없었으면 큰일 날 뻔했어=Sans toi j'aurais eu de gros ennuis
+시간이 있으면 도와줄 텐데=Si j'avais le temps, je t'aiderais
+돈이 많으면 여행 다닐 텐데=Si j'avais beaucoup d'argent, je voyagerais
+한국에 있었으면 같이 갔을 텐데=Si j'étais en Corée, je serais parti avec toi
+미리 말했으면 준비했을 거예요=Si tu me l'avais dit à l'avance, j'aurais préparé

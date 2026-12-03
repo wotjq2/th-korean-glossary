@@ -30689,3 +30689,14 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 비 안 오면 갈게요=Yağmur yağmazsa giderim
 일 안 끝나면 못 가=İşimi bitirmezsem gidemem
 안 바쁘면 잠깐 통화할 수 있어=Eğer meşgul değilsen biraz telefonda konuşabilir miyiz?
+
+# --- 대화 325: 메신저 자주 쓰는 말 205 (가정 나라면·~았으면 ~았을 거예요) (2026-12-03) ---
+나라면 택시 탈 거야=Ben olsam taksiye binerdim
+나라면 그렇게 안 해=senin yerinde olsaydım bunu yapmazdım
+알았으면 안 왔을 거예요=Bilseydim gelmezdim
+일찍 출발했으면 안 늦었을 텐데=Erken çıksaydım geç kalmazdım
+네가 없었으면 큰일 날 뻔했어=Sen olmasaydın başım büyük belaya girerdi
+시간이 있으면 도와줄 텐데=Zamanım olsaydı sana yardım ederdim
+돈이 많으면 여행 다닐 텐데=Çok param olsaydı seyahat ederdim
+한국에 있었으면 같이 갔을 텐데=Kore'de olsaydım seninle gelirdim
+미리 말했으면 준비했을 거예요=Eğer önceden söyleseydin hazırlık yapardım

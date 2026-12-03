@@ -61368,3 +61368,15 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 비 안 오면 갈게요=Si no llueve me voy
 일 안 끝나면 못 가=Si no termino el trabajo no puedo ir
 안 바쁘면 잠깐 통화할 수 있어=Si no estás ocupado, ¿podemos hablar un rato por teléfono?
+
+# --- 대화 325: 메신저 자주 쓰는 말 205 (가정 나라면·~았으면 ~았을 거예요) (2026-12-03) ---
+나라면 택시 탈 거야=Si fuera yo tomaría un taxi
+나라면 그렇게 안 해=Si yo fuera tú no haría eso
+제가 당신이라면 안 살 거예요=Si yo fuera tú no lo compraría
+알았으면 안 왔을 거예요=Si lo hubiera sabido no habría venido
+일찍 출발했으면 안 늦었을 텐데=Si me hubiera ido temprano no hubiera llegado tarde
+네가 없었으면 큰일 날 뻔했어=Sin ti habría estado en un gran problema
+시간이 있으면 도와줄 텐데=Si tuviera tiempo te ayudaría
+돈이 많으면 여행 다닐 텐데=Si tuviera mucho dinero viajaría
+한국에 있었으면 같이 갔을 텐데=Si estuviera en Corea habría ido contigo.
+미리 말했으면 준비했을 거예요=Si me lo hubieras dicho con antelación lo habría preparado.

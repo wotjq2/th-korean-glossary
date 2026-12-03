@@ -54448,3 +54448,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 비 안 오면 갈게요=Nếu trời không mưa tôi sẽ đi
 일 안 끝나면 못 가=Nếu tôi không hoàn thành công việc thì tôi không thể đi được
 안 바쁘면 잠깐 통화할 수 있어=Nếu bạn không bận, chúng ta có thể nói chuyện điện thoại một chút được không?
+
+# --- 대화 325: 메신저 자주 쓰는 말 205 (가정 나라면·~았으면 ~았을 거예요) (2026-12-03) ---
+나라면 택시 탈 거야=Nếu là tôi tôi sẽ đi taxi
+나라면 그렇게 안 해=Nếu tôi là bạn tôi sẽ không làm điều đó
+제가 당신이라면 안 살 거예요=Nếu tôi là bạn tôi sẽ không mua nó
+알았으면 안 왔을 거예요=Nếu biết tôi đã không đến
+일찍 출발했으면 안 늦었을 텐데=Nếu tôi đi sớm thì tôi đã không đến muộn
+네가 없었으면 큰일 날 뻔했어=Không có em chắc anh sẽ gặp rắc rối lớn
+시간이 있으면 도와줄 텐데=Nếu có thời gian tôi sẽ giúp bạn
+돈이 많으면 여행 다닐 텐데=Nếu tôi có nhiều tiền tôi sẽ đi du lịch
+한국에 있었으면 같이 갔을 텐데=Nếu tôi ở Hàn Quốc tôi sẽ đi cùng bạn
+미리 말했으면 준비했을 거예요=Nếu bạn nói trước với tôi thì tôi đã chuẩn bị sẵn rồi
