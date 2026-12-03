@@ -36401,3 +36401,11 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 에어컨 좀 세게 틀어 줘=Deixe o ar condicionado mais frio
 천둥 쳐요=Está trovejando
 홍수 났대요=Ouvi dizer que há uma inundação
+
+# --- 대화 375: 메신저 자주 쓰는 말 255 (은행·환전·ATM) (2026-12-03) ---
+ATM 어디 있어요=Onde fica um caixa eletrônico?
+카드가 안 나와요=Meu cartão não sai
+카드가 먹혔어요=A máquina comeu meu cartão
+현금으로 찾을게요=vou sacar dinheiro
+여권 가져오셨어요=Você trouxe seu passaporte?
+송금하려고요=Eu gostaria de enviar dinheiro

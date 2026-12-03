@@ -67246,3 +67246,11 @@ QR 코드 보내 주세요=Please send me the QR code
 에어컨 좀 세게 틀어 줘=Make the air conditioning colder
 천둥 쳐요=It's thundering
 홍수 났대요=I heard there's a flood
+
+# --- 대화 375: 메신저 자주 쓰는 말 255 (은행·환전·ATM) (2026-12-03) ---
+ATM 어디 있어요=Where is an ATM?
+카드가 안 나와요=My card won't come out
+카드가 먹혔어요=The machine ate my card
+현금으로 찾을게요=I'll withdraw cash
+여권 가져오셨어요=Did you bring your passport?
+송금하려고요=I'd like to send money

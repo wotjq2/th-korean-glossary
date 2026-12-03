@@ -54982,3 +54982,10 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 에어컨 좀 세게 틀어 줘=Làm cho điều hòa không khí mát hơn
 천둥 쳐요=Trời đang sấm sét
 홍수 났대요=Tôi nghe nói có lũ lụt
+
+# --- 대화 375: 메신저 자주 쓰는 말 255 (은행·환전·ATM) (2026-12-03) ---
+ATM 어디 있어요=ATM ở đâu?
+카드가 먹혔어요=Máy đã ăn thẻ của tôi
+현금으로 찾을게요=Tôi sẽ rút tiền mặt
+여권 가져오셨어요=Bạn có mang theo hộ chiếu không?
+송금하려고요=Tôi muốn gửi tiền
