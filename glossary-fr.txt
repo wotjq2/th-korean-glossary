@@ -62247,3 +62247,15 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 아이들은 다 아프면서 크기 마련이에요=Tous les enfants tombent malades en grandissant
 연습하면 늘기 마련이야=Tu t'amélioreras si tu t'entraînes
 누구나 힘든 때가 있기 마련이에요=Tout le monde a des moments difficiles
+
+# --- 대화 420: 메신저 자주 쓰는 말 300 (~ㄹ 지경이야) (2026-12-03) ---
+미칠 지경이야=je deviens fou
+배고파서 쓰러질 지경이야=J'ai tellement faim que je pourrais m'effondrer
+더워서 죽을 지경이에요=Il fait si chaud que je meurs
+졸려서 눈이 감길 지경이야=J'ai tellement sommeil que je peux à peine garder les yeux ouverts
+웃겨서 배가 아플 지경이야=C'est tellement drôle que j'ai mal au ventre
+일이 많아서 숨 쉴 틈도 없을 지경이야=J'ai tellement de travail que je peux à peine respirer
+걱정돼서 잠도 못 잘 지경이야=Je suis tellement inquiet que je n'arrive même pas à dormir
+너무 추워서 손이 얼 지경이야=Il fait si froid que mes mains sont gelées
+울고 싶을 지경이야=j'ai envie de pleurer
+돈이 없어서 굶을 지경이야=Je suis tellement fauché que je pourrais mourir de faim

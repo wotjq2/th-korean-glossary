@@ -31679,3 +31679,15 @@ ATM 어디 있어요=ATM nerede?
 아이들은 다 아프면서 크기 마련이에요=Büyüdükçe bütün çocuklar hastalanır
 연습하면 늘기 마련이야=Çalışırsan daha iyi olursun
 누구나 힘든 때가 있기 마련이에요=Herkesin zor zamanları vardır
+
+# --- 대화 420: 메신저 자주 쓰는 말 300 (~ㄹ 지경이야) (2026-12-03) ---
+미칠 지경이야=deliriyorum
+배고파서 쓰러질 지경이야=O kadar açım ki bayılabilirim
+더워서 죽을 지경이에요=Hava o kadar sıcak ki ölüyorum
+졸려서 눈이 감길 지경이야=O kadar uykum var ki gözlerimi zar zor açık tutuyorum
+웃겨서 배가 아플 지경이야=O kadar komik ki midem ağrıyor
+일이 많아서 숨 쉴 틈도 없을 지경이야=O kadar çok işim var ki nefes alamıyorum
+걱정돼서 잠도 못 잘 지경이야=O kadar endişeleniyorum ki uyuyamıyorum bile
+너무 추워서 손이 얼 지경이야=Hava o kadar soğuk ki ellerim donuyor
+울고 싶을 지경이야=Ağlayacak gibiyim
+돈이 없어서 굶을 지경이야=O kadar kırıldım ki açlıktan ölebilirim
