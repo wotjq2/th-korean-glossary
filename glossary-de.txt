@@ -37945,3 +37945,16 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 결정되면 알려 주세요=Bitte lassen Sie es mich wissen, sobald es entschieden ist
 날짜 정해지면 말해 줘=Sag mir Bescheid, sobald das Datum feststeht
 확정되면 다시 연락드릴게요=Ich melde mich erneut bei Ihnen, sobald es bestätigt ist
+
+# --- 대화 330: 메신저 자주 쓰는 말 210 (까닭 ~아서 그래) (2026-12-03) ---
+피곤해서 그래=Das liegt daran, dass ich müde bin
+피곤해서 그래요=Das liegt daran, dass ich müde bin
+배고파서 그래=Es liegt daran, dass ich hungrig bin
+긴장해서 그런가 봐=Ich glaube, das liegt daran, dass ich nervös bin
+잠을 못 자서 그래요=Das liegt daran, dass ich nicht gut geschlafen habe
+감기 때문에 그래요=Es liegt an meiner Erkältung
+날씨 때문에 그런가 봐요=Vielleicht liegt es am Wetter
+처음이라서 그래=Das liegt daran, dass es mein erstes Mal ist
+아직 익숙하지 않아서 그래요=Das liegt daran, dass ich es noch nicht gewohnt bin
+너 걱정돼서 그래=Das liegt daran, dass ich mir Sorgen um dich mache
+왜 그런지 모르겠어=Ich weiß nicht warum

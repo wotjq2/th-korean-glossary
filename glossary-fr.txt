@@ -61291,3 +61291,16 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 결정되면 알려 주세요=S'il vous plaît laissez-moi savoir une fois que c'est décidé
 날짜 정해지면 말해 줘=Dis-moi une fois la date fixée
 확정되면 다시 연락드릴게요=Je vous recontacterai une fois confirmé
+
+# --- 대화 330: 메신저 자주 쓰는 말 210 (까닭 ~아서 그래) (2026-12-03) ---
+피곤해서 그래=C'est parce que je suis fatigué
+피곤해서 그래요=C'est parce que je suis fatigué
+배고파서 그래=C'est parce que j'ai faim
+긴장해서 그런가 봐=Je pense que c'est parce que je suis nerveux
+잠을 못 자서 그래요=C'est parce que je n'ai pas bien dormi
+감기 때문에 그래요=C'est à cause de mon rhume
+날씨 때문에 그런가 봐요=C'est peut-être à cause de la météo
+처음이라서 그래=C'est parce que c'est ma première fois
+아직 익숙하지 않아서 그래요=C'est parce que je n'y suis pas encore habitué
+너 걱정돼서 그래=C'est parce que je m'inquiète pour toi
+왜 그런지 모르겠어=je ne sais pas pourquoi

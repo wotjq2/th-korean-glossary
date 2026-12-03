@@ -66735,3 +66735,16 @@ QR 코드 보내 주세요=Please send me the QR code
 결정되면 알려 주세요=Please let me know once it's decided
 날짜 정해지면 말해 줘=Tell me once the date is set
 확정되면 다시 연락드릴게요=I'll contact you again once it's confirmed
+
+# --- 대화 330: 메신저 자주 쓰는 말 210 (까닭 ~아서 그래) (2026-12-03) ---
+피곤해서 그래=It's because I'm tired
+피곤해서 그래요=It's because I'm tired
+배고파서 그래=It's because I'm hungry
+긴장해서 그런가 봐=I think it's because I'm nervous
+잠을 못 자서 그래요=It's because I didn't sleep well
+감기 때문에 그래요=It's because of my cold
+날씨 때문에 그런가 봐요=Maybe it's because of the weather
+처음이라서 그래=It's because it's my first time
+아직 익숙하지 않아서 그래요=It's because I'm not used to it yet
+너 걱정돼서 그래=It's because I'm worried about you
+왜 그런지 모르겠어=I don't know why

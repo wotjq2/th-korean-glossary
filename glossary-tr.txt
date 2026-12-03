@@ -30744,3 +30744,12 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 결정되면 알려 주세요=Karar verildiğinde lütfen bana bildirin
 날짜 정해지면 말해 줘=Tarih belirlenince bana söyle
 확정되면 다시 연락드릴게요=Onaylandıktan sonra sizinle tekrar iletişime geçeceğim
+
+# --- 대화 330: 메신저 자주 쓰는 말 210 (까닭 ~아서 그래) (2026-12-03) ---
+긴장해서 그런가 봐=Sanırım gergin olduğum için
+잠을 못 자서 그래요=İyi uyuyamadığım için
+감기 때문에 그래요=Soğuk algınlığım yüzünden
+날씨 때문에 그런가 봐요=Belki hava yüzündendir
+처음이라서 그래=Çünkü bu benim ilk seferim
+아직 익숙하지 않아서 그래요=Henüz alışamadığım için
+왜 그런지 모르겠어=Nedenini bilmiyorum
