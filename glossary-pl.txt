@@ -36743,3 +36743,15 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 차가 막혀 가지고 늦었어요=Był duży ruch, więc się spóźniłem
 배가 아파 가지고 못 먹었어=Bolał mnie brzuch, więc nie mogłam jeść
 몰라 가지고 그랬어요=Zrobiłem to, bo nie wiedziałem
+
+# --- 대화 328: 메신저 자주 쓰는 말 208 (~ㄹ 것 같으면) (2026-12-03) ---
+늦을 것 같으면 연락해=Daj mi znać, jeśli myślisz, że się spóźnisz
+늦을 것 같으면 연락 주세요=Jeśli myślisz, że się spóźnisz, skontaktuj się ze mną
+힘들 것 같으면 말해=Powiedz mi, jeśli uważasz, że to dla ciebie za trudne
+못 올 것 같으면 미리 말해 줘=Jeśli nie możesz przyjechać, powiedz mi wcześniej
+비 올 것 같으면 우산 챙겨=Weź parasol, jeśli wygląda na deszcz
+안 될 것 같으면 괜찮아요=W porządku, jeśli nie możesz tego zrobić
+시간 걸릴 것 같으면 먼저 가세요=Jeśli to zajmie dużo czasu, proszę wyjdź beze mnie
+길 막힐 것 같으면 지하철 타요=Jeśli drogi wyglądają na zatłoczone, pojedźmy metrem
+필요할 것 같으면 가져가=Weź to, jeśli myślisz, że będziesz tego potrzebować
+추울 것 같으면 겉옷 챙겨 가세요=Jeśli myślisz, że będzie zimno, zabierz kurtkę

@@ -30720,3 +30720,15 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 차가 막혀 가지고 늦었어요=Yoğun trafik vardı bu yüzden geç kaldım
 배가 아파 가지고 못 먹었어=Karnım ağrıdığı için yemek yiyemedim
 몰라 가지고 그랬어요=Bilmediğim için yaptım
+
+# --- 대화 328: 메신저 자주 쓰는 말 208 (~ㄹ 것 같으면) (2026-12-03) ---
+늦을 것 같으면 연락해=Geç kalacağını düşünüyorsan bana haber ver
+늦을 것 같으면 연락 주세요=Geç kalacağınızı düşünüyorsanız lütfen benimle iletişime geçin
+힘들 것 같으면 말해=Senin için çok zor olduğunu düşünüyorsan söyle bana
+못 올 것 같으면 미리 말해 줘=Gelemezsen önceden söyle
+비 올 것 같으면 우산 챙겨=Yağmur yağıyorsa şemsiye alın
+안 될 것 같으면 괜찮아요=Eğer yapamazsan sorun değil
+시간 걸릴 것 같으면 먼저 가세요=Eğer uzun zaman alacaksa lütfen bensiz git
+길 막힐 것 같으면 지하철 타요=Yollar meşgul görünüyorsa metroya binelim
+필요할 것 같으면 가져가=İhtiyacınız olacağını düşünüyorsanız alın
+추울 것 같으면 겉옷 챙겨 가세요=Eğer havanın soğuk olacağını düşünüyorsanız bir ceket alın

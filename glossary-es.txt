@@ -61401,3 +61401,15 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 차가 막혀 가지고 늦었어요=Había mucho tráfico así que llegué tarde.
 배가 아파 가지고 못 먹었어=Me dolía el estómago y no podía comer.
 몰라 가지고 그랬어요=lo hice porque no lo sabia
+
+# --- 대화 328: 메신저 자주 쓰는 말 208 (~ㄹ 것 같으면) (2026-12-03) ---
+늦을 것 같으면 연락해=Avísame si crees que llegarás tarde
+늦을 것 같으면 연락 주세요=Por favor contáctame si crees que llegarás tarde.
+힘들 것 같으면 말해=Dime si crees que es demasiado difícil para ti
+못 올 것 같으면 미리 말해 줘=Dime con antelación si no puedes venir.
+비 올 것 같으면 우산 챙겨=Lleva un paraguas si parece que lloverá.
+안 될 것 같으면 괜찮아요=Está bien si no puedes hacerlo
+시간 걸릴 것 같으면 먼저 가세요=Si tomará mucho tiempo por favor vete sin mí.
+길 막힐 것 같으면 지하철 타요=Si las carreteras parecen transitadas, tomemos el metro.
+필요할 것 같으면 가져가=Tómalo si crees que lo necesitarás
+추울 것 같으면 겉옷 챙겨 가세요=Si crees que hará frío llévate una chaqueta.

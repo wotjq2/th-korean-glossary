@@ -54482,3 +54482,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 차가 막혀 가지고 늦었어요=Đường đông đúc nên tôi đến muộn
 배가 아파 가지고 못 먹었어=Bụng tôi đau nên không ăn được
 몰라 가지고 그랬어요=Tôi làm vậy vì tôi không biết
+
+# --- 대화 328: 메신저 자주 쓰는 말 208 (~ㄹ 것 같으면) (2026-12-03) ---
+늦을 것 같으면 연락해=Hãy cho tôi biết nếu bạn nghĩ mình sẽ đến muộn
+늦을 것 같으면 연락 주세요=Hãy liên hệ với tôi nếu bạn nghĩ mình sẽ bị trễ
+힘들 것 같으면 말해=Hãy nói cho tôi biết nếu bạn nghĩ điều đó quá khó khăn với bạn
+못 올 것 같으면 미리 말해 줘=Hãy báo trước cho tôi nếu bạn không thể đến
+비 올 것 같으면 우산 챙겨=Hãy mang ô nếu trời sắp mưa
+안 될 것 같으면 괜찮아요=Không sao đâu nếu bạn không làm được
+시간 걸릴 것 같으면 먼저 가세요=Nếu phải mất một thời gian dài xin vui lòng rời đi mà không có tôi
+길 막힐 것 같으면 지하철 타요=Nếu đường có vẻ đông đúc thì hãy đi tàu điện ngầm
+필요할 것 같으면 가져가=Hãy lấy nó nếu bạn nghĩ bạn sẽ cần nó
+추울 것 같으면 겉옷 챙겨 가세요=Nếu bạn nghĩ trời sẽ lạnh hãy mặc áo khoác

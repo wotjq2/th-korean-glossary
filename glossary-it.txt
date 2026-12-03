@@ -33995,3 +33995,15 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 차가 막혀 가지고 늦었어요=C'era traffico intenso quindi ero in ritardo
 배가 아파 가지고 못 먹었어=Mi faceva male lo stomaco, quindi non potevo mangiare
 몰라 가지고 그랬어요=L'ho fatto perché non lo sapevo
+
+# --- 대화 328: 메신저 자주 쓰는 말 208 (~ㄹ 것 같으면) (2026-12-03) ---
+늦을 것 같으면 연락해=Fammi sapere se pensi di arrivare in ritardo
+늦을 것 같으면 연락 주세요=Per favore contattami se pensi di arrivare in ritardo
+힘들 것 같으면 말해=Dimmi se pensi che sia troppo difficile per te
+못 올 것 같으면 미리 말해 줘=Avvisami in anticipo se non puoi venire
+비 올 것 같으면 우산 챙겨=Prendi un ombrello se sembra che piova
+안 될 것 같으면 괜찮아요=Va bene se non puoi farlo
+시간 걸릴 것 같으면 먼저 가세요=Se ci vorrà molto tempo, per favore vattene senza di me
+길 막힐 것 같으면 지하철 타요=Se le strade sembrano trafficate prendiamo la metropolitana
+필요할 것 같으면 가져가=Prendilo se pensi di averne bisogno
+추울 것 같으면 겉옷 챙겨 가세요=Se pensi che farà freddo prendi una giacca

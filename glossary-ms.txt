@@ -24304,3 +24304,15 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 비가 와 가지고 못 갔어요=Hujan turun jadi saya tidak dapat pergi
 차가 막혀 가지고 늦었어요=Terdapat kesesakan lalu lintas sehingga saya terlambat
 배가 아파 가지고 못 먹었어=Perut saya sakit sehingga saya tidak boleh makan
+
+# --- 대화 328: 메신저 자주 쓰는 말 208 (~ㄹ 것 같으면) (2026-12-03) ---
+늦을 것 같으면 연락해=Beritahu saya jika anda fikir anda akan lewat
+늦을 것 같으면 연락 주세요=Sila hubungi saya jika anda fikir anda akan lewat
+힘들 것 같으면 말해=Beritahu saya jika anda rasa ia terlalu sukar untuk anda
+못 올 것 같으면 미리 말해 줘=Beritahu saya lebih awal jika anda tidak dapat datang
+비 올 것 같으면 우산 챙겨=Ambil payung jika kelihatan seperti hujan
+안 될 것 같으면 괜찮아요=Tidak mengapa jika anda tidak boleh melakukannya
+시간 걸릴 것 같으면 먼저 가세요=Jika ia akan mengambil masa yang lama sila pergi tanpa saya
+길 막힐 것 같으면 지하철 타요=Kalau jalan nampak sibuk jom naik subway
+필요할 것 같으면 가져가=Ambil jika anda fikir anda akan memerlukannya
+추울 것 같으면 겉옷 챙겨 가세요=Jika anda fikir ia akan menjadi sejuk, ambil jaket
