@@ -38372,3 +38372,14 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 택시 좀 불러 주세요=Bitte rufen Sie ein Taxi für mich
 수영장은 몇 시까지 해요=Bis wann ist der Pool geöffnet?
 보증금은 언제 돌려받아요=Wann bekomme ich die Anzahlung zurück?
+
+# --- 대화 369: 메신저 자주 쓰는 말 249 (미용실) (2026-12-03) ---
+파마했어요=Ich habe eine Dauerwelle
+머리 스타일 바꿨네=Du hast deine Frisur geändert
+어떻게 해 드릴까요=Wie würde es dir gefallen?
+옆머리 좀 더 잘라 주세요=An den Seiten bitte etwas mehr abschneiden
+뒷머리는 그대로 두세요=Bitte lassen Sie die Rückseite so wie sie ist
+드라이해 주세요=Bitte föhnen Sie mein Haar
+머리 기르는 중이야=Ich lasse mir die Haare wachsen
+짧은 머리도 잘 어울려=Kurze Haare stehen dir auch
+머리 너무 짧게 잘랐어=Ich habe meine Haare zu kurz geschnitten
