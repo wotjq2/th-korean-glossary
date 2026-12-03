@@ -61666,3 +61666,15 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 고생한 보람이 있네=Todo tu arduo trabajo dio sus frutos
 네가 해낼 줄 알았어=Sabía que podías hacerlo
 축하 파티 하자=Hagamos una fiesta de celebración
+
+# --- 대화 351: 메신저 자주 쓰는 말 231 (~는데도·~면서도) (2026-12-03) ---
+많이 먹었는데도 배고파=Todavía tengo hambre a pesar de que comí mucho.
+잤는데도 피곤해요=Todavía estoy cansado a pesar de que dormí.
+비가 오는데도 사람이 많아요=Hay mucha gente aunque esté lloviendo.
+몇 번이나 말했는데도 안 들어=Te lo he dicho tantas veces pero no escuchas
+알면서도 그랬어=Lo hice aunque lo sabía
+비싼데도 잘 팔려요=Se vende bien aunque es caro.
+약을 먹었는데도 열이 안 내려요=Mi fiebre no baja a pesar de que tomé medicamentos.
+일찍 잤는데도 늦잠 잤어=Me quedé dormido a pesar de que me acosté temprano.
+연습했는데도 어려워요=Todavía es difícil a pesar de que practiqué.
+바쁜데도 와 줘서 고마워=Gracias por venir aunque estés ocupado

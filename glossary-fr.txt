@@ -61529,3 +61529,15 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 고생한 보람이 있네=Tout ton travail acharné a payé
 네가 해낼 줄 알았어=Je savais que tu pouvais le faire
 축하 파티 하자=Organisons une fête
+
+# --- 대화 351: 메신저 자주 쓰는 말 231 (~는데도·~면서도) (2026-12-03) ---
+많이 먹었는데도 배고파=J'ai encore faim même si j'ai beaucoup mangé
+잤는데도 피곤해요=Je suis toujours fatigué même si j'ai dormi
+비가 오는데도 사람이 많아요=Il y a beaucoup de monde même s'il pleut
+몇 번이나 말했는데도 안 들어=Je te l'ai dit tellement de fois mais tu n'écoutes pas
+알면서도 그랬어=Je l'ai fait même si je savais
+비싼데도 잘 팔려요=ça se vend bien même si c'est cher
+약을 먹었는데도 열이 안 내려요=Ma fièvre ne baissera pas même si j'ai pris des médicaments
+일찍 잤는데도 늦잠 잤어=J'ai dormi trop longtemps même si je me suis couché tôt
+연습했는데도 어려워요=C'est toujours difficile même si j'ai pratiqué
+바쁜데도 와 줘서 고마워=Merci d'être venu même si tu es occupé

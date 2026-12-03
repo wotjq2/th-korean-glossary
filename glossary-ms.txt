@@ -24561,3 +24561,15 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 고생한 보람이 있네=Semua kerja keras anda membuahkan hasil
 네가 해낼 줄 알았어=Saya tahu awak boleh melakukannya
 축하 파티 하자=Jom buat majlis sambutan
+
+# --- 대화 351: 메신저 자주 쓰는 말 231 (~는데도·~면서도) (2026-12-03) ---
+많이 먹었는데도 배고파=Saya masih lapar walaupun saya makan banyak
+잤는데도 피곤해요=Saya masih letih walaupun sudah tidur
+비가 오는데도 사람이 많아요=Memang ramai orang walaupun hujan
+몇 번이나 말했는데도 안 들어=Saya dah cakap banyak kali tapi awak tak dengar
+알면서도 그랬어=Saya melakukannya walaupun saya tahu
+비싼데도 잘 팔려요=Memang laku walaupun mahal
+약을 먹었는데도 열이 안 내려요=Demam aku tak surut walaupun dah makan ubat
+일찍 잤는데도 늦잠 잤어=Saya terlebih tidur walaupun saya tidur awal
+연습했는데도 어려워요=Masih susah walaupun dah berlatih
+바쁜데도 와 줘서 고마워=Terima kasih kerana datang walaupun sibuk

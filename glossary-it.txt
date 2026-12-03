@@ -34262,3 +34262,15 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 고생한 보람이 있네=Tutto il tuo duro lavoro è stato ripagato
 네가 해낼 줄 알았어=Sapevo che potevi farcela
 축하 파티 하자=Facciamo una festa
+
+# --- 대화 351: 메신저 자주 쓰는 말 231 (~는데도·~면서도) (2026-12-03) ---
+많이 먹었는데도 배고파=Ho ancora fame anche se ho mangiato tanto
+잤는데도 피곤해요=Sono ancora stanco anche se ho dormito
+비가 오는데도 사람이 많아요=C'è tantissima gente anche se piove
+몇 번이나 말했는데도 안 들어=Te l'ho detto tante volte ma tu non ascolti
+알면서도 그랬어=L'ho fatto anche se lo sapevo
+비싼데도 잘 팔려요=Si vende bene anche se è caro
+약을 먹었는데도 열이 안 내려요=La mia febbre non scende anche se ho preso le medicine
+일찍 잤는데도 늦잠 잤어=Ho dormito troppo anche se sono andata a letto presto
+연습했는데도 어려워요=È ancora difficile anche se mi sono allenato
+바쁜데도 와 줘서 고마워=Grazie per essere venuto anche se sei occupato
