@@ -24600,3 +24600,15 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 하던 일 마저 할게요=Saya akan selesaikan apa yang saya lakukan
 자주 가던 카페가 없어졌어=Kafe yang sering saya pergi sudah tiada
 예전에 살던 동네예요=Ini adalah kejiranan yang saya pernah tinggal
+
+# --- 대화 355: 메신저 자주 쓰는 말 235 (하루 종일·밤새·며칠째) (2026-12-03) ---
+하루 종일 집에 있었어요=Saya berada di rumah sepanjang hari
+밤새 못 잤어=Saya tidak boleh tidur sepanjang malam
+밤새 일했어요=Saya bekerja sepanjang malam
+며칠째 비가 와요=Hujan sudah berhari-hari
+며칠째 연락이 안 돼=Saya tidak dapat menghubungi selama beberapa hari
+일주일 내내 바빴어요=Saya sibuk sepanjang minggu
+주말 내내 비 왔어=Hujan turun sepanjang hujung minggu
+하루 종일 아무것도 못 먹었어=Saya tidak boleh makan apa-apa sepanjang hari
+한 달 내내 기다렸어요=Saya menunggu selama sebulan penuh
+아침부터 계속 바빠=Saya sibuk sejak pagi

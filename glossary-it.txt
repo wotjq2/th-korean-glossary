@@ -34304,3 +34304,15 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 자주 가던 카페가 없어졌어=Il bar dove andavo spesso non c'è più
 예전에 살던 동네예요=Questo è il quartiere in cui vivevo
 아까 보던 거 뭐야=Cosa stavi guardando prima?
+
+# --- 대화 355: 메신저 자주 쓰는 말 235 (하루 종일·밤새·며칠째) (2026-12-03) ---
+하루 종일 집에 있었어요=Sono stato a casa tutto il giorno
+밤새 못 잤어=Non sono riuscito a dormire tutta la notte
+밤새 일했어요=Ho lavorato tutta la notte
+며칠째 비가 와요=Piove da giorni
+며칠째 연락이 안 돼=Sono diversi giorni che non riesco a mettermi in contatto
+일주일 내내 바빴어요=Sono stato occupato tutta la settimana
+주말 내내 비 왔어=Ha piovuto tutto il fine settimana
+하루 종일 아무것도 못 먹었어=Non ho potuto mangiare nulla tutto il giorno
+한 달 내내 기다렸어요=Ho aspettato per un mese intero
+아침부터 계속 바빠=Sono stato occupato fin dalla mattina
