@@ -62549,3 +62549,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 웬일로 청소를 다 했네=Tu as nettoyé ? C'est une première
 오늘 무슨 날이야=Est-ce qu'aujourd'hui est un jour spécial ?
 웬 선물이에요=A quoi sert ce cadeau ?
+
+# --- 대화 450: 메신저 자주 쓰는 말 330 (~고 해서) (2026-12-03) ---
+날씨도 좋고 해서 나왔어=Il faisait beau alors je suis sorti
+피곤하기도 하고 해서 일찍 잤어=J'étais un peu fatigué alors je me suis couché tôt
+배도 고프고 해서 먼저 먹었어=J'avais faim alors j'ai mangé en premier
+시간도 있고 해서 들렀어요=J'avais du temps alors je suis passé
+심심하기도 하고 해서 전화했어=Je m'ennuyais un peu alors j'ai appelé
+가깝기도 하고 해서 걸어왔어=C'est proche alors j'ai marché
+오랜만이기도 하고 해서 연락했어=Cela fait un moment alors j'ai pensé que je pourrais tendre la main
+싸기도 하고 해서 하나 더 샀어=C'était bon marché alors j'en ai acheté un de plus
+비도 오고 해서 집에 있었어=Il pleuvait alors je suis resté à la maison

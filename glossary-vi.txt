@@ -55743,3 +55743,13 @@ ATM 어디 있어요=ATM ở đâu?
 웬일로 청소를 다 했네=Bạn đã dọn dẹp chưa? Đó là lần đầu tiên
 오늘 무슨 날이야=Hôm nay có phải là một ngày đặc biệt không?
 웬 선물이에요=Món quà này dùng để làm gì?
+
+# --- 대화 450: 메신저 자주 쓰는 말 330 (~고 해서) (2026-12-03) ---
+날씨도 좋고 해서 나왔어=Thời tiết đẹp nên tôi đã ra ngoài
+피곤하기도 하고 해서 일찍 잤어=Tôi hơi mệt nên tôi đi ngủ sớm
+시간도 있고 해서 들렀어요=Tôi có chút thời gian nên tôi ghé qua
+심심하기도 하고 해서 전화했어=Tôi hơi chán nên tôi gọi
+가깝기도 하고 해서 걸어왔어=Nó ở gần nên tôi đi bộ
+오랜만이기도 하고 해서 연락했어=Đã được một thời gian rồi nên tôi nghĩ mình sẽ tiếp cận
+싸기도 하고 해서 하나 더 샀어=Rẻ quá nên mua thêm cái nữa
+비도 오고 해서 집에 있었어=Trời mưa nên tôi ở nhà
