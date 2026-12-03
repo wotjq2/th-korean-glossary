@@ -62775,3 +62775,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 도와주고말고=Bien sûr, je vais aider
 믿고말고=Bien sûr, je te crois
 되고말고=Bien sûr, vous pouvez
+
+# --- 대화 473: 메신저 자주 쓰는 말 353 (~만 해도) (2026-12-03) ---
+어제만 해도 괜찮았는데=J'allais bien hier
+생각만 해도 좋아=Rien que d'y penser me rend heureux
+생각만 해도 끔찍해=C'est horrible rien que d'y penser
+보기만 해도 배불러=Je me sens rassasié rien qu'en le regardant
+작년만 해도 여기 아무것도 없었어=L'année dernière, il n'y avait rien ici
+듣기만 해도 무서워=C'est effrayant rien que d'en entendre parler
+아까만 해도 여기 있었는데=C'était ici il y a juste un instant
+우리 때만 해도 이렇지 않았어=Ce n'était pas comme ça à notre époque
+이름만 들어도 알아=Je le sais juste par son nom
