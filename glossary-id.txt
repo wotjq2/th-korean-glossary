@@ -53181,3 +53181,13 @@ ATM 어디 있어요=Dimana ATMnya?
 덕분에 빨리 끝났어=Terima kasih padamu, ini selesai dengan cepat
 늦잠 잔 탓에 지각했어=Aku terlambat karena ketiduran
 누구 탓도 아니야=Ini bukan salah siapa-siapa
+
+# --- 대화 490: 메신저 자주 쓰는 말 370 (~았더니) (2026-12-03) ---
+일찍 갔더니 아무도 없었어=Saya pergi lebih awal, dan tidak ada orang di sana
+물어봤더니 모른대=Saya bertanya, dan mereka menjawab tidak tahu
+약을 먹었더니 좀 나아졌어=Saya minum obat, dan saya merasa sedikit lebih baik
+운동했더니 배고파=Saya berolahraga, dan sekarang saya lapar
+전화했더니 안 받더라=Saya menelepon, tetapi mereka tidak menjawab
+문을 열었더니 고양이가 있었어=Saya membuka pintu, dan ada seekor kucing
+많이 잤더니 개운해=Saya banyak tidur, dan saya merasa segar
+가 봤더니 문 닫았더라=Saya pergi ke sana, tetapi ternyata tutup

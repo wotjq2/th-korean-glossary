@@ -32353,3 +32353,12 @@ ATM 어디 있어요=ATM nerede?
 날씨 탓에 기분이 우울해=Hava beni kötü hissettiriyor
 늦잠 잔 탓에 지각했어=Uyuyakaldığım için geç kaldım
 누구 탓도 아니야=Bu kimsenin hatası değil
+
+# --- 대화 490: 메신저 자주 쓰는 말 370 (~았더니) (2026-12-03) ---
+일찍 갔더니 아무도 없었어=Erken gittim ve kimse yoktu
+물어봤더니 모른대=Sordum bilmediklerini söylediler
+약을 먹었더니 좀 나아졌어=İlaç aldım ve kendimi biraz daha iyi hissediyorum
+운동했더니 배고파=Spor yaptım ve şimdi acıktım
+문을 열었더니 고양이가 있었어=Kapıyı açtım ve bir kedi vardı
+많이 잤더니 개운해=Çok uyudum ve kendimi yenilenmiş hissediyorum
+가 봤더니 문 닫았더라=oraya gittim ama kapalıydı

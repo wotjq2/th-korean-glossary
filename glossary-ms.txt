@@ -25931,3 +25931,13 @@ ATM 어디 있어요=Di manakah ATM?
 날씨 탓에 기분이 우울해=Cuaca membuatkan saya rasa down
 늦잠 잔 탓에 지각했어=Saya terlewat kerana terlebih tidur
 누구 탓도 아니야=Bukan salah sesiapa
+
+# --- 대화 490: 메신저 자주 쓰는 말 370 (~았더니) (2026-12-03) ---
+일찍 갔더니 아무도 없었어=Saya pergi awal, dan tiada sesiapa di sana
+물어봤더니 모른대=Saya bertanya, dan mereka berkata mereka tidak tahu
+약을 먹었더니 좀 나아졌어=Saya makan ubat, dan saya berasa lebih baik
+운동했더니 배고파=Saya bersenam, dan sekarang saya lapar
+전화했더니 안 받더라=Saya memanggil, tetapi mereka tidak menjawab
+문을 열었더니 고양이가 있었어=Saya membuka pintu, dan terdapat seekor kucing
+많이 잤더니 개운해=Saya banyak tidur, dan saya berasa segar
+가 봤더니 문 닫았더라=Saya pergi ke sana, tetapi ia ditutup

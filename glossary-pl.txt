@@ -38396,3 +38396,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 날씨 탓에 기분이 우울해=Pogoda sprawia, że czuję się przygnębiona
 늦잠 잔 탓에 지각했어=Spóźniłem się, bo zaspałem
 누구 탓도 아니야=To niczyja wina
+
+# --- 대화 490: 메신저 자주 쓰는 말 370 (~았더니) (2026-12-03) ---
+일찍 갔더니 아무도 없었어=Poszedłem wcześnie i nikogo tam nie było
+물어봤더니 모른대=Pytałem, a oni powiedzieli, że nie wiedzą
+약을 먹었더니 좀 나아졌어=Wziąłem leki i czuję się trochę lepiej
+운동했더니 배고파=Ćwiczyłem i teraz jestem głodny
+문을 열었더니 고양이가 있었어=Otworzyłem drzwi, a tam kot
+많이 잤더니 개운해=Dużo spałem i czuję się wypoczęty
+가 봤더니 문 닫았더라=Poszedłem tam, ale było zamknięte

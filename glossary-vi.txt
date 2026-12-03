@@ -56115,3 +56115,12 @@ ATM 어디 있어요=ATM ở đâu?
 날씨 탓에 기분이 우울해=Thời tiết đang làm tôi cảm thấy khó chịu
 늦잠 잔 탓에 지각했어=Tôi đến muộn vì tôi ngủ quên
 누구 탓도 아니야=Đó không phải là lỗi của ai cả
+
+# --- 대화 490: 메신저 자주 쓰는 말 370 (~았더니) (2026-12-03) ---
+일찍 갔더니 아무도 없었어=Tôi đi sớm và không có ai ở đó
+물어봤더니 모른대=Mình hỏi thì họ bảo không biết
+약을 먹었더니 좀 나아졌어=Tôi đã uống thuốc và cảm thấy đỡ hơn một chút
+운동했더니 배고파=Tôi đã tập luyện và bây giờ tôi đói
+문을 열었더니 고양이가 있었어=Tôi mở cửa và có một con mèo
+많이 잤더니 개운해=Tôi ngủ rất nhiều và cảm thấy sảng khoái
+가 봤더니 문 닫았더라=Tôi đã đến đó nhưng nó đã đóng cửa

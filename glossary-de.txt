@@ -39579,3 +39579,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 비 탓에 못 갔어=Ich konnte wegen des Regens nicht gehen
 늦잠 잔 탓에 지각했어=Ich kam zu spät, weil ich verschlafen habe
 누구 탓도 아니야=Es ist niemandes Schuld
+
+# --- 대화 490: 메신저 자주 쓰는 말 370 (~았더니) (2026-12-03) ---
+일찍 갔더니 아무도 없었어=Ich ging früh und niemand war da
+물어봤더니 모른대=Ich fragte, und sie sagten, sie wüssten es nicht
+약을 먹었더니 좀 나아졌어=Ich habe Medikamente genommen und es geht mir etwas besser
+운동했더니 배고파=Ich habe trainiert und jetzt habe ich Hunger
+문을 열었더니 고양이가 있었어=Ich öffnete die Tür und da war eine Katze
+많이 잤더니 개운해=Ich habe viel geschlafen und fühle mich erfrischt
+가 봤더니 문 닫았더라=Ich war dort, aber es war geschlossen
