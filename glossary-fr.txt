@@ -62107,3 +62107,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 그때부터 좋아하기 시작했어=C'est à ce moment-là que j'ai commencé à l'aimer
 영화 벌써 시작했어=Le film a déjà commencé ?
 조금씩 이해하기 시작했어요=J'ai commencé à comprendre petit à petit
+
+# --- 대화 407: 메신저 자주 쓰는 말 287 (~지 뭐) (2026-12-03) ---
+그냥 걸어가지 뭐=je vais juste marcher
+내가 사지 뭐=je vais juste payer pour ça
+기다리지 뭐=je vais juste attendre
+내일 하지 뭐=je le ferai juste demain
+라면이나 먹지 뭐=je vais juste prendre quelques ramen
+그냥 집에 있지 뭐=Je vais juste rester à la maison
+안 되면 말지 뭐=Si ça ne marche pas, tant pis

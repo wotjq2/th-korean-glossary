@@ -37574,3 +37574,11 @@ ATM 어디 있어요=Gdzie jest bankomat?
 그때부터 좋아하기 시작했어=Wtedy zaczęło mi się to podobać
 영화 벌써 시작했어=Czy film już się zaczął?
 조금씩 이해하기 시작했어요=Powoli zacząłem rozumieć
+
+# --- 대화 407: 메신저 자주 쓰는 말 287 (~지 뭐) (2026-12-03) ---
+그냥 걸어가지 뭐=Po prostu pójdę
+내가 사지 뭐=Po prostu za to zapłacę
+기다리지 뭐=Po prostu poczekam
+라면이나 먹지 뭐=Zjem tylko ramen
+그냥 집에 있지 뭐=Po prostu zostanę w domu
+버리지 뭐=Po prostu to wyrzucę

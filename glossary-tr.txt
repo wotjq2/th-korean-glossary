@@ -31538,3 +31538,14 @@ ATM 어디 있어요=ATM nerede?
 그때부터 좋아하기 시작했어=İşte o zaman hoşlanmaya başladım
 영화 벌써 시작했어=Film başladı mı?
 조금씩 이해하기 시작했어요=Yavaş yavaş anlamaya başladım
+
+# --- 대화 407: 메신저 자주 쓰는 말 287 (~지 뭐) (2026-12-03) ---
+어쩔 수 없지 뭐=Yardım edilemez
+다시 하지 뭐=tekrar yapacağım
+그냥 걸어가지 뭐=sadece yürüyeceğim
+내가 사지 뭐=Sadece bunun bedelini ödeyeceğim
+기다리지 뭐=sadece bekleyeceğim
+내일 하지 뭐=yarın yapacağım
+라면이나 먹지 뭐=Biraz ramen alacağım
+그냥 집에 있지 뭐=Sadece evde kalacağım
+버리지 뭐=Sadece onu atacağım

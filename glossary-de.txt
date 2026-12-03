@@ -38762,3 +38762,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 그때부터 좋아하기 시작했어=Da begann es mir zu gefallen
 영화 벌써 시작했어=Hat der Film schon angefangen?
 조금씩 이해하기 시작했어요=Nach und nach begann ich zu verstehen
+
+# --- 대화 407: 메신저 자주 쓰는 말 287 (~지 뭐) (2026-12-03) ---
+어쩔 수 없지 뭐=Es lässt sich nicht ändern
+그냥 걸어가지 뭐=Ich gehe einfach
+내가 사지 뭐=Ich werde einfach dafür bezahlen
+기다리지 뭐=Ich werde einfach warten
+내일 하지 뭐=Ich mache es einfach morgen
+라면이나 먹지 뭐=Ich nehme nur ein paar Ramen
+그냥 집에 있지 뭐=Ich bleibe einfach zu Hause
+버리지 뭐=Ich werde es einfach wegwerfen
+안 되면 말지 뭐=Wenn es nicht klappt, ist das egal
