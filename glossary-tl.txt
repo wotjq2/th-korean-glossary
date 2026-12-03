@@ -21697,3 +21697,13 @@ ATM 어디 있어요=Nasaan ang ATM?
 가격만 아니면 살 텐데=Kung hindi dahil sa presyo, bibilhin ko ito
 오늘만 아니면 돼=Ayos lang basta hindi ngayon
 매운 것만 아니면 다 잘 먹어=Kumakain ako ng kahit ano basta hindi maanghang
+
+# --- 대화 483: 메신저 자주 쓰는 말 363 (~서 그런지) (2026-12-03) ---
+피곤해서 그런지 머리가 아파=Siguro dahil sa pagod, sumakit ang ulo ko
+비가 와서 그런지 사람이 없네=Siguro dahil sa ulan, walang tao dito
+주말이라서 그런지 길이 막혀=Siguro dahil weekend, siksikan ang mga kalsada
+잠을 못 자서 그런지 졸려=Siguro dahil hindi ako nakatulog, inaantok na ako
+많이 먹어서 그런지 배가 아파=Siguro sa sobrang dami ng kinain ko, sumakit ang tiyan ko
+날씨가 추워서 그런지 감기 걸렸어=Dahil siguro sa lamig ng panahon, nilalamig ako
+오랜만이라서 그런지 어색하네=Siguro dahil ang tagal na, parang ang awkward
+커피를 마셔서 그런지 잠이 안 와=Siguro dahil nakainom ako ng kape, hindi ako makatulog

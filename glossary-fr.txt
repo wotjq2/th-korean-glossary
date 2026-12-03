@@ -62871,3 +62871,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 거리만 아니면 매일 갈 텐데=Si ce n'était pas si loin, j'y irais tous les jours
 가격만 아니면 살 텐데=Si ce n'était pas pour le prix, je l'achèterais
 매운 것만 아니면 다 잘 먹어=Je mange n'importe quoi tant que ce n'est pas épicé
+
+# --- 대화 483: 메신저 자주 쓰는 말 363 (~서 그런지) (2026-12-03) ---
+피곤해서 그런지 머리가 아파=Peut-être parce que je suis fatigué, j'ai mal à la tête
+비가 와서 그런지 사람이 없네=Peut-être à cause de la pluie, il n'y a personne ici
+잠을 못 자서 그런지 졸려=Peut-être parce que je n'ai pas dormi, j'ai sommeil
+많이 먹어서 그런지 배가 아파=Peut-être parce que j'ai trop mangé, j'ai mal au ventre
+날씨가 추워서 그런지 감기 걸렸어=Peut-être à cause du froid, j'ai attrapé froid
+오랜만이라서 그런지 어색하네=Peut-être parce que ça fait un moment, c'est gênant
+커피를 마셔서 그런지 잠이 안 와=Peut-être que parce que j'ai bu du café, je n'arrive pas à dormir

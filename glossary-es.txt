@@ -62977,3 +62977,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 가격만 아니면 살 텐데=Si no fuera por el precio lo compraría
 오늘만 아니면 돼=Está bien siempre y cuando no sea hoy.
 매운 것만 아니면 다 잘 먹어=Como cualquier cosa siempre que no sea picante.
+
+# --- 대화 483: 메신저 자주 쓰는 말 363 (~서 그런지) (2026-12-03) ---
+피곤해서 그런지 머리가 아파=Tal vez porque estoy cansado, me duele la cabeza.
+비가 와서 그런지 사람이 없네=Quizás por la lluvia no hay nadie aquí.
+잠을 못 자서 그런지 졸려=Tal vez porque no dormí, tengo sueño.
+많이 먹어서 그런지 배가 아파=Tal vez porque comí demasiado me duele el estómago.
+날씨가 추워서 그런지 감기 걸렸어=Quizás por el frío me resfrié
+커피를 마셔서 그런지 잠이 안 와=Tal vez porque tomé café no puedo dormir.

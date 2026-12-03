@@ -25863,3 +25863,13 @@ ATM 어디 있어요=Di manakah ATM?
 가격만 아니면 살 텐데=Jika bukan kerana harganya, saya akan membelinya
 오늘만 아니면 돼=Tidak mengapa asalkan bukan hari ini
 매운 것만 아니면 다 잘 먹어=Saya makan apa sahaja asalkan tidak pedas
+
+# --- 대화 483: 메신저 자주 쓰는 말 363 (~서 그런지) (2026-12-03) ---
+피곤해서 그런지 머리가 아파=Mungkin kerana penat, saya sakit kepala
+비가 와서 그런지 사람이 없네=Mungkin kerana hujan, tiada sesiapa di sini
+주말이라서 그런지 길이 막혀=Mungkin sebab hujung minggu, jalan jem
+잠을 못 자서 그런지 졸려=Mungkin kerana saya tidak tidur, saya mengantuk
+많이 먹어서 그런지 배가 아파=Mungkin kerana terlalu banyak makan, perut saya sakit
+날씨가 추워서 그런지 감기 걸렸어=Mungkin kerana cuaca sejuk, saya diserang selsema
+오랜만이라서 그런지 어색하네=Mungkin sebab dah lama, rasa janggal
+커피를 마셔서 그런지 잠이 안 와=Mungkin kerana minum kopi, saya tidak boleh tidur
