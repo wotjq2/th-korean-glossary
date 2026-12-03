@@ -39003,3 +39003,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 청소한다고 하루 다 갔어=Den ganzen Tag verbrachte ich mit Putzen
 운전한다고 전화 못 받았어=Da ich mit dem Auto unterwegs war, konnte ich nicht ans Telefon gehen
 짐 싼다고 밤새웠어=Ich blieb die ganze Nacht wach und packte
+
+# --- 대화 429: 메신저 자주 쓰는 말 309 (어쩐지) (2026-12-03) ---
+어쩐지 이상하더라=Ich wusste, dass etwas nicht stimmte
+어쩐지 조용하더라=Kein Wunder, dass es so ruhig war
+어쩐지 맛있더라=Kein Wunder, dass es so gut schmeckte
+어쩐지 피곤하더라=Kein Wunder, dass ich mich so müde fühlte
+어쩐지 낯이 익더라=Kein Wunder, dass du so vertraut aussahst
+어쩐지 싸더라=Kein Wunder, dass es billig war
+어쩐지 기분이 좋아 보이더라=Kein Wunder, dass du so glücklich aussahst
+어쩐지 답장이 없더라=Kein Wunder, dass Sie nicht geantwortet haben
+그래서 그랬구나=Deshalb also

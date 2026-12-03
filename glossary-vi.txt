@@ -55547,3 +55547,11 @@ ATM 어디 있어요=ATM ở đâu?
 너 기다린다고 밥도 못 먹었어=Tôi đã đợi bạn nên tôi thậm chí không thể ăn
 운전한다고 전화 못 받았어=Tôi đang lái xe nên không thể trả lời điện thoại
 짐 싼다고 밤새웠어=Tôi đã thức suốt đêm để đóng gói
+
+# --- 대화 429: 메신저 자주 쓰는 말 309 (어쩐지) (2026-12-03) ---
+어쩐지 이상하더라=Tôi biết có điều gì đó không ổn
+어쩐지 피곤하더라=Chẳng trách tôi cảm thấy mệt mỏi đến vậy
+어쩐지 싸더라=Không ngờ nó lại rẻ
+어쩐지 기분이 좋아 보이더라=Không có gì ngạc nhiên khi bạn trông rất hạnh phúc
+어쩐지 답장이 없더라=Chẳng trách bạn không trả lời
+그래서 그랬구나=Vì vậy đó là lý do tại sao

@@ -36987,3 +36987,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 청소한다고 하루 다 갔어=O dia inteiro passou limpando
 운전한다고 전화 못 받았어=Eu estava dirigindo, então não pude atender o telefone
 짐 싼다고 밤새웠어=Fiquei acordado a noite toda fazendo as malas
+
+# --- 대화 429: 메신저 자주 쓰는 말 309 (어쩐지) (2026-12-03) ---
+어쩐지 이상하더라=Eu sabia que algo estava errado
+어쩐지 조용하더라=Não admira que estivesse tão quieto
+어쩐지 맛있더라=Não admira que tenha um gosto tão bom
+어쩐지 피곤하더라=Não é à toa que me senti tão cansado
+어쩐지 낯이 익더라=Não admira que você parecesse tão familiar
+어쩐지 싸더라=Não admira que fosse barato
+어쩐지 기분이 좋아 보이더라=Não admira que você parecesse tão feliz
+어쩐지 답장이 없더라=Não é à toa que você não respondeu
+그래서 그랬구나=Então é por isso

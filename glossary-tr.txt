@@ -31776,3 +31776,12 @@ ATM 어디 있어요=ATM nerede?
 청소한다고 하루 다 갔어=Bütün gün temizlik yaparak geçti
 운전한다고 전화 못 받았어=Araba kullanıyordum bu yüzden telefona cevap veremedim
 짐 싼다고 밤새웠어=Bütün gece uyanık kaldım ve eşyalarımı topladım
+
+# --- 대화 429: 메신저 자주 쓰는 말 309 (어쩐지) (2026-12-03) ---
+어쩐지 이상하더라=Bir şeylerin ters gittiğini biliyordum
+어쩐지 조용하더라=Bu kadar sessiz olmasına şaşmamalı
+어쩐지 맛있더라=Tadının bu kadar güzel olmasına şaşmamalı
+어쩐지 피곤하더라=Kendimi bu kadar yorgun hissetmeme şaşmamalı
+어쩐지 낯이 익더라=Bu kadar tanıdık gelmene şaşmamalı
+어쩐지 기분이 좋아 보이더라=Bu kadar mutlu görünmene şaşmamalı
+그래서 그랬구나=İşte bu yüzden

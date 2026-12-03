@@ -35083,3 +35083,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 청소한다고 하루 다 갔어=L'intera giornata è passata alle pulizie
 운전한다고 전화 못 받았어=Stavo guidando quindi non potevo rispondere al telefono
 짐 싼다고 밤새웠어=Sono rimasto sveglio tutta la notte a fare le valigie
+
+# --- 대화 429: 메신저 자주 쓰는 말 309 (어쩐지) (2026-12-03) ---
+어쩐지 이상하더라=Sapevo che qualcosa non andava
+어쩐지 맛있더라=Non c'è da stupirsi che avesse un sapore così buono
+어쩐지 피곤하더라=Non c'è da stupirsi che mi sentissi così stanco
+어쩐지 낯이 익더라=Non c'è da stupirsi che tu sembrassi così familiare
+어쩐지 싸더라=Non c'è da stupirsi che fosse economico
+어쩐지 기분이 좋아 보이더라=Non c'è da stupirsi che sembrassi così felice
+어쩐지 답장이 없더라=Non c'è da stupirsi che tu non abbia risposto

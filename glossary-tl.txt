@@ -21205,3 +21205,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 너 기다린다고 밥도 못 먹었어=Hinihintay kita kaya hindi man lang ako nakakain
 운전한다고 전화 못 받았어=Nagda-drive ako kaya hindi ko nasagot ang phone
 짐 싼다고 밤새웠어=Buong gabi akong nag-iimpake
+
+# --- 대화 429: 메신저 자주 쓰는 말 309 (어쩐지) (2026-12-03) ---
+어쩐지 이상하더라=Alam kong may mali
+어쩐지 조용하더라=No wonder sobrang tahimik
+어쩐지 피곤하더라=No wonder nakaramdam ako ng sobrang pagod
+어쩐지 기분이 좋아 보이더라=No wonder mukha kang masaya
+어쩐지 답장이 없더라=No wonder hindi ka sumagot
+그래서 그랬구나=Kaya ayun
