@@ -21546,3 +21546,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 먹으나 마나 배고파=Kahit kumain na ako, nagugutom pa rin ako
 보나 마나 거짓말이야=Halatang kasinungalingan
 말하나 마나 안 들어=Hindi sila makikinig kahit anong sabihin ko
+
+# --- 대화 466: 메신저 자주 쓰는 말 346 (~다가는) (2026-12-03) ---
+그러다가는 큰일 나=Kung patuloy mong gagawin iyon, magkakaroon ka ng malaking problema
+이렇게 먹다가는 살찌겠어=Kung patuloy akong kumakain ng ganito, tataba ako
+이러다가는 늦겠어=Kung matutuloy ito, male-late na tayo
+이렇게 쓰다가는 돈이 금방 없어지겠어=Kung patuloy akong gumastos ng ganito, malapit nang maubos ang pera ko
+늦게 자다가는 건강 해쳐=Kung patuloy kang matutulog nang huli, masisira mo ang iyong kalusugan
+이대로 가다가는 못 끝내=Kung patuloy tayong ganito, hindi tayo matatapos

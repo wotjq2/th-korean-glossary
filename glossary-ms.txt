@@ -25705,3 +25705,13 @@ ATM 어디 있어요=Di manakah ATM?
 보나 마나 거짓말이야=Ia jelas satu pembohongan
 말하나 마나 안 들어=Mereka tidak akan mendengar tidak kira apa yang saya katakan
 약을 먹으나 마나야=Pengambilan ubat tidak ada bezanya
+
+# --- 대화 466: 메신저 자주 쓰는 말 346 (~다가는) (2026-12-03) ---
+그러다가는 큰일 나=Jika anda terus melakukan itu, anda akan mendapat masalah besar
+이렇게 먹다가는 살찌겠어=Kalau saya terus makan macam ni, berat saya naik
+이러다가는 늦겠어=Jika ini berterusan, kita akan lambat
+계속 놀다가는 시험 망쳐=Jika anda terus bermain, anda akan gagal dalam peperiksaan
+그렇게 일하다가는 쓰러져=Jika anda terus bekerja seperti itu, anda akan rebah
+이렇게 쓰다가는 돈이 금방 없어지겠어=Kalau saya terus berbelanja macam ni, tak lama lagi duit saya akan habis
+늦게 자다가는 건강 해쳐=Jika anda terus tidur lewat, anda akan merosakkan kesihatan anda
+이대로 가다가는 못 끝내=Jika kita terus begini, kita tidak akan habis
