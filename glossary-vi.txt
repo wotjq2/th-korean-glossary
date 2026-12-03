@@ -55185,3 +55185,13 @@ ATM 어디 있어요=ATM ở đâu?
 너무 많이 시킨 거 아니야=Chúng tôi đã đặt hàng quá nhiều?
 나 때문에 그런 거 아니지=Không phải là do tôi phải không?
 장난친 거 아니지=Bạn không nói đùa đấy chứ?
+
+# --- 대화 395: 메신저 자주 쓰는 말 275 (~다 보니) (2026-12-03) ---
+얘기하다 보니 시간이 이렇게 됐네=Chúng ta đang nói chuyện và quên mất thời gian
+살다 보니 그런 일도 있네=Những điều như vậy xảy ra trong cuộc sống
+먹다 보니 다 먹었어=Tôi tiếp tục ăn và ăn hết
+걷다 보니 여기까지 왔어=Tôi tiếp tục bước đi và kết thúc ở đây
+일하다 보니 점심도 못 먹었어=Tôi bận làm việc đến nỗi không ăn trưa
+듣다 보니 좋아졌어=Càng nghe tôi càng thích
+쓰다 보니 익숙해졌어요=Tôi đã quen với nó khi tôi tiếp tục sử dụng nó
+놀다 보니 숙제를 잊어버렸어=Tôi đang chơi và quên bài tập về nhà
