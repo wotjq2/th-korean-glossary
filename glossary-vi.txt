@@ -55407,3 +55407,14 @@ ATM 어디 있어요=ATM ở đâu?
 늦게 온 데다가 사과도 안 하네=Bạn đến muộn và bạn thậm chí không xin lỗi
 감기에 걸린 데다가 열도 나요=Tôi bị cảm lạnh và trên hết là sốt
 일도 많은 데다가 야근까지 해야 돼=Tôi có rất nhiều công việc và tôi cũng phải làm thêm giờ
+
+# --- 대화 416: 메신저 자주 쓰는 말 296 (~ㄴ다고 해서) (2026-12-03) ---
+비싸다고 해서 다 좋은 건 아니야=Chỉ vì nó đắt không có nghĩa là nó tốt
+바쁘다고 해서 연락도 안 해=Chỉ vì bận nên không nhắn tin cho tôi được à?
+외국인이라고 해서 못 하는 건 아니에요=Là người nước ngoài không có nghĩa là tôi không làm được
+어리다고 해서 무시하지 마=Đừng coi thường tôi chỉ vì tôi còn trẻ
+싸다고 해서 막 사면 안 돼=Bạn không nên mua đồ chỉ vì chúng rẻ
+늦었다고 해서 포기하지 마=Đừng bỏ cuộc chỉ vì đã muộn
+한 번 실수했다고 해서 끝난 거 아니야=Phạm một sai lầm không có nghĩa là mọi chuyện đã kết thúc
+말을 못 한다고 해서 모르는 건 아니에요=Không nói được không có nghĩa là tôi không hiểu
+맛있다고 해서 너무 많이 먹지 마=Đừng ăn quá nhiều chỉ vì nó ngon
