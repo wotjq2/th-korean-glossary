@@ -31118,3 +31118,12 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 내 말이 맞았지=sana söylemiştim
 아 그래서 그랬구나=Ah, işte bu yüzden
 그렇지=Öyle değil mi?
+
+# --- 대화 366: 메신저 자주 쓰는 말 246 (진심 사과) (2026-12-03) ---
+진심으로 미안해=gerçekten üzgünüm
+진심으로 사과드려요=içtenlikle özür diliyorum
+한 번만 용서해 줘=Lütfen beni bu seferlik affet
+제 잘못이에요=Bu benim hatam
+아직도 화났어=Hala kızgın mısın?
+변명하지 않을게=Bahane üretmeyeceğim
+용서해 줘서 고마워=Beni affettiğin için teşekkür ederim
