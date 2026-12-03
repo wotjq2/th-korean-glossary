@@ -62801,3 +62801,10 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 그러다 눈 나빠져=Te arruinarás los ojos haciendo eso.
 그러다 살찐다=Así subirás de peso
 그러다 혼난다=Te meterás en problemas por eso.
+
+# --- 대화 463: 메신저 자주 쓰는 말 343 (어차피·막상) (2026-12-03) ---
+어차피 할 거면 지금 하자=Si lo vamos a hacer de todos modos, hagámoslo ahora.
+어차피 안 될 거야=No funcionará de todos modos
+막상 가려니까 귀찮다=Ahora que tengo que irme, no me molesta.
+막상 사니까 별로야=Ahora que lo compré, no es tan bueno.
+어차피 버릴 거야=voy a tirarlo de todos modos

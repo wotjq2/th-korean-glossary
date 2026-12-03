@@ -21519,3 +21519,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 # --- 대화 462: 메신저 자주 쓰는 말 342 (그러다 ~) (2026-12-03) ---
 그러다 늦어=Mahuhuli ka sa ganitong rate
 그러다 살찐다=Tataba ka ng ganyan
+
+# --- 대화 463: 메신저 자주 쓰는 말 343 (어차피·막상) (2026-12-03) ---
+어차피 늦었어=Late na tayo kahit papano
+어차피 할 거면 지금 하자=Kung gagawin pa rin natin, gawin natin ngayon
+어차피 안 될 거야=Hindi ito gagana pa rin
+어차피 내일 만나잖아=Magkikita pa naman tayo bukas
+막상 해 보니 쉬워=Sa sandaling sinubukan ko ito, ito ay madali
+막상 만나니까 할 말이 없네=Ngayong nagkita na talaga kami, wala na akong masabi
+막상 사니까 별로야=Ngayon na binili ko na talaga ito, hindi ito ganoon kaganda

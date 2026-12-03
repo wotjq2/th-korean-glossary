@@ -32099,3 +32099,12 @@ ATM 어디 있어요=ATM nerede?
 그러다 눈 나빠져=Bunu yaparak gözlerini mahvedeceksin
 그러다 살찐다=Böyle kilo alırsın
 그러다 혼난다=Bunun için başın belaya girecek
+
+# --- 대화 463: 메신저 자주 쓰는 말 343 (어차피·막상) (2026-12-03) ---
+어차피 늦었어=Zaten geç kaldık zaten
+어차피 할 거면 지금 하자=Eğer yine de yapacaksak, şimdi yapalım
+어차피 안 될 거야=Zaten işe yaramayacak
+어차피 내일 만나잖아=nasılsa yarın buluşuyoruz
+막상 해 보니 쉬워=Bir kez gerçekten denediğimde, kolay oldu
+막상 가려니까 귀찮다=Artık gerçekten gitmem gerektiğine göre, rahatsız edilemem
+막상 만나니까 할 말이 없네=Artık gerçekten tanıştığımıza göre söyleyecek hiçbir şeyim yok

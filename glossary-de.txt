@@ -39332,3 +39332,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 그러다 감기 걸려=Du wirst dir so eine Erkältung holen
 그러다 혼난다=Dafür wirst du Ärger bekommen
 그러다 잠 못 자=So wirst du nicht schlafen können
+
+# --- 대화 463: 메신저 자주 쓰는 말 343 (어차피·막상) (2026-12-03) ---
+어차피 늦었어=Wir sind sowieso schon spät dran
+어차피 할 거면 지금 하자=Wenn wir es trotzdem tun, dann tun wir es jetzt
+어차피 안 될 거야=Es wird sowieso nicht klappen
+막상 해 보니 쉬워=Nachdem ich es tatsächlich ausprobiert hatte, war es einfach
+막상 만나니까 할 말이 없네=Nachdem wir uns nun tatsächlich kennengelernt haben, habe ich nichts zu sagen
+막상 사니까 별로야=Jetzt, wo ich es tatsächlich gekauft habe, ist es nicht mehr so toll
+어차피 버릴 거야=Ich werde es sowieso wegwerfen

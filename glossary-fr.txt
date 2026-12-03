@@ -62679,3 +62679,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 그러다 큰일 나=Tu auras de gros problèmes en faisant ça
 그러다 눈 나빠져=Tu vas t'abîmer les yeux en faisant ça
 그러다 살찐다=Tu vas prendre du poids comme ça
+
+# --- 대화 463: 메신저 자주 쓰는 말 343 (어차피·막상) (2026-12-03) ---
+어차피 늦었어=De toute façon, nous sommes déjà en retard
+어차피 할 거면 지금 하자=Si nous devons le faire quand même, faisons-le maintenant
+어차피 안 될 거야=De toute façon, ça ne marchera pas
+어차피 내일 만나잖아=De toute façon, nous nous retrouvons demain
+막상 해 보니 쉬워=Une fois que je l'ai essayé, c'était facile
+막상 만나니까 할 말이 없네=Maintenant que nous nous sommes rencontrés, je n'ai plus rien à dire
+어차피 버릴 거야=Je vais le jeter de toute façon

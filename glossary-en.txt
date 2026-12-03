@@ -68202,3 +68202,14 @@ ATM 어디 있어요=Where is an ATM?
 그러다 살찐다=You'll gain weight like that
 그러다 혼난다=You'll get in trouble for that
 그러다 잠 못 자=You won't be able to sleep like that
+
+# --- 대화 463: 메신저 자주 쓰는 말 343 (어차피·막상) (2026-12-03) ---
+어차피 늦었어=We're already late anyway
+어차피 할 거면 지금 하자=If we're going to do it anyway, let's do it now
+어차피 안 될 거야=It won't work out anyway
+어차피 내일 만나잖아=We're meeting tomorrow anyway
+막상 해 보니 쉬워=Once I actually tried it, it was easy
+막상 가려니까 귀찮다=Now that I actually have to go, I can't be bothered
+막상 만나니까 할 말이 없네=Now that we have actually met, I have nothing to say
+막상 사니까 별로야=Now that I've actually bought it, it's not that great
+어차피 버릴 거야=I'm going to throw it away anyway
