@@ -61379,3 +61379,15 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 이거 고기 들어 있어요=Est-ce que ça contient de la viande ?
 뭐 못 먹는 거 있어=Y a-t-il quelque chose que vous ne pouvez pas manger ?
 가리는 음식 있어요=Y a-t-il des aliments que vous ne mangez pas ?
+
+# --- 대화 337: 메신저 자주 쓰는 말 217 (누구나·다 그런 거야) (2026-12-03) ---
+처음엔 누구나 실수해=Tout le monde fait des erreurs au début
+처음엔 누구나 그래요=Tout le monde est comme ça au début
+누구나 그럴 때가 있어=Tout le monde a des moments comme ça
+시간이 지나면 괜찮아질 거야=Ça ira mieux avec le temps
+익숙해지면 쉬워요=C'est plus facile une fois qu'on s'y habitue
+연습하면 늘어요=Vous vous améliorerez avec la pratique
+실수는 누구나 할 수 있어=N'importe qui peut faire une erreur
+그런 날도 있는 거지=Certains jours sont comme ça
+너무 자책하지 마=Ne te blâme pas trop
+너무 자책하지 마세요=S'il te plaît, ne te blâme pas trop

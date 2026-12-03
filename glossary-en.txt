@@ -66824,3 +66824,16 @@ QR 코드 보내 주세요=Please send me the QR code
 이거 고기 들어 있어요=Does this have meat in it?
 뭐 못 먹는 거 있어=Is there anything you can't eat?
 가리는 음식 있어요=Are there any foods you don't eat?
+
+# --- 대화 337: 메신저 자주 쓰는 말 217 (누구나·다 그런 거야) (2026-12-03) ---
+처음엔 누구나 실수해=Everyone makes mistakes at first
+처음엔 누구나 그래요=Everyone is like that at first
+누구나 그럴 때가 있어=Everyone has times like that
+다 그런 거야=That's just how it is
+시간이 지나면 괜찮아질 거야=It'll get better with time
+익숙해지면 쉬워요=It gets easier once you get used to it
+연습하면 늘어요=You'll improve with practice
+실수는 누구나 할 수 있어=Anyone can make a mistake
+그런 날도 있는 거지=Some days are just like that
+너무 자책하지 마=Don't blame yourself too much
+너무 자책하지 마세요=Please don't blame yourself too much

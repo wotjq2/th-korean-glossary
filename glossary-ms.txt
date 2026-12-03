@@ -24414,3 +24414,16 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 이거 고기 들어 있어요=Adakah ini mempunyai daging di dalamnya?
 뭐 못 먹는 거 있어=Adakah terdapat apa-apa yang anda tidak boleh makan?
 가리는 음식 있어요=Adakah terdapat sebarang makanan yang anda tidak makan?
+
+# --- 대화 337: 메신저 자주 쓰는 말 217 (누구나·다 그런 거야) (2026-12-03) ---
+처음엔 누구나 실수해=Setiap orang membuat kesilapan pada mulanya
+처음엔 누구나 그래요=Semua orang pada mulanya begitu
+누구나 그럴 때가 있어=Setiap orang mempunyai masa seperti itu
+다 그런 거야=Begitulah keadaannya
+시간이 지나면 괜찮아질 거야=Ia akan menjadi lebih baik dengan masa
+익숙해지면 쉬워요=Ia menjadi lebih mudah apabila anda membiasakannya
+연습하면 늘어요=Anda akan bertambah baik dengan latihan
+실수는 누구나 할 수 있어=Sesiapa sahaja boleh melakukan kesilapan
+그런 날도 있는 거지=Beberapa hari begitu sahaja
+너무 자책하지 마=Jangan terlalu menyalahkan diri sendiri
+너무 자책하지 마세요=Tolong jangan terlalu menyalahkan diri sendiri

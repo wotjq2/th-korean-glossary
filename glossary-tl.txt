@@ -20279,3 +20279,16 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 이거 고기 들어 있어요=May laman ba ito?
 뭐 못 먹는 거 있어=May hindi ka makakain?
 가리는 음식 있어요=Mayroon bang mga pagkaing hindi mo kinakain?
+
+# --- 대화 337: 메신저 자주 쓰는 말 217 (누구나·다 그런 거야) (2026-12-03) ---
+처음엔 누구나 실수해=Lahat ng tao nagkakamali sa una
+처음엔 누구나 그래요=Lahat ng tao ay ganyan sa una
+누구나 그럴 때가 있어=Ang bawat tao'y may mga oras na tulad nito
+다 그런 거야=ganyan lang yan
+시간이 지나면 괜찮아질 거야=Ito ay magiging mas mahusay sa paglipas ng panahon
+익숙해지면 쉬워요=Ito ay nagiging mas madali kapag nasanay ka na
+연습하면 늘어요=Mapapabuti ka sa pagsasanay
+실수는 누구나 할 수 있어=Kahit sino ay maaaring magkamali
+그런 날도 있는 거지=Ilang araw ay ganoon lang
+너무 자책하지 마=Huwag masyadong sisihin ang sarili mo
+너무 자책하지 마세요=Mangyaring huwag masyadong sisihin ang iyong sarili
