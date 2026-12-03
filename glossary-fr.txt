@@ -61647,3 +61647,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 괜히 물어봤다=je n'aurais pas dû demander
 괜히 기다렸네=j'ai attendu en vain
 괜히 화내서 미안해=Désolé de m'être mis en colère sans raison
+
+# --- 대화 362: 메신저 자주 쓰는 말 242 (제 생각엔·제가 보기엔) (2026-12-03) ---
+제 생각엔 이게 나아요=je pense que celui-ci est meilleur
+내 생각엔 좀 비싼 것 같아=je pense que c'est un peu cher
+내가 보기엔 잘 어울려=je pense que ça te va bien
+제 생각은 좀 달라요=Je le vois un peu différemment
+개인적으로는 이게 좋아요=Personnellement j'aime bien celui-ci
+내 말이 맞지=J'ai raison, n'est-ce pas ?
+그 말도 맞네=C'est vrai aussi
+듣고 보니 그렇네요=Maintenant que je l'entends, c'est vrai

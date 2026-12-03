@@ -34378,3 +34378,14 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 괜히 물어봤다=Non avrei dovuto chiedere
 괜히 기다렸네=Ho aspettato invano
 괜히 화내서 미안해=Scusa se mi sono arrabbiato senza motivo
+
+# --- 대화 362: 메신저 자주 쓰는 말 242 (제 생각엔·제가 보기엔) (2026-12-03) ---
+제 생각엔 이게 나아요=Penso che questo sia migliore
+제가 보기엔 괜찮은데요=Mi sembra a posto
+내 생각엔 좀 비싼 것 같아=Penso che sia un po' caro
+내가 보기엔 잘 어울려=Penso che ti stia bene
+제 생각은 좀 달라요=Lo vedo in modo leggermente diverso
+개인적으로는 이게 좋아요=Personalmente mi piace questo
+내 말이 맞지=Ho ragione, vero?
+그 말도 맞네=Anche questo è vero
+듣고 보니 그렇네요=Ora che lo sento è vero

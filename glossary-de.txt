@@ -38305,3 +38305,14 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 괜히 물어봤다=Ich hätte nicht fragen sollen
 괜히 기다렸네=Ich habe vergeblich gewartet
 괜히 화내서 미안해=Tut mir leid, dass ich ohne Grund wütend geworden bin
+
+# --- 대화 362: 메신저 자주 쓰는 말 242 (제 생각엔·제가 보기엔) (2026-12-03) ---
+제 생각엔 이게 나아요=Ich denke, dieser ist besser
+제가 보기엔 괜찮은데요=Für mich sieht es gut aus
+내 생각엔 좀 비싼 것 같아=Ich denke, es ist etwas teuer
+내가 보기엔 잘 어울려=Ich denke, es steht dir gut
+제 생각은 좀 달라요=Ich sehe das etwas anders
+개인적으로는 이게 좋아요=Persönlich gefällt mir dieses
+내 말이 맞지=Ich habe recht, nicht wahr?
+그 말도 맞네=Das stimmt auch
+듣고 보니 그렇네요=Jetzt, wo ich es höre, stimmt es
