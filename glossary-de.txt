@@ -38929,3 +38929,15 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 차라리 잘됐다=Eigentlich ist das das Beste
 차라리 모르는 게 나았어=Es wäre besser gewesen, wenn ich es nicht gewusst hätte
 고치느니 새로 사는 게 싸요=Ein Neukauf ist günstiger als eine Reparatur
+
+# --- 대화 422: 메신저 자주 쓰는 말 302 (~ㄹ 만도 해) (2026-12-03) ---
+화날 만도 하지=Kein Wunder, dass du wütend bist
+피곤할 만도 해=Kein Wunder, dass du müde bist
+그럴 만도 하네=Das macht Sinn
+울 만도 하다=Kein Wunder, dass du geweint hast
+늦을 만도 하네요=Kein Wunder, dass du zu spät kommst
+인기 있을 만도 하네=Kein Wunder, dass es beliebt ist
+비쌀 만도 하네요=Kein Wunder, dass es teuer ist
+배고플 만도 하지=Kein Wunder, dass Sie hungrig sind
+걱정할 만도 해요=Es ist verständlich, dass Sie sich Sorgen machen
+놀랄 만도 하지=Kein Wunder, dass Sie überrascht waren

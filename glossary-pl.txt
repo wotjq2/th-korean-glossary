@@ -37733,3 +37733,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 차라리 잘됐다=Właściwie tak jest najlepiej
 차라리 모르는 게 나았어=Byłoby lepiej, gdybym nie wiedział
 고치느니 새로 사는 게 싸요=Kupno nowego jest tańsze niż naprawa
+
+# --- 대화 422: 메신저 자주 쓰는 말 302 (~ㄹ 만도 해) (2026-12-03) ---
+화날 만도 하지=Nic dziwnego, że jesteś zły
+피곤할 만도 해=Nic dziwnego, że jesteś zmęczony
+그럴 만도 하네=To ma sens
+늦을 만도 하네요=Nic dziwnego, że się spóźniłeś
+인기 있을 만도 하네=Nic dziwnego, że jest popularny
+비쌀 만도 하네요=Nic dziwnego, że jest drogi
+배고플 만도 하지=Nic dziwnego, że jesteś głodny
+걱정할 만도 해요=To zrozumiałe, że się martwisz
+놀랄 만도 하지=Nic dziwnego, że byłeś zaskoczony
