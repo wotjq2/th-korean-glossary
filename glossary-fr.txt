@@ -62041,3 +62041,15 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 먼저 사과하는 게 어때=Pourquoi ne t'excuses-tu pas d'abord ?
 다른 데 가 보는 게 어때=Et si vous essayiez ailleurs ?
 일찍 자는 게 어때=Pourquoi ne te couche-tu pas tôt ?
+
+# --- 대화 401: 메신저 자주 쓰는 말 281 (~에 대해) (2026-12-03) ---
+그거에 대해 어떻게 생각해=Qu'en penses-tu ?
+태국 문화에 대해 알고 싶어요=Je veux découvrir la culture thaïlandaise
+한국에 대해 뭐 알아요=Que savez-vous de la Corée ?
+그 일에 대해 얘기하고 싶지 않아=Je ne veux pas parler de ça
+너에 대해 더 알고 싶어=Je veux en savoir plus sur toi
+가격에 대해 물어봐도 될까요=Puis-je demander le prix ?
+그것에 대해서는 잘 몰라요=Je n'en sais pas grand chose
+자세히 설명해 줄 수 있어요=Pouvez-vous l'expliquer en détail ?
+네 가족에 대해 말해 줘=Parle-moi de ta famille
+이 동네에 대해 잘 아세요=Connaissez-vous bien ce quartier ?

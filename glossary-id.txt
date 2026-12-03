@@ -52307,3 +52307,15 @@ ATM 어디 있어요=Dimana ATMnya?
 먼저 사과하는 게 어때=Mengapa kamu tidak meminta maaf terlebih dahulu?
 다른 데 가 보는 게 어때=Bagaimana kalau mencoba di tempat lain?
 조금 더 기다려 보는 게 어때요=Bagaimana kalau menunggu lebih lama lagi?
+
+# --- 대화 401: 메신저 자주 쓰는 말 281 (~에 대해) (2026-12-03) ---
+그거에 대해 어떻게 생각해=Apa pendapat Anda tentang hal itu?
+태국 문화에 대해 알고 싶어요=Saya ingin belajar tentang budaya Thailand
+한국에 대해 뭐 알아요=Apa yang kamu ketahui tentang Korea?
+그 일에 대해 얘기하고 싶지 않아=Saya tidak ingin membicarakan hal itu
+너에 대해 더 알고 싶어=Saya ingin tahu lebih banyak tentang Anda
+가격에 대해 물어봐도 될까요=Bolehkah saya bertanya tentang harganya?
+그것에 대해서는 잘 몰라요=Saya tidak tahu banyak tentang itu
+자세히 설명해 줄 수 있어요=Bisakah Anda menjelaskannya secara detail?
+네 가족에 대해 말해 줘=Ceritakan tentang keluargamu
+이 동네에 대해 잘 아세요=Apakah Anda mengenal lingkungan ini dengan baik?

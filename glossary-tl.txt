@@ -20911,3 +20911,15 @@ ATM 어디 있어요=Nasaan ang ATM?
 다른 데 가 보는 게 어때=Paano kung subukan sa ibang lugar?
 조금 더 기다려 보는 게 어때요=Paano kung maghintay ng kaunti pa?
 일찍 자는 게 어때=Bakit hindi ka matulog ng maaga?
+
+# --- 대화 401: 메신저 자주 쓰는 말 281 (~에 대해) (2026-12-03) ---
+그거에 대해 어떻게 생각해=Ano sa tingin mo tungkol diyan?
+태국 문화에 대해 알고 싶어요=Gusto kong matuto tungkol sa kulturang Thai
+한국에 대해 뭐 알아요=Ano ang alam mo tungkol sa Korea?
+그 일에 대해 얘기하고 싶지 않아=Ayokong pag-usapan yun
+너에 대해 더 알고 싶어=Gusto kong malaman ang higit pa tungkol sa iyo
+가격에 대해 물어봐도 될까요=Maaari ba akong magtanong tungkol sa presyo?
+그것에 대해서는 잘 몰라요=Wala akong masyadong alam dyan
+자세히 설명해 줄 수 있어요=Maaari mo bang ipaliwanag ito nang detalyado?
+네 가족에 대해 말해 줘=Sabihin mo sa akin ang tungkol sa iyong pamilya
+이 동네에 대해 잘 아세요=Kilala mo ba ang kapitbahayan na ito?

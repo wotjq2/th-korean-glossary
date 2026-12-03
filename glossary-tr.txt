@@ -31472,3 +31472,15 @@ ATM 어디 있어요=ATM nerede?
 다른 데 가 보는 게 어때=Başka bir yerde denemeye ne dersiniz?
 조금 더 기다려 보는 게 어때요=Biraz daha beklemeye ne dersiniz?
 일찍 자는 게 어때=Neden erken yatmıyorsun?
+
+# --- 대화 401: 메신저 자주 쓰는 말 281 (~에 대해) (2026-12-03) ---
+그거에 대해 어떻게 생각해=Bunun hakkında ne düşünüyorsun?
+태국 문화에 대해 알고 싶어요=Tayland kültürünü öğrenmek istiyorum
+한국에 대해 뭐 알아요=Kore hakkında ne biliyorsun?
+그 일에 대해 얘기하고 싶지 않아=Bunun hakkında konuşmak istemiyorum
+너에 대해 더 알고 싶어=Senin hakkında daha fazlasını bilmek istiyorum
+가격에 대해 물어봐도 될까요=Fiyatını sorabilir miyim?
+그것에 대해서는 잘 몰라요=Bu konuda pek bir şey bilmiyorum
+자세히 설명해 줄 수 있어요=Detaylı olarak açıklayabilir misiniz?
+네 가족에 대해 말해 줘=Bana ailenden bahset
+이 동네에 대해 잘 아세요=Bu mahalleyi iyi biliyor musun?
