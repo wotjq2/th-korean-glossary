@@ -24519,3 +24519,14 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 혹시 제 지갑 보셨어요=Pernahkah anda melihat dompet saya secara kebetulan?
 택시에 두고 내렸어요=Saya tinggalkan di dalam teksi
 어디 갔지=Mana perginya?
+
+# --- 대화 347: 메신저 자주 쓰는 말 227 (~ㄹ 만큼) (2026-12-03) ---
+먹을 만큼만 덜어=Hanya ambil seberapa banyak yang anda boleh makan
+필요한 만큼 가져가=Ambil seberapa banyak yang anda perlukan
+필요한 만큼 가져가세요=Sila ambil seberapa banyak yang anda perlukan
+할 수 있는 만큼 할게요=Saya akan lakukan sebanyak yang saya boleh
+먹고 싶은 만큼 먹어=Makan seberapa banyak yang anda mahu
+원하는 만큼 있어도 돼요=Anda boleh tinggal selama yang anda mahu
+쓴 만큼만 내면 돼요=Anda hanya membayar untuk apa yang anda gunakan
+잘 수 있을 만큼 자=Tidur seberapa banyak yang anda boleh
+일한 만큼 받아요=Saya dibayar mengikut jumlah kerja saya

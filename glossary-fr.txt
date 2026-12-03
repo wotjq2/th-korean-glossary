@@ -61488,3 +61488,14 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 택시에 두고 내렸어요=Je l'ai laissé dans le taxi
 가방 안에 있을 거야=C'est probablement dans le sac
 어디 갔지=Où est-il passé ?
+
+# --- 대화 347: 메신저 자주 쓰는 말 227 (~ㄹ 만큼) (2026-12-03) ---
+먹을 만큼만 덜어=Prenez seulement autant que vous pouvez manger
+필요한 만큼 가져가=Prenez autant que vous en avez besoin
+필요한 만큼 가져가세요=S'il vous plaît, prenez-en autant que vous en avez besoin
+할 수 있는 만큼 할게요=je ferai tout ce que je peux
+먹고 싶은 만큼 먹어=Mangez autant que vous voulez
+원하는 만큼 있어도 돼요=Tu peux rester aussi longtemps que tu veux
+쓴 만큼만 내면 돼요=Vous ne payez que ce que vous utilisez
+잘 수 있을 만큼 자=Dormez autant que vous le pouvez
+마실 만큼만 시키자=Commandons seulement autant que nous boirons
