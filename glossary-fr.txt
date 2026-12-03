@@ -62887,3 +62887,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 아프고 나서야 건강이 중요한 걸 알았어=Je n'ai réalisé que la santé était importante après être tombée malade
 세 번 물어보고 나서야 대답했어=Ils n'ont répondu qu'après que j'ai demandé trois fois
 헤어지고 나서야 후회했어=Je ne l'ai regretté qu'après notre rupture
+
+# --- 대화 485: 메신저 자주 쓰는 말 365 (~는 대신) (2026-12-03) ---
+내가 요리하는 대신 네가 설거지해=Je vais cuisiner, alors tu fais la vaisselle
+돈 대신 시간을 줘=Donne-moi du temps au lieu de l'argent
+커피 대신 차 마실래=je prendrai du thé au lieu du café
+버스 대신 지하철 타자=Prenons le métro au lieu du bus
+오늘 쉬는 대신 내일 일찍 와=Reposez-vous aujourd'hui, mais venez tôt demain
+비싼 대신 맛있어=C'est cher, mais c'est bon
+택시 대신 걸어가자=Marchons au lieu de prendre un taxi

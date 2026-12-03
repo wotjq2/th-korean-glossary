@@ -37526,3 +37526,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 세 번 물어보고 나서야 대답했어=Eles só responderam depois que perguntei três vezes
 헤어지고 나서야 후회했어=Eu só me arrependi depois que terminamos
 밤 12시가 넘어서야 끝났어=Só terminou depois da meia noite
+
+# --- 대화 485: 메신저 자주 쓰는 말 365 (~는 대신) (2026-12-03) ---
+내가 요리하는 대신 네가 설거지해=Eu vou cozinhar, então você lava a louça
+돈 대신 시간을 줘=Dê-me tempo em vez de dinheiro
+커피 대신 차 마실래=Vou tomar chá em vez de café
+버스 대신 지하철 타자=Vamos pegar o metrô em vez do ônibus
+오늘 쉬는 대신 내일 일찍 와=Descanse hoje, mas chegue cedo amanhã
+비싼 대신 맛있어=É caro, mas tem um gosto bom
+택시 대신 걸어가자=Vamos caminhar em vez de pegar um táxi

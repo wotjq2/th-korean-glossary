@@ -56067,3 +56067,12 @@ ATM 어디 있어요=ATM ở đâu?
 세 번 물어보고 나서야 대답했어=Họ chỉ trả lời sau khi tôi hỏi ba lần
 헤어지고 나서야 후회했어=Tôi chỉ hối hận sau khi chúng ta chia tay
 밤 12시가 넘어서야 끝났어=Nó chỉ kết thúc sau nửa đêm
+
+# --- 대화 485: 메신저 자주 쓰는 말 365 (~는 대신) (2026-12-03) ---
+내가 요리하는 대신 네가 설거지해=Tôi sẽ nấu ăn, còn bạn rửa bát
+돈 대신 시간을 줘=Hãy cho tôi thời gian thay vì tiền bạc
+커피 대신 차 마실래=Tôi sẽ uống trà thay vì cà phê
+버스 대신 지하철 타자=Hãy đi tàu điện ngầm thay vì xe buýt
+오늘 쉬는 대신 내일 일찍 와=Hôm nay nghỉ ngơi nhưng ngày mai hãy đến sớm
+비싼 대신 맛있어=Nó đắt tiền nhưng nó ngon
+택시 대신 걸어가자=Hãy đi bộ thay vì đi taxi

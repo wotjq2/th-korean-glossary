@@ -21717,3 +21717,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 세 번 물어보고 나서야 대답했어=Sumagot lang sila pagkatapos kong magtanong ng tatlong beses
 헤어지고 나서야 후회했어=Nagsisi lang ako pagkatapos naming maghiwalay
 밤 12시가 넘어서야 끝났어=Natapos lamang ito pagkatapos ng hatinggabi
+
+# --- 대화 485: 메신저 자주 쓰는 말 365 (~는 대신) (2026-12-03) ---
+돈 대신 시간을 줘=Bigyan mo ako ng oras sa halip na pera
+커피 대신 차 마실래=Kukuha ako ng tsaa sa halip na kape
+버스 대신 지하철 타자=Sumakay tayo sa subway sa halip na bus
+오늘 쉬는 대신 내일 일찍 와=Magpahinga ka ngayon, pero maaga ka bukas
+비싼 대신 맛있어=Mahal pero masarap ang lasa
+나 대신 가 줄 수 있어=Pwede ka bang pumunta sa pwesto ko?
+택시 대신 걸어가자=Maglakad tayo imbes na mag-taxi

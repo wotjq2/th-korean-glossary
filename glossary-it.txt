@@ -35625,3 +35625,11 @@ ATM 어디 있어요=Dov'è un bancomat?
 아프고 나서야 건강이 중요한 걸 알았어=Ho capito che la salute è importante solo dopo essermi ammalato
 세 번 물어보고 나서야 대답했어=Hanno risposto solo dopo che ho chiesto tre volte
 헤어지고 나서야 후회했어=Me ne sono pentito solo dopo che ci siamo lasciati
+
+# --- 대화 485: 메신저 자주 쓰는 말 365 (~는 대신) (2026-12-03) ---
+돈 대신 시간을 줘=Dammi tempo invece di soldi
+커피 대신 차 마실래=Prenderò il tè invece del caffè
+버스 대신 지하철 타자=Prendiamo la metropolitana invece dell'autobus
+오늘 쉬는 대신 내일 일찍 와=Riposati oggi, ma vieni presto domani
+비싼 대신 맛있어=È costoso, ma ha un buon sapore
+택시 대신 걸어가자=Camminiamo invece di prendere un taxi

@@ -32304,3 +32304,13 @@ ATM 어디 있어요=ATM nerede?
 세 번 물어보고 나서야 대답했어=Üç kez sorduğumda cevap verdiler
 헤어지고 나서야 후회했어=Ayrıldıktan sonra pişman oldum
 밤 12시가 넘어서야 끝났어=Gece yarısından sonra bitti
+
+# --- 대화 485: 메신저 자주 쓰는 말 365 (~는 대신) (2026-12-03) ---
+내가 요리하는 대신 네가 설거지해=Ben yemek yapacağım, sen de bulaşıkları yıka
+돈 대신 시간을 줘=Bana para yerine zaman ver
+커피 대신 차 마실래=Kahve yerine çay içeceğim
+버스 대신 지하철 타자=Otobüs yerine metroya binelim
+오늘 쉬는 대신 내일 일찍 와=Bugün dinlen ama yarın erken gel
+비싼 대신 맛있어=Pahalıdır ama tadı güzeldir
+나 대신 가 줄 수 있어=Benim yerime gidebilir misin?
+택시 대신 걸어가자=Taksiye binmek yerine yürüyelim
