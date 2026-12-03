@@ -61837,3 +61837,11 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 틀려도 괜찮아=C'est normal de faire des erreurs
 무슨 일이 있어도 갈게=j'irai quoi qu'il arrive
 작아도 괜찮아요=C'est bien même si c'est petit
+
+# --- 대화 382: 메신저 자주 쓰는 말 262 (영화·드라마) (2026-12-03) ---
+결말이 어떻게 돼=Comment ça se termine ?
+몇 시 영화예요=A quelle heure est le film ?
+너무 재밌어서 밤새 봤어=C'était tellement bon que je l'ai regardé toute la nuit
+마지막 회 봤어=Avez-vous vu le dernier épisode ?
+울면서 봤어=J'ai pleuré en le regardant
+추천해 줄 영화 있어=Avez-vous un film à recommander ?

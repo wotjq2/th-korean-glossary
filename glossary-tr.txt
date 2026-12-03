@@ -31268,3 +31268,11 @@ ATM 어디 있어요=ATM nerede?
 틀려도 괜찮아=Hata yapmak sorun değil
 무슨 일이 있어도 갈게=Ne olursa olsun gideceğim
 작아도 괜찮아요=Küçük olsa da iyi
+
+# --- 대화 382: 메신저 자주 쓰는 말 262 (영화·드라마) (2026-12-03) ---
+결말이 어떻게 돼=Nasıl bitiyor?
+몇 시 영화예요=Film saat kaçta?
+너무 재밌어서 밤새 봤어=O kadar güzeldi ki bütün gece izledim
+마지막 회 봤어=Son bölümü gördün mü?
+울면서 봤어=izlerken ağladım
+추천해 줄 영화 있어=Önereceğiniz film var mı?

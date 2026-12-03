@@ -34573,3 +34573,11 @@ ATM 어디 있어요=Dov'è un bancomat?
 틀려도 괜찮아=Va bene commettere errori
 무슨 일이 있어도 갈게=Andrò, qualunque cosa accada
 작아도 괜찮아요=Va bene anche se è piccolo
+
+# --- 대화 382: 메신저 자주 쓰는 말 262 (영화·드라마) (2026-12-03) ---
+결말이 어떻게 돼=Come finisce?
+몇 시 영화예요=A che ora è il film?
+너무 재밌어서 밤새 봤어=Era così bello che l'ho guardato tutta la notte
+마지막 회 봤어=Hai visto l'episodio finale?
+울면서 봤어=Ho pianto mentre lo guardavo
+추천해 줄 영화 있어=Hai un film da consigliare?
