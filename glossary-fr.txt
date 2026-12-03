@@ -62033,3 +62033,11 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 진짜 하게=Vas-tu vraiment le faire ?
 누구 주게=À qui vas-tu le donner ?
 또 시키게=Vous commandez davantage ?
+
+# --- 대화 400: 메신저 자주 쓰는 말 280 (~는 게 어때?) (2026-12-03) ---
+좀 쉬는 게 어때요=Pourquoi ne te reposes-tu pas ?
+병원에 가 보는 게 어때=Pourquoi n'irais-tu pas voir un médecin ?
+직접 물어보는 게 어때=Pourquoi ne demandes-tu pas directement ?
+먼저 사과하는 게 어때=Pourquoi ne t'excuses-tu pas d'abord ?
+다른 데 가 보는 게 어때=Et si vous essayiez ailleurs ?
+일찍 자는 게 어때=Pourquoi ne te couche-tu pas tôt ?

@@ -31460,3 +31460,15 @@ ATM 어디 있어요=ATM nerede?
 진짜 하게=Bunu gerçekten yapacak mısın?
 누구 주게=Kime vereceksin?
 또 시키게=Daha fazla mı sipariş veriyorsunuz?
+
+# --- 대화 400: 메신저 자주 쓰는 말 280 (~는 게 어때?) (2026-12-03) ---
+같이 가는 게 어때=Birlikte gitmeye ne dersiniz?
+좀 쉬는 게 어때요=Neden biraz dinlenmiyorsun?
+병원에 가 보는 게 어때=Neden bir doktora gitmiyorsun?
+내일 하는 게 어때=Yarın yapmaya ne dersin?
+택시 타는 게 어때요=Taksiye binmeye ne dersiniz?
+직접 물어보는 게 어때=Neden doğrudan sormuyorsun?
+먼저 사과하는 게 어때=Neden önce sen özür dilemiyorsun?
+다른 데 가 보는 게 어때=Başka bir yerde denemeye ne dersiniz?
+조금 더 기다려 보는 게 어때요=Biraz daha beklemeye ne dersiniz?
+일찍 자는 게 어때=Neden erken yatmıyorsun?

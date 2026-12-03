@@ -55233,3 +55233,15 @@ ATM 어디 있어요=ATM ở đâu?
 이 시간에 나가게=Bạn có ra ngoài vào giờ này không?
 누구 주게=Bạn sẽ đưa nó cho ai?
 또 시키게=Bạn có đặt hàng nhiều hơn không?
+
+# --- 대화 400: 메신저 자주 쓰는 말 280 (~는 게 어때?) (2026-12-03) ---
+같이 가는 게 어때=Đi cùng nhau thì thế nào?
+좀 쉬는 게 어때요=Tại sao bạn không nghỉ ngơi?
+병원에 가 보는 게 어때=Tại sao bạn không đi khám bác sĩ?
+내일 하는 게 어때=Làm việc đó vào ngày mai thì sao?
+택시 타는 게 어때요=Đi taxi thì sao?
+직접 물어보는 게 어때=Sao bạn không hỏi thẳng?
+먼저 사과하는 게 어때=Tại sao bạn không xin lỗi trước?
+다른 데 가 보는 게 어때=Thế còn việc thử ở nơi khác thì sao?
+조금 더 기다려 보는 게 어때요=Chờ thêm một chút nữa thì thế nào?
+일찍 자는 게 어때=Tại sao bạn không đi ngủ sớm?

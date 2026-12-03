@@ -38684,3 +38684,15 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 진짜 하게=Wirst du es wirklich tun?
 누구 주게=Wem wirst du es schenken?
 또 시키게=Bestellen Sie mehr?
+
+# --- 대화 400: 메신저 자주 쓰는 말 280 (~는 게 어때?) (2026-12-03) ---
+같이 가는 게 어때=Wie wäre es, wenn wir zusammen gehen?
+좀 쉬는 게 어때요=Warum ruhst du dich nicht aus?
+병원에 가 보는 게 어때=Warum gehst du nicht zum Arzt?
+내일 하는 게 어때=Wie wäre es, wenn du es morgen machst?
+택시 타는 게 어때요=Wie wäre es mit einem Taxi?
+직접 물어보는 게 어때=Warum fragst du nicht direkt?
+먼저 사과하는 게 어때=Warum entschuldigst du dich nicht zuerst?
+다른 데 가 보는 게 어때=Wie wäre es, wenn Sie es woanders versuchen?
+조금 더 기다려 보는 게 어때요=Wie wäre es, noch etwas zu warten?
+일찍 자는 게 어때=Warum gehst du nicht früh zu Bett?

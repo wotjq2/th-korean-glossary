@@ -62164,3 +62164,15 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 그걸로 뭐 하시게요=¿Qué vas a hacer con eso?
 누구 주게=¿A quién se lo vas a dar?
 또 시키게=¿Estás pidiendo más?
+
+# --- 대화 400: 메신저 자주 쓰는 말 280 (~는 게 어때?) (2026-12-03) ---
+같이 가는 게 어때=¿Qué tal si vamos juntos?
+좀 쉬는 게 어때요=¿Por qué no descansas?
+병원에 가 보는 게 어때=¿Por qué no vas a ver a un médico?
+내일 하는 게 어때=¿Qué tal si lo hacemos mañana?
+택시 타는 게 어때요=¿Qué tal tomar un taxi?
+직접 물어보는 게 어때=¿Por qué no preguntas directamente?
+먼저 사과하는 게 어때=¿Por qué no te disculpas primero?
+다른 데 가 보는 게 어때=¿Qué tal intentarlo en otro lugar?
+조금 더 기다려 보는 게 어때요=¿Qué tal esperar un poco más?
+일찍 자는 게 어때=¿Por qué no te acuestas temprano?
