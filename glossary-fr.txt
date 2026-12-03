@@ -61353,3 +61353,15 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 자고 나니까 좀 나아졌어요=Je me sens un peu mieux après avoir dormi
 샤워하니까 살 것 같아=Je me sens tellement mieux après une douche
 다 끝나니까 홀가분해요=Maintenant que tout est fini, je me sens soulagé
+
+# --- 대화 335: 메신저 자주 쓰는 말 215 (그대로·~ㄴ 채로) (2026-12-03) ---
+그대로 두세요=S'il vous plaît, laissez-le tel quel
+그대로 둬=Laissez-le tel quel
+불 켜 놓은 채로 잤어=Je me suis endormi avec la lumière allumée
+문 열어 놓은 채로 나왔어요=Je suis parti avec la porte ouverte
+신발 신은 채로 들어와도 돼요=Puis-je entrer avec mes chaussures ?
+신발 신은 채로 들어가면 안 돼요=Vous ne pouvez pas entrer avec vos chaussures
+에어컨 켜 놓고 나왔어=Je suis parti avec la clim allumée
+폰을 충전기에 꽂아 둔 채로 왔어요=J'ai laissé mon téléphone sur le chargeur
+옷 입은 채로 잠들었어=Je me suis endormi avec mes vêtements
+아직 그대로예요=C'est toujours pareil qu'avant

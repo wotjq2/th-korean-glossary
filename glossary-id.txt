@@ -51626,3 +51626,15 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 자고 나니까 좀 나아졌어요=Saya merasa sedikit lebih baik setelah tidur
 샤워하니까 살 것 같아=Saya merasa jauh lebih baik setelah mandi
 다 끝나니까 홀가분해요=Sekarang semuanya sudah berakhir, aku merasa lega
+
+# --- 대화 335: 메신저 자주 쓰는 말 215 (그대로·~ㄴ 채로) (2026-12-03) ---
+그대로 두세요=Silakan biarkan apa adanya
+그대로 둬=Biarkan apa adanya
+불 켜 놓은 채로 잤어=Saya tertidur dengan lampu menyala
+문 열어 놓은 채로 나왔어요=Saya pergi dengan pintu terbuka
+신발 신은 채로 들어와도 돼요=Bolehkah aku masuk dengan memakai sepatu?
+신발 신은 채로 들어가면 안 돼요=Anda tidak bisa masuk dengan sepatu Anda
+에어컨 켜 놓고 나왔어=Saya pergi dengan AC menyala
+폰을 충전기에 꽂아 둔 채로 왔어요=Aku meninggalkan ponselku di pengisi daya
+옷 입은 채로 잠들었어=Aku tertidur dengan mengenakan pakaianku
+아직 그대로예요=Masih sama seperti sebelumnya
