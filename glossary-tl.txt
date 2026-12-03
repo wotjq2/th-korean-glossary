@@ -21822,3 +21822,10 @@ ATM 어디 있어요=Nasaan ang ATM?
 거짓말이라고 해도 믿을래=Kahit kasinungalingan, gusto kong maniwala
 다들 안 된다고 해도 해 볼 거야=Kahit sabihin ng lahat na hindi ito gagana, susubukan ko
 누가 뭐라고 해도 난 네 편이야=Kahit anong sabihin ng kahit sino, kakampi mo ako
+
+# --- 대화 496: 메신저 자주 쓰는 말 376 (~ㄹ까 말까) (2026-12-04) ---
+말할까 말까 고민했어=Hindi ako sigurado kung sasabihin ko ba sa iyo
+할까 말까 하다가 했어=Nag-alinlangan ako, ngunit ginawa ko ito sa huli
+갈까 말까 하다가 안 갔어=Nagdalawang isip ako at hindi na pumasok sa huli
+살까 말까 할 때는 사지 마=Kapag hindi ka sigurado kung bibilhin mo ito, huwag
+물어볼까 말까 했는데=Hindi ako sigurado kung itatanong ko

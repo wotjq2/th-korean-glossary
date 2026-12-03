@@ -32409,3 +32409,11 @@ ATM 어디 있어요=ATM nerede?
 거짓말이라고 해도 믿을래=Yalan olsa bile buna inanmak istiyorum
 다들 안 된다고 해도 해 볼 거야=Herkes işe yaramayacağını söylese bile deneyeceğim
 누가 뭐라고 해도 난 네 편이야=Kim ne derse desin ben senin yanındayım
+
+# --- 대화 496: 메신저 자주 쓰는 말 376 (~ㄹ까 말까) (2026-12-04) ---
+말할까 말까 고민했어=sana söyleyip söylemeyeceğimden emin değildim
+먹을까 말까 고민돼=yiyip yemeyeceğime karar veremiyorum
+할까 말까 하다가 했어=Tereddüt ettim ama sonunda başardım
+갈까 말까 하다가 안 갔어=Tereddüt ettim ve sonunda gitmedim
+살까 말까 할 때는 사지 마=Satın alıp almayacağınızdan emin değilseniz, satın almayın
+물어볼까 말까 했는데=Sormalı mıyım emin olamadım

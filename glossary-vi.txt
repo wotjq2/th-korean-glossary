@@ -56172,3 +56172,12 @@ ATM 어디 있어요=ATM ở đâu?
 거짓말이라고 해도 믿을래=Cho dù đó là lời nói dối, tôi vẫn muốn tin vào điều đó
 다들 안 된다고 해도 해 볼 거야=Dù mọi người có nói không được thì tôi cũng sẽ cố gắng
 누가 뭐라고 해도 난 네 편이야=Dù ai có nói gì thì tôi vẫn đứng về phía bạn
+
+# --- 대화 496: 메신저 자주 쓰는 말 376 (~ㄹ까 말까) (2026-12-04) ---
+말할까 말까 고민했어=Tôi không chắc có nên nói với bạn không
+먹을까 말까 고민돼=Tôi không thể quyết định có nên ăn nó không
+할까 말까 하다가 했어=Tôi do dự nhưng cuối cùng tôi cũng làm được
+갈까 말까 하다가 안 갔어=Tôi do dự và cuối cùng không đi
+잘까 말까 고민 중이야=Tôi đang quyết định có nên đi ngủ không
+살까 말까 할 때는 사지 마=Khi bạn không chắc chắn có nên mua nó hay không, đừng
+물어볼까 말까 했는데=Tôi không chắc có nên hỏi không

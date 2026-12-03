@@ -62992,3 +62992,9 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 거짓말이라고 해도 믿을래=Même si c'est un mensonge, je veux le croire
 다들 안 된다고 해도 해 볼 거야=Même si tout le monde dit que ça ne marchera pas, j'essaierai
 누가 뭐라고 해도 난 네 편이야=Peu importe ce que disent les autres, je suis à tes côtés
+
+# --- 대화 496: 메신저 자주 쓰는 말 376 (~ㄹ까 말까) (2026-12-04) ---
+말할까 말까 고민했어=Je n'étais pas sûr de devoir te le dire
+연락할까 말까 했어=Je ne savais pas si je devais te contacter
+갈까 말까 하다가 안 갔어=J'ai hésité et je n'y suis finalement pas allé
+물어볼까 말까 했는데=Je n'étais pas sûr de devoir demander

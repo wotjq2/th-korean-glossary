@@ -35730,3 +35730,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 거짓말이라고 해도 믿을래=Anche se è una bugia, voglio crederci
 다들 안 된다고 해도 해 볼 거야=Anche se tutti dicono che non funzionerà, ci proverò
 누가 뭐라고 해도 난 네 편이야=Non importa cosa dicono gli altri, sono dalla tua parte
+
+# --- 대화 496: 메신저 자주 쓰는 말 376 (~ㄹ까 말까) (2026-12-04) ---
+말할까 말까 고민했어=Non ero sicuro se dirtelo
+연락할까 말까 했어=Non ero sicuro se contattarti
+먹을까 말까 고민돼=Non riesco a decidere se mangiarlo
+갈까 말까 하다가 안 갔어=Ho esitato e alla fine non sono andato
+잘까 말까 고민 중이야=Sto decidendo se andare a dormire
+살까 말까 할 때는 사지 마=Quando non sei sicuro se acquistarlo, non farlo
+물어볼까 말까 했는데=Non ero sicuro se chiedere
