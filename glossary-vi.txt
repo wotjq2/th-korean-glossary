@@ -56151,3 +56151,14 @@ ATM 어디 있어요=ATM ở đâu?
 마침 비가 그쳤네=Cơn mưa đã tạnh đúng lúc
 마침 그거 필요했어=Đó chính xác là những gì tôi cần
 마침 거기 있었어=Tôi tình cờ ở đó
+
+# --- 대화 494: 메신저 자주 쓰는 말 374 (~는 길에) (2026-12-04) ---
+집에 가는 길에 들를게=Tôi sẽ ghé qua trên đường về nhà
+오는 길에 우유 좀 사 와=Hãy mua một ít sữa trên đường tới đây
+출근하는 길에 봤어=Tôi nhìn thấy nó trên đường đi làm
+퇴근하는 길에 전화할게=Tôi sẽ gọi cho bạn trên đường đi làm về
+학교 가는 길에 넘어졌어=Tôi bị ngã trên đường đến trường
+가는 길에 내려 줄게=Tôi sẽ thả bạn trên đường đi
+돌아오는 길에 비가 왔어=Trời mưa trên đường về
+오는 길에 사고가 났어=Đã xảy ra tai nạn trên đường đến đây
+집에 오는 길에 생각났어=Nó chợt đến trong tâm trí tôi trên đường về nhà

@@ -63081,3 +63081,14 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 마침 그거 필요했어=Eso es exactamente lo que necesitaba
 마침 거기 있었어=yo estaba allí
 마침 문 닫기 직전이었어=estaba a punto de cerrar
+
+# --- 대화 494: 메신저 자주 쓰는 말 374 (~는 길에) (2026-12-04) ---
+집에 가는 길에 들를게=Pasaré por aquí de camino a casa
+오는 길에 우유 좀 사 와=Recoge un poco de leche en tu camino hacia aquí.
+출근하는 길에 봤어=Lo vi camino al trabajo.
+퇴근하는 길에 전화할게=Te llamaré de camino a casa desde el trabajo.
+학교 가는 길에 넘어졌어=Me caí camino a la escuela
+가는 길에 내려 줄게=Te dejaré en mi camino
+돌아오는 길에 비가 왔어=Llovió en el camino de regreso
+오는 길에 사고가 났어=Hubo un accidente en el camino hacia aquí.
+집에 오는 길에 생각났어=Me vino a la mente de camino a casa.

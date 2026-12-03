@@ -62971,3 +62971,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 마침 그거 필요했어=C'est exactement ce dont j'avais besoin
 마침 거기 있었어=Il se trouve que j'étais là
 마침 문 닫기 직전이었어=C'était sur le point de fermer
+
+# --- 대화 494: 메신저 자주 쓰는 말 374 (~는 길에) (2026-12-04) ---
+집에 가는 길에 들를게=Je m'arrêterai en rentrant chez moi
+오는 길에 우유 좀 사 와=Ramassez du lait en passant ici
+출근하는 길에 봤어=Je l'ai vu en allant au travail
+퇴근하는 길에 전화할게=Je t'appellerai en rentrant du travail
+학교 가는 길에 넘어졌어=Je suis tombé en allant à l'école
+가는 길에 내려 줄게=je te déposerai sur mon chemin
+돌아오는 길에 비가 왔어=Il a plu sur le chemin du retour
+오는 길에 사고가 났어=Il y a eu un accident sur le chemin ici
+집에 오는 길에 생각났어=Cela m'est venu à l'esprit en rentrant chez moi

@@ -37611,3 +37611,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 마침 그거 필요했어=Isso é exatamente o que eu precisava
 마침 거기 있었어=Aconteceu que eu estava lá
 마침 문 닫기 직전이었어=Estava prestes a fechar
+
+# --- 대화 494: 메신저 자주 쓰는 말 374 (~는 길에) (2026-12-04) ---
+집에 가는 길에 들를게=Vou passar por aqui no caminho para casa
+오는 길에 우유 좀 사 와=Pegue um pouco de leite no caminho até aqui
+출근하는 길에 봤어=Eu vi isso no meu caminho para o trabalho
+퇴근하는 길에 전화할게=Eu te ligo no caminho do trabalho para casa
+학교 가는 길에 넘어졌어=Eu caí no caminho para a escola
+가는 길에 내려 줄게=Eu vou deixar você no meu caminho
+돌아오는 길에 비가 왔어=Choveu no caminho de volta
+오는 길에 사고가 났어=Houve um acidente no caminho para cá
+집에 오는 길에 생각났어=Isso me veio à mente no meu caminho para casa

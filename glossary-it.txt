@@ -35709,3 +35709,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 마침 그거 필요했어=Questo è esattamente ciò di cui avevo bisogno
 마침 거기 있었어=Mi è capitato di essere lì
 마침 문 닫기 직전이었어=Stava per chiudere
+
+# --- 대화 494: 메신저 자주 쓰는 말 374 (~는 길에) (2026-12-04) ---
+집에 가는 길에 들를게=Mi fermerò mentre torno a casa
+오는 길에 우유 좀 사 와=Prendi del latte mentre vieni qui
+출근하는 길에 봤어=L'ho visto mentre andavo al lavoro
+퇴근하는 길에 전화할게=Ti chiamo mentre torno a casa dal lavoro
+학교 가는 길에 넘어졌어=Sono caduto mentre andavo a scuola
+가는 길에 내려 줄게=Ti lascio per la mia strada
+돌아오는 길에 비가 왔어=Sulla via del ritorno ha piovuto
+오는 길에 사고가 났어=C'è stato un incidente mentre venivamo qui
+집에 오는 길에 생각났어=Mi è venuto in mente mentre tornavo a casa
