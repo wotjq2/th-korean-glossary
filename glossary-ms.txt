@@ -25567,3 +25567,11 @@ ATM 어디 있어요=Di manakah ATM?
 가깝기도 하고 해서 걸어왔어=Ia dekat jadi saya berjalan
 싸기도 하고 해서 하나 더 샀어=Harganya murah jadi saya beli satu lagi
 비도 오고 해서 집에 있었어=Hujan turun jadi saya tinggal di rumah
+
+# --- 대화 451: 메신저 자주 쓰는 말 331 (오히려) (2026-12-03) ---
+오히려 잘됐어=Sebenarnya, ternyata lebih baik
+오히려 내가 미안해=Saya yang patut menyesal
+쉬었더니 오히려 더 피곤해=Saya berehat tetapi saya sebenarnya lebih penat
+약 먹었더니 오히려 더 아파요=Saya makan ubat tetapi sebenarnya lebih sakit
+싼 게 오히려 더 좋아=Yang murah sebenarnya lebih baik
+천천히 가는 게 오히려 빨라=Melangkah perlahan sebenarnya lebih pantas
