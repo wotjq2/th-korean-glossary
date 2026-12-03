@@ -21188,3 +21188,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 이렇게 된 이상 어쩔 수 없지=Ngayong dumating na sa ganito wala na tayong magagawa
 말이 나온 이상 다 얘기할게=Ngayong dumating na, sasabihin ko sa iyo ang lahat
 맡은 이상 책임질게요=Dahil kinuha ko ito, pananagutan ko
+
+# --- 대화 427: 메신저 자주 쓰는 말 307 (~아다 줄게) (2026-12-03) ---
+뭐 사다 줄까=May gusto ka bang ibigay ko sayo?
+물 좀 갖다 줄래=Pwede mo ba akong dalhan ng tubig?
+역까지 태워다 줄게=Ihahatid na kita sa istasyon
+공항까지 데려다줄 수 있어=Pwede mo ba akong ihatid sa airport?
+커피 사다 놨어=Binili kita ng kape
+가져다 쓰세요=Huwag mag-atubiling kunin ito at gamitin ito

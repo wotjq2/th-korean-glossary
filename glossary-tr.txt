@@ -31757,3 +31757,12 @@ ATM 어디 있어요=ATM nerede?
 이렇게 된 이상 어쩔 수 없지=Artık iş bu noktaya geldiğine göre yapabileceğimiz hiçbir şey yok
 말이 나온 이상 다 얘기할게=Madem ki sıra geldi sana her şeyi anlatacağım
 맡은 이상 책임질게요=Bunu üstlendiğimden beri sorumluluğu üstleneceğim
+
+# --- 대화 427: 메신저 자주 쓰는 말 307 (~아다 줄게) (2026-12-03) ---
+사다 줄게=gidip senin için onu satın alacağım
+물 좀 갖다 줄래=Bana biraz su getirebilir misin?
+갖다 드릴게요=onu sana getireceğim
+공항까지 데려다줄 수 있어=Beni havaalanına götürebilir misin?
+커피 사다 놨어=sana kahve aldım
+이거 좀 갖다 놔 줘=Lütfen bunu geri koy
+가져다 쓰세요=Alıp kullanmaktan çekinmeyin

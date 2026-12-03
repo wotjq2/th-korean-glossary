@@ -62324,3 +62324,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 이렇게 된 이상 어쩔 수 없지=Maintenant qu'on en est là, nous ne pouvons rien faire
 말이 나온 이상 다 얘기할게=Maintenant que c'est arrivé, je vais tout te dire
 맡은 이상 책임질게요=Depuis que je l'ai pris, j'en assumerai la responsabilité
+
+# --- 대화 427: 메신저 자주 쓰는 말 307 (~아다 줄게) (2026-12-03) ---
+사다 줄게=je vais l'acheter pour toi
+뭐 사다 줄까=Tu veux que je t'apporte quelque chose ?
+물 좀 갖다 줄래=Pourriez-vous m'apporter de l'eau ?
+갖다 드릴게요=je te l'apporterai
+역까지 태워다 줄게=Je vais te conduire à la gare
+공항까지 데려다줄 수 있어=Pouvez-vous m'emmener à l'aéroport ?
+커피 사다 놨어=Je t'ai acheté du café
+이거 좀 갖다 놔 줘=S'il te plaît, remets ça
+가져다 쓰세요=N'hésitez pas à le prendre et à l'utiliser
