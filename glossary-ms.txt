@@ -25331,3 +25331,13 @@ ATM 어디 있어요=Di manakah ATM?
 가까울 뿐만 아니라 조용해요=Ia bukan sahaja dekat tetapi juga sunyi
 몸뿐만 아니라 마음도 지쳤어=Saya letih bukan sahaja dari segi fizikal tetapi juga dari segi mental
 너뿐만 아니라 나도 몰랐어=Bukan awak saja, saya pun tak tahu
+
+# --- 대화 426: 메신저 자주 쓰는 말 306 (~ㄴ 이상) (2026-12-03) ---
+약속한 이상 지켜야지=Memandangkan saya berjanji saya perlu menepatinya
+여기까지 온 이상 끝까지 하자=Memandangkan kita sudah sampai sejauh ini, mari kita lihat
+시작한 이상 포기 못 해=Sekarang saya sudah mula saya tidak boleh berputus asa
+돈을 낸 이상 다 먹어야지=Oleh kerana kami membayarnya, kami harus makan semuanya
+알게 된 이상 모른 척할 수 없어=Sekarang saya tahu saya tidak boleh berpura-pura tidak
+결정한 이상 후회하지 말자=Oleh kerana kita telah membuat keputusan jangan kita menyesal
+이렇게 된 이상 어쩔 수 없지=Sekarang sudah sampai kepada ini, tiada apa yang boleh kita lakukan
+맡은 이상 책임질게요=Sejak saya mengambilnya, saya akan bertanggungjawab

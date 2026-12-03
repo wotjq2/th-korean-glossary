@@ -37777,3 +37777,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 가까울 뿐만 아니라 조용해요=Jest nie tylko blisko, ale i cicho
 몸뿐만 아니라 마음도 지쳤어=Jestem wyczerpany nie tylko fizycznie, ale i psychicznie
 너뿐만 아니라 나도 몰랐어=Nie tylko ty, ja też nie wiedziałem
+
+# --- 대화 426: 메신저 자주 쓰는 말 306 (~ㄴ 이상) (2026-12-03) ---
+약속한 이상 지켜야지=Ponieważ obiecałem, muszę tego dotrzymać
+여기까지 온 이상 끝까지 하자=Skoro zaszliśmy tak daleko, zobaczmy to
+시작한 이상 포기 못 해=Teraz, kiedy już zacząłem, nie mogę się poddać
+돈을 낸 이상 다 먹어야지=Ponieważ za to zapłaciliśmy, powinniśmy zjeść to wszystko
+알게 된 이상 모른 척할 수 없어=Teraz wiem, że nie mogę udawać, że nie
+결정한 이상 후회하지 말자=Skoro już zdecydowaliśmy, nie żałujmy
+이렇게 된 이상 어쩔 수 없지=Teraz, kiedy do tego doszło, nie możemy nic zrobić
+말이 나온 이상 다 얘기할게=Teraz, kiedy to wyszło, opowiem ci wszystko
+맡은 이상 책임질게요=Ponieważ się tego podjąłem, wezmę na siebie odpowiedzialność

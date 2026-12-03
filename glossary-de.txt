@@ -38974,3 +38974,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 가까울 뿐만 아니라 조용해요=Es ist nicht nur nah, sondern auch ruhig
 몸뿐만 아니라 마음도 지쳤어=Ich bin nicht nur körperlich, sondern auch geistig erschöpft
 너뿐만 아니라 나도 몰랐어=Es geht nicht nur dir so, ich wusste es auch nicht
+
+# --- 대화 426: 메신저 자주 쓰는 말 306 (~ㄴ 이상) (2026-12-03) ---
+약속한 이상 지켜야지=Da ich es versprochen habe, muss ich es behalten
+여기까지 온 이상 끝까지 하자=Da wir so weit gekommen sind, wollen wir es durchziehen
+시작한 이상 포기 못 해=Jetzt, wo ich angefangen habe, kann ich nicht aufgeben
+돈을 낸 이상 다 먹어야지=Da wir dafür bezahlt haben, sollten wir alles essen
+알게 된 이상 모른 척할 수 없어=Jetzt, wo ich weiß, dass ich nicht so tun kann, als ob ich es nicht wüsste
+결정한 이상 후회하지 말자=Da wir uns entschieden haben, werden wir es nicht bereuen
+말이 나온 이상 다 얘기할게=Jetzt wo es soweit ist, erzähle ich dir alles

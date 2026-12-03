@@ -62313,3 +62313,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 가까울 뿐만 아니라 조용해요=Ce n'est pas seulement proche mais aussi calme
 몸뿐만 아니라 마음도 지쳤어=Je suis épuisé non seulement physiquement mais aussi mentalement
 너뿐만 아니라 나도 몰랐어=Ce n'est pas seulement toi, je ne le savais pas non plus
+
+# --- 대화 426: 메신저 자주 쓰는 말 306 (~ㄴ 이상) (2026-12-03) ---
+약속한 이상 지켜야지=Depuis que j'ai promis, je dois le garder
+여기까지 온 이상 끝까지 하자=Puisque nous sommes arrivés jusqu'ici, allons jusqu'au bout
+시작한 이상 포기 못 해=Maintenant que j'ai commencé, je ne peux pas abandonner
+돈을 낸 이상 다 먹어야지=Puisque nous l'avons payé, nous devrions tout manger
+알게 된 이상 모른 척할 수 없어=Maintenant que je sais que je ne peux pas prétendre le contraire
+결정한 이상 후회하지 말자=Puisque nous avons décidé, ne le regrettons pas
+이렇게 된 이상 어쩔 수 없지=Maintenant qu'on en est là, nous ne pouvons rien faire
+말이 나온 이상 다 얘기할게=Maintenant que c'est arrivé, je vais tout te dire
+맡은 이상 책임질게요=Depuis que je l'ai pris, j'en assumerai la responsabilité
