@@ -31299,3 +31299,15 @@ ATM 어디 있어요=ATM nerede?
 샤워하느라 못 받았어=Duştaydım o yüzden kaçırdım
 기다리느라 지쳤어=beklemekten yoruldum
 돈 모으느라 힘들어=Para biriktirmek zordur
+
+# --- 대화 385: 메신저 자주 쓰는 말 265 (~아 줄까?) (2026-12-03) ---
+도와줄까=Yardım etmemi ister misin?
+데리러 갈까=Gelip seni almalı mıyım?
+들어 줄까=Taşımamı ister misin?
+내가 해 줄까=Yapmamı ister misin?
+물 갖다줄까=Sana biraz su getireyim mi?
+같이 가 줄까=Seninle gelmemi ister misin?
+가르쳐 줄까=Sana öğretmemi ister misin?
+번역해 줄까=Çevirmemi ister misin?
+창문 열어 드릴까요=Senin için pencereyi açayım mı?
+가방 들어 드릴까요=Çantanı taşıyayım mı?

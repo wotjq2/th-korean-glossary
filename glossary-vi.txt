@@ -55077,3 +55077,14 @@ ATM 어디 있어요=ATM ở đâu?
 샤워하느라 못 받았어=Tôi đang tắm nên đã bỏ lỡ
 기다리느라 지쳤어=Tôi mệt mỏi vì chờ đợi
 돈 모으느라 힘들어=Tiết kiệm tiền thật khó khăn
+
+# --- 대화 385: 메신저 자주 쓰는 말 265 (~아 줄까?) (2026-12-03) ---
+도와줄까=Bạn có muốn tôi giúp không?
+데리러 갈까=Tôi có nên đến đón bạn không?
+내가 해 줄까=Bạn có muốn tôi làm điều đó không?
+물 갖다줄까=Tôi có nên lấy cho bạn chút nước không?
+같이 가 줄까=Bạn có muốn tôi đi cùng bạn không?
+가르쳐 줄까=Bạn có muốn tôi dạy bạn không?
+번역해 줄까=Bạn có muốn tôi dịch nó không?
+창문 열어 드릴까요=Tôi mở cửa sổ cho bạn nhé?
+가방 들어 드릴까요=Tôi xách túi cho bạn nhé?

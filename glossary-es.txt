@@ -61999,3 +61999,15 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 샤워하느라 못 받았어=Estaba en la ducha así que me lo perdí.
 기다리느라 지쳤어=Estoy cansado de esperar
 돈 모으느라 힘들어=Ahorrar dinero es difícil
+
+# --- 대화 385: 메신저 자주 쓰는 말 265 (~아 줄까?) (2026-12-03) ---
+도와줄까=¿Quieres que te ayude?
+데리러 갈까=¿Debería ir a recogerte?
+들어 줄까=¿Quieres que lo lleve?
+내가 해 줄까=¿Quieres que lo haga?
+물 갖다줄까=¿Debería traerte un poco de agua?
+같이 가 줄까=¿Quieres que vaya contigo?
+가르쳐 줄까=¿Quieres que te enseñe?
+번역해 줄까=¿Quieres que lo traduzca?
+창문 열어 드릴까요=¿Te abro la ventana?
+가방 들어 드릴까요=¿Llevo tu bolso?

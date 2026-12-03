@@ -38524,3 +38524,13 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 샤워하느라 못 받았어=Ich war unter der Dusche und habe es verpasst
 기다리느라 지쳤어=Ich bin erschöpft vom Warten
 돈 모으느라 힘들어=Geld sparen ist schwierig
+
+# --- 대화 385: 메신저 자주 쓰는 말 265 (~아 줄까?) (2026-12-03) ---
+데리러 갈까=Soll ich dich abholen?
+내가 해 줄까=Willst du, dass ich es tue?
+물 갖다줄까=Soll ich dir etwas Wasser holen?
+같이 가 줄까=Willst du, dass ich mit dir gehe?
+가르쳐 줄까=Soll ich es dir beibringen?
+번역해 줄까=Soll ich es übersetzen?
+창문 열어 드릴까요=Soll ich das Fenster für dich öffnen?
+가방 들어 드릴까요=Soll ich deine Tasche tragen?

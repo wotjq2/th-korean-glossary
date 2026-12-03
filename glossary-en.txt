@@ -67345,3 +67345,15 @@ ATM 어디 있어요=Where is an ATM?
 샤워하느라 못 받았어=I was in the shower so I missed it
 기다리느라 지쳤어=I'm worn out from waiting
 돈 모으느라 힘들어=Saving money is tough
+
+# --- 대화 385: 메신저 자주 쓰는 말 265 (~아 줄까?) (2026-12-03) ---
+도와줄까=Do you want me to help?
+데리러 갈까=Should I come pick you up?
+들어 줄까=Do you want me to carry it?
+내가 해 줄까=Do you want me to do it?
+물 갖다줄까=Should I get you some water?
+같이 가 줄까=Do you want me to go with you?
+가르쳐 줄까=Do you want me to teach you?
+번역해 줄까=Do you want me to translate it?
+창문 열어 드릴까요=Shall I open the window for you?
+가방 들어 드릴까요=Shall I carry your bag?

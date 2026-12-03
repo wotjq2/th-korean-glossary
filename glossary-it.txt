@@ -34605,3 +34605,15 @@ ATM 어디 있어요=Dov'è un bancomat?
 샤워하느라 못 받았어=Ero sotto la doccia e quindi mi sono persa
 기다리느라 지쳤어=Sono stanco dell'attesa
 돈 모으느라 힘들어=Risparmiare denaro è difficile
+
+# --- 대화 385: 메신저 자주 쓰는 말 265 (~아 줄까?) (2026-12-03) ---
+도와줄까=Vuoi che ti aiuti?
+데리러 갈까=Dovrei venire a prenderti?
+들어 줄까=Vuoi che lo porti io?
+내가 해 줄까=Vuoi che lo faccia?
+물 갖다줄까=Dovrei portarti un po' d'acqua?
+같이 가 줄까=Vuoi che venga con te?
+가르쳐 줄까=Vuoi che ti insegni?
+번역해 줄까=Vuoi che lo traduca?
+창문 열어 드릴까요=Ti apro la finestra?
+가방 들어 드릴까요=Devo portare la tua borsa?
