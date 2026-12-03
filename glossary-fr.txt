@@ -62053,3 +62053,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 자세히 설명해 줄 수 있어요=Pouvez-vous l'expliquer en détail ?
 네 가족에 대해 말해 줘=Parle-moi de ta famille
 이 동네에 대해 잘 아세요=Connaissez-vous bien ce quartier ?
+
+# --- 대화 402: 메신저 자주 쓰는 말 282 (~다고 들었어) (2026-12-03) ---
+맛있다고 들었어요=J'ai entendu dire que c'était délicieux
+문 닫았다고 들었어=J'ai entendu dire que c'était fermé
+결혼한다고 들었어요=J'ai entendu dire que tu te mariais
+이사 갔다고 들었어=J'ai entendu dire que tu avais déménagé
+아팠다고 들었어요=J'ai entendu dire que tu étais malade
+거기 비싸다고 들었어=J'ai entendu dire que c'était cher là-bas
+한국어 공부한다고 들었어요=J'ai entendu dire que tu étudiais le coréen
+새 직장 구했다고 들었어=J'ai entendu dire que tu avais trouvé un nouvel emploi
+다음 주에 온다고 들었어요=J'ai entendu dire que tu venais la semaine prochaine

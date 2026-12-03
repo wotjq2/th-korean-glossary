@@ -34792,3 +34792,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 자세히 설명해 줄 수 있어요=Puoi spiegarlo in dettaglio?
 네 가족에 대해 말해 줘=Parlami della tua famiglia
 이 동네에 대해 잘 아세요=Conosci bene questo quartiere?
+
+# --- 대화 402: 메신저 자주 쓰는 말 282 (~다고 들었어) (2026-12-03) ---
+맛있다고 들었어요=Ho sentito che è delizioso
+문 닫았다고 들었어=Ho sentito che è chiuso
+결혼한다고 들었어요=Ho sentito che ti sposerai
+이사 갔다고 들었어=Ho sentito che ti sei trasferito
+아팠다고 들었어요=Ho sentito che eri malato
+거기 비싸다고 들었어=Ho sentito che è costoso lì
+한국어 공부한다고 들었어요=Ho sentito che stai studiando il coreano
+새 직장 구했다고 들었어=Ho sentito che hai trovato un nuovo lavoro
+다음 주에 온다고 들었어요=Ho sentito che verrai la prossima settimana

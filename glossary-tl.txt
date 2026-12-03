@@ -20923,3 +20923,14 @@ ATM 어디 있어요=Nasaan ang ATM?
 자세히 설명해 줄 수 있어요=Maaari mo bang ipaliwanag ito nang detalyado?
 네 가족에 대해 말해 줘=Sabihin mo sa akin ang tungkol sa iyong pamilya
 이 동네에 대해 잘 아세요=Kilala mo ba ang kapitbahayan na ito?
+
+# --- 대화 402: 메신저 자주 쓰는 말 282 (~다고 들었어) (2026-12-03) ---
+맛있다고 들었어요=Balita ko masarap daw
+문 닫았다고 들었어=Balita ko sarado na
+결혼한다고 들었어요=Balita ko ikakasal ka na
+이사 갔다고 들었어=Balita ko lumipat ka
+아팠다고 들었어요=Balita ko may sakit ka
+거기 비싸다고 들었어=Balita ko mahal daw dun
+한국어 공부한다고 들었어요=Balita ko nag-aaral ka ng Korean
+새 직장 구했다고 들었어=Balita ko nakahanap ka ng bagong trabaho
+다음 주에 온다고 들었어요=Balita ko darating ka next week

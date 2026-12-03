@@ -38708,3 +38708,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 자세히 설명해 줄 수 있어요=Können Sie es im Detail erklären?
 네 가족에 대해 말해 줘=Erzähl mir von deiner Familie
 이 동네에 대해 잘 아세요=Kennen Sie diese Gegend gut?
+
+# --- 대화 402: 메신저 자주 쓰는 말 282 (~다고 들었어) (2026-12-03) ---
+맛있다고 들었어요=Ich habe gehört, dass es köstlich ist
+문 닫았다고 들었어=Ich habe gehört, dass es geschlossen ist
+결혼한다고 들었어요=Ich habe gehört, dass du heiraten wirst
+이사 갔다고 들었어=Ich habe gehört, dass du umgezogen bist
+아팠다고 들었어요=Ich habe gehört, dass du krank bist
+거기 비싸다고 들었어=Ich habe gehört, dass es dort teuer ist
+한국어 공부한다고 들었어요=Ich habe gehört, dass du Koreanisch lernst
+새 직장 구했다고 들었어=Ich habe gehört, dass Sie einen neuen Job gefunden haben
+다음 주에 온다고 들었어요=Ich habe gehört, dass du nächste Woche kommst

@@ -52319,3 +52319,14 @@ ATM 어디 있어요=Dimana ATMnya?
 자세히 설명해 줄 수 있어요=Bisakah Anda menjelaskannya secara detail?
 네 가족에 대해 말해 줘=Ceritakan tentang keluargamu
 이 동네에 대해 잘 아세요=Apakah Anda mengenal lingkungan ini dengan baik?
+
+# --- 대화 402: 메신저 자주 쓰는 말 282 (~다고 들었어) (2026-12-03) ---
+맛있다고 들었어요=Kudengar itu enak
+문 닫았다고 들었어=Aku dengar itu tutup
+결혼한다고 들었어요=Aku dengar kamu akan menikah
+이사 갔다고 들었어=Aku dengar kamu pindah
+아팠다고 들었어요=Aku dengar kamu sakit
+거기 비싸다고 들었어=Kudengar di sana mahal
+한국어 공부한다고 들었어요=Kudengar kamu sedang belajar bahasa Korea
+새 직장 구했다고 들었어=Saya mendengar Anda menemukan pekerjaan baru
+다음 주에 온다고 들었어요=Kudengar kamu akan datang minggu depan

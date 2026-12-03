@@ -31484,3 +31484,14 @@ ATM 어디 있어요=ATM nerede?
 자세히 설명해 줄 수 있어요=Detaylı olarak açıklayabilir misiniz?
 네 가족에 대해 말해 줘=Bana ailenden bahset
 이 동네에 대해 잘 아세요=Bu mahalleyi iyi biliyor musun?
+
+# --- 대화 402: 메신저 자주 쓰는 말 282 (~다고 들었어) (2026-12-03) ---
+맛있다고 들었어요=Lezzetli olduğunu duydum
+문 닫았다고 들었어=Kapalı olduğunu duydum
+결혼한다고 들었어요=Evleneceğini duydum
+이사 갔다고 들었어=Taşındığını duydum
+아팠다고 들었어요=Hasta olduğunu duydum
+거기 비싸다고 들었어=Orada pahalı olduğunu duydum
+한국어 공부한다고 들었어요=Korece çalıştığını duydum
+새 직장 구했다고 들었어=Yeni bir iş bulduğunu duydum
+다음 주에 온다고 들었어요=Gelecek hafta geleceğini duydum

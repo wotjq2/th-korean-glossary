@@ -55257,3 +55257,14 @@ ATM 어디 있어요=ATM ở đâu?
 자세히 설명해 줄 수 있어요=Bạn có thể giải thích chi tiết được không?
 네 가족에 대해 말해 줘=Hãy kể cho tôi nghe về gia đình bạn
 이 동네에 대해 잘 아세요=Bạn có biết rõ khu phố này không?
+
+# --- 대화 402: 메신저 자주 쓰는 말 282 (~다고 들었어) (2026-12-03) ---
+맛있다고 들었어요=Tôi nghe nói nó rất ngon
+문 닫았다고 들었어=Tôi nghe nói nó đóng cửa
+결혼한다고 들었어요=Tôi nghe nói bạn sắp kết hôn
+이사 갔다고 들었어=Tôi nghe nói bạn đã chuyển đi
+아팠다고 들었어요=Tôi nghe nói bạn bị ốm
+거기 비싸다고 들었어=Tôi nghe nói ở đó đắt lắm
+한국어 공부한다고 들었어요=Tôi nghe nói bạn đang học tiếng Hàn
+새 직장 구했다고 들었어=Tôi nghe nói bạn đã tìm được công việc mới
+다음 주에 온다고 들었어요=Tôi nghe nói bạn sẽ đến vào tuần tới
