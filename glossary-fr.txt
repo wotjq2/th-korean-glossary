@@ -61926,3 +61926,16 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 옷이 찢어졌어=Mes vêtements ont été déchirés
 사진이 지워졌어요=Les photos ont été supprimées
 얼음이 다 녹았어=La glace a entièrement fondu
+
+# --- 대화 390: 메신저 자주 쓰는 말 270 (~도 못) (2026-12-03) ---
+물도 못 마셨어=Je ne pouvais même pas boire de l'eau
+인사도 못 했어요=Je ne pouvais même pas dire bonjour
+말도 없이 가 버렸어=Tu es parti sans dire un mot
+밥 먹을 시간도 없어=je n'ai même pas le temps de manger
+잠도 못 자고 일했어=J'ai travaillé sans même dormir
+이름도 몰라요=Je ne connais même pas le nom
+생각도 못 했어=Je n'y ai même jamais pensé
+한 입도 못 먹었어=Je ne pouvais même pas manger une bouchée
+연락 한 번도 없었어=Il n'y avait même pas un seul message
+쉴 틈도 없어요=Je n'ai même pas le temps de me reposer
+고맙다는 말도 못 했네=Je n'ai même pas dit merci

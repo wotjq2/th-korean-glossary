@@ -67405,3 +67405,16 @@ ATM 어디 있어요=Where is an ATM?
 옷이 찢어졌어=My clothes got torn
 사진이 지워졌어요=The photos got deleted
 얼음이 다 녹았어=The ice all melted
+
+# --- 대화 390: 메신저 자주 쓰는 말 270 (~도 못) (2026-12-03) ---
+물도 못 마셨어=I couldn't even drink water
+인사도 못 했어요=I couldn't even say hello
+말도 없이 가 버렸어=You left without saying a word
+밥 먹을 시간도 없어=I don't even have time to eat
+잠도 못 자고 일했어=I worked without even sleeping
+이름도 몰라요=I don't even know the name
+생각도 못 했어=I never even thought of it
+한 입도 못 먹었어=I couldn't eat even a bite
+연락 한 번도 없었어=There wasn't even one message
+쉴 틈도 없어요=I don't even have time to rest
+고맙다는 말도 못 했네=I didn't even say thank you

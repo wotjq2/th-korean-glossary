@@ -38578,3 +38578,16 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 옷이 찢어졌어=Meine Kleidung ist zerrissen
 사진이 지워졌어요=Die Fotos wurden gelöscht
 얼음이 다 녹았어=Das Eis ist komplett geschmolzen
+
+# --- 대화 390: 메신저 자주 쓰는 말 270 (~도 못) (2026-12-03) ---
+물도 못 마셨어=Ich konnte nicht einmal Wasser trinken
+인사도 못 했어요=Ich konnte nicht einmal Hallo sagen
+말도 없이 가 버렸어=Du bist gegangen, ohne ein Wort zu sagen
+밥 먹을 시간도 없어=Ich habe nicht einmal Zeit zum Essen
+잠도 못 자고 일했어=Ich habe gearbeitet, ohne überhaupt zu schlafen
+이름도 몰라요=Ich kenne nicht einmal den Namen
+생각도 못 했어=Ich habe noch nie darüber nachgedacht
+한 입도 못 먹었어=Ich konnte nicht einmal einen Bissen essen
+연락 한 번도 없었어=Es gab nicht einmal eine Nachricht
+쉴 틈도 없어요=Ich habe nicht einmal Zeit zum Ausruhen
+고맙다는 말도 못 했네=Ich habe nicht einmal Danke gesagt

@@ -31355,3 +31355,15 @@ ATM 어디 있어요=ATM nerede?
 옷이 찢어졌어=Elbisem yırtıldı
 사진이 지워졌어요=Fotoğraflar silindi
 얼음이 다 녹았어=Buzların hepsi eridi
+
+# --- 대화 390: 메신저 자주 쓰는 말 270 (~도 못) (2026-12-03) ---
+물도 못 마셨어=su bile içemedim
+인사도 못 했어요=merhaba bile diyemedim
+말도 없이 가 버렸어=Tek kelime etmeden gittin
+밥 먹을 시간도 없어=Yemek yemeye bile vaktim yok
+잠도 못 자고 일했어=Uyumadan çalıştım
+생각도 못 했어=Bunu hiç düşünmedim bile
+한 입도 못 먹었어=Bir lokma bile yiyemedim
+연락 한 번도 없었어=Tek bir mesaj bile yoktu
+쉴 틈도 없어요=Dinlenmeye bile vaktim yok
+고맙다는 말도 못 했네=Teşekkür bile etmedim

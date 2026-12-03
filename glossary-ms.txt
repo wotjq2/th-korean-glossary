@@ -24945,3 +24945,15 @@ ATM 어디 있어요=Di manakah ATM?
 옷이 찢어졌어=Baju saya koyak
 사진이 지워졌어요=Foto telah dipadamkan
 얼음이 다 녹았어=Ais semua cair
+
+# --- 대화 390: 메신저 자주 쓰는 말 270 (~도 못) (2026-12-03) ---
+물도 못 마셨어=Saya tidak dapat minum air pun
+인사도 못 했어요=Saya tidak dapat bertanya khabar
+말도 없이 가 버렸어=Anda pergi tanpa berkata apa-apa
+밥 먹을 시간도 없어=Nak makan pun tak sempat
+잠도 못 자고 일했어=Saya bekerja tanpa tidur
+이름도 몰라요=Nama pun saya tak tahu
+생각도 못 했어=Saya tidak pernah memikirkannya
+한 입도 못 먹었어=Saya tidak boleh makan walaupun sesuap
+쉴 틈도 없어요=Saya tidak mempunyai masa untuk berehat
+고맙다는 말도 못 했네=Saya tak cakap terima kasih pun

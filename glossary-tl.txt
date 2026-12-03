@@ -20801,3 +20801,16 @@ ATM 어디 있어요=Nasaan ang ATM?
 옷이 찢어졌어=Napunit ang damit ko
 사진이 지워졌어요=Ang mga larawan ay tinanggal
 얼음이 다 녹았어=Natunaw ang lahat ng yelo
+
+# --- 대화 390: 메신저 자주 쓰는 말 270 (~도 못) (2026-12-03) ---
+물도 못 마셨어=Hindi man lang ako nakainom ng tubig
+인사도 못 했어요=Hindi man lang ako nakapag-hello
+말도 없이 가 버렸어=Umalis ka ng walang sinasabi
+밥 먹을 시간도 없어=Wala na rin akong oras kumain
+잠도 못 자고 일했어=Nagtrabaho ako nang hindi man lang natutulog
+이름도 몰라요=Ni hindi ko alam ang pangalan
+생각도 못 했어=Hindi ko man lang naisip
+한 입도 못 먹었어=Hindi ako nakakain kahit isang kagat
+연락 한 번도 없었어=Walang kahit isang mensahe
+쉴 틈도 없어요=Wala na akong oras para magpahinga
+고맙다는 말도 못 했네=Hindi man lang ako nagpasalamat
