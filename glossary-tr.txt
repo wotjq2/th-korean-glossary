@@ -31161,3 +31161,11 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 머리 기르는 중이야=Saçlarımı uzatıyorum
 짧은 머리도 잘 어울려=Kısa saç sana da yakışıyor
 머리 너무 짧게 잘랐어=Saçımı çok kısa kestim
+
+# --- 대화 370: 메신저 자주 쓰는 말 250 (사진 찍기) (2026-12-03) ---
+사진 좀 찍어 주실래요=Bizim için bir fotoğraf çeker misin?
+한 장만 더 찍어 주세요=Lütfen bir fotoğraf daha çekin
+나 눈 감았어=Gözlerim kapalıydı
+셀카 찍자=Haydi bir selfie çekelim
+다시 찍자=Tekrar fotoğraf çekelim
+배경 나오게 찍어 주세요=Lütfen fotoğrafın arka planını ekleyin

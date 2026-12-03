@@ -67193,3 +67193,12 @@ QR 코드 보내 주세요=Please send me the QR code
 머리 기르는 중이야=I'm growing my hair out
 짧은 머리도 잘 어울려=Short hair suits you too
 머리 너무 짧게 잘랐어=I cut my hair too short
+
+# --- 대화 370: 메신저 자주 쓰는 말 250 (사진 찍기) (2026-12-03) ---
+사진 좀 찍어 주실래요=Could you take a picture for us?
+한 장만 더 찍어 주세요=Please take one more photo
+여기 누르면 돼요=Just press here
+나 눈 감았어=My eyes were closed
+셀카 찍자=Let's take a selfie
+다시 찍자=Let's take the photo again
+배경 나오게 찍어 주세요=Please include the background in the photo

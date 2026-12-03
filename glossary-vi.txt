@@ -54931,3 +54931,12 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 머리 기르는 중이야=Tôi đang nuôi tóc dài
 짧은 머리도 잘 어울려=Tóc ngắn cũng hợp với bạn
 머리 너무 짧게 잘랐어=Tôi cắt tóc ngắn quá
+
+# --- 대화 370: 메신저 자주 쓰는 말 250 (사진 찍기) (2026-12-03) ---
+사진 좀 찍어 주실래요=Bạn có thể chụp ảnh cho chúng tôi được không?
+한 장만 더 찍어 주세요=Vui lòng chụp thêm một bức ảnh nữa
+여기 누르면 돼요=Chỉ cần nhấn vào đây
+나 눈 감았어=Mắt tôi đã nhắm lại
+셀카 찍자=Hãy chụp ảnh tự sướng
+다시 찍자=Hãy chụp ảnh lại nhé
+배경 나오게 찍어 주세요=Vui lòng bao gồm nền trong ảnh

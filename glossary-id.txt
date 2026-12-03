@@ -51991,3 +51991,10 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 머리 기르는 중이야=Aku sedang memanjangkan rambutku
 짧은 머리도 잘 어울려=Rambut pendek juga cocok untukmu
 머리 너무 짧게 잘랐어=Aku memotong rambutku terlalu pendek
+
+# --- 대화 370: 메신저 자주 쓰는 말 250 (사진 찍기) (2026-12-03) ---
+사진 좀 찍어 주실래요=Bisakah Anda mengambil foto untuk kami?
+한 장만 더 찍어 주세요=Silakan ambil satu foto lagi
+셀카 찍자=Ayo berfoto selfie
+다시 찍자=Ayo ambil foto lagi
+배경 나오게 찍어 주세요=Mohon sertakan latar belakang pada foto

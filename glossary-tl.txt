@@ -20608,3 +20608,9 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 머리 기르는 중이야=nagpapahaba ako ng buhok
 짧은 머리도 잘 어울려=Bagay din sa iyo ang maikling buhok
 머리 너무 짧게 잘랐어=Masyado kong maikli ang buhok ko
+
+# --- 대화 370: 메신저 자주 쓰는 말 250 (사진 찍기) (2026-12-03) ---
+사진 좀 찍어 주실래요=Maaari ka bang kumuha ng larawan para sa amin?
+한 장만 더 찍어 주세요=Mangyaring kumuha ng isa pang larawan
+셀카 찍자=Mag selfie tayo
+배경 나오게 찍어 주세요=Pakisama ang background sa larawan

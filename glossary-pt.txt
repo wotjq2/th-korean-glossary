@@ -36352,3 +36352,11 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 머리 기르는 중이야=Estou deixando meu cabelo crescer
 짧은 머리도 잘 어울려=Cabelo curto também combina com você
 머리 너무 짧게 잘랐어=Cortei meu cabelo muito curto
+
+# --- 대화 370: 메신저 자주 쓰는 말 250 (사진 찍기) (2026-12-03) ---
+사진 좀 찍어 주실래요=Você poderia tirar uma foto para nós?
+한 장만 더 찍어 주세요=Por favor tire mais uma foto
+나 눈 감았어=Meus olhos estavam fechados
+셀카 찍자=Vamos tirar uma selfie
+다시 찍자=Vamos tirar a foto novamente
+배경 나오게 찍어 주세요=Por favor inclua o fundo na foto

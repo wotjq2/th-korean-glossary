@@ -24750,3 +24750,9 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 머리 기르는 중이야=Saya sedang mengembangkan rambut saya
 짧은 머리도 잘 어울려=Rambut pendek sesuai dengan anda juga
 머리 너무 짧게 잘랐어=Saya memotong rambut saya terlalu pendek
+
+# --- 대화 370: 메신저 자주 쓰는 말 250 (사진 찍기) (2026-12-03) ---
+사진 좀 찍어 주실래요=Bolehkah anda mengambil gambar untuk kami?
+한 장만 더 찍어 주세요=Sila ambil satu lagi foto
+셀카 찍자=Jom selfie
+배경 나오게 찍어 주세요=Sila sertakan latar belakang dalam foto

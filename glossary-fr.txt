@@ -61725,3 +61725,12 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 머리 기르는 중이야=je laisse pousser mes cheveux
 짧은 머리도 잘 어울려=Les cheveux courts te vont aussi
 머리 너무 짧게 잘랐어=J'ai coupé mes cheveux trop courts
+
+# --- 대화 370: 메신저 자주 쓰는 말 250 (사진 찍기) (2026-12-03) ---
+사진 좀 찍어 주실래요=Pourrais-tu nous faire une photo ?
+한 장만 더 찍어 주세요=S'il vous plaît, prenez une autre photo
+여기 누르면 돼요=Appuyez simplement ici
+나 눈 감았어=Mes yeux étaient fermés
+셀카 찍자=Prenons un selfie
+다시 찍자=Reprenons la photo
+배경 나오게 찍어 주세요=Veuillez inclure l'arrière-plan dans la photo
