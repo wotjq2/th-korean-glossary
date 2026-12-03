@@ -24842,3 +24842,12 @@ ATM 어디 있어요=Di manakah ATM?
 오늘이 마감이에요=Hari ini adalah tarikh akhir
 달력 좀 볼게요=Biar saya semak kalendar
 연휴가 언제예요=Bila cuti panjang?
+
+# --- 대화 380: 메신저 자주 쓰는 말 260 (생일·기념일) (2026-12-03) ---
+오늘 내 생일이야=Hari ini adalah hari lahir saya
+생일 선물 뭐 받고 싶어=Apa yang anda mahukan untuk hari lahir anda?
+오늘 우리 100일이야=Hari ini adalah hari ke-100 kita bersama
+결혼기념일이에요=Ia adalah ulang tahun perkahwinan kami
+몇 살 됐어=Berapa umur anda sekarang?
+나이보다 어려 보여요=Anda kelihatan lebih muda daripada usia anda
+깜짝 파티 준비하자=Jom rancang majlis kejutan

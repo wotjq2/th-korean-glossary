@@ -36446,3 +36446,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 오늘이 마감이에요=Hoje é o prazo
 달력 좀 볼게요=Deixe-me verificar o calendário
 연휴가 언제예요=Quando é o feriado prolongado?
+
+# --- 대화 380: 메신저 자주 쓰는 말 260 (생일·기념일) (2026-12-03) ---
+오늘 내 생일이야=Hoje é meu aniversário
+생일 선물 뭐 받고 싶어=O que você quer de aniversário?
+오늘 우리 100일이야=Hoje é nosso 100º dia juntos
+결혼기념일이에요=É nosso aniversário de casamento
+몇 살 됐어=Quantos anos você tem agora?
+나이보다 어려 보여요=Você parece mais jovem que sua idade
+깜짝 파티 준비하자=Vamos planejar uma festa surpresa

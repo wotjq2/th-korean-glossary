@@ -34553,3 +34553,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 오늘이 마감이에요=Oggi è la scadenza
 달력 좀 볼게요=Fammi controllare il calendario
 연휴가 언제예요=Quand'è la vacanza lunga?
+
+# --- 대화 380: 메신저 자주 쓰는 말 260 (생일·기념일) (2026-12-03) ---
+오늘 내 생일이야=Oggi è il mio compleanno
+생일 선물 뭐 받고 싶어=Cosa desideri per il tuo compleanno?
+오늘 우리 100일이야=Oggi è il nostro centesimo giorno insieme
+결혼기념일이에요=E' il nostro anniversario di matrimonio
+몇 살 됐어=Quanti anni hai adesso?
+나이보다 어려 보여요=Sembri più giovane della tua età
+깜짝 파티 준비하자=Organizziamo una festa a sorpresa

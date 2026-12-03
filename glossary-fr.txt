@@ -61817,3 +61817,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 오늘이 마감이에요=Aujourd'hui c'est la date limite
 달력 좀 볼게요=Laisse-moi vérifier le calendrier
 연휴가 언제예요=Quand sont les longues vacances ?
+
+# --- 대화 380: 메신저 자주 쓰는 말 260 (생일·기념일) (2026-12-03) ---
+오늘 내 생일이야=Aujourd'hui c'est mon anniversaire
+생일 선물 뭐 받고 싶어=Que veux-tu pour ton anniversaire ?
+오늘 우리 100일이야=Aujourd'hui c'est notre 100ème jour ensemble
+결혼기념일이에요=C'est notre anniversaire de mariage
+몇 살 됐어=Quel âge as-tu maintenant ?
+나이보다 어려 보여요=Tu as l'air plus jeune que ton âge
+깜짝 파티 준비하자=Planifions une fête surprise
