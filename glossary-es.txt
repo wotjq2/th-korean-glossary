@@ -62470,3 +62470,13 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 커피 사다 놨어=te compré un poco de café
 이거 좀 갖다 놔 줘=Por favor devuelve esto
 가져다 쓰세요=Siéntete libre de tomarlo y usarlo.
+
+# --- 대화 428: 메신저 자주 쓰는 말 308 (바빴던 까닭 ~ㄴ다고) (2026-12-03) ---
+이사한다고 정신없어=Estoy tan ocupado con la mudanza
+시험 준비한다고 바빴어=Estaba ocupado preparándome para mi examen.
+애 본다고 아무것도 못 했어=No podía hacer nada porque estaba cuidando a los niños.
+일한다고 연락 못 했어=Estaba trabajando así que no pude comunicarme.
+너 기다린다고 밥도 못 먹었어=Te estaba esperando así que ni siquiera podía comer.
+청소한다고 하루 다 갔어=Pasó todo el día limpiando.
+운전한다고 전화 못 받았어=Estaba conduciendo y no pude contestar el teléfono.
+짐 싼다고 밤새웠어=Me quedé despierto toda la noche haciendo las maletas.

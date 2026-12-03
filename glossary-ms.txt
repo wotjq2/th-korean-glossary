@@ -25351,3 +25351,11 @@ ATM 어디 있어요=Di manakah ATM?
 커피 사다 놨어=Saya belikan awak kopi
 이거 좀 갖다 놔 줘=Tolong letakkan semula ini
 가져다 쓰세요=Jangan ragu untuk mengambilnya dan menggunakannya
+
+# --- 대화 428: 메신저 자주 쓰는 말 308 (바빴던 까닭 ~ㄴ다고) (2026-12-03) ---
+시험 준비한다고 바빴어=Saya sedang sibuk membuat persiapan untuk peperiksaan saya
+애 본다고 아무것도 못 했어=Saya tidak dapat berbuat apa-apa kerana saya menjaga anak-anak
+너 기다린다고 밥도 못 먹었어=Saya menunggu awak jadi saya tidak boleh makan
+청소한다고 하루 다 갔어=Sepanjang hari berlalu dengan pembersihan
+운전한다고 전화 못 받았어=Saya memandu sehingga saya tidak dapat menjawab telefon
+짐 싼다고 밤새웠어=Saya berjaga sepanjang malam mengemas
