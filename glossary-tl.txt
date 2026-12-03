@@ -21355,3 +21355,13 @@ ATM 어디 있어요=Nasaan ang ATM?
 모르는 게 아니라 기억이 안 나는 거야=Hindi naman sa hindi ko alam, hindi ko lang maalala
 비싼 게 아니라 원래 그 가격이에요=Hindi naman overpriced, normal na presyo yan
 그런 뜻이 아니라 걱정돼서 그래=Hindi ko naman sinasadya, nag-aalala lang ako
+
+# --- 대화 445: 메신저 자주 쓰는 말 325 (이럴 줄 알았으면) (2026-12-03) ---
+이럴 줄 알았으면 안 왔지=Kung alam ko lang na magiging ganito hindi na ako sasama
+비쌀 줄 알았으면 안 샀지=Kung alam ko lang na ganito kamahal hindi ko na ito binili
+이렇게 막힐 줄 알았으면 지하철 탈걸=Kung alam kong magiging ganito kalala ang trapiko ay sumakay na ako sa subway
+네가 올 줄 알았으면 기다렸지=Kung alam kong darating ka, naghintay ako
+추울 줄 알았으면 두껍게 입을걸=Kung alam kong malamig sana nagbihis na ako ng mas mainit
+맛없을 줄 알았으면 안 시켰지=Kung alam ko lang na hindi maganda hindi ko na inutusan
+이렇게 힘들 줄 몰랐어=Hindi ko alam na magiging ganito kahirap
+미리 알았으면 좋았을 텐데=Mabuti sana na malaman nang maaga

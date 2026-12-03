@@ -37144,3 +37144,13 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 비싼 게 아니라 원래 그 가격이에요=Não é muito caro, esse é o preço normal
 일부러 늦은 게 아니라 길이 막혔어=Não me atrasei de propósito, havia trânsito
 그런 뜻이 아니라 걱정돼서 그래=Eu não quis dizer isso, só estou preocupado
+
+# --- 대화 445: 메신저 자주 쓰는 말 325 (이럴 줄 알았으면) (2026-12-03) ---
+이럴 줄 알았으면 안 왔지=Se eu soubesse que seria assim eu não teria vindo
+비쌀 줄 알았으면 안 샀지=Se eu soubesse que era tão caro não teria comprado
+이렇게 막힐 줄 알았으면 지하철 탈걸=Se eu soubesse que o trânsito seria tão ruim, teria pegado o metrô
+네가 올 줄 알았으면 기다렸지=Se eu soubesse que você estava vindo eu teria esperado
+추울 줄 알았으면 두껍게 입을걸=Se eu soubesse que faria frio, teria me vestido mais quente
+맛없을 줄 알았으면 안 시켰지=Se eu soubesse que não seria bom, não teria pedido
+이렇게 힘들 줄 몰랐어=Eu não sabia que seria tão difícil
+미리 알았으면 좋았을 텐데=Teria sido bom saber com antecedência

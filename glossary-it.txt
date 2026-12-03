@@ -35239,3 +35239,13 @@ ATM 어디 있어요=Dov'è un bancomat?
 무시한 게 아니라 못 본 거야=Non ti stavo ignorando, semplicemente non l'ho visto
 일부러 늦은 게 아니라 길이 막혔어=Non ho fatto tardi apposta, c'era traffico
 그런 뜻이 아니라 걱정돼서 그래=Non volevo dire questo, sono solo preoccupato
+
+# --- 대화 445: 메신저 자주 쓰는 말 325 (이럴 줄 알았으면) (2026-12-03) ---
+이럴 줄 알았으면 안 왔지=Se avessi saputo che sarebbe andata così non sarei venuto
+비쌀 줄 알았으면 안 샀지=Se avessi saputo che costava così tanto non l'avrei comprato
+이렇게 막힐 줄 알았으면 지하철 탈걸=Se avessi saputo che il traffico sarebbe stato così intenso avrei preso la metropolitana
+네가 올 줄 알았으면 기다렸지=Se avessi saputo che saresti venuto, avrei aspettato
+추울 줄 알았으면 두껍게 입을걸=Se avessi saputo che avrebbe fatto freddo mi sarei vestita più calda
+맛없을 줄 알았으면 안 시켰지=Se avessi saputo che non sarebbe stato buono non l'avrei ordinato
+이렇게 힘들 줄 몰랐어=Non sapevo che sarebbe stato così difficile
+미리 알았으면 좋았을 텐데=Sarebbe stato carino saperlo in anticipo

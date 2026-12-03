@@ -25513,3 +25513,12 @@ ATM 어디 있어요=Di manakah ATM?
 비싼 게 아니라 원래 그 가격이에요=Ia tidak terlalu mahal, itu harga biasa
 일부러 늦은 게 아니라 길이 막혔어=Sengaja aku tak lambat, ada traffic
 그런 뜻이 아니라 걱정돼서 그래=Saya tidak bermaksud begitu, saya cuma risau
+
+# --- 대화 445: 메신저 자주 쓰는 말 325 (이럴 줄 알았으면) (2026-12-03) ---
+이럴 줄 알았으면 안 왔지=Kalau saya tahu jadi macam ni saya takkan datang
+비쌀 줄 알았으면 안 샀지=Jika saya tahu ia semahal ini, saya tidak akan membelinya
+이렇게 막힐 줄 알았으면 지하철 탈걸=Jika saya tahu trafik akan menjadi seteruk ini, saya akan menaiki kereta bawah tanah
+네가 올 줄 알았으면 기다렸지=Jika saya tahu awak akan datang saya akan menunggu
+추울 줄 알았으면 두껍게 입을걸=Jika saya tahu ia akan menjadi sejuk saya akan berpakaian lebih hangat
+맛없을 줄 알았으면 안 시켰지=Jika saya tahu ia tidak baik saya tidak akan memesannya
+이렇게 힘들 줄 몰랐어=Saya tidak tahu ia akan menjadi sukar ini

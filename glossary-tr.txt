@@ -31925,3 +31925,13 @@ ATM 어디 있어요=ATM nerede?
 비싼 게 아니라 원래 그 가격이에요=Aşırı pahalı değil normal fiyat
 일부러 늦은 게 아니라 길이 막혔어=Bilerek geç kalmadım, trafik vardı
 그런 뜻이 아니라 걱정돼서 그래=Öyle demek istemedim, sadece endişelendim
+
+# --- 대화 445: 메신저 자주 쓰는 말 325 (이럴 줄 알았으면) (2026-12-03) ---
+이럴 줄 알았으면 안 왔지=Böyle olacağını bilseydim gelmezdim
+비쌀 줄 알았으면 안 샀지=Bu kadar pahalı olduğunu bilseydim almazdım
+이렇게 막힐 줄 알았으면 지하철 탈걸=Trafiğin bu kadar kötü olacağını bilseydim metroya binerdim
+네가 올 줄 알았으면 기다렸지=Geleceğini bilseydim beklerdim
+추울 줄 알았으면 두껍게 입을걸=Havanın soğuk olacağını bilseydim daha kalın giyinirdim
+맛없을 줄 알았으면 안 시켰지=Bu kadar güzel olmayacağını bilseydim sipariş etmezdim
+이렇게 힘들 줄 몰랐어=Bu kadar zor olacağını bilmiyordum
+미리 알았으면 좋았을 텐데=önceden bilseydim iyi olurdu
