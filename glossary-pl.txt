@@ -37406,3 +37406,16 @@ ATM 어디 있어요=Gdzie jest bankomat?
 연락 한 번도 없었어=Nie było ani jednej wiadomości
 쉴 틈도 없어요=Nie mam nawet czasu na odpoczynek
 고맙다는 말도 못 했네=Nawet nie podziękowałem
+
+# --- 대화 391: 메신저 자주 쓰는 말 271 (~ㄹ 거야?) (2026-12-03) ---
+언제 갈 거야=Kiedy idziesz?
+뭐 할 거야=Co zamierzasz zrobić?
+계속 거기 있을 거야=Czy zamierzasz tam zostać?
+이거 버릴 거야=Masz zamiar to wyrzucić?
+뭐 먹을 거야=Co zamierzasz zjeść?
+몇 시에 올 거예요=O której godzinie przyjdziesz?
+언제까지 있을 거예요=Jak długo zostaniesz?
+누구랑 갈 거야=Z kim idziesz?
+정말 그만둘 거야=Czy naprawdę zamierzasz zrezygnować?
+어떻게 할 거예요=Co zamierzasz z tym zrobić?
+이따 뭐 입을 거야=Co będziesz nosić później?

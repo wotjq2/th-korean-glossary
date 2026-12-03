@@ -52201,3 +52201,14 @@ ATM 어디 있어요=Dimana ATMnya?
 연락 한 번도 없었어=Bahkan tidak ada satu pesan pun
 쉴 틈도 없어요=Aku bahkan tidak punya waktu untuk istirahat
 고맙다는 말도 못 했네=Aku bahkan tidak mengucapkan terima kasih
+
+# --- 대화 391: 메신저 자주 쓰는 말 271 (~ㄹ 거야?) (2026-12-03) ---
+언제 갈 거야=Kapan kamu pergi?
+계속 거기 있을 거야=Apakah kamu akan tinggal di sana?
+이거 버릴 거야=Apakah kamu akan membuang ini?
+뭐 먹을 거야=Apa yang akan kamu makan?
+몇 시에 올 거예요=Jam berapa kamu datang?
+언제까지 있을 거예요=Berapa lama kamu akan tinggal?
+누구랑 갈 거야=Dengan siapa kamu pergi?
+정말 그만둘 거야=Apakah kamu benar-benar akan berhenti?
+이따 뭐 입을 거야=Apa yang akan kamu pakai nanti?

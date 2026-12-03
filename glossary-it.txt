@@ -34674,3 +34674,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 연락 한 번도 없었어=Non c'era nemmeno un messaggio
 쉴 틈도 없어요=Non ho nemmeno il tempo di riposarmi
 고맙다는 말도 못 했네=Non ho nemmeno detto grazie
+
+# --- 대화 391: 메신저 자주 쓰는 말 271 (~ㄹ 거야?) (2026-12-03) ---
+언제 갈 거야=Quando vai?
+뭐 할 거야=Che cosa hai intenzione di fare?
+계속 거기 있을 거야=Resterai lì?
+뭐 먹을 거야=Cosa mangerai?
+몇 시에 올 거예요=A che ora vieni?
+언제까지 있을 거예요=Quanto tempo rimarrai?
+누구랑 갈 거야=Con chi vai?
+정말 그만둘 거야=Hai davvero intenzione di smettere?
+이따 뭐 입을 거야=Cosa indosserai più tardi?

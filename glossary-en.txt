@@ -67418,3 +67418,16 @@ ATM 어디 있어요=Where is an ATM?
 연락 한 번도 없었어=There wasn't even one message
 쉴 틈도 없어요=I don't even have time to rest
 고맙다는 말도 못 했네=I didn't even say thank you
+
+# --- 대화 391: 메신저 자주 쓰는 말 271 (~ㄹ 거야?) (2026-12-03) ---
+언제 갈 거야=When are you going?
+뭐 할 거야=What are you going to do?
+계속 거기 있을 거야=Are you going to stay there?
+이거 버릴 거야=Are you going to throw this away?
+뭐 먹을 거야=What are you going to eat?
+몇 시에 올 거예요=What time are you coming?
+언제까지 있을 거예요=How long will you stay?
+누구랑 갈 거야=Who are you going with?
+정말 그만둘 거야=Are you really going to quit?
+어떻게 할 거예요=What are you going to do about it?
+이따 뭐 입을 거야=What are you going to wear later?

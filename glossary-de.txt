@@ -38591,3 +38591,15 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 연락 한 번도 없었어=Es gab nicht einmal eine Nachricht
 쉴 틈도 없어요=Ich habe nicht einmal Zeit zum Ausruhen
 고맙다는 말도 못 했네=Ich habe nicht einmal Danke gesagt
+
+# --- 대화 391: 메신저 자주 쓰는 말 271 (~ㄹ 거야?) (2026-12-03) ---
+뭐 할 거야=Was werden Sie tun?
+계속 거기 있을 거야=Wirst du dort bleiben?
+이거 버릴 거야=Wirst du das wegwerfen?
+뭐 먹을 거야=Was wirst du essen?
+몇 시에 올 거예요=Um wie viel Uhr kommst du?
+언제까지 있을 거예요=Wie lange wirst du bleiben?
+누구랑 갈 거야=Mit wem gehst du?
+정말 그만둘 거야=Wirst du wirklich aufhören?
+어떻게 할 거예요=Was werden Sie dagegen tun?
+이따 뭐 입을 거야=Was wirst du später anziehen?
