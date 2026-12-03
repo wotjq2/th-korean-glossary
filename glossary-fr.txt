@@ -62180,3 +62180,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 준비 다 돼 가요=Êtes-vous presque prêt ?
 영화 거의 끝나 가=Le film est presque terminé
 점점 익숙해져 가요=je m'y habitue petit à petit
+
+# --- 대화 414: 메신저 자주 쓰는 말 294 (~는커녕) (2026-12-03) ---
+쉬기는커녕 더 바빠졌어=Au lieu de me reposer, je suis devenu encore plus occupé
+살이 빠지기는커녕 더 쪘어=Au lieu de perdre du poids, j'en ai pris encore plus
+나아지기는커녕 더 아파요=Au lieu de s'améliorer, ça fait encore plus mal
+밥은커녕 물 한 잔도 못 마셨어=Je ne pouvais même pas boire un verre d'eau, encore moins manger
+칭찬은커녕 혼만 났어=Au lieu d'être félicité, je me suis juste fait gronder
+고맙다는 말은커녕 인사도 안 하더라=Ils ne m'ont même pas dit bonjour, encore moins merci
+사과는커녕 오히려 화를 내더라=Au lieu de s'excuser, ils se sont mis en colère
+도와주기는커녕 방해만 하네=Au lieu d'aider, tu ne fais que gêner
+연락은커녕 답장도 없어=Pas d'appel, pas même de réponse

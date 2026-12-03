@@ -37644,3 +37644,15 @@ ATM 어디 있어요=Gdzie jest bankomat?
 준비 다 돼 가요=Czy jesteś już prawie gotowy?
 영화 거의 끝나 가=Film już prawie się skończył
 점점 익숙해져 가요=Powoli się do tego przyzwyczajam
+
+# --- 대화 414: 메신저 자주 쓰는 말 294 (~는커녕) (2026-12-03) ---
+쉬기는커녕 더 바빠졌어=Zamiast odpoczywać, byłem jeszcze bardziej zajęty
+돈을 모으기는커녕 빚만 늘었어=Zamiast oszczędzać pieniądze, po prostu popadłam w większe długi
+살이 빠지기는커녕 더 쪘어=Zamiast schudnąć, przytyłam jeszcze więcej
+나아지기는커녕 더 아파요=Zamiast polepszyć się, boli jeszcze bardziej
+밥은커녕 물 한 잔도 못 마셨어=Nie mogłam nawet wypić szklanki wody, nie mówiąc już o jedzeniu
+칭찬은커녕 혼만 났어=Zamiast mnie pochwalić, po prostu zostałem zbesztany
+고맙다는 말은커녕 인사도 안 하더라=Nawet się nie przywitali, nie mówiąc już o podziękowaniu
+사과는커녕 오히려 화를 내더라=Zamiast przeprosić, faktycznie się zdenerwowali
+도와주기는커녕 방해만 하네=Zamiast pomagać, po prostu przeszkadzasz
+연락은커녕 답장도 없어=Żadnego połączenia, nawet odpowiedzi

@@ -62320,3 +62320,14 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 준비 다 돼 가요=¿Estás casi listo?
 영화 거의 끝나 가=La película casi ha terminado.
 점점 익숙해져 가요=poco a poco me estoy acostumbrando
+
+# --- 대화 414: 메신저 자주 쓰는 말 294 (~는커녕) (2026-12-03) ---
+쉬기는커녕 더 바빠졌어=En lugar de descansar me puse aún más ocupado
+돈을 모으기는커녕 빚만 늘었어=En lugar de ahorrar dinero, terminé endeudado aún más.
+살이 빠지기는커녕 더 쪘어=En lugar de perder peso, gané aún más.
+나아지기는커녕 더 아파요=En lugar de mejorar, duele aún más.
+칭찬은커녕 혼만 났어=En lugar de recibir elogios, solo me regañaron.
+고맙다는 말은커녕 인사도 안 하더라=Ni siquiera me saludaron y mucho menos me dieron las gracias.
+사과는커녕 오히려 화를 내더라=En lugar de disculparse, en realidad se enojaron.
+도와주기는커녕 방해만 하네=En lugar de ayudar, simplemente te estás interponiendo en el camino.
+연락은커녕 답장도 없어=Ninguna llamada, ni siquiera una respuesta

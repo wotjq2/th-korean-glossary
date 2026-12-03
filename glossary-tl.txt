@@ -21047,3 +21047,15 @@ ATM 어디 있어요=Nasaan ang ATM?
 준비 다 돼 가요=Halos handa ka na ba?
 영화 거의 끝나 가=Malapit nang matapos ang pelikula
 점점 익숙해져 가요=Unti-unti na akong nasasanay
+
+# --- 대화 414: 메신저 자주 쓰는 말 294 (~는커녕) (2026-12-03) ---
+쉬기는커녕 더 바빠졌어=Imbes na magpahinga ay lalo akong naging abala
+돈을 모으기는커녕 빚만 늘었어=Imbes na mag-ipon ng pera, mas lalo lang akong nabaon sa utang
+살이 빠지기는커녕 더 쪘어=Imbes na pumayat ay lalo akong tumaba
+나아지기는커녕 더 아파요=Imbes na gumaling mas masakit pa
+밥은커녕 물 한 잔도 못 마셨어=Hindi man lang ako nakainom ng isang basong tubig, pati kumain
+칭찬은커녕 혼만 났어=Imbes na purihin ay napagalitan na lang ako
+고맙다는 말은커녕 인사도 안 하더라=Hindi man lang sila nag-hello, magpasalamat pa
+사과는커녕 오히려 화를 내더라=Sa halip na humingi ng tawad ay nagalit sila
+도와주기는커녕 방해만 하네=Imbes na tulungan ka, humaharang ka lang
+연락은커녕 답장도 없어=Walang tawag, wala man lang reply

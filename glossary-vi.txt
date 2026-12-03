@@ -55385,3 +55385,15 @@ ATM 어디 있어요=ATM ở đâu?
 준비 다 돼 가요=Bạn gần như đã sẵn sàng chưa?
 영화 거의 끝나 가=Phim gần kết thúc rồi
 점점 익숙해져 가요=Tôi đang dần quen với nó
+
+# --- 대화 414: 메신저 자주 쓰는 말 294 (~는커녕) (2026-12-03) ---
+쉬기는커녕 더 바빠졌어=Thay vì nghỉ ngơi tôi lại càng bận rộn hơn
+돈을 모으기는커녕 빚만 늘었어=Thay vì tiết kiệm tiền, cuối cùng tôi lại mắc nợ sâu hơn
+살이 빠지기는커녕 더 쪘어=Thay vì giảm cân tôi lại tăng cân nhiều hơn
+나아지기는커녕 더 아파요=Thay vì trở nên tốt hơn, nó lại càng đau hơn
+밥은커녕 물 한 잔도 못 마셨어=Một cốc nước cũng không uống được chứ đừng nói là ăn
+칭찬은커녕 혼만 났어=Thay vì được khen tôi lại bị mắng
+고맙다는 말은커녕 인사도 안 하더라=Họ thậm chí còn không nói xin chào chứ đừng nói đến cảm ơn tôi
+사과는커녕 오히려 화를 내더라=Thay vì xin lỗi họ thực sự đã tức giận
+도와주기는커녕 방해만 하네=Thay vì giúp đỡ bạn chỉ đang cản đường
+연락은커녕 답장도 없어=Không một cuộc gọi, thậm chí không một câu trả lời
