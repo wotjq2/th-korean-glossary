@@ -61826,3 +61826,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 몇 살 됐어=Quel âge as-tu maintenant ?
 나이보다 어려 보여요=Tu as l'air plus jeune que ton âge
 깜짝 파티 준비하자=Planifions une fête surprise
+
+# --- 대화 381: 메신저 자주 쓰는 말 261 (~아도) (2026-12-03) ---
+비가 와도 갈게=J'irai même s'il pleut
+비싸도 살 거야=je l'achèterai même si c'est cher
+몰라도 괜찮아요=Ce n'est pas grave si tu ne sais pas
+힘들어도 참아=Tiens bon même si c'est dur
+멀어도 가 볼 만해=Ça vaut le coup d'y aller même si c'est loin
+조금 늦어도 돼요=Est-ce que ça va si je suis un peu en retard ?
+틀려도 괜찮아=C'est normal de faire des erreurs
+무슨 일이 있어도 갈게=j'irai quoi qu'il arrive
+작아도 괜찮아요=C'est bien même si c'est petit

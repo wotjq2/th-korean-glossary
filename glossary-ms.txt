@@ -24851,3 +24851,13 @@ ATM 어디 있어요=Di manakah ATM?
 몇 살 됐어=Berapa umur anda sekarang?
 나이보다 어려 보여요=Anda kelihatan lebih muda daripada usia anda
 깜짝 파티 준비하자=Jom rancang majlis kejutan
+
+# --- 대화 381: 메신저 자주 쓰는 말 261 (~아도) (2026-12-03) ---
+비가 와도 갈게=Saya akan pergi walaupun hujan
+비싸도 살 거야=Saya akan membelinya walaupun ia mahal
+몰라도 괜찮아요=Tidak mengapa jika anda tidak tahu
+힘들어도 참아=Bertahan di sana walaupun sukar
+멀어도 가 볼 만해=Berbaloi pergi walaupun jauh
+조금 늦어도 돼요=Boleh tak kalau saya lambat sikit?
+틀려도 괜찮아=Tidak mengapa untuk melakukan kesilapan
+무슨 일이 있어도 갈게=Saya akan pergi tidak kira apa
