@@ -54325,3 +54325,16 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 생각할 시간을 좀 주세요=Xin hãy cho tôi chút thời gian để suy nghĩ
 한 번만 보게 해 주세요=Xin hãy cho tôi nhìn thấy nó dù chỉ một lần
 잠깐 쓰게 해 줄래=Bạn có thể cho tôi sử dụng nó một lúc được không?
+
+# --- 대화 316: 메신저 자주 쓰는 말 196 (때를 넓게 말하기) (2026-12-03) ---
+다음 달 초에 갈 거예요=đầu tháng sau tôi đi
+이번 달 말에 이사해요=Cuối tháng này tôi sẽ chuyển đi
+다음 주 중에 연락할게요=Tôi sẽ liên lạc với bạn vào lúc nào đó vào tuần tới
+주말 전에 끝낼게요=Tôi sẽ hoàn thành nó trước cuối tuần
+월요일 아침에 보내 드릴게요=Tôi sẽ gửi nó cho bạn vào sáng thứ Hai
+이번 주 안에 가능해요=Có thể thực hiện được trong tuần này?
+연말에 한국 가요=Cuối năm tôi sẽ đi Hàn Quốc
+오늘 중으로 답 줄게=Tôi sẽ cho bạn câu trả lời vào lúc nào đó hôm nay
+이번 주말에 시간 돼요=Cuối tuần này bạn có rảnh không?
+다음 달 중순쯤 돌아와요=Tôi sẽ trở lại vào khoảng giữa tháng sau
+이달 안에 끝내야 돼요=Tôi phải hoàn thành nó trong tháng này
