@@ -35339,3 +35339,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 대답하는 둥 마는 둥 하더라=Rispondevano a malapena
 일하는 둥 마는 둥 해=Stai lavorando solo a metà
 씻는 둥 마는 둥 하고 나갔어=Mi sono appena lavato e sono uscito
+
+# --- 대화 455: 메신저 자주 쓰는 말 335 (~다고 치자) (2026-12-03) ---
+네 말이 맞다고 치자=Diciamo che hai ragione
+그렇다고 치자=Diciamo che è vero
+늦었다고 치자=Diciamo che siamo in ritardo
+돈이 없다고 치자=Diciamo che non hai soldi
+내가 잘못했다고 치자=Diciamo che è stata colpa mia
+안 된다고 치면 어떡해=E se non funzionasse?
+비가 온다고 치고 우산 챙겨=Supponiamo che pioverà e portatevi un ombrello

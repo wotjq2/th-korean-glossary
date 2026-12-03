@@ -21447,3 +21447,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 대답하는 둥 마는 둥 하더라=Bahagya silang sumagot
 청소하는 둥 마는 둥 했네=Halos hindi ka naglinis
 일하는 둥 마는 둥 해=Kalahati ka lang nagtatrabaho
+
+# --- 대화 455: 메신저 자주 쓰는 말 335 (~다고 치자) (2026-12-03) ---
+네 말이 맞다고 치자=Sabihin na nating tama ka
+그렇다고 치자=Sabihin na nating totoo
+늦었다고 치자=Sabihin na nating huli na tayo
+돈이 없다고 치자=Sabihin na nating wala kang pera
+내가 잘못했다고 치자=Sabihin na nating kasalanan ko
+안 된다고 치면 어떡해=Paano kung hindi ito gumana?
+비가 온다고 치고 우산 챙겨=Ipagpalagay na uulan at magdala ng payong
