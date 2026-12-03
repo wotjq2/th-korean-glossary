@@ -30753,3 +30753,15 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 처음이라서 그래=Çünkü bu benim ilk seferim
 아직 익숙하지 않아서 그래요=Henüz alışamadığım için
 왜 그런지 모르겠어=Nedenini bilmiyorum
+
+# --- 대화 331: 메신저 자주 쓰는 말 211 (~마다·~에 따라 달라요) (2026-12-03) ---
+사람마다 달라요=Bu kişiye bağlıdır
+그때그때 달라요=Duruma bağlı
+크기에 따라 가격이 달라요=Fiyat boyutuna bağlıdır
+날씨에 따라 달라요=Hava durumuna bağlıdır
+길 상황에 따라 달라요=Trafiğe bağlıdır
+가게마다 가격이 달라요=Fiyatlar her mağazada farklı
+지역마다 말이 조금 달라요=Dil her bölgede biraz farklıdır
+경우에 따라 달라요=Duruma bağlı
+뭐에 따라 달라요=Neye bağlıdır?
+요일마다 시간이 달라요=Saatler güne göre değişir

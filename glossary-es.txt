@@ -61438,3 +61438,16 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 아직 익숙하지 않아서 그래요=es que aun no me acostumbro
 너 걱정돼서 그래=es porque estoy preocupado por ti
 왜 그런지 모르겠어=no sé por qué
+
+# --- 대화 331: 메신저 자주 쓰는 말 211 (~마다·~에 따라 달라요) (2026-12-03) ---
+사람마다 달라요=Depende de la persona
+그때그때 달라요=Depende de la situación
+날마다 달라요=es diferente cada dia
+크기에 따라 가격이 달라요=El precio depende del tamaño.
+날씨에 따라 달라요=Depende del clima
+길 상황에 따라 달라요=Depende del trafico
+가게마다 가격이 달라요=Los precios son diferentes en cada tienda.
+지역마다 말이 조금 달라요=El idioma es un poco diferente en cada región.
+경우에 따라 달라요=Depende del caso
+뭐에 따라 달라요=¿De qué depende?
+요일마다 시간이 달라요=Los horarios son diferentes según el día.

@@ -24340,3 +24340,16 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 아직 익숙하지 않아서 그래요=Ini kerana saya belum biasa
 너 걱정돼서 그래=Ini kerana saya risaukan awak
 왜 그런지 모르겠어=Saya tidak tahu mengapa
+
+# --- 대화 331: 메신저 자주 쓰는 말 211 (~마다·~에 따라 달라요) (2026-12-03) ---
+사람마다 달라요=Ia bergantung kepada orang itu
+그때그때 달라요=Ia bergantung kepada keadaan
+날마다 달라요=Ia berbeza setiap hari
+크기에 따라 가격이 달라요=Harga bergantung pada saiz
+날씨에 따라 달라요=Ia bergantung kepada cuaca
+길 상황에 따라 달라요=Ia bergantung kepada lalu lintas
+가게마다 가격이 달라요=Harga berbeza di setiap kedai
+지역마다 말이 조금 달라요=Bahasanya berbeza sedikit di setiap wilayah
+경우에 따라 달라요=Ia bergantung kepada kes
+뭐에 따라 달라요=Bergantung pada apa?
+요일마다 시간이 달라요=Waktu adalah berbeza bergantung pada hari
