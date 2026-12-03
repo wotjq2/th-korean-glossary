@@ -35581,3 +35581,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 외국인치고는 한국말 잘하네=Il tuo coreano è buono per uno straniero
 싼 거치고는 튼튼해=È robusto per qualcosa di economico
 주말치고는 사람이 없네=Non ci sono molte persone per un fine settimana
+
+# --- 대화 480: 메신저 자주 쓰는 말 360 (뭐 하러 ~?) (2026-12-03) ---
+뭐 하러 왔어=Per cosa sei venuto qui?
+뭐 하러 사=Che senso ha acquistarlo?
+뭐 하러 거기까지 가=Perché andare fino lì?
+뭐 하러 기다렸어=Perché mi hai aspettato?
+뭐 하러 돈을 써=Perché spendere soldi per quello?
+뭐 하러 걱정해=Perché preoccuparsi?
+뭐 하러 물어봐=Perché preoccuparsi di chiedere?

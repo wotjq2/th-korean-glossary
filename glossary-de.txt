@@ -39492,3 +39492,11 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 외국인치고는 한국말 잘하네=Ihr Koreanisch ist gut für einen Ausländer
 싼 거치고는 튼튼해=Es ist robust für etwas Billiges
 주말치고는 사람이 없네=Für ein Wochenende sind nicht viele Leute da
+
+# --- 대화 480: 메신저 자주 쓰는 말 360 (뭐 하러 ~?) (2026-12-03) ---
+뭐 하러 사=Was bringt es, es zu kaufen?
+뭐 하러 거기까지 가=Warum den ganzen Weg dorthin gehen?
+뭐 하러 기다렸어=Warum hast du auf mich gewartet?
+뭐 하러 돈을 써=Warum dafür Geld ausgeben?
+뭐 하러 걱정해=Warum sich Sorgen machen?
+뭐 하러 물어봐=Warum fragen?

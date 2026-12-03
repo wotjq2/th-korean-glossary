@@ -21671,3 +21671,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 외국인치고는 한국말 잘하네=Ang iyong Korean ay mabuti para sa isang dayuhan
 싼 거치고는 튼튼해=Ito ay matibay para sa isang bagay na mura
 주말치고는 사람이 없네=Walang masyadong tao para sa weekend
+
+# --- 대화 480: 메신저 자주 쓰는 말 360 (뭐 하러 ~?) (2026-12-03) ---
+뭐 하러 왔어=Ano ang pinunta mo dito?
+뭐 하러 사=Ano ang silbi ng pagbili nito?
+뭐 하러 거기까지 가=Bakit pumunta doon?
+뭐 하러 기다렸어=Bakit mo ako hinintay?
+뭐 하러 돈을 써=Bakit gumastos ng pera diyan?
+뭐 하러 걱정해=Bakit mag-alala?
+뭐 하러 물어봐=Bakit ka magtatanong?

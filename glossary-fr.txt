@@ -62844,3 +62844,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 외국인치고는 한국말 잘하네=Votre coréen est bon pour un étranger
 싼 거치고는 튼튼해=C'est solide pour quelque chose de pas cher
 주말치고는 사람이 없네=Il n'y a pas grand monde pour un week-end
+
+# --- 대화 480: 메신저 자주 쓰는 말 360 (뭐 하러 ~?) (2026-12-03) ---
+뭐 하러 사=Quel est l'intérêt de l'acheter ?
+뭐 하러 그래=Pourquoi s'embêter à faire ça ?
+뭐 하러 거기까지 가=Pourquoi aller jusqu'ici ?
+뭐 하러 기다렸어=Pourquoi m'as-tu attendu ?
+뭐 하러 돈을 써=Pourquoi dépenser de l’argent là-dessus ?
+뭐 하러 걱정해=Pourquoi s’inquiéter ?
+뭐 하러 물어봐=Pourquoi demander ?
