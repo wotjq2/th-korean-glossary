@@ -67263,3 +67263,12 @@ ATM 어디 있어요=Where is an ATM?
 상자 하나 주세요=One box please
 깨지기 쉬운 거예요=It's fragile
 택배 기사님이 전화했어요=The delivery driver called
+
+# --- 대화 377: 메신저 자주 쓰는 말 257 (병원·약국) (2026-12-03) ---
+이 약 하루에 몇 번 먹어요=How many times a day do I take this medicine?
+식후에 드세요=Take it after meals
+진통제 있어요=Do you have painkillers?
+보험 돼요=Does insurance cover it?
+열이 언제부터 났어요=Since when have you had a fever?
+주사 맞았어=I got an injection
+진단서 떼 주세요=Please give me a medical certificate

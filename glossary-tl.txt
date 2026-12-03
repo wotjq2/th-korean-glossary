@@ -20665,3 +20665,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 상자 하나 주세요=Isang box please
 깨지기 쉬운 거예요=Ito ay marupok
 택배 기사님이 전화했어요=Tumawag ang delivery driver
+
+# --- 대화 377: 메신저 자주 쓰는 말 257 (병원·약국) (2026-12-03) ---
+이 약 하루에 몇 번 먹어요=Ilang beses sa isang araw ako umiinom ng gamot na ito?
+식후에 드세요=Dalhin ito pagkatapos kumain
+진통제 있어요=May painkiller ka ba?
+보험 돼요=Sinasaklaw ba ito ng insurance?
+열이 언제부터 났어요=Kailan ka nagkaroon ng lagnat?
+주사 맞았어=Nagpa-injection ako
+진단서 떼 주세요=Mangyaring bigyan ako ng isang medikal na sertipiko

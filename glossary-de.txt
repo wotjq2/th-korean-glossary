@@ -38448,3 +38448,10 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 상자 하나 주세요=Eine Kiste bitte
 깨지기 쉬운 거예요=Das ist zerbrechlich
 택배 기사님이 전화했어요=Der Lieferfahrer hat angerufen
+
+# --- 대화 377: 메신저 자주 쓰는 말 257 (병원·약국) (2026-12-03) ---
+이 약 하루에 몇 번 먹어요=Wie oft am Tag nehme ich dieses Arzneimittel?
+식후에 드세요=Nehmen Sie es nach den Mahlzeiten ein
+진통제 있어요=Hast du Schmerzmittel?
+주사 맞았어=Ich habe eine Spritze bekommen
+진단서 떼 주세요=Bitte legen Sie mir ein ärztliches Attest vor

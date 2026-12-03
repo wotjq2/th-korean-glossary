@@ -52053,3 +52053,12 @@ ATM 어디 있어요=Dimana ATMnya?
 상자 하나 주세요=Tolong satu kotak
 깨지기 쉬운 거예요=Itu rapuh
 택배 기사님이 전화했어요=Sopir pengiriman menelepon
+
+# --- 대화 377: 메신저 자주 쓰는 말 257 (병원·약국) (2026-12-03) ---
+이 약 하루에 몇 번 먹어요=Berapa kali sehari saya minum obat ini?
+식후에 드세요=Ambillah setelah makan
+진통제 있어요=Apakah Anda punya obat penghilang rasa sakit?
+보험 돼요=Apakah asuransi menanggungnya?
+열이 언제부터 났어요=Sejak kapan kamu demam?
+주사 맞았어=Saya mendapat suntikan
+진단서 떼 주세요=Tolong beri saya sertifikat medis
