@@ -51825,3 +51825,14 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 화면이 이상하게 나와요=Layarnya terlihat aneh
 이상하다 아까는 됐는데=Aneh itu berhasil sebelumnya
 물 색깔이 이상해요=Warna airnya aneh
+
+# --- 대화 353: 메신저 자주 쓰는 말 233 (~려던 참이었어·마침) (2026-12-03) ---
+나도 전화하려던 참이었어=Aku baru saja akan meneleponmu juga
+저도 연락드리려던 참이었어요=Aku baru saja akan menghubungimu juga
+지금 나가려던 참이에요=Saya baru saja hendak pergi
+막 자려던 참이었어=Saya baru saja hendak pergi tidur
+마침 밥 먹으려던 참이었어=Saya baru saja hendak makan
+지금 보내려던 참이에요=Aku baru saja hendak mengirimkannya
+그 얘기 하려던 참이었어=Aku baru saja hendak mengatakan itu
+마침 잘 왔어=Anda datang pada waktu yang tepat
+마침 잘됐다=Itu waktu yang tepat

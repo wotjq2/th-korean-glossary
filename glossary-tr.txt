@@ -30993,3 +30993,14 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 몸이 좀 이상해요=pek doğru hissetmiyorum
 화면이 이상하게 나와요=Ekran tuhaf görünüyor
 물 색깔이 이상해요=Su tuhaf bir renk
+
+# --- 대화 353: 메신저 자주 쓰는 말 233 (~려던 참이었어·마침) (2026-12-03) ---
+나도 전화하려던 참이었어=Ben de tam seni aramak üzereydim
+저도 연락드리려던 참이었어요=Ben de tam seninle iletişime geçmek üzereydim
+지금 나가려던 참이에요=Tam da ayrılmak üzereydim
+막 자려던 참이었어=Tam da yatmak üzereydim
+마침 밥 먹으려던 참이었어=Tam da yemek yemek üzereydim
+지금 보내려던 참이에요=Tam da göndermek üzereydim
+그 얘기 하려던 참이었어=Tam da bunu söylemek üzereydim
+마침 잘됐다=Bu mükemmel zamanlama
+마침 근처에 있어요=yakınlardayım

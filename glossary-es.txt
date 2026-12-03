@@ -61689,3 +61689,12 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 뭔가 이상해=algo anda mal
 이상하다 아까는 됐는데=Es extraño, funcionó antes.
 물 색깔이 이상해요=El agua es de un color extraño.
+
+# --- 대화 353: 메신저 자주 쓰는 말 233 (~려던 참이었어·마침) (2026-12-03) ---
+나도 전화하려던 참이었어=Estaba a punto de llamarte también
+저도 연락드리려던 참이었어요=Estaba a punto de contactarte también.
+막 자려던 참이었어=estaba a punto de irme a la cama
+지금 보내려던 참이에요=Estaba a punto de enviarlo
+그 얘기 하려던 참이었어=Estaba a punto de decir eso
+마침 잘 왔어=Llegaste en el momento justo
+마침 근처에 있어요=casualmente estoy cerca

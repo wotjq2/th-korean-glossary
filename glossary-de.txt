@@ -38209,3 +38209,13 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 화면이 이상하게 나와요=Der Bildschirm sieht seltsam aus
 뭔가 이상해=Etwas stimmt nicht
 물 색깔이 이상해요=Das Wasser hat eine seltsame Farbe
+
+# --- 대화 353: 메신저 자주 쓰는 말 233 (~려던 참이었어·마침) (2026-12-03) ---
+나도 전화하려던 참이었어=Ich wollte dich auch gerade anrufen
+지금 나가려던 참이에요=Ich wollte gerade gehen
+막 자려던 참이었어=Ich wollte gerade ins Bett gehen
+마침 밥 먹으려던 참이었어=Ich wollte gerade essen
+지금 보내려던 참이에요=Ich wollte es gerade abschicken
+마침 잘 왔어=Du bist genau zur richtigen Zeit gekommen
+마침 잘됐다=Das ist das perfekte Timing
+마침 근처에 있어요=Ich bin zufällig in der Nähe

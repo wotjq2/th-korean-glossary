@@ -61553,3 +61553,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 뭔가 이상해=Quelque chose ne va pas
 이상하다 아까는 됐는데=C'est étrange, ça a fonctionné plus tôt
 물 색깔이 이상해요=L'eau est d'une couleur étrange
+
+# --- 대화 353: 메신저 자주 쓰는 말 233 (~려던 참이었어·마침) (2026-12-03) ---
+나도 전화하려던 참이었어=J'étais sur le point de t'appeler aussi
+저도 연락드리려던 참이었어요=J'étais sur le point de te contacter aussi
+막 자려던 참이었어=J'étais sur le point d'aller me coucher
+지금 보내려던 참이에요=J'étais sur le point de l'envoyer
+그 얘기 하려던 참이었어=J'étais sur le point de dire ça
+마침 잘 왔어=Tu es arrivé juste au bon moment
+마침 잘됐다=C'est le timing parfait
+마침 근처에 있어요=Il se trouve que je suis à proximité

@@ -37031,3 +37031,13 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 맛이 좀 이상한데=Smakuje trochę dziwnie
 화면이 이상하게 나와요=Ekran wygląda dziwnie
 물 색깔이 이상해요=Woda ma dziwny kolor
+
+# --- 대화 353: 메신저 자주 쓰는 말 233 (~려던 참이었어·마침) (2026-12-03) ---
+나도 전화하려던 참이었어=Właśnie też miałem do ciebie zadzwonić
+저도 연락드리려던 참이었어요=Właśnie też miałem się z tobą skontaktować
+지금 나가려던 참이에요=Właśnie miałem wychodzić
+막 자려던 참이었어=Właśnie miałem iść do łóżka
+마침 밥 먹으려던 참이었어=Właśnie miałem jeść
+지금 보내려던 참이에요=Właśnie miałem to wysłać
+그 얘기 하려던 참이었어=Właśnie miałem to powiedzieć
+마침 근처에 있어요=Tak się składa, że jestem w pobliżu

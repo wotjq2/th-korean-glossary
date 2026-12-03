@@ -34284,3 +34284,14 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 화면이 이상하게 나와요=Lo schermo sembra strano
 이상하다 아까는 됐는데=È strano che funzionasse prima
 물 색깔이 이상해요=L'acqua ha un colore strano
+
+# --- 대화 353: 메신저 자주 쓰는 말 233 (~려던 참이었어·마침) (2026-12-03) ---
+나도 전화하려던 참이었어=Stavo proprio per chiamarti anch'io
+저도 연락드리려던 참이었어요=Stavo proprio per contattarti anch'io
+막 자려던 참이었어=Stavo proprio per andare a letto
+마침 밥 먹으려던 참이었어=Stavo proprio per mangiare
+지금 보내려던 참이에요=Stavo proprio per spedirlo
+그 얘기 하려던 참이었어=Stavo proprio per dirlo
+마침 잘 왔어=Sei arrivato proprio al momento giusto
+마침 잘됐다=E' un tempismo perfetto
+마침 근처에 있어요=Mi trovo nelle vicinanze

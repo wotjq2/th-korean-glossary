@@ -20445,3 +20445,8 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 화면이 이상하게 나와요=Mukhang kakaiba ang screen
 뭔가 이상해=May mali
 물 색깔이 이상해요=Kakaiba ang kulay ng tubig
+
+# --- 대화 353: 메신저 자주 쓰는 말 233 (~려던 참이었어·마침) (2026-12-03) ---
+나도 전화하려던 참이었어=Tatawagan lang din sana kita
+막 자려던 참이었어=Hihiga na sana ako
+마침 잘 왔어=Dumating ka sa tamang oras
