@@ -37268,3 +37268,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 별건 아닌데=Não é nada grande, mas
 본론으로 들어갈게요=Deixe-me ir direto ao ponto
 혹시 시간 괜찮으면 잠깐 얘기할 수 있어=Se você tiver tempo, podemos conversar um minuto?
+
+# --- 대화 458: 메신저 자주 쓰는 말 338 (~라는 거야? 되묻기) (2026-12-03) ---
+그러니까 안 온다는 거야=Então você está dizendo que não vem?
+나보고 하라는 거야=Você está me dizendo para fazer isso?
+지금 내 탓이라는 거야=Você está dizendo que a culpa é minha?
+그러니까 된다는 거야 안 된다는 거야=Então é sim ou não?
+더 기다리라는 거예요=Você está me dizendo para esperar mais?
+그럼 내가 거짓말했다는 거야=Então você está dizendo que eu menti?
+돈을 더 내라는 거예요=Você está dizendo que tenho que pagar mais?
+무슨 말을 하고 싶은 거야=O que você está tentando dizer?
+그래서 결론이 뭐야=Então, qual é a conclusão?

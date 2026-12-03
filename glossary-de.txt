@@ -39291,3 +39291,11 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 본론으로 들어갈게요=Lassen Sie mich zum Punkt kommen
 혹시 시간 괜찮으면 잠깐 얘기할 수 있어=Wenn Sie Zeit haben, können wir uns kurz unterhalten?
 다름이 아니라 내일 일 때문에 연락했어=Ich melde mich wegen morgen bei Ihnen
+
+# --- 대화 458: 메신저 자주 쓰는 말 338 (~라는 거야? 되묻기) (2026-12-03) ---
+그러니까 안 온다는 거야=Du sagst also, dass du nicht kommst?
+나보고 하라는 거야=Sagst du mir, ich soll es tun?
+지금 내 탓이라는 거야=Heißt das, es ist meine Schuld?
+그러니까 된다는 거야 안 된다는 거야=Ist es also ein Ja oder ein Nein?
+그럼 내가 거짓말했다는 거야=Du meinst also, dass ich gelogen habe?
+그래서 결론이 뭐야=Was ist also die Schlussfolgerung?

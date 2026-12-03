@@ -62628,3 +62628,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 별건 아닌데=Ce n'est rien de grand, mais
 본론으로 들어갈게요=Permettez-moi d'en venir au fait
 혹시 시간 괜찮으면 잠깐 얘기할 수 있어=Si vous avez le temps, pouvons-nous parler une minute ?
+
+# --- 대화 458: 메신저 자주 쓰는 말 338 (~라는 거야? 되묻기) (2026-12-03) ---
+그러니까 안 온다는 거야=Alors tu dis que tu ne viens pas ?
+나보고 하라는 거야=Est-ce que tu me dis de le faire ?
+지금 내 탓이라는 거야=Êtes-vous en train de dire que c'est de ma faute ?
+그러니까 된다는 거야 안 된다는 거야=Alors c'est oui ou non ?
+더 기다리라는 거예요=Êtes-vous en train de me dire d'attendre plus longtemps ?
+그럼 내가 거짓말했다는 거야=Alors tu dis que j'ai menti ?
+돈을 더 내라는 거예요=Êtes-vous en train de dire que je dois payer plus ?
+무슨 말을 하고 싶은 거야=Qu'essayez-vous de dire ?
+그래서 결론이 뭐야=Alors quelle est la conclusion ?

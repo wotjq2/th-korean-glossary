@@ -55816,3 +55816,12 @@ ATM 어디 있어요=ATM ở đâu?
 본론으로 들어갈게요=Hãy để tôi đi vào vấn đề
 혹시 시간 괜찮으면 잠깐 얘기할 수 있어=Nếu bạn có thời gian, chúng ta có thể nói chuyện một lát được không?
 다름이 아니라 내일 일 때문에 연락했어=Tôi sẽ liên lạc với bạn về ngày mai
+
+# --- 대화 458: 메신저 자주 쓰는 말 338 (~라는 거야? 되묻기) (2026-12-03) ---
+그러니까 안 온다는 거야=Vậy là cậu đang nói là cậu sẽ không đến à?
+나보고 하라는 거야=Bạn đang bảo tôi làm điều đó à?
+지금 내 탓이라는 거야=Bạn đang nói đó là lỗi của tôi?
+더 기다리라는 거예요=Bạn đang bảo tôi đợi thêm nữa à?
+그럼 내가 거짓말했다는 거야=Vậy ý bạn là tôi nói dối?
+무슨 말을 하고 싶은 거야=Bạn đang muốn nói gì vậy?
+그래서 결론이 뭐야=Vậy kết luận là gì?
