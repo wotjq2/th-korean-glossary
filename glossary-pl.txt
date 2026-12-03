@@ -38178,3 +38178,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 이렇게 쓰다가는 돈이 금방 없어지겠어=Jeśli nadal będę tak wydawać, moje pieniądze wkrótce się skończą
 늦게 자다가는 건강 해쳐=Jeśli będziesz ciągle chodził spać późno, zrujnujesz swoje zdrowie
 이대로 가다가는 못 끝내=Jeśli tak dalej pójdzie, nie skończymy
+
+# --- 대화 467: 메신저 자주 쓰는 말 347 (워낙·하도) (2026-12-03) ---
+워낙 바빠서 연락을 못 했어=Byłem tak zajęty, że nie mogłem się z Tobą skontaktować
+하도 웃어서 배가 아파=Śmiałem się tak bardzo, że aż brzuch mnie boli
+워낙 비싸서 못 샀어=Było tak drogie, że nie mogłam go kupić
+하도 많이 걸어서 다리가 아파=Chodziłam tak dużo, że bolały mnie nogi
+하도 안 와서 먼저 먹었어=Nie przyszedłeś tak długo, że zjadłem pierwszy
+워낙 사람이 많아서 못 들어갔어=Ludzi było tak dużo, że nie udało mi się wejść
+하도 졸라서 사 줬어=Ciągle błagali, więc im to kupiłem

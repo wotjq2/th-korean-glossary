@@ -21554,3 +21554,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 이렇게 쓰다가는 돈이 금방 없어지겠어=Kung patuloy akong gumastos ng ganito, malapit nang maubos ang pera ko
 늦게 자다가는 건강 해쳐=Kung patuloy kang matutulog nang huli, masisira mo ang iyong kalusugan
 이대로 가다가는 못 끝내=Kung patuloy tayong ganito, hindi tayo matatapos
+
+# --- 대화 467: 메신저 자주 쓰는 말 347 (워낙·하도) (2026-12-03) ---
+워낙 바빠서 연락을 못 했어=Sa sobrang busy ko hindi kita makontak
+하도 웃어서 배가 아파=Sobrang sakit ng tiyan ko sa kakatawa
+워낙 비싸서 못 샀어=Sobrang mahal kaya hindi ko nabili
+그 사람은 워낙 착해=Napakabait ng taong iyon
+하도 안 와서 먼저 먹었어=Hindi ka naman kasi nagtagal kaya kumain muna ako
+워낙 사람이 많아서 못 들어갔어=Ang daming tao kaya hindi ako nakapasok
+하도 졸라서 사 줬어=Patuloy silang nagmamakaawa, kaya binili ko ito para sa kanila

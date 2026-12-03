@@ -25715,3 +25715,11 @@ ATM 어디 있어요=Di manakah ATM?
 이렇게 쓰다가는 돈이 금방 없어지겠어=Kalau saya terus berbelanja macam ni, tak lama lagi duit saya akan habis
 늦게 자다가는 건강 해쳐=Jika anda terus tidur lewat, anda akan merosakkan kesihatan anda
 이대로 가다가는 못 끝내=Jika kita terus begini, kita tidak akan habis
+
+# --- 대화 467: 메신저 자주 쓰는 말 347 (워낙·하도) (2026-12-03) ---
+워낙 비싸서 못 샀어=Ia terlalu mahal sehingga saya tidak dapat membelinya
+하도 많이 걸어서 다리가 아파=Saya berjalan terlalu banyak sehingga kaki saya sakit
+그 사람은 워낙 착해=Orang itu sangat baik
+하도 안 와서 먼저 먹었어=Awak tak datang lama sangat saya makan dulu
+워낙 사람이 많아서 못 들어갔어=Terdapat begitu ramai orang sehingga saya tidak dapat masuk
+하도 졸라서 사 줬어=Mereka terus mengemis, jadi saya membelinya untuk mereka

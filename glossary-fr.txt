@@ -62718,3 +62718,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 이렇게 쓰다가는 돈이 금방 없어지겠어=Si je continue à dépenser ainsi, mon argent va bientôt s'épuiser
 늦게 자다가는 건강 해쳐=Si vous continuez à vous coucher tard, vous ruinerez votre santé
 이대로 가다가는 못 끝내=Si nous continuons comme ça, nous ne finirons pas
+
+# --- 대화 467: 메신저 자주 쓰는 말 347 (워낙·하도) (2026-12-03) ---
+워낙 바빠서 연락을 못 했어=J'étais tellement occupé que je ne pouvais pas te contacter
+하도 웃어서 배가 아파=J'ai tellement ri que j'en ai mal au ventre
+워낙 비싸서 못 샀어=C'était tellement cher que je ne pouvais pas l'acheter
+하도 많이 걸어서 다리가 아파=J'ai tellement marché que mes jambes me faisaient mal
+하도 안 와서 먼저 먹었어=Tu n'es pas venu si longtemps que j'ai mangé en premier
+워낙 사람이 많아서 못 들어갔어=Il y avait tellement de monde que je ne pouvais pas entrer
+하도 졸라서 사 줬어=Ils n'arrêtaient pas de mendier, alors je l'ai acheté pour eux
