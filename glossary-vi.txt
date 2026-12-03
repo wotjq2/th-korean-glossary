@@ -54250,3 +54250,17 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 직접 물어봐=Hãy tự hỏi họ
 한번 생각해 봐=Hãy nghĩ về nó
 천천히 생각해 보세요=Hãy dành thời gian của bạn và suy nghĩ về nó
+
+# --- 대화 310: 메신저 자주 쓰는 말 190 (둘 중 하나 ~거나·~나) (2026-12-03) ---
+전화하거나 문자 주세요=Hãy gọi hoặc nhắn tin cho tôi
+전화하거나 문자 줘=Gọi hoặc nhắn tin cho tôi
+주말엔 보통 쉬거나 산책해요=Vào cuối tuần tôi thường nghỉ ngơi hoặc đi dạo
+내일이나 모레 만나요=Hãy gặp nhau vào ngày mai hoặc ngày kia
+버스 타든가 택시 타든가 해=Đi xe buýt hoặc taxi
+라인이나 페이스북으로 연락 주세요=Vui lòng liên hệ với tôi trên LINE hoặc Facebook
+현금이나 카드 다 돼요=Cả tiền mặt và thẻ đều được chấp nhận
+오늘이나 내일 중에 보낼게요=Hôm nay hoặc ngày mai tôi sẽ gửi
+아무 때나 오세요=Hãy đến bất cứ lúc nào
+아무 데나 앉으세요=Ngồi bất cứ nơi nào bạn thích
+아무거나 시켜=Đặt hàng bất cứ thứ gì bạn muốn
+아무 때나 전화해=Gọi cho tôi bất cứ lúc nào

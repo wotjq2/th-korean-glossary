@@ -30489,3 +30489,17 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 직접 물어봐=Onlara kendin sor
 한번 생각해 봐=Bir düşün
 천천히 생각해 보세요=Zaman ayırın ve düşünün
+
+# --- 대화 310: 메신저 자주 쓰는 말 190 (둘 중 하나 ~거나·~나) (2026-12-03) ---
+전화하거나 문자 주세요=Lütfen beni arayın veya mesaj atın
+전화하거나 문자 줘=Beni arayın veya mesaj atın
+주말엔 보통 쉬거나 산책해요=Hafta sonları genellikle dinlenirim veya yürüyüşe çıkarım
+내일이나 모레 만나요=Yarın ya da ertesi gün buluşalım
+버스 타든가 택시 타든가 해=Otobüse ya da taksiye binin
+라인이나 페이스북으로 연락 주세요=Lütfen benimle LINE veya Facebook üzerinden iletişime geçin
+현금이나 카드 다 돼요=Hem nakit hem de kart kabul edilir
+오늘이나 내일 중에 보낼게요=Bugün veya yarın göndereceğim
+아무 때나 오세요=Ne zaman istersen gel
+아무 데나 앉으세요=İstediğiniz yere oturun
+아무거나 시켜=Ne istersen sipariş et
+아무 때나 전화해=Beni istediğin zaman ara

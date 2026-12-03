@@ -36515,3 +36515,17 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 직접 물어봐=Zapytaj ich sam
 한번 생각해 봐=Pomyśl o tym
 천천히 생각해 보세요=Nie spiesz się i pomyśl o tym
+
+# --- 대화 310: 메신저 자주 쓰는 말 190 (둘 중 하나 ~거나·~나) (2026-12-03) ---
+전화하거나 문자 주세요=Proszę zadzwonić lub napisać do mnie
+전화하거나 문자 줘=Zadzwoń lub napisz do mnie
+주말엔 보통 쉬거나 산책해요=W weekendy zazwyczaj odpoczywam lub idę na spacer
+내일이나 모레 만나요=Spotkajmy się jutro lub pojutrze
+버스 타든가 택시 타든가 해=Jedź autobusem lub taksówką
+라인이나 페이스북으로 연락 주세요=Proszę o kontakt na LINE lub Facebooku
+현금이나 카드 다 돼요=Akceptowana jest zarówno gotówka, jak i karta
+오늘이나 내일 중에 보낼게요=Wyślę dzisiaj lub jutro
+아무 때나 오세요=Przyjdź o każdej porze
+아무 데나 앉으세요=Usiądź gdziekolwiek chcesz
+아무거나 시켜=Zamów co chcesz
+아무 때나 전화해=Zadzwoń do mnie w każdej chwili

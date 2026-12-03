@@ -33767,3 +33767,16 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 직접 물어봐=Chiediglielo tu stesso
 한번 생각해 봐=Pensaci
 천천히 생각해 보세요=Prenditi il tuo tempo e pensaci
+
+# --- 대화 310: 메신저 자주 쓰는 말 190 (둘 중 하나 ~거나·~나) (2026-12-03) ---
+전화하거나 문자 주세요=Per favore chiamami o mandami un messaggio
+전화하거나 문자 줘=Chiamami o mandami un messaggio
+주말엔 보통 쉬거나 산책해요=Nei fine settimana di solito mi riposo o vado a fare una passeggiata
+내일이나 모레 만나요=Incontriamoci domani o dopodomani
+버스 타든가 택시 타든가 해=Prendi un autobus o un taxi
+라인이나 페이스북으로 연락 주세요=Vi prego di contattarmi su LINE o Facebook
+현금이나 카드 다 돼요=Si accettano sia contanti che carte
+오늘이나 내일 중에 보낼게요=Lo manderò oggi o domani
+아무 때나 오세요=Vieni quando vuoi
+아무 데나 앉으세요=Siediti dove preferisci
+아무거나 시켜=Ordina quello che vuoi
