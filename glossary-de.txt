@@ -38662,3 +38662,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 후회해 봤자 늦었어=Es ist zu spät, es zu bereuen
 물어봐 봤자 소용없어=Es hat keinen Sinn zu fragen
 화내 봤자 너만 손해야=Wütend zu werden schadet dir nur
+
+# --- 대화 398: 메신저 자주 쓰는 말 278 (~만 아니면·~만 안 ~면) (2026-12-03) ---
+일만 없으면 갈 텐데=Ich würde gehen, wenn ich keine Arbeit hätte
+너만 아니었으면 몰랐을 거야=Ohne dich hätte ich es nicht gewusst
+돈만 있으면 사고 싶어=Ich würde es kaufen, wenn ich das Geld hätte
+시간만 있으면 다 할 수 있어=Ich kann alles machen, wenn ich Zeit habe
+아프지만 않으면 돼=Solange du nicht krank bist, ist es in Ordnung
+멀지만 않으면 걸어갈게=Ich gehe zu Fuß, wenn es nicht weit ist
+안 비싸면 살게요=Ich werde es kaufen, wenn es nicht teuer ist
+맵지만 않으면 다 잘 먹어요=Ich esse alles, solange es nicht scharf ist
+차만 안 막히면 금방 가요=Wenn kein Verkehr herrscht, wird es nicht lange dauern

@@ -67493,3 +67493,15 @@ ATM 어디 있어요=Where is an ATM?
 물어봐 봤자 소용없어=There's no point in asking
 서둘러 봤자 못 탈 거야=Even if we hurry we won't catch it
 화내 봤자 너만 손해야=Getting angry only hurts you
+
+# --- 대화 398: 메신저 자주 쓰는 말 278 (~만 아니면·~만 안 ~면) (2026-12-03) ---
+비만 안 오면 가자=Let's go as long as it doesn't rain
+일만 없으면 갈 텐데=I'd go if I didn't have work
+너만 아니었으면 몰랐을 거야=I wouldn't have known if it weren't for you
+돈만 있으면 사고 싶어=I'd buy it if I had the money
+시간만 있으면 다 할 수 있어=I can do it all if I have the time
+아프지만 않으면 돼=As long as you're not sick it's fine
+멀지만 않으면 걸어갈게=I'll walk if it's not far
+안 비싸면 살게요=I'll buy it if it's not expensive
+맵지만 않으면 다 잘 먹어요=I eat everything as long as it's not spicy
+차만 안 막히면 금방 가요=If there's no traffic it won't take long

@@ -20879,3 +20879,15 @@ ATM 어디 있어요=Nasaan ang ATM?
 물어봐 봤자 소용없어=Walang kwenta ang magtanong
 서둘러 봤자 못 탈 거야=Kahit magmadali kami hindi namin maabutan
 화내 봤자 너만 손해야=Ang galit ay nakakasakit lamang sa iyo
+
+# --- 대화 398: 메신저 자주 쓰는 말 278 (~만 아니면·~만 안 ~면) (2026-12-03) ---
+비만 안 오면 가자=Tara na basta walang ulan
+일만 없으면 갈 텐데=Pupunta ako kung wala akong trabaho
+너만 아니었으면 몰랐을 거야=Hindi ko malalaman kung hindi dahil sayo
+돈만 있으면 사고 싶어=Bibili ako kung may pera ako
+시간만 있으면 다 할 수 있어=Kakayanin ko lahat kung may oras ako
+아프지만 않으면 돼=As long as wala kang sakit okay lang
+멀지만 않으면 걸어갈게=Maglalakad ako kung hindi malayo
+안 비싸면 살게요=Bibili ako kung hindi mahal
+맵지만 않으면 다 잘 먹어요=Kinakain ko lahat basta hindi maanghang
+차만 안 막히면 금방 가요=Kung walang traffic hindi magtatagal

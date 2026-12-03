@@ -25030,3 +25030,15 @@ ATM 어디 있어요=Di manakah ATM?
 물어봐 봤자 소용없어=Tidak ada gunanya bertanya
 서둘러 봤자 못 탈 거야=Walaupun kita tergesa-gesa kita tidak akan menangkapnya
 화내 봤자 너만 손해야=Marah hanya menyakiti anda
+
+# --- 대화 398: 메신저 자주 쓰는 말 278 (~만 아니면·~만 안 ~면) (2026-12-03) ---
+비만 안 오면 가자=Jom pergi selagi tak hujan
+일만 없으면 갈 텐데=Saya akan pergi jika saya tidak mempunyai kerja
+너만 아니었으면 몰랐을 거야=Saya tidak akan tahu jika bukan kerana awak
+돈만 있으면 사고 싶어=Saya akan membelinya jika saya mempunyai wang
+시간만 있으면 다 할 수 있어=Saya boleh lakukan semuanya jika saya mempunyai masa
+아프지만 않으면 돼=Selagi anda tidak sakit tidak mengapa
+멀지만 않으면 걸어갈게=Saya akan berjalan jika ia tidak jauh
+안 비싸면 살게요=Saya akan membelinya jika ia tidak mahal
+맵지만 않으면 다 잘 먹어요=Saya makan semuanya asalkan tidak pedas
+차만 안 막히면 금방 가요=Jika tiada lalu lintas ia tidak akan mengambil masa yang lama

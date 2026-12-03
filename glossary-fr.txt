@@ -62011,3 +62011,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 울어 봤자 소용없어=Pleurer n'aidera pas
 물어봐 봤자 소용없어=Ça ne sert à rien de demander
 화내 봤자 너만 손해야=Se mettre en colère ne fait que te faire du mal
+
+# --- 대화 398: 메신저 자주 쓰는 말 278 (~만 아니면·~만 안 ~면) (2026-12-03) ---
+일만 없으면 갈 텐데=J'y irais si je n'avais pas de travail
+너만 아니었으면 몰랐을 거야=Je ne l'aurais pas su sans toi
+돈만 있으면 사고 싶어=Je l'achèterais si j'avais l'argent
+시간만 있으면 다 할 수 있어=Je peux tout faire si j'ai le temps
+멀지만 않으면 걸어갈게=Je marcherai si ce n'est pas loin
+안 비싸면 살게요=je l'achèterai si ce n'est pas cher
+맵지만 않으면 다 잘 먹어요=Je mange de tout tant que ce n'est pas épicé
+차만 안 막히면 금방 가요=S'il n'y a pas de trafic, cela ne prendra pas longtemps

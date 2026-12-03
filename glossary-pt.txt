@@ -36644,3 +36644,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 물어봐 봤자 소용없어=Não adianta perguntar
 서둘러 봤자 못 탈 거야=Mesmo se nos apressarmos, não vamos pegá-lo
 화내 봤자 너만 손해야=Ficar com raiva só machuca você
+
+# --- 대화 398: 메신저 자주 쓰는 말 278 (~만 아니면·~만 안 ~면) (2026-12-03) ---
+일만 없으면 갈 텐데=Eu iria se não tivesse trabalho
+너만 아니었으면 몰랐을 거야=Eu não saberia se não fosse por você
+돈만 있으면 사고 싶어=Eu compraria se tivesse dinheiro
+시간만 있으면 다 할 수 있어=Posso fazer tudo se tiver tempo
+아프지만 않으면 돼=Contanto que você não esteja doente, tudo bem
+멀지만 않으면 걸어갈게=Vou caminhar se não for longe
+안 비싸면 살게요=Eu compro se não for caro
+맵지만 않으면 다 잘 먹어요=Eu como de tudo, desde que não seja picante
+차만 안 막히면 금방 가요=Se não houver trânsito não demorará muito

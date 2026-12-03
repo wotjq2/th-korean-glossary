@@ -37479,3 +37479,13 @@ ATM 어디 있어요=Gdzie jest bankomat?
 물어봐 봤자 소용없어=Nie ma sensu pytać
 서둘러 봤자 못 탈 거야=Nawet jeśli się pospieszymy, nie złapiemy go
 화내 봤자 너만 손해야=Złość tylko cię boli
+
+# --- 대화 398: 메신저 자주 쓰는 말 278 (~만 아니면·~만 안 ~면) (2026-12-03) ---
+일만 없으면 갈 텐데=Poszedłbym, gdybym nie miał pracy
+너만 아니었으면 몰랐을 거야=Nie wiedziałbym, gdyby nie ty
+돈만 있으면 사고 싶어=Kupiłbym gdybym miał pieniądze
+시간만 있으면 다 할 수 있어=Mogę zrobić wszystko, jeśli mam czas
+멀지만 않으면 걸어갈게=Pójdę pieszo, jeśli to nie daleko
+안 비싸면 살게요=Kupię jeśli nie będzie drogi
+맵지만 않으면 다 잘 먹어요=Jem wszystko, byle nie ostre
+차만 안 막히면 금방 가요=Jeśli nie będzie ruchu, nie zajmie to dużo czasu
