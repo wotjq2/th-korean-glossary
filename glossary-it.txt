@@ -34487,3 +34487,16 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 허무해=Mi sento vuoto
 감동받았어=Sono stato toccato
 울컥했어=Mi sono commosso fino alle lacrime
+
+# --- 대화 373: 메신저 자주 쓰는 말 253 (운전·차) (2026-12-03) ---
+어디에 주차해요=Dove dovrei parcheggiare?
+길 잘못 들었어=Ho preso la strada sbagliata
+내비 켜 봐=Attiva la navigazione
+안전벨트 매세요=Per favore, allacciate la cintura di sicurezza
+태워 줄게=Ti darò un passaggio
+차 좀 세워 주세요=Per favore, ferma la macchina
+속도 좀 줄여=Rallentare
+차 빌렸어=Ho noleggiato un'auto
+면허증 있어요=Hai la patente di guida?
+깜빡이 켜=Accendi l'indicatore di direzione
+오토바이 타고 갈게=Andrò in moto

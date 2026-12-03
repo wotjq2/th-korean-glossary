@@ -37226,3 +37226,15 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 허무해=Czuję się pusty
 감동받았어=Byłem poruszony
 울컥했어=Wzruszyłam się do łez
+
+# --- 대화 373: 메신저 자주 쓰는 말 253 (운전·차) (2026-12-03) ---
+어디에 주차해요=Gdzie mam zaparkować?
+내비 켜 봐=Włącz nawigację
+안전벨트 매세요=Proszę zapiąć pasy
+태워 줄게=Podwiozę cię
+차 좀 세워 주세요=Proszę zatrzymać samochód
+속도 좀 줄여=Kierowco zwolnij
+차 빌렸어=Wynająłem samochód
+면허증 있어요=Czy masz prawo jazdy?
+깜빡이 켜=Włącz kierunkowskaz
+오토바이 타고 갈게=Pojadę motocyklem

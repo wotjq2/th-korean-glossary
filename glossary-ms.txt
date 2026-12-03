@@ -24778,3 +24778,16 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 허무해=saya rasa kosong
 감동받았어=Saya tersentuh
 울컥했어=Saya terharu sehingga menitiskan air mata
+
+# --- 대화 373: 메신저 자주 쓰는 말 253 (운전·차) (2026-12-03) ---
+어디에 주차해요=Di mana saya harus meletak kereta?
+길 잘못 들었어=Saya mengambil jalan yang salah
+내비 켜 봐=Hidupkan navigasi
+안전벨트 매세요=Sila pasangkan tali pinggang keledar anda
+태워 줄게=Saya akan memberi awak tumpangan
+차 좀 세워 주세요=Tolong hentikan kereta
+속도 좀 줄여=Perlahan
+차 빌렸어=Saya menyewa kereta
+면허증 있어요=Adakah anda mempunyai lesen memandu?
+깜빡이 켜=Hidupkan isyarat belok anda
+오토바이 타고 갈게=Saya akan pergi dengan motosikal

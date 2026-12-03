@@ -31190,3 +31190,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 마음이 놓여요=rahatlamış hissediyorum
 허무해=Boş hissediyorum
 감동받았어=etkilendim
+
+# --- 대화 373: 메신저 자주 쓰는 말 253 (운전·차) (2026-12-03) ---
+어디에 주차해요=Nereye park etmeliyim?
+길 잘못 들었어=Yanlış yola girdim
+안전벨트 매세요=Lütfen emniyet kemerinizi bağlayın
+차 좀 세워 주세요=Lütfen arabayı durdurun
+차 빌렸어=Bir araba kiraladım
+면허증 있어요=Sürücü ehliyetiniz var mı?
+깜빡이 켜=Dönüş sinyalinizi açın
+오토바이 타고 갈게=motosikletle gideceğim

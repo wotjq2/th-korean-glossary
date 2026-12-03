@@ -61885,3 +61885,14 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 마음이 놓여요=me siento aliviado
 허무해=me siento vacío
 울컥했어=Me conmovieron hasta las lágrimas
+
+# --- 대화 373: 메신저 자주 쓰는 말 253 (운전·차) (2026-12-03) ---
+어디에 주차해요=¿Dónde debo estacionar?
+길 잘못 들었어=Tomé el camino equivocado
+내비 켜 봐=Activa la navegación
+안전벨트 매세요=Por favor abróchense el cinturón
+차 좀 세워 주세요=Por favor detén el auto
+차 빌렸어=alquilé un auto
+면허증 있어요=¿Tiene licencia de conducir?
+깜빡이 켜=Enciende tu señal de giro
+오토바이 타고 갈게=voy a ir en moto

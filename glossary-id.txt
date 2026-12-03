@@ -52019,3 +52019,15 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 허무해=Saya merasa kosong
 감동받았어=Saya tersentuh
 울컥했어=Saya terharu hingga menangis
+
+# --- 대화 373: 메신저 자주 쓰는 말 253 (운전·차) (2026-12-03) ---
+어디에 주차해요=Di mana saya harus parkir?
+길 잘못 들었어=Saya mengambil jalan yang salah
+안전벨트 매세요=Harap kencangkan sabuk pengaman Anda
+태워 줄게=Aku akan memberimu tumpangan
+차 좀 세워 주세요=Tolong hentikan mobilnya
+속도 좀 줄여=Memperlambat
+차 빌렸어=Saya menyewa mobil
+면허증 있어요=Apakah Anda memiliki SIM?
+깜빡이 켜=Nyalakan lampu sein Anda
+오토바이 타고 갈게=Aku akan pergi dengan sepeda motor

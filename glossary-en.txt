@@ -67226,3 +67226,16 @@ QR 코드 보내 주세요=Please send me the QR code
 허무해=I feel empty
 감동받았어=I was touched
 울컥했어=I was moved to tears
+
+# --- 대화 373: 메신저 자주 쓰는 말 253 (운전·차) (2026-12-03) ---
+어디에 주차해요=Where should I park?
+길 잘못 들었어=I took the wrong road
+내비 켜 봐=Turn on the navigation
+안전벨트 매세요=Please fasten your seatbelt
+태워 줄게=I'll give you a ride
+차 좀 세워 주세요=Please stop the car
+속도 좀 줄여=Slow down
+차 빌렸어=I rented a car
+면허증 있어요=Do you have a driver's license?
+깜빡이 켜=Turn on your turn signal
+오토바이 타고 갈게=I'll go by motorbike
