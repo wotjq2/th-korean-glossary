@@ -37862,3 +37862,16 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 저 안쪽 자리에 있어요=Ich sitze hinten an einem Tisch
 저 보여요=Kannst du mich sehen?
 어떤 옷 입고 있어요=Was trägst du?
+
+# --- 대화 323: 메신저 자주 쓰는 말 203 (제일·가장) (2026-12-03) ---
+여기가 제일 맛있어요=Das Essen hier ist das Beste
+제일 싼 걸로 주세요=Bitte geben Sie mir das günstigste
+이게 제일 잘 팔려요=Dies ist unser meistverkaufter Artikel
+제일 인기 있는 게 뭐예요=Was ist das beliebteste?
+네가 제일 좋아=Ich mag dich am meisten
+태국 음식 중에 뭐가 제일 좋아요=Was ist Ihr liebstes thailändisches Essen?
+오늘이 제일 더워요=Heute ist der heißeste Tag
+이게 제일 중요해요=Das ist das Wichtigste
+제일 빠른 방법이 뭐예요=Was ist der schnellste Weg?
+언제가 제일 좋아요=Wann ist für Sie der beste Zeitpunkt?
+제일 힘들었던 게 뭐예요=Was war der schwierigste Teil?

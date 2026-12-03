@@ -61210,3 +61210,15 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 흰색 차 안에 있어요=Je suis dans une voiture blanche
 저 보여요=Pouvez-vous me voir?
 어떤 옷 입고 있어요=Que portez-vous?
+
+# --- 대화 323: 메신저 자주 쓰는 말 203 (제일·가장) (2026-12-03) ---
+여기가 제일 맛있어요=La nourriture ici est la meilleure
+제일 싼 걸로 주세요=S'il vous plaît, donnez-moi le moins cher
+이게 제일 잘 팔려요=C'est notre article le plus vendu
+네가 제일 좋아=Je t'aime le plus
+태국 음식 중에 뭐가 제일 좋아요=Quelle est votre cuisine thaïlandaise préférée ?
+오늘이 제일 더워요=Aujourd'hui est le jour le plus chaud
+이게 제일 중요해요=C'est la chose la plus importante
+제일 빠른 방법이 뭐예요=Quel est le moyen le plus rapide ?
+언제가 제일 좋아요=Quel est le meilleur moment pour vous ?
+제일 힘들었던 게 뭐예요=Quelle a été la partie la plus difficile ?

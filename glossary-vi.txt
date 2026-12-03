@@ -54421,3 +54421,16 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 저 보여요=Bạn có thể nhìn thấy tôi không?
 어떤 옷 입고 있어요=Bạn đang mặc gì?
 어디에 서 있어요=Bạn đang đứng ở đâu?
+
+# --- 대화 323: 메신저 자주 쓰는 말 203 (제일·가장) (2026-12-03) ---
+여기가 제일 맛있어요=Đồ ăn ở đây là ngon nhất
+제일 싼 걸로 주세요=Hãy cho tôi cái rẻ nhất
+이게 제일 잘 팔려요=Đây là mặt hàng bán chạy nhất của chúng tôi
+제일 인기 있는 게 뭐예요=Cái phổ biến nhất là gì?
+네가 제일 좋아=Tôi thích bạn nhất
+태국 음식 중에 뭐가 제일 좋아요=Món ăn Thái yêu thích của bạn là gì?
+오늘이 제일 더워요=Hôm nay là ngày nóng nhất
+이게 제일 중요해요=Đây là điều quan trọng nhất
+제일 빠른 방법이 뭐예요=Cách nhanh nhất là gì?
+언제가 제일 좋아요=Khi nào là thời điểm tốt nhất cho bạn?
+제일 힘들었던 게 뭐예요=Phần khó nhất là gì?

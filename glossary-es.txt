@@ -61343,3 +61343,15 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 저 보여요=¿Puedes verme?
 어떤 옷 입고 있어요=¿Qué llevas puesto?
 어디에 서 있어요=¿Dónde estás parado?
+
+# --- 대화 323: 메신저 자주 쓰는 말 203 (제일·가장) (2026-12-03) ---
+여기가 제일 맛있어요=La comida aquí es la mejor.
+제일 싼 걸로 주세요=Por favor dame el más barato
+이게 제일 잘 팔려요=Este es nuestro artículo más vendido.
+네가 제일 좋아=me gustas mas
+태국 음식 중에 뭐가 제일 좋아요=¿Cuál es tu comida tailandesa favorita?
+오늘이 제일 더워요=Hoy es el día más caluroso.
+이게 제일 중요해요=Esto es lo mas importante
+제일 빠른 방법이 뭐예요=¿Cuál es la forma más rápida?
+언제가 제일 좋아요=¿Cuándo es el mejor momento para ti?
+제일 힘들었던 게 뭐예요=¿Cuál fue la parte más difícil?
