@@ -24664,3 +24664,13 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 조금 더 커요=Ia lebih besar sedikit
 완전히 달라요=Ia sama sekali berbeza
 그렇게 많이 안 멀어요=Ia tidak begitu jauh
+
+# --- 대화 361: 메신저 자주 쓰는 말 241 (괜히) (2026-12-03) ---
+괜히 걱정했네=Saya bimbang untuk apa-apa
+괜히 샀어=Saya tidak sepatutnya membelinya
+괜히 말했나 봐=Mungkin saya tidak sepatutnya berkata apa-apa
+괜히 왔어=Saya tidak sepatutnya datang
+괜히 기분이 좋아=Saya hanya berasa baik tanpa sebab
+괜히 물어봤다=Saya tidak sepatutnya bertanya
+괜히 기다렸네=Saya menunggu dengan sia-sia
+괜히 화내서 미안해=Maaf kerana marah tanpa sebab

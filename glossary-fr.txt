@@ -61636,3 +61636,14 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 조금 더 커요=C'est un peu plus gros
 완전히 달라요=C'est complètement différent
 그렇게 많이 안 멀어요=Ce n'est pas si loin
+
+# --- 대화 361: 메신저 자주 쓰는 말 241 (괜히) (2026-12-03) ---
+괜히 걱정했네=je m'inquiétais pour rien
+괜히 샀어=je n'aurais pas dû l'acheter
+괜히 말했나 봐=Peut-être que je n'aurais rien dû dire
+괜히 왔어=je n'aurais pas dû venir
+괜히 미안하네=Je me sens un peu désolé
+괜히 기분이 좋아=Je me sens juste bien sans raison
+괜히 물어봤다=je n'aurais pas dû demander
+괜히 기다렸네=j'ai attendu en vain
+괜히 화내서 미안해=Désolé de m'être mis en colère sans raison

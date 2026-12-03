@@ -31073,3 +31073,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 진짜 엄청 많아요=Gerçekten çok fazla var
 약간 짜요=Biraz tuzlu
 그렇게 많이 안 멀어요=O kadar uzak değil
+
+# --- 대화 361: 메신저 자주 쓰는 말 241 (괜히) (2026-12-03) ---
+괜히 걱정했네=boşuna endişelendim
+괜히 샀어=Onu satın almamalıydım
+괜히 말했나 봐=Belki de hiçbir şey söylememeliydim
+괜히 왔어=gelmemeliydim
+괜히 기분이 좋아=sebepsiz yere kendimi iyi hissediyorum
+괜히 물어봤다=sormamalıydım
+괜히 기다렸네=boşuna bekledim
+괜히 화내서 미안해=Sebepsiz yere sinirlendiğim için özür dilerim

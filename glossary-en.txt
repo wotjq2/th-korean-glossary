@@ -67098,3 +67098,14 @@ QR 코드 보내 주세요=Please send me the QR code
 완전히 달라요=It's completely different
 꽤 잘하시네요=You're pretty good at it
 그렇게 많이 안 멀어요=It's not that far
+
+# --- 대화 361: 메신저 자주 쓰는 말 241 (괜히) (2026-12-03) ---
+괜히 걱정했네=I worried for nothing
+괜히 샀어=I shouldn't have bought it
+괜히 말했나 봐=Maybe I shouldn't have said anything
+괜히 왔어=I shouldn't have come
+괜히 미안하네=I feel kind of sorry
+괜히 기분이 좋아=I just feel good for no reason
+괜히 물어봤다=I shouldn't have asked
+괜히 기다렸네=I waited in vain
+괜히 화내서 미안해=Sorry for getting angry for no reason

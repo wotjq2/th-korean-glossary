@@ -51906,3 +51906,12 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 조금 더 커요=Ini sedikit lebih besar
 꽤 잘하시네요=Kamu cukup pandai dalam hal itu
 그렇게 많이 안 멀어요=Tidak terlalu jauh
+
+# --- 대화 361: 메신저 자주 쓰는 말 241 (괜히) (2026-12-03) ---
+괜히 샀어=Seharusnya aku tidak membelinya
+괜히 말했나 봐=Mungkin seharusnya aku tidak mengatakan apa pun
+괜히 왔어=Aku seharusnya tidak datang
+괜히 기분이 좋아=Saya hanya merasa baik tanpa alasan
+괜히 물어봤다=Seharusnya aku tidak bertanya
+괜히 기다렸네=Aku menunggu dengan sia-sia
+괜히 화내서 미안해=Maaf karena marah tanpa alasan
