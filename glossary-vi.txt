@@ -54611,3 +54611,14 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 안 되면 어쩔 수 없지=Nếu không thể thì chúng ta không thể làm gì
 너무 기대는 하지 마=Đừng mong đợi quá nhiều
 노력해 볼게요=Tôi sẽ cố gắng hết sức
+
+# --- 대화 339: 메신저 자주 쓰는 말 219 (어이없을 때) (2026-12-03) ---
+이게 말이 돼=Điều này có ý nghĩa gì không?
+어이가 없네요=Điều này thật khó tin
+이해가 안 가네요=Tôi chỉ không thể hiểu được nó
+무슨 이런 경우가 다 있어=Làm sao chuyện như thế này có thể xảy ra được?
+장난해=Bạn đang đùa tôi à?
+지금 장난해요=Bạn đang đùa tôi phải không?
+기가 막혀=tôi không nói nên lời
+웃기지도 않아=Nó thậm chí còn không buồn cười
+이건 너무하잖아=Điều này là quá nhiều

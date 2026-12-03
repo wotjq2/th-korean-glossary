@@ -38054,3 +38054,14 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 안 되면 어쩔 수 없지=Wenn es nicht möglich ist, können wir nichts tun
 너무 기대는 하지 마=Erwarten Sie nicht zu viel
 노력해 볼게요=Ich werde mein Bestes geben
+
+# --- 대화 339: 메신저 자주 쓰는 말 219 (어이없을 때) (2026-12-03) ---
+이게 말이 돼=Macht das irgendeinen Sinn?
+황당하네=Das ist so absurd
+이해가 안 가네요=Ich kann es einfach nicht verstehen
+무슨 이런 경우가 다 있어=Wie kann so etwas passieren?
+장난해=Willst du mich verarschen?
+지금 장난해요=Willst du mich jetzt veräppeln?
+기가 막혀=Ich bin sprachlos
+웃기지도 않아=Es ist nicht einmal lustig
+이건 너무하잖아=Das ist zu viel

@@ -66847,3 +66847,15 @@ QR 코드 보내 주세요=Please send me the QR code
 안 되면 어쩔 수 없지=If it is not possible there is nothing we can do
 너무 기대는 하지 마=Don't expect too much
 노력해 볼게요=I'll try my best
+
+# --- 대화 339: 메신저 자주 쓰는 말 219 (어이없을 때) (2026-12-03) ---
+이게 말이 돼=Does this make any sense?
+어이가 없네요=This is unbelievable
+황당하네=That's so absurd
+이해가 안 가네요=I just can't understand it
+무슨 이런 경우가 다 있어=How can something like this happen?
+장난해=Are you kidding me?
+지금 장난해요=Are you kidding me right now?
+기가 막혀=I'm speechless
+웃기지도 않아=It's not even funny
+이건 너무하잖아=This is too much

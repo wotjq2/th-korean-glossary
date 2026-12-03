@@ -36024,3 +36024,15 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 안 되면 어쩔 수 없지=Se não for possível não há nada que possamos fazer
 너무 기대는 하지 마=Não espere muito
 노력해 볼게요=Vou tentar o meu melhor
+
+# --- 대화 339: 메신저 자주 쓰는 말 219 (어이없을 때) (2026-12-03) ---
+이게 말이 돼=Isso faz algum sentido?
+어이가 없네요=Isso é inacreditável
+황당하네=Isso é tão absurdo
+이해가 안 가네요=Eu simplesmente não consigo entender isso
+무슨 이런 경우가 다 있어=Como pode algo assim acontecer?
+장난해=Você está brincando comigo?
+지금 장난해요=Você está brincando comigo agora?
+기가 막혀=Estou sem palavras
+웃기지도 않아=Não é nem engraçado
+이건 너무하잖아=Isso é demais

@@ -30844,3 +30844,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 안 되면 어쩔 수 없지=Eğer mümkün değilse yapabileceğimiz hiçbir şey yok
 너무 기대는 하지 마=Çok fazla beklemeyin
 노력해 볼게요=elimden geleni yapacağım
+
+# --- 대화 339: 메신저 자주 쓰는 말 219 (어이없을 때) (2026-12-03) ---
+이게 말이 돼=Bunun bir anlamı var mı?
+이해가 안 가네요=Bunu anlayamıyorum
+무슨 이런 경우가 다 있어=Böyle bir şey nasıl olabilir?
+장난해=Benimle dalga mı geçiyorsun?
+지금 장난해요=Şu an benimle dalga mı geçiyorsun?
+기가 막혀=suskunum
+웃기지도 않아=Komik bile değil
+이건 너무하잖아=Bu çok fazla

@@ -61401,3 +61401,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 안 되면 어쩔 수 없지=Si ce n'est pas possible, nous ne pouvons rien faire
 너무 기대는 하지 마=N'en attendez pas trop
 노력해 볼게요=je ferai de mon mieux
+
+# --- 대화 339: 메신저 자주 쓰는 말 219 (어이없을 때) (2026-12-03) ---
+이게 말이 돼=Est-ce que cela a un sens ?
+황당하네=C'est tellement absurde
+이해가 안 가네요=Je n'arrive tout simplement pas à comprendre
+무슨 이런 경우가 다 있어=Comment une chose pareille peut-elle arriver ?
+장난해=Vous plaisantez j'espère?
+지금 장난해요=Vous vous moquez de moi en ce moment ?
+기가 막혀=je suis sans voix
+웃기지도 않아=Ce n'est même pas drôle
