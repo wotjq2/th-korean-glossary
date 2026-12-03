@@ -62942,3 +62942,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 싫으면 안 하면 되지=Si no te gusta simplemente no lo hagas
 모르면 찾아보면 되잖아=Si no lo sabes, puedes buscarlo.
 늦으면 전화하면 되지=Si llegas tarde, simplemente llama
+
+# --- 대화 479: 메신저 자주 쓰는 말 359 (~치고는) (2026-12-03) ---
+가격치고는 괜찮아=No esta mal por el precio
+겨울치고는 따뜻해=Hace calor para el invierno
+나이치고는 젊어 보여=Te ves joven para tu edad
+외국인치고는 한국말 잘하네=Tu coreano es bueno para un extranjero.
+싼 거치고는 튼튼해=Es resistente para algo barato.
+주말치고는 사람이 없네=No hay mucha gente para un fin de semana.

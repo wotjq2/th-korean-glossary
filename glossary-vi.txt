@@ -56012,3 +56012,11 @@ ATM 어디 있어요=ATM ở đâu?
 싫으면 안 하면 되지=Nếu bạn không thích thì đừng làm
 모르면 찾아보면 되잖아=Nếu bạn không biết, bạn có thể tra cứu
 늦으면 전화하면 되지=Nếu bạn đến muộn, hãy gọi
+
+# --- 대화 479: 메신저 자주 쓰는 말 359 (~치고는) (2026-12-03) ---
+가격치고는 괜찮아=Nó không tệ so với giá cả
+처음치고는 잘했어=Bạn đã làm tốt ngay lần đầu tiên
+겨울치고는 따뜻해=Thật ấm áp cho mùa đông
+나이치고는 젊어 보여=Bạn trông trẻ so với tuổi của mình
+외국인치고는 한국말 잘하네=Tiếng Hàn của bạn tốt cho người nước ngoài
+주말치고는 사람이 없네=Không có nhiều người vào cuối tuần

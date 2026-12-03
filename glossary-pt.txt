@@ -37470,3 +37470,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 싫으면 안 하면 되지=Se você não gosta, simplesmente não faça
 모르면 찾아보면 되잖아=Se você não sabe, basta pesquisar
 늦으면 전화하면 되지=Se você se atrasar, basta ligar
+
+# --- 대화 479: 메신저 자주 쓰는 말 359 (~치고는) (2026-12-03) ---
+가격치고는 괜찮아=Não é ruim para o preço
+처음치고는 잘했어=Você se saiu bem pela primeira vez
+겨울치고는 따뜻해=Está quente para o inverno
+나이치고는 젊어 보여=Você parece jovem para sua idade
+외국인치고는 한국말 잘하네=Seu coreano é bom para um estrangeiro
+싼 거치고는 튼튼해=É resistente para algo barato
+주말치고는 사람이 없네=Não há muitas pessoas para um fim de semana

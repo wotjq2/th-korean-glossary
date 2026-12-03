@@ -25824,3 +25824,13 @@ ATM 어디 있어요=Di manakah ATM?
 싫으면 안 하면 되지=Jika anda tidak suka, jangan lakukannya
 모르면 찾아보면 되잖아=Jika anda tidak tahu, anda boleh mencarinya
 늦으면 전화하면 되지=Jika anda lambat, hubungi sahaja
+
+# --- 대화 479: 메신저 자주 쓰는 말 359 (~치고는) (2026-12-03) ---
+가격치고는 괜찮아=Ia tidak buruk untuk harga
+처음치고는 잘했어=Anda melakukannya dengan baik untuk kali pertama anda
+초보치고는 잘하네=Anda bagus untuk pemula
+겨울치고는 따뜻해=Ia panas untuk musim sejuk
+나이치고는 젊어 보여=Anda kelihatan muda untuk usia anda
+외국인치고는 한국말 잘하네=Bahasa Korea anda bagus untuk orang asing
+싼 거치고는 튼튼해=Ia kukuh untuk sesuatu yang murah
+주말치고는 사람이 없네=Hujung minggu tak ramai orang

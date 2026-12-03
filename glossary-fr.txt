@@ -62835,3 +62835,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 싫으면 안 하면 되지=Si vous ne l'aimez pas, ne le faites pas
 모르면 찾아보면 되잖아=Si vous ne le savez pas, vous pouvez simplement le rechercher
 늦으면 전화하면 되지=Si tu es en retard, appelle simplement
+
+# --- 대화 479: 메신저 자주 쓰는 말 359 (~치고는) (2026-12-03) ---
+가격치고는 괜찮아=c'est pas mal pour le prix
+처음치고는 잘했어=Tu as bien fait pour ta première fois
+겨울치고는 따뜻해=Il fait chaud pour l'hiver
+나이치고는 젊어 보여=Tu as l'air jeune pour ton âge
+외국인치고는 한국말 잘하네=Votre coréen est bon pour un étranger
+싼 거치고는 튼튼해=C'est solide pour quelque chose de pas cher
+주말치고는 사람이 없네=Il n'y a pas grand monde pour un week-end
