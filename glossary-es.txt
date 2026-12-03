@@ -61614,3 +61614,14 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 조금 늦는다고 전해 주세요=Por favor pasa el mensaje que llegaré un poco tarde.
 전해 드릴게요=pasaré el mensaje
 꼭 전해 줘=Asegúrate de transmitirlo
+
+# --- 대화 346: 메신저 자주 쓰는 말 226 (물건 찾기) (2026-12-03) ---
+내 폰 어디 있지=¿Dónde está mi teléfono?
+내 열쇠 못 봤어=¿Has visto mis llaves?
+어디 뒀는지 기억이 안 나=No recuerdo donde lo puse
+아무리 찾아도 없어=No puedo encontrarlo por mucho que busque
+같이 찾아 줄게=te ayudaré a buscarlo
+혹시 제 지갑 보셨어요=¿Has visto mi billetera por casualidad?
+택시에 두고 내렸어요=lo deje en el taxi
+가방 안에 있을 거야=Probablemente esté en la bolsa
+어디 갔지=¿A dónde fue?

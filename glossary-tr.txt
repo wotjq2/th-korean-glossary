@@ -30922,3 +30922,12 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 전해 줄게=ileteceğim
 전해 드릴게요=Mesajı ileteceğim
 꼭 전해 줘=İlettiğinizden emin olun
+
+# --- 대화 346: 메신저 자주 쓰는 말 226 (물건 찾기) (2026-12-03) ---
+내 폰 어디 있지=Telefonum nerede?
+내 열쇠 못 봤어=Anahtarlarımı gördün mü?
+어디 뒀는지 기억이 안 나=Nereye koyduğumu hatırlamıyorum
+혹시 제 지갑 보셨어요=Cüzdanımı gördün mü acaba?
+택시에 두고 내렸어요=Takside bıraktım
+가방 안에 있을 거야=Muhtemelen çantadadır
+어디 갔지=Nereye gitti?

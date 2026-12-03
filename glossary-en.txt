@@ -66931,3 +66931,14 @@ QR 코드 보내 주세요=Please send me the QR code
 전해 줄게=I'll pass it on
 전해 드릴게요=I'll pass on the message
 꼭 전해 줘=Make sure you pass it on
+
+# --- 대화 346: 메신저 자주 쓰는 말 226 (물건 찾기) (2026-12-03) ---
+내 폰 어디 있지=Where's my phone?
+내 열쇠 못 봤어=Have you seen my keys?
+어디 뒀는지 기억이 안 나=I can't remember where I put it
+아무리 찾아도 없어=I can't find it no matter how hard I look
+같이 찾아 줄게=I'll help you look for it
+혹시 제 지갑 보셨어요=Have you seen my wallet by any chance?
+택시에 두고 내렸어요=I left it in the taxi
+가방 안에 있을 거야=It's probably in the bag
+어디 갔지=Where did it go?

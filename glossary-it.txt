@@ -34207,3 +34207,14 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 조금 늦는다고 전해 주세요=Per favore, comunicami che farò un po' tardi
 전해 드릴게요=Trasmetterò il messaggio
 꼭 전해 줘=Assicurati di trasmetterlo
+
+# --- 대화 346: 메신저 자주 쓰는 말 226 (물건 찾기) (2026-12-03) ---
+내 폰 어디 있지=Dov'è il mio telefono?
+내 열쇠 못 봤어=Hai visto le mie chiavi?
+어디 뒀는지 기억이 안 나=Non riesco a ricordare dove l'ho messo
+아무리 찾아도 없어=Non riesco a trovarlo, non importa quanto lo guardi
+같이 찾아 줄게=Ti aiuterò a cercarlo
+혹시 제 지갑 보셨어요=Hai visto per caso il mio portafoglio?
+택시에 두고 내렸어요=L'ho lasciato nel taxi
+가방 안에 있을 거야=Probabilmente è nella borsa
+어디 갔지=Dov'è andato?

@@ -24510,3 +24510,12 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 조금 늦는다고 전해 주세요=Tolong sampaikan mesej bahawa saya akan lewat sedikit
 전해 줄게=Saya akan menyampaikannya
 전해 드릴게요=Saya akan menyampaikan mesej itu
+
+# --- 대화 346: 메신저 자주 쓰는 말 226 (물건 찾기) (2026-12-03) ---
+내 열쇠 못 봤어=Adakah anda melihat kunci saya?
+어디 뒀는지 기억이 안 나=Saya tidak ingat di mana saya meletakkannya
+아무리 찾아도 없어=Saya tidak dapat mencarinya tidak kira betapa sukarnya saya mencari
+같이 찾아 줄게=Saya akan membantu anda mencarinya
+혹시 제 지갑 보셨어요=Pernahkah anda melihat dompet saya secara kebetulan?
+택시에 두고 내렸어요=Saya tinggalkan di dalam teksi
+어디 갔지=Mana perginya?

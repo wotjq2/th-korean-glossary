@@ -54689,3 +54689,14 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 전해 줄게=Tôi sẽ chuyển nó đi
 전해 드릴게요=Tôi sẽ chuyển tin nhắn
 꼭 전해 줘=Hãy chắc chắn rằng bạn chuyển nó đi
+
+# --- 대화 346: 메신저 자주 쓰는 말 226 (물건 찾기) (2026-12-03) ---
+내 폰 어디 있지=Điện thoại của tôi đâu?
+내 열쇠 못 봤어=Bạn có thấy chìa khóa của tôi không?
+어디 뒀는지 기억이 안 나=Tôi không thể nhớ mình đã để nó ở đâu
+아무리 찾아도 없어=Tôi không thể tìm thấy nó dù có cố gắng thế nào đi chăng nữa
+같이 찾아 줄게=Tôi sẽ giúp bạn tìm nó
+혹시 제 지갑 보셨어요=Bạn có tình cờ nhìn thấy ví của tôi không?
+택시에 두고 내렸어요=Tôi để nó trong taxi
+가방 안에 있을 거야=Chắc nó ở trong túi
+어디 갔지=Nó đã đi đâu?

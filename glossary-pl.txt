@@ -36956,3 +36956,14 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 조금 늦는다고 전해 주세요=Proszę przekazać wiadomość, że się trochę spóźnię
 전해 드릴게요=Przekażę wiadomość
 꼭 전해 줘=Upewnij się, że przekażesz to dalej
+
+# --- 대화 346: 메신저 자주 쓰는 말 226 (물건 찾기) (2026-12-03) ---
+내 폰 어디 있지=Gdzie jest mój telefon?
+내 열쇠 못 봤어=Widziałeś moje klucze?
+어디 뒀는지 기억이 안 나=Nie pamiętam gdzie to położyłem
+아무리 찾아도 없어=Nie mogę tego znaleźć, niezależnie od tego, jak bardzo szukam
+같이 찾아 줄게=Pomogę Ci tego szukać
+혹시 제 지갑 보셨어요=Czy widziałeś przypadkiem mój portfel?
+택시에 두고 내렸어요=Zostawiłem to w taksówce
+가방 안에 있을 거야=Pewnie jest w torbie
+어디 갔지=Gdzie to poszło?

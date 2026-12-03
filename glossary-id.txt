@@ -51750,3 +51750,14 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 조금 늦는다고 전해 주세요=Tolong sampaikan pesan bahwa saya akan sedikit terlambat
 전해 드릴게요=Saya akan menyampaikan pesannya
 꼭 전해 줘=Pastikan Anda menyebarkannya
+
+# --- 대화 346: 메신저 자주 쓰는 말 226 (물건 찾기) (2026-12-03) ---
+내 폰 어디 있지=Dimana ponselku?
+내 열쇠 못 봤어=Pernahkah kamu melihat kunciku?
+어디 뒀는지 기억이 안 나=Saya tidak ingat di mana saya menaruhnya
+아무리 찾아도 없어=Saya tidak dapat menemukannya tidak peduli seberapa keras saya mencarinya
+같이 찾아 줄게=Saya akan membantu Anda mencarinya
+혹시 제 지갑 보셨어요=Pernahkah Anda melihat dompet saya?
+택시에 두고 내렸어요=Aku meninggalkannya di taksi
+가방 안에 있을 거야=Mungkin ada di dalam tas
+어디 갔지=Kemana perginya?

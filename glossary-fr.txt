@@ -61477,3 +61477,14 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 전해 줄게=je vais le transmettre
 전해 드릴게요=je transmets le message
 꼭 전해 줘=Assurez-vous de le transmettre
+
+# --- 대화 346: 메신저 자주 쓰는 말 226 (물건 찾기) (2026-12-03) ---
+내 폰 어디 있지=Où est mon téléphone ?
+내 열쇠 못 봤어=As-tu vu mes clés ?
+어디 뒀는지 기억이 안 나=Je ne me souviens plus où je l'ai mis
+아무리 찾아도 없어=Je ne peux pas le trouver, peu importe à quel point je cherche
+같이 찾아 줄게=Je vais t'aider à le chercher
+혹시 제 지갑 보셨어요=Avez-vous vu mon portefeuille par hasard ?
+택시에 두고 내렸어요=Je l'ai laissé dans le taxi
+가방 안에 있을 거야=C'est probablement dans le sac
+어디 갔지=Où est-il passé ?

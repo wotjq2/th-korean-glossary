@@ -38133,3 +38133,14 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 조금 늦는다고 전해 주세요=Bitte geben Sie mir Bescheid, dass ich etwas zu spät komme
 전해 드릴게요=Ich werde die Nachricht weiterleiten
 꼭 전해 줘=Stellen Sie sicher, dass Sie es weitergeben
+
+# --- 대화 346: 메신저 자주 쓰는 말 226 (물건 찾기) (2026-12-03) ---
+내 폰 어디 있지=Wo ist mein Telefon?
+내 열쇠 못 봤어=Hast du meine Schlüssel gesehen?
+어디 뒀는지 기억이 안 나=Ich kann mich nicht erinnern, wo ich es hingelegt habe
+아무리 찾아도 없어=Ich kann es nicht finden, egal wie intensiv ich suche
+같이 찾아 줄게=Ich helfe Ihnen bei der Suche
+혹시 제 지갑 보셨어요=Hast du zufällig meine Brieftasche gesehen?
+택시에 두고 내렸어요=Ich habe es im Taxi gelassen
+가방 안에 있을 거야=Es ist wahrscheinlich in der Tasche
+어디 갔지=Wo ist es geblieben?
