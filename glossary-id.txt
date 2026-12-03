@@ -52168,3 +52168,14 @@ ATM 어디 있어요=Dimana ATMnya?
 학생이라서 할인돼요=Saya mendapat diskon karena saya seorang pelajar
 여름이라서 너무 더워요=Ini musim panas jadi sangat panas
 마지막 날이라서 아쉬워=Ini hari terakhir jadi aku sedih untuk pergi
+
+# --- 대화 388: 메신저 자주 쓰는 말 268 (~지 않을래?) (2026-12-03) ---
+같이 가지 않을래=Maukah kamu ikut denganku?
+좀 쉬지 않을래=Mengapa kamu tidak istirahat?
+커피 한잔하지 않을래=Bagaimana dengan secangkir kopi?
+이번 주말에 만나지 않을래=Bagaimana kalau bertemu akhir pekan ini?
+같이 사진 찍지 않을래요=Apakah Anda ingin berfoto bersama?
+산책하지 않을래=Bagaimana kalau jalan-jalan?
+같이 저녁 먹지 않을래요=Apakah Anda ingin makan malam bersama?
+이거 먹어 보지 않을래=Apakah Anda ingin mencoba ini?
+같이 운동하지 않을래=Apakah Anda ingin berolahraga bersama?

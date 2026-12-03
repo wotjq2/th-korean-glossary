@@ -61905,3 +61905,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 학생이라서 할인돼요=Je bénéficie d'une réduction parce que je suis étudiant
 여름이라서 너무 더워요=C'est l'été donc il fait très chaud
 마지막 날이라서 아쉬워=C'est le dernier jour donc je suis triste de partir
+
+# --- 대화 388: 메신저 자주 쓰는 말 268 (~지 않을래?) (2026-12-03) ---
+같이 가지 않을래=Tu ne viens pas avec moi ?
+좀 쉬지 않을래=Pourquoi ne fais-tu pas une pause ?
+커피 한잔하지 않을래=Que diriez-vous d'une tasse de café ?
+이번 주말에 만나지 않을래=Et si on se retrouvait ce week-end ?
+우리 집에 오지 않을래=Voudriez-vous venir chez moi ?
+같이 사진 찍지 않을래요=Souhaitez-vous prendre une photo ensemble ?
+같이 저녁 먹지 않을래요=Aimeriez-vous dîner ensemble ?
+이거 먹어 보지 않을래=Voudriez-vous essayer ceci?

@@ -67382,3 +67382,15 @@ ATM 어디 있어요=Where is an ATM?
 학생이라서 할인돼요=I get a discount because I'm a student
 여름이라서 너무 더워요=It's summer so it's very hot
 마지막 날이라서 아쉬워=It's the last day so I'm sad to leave
+
+# --- 대화 388: 메신저 자주 쓰는 말 268 (~지 않을래?) (2026-12-03) ---
+같이 가지 않을래=Won't you come with me?
+좀 쉬지 않을래=Why don't you take a break?
+커피 한잔하지 않을래=How about a cup of coffee?
+이번 주말에 만나지 않을래=How about meeting this weekend?
+우리 집에 오지 않을래=Would you like to come to my place?
+같이 사진 찍지 않을래요=Would you like to take a picture together?
+산책하지 않을래=How about going for a walk?
+같이 저녁 먹지 않을래요=Would you like to have dinner together?
+이거 먹어 보지 않을래=Would you like to try this?
+같이 운동하지 않을래=Would you like to work out together?
