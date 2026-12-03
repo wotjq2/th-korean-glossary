@@ -62819,3 +62819,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 뭘 먹었길래 배가 아파=¿Qué comiste que te dio dolor de estómago?
 싸길래 두 개 샀어=Era barato, así que compré dos.
 피곤해 보이길래 안 깨웠어=Parecías cansado, así que no te desperté.
+
+# --- 대화 465: 메신저 자주 쓰는 말 345 (~나 마나) (2026-12-03) ---
+보나 마나 또 늦을 거야=Seguramente volverán a llegar tarde
+물어보나 마나야=No hay necesidad de preguntar
+가나 마나 똑같아=Es lo mismo si voy o no
+먹으나 마나 배고파=Incluso después de comer sigo teniendo hambre.
+보나 마나 거짓말이야=obviamente es mentira
+말하나 마나 안 들어=No escucharán no importa lo que diga
+약을 먹으나 마나야=Tomar el medicamento no hace ninguna diferencia.

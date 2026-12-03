@@ -32118,3 +32118,12 @@ ATM 어디 있어요=ATM nerede?
 뭘 먹었길래 배가 아파=Karnını ağrıtacak ne yedin?
 싸길래 두 개 샀어=Ucuzdu o yüzden iki tane aldım
 피곤해 보이길래 안 깨웠어=Yorgun görünüyordun o yüzden seni uyandırmadım
+
+# --- 대화 465: 메신저 자주 쓰는 말 345 (~나 마나) (2026-12-03) ---
+보나 마나 또 늦을 거야=Kesinlikle yine geç kalacaklar
+물어보나 마나야=Sormaya gerek yok
+가나 마나 똑같아=Gitsem de gitmesem de aynı
+먹으나 마나 배고파=Yemek yedikten sonra bile hala açım
+보나 마나 거짓말이야=Bunun bir yalan olduğu çok açık
+말하나 마나 안 들어=Ne söylesem dinlemiyorlar
+약을 먹으나 마나야=İlacın alınması hiçbir şeyi değiştirmez

@@ -38160,3 +38160,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 뭘 먹었길래 배가 아파=Co jadłeś, że rozbolał Cię brzuch?
 싸길래 두 개 샀어=Było tanie, więc kupiłem dwa
 피곤해 보이길래 안 깨웠어=Wyglądałeś na zmęczonego, więc cię nie obudziłem
+
+# --- 대화 465: 메신저 자주 쓰는 말 345 (~나 마나) (2026-12-03) ---
+보나 마나 또 늦을 거야=Na pewno znowu się spóźnią
+물어보나 마나야=Nie ma potrzeby pytać
+가나 마나 똑같아=To samo, czy pójdę, czy nie
+먹으나 마나 배고파=Nawet po jedzeniu nadal jestem głodny
+보나 마나 거짓말이야=To oczywiste kłamstwo
+말하나 마나 안 들어=Nie będą mnie słuchać, niezależnie od tego, co powiem
+약을 먹으나 마나야=Branie leku nie ma żadnego znaczenia

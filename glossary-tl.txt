@@ -21538,3 +21538,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 뭘 먹었길래 배가 아파=Ano ang nakain mo na nagpasakit sa iyong tiyan?
 싸길래 두 개 샀어=Mura lang kaya bumili ako ng dalawa
 피곤해 보이길래 안 깨웠어=Mukhang pagod ka kaya hindi na kita ginising
+
+# --- 대화 465: 메신저 자주 쓰는 말 345 (~나 마나) (2026-12-03) ---
+물어보나 마나야=Hindi na kailangang magtanong
+하나 마나 한 소리 하지 마=Huwag magsalita ng walang kabuluhan
+가나 마나 똑같아=Ganun din kung pupunta ako o hindi
+먹으나 마나 배고파=Kahit kumain na ako, nagugutom pa rin ako
+보나 마나 거짓말이야=Halatang kasinungalingan
+말하나 마나 안 들어=Hindi sila makikinig kahit anong sabihin ko

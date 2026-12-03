@@ -37338,3 +37338,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 뭘 먹었길래 배가 아파=O que você comeu que te deu dor de estômago?
 싸길래 두 개 샀어=Era barato, então comprei dois
 피곤해 보이길래 안 깨웠어=Você parecia cansado, então eu não te acordei
+
+# --- 대화 465: 메신저 자주 쓰는 말 345 (~나 마나) (2026-12-03) ---
+보나 마나 또 늦을 거야=Eles certamente se atrasarão novamente
+물어보나 마나야=Não há necessidade de perguntar
+가나 마나 똑같아=É a mesma coisa, quer eu vá ou não
+먹으나 마나 배고파=Mesmo depois de comer, ainda estou com fome
+보나 마나 거짓말이야=É obviamente uma mentira
+말하나 마나 안 들어=Eles não vão ouvir, não importa o que eu diga
+약을 먹으나 마나야=Tomar o remédio não faz diferença

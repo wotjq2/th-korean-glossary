@@ -52950,3 +52950,12 @@ ATM 어디 있어요=Dimana ATMnya?
 뭘 먹었길래 배가 아파=Apa yang kamu makan hingga membuatmu sakit perut?
 싸길래 두 개 샀어=Harganya murah, jadi saya beli dua
 피곤해 보이길래 안 깨웠어=Kamu terlihat lelah, jadi aku tidak membangunkanmu
+
+# --- 대화 465: 메신저 자주 쓰는 말 345 (~나 마나) (2026-12-03) ---
+보나 마나 또 늦을 거야=Mereka pasti akan terlambat lagi
+물어보나 마나야=Tidak perlu bertanya
+가나 마나 똑같아=Sama saja apakah saya pergi atau tidak
+먹으나 마나 배고파=Bahkan setelah makan, aku masih merasa lapar
+보나 마나 거짓말이야=Itu jelas bohong
+말하나 마나 안 들어=Mereka tidak mau mendengarkan apa pun yang saya katakan
+약을 먹으나 마나야=Minum obat tidak ada bedanya
