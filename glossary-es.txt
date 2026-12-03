@@ -61928,3 +61928,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 보험 돼요=¿Lo cubre el seguro?
 열이 언제부터 났어요=¿Desde cuándo tienes fiebre?
 진단서 떼 주세요=Por favor dame un certificado médico
+
+# --- 대화 378: 메신저 자주 쓰는 말 258 (시간 묻기·말하기) (2026-12-03) ---
+몇 시쯤 돼=¿Qué hora es aproximadamente?
+다섯 시 반이에요=son las cinco y media
+거의 열두 시야=son casi las doce
+아직 이르네=aun es temprano
+시간 가는 줄 몰랐어=perdí la noción del tiempo
+십 분 남았어=quedan diez minutos
+두 시간 차이 나요=Hay una diferencia de dos horas

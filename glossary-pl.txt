@@ -37265,3 +37265,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 진통제 있어요=Czy masz środki przeciwbólowe?
 주사 맞았어=Dostałem zastrzyk
 진단서 떼 주세요=Proszę o zaświadczenie lekarskie
+
+# --- 대화 378: 메신저 자주 쓰는 말 258 (시간 묻기·말하기) (2026-12-03) ---
+몇 시쯤 돼=Która jest mniej więcej godzina?
+다섯 시 반이에요=Jest piąta trzydzieści
+거의 열두 시야=Jest prawie dwunasta
+아직 이르네=Jest jeszcze wcześnie
+시간 가는 줄 몰랐어=Straciłem poczucie czasu
+십 분 남았어=Zostało dziesięć minut
+두 시간 차이 나요=Są dwie godziny różnicy

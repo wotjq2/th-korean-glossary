@@ -55007,3 +55007,12 @@ ATM 어디 있어요=ATM ở đâu?
 열이 언제부터 났어요=Bạn bị sốt từ khi nào?
 주사 맞았어=Tôi đã được tiêm
 진단서 떼 주세요=Vui lòng đưa cho tôi giấy chứng nhận y tế
+
+# --- 대화 378: 메신저 자주 쓰는 말 258 (시간 묻기·말하기) (2026-12-03) ---
+몇 시쯤 돼=Bây giờ là khoảng mấy giờ?
+다섯 시 반이에요=Bây giờ là năm giờ ba mươi
+거의 열두 시야=Đã gần mười hai rồi
+아직 이르네=Vẫn còn sớm
+시간 가는 줄 몰랐어=Tôi đã mất dấu thời gian
+십 분 남았어=Còn có mười phút nữa
+두 시간 차이 나요=Có sự khác biệt hai giờ

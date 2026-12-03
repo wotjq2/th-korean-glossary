@@ -24823,3 +24823,12 @@ ATM 어디 있어요=Di manakah ATM?
 열이 언제부터 났어요=Sejak bila awak demam?
 주사 맞았어=Saya mendapat suntikan
 진단서 떼 주세요=Tolong beri saya sijil perubatan
+
+# --- 대화 378: 메신저 자주 쓰는 말 258 (시간 묻기·말하기) (2026-12-03) ---
+몇 시쯤 돼=Kira-kira pukul berapa sekarang?
+다섯 시 반이에요=Sudah pukul lima tiga puluh
+거의 열두 시야=Dah hampir pukul dua belas
+아직 이르네=Masih awal lagi
+시간 가는 줄 몰랐어=Saya hilang jejak masa
+십 분 남았어=Ada sepuluh minit lagi
+두 시간 차이 나요=Terdapat perbezaan dua jam

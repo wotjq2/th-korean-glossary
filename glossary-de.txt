@@ -38455,3 +38455,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 진통제 있어요=Hast du Schmerzmittel?
 주사 맞았어=Ich habe eine Spritze bekommen
 진단서 떼 주세요=Bitte legen Sie mir ein ärztliches Attest vor
+
+# --- 대화 378: 메신저 자주 쓰는 말 258 (시간 묻기·말하기) (2026-12-03) ---
+몇 시쯤 돼=Wie spät ist es ungefähr?
+다섯 시 반이에요=Es ist halb fünf
+거의 열두 시야=Es ist fast zwölf
+아직 이르네=Es ist noch früh
+시간 가는 줄 몰랐어=Ich habe das Zeitgefühl verloren
+십 분 남았어=Es sind noch zehn Minuten übrig
+두 시간 차이 나요=Es gibt einen Unterschied von zwei Stunden

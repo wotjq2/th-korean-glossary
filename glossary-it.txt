@@ -34533,3 +34533,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 열이 언제부터 났어요=Da quando hai la febbre?
 주사 맞았어=Ho fatto un'iniezione
 진단서 떼 주세요=Per favore mi dia un certificato medico
+
+# --- 대화 378: 메신저 자주 쓰는 말 258 (시간 묻기·말하기) (2026-12-03) ---
+몇 시쯤 돼=Che ore sono?
+다섯 시 반이에요=Sono le cinque e mezza
+거의 열두 시야=Sono quasi le dodici
+아직 이르네=E' ancora presto
+시간 가는 줄 몰랐어=Ho perso la cognizione del tempo
+십 분 남았어=Mancano dieci minuti alla fine
+두 시간 차이 나요=C'è una differenza di due ore

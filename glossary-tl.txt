@@ -20674,3 +20674,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 열이 언제부터 났어요=Kailan ka nagkaroon ng lagnat?
 주사 맞았어=Nagpa-injection ako
 진단서 떼 주세요=Mangyaring bigyan ako ng isang medikal na sertipiko
+
+# --- 대화 378: 메신저 자주 쓰는 말 258 (시간 묻기·말하기) (2026-12-03) ---
+몇 시쯤 돼=Mga anong oras na?
+다섯 시 반이에요=Five thirty na
+거의 열두 시야=Halos alas dose na
+아직 이르네=Maaga pa naman
+시간 가는 줄 몰랐어=Nawala sa isip ko ang oras
+십 분 남았어=May sampung minuto pa
+두 시간 차이 나요=Mayroong dalawang oras na pagkakaiba
