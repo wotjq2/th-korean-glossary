@@ -68575,3 +68575,14 @@ ATM 어디 있어요=Where is an ATM?
 아무도 안 오면 어떡해=What if nobody comes?
 감기 걸리면 어떡해 따뜻하게 입어=You'll catch a cold, so dress warmly
 그거 잃어버리면 어떡해=What if you lose it?
+
+# --- 대화 500: 메신저 자주 쓰는 말 380 (~ㄹ 기분 아니야·~ㄹ 자신 없어) (2026-12-04) ---
+지금 웃을 기분 아니야=I'm not in the mood to laugh right now
+먹을 기분 아니야=I'm not in the mood to eat
+오늘은 얘기할 기분 아니야=I'm not in the mood to talk today
+놀 기분 아니야=I'm not in the mood to go out and have fun
+혼자 할 자신 없어=I'm not confident I can do it alone
+운전할 자신 없어=I'm not confident about driving
+잘할 자신 없어=I'm not sure I can do it well
+다 먹을 자신 있어=Do you think you can eat all of it?
+이길 자신 있어=I'm confident I can win

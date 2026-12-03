@@ -32445,3 +32445,13 @@ ATM 어디 있어요=ATM nerede?
 아무도 안 오면 어떡해=Ya kimse gelmezse?
 감기 걸리면 어떡해 따뜻하게 입어=Üşüyeceksin, o yüzden sıkı giyin
 그거 잃어버리면 어떡해=Ya onu kaybedersen?
+
+# --- 대화 500: 메신저 자주 쓰는 말 380 (~ㄹ 기분 아니야·~ㄹ 자신 없어) (2026-12-04) ---
+지금 웃을 기분 아니야=şu an gülecek havamda değilim
+먹을 기분 아니야=yemek yiyecek havamda değilim
+오늘은 얘기할 기분 아니야=bugün konuşacak havamda değilim
+놀 기분 아니야=Dışarı çıkıp eğlenecek havamda değilim
+운전할 자신 없어=Araba kullanma konusunda kendime güvenmiyorum
+잘할 자신 없어=Bunu iyi yapabileceğimden emin değilim
+다 먹을 자신 있어=Hepsini yiyebileceğini mi sanıyorsun?
+이길 자신 있어=Kazanabileceğime eminim

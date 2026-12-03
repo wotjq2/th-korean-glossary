@@ -21858,3 +21858,14 @@ ATM 어디 있어요=Nasaan ang ATM?
 아무도 안 오면 어떡해=Paano kung walang dumating?
 감기 걸리면 어떡해 따뜻하게 입어=Lalamigin ka kaya magbihis ka ng mainit
 그거 잃어버리면 어떡해=Paano kung mawala ka?
+
+# --- 대화 500: 메신저 자주 쓰는 말 380 (~ㄹ 기분 아니야·~ㄹ 자신 없어) (2026-12-04) ---
+지금 웃을 기분 아니야=Wala ako sa mood tumawa ngayon
+먹을 기분 아니야=Wala ako sa mood kumain
+오늘은 얘기할 기분 아니야=Wala ako sa mood makipag-usap ngayon
+놀 기분 아니야=Wala ako sa mood lumabas at magsaya
+혼자 할 자신 없어=Hindi ako kumpiyansa na kaya ko itong mag-isa
+운전할 자신 없어=Wala akong tiwala sa pagmamaneho
+잘할 자신 없어=Hindi ako sigurado na magagawa ko ito ng maayos
+다 먹을 자신 있어=Sa tingin mo kaya mong kainin lahat?
+이길 자신 있어=May tiwala akong kaya kong manalo

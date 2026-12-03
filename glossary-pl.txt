@@ -38488,3 +38488,13 @@ ATM 어디 있어요=Gdzie jest bankomat?
 아무도 안 오면 어떡해=A co jeśli nikt nie przyjdzie?
 감기 걸리면 어떡해 따뜻하게 입어=Przeziębisz się, więc ubierz się ciepło
 그거 잃어버리면 어떡해=A co jeśli to stracisz?
+
+# --- 대화 500: 메신저 자주 쓰는 말 380 (~ㄹ 기분 아니야·~ㄹ 자신 없어) (2026-12-04) ---
+지금 웃을 기분 아니야=Nie mam teraz nastroju do śmiechu
+먹을 기분 아니야=Nie mam nastroju do jedzenia
+오늘은 얘기할 기분 아니야=Nie mam dzisiaj ochoty rozmawiać
+놀 기분 아니야=Nie mam ochoty wychodzić i się bawić
+혼자 할 자신 없어=Nie jestem pewien, czy dam radę sam
+잘할 자신 없어=Nie jestem pewien, czy potrafię to zrobić dobrze
+다 먹을 자신 있어=Myślisz, że możesz to wszystko zjeść?
+이길 자신 있어=Jestem pewien, że mogę wygrać

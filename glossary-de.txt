@@ -39675,3 +39675,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 아무도 안 오면 어떡해=Was ist, wenn niemand kommt?
 감기 걸리면 어떡해 따뜻하게 입어=Du wirst dich erkälten, also zieh dich warm an
 그거 잃어버리면 어떡해=Was ist, wenn Sie es verlieren?
+
+# --- 대화 500: 메신저 자주 쓰는 말 380 (~ㄹ 기분 아니야·~ㄹ 자신 없어) (2026-12-04) ---
+지금 웃을 기분 아니야=Ich bin gerade nicht in der Stimmung zu lachen
+오늘은 얘기할 기분 아니야=Ich habe heute keine Lust zu reden
+놀 기분 아니야=Ich habe keine Lust, auszugehen und Spaß zu haben
+혼자 할 자신 없어=Ich bin nicht sicher, ob ich es alleine schaffen kann
+잘할 자신 없어=Ich bin mir nicht sicher, ob ich es gut machen kann
+다 먹을 자신 있어=Glaubst du, dass du alles essen kannst?
+이길 자신 있어=Ich bin zuversichtlich, dass ich gewinnen kann

@@ -56209,3 +56209,14 @@ ATM 어디 있어요=ATM ở đâu?
 아무도 안 오면 어떡해=Nếu không có ai đến thì sao?
 감기 걸리면 어떡해 따뜻하게 입어=Bạn sẽ bị cảm lạnh nên hãy mặc ấm nhé
 그거 잃어버리면 어떡해=Nếu bạn làm mất nó thì sao?
+
+# --- 대화 500: 메신저 자주 쓰는 말 380 (~ㄹ 기분 아니야·~ㄹ 자신 없어) (2026-12-04) ---
+지금 웃을 기분 아니야=Bây giờ tôi không có tâm trạng để cười
+먹을 기분 아니야=Tôi không có tâm trạng để ăn
+오늘은 얘기할 기분 아니야=Hôm nay tôi không có tâm trạng để nói chuyện
+놀 기분 아니야=Tôi không có tâm trạng để ra ngoài và vui chơi
+혼자 할 자신 없어=Tôi không tự tin mình có thể làm điều đó một mình
+운전할 자신 없어=Tôi không tự tin về việc lái xe
+잘할 자신 없어=Tôi không chắc mình có thể làm tốt
+다 먹을 자신 있어=Bạn có nghĩ rằng bạn có thể ăn tất cả của nó?
+이길 자신 있어=Tôi tự tin mình có thể chiến thắng
