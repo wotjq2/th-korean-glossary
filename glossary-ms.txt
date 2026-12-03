@@ -25791,3 +25791,11 @@ ATM 어디 있어요=Di manakah ATM?
 듣거나 말거나 계속 말했어=Saya terus bercakap sama ada mereka mendengar atau tidak
 사든가 말든가 빨리 정해=Cepat tentukan sama ada anda akan membelinya atau tidak
 자든가 말든가=Tidur atau tidak, apa sahaja yang anda mahu
+
+# --- 대화 475: 메신저 자주 쓰는 말 355 (~긴 한데·~긴 해) (2026-12-03) ---
+맛있긴 한데 비싸=Memang sedap, tapi mahal
+가긴 갈게=Saya akan pergi, saya rasa
+예쁘긴 한데 나한테 안 어울려=Ia cantik, tetapi ia tidak sesuai dengan saya
+알긴 아는데 설명을 못 하겠어=Saya tahu, tetapi saya tidak dapat menjelaskannya
+피곤하긴 해=Saya penat, saya akui
+바쁘긴 한데 시간 낼게=Saya sibuk, tetapi saya akan meluangkan masa

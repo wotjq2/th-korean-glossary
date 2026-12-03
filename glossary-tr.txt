@@ -32213,3 +32213,12 @@ ATM 어디 있어요=ATM nerede?
 오든가 말든가 상관없어=gelip gelmemen umurumda değil
 듣거나 말거나 계속 말했어=Dinleseler de dinlemeseler de konuşmaya devam ettim
 사든가 말든가 빨리 정해=Satın alıp almayacağınıza hızlıca karar verin
+
+# --- 대화 475: 메신저 자주 쓰는 말 355 (~긴 한데·~긴 해) (2026-12-03) ---
+맛있긴 한데 비싸=Lezzetli ama pahalı
+가긴 갈게=Gideceğim sanırım
+예쁘긴 한데 나한테 안 어울려=Çok güzel ama bana yakışmıyor
+알긴 아는데 설명을 못 하겠어=Biliyorum ama açıklayamıyorum
+피곤하긴 해=yoruldum itiraf ediyorum
+멀긴 해도 갈 만해=Uzak ama gitmeye değer
+바쁘긴 한데 시간 낼게=Meşgulüm ama zaman ayıracağım

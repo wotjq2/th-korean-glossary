@@ -35533,3 +35533,13 @@ ATM 어디 있어요=Dov'è un bancomat?
 듣거나 말거나 계속 말했어=Continuavo a parlare sia che ascoltassero o no
 사든가 말든가 빨리 정해=Decidi velocemente se acquistarlo o meno
 자든가 말든가=Dormi o no, come preferisci
+
+# --- 대화 475: 메신저 자주 쓰는 말 355 (~긴 한데·~긴 해) (2026-12-03) ---
+맛있긴 한데 비싸=È gustoso, ma è costoso
+가긴 갈게=Andrò, immagino
+예쁘긴 한데 나한테 안 어울려=È carino, ma non mi va bene
+알긴 아는데 설명을 못 하겠어=Lo so, ma non riesco a spiegarlo
+피곤하긴 해=Sono stanco, lo ammetto
+멀긴 해도 갈 만해=È lontano, ma vale la pena andarci
+크긴 크네=Sicuramente è grande
+바쁘긴 한데 시간 낼게=Sono occupato, ma troverò il tempo
