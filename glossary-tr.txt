@@ -31580,3 +31580,13 @@ ATM 어디 있어요=ATM nerede?
 아픈가 싶어서 걱정했어=Hasta olabileceğinden endişelendim
 내가 실수했나 싶어=Acaba bir hata mı yaptım
 너무 늦었나 싶어=Çok geç olup olmadığını merak ediyorum
+
+# --- 대화 411: 메신저 자주 쓰는 말 291 (~게 생겼어) (2026-12-03) ---
+늦게 생겼어=Görünüşe göre geç kalacağım
+큰일 나게 생겼어=Başımız büyük belada
+다 젖게 생겼어=Her şey ıslanacak gibi görünüyor
+혼나게 생겼어=Azarlanacakmışım gibi görünüyor
+버스 놓치게 생겼어=Otobüsü kaçıracağım gibi görünüyor
+돈 다 쓰게 생겼어=Bütün paramı harcayacağım gibi görünüyor
+밤새우게 생겼어=Bütün gece uyanık kalacağım gibi görünüyor
+비 맞게 생겼네=Üzerime yağmur yağacak gibi görünüyor

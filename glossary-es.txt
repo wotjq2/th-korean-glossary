@@ -62287,3 +62287,13 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 이게 맞나 싶어요=Me pregunto si esto es correcto
 내가 실수했나 싶어=Me pregunto si cometí un error
 너무 늦었나 싶어=Me pregunto si es demasiado tarde
+
+# --- 대화 411: 메신저 자주 쓰는 말 291 (~게 생겼어) (2026-12-03) ---
+늦게 생겼어=Parece que voy a llegar tarde
+굶게 생겼어=Parece que voy a pasar hambre
+큰일 나게 생겼어=Estamos en un gran problema
+다 젖게 생겼어=Parece que todo se va a mojar
+버스 놓치게 생겼어=Parece que voy a perder el autobús.
+돈 다 쓰게 생겼어=Parece que voy a gastar todo mi dinero
+밤새우게 생겼어=Parece que voy a quedarme despierto toda la noche.
+비 맞게 생겼네=Parece que me van a llover

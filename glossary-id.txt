@@ -52415,3 +52415,12 @@ ATM 어디 있어요=Dimana ATMnya?
 무슨 일 있나 싶어서 전화했어=Saya menelepon karena saya bertanya-tanya apakah terjadi sesuatu
 아픈가 싶어서 걱정했어=Aku khawatir kamu mungkin sakit
 너무 늦었나 싶어=Aku ingin tahu apakah ini sudah terlambat
+
+# --- 대화 411: 메신저 자주 쓰는 말 291 (~게 생겼어) (2026-12-03) ---
+늦게 생겼어=Sepertinya aku akan terlambat
+큰일 나게 생겼어=Kita berada dalam masalah besar
+다 젖게 생겼어=Sepertinya semuanya akan basah
+혼나게 생겼어=Sepertinya aku akan dimarahi
+버스 놓치게 생겼어=Sepertinya aku akan ketinggalan bus
+돈 다 쓰게 생겼어=Sepertinya aku akan menghabiskan seluruh uangku
+밤새우게 생겼어=Sepertinya aku akan begadang semalaman

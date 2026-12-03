@@ -36788,3 +36788,13 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 이게 맞나 싶어요=Eu me pergunto se isso está certo
 내가 실수했나 싶어=Eu me pergunto se cometi um erro
 너무 늦었나 싶어=Eu me pergunto se é tarde demais
+
+# --- 대화 411: 메신저 자주 쓰는 말 291 (~게 생겼어) (2026-12-03) ---
+늦게 생겼어=Parece que vou me atrasar
+굶게 생겼어=Parece que vou passar fome
+큰일 나게 생겼어=Estamos em grandes apuros
+다 젖게 생겼어=Parece que tudo vai ficar molhado
+버스 놓치게 생겼어=Parece que vou perder o ônibus
+돈 다 쓰게 생겼어=Parece que vou gastar todo o meu dinheiro
+밤새우게 생겼어=Parece que vou ficar acordado a noite toda
+비 맞게 생겼네=Parece que vou chover

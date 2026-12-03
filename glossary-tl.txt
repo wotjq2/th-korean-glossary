@@ -21018,3 +21018,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 이게 맞나 싶어요=Iniisip ko kung tama ito
 내가 실수했나 싶어=Iniisip ko kung nagkamali ba ako
 너무 늦었나 싶어=Iniisip ko kung huli na
+
+# --- 대화 411: 메신저 자주 쓰는 말 291 (~게 생겼어) (2026-12-03) ---
+늦게 생겼어=Mukhang mahuhuli na ako
+굶게 생겼어=Mukhang magugutom na ako
+혼나게 생겼어=Mukhang mapapagalitan ako
+버스 놓치게 생겼어=Mukhang mamimiss ko ang bus
+밤새우게 생겼어=Mukhang magpupuyat ako buong gabi
+비 맞게 생겼네=Mukhang mauulanan ako

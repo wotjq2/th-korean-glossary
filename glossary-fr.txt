@@ -62148,3 +62148,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 무슨 일 있나 싶어서 전화했어=J'ai appelé parce que je me demandais si quelque chose s'était passé
 내가 실수했나 싶어=Je me demande si j'ai fait une erreur
 너무 늦었나 싶어=Je me demande si c'est trop tard
+
+# --- 대화 411: 메신저 자주 쓰는 말 291 (~게 생겼어) (2026-12-03) ---
+늦게 생겼어=On dirait que je vais être en retard
+굶게 생겼어=On dirait que je vais avoir faim
+다 젖게 생겼어=On dirait que tout va être mouillé
+혼나게 생겼어=On dirait que je vais me faire gronder
+버스 놓치게 생겼어=On dirait que je vais rater le bus
+돈 다 쓰게 생겼어=On dirait que je vais dépenser tout mon argent
+밤새우게 생겼어=On dirait que je vais rester éveillé toute la nuit
+비 맞게 생겼네=On dirait que je vais avoir de la pluie

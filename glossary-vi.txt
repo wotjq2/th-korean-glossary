@@ -55353,3 +55353,13 @@ ATM 어디 있어요=ATM ở đâu?
 아픈가 싶어서 걱정했어=Tôi đã lo lắng bạn có thể bị bệnh
 내가 실수했나 싶어=Tôi tự hỏi liệu tôi có phạm sai lầm không
 너무 늦었나 싶어=Tôi tự hỏi liệu có quá muộn không
+
+# --- 대화 411: 메신저 자주 쓰는 말 291 (~게 생겼어) (2026-12-03) ---
+늦게 생겼어=Có vẻ như tôi sắp muộn rồi
+굶게 생겼어=Có vẻ như tôi sắp đói rồi
+큰일 나게 생겼어=Chúng ta đang gặp rắc rối lớn
+다 젖게 생겼어=Có vẻ như mọi thứ sắp bị ướt
+혼나게 생겼어=Có vẻ như tôi sắp bị mắng
+버스 놓치게 생겼어=Có vẻ như tôi sẽ lỡ chuyến xe buýt
+밤새우게 생겼어=Có vẻ như tôi sẽ thức suốt đêm
+비 맞게 생겼네=Có vẻ như tôi sắp bị mưa

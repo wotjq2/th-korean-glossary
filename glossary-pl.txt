@@ -37611,3 +37611,13 @@ ATM 어디 있어요=Gdzie jest bankomat?
 아픈가 싶어서 걱정했어=Martwiłem się, że możesz być chory
 내가 실수했나 싶어=Zastanawiam się, czy popełniłem błąd
 너무 늦었나 싶어=Zastanawiam się, czy nie jest już za późno
+
+# --- 대화 411: 메신저 자주 쓰는 말 291 (~게 생겼어) (2026-12-03) ---
+늦게 생겼어=Wygląda na to, że się spóźnię
+굶게 생겼어=Wygląda na to, że będę głodny
+큰일 나게 생겼어=Mamy duże kłopoty
+다 젖게 생겼어=Wygląda na to, że wszystko zamoknie
+혼나게 생겼어=Wygląda na to, że zostanę skarcony
+버스 놓치게 생겼어=Wygląda na to, że spóźnię się na autobus
+돈 다 쓰게 생겼어=Wygląda na to, że wydam wszystkie pieniądze
+비 맞게 생겼네=Wygląda na to, że będzie padać
