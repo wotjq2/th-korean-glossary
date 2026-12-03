@@ -53098,3 +53098,12 @@ ATM 어디 있어요=Dimana ATMnya?
 뭐 하러 돈을 써=Mengapa menghabiskan uang untuk itu?
 뭐 하러 걱정해=Mengapa repot-repot khawatir?
 뭐 하러 물어봐=Mengapa repot-repot bertanya?
+
+# --- 대화 481: 메신저 자주 쓰는 말 361 (~도 아니고) (2026-12-03) ---
+애도 아니고 왜 그래=Kamu bukan anak kecil, jadi kenapa kamu bertingkah seperti ini?
+한두 번도 아니고=Bukan hanya sekali atau dua kali saja
+남도 아니고=Bukan berarti kita adalah orang asing
+돈이 없는 것도 아니고=Ini tidak seperti Anda tidak punya uang
+먼 것도 아니고 그냥 걸어가=Jaraknya tidak jauh, jadi jalan saja
+바쁜 것도 아니면서=Kamu bahkan tidak sibuk
+비싼 것도 아니고 그냥 사=Harganya tidak mahal, jadi beli saja

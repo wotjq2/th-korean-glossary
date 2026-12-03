@@ -21680,3 +21680,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 뭐 하러 돈을 써=Bakit gumastos ng pera diyan?
 뭐 하러 걱정해=Bakit mag-alala?
 뭐 하러 물어봐=Bakit ka magtatanong?
+
+# --- 대화 481: 메신저 자주 쓰는 말 361 (~도 아니고) (2026-12-03) ---
+애도 아니고 왜 그래=Hindi ka na bata, bakit ka nagkakaganyan?
+한두 번도 아니고=Hindi lang isang beses o dalawang beses
+처음도 아니잖아=Hindi ito tulad ng unang pagkakataon
+먼 것도 아니고 그냥 걸어가=Hindi naman kalayuan, kaya lakad lang
+바쁜 것도 아니면서=Hindi ka man lang busy
+비싼 것도 아니고 그냥 사=Hindi naman mahal, kaya bilhin mo na lang

@@ -38311,3 +38311,11 @@ ATM 어디 있어요=Gdzie jest bankomat?
 뭐 하러 돈을 써=Po co wydawać na to pieniądze?
 뭐 하러 걱정해=Po co się martwić?
 뭐 하러 물어봐=Po co zawracać sobie głowę pytaniem?
+
+# --- 대화 481: 메신저 자주 쓰는 말 361 (~도 아니고) (2026-12-03) ---
+애도 아니고 왜 그래=Nie jesteś dzieckiem, więc dlaczego się tak zachowujesz?
+한두 번도 아니고=To nie jest tylko raz czy dwa
+남도 아니고=To nie tak, że jesteśmy sobie obcy
+먼 것도 아니고 그냥 걸어가=To nie jest daleko, więc po prostu idź pieszo
+바쁜 것도 아니면서=Nawet nie jesteś zajęty
+비싼 것도 아니고 그냥 사=Nie jest drogi, więc po prostu go kup

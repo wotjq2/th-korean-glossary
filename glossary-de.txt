@@ -39500,3 +39500,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 뭐 하러 돈을 써=Warum dafür Geld ausgeben?
 뭐 하러 걱정해=Warum sich Sorgen machen?
 뭐 하러 물어봐=Warum fragen?
+
+# --- 대화 481: 메신저 자주 쓰는 말 361 (~도 아니고) (2026-12-03) ---
+애도 아니고 왜 그래=Du bist kein Kind, warum benimmst du dich also so?
+한두 번도 아니고=Es ist nicht nur ein oder zwei Mal
+처음도 아니잖아=Es ist nicht so, als wäre es das erste Mal
+남도 아니고=Es ist nicht so, dass wir Fremde wären
+먼 것도 아니고 그냥 걸어가=Es ist nicht weit, also gehen Sie einfach zu Fuß
+바쁜 것도 아니면서=Du bist noch nicht einmal beschäftigt
+비싼 것도 아니고 그냥 사=Es ist nicht teuer, also kaufen Sie es einfach

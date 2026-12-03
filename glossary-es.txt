@@ -62960,3 +62960,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 뭐 하러 돈을 써=¿Por qué gastar dinero en eso?
 뭐 하러 걱정해=¿Por qué preocuparse?
 뭐 하러 물어봐=¿Por qué molestarse en preguntar?
+
+# --- 대화 481: 메신저 자주 쓰는 말 361 (~도 아니고) (2026-12-03) ---
+애도 아니고 왜 그래=No eres un niño, entonces ¿por qué actúas así?
+한두 번도 아니고=No es solo una o dos veces
+남도 아니고=No es que seamos extraños
+먼 것도 아니고 그냥 걸어가=No está lejos, así que camina
+바쁜 것도 아니면서=Ni siquiera estás ocupado
+비싼 것도 아니고 그냥 사=No es caro, así que cómpralo.
