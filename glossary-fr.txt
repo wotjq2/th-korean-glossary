@@ -62259,3 +62259,15 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 너무 추워서 손이 얼 지경이야=Il fait si froid que mes mains sont gelées
 울고 싶을 지경이야=j'ai envie de pleurer
 돈이 없어서 굶을 지경이야=Je suis tellement fauché que je pourrais mourir de faim
+
+# --- 대화 421: 메신저 자주 쓰는 말 301 (~느니 차라리·~ㄹ 바에는) (2026-12-03) ---
+기다리느니 차라리 걸어가자=Marchons au lieu d'attendre
+이렇게 비싸게 사느니 안 사는 게 나아=Je préfère ne pas l'acheter plutôt que de payer autant
+혼자 고민하느니 물어보는 게 나아=Il vaut mieux demander que de s'inquiéter seul
+거짓말하느니 솔직하게 말할래=Je préfère être honnête que mentir
+이럴 바에는 차라리 그만둘래=À ce stade, je préfère simplement arrêter
+그럴 바에는 내가 할게=Dans ce cas, je le ferai moi-même
+줄 서느니 다른 데 가자=Allons ailleurs au lieu de faire la queue
+차라리 잘됐다=En fait, c'est pour le mieux
+차라리 모르는 게 나았어=j'aurais mieux fait de ne pas savoir
+고치느니 새로 사는 게 싸요=En acheter un nouveau coûte moins cher que le réparer
