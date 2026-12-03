@@ -62707,3 +62707,10 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 아예 하루 쉬어=Solo tómate todo el día libre
 아예 생각도 못 했어=Ni siquiera se me pasó por la cabeza
 아예 같이 살자=simplemente vivamos juntos
+
+# --- 대화 453: 메신저 자주 쓰는 말 333 (대충·제대로) (2026-12-03) ---
+대충 해=Solo hazlo toscamente
+대충 몇 시쯤 와=¿A qué hora aproximadamente vienes?
+제대로 못 잤어=no dormi bien
+대충 설명해 줘=Solo explícalo brevemente
+대충 계산해 봤어=hice un cálculo aproximado

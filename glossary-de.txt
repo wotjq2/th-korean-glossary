@@ -39240,3 +39240,15 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 아예 새로 사는 게 낫겠어=Es wäre besser, einfach ein neues zu kaufen
 아예 하루 쉬어=Nehmen Sie sich einfach den ganzen Tag frei
 아예 같이 살자=Lasst uns einfach zusammen leben
+
+# --- 대화 453: 메신저 자주 쓰는 말 333 (대충·제대로) (2026-12-03) ---
+대충 해=Machen Sie es einfach grob
+제대로 해=Mach es richtig
+대충 알아=Ich weiß es ungefähr
+대충 몇 시쯤 와=Um wie viel Uhr kommst du ungefähr?
+제대로 못 잤어=Ich habe nicht gut geschlafen
+대충 먹자=Lass uns einfach etwas Einfaches essen
+제대로 들었어=Hast du es richtig gehört?
+대충 설명해 줘=Erkläre es einfach kurz
+제대로 된 거 하나도 없네=Nichts wird richtig gemacht
+대충 계산해 봤어=Ich habe eine grobe Berechnung durchgeführt

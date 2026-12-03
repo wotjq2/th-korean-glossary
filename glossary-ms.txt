@@ -25584,3 +25584,14 @@ ATM 어디 있어요=Di manakah ATM?
 아예 하루 쉬어=Hanya ambil cuti sepanjang hari
 아예 생각도 못 했어=Ia tidak pernah terlintas di fikiran saya
 아예 안 먹는 게 나아=Lebih baik tidak makan sama sekali
+
+# --- 대화 453: 메신저 자주 쓰는 말 333 (대충·제대로) (2026-12-03) ---
+대충 해=Buat secara kasar sahaja
+제대로 해=Lakukan dengan betul
+대충 몇 시쯤 와=Kira-kira pukul berapa kamu datang?
+제대로 못 잤어=Saya tidak tidur lena
+대충 먹자=Mari kita makan sesuatu yang mudah
+제대로 들었어=Adakah anda mendengarnya dengan betul?
+대충 설명해 줘=Jelaskan secara ringkas sahaja
+제대로 된 거 하나도 없네=Tiada apa yang dilakukan dengan betul
+대충 계산해 봤어=Saya membuat pengiraan kasar

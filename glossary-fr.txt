@@ -62579,3 +62579,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 아예 생각도 못 했어=Cela ne m'a même jamais traversé l'esprit
 아예 안 먹는 게 나아=Il vaut mieux ne pas manger du tout
 아예 같이 살자=Vivons simplement ensemble
+
+# --- 대화 453: 메신저 자주 쓰는 말 333 (대충·제대로) (2026-12-03) ---
+대충 해=Fais-le grossièrement
+제대로 해=Faites-le correctement
+대충 몇 시쯤 와=Tu viens à quelle heure environ ?
+제대로 못 잤어=je n'ai pas bien dormi
+대충 먹자=Mangeons juste quelque chose de simple
+제대로 들었어=Avez-vous bien entendu ?
+대충 설명해 줘=Explique-le brièvement
+제대로 된 거 하나도 없네=Rien n'est bien fait
+대충 계산해 봤어=j'ai fait un calcul approximatif

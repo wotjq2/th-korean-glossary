@@ -55770,3 +55770,11 @@ ATM 어디 있어요=ATM ở đâu?
 아예 새로 사는 게 낫겠어=Tốt nhất là mua cái mới thôi
 아예 하루 쉬어=Chỉ cần nghỉ cả ngày
 아예 생각도 못 했어=Nó thậm chí chưa bao giờ thoáng qua tâm trí tôi
+
+# --- 대화 453: 메신저 자주 쓰는 말 333 (대충·제대로) (2026-12-03) ---
+대충 해=Làm đại khái thôi
+대충 알아=Tôi đại khái biết
+제대로 못 잤어=Tôi ngủ không ngon giấc
+대충 먹자=Chúng ta hãy ăn thứ gì đó đơn giản
+제대로 들었어=Bạn có nghe thấy đúng không?
+제대로 된 거 하나도 없네=Không có gì được thực hiện đúng

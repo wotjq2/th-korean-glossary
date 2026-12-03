@@ -32001,3 +32001,14 @@ ATM 어디 있어요=ATM nerede?
 아예 하루 쉬어=Bütün gün izin al
 아예 생각도 못 했어=Aklımın ucundan bile geçmedi
 아예 안 먹는 게 나아=Hiç yememek daha iyi
+
+# --- 대화 453: 메신저 자주 쓰는 말 333 (대충·제대로) (2026-12-03) ---
+대충 해=Sadece kabaca yap
+제대로 해=Düzgün yap
+대충 알아=Kabaca biliyorum
+대충 몇 시쯤 와=Yaklaşık olarak saat kaçta geliyorsunuz?
+제대로 못 잤어=iyi uyuyamadım
+대충 먹자=Hadi basit bir şeyler yiyelim
+제대로 들었어=Doğru duydun mu?
+제대로 된 거 하나도 없네=Hiçbir şey doğru yapılmıyor
+대충 계산해 봤어=Kabaca bir hesap yaptım
