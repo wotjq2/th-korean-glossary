@@ -36128,3 +36128,11 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 잘 수 있을 만큼 자=Durma o máximo que puder
 마실 만큼만 시키자=Vamos pedir apenas o que vamos beber
 일한 만큼 받아요=Eu sou pago de acordo com quanto trabalho
+
+# --- 대화 348: 메신저 자주 쓰는 말 228 (성격 칭찬) (2026-12-03) ---
+센스 있으시네요=Você tem muito bom gosto
+꼼꼼하시네요=Você é muito minucioso
+성격이 좋으시네요=Você tem uma grande personalidade
+부지런하네=Você é tão diligente
+믿음직스러워요=Você é muito confiável
+유머 감각이 있으시네요=Você tem um bom senso de humor

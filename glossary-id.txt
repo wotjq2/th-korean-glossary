@@ -51773,3 +51773,13 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 잘 수 있을 만큼 자=Tidurlah sebanyak yang Anda bisa
 마실 만큼만 시키자=Mari kita pesan sebanyak yang kita mau minum
 일한 만큼 받아요=Saya dibayar sesuai dengan seberapa banyak saya bekerja
+
+# --- 대화 348: 메신저 자주 쓰는 말 228 (성격 칭찬) (2026-12-03) ---
+센스 있으시네요=Kamu mempunyai selera yang bagus
+꼼꼼하시네요=Anda sangat teliti
+성격이 좋으시네요=Anda memiliki kepribadian yang hebat
+부지런하네=Kamu sangat rajin
+말을 참 예쁘게 하네요=Anda berbicara dengan sangat ramah
+배려심이 많으시네요=Anda sangat perhatian
+믿음직스러워요=Anda sangat dapat diandalkan
+유머 감각이 있으시네요=Anda memiliki selera humor yang bagus

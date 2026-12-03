@@ -30942,3 +30942,11 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 잘 수 있을 만큼 자=Uyuyabildiğiniz kadar uyuyun
 마실 만큼만 시키자=İçeceğimiz kadar sipariş verelim
 일한 만큼 받아요=Ne kadar çalıştığıma göre maaş alıyorum
+
+# --- 대화 348: 메신저 자주 쓰는 말 228 (성격 칭찬) (2026-12-03) ---
+센스 있으시네요=Harika bir zevkin var
+성격이 좋으시네요=Harika bir kişiliğin var
+말을 참 예쁘게 하네요=Çok nazik konuşuyorsun
+배려심이 많으시네요=Çok düşüncelisin
+믿음직스러워요=Çok güvenilirsin
+유머 감각이 있으시네요=İyi bir mizah anlayışın var

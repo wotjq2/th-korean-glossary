@@ -54712,3 +54712,12 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 잘 수 있을 만큼 자=Ngủ nhiều nhất có thể
 마실 만큼만 시키자=Chúng ta hãy chỉ gọi bao nhiêu đồ uống chúng ta sẽ uống thôi
 일한 만큼 받아요=Tôi được trả lương tùy theo khối lượng công việc tôi làm
+
+# --- 대화 348: 메신저 자주 쓰는 말 228 (성격 칭찬) (2026-12-03) ---
+센스 있으시네요=Bạn có hương vị tuyệt vời
+꼼꼼하시네요=Bạn rất kỹ lưỡng
+성격이 좋으시네요=Bạn có một nhân cách tuyệt vời
+말을 참 예쁘게 하네요=Bạn nói chuyện thật tử tế
+배려심이 많으시네요=Bạn thật chu đáo
+믿음직스러워요=Bạn rất đáng tin cậy
+유머 감각이 있으시네요=Bạn có khiếu hài hước

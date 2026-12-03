@@ -34230,3 +34230,13 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 잘 수 있을 만큼 자=Dormi più che puoi
 마실 만큼만 시키자=Ordiniamo solo quanto berremo
 일한 만큼 받아요=Vengo pagato in base a quanto lavoro
+
+# --- 대화 348: 메신저 자주 쓰는 말 228 (성격 칭찬) (2026-12-03) ---
+센스 있으시네요=Hai un ottimo gusto
+꼼꼼하시네요=Sei molto accurato
+성격이 좋으시네요=Hai una grande personalità
+부지런하네=Sei così diligente
+말을 참 예쁘게 하네요=Parli così gentilmente
+배려심이 많으시네요=Sei molto premuroso
+믿음직스러워요=Sei molto affidabile
+유머 감각이 있으시네요=Hai un buon senso dell'umorismo

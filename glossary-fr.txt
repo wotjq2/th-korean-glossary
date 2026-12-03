@@ -61499,3 +61499,11 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 쓴 만큼만 내면 돼요=Vous ne payez que ce que vous utilisez
 잘 수 있을 만큼 자=Dormez autant que vous le pouvez
 마실 만큼만 시키자=Commandons seulement autant que nous boirons
+
+# --- 대화 348: 메신저 자주 쓰는 말 228 (성격 칭찬) (2026-12-03) ---
+성격이 좋으시네요=Vous avez une grande personnalité
+부지런하네=Tu es si diligent
+말을 참 예쁘게 하네요=Tu parles si gentiment
+배려심이 많으시네요=Tu es très prévenant
+믿음직스러워요=Tu es très fiable
+유머 감각이 있으시네요=Vous avez un bon sens de l'humour
