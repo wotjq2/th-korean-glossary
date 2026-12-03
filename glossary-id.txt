@@ -53315,3 +53315,12 @@ ATM 어디 있어요=Dimana ATMnya?
 웬만하면 택시 타=Naik taksi jika Anda bisa
 웬만하면 참아=Cobalah untuk menahannya jika Anda bisa
 웬만하면 같이 가자=Mari kita pergi bersama jika memungkinkan
+
+# --- 대화 504: 메신저 자주 쓰는 말 384 (아무래도·원래) (2026-12-04) ---
+아무래도 오늘 못 갈 것 같아=Saya rasa saya tidak bisa hadir hari ini
+아무래도 감기 걸린 것 같아=Sepertinya aku masuk angin
+아무래도 이상해=Ada yang terasa aneh
+아무래도 다시 해야겠어=Saya pikir saya harus melakukannya lagi
+원래 이렇게 매워=Apakah selalu pedas ini?
+원래 계획대로 하자=Mari kita tetap pada rencana awal
+원래 오늘 쉬는 날인데=Hari ini sebenarnya seharusnya menjadi hari liburku

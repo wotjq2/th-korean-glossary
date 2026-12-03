@@ -39710,3 +39710,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 웬만하면 택시 타=Nehmen Sie ein Taxi, wenn Sie können
 웬만하면 참아=Versuchen Sie es zu ertragen, wenn Sie können
 웬만하면 같이 가자=Lasst uns, wenn möglich, gemeinsam gehen
+
+# --- 대화 504: 메신저 자주 쓰는 말 384 (아무래도·원래) (2026-12-04) ---
+아무래도 오늘 못 갈 것 같아=Ich glaube nicht, dass ich es heute schaffe
+아무래도 감기 걸린 것 같아=Ich glaube, ich habe mich erkältet
+아무래도 이상해=Etwas fühlt sich seltsam an
+아무래도 내가 잘못한 것 같아=Ich glaube, ich war derjenige, der Unrecht hatte
+아무래도 다시 해야겠어=Ich glaube, ich muss es noch einmal machen
+원래 그래=Das war schon immer so
+원래 이렇게 매워=Ist es immer so scharf?
+원래 계획대로 하자=Bleiben wir beim ursprünglichen Plan
+원래 오늘 쉬는 날인데=Eigentlich sollte heute mein freier Tag sein

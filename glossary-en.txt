@@ -68616,3 +68616,14 @@ ATM 어디 있어요=Where is an ATM?
 웬만하면 택시 타=Take a taxi if you can
 웬만하면 참아=Try to put up with it if you can
 웬만하면 같이 가자=Let's go together if possible
+
+# --- 대화 504: 메신저 자주 쓰는 말 384 (아무래도·원래) (2026-12-04) ---
+아무래도 오늘 못 갈 것 같아=I don't think I can make it today after all
+아무래도 감기 걸린 것 같아=I think I've caught a cold
+아무래도 이상해=Something feels strange
+아무래도 내가 잘못한 것 같아=I think I was the one who was wrong
+아무래도 다시 해야겠어=I think I'll have to do it again
+원래 그래=It's always been like that
+원래 이렇게 매워=Is it always this spicy?
+원래 계획대로 하자=Let's stick to the original plan
+원래 오늘 쉬는 날인데=Today is actually supposed to be my day off

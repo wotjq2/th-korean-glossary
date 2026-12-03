@@ -32483,3 +32483,14 @@ ATM 어디 있어요=ATM nerede?
 웬만하면 택시 타=İmkanınız varsa taksiye binin
 웬만하면 참아=Gücün yetiyorsa buna katlanmaya çalış
 웬만하면 같이 가자=Mümkünse birlikte gidelim
+
+# --- 대화 504: 메신저 자주 쓰는 말 384 (아무래도·원래) (2026-12-04) ---
+아무래도 오늘 못 갈 것 같아=Sonuçta bugün bunu yapabileceğimi sanmıyorum
+아무래도 감기 걸린 것 같아=Sanırım üşüttüm
+아무래도 이상해=Bir şeyler tuhaf geliyor
+아무래도 내가 잘못한 것 같아=Sanırım hatalı olan bendim
+아무래도 다시 해야겠어=Sanırım tekrar yapmam gerekecek
+원래 그래=Her zaman böyleydi
+원래 이렇게 매워=Her zaman bu kadar baharatlı mı olur?
+원래 계획대로 하자=Orijinal plana sadık kalalım
+원래 오늘 쉬는 날인데=Bugün aslında benim izin günüm olmalı
