@@ -39684,3 +39684,11 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 잘할 자신 없어=Ich bin mir nicht sicher, ob ich es gut machen kann
 다 먹을 자신 있어=Glaubst du, dass du alles essen kannst?
 이길 자신 있어=Ich bin zuversichtlich, dass ich gewinnen kann
+
+# --- 대화 501: 메신저 자주 쓰는 말 381 (~ㄹ 데가 없어·~ㄹ 게 없어·~ㄹ 거 없어) (2026-12-04) ---
+앉을 데가 없어=Es gibt keinen Platz zum Sitzen
+냉장고에 먹을 게 없어=Im Kühlschrank ist nichts zu essen
+입을 게 없어=Ich habe nichts zum Anziehen
+할 게 없어서 심심해=Mir ist langweilig, weil es nichts zu tun gibt
+미안해할 거 없어=Du brauchst kein Mitleid zu haben
+놀랄 거 없어=Es gibt nichts, worüber man sich wundern könnte

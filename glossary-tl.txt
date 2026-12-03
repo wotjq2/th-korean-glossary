@@ -21869,3 +21869,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 잘할 자신 없어=Hindi ako sigurado na magagawa ko ito ng maayos
 다 먹을 자신 있어=Sa tingin mo kaya mong kainin lahat?
 이길 자신 있어=May tiwala akong kaya kong manalo
+
+# --- 대화 501: 메신저 자주 쓰는 말 381 (~ㄹ 데가 없어·~ㄹ 게 없어·~ㄹ 거 없어) (2026-12-04) ---
+갈 데가 없어=Wala akong mapupuntahan
+앉을 데가 없어=Walang mauupuan
+냉장고에 먹을 게 없어=Walang makakain sa refrigerator
+입을 게 없어=Wala akong maisuot
+걱정할 거 없어=Walang dapat ikabahala
+놀랄 거 없어=Walang dapat ikagulat
