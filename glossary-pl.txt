@@ -37954,3 +37954,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 잃어버린 셈 쳐=Po prostu uważaj to za stracone
 운동한 셈 치자=Nazwijmy to ćwiczeniami
 선물한 셈 칠게=Potraktuję to po prostu jako prezent
+
+# --- 대화 444: 메신저 자주 쓰는 말 324 (~ㄴ 게 아니라) (2026-12-03) ---
+화난 게 아니라 피곤한 거야=Nie jestem zły, jestem po prostu zmęczony
+안 먹는 게 아니라 못 먹는 거야=To nie tak, że tego nie zjem, nie mogę tego zjeść
+싫은 게 아니라 무서운 거야=To nie tak, że mi się to nie podoba, po prostu się boję
+안 가는 게 아니라 못 가는 거예요=To nie tak, że nie pójdę, nie mogę iść
+모르는 게 아니라 기억이 안 나는 거야=To nie tak, że nie wiem, po prostu nie pamiętam
+비싼 게 아니라 원래 그 가격이에요=Nie jest wygórowana, to normalna cena
+무시한 게 아니라 못 본 거야=Nie ignorowałem cię, po prostu tego nie widziałem
+일부러 늦은 게 아니라 길이 막혔어=Nie spóźniłem się celowo, był ruch
+그런 뜻이 아니라 걱정돼서 그래=Nie to miałem na myśli, po prostu się martwię

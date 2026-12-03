@@ -62622,3 +62622,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 운동한 셈 치자=Llamémoslo ejercicio
 비싼 수업료 낸 셈 치자=Llamémoslo una lección cara
 선물한 셈 칠게=Lo consideraré un regalo.
+
+# --- 대화 444: 메신저 자주 쓰는 말 324 (~ㄴ 게 아니라) (2026-12-03) ---
+화난 게 아니라 피곤한 거야=No estoy enojado, solo estoy cansado
+안 먹는 게 아니라 못 먹는 거야=No es que no lo quiera comer, no puedo comerlo.
+안 가는 게 아니라 못 가는 거예요=No es que no vaya, no puedo ir
+모르는 게 아니라 기억이 안 나는 거야=No es que no lo sepa, simplemente no puedo recordarlo.
+비싼 게 아니라 원래 그 가격이에요=No es demasiado caro, ese es el precio normal.
+일부러 늦은 게 아니라 길이 막혔어=No llegué tarde a propósito, había tráfico.
+그런 뜻이 아니라 걱정돼서 그래=No quise decir eso, solo estoy preocupada.
