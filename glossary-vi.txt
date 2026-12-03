@@ -56162,3 +56162,13 @@ ATM 어디 있어요=ATM ở đâu?
 돌아오는 길에 비가 왔어=Trời mưa trên đường về
 오는 길에 사고가 났어=Đã xảy ra tai nạn trên đường đến đây
 집에 오는 길에 생각났어=Nó chợt đến trong tâm trí tôi trên đường về nhà
+
+# --- 대화 495: 메신저 자주 쓰는 말 375 (~다고 해도) (2026-12-04) ---
+늦는다고 해도 기다릴게=Dù em có về muộn anh cũng sẽ đợi
+네가 싫다고 해도 갈 거야=Tôi sẽ đi ngay cả khi bạn không muốn tôi đi
+아무리 바쁘다고 해도 밥은 먹어=Dù bận thế nào cũng phải ăn nhé
+그렇다고 해도 너무했어=Dù vậy, điều đó đã quá nhiều
+지금 출발한다고 해도 늦어=Kể cả nếu chúng ta rời đi bây giờ thì chúng ta cũng sẽ muộn mất
+거짓말이라고 해도 믿을래=Cho dù đó là lời nói dối, tôi vẫn muốn tin vào điều đó
+다들 안 된다고 해도 해 볼 거야=Dù mọi người có nói không được thì tôi cũng sẽ cố gắng
+누가 뭐라고 해도 난 네 편이야=Dù ai có nói gì thì tôi vẫn đứng về phía bạn

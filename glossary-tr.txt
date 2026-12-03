@@ -32398,3 +32398,14 @@ ATM 어디 있어요=ATM nerede?
 돌아오는 길에 비가 왔어=Dönüşte yağmur yağdı
 오는 길에 사고가 났어=Buraya gelirken bir kaza oldu
 집에 오는 길에 생각났어=Eve giderken aklıma geldi
+
+# --- 대화 495: 메신저 자주 쓰는 말 375 (~다고 해도) (2026-12-04) ---
+늦는다고 해도 기다릴게=Geç kalsan bile bekleyeceğim
+비싸다고 해도 살 거야=Pahalı olsa da alırım
+네가 싫다고 해도 갈 거야=Sen istemesen bile gidiyorum
+아무리 바쁘다고 해도 밥은 먹어=Ne kadar meşgul olursanız olun, yemek yediğinizden emin olun.
+그렇다고 해도 너무했어=Yine de bu çok fazlaydı
+지금 출발한다고 해도 늦어=Şimdi gitsek bile geç kalacağız
+거짓말이라고 해도 믿을래=Yalan olsa bile buna inanmak istiyorum
+다들 안 된다고 해도 해 볼 거야=Herkes işe yaramayacağını söylese bile deneyeceğim
+누가 뭐라고 해도 난 네 편이야=Kim ne derse desin ben senin yanındayım
