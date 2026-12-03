@@ -67075,3 +67075,13 @@ QR 코드 보내 주세요=Please send me the QR code
 하나도 안 남았어=There's nothing left at all
 하나도 안 비싸요=It's not expensive at all
 하나도 기억 안 나=I don't remember anything at all
+
+# --- 대화 359: 메신저 자주 쓰는 말 239 (~는 대신·~ 대신) (2026-12-03) ---
+오늘 못 가는 대신 내일 갈게=I can't go today so I'll go tomorrow instead
+비싼 대신 맛있어요=It's expensive but it's delicious
+내가 운전하는 대신 네가 밥 사=I'll drive and you buy dinner in return
+멀지만 대신 조용해요=It's far but it's quiet
+이걸로 대신해도 돼요=Can I use this instead?
+커피 대신 차 주세요=Tea instead of coffee please
+택시 대신 버스 타자=Let's take the bus instead of a taxi
+밥 대신 빵 먹었어=I ate bread instead of rice

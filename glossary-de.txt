@@ -38272,3 +38272,13 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 하나도 안 남았어=Es ist überhaupt nichts mehr übrig
 하나도 안 비싸요=Es ist überhaupt nicht teuer
 하나도 기억 안 나=Ich erinnere mich überhaupt an nichts
+
+# --- 대화 359: 메신저 자주 쓰는 말 239 (~는 대신·~ 대신) (2026-12-03) ---
+오늘 못 가는 대신 내일 갈게=Ich kann heute nicht gehen, also gehe ich stattdessen morgen
+비싼 대신 맛있어요=Es ist teuer, aber es ist köstlich
+내가 운전하는 대신 네가 밥 사=Ich fahre und du kaufst dafür ein Abendessen
+멀지만 대신 조용해요=Es ist weit, aber es ist ruhig
+이걸로 대신해도 돼요=Kann ich das stattdessen verwenden?
+커피 대신 차 주세요=Bitte Tee statt Kaffee
+택시 대신 버스 타자=Nehmen wir den Bus statt ein Taxi
+밥 대신 빵 먹었어=Ich habe Brot statt Reis gegessen

@@ -61614,3 +61614,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 하나도 안 남았어=Il ne reste plus rien du tout
 하나도 안 비싸요=Ce n'est pas cher du tout
 하나도 기억 안 나=je ne me souviens de rien du tout
+
+# --- 대화 359: 메신저 자주 쓰는 말 239 (~는 대신·~ 대신) (2026-12-03) ---
+오늘 못 가는 대신 내일 갈게=Je ne peux pas y aller aujourd'hui alors j'irai demain à la place
+비싼 대신 맛있어요=C'est cher mais c'est délicieux
+내가 운전하는 대신 네가 밥 사=Je conduirai et tu achèteras le dîner en retour
+멀지만 대신 조용해요=C'est loin mais c'est calme
+이걸로 대신해도 돼요=Puis-je utiliser ceci à la place ?
+커피 대신 차 주세요=Du thé au lieu du café s'il vous plaît
+택시 대신 버스 타자=Prenons le bus au lieu d'un taxi
+밥 대신 빵 먹었어=J'ai mangé du pain au lieu du riz

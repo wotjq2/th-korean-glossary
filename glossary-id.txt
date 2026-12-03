@@ -51887,3 +51887,12 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 하나도 안 남았어=Tidak ada yang tersisa sama sekali
 하나도 안 비싸요=Itu tidak mahal sama sekali
 하나도 기억 안 나=Saya tidak ingat apa-apa sama sekali
+
+# --- 대화 359: 메신저 자주 쓰는 말 239 (~는 대신·~ 대신) (2026-12-03) ---
+오늘 못 가는 대신 내일 갈게=Aku tidak bisa pergi hari ini jadi aku akan pergi besok saja
+비싼 대신 맛있어요=Itu mahal tapi enak
+내가 운전하는 대신 네가 밥 사=Saya akan menyetir dan Anda membeli makan malam sebagai imbalannya
+멀지만 대신 조용해요=Jauh tapi sepi
+이걸로 대신해도 돼요=Bisakah saya menggunakan ini?
+커피 대신 차 주세요=Tolong teh, bukan kopi
+택시 대신 버스 타자=Ayo naik bus daripada taksi

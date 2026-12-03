@@ -54825,3 +54825,13 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 하나도 안 남았어=Chẳng còn lại gì cả
 하나도 안 비싸요=Nó không đắt chút nào
 하나도 기억 안 나=Tôi không nhớ gì cả
+
+# --- 대화 359: 메신저 자주 쓰는 말 239 (~는 대신·~ 대신) (2026-12-03) ---
+오늘 못 가는 대신 내일 갈게=Hôm nay tôi không đi được nên ngày mai tôi sẽ đi
+비싼 대신 맛있어요=Nó đắt nhưng nó ngon
+내가 운전하는 대신 네가 밥 사=Anh sẽ lái xe và em sẽ mua bữa tối đáp lại
+멀지만 대신 조용해요=Tuy xa nhưng yên tĩnh
+이걸로 대신해도 돼요=Tôi có thể sử dụng cái này thay thế được không?
+커피 대신 차 주세요=Vui lòng uống trà thay vì cà phê
+택시 대신 버스 타자=Hãy đi xe buýt thay vì taxi
+밥 대신 빵 먹었어=Tôi ăn bánh mì thay cơm
