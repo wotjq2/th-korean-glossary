@@ -21601,3 +21601,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 술만 마시면 울어=Tuwing umiinom sila, umiiyak sila
 앉기만 하면 졸아=Tuwing uupo ako, idlip ako
 믿기만 해=Magtiwala ka lang sa akin
+
+# --- 대화 472: 메신저 자주 쓰는 말 352 (~고말고) (2026-12-03) ---
+그렇고말고=Siyempre ito ay
+알고말고=Syempre alam ko
+가고말고=Syempre pupunta ako
+기억하고말고=Syempre naalala ko
+도와주고말고=Syempre tutulong ako
+믿고말고=Syempre naniniwala ako sayo
+되고말고=Syempre kaya mo

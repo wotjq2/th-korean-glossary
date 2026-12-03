@@ -62882,3 +62882,13 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 술만 마시면 울어=Cada vez que beben, lloran.
 앉기만 하면 졸아=Cada vez que me siento, me quedo dormido
 믿기만 해=Sólo confía en mí
+
+# --- 대화 472: 메신저 자주 쓰는 말 352 (~고말고) (2026-12-03) ---
+그렇고말고=Por supuesto que lo es
+알고말고=Por supuesto que lo sé
+가고말고=Por supuesto que iré
+좋고말고=Por supuesto, eso es genial
+기억하고말고=Por supuesto que lo recuerdo
+도와주고말고=Por supuesto que te ayudaré
+믿고말고=Por supuesto que te creo
+되고말고=Por supuesto que puedes

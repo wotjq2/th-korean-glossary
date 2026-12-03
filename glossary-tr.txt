@@ -32187,3 +32187,12 @@ ATM 어디 있어요=ATM nerede?
 앉기만 하면 졸아=Ne zaman otursam uyukluyorum
 믿기만 해=Sadece bana güven
 오기만 하면 돼=Sadece gelmen gerekiyor
+
+# --- 대화 472: 메신저 자주 쓰는 말 352 (~고말고) (2026-12-03) ---
+그렇고말고=Tabii ki öyle
+알고말고=Elbette biliyorum
+가고말고=Elbette gideceğim
+기억하고말고=Tabii ki hatırlıyorum
+도와주고말고=Tabii ki yardım edeceğim
+믿고말고=Tabii ki sana inanıyorum
+되고말고=Tabii ki yapabilirsin

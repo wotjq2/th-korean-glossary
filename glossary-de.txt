@@ -39417,3 +39417,11 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 술만 마시면 울어=Immer wenn sie trinken, weinen sie
 믿기만 해=Vertrau mir einfach
 오기만 하면 돼=Du musst einfach kommen
+
+# --- 대화 472: 메신저 자주 쓰는 말 352 (~고말고) (2026-12-03) ---
+그렇고말고=Natürlich ist es so
+알고말고=Natürlich weiß ich es
+기억하고말고=Natürlich erinnere ich mich
+도와주고말고=Natürlich helfe ich
+믿고말고=Natürlich glaube ich dir
+되고말고=Natürlich kannst du das

@@ -53012,3 +53012,12 @@ ATM 어디 있어요=Dimana ATMnya?
 술만 마시면 울어=Setiap kali mereka minum, mereka menangis
 앉기만 하면 졸아=Setiap kali saya duduk, saya tertidur
 오기만 하면 돼=Anda hanya perlu datang
+
+# --- 대화 472: 메신저 자주 쓰는 말 352 (~고말고) (2026-12-03) ---
+그렇고말고=Tentu saja
+알고말고=Tentu saja saya tahu
+가고말고=Tentu saja aku akan pergi
+기억하고말고=Tentu saja saya ingat
+도와주고말고=Tentu saja saya akan membantu
+믿고말고=Tentu saja aku percaya padamu
+되고말고=Tentu saja bisa

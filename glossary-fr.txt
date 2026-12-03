@@ -62766,3 +62766,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 앉기만 하면 졸아=Chaque fois que je m'assois, je m'assoupis
 믿기만 해=Fais-moi juste confiance
 오기만 하면 돼=Tu dois juste venir
+
+# --- 대화 472: 메신저 자주 쓰는 말 352 (~고말고) (2026-12-03) ---
+그렇고말고=Bien sûr, c'est
+알고말고=Bien sûr, je sais
+가고말고=Bien sûr, j'irai
+기억하고말고=Bien sûr, je me souviens
+도와주고말고=Bien sûr, je vais aider
+믿고말고=Bien sûr, je te crois
+되고말고=Bien sûr, vous pouvez

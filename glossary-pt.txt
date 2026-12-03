@@ -37406,3 +37406,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 앉기만 하면 졸아=Sempre que me sento, eu cochilo
 믿기만 해=Apenas confie em mim
 오기만 하면 돼=Você só tem que vir
+
+# --- 대화 472: 메신저 자주 쓰는 말 352 (~고말고) (2026-12-03) ---
+그렇고말고=Claro que é
+알고말고=Claro que eu sei
+좋고말고=Claro, isso é ótimo
+기억하고말고=Claro que me lembro
+도와주고말고=Claro que vou ajudar
+믿고말고=Claro que acredito em você
+되고말고=Claro que você pode
