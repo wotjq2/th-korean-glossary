@@ -20360,3 +20360,14 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 얼마나 걸리냐고 물어봐 주세요=Pakitanong kung gaano katagal
 영어 할 줄 아냐고 물어봐 줘=Magtanong kung may nagsasalita ng Ingles
 깎아 줄 수 있냐고 물어봐 주세요=Pakitanong kung maaari silang magbigay ng diskwento
+
+# --- 대화 345: 메신저 자주 쓰는 말 225 (~다고 전해 줘) (2026-12-03) ---
+고맙다고 전해 줘=Mangyaring ipasa ang aking pasasalamat
+고맙다고 전해 주세요=Mangyaring ipasa ang aking pasasalamat
+미안하다고 전해 줘=Mangyaring ipasa ang aking paghingi ng tawad
+미안하다고 전해 주세요=Mangyaring ipasa ang aking paghingi ng tawad
+잘 도착했다고 전해 줘=Mangyaring ipaalam sa lahat na nakarating ako nang ligtas
+생일 축하한다고 전해 줘=Mangyaring ipasa ang aking mga pagbati sa kaarawan
+조금 늦는다고 전해 주세요=Mangyaring ipasa ang mensahe na medyo mahuhuli ako
+전해 드릴게요=Ipapasa ko ang mensahe
+꼭 전해 줘=Tiyaking ipapasa mo ito

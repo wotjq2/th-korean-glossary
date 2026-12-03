@@ -66919,3 +66919,15 @@ QR 코드 보내 주세요=Please send me the QR code
 얼마나 걸리냐고 물어봐 주세요=Please ask how long it takes
 영어 할 줄 아냐고 물어봐 줘=Ask if anyone speaks English
 깎아 줄 수 있냐고 물어봐 주세요=Please ask if they can give a discount
+
+# --- 대화 345: 메신저 자주 쓰는 말 225 (~다고 전해 줘) (2026-12-03) ---
+고맙다고 전해 줘=Please pass on my thanks
+고맙다고 전해 주세요=Please pass on my thanks
+미안하다고 전해 줘=Please pass on my apology
+미안하다고 전해 주세요=Please pass on my apologies
+잘 도착했다고 전해 줘=Please let everyone know I arrived safely
+생일 축하한다고 전해 줘=Please pass on my birthday wishes
+조금 늦는다고 전해 주세요=Please pass on the message that I'll be a little late
+전해 줄게=I'll pass it on
+전해 드릴게요=I'll pass on the message
+꼭 전해 줘=Make sure you pass it on

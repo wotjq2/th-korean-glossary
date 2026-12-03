@@ -38122,3 +38122,14 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 얼마나 걸리냐고 물어봐 주세요=Bitte fragen Sie, wie lange es dauert
 영어 할 줄 아냐고 물어봐 줘=Fragen Sie, ob jemand Englisch spricht
 깎아 줄 수 있냐고 물어봐 주세요=Bitte fragen Sie, ob ein Rabatt gewährt werden kann
+
+# --- 대화 345: 메신저 자주 쓰는 말 225 (~다고 전해 줘) (2026-12-03) ---
+고맙다고 전해 줘=Bitte geben Sie meinen Dank weiter
+고맙다고 전해 주세요=Bitte geben Sie meinen Dank weiter
+미안하다고 전해 줘=Bitte geben Sie meine Entschuldigung weiter
+미안하다고 전해 주세요=Bitte geben Sie meine Entschuldigung weiter
+잘 도착했다고 전해 줘=Bitte lassen Sie alle wissen, dass ich sicher angekommen bin
+생일 축하한다고 전해 줘=Bitte geben Sie meine Geburtstagswünsche weiter
+조금 늦는다고 전해 주세요=Bitte geben Sie mir Bescheid, dass ich etwas zu spät komme
+전해 드릴게요=Ich werde die Nachricht weiterleiten
+꼭 전해 줘=Stellen Sie sicher, dass Sie es weitergeben

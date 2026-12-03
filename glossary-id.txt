@@ -51739,3 +51739,14 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 얼마나 걸리냐고 물어봐 주세요=Mohon ditanyakan berapa lama waktu yang dibutuhkan
 영어 할 줄 아냐고 물어봐 줘=Tanyakan apakah ada yang berbicara bahasa Inggris
 깎아 줄 수 있냐고 물어봐 주세요=Silakan tanyakan apakah mereka dapat memberikan diskon
+
+# --- 대화 345: 메신저 자주 쓰는 말 225 (~다고 전해 줘) (2026-12-03) ---
+고맙다고 전해 줘=Tolong sampaikan terima kasihku
+고맙다고 전해 주세요=Tolong sampaikan terima kasihku
+미안하다고 전해 줘=Tolong sampaikan permintaan maafku
+미안하다고 전해 주세요=Tolong sampaikan permintaan maaf saya
+잘 도착했다고 전해 줘=Tolong beri tahu semua orang bahwa saya tiba dengan selamat
+생일 축하한다고 전해 줘=Tolong sampaikan ucapan selamat ulang tahunku
+조금 늦는다고 전해 주세요=Tolong sampaikan pesan bahwa saya akan sedikit terlambat
+전해 드릴게요=Saya akan menyampaikan pesannya
+꼭 전해 줘=Pastikan Anda menyebarkannya

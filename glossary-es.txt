@@ -61603,3 +61603,14 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 얼마나 걸리냐고 물어봐 주세요=Por favor pregunta cuanto tiempo se tarda
 영어 할 줄 아냐고 물어봐 줘=Pregunta si alguien habla inglés.
 깎아 줄 수 있냐고 물어봐 주세요=Por favor pregunte si pueden hacer un descuento.
+
+# --- 대화 345: 메신저 자주 쓰는 말 225 (~다고 전해 줘) (2026-12-03) ---
+고맙다고 전해 줘=Por favor pasale mi agradecimiento
+고맙다고 전해 주세요=Por favor pasale mi agradecimiento
+미안하다고 전해 줘=Por favor pasa mis disculpas
+미안하다고 전해 주세요=Por favor pasa mis disculpas
+잘 도착했다고 전해 줘=Por favor, hazles saber a todos que llegué sano y salvo.
+생일 축하한다고 전해 줘=Por favor, pasa mis deseos de cumpleaños.
+조금 늦는다고 전해 주세요=Por favor pasa el mensaje que llegaré un poco tarde.
+전해 드릴게요=pasaré el mensaje
+꼭 전해 줘=Asegúrate de transmitirlo

@@ -61466,3 +61466,14 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 얼마나 걸리냐고 물어봐 주세요=S'il vous plaît demandez combien de temps cela prend
 영어 할 줄 아냐고 물어봐 줘=Demandez si quelqu'un parle anglais
 깎아 줄 수 있냐고 물어봐 주세요=Veuillez demander s'ils peuvent accorder une réduction
+
+# --- 대화 345: 메신저 자주 쓰는 말 225 (~다고 전해 줘) (2026-12-03) ---
+고맙다고 전해 줘=Merci de transmettre mes remerciements
+고맙다고 전해 주세요=Merci de transmettre mes remerciements
+미안하다고 전해 줘=S'il vous plaît, transmettez mes excuses
+미안하다고 전해 주세요=Merci de transmettre mes excuses
+잘 도착했다고 전해 줘=S'il vous plaît, faites savoir à tout le monde que je suis arrivé sain et sauf
+생일 축하한다고 전해 줘=S'il vous plaît, transmettez mes vœux d'anniversaire
+전해 줄게=je vais le transmettre
+전해 드릴게요=je transmets le message
+꼭 전해 줘=Assurez-vous de le transmettre

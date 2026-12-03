@@ -24499,3 +24499,14 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 얼마나 걸리냐고 물어봐 주세요=Sila tanya berapa lama masa yang diambil
 영어 할 줄 아냐고 물어봐 줘=Tanya jika sesiapa bercakap bahasa Inggeris
 깎아 줄 수 있냐고 물어봐 주세요=Sila tanya jika mereka boleh memberikan diskaun
+
+# --- 대화 345: 메신저 자주 쓰는 말 225 (~다고 전해 줘) (2026-12-03) ---
+고맙다고 전해 줘=Tolong sampaikan terima kasih saya
+고맙다고 전해 주세요=Tolong sampaikan terima kasih saya
+미안하다고 전해 줘=Tolong sampaikan permohonan maaf saya
+미안하다고 전해 주세요=Tolong sampaikan permohonan maaf saya
+잘 도착했다고 전해 줘=Tolong maklumkan kepada semua orang bahawa saya tiba dengan selamat
+생일 축하한다고 전해 줘=Tolong sampaikan ucapan hari lahir saya
+조금 늦는다고 전해 주세요=Tolong sampaikan mesej bahawa saya akan lewat sedikit
+전해 줄게=Saya akan menyampaikannya
+전해 드릴게요=Saya akan menyampaikan mesej itu

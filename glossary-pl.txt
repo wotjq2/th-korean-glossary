@@ -36945,3 +36945,14 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 얼마나 걸리냐고 물어봐 주세요=Proszę zapytać, ile czasu to zajmie
 영어 할 줄 아냐고 물어봐 줘=Zapytaj, czy ktoś mówi po angielsku
 깎아 줄 수 있냐고 물어봐 주세요=Zapytaj, czy mogą dać zniżkę
+
+# --- 대화 345: 메신저 자주 쓰는 말 225 (~다고 전해 줘) (2026-12-03) ---
+고맙다고 전해 줘=Proszę przekazać moje podziękowania
+고맙다고 전해 주세요=Proszę przekazać moje podziękowania
+미안하다고 전해 줘=Proszę przekazać moje przeprosiny
+미안하다고 전해 주세요=Proszę przekazać moje przeprosiny
+잘 도착했다고 전해 줘=Proszę, dajcie znać wszystkim, że dotarłem bezpiecznie
+생일 축하한다고 전해 줘=Proszę przekazać moje życzenia urodzinowe
+조금 늦는다고 전해 주세요=Proszę przekazać wiadomość, że się trochę spóźnię
+전해 드릴게요=Przekażę wiadomość
+꼭 전해 줘=Upewnij się, że przekażesz to dalej

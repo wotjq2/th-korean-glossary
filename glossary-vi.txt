@@ -54677,3 +54677,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 얼마나 걸리냐고 물어봐 주세요=Xin hỏi phải mất bao lâu
 영어 할 줄 아냐고 물어봐 줘=Hỏi xem có ai nói được tiếng Anh không
 깎아 줄 수 있냐고 물어봐 주세요=Vui lòng hỏi xem họ có thể giảm giá không
+
+# --- 대화 345: 메신저 자주 쓰는 말 225 (~다고 전해 줘) (2026-12-03) ---
+고맙다고 전해 줘=Hãy chuyển lời cảm ơn của tôi
+고맙다고 전해 주세요=Hãy chuyển lời cảm ơn của tôi
+미안하다고 전해 줘=Hãy chuyển lời xin lỗi của tôi
+미안하다고 전해 주세요=Hãy chuyển lời xin lỗi của tôi
+잘 도착했다고 전해 줘=Hãy báo cho mọi người biết tôi đã đến nơi an toàn
+생일 축하한다고 전해 줘=Hãy chuyển lời chúc sinh nhật của tôi nhé
+조금 늦는다고 전해 주세요=Hãy chuyển lời nhắn rằng tôi sẽ đến muộn một chút
+전해 줄게=Tôi sẽ chuyển nó đi
+전해 드릴게요=Tôi sẽ chuyển tin nhắn
+꼭 전해 줘=Hãy chắc chắn rằng bạn chuyển nó đi
