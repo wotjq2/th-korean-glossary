@@ -21254,3 +21254,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 간신히 합격했어요=bahagya akong nakapasa
 겨우 하루 쉬었어=Isang araw lang ang pahinga ko
 겨우 몇 분 늦었는데=Na-late lang ako ng ilang minuto
+
+# --- 대화 434: 메신저 자주 쓰는 말 314 (일부러·실수로·모르고) (2026-12-03) ---
+모르고 그랬어=Ginawa ko ito ng hindi ko alam
+실수로 잘못 눌렀어요=Na-press ko ang maling button nang hindi sinasadya
+일부러 연락 안 한 거 아니야=Hindi kita sinasadya
+모르고 밟았어요=Tinapakan ko ito ng hindi ko namamalayan
+일부러 찾아와 줘서 고마워=Salamat sa pagpunta sa lahat ng paraan upang makita ako
+실수로 다른 사람한테 보냈어=Napadala ko ito sa iba nang hindi sinasadya

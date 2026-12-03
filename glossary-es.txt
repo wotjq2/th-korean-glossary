@@ -62528,3 +62528,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 겨우 오천 원이야=Son sólo cinco mil wones.
 간신히 합격했어요=Apenas pasé
 겨우 몇 분 늦었는데=solo llegué unos minutos tarde
+
+# --- 대화 434: 메신저 자주 쓰는 말 314 (일부러·실수로·모르고) (2026-12-03) ---
+모르고 그랬어=lo hice sin saber
+일부러 그랬지=Lo hiciste a propósito, ¿no?
+실수로 잘못 눌렀어요=Presioné el botón equivocado por error
+일부러 연락 안 한 거 아니야=No te estaba ignorando a propósito
+모르고 밟았어요=Lo pisé sin darme cuenta
+일부러 찾아와 줘서 고마워=Gracias por venir hasta el final para verme.
+실수로 다른 사람한테 보냈어=Se lo envié a otra persona por error.
