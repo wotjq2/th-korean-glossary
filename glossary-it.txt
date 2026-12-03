@@ -34389,3 +34389,12 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 내 말이 맞지=Ho ragione, vero?
 그 말도 맞네=Anche questo è vero
 듣고 보니 그렇네요=Ora che lo sento è vero
+
+# --- 대화 363: 메신저 자주 쓰는 말 243 (~고 와·~ㄴ 다음에) (2026-12-03) ---
+밥 먹은 다음에 얘기하자=Parliamo dopo aver mangiato
+일 끝난 다음에 전화할게=Ti chiamerò dopo che avrò finito di lavorare
+씻고 와=Vai a lavarti e torna indietro
+옷 갈아입고 올게=Vado a cambiarmi i vestiti
+잠깐 들렀다 갈게=Farò un salto prima di andare
+다 먹고 나서 가요=Andiamo dopo che abbiamo finito di mangiare
+숙제 다 하고 놀아=Gioca dopo aver finito i compiti

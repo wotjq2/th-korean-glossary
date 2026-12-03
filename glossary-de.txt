@@ -38316,3 +38316,11 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 내 말이 맞지=Ich habe recht, nicht wahr?
 그 말도 맞네=Das stimmt auch
 듣고 보니 그렇네요=Jetzt, wo ich es höre, stimmt es
+
+# --- 대화 363: 메신저 자주 쓰는 말 243 (~고 와·~ㄴ 다음에) (2026-12-03) ---
+밥 먹은 다음에 얘기하자=Lass uns nach dem Essen reden
+일 끝난 다음에 전화할게=Ich rufe dich an, wenn ich mit der Arbeit fertig bin
+씻고 와=Geh und wasche dich und komm zurück
+잠깐 들렀다 갈게=Ich komme noch kurz vorbei, bevor ich gehe
+다 먹고 나서 가요=Lass uns gehen, nachdem wir mit dem Essen fertig sind
+숙제 다 하고 놀아=Spielen Sie, nachdem Sie Ihre Hausaufgaben erledigt haben
