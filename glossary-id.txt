@@ -51532,3 +51532,14 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 주말만 되면 비가 와=Selalu hujan di akhir pekan
 전화만 하면 안 받아=Setiap kali aku menelponmu, kamu tidak menjawab
 시키기만 하면 다 할게요=Katakan saja apa yang harus saya lakukan dan saya akan melakukannya
+
+# --- 대화 327: 메신저 자주 쓰는 말 207 (말로 하는 까닭 ~아 가지고) (2026-12-03) ---
+늦잠 자 가지고 늦었어=Aku ketiduran jadi aku terlambat
+너무 바빠 가지고 연락 못 했어=Aku sangat sibuk sehingga aku tidak bisa menghubungimu
+폰이 꺼져 가지고 못 받았어=Ponselku mati jadi aku tidak bisa menjawabnya
+돈이 없어 가지고 못 샀어=Saya tidak punya uang jadi saya tidak bisa membelinya
+길을 잃어 가지고 좀 늦을 것 같아=Saya tersesat jadi saya mungkin sedikit terlambat
+비가 와 가지고 못 갔어요=Hujan jadi aku tidak bisa pergi
+차가 막혀 가지고 늦었어요=Lalu lintas padat jadi saya terlambat
+배가 아파 가지고 못 먹었어=Perutku sakit jadi aku tidak bisa makan
+몰라 가지고 그랬어요=Saya melakukannya karena saya tidak tahu

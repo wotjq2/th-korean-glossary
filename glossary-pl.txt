@@ -36732,3 +36732,14 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 주말만 되면 비가 와=W weekendy zawsze pada deszcz
 전화만 하면 안 받아=Kiedykolwiek dzwonię, nie odbierasz
 시키기만 하면 다 할게요=Powiedz mi tylko, co mam zrobić, a ja to zrobię
+
+# --- 대화 327: 메신저 자주 쓰는 말 207 (말로 하는 까닭 ~아 가지고) (2026-12-03) ---
+늦잠 자 가지고 늦었어=Zaspałem, więc się spóźniłem
+너무 바빠 가지고 연락 못 했어=Byłem tak zajęty, że nie mogłem się z tobą skontaktować
+폰이 꺼져 가지고 못 받았어=Telefon był wyłączony, więc nie mogłam odebrać
+돈이 없어 가지고 못 샀어=Nie miałem pieniędzy, więc nie mogłem go kupić
+길을 잃어 가지고 좀 늦을 것 같아=Zgubiłem się, więc mogę się trochę spóźnić
+비가 와 가지고 못 갔어요=Padało, więc nie mogłem iść
+차가 막혀 가지고 늦었어요=Był duży ruch, więc się spóźniłem
+배가 아파 가지고 못 먹었어=Bolał mnie brzuch, więc nie mogłam jeść
+몰라 가지고 그랬어요=Zrobiłem to, bo nie wiedziałem

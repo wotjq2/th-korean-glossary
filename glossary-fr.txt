@@ -61257,3 +61257,14 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 주말만 되면 비가 와=Il pleut toujours le week-end
 전화만 하면 안 받아=Chaque fois que je t'appelle, tu ne réponds pas
 시키기만 하면 다 할게요=Dis-moi juste quoi faire et je le ferai
+
+# --- 대화 327: 메신저 자주 쓰는 말 207 (말로 하는 까닭 ~아 가지고) (2026-12-03) ---
+늦잠 자 가지고 늦었어=J'ai trop dormi donc j'étais en retard
+너무 바빠 가지고 연락 못 했어=J'étais tellement occupé que je ne pouvais pas te contacter
+폰이 꺼져 가지고 못 받았어=Mon téléphone était éteint donc je ne pouvais pas répondre
+돈이 없어 가지고 못 샀어=Je n'avais pas d'argent donc je ne pouvais pas l'acheter
+길을 잃어 가지고 좀 늦을 것 같아=Je me suis perdu donc je pourrais être un peu en retard
+비가 와 가지고 못 갔어요=Il a plu donc je n'ai pas pu y aller
+차가 막혀 가지고 늦었어요=Il y avait beaucoup de trafic donc j'étais en retard
+배가 아파 가지고 못 먹었어=J'avais mal au ventre donc je ne pouvais pas manger
+몰라 가지고 그랬어요=Je l'ai fait parce que je ne savais pas

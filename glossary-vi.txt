@@ -54471,3 +54471,14 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 주말만 되면 비가 와=Cuối tuần trời luôn mưa
 전화만 하면 안 받아=Bất cứ khi nào tôi gọi bạn đều không trả lời
 시키기만 하면 다 할게요=Chỉ cần bảo tôi phải làm gì và tôi sẽ làm
+
+# --- 대화 327: 메신저 자주 쓰는 말 207 (말로 하는 까닭 ~아 가지고) (2026-12-03) ---
+늦잠 자 가지고 늦었어=Tôi ngủ quên nên đến muộn
+너무 바빠 가지고 연락 못 했어=Tôi bận quá không liên lạc được với bạn
+폰이 꺼져 가지고 못 받았어=Điện thoại của tôi tắt nên tôi không thể trả lời
+돈이 없어 가지고 못 샀어=Tôi không có tiền nên không mua được
+길을 잃어 가지고 좀 늦을 것 같아=Tôi bị lạc nên có thể đến muộn một chút
+비가 와 가지고 못 갔어요=Trời mưa nên tôi không thể đi được
+차가 막혀 가지고 늦었어요=Đường đông đúc nên tôi đến muộn
+배가 아파 가지고 못 먹었어=Bụng tôi đau nên không ăn được
+몰라 가지고 그랬어요=Tôi làm vậy vì tôi không biết

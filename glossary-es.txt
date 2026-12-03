@@ -61391,3 +61391,13 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 주말만 되면 비가 와=Siempre llueve los fines de semana.
 전화만 하면 안 받아=Cada vez que te llamo no contestas
 시키기만 하면 다 할게요=Sólo dime qué hacer y lo haré.
+
+# --- 대화 327: 메신저 자주 쓰는 말 207 (말로 하는 까닭 ~아 가지고) (2026-12-03) ---
+늦잠 자 가지고 늦었어=Me quedé dormido así que llegué tarde
+너무 바빠 가지고 연락 못 했어=Estaba tan ocupado que no pude contactarte.
+폰이 꺼져 가지고 못 받았어=Mi teléfono estaba apagado y no pude contestar.
+돈이 없어 가지고 못 샀어=No tenía dinero así que no pude comprarlo.
+비가 와 가지고 못 갔어요=Llovió y no pude ir.
+차가 막혀 가지고 늦었어요=Había mucho tráfico así que llegué tarde.
+배가 아파 가지고 못 먹었어=Me dolía el estómago y no podía comer.
+몰라 가지고 그랬어요=lo hice porque no lo sabia

@@ -30710,3 +30710,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 주말만 되면 비가 와=Hafta sonları daima yağmur yağar
 전화만 하면 안 받아=Ne zaman arasam cevap vermiyorsun
 시키기만 하면 다 할게요=Sadece bana ne yapacağımı söyle, ben de yapacağım
+
+# --- 대화 327: 메신저 자주 쓰는 말 207 (말로 하는 까닭 ~아 가지고) (2026-12-03) ---
+너무 바빠 가지고 연락 못 했어=O kadar meşguldüm ki sana ulaşamadım
+폰이 꺼져 가지고 못 받았어=Telefonum kapalı olduğundan cevap veremedim
+돈이 없어 가지고 못 샀어=Param olmadığı için satın alamadım
+길을 잃어 가지고 좀 늦을 것 같아=Kayboldum o yüzden biraz geç kalabilirim
+비가 와 가지고 못 갔어요=Yağmur yağdı gidemedim
+차가 막혀 가지고 늦었어요=Yoğun trafik vardı bu yüzden geç kaldım
+배가 아파 가지고 못 먹었어=Karnım ağrıdığı için yemek yiyemedim
+몰라 가지고 그랬어요=Bilmediğim için yaptım
