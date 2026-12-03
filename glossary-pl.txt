@@ -37893,3 +37893,11 @@ ATM 어디 있어요=Gdzie jest bankomat?
 돈 다 쓴 줄도 모르고 또 샀어=Kupiłem więcej, nie zdając sobie sprawy, że wydałem wszystkie pieniądze
 그런 줄도 모르고 미안해=Przepraszam, nie miałem pojęcia
 네가 기다리는 줄도 모르고=Nie miałem pojęcia, że czekasz
+
+# --- 대화 437: 메신저 자주 쓰는 말 317 (~면 몰라도) (2026-12-03) ---
+주말이면 몰라도 평일엔 안 돼=Może w weekend, ale nie w dni powszednie
+한두 번이면 몰라도 매일은 힘들어=Raz czy dwa są w porządku, ale każdy dzień jest trudny
+싸면 몰라도 이 가격엔 안 사=Może gdyby był tani, ale nie za tę cenę
+가까우면 몰라도 거긴 너무 멀어=Może gdyby było blisko, ale jest za daleko
+급하면 몰라도 내일 해도 돼=Jeśli nie jest to pilne, możesz to zrobić jutro
+비가 오면 몰라도 갈 거야=Chyba że będzie padać to jadę

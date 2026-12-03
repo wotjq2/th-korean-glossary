@@ -25438,3 +25438,12 @@ ATM 어디 있어요=Di manakah ATM?
 돈 다 쓴 줄도 모르고 또 샀어=Saya membeli lebih banyak tanpa menyedari saya telah menghabiskan semua wang saya
 그런 줄도 모르고 미안해=Maaf, saya tidak tahu
 네가 기다리는 줄도 모르고=Saya tidak tahu anda sedang menunggu
+
+# --- 대화 437: 메신저 자주 쓰는 말 317 (~면 몰라도) (2026-12-03) ---
+주말이면 몰라도 평일엔 안 돼=Mungkin pada hujung minggu, tetapi tidak pada hari bekerja
+너라면 몰라도 나는 못 해=Mungkin anda boleh, tetapi saya tidak boleh
+조금이면 몰라도 이건 너무 많아=Sedikit bolehlah, tetapi ini terlalu banyak
+싸면 몰라도 이 가격엔 안 사=Jika ia murah mungkin, tetapi tidak pada harga ini
+가까우면 몰라도 거긴 너무 멀어=Jika ia dekat mungkin, tetapi ia terlalu jauh
+급하면 몰라도 내일 해도 돼=Kecuali jika ia mendesak, anda boleh melakukannya esok
+비가 오면 몰라도 갈 거야=Kecuali hujan, saya akan pergi

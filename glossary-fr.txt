@@ -62423,3 +62423,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 돈 다 쓴 줄도 모르고 또 샀어=J'en ai acheté plus sans réaliser que j'avais dépensé tout mon argent
 그런 줄도 모르고 미안해=Je suis désolé, je n'en avais aucune idée
 네가 기다리는 줄도 모르고=Je ne savais pas que tu attendais
+
+# --- 대화 437: 메신저 자주 쓰는 말 317 (~면 몰라도) (2026-12-03) ---
+주말이면 몰라도 평일엔 안 돼=Peut-être le week-end, mais pas en semaine
+너라면 몰라도 나는 못 해=Peut-être que tu pourrais, mais je ne peux pas
+조금이면 몰라도 이건 너무 많아=Un peu serait bien, mais c'est trop
+한두 번이면 몰라도 매일은 힘들어=Une ou deux fois, c'est bien, mais chaque jour est dur
+싸면 몰라도 이 가격엔 안 사=Si c'était bon marché peut-être, mais pas à ce prix
+가까우면 몰라도 거긴 너무 멀어=Si c'était proche peut-être, mais c'est trop loin
+급하면 몰라도 내일 해도 돼=Sauf si c'est urgent, tu peux le faire demain
+비가 오면 몰라도 갈 거야=Sauf s'il pleut, j'y vais

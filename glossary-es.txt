@@ -62556,3 +62556,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 아픈 줄도 모르고 일했어=Seguí trabajando sin darme cuenta que estaba enfermo
 그런 줄도 모르고 미안해=Lo siento, no tenía idea
 네가 기다리는 줄도 모르고=No tenía idea de que estabas esperando
+
+# --- 대화 437: 메신저 자주 쓰는 말 317 (~면 몰라도) (2026-12-03) ---
+주말이면 몰라도 평일엔 안 돼=Quizás el fin de semana, pero no entre semana.
+너라면 몰라도 나는 못 해=Tal vez tú podrías, pero yo no puedo.
+조금이면 몰라도 이건 너무 많아=Un poco estaría bien, pero esto es demasiado.
+한두 번이면 몰라도 매일은 힘들어=Una o dos veces está bien, pero cada día es difícil.
+싸면 몰라도 이 가격엔 안 사=Si fuera barato tal vez, pero no a este precio.
+가까우면 몰라도 거긴 너무 멀어=Si estuviera cerca tal vez, pero está demasiado lejos.
+급하면 몰라도 내일 해도 돼=A menos que sea urgente, puedes hacerlo mañana.
