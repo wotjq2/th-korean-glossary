@@ -35358,3 +35358,13 @@ ATM 어디 있어요=Dov'è un bancomat?
 어떻게 하루 만에 다 했어=Come hai fatto tutto in un giorno?
 어떻게 알았어=Come lo sapevi?
 어떻게 그걸 몰라=Come potresti non saperlo?
+
+# --- 대화 457: 메신저 자주 쓰는 말 337 (용건 꺼내기) (2026-12-03) ---
+다른 게 아니라 부탁이 있어서요=Il fatto è che ho un favore da chiederti
+다른 게 아니라 물어볼 게 있어서=Ti contatto perché ho una domanda
+실은 할 말이 있어=In realtà c'è qualcosa che devo dirti
+말 나온 김에 하나 물어볼게=Visto che siamo in tema, lascia che ti chieda una cosa
+갑자기 생각났는데=Mi è appena venuta in mente una cosa
+별건 아닌데=Non è niente di grave, ma
+본론으로 들어갈게요=Vorrei arrivare al punto
+혹시 시간 괜찮으면 잠깐 얘기할 수 있어=Se hai tempo, possiamo parlare un minuto?

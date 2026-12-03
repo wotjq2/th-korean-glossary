@@ -55805,3 +55805,14 @@ ATM 어디 있어요=ATM ở đâu?
 어떻게 하루 만에 다 했어=Làm thế nào bạn làm được tất cả chỉ trong một ngày?
 어떻게 알았어=Làm sao bạn biết được?
 어떻게 그걸 몰라=Làm sao bạn có thể không biết điều đó?
+
+# --- 대화 457: 메신저 자주 쓰는 말 337 (용건 꺼내기) (2026-12-03) ---
+다른 게 아니라 부탁이 있어서요=Vấn đề là tôi có một việc muốn nhờ
+다른 게 아니라 물어볼 게 있어서=Tôi liên hệ với bạn vì tôi có một câu hỏi
+실은 할 말이 있어=Thật ra có điều này tôi cần nói với bạn
+말 나온 김에 하나 물어볼게=Vì chúng ta đang nói về chủ đề này, hãy để tôi hỏi bạn một điều
+갑자기 생각났는데=Có điều gì đó vừa chợt đến trong tâm trí
+별건 아닌데=Nó không có gì to tát nhưng
+본론으로 들어갈게요=Hãy để tôi đi vào vấn đề
+혹시 시간 괜찮으면 잠깐 얘기할 수 있어=Nếu bạn có thời gian, chúng ta có thể nói chuyện một lát được không?
+다름이 아니라 내일 일 때문에 연락했어=Tôi sẽ liên lạc với bạn về ngày mai

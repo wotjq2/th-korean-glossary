@@ -62743,3 +62743,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 어떻게 이렇게 맛있을 수가 있지=¿Cómo puede ser tan delicioso?
 어떻게 하루 만에 다 했어=¿Cómo hiciste todo en un día?
 어떻게 알았어=¿Cómo lo supiste?
+
+# --- 대화 457: 메신저 자주 쓰는 말 337 (용건 꺼내기) (2026-12-03) ---
+다른 게 아니라 부탁이 있어서요=La cosa es que tengo un favor que pedirte.
+다른 게 아니라 물어볼 게 있어서=Me comunico con ustedes porque tengo una pregunta.
+말 나온 김에 하나 물어볼게=Ya que estamos en el tema déjame preguntarte algo.
+갑자기 생각났는데=Algo me vino a la mente
+별건 아닌데=No es nada grande, pero
+본론으로 들어갈게요=Déjame ir al punto
+혹시 시간 괜찮으면 잠깐 얘기할 수 있어=Si tienes tiempo, ¿podemos hablar un minuto?

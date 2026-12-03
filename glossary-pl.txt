@@ -38081,3 +38081,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 어떻게 이렇게 맛있을 수가 있지=Jak to może być takie pyszne?
 어떻게 하루 만에 다 했어=Jak zrobiłeś to wszystko w jeden dzień?
 어떻게 알았어=Skąd wiedziałeś?
+
+# --- 대화 457: 메신저 자주 쓰는 말 337 (용건 꺼내기) (2026-12-03) ---
+다른 게 아니라 부탁이 있어서요=Rzecz w tym, że mam do ciebie prośbę
+다른 게 아니라 물어볼 게 있어서=Kontaktuję się z Tobą, ponieważ mam pytanie
+실은 할 말이 있어=Właściwie, jest coś, co muszę ci powiedzieć
+말 나온 김에 하나 물어볼게=Skoro już jesteśmy przy tym temacie, pozwól, że cię o coś zapytam
+갑자기 생각났는데=Coś właśnie przyszło mi do głowy
+별건 아닌데=To nic wielkiego, ale
+본론으로 들어갈게요=Pozwólcie, że przejdę do rzeczy
+혹시 시간 괜찮으면 잠깐 얘기할 수 있어=Jeśli masz czas, możemy porozmawiać przez chwilę?
+다름이 아니라 내일 일 때문에 연락했어=Skontaktuję się z Tobą w sprawie jutra

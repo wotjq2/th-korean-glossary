@@ -52870,3 +52870,12 @@ ATM 어디 있어요=Dimana ATMnya?
 어떻게 하루 만에 다 했어=Bagaimana Anda melakukan semuanya dalam satu hari?
 어떻게 알았어=Bagaimana kamu tahu?
 어떻게 그걸 몰라=Bagaimana mungkin kamu tidak mengetahuinya?
+
+# --- 대화 457: 메신저 자주 쓰는 말 337 (용건 꺼내기) (2026-12-03) ---
+다른 게 아니라 물어볼 게 있어서=Saya menghubungi Anda karena saya punya pertanyaan
+말 나온 김에 하나 물어볼게=Karena kita sedang membahas topik ini, izinkan saya menanyakan sesuatu kepada Anda
+갑자기 생각났는데=Sesuatu baru saja terlintas dalam pikiran
+별건 아닌데=Bukan hal yang besar, tapi
+본론으로 들어갈게요=Biarkan saya langsung ke intinya
+혹시 시간 괜찮으면 잠깐 얘기할 수 있어=Jika Anda punya waktu, bisakah kita bicara sebentar?
+다름이 아니라 내일 일 때문에 연락했어=Saya menghubungi Anda tentang besok

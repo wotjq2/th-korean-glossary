@@ -39280,3 +39280,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 어떻게 하루 만에 다 했어=Wie hast du das alles an einem Tag geschafft?
 어떻게 알았어=Woher wusstest du das?
 어떻게 그걸 몰라=Wie konntest du das nicht wissen?
+
+# --- 대화 457: 메신저 자주 쓰는 말 337 (용건 꺼내기) (2026-12-03) ---
+다른 게 아니라 부탁이 있어서요=Die Sache ist die, ich muss Sie um einen Gefallen bitten
+다른 게 아니라 물어볼 게 있어서=Ich kontaktiere Sie, weil ich eine Frage habe
+실은 할 말이 있어=Eigentlich muss ich dir etwas sagen
+말 나온 김에 하나 물어볼게=Da wir gerade beim Thema sind, möchte ich Sie etwas fragen
+갑자기 생각났는데=Da ist mir gerade etwas eingefallen
+별건 아닌데=Es ist nichts Großes, aber
+본론으로 들어갈게요=Lassen Sie mich zum Punkt kommen
+혹시 시간 괜찮으면 잠깐 얘기할 수 있어=Wenn Sie Zeit haben, können wir uns kurz unterhalten?
+다름이 아니라 내일 일 때문에 연락했어=Ich melde mich wegen morgen bei Ihnen
