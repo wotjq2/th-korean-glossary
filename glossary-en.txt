@@ -66998,3 +66998,15 @@ QR 코드 보내 주세요=Please send me the QR code
 일찍 잤는데도 늦잠 잤어=I overslept even though I went to bed early
 연습했는데도 어려워요=It's still hard even though I practiced
 바쁜데도 와 줘서 고마워=Thanks for coming even though you're busy
+
+# --- 대화 352: 메신저 자주 쓰는 말 232 (~가 이상해) (2026-12-03) ---
+냄새가 이상해요=It smells strange
+이상한 냄새 안 나=Don't you smell something strange?
+차에서 이상한 소리가 나요=The car is making a strange noise
+폰이 좀 이상해=My phone is acting strange
+맛이 좀 이상한데=It tastes a little strange
+몸이 좀 이상해요=I don't feel quite right
+화면이 이상하게 나와요=The screen looks strange
+뭔가 이상해=Something is wrong
+이상하다 아까는 됐는데=That's strange it worked earlier
+물 색깔이 이상해요=The water is a strange color

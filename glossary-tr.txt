@@ -30983,3 +30983,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 일찍 잤는데도 늦잠 잤어=Erken yatmama rağmen uyuyakalmışım
 연습했는데도 어려워요=Pratik yapmama rağmen hala zor
 바쁜데도 와 줘서 고마워=Meşgul olmana rağmen geldiğin için teşekkürler
+
+# --- 대화 352: 메신저 자주 쓰는 말 232 (~가 이상해) (2026-12-03) ---
+냄새가 이상해요=Garip kokuyor
+이상한 냄새 안 나=Garip bir şeyin kokusunu almıyor musun?
+차에서 이상한 소리가 나요=Araba garip bir ses çıkarıyor
+폰이 좀 이상해=Telefonum garip davranıyor
+맛이 좀 이상한데=Tadı biraz tuhaf
+몸이 좀 이상해요=pek doğru hissetmiyorum
+화면이 이상하게 나와요=Ekran tuhaf görünüyor
+물 색깔이 이상해요=Su tuhaf bir renk

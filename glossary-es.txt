@@ -61678,3 +61678,14 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 일찍 잤는데도 늦잠 잤어=Me quedé dormido a pesar de que me acosté temprano.
 연습했는데도 어려워요=Todavía es difícil a pesar de que practiqué.
 바쁜데도 와 줘서 고마워=Gracias por venir aunque estés ocupado
+
+# --- 대화 352: 메신저 자주 쓰는 말 232 (~가 이상해) (2026-12-03) ---
+냄새가 이상해요=huele raro
+이상한 냄새 안 나=¿No hueles algo extraño?
+차에서 이상한 소리가 나요=El auto hace un ruido extraño
+폰이 좀 이상해=Mi teléfono está actuando extraño
+맛이 좀 이상한데=Tiene un sabor un poco extraño
+화면이 이상하게 나와요=La pantalla se ve rara
+뭔가 이상해=algo anda mal
+이상하다 아까는 됐는데=Es extraño, funcionó antes.
+물 색깔이 이상해요=El agua es de un color extraño.

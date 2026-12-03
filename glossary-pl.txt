@@ -37022,3 +37022,12 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 일찍 잤는데도 늦잠 잤어=Zaspałem, mimo że wcześnie poszedłem spać
 연습했는데도 어려워요=Nadal jest mi ciężko, mimo że ćwiczyłem
 바쁜데도 와 줘서 고마워=Dziękuję, że przyszedłeś, mimo że jesteś zajęty
+
+# --- 대화 352: 메신저 자주 쓰는 말 232 (~가 이상해) (2026-12-03) ---
+냄새가 이상해요=Pachnie dziwnie
+이상한 냄새 안 나=Nie czujesz czegoś dziwnego?
+차에서 이상한 소리가 나요=Samochód wydaje dziwny dźwięk
+폰이 좀 이상해=Mój telefon zachowuje się dziwnie
+맛이 좀 이상한데=Smakuje trochę dziwnie
+화면이 이상하게 나와요=Ekran wygląda dziwnie
+물 색깔이 이상해요=Woda ma dziwny kolor
