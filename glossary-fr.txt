@@ -62442,3 +62442,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 툭하면 인터넷이 끊겨요=Internet continue de se couper
 툭하면 약속을 취소해=Tu annules toujours des projets
 툭하면 배가 아파요=J'ai mal au ventre tout le temps
+
+# --- 대화 439: 메신저 자주 쓰는 말 319 (아무튼·어쨌든·그나저나) (2026-12-03) ---
+아무튼 고마워=Quoi qu'il en soit, merci
+어쨌든 잘됐다=En tout cas, c'est bien
+그나저나 밥은 먹었어=Au fait, tu as mangé ?
+아무튼 내일 봐=Quoi qu'il en soit, à demain
+어쨌든 끝났어=Quoi qu'il en soit, c'est fini
+그건 그렇고 내일 시간 있어=Au fait, es-tu libre demain ?
+어쨌든 다행이야=Quoi qu'il en soit, je suis content
+아무튼 조심해=Quoi qu'il en soit, soyez prudent
+어쨌든 해 보자=Essayons quand même

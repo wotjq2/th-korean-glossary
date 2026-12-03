@@ -35182,3 +35182,13 @@ ATM 어디 있어요=Dov'è un bancomat?
 툭하면 고장 나=Si rompe continuamente
 툭하면 약속을 취소해=Cancelli sempre i piani
 툭하면 배가 아파요=Mi fa male lo stomaco tutto il tempo
+
+# --- 대화 439: 메신저 자주 쓰는 말 319 (아무튼·어쨌든·그나저나) (2026-12-03) ---
+아무튼 고마워=Comunque, grazie
+그나저나 밥은 먹었어=A proposito, hai mangiato?
+아무튼 내일 봐=Comunque, ci vediamo domani
+어쨌든 끝났어=Comunque è finita
+그건 그렇고 내일 시간 있어=A proposito, sei libero domani?
+어쨌든 다행이야=Comunque, sono felice
+아무튼 조심해=Comunque, stai attento
+어쨌든 해 보자=Proviamolo comunque

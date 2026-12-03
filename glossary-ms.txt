@@ -25457,3 +25457,13 @@ ATM 어디 있어요=Di manakah ATM?
 툭하면 고장 나=Ia rosak sepanjang masa
 툭하면 약속을 취소해=Anda sentiasa membatalkan rancangan
 툭하면 배가 아파요=Perut saya sakit sepanjang masa
+
+# --- 대화 439: 메신저 자주 쓰는 말 319 (아무튼·어쨌든·그나저나) (2026-12-03) ---
+아무튼 고마워=Apa pun, terima kasih
+어쨌든 잘됐다=Bagaimanapun, itu bagus
+아무튼 내일 봐=Anyway, jumpa esok
+어쨌든 끝났어=Bagaimanapun, ia sudah berakhir
+그건 그렇고 내일 시간 있어=By the way, awak free ke esok?
+어쨌든 다행이야=Bagaimanapun, saya gembira
+아무튼 조심해=Apa pun, berhati-hati
+어쨌든 해 보자=Jom cuba juga
