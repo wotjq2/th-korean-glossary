@@ -67281,3 +67281,14 @@ ATM 어디 있어요=Where is an ATM?
 시간 가는 줄 몰랐어=I lost track of time
 십 분 남았어=There are ten minutes left
 두 시간 차이 나요=There's a two-hour difference
+
+# --- 대화 379: 메신저 자주 쓰는 말 259 (요일·날짜) (2026-12-03) ---
+다음 주 화요일 어때=How about next Tuesday?
+이번 주 금요일에 만나요=Let's meet this Friday
+월말에 시간 돼요=I'm free at the end of the month
+날짜 정했어=Did you set the date?
+날짜를 바꿔도 될까요=Can we change the date?
+3일 뒤에 갈게=I'll go in three days
+오늘이 마감이에요=Today is the deadline
+달력 좀 볼게요=Let me check the calendar
+연휴가 언제예요=When is the long holiday?

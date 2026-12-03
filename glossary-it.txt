@@ -34542,3 +34542,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 시간 가는 줄 몰랐어=Ho perso la cognizione del tempo
 십 분 남았어=Mancano dieci minuti alla fine
 두 시간 차이 나요=C'è una differenza di due ore
+
+# --- 대화 379: 메신저 자주 쓰는 말 259 (요일·날짜) (2026-12-03) ---
+다음 주 화요일 어때=Che ne dici di martedì prossimo?
+이번 주 금요일에 만나요=Incontriamoci questo venerdì
+월말에 시간 돼요=Sono libero a fine mese
+날짜 정했어=Hai fissato la data?
+날짜를 바꿔도 될까요=Possiamo cambiare la data?
+3일 뒤에 갈게=Andrò tra tre giorni
+오늘이 마감이에요=Oggi è la scadenza
+달력 좀 볼게요=Fammi controllare il calendario
+연휴가 언제예요=Quand'è la vacanza lunga?

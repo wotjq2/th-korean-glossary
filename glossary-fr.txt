@@ -61806,3 +61806,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 시간 가는 줄 몰랐어=J'ai perdu la notion du temps
 십 분 남았어=Il reste dix minutes
 두 시간 차이 나요=Il y a une différence de deux heures
+
+# --- 대화 379: 메신저 자주 쓰는 말 259 (요일·날짜) (2026-12-03) ---
+다음 주 화요일 어때=Et mardi prochain ?
+이번 주 금요일에 만나요=Rencontrons-nous ce vendredi
+월말에 시간 돼요=je suis libre à la fin du mois
+날짜 정했어=Avez-vous fixé la date ?
+날짜를 바꿔도 될까요=Pouvons-nous changer la date ?
+3일 뒤에 갈게=j'irai dans trois jours
+오늘이 마감이에요=Aujourd'hui c'est la date limite
+달력 좀 볼게요=Laisse-moi vérifier le calendrier
+연휴가 언제예요=Quand sont les longues vacances ?

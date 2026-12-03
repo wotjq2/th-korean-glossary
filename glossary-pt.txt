@@ -36435,3 +36435,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 시간 가는 줄 몰랐어=Eu perdi a noção do tempo
 십 분 남았어=Faltam dez minutos
 두 시간 차이 나요=Há uma diferença de duas horas
+
+# --- 대화 379: 메신저 자주 쓰는 말 259 (요일·날짜) (2026-12-03) ---
+다음 주 화요일 어때=Que tal na próxima terça-feira?
+이번 주 금요일에 만나요=Vamos nos encontrar nesta sexta-feira
+월말에 시간 돼요=Estou livre no final do mês
+날짜 정했어=Você marcou a data?
+날짜를 바꿔도 될까요=Podemos mudar a data?
+3일 뒤에 갈게=Eu irei em três dias
+오늘이 마감이에요=Hoje é o prazo
+달력 좀 볼게요=Deixe-me verificar o calendário
+연휴가 언제예요=Quando é o feriado prolongado?
