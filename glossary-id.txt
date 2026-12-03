@@ -53257,3 +53257,12 @@ ATM 어디 있어요=Dimana ATMnya?
 하마터면 잊어버릴 뻔했어=Saya hampir lupa
 하마터면 큰일 날 뻔했어=Sesuatu yang buruk hampir terjadi
 하마터면 버스 놓칠 뻔했어=Saya hampir ketinggalan bus
+
+# --- 대화 498: 메신저 자주 쓰는 말 378 (~지 말걸·~ㄹ걸 그랬어) (2026-12-04) ---
+말하지 말걸=Aku seharusnya tidak mengatakannya
+먹지 말걸=Seharusnya aku tidak memakannya
+사지 말걸=Seharusnya aku tidak membelinya
+오지 말걸=Aku seharusnya tidak datang
+미리 예약할걸 그랬어=Saya seharusnya memesan terlebih dahulu
+그냥 집에 있을걸 그랬어=Seharusnya aku tetap di rumah saja
+먼저 물어볼걸 그랬어=Seharusnya aku bertanya dulu

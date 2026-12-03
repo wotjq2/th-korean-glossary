@@ -56191,3 +56191,12 @@ ATM 어디 있어요=ATM ở đâu?
 하마터면 잊어버릴 뻔했어=Tôi gần như quên mất
 하마터면 큰일 날 뻔했어=Một điều gì đó khủng khiếp gần như đã xảy ra
 하마터면 버스 놓칠 뻔했어=Tôi gần như lỡ chuyến xe buýt
+
+# --- 대화 498: 메신저 자주 쓰는 말 378 (~지 말걸·~ㄹ걸 그랬어) (2026-12-04) ---
+말하지 말걸=Đáng lẽ tôi không nên nói điều đó
+먹지 말걸=Đáng lẽ tôi không nên ăn nó
+사지 말걸=Đáng lẽ tôi không nên mua nó
+오지 말걸=Đáng lẽ tôi không nên đến
+미리 예약할걸 그랬어=Đáng lẽ tôi nên đặt trước
+그냥 집에 있을걸 그랬어=Lẽ ra tôi nên ở nhà
+먼저 물어볼걸 그랬어=Lẽ ra tôi nên hỏi trước
