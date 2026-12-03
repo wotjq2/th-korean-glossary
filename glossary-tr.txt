@@ -32560,3 +32560,13 @@ ATM 어디 있어요=ATM nerede?
 몰래 먹지 마=Arkamdan yemeyin
 직접 와서 봐=Gel ve kendin gör
 직접 해 봐=Kendin yapmayı dene
+
+# --- 대화 512: 메신저 자주 쓰는 말 392 (~조차·마저) (2026-12-04) ---
+물조차 못 마셨어=su bile içemedim
+이름조차 몰라=Adını bile bilmiyorum
+너조차 모르면 누가 알아=Sen bile bilmiyorsan, kim bilebilir?
+너마저 그러기야=Sen bile mi bunu bana yapıyorsun?
+이거 마저 먹고 갈게=Bunu yemeyi bitireceğim ve sonra gideceğim
+하던 거 마저 할게=Yaptığım işi bitireceğim
+마저 얘기해=Söylediklerini bitir
+비마저 오네=Ve şimdi yağmur bile yağıyor

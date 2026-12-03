@@ -56328,3 +56328,13 @@ ATM 어디 있어요=ATM ở đâu?
 직접 만나서 얘기하자=Hãy nói về nó một cách trực tiếp
 직접 와서 봐=Hãy đến và xem cho chính mình
 직접 해 봐=Hãy thử tự mình làm điều đó
+
+# --- 대화 512: 메신저 자주 쓰는 말 392 (~조차·마저) (2026-12-04) ---
+물조차 못 마셨어=Tôi thậm chí không thể uống nước
+이름조차 몰라=Tôi thậm chí còn không biết tên
+너조차 모르면 누가 알아=Nếu ngay cả bạn cũng không biết thì ai sẽ biết?
+너마저 그러기야=Ngay cả bạn cũng đang làm điều này với tôi?
+이거 마저 먹고 갈게=Tôi sẽ ăn xong cái này rồi đi
+하던 거 마저 할게=Tôi sẽ hoàn thành việc tôi đang làm
+마저 얘기해=Hãy kết thúc những gì bạn đang nói
+비마저 오네=Và bây giờ trời thậm chí còn đang mưa

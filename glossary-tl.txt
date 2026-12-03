@@ -21961,3 +21961,13 @@ ATM 어디 있어요=Nasaan ang ATM?
 직접 만나서 얘기하자=Pag-usapan natin ito ng personal
 직접 와서 봐=Halika at tingnan para sa iyong sarili
 직접 해 봐=Subukan mong gawin ito sa iyong sarili
+
+# --- 대화 512: 메신저 자주 쓰는 말 392 (~조차·마저) (2026-12-04) ---
+물조차 못 마셨어=Hindi man lang ako nakainom ng tubig
+이름조차 몰라=Ni hindi ko alam ang pangalan
+너조차 모르면 누가 알아=Kung kahit hindi mo alam, sino?
+너마저 그러기야=Kahit na ginagawa mo ito sa akin?
+이거 마저 먹고 갈게=Tapusin ko na itong kainin at pagkatapos ay aalis na ako
+하던 거 마저 할게=Tatapusin ko na ang ginagawa ko
+마저 얘기해=Tapusin mo na yang sinasabi mo
+비마저 오네=At ngayon ay umuulan pa
