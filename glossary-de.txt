@@ -38612,3 +38612,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 할인 코드 있어=Haben Sie einen Rabattcode?
 리뷰 보고 샀어=Ich habe es gekauft, nachdem ich die Rezensionen gelesen hatte
 주문 취소했어요=Ich habe die Bestellung storniert
+
+# --- 대화 393: 메신저 자주 쓰는 말 273 (공부·시험) (2026-12-03) ---
+공부하기 싫다=Ich möchte nicht studieren
+밤새 공부했어=Ich habe die ganze Nacht gelernt
+시험이 언제야=Wann ist die Prüfung?
+결과 나왔어=Sind die Ergebnisse da?
+수업 끝났어=Der Unterricht ist vorbei
+과제가 너무 많아=Ich habe zu viele Hausaufgaben
+도서관에서 공부하고 있어=Ich lerne in der Bibliothek

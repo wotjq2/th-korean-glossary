@@ -34694,3 +34694,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 할인 코드 있어=Hai un codice sconto?
 리뷰 보고 샀어=L'ho comprato dopo aver letto le recensioni
 주문 취소했어요=Ho annullato l'ordine
+
+# --- 대화 393: 메신저 자주 쓰는 말 273 (공부·시험) (2026-12-03) ---
+공부하기 싫다=Non voglio studiare
+밤새 공부했어=Ho studiato tutta la notte
+시험이 언제야=Quando è l'esame?
+결과 나왔어=Sono usciti i risultati?
+수업 끝났어=La lezione è finita
+과제가 너무 많아=Ho troppi compiti
+도서관에서 공부하고 있어=Sto studiando in biblioteca

@@ -67440,3 +67440,12 @@ ATM 어디 있어요=Where is an ATM?
 할인 코드 있어=Do you have a discount code?
 리뷰 보고 샀어=I bought it after reading the reviews
 주문 취소했어요=I canceled the order
+
+# --- 대화 393: 메신저 자주 쓰는 말 273 (공부·시험) (2026-12-03) ---
+공부하기 싫다=I don't want to study
+밤새 공부했어=I studied all night
+시험이 언제야=When is the exam?
+결과 나왔어=Are the results out?
+수업 끝났어=Class is over
+과제가 너무 많아=I have too much homework
+도서관에서 공부하고 있어=I'm studying at the library
