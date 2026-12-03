@@ -37697,3 +37697,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 일주일이나 아팠어=Fiquei doente por uma semana inteira
 반나절이나 걸렸어=Demorou meio dia
 밥을 두 그릇이나 먹었어=Eu comi duas tigelas inteiras de arroz
+
+# --- 대화 503: 메신저 자주 쓰는 말 383 (굳이·웬만하면) (2026-12-04) ---
+굳이 그럴 필요 없어=Não há necessidade de fazer isso
+굳이 말 안 해도 알아=Eu sei mesmo sem você dizer isso
+굳이 왜=Por que se dar ao trabalho?
+굳이 지금 해야 돼=Nós realmente temos que fazer isso agora?
+웬만하면 오늘 끝내자=Vamos tentar terminar hoje se pudermos
+웬만하면 택시 타=Pegue um táxi se puder
+웬만하면 같이 가자=Vamos juntos se possível

@@ -68605,3 +68605,14 @@ ATM 어디 있어요=Where is an ATM?
 반나절이나 걸렸어=It took half a day
 이렇게나 많이=This much?
 밥을 두 그릇이나 먹었어=I ate two whole bowls of rice
+
+# --- 대화 503: 메신저 자주 쓰는 말 383 (굳이·웬만하면) (2026-12-04) ---
+굳이 안 와도 돼=You don't need to bother coming
+굳이 그럴 필요 없어=There's no need to do that
+굳이 말 안 해도 알아=I know even without you saying it
+굳이 왜=Why go to the trouble?
+굳이 지금 해야 돼=Do we really have to do it now?
+웬만하면 오늘 끝내자=Let's try to finish today if we can
+웬만하면 택시 타=Take a taxi if you can
+웬만하면 참아=Try to put up with it if you can
+웬만하면 같이 가자=Let's go together if possible

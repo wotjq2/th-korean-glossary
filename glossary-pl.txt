@@ -38514,3 +38514,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 일주일이나 아팠어=Cały tydzień byłem chory
 반나절이나 걸렸어=Zajęło to pół dnia
 밥을 두 그릇이나 먹었어=Zjadłem dwie całe miski ryżu
+
+# --- 대화 503: 메신저 자주 쓰는 말 383 (굳이·웬만하면) (2026-12-04) ---
+굳이 안 와도 돼=Nie musisz zawracać sobie głowy przychodzeniem
+굳이 그럴 필요 없어=Nie ma potrzeby tego robić
+굳이 말 안 해도 알아=Wiem, nawet jeśli tego nie mówisz
+굳이 왜=Po co się trudzić?
+굳이 지금 해야 돼=Czy naprawdę musimy to robić teraz?
+웬만하면 오늘 끝내자=Spróbujmy zakończyć dzisiaj, jeśli możemy
+웬만하면 택시 타=Jeśli możesz, weź taksówkę
+웬만하면 참아=Spróbuj to znieść, jeśli możesz
+웬만하면 같이 가자=Jeśli to możliwe, pójdźmy razem
