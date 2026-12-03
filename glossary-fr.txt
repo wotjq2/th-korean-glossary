@@ -61693,3 +61693,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 아직도 화났어=Es-tu toujours en colère ?
 변명하지 않을게=je ne trouverai pas d'excuses
 용서해 줘서 고마워=Merci de m'avoir pardonné
+
+# --- 대화 367: 메신저 자주 쓰는 말 247 (집안일) (2026-12-03) ---
+빨래 돌렸어=J'ai commencé la lessive
+빨래 좀 개 줘=Veuillez plier le linge
+빨래 걷어야 돼=Je dois apporter le linge
+쓰레기 좀 버려 줘=S'il vous plaît, sortez les poubelles
+청소 좀 도와줘=S'il vous plaît, aidez-moi à nettoyer
+청소기 돌렸어요=j'ai passé l'aspirateur
+이불 빨아야겠다=je devrais laver la couverture
+집안일이 끝이 없어=Les travaux ménagers ne finissent jamais

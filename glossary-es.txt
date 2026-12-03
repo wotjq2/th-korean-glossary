@@ -61825,3 +61825,13 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 아직도 화났어=¿Todavía estás enojado?
 변명하지 않을게=no pondré excusas
 용서해 줘서 고마워=gracias por perdonarme
+
+# --- 대화 367: 메신저 자주 쓰는 말 247 (집안일) (2026-12-03) ---
+빨래 돌렸어=comencé la lavandería
+빨래 좀 개 줘=Por favor dobla la ropa
+빨래 걷어야 돼=necesito traer la ropa sucia
+설거지는 내가 할게=yo lavaré los platos
+쓰레기 좀 버려 줘=Por favor saca la basura
+청소 좀 도와줘=Por favor ayúdame a limpiar
+이불 빨아야겠다=debería lavar la manta
+집안일이 끝이 없어=Las tareas del hogar nunca terminan

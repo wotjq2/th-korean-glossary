@@ -38350,3 +38350,14 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 아직도 화났어=Bist du immer noch sauer?
 변명하지 않을게=Ich werde keine Ausreden finden
 용서해 줘서 고마워=Danke, dass du mir verzeihst
+
+# --- 대화 367: 메신저 자주 쓰는 말 247 (집안일) (2026-12-03) ---
+빨래 돌렸어=Ich habe mit der Wäsche begonnen
+빨래 좀 개 줘=Bitte legen Sie die Wäsche zusammen
+빨래 걷어야 돼=Ich muss die Wäsche bringen
+설거지는 내가 할게=Ich mache den Abwasch
+쓰레기 좀 버려 줘=Bitte bringen Sie den Müll raus
+청소 좀 도와줘=Bitte helfen Sie mir beim Putzen
+청소기 돌렸어요=Ich habe gesaugt
+이불 빨아야겠다=Ich sollte die Decke waschen
+집안일이 끝이 없어=Die Hausarbeit endet nie
