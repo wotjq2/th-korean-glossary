@@ -61331,3 +61331,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 바뀌면 바로 알려 줄게=Si ça change, je te le dirai tout de suite
 혹시 바뀐 거 있어요=Est-ce que quelque chose a changé ?
 예정대로 해요=Tout se passe comme prévu
+
+# --- 대화 333: 메신저 자주 쓰는 말 213 (해 볼 생각 ~아 보려고요) (2026-12-03) ---
+다시 해 보려고요=je vais réessayer
+혼자 가 보려고요=je vais essayer d'y aller seul
+태국 음식 만들어 보려고요=Je vais essayer de faire de la cuisine thaïlandaise
+한번 물어보려고요=je vais poser des questions à ce sujet
+내일 병원 가 보려고=je vais voir un médecin demain
+새로운 거 배워 보려고=Je veux essayer d'apprendre quelque chose de nouveau
+운동 시작해 보려고요=je vais commencer à faire de l'exercice
+다른 방법을 찾아보려고요=je vais chercher un autre moyen

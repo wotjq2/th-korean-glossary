@@ -30777,3 +30777,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 바뀌면 바로 알려 줄게=Eğer değişirse hemen söylerim
 혹시 바뀐 거 있어요=Bir şey değişti mi?
 예정대로 해요=Her şey planlandığı gibi kalıyor
+
+# --- 대화 333: 메신저 자주 쓰는 말 213 (해 볼 생각 ~아 보려고요) (2026-12-03) ---
+다시 해 보려고요=tekrar deneyeceğim
+혼자 가 보려고요=Tek başıma gitmeyi deneyeceğim
+태국 음식 만들어 보려고요=Tayland yemeği yapmayı deneyeceğim
+직접 가서 보려고요=Gidip kendim göreceğim
+내일 병원 가 보려고=yarın doktora gideceğim
+새로운 거 배워 보려고=Yeni bir şey öğrenmeyi denemek istiyorum
+운동 시작해 보려고요=Egzersiz yapmaya başlayacağım
+다른 방법을 찾아보려고요=Başka bir yol arayacağım

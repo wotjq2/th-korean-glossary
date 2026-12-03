@@ -54544,3 +54544,13 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 바뀌면 바로 알려 줄게=Nếu nó thay đổi tôi sẽ báo ngay cho bạn
 혹시 바뀐 거 있어요=Có gì thay đổi không?
 예정대로 해요=Mọi thứ vẫn như kế hoạch
+
+# --- 대화 333: 메신저 자주 쓰는 말 213 (해 볼 생각 ~아 보려고요) (2026-12-03) ---
+다시 해 보려고요=Tôi sẽ thử lại
+혼자 가 보려고요=Tôi sẽ thử đi một mình
+태국 음식 만들어 보려고요=Tôi sẽ thử làm món Thái
+한번 물어보려고요=Tôi đang định hỏi về nó
+내일 병원 가 보려고=Ngày mai tôi sẽ đi khám bác sĩ
+새로운 거 배워 보려고=Tôi muốn thử học điều gì đó mới
+운동 시작해 보려고요=Tôi sẽ bắt đầu tập thể dục
+다른 방법을 찾아보려고요=Tôi sẽ tìm cách khác
