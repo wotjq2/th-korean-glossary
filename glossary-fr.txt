@@ -61584,3 +61584,11 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 하루 종일 아무것도 못 먹었어=Je ne pouvais rien manger de la journée
 한 달 내내 기다렸어요=J'ai attendu un mois entier
 아침부터 계속 바빠=Je suis occupé depuis le matin
+
+# --- 대화 356: 메신저 자주 쓰는 말 236 (~게 해서 미안해·고마워) (2026-12-03) ---
+걱정하게 해서 미안해=Désolé de t'inquiéter
+걱정 끼쳐 드려서 죄송해요=Je suis désolé de t'avoir inquiété
+행복하게 해 줘서 고마워=Merci de me rendre heureux
+헷갈리게 해서 미안해=Désolé de vous avoir confondu
+실망시켜서 미안해=Je suis désolé de t'avoir laissé tomber
+오래 기다리게 했죠=Je t'ai fait attendre longtemps, n'est-ce pas ?

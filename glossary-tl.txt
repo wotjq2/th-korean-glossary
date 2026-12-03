@@ -20470,3 +20470,11 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 주말 내내 비 왔어=Umulan buong weekend
 한 달 내내 기다렸어요=Naghintay ako ng isang buong buwan
 아침부터 계속 바빠=Naging abala ako mula umaga
+
+# --- 대화 356: 메신저 자주 쓰는 말 236 (~게 해서 미안해·고마워) (2026-12-03) ---
+걱정하게 해서 미안해=Sorry kung pinag-alala kita
+걱정 끼쳐 드려서 죄송해요=Ikinalulungkot kong pinag-alala kita
+행복하게 해 줘서 고마워=Salamat sa pagpapasaya sa akin
+헷갈리게 해서 미안해=Sorry sa pagkalito ko sayo
+실망시켜서 미안해=I'm sorry binigo kita
+오래 기다리게 했죠=Pinaghintay kita ng matagal, di ba?

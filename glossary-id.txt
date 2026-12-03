@@ -51858,3 +51858,11 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 하루 종일 아무것도 못 먹었어=Saya tidak bisa makan apa pun sepanjang hari
 한 달 내내 기다렸어요=Saya menunggu selama sebulan penuh
 아침부터 계속 바빠=Aku sibuk sejak pagi
+
+# --- 대화 356: 메신저 자주 쓰는 말 236 (~게 해서 미안해·고마워) (2026-12-03) ---
+걱정하게 해서 미안해=Maaf sudah membuatmu khawatir
+걱정 끼쳐 드려서 죄송해요=Aku minta maaf telah membuatmu khawatir
+행복하게 해 줘서 고마워=Terima kasih telah membuatku bahagia
+헷갈리게 해서 미안해=Maaf telah membingungkan Anda
+실망시켜서 미안해=Aku minta maaf karena telah mengecewakanmu
+오래 기다리게 했죠=Aku membuatmu menunggu lama, bukan?
