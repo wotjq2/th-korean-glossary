@@ -37699,3 +37699,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 빌려 가 놓고 안 돌려줘=Pożyczyłeś i nie oddałeś
 켜 놓고 나왔어=Zostawiłem to włączone, kiedy wychodziłem
 문 열어 놓고 잤어=Spałem przy otwartych drzwiach
+
+# --- 대화 419: 메신저 자주 쓰는 말 299 (~기 마련이야) (2026-12-03) ---
+처음엔 누구나 실수하기 마련이야=Każdy na początku popełnia błędy
+시간이 지나면 잊혀지기 마련이야=Z czasem o pewnych rzeczach zapomina się
+사람은 다 변하기 마련이야=Ludzie zawsze się zmieniają
+싸면 품질이 떨어지기 마련이지=Jeśli jest tanio, to jakość jest zazwyczaj niższa
+비 오는 날엔 길이 막히기 마련이야=W deszczowe dni zawsze jest duży ruch
+좋은 날이 오기 마련이야=Nadejdą dobre dni
+나쁜 일 뒤엔 좋은 일이 있기 마련이야=Dobre rzeczy przychodzą po złych rzeczach
+아이들은 다 아프면서 크기 마련이에요=Wszystkie dzieci chorują, gdy dorosną
+연습하면 늘기 마련이야=Poprawisz się, jeśli będziesz ćwiczyć

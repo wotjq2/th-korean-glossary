@@ -31667,3 +31667,15 @@ ATM 어디 있어요=ATM nerede?
 빌려 가 놓고 안 돌려줘=Ödünç aldın ve geri vermedin
 켜 놓고 나왔어=Dışarı çıktığımda açık bıraktım
 문 열어 놓고 잤어=Kapı açık uyudum
+
+# --- 대화 419: 메신저 자주 쓰는 말 299 (~기 마련이야) (2026-12-03) ---
+처음엔 누구나 실수하기 마련이야=Herkes ilk başta hata yapar
+시간이 지나면 잊혀지기 마련이야=Zamanla unutulur bazı şeyler
+사람은 다 변하기 마련이야=İnsanlar her zaman değişir
+싸면 품질이 떨어지기 마련이지=Ucuzsa kalite genellikle düşüktür
+비 오는 날엔 길이 막히기 마련이야=Yağmurlu günlerde trafik her zaman kötüdür
+좋은 날이 오기 마련이야=Güzel günler gelecek
+나쁜 일 뒤엔 좋은 일이 있기 마련이야=Kötü şeylerin ardından iyi şeyler gelir
+아이들은 다 아프면서 크기 마련이에요=Büyüdükçe bütün çocuklar hastalanır
+연습하면 늘기 마련이야=Çalışırsan daha iyi olursun
+누구나 힘든 때가 있기 마련이에요=Herkesin zor zamanları vardır

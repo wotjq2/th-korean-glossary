@@ -55439,3 +55439,14 @@ ATM 어디 있어요=ATM ở đâu?
 빌려 가 놓고 안 돌려줘=Bạn mượn rồi không trả lại
 켜 놓고 나왔어=Tôi đã để nó khi tôi đi ra ngoài
 문 열어 놓고 잤어=Tôi ngủ với cửa mở
+
+# --- 대화 419: 메신저 자주 쓰는 말 299 (~기 마련이야) (2026-12-03) ---
+처음엔 누구나 실수하기 마련이야=Mọi người đều mắc sai lầm lúc đầu
+시간이 지나면 잊혀지기 마련이야=Mọi thứ dần bị lãng quên theo thời gian
+사람은 다 변하기 마련이야=Con người luôn thay đổi
+싸면 품질이 떨어지기 마련이지=Nếu rẻ thì chất lượng thường thấp hơn
+비 오는 날엔 길이 막히기 마련이야=Giao thông luôn tệ vào những ngày mưa
+좋은 날이 오기 마련이야=Những ngày tốt lành sẽ đến
+나쁜 일 뒤엔 좋은 일이 있기 마련이야=Những điều tốt đẹp sẽ đến sau những điều xấu
+아이들은 다 아프면서 크기 마련이에요=Tất cả trẻ em đều bị bệnh khi lớn lên
+연습하면 늘기 마련이야=Bạn sẽ tiến bộ hơn nếu bạn luyện tập

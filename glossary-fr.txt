@@ -62235,3 +62235,15 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 다 먹어 놓고 맛없대=Ils ont tout mangé et ont ensuite dit que ce n'était pas bon
 빌려 가 놓고 안 돌려줘=Tu l'as emprunté et tu ne l'as pas rendu
 문 열어 놓고 잤어=J'ai dormi avec la porte ouverte
+
+# --- 대화 419: 메신저 자주 쓰는 말 299 (~기 마련이야) (2026-12-03) ---
+처음엔 누구나 실수하기 마련이야=Tout le monde fait des erreurs au début
+시간이 지나면 잊혀지기 마련이야=Les choses s'oublient avec le temps
+사람은 다 변하기 마련이야=Les gens changent toujours
+싸면 품질이 떨어지기 마련이지=Si c'est bon marché, la qualité est généralement inférieure
+비 오는 날엔 길이 막히기 마련이야=La circulation est toujours mauvaise les jours de pluie
+좋은 날이 오기 마련이야=Les bons jours viendront
+나쁜 일 뒤엔 좋은 일이 있기 마련이야=Les bonnes choses viennent après les mauvaises choses
+아이들은 다 아프면서 크기 마련이에요=Tous les enfants tombent malades en grandissant
+연습하면 늘기 마련이야=Tu t'amélioreras si tu t'entraînes
+누구나 힘든 때가 있기 마련이에요=Tout le monde a des moments difficiles
