@@ -51555,3 +51555,14 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 길 막힐 것 같으면 지하철 타요=Jika jalanan terlihat sibuk ayo naik kereta bawah tanah
 필요할 것 같으면 가져가=Ambillah jika Anda merasa membutuhkannya
 추울 것 같으면 겉옷 챙겨 가세요=Jika menurut Anda cuacanya akan dingin, ambillah jaket
+
+# --- 대화 329: 메신저 자주 쓰는 말 209 (~게 되면·~되면) (2026-12-03) ---
+알게 되면 알려 줄게요=Saya akan memberi tahu Anda ketika saya mengetahuinya
+한국에 오게 되면 꼭 연락해=Jika Anda datang ke Korea pastikan untuk menghubungi saya
+태국에 오게 되면 말씀하세요=Beritahu saya jika Anda datang ke Thailand
+늦게 되면 미리 말해 줄게=Jika aku akan terlambat, aku akan memberitahumu terlebih dahulu
+못 가게 되면 연락드릴게요=Jika saya tidak bisa hadir, saya akan memberi tahu Anda
+시간이 생기게 되면 같이 가요=Jika aku punya waktu luang, ayo pergi bersama
+결정되면 알려 주세요=Tolong beri tahu saya setelah diputuskan
+날짜 정해지면 말해 줘=Beritahu saya setelah tanggalnya ditetapkan
+확정되면 다시 연락드릴게요=Saya akan menghubungi Anda lagi setelah dikonfirmasi

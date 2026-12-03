@@ -66723,3 +66723,15 @@ QR 코드 보내 주세요=Please send me the QR code
 길 막힐 것 같으면 지하철 타요=If the roads look busy let's take the subway
 필요할 것 같으면 가져가=Take it if you think you'll need it
 추울 것 같으면 겉옷 챙겨 가세요=If you think it'll be cold take a jacket
+
+# --- 대화 329: 메신저 자주 쓰는 말 209 (~게 되면·~되면) (2026-12-03) ---
+가게 되면 연락할게=I'll contact you if I end up going
+알게 되면 알려 줄게요=I'll let you know when I find out
+한국에 오게 되면 꼭 연락해=If you come to Korea be sure to contact me
+태국에 오게 되면 말씀하세요=Let me know if you come to Thailand
+늦게 되면 미리 말해 줄게=If I'm going to be late I'll tell you in advance
+못 가게 되면 연락드릴게요=If I can't make it I'll let you know
+시간이 생기게 되면 같이 가요=If I get some free time let's go together
+결정되면 알려 주세요=Please let me know once it's decided
+날짜 정해지면 말해 줘=Tell me once the date is set
+확정되면 다시 연락드릴게요=I'll contact you again once it's confirmed

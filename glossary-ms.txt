@@ -24316,3 +24316,15 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 길 막힐 것 같으면 지하철 타요=Kalau jalan nampak sibuk jom naik subway
 필요할 것 같으면 가져가=Ambil jika anda fikir anda akan memerlukannya
 추울 것 같으면 겉옷 챙겨 가세요=Jika anda fikir ia akan menjadi sejuk, ambil jaket
+
+# --- 대화 329: 메신저 자주 쓰는 말 209 (~게 되면·~되면) (2026-12-03) ---
+가게 되면 연락할게=Saya akan menghubungi anda jika saya akhirnya pergi
+알게 되면 알려 줄게요=Saya akan memberitahu anda apabila saya mengetahuinya
+한국에 오게 되면 꼭 연락해=Jika anda datang ke Korea pastikan anda menghubungi saya
+태국에 오게 되면 말씀하세요=Beritahu saya jika anda datang ke Thailand
+늦게 되면 미리 말해 줄게=Jika saya akan lambat saya akan memberitahu anda lebih awal
+못 가게 되면 연락드릴게요=Jika saya tidak dapat melakukannya saya akan memberitahu anda
+시간이 생기게 되면 같이 가요=Kalau ada masa terluang jom pergi sama-sama
+결정되면 알려 주세요=Tolong beritahu saya sebaik sahaja ia diputuskan
+날짜 정해지면 말해 줘=Beritahu saya apabila tarikh ditetapkan
+확정되면 다시 연락드릴게요=Saya akan menghubungi anda sekali lagi setelah ia disahkan

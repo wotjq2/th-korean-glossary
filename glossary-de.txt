@@ -37933,3 +37933,15 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 길 막힐 것 같으면 지하철 타요=Wenn die Straßen belebt aussehen, nehmen wir die U-Bahn
 필요할 것 같으면 가져가=Nehmen Sie es, wenn Sie denken, dass Sie es brauchen werden
 추울 것 같으면 겉옷 챙겨 가세요=Wenn Sie denken, dass es kalt wird, nehmen Sie eine Jacke mit
+
+# --- 대화 329: 메신저 자주 쓰는 말 209 (~게 되면·~되면) (2026-12-03) ---
+가게 되면 연락할게=Ich melde mich bei Ihnen, wenn ich hinkomme
+알게 되면 알려 줄게요=Ich gebe Ihnen Bescheid, wenn ich es herausgefunden habe
+한국에 오게 되면 꼭 연락해=Wenn Sie nach Korea kommen, kontaktieren Sie mich unbedingt
+태국에 오게 되면 말씀하세요=Lassen Sie mich wissen, wenn Sie nach Thailand kommen
+늦게 되면 미리 말해 줄게=Wenn ich zu spät komme, sage ich es dir im Voraus
+못 가게 되면 연락드릴게요=Wenn ich es nicht schaffe, sage ich dir Bescheid
+시간이 생기게 되면 같이 가요=Wenn ich etwas Freizeit habe, gehen wir zusammen
+결정되면 알려 주세요=Bitte lassen Sie es mich wissen, sobald es entschieden ist
+날짜 정해지면 말해 줘=Sag mir Bescheid, sobald das Datum feststeht
+확정되면 다시 연락드릴게요=Ich melde mich erneut bei Ihnen, sobald es bestätigt ist

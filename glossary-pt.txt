@@ -35902,3 +35902,15 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 길 막힐 것 같으면 지하철 타요=Se as estradas parecem ocupadas, vamos pegar o metrô
 필요할 것 같으면 가져가=Pegue se você acha que vai precisar
 추울 것 같으면 겉옷 챙겨 가세요=Se você acha que vai fazer frio, leve uma jaqueta
+
+# --- 대화 329: 메신저 자주 쓰는 말 209 (~게 되면·~되면) (2026-12-03) ---
+가게 되면 연락할게=Entrarei em contato com você se eu acabar indo
+알게 되면 알려 줄게요=Eu te aviso quando eu descobrir
+한국에 오게 되면 꼭 연락해=Se você vier para a Coreia não deixe de entrar em contato comigo
+태국에 오게 되면 말씀하세요=Deixe-me saber se você vier para a Tailândia
+늦게 되면 미리 말해 줄게=Se eu vou me atrasar eu te aviso com antecedência
+못 가게 되면 연락드릴게요=Se eu não conseguir eu te aviso
+시간이 생기게 되면 같이 가요=Se eu tiver algum tempo livre, vamos juntos
+결정되면 알려 주세요=Por favor, me avise assim que estiver decidido
+날짜 정해지면 말해 줘=Diga-me quando a data estiver definida
+확정되면 다시 연락드릴게요=Entrarei em contato com você novamente assim que for confirmado

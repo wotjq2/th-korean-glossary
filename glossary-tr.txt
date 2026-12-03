@@ -30732,3 +30732,15 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 길 막힐 것 같으면 지하철 타요=Yollar meşgul görünüyorsa metroya binelim
 필요할 것 같으면 가져가=İhtiyacınız olacağını düşünüyorsanız alın
 추울 것 같으면 겉옷 챙겨 가세요=Eğer havanın soğuk olacağını düşünüyorsanız bir ceket alın
+
+# --- 대화 329: 메신저 자주 쓰는 말 209 (~게 되면·~되면) (2026-12-03) ---
+가게 되면 연락할게=Eğer gidersem seninle iletişime geçeceğim
+알게 되면 알려 줄게요=Öğrendiğimde sana haber vereceğim
+한국에 오게 되면 꼭 연락해=Kore'ye gelirseniz benimle iletişime geçmeyi unutmayın.
+태국에 오게 되면 말씀하세요=Tayland'a gelirsen bana haber ver
+늦게 되면 미리 말해 줄게=Eğer geç kalacaksam sana önceden söylerim
+못 가게 되면 연락드릴게요=Eğer başaramazsam sana haber veririm
+시간이 생기게 되면 같이 가요=Boş zamanım olursa birlikte gidelim
+결정되면 알려 주세요=Karar verildiğinde lütfen bana bildirin
+날짜 정해지면 말해 줘=Tarih belirlenince bana söyle
+확정되면 다시 연락드릴게요=Onaylandıktan sonra sizinle tekrar iletişime geçeceğim

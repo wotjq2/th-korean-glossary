@@ -54494,3 +54494,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 길 막힐 것 같으면 지하철 타요=Nếu đường có vẻ đông đúc thì hãy đi tàu điện ngầm
 필요할 것 같으면 가져가=Hãy lấy nó nếu bạn nghĩ bạn sẽ cần nó
 추울 것 같으면 겉옷 챙겨 가세요=Nếu bạn nghĩ trời sẽ lạnh hãy mặc áo khoác
+
+# --- 대화 329: 메신저 자주 쓰는 말 209 (~게 되면·~되면) (2026-12-03) ---
+가게 되면 연락할게=Tôi sẽ liên lạc với bạn nếu tôi kết thúc chuyến đi
+알게 되면 알려 줄게요=Tôi sẽ cho bạn biết khi tôi tìm ra
+한국에 오게 되면 꼭 연락해=Nếu bạn đến Hàn Quốc hãy nhớ liên hệ với tôi
+태국에 오게 되면 말씀하세요=Hãy cho tôi biết nếu bạn đến Thái Lan
+늦게 되면 미리 말해 줄게=Nếu tôi đến muộn tôi sẽ báo trước cho bạn
+못 가게 되면 연락드릴게요=Nếu tôi không thể làm được tôi sẽ cho bạn biết
+시간이 생기게 되면 같이 가요=Nếu rảnh mình cùng đi nhé
+결정되면 알려 주세요=Vui lòng cho tôi biết sau khi quyết định được thực hiện
+날짜 정해지면 말해 줘=Hãy cho tôi biết khi ngày đã được ấn định
+확정되면 다시 연락드릴게요=Tôi sẽ liên hệ lại với bạn sau khi nó được xác nhận
