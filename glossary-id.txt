@@ -52729,3 +52729,12 @@ ATM 어디 있어요=Dimana ATMnya?
 그 사람답지 않네=Itu sama sekali tidak seperti orang itu
 학생답게 공부해=Belajar sebagaimana seharusnya seorang siswa
 봄다운 날씨네=Ini benar-benar cuaca musim semi
+
+# --- 대화 442: 메신저 자주 쓰는 말 322 (~ㄹ 정도는 아니야) (2026-12-03) ---
+아플 정도는 아니야=Tidak terlalu sakit
+못 먹을 정도는 아니야=Tidak terlalu buruk kalau Anda tidak bisa memakannya
+병원 갈 정도는 아니에요=Tidaklah cukup buruk untuk pergi ke rumah sakit
+걱정할 정도는 아니야=Tidak ada yang perlu dikhawatirkan
+그렇게 비쌀 정도는 아니에요=Itu tidak mahal
+잘한다고 할 정도는 아니에요=Saya tidak akan mengatakan saya pandai dalam hal itu
+추울 정도는 아니야=Tidak terlalu dingin

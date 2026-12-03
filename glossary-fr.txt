@@ -62471,3 +62471,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 나답게 살고 싶어=Je veux vivre à ma manière
 학생답게 공부해=Étudiez comme un étudiant devrait le faire
 봄다운 날씨네=C'est un vrai temps de printemps
+
+# --- 대화 442: 메신저 자주 쓰는 말 322 (~ㄹ 정도는 아니야) (2026-12-03) ---
+아플 정도는 아니야=Ça ne fait pas vraiment mal
+못 먹을 정도는 아니야=Ce n'est pas si grave que tu ne puisses pas le manger
+병원 갈 정도는 아니에요=Ce n'est pas assez grave d'aller à l'hôpital
+걱정할 정도는 아니야=Il n'y a pas de quoi s'inquiéter
+그렇게 비쌀 정도는 아니에요=Ce n'est pas si cher
+잘한다고 할 정도는 아니에요=Je ne dirais pas que je suis bon dans ce domaine
+추울 정도는 아니야=Il ne fait pas si froid que ça

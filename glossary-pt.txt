@@ -37117,3 +37117,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 나답게 살고 싶어=Eu quero viver do meu jeito
 학생답게 공부해=Estude como um aluno deveria
 봄다운 날씨네=É um verdadeiro clima de primavera
+
+# --- 대화 442: 메신저 자주 쓰는 말 322 (~ㄹ 정도는 아니야) (2026-12-03) ---
+못 먹을 정도는 아니야=Não é tão ruim que você não possa comê-lo
+병원 갈 정도는 아니에요=Não é ruim o suficiente ir para o hospital
+걱정할 정도는 아니야=Não há nada com que se preocupar
+화낼 정도는 아니잖아=Não vale a pena ficar com raiva
+그렇게 비쌀 정도는 아니에요=Não é tão caro
+잘한다고 할 정도는 아니에요=Eu não diria que sou bom nisso
+추울 정도는 아니야=Não está tão frio
