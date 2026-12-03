@@ -62001,3 +62001,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 말한다는 게 잊어버렸어요=Je voulais te le dire mais j'ai oublié
 왼쪽으로 간다는 게 오른쪽으로 갔어=Je voulais aller à gauche mais je suis allé à droite
 잠깐 쉰다는 게 잠들었어=Je voulais me reposer un peu mais je me suis endormi
+
+# --- 대화 397: 메신저 자주 쓰는 말 277 (~아 봤자) (2026-12-03) ---
+말해 봤자 소용없어=Ça ne sert à rien de le dire
+지금 가 봤자 늦었어=Même si nous y allons maintenant, il est trop tard
+기다려 봤자 안 올 거야=Même si tu attends, ça ne viendra pas
+걱정해 봤자 달라지는 거 없어=S'inquiéter ne changera rien
+후회해 봤자 늦었어=Il est trop tard pour le regretter
+울어 봤자 소용없어=Pleurer n'aidera pas
+물어봐 봤자 소용없어=Ça ne sert à rien de demander
+화내 봤자 너만 손해야=Se mettre en colère ne fait que te faire du mal

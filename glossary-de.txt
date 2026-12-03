@@ -38653,3 +38653,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 말한다는 게 잊어버렸어요=Ich wollte es dir sagen, aber ich habe es vergessen
 왼쪽으로 간다는 게 오른쪽으로 갔어=Ich wollte nach links gehen, aber ich ging nach rechts
 잠깐 쉰다는 게 잠들었어=Ich wollte mich kurz ausruhen, aber ich bin eingeschlafen
+
+# --- 대화 397: 메신저 자주 쓰는 말 277 (~아 봤자) (2026-12-03) ---
+말해 봤자 소용없어=Es hat keinen Sinn, es zu sagen
+지금 가 봤자 늦었어=Selbst wenn wir jetzt gehen, ist es zu spät
+기다려 봤자 안 올 거야=Selbst wenn du wartest, wird es nicht kommen
+걱정해 봤자 달라지는 거 없어=Sich Sorgen zu machen wird nichts ändern
+후회해 봤자 늦었어=Es ist zu spät, es zu bereuen
+물어봐 봤자 소용없어=Es hat keinen Sinn zu fragen
+화내 봤자 너만 손해야=Wütend zu werden schadet dir nur

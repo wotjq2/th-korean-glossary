@@ -52263,3 +52263,14 @@ ATM 어디 있어요=Dimana ATMnya?
 말한다는 게 잊어버렸어요=Aku bermaksud memberitahumu tapi aku lupa
 왼쪽으로 간다는 게 오른쪽으로 갔어=Tadinya aku mau ke kiri, tapi aku ke kanan
 잠깐 쉰다는 게 잠들었어=Aku bermaksud istirahat sebentar tapi aku tertidur
+
+# --- 대화 397: 메신저 자주 쓰는 말 277 (~아 봤자) (2026-12-03) ---
+말해 봤자 소용없어=Tidak ada gunanya mengatakannya
+지금 가 봤자 늦었어=Bahkan jika kita pergi sekarang, itu sudah terlambat
+기다려 봤자 안 올 거야=Bahkan jika kamu menunggu, itu tidak akan datang
+걱정해 봤자 달라지는 거 없어=Khawatir tidak akan mengubah apa pun
+후회해 봤자 늦었어=Sudah terlambat untuk menyesalinya
+울어 봤자 소용없어=Menangis tidak akan membantu
+물어봐 봤자 소용없어=Tidak ada gunanya bertanya
+서둘러 봤자 못 탈 거야=Bahkan jika kita terburu-buru kita tidak akan menangkapnya
+화내 봤자 너만 손해야=Marah hanya akan menyakitimu

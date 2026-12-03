@@ -55205,3 +55205,12 @@ ATM 어디 있어요=ATM ở đâu?
 말한다는 게 잊어버렸어요=Tôi định nói với bạn nhưng tôi quên mất
 왼쪽으로 간다는 게 오른쪽으로 갔어=Tôi định đi bên trái nhưng tôi lại đi bên phải
 잠깐 쉰다는 게 잠들었어=Tôi định nghỉ ngơi một chút nhưng tôi đã ngủ quên
+
+# --- 대화 397: 메신저 자주 쓰는 말 277 (~아 봤자) (2026-12-03) ---
+지금 가 봤자 늦었어=Dù chúng ta có đi bây giờ thì cũng đã quá muộn
+기다려 봤자 안 올 거야=Dù bạn có chờ đợi nó cũng sẽ không đến
+걱정해 봤자 달라지는 거 없어=Lo lắng sẽ không thay đổi được gì
+후회해 봤자 늦었어=Đã quá muộn để hối tiếc
+울어 봤자 소용없어=Khóc sẽ không giúp ích gì
+물어봐 봤자 소용없어=Chẳng ích gì khi hỏi
+화내 봤자 너만 손해야=Nổi giận chỉ làm tổn thương bạn

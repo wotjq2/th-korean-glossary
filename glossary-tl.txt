@@ -20870,3 +20870,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 말한다는 게 잊어버렸어요=Gusto kong sabihin sayo pero nakalimutan ko
 왼쪽으로 간다는 게 오른쪽으로 갔어=Balak ko sanang pumunta sa kaliwa pero pumunta ako sa kanan
 잠깐 쉰다는 게 잠들었어=Gusto ko sanang magpahinga pero nakatulog ako
+
+# --- 대화 397: 메신저 자주 쓰는 말 277 (~아 봤자) (2026-12-03) ---
+지금 가 봤자 늦었어=Kahit pumunta tayo ngayon, huli na
+기다려 봤자 안 올 거야=Kahit maghintay ka hindi darating
+후회해 봤자 늦었어=Huli na para magsisi
+울어 봤자 소용없어=Hindi makakatulong ang pag-iyak
+물어봐 봤자 소용없어=Walang kwenta ang magtanong
+서둘러 봤자 못 탈 거야=Kahit magmadali kami hindi namin maabutan
+화내 봤자 너만 손해야=Ang galit ay nakakasakit lamang sa iyo
