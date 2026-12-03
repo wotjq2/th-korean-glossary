@@ -38121,3 +38121,13 @@ ATM 어디 있어요=Gdzie jest bankomat?
 자꾸 전화가 끊겨요=Połączenie jest ciągle zrywane
 자꾸 눈물이 나=Łzy wciąż napływają
 자꾸 귀찮게 하지 마=Przestań mnie niepokoić
+
+# --- 대화 461: 메신저 자주 쓰는 말 341 (~ㄹ 틈이 없어) (2026-12-03) ---
+쉴 틈이 없어=Nie mam czasu na odpoczynek
+밥 먹을 틈도 없어=Nie mam nawet czasu zjeść
+연락할 틈이 없었어=Nie miałem okazji się skontaktować
+숨 돌릴 틈도 없어요=Nie mam nawet czasu, żeby złapać oddech
+잠깐 틈 날 때 전화할게=Zadzwonię do ciebie, kiedy znajdę chwilę
+틈틈이 공부하고 있어요=Studiuję, kiedy tylko mam wolną chwilę
+생각할 틈도 없었어=Nie miałem nawet czasu myśleć
+화장실 갈 틈도 없었어=Nie miałam nawet czasu pójść do łazienki
