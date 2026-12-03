@@ -61546,3 +61546,14 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 기가 막혀=estoy sin palabras
 웃기지도 않아=Ni siquiera es gracioso
 이건 너무하잖아=esto es demasiado
+
+# --- 대화 340: 메신저 자주 쓰는 말 220 (기억) (2026-12-03) ---
+기억나=¿Te acuerdas?
+기억나요=¿Te acuerdas?
+기억이 안 나=no puedo recordar
+기억이 잘 안 나요=no lo recuerdo bien
+어디서 봤더라=¿Dónde he visto esto antes?
+그게 언제였더라=¿Cuándo fue eso otra vez?
+나 기억해요=¿Me recuerdas?
+잊어버리기 전에 말할게=Te lo diré antes de que lo olvide
+그 일은 잊어=Olvídate de eso

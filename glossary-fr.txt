@@ -61411,3 +61411,16 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 지금 장난해요=Vous vous moquez de moi en ce moment ?
 기가 막혀=je suis sans voix
 웃기지도 않아=Ce n'est même pas drôle
+
+# --- 대화 340: 메신저 자주 쓰는 말 220 (기억) (2026-12-03) ---
+기억나=Vous souvenez-vous?
+기억나요=Vous souvenez-vous?
+기억이 안 나=Je ne m'en souviens pas
+기억이 잘 안 나요=je ne me souviens pas bien
+이제 생각났다=Maintenant je me souviens
+어디서 봤더라=Où ai-je déjà vu ça ?
+이름이 뭐였더라=Quel était le nom déjà ?
+그게 언제였더라=C'était quand déjà ?
+나 기억해요=Vous souvenez-vous de moi?
+잊어버리기 전에 말할게=Je te le dirai avant d'oublier
+그 일은 잊어=Oublie ça

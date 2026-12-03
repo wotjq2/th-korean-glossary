@@ -66859,3 +66859,17 @@ QR 코드 보내 주세요=Please send me the QR code
 기가 막혀=I'm speechless
 웃기지도 않아=It's not even funny
 이건 너무하잖아=This is too much
+
+# --- 대화 340: 메신저 자주 쓰는 말 220 (기억) (2026-12-03) ---
+기억나=Do you remember?
+기억나요=Do you remember?
+기억이 안 나=I can't remember
+기억이 잘 안 나요=I don't remember well
+이제 생각났다=Now I remember
+어디서 봤더라=Where have I seen this before?
+이름이 뭐였더라=What was the name again?
+그게 언제였더라=When was that again?
+나 기억해요=Do you remember me?
+잊어버리기 전에 말할게=I'll tell you before I forget
+꼭 기억할게요=I'll be sure to remember it
+그 일은 잊어=Forget about that

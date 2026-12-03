@@ -30854,3 +30854,16 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 기가 막혀=suskunum
 웃기지도 않아=Komik bile değil
 이건 너무하잖아=Bu çok fazla
+
+# --- 대화 340: 메신저 자주 쓰는 말 220 (기억) (2026-12-03) ---
+기억나=Hatırlıyor musun?
+기억나요=Hatırlıyor musun?
+기억이 안 나=hatırlayamıyorum
+기억이 잘 안 나요=iyi hatırlamıyorum
+어디서 봤더라=Bunu daha önce nerede görmüştüm?
+이름이 뭐였더라=Adı neydi yine?
+그게 언제였더라=Bu yine ne zamandı?
+나 기억해요=Beni hatırlıyor musun?
+잊어버리기 전에 말할게=unutmadan önce sana söyleyeceğim
+꼭 기억할게요=Bunu hatırlayacağımdan emin olacağım
+그 일은 잊어=Bunu unut

@@ -36036,3 +36036,17 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 기가 막혀=Estou sem palavras
 웃기지도 않아=Não é nem engraçado
 이건 너무하잖아=Isso é demais
+
+# --- 대화 340: 메신저 자주 쓰는 말 220 (기억) (2026-12-03) ---
+기억나=Você se lembra?
+기억나요=Você se lembra?
+기억이 안 나=não consigo me lembrar
+기억이 잘 안 나요=não me lembro bem
+이제 생각났다=Agora eu me lembro
+어디서 봤더라=Onde eu vi isso antes?
+이름이 뭐였더라=Qual era o nome mesmo?
+그게 언제였더라=Quando foi isso de novo?
+나 기억해요=Você se lembra de mim?
+잊어버리기 전에 말할게=Eu vou te contar antes que eu esqueça
+꼭 기억할게요=Eu vou ter certeza de lembrar disso
+그 일은 잊어=Esqueça isso

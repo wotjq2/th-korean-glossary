@@ -24446,3 +24446,17 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 지금 장난해요=Adakah anda bergurau dengan saya sekarang?
 웃기지도 않아=Bukan kelakar pun
 이건 너무하잖아=Ini terlalu banyak
+
+# --- 대화 340: 메신저 자주 쓰는 말 220 (기억) (2026-12-03) ---
+기억나=Adakah anda ingat?
+기억나요=Adakah anda ingat?
+기억이 안 나=Saya tidak ingat
+기억이 잘 안 나요=Saya tidak ingat dengan baik
+이제 생각났다=Sekarang saya ingat
+어디서 봤더라=Di mana saya pernah melihat ini sebelum ini?
+이름이 뭐였더라=Apa nama itu lagi?
+그게 언제였더라=Bilakah itu lagi?
+나 기억해요=Awak ingat saya tak?
+잊어버리기 전에 말할게=Saya akan beritahu awak sebelum saya terlupa
+꼭 기억할게요=Saya pasti akan mengingatinya
+그 일은 잊어=Lupakan perkara itu

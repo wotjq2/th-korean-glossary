@@ -38065,3 +38065,17 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 기가 막혀=Ich bin sprachlos
 웃기지도 않아=Es ist nicht einmal lustig
 이건 너무하잖아=Das ist zu viel
+
+# --- 대화 340: 메신저 자주 쓰는 말 220 (기억) (2026-12-03) ---
+기억나=Erinnerst du dich?
+기억나요=Erinnerst du dich?
+기억이 안 나=Ich kann mich nicht erinnern
+기억이 잘 안 나요=Ich erinnere mich nicht mehr genau
+이제 생각났다=Jetzt erinnere ich mich
+어디서 봤더라=Wo habe ich das schon einmal gesehen?
+이름이 뭐였더라=Wie war noch mal der Name?
+그게 언제였더라=Wann war das nochmal?
+나 기억해요=Können Sie sich an mich erinnern?
+잊어버리기 전에 말할게=Ich sage es dir, bevor ich es vergesse
+꼭 기억할게요=Ich werde mich sicher daran erinnern
+그 일은 잊어=Vergessen Sie das

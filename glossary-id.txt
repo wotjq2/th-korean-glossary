@@ -51684,3 +51684,16 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 지금 장난해요=Apakah kamu sedang bercanda saat ini?
 기가 막혀=Saya tidak bisa berkata-kata
 웃기지도 않아=Itu bahkan tidak lucu
+
+# --- 대화 340: 메신저 자주 쓰는 말 220 (기억) (2026-12-03) ---
+기억나=Apakah kamu ingat?
+기억나요=Apakah kamu ingat?
+기억이 안 나=Saya tidak ingat
+기억이 잘 안 나요=Saya tidak ingat dengan baik
+이제 생각났다=Sekarang saya ingat
+어디서 봤더라=Di mana saya pernah melihat ini sebelumnya?
+이름이 뭐였더라=Siapa namanya lagi?
+나 기억해요=Apakah kamu ingat aku?
+잊어버리기 전에 말할게=Aku akan memberitahumu sebelum aku lupa
+꼭 기억할게요=Aku pasti akan mengingatnya
+그 일은 잊어=Lupakan itu

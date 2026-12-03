@@ -54622,3 +54622,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 기가 막혀=tôi không nói nên lời
 웃기지도 않아=Nó thậm chí còn không buồn cười
 이건 너무하잖아=Điều này là quá nhiều
+
+# --- 대화 340: 메신저 자주 쓰는 말 220 (기억) (2026-12-03) ---
+기억나=Bạn có nhớ không?
+기억나요=Bạn có nhớ không?
+기억이 안 나=Tôi không thể nhớ
+기억이 잘 안 나요=Tôi không nhớ rõ
+이제 생각났다=Bây giờ tôi nhớ
+어디서 봤더라=Tôi đã thấy điều này ở đâu trước đây?
+이름이 뭐였더라=Tên lần nữa là gì?
+그게 언제였더라=Đó là khi nào vậy?
+잊어버리기 전에 말할게=Tôi sẽ nói với bạn trước khi tôi quên
+그 일은 잊어=Hãy quên chuyện đó đi
