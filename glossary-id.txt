@@ -51404,3 +51404,11 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 이번 주말에 시간 돼요=Apakah kamu ada waktu luang akhir pekan ini?
 다음 달 중순쯤 돌아와요=Saya akan kembali sekitar pertengahan bulan depan
 이달 안에 끝내야 돼요=Saya harus menyelesaikannya dalam bulan ini
+
+# --- 대화 317: 메신저 자주 쓰는 말 197 (무사한지 묻기) (2026-12-03) ---
+다친 데는 없어=Apakah kamu terluka di suatu tempat?
+다친 데는 없어요=Apakah kamu terluka di suatu tempat?
+많이 놀라셨겠어요=Anda pasti sangat terkejut
+별일 없었어=Apakah terjadi sesuatu?
+다행히 아무도 안 다쳤어요=Untungnya, tidak ada yang terluka
+차는 괜찮아=Apakah mobilnya baik-baik saja?

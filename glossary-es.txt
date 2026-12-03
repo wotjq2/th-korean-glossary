@@ -61263,3 +61263,10 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 이번 주말에 시간 돼요=¿Estás libre este fin de semana?
 다음 달 중순쯤 돌아와요=Volveré a mediados del próximo mes.
 이달 안에 끝내야 돼요=tengo que terminarlo dentro de este mes
+
+# --- 대화 317: 메신저 자주 쓰는 말 197 (무사한지 묻기) (2026-12-03) ---
+많이 놀랐겠다=Debes haberte sorprendido mucho.
+많이 놀라셨겠어요=Debes haberte sorprendido mucho.
+별일 없었어=¿Pasó algo?
+다행히 아무도 안 다쳤어요=Por suerte nadie resultó herido
+차는 괜찮아=¿Está bien el auto?

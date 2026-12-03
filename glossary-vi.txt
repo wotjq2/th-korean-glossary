@@ -54338,3 +54338,13 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 이번 주말에 시간 돼요=Cuối tuần này bạn có rảnh không?
 다음 달 중순쯤 돌아와요=Tôi sẽ trở lại vào khoảng giữa tháng sau
 이달 안에 끝내야 돼요=Tôi phải hoàn thành nó trong tháng này
+
+# --- 대화 317: 메신저 자주 쓰는 말 197 (무사한지 묻기) (2026-12-03) ---
+다친 데는 없어=Bạn có bị thương ở đâu không?
+다친 데는 없어요=Bạn có bị thương ở đâu không?
+많이 다쳤어요=Bạn có bị tổn thương nặng không?
+많이 놀랐겠다=Chắc hẳn bạn đã rất giật mình
+많이 놀라셨겠어요=Chắc hẳn bạn đã rất giật mình
+별일 없었어=Có chuyện gì xảy ra à?
+다행히 아무도 안 다쳤어요=May mắn thay, không ai bị thương
+차는 괜찮아=Xe có ổn không?

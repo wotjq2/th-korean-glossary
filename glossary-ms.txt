@@ -24165,3 +24165,12 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 이번 주말에 시간 돼요=Adakah anda free hujung minggu ini?
 다음 달 중순쯤 돌아와요=Saya akan kembali sekitar pertengahan bulan depan
 이달 안에 끝내야 돼요=Saya perlu menyelesaikannya dalam bulan ini
+
+# --- 대화 317: 메신저 자주 쓰는 말 197 (무사한지 묻기) (2026-12-03) ---
+다친 데는 없어=Adakah anda terluka di mana-mana?
+다친 데는 없어요=Adakah anda terluka di mana-mana?
+많이 다쳤어요=Adakah anda terluka teruk?
+많이 놀랐겠다=Anda pasti benar-benar terkejut
+많이 놀라셨겠어요=Anda pasti sangat terkejut
+별일 없었어=Adakah apa-apa berlaku?
+다행히 아무도 안 다쳤어요=Nasib baik, tiada siapa yang cedera

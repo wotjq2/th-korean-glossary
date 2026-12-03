@@ -61130,3 +61130,12 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 이번 주말에 시간 돼요=Es-tu libre ce week-end ?
 다음 달 중순쯤 돌아와요=Je serai de retour vers le milieu du mois prochain
 이달 안에 끝내야 돼요=Je dois le terminer ce mois-ci
+
+# --- 대화 317: 메신저 자주 쓰는 말 197 (무사한지 묻기) (2026-12-03) ---
+다친 데는 없어=Êtes-vous blessé quelque part ?
+다친 데는 없어요=Êtes-vous blessé quelque part ?
+많이 놀랐겠다=Tu as dû être vraiment surpris
+많이 놀라셨겠어요=Tu as dû être très surpris
+별일 없었어=Est-ce qu'il s'est passé quelque chose ?
+다행히 아무도 안 다쳤어요=Heureusement, personne n'a été blessé
+차는 괜찮아=La voiture va bien ?

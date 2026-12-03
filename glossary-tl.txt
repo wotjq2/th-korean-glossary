@@ -20032,3 +20032,13 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 이번 주말에 시간 돼요=Libre ka ba ngayong weekend?
 다음 달 중순쯤 돌아와요=Babalik ako sa kalagitnaan ng susunod na buwan
 이달 안에 끝내야 돼요=Kailangan kong tapusin ito sa loob ng buwang ito
+
+# --- 대화 317: 메신저 자주 쓰는 말 197 (무사한지 묻기) (2026-12-03) ---
+다친 데는 없어=Nasasaktan ka ba kahit saan?
+다친 데는 없어요=Nasasaktan ka ba kahit saan?
+많이 다쳤어요=Nasaktan ka ba ng husto?
+많이 놀랐겠다=Siguradong nagulat ka talaga
+많이 놀라셨겠어요=Siguradong gulat na gulat ka
+별일 없었어=May nangyari ba?
+다행히 아무도 안 다쳤어요=Sa kabutihang palad, walang nasaktan
+차는 괜찮아=Ayos ba ang sasakyan?
