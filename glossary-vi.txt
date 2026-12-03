@@ -54835,3 +54835,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 커피 대신 차 주세요=Vui lòng uống trà thay vì cà phê
 택시 대신 버스 타자=Hãy đi xe buýt thay vì taxi
 밥 대신 빵 먹었어=Tôi ăn bánh mì thay cơm
+
+# --- 대화 360: 메신저 자주 쓰는 말 240 (정도 말 꽤·엄청·훨씬) (2026-12-03) ---
+꽤 멀어요=Nó khá xa
+엄청 맛있어=Nó siêu ngon
+훨씬 나아요=Nó tốt hơn nhiều
+생각보다 꽤 커요=Nó lớn hơn tôi mong đợi
+좀 많이 비싸네=Cái đó khá đắt
+약간 짜요=Nó hơi mặn
+조금 더 커요=Nó lớn hơn một chút
+완전히 달라요=Nó hoàn toàn khác
+꽤 잘하시네요=Bạn khá giỏi việc đó
+그렇게 많이 안 멀어요=Nó không xa đến thế

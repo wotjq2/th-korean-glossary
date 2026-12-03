@@ -31065,3 +31065,11 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 커피 대신 차 주세요=Kahve yerine çay lütfen
 택시 대신 버스 타자=Taksi yerine otobüse binelim
 밥 대신 빵 먹었어=Pirinç yerine ekmek yedim
+
+# --- 대화 360: 메신저 자주 쓰는 말 240 (정도 말 꽤·엄청·훨씬) (2026-12-03) ---
+꽤 멀어요=Oldukça uzak
+엄청 맛있어=Çok lezzetli
+좀 많이 비싸네=Bu oldukça pahalı
+진짜 엄청 많아요=Gerçekten çok fazla var
+약간 짜요=Biraz tuzlu
+그렇게 많이 안 멀어요=O kadar uzak değil

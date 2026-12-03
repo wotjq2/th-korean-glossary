@@ -67085,3 +67085,16 @@ QR 코드 보내 주세요=Please send me the QR code
 커피 대신 차 주세요=Tea instead of coffee please
 택시 대신 버스 타자=Let's take the bus instead of a taxi
 밥 대신 빵 먹었어=I ate bread instead of rice
+
+# --- 대화 360: 메신저 자주 쓰는 말 240 (정도 말 꽤·엄청·훨씬) (2026-12-03) ---
+꽤 멀어요=It's quite far
+엄청 맛있어=It's super delicious
+훨씬 나아요=It's much better
+생각보다 꽤 커요=It's bigger than I expected
+좀 많이 비싸네=That's pretty expensive
+진짜 엄청 많아요=There are really a lot
+약간 짜요=It's a little salty
+조금 더 커요=It's a little bigger
+완전히 달라요=It's completely different
+꽤 잘하시네요=You're pretty good at it
+그렇게 많이 안 멀어요=It's not that far

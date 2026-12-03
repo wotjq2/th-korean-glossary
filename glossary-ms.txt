@@ -24653,3 +24653,14 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 커피 대신 차 주세요=Tolong teh dan bukannya kopi
 택시 대신 버스 타자=Jom naik bas daripada teksi
 밥 대신 빵 먹었어=Saya makan roti sebagai ganti nasi
+
+# --- 대화 360: 메신저 자주 쓰는 말 240 (정도 말 꽤·엄청·훨씬) (2026-12-03) ---
+꽤 멀어요=Ia agak jauh
+엄청 맛있어=Ia sangat lazat
+훨씬 나아요=Ia jauh lebih baik
+생각보다 꽤 커요=Ia lebih besar daripada yang saya jangkakan
+좀 많이 비싸네=Itu agak mahal
+약간 짜요=masin sikit
+조금 더 커요=Ia lebih besar sedikit
+완전히 달라요=Ia sama sekali berbeza
+그렇게 많이 안 멀어요=Ia tidak begitu jauh

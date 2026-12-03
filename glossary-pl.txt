@@ -37099,3 +37099,15 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 커피 대신 차 주세요=Proszę o herbatę zamiast kawy
 택시 대신 버스 타자=Zamiast taksówki, pojedźmy autobusem
 밥 대신 빵 먹었어=Zamiast ryżu jadłam chleb
+
+# --- 대화 360: 메신저 자주 쓰는 말 240 (정도 말 꽤·엄청·훨씬) (2026-12-03) ---
+꽤 멀어요=To dość daleko
+엄청 맛있어=To jest super pyszne
+훨씬 나아요=Jest dużo lepiej
+생각보다 꽤 커요=Jest większy, niż się spodziewałem
+좀 많이 비싸네=To dość drogie
+진짜 엄청 많아요=Jest ich naprawdę dużo
+약간 짜요=Jest trochę słony
+조금 더 커요=Jest trochę większy
+완전히 달라요=Jest zupełnie inaczej
+그렇게 많이 안 멀어요=To nie jest tak daleko

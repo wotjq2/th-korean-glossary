@@ -61759,3 +61759,14 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 커피 대신 차 주세요=Té en lugar de café por favor.
 택시 대신 버스 타자=Tomemos el autobús en lugar de un taxi.
 밥 대신 빵 먹었어=comí pan en lugar de arroz
+
+# --- 대화 360: 메신저 자주 쓰는 말 240 (정도 말 꽤·엄청·훨씬) (2026-12-03) ---
+꽤 멀어요=esta bastante lejos
+엄청 맛있어=es super delicioso
+훨씬 나아요=es mucho mejor
+생각보다 꽤 커요=Es más grande de lo que esperaba
+좀 많이 비싸네=eso es bastante caro
+진짜 엄청 많아요=realmente hay muchos
+조금 더 커요=es un poco mas grande
+완전히 달라요=es completamente diferente
+그렇게 많이 안 멀어요=no esta tan lejos

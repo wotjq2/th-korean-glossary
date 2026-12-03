@@ -20511,3 +20511,15 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 커피 대신 차 주세요=Tea instead of coffee please
 택시 대신 버스 타자=Sumakay tayo ng bus sa halip na taxi
 밥 대신 빵 먹었어=Kumain ako ng tinapay imbes na kanin
+
+# --- 대화 360: 메신저 자주 쓰는 말 240 (정도 말 꽤·엄청·훨씬) (2026-12-03) ---
+꽤 멀어요=Medyo malayo
+엄청 맛있어=Super sarap
+생각보다 꽤 커요=Mas malaki ito sa inaasahan ko
+좀 많이 비싸네=medyo mahal yan
+진짜 엄청 많아요=Marami talaga
+약간 짜요=Medyo maalat
+조금 더 커요=Mas malaki ito ng kaunti
+완전히 달라요=Ito ay ganap na naiiba
+꽤 잘하시네요=Magaling ka dito
+그렇게 많이 안 멀어요=Hindi naman ganoon kalayo
