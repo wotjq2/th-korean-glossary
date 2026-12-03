@@ -63207,3 +63207,14 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 슬슬 준비해=Empieza a prepararte
 슬슬 추워지네=esta empezando a hacer frio
 이제 슬슬 자야겠다=debería irme a la cama pronto
+
+# --- 대화 507: 메신저 자주 쓰는 말 387 (실컷·얼른) (2026-12-04) ---
+실컷 자고 싶어=quiero dormir todo el tiempo que quiera
+실컷 먹었어=comí todo lo que quise
+실컷 놀았어=Lo pasé muy bien
+실컷 울어=Está bien llorar tanto como necesites.
+주말에 실컷 쉬어=Descansa todo lo que quieras este fin de semana
+얼른 먹어=come rapido
+얼른 자=Vete a dormir ahora
+얼른 씻고 와=Ve y lávate rápido
+얼른 나아=Espero que te mejores pronto

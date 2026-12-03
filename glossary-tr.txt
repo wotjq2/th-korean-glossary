@@ -32512,3 +32512,13 @@ ATM 어디 있어요=ATM nerede?
 슬슬 준비해=Hazırlanmaya başla
 슬슬 추워지네=Hava soğumaya başlıyor
 이제 슬슬 자야겠다=bir an önce yatmalıyım
+
+# --- 대화 507: 메신저 자주 쓰는 말 387 (실컷·얼른) (2026-12-04) ---
+실컷 자고 싶어=İstediğim kadar uyumak istiyorum
+실컷 먹었어=İstediğim kadar yedim
+실컷 놀았어=Gerçekten iyi vakit geçirdim
+실컷 울어=İhtiyacınız olduğu kadar ağlamanızda sorun yok
+주말에 실컷 쉬어=Bu hafta sonu dilediğiniz kadar dinlenin
+얼른 먹어=Çabuk ye
+얼른 씻고 와=Git ve çabuk yıkan
+얼른 나아=Umarım yakında iyileşirsin

@@ -21916,3 +21916,13 @@ ATM 어디 있어요=Nasaan ang ATM?
 슬슬 배고프다=Nagsisimula na akong magutom
 슬슬 준비해=Magsimulang maghanda
 슬슬 추워지네=Nagsisimula na itong lumamig
+
+# --- 대화 507: 메신저 자주 쓰는 말 387 (실컷·얼른) (2026-12-04) ---
+실컷 자고 싶어=Gusto kong matulog hangga't gusto ko
+실컷 먹었어=Kumain ako hangga't gusto ko
+실컷 울어=Okay lang umiyak hangga't kailangan mo
+주말에 실컷 쉬어=Magpahinga hangga't gusto mo ngayong weekend
+얼른 먹어=Kumain ka ng mabilis
+얼른 자=Matulog ka na
+얼른 씻고 와=Sige na at maghilamos ka na agad
+얼른 나아=Sana gumaling ka agad

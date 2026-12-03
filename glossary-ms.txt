@@ -26090,3 +26090,14 @@ ATM 어디 있어요=Di manakah ATM?
 슬슬 준비해=Mula bersiap
 슬슬 추워지네=Dah mula sejuk
 이제 슬슬 자야겠다=Saya harus pergi tidur segera
+
+# --- 대화 507: 메신저 자주 쓰는 말 387 (실컷·얼른) (2026-12-04) ---
+실컷 자고 싶어=Saya mahu tidur selagi saya mahu
+실컷 먹었어=Saya makan sebanyak yang saya mahu
+실컷 놀았어=Saya mempunyai masa yang sangat baik
+실컷 울어=Tidak mengapa untuk menangis sepuasnya
+주말에 실컷 쉬어=Rehat seberapa banyak yang anda mahu hujung minggu ini
+얼른 먹어=Makan cepat
+얼른 자=Pergi tidur sekarang
+얼른 씻고 와=Pergi basuh cepat
+얼른 나아=Semoga awak cepat sembuh

@@ -56278,3 +56278,14 @@ ATM 어디 있어요=ATM ở đâu?
 슬슬 준비해=Bắt đầu chuẩn bị
 슬슬 추워지네=Trời bắt đầu lạnh
 이제 슬슬 자야겠다=Tôi nên đi ngủ sớm
+
+# --- 대화 507: 메신저 자주 쓰는 말 387 (실컷·얼른) (2026-12-04) ---
+실컷 자고 싶어=Tôi muốn ngủ bao lâu tùy thích
+실컷 먹었어=Tôi đã ăn nhiều như tôi muốn
+실컷 놀았어=Tôi đã có một khoảng thời gian thực sự vui vẻ
+실컷 울어=Bạn có thể khóc bao nhiêu tùy thích cũng được
+주말에 실컷 쉬어=Nghỉ ngơi nhiều như bạn muốn vào cuối tuần này
+얼른 먹어=Ăn nhanh lên
+얼른 자=Đi ngủ bây giờ
+얼른 씻고 와=Đi tắm rửa nhanh lên
+얼른 나아=Hy vọng bạn sẽ sớm khỏe lại
