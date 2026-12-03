@@ -66896,3 +66896,14 @@ QR 코드 보내 주세요=Please send me the QR code
 나한테 물어보지 그랬어=You should have asked me
 깨우지 그랬어=You should have woken me up
 같이 가자고 하지 그랬어=You should have asked me to go with you
+
+# --- 대화 343: 메신저 자주 쓰는 말 223 (되풀이해 말하기 ~다니까) (2026-12-03) ---
+괜찮다니까=I told you I'm fine
+괜찮다니까요=I told you I'm fine
+내가 한다니까=I said I'll do it
+간다니까=I said I'm going
+진짜라니까=I'm telling you it's true
+안 먹는다니까=I said I won't eat it
+몰랐다니까=I said I didn't know
+금방 간다니까=I said I'll be there soon
+내가 뭐랬어=What did I tell you?

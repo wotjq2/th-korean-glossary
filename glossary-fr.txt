@@ -61444,3 +61444,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 나한테 물어보지 그랬어=Tu aurais dû me demander
 깨우지 그랬어=Tu aurais dû me réveiller
 같이 가자고 하지 그랬어=Tu aurais dû me demander de t'accompagner
+
+# --- 대화 343: 메신저 자주 쓰는 말 223 (되풀이해 말하기 ~다니까) (2026-12-03) ---
+괜찮다니까=Je t'ai dit que j'allais bien
+괜찮다니까요=Je t'ai dit que j'allais bien
+간다니까=J'ai dit que j'y vais
+진짜라니까=Je te dis que c'est vrai
+안 먹는다니까=J'ai dit que je ne le mangerais pas
+몰랐다니까=J'ai dit que je ne savais pas
+금방 간다니까=J'ai dit que j'y serai bientôt
+내가 뭐랬어=Qu'est-ce que je t'ai dit ?

@@ -20339,3 +20339,12 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 나한테 물어보지 그랬어=Dapat ako ang tinanong mo
 깨우지 그랬어=Dapat ginising mo ako
 같이 가자고 하지 그랬어=Dapat hiniling mo sa akin na sumama sa iyo
+
+# --- 대화 343: 메신저 자주 쓰는 말 223 (되풀이해 말하기 ~다니까) (2026-12-03) ---
+괜찮다니까=Sabi ko sayo okay lang ako
+괜찮다니까요=Sabi ko sayo okay lang ako
+간다니까=Sabi ko pupunta ako
+진짜라니까=Sinasabi ko sa iyo ito ay totoo
+안 먹는다니까=Sabi ko hindi ako kakain
+몰랐다니까=sabi ko hindi ko alam
+내가 뭐랬어=Anong sinabi ko sayo?

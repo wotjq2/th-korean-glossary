@@ -24478,3 +24478,12 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 나한테 물어보지 그랬어=Anda sepatutnya bertanya kepada saya
 깨우지 그랬어=Awak sepatutnya membangunkan saya
 같이 가자고 하지 그랬어=Awak sepatutnya ajak saya pergi dengan awak
+
+# --- 대화 343: 메신저 자주 쓰는 말 223 (되풀이해 말하기 ~다니까) (2026-12-03) ---
+괜찮다니까=Saya beritahu awak saya sihat
+괜찮다니까요=Saya beritahu awak saya sihat
+진짜라니까=Saya memberitahu anda ia adalah benar
+안 먹는다니까=Saya kata saya tidak akan memakannya
+몰랐다니까=Saya kata saya tidak tahu
+금방 간다니까=Saya kata saya akan ke sana tidak lama lagi
+내가 뭐랬어=Apa yang saya beritahu awak?

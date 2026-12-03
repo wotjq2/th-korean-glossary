@@ -30888,3 +30888,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 나한테 물어보지 그랬어=Bana sormalıydın
 깨우지 그랬어=Beni uyandırmalıydın
 같이 가자고 하지 그랬어=Seninle gelmemi istemeliydin
+
+# --- 대화 343: 메신저 자주 쓰는 말 223 (되풀이해 말하기 ~다니까) (2026-12-03) ---
+괜찮다니까=sana iyi olduğumu söyledim
+괜찮다니까요=sana iyi olduğumu söyledim
+간다니까=gidiyorum dedim
+진짜라니까=sana bunun doğru olduğunu söylüyorum
+안 먹는다니까=yemeyeceğimi söyledim
+몰랐다니까=bilmediğimi söyledim
+금방 간다니까=Yakında orada olacağımı söyledim
+내가 뭐랬어=Sana ne söyledim?

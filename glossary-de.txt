@@ -38100,3 +38100,13 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 나한테 물어보지 그랬어=Du hättest mich fragen sollen
 깨우지 그랬어=Du hättest mich wecken sollen
 같이 가자고 하지 그랬어=Du hättest mich bitten sollen, mitzukommen
+
+# --- 대화 343: 메신저 자주 쓰는 말 223 (되풀이해 말하기 ~다니까) (2026-12-03) ---
+괜찮다니까=Ich habe dir gesagt, dass es mir gut geht
+괜찮다니까요=Ich habe dir gesagt, dass es mir gut geht
+내가 한다니까=Ich sagte, ich werde es tun
+간다니까=Ich sagte, ich gehe
+안 먹는다니까=Ich sagte, ich werde es nicht essen
+몰랐다니까=Ich sagte, ich wüsste es nicht
+금방 간다니까=Ich sagte, ich werde bald da sein
+내가 뭐랬어=Was habe ich dir gesagt?

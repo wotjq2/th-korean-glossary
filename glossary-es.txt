@@ -61580,3 +61580,14 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 나한테 물어보지 그랬어=deberías haberme preguntado
 깨우지 그랬어=Deberías haberme despertado
 같이 가자고 하지 그랬어=Deberías haberme pedido que fuera contigo
+
+# --- 대화 343: 메신저 자주 쓰는 말 223 (되풀이해 말하기 ~다니까) (2026-12-03) ---
+괜찮다니까=te dije que estoy bien
+괜찮다니까요=te dije que estoy bien
+내가 한다니까=dije que lo haré
+간다니까=dije que me voy
+진짜라니까=te estoy diciendo que es verdad
+안 먹는다니까=dije que no lo comeré
+몰랐다니까=dije que no lo sabía
+금방 간다니까=dije que estaré allí pronto
+내가 뭐랬어=¿Qué te dije?

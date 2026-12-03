@@ -36073,3 +36073,14 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 나한테 물어보지 그랬어=Você deveria ter me perguntado
 깨우지 그랬어=Você deveria ter me acordado
 같이 가자고 하지 그랬어=Você deveria ter me pedido para ir com você
+
+# --- 대화 343: 메신저 자주 쓰는 말 223 (되풀이해 말하기 ~다니까) (2026-12-03) ---
+괜찮다니까=Eu te disse que estou bem
+괜찮다니까요=Eu te disse que estou bem
+내가 한다니까=Eu disse que farei isso
+간다니까=Eu disse que estou indo
+진짜라니까=Estou lhe dizendo que é verdade
+안 먹는다니까=Eu disse que não vou comer
+몰랐다니까=Eu disse que não sabia
+금방 간다니까=Eu disse que estarei lá em breve
+내가 뭐랬어=O que eu te disse?

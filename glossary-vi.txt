@@ -54654,3 +54654,14 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 택시 타지 그랬어=Lẽ ra bạn nên đi taxi
 나한테 물어보지 그랬어=Lẽ ra bạn nên hỏi tôi
 깨우지 그랬어=Lẽ ra bạn nên đánh thức tôi dậy
+
+# --- 대화 343: 메신저 자주 쓰는 말 223 (되풀이해 말하기 ~다니까) (2026-12-03) ---
+괜찮다니까=Tôi đã nói với bạn là tôi ổn
+괜찮다니까요=Tôi đã nói với bạn là tôi ổn
+내가 한다니까=Tôi đã nói tôi sẽ làm điều đó
+간다니까=Tôi nói tôi sẽ đi
+진짜라니까=Tôi đang nói với bạn đó là sự thật
+안 먹는다니까=Tôi đã nói là tôi sẽ không ăn nó
+몰랐다니까=Tôi đã nói là tôi không biết
+금방 간다니까=Tôi đã nói tôi sẽ đến đó sớm
+내가 뭐랬어=Tôi đã nói gì với bạn?

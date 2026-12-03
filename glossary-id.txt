@@ -51718,3 +51718,12 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 나한테 물어보지 그랬어=Anda seharusnya bertanya kepada saya
 깨우지 그랬어=Kamu seharusnya membangunkanku
 같이 가자고 하지 그랬어=Kamu seharusnya memintaku untuk pergi bersamamu
+
+# --- 대화 343: 메신저 자주 쓰는 말 223 (되풀이해 말하기 ~다니까) (2026-12-03) ---
+괜찮다니까=Sudah kubilang aku baik-baik saja
+괜찮다니까요=Sudah kubilang aku baik-baik saja
+진짜라니까=Sudah kubilang itu benar
+안 먹는다니까=Aku bilang aku tidak akan memakannya
+몰랐다니까=Aku bilang aku tidak tahu
+금방 간다니까=Aku bilang aku akan segera ke sana
+내가 뭐랬어=Apa yang kubilang padamu?
