@@ -32324,3 +32324,12 @@ ATM 어디 있어요=ATM nerede?
 아는 척하지 마=Biliyormuş gibi davranma
 못 들은 척하지 마=Beni duymamış gibi davranma
 친한 척하지 마=Yakınmışız gibi davranma
+
+# --- 대화 487: 메신저 자주 쓰는 말 367 (전하는 말 ~냬·~재·~대) (2026-12-03) ---
+언제 오냬=Ne zaman geleceğini soruyorlar
+같이 가재=Birlikte gidelim diyorlar
+조금 늦는대=Biraz geç kalacaklarını söylediler
+이따 전화하래=Daha sonra aramanı söylediler
+어디냬=Nerede olduğunu soruyorlar
+다음에 만나재=Bir dahaki sefere buluşalım diyorlar
+벌써 도착했대=Zaten geldiklerini söylediler

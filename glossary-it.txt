@@ -35643,3 +35643,11 @@ ATM 어디 있어요=Dov'è un bancomat?
 아는 척하지 마=Non comportarti come se lo sapessi
 못 들은 척하지 마=Non far finta di non avermi sentito
 친한 척하지 마=Non comportarti come se fossimo vicini
+
+# --- 대화 487: 메신저 자주 쓰는 말 367 (전하는 말 ~냬·~재·~대) (2026-12-03) ---
+밥 먹었냬=Ti chiedono se hai mangiato
+조금 늦는대=Hanno detto che faranno un po' tardi
+이따 전화하래=Ti hanno detto di chiamare più tardi
+어디냬=Stanno chiedendo dove sei
+다음에 만나재=Dicono che ci vediamo la prossima volta
+벌써 도착했대=Hanno detto che sono già arrivati

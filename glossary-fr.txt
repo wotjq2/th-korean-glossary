@@ -62906,3 +62906,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 아는 척하지 마=N'agis pas comme tu le sais
 못 들은 척하지 마=Ne prétends pas que tu ne m'as pas entendu
 친한 척하지 마=N'agis pas comme si nous étions proches
+
+# --- 대화 487: 메신저 자주 쓰는 말 367 (전하는 말 ~냬·~재·~대) (2026-12-03) ---
+언제 오냬=Ils demandent quand tu viens
+밥 먹었냬=Ils demandent si tu as mangé
+조금 늦는대=Ils ont dit qu'ils seraient un peu en retard
+이따 전화하래=Ils t'ont dit d'appeler plus tard
+어디냬=Ils demandent où tu es
+다음에 만나재=Ils disent, rencontrons-nous la prochaine fois
+벌써 도착했대=Ils ont dit qu'ils étaient déjà arrivés
