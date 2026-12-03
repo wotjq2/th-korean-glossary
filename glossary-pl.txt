@@ -36933,3 +36933,15 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 몰랐다니까=Powiedziałem, że nie wiem
 금방 간다니까=Powiedziałem, że niedługo tam będę
 내가 뭐랬어=Co ci powiedziałem?
+
+# --- 대화 344: 메신저 자주 쓰는 말 224 (대신 물어봐 줘 ~냐고) (2026-12-03) ---
+얼마냐고 물어봐 주세요=Proszę zapytać, ile to jest
+얼마냐고 물어봐 줘=Proszę zapytać, ile to jest dla mnie
+카드 되냐고 물어봐 줘=Zapytaj, czy biorą karty
+몇 시에 문 닫냐고 물어봐 줘=Zapytaj, o której godzinie zamykają
+화장실 어디냐고 물어봐 주세요=Proszę zapytać, gdzie jest toaleta
+자리 있냐고 물어봐 주세요=Proszę zapytać, czy są wolne miejsca
+배달 되냐고 물어봐 줘=Zapytaj czy możliwa jest dostawa
+얼마나 걸리냐고 물어봐 주세요=Proszę zapytać, ile czasu to zajmie
+영어 할 줄 아냐고 물어봐 줘=Zapytaj, czy ktoś mówi po angielsku
+깎아 줄 수 있냐고 물어봐 주세요=Zapytaj, czy mogą dać zniżkę

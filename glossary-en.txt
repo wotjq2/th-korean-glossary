@@ -66907,3 +66907,15 @@ QR 코드 보내 주세요=Please send me the QR code
 몰랐다니까=I said I didn't know
 금방 간다니까=I said I'll be there soon
 내가 뭐랬어=What did I tell you?
+
+# --- 대화 344: 메신저 자주 쓰는 말 224 (대신 물어봐 줘 ~냐고) (2026-12-03) ---
+얼마냐고 물어봐 주세요=Please ask how much it is
+얼마냐고 물어봐 줘=Please ask how much it is for me
+카드 되냐고 물어봐 줘=Ask if they take cards
+몇 시에 문 닫냐고 물어봐 줘=Ask what time it closes
+화장실 어디냐고 물어봐 주세요=Please ask where the restroom is
+자리 있냐고 물어봐 주세요=Please ask if there are any seats
+배달 되냐고 물어봐 줘=Ask if delivery is available
+얼마나 걸리냐고 물어봐 주세요=Please ask how long it takes
+영어 할 줄 아냐고 물어봐 줘=Ask if anyone speaks English
+깎아 줄 수 있냐고 물어봐 주세요=Please ask if they can give a discount

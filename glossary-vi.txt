@@ -54665,3 +54665,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 몰랐다니까=Tôi đã nói là tôi không biết
 금방 간다니까=Tôi đã nói tôi sẽ đến đó sớm
 내가 뭐랬어=Tôi đã nói gì với bạn?
+
+# --- 대화 344: 메신저 자주 쓰는 말 224 (대신 물어봐 줘 ~냐고) (2026-12-03) ---
+얼마냐고 물어봐 주세요=Xin hỏi giá bao nhiêu
+얼마냐고 물어봐 줘=Xin hỏi tôi giá bao nhiêu
+카드 되냐고 물어봐 줘=Hỏi xem họ có lấy thẻ không
+몇 시에 문 닫냐고 물어봐 줘=Hỏi mấy giờ nó đóng cửa
+화장실 어디냐고 물어봐 주세요=Xin hỏi nhà vệ sinh ở đâu
+자리 있냐고 물어봐 주세요=Xin hỏi có chỗ ngồi không
+배달 되냐고 물어봐 줘=Hỏi xem có giao hàng được không
+얼마나 걸리냐고 물어봐 주세요=Xin hỏi phải mất bao lâu
+영어 할 줄 아냐고 물어봐 줘=Hỏi xem có ai nói được tiếng Anh không
+깎아 줄 수 있냐고 물어봐 주세요=Vui lòng hỏi xem họ có thể giảm giá không

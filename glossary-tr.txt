@@ -30898,3 +30898,15 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 몰랐다니까=bilmediğimi söyledim
 금방 간다니까=Yakında orada olacağımı söyledim
 내가 뭐랬어=Sana ne söyledim?
+
+# --- 대화 344: 메신저 자주 쓰는 말 224 (대신 물어봐 줘 ~냐고) (2026-12-03) ---
+얼마냐고 물어봐 주세요=Lütfen ne kadar olduğunu sorun
+얼마냐고 물어봐 줘=Lütfen benim için ne kadar olduğunu sorun
+카드 되냐고 물어봐 줘=Kart alıp almadıklarını sorun
+몇 시에 문 닫냐고 물어봐 줘=Saat kaçta kapandığını sorun
+화장실 어디냐고 물어봐 주세요=Lütfen tuvaletin nerede olduğunu sorun
+자리 있냐고 물어봐 주세요=Lütfen yer olup olmadığını sorun
+배달 되냐고 물어봐 줘=Teslimatın mevcut olup olmadığını sorun
+얼마나 걸리냐고 물어봐 주세요=Lütfen ne kadar süreceğini sorun
+영어 할 줄 아냐고 물어봐 줘=Birisinin İngilizce konuşup konuşmadığını sorun
+깎아 줄 수 있냐고 물어봐 주세요=Lütfen indirim yapıp yapamayacaklarını sorun

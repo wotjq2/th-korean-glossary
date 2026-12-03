@@ -34184,3 +34184,15 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 몰랐다니까=Ho detto che non lo sapevo
 금방 간다니까=Ho detto che sarò lì presto
 내가 뭐랬어=Cosa ti ho detto?
+
+# --- 대화 344: 메신저 자주 쓰는 말 224 (대신 물어봐 줘 ~냐고) (2026-12-03) ---
+얼마냐고 물어봐 주세요=Per favore chiedi quanto costa
+얼마냐고 물어봐 줘=Per favore, chiedimi quanto costa per me
+카드 되냐고 물어봐 줘=Chiedi se accettano le carte
+몇 시에 문 닫냐고 물어봐 줘=Chiedi a che ora chiude
+화장실 어디냐고 물어봐 주세요=Per favore chiedi dov'è il bagno
+자리 있냐고 물어봐 주세요=Chiedete se ci sono posti
+배달 되냐고 물어봐 줘=Chiedi se la consegna è disponibile
+얼마나 걸리냐고 물어봐 주세요=Per favore chiedi quanto tempo ci vuole
+영어 할 줄 아냐고 물어봐 줘=Chiedi se qualcuno parla inglese
+깎아 줄 수 있냐고 물어봐 주세요=Si prega di chiedere se possono concedere uno sconto

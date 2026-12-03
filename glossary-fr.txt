@@ -61454,3 +61454,15 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 몰랐다니까=J'ai dit que je ne savais pas
 금방 간다니까=J'ai dit que j'y serai bientôt
 내가 뭐랬어=Qu'est-ce que je t'ai dit ?
+
+# --- 대화 344: 메신저 자주 쓰는 말 224 (대신 물어봐 줘 ~냐고) (2026-12-03) ---
+얼마냐고 물어봐 주세요=S'il vous plaît demandez combien c'est
+얼마냐고 물어봐 줘=S'il vous plaît, demandez combien cela représente pour moi
+카드 되냐고 물어봐 줘=Demandez s'ils prennent des cartes
+몇 시에 문 닫냐고 물어봐 줘=Demandez à quelle heure il ferme
+화장실 어디냐고 물어봐 주세요=Veuillez demander où se trouvent les toilettes
+자리 있냐고 물어봐 주세요=Veuillez demander s'il y a des places
+배달 되냐고 물어봐 줘=Demandez si la livraison est disponible
+얼마나 걸리냐고 물어봐 주세요=S'il vous plaît demandez combien de temps cela prend
+영어 할 줄 아냐고 물어봐 줘=Demandez si quelqu'un parle anglais
+깎아 줄 수 있냐고 물어봐 주세요=Veuillez demander s'ils peuvent accorder une réduction

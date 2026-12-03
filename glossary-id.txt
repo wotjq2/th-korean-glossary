@@ -51727,3 +51727,15 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 몰랐다니까=Aku bilang aku tidak tahu
 금방 간다니까=Aku bilang aku akan segera ke sana
 내가 뭐랬어=Apa yang kubilang padamu?
+
+# --- 대화 344: 메신저 자주 쓰는 말 224 (대신 물어봐 줘 ~냐고) (2026-12-03) ---
+얼마냐고 물어봐 주세요=Silakan tanyakan berapa harganya
+얼마냐고 물어봐 줘=Tolong tanyakan berapa harganya untuk saya
+카드 되냐고 물어봐 줘=Tanyakan apakah mereka menerima kartu
+몇 시에 문 닫냐고 물어봐 줘=Tanyakan jam berapa tutup
+화장실 어디냐고 물어봐 주세요=Silakan bertanya di mana toiletnya
+자리 있냐고 물어봐 주세요=Silakan bertanya apakah ada kursi
+배달 되냐고 물어봐 줘=Tanyakan apakah pengiriman tersedia
+얼마나 걸리냐고 물어봐 주세요=Mohon ditanyakan berapa lama waktu yang dibutuhkan
+영어 할 줄 아냐고 물어봐 줘=Tanyakan apakah ada yang berbicara bahasa Inggris
+깎아 줄 수 있냐고 물어봐 주세요=Silakan tanyakan apakah mereka dapat memberikan diskon

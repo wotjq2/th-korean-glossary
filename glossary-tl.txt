@@ -20348,3 +20348,15 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 안 먹는다니까=Sabi ko hindi ako kakain
 몰랐다니까=sabi ko hindi ko alam
 내가 뭐랬어=Anong sinabi ko sayo?
+
+# --- 대화 344: 메신저 자주 쓰는 말 224 (대신 물어봐 줘 ~냐고) (2026-12-03) ---
+얼마냐고 물어봐 주세요=Pakitanong kung magkano ito
+얼마냐고 물어봐 줘=Pakitanong kung magkano ito para sa akin
+카드 되냐고 물어봐 줘=Tanungin kung kukuha sila ng mga card
+몇 시에 문 닫냐고 물어봐 줘=Itanong kung anong oras ito magsasara
+화장실 어디냐고 물어봐 주세요=Pakitanong kung saan ang banyo
+자리 있냐고 물어봐 주세요=Mangyaring magtanong kung mayroong anumang mga upuan
+배달 되냐고 물어봐 줘=Tanungin kung available ang paghahatid
+얼마나 걸리냐고 물어봐 주세요=Pakitanong kung gaano katagal
+영어 할 줄 아냐고 물어봐 줘=Magtanong kung may nagsasalita ng Ingles
+깎아 줄 수 있냐고 물어봐 주세요=Pakitanong kung maaari silang magbigay ng diskwento

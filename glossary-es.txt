@@ -61591,3 +61591,15 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 몰랐다니까=dije que no lo sabía
 금방 간다니까=dije que estaré allí pronto
 내가 뭐랬어=¿Qué te dije?
+
+# --- 대화 344: 메신저 자주 쓰는 말 224 (대신 물어봐 줘 ~냐고) (2026-12-03) ---
+얼마냐고 물어봐 주세요=Por favor pregunta cuanto es
+얼마냐고 물어봐 줘=Por favor pregunta cuanto me sale
+카드 되냐고 물어봐 줘=Pregunta si aceptan tarjetas.
+몇 시에 문 닫냐고 물어봐 줘=Pregunta a qué hora cierra.
+화장실 어디냐고 물어봐 주세요=Por favor pregunte dónde está el baño.
+자리 있냐고 물어봐 주세요=Por favor pregunta si hay asientos.
+배달 되냐고 물어봐 줘=Preguntar si hay entrega disponible
+얼마나 걸리냐고 물어봐 주세요=Por favor pregunta cuanto tiempo se tarda
+영어 할 줄 아냐고 물어봐 줘=Pregunta si alguien habla inglés.
+깎아 줄 수 있냐고 물어봐 주세요=Por favor pregunte si pueden hacer un descuento.

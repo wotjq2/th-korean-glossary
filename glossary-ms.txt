@@ -24487,3 +24487,15 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 몰랐다니까=Saya kata saya tidak tahu
 금방 간다니까=Saya kata saya akan ke sana tidak lama lagi
 내가 뭐랬어=Apa yang saya beritahu awak?
+
+# --- 대화 344: 메신저 자주 쓰는 말 224 (대신 물어봐 줘 ~냐고) (2026-12-03) ---
+얼마냐고 물어봐 주세요=Sila tanya berapa harganya
+얼마냐고 물어봐 줘=Sila tanya berapa harga untuk saya
+카드 되냐고 물어봐 줘=Tanya jika mereka mengambil kad
+몇 시에 문 닫냐고 물어봐 줘=Tanya pukul berapa tutup
+화장실 어디냐고 물어봐 주세요=Tolong tanya di mana tandas
+자리 있냐고 물어봐 주세요=Sila tanya jika ada tempat duduk
+배달 되냐고 물어봐 줘=Tanya sama ada penghantaran tersedia
+얼마나 걸리냐고 물어봐 주세요=Sila tanya berapa lama masa yang diambil
+영어 할 줄 아냐고 물어봐 줘=Tanya jika sesiapa bercakap bahasa Inggeris
+깎아 줄 수 있냐고 물어봐 주세요=Sila tanya jika mereka boleh memberikan diskaun
