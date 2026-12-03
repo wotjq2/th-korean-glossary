@@ -67688,3 +67688,15 @@ ATM 어디 있어요=Where is an ATM?
 사과는커녕 오히려 화를 내더라=Instead of apologizing they actually got angry
 도와주기는커녕 방해만 하네=Instead of helping you're just getting in the way
 연락은커녕 답장도 없어=No call, not even a reply
+
+# --- 대화 415: 메신저 자주 쓰는 말 295 (~ㄴ 데다가) (2026-12-03) ---
+비싼 데다가 맛도 없어=It's expensive and it doesn't even taste good
+비도 오는 데다 춥기까지 해=It's raining and it's cold too
+길도 막히는 데다가 비까지 와=The traffic is bad and it's raining on top of that
+친절한 데다가 일도 잘하시네요=You're kind and good at your job too
+가까운 데다 값도 싸요=It's close and cheap too
+피곤한 데다가 배도 고파=I'm tired and on top of that I'm hungry
+방이 넓은 데다가 깨끗해요=The room is big and clean too
+늦게 온 데다가 사과도 안 하네=You're late and you didn't even apologize
+감기에 걸린 데다가 열도 나요=I have a cold and on top of that a fever
+일도 많은 데다가 야근까지 해야 돼=I have a lot of work and I have to work overtime too

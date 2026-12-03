@@ -38849,3 +38849,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 사과는커녕 오히려 화를 내더라=Anstatt sich zu entschuldigen, wurden sie tatsächlich wütend
 도와주기는커녕 방해만 하네=Anstatt zu helfen, stehen Sie nur im Weg
 연락은커녕 답장도 없어=Kein Anruf, nicht einmal eine Antwort
+
+# --- 대화 415: 메신저 자주 쓰는 말 295 (~ㄴ 데다가) (2026-12-03) ---
+비싼 데다가 맛도 없어=Es ist teuer und schmeckt nicht einmal
+비도 오는 데다 춥기까지 해=Es regnet und es ist auch kalt
+길도 막히는 데다가 비까지 와=Der Verkehr ist schlecht und es regnet außerdem
+친절한 데다가 일도 잘하시네요=Du bist auch nett und gut in deinem Job
+가까운 데다 값도 싸요=Es ist nah und auch günstig
+피곤한 데다가 배도 고파=Ich bin müde und außerdem habe ich Hunger
+방이 넓은 데다가 깨끗해요=Das Zimmer ist auch groß und sauber
+늦게 온 데다가 사과도 안 하네=Du bist zu spät gekommen und hast dich nicht einmal entschuldigt
+감기에 걸린 데다가 열도 나요=Ich habe eine Erkältung und dazu noch Fieber

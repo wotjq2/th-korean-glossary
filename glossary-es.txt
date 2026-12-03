@@ -62331,3 +62331,14 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 사과는커녕 오히려 화를 내더라=En lugar de disculparse, en realidad se enojaron.
 도와주기는커녕 방해만 하네=En lugar de ayudar, simplemente te estás interponiendo en el camino.
 연락은커녕 답장도 없어=Ninguna llamada, ni siquiera una respuesta
+
+# --- 대화 415: 메신저 자주 쓰는 말 295 (~ㄴ 데다가) (2026-12-03) ---
+비싼 데다가 맛도 없어=Es caro y ni siquiera sabe bien.
+비도 오는 데다 춥기까지 해=Está lloviendo y también hace frío.
+친절한 데다가 일도 잘하시네요=Eres amable y bueno en tu trabajo también.
+가까운 데다 값도 싸요=Está cerca y es barato también.
+피곤한 데다가 배도 고파=Estoy cansado y encima tengo hambre.
+방이 넓은 데다가 깨끗해요=La habitación es grande y limpia también.
+늦게 온 데다가 사과도 안 하네=Llegas tarde y ni siquiera te disculpaste
+감기에 걸린 데다가 열도 나요=Tengo resfriado y encima fiebre.
+일도 많은 데다가 야근까지 해야 돼=Tengo mucho trabajo y también tengo que trabajar horas extras.

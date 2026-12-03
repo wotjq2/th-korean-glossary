@@ -62191,3 +62191,15 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 사과는커녕 오히려 화를 내더라=Au lieu de s'excuser, ils se sont mis en colère
 도와주기는커녕 방해만 하네=Au lieu d'aider, tu ne fais que gêner
 연락은커녕 답장도 없어=Pas d'appel, pas même de réponse
+
+# --- 대화 415: 메신저 자주 쓰는 말 295 (~ㄴ 데다가) (2026-12-03) ---
+비싼 데다가 맛도 없어=C'est cher et ça n'a même pas bon goût
+비도 오는 데다 춥기까지 해=Il pleut et il fait froid aussi
+길도 막히는 데다가 비까지 와=La circulation est mauvaise et il pleut en plus
+친절한 데다가 일도 잘하시네요=Tu es gentil et bon dans ton travail aussi
+가까운 데다 값도 싸요=C'est proche et pas cher aussi
+피곤한 데다가 배도 고파=Je suis fatigué et en plus j'ai faim
+방이 넓은 데다가 깨끗해요=La chambre est grande et propre aussi
+늦게 온 데다가 사과도 안 하네=Tu es en retard et tu ne t'es même pas excusé
+감기에 걸린 데다가 열도 나요=J'ai un rhume et en plus de la fièvre
+일도 많은 데다가 야근까지 해야 돼=J'ai beaucoup de travail et je dois aussi faire des heures supplémentaires
