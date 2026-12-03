@@ -24089,3 +24089,17 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 아무 데나 앉으세요=Duduk di mana-mana yang anda suka
 아무거나 시켜=Pesan apa sahaja yang anda mahu
 아무 때나 전화해=Hubungi saya bila-bila masa
+
+# --- 대화 311: 메신저 자주 쓰는 말 191 (~지 말고) (2026-12-03) ---
+걱정하지 말고 푹 쉬어=Jangan risau dan dapatkan rehat yang baik
+걱정하지 말고 푹 쉬세요=Jangan risau dan banyakkan berehat
+혼자 고민하지 말고 말해 줘=Jangan risau tentang itu sahaja, cakap dengan saya
+울지 말고 얘기해 봐=Jangan menangis, beritahu saya apa yang berlaku
+택시 타지 말고 지하철 타=Jangan naik teksi, naik kereta bawah tanah
+사지 말고 빌려=Jangan beli, pinjam satu sahaja
+참지 말고 말해=Jangan tahan, katakan saja
+미루지 말고 지금 해=Jangan tangguh, buat sekarang
+그러지 말고 같이 가자=Jom, kita pergi sama-sama
+화내지 말고 들어 봐=Jangan marah, dengar sahaja
+밥 거르지 말고 꼭 챙겨 먹어=Jangan skip makan, pastikan anda makan
+혼자 가지 말고 같이 가요=Jangan pergi sendiri, jom pergi sama-sama
