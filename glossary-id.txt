@@ -51638,3 +51638,17 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 폰을 충전기에 꽂아 둔 채로 왔어요=Aku meninggalkan ponselku di pengisi daya
 옷 입은 채로 잠들었어=Aku tertidur dengan mengenakan pakaianku
 아직 그대로예요=Masih sama seperti sebelumnya
+
+# --- 대화 336: 메신저 자주 쓰는 말 216 (못 먹는 것·알레르기) (2026-12-03) ---
+저 고수 못 먹어요=Saya tidak bisa makan ketumbar
+해산물 알레르기가 있어요=Saya alergi terhadap makanan laut
+저 돼지고기 안 먹어요=Saya tidak makan daging babi
+저 채식주의자예요=Saya seorang vegetarian
+우유 마시면 배가 아파요=Susu membuat perutku sakit
+날것은 못 먹어=Saya tidak bisa makan makanan mentah
+매운 거 잘 못 먹어=Aku tidak pandai dengan makanan pedas
+술 못 마셔요=Saya tidak bisa minum alkohol
+이거 안에 땅콩 들어갔어요=Apakah ini ada kacang di dalamnya?
+이거 고기 들어 있어요=Apakah ini ada dagingnya?
+뭐 못 먹는 거 있어=Apakah ada sesuatu yang tidak bisa kamu makan?
+가리는 음식 있어요=Apakah ada makanan yang tidak Anda makan?

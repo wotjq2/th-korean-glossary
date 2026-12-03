@@ -66810,3 +66810,17 @@ QR 코드 보내 주세요=Please send me the QR code
 폰을 충전기에 꽂아 둔 채로 왔어요=I left my phone on the charger
 옷 입은 채로 잠들었어=I fell asleep with my clothes on
 아직 그대로예요=It's still the same as before
+
+# --- 대화 336: 메신저 자주 쓰는 말 216 (못 먹는 것·알레르기) (2026-12-03) ---
+저 고수 못 먹어요=I can't eat coriander
+해산물 알레르기가 있어요=I'm allergic to seafood
+저 돼지고기 안 먹어요=I don't eat pork
+저 채식주의자예요=I'm a vegetarian
+우유 마시면 배가 아파요=Milk upsets my stomach
+날것은 못 먹어=I can't eat raw food
+매운 거 잘 못 먹어=I'm not good with spicy food
+술 못 마셔요=I can't drink alcohol
+이거 안에 땅콩 들어갔어요=Does this have peanuts in it?
+이거 고기 들어 있어요=Does this have meat in it?
+뭐 못 먹는 거 있어=Is there anything you can't eat?
+가리는 음식 있어요=Are there any foods you don't eat?

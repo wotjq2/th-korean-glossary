@@ -36839,3 +36839,16 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 폰을 충전기에 꽂아 둔 채로 왔어요=Zostawiłem telefon na ładowarce
 옷 입은 채로 잠들었어=Zasnąłem w ubraniu
 아직 그대로예요=Nadal jest tak samo jak wcześniej
+
+# --- 대화 336: 메신저 자주 쓰는 말 216 (못 먹는 것·알레르기) (2026-12-03) ---
+저 고수 못 먹어요=Nie mogę jeść kolendry
+해산물 알레르기가 있어요=Mam alergię na owoce morza
+저 돼지고기 안 먹어요=Nie jem wieprzowiny
+저 채식주의자예요=Jestem wegetarianinem
+우유 마시면 배가 아파요=Mleko podrażnia mój żołądek
+날것은 못 먹어=Nie mogę jeść surowego jedzenia
+술 못 마셔요=Nie mogę pić alkoholu
+이거 안에 땅콩 들어갔어요=Czy to zawiera orzeszki ziemne?
+이거 고기 들어 있어요=Czy w tym jest mięso?
+뭐 못 먹는 거 있어=Czy jest coś, czego nie możesz zjeść?
+가리는 음식 있어요=Czy są jakieś potrawy, których nie jesz?

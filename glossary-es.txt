@@ -61498,3 +61498,17 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 에어컨 켜 놓고 나왔어=Salí con el aire acondicionado encendido.
 폰을 충전기에 꽂아 둔 채로 왔어요=Dejé mi teléfono en el cargador
 옷 입은 채로 잠들었어=Me quede dormido con la ropa puesta
+
+# --- 대화 336: 메신저 자주 쓰는 말 216 (못 먹는 것·알레르기) (2026-12-03) ---
+저 고수 못 먹어요=no puedo comer cilantro
+해산물 알레르기가 있어요=soy alérgico a los mariscos
+저 돼지고기 안 먹어요=no como cerdo
+저 채식주의자예요=soy vegetariano
+우유 마시면 배가 아파요=La leche me revuelve el estomago
+날것은 못 먹어=no puedo comer alimentos crudos
+매운 거 잘 못 먹어=No soy bueno con la comida picante
+술 못 마셔요=no puedo beber alcohol
+이거 안에 땅콩 들어갔어요=¿Esto tiene maní?
+이거 고기 들어 있어요=¿Esto tiene carne?
+뭐 못 먹는 거 있어=¿Hay algo que no puedas comer?
+가리는 음식 있어요=¿Hay algún alimento que no comas?
