@@ -66457,3 +66457,19 @@ QR 코드 보내 주세요=Please send me the QR code
 곧 시작해요=It's starting soon
 방금 전화했었어=I just called you
 방금 밥 먹었어요=I just ate
+
+# --- 대화 309: 메신저 자주 쓰는 말 189 (권하기 ~아 봐) (2026-12-03) ---
+한번 먹어 봐=Try it, have a taste
+한번 먹어 보세요=Please have a taste
+이거 입어 봐=Try this on
+한번 해 봐=Give it a try
+한번 해 보세요=Please give it a try
+이 노래 들어 봐=Listen to this song
+한번 가 봐=You should go there sometime
+꼭 가 보세요=You should definitely go there
+다시 해 봐=Try again
+껐다가 켜 봐=Try turning it off and on again
+껐다가 다시 켜 보세요=Try turning it off and then on again
+직접 물어봐=Ask them yourself
+한번 생각해 봐=Think about it
+천천히 생각해 보세요=Take your time and think about it

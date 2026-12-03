@@ -30473,3 +30473,19 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 곧 시작해요=Yakında başlıyor
 방금 전화했었어=az önce seni aradım
 방금 밥 먹었어요=az önce yedim
+
+# --- 대화 309: 메신저 자주 쓰는 말 189 (권하기 ~아 봐) (2026-12-03) ---
+한번 먹어 봐=Deneyin, tadına bakın
+한번 먹어 보세요=Lütfen bir tadına bakın
+이거 입어 봐=Bunu dene
+한번 해 봐=Bir dene
+한번 해 보세요=Lütfen bir deneyin
+이 노래 들어 봐=Bu şarkıyı dinle
+한번 가 봐=Bir ara oraya gitmelisin
+꼭 가 보세요=Kesinlikle oraya gitmelisin
+다시 해 봐=Tekrar deneyin
+껐다가 켜 봐=Kapatıp tekrar açmayı deneyin
+껐다가 다시 켜 보세요=Kapatıp tekrar açmayı deneyin
+직접 물어봐=Onlara kendin sor
+한번 생각해 봐=Bir düşün
+천천히 생각해 보세요=Zaman ayırın ve düşünün

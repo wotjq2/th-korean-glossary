@@ -61160,3 +61160,17 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 곧 시작해요=esta comenzando pronto
 방금 전화했었어=te acabo de llamar
 방금 밥 먹었어요=acabo de comer
+
+# --- 대화 309: 메신저 자주 쓰는 말 189 (권하기 ~아 봐) (2026-12-03) ---
+한번 먹어 봐=Pruébalo, pruébalo.
+한번 먹어 보세요=Por favor prueba
+이거 입어 봐=Prueba esto
+한번 해 보세요=Por favor pruébalo
+이 노래 들어 봐=Escucha esta canción
+한번 가 봐=Deberías ir allí alguna vez
+다시 해 봐=Intentar otra vez
+껐다가 켜 봐=Prueba a apagarlo y encenderlo de nuevo
+껐다가 다시 켜 보세요=Prueba a apagarlo y volver a encenderlo
+직접 물어봐=Pregúntales tú mismo
+한번 생각해 봐=Piensa en ello
+천천히 생각해 보세요=Tómate tu tiempo y piénsalo.

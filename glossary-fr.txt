@@ -61025,3 +61025,19 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 곧 시작해요=Ça commence bientôt
 방금 전화했었어=je viens de t'appeler
 방금 밥 먹었어요=je viens de manger
+
+# --- 대화 309: 메신저 자주 쓰는 말 189 (권하기 ~아 봐) (2026-12-03) ---
+한번 먹어 봐=Essayez-le, goûtez
+한번 먹어 보세요=S'il vous plaît, goûtez
+이거 입어 봐=Essayez ceci
+한번 해 봐=Essayez-le
+한번 해 보세요=S'il vous plaît, essayez-le
+이 노래 들어 봐=Écoute cette chanson
+한번 가 봐=Tu devrais y aller un jour
+꼭 가 보세요=Tu devrais absolument y aller
+다시 해 봐=Essayer à nouveau
+껐다가 켜 봐=Essayez de l'éteindre et de le rallumer
+껐다가 다시 켜 보세요=Essayez de l'éteindre puis de le rallumer
+직접 물어봐=Demandez-leur vous-même
+한번 생각해 봐=Pensez-y
+천천히 생각해 보세요=Prends ton temps et réfléchis-y

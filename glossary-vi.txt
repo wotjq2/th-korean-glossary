@@ -54234,3 +54234,19 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 곧 시작해요=Nó sắp bắt đầu rồi
 방금 전화했었어=Tôi vừa gọi cho bạn
 방금 밥 먹었어요=tôi vừa ăn
+
+# --- 대화 309: 메신저 자주 쓰는 말 189 (권하기 ~아 봐) (2026-12-03) ---
+한번 먹어 봐=Hãy thử, cảm nhận
+한번 먹어 보세요=Mời bạn nếm thử
+이거 입어 봐=Hãy thử cái này
+한번 해 봐=Hãy thử xem
+한번 해 보세요=Hãy thử xem
+이 노래 들어 봐=Nghe bài hát này
+한번 가 봐=Thỉnh thoảng bạn nên đến đó
+꼭 가 보세요=Bạn chắc chắn nên đến đó
+다시 해 봐=Thử lại
+껐다가 켜 봐=Hãy thử tắt đi và bật lại
+껐다가 다시 켜 보세요=Hãy thử tắt đi rồi bật lại
+직접 물어봐=Hãy tự hỏi họ
+한번 생각해 봐=Hãy nghĩ về nó
+천천히 생각해 보세요=Hãy dành thời gian của bạn và suy nghĩ về nó
