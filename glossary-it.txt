@@ -34162,3 +34162,15 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 줄 서세요=Per favore mettetevi in fila
 제가 먼저 왔어요=Ero qui prima
 몇 번째예요=A che numero sono in fila?
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=Avresti dovuto dirmelo
+말하지 그랬어요=Avresti dovuto dirmelo
+전화하지 그랬어=Avresti dovuto chiamarmi
+나 부르지 그랬어=Avresti dovuto chiedermi di venire
+미리 연락하지 그랬어요=Avresti dovuto contattarmi in anticipo
+좀 쉬지 그랬어=Avresti dovuto riposarti un po'
+택시 타지 그랬어=Avresti dovuto prendere un taxi
+나한테 물어보지 그랬어=Avresti dovuto chiedermelo
+깨우지 그랬어=Avresti dovuto svegliarmi
+같이 가자고 하지 그랬어=Avresti dovuto chiedermi di venire con te

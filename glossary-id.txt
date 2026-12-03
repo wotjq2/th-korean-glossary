@@ -51707,3 +51707,14 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 줄 서세요=Silakan berbaris
 제가 먼저 왔어요=Aku di sini dulu
 번호표 뽑으세요=Silakan ambil tiket nomor
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=Kamu seharusnya memberitahuku
+말하지 그랬어요=Kamu seharusnya memberitahuku
+전화하지 그랬어=Anda seharusnya menelepon saya
+나 부르지 그랬어=Anda seharusnya meminta saya untuk datang
+미리 연락하지 그랬어요=Anda seharusnya menghubungi saya terlebih dahulu
+택시 타지 그랬어=Anda seharusnya naik taksi
+나한테 물어보지 그랬어=Anda seharusnya bertanya kepada saya
+깨우지 그랬어=Kamu seharusnya membangunkanku
+같이 가자고 하지 그랬어=Kamu seharusnya memintaku untuk pergi bersamamu

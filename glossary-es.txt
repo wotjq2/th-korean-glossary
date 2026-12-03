@@ -61568,3 +61568,15 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 제가 먼저 왔어요=yo estuve aquí primero
 번호표 뽑으세요=Por favor tome un boleto numérico
 몇 번째예요=¿Qué número estoy en la fila?
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=deberías haberme dicho
+말하지 그랬어요=deberías haberme dicho
+전화하지 그랬어=deberías haberme llamado
+나 부르지 그랬어=Deberías haberme pedido que viniera
+미리 연락하지 그랬어요=Deberías haberme contactado con antelación
+좀 쉬지 그랬어=Deberías haber descansado un poco
+택시 타지 그랬어=Deberías haber tomado un taxi
+나한테 물어보지 그랬어=deberías haberme preguntado
+깨우지 그랬어=Deberías haberme despertado
+같이 가자고 하지 그랬어=Deberías haberme pedido que fuera contigo

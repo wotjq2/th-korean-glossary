@@ -30876,3 +30876,15 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 줄 서세요=Lütfen sıraya girin
 제가 먼저 왔어요=İlk ben buradaydım
 번호표 뽑으세요=Lütfen bir numara bileti alın
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=Bana söylemeliydin
+말하지 그랬어요=Bana söylemeliydin
+전화하지 그랬어=Beni aramalıydın
+나 부르지 그랬어=Gelmemi istemeliydin
+미리 연락하지 그랬어요=Benimle önceden iletişime geçmeliydin
+좀 쉬지 그랬어=Biraz dinlenmeliydin
+택시 타지 그랬어=Taksiye binmeliydin
+나한테 물어보지 그랬어=Bana sormalıydın
+깨우지 그랬어=Beni uyandırmalıydın
+같이 가자고 하지 그랬어=Seninle gelmemi istemeliydin

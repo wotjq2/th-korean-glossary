@@ -66884,3 +66884,15 @@ QR 코드 보내 주세요=Please send me the QR code
 제가 먼저 왔어요=I was here first
 번호표 뽑으세요=Please take a number ticket
 몇 번째예요=What number am I in line?
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=You should have told me
+말하지 그랬어요=You should have told me
+전화하지 그랬어=You should have called me
+나 부르지 그랬어=You should have asked me to come
+미리 연락하지 그랬어요=You should have contacted me in advance
+좀 쉬지 그랬어=You should have rested a bit
+택시 타지 그랬어=You should have taken a taxi
+나한테 물어보지 그랬어=You should have asked me
+깨우지 그랬어=You should have woken me up
+같이 가자고 하지 그랬어=You should have asked me to go with you

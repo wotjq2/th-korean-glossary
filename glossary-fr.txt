@@ -61432,3 +61432,15 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 제가 먼저 할게요=je vais le faire en premier
 줄 서세요=Veuillez vous aligner
 제가 먼저 왔어요=J'étais ici en premier
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=Tu aurais dû me le dire
+말하지 그랬어요=Tu aurais dû me le dire
+전화하지 그랬어=Tu aurais dû m'appeler
+나 부르지 그랬어=Tu aurais dû me demander de venir
+미리 연락하지 그랬어요=Tu aurais dû me contacter à l'avance
+좀 쉬지 그랬어=Tu aurais dû te reposer un peu
+택시 타지 그랬어=Tu aurais dû prendre un taxi
+나한테 물어보지 그랬어=Tu aurais dû me demander
+깨우지 그랬어=Tu aurais dû me réveiller
+같이 가자고 하지 그랬어=Tu aurais dû me demander de t'accompagner

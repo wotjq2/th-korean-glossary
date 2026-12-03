@@ -36061,3 +36061,15 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 제가 먼저 왔어요=Eu estive aqui primeiro
 번호표 뽑으세요=Por favor, pegue um bilhete numérico
 몇 번째예요=Qual número estou na fila?
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=Você deveria ter me contado
+말하지 그랬어요=Você deveria ter me contado
+전화하지 그랬어=Você deveria ter me ligado
+나 부르지 그랬어=Você deveria ter me pedido para vir
+미리 연락하지 그랬어요=Você deveria ter me contatado com antecedência
+좀 쉬지 그랬어=Você deveria ter descansado um pouco
+택시 타지 그랬어=Você deveria ter pegado um táxi
+나한테 물어보지 그랬어=Você deveria ter me perguntado
+깨우지 그랬어=Você deveria ter me acordado
+같이 가자고 하지 그랬어=Você deveria ter me pedido para ir com você

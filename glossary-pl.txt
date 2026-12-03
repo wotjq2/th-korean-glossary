@@ -36910,3 +36910,15 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 줄 서세요=Proszę ustawić się w kolejce
 제가 먼저 왔어요=Byłem tu pierwszy
 번호표 뽑으세요=Proszę zabrać bilet z numerem
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=Powinieneś był mi powiedzieć
+말하지 그랬어요=Powinieneś był mi powiedzieć
+전화하지 그랬어=Powinieneś był do mnie zadzwonić
+나 부르지 그랬어=Powinieneś był mnie poprosić, żebym przyszedł
+미리 연락하지 그랬어요=Powinieneś był skontaktować się ze mną wcześniej
+좀 쉬지 그랬어=Powinieneś był trochę odpocząć
+택시 타지 그랬어=Powinieneś był wziąć taksówkę
+나한테 물어보지 그랬어=Powinieneś był mnie zapytać
+깨우지 그랬어=Powinieneś był mnie obudzić
+같이 가자고 하지 그랬어=Powinnaś była poprosić mnie, żebym poszła z tobą

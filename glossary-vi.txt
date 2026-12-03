@@ -54644,3 +54644,13 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 줄 서세요=Hãy xếp hàng
 제가 먼저 왔어요=Tôi đã ở đây đầu tiên
 몇 번째예요=Tôi đang xếp hàng ở số mấy?
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=Lẽ ra bạn nên nói với tôi
+말하지 그랬어요=Lẽ ra bạn nên nói với tôi
+전화하지 그랬어=Lẽ ra bạn nên gọi cho tôi
+미리 연락하지 그랬어요=Lẽ ra bạn nên liên hệ trước với tôi
+좀 쉬지 그랬어=Đáng lẽ bạn nên nghỉ ngơi một chút
+택시 타지 그랬어=Lẽ ra bạn nên đi taxi
+나한테 물어보지 그랬어=Lẽ ra bạn nên hỏi tôi
+깨우지 그랬어=Lẽ ra bạn nên đánh thức tôi dậy

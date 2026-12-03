@@ -24468,3 +24468,13 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 순서대로 해요=Mari bergilir-gilir mengikut tertib
 제가 먼저 왔어요=Saya di sini dahulu
 번호표 뽑으세요=Sila ambil tiket nombor
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=Awak sepatutnya beritahu saya
+말하지 그랬어요=Awak sepatutnya beritahu saya
+전화하지 그랬어=Awak sepatutnya telefon saya
+나 부르지 그랬어=Sepatutnya awak minta saya datang
+미리 연락하지 그랬어요=Anda sepatutnya menghubungi saya terlebih dahulu
+나한테 물어보지 그랬어=Anda sepatutnya bertanya kepada saya
+깨우지 그랬어=Awak sepatutnya membangunkan saya
+같이 가자고 하지 그랬어=Awak sepatutnya ajak saya pergi dengan awak

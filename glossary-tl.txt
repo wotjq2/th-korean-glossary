@@ -20330,3 +20330,12 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 줄 서세요=Pumila na kayo
 제가 먼저 왔어요=Dito muna ako
 번호표 뽑으세요=Mangyaring kumuha ng isang numero ng tiket
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=Dapat sinabi mo sa akin
+말하지 그랬어요=Dapat sinabi mo sa akin
+전화하지 그랬어=Dapat tinawag mo ako
+미리 연락하지 그랬어요=Dapat ay nakipag-ugnayan ka sa akin nang maaga
+나한테 물어보지 그랬어=Dapat ako ang tinanong mo
+깨우지 그랬어=Dapat ginising mo ako
+같이 가자고 하지 그랬어=Dapat hiniling mo sa akin na sumama sa iyo

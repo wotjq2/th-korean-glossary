@@ -38088,3 +38088,15 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 줄 서세요=Bitte stellt euch an
 제가 먼저 왔어요=Ich war zuerst hier
 몇 번째예요=Welche Nummer habe ich in der Schlange?
+
+# --- 대화 342: 메신저 자주 쓰는 말 222 (~지 그랬어) (2026-12-03) ---
+말하지 그랬어=Du hättest es mir sagen sollen
+말하지 그랬어요=Du hättest es mir sagen sollen
+전화하지 그랬어=Du hättest mich anrufen sollen
+나 부르지 그랬어=Du hättest mich bitten sollen zu kommen
+미리 연락하지 그랬어요=Du hättest mich vorher kontaktieren sollen
+좀 쉬지 그랬어=Du hättest dich etwas ausruhen sollen
+택시 타지 그랬어=Du hättest ein Taxi nehmen sollen
+나한테 물어보지 그랬어=Du hättest mich fragen sollen
+깨우지 그랬어=Du hättest mich wecken sollen
+같이 가자고 하지 그랬어=Du hättest mich bitten sollen, mitzukommen
