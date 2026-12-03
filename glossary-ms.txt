@@ -25397,3 +25397,15 @@ ATM 어디 있어요=Di manakah ATM?
 하필 휴가 첫날에 아팠어=Malangnya saya jatuh sakit pada hari pertama saya bercuti
 하필 왜 거기서 만나=Kenapa kita perlu berjumpa di sana?
 하필 배터리가 나갔어=Bateri saya mati pada masa yang paling teruk
+
+# --- 대화 433: 메신저 자주 쓰는 말 313 (겨우·간신히) (2026-12-03) ---
+간신히 탔어=Saya baru sahaja menangkapnya
+겨우 끝냈어=Saya akhirnya menyelesaikannya
+겨우 이거야=Adakah ini semua?
+겨우 찾았어요=Saya akhirnya menemuinya
+간신히 시간 맞췄어=Saya hampir tidak sampai tepat pada masanya
+겨우 잠들었어=Saya akhirnya tertidur
+겨우 오천 원이야=Ia hanya lima ribu won
+간신히 합격했어요=Saya hampir tidak lulus
+겨우 하루 쉬었어=Saya hanya mendapat satu hari cuti
+겨우 몇 분 늦었는데=Saya hanya lewat beberapa minit

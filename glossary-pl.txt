@@ -37850,3 +37850,15 @@ ATM 어디 있어요=Gdzie jest bankomat?
 하필 휴가 첫날에 아팠어=Niestety już pierwszego dnia wakacji zachorowałem
 하필 왜 거기서 만나=Dlaczego musimy się tam spotkać?
 하필 배터리가 나갔어=Bateria padła mi w najgorszym możliwym momencie
+
+# --- 대화 433: 메신저 자주 쓰는 말 313 (겨우·간신히) (2026-12-03) ---
+간신히 탔어=Ledwo to złapałem
+겨우 끝냈어=W końcu to skończyłem
+겨우 이거야=Czy to wszystko?
+겨우 찾았어요=W końcu znalazłem
+간신히 시간 맞췄어=Ledwo zdążyłem na czas
+겨우 잠들었어=W końcu zasnąłem
+겨우 오천 원이야=To tylko pięć tysięcy wonów
+간신히 합격했어요=Ledwo minąłem
+겨우 하루 쉬었어=Dostałem tylko jeden dzień wolny
+겨우 몇 분 늦었는데=Spóźniłem się tylko kilka minut

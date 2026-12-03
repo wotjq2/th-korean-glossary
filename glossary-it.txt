@@ -35122,3 +35122,13 @@ ATM 어디 있어요=Dov'è un bancomat?
 하필 휴가 첫날에 아팠어=Sfortunatamente mi sono ammalato il primo giorno di vacanza
 하필 왜 거기서 만나=Perché dobbiamo incontrarci lì?
 하필 배터리가 나갔어=La mia batteria si è scaricata nel momento peggiore possibile
+
+# --- 대화 433: 메신저 자주 쓰는 말 313 (겨우·간신히) (2026-12-03) ---
+간신히 탔어=L'ho appena preso
+겨우 끝냈어=Finalmente l'ho finito
+겨우 이거야=È tutto?
+겨우 찾았어요=Finalmente l'ho trovato
+간신히 시간 맞췄어=Sono arrivato a malapena in tempo
+겨우 오천 원이야=Sono solo cinquemila won
+간신히 합격했어요=Sono passato a malapena
+겨우 몇 분 늦었는데=Ero in ritardo solo di pochi minuti

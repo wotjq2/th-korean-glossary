@@ -62383,3 +62383,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 하필 휴가 첫날에 아팠어=Malheureusement, je suis tombé malade le premier jour de mes vacances
 하필 왜 거기서 만나=Pourquoi devons-nous nous rencontrer là-bas ?
 하필 배터리가 나갔어=Ma batterie est morte au pire moment possible
+
+# --- 대화 433: 메신저 자주 쓰는 말 313 (겨우·간신히) (2026-12-03) ---
+간신히 탔어=Je l'ai à peine attrapé
+겨우 끝냈어=Je l'ai enfin fini
+겨우 이거야=C'est tout ?
+겨우 찾았어요=Je l'ai enfin trouvé
+간신히 시간 맞췄어=Je suis à peine arrivé à temps
+겨우 잠들었어=Je me suis enfin endormi
+겨우 오천 원이야=C'est seulement cinq mille won
+겨우 하루 쉬었어=Je n'ai eu qu'un jour de congé
+겨우 몇 분 늦었는데=Je n'étais que quelques minutes en retard

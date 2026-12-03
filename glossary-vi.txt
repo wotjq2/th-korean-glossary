@@ -55582,3 +55582,13 @@ ATM 어디 있어요=ATM ở đâu?
 하필 휴가 첫날에 아팠어=Không may là tôi bị ốm vào ngày đầu tiên của kỳ nghỉ
 하필 왜 거기서 만나=Tại sao chúng ta phải gặp nhau ở đó?
 하필 배터리가 나갔어=Pin của tôi hết vào thời điểm tồi tệ nhất có thể
+
+# --- 대화 433: 메신저 자주 쓰는 말 313 (겨우·간신히) (2026-12-03) ---
+간신히 탔어=Tôi vừa mới bắt được nó
+겨우 끝냈어=Cuối cùng tôi đã hoàn thành nó
+겨우 이거야=Đây có phải là tất cả?
+겨우 찾았어요=Cuối cùng tôi đã tìm thấy nó
+간신히 시간 맞췄어=Tôi hầu như không đến kịp lúc
+겨우 잠들었어=Cuối cùng tôi đã ngủ thiếp đi
+겨우 오천 원이야=Chỉ có năm nghìn won thôi
+겨우 몇 분 늦었는데=Tôi chỉ đến muộn vài phút
