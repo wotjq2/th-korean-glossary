@@ -55333,3 +55333,14 @@ ATM 어디 있어요=ATM ở đâu?
 결국 내가 다 낸 셈이야=Cuối cùng, về cơ bản tôi đã trả tiền cho mọi thứ
 여기가 내 고향인 셈이에요=Về cơ bản đây là quê hương của tôi
 처음 만난 셈이네요=Vậy đây là cuộc gặp đầu tiên của chúng ta
+
+# --- 대화 409: 메신저 자주 쓰는 말 289 (~아야 할 텐데) (2026-12-03) ---
+빨리 나아야 할 텐데=Tôi hy vọng bạn sẽ sớm khỏe lại
+늦지 말아야 할 텐데=Tôi hy vọng tôi sẽ không đến muộn
+잘돼야 할 텐데=Tôi hy vọng mọi chuyện sẽ ổn
+시간 안에 끝내야 할 텐데=Tôi hy vọng tôi có thể hoàn thành kịp thời gian
+차가 안 막혀야 할 텐데=Tôi hy vọng không có tắc đường
+자리가 있어야 할 텐데=Tôi hy vọng sẽ có chỗ ngồi
+맛있어야 할 텐데=Tôi hy vọng nó ngon
+시험에 붙어야 할 텐데=Tôi hy vọng tôi sẽ vượt qua kỳ thi
+좋아해야 할 텐데=Tôi hy vọng bạn thích nó

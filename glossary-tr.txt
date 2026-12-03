@@ -31560,3 +31560,14 @@ ATM 어디 있어요=ATM nerede?
 결국 내가 다 낸 셈이야=Sonunda temelde her şeyin parasını ödedim
 여기가 내 고향인 셈이에요=Burası aslında benim memleketim
 처음 만난 셈이네요=Yani bu bizim ilk buluşmamız
+
+# --- 대화 409: 메신저 자주 쓰는 말 289 (~아야 할 텐데) (2026-12-03) ---
+빨리 나아야 할 텐데=umarım yakında iyileşirsin
+비가 안 와야 할 텐데=umarım yağmur yağmaz
+늦지 말아야 할 텐데=umarım geç kalmam
+잘돼야 할 텐데=umarım her şey yolunda gider
+시간 안에 끝내야 할 텐데=Umarım zamanında bitirebilirim
+차가 안 막혀야 할 텐데=umarım trafik yoktur
+자리가 있어야 할 텐데=umarım koltuklar olur
+시험에 붙어야 할 텐데=umarım sınavı geçerim
+좋아해야 할 텐데=umarım beğenirsin

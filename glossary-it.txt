@@ -34866,3 +34866,15 @@ ATM 어디 있어요=Dov'è un bancomat?
 결국 내가 다 낸 셈이야=Alla fine ho praticamente pagato tutto
 여기가 내 고향인 셈이에요=Questa è fondamentalmente la mia città natale
 처음 만난 셈이네요=Quindi questo è il nostro primo incontro
+
+# --- 대화 409: 메신저 자주 쓰는 말 289 (~아야 할 텐데) (2026-12-03) ---
+빨리 나아야 할 텐데=Spero che tu guarisca presto
+비가 안 와야 할 텐데=Spero che non piova
+늦지 말아야 할 텐데=Spero di non arrivare in ritardo
+잘돼야 할 텐데=Spero che vada tutto bene
+시간 안에 끝내야 할 텐데=Spero di poter finire in tempo
+차가 안 막혀야 할 텐데=Spero che non ci sia traffico
+자리가 있어야 할 텐데=Spero che ci siano posti
+맛있어야 할 텐데=Spero che abbia un buon sapore
+시험에 붙어야 할 텐데=Spero di superare l'esame
+좋아해야 할 텐데=Spero che ti piaccia
