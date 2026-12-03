@@ -68495,3 +68495,12 @@ ATM 어디 있어요=Where is an ATM?
 갈래야 갈 수가 없어=I can't go even if I want to
 화를 낼래야 낼 수가 없어=I can't get angry even if I try
 쉴래야 쉴 수가 없어=I can't rest even if I want to
+
+# --- 대화 492: 메신저 자주 쓰는 말 372 (~고 말았어·~기는요) (2026-12-03) ---
+힘들기는요=It wasn't hard at all
+늦기는요=You're not late at all
+비싸기는요=It's not expensive at all
+또 늦고 말았어=I ended up being late again
+다 먹고 말았어=I ended up eating it all
+비밀을 말하고 말았어=I ended up telling the secret
+깜빡 잠들고 말았어=I accidentally fell asleep

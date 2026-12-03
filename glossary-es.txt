@@ -63063,3 +63063,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 갈래야 갈 수가 없어=No puedo ir aunque quiera
 화를 낼래야 낼 수가 없어=No puedo enojarme aunque lo intente
 쉴래야 쉴 수가 없어=No puedo descansar aunque quiera
+
+# --- 대화 492: 메신저 자주 쓰는 말 372 (~고 말았어·~기는요) (2026-12-03) ---
+힘들기는요=No fue nada difícil
+늦기는요=No llegas tarde para nada
+비싸기는요=No es nada caro
+또 늦고 말았어=terminé llegando tarde otra vez
+다 먹고 말았어=terminé comiéndolo todo
+비밀을 말하고 말았어=Terminé contando el secreto.
+깜빡 잠들고 말았어=accidentalmente me quedé dormido

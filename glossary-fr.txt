@@ -62953,3 +62953,11 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 갈래야 갈 수가 없어=Je ne peux pas y aller même si je le veux
 화를 낼래야 낼 수가 없어=Je ne peux pas me mettre en colère même si j'essaye
 쉴래야 쉴 수가 없어=Je ne peux pas me reposer même si je le veux
+
+# --- 대화 492: 메신저 자주 쓰는 말 372 (~고 말았어·~기는요) (2026-12-03) ---
+힘들기는요=Ce n'était pas difficile du tout
+늦기는요=Tu n'es pas en retard du tout
+비싸기는요=Ce n'est pas cher du tout
+또 늦고 말았어=J'ai fini par être encore en retard
+다 먹고 말았어=J'ai fini par tout manger
+비밀을 말하고 말았어=J'ai fini par dire le secret

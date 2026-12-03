@@ -53201,3 +53201,12 @@ ATM 어디 있어요=Dimana ATMnya?
 갈래야 갈 수가 없어=Aku tidak bisa pergi meskipun aku ingin
 화를 낼래야 낼 수가 없어=Aku tidak bisa marah meskipun aku mencobanya
 쉴래야 쉴 수가 없어=Aku tidak bisa beristirahat meskipun aku menginginkannya
+
+# --- 대화 492: 메신저 자주 쓰는 말 372 (~고 말았어·~기는요) (2026-12-03) ---
+힘들기는요=Itu tidak sulit sama sekali
+늦기는요=Kamu tidak terlambat sama sekali
+비싸기는요=Itu tidak mahal sama sekali
+또 늦고 말았어=Saya akhirnya terlambat lagi
+다 먹고 말았어=Saya akhirnya memakan semuanya
+비밀을 말하고 말았어=Saya akhirnya menceritakan rahasianya
+깜빡 잠들고 말았어=Saya tidak sengaja tertidur

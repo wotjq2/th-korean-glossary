@@ -32371,3 +32371,11 @@ ATM 어디 있어요=ATM nerede?
 갈래야 갈 수가 없어=İstesem de gidemem
 화를 낼래야 낼 수가 없어=Denesem bile sinirlenemiyorum
 쉴래야 쉴 수가 없어=İstesem de dinlenemiyorum
+
+# --- 대화 492: 메신저 자주 쓰는 말 372 (~고 말았어·~기는요) (2026-12-03) ---
+힘들기는요=Hiç de zor değildi
+늦기는요=Hiç de geç kalmadın
+비싸기는요=Hiç de pahalı değil
+또 늦고 말았어=yine geç kaldım
+비밀을 말하고 말았어=Sonunda sırrı söyledim
+깜빡 잠들고 말았어=Yanlışlıkla uykuya daldım

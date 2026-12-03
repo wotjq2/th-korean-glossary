@@ -21784,3 +21784,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 웃을래야 웃을 수가 없어=Hindi ako makatawa kahit pilitin ko
 갈래야 갈 수가 없어=Hindi ako makakapunta kahit gusto ko
 화를 낼래야 낼 수가 없어=Hindi ako magagalit kahit pilitin ko
+
+# --- 대화 492: 메신저 자주 쓰는 말 372 (~고 말았어·~기는요) (2026-12-03) ---
+힘들기는요=Ito ay hindi mahirap sa lahat
+늦기는요=Hindi ka naman huli
+비싸기는요=Ito ay hindi mahal sa lahat
+또 늦고 말았어=Nahuli na naman ako sa huli
+다 먹고 말았어=Kinain ko na lahat
+비밀을 말하고 말았어=Natapos kong sabihin ang sikreto
+깜빡 잠들고 말았어=Hindi sinasadyang nakatulog ako

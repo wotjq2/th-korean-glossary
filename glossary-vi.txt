@@ -56134,3 +56134,11 @@ ATM 어디 있어요=ATM ở đâu?
 갈래야 갈 수가 없어=Tôi không thể đi ngay cả khi tôi muốn
 화를 낼래야 낼 수가 없어=Tôi không thể tức giận ngay cả khi tôi cố gắng
 쉴래야 쉴 수가 없어=Tôi không thể nghỉ ngơi ngay cả khi tôi muốn
+
+# --- 대화 492: 메신저 자주 쓰는 말 372 (~고 말았어·~기는요) (2026-12-03) ---
+힘들기는요=Nó không khó chút nào
+늦기는요=Bạn không hề muộn chút nào
+비싸기는요=Nó không đắt chút nào
+또 늦고 말았어=Cuối cùng tôi lại bị trễ nữa
+비밀을 말하고 말았어=Cuối cùng tôi đã nói ra bí mật
+깜빡 잠들고 말았어=Tôi vô tình ngủ quên
