@@ -21092,3 +21092,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 배고프거든 먼저 먹어=Kumain ka muna kung gutom ka
 일 끝나거든 전화해=Tawagan mo ako kapag tapos ka na sa trabaho
 무슨 일 있거든 바로 연락해=Makipag-ugnayan kaagad sa akin kung may mangyari
+
+# --- 대화 418: 메신저 자주 쓰는 말 298 (~아 놓고) (2026-12-03) ---
+약속해 놓고 안 왔어=Nangako ka tapos hindi na nagpakita
+사 놓고 한 번도 안 썼어=Binili ko ito at hindi ko nagamit ni minsan
+말해 놓고 잊어버렸어=Sabi ko tapos nakalimutan ko
+예약해 놓고 깜빡했어=Nagpareserve ako at nakalimutan ko na
+먼저 하자고 해 놓고 왜 안 와=Ikaw ang unang nagsuggest nito bakit hindi ka sumama?
+다 먹어 놓고 맛없대=Kinain nila lahat tapos sinabing hindi masarap
+문 열어 놓고 잤어=Natulog ako ng nakabukas ang pinto

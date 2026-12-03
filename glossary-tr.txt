@@ -31656,3 +31656,14 @@ ATM 어디 있어요=ATM nerede?
 배고프거든 먼저 먹어=Açsanız önce yemek yiyin
 일 끝나거든 전화해=İşini bitirince beni ara
 무슨 일 있거든 바로 연락해=Bir şey olursa hemen bana ulaşın
+
+# --- 대화 418: 메신저 자주 쓰는 말 298 (~아 놓고) (2026-12-03) ---
+약속해 놓고 안 왔어=Söz verdin ama gelmedin
+사 놓고 한 번도 안 썼어=Aldım ve bir kere bile kullanmadım
+말해 놓고 잊어버렸어=Dedim sonra unuttum
+예약해 놓고 깜빡했어=Rezervasyon yaptırdım ve unuttum
+먼저 하자고 해 놓고 왜 안 와=İlk sen önerdin, neden gelmiyorsun?
+다 먹어 놓고 맛없대=Hepsini yediler ve sonra iyi olmadığını söylediler
+빌려 가 놓고 안 돌려줘=Ödünç aldın ve geri vermedin
+켜 놓고 나왔어=Dışarı çıktığımda açık bıraktım
+문 열어 놓고 잤어=Kapı açık uyudum

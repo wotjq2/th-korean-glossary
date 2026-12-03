@@ -55429,3 +55429,13 @@ ATM 어디 있어요=ATM ở đâu?
 배고프거든 먼저 먹어=Ăn trước nếu bạn đói
 일 끝나거든 전화해=Hãy gọi cho tôi khi bạn hoàn thành công việc
 무슨 일 있거든 바로 연락해=Liên hệ với tôi ngay nếu có chuyện gì xảy ra
+
+# --- 대화 418: 메신저 자주 쓰는 말 298 (~아 놓고) (2026-12-03) ---
+약속해 놓고 안 왔어=Bạn đã hứa rồi lại không xuất hiện
+사 놓고 한 번도 안 썼어=Mình mua rồi chưa dùng lần nào
+말해 놓고 잊어버렸어=Tôi nói rồi quên mất
+예약해 놓고 깜빡했어=Tôi đã đặt chỗ và quên mất nó
+다 먹어 놓고 맛없대=Ăn hết rồi bảo không ngon
+빌려 가 놓고 안 돌려줘=Bạn mượn rồi không trả lại
+켜 놓고 나왔어=Tôi đã để nó khi tôi đi ra ngoài
+문 열어 놓고 잤어=Tôi ngủ với cửa mở

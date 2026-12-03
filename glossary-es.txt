@@ -62363,3 +62363,14 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 배고프거든 먼저 먹어=Come primero si tienes hambre
 일 끝나거든 전화해=Llámame cuando termines de trabajar.
 무슨 일 있거든 바로 연락해=Contáctame de inmediato si pasa algo.
+
+# --- 대화 418: 메신저 자주 쓰는 말 298 (~아 놓고) (2026-12-03) ---
+약속해 놓고 안 왔어=Lo prometiste y luego no apareciste
+사 놓고 한 번도 안 썼어=Lo compré y nunca lo usé una vez.
+말해 놓고 잊어버렸어=Lo dije y luego lo olvidé.
+예약해 놓고 깜빡했어=Hice una reserva y la olvidé.
+먼저 하자고 해 놓고 왜 안 와=Tú lo sugeriste primero, ¿por qué no vienes?
+다 먹어 놓고 맛없대=Se lo comieron todo y luego dijeron que no estaba bueno.
+빌려 가 놓고 안 돌려줘=Lo tomaste prestado y no lo has devuelto.
+켜 놓고 나왔어=Lo dejé encendido cuando salí
+문 열어 놓고 잤어=Dormí con la puerta abierta
