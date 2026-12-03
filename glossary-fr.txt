@@ -62064,3 +62064,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 한국어 공부한다고 들었어요=J'ai entendu dire que tu étudiais le coréen
 새 직장 구했다고 들었어=J'ai entendu dire que tu avais trouvé un nouvel emploi
 다음 주에 온다고 들었어요=J'ai entendu dire que tu venais la semaine prochaine
+
+# --- 대화 403: 메신저 자주 쓰는 말 283 (~기도 하고) (2026-12-03) ---
+피곤하기도 하고 배고프기도 해=Je suis à la fois fatigué et affamé
+가끔 그러기도 해=Cela arrive parfois
+기쁘기도 하고 슬프기도 해요=Je suis heureux et triste en même temps
+가끔 혼자 가기도 해요=Parfois j'y vais seul
+싸기도 하고 맛있기도 해요=C'est pas cher et délicieux aussi
+주말엔 일하기도 해요=Je travaille parfois le week-end
+미안하기도 하고 고맙기도 해=Je me sens désolé et reconnaissant en même temps
+귀찮기도 하고 피곤하기도 해서 안 갔어=Je n'y suis pas allé parce que j'étais paresseux et fatigué
+걱정되기도 하고 기대되기도 해=Je suis inquiet et excité en même temps

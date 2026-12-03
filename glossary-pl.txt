@@ -37532,3 +37532,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 한국어 공부한다고 들었어요=Słyszałem, że uczysz się koreańskiego
 새 직장 구했다고 들었어=Słyszałem, że znalazłeś nową pracę
 다음 주에 온다고 들었어요=Słyszałem, że przyjedziesz w przyszłym tygodniu
+
+# --- 대화 403: 메신저 자주 쓰는 말 283 (~기도 하고) (2026-12-03) ---
+피곤하기도 하고 배고프기도 해=Jestem zmęczony i głodny
+가끔 그러기도 해=To się czasami zdarza
+기쁘기도 하고 슬프기도 해요=Jestem szczęśliwy i smutny jednocześnie
+가끔 혼자 가기도 해요=Czasem idę sam
+싸기도 하고 맛있기도 해요=Jest też tani i pyszny
+주말엔 일하기도 해요=Czasami pracuję w weekendy
+미안하기도 하고 고맙기도 해=Jest mi przykro i jestem wdzięczny jednocześnie
+귀찮기도 하고 피곤하기도 해서 안 갔어=Nie poszłam, bo byłam leniwa i zmęczona
+걱정되기도 하고 기대되기도 해=Martwię się i jestem podekscytowany jednocześnie

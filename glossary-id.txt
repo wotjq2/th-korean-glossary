@@ -52330,3 +52330,14 @@ ATM 어디 있어요=Dimana ATMnya?
 한국어 공부한다고 들었어요=Kudengar kamu sedang belajar bahasa Korea
 새 직장 구했다고 들었어=Saya mendengar Anda menemukan pekerjaan baru
 다음 주에 온다고 들었어요=Kudengar kamu akan datang minggu depan
+
+# --- 대화 403: 메신저 자주 쓰는 말 283 (~기도 하고) (2026-12-03) ---
+피곤하기도 하고 배고프기도 해=Aku lelah sekaligus lapar
+가끔 그러기도 해=Kadang-kadang hal itu terjadi
+기쁘기도 하고 슬프기도 해요=Aku senang dan sedih disaat yang bersamaan
+가끔 혼자 가기도 해요=Terkadang saya pergi sendiri
+싸기도 하고 맛있기도 해요=Harganya murah dan enak juga
+주말엔 일하기도 해요=Saya terkadang bekerja di akhir pekan
+미안하기도 하고 고맙기도 해=Aku merasa menyesal dan berterima kasih pada saat yang bersamaan
+귀찮기도 하고 피곤하기도 해서 안 갔어=Saya tidak pergi karena saya malas dan lelah
+걱정되기도 하고 기대되기도 해=Saya khawatir dan bersemangat pada saat yang sama
