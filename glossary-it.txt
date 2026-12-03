@@ -33864,3 +33864,19 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 별일 없었어=È successo qualcosa?
 다행히 아무도 안 다쳤어요=Per fortuna nessuno si è fatto male
 차는 괜찮아=La macchina va bene?
+
+# --- 대화 318: 메신저 자주 쓰는 말 198 (까닭 묻기 ~ㄴ 거야?) (2026-12-03) ---
+화난 거야=Sei arrabbiato?
+저한테 화나셨어요=Sei arrabbiato con me?
+나 때문에 그런 거야=È a causa mia?
+저 때문에 그런 거예요=È a causa mia?
+아직 자는 거야=Stai ancora dormendo?
+지금 일하는 거예요=Stai lavorando in questo momento?
+농담하는 거지=Stai scherzando, vero?
+나한테 하는 말이야=Stai parlando con me?
+어디 아픈 거야=Sei malato?
+혹시 우는 거야=Stai piangendo?
+그거 무료인 거예요=E' gratis?
+왜 대답을 안 하는 거야=Perché non mi rispondi?
+나 피하는 거야=Mi stai evitando?
+지금 나 놀리는 거야=Mi stai prendendo in giro in questo momento?

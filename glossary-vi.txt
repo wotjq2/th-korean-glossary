@@ -54348,3 +54348,20 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 별일 없었어=Có chuyện gì xảy ra à?
 다행히 아무도 안 다쳤어요=May mắn thay, không ai bị thương
 차는 괜찮아=Xe có ổn không?
+
+# --- 대화 318: 메신저 자주 쓰는 말 198 (까닭 묻기 ~ㄴ 거야?) (2026-12-03) ---
+화난 거야=Bạn có tức giận không?
+저한테 화나셨어요=Bạn có giận tôi không?
+나 때문에 그런 거야=Có phải vì tôi không?
+저 때문에 그런 거예요=Có phải vì tôi không?
+아직 자는 거야=Bạn vẫn đang ngủ à?
+지금 일하는 거예요=Hiện tại bạn đang làm việc phải không?
+농담하는 거지=Bạn đang nói đùa phải không?
+진심으로 하는 말이야=Bạn có thực sự có ý đó không?
+나한테 하는 말이야=Bạn đang nói chuyện với tôi à?
+어디 아픈 거야=Bạn có bị bệnh không?
+혹시 우는 거야=Bạn đang khóc à?
+그거 무료인 거예요=Cái đó có miễn phí không?
+왜 대답을 안 하는 거야=Tại sao bạn không trả lời tôi?
+나 피하는 거야=Cậu đang tránh mặt tôi à?
+지금 나 놀리는 거야=Hiện tại cậu đang trêu chọc tôi đấy à?

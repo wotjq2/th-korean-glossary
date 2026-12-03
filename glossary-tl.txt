@@ -20042,3 +20042,16 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 별일 없었어=May nangyari ba?
 다행히 아무도 안 다쳤어요=Sa kabutihang palad, walang nasaktan
 차는 괜찮아=Ayos ba ang sasakyan?
+
+# --- 대화 318: 메신저 자주 쓰는 말 198 (까닭 묻기 ~ㄴ 거야?) (2026-12-03) ---
+저한테 화나셨어요=galit ka ba sakin?
+나 때문에 그런 거야=Dahil ba sa akin?
+저 때문에 그런 거예요=Dahil ba sa akin?
+아직 자는 거야=Natutulog ka pa ba?
+지금 일하는 거예요=Nagtatrabaho ka ba ngayon?
+농담하는 거지=Nagbibiro ka diba?
+나한테 하는 말이야=kinakausap mo ba ako?
+그거 무료인 거예요=Libre ba yan?
+왜 대답을 안 하는 거야=Bakit hindi mo ako sinasagot?
+나 피하는 거야=Iniiwasan mo ba ako?
+지금 나 놀리는 거야=Inaasar mo ba ako ngayon?

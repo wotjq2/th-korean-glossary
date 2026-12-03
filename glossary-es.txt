@@ -61270,3 +61270,20 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 별일 없었어=¿Pasó algo?
 다행히 아무도 안 다쳤어요=Por suerte nadie resultó herido
 차는 괜찮아=¿Está bien el auto?
+
+# --- 대화 318: 메신저 자주 쓰는 말 198 (까닭 묻기 ~ㄴ 거야?) (2026-12-03) ---
+화난 거야=¿Estás enojado?
+저한테 화나셨어요=¿Estás enojado conmigo?
+나 때문에 그런 거야=¿Es por mi culpa?
+저 때문에 그런 거예요=¿Es por mi culpa?
+아직 자는 거야=¿Todavía estás durmiendo?
+지금 일하는 거예요=¿Estás trabajando ahora mismo?
+농담하는 거지=Estás bromeando, ¿verdad?
+진심으로 하는 말이야=¿Lo dices en serio?
+나한테 하는 말이야=¿Estás hablando conmigo?
+어디 아픈 거야=¿Estás enfermo?
+혹시 우는 거야=¿Estás llorando?
+그거 무료인 거예요=¿Eso es gratis?
+왜 대답을 안 하는 거야=¿Por qué no me respondes?
+나 피하는 거야=¿Me estás evitando?
+지금 나 놀리는 거야=¿Me estás tomando el pelo ahora mismo?

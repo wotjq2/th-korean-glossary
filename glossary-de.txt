@@ -37791,3 +37791,20 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 별일 없었어=Ist etwas passiert?
 다행히 아무도 안 다쳤어요=Zum Glück wurde niemand verletzt
 차는 괜찮아=Ist das Auto in Ordnung?
+
+# --- 대화 318: 메신저 자주 쓰는 말 198 (까닭 묻기 ~ㄴ 거야?) (2026-12-03) ---
+화난 거야=Sie sind wütend?
+저한테 화나셨어요=Bist Du böse auf mich?
+나 때문에 그런 거야=Liegt es an mir?
+저 때문에 그런 거예요=Liegt es an mir?
+아직 자는 거야=Schläfst du noch?
+지금 일하는 거예요=Arbeitest du gerade?
+농담하는 거지=Du machst Witze, oder?
+진심으로 하는 말이야=Meinst du das wirklich so?
+나한테 하는 말이야=Redest du mit mir?
+어디 아픈 거야=Bist du krank?
+혹시 우는 거야=Weinst du?
+그거 무료인 거예요=Ist das kostenlos?
+왜 대답을 안 하는 거야=Warum antwortest du mir nicht?
+나 피하는 거야=Gehst du mir aus dem Weg?
+지금 나 놀리는 거야=Neckst du mich gerade?

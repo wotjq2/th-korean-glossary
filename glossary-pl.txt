@@ -36613,3 +36613,20 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 별일 없었어=Czy coś się stało?
 다행히 아무도 안 다쳤어요=Na szczęście nikt nie został ranny
 차는 괜찮아=Czy z samochodem wszystko w porządku?
+
+# --- 대화 318: 메신저 자주 쓰는 말 198 (까닭 묻기 ~ㄴ 거야?) (2026-12-03) ---
+화난 거야=Czy jesteś zły?
+저한테 화나셨어요=Czy jesteś na mnie zły?
+나 때문에 그런 거야=Czy to przeze mnie?
+저 때문에 그런 거예요=Czy to przeze mnie?
+아직 자는 거야=Czy nadal śpisz?
+지금 일하는 거예요=Czy teraz pracujesz?
+농담하는 거지=Żartujesz, prawda?
+진심으로 하는 말이야=Czy naprawdę to masz na myśli?
+나한테 하는 말이야=Czy mówisz do mnie?
+어디 아픈 거야=Czy jesteś chory?
+혹시 우는 거야=Czy płaczesz?
+그거 무료인 거예요=Czy to jest bezpłatne?
+왜 대답을 안 하는 거야=Dlaczego mi nie odpowiadasz?
+나 피하는 거야=Unikasz mnie?
+지금 나 놀리는 거야=Czy ty mnie teraz drażnisz?
