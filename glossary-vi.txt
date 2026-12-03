@@ -54407,3 +54407,17 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 너무 어려워서 모르겠어요=Khó quá và tôi không hiểu nó
 너무 웃겨서 배 아파=Buồn cười quá đau bụng quá
 더는 못 기다리겠어요=Tôi không thể đợi lâu hơn được nữa
+
+# --- 대화 322: 메신저 자주 쓰는 말 202 (만날 때 나 찾기) (2026-12-03) ---
+저 빨간 옷 입고 있어요=Tôi đang mặc quần áo màu đỏ
+나 검은 모자 쓰고 있어=Tôi đang đội một chiếc mũ đen
+저 안경 썼어요=tôi đang đeo kính
+저 마스크 쓰고 있어요=Tôi đang đeo mặt nạ
+큰 가방 들고 있어요=Tôi đang mang một cái túi lớn
+입구 앞에 서 있어요=Tôi đang đứng trước lối vào
+나 창가 쪽에 앉아 있어=Tôi đang ngồi bên cửa sổ
+저 안쪽 자리에 있어요=Tôi đang ngồi ở bàn phía sau
+흰색 차 안에 있어요=Tôi đang ở trong một chiếc ô tô màu trắng
+저 보여요=Bạn có thể nhìn thấy tôi không?
+어떤 옷 입고 있어요=Bạn đang mặc gì?
+어디에 서 있어요=Bạn đang đứng ở đâu?

@@ -37850,3 +37850,15 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 너무 웃겨서 배 아파=Es ist so lustig, dass mir der Magen weh tut
 너무 긴장돼서 잠이 안 와요=Ich bin so nervös, dass ich nicht schlafen kann
 더는 못 기다리겠어요=Ich kann nicht länger warten
+
+# --- 대화 322: 메신저 자주 쓰는 말 202 (만날 때 나 찾기) (2026-12-03) ---
+저 빨간 옷 입고 있어요=Ich trage rote Kleidung
+나 검은 모자 쓰고 있어=Ich trage einen schwarzen Hut
+저 안경 썼어요=Ich trage eine Brille
+저 마스크 쓰고 있어요=Ich trage eine Maske
+큰 가방 들고 있어요=Ich trage eine große Tasche
+입구 앞에 서 있어요=Ich stehe vor dem Eingang
+나 창가 쪽에 앉아 있어=Ich sitze am Fenster
+저 안쪽 자리에 있어요=Ich sitze hinten an einem Tisch
+저 보여요=Kannst du mich sehen?
+어떤 옷 입고 있어요=Was trägst du?
