@@ -55121,3 +55121,14 @@ ATM 어디 있어요=ATM ở đâu?
 산책하지 않을래=Đi dạo thì thế nào?
 같이 저녁 먹지 않을래요=Bạn có muốn ăn tối cùng nhau không?
 이거 먹어 보지 않을래=Bạn có muốn thử cái này không?
+
+# --- 대화 389: 메신저 자주 쓰는 말 269 (저절로 된 일) (2026-12-03) ---
+문이 잠겼어=Cánh cửa đã bị khóa
+폰이 갑자기 꺼졌어=Điện thoại của tôi đột nhiên tắt
+불이 꺼졌어요=Đèn đã tắt
+글씨가 잘 안 보여요=Tôi không thể nhìn rõ các chữ cái
+신발 끈이 풀렸어=Dây giày của tôi bị tuột
+컵이 깨졌어요=Chiếc cốc đã vỡ
+옷이 찢어졌어=Quần áo của tôi bị rách
+사진이 지워졌어요=Những bức ảnh đã bị xóa
+얼음이 다 녹았어=Băng đã tan hết

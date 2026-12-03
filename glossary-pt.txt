@@ -36546,3 +36546,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 산책하지 않을래=Que tal dar um passeio?
 같이 저녁 먹지 않을래요=Você gostaria de jantar juntos?
 이거 먹어 보지 않을래=Você gostaria de tentar isso?
+
+# --- 대화 389: 메신저 자주 쓰는 말 269 (저절로 된 일) (2026-12-03) ---
+문이 잠겼어=A porta ficou trancada
+폰이 갑자기 꺼졌어=Meu telefone desligou de repente
+불이 꺼졌어요=As luzes se apagaram
+글씨가 잘 안 보여요=não consigo ver bem as letras
+신발 끈이 풀렸어=Meu cadarço se desamarrou
+컵이 깨졌어요=A xícara quebrou
+옷이 찢어졌어=Minhas roupas se rasgaram
+사진이 지워졌어요=As fotos foram excluídas
+얼음이 다 녹았어=O gelo derreteu todo

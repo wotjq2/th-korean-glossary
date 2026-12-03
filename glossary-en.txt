@@ -67394,3 +67394,14 @@ ATM 어디 있어요=Where is an ATM?
 같이 저녁 먹지 않을래요=Would you like to have dinner together?
 이거 먹어 보지 않을래=Would you like to try this?
 같이 운동하지 않을래=Would you like to work out together?
+
+# --- 대화 389: 메신저 자주 쓰는 말 269 (저절로 된 일) (2026-12-03) ---
+문이 잠겼어=The door got locked
+폰이 갑자기 꺼졌어=My phone suddenly turned off
+불이 꺼졌어요=The lights went out
+글씨가 잘 안 보여요=I can't see the letters well
+신발 끈이 풀렸어=My shoelace came untied
+컵이 깨졌어요=The cup broke
+옷이 찢어졌어=My clothes got torn
+사진이 지워졌어요=The photos got deleted
+얼음이 다 녹았어=The ice all melted

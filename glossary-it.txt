@@ -34651,3 +34651,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 산책하지 않을래=Che ne dici di fare una passeggiata?
 같이 저녁 먹지 않을래요=Ti piacerebbe cenare insieme?
 이거 먹어 보지 않을래=Ti piacerebbe provarlo?
+
+# --- 대화 389: 메신저 자주 쓰는 말 269 (저절로 된 일) (2026-12-03) ---
+문이 잠겼어=La porta si è chiusa a chiave
+폰이 갑자기 꺼졌어=Il mio telefono si è spento improvvisamente
+불이 꺼졌어요=Le luci si spensero
+글씨가 잘 안 보여요=Non riesco a vedere bene le lettere
+신발 끈이 풀렸어=Mi si sono slacciati i lacci delle scarpe
+컵이 깨졌어요=La tazza si è rotta
+옷이 찢어졌어=I miei vestiti si sono strappati
+사진이 지워졌어요=Le foto sono state cancellate
+얼음이 다 녹았어=Il ghiaccio si sciolse tutto
