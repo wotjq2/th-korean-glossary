@@ -21707,3 +21707,13 @@ ATM 어디 있어요=Nasaan ang ATM?
 날씨가 추워서 그런지 감기 걸렸어=Dahil siguro sa lamig ng panahon, nilalamig ako
 오랜만이라서 그런지 어색하네=Siguro dahil ang tagal na, parang ang awkward
 커피를 마셔서 그런지 잠이 안 와=Siguro dahil nakainom ako ng kape, hindi ako makatulog
+
+# --- 대화 484: 메신저 자주 쓰는 말 364 (~고 나서야) (2026-12-03) ---
+집에 오고 나서야 알았어=Napagtanto ko lang ito pagkauwi ko
+잃어버리고 나서야 소중함을 알았어=Napagtanto ko lang kung gaano ito kahalaga pagkatapos kong mawala ito
+한참 기다리고 나서야 왔어=Dumating lang sila pagkatapos ng mahabang paghihintay
+다 먹고 나서야 생각났어=Pumasok lang sa isip ko pagkatapos kong kumain
+아프고 나서야 건강이 중요한 걸 알았어=Napagtanto ko lang ang mga bagay sa kalusugan pagkatapos kong magkasakit
+세 번 물어보고 나서야 대답했어=Sumagot lang sila pagkatapos kong magtanong ng tatlong beses
+헤어지고 나서야 후회했어=Nagsisi lang ako pagkatapos naming maghiwalay
+밤 12시가 넘어서야 끝났어=Natapos lamang ito pagkatapos ng hatinggabi

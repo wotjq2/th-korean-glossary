@@ -38338,3 +38338,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 날씨가 추워서 그런지 감기 걸렸어=Może przez to, że było zimno, przeziębiłem się
 오랜만이라서 그런지 어색하네=Może dlatego, że minęło trochę czasu, czuję się niezręcznie
 커피를 마셔서 그런지 잠이 안 와=Może dlatego, że piłem kawę, nie mogę spać
+
+# --- 대화 484: 메신저 자주 쓰는 말 364 (~고 나서야) (2026-12-03) ---
+집에 오고 나서야 알았어=Zdałem sobie z tego sprawę dopiero po powrocie do domu
+잃어버리고 나서야 소중함을 알았어=Dopiero gdy to straciłem, zdałem sobie sprawę, jak cenne było to coś
+한참 기다리고 나서야 왔어=Przyszli dopiero po długim oczekiwaniu
+다 먹고 나서야 생각났어=Przyszło mi to na myśl dopiero, gdy skończyłem jeść
+세 번 물어보고 나서야 대답했어=Odpowiedzieli dopiero, gdy zapytałem trzy razy
+헤어지고 나서야 후회했어=Pożałowałem tego dopiero po rozstaniu
+밤 12시가 넘어서야 끝났어=Zakończyło się dopiero po północy

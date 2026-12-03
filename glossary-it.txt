@@ -35617,3 +35617,11 @@ ATM 어디 있어요=Dov'è un bancomat?
 많이 먹어서 그런지 배가 아파=Forse perché ho mangiato troppo mi fa male lo stomaco
 날씨가 추워서 그런지 감기 걸렸어=Forse a causa del freddo ho preso un raffreddore
 커피를 마셔서 그런지 잠이 안 와=Forse perché ho bevuto il caffè, non riesco a dormire
+
+# --- 대화 484: 메신저 자주 쓰는 말 364 (~고 나서야) (2026-12-03) ---
+집에 오고 나서야 알았어=Me ne sono reso conto solo dopo essere tornato a casa
+잃어버리고 나서야 소중함을 알았어=Mi sono reso conto di quanto fosse prezioso solo dopo averlo perso
+한참 기다리고 나서야 왔어=Sono arrivati solo dopo una lunga attesa
+아프고 나서야 건강이 중요한 걸 알았어=Ho capito che la salute è importante solo dopo essermi ammalato
+세 번 물어보고 나서야 대답했어=Hanno risposto solo dopo che ho chiesto tre volte
+헤어지고 나서야 후회했어=Me ne sono pentito solo dopo che ci siamo lasciati

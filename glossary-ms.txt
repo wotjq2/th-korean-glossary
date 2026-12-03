@@ -25873,3 +25873,11 @@ ATM 어디 있어요=Di manakah ATM?
 날씨가 추워서 그런지 감기 걸렸어=Mungkin kerana cuaca sejuk, saya diserang selsema
 오랜만이라서 그런지 어색하네=Mungkin sebab dah lama, rasa janggal
 커피를 마셔서 그런지 잠이 안 와=Mungkin kerana minum kopi, saya tidak boleh tidur
+
+# --- 대화 484: 메신저 자주 쓰는 말 364 (~고 나서야) (2026-12-03) ---
+집에 오고 나서야 알았어=Saya hanya menyedarinya selepas saya pulang ke rumah
+잃어버리고 나서야 소중함을 알았어=Saya hanya menyedari betapa berharganya ia selepas saya kehilangannya
+한참 기다리고 나서야 왔어=Mereka hanya datang selepas menunggu lama
+다 먹고 나서야 생각났어=Ia hanya terlintas di fikiran selepas saya selesai makan
+세 번 물어보고 나서야 대답했어=Mereka hanya menjawab selepas saya bertanya tiga kali
+밤 12시가 넘어서야 끝났어=Ia hanya selesai selepas tengah malam

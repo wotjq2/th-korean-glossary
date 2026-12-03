@@ -53124,3 +53124,12 @@ ATM 어디 있어요=Dimana ATMnya?
 많이 먹어서 그런지 배가 아파=Mungkin karena aku makan terlalu banyak, perutku sakit
 날씨가 추워서 그런지 감기 걸렸어=Mungkin karena cuaca dingin, saya masuk angin
 커피를 마셔서 그런지 잠이 안 와=Mungkin karena saya minum kopi, saya tidak bisa tidur
+
+# --- 대화 484: 메신저 자주 쓰는 말 364 (~고 나서야) (2026-12-03) ---
+집에 오고 나서야 알았어=Saya baru menyadarinya setelah sampai di rumah
+잃어버리고 나서야 소중함을 알았어=Saya baru menyadari betapa berharganya itu setelah saya kehilangannya
+한참 기다리고 나서야 왔어=Mereka baru datang setelah menunggu lama
+아프고 나서야 건강이 중요한 걸 알았어=Saya baru menyadari pentingnya kesehatan setelah sakit
+세 번 물어보고 나서야 대답했어=Mereka baru menjawab setelah saya bertanya tiga kali
+헤어지고 나서야 후회했어=Aku hanya menyesalinya setelah kami putus
+밤 12시가 넘어서야 끝났어=Itu baru selesai setelah tengah malam

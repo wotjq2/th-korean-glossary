@@ -62880,3 +62880,10 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 날씨가 추워서 그런지 감기 걸렸어=Peut-être à cause du froid, j'ai attrapé froid
 오랜만이라서 그런지 어색하네=Peut-être parce que ça fait un moment, c'est gênant
 커피를 마셔서 그런지 잠이 안 와=Peut-être que parce que j'ai bu du café, je n'arrive pas à dormir
+
+# --- 대화 484: 메신저 자주 쓰는 말 364 (~고 나서야) (2026-12-03) ---
+잃어버리고 나서야 소중함을 알았어=Je n'ai réalisé à quel point c'était précieux qu'après l'avoir perdu
+한참 기다리고 나서야 왔어=Ils ne sont arrivés qu'après une longue attente
+아프고 나서야 건강이 중요한 걸 알았어=Je n'ai réalisé que la santé était importante après être tombée malade
+세 번 물어보고 나서야 대답했어=Ils n'ont répondu qu'après que j'ai demandé trois fois
+헤어지고 나서야 후회했어=Je ne l'ai regretté qu'après notre rupture

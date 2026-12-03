@@ -39525,3 +39525,9 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 많이 먹어서 그런지 배가 아파=Vielleicht weil ich zu viel gegessen habe, tut mir der Magen weh
 날씨가 추워서 그런지 감기 걸렸어=Vielleicht habe ich mich wegen des kalten Wetters erkältet
 커피를 마셔서 그런지 잠이 안 와=Vielleicht kann ich nicht schlafen, weil ich Kaffee getrunken habe
+
+# --- 대화 484: 메신저 자주 쓰는 말 364 (~고 나서야) (2026-12-03) ---
+한참 기다리고 나서야 왔어=Sie kamen erst nach langem Warten
+아프고 나서야 건강이 중요한 걸 알았어=Mir wurde erst klar, dass Gesundheit wichtig ist, als ich krank wurde
+세 번 물어보고 나서야 대답했어=Sie antworteten erst, nachdem ich dreimal gefragt hatte
+헤어지고 나서야 후회했어=Ich habe es erst bereut, nachdem wir uns getrennt hatten
