@@ -55344,3 +55344,12 @@ ATM 어디 있어요=ATM ở đâu?
 맛있어야 할 텐데=Tôi hy vọng nó ngon
 시험에 붙어야 할 텐데=Tôi hy vọng tôi sẽ vượt qua kỳ thi
 좋아해야 할 텐데=Tôi hy vọng bạn thích nó
+
+# --- 대화 410: 메신저 자주 쓰는 말 290 (~나 싶어) (2026-12-03) ---
+내가 너무했나 싶어=Tôi tự hỏi liệu tôi có đi quá xa không
+잘못 들었나 싶었어=Tôi tự hỏi liệu mình có nghe nhầm không
+꿈인가 싶었어=Tôi đã nghĩ đó có thể là một giấc mơ
+무슨 일 있나 싶어서 전화했어=Tôi gọi vì tôi tự hỏi liệu có chuyện gì xảy ra không
+아픈가 싶어서 걱정했어=Tôi đã lo lắng bạn có thể bị bệnh
+내가 실수했나 싶어=Tôi tự hỏi liệu tôi có phạm sai lầm không
+너무 늦었나 싶어=Tôi tự hỏi liệu có quá muộn không

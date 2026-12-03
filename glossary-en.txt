@@ -67631,3 +67631,14 @@ ATM 어디 있어요=Where is an ATM?
 맛있어야 할 텐데=I hope it tastes good
 시험에 붙어야 할 텐데=I hope I'll pass the exam
 좋아해야 할 텐데=I hope you like it
+
+# --- 대화 410: 메신저 자주 쓰는 말 290 (~나 싶어) (2026-12-03) ---
+내가 너무했나 싶어=I wonder if I went too far
+괜히 말했나 싶어요=I wonder if I shouldn't have said it
+잘못 들었나 싶었어=I wondered if I heard it wrong
+꿈인가 싶었어=I thought it might be a dream
+무슨 일 있나 싶어서 전화했어=I called because I wondered if something happened
+아픈가 싶어서 걱정했어=I was worried you might be sick
+이게 맞나 싶어요=I wonder if this is right
+내가 실수했나 싶어=I wonder if I made a mistake
+너무 늦었나 싶어=I wonder if it's too late

@@ -62276,3 +62276,14 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 맛있어야 할 텐데=Espero que sepa bien
 시험에 붙어야 할 텐데=Espero aprobar el examen
 좋아해야 할 텐데=espero que te guste
+
+# --- 대화 410: 메신저 자주 쓰는 말 290 (~나 싶어) (2026-12-03) ---
+내가 너무했나 싶어=Me pregunto si fui demasiado lejos
+괜히 말했나 싶어요=Me pregunto si no debería haberlo dicho
+잘못 들었나 싶었어=Me preguntaba si lo escuché mal
+꿈인가 싶었어=Pensé que podría ser un sueño
+무슨 일 있나 싶어서 전화했어=Llamé porque me preguntaba si pasó algo.
+아픈가 싶어서 걱정했어=Me preocupaba que pudieras estar enfermo
+이게 맞나 싶어요=Me pregunto si esto es correcto
+내가 실수했나 싶어=Me pregunto si cometí un error
+너무 늦었나 싶어=Me pregunto si es demasiado tarde

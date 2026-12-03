@@ -31571,3 +31571,12 @@ ATM 어디 있어요=ATM nerede?
 자리가 있어야 할 텐데=umarım koltuklar olur
 시험에 붙어야 할 텐데=umarım sınavı geçerim
 좋아해야 할 텐데=umarım beğenirsin
+
+# --- 대화 410: 메신저 자주 쓰는 말 290 (~나 싶어) (2026-12-03) ---
+괜히 말했나 싶어요=Acaba bunu söylememeli miydim diye merak ediyorum
+잘못 들었나 싶었어=Yanlış mı duydum diye merak ettim
+꿈인가 싶었어=Bunun bir rüya olabileceğini düşündüm
+무슨 일 있나 싶어서 전화했어=Bir şey mi oldu diye merak ettiğim için aradım
+아픈가 싶어서 걱정했어=Hasta olabileceğinden endişelendim
+내가 실수했나 싶어=Acaba bir hata mı yaptım
+너무 늦었나 싶어=Çok geç olup olmadığını merak ediyorum
