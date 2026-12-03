@@ -33908,3 +33908,18 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 번역이 이상하게 됐어=La traduzione è venuta strana
 방금 메시지는 잘못 보낸 거예요=Ho inviato l'ultimo messaggio per errore
 기분 나쁘게 하려던 건 아니었어요=Non volevo turbarti
+
+# --- 대화 321: 메신저 자주 쓰는 말 201 (너무 ~아서 못 ~겠어) (2026-12-03) ---
+너무 피곤해서 못 가겠어=Sono troppo stanco per andare
+너무 매워서 못 먹겠어요=È troppo piccante per me da mangiare
+너무 배불러서 더는 못 먹겠어=Sono troppo pieno per mangiare altro
+너무 시끄러워서 안 들려요=C'è troppo rumore e non riesco a sentirti
+너무 졸려서 못 참겠어=Ho troppo sonno per restare sveglio
+너무 더워서 아무것도 못 하겠어=Fa troppo caldo per fare qualsiasi cosa
+너무 추워서 나가기 싫어=Fa troppo freddo e non voglio uscire
+너무 멀어서 걸어서 못 가요=È troppo lontano per camminare
+너무 비싸서 못 사겠어요=È troppo costoso per me comprarlo
+너무 어려워서 모르겠어요=È troppo difficile e non lo capisco
+너무 웃겨서 배 아파=È così divertente che mi fa male lo stomaco
+너무 긴장돼서 잠이 안 와요=Sono così nervoso che non riesco a dormire
+더는 못 기다리겠어요=Non posso più aspettare

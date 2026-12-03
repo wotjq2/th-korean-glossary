@@ -37836,3 +37836,17 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 방금 메시지는 잘못 보낸 거예요=Ich habe die letzte Nachricht versehentlich gesendet
 무시하려던 게 아니었어=Ich wollte dich nicht ignorieren
 기분 나쁘게 하려던 건 아니었어요=Ich wollte dich nicht verärgern
+
+# --- 대화 321: 메신저 자주 쓰는 말 201 (너무 ~아서 못 ~겠어) (2026-12-03) ---
+너무 피곤해서 못 가겠어=Ich bin zu müde, um zu gehen
+너무 매워서 못 먹겠어요=Für mich ist es zu scharf zum Essen
+너무 배불러서 더는 못 먹겠어=Ich bin zu satt, um noch mehr zu essen
+너무 시끄러워서 안 들려요=Es ist zu laut und ich kann dich nicht hören
+너무 졸려서 못 참겠어=Ich bin zu müde, um wach zu bleiben
+너무 더워서 아무것도 못 하겠어=Es ist zu heiß, um etwas zu unternehmen
+너무 추워서 나가기 싫어=Es ist zu kalt und ich möchte nicht rausgehen
+너무 멀어서 걸어서 못 가요=Es ist zu weit zum Laufen
+너무 어려워서 모르겠어요=Es ist zu schwierig und ich verstehe es nicht
+너무 웃겨서 배 아파=Es ist so lustig, dass mir der Magen weh tut
+너무 긴장돼서 잠이 안 와요=Ich bin so nervös, dass ich nicht schlafen kann
+더는 못 기다리겠어요=Ich kann nicht länger warten

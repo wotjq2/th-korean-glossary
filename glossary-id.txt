@@ -51455,3 +51455,18 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 방금 메시지는 잘못 보낸 거예요=Saya mengirim pesan terakhir itu secara tidak sengaja
 무시하려던 게 아니었어=Aku tidak bermaksud mengabaikanmu
 기분 나쁘게 하려던 건 아니었어요=Aku tidak bermaksud membuatmu kesal
+
+# --- 대화 321: 메신저 자주 쓰는 말 201 (너무 ~아서 못 ~겠어) (2026-12-03) ---
+너무 피곤해서 못 가겠어=Aku terlalu lelah untuk pergi
+너무 매워서 못 먹겠어요=Terlalu pedas untuk aku makan
+너무 배불러서 더는 못 먹겠어=Aku terlalu kenyang untuk makan lagi
+너무 시끄러워서 안 들려요=Terlalu berisik dan aku tidak bisa mendengarmu
+너무 졸려서 못 참겠어=Aku terlalu mengantuk untuk tetap terjaga
+너무 더워서 아무것도 못 하겠어=Terlalu panas untuk melakukan apa pun
+너무 추워서 나가기 싫어=Terlalu dingin dan aku tidak ingin keluar
+너무 멀어서 걸어서 못 가요=Terlalu jauh untuk berjalan kaki
+너무 비싸서 못 사겠어요=Terlalu mahal untuk saya beli
+너무 어려워서 모르겠어요=Itu terlalu sulit dan saya tidak memahaminya
+너무 웃겨서 배 아파=Lucu sekali sampai perutku sakit
+너무 긴장돼서 잠이 안 와요=Saya sangat gugup sehingga saya tidak bisa tidur
+더는 못 기다리겠어요=Saya tidak bisa menunggu lebih lama lagi

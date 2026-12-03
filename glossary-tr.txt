@@ -30634,3 +30634,17 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 방금 메시지는 잘못 보낸 거예요=Son mesajı yanlışlıkla gönderdim
 무시하려던 게 아니었어=seni görmezden gelmek istemedim
 기분 나쁘게 하려던 건 아니었어요=seni üzmek istemedim
+
+# --- 대화 321: 메신저 자주 쓰는 말 201 (너무 ~아서 못 ~겠어) (2026-12-03) ---
+너무 피곤해서 못 가겠어=gidemeyecek kadar yorgunum
+너무 배불러서 더는 못 먹겠어=Daha fazla yemek yiyemeyecek kadar toktum
+너무 시끄러워서 안 들려요=Çok gürültülü ve seni duyamıyorum
+너무 졸려서 못 참겠어=Uyanık kalamayacak kadar uykum var
+너무 더워서 아무것도 못 하겠어=Herhangi bir şey yapmak için hava çok sıcak
+너무 추워서 나가기 싫어=Hava çok soğuk ve dışarı çıkmak istemiyorum
+너무 멀어서 걸어서 못 가요=Yürümek için çok uzak
+너무 비싸서 못 사겠어요=Benim için satın almam çok pahalı
+너무 어려워서 모르겠어요=Çok zor ve anlamıyorum
+너무 웃겨서 배 아파=O kadar komik ki midem ağrıyor
+너무 긴장돼서 잠이 안 와요=O kadar sinirliyim ki uyuyamıyorum
+더는 못 기다리겠어요=Daha fazla bekleyemem

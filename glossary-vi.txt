@@ -54393,3 +54393,17 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 방금 메시지는 잘못 보낸 거예요=Tôi đã gửi nhầm tin nhắn cuối cùng đó
 무시하려던 게 아니었어=Tôi không có ý phớt lờ bạn
 기분 나쁘게 하려던 건 아니었어요=Tôi không có ý làm bạn khó chịu
+
+# --- 대화 321: 메신저 자주 쓰는 말 201 (너무 ~아서 못 ~겠어) (2026-12-03) ---
+너무 피곤해서 못 가겠어=Tôi quá mệt để đi
+너무 매워서 못 먹겠어요=Nó quá cay để tôi ăn
+너무 배불러서 더는 못 먹겠어=Tôi đã quá no để ăn thêm nữa
+너무 시끄러워서 안 들려요=Ồn quá và tôi không thể nghe thấy bạn
+너무 졸려서 못 참겠어=Tôi buồn ngủ quá nên phải thức
+너무 더워서 아무것도 못 하겠어=Nóng quá không làm gì được
+너무 추워서 나가기 싫어=Trời quá lạnh và tôi không muốn ra ngoài
+너무 멀어서 걸어서 못 가요=Đi bộ thì xa quá
+너무 비싸서 못 사겠어요=Nó quá đắt đối với tôi để mua
+너무 어려워서 모르겠어요=Khó quá và tôi không hiểu nó
+너무 웃겨서 배 아파=Buồn cười quá đau bụng quá
+더는 못 기다리겠어요=Tôi không thể đợi lâu hơn được nữa
