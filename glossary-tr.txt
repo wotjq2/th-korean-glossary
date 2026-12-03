@@ -32205,3 +32205,11 @@ ATM 어디 있어요=ATM nerede?
 작년만 해도 여기 아무것도 없었어=Daha geçen yıl burada hiçbir şey yoktu
 듣기만 해도 무서워=Bunu duymak bile korkutucu
 우리 때만 해도 이렇지 않았어=Bizim zamanımızda böyle değildi
+
+# --- 대화 474: 메신저 자주 쓰는 말 354 (~든가 말든가·~거나 말거나) (2026-12-03) ---
+가든가 말든가 마음대로 해=Git ya da gitme, bu sana kalmış
+믿거나 말거나=İster inan ister inanma
+먹든가 말든가=Ye ya da yeme, umurumda değil
+오든가 말든가 상관없어=gelip gelmemen umurumda değil
+듣거나 말거나 계속 말했어=Dinleseler de dinlemeseler de konuşmaya devam ettim
+사든가 말든가 빨리 정해=Satın alıp almayacağınıza hızlıca karar verin
