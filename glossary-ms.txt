@@ -24141,3 +24141,15 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 그거 뭐 하려고=Apa yang anda akan lakukan dengan itu?
 얼굴 보려고 왔지=Saya datang nak jumpa awak
 늦지 않으려고 일찍 나왔어요=Saya pergi awal supaya saya tidak terlambat
+
+# --- 대화 315: 메신저 자주 쓰는 말 195 (~게 해 줘) (2026-12-03) ---
+나도 하게 해 줘=Biar saya buat juga
+좀 쉬게 해 줘=Biar saya berehat sebentar
+자게 놔둬=Biar saya tidur
+혼자 있게 해 줘=Saya mahu bersendirian
+나도 같이 가게 해 줘=Biar saya pergi dengan awak
+제가 설명하게 해 주세요=Tolong saya jelaskan
+이번엔 내가 계산하게 해 줘=Biar saya bayar kali ini
+생각할 시간을 좀 주세요=Tolong beri saya sedikit masa untuk berfikir
+한 번만 보게 해 주세요=Tolong izinkan saya melihatnya sekali sahaja
+잠깐 쓰게 해 줄래=Bolehkah anda membenarkan saya menggunakannya untuk seketika?

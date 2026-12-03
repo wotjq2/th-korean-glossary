@@ -36579,3 +36579,15 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 가족을 위해서 일해요=Pracuję dla mojej rodziny
 얼굴 보려고 왔지=Przyszedłem cię zobaczyć
 늦지 않으려고 일찍 나왔어요=Wyszedłem wcześniej, żeby się nie spóźnić
+
+# --- 대화 315: 메신저 자주 쓰는 말 195 (~게 해 줘) (2026-12-03) ---
+나도 하게 해 줘=Pozwól mi też to zrobić
+좀 쉬게 해 줘=Pozwól mi trochę odpocząć
+자게 놔둬=Daj mi spać
+혼자 있게 해 줘=Chcę być sam
+나도 같이 가게 해 줘=Pozwól mi iść z tobą
+제가 설명하게 해 주세요=Proszę, pozwól mi wyjaśnić
+이번엔 내가 계산하게 해 줘=Pozwól mi tym razem zapłacić
+생각할 시간을 좀 주세요=Proszę, daj mi trochę czasu do namysłu
+한 번만 보게 해 주세요=Proszę, pozwól mi to zobaczyć chociaż raz
+잠깐 쓰게 해 줄래=Czy mógłbyś pozwolić mi go użyć na chwilę?

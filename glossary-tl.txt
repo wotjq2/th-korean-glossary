@@ -20007,3 +20007,15 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 그거 뭐 하려고=Anong gagawin mo diyan?
 얼굴 보려고 왔지=Dumating ako para makita ka
 늦지 않으려고 일찍 나왔어요=Maaga akong umalis para hindi ako ma-late
+
+# --- 대화 315: 메신저 자주 쓰는 말 195 (~게 해 줘) (2026-12-03) ---
+나도 하게 해 줘=Hayaan mo rin ako
+좀 쉬게 해 줘=Pahinga muna ako ng konti
+자게 놔둬=Hayaan mo akong matulog
+혼자 있게 해 줘=Gusto kong mapag-isa
+나도 같이 가게 해 줘=Hayaan mo akong sumama sa iyo
+제가 설명하게 해 주세요=Mangyaring hayaan mo akong magpaliwanag
+이번엔 내가 계산하게 해 줘=Hayaan mo akong magbayad sa pagkakataong ito
+생각할 시간을 좀 주세요=Mangyaring bigyan ako ng ilang oras upang makapag-isip
+한 번만 보게 해 주세요=Mangyaring hayaan mo akong makita ito nang isang beses
+잠깐 쓰게 해 줄래=Maaari mo bang hayaan akong gamitin ito saglit?

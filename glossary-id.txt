@@ -51380,3 +51380,15 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 그거 뭐 하려고=Apa yang akan kamu lakukan dengan itu?
 얼굴 보려고 왔지=Aku datang menemuimu
 늦지 않으려고 일찍 나왔어요=Aku berangkat lebih awal agar tidak terlambat
+
+# --- 대화 315: 메신저 자주 쓰는 말 195 (~게 해 줘) (2026-12-03) ---
+나도 하게 해 줘=Biarkan aku melakukannya juga
+좀 쉬게 해 줘=Biarkan aku istirahat sebentar
+자게 놔둬=Biarkan aku tidur
+혼자 있게 해 줘=Saya ingin sendirian
+나도 같이 가게 해 줘=Biarkan aku pergi bersamamu
+제가 설명하게 해 주세요=Tolong izinkan saya menjelaskannya
+이번엔 내가 계산하게 해 줘=Biarkan aku membayarnya kali ini
+생각할 시간을 좀 주세요=Tolong beri saya waktu untuk berpikir
+한 번만 보게 해 주세요=Tolong izinkan saya melihatnya sekali saja
+잠깐 쓰게 해 줄래=Bisakah Anda mengizinkan saya menggunakannya sebentar?

@@ -30556,3 +30556,14 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 그거 뭐 하려고=Bununla ne yapacaksın?
 얼굴 보려고 왔지=seni görmeye geldim
 늦지 않으려고 일찍 나왔어요=Geç kalmamak için erken çıktım
+
+# --- 대화 315: 메신저 자주 쓰는 말 195 (~게 해 줘) (2026-12-03) ---
+나도 하게 해 줘=Ben de yapayım
+좀 쉬게 해 줘=Biraz dinlenmeme izin ver
+자게 놔둬=Bırak uyuyayım
+혼자 있게 해 줘=Yalnız kalmak istiyorum
+나도 같이 가게 해 줘=İzin ver seninle gideyim
+제가 설명하게 해 주세요=Lütfen açıklamama izin verin
+생각할 시간을 좀 주세요=Lütfen bana düşünmem için biraz zaman ver
+한 번만 보게 해 주세요=Lütfen bir kere görmeme izin ver
+잠깐 쓰게 해 줄래=Bir dakikalığına kullanmama izin verir misin?

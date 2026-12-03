@@ -66540,3 +66540,15 @@ QR 코드 보내 주세요=Please send me the QR code
 그거 뭐 하려고=What are you going to do with that?
 얼굴 보려고 왔지=I came to see you
 늦지 않으려고 일찍 나왔어요=I left early so I wouldn't be late
+
+# --- 대화 315: 메신저 자주 쓰는 말 195 (~게 해 줘) (2026-12-03) ---
+나도 하게 해 줘=Let me do it too
+좀 쉬게 해 줘=Let me rest a bit
+자게 놔둬=Let me sleep
+혼자 있게 해 줘=I want to be alone
+나도 같이 가게 해 줘=Let me go with you
+제가 설명하게 해 주세요=Please let me explain
+이번엔 내가 계산하게 해 줘=Let me pay this time
+생각할 시간을 좀 주세요=Please give me some time to think
+한 번만 보게 해 주세요=Please let me see it just once
+잠깐 쓰게 해 줄래=Could you let me use it for a moment?

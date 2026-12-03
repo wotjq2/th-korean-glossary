@@ -61238,3 +61238,15 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 그거 뭐 하려고=¿Qué vas a hacer con eso?
 얼굴 보려고 왔지=vine a verte
 늦지 않으려고 일찍 나왔어요=Salí temprano para no llegar tarde
+
+# --- 대화 315: 메신저 자주 쓰는 말 195 (~게 해 줘) (2026-12-03) ---
+나도 하게 해 줘=Déjame hacerlo también
+좀 쉬게 해 줘=déjame descansar un poco
+자게 놔둬=déjame dormir
+혼자 있게 해 줘=Quiero estar solo
+나도 같이 가게 해 줘=déjame ir contigo
+제가 설명하게 해 주세요=Por favor déjame explicarte
+이번엔 내가 계산하게 해 줘=Déjame pagar esta vez
+생각할 시간을 좀 주세요=Por favor dame algo de tiempo para pensar
+한 번만 보게 해 주세요=Por favor déjame verlo solo una vez
+잠깐 쓰게 해 줄래=¿Podrías dejarme usarlo por un momento?
