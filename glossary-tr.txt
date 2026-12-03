@@ -31590,3 +31590,14 @@ ATM 어디 있어요=ATM nerede?
 돈 다 쓰게 생겼어=Bütün paramı harcayacağım gibi görünüyor
 밤새우게 생겼어=Bütün gece uyanık kalacağım gibi görünüyor
 비 맞게 생겼네=Üzerime yağmur yağacak gibi görünüyor
+
+# --- 대화 412: 메신저 자주 쓰는 말 292 (~ㄴ다면) (2026-12-03) ---
+내가 부자라면 집을 살 거야=Zengin olsaydım ev alırdım
+시간이 있다면 여행 가고 싶어=Zamanım olsaydı seyahat etmek isterdim
+다시 태어난다면 뭐 하고 싶어=Eğer yeniden doğsaydınız ne yapmak isterdiniz?
+네가 괜찮다면 같이 가자=Senin için de sakıncası yoksa birlikte gidelim
+도움이 필요하다면 말해 줘=Yardıma ihtiyacınız olursa bana bildirin
+내일 비가 온다면 집에 있을게=Yarın yağmur yağarsa evde kalacağım
+돈이 많다면 뭐 할 거야=Eğer çok paran olsaydı ne yapardın?
+가능하다면 오늘 끝내고 싶어요=Mümkünse bugün bitirmek isterim
+한국에 온다면 연락해=Kore'ye gelirsen benimle iletişime geç

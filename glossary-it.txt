@@ -34898,3 +34898,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 돈 다 쓰게 생겼어=Sembra che spenderò tutti i miei soldi
 밤새우게 생겼어=Sembra che rimarrò sveglio tutta la notte
 비 맞게 생겼네=Sembra che mi pioverà addosso
+
+# --- 대화 412: 메신저 자주 쓰는 말 292 (~ㄴ다면) (2026-12-03) ---
+내가 부자라면 집을 살 거야=Se fossi ricco comprerei una casa
+시간이 있다면 여행 가고 싶어=Se avessi tempo vorrei viaggiare
+다시 태어난다면 뭐 하고 싶어=Se fossi nato di nuovo, cosa vorresti fare?
+네가 괜찮다면 같이 가자=Se per te va bene, andiamo insieme
+도움이 필요하다면 말해 줘=Se hai bisogno di aiuto, fammi sapere
+내일 비가 온다면 집에 있을게=Se domani piove resterò a casa
+돈이 많다면 뭐 할 거야=Se avessi molti soldi, cosa faresti?
+가능하다면 오늘 끝내고 싶어요=Se possibile vorrei finire oggi
+한국에 온다면 연락해=Se vieni in Corea, contattami

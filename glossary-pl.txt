@@ -37621,3 +37621,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 버스 놓치게 생겼어=Wygląda na to, że spóźnię się na autobus
 돈 다 쓰게 생겼어=Wygląda na to, że wydam wszystkie pieniądze
 비 맞게 생겼네=Wygląda na to, że będzie padać
+
+# --- 대화 412: 메신저 자주 쓰는 말 292 (~ㄴ다면) (2026-12-03) ---
+내가 부자라면 집을 살 거야=Gdybym był bogaty, kupiłbym dom
+시간이 있다면 여행 가고 싶어=Gdybym miał czas, chciałbym podróżować
+다시 태어난다면 뭐 하고 싶어=Gdybyś urodził się na nowo, co chciałbyś robić?
+네가 괜찮다면 같이 가자=Jeśli nie masz nic przeciwko, chodźmy razem
+도움이 필요하다면 말해 줘=Jeśli potrzebujesz pomocy, daj mi znać
+내일 비가 온다면 집에 있을게=Jeśli jutro będzie padać, zostanę w domu
+돈이 많다면 뭐 할 거야=Gdybyś miał dużo pieniędzy, co byś zrobił?
+가능하다면 오늘 끝내고 싶어요=Jeśli to możliwe, chciałbym dokończyć dzisiaj
+한국에 온다면 연락해=Jeśli przyjedziesz do Korei, skontaktuj się ze mną

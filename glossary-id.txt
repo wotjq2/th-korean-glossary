@@ -52424,3 +52424,14 @@ ATM 어디 있어요=Dimana ATMnya?
 버스 놓치게 생겼어=Sepertinya aku akan ketinggalan bus
 돈 다 쓰게 생겼어=Sepertinya aku akan menghabiskan seluruh uangku
 밤새우게 생겼어=Sepertinya aku akan begadang semalaman
+
+# --- 대화 412: 메신저 자주 쓰는 말 292 (~ㄴ다면) (2026-12-03) ---
+내가 부자라면 집을 살 거야=Jika saya kaya saya akan membeli rumah
+시간이 있다면 여행 가고 싶어=Jika saya punya waktu, saya ingin bepergian
+다시 태어난다면 뭐 하고 싶어=Jika Anda dilahirkan kembali, apa yang ingin Anda lakukan?
+네가 괜찮다면 같이 가자=Jika kamu tidak keberatan, ayo pergi bersama
+도움이 필요하다면 말해 줘=Jika Anda butuh bantuan, beri tahu saya
+내일 비가 온다면 집에 있을게=Jika besok hujan aku akan tinggal di rumah
+돈이 많다면 뭐 할 거야=Jika kamu punya banyak uang, apa yang akan kamu lakukan?
+가능하다면 오늘 끝내고 싶어요=Jika memungkinkan saya ingin menyelesaikannya hari ini
+한국에 온다면 연락해=Jika Anda datang ke Korea, hubungi saya

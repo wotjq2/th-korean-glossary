@@ -62158,3 +62158,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 돈 다 쓰게 생겼어=On dirait que je vais dépenser tout mon argent
 밤새우게 생겼어=On dirait que je vais rester éveillé toute la nuit
 비 맞게 생겼네=On dirait que je vais avoir de la pluie
+
+# --- 대화 412: 메신저 자주 쓰는 말 292 (~ㄴ다면) (2026-12-03) ---
+내가 부자라면 집을 살 거야=Si j'étais riche, j'achèterais une maison
+시간이 있다면 여행 가고 싶어=Si j'avais le temps, je voudrais voyager
+다시 태어난다면 뭐 하고 싶어=Si vous étiez né de nouveau, que voudriez-vous faire ?
+네가 괜찮다면 같이 가자=Si tu es d'accord, allons-y ensemble
+도움이 필요하다면 말해 줘=Si tu as besoin d'aide, fais le moi savoir
+내일 비가 온다면 집에 있을게=S'il pleut demain, je resterai à la maison
+돈이 많다면 뭐 할 거야=Si vous aviez beaucoup d’argent, que feriez-vous ?
+가능하다면 오늘 끝내고 싶어요=Si possible, j'aimerais terminer aujourd'hui
+한국에 온다면 연락해=Si vous venez en Corée, contactez-moi

@@ -38814,3 +38814,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 버스 놓치게 생겼어=Sieht so aus, als würde ich den Bus verpassen
 돈 다 쓰게 생겼어=Es sieht so aus, als würde ich mein ganzes Geld ausgeben
 밤새우게 생겼어=Sieht so aus, als würde ich die ganze Nacht wach bleiben
+
+# --- 대화 412: 메신저 자주 쓰는 말 292 (~ㄴ다면) (2026-12-03) ---
+내가 부자라면 집을 살 거야=Wenn ich reich wäre, würde ich ein Haus kaufen
+시간이 있다면 여행 가고 싶어=Wenn ich Zeit hätte, würde ich reisen wollen
+다시 태어난다면 뭐 하고 싶어=Wenn Sie wiedergeboren wären, was würden Sie tun wollen?
+네가 괜찮다면 같이 가자=Wenn es für dich in Ordnung ist, lass uns gemeinsam gehen
+도움이 필요하다면 말해 줘=Wenn Sie Hilfe benötigen, lassen Sie es mich wissen
+내일 비가 온다면 집에 있을게=Wenn es morgen regnet, bleibe ich zu Hause
+돈이 많다면 뭐 할 거야=Wenn Sie viel Geld hätten, was würden Sie tun?
+가능하다면 오늘 끝내고 싶어요=Wenn möglich, möchte ich heute fertig werden
+한국에 온다면 연락해=Wenn Sie nach Korea kommen, kontaktieren Sie mich
