@@ -24284,3 +24284,13 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 시간이 있으면 도와줄 텐데=Jika saya mempunyai masa saya akan membantu anda
 돈이 많으면 여행 다닐 텐데=Jika saya mempunyai banyak wang saya akan melancong
 한국에 있었으면 같이 갔을 텐데=Jika saya berada di Korea, saya akan pergi bersama awak
+
+# --- 대화 326: 메신저 자주 쓰는 말 206 (~기만 하면·~만 보면) (2026-12-03) ---
+먹기만 하면 배가 아파요=Setiap kali saya makan perut saya sakit
+눕기만 하면 잠이 와=Saya tertidur sebaik sahaja berbaring
+술만 마시면 얼굴이 빨개져요=Muka saya menjadi merah setiap kali saya minum alkohol
+너만 보면 웃음이 나=Saya tersenyum setiap kali saya melihat awak
+그 노래만 들으면 눈물이 나요=Setiap kali saya mendengar lagu itu saya menangis
+주말만 되면 비가 와=Ia sentiasa hujan pada hujung minggu
+전화만 하면 안 받아=Setiap kali saya call awak tak jawab
+시키기만 하면 다 할게요=Beritahu saya apa yang perlu dilakukan dan saya akan melakukannya

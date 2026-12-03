@@ -61246,3 +61246,14 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 돈이 많으면 여행 다닐 텐데=Si j'avais beaucoup d'argent, je voyagerais
 한국에 있었으면 같이 갔을 텐데=Si j'étais en Corée, je serais parti avec toi
 미리 말했으면 준비했을 거예요=Si tu me l'avais dit à l'avance, j'aurais préparé
+
+# --- 대화 326: 메신저 자주 쓰는 말 206 (~기만 하면·~만 보면) (2026-12-03) ---
+비만 오면 길이 막혀요=Chaque fois qu'il pleut, la circulation devient mauvaise
+먹기만 하면 배가 아파요=Chaque fois que je mange, j'ai mal au ventre
+눕기만 하면 잠이 와=Je m'endors dès que je m'allonge
+술만 마시면 얼굴이 빨개져요=Mon visage devient rouge chaque fois que je bois de l'alcool
+너만 보면 웃음이 나=Je souris chaque fois que je te vois
+그 노래만 들으면 눈물이 나요=Chaque fois que j'entends cette chanson, je pleure
+주말만 되면 비가 와=Il pleut toujours le week-end
+전화만 하면 안 받아=Chaque fois que je t'appelle, tu ne réponds pas
+시키기만 하면 다 할게요=Dis-moi juste quoi faire et je le ferai

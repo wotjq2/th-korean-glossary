@@ -36722,3 +36722,13 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 시간이 있으면 도와줄 텐데=Gdybym miał czas, pomogłbym ci
 돈이 많으면 여행 다닐 텐데=Gdybym miał dużo pieniędzy, podróżowałbym
 한국에 있었으면 같이 갔을 텐데=Gdybym był w Korei, pojechałbym z tobą
+
+# --- 대화 326: 메신저 자주 쓰는 말 206 (~기만 하면·~만 보면) (2026-12-03) ---
+비만 오면 길이 막혀요=Gdy pada deszcz, ruch jest utrudniony
+먹기만 하면 배가 아파요=Ilekroć jem, boli mnie brzuch
+술만 마시면 얼굴이 빨개져요=Kiedy piję alkohol, moja twarz robi się czerwona
+너만 보면 웃음이 나=Uśmiecham się za każdym razem, gdy cię widzę
+그 노래만 들으면 눈물이 나요=Ilekroć słyszę tę piosenkę, płaczę
+주말만 되면 비가 와=W weekendy zawsze pada deszcz
+전화만 하면 안 받아=Kiedykolwiek dzwonię, nie odbierasz
+시키기만 하면 다 할게요=Powiedz mi tylko, co mam zrobić, a ja to zrobię

@@ -54460,3 +54460,14 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 돈이 많으면 여행 다닐 텐데=Nếu tôi có nhiều tiền tôi sẽ đi du lịch
 한국에 있었으면 같이 갔을 텐데=Nếu tôi ở Hàn Quốc tôi sẽ đi cùng bạn
 미리 말했으면 준비했을 거예요=Nếu bạn nói trước với tôi thì tôi đã chuẩn bị sẵn rồi
+
+# --- 대화 326: 메신저 자주 쓰는 말 206 (~기만 하면·~만 보면) (2026-12-03) ---
+비만 오면 길이 막혀요=Mỗi khi trời mưa giao thông trở nên tồi tệ
+먹기만 하면 배가 아파요=Mỗi lần ăn là đau bụng
+눕기만 하면 잠이 와=Tôi ngủ ngay khi nằm xuống
+술만 마시면 얼굴이 빨개져요=Mặt tôi đỏ bừng mỗi khi uống rượu
+너만 보면 웃음이 나=Tôi mỉm cười mỗi khi nhìn thấy bạn
+그 노래만 들으면 눈물이 나요=Lần nào nghe bài hát đó tôi cũng khóc
+주말만 되면 비가 와=Cuối tuần trời luôn mưa
+전화만 하면 안 받아=Bất cứ khi nào tôi gọi bạn đều không trả lời
+시키기만 하면 다 할게요=Chỉ cần bảo tôi phải làm gì và tôi sẽ làm
