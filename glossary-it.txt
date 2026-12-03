@@ -34335,3 +34335,13 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 앱만 깔면 돼요=Devi solo installare l'app
 전화 한 통만 하면 돼=Basta una telefonata
 시간만 맞으면 갈게=Se il tempismo funziona, andrò
+
+# --- 대화 358: 메신저 자주 쓰는 말 238 (하나도 안) (2026-12-03) ---
+하나도 안 아파=Non fa affatto male
+하나도 안 매워요=Non è affatto piccante
+하나도 모르겠어=Non capisco niente di tutto ciò
+하나도 안 피곤해=Non sono affatto stanco
+하나도 안 무서워=Non ho affatto paura
+하나도 못 알아들었어요=Non ho capito una sola parola
+하나도 안 남았어=Non è rimasto proprio niente
+하나도 안 비싸요=Non è affatto costoso

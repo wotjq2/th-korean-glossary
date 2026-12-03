@@ -24632,3 +24632,14 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 전화 한 통만 하면 돼=Ia hanya memerlukan satu panggilan telefon
 시간만 맞으면 갈게=Jika masa berfungsi saya akan pergi
 너만 괜찮으면 돼=Asalkan awak okay dengannya
+
+# --- 대화 358: 메신저 자주 쓰는 말 238 (하나도 안) (2026-12-03) ---
+하나도 안 아파=Ia tidak menyakitkan sama sekali
+하나도 안 매워요=Tak pedas langsung
+하나도 모르겠어=Saya tidak faham semua itu
+하나도 안 피곤해=Saya tidak penat langsung
+하나도 안 무서워=Saya tidak takut langsung
+하나도 못 알아들었어요=Saya tidak faham satu perkataan pun
+하나도 안 남았어=Tiada apa yang tinggal sama sekali
+하나도 안 비싸요=Tak mahal mana pun
+하나도 기억 안 나=Saya langsung tidak ingat apa-apa

@@ -61738,3 +61738,14 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 전화 한 통만 하면 돼=Sólo se necesita una llamada telefónica
 시간만 맞으면 갈게=Si el tiempo funciona, iré.
 너만 괜찮으면 돼=Mientras estés de acuerdo con ello
+
+# --- 대화 358: 메신저 자주 쓰는 말 238 (하나도 안) (2026-12-03) ---
+하나도 안 아파=No duele nada
+하나도 안 매워요=No es nada picante
+하나도 모르겠어=no entiendo nada de eso
+하나도 안 피곤해=no estoy cansado en absoluto
+하나도 안 무서워=no tengo miedo en absoluto
+하나도 못 알아들었어요=no entendí ni una sola palabra
+하나도 안 남았어=No queda nada en absoluto
+하나도 안 비싸요=No es nada caro
+하나도 기억 안 나=no recuerdo nada en absoluto

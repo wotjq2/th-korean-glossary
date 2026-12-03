@@ -67064,3 +67064,14 @@ QR 코드 보내 주세요=Please send me the QR code
 전화 한 통만 하면 돼=It just takes one phone call
 시간만 맞으면 갈게=If the timing works I'll go
 너만 괜찮으면 돼=As long as you're okay with it
+
+# --- 대화 358: 메신저 자주 쓰는 말 238 (하나도 안) (2026-12-03) ---
+하나도 안 아파=It doesn't hurt at all
+하나도 안 매워요=It's not spicy at all
+하나도 모르겠어=I don't understand any of it
+하나도 안 피곤해=I'm not tired at all
+하나도 안 무서워=I'm not scared at all
+하나도 못 알아들었어요=I didn't understand a single word
+하나도 안 남았어=There's nothing left at all
+하나도 안 비싸요=It's not expensive at all
+하나도 기억 안 나=I don't remember anything at all

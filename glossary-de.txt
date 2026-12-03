@@ -38261,3 +38261,14 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 전화 한 통만 하면 돼=Es genügt ein Anruf
 시간만 맞으면 갈게=Wenn das Timing klappt, gehe ich
 너만 괜찮으면 돼=Solange du damit einverstanden bist
+
+# --- 대화 358: 메신저 자주 쓰는 말 238 (하나도 안) (2026-12-03) ---
+하나도 안 아파=Es tut überhaupt nicht weh
+하나도 안 매워요=Es ist überhaupt nicht scharf
+하나도 모르겠어=Ich verstehe nichts davon
+하나도 안 피곤해=Ich bin überhaupt nicht müde
+하나도 안 무서워=Ich habe überhaupt keine Angst
+하나도 못 알아들었어요=Ich habe kein einziges Wort verstanden
+하나도 안 남았어=Es ist überhaupt nichts mehr übrig
+하나도 안 비싸요=Es ist überhaupt nicht teuer
+하나도 기억 안 나=Ich erinnere mich überhaupt an nichts
