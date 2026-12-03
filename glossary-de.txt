@@ -39721,3 +39721,10 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 원래 이렇게 매워=Ist es immer so scharf?
 원래 계획대로 하자=Bleiben wir beim ursprünglichen Plan
 원래 오늘 쉬는 날인데=Eigentlich sollte heute mein freier Tag sein
+
+# --- 대화 505: 메신저 자주 쓰는 말 385 (하긴·안 그래도) (2026-12-04) ---
+하긴 그렇네=Nun, das stimmt
+하긴 그럴 만도 하지=Nun, das ist verständlich
+안 그래도 물어보려고 했어=Ich wollte gerade fragen
+안 그래도 그 얘기 하려고 했어=Ich wollte gerade darüber reden
+안 그래도 바쁜데 일이 또 생겼어=Ich bin schon beschäftigt und jetzt kam noch etwas dazwischen
