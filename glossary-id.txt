@@ -52975,3 +52975,13 @@ ATM 어디 있어요=Dimana ATMnya?
 하도 안 와서 먼저 먹었어=Kamu tidak datang terlalu lama sehingga aku makan dulu
 워낙 사람이 많아서 못 들어갔어=Ada begitu banyak orang sehingga saya tidak bisa masuk
 하도 졸라서 사 줬어=Mereka terus mengemis, jadi saya membelikannya untuk mereka
+
+# --- 대화 468: 메신저 자주 쓰는 말 348 (얼마나 ~는지 몰라) (2026-12-03) ---
+얼마나 걱정했는지 알아=Tahukah kamu betapa khawatirnya aku?
+얼마나 힘들었는지 몰라=Anda tidak tahu betapa sulitnya itu
+얼마나 추운지 몰라=Anda tidak tahu betapa dinginnya itu
+얼마나 놀랐는지 몰라=Anda tidak tahu betapa terkejutnya saya
+얼마나 좋은지 몰라=Anda tidak tahu betapa bagusnya itu
+얼마나 행복했는지 몰라=Anda tidak tahu betapa bahagianya saya
+얼마나 웃었는지 몰라=Anda tidak tahu betapa saya tertawa
+얼마나 바빴는지 몰라=Anda tidak tahu betapa sibuknya saya
