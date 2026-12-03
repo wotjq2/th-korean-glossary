@@ -63130,3 +63130,11 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 우연이네=Quelle coïncidence
 어쩌다 다쳤어=Comment as-tu été blessé ?
 어쩌다 보니 여기까지 왔어=D'une manière ou d'une autre, je me suis retrouvé ici
+
+# --- 대화 511: 메신저 자주 쓰는 말 391 (알아서·몰래·직접) (2026-12-04) ---
+알아서 할게=je m'en occupe moi-même
+몰래 왔어=je suis venu secrètement
+엄마 몰래 샀어=Je l'ai acheté sans que ma mère le sache
+몰래 먹지 마=Ne le mange pas dans mon dos
+직접 만나서 얘기하자=Parlons-en en personne
+직접 해 봐=Essayez de le faire vous-même

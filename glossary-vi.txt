@@ -56319,3 +56319,12 @@ ATM 어디 있어요=ATM ở đâu?
 우연이네=Thật là một sự trùng hợp ngẫu nhiên
 어쩌다 다쳤어=Bạn bị thương như thế nào?
 어쩌다 보니 여기까지 왔어=Bằng cách nào đó tôi đã kết thúc ở đây
+
+# --- 대화 511: 메신저 자주 쓰는 말 391 (알아서·몰래·직접) (2026-12-04) ---
+알아서 할게=Tôi sẽ tự lo việc đó
+몰래 왔어=tôi đã bí mật đến
+엄마 몰래 샀어=Tôi mua nó mà mẹ tôi không biết
+몰래 먹지 마=Đừng ăn nó sau lưng tôi
+직접 만나서 얘기하자=Hãy nói về nó một cách trực tiếp
+직접 와서 봐=Hãy đến và xem cho chính mình
+직접 해 봐=Hãy thử tự mình làm điều đó

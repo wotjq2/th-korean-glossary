@@ -32551,3 +32551,12 @@ ATM 어디 있어요=ATM nerede?
 우연이네=Ne tesadüf
 어쩌다 다쳤어=Nasıl yaralandın?
 어쩌다 보니 여기까지 왔어=Bir şekilde buraya geldim
+
+# --- 대화 511: 메신저 자주 쓰는 말 391 (알아서·몰래·직접) (2026-12-04) ---
+알아서 할게=Bununla kendim ilgileneceğim
+알아서 챙겨 먹어=Kendi başınıza yemek yediğinizden emin olun
+몰래 왔어=gizlice geldim
+엄마 몰래 샀어=Annemin haberi olmadan aldım
+몰래 먹지 마=Arkamdan yemeyin
+직접 와서 봐=Gel ve kendin gör
+직접 해 봐=Kendin yapmayı dene

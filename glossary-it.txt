@@ -35872,3 +35872,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 우연이네=Che coincidenza
 어쩌다 다쳤어=Come ti sei fatto male?
 어쩌다 보니 여기까지 왔어=In qualche modo sono finito qui
+
+# --- 대화 511: 메신저 자주 쓰는 말 391 (알아서·몰래·직접) (2026-12-04) ---
+알아서 할게=Me ne occuperò io stesso
+몰래 왔어=Sono venuto di nascosto
+엄마 몰래 샀어=L'ho comprato senza che mia madre lo sapesse
+몰래 먹지 마=Non mangiarlo alle mie spalle
+직접 만나서 얘기하자=Parliamone di persona
+직접 와서 봐=Vieni a vedere di persona
+직접 해 봐=Prova a farlo da solo
