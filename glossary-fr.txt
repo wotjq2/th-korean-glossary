@@ -61317,3 +61317,17 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 경우에 따라 달라요=Cela dépend des cas
 뭐에 따라 달라요=De quoi ça dépend ?
 요일마다 시간이 달라요=Les horaires sont différents selon les jours
+
+# --- 대화 332: 메신저 자주 쓰는 말 212 (일정 바뀜·취소) (2026-12-03) ---
+계획이 바뀌었어=Le plan a changé
+계획이 바뀌었어요=Le plan a changé
+약속이 취소됐어=Nos plans ont été annulés
+회의가 취소됐어요=La réunion a été annulée
+비행기가 연착됐어요=Mon vol a été retardé
+시간이 바뀌었어요=Le temps a changé
+장소가 바뀌었어=Le lieu a changé
+하루 미뤄졌어요=Il a été reporté d'un jour
+날짜가 앞당겨졌어요=La date a été déplacée plus tôt
+바뀌면 바로 알려 줄게=Si ça change, je te le dirai tout de suite
+혹시 바뀐 거 있어요=Est-ce que quelque chose a changé ?
+예정대로 해요=Tout se passe comme prévu

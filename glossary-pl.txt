@@ -36791,3 +36791,16 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 경우에 따라 달라요=To zależy od przypadku
 뭐에 따라 달라요=Od czego to zależy?
 요일마다 시간이 달라요=Godziny są różne w zależności od dnia
+
+# --- 대화 332: 메신저 자주 쓰는 말 212 (일정 바뀜·취소) (2026-12-03) ---
+계획이 바뀌었어=Plan się zmienił
+계획이 바뀌었어요=Plan się zmienił
+약속이 취소됐어=Nasze plany zostały anulowane
+회의가 취소됐어요=Spotkanie zostało odwołane
+비행기가 연착됐어요=Mój lot był opóźniony
+시간이 바뀌었어요=Czas się zmienił
+장소가 바뀌었어=Miejsce się zmieniło
+하루 미뤄졌어요=Zostało przesunięte o jeden dzień
+바뀌면 바로 알려 줄게=Jeżeli to się zmieni, od razu wam o tym powiem
+혹시 바뀐 거 있어요=Czy coś się zmieniło?
+예정대로 해요=Wszystko pozostaje zgodnie z planem

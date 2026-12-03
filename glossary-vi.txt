@@ -54531,3 +54531,16 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 경우에 따라 달라요=Nó phụ thuộc vào trường hợp
 뭐에 따라 달라요=Nó phụ thuộc vào cái gì?
 요일마다 시간이 달라요=Giờ giấc khác nhau tùy theo ngày
+
+# --- 대화 332: 메신저 자주 쓰는 말 212 (일정 바뀜·취소) (2026-12-03) ---
+계획이 바뀌었어=Kế hoạch đã thay đổi
+계획이 바뀌었어요=Kế hoạch đã thay đổi
+약속이 취소됐어=Kế hoạch của chúng tôi đã bị hủy bỏ
+회의가 취소됐어요=Cuộc họp đã bị hủy bỏ
+비행기가 연착됐어요=Chuyến bay của tôi bị hoãn
+장소가 바뀌었어=Nơi này đã thay đổi
+하루 미뤄졌어요=Đã bị hoãn lại một ngày
+날짜가 앞당겨졌어요=Ngày đã được chuyển đi sớm hơn
+바뀌면 바로 알려 줄게=Nếu nó thay đổi tôi sẽ báo ngay cho bạn
+혹시 바뀐 거 있어요=Có gì thay đổi không?
+예정대로 해요=Mọi thứ vẫn như kế hoạch

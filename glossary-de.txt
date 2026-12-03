@@ -37970,3 +37970,17 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 지역마다 말이 조금 달라요=Die Sprache ist in jeder Region etwas anders
 경우에 따라 달라요=Es kommt auf den Einzelfall an
 요일마다 시간이 달라요=Die Öffnungszeiten sind je nach Tag unterschiedlich
+
+# --- 대화 332: 메신저 자주 쓰는 말 212 (일정 바뀜·취소) (2026-12-03) ---
+계획이 바뀌었어=Der Plan hat sich geändert
+계획이 바뀌었어요=Der Plan hat sich geändert
+약속이 취소됐어=Unsere Pläne wurden abgesagt
+회의가 취소됐어요=Das Treffen wurde abgesagt
+비행기가 연착됐어요=Mein Flug hatte Verspätung
+시간이 바뀌었어요=Die Zeit hat sich geändert
+장소가 바뀌었어=Der Ort hat sich verändert
+하루 미뤄졌어요=Es wurde um einen Tag verschoben
+날짜가 앞당겨졌어요=Der Termin wurde nach vorne verschoben
+바뀌면 바로 알려 줄게=Wenn sich etwas ändert, werde ich es Ihnen sofort sagen
+혹시 바뀐 거 있어요=Hat sich etwas geändert?
+예정대로 해요=Alles bleibt wie geplant

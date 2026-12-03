@@ -30765,3 +30765,15 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 경우에 따라 달라요=Duruma bağlı
 뭐에 따라 달라요=Neye bağlıdır?
 요일마다 시간이 달라요=Saatler güne göre değişir
+
+# --- 대화 332: 메신저 자주 쓰는 말 212 (일정 바뀜·취소) (2026-12-03) ---
+계획이 바뀌었어=Plan değişti
+계획이 바뀌었어요=Plan değişti
+약속이 취소됐어=Planlarımız iptal oldu
+회의가 취소됐어요=Toplantı iptal edildi
+비행기가 연착됐어요=Uçuşum ertelendi
+하루 미뤄졌어요=Bir gün ertelendi
+날짜가 앞당겨졌어요=Tarih erkene alındı
+바뀌면 바로 알려 줄게=Eğer değişirse hemen söylerim
+혹시 바뀐 거 있어요=Bir şey değişti mi?
+예정대로 해요=Her şey planlandığı gibi kalıyor

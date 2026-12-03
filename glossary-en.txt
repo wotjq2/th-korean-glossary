@@ -66761,3 +66761,17 @@ QR 코드 보내 주세요=Please send me the QR code
 경우에 따라 달라요=It depends on the case
 뭐에 따라 달라요=What does it depend on?
 요일마다 시간이 달라요=The hours are different depending on the day
+
+# --- 대화 332: 메신저 자주 쓰는 말 212 (일정 바뀜·취소) (2026-12-03) ---
+계획이 바뀌었어=The plan has changed
+계획이 바뀌었어요=The plan has changed
+약속이 취소됐어=Our plans got cancelled
+회의가 취소됐어요=The meeting has been cancelled
+비행기가 연착됐어요=My flight was delayed
+시간이 바뀌었어요=The time has changed
+장소가 바뀌었어=The place has changed
+하루 미뤄졌어요=It has been postponed by a day
+날짜가 앞당겨졌어요=The date has been moved earlier
+바뀌면 바로 알려 줄게=If it changes I'll tell you right away
+혹시 바뀐 거 있어요=Has anything changed?
+예정대로 해요=Everything stays as planned

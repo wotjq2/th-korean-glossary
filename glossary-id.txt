@@ -51590,3 +51590,16 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 경우에 따라 달라요=Itu tergantung pada kasusnya
 뭐에 따라 달라요=Tergantung pada apa?
 요일마다 시간이 달라요=Jamnya berbeda-beda tergantung harinya
+
+# --- 대화 332: 메신저 자주 쓰는 말 212 (일정 바뀜·취소) (2026-12-03) ---
+계획이 바뀌었어=Rencananya telah berubah
+계획이 바뀌었어요=Rencananya telah berubah
+약속이 취소됐어=Rencana kami dibatalkan
+회의가 취소됐어요=Pertemuan telah dibatalkan
+비행기가 연착됐어요=Penerbangan saya tertunda
+장소가 바뀌었어=Tempatnya telah berubah
+하루 미뤄졌어요=Itu telah ditunda sehari
+날짜가 앞당겨졌어요=Tanggal telah dipindahkan lebih awal
+바뀌면 바로 알려 줄게=Jika ada perubahan, saya akan segera memberi tahu Anda
+혹시 바뀐 거 있어요=Apakah ada yang berubah?
+예정대로 해요=Semuanya tetap sesuai rencana
