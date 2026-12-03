@@ -62943,3 +62943,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 문을 열었더니 고양이가 있었어=J'ai ouvert la porte et il y avait un chat
 많이 잤더니 개운해=J'ai beaucoup dormi et je me sens rafraîchi
 가 봤더니 문 닫았더라=J'y suis allé, mais c'était fermé
+
+# --- 대화 491: 메신저 자주 쓰는 말 371 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-03) ---
+잊을래야 잊을 수가 없어=Je ne pourrais pas l'oublier même si j'essayais
+먹을래야 먹을 수가 없어=Je ne peux pas le manger même si je le veux
+잘래야 잘 수가 없어=Je ne peux pas dormir même si j'essaye
+미워할래야 미워할 수가 없어=Je ne peux pas te détester même si j'essaye
+웃을래야 웃을 수가 없어=Je ne peux pas rire même si j'essaye
+갈래야 갈 수가 없어=Je ne peux pas y aller même si je le veux
+화를 낼래야 낼 수가 없어=Je ne peux pas me mettre en colère même si j'essaye
+쉴래야 쉴 수가 없어=Je ne peux pas me reposer même si je le veux

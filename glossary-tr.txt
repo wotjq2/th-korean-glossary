@@ -32362,3 +32362,12 @@ ATM 어디 있어요=ATM nerede?
 문을 열었더니 고양이가 있었어=Kapıyı açtım ve bir kedi vardı
 많이 잤더니 개운해=Çok uyudum ve kendimi yenilenmiş hissediyorum
 가 봤더니 문 닫았더라=oraya gittim ama kapalıydı
+
+# --- 대화 491: 메신저 자주 쓰는 말 371 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-03) ---
+먹을래야 먹을 수가 없어=İstesem de yiyemiyorum
+잘래야 잘 수가 없어=Denesem bile uyuyamıyorum
+미워할래야 미워할 수가 없어=Denesem bile senden nefret edemem
+웃을래야 웃을 수가 없어=Denesem bile gülemiyorum
+갈래야 갈 수가 없어=İstesem de gidemem
+화를 낼래야 낼 수가 없어=Denesem bile sinirlenemiyorum
+쉴래야 쉴 수가 없어=İstesem de dinlenemiyorum

@@ -56124,3 +56124,13 @@ ATM 어디 있어요=ATM ở đâu?
 문을 열었더니 고양이가 있었어=Tôi mở cửa và có một con mèo
 많이 잤더니 개운해=Tôi ngủ rất nhiều và cảm thấy sảng khoái
 가 봤더니 문 닫았더라=Tôi đã đến đó nhưng nó đã đóng cửa
+
+# --- 대화 491: 메신저 자주 쓰는 말 371 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-03) ---
+잊을래야 잊을 수가 없어=Tôi không thể quên nó ngay cả khi tôi cố gắng
+먹을래야 먹을 수가 없어=Tôi không thể ăn nó ngay cả khi tôi muốn
+잘래야 잘 수가 없어=Tôi không thể ngủ ngay cả khi tôi cố gắng
+미워할래야 미워할 수가 없어=Tôi không thể ghét bạn ngay cả khi tôi cố gắng
+웃을래야 웃을 수가 없어=Tôi không thể cười ngay cả khi tôi cố gắng
+갈래야 갈 수가 없어=Tôi không thể đi ngay cả khi tôi muốn
+화를 낼래야 낼 수가 없어=Tôi không thể tức giận ngay cả khi tôi cố gắng
+쉴래야 쉴 수가 없어=Tôi không thể nghỉ ngơi ngay cả khi tôi muốn

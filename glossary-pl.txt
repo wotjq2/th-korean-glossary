@@ -38405,3 +38405,13 @@ ATM 어디 있어요=Gdzie jest bankomat?
 문을 열었더니 고양이가 있었어=Otworzyłem drzwi, a tam kot
 많이 잤더니 개운해=Dużo spałem i czuję się wypoczęty
 가 봤더니 문 닫았더라=Poszedłem tam, ale było zamknięte
+
+# --- 대화 491: 메신저 자주 쓰는 말 371 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-03) ---
+잊을래야 잊을 수가 없어=Nie mogłam o tym zapomnieć, nawet gdybym próbowała
+먹을래야 먹을 수가 없어=Nie mogę tego zjeść, nawet gdybym chciała
+잘래야 잘 수가 없어=Nie mogę spać, nawet jeśli próbuję
+미워할래야 미워할 수가 없어=Nie mogę cię nienawidzić, nawet jeśli próbuję
+웃을래야 웃을 수가 없어=Nie mogę się śmiać, nawet jeśli próbuję
+갈래야 갈 수가 없어=Nie mogę iść, nawet jeśli chcę
+화를 낼래야 낼 수가 없어=Nie mogę się złościć, nawet jeśli próbuję
+쉴래야 쉴 수가 없어=Nie mogę odpocząć, nawet jeśli chcę
