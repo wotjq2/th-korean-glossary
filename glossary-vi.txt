@@ -54909,3 +54909,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 청소기 돌렸어요=tôi đã hút bụi
 이불 빨아야겠다=Tôi nên giặt chăn
 집안일이 끝이 없어=Việc nhà không bao giờ kết thúc
+
+# --- 대화 368: 메신저 자주 쓰는 말 248 (호텔) (2026-12-03) ---
+체크인하려고요=Tôi muốn nhận phòng
+짐 좀 맡겨도 돼요=Tôi có thể để hành lý của mình ở đây được không?
+방을 바꾸고 싶어요=Tôi muốn đổi phòng
+조식은 몇 시까지예요=Bữa sáng được phục vụ đến mấy giờ?
+열쇠를 방에 두고 나왔어요=Tôi để chìa khóa trong phòng
+예약했는데요=Tôi có đặt chỗ trước
+방이 너무 추워요=Căn phòng quá lạnh
+택시 좀 불러 주세요=Vui lòng gọi taxi giúp tôi
+수영장은 몇 시까지 해요=Hồ bơi mở cửa đến mấy giờ?
+보증금은 언제 돌려받아요=Khi nào tôi nhận lại được tiền đặt cọc?

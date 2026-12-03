@@ -38361,3 +38361,14 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 청소기 돌렸어요=Ich habe gesaugt
 이불 빨아야겠다=Ich sollte die Decke waschen
 집안일이 끝이 없어=Die Hausarbeit endet nie
+
+# --- 대화 368: 메신저 자주 쓰는 말 248 (호텔) (2026-12-03) ---
+체크인하려고요=Ich möchte einchecken
+방을 바꾸고 싶어요=Ich würde gerne das Zimmer wechseln
+조식은 몇 시까지예요=Bis wann wird das Frühstück serviert?
+열쇠를 방에 두고 나왔어요=Ich habe meinen Schlüssel im Zimmer gelassen
+예약했는데요=Ich habe eine Reservierung
+방이 너무 추워요=Der Raum ist zu kalt
+택시 좀 불러 주세요=Bitte rufen Sie ein Taxi für mich
+수영장은 몇 시까지 해요=Bis wann ist der Pool geöffnet?
+보증금은 언제 돌려받아요=Wann bekomme ich die Anzahlung zurück?

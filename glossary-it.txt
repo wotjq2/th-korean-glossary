@@ -34434,3 +34434,15 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 청소기 돌렸어요=Ho passato l'aspirapolvere
 이불 빨아야겠다=Dovrei lavare la coperta
 집안일이 끝이 없어=I lavori domestici non finiscono mai
+
+# --- 대화 368: 메신저 자주 쓰는 말 248 (호텔) (2026-12-03) ---
+체크인하려고요=Vorrei fare il check-in
+짐 좀 맡겨도 돼요=Posso lasciare i miei bagagli qui?
+방을 바꾸고 싶어요=Vorrei cambiare stanza
+조식은 몇 시까지예요=Fino a che ora viene servita la colazione?
+열쇠를 방에 두고 나왔어요=Ho lasciato la chiave nella stanza
+예약했는데요=Ho prenotato
+방이 너무 추워요=La stanza è troppo fredda
+택시 좀 불러 주세요=Per favore, chiamami un taxi
+수영장은 몇 시까지 해요=Fino a che ora è aperta la piscina?
+보증금은 언제 돌려받아요=Quando riceverò indietro il deposito?
