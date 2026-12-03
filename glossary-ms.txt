@@ -25391,3 +25391,9 @@ ATM 어디 있어요=Di manakah ATM?
 가격은 크기 나름이에요=Harga bergantung pada saiz
 결과는 너 하기 나름이야=Keputusan terpulang kepada anda
 맛은 요리하기 나름이야=Rasa bergantung pada cara anda memasaknya
+
+# --- 대화 432: 메신저 자주 쓰는 말 312 (하필) (2026-12-03) ---
+하필 지금=Kenapa sekarang?
+하필 휴가 첫날에 아팠어=Malangnya saya jatuh sakit pada hari pertama saya bercuti
+하필 왜 거기서 만나=Kenapa kita perlu berjumpa di sana?
+하필 배터리가 나갔어=Bateri saya mati pada masa yang paling teruk

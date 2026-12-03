@@ -37842,3 +37842,11 @@ ATM 어디 있어요=Gdzie jest bankomat?
 가격은 크기 나름이에요=Cena zależy od rozmiaru
 결과는 너 하기 나름이야=Wynik zależy od Ciebie
 맛은 요리하기 나름이야=Smak zależy od sposobu gotowania
+
+# --- 대화 432: 메신저 자주 쓰는 말 312 (하필) (2026-12-03) ---
+하필 오늘 비가 와=Tylko dzisiaj musiało padać
+하필 지금=Dlaczego właśnie teraz?
+하필 나야=Dlaczego to muszę być ja?
+하필 휴가 첫날에 아팠어=Niestety już pierwszego dnia wakacji zachorowałem
+하필 왜 거기서 만나=Dlaczego musimy się tam spotkać?
+하필 배터리가 나갔어=Bateria padła mi w najgorszym możliwym momencie
