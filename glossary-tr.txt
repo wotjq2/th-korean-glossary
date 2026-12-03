@@ -32465,3 +32465,11 @@ ATM 어디 있어요=ATM nerede?
 걱정할 거 없어=Endişelenecek bir şey yok
 미안해할 거 없어=Üzgün hissetmene gerek yok
 놀랄 거 없어=Şaşıracak bir şey yok
+
+# --- 대화 502: 메신저 자주 쓰는 말 382 (~이나) (2026-12-04) ---
+두 시간이나 기다렸어=Tam iki saat bekledim
+세 번이나 전화했어=Zaten üç kez aradım
+열 번이나 말했잖아=sana on kere söyledim zaten
+일주일이나 아팠어=Bir hafta boyunca hastaydım
+반나절이나 걸렸어=Yarım gün sürdü
+밥을 두 그릇이나 먹었어=İki kase pirinç yedim
