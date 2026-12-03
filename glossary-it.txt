@@ -34407,3 +34407,10 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 궁금해 죽겠어=Muoio dalla voglia di saperlo
 힘들어 죽겠어=È così difficile che non riesco a sopportarlo
 배불러 죽겠어=Sono così pieno
+
+# --- 대화 365: 메신저 자주 쓰는 말 245 (맞장구 그러게·내 말이) (2026-12-03) ---
+그러게 말이야=Questo è quello che sto dicendo
+맞아 맞아=Giusto, giusto
+누가 아니래=È proprio vero
+내 말이 맞았지=Te l'avevo detto
+아 그래서 그랬구나=Oh, ecco perché

@@ -61808,3 +61808,11 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 궁금해 죽겠어=me muero por saber
 힘들어 죽겠어=Es tan difícil que no puedo soportarlo
 배불러 죽겠어=estoy tan lleno
+
+# --- 대화 365: 메신저 자주 쓰는 말 245 (맞장구 그러게·내 말이) (2026-12-03) ---
+그러게 말이야=Eso es lo que estoy diciendo
+역시 그렇지=tal como pensé
+내 말이 맞았지=te lo dije
+그건 그래=Eso es cierto
+아 그래서 그랬구나=Oh, entonces es por eso
+그렇지=¿No es así?

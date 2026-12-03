@@ -54883,3 +54883,9 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 궁금해 죽겠어=Tôi nóng lòng muốn biết
 힘들어 죽겠어=Khó quá tôi không thể chịu được
 배불러 죽겠어=tôi quá no rồi
+
+# --- 대화 365: 메신저 자주 쓰는 말 245 (맞장구 그러게·내 말이) (2026-12-03) ---
+그러게 말이야=Đó là điều tôi đang nói
+맞아 맞아=Đúng, đúng
+내 말이 맞았지=Tôi đã nói với bạn như vậy
+아 그래서 그랬구나=Ồ, ra đó là lý do tại sao

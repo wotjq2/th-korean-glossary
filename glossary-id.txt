@@ -51944,3 +51944,8 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 궁금해 죽겠어=Aku sangat ingin tahu
 힘들어 죽겠어=Ini sangat sulit sehingga saya tidak bisa menerimanya
 배불러 죽겠어=Aku sangat kenyang
+
+# --- 대화 365: 메신저 자주 쓰는 말 245 (맞장구 그러게·내 말이) (2026-12-03) ---
+그러게 말이야=Itulah yang saya katakan
+내 말이 맞았지=Sudah kubilang begitu
+아 그래서 그랬구나=Oh, jadi itu sebabnya

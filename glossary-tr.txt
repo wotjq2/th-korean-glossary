@@ -31110,3 +31110,11 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 궁금해 죽겠어=bilmek için ölüyorum
 힘들어 죽겠어=O kadar zor ki kaldıramıyorum
 배불러 죽겠어=O kadar doluyum ki
+
+# --- 대화 365: 메신저 자주 쓰는 말 245 (맞장구 그러게·내 말이) (2026-12-03) ---
+그러게 말이야=ben de bunu söylüyorum
+누가 아니래=Bu çok doğru
+역시 그렇지=Tam düşündüğüm gibi
+내 말이 맞았지=sana söylemiştim
+아 그래서 그랬구나=Ah, işte bu yüzden
+그렇지=Öyle değil mi?
