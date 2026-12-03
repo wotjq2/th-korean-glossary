@@ -55985,3 +55985,12 @@ ATM 어디 있어요=ATM ở đâu?
 멀긴 해도 갈 만해=Tuy xa nhưng đáng để đi
 크긴 크네=Chắc chắn là nó lớn
 바쁘긴 한데 시간 낼게=Tôi bận nhưng tôi sẽ dành thời gian
+
+# --- 대화 476: 메신저 자주 쓰는 말 356 (~다시피) (2026-12-03) ---
+알다시피=Như bạn đã biết
+보다시피=Như bạn có thể thấy
+말했다시피=Như tôi đã nói
+너도 알다시피 요즘 바빠=Như bạn đã biết, dạo này tôi bận
+보다시피 다 팔렸어=Như bạn thấy, tất cả đã được bán hết
+아까 말했다시피 내일은 안 돼=Như tôi đã nói trước đó, ngày mai tôi không thể đến được
+들었다시피 일정이 바뀌었어=Như bạn đã nghe, lịch trình đã thay đổi

@@ -68336,3 +68336,13 @@ ATM 어디 있어요=Where is an ATM?
 멀긴 해도 갈 만해=It's far, but it's worth going
 크긴 크네=It sure is big
 바쁘긴 한데 시간 낼게=I'm busy, but I'll make time
+
+# --- 대화 476: 메신저 자주 쓰는 말 356 (~다시피) (2026-12-03) ---
+알다시피=As you know
+보다시피=As you can see
+말했다시피=As I said
+너도 알다시피 요즘 바빠=As you know, I'm busy these days
+보다시피 다 팔렸어=As you can see, it's all sold out
+아까 말했다시피 내일은 안 돼=As I said earlier, I can't make it tomorrow
+들었다시피 일정이 바뀌었어=As you heard, the schedule changed
+거기서 살다시피 해=I practically live there

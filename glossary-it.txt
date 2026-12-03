@@ -35543,3 +35543,13 @@ ATM 어디 있어요=Dov'è un bancomat?
 멀긴 해도 갈 만해=È lontano, ma vale la pena andarci
 크긴 크네=Sicuramente è grande
 바쁘긴 한데 시간 낼게=Sono occupato, ma troverò il tempo
+
+# --- 대화 476: 메신저 자주 쓰는 말 356 (~다시피) (2026-12-03) ---
+알다시피=Come sapete
+보다시피=Come potete vedere
+말했다시피=Come ho detto
+너도 알다시피 요즘 바빠=Come sai, sono occupato in questi giorni
+보다시피 다 팔렸어=Come puoi vedere, è tutto esaurito
+아까 말했다시피 내일은 안 돼=Come ho detto prima, non posso venire domani
+들었다시피 일정이 바뀌었어=Come hai sentito, il programma è cambiato
+거기서 살다시피 해=Praticamente vivo lì

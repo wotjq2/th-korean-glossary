@@ -25799,3 +25799,12 @@ ATM 어디 있어요=Di manakah ATM?
 알긴 아는데 설명을 못 하겠어=Saya tahu, tetapi saya tidak dapat menjelaskannya
 피곤하긴 해=Saya penat, saya akui
 바쁘긴 한데 시간 낼게=Saya sibuk, tetapi saya akan meluangkan masa
+
+# --- 대화 476: 메신저 자주 쓰는 말 356 (~다시피) (2026-12-03) ---
+알다시피=Seperti yang anda tahu
+보다시피=Seperti yang anda boleh lihat
+말했다시피=Seperti yang saya katakan
+너도 알다시피 요즘 바빠=Seperti yang anda tahu, saya sibuk hari ini
+보다시피 다 팔렸어=Seperti yang anda lihat, semuanya habis dijual
+아까 말했다시피 내일은 안 돼=Seperti yang saya katakan tadi, saya tidak boleh datang esok
+들었다시피 일정이 바뀌었어=Seperti yang anda dengar, jadual berubah
