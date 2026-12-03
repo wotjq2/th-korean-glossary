@@ -30606,3 +30606,16 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 그거 무료인 거예요=Bedava mı?
 왜 대답을 안 하는 거야=Neden bana cevap vermiyorsun?
 지금 나 놀리는 거야=Şu an benimle dalga mı geçiyorsun?
+
+# --- 대화 319: 메신저 자주 쓰는 말 199 (조르기 ~면 안 돼?) (2026-12-03) ---
+조금만 더 있으면 안 돼=Biraz daha kalamaz mısın?
+오늘 너희 집에서 자면 안 돼=Bu gece senin evinde kalabilir miyim?
+한 번만 봐주면 안 돼=Beni bu seferlik affedebilir misin?
+한 번만 봐주시면 안 될까요=Lütfen beni bu seferlik affedebilir misin?
+내일 하면 안 돼=Yarın yapsak olmaz mı?
+조금 깎아 주면 안 돼요=Bana biraz indirim yapamaz mısın?
+이거 나 주면 안 돼=Bunu bana verebilir misin?
+오늘만 일찍 가면 안 될까요=Bugünlük erken ayrılabilir miyim?
+그냥 집에 있으면 안 돼=Evde kalamaz mıyız?
+조금만 더 자면 안 돼=Biraz daha uyuyabilir miyim?
+화 풀면 안 돼=Bana kızmayı bırakabilir misin?
