@@ -55922,3 +55922,11 @@ ATM 어디 있어요=ATM ở đâu?
 얼마나 행복했는지 몰라=Bạn không biết tôi đã hạnh phúc thế nào đâu
 얼마나 웃었는지 몰라=Bạn không biết tôi đã cười bao nhiêu đâu
 얼마나 바빴는지 몰라=Bạn không biết tôi bận thế nào đâu
+
+# --- 대화 469: 메신저 자주 쓰는 말 349 (~ㄹ 수밖에 없어·할 수 없이) (2026-12-03) ---
+할 수 없이 혼자 갔어=Tôi không còn lựa chọn nào khác nên tôi đi một mình
+택시를 탈 수밖에 없었어=Tôi không còn lựa chọn nào khác ngoài bắt taxi
+그럴 수밖에 없었어=Không còn cách nào khác
+늦을 수밖에 없어=Chúng ta chắc chắn sẽ bị trễ
+참을 수밖에 없지=Chúng ta chỉ cần phải chịu đựng nó
+먹을 수밖에 없었어=Tôi không còn lựa chọn nào khác ngoài việc ăn nó

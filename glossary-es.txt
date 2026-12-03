@@ -62856,3 +62856,10 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 얼마나 행복했는지 몰라=No tienes idea de lo feliz que estaba
 얼마나 웃었는지 몰라=No tienes idea cuanto me reí
 얼마나 바빴는지 몰라=No tienes idea de lo ocupado que estaba
+
+# --- 대화 469: 메신저 자주 쓰는 말 349 (~ㄹ 수밖에 없어·할 수 없이) (2026-12-03) ---
+기다릴 수밖에 없었어=no tuve más remedio que esperar
+할 수 없이 혼자 갔어=No tuve elección, así que fui solo.
+택시를 탈 수밖에 없었어=No tuve más remedio que tomar un taxi.
+그럴 수밖에 없었어=No había otra manera
+먹을 수밖에 없었어=No tuve más remedio que comerlo.

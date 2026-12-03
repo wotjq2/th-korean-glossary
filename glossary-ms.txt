@@ -25733,3 +25733,12 @@ ATM 어디 있어요=Di manakah ATM?
 얼마나 행복했는지 몰라=Anda tidak tahu betapa gembiranya saya
 얼마나 웃었는지 몰라=Anda tidak tahu betapa saya ketawa
 얼마나 바빴는지 몰라=Anda tidak tahu betapa sibuknya saya
+
+# --- 대화 469: 메신저 자주 쓰는 말 349 (~ㄹ 수밖에 없어·할 수 없이) (2026-12-03) ---
+기다릴 수밖에 없었어=Saya tiada pilihan selain menunggu
+할 수 없이 혼자 갔어=Saya tiada pilihan, jadi saya pergi sendiri
+택시를 탈 수밖에 없었어=Saya tiada pilihan selain menaiki teksi
+그럴 수밖에 없었어=Tidak ada cara lain
+늦을 수밖에 없어=Kita pasti akan terlambat
+참을 수밖에 없지=Kita hanya perlu bersabar dengannya
+먹을 수밖에 없었어=Saya tiada pilihan selain memakannya

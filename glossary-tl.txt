@@ -21572,3 +21572,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 얼마나 행복했는지 몰라=Hindi mo alam kung gaano ako naging masaya
 얼마나 웃었는지 몰라=Hindi mo alam kung gaano ako natawa
 얼마나 바빴는지 몰라=Hindi mo alam kung gaano ako naging abala
+
+# --- 대화 469: 메신저 자주 쓰는 말 349 (~ㄹ 수밖에 없어·할 수 없이) (2026-12-03) ---
+기다릴 수밖에 없었어=Wala akong choice kundi maghintay
+할 수 없이 혼자 갔어=Wala akong choice, kaya pumunta ako mag-isa
+택시를 탈 수밖에 없었어=Wala akong choice kundi sumakay ng taxi
+그럴 수밖에 없었어=Walang ibang paraan
+늦을 수밖에 없어=Siguradong mahuhuli na tayo
+참을 수밖에 없지=Kailangan lang natin itong tiisin
+먹을 수밖에 없었어=Wala akong choice kundi kainin ito
