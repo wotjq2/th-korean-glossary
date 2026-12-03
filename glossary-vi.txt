@@ -55727,3 +55727,10 @@ ATM 어디 있어요=ATM ở đâu?
 혹시 모르니까 사진 찍어 놔=Chụp ảnh để đề phòng
 혹시 몰라서 미리 예약했어요=Tôi đã đặt trước để đề phòng
 혹시나 하는 마음에 다시 확인했어=Tôi đã kiểm tra lại để chắc chắn
+
+# --- 대화 448: 메신저 자주 쓰는 말 328 (아직 멀었어 ~려면) (2026-12-03) ---
+다 하려면 아직 멀었어=Vẫn còn rất nhiều việc phải làm
+잘하려면 아직 멀었어요=Tôi vẫn còn một chặng đường dài phía trước trước khi tôi giỏi về nó
+월급날 되려면 아직 멀었네=Ngày lĩnh lương vẫn còn rất xa
+태국어 잘하려면 아직 멀었어=Tôi vẫn còn một chặng đường dài để đi với tiếng Thái của mình
+다 나으려면 좀 걸려요=Sẽ mất một thời gian để hồi phục hoàn toàn

@@ -62662,3 +62662,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 혹시 모르니까 사진 찍어 놔=Toma una foto por si acaso.
 혹시 몰라서 미리 예약했어요=Reservé con antelación por si acaso.
 혹시나 하는 마음에 다시 확인했어=Lo verifiqué dos veces solo para estar seguro
+
+# --- 대화 448: 메신저 자주 쓰는 말 328 (아직 멀었어 ~려면) (2026-12-03) ---
+다 하려면 아직 멀었어=Todavía queda mucho por hacer
+잘하려면 아직 멀었어요=Todavía me queda un largo camino por recorrer antes de ser bueno en eso.
+도착하려면 아직 멀었어=¿Estamos todavía lejos de llegar ahí?
+끝나려면 한참 멀었어=No ha terminado
+월급날 되려면 아직 멀었네=El día de pago todavía está muy lejos
+태국어 잘하려면 아직 멀었어=Todavía me queda un largo camino por recorrer con mi tailandés.
+다 나으려면 좀 걸려요=Tomará un tiempo recuperarse por completo.

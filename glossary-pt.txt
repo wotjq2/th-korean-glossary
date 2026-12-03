@@ -37176,3 +37176,11 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 혹시 모르니까 사진 찍어 놔=Tire uma foto para garantir
 혹시 몰라서 미리 예약했어요=Reservei com antecedência apenas por precaução
 혹시나 하는 마음에 다시 확인했어=Eu verifiquei só para ter certeza
+
+# --- 대화 448: 메신저 자주 쓰는 말 328 (아직 멀었어 ~려면) (2026-12-03) ---
+다 하려면 아직 멀었어=Ainda há muito o que fazer
+잘하려면 아직 멀었어요=Ainda tenho um longo caminho a percorrer antes de ser bom nisso
+도착하려면 아직 멀었어=Ainda estamos longe de chegar lá?
+월급날 되려면 아직 멀었네=O dia de pagamento ainda está muito longe
+태국어 잘하려면 아직 멀었어=Ainda tenho um longo caminho a percorrer com meu tailandês
+다 나으려면 좀 걸려요=Vai demorar um pouco para se recuperar totalmente
