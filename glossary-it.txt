@@ -34324,3 +34324,14 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 헷갈리게 해서 미안해=Mi spiace di averti confuso
 실망시켜서 미안해=Mi dispiace di averti deluso
 오래 기다리게 했죠=Ti ho fatto aspettare a lungo, vero?
+
+# --- 대화 357: 메신저 자주 쓰는 말 237 (~만 하면 돼) (2026-12-03) ---
+여기 서명만 하면 돼요=Devi solo firmare qui
+버튼만 누르면 돼요=Devi solo premere il pulsante
+기다리기만 하면 돼=Devi solo aspettare
+이것만 하면 끝이야=Una volta fatto questo, ho finito
+사진만 보내 주면 돼요=Devi solo mandarmi una foto
+이름만 적어 주세요=Scrivi semplicemente il tuo nome, per favore
+앱만 깔면 돼요=Devi solo installare l'app
+전화 한 통만 하면 돼=Basta una telefonata
+시간만 맞으면 갈게=Se il tempismo funziona, andrò

@@ -61727,3 +61727,14 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 헷갈리게 해서 미안해=Perdón por confundirte
 실망시켜서 미안해=Lo siento, te decepcioné
 오래 기다리게 했죠=Te hice esperar mucho tiempo, ¿no?
+
+# --- 대화 357: 메신저 자주 쓰는 말 237 (~만 하면 돼) (2026-12-03) ---
+여기 서명만 하면 돼요=Sólo necesitas firmar aquí
+버튼만 누르면 돼요=Sólo necesitas presionar el botón
+기다리기만 하면 돼=solo necesitas esperar
+이것만 하면 끝이야=Una vez que haga esto, terminaré
+사진만 보내 주면 돼요=Sólo necesitas enviarme una foto.
+이름만 적어 주세요=Solo escribe tu nombre por favor
+전화 한 통만 하면 돼=Sólo se necesita una llamada telefónica
+시간만 맞으면 갈게=Si el tiempo funciona, iré.
+너만 괜찮으면 돼=Mientras estés de acuerdo con ello

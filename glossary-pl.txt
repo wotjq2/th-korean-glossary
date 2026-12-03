@@ -37069,3 +37069,12 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 헷갈리게 해서 미안해=Przepraszam, że wprowadziłem Cię w błąd
 실망시켜서 미안해=Przepraszam, że cię zawiodłem
 오래 기다리게 했죠=Długo kazałem ci czekać, prawda?
+
+# --- 대화 357: 메신저 자주 쓰는 말 237 (~만 하면 돼) (2026-12-03) ---
+여기 서명만 하면 돼요=Wystarczy, że się tutaj podpiszesz
+버튼만 누르면 돼요=Wystarczy nacisnąć przycisk
+기다리기만 하면 돼=Musisz po prostu poczekać
+사진만 보내 주면 돼요=Wystarczy, że prześlesz mi zdjęcie
+이름만 적어 주세요=Po prostu napisz swoje imię, proszę
+전화 한 통만 하면 돼=Wystarczy jeden telefon
+시간만 맞으면 갈게=Jeśli termin będzie odpowiedni, pojadę

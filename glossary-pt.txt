@@ -36220,3 +36220,13 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 헷갈리게 해서 미안해=Desculpe por confundir você
 실망시켜서 미안해=Me desculpe por ter decepcionado você
 오래 기다리게 했죠=Eu deixei você esperando por muito tempo, não foi?
+
+# --- 대화 357: 메신저 자주 쓰는 말 237 (~만 하면 돼) (2026-12-03) ---
+여기 서명만 하면 돼요=Você só precisa assinar aqui
+버튼만 누르면 돼요=Você só precisa pressionar o botão
+기다리기만 하면 돼=Você só precisa esperar
+사진만 보내 주면 돼요=Você só precisa me enviar uma foto
+이름만 적어 주세요=Apenas escreva seu nome, por favor
+전화 한 통만 하면 돼=Basta um telefonema
+시간만 맞으면 갈게=Se o tempo funcionar eu irei
+너만 괜찮으면 돼=Contanto que você esteja bem com isso

@@ -67052,3 +67052,15 @@ QR 코드 보내 주세요=Please send me the QR code
 헷갈리게 해서 미안해=Sorry for confusing you
 실망시켜서 미안해=I'm sorry I let you down
 오래 기다리게 했죠=I kept you waiting a long time, didn't I?
+
+# --- 대화 357: 메신저 자주 쓰는 말 237 (~만 하면 돼) (2026-12-03) ---
+여기 서명만 하면 돼요=You just need to sign here
+버튼만 누르면 돼요=You just need to press the button
+기다리기만 하면 돼=You just need to wait
+이것만 하면 끝이야=Once I do this I'm done
+사진만 보내 주면 돼요=You just need to send me a photo
+이름만 적어 주세요=Just write your name please
+앱만 깔면 돼요=You just need to install the app
+전화 한 통만 하면 돼=It just takes one phone call
+시간만 맞으면 갈게=If the timing works I'll go
+너만 괜찮으면 돼=As long as you're okay with it

@@ -31033,3 +31033,14 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 헷갈리게 해서 미안해=kafanı karıştırdığım için özür dilerim
 실망시켜서 미안해=seni hayal kırıklığına uğrattığım için üzgünüm
 오래 기다리게 했죠=Seni çok beklettim değil mi?
+
+# --- 대화 357: 메신저 자주 쓰는 말 237 (~만 하면 돼) (2026-12-03) ---
+여기 서명만 하면 돼요=Burayı imzalamanız yeterli
+버튼만 누르면 돼요=Sadece düğmeye basmanız yeterli
+기다리기만 하면 돼=Sadece beklemen gerekiyor
+이것만 하면 끝이야=Bunu yaptığımda işim biter
+사진만 보내 주면 돼요=Bana bir fotoğraf göndermen yeterli
+이름만 적어 주세요=Sadece adınızı yazın lütfen
+앱만 깔면 돼요=Sadece uygulamayı yüklemeniz gerekiyor
+전화 한 통만 하면 돼=Sadece bir telefon görüşmesi yeterli
+시간만 맞으면 갈게=Zamanlama işe yararsa giderim

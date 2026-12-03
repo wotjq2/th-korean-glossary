@@ -38249,3 +38249,15 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 헷갈리게 해서 미안해=Tut mir leid, dass ich Sie verwirrt habe
 실망시켜서 미안해=Es tut mir leid, dass ich dich im Stich gelassen habe
 오래 기다리게 했죠=Ich habe dich lange warten lassen, nicht wahr?
+
+# --- 대화 357: 메신저 자주 쓰는 말 237 (~만 하면 돼) (2026-12-03) ---
+여기 서명만 하면 돼요=Sie müssen hier nur unterschreiben
+버튼만 누르면 돼요=Sie müssen nur den Knopf drücken
+기다리기만 하면 돼=Sie müssen nur warten
+이것만 하면 끝이야=Sobald ich das mache, bin ich fertig
+사진만 보내 주면 돼요=Sie müssen mir nur ein Foto schicken
+이름만 적어 주세요=Bitte schreiben Sie einfach Ihren Namen
+앱만 깔면 돼요=Sie müssen lediglich die App installieren
+전화 한 통만 하면 돼=Es genügt ein Anruf
+시간만 맞으면 갈게=Wenn das Timing klappt, gehe ich
+너만 괜찮으면 돼=Solange du damit einverstanden bist
