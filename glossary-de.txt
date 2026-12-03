@@ -37736,3 +37736,16 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 충전했는데 배터리가 금방 닳아요=Ich habe es aufgeladen, aber der Akku ist schnell leer
 예약했는데 이름이 없대요=Ich habe eine Reservierung vorgenommen, aber es heißt, mein Name sei nicht auf der Liste
 돈 보냈는데 아직 안 들어왔대요=Ich habe das Geld geschickt, aber es heißt, es sei noch nicht angekommen
+
+# --- 대화 313: 메신저 자주 쓰는 말 193 (나가기 전 챙기기) (2026-12-03) ---
+내일 오는 거 맞지=Du kommst morgen, oder?
+우리 내일 만나는 거 맞죠=Wir treffen uns morgen, oder?
+잊지 않았지=Du hast es nicht vergessen, oder?
+약속 기억하지=Du erinnerst dich an unser Versprechen, oder?
+다 챙겼지=Hast du alles eingepackt?
+문 잠갔지=Du hast die Tür abgeschlossen, oder?
+가스 껐지=Du hast das Gas abgedreht, oder?
+여권 챙겼어요=Haben Sie Ihren Reisepass mitgebracht?
+충전기 챙겼어=Hast du das Ladegerät mitgebracht?
+에어컨 껐어=Hast du die Klimaanlage ausgeschaltet?
+지갑 챙겼어=Hast du deine Brieftasche mitgebracht?

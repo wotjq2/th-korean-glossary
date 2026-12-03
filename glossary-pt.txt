@@ -35700,3 +35700,16 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 충전했는데 배터리가 금방 닳아요=Carreguei, mas a bateria acaba rapidamente
 예약했는데 이름이 없대요=Fiz uma reserva, mas dizem que meu nome não está na lista
 돈 보냈는데 아직 안 들어왔대요=Mandei o dinheiro, mas dizem que ainda não chegou
+
+# --- 대화 313: 메신저 자주 쓰는 말 193 (나가기 전 챙기기) (2026-12-03) ---
+내일 오는 거 맞지=Você vem amanhã, certo?
+우리 내일 만나는 거 맞죠=Nos encontraremos amanhã, certo?
+잊지 않았지=Você não esqueceu, não é?
+약속 기억하지=Você se lembra da nossa promessa, certo?
+다 챙겼지=Você empacotou tudo?
+문 잠갔지=Você trancou a porta, certo?
+가스 껐지=Você desligou o gás, certo?
+여권 챙겼어요=Você trouxe seu passaporte?
+충전기 챙겼어=Você trouxe o carregador?
+에어컨 껐어=Você desligou o ar condicionado?
+지갑 챙겼어=Você trouxe sua carteira?
