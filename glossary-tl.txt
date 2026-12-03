@@ -20550,3 +20550,11 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 잠깐 들렀다 갈게=Dadaan muna ako saglit bago ako umalis
 다 먹고 나서 가요=Tara na pagkatapos nating kumain
 숙제 다 하고 놀아=Maglaro pagkatapos mong tapusin ang iyong takdang-aralin
+
+# --- 대화 364: 메신저 자주 쓰는 말 244 (~아 죽겠어) (2026-12-03) ---
+더워 죽겠어=Sobrang init hindi ko na matiis
+심심해 죽겠어=Naiinip na ako
+피곤해 죽겠어요=Pagod na ako
+궁금해 죽겠어=I'm dying to know
+힘들어 죽겠어=Ang hirap kaya hindi ko kinaya
+배불러 죽겠어=busog na busog ako

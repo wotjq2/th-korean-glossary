@@ -54874,3 +54874,12 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 잠깐 들렀다 갈게=Tôi sẽ ghé qua một chút trước khi đi
 다 먹고 나서 가요=Chúng ta hãy đi sau khi ăn xong
 숙제 다 하고 놀아=Chơi sau khi bạn hoàn thành bài tập về nhà
+
+# --- 대화 364: 메신저 자주 쓰는 말 244 (~아 죽겠어) (2026-12-03) ---
+더워 죽겠어=Nóng quá chịu không nổi
+추워 죽겠어요=tôi đang lạnh cóng
+심심해 죽겠어=Tôi chán muốn chết
+피곤해 죽겠어요=tôi kiệt sức rồi
+궁금해 죽겠어=Tôi nóng lòng muốn biết
+힘들어 죽겠어=Khó quá tôi không thể chịu được
+배불러 죽겠어=tôi quá no rồi

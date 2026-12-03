@@ -24693,3 +24693,11 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 잠깐 들렀다 갈게=Saya akan singgah sebentar sebelum saya pergi
 다 먹고 나서 가요=Jom pergi lepas habis makan
 숙제 다 하고 놀아=Bermain selepas anda menyelesaikan kerja rumah anda
+
+# --- 대화 364: 메신저 자주 쓰는 말 244 (~아 죽겠어) (2026-12-03) ---
+더워 죽겠어=Panas sangat sampai tak tahan
+심심해 죽겠어=Saya bosan sampai mati
+피곤해 죽겠어요=saya dah penat
+궁금해 죽겠어=Saya mati untuk tahu
+힘들어 죽겠어=Ia sangat sukar saya tidak boleh menerimanya
+배불러 죽겠어=Saya sangat kenyang

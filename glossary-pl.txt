@@ -37139,3 +37139,12 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 옷 갈아입고 올게=Pójdę się przebrać
 잠깐 들렀다 갈게=Wpadnę na chwilę przed wyjazdem
 숙제 다 하고 놀아=Zagraj po skończeniu pracy domowej
+
+# --- 대화 364: 메신저 자주 쓰는 말 244 (~아 죽겠어) (2026-12-03) ---
+더워 죽겠어=Jest tak gorąco, że nie mogę tego znieść
+추워 죽겠어요=marznę
+심심해 죽겠어=Nudzę się śmiertelnie
+피곤해 죽겠어요=Jestem wyczerpany
+궁금해 죽겠어=Umieram z ciekawości
+힘들어 죽겠어=To takie trudne, że nie mogę tego znieść
+배불러 죽겠어=Jestem taki pełny
