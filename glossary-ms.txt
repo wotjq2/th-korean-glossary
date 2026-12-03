@@ -24901,3 +24901,15 @@ ATM 어디 있어요=Di manakah ATM?
 가르쳐 줄까=Adakah anda mahu saya mengajar anda?
 번역해 줄까=Adakah anda mahu saya menterjemahkannya?
 창문 열어 드릴까요=Bolehkah saya membuka tingkap untuk awak?
+
+# --- 대화 386: 메신저 자주 쓰는 말 266 (~치고·~에 비해) (2026-12-03) ---
+외국인치고 한국말 잘하시네요=Anda bercakap bahasa Korea dengan baik untuk orang asing
+가격에 비해 맛있어요=Memang sedap untuk harga
+나이에 비해 젊어 보여요=Anda kelihatan muda untuk usia anda
+처음치고 잘했어=Anda melakukannya dengan baik untuk kali pertama anda
+여름치고 시원하네=Ia sejuk untuk musim panas
+싼 것치고 괜찮아요=Ia tidak buruk untuk sesuatu yang murah
+크기에 비해 가벼워요=Ia ringan untuk saiznya
+작년에 비해 많이 올랐어요=Ia meningkat banyak berbanding tahun lepas
+한국에 비해 물가가 싸요=Harga murah berbanding Korea
+평소에 비해 조용하네=Sunyi sepi berbanding biasa

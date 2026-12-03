@@ -36510,3 +36510,15 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 번역해 줄까=Você quer que eu traduza?
 창문 열어 드릴까요=Devo abrir a janela para você?
 가방 들어 드릴까요=Devo carregar sua bolsa?
+
+# --- 대화 386: 메신저 자주 쓰는 말 266 (~치고·~에 비해) (2026-12-03) ---
+외국인치고 한국말 잘하시네요=Você fala bem coreano para um estrangeiro
+가격에 비해 맛있어요=É delicioso pelo preço
+나이에 비해 젊어 보여요=Você parece jovem para sua idade
+처음치고 잘했어=Você se saiu bem pela primeira vez
+여름치고 시원하네=Está legal para o verão
+싼 것치고 괜찮아요=Não é ruim para algo barato
+크기에 비해 가벼워요=É leve para seu tamanho
+작년에 비해 많이 올랐어요=Subiu muito em relação ao ano passado
+한국에 비해 물가가 싸요=Os preços são baixos em comparação com a Coreia
+평소에 비해 조용하네=Está tranquilo comparado ao normal

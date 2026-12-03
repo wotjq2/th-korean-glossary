@@ -67357,3 +67357,15 @@ ATM 어디 있어요=Where is an ATM?
 번역해 줄까=Do you want me to translate it?
 창문 열어 드릴까요=Shall I open the window for you?
 가방 들어 드릴까요=Shall I carry your bag?
+
+# --- 대화 386: 메신저 자주 쓰는 말 266 (~치고·~에 비해) (2026-12-03) ---
+외국인치고 한국말 잘하시네요=You speak Korean well for a foreigner
+가격에 비해 맛있어요=It's delicious for the price
+나이에 비해 젊어 보여요=You look young for your age
+처음치고 잘했어=You did well for your first time
+여름치고 시원하네=It's cool for summer
+싼 것치고 괜찮아요=It's not bad for something cheap
+크기에 비해 가벼워요=It's light for its size
+작년에 비해 많이 올랐어요=It went up a lot compared to last year
+한국에 비해 물가가 싸요=Prices are low compared to Korea
+평소에 비해 조용하네=It's quiet compared to usual
