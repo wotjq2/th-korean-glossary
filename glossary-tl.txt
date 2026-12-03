@@ -21365,3 +21365,14 @@ ATM 어디 있어요=Nasaan ang ATM?
 맛없을 줄 알았으면 안 시켰지=Kung alam ko lang na hindi maganda hindi ko na inutusan
 이렇게 힘들 줄 몰랐어=Hindi ko alam na magiging ganito kahirap
 미리 알았으면 좋았을 텐데=Mabuti sana na malaman nang maaga
+
+# --- 대화 446: 메신저 자주 쓰는 말 326 (~고 나면) (2026-12-03) ---
+자고 나면 괜찮아질 거야=Mas gaganda ang pakiramdam mo pagkatapos mong matulog
+먹고 나면 졸려=Inaantok ako pagkatapos kong kumain
+다 하고 나면 연락할게=Makikipag-ugnayan ako kapag tapos na ako
+시간이 지나고 나면 괜찮아져=Ito ay nagiging mas mahusay pagkatapos ng ilang oras na lumipas
+한 번 해 보고 나면 쉬워요=Pagkatapos mong subukan ito ng isang beses, madali na
+울고 나면 좀 나아질 거야=Medyo gumaan ang pakiramdam mo pagkatapos mong umiyak
+운동하고 나면 기분이 좋아=Magaan ang pakiramdam ko pagkatapos kong mag-ehersisyo
+알고 나면 별거 아니야=Kapag alam mo, wala lang
+샤워하고 나면 개운해=Gumagaan ang pakiramdam ko pagkatapos kong maligo
