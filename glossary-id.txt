@@ -51794,3 +51794,12 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 표정을 보니 무슨 일 있구나=Saya tahu dari wajah Anda bahwa ada sesuatu yang salah
 잘 먹는 걸 보니 맛있나 보다=Kamu makan dengan baik jadi rasanya pasti enak
 조용한 걸 보니 애들 자나 봐=Tenang jadi anak-anak pasti sudah tidur
+
+# --- 대화 350: 메신저 자주 쓰는 말 230 (축하할 일) (2026-12-03) ---
+합격 축하드려요=Selamat atas kelulusannya
+출산 축하드려요=Selamat atas bayi barumu
+개업 축하드려요=Selamat atas pembukaan bisnis Anda
+이사 축하해=Selamat atas rumah baru Anda
+고생한 보람이 있네=Semua kerja keras Anda terbayar
+네가 해낼 줄 알았어=Saya tahu Anda bisa melakukannya
+축하 파티 하자=Mari kita mengadakan pesta perayaan

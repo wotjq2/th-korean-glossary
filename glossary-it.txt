@@ -34252,3 +34252,13 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 표정을 보니 무슨 일 있구나=Posso dire dalla tua faccia che qualcosa non va
 잘 먹는 걸 보니 맛있나 보다=Stai mangiando bene, quindi deve avere un buon sapore
 조용한 걸 보니 애들 자나 봐=È tranquillo, quindi i bambini devono dormire
+
+# --- 대화 350: 메신저 자주 쓰는 말 230 (축하할 일) (2026-12-03) ---
+합격 축하드려요=Congratulazioni per il passaggio
+취업 축하해=Congratulazioni per aver trovato un lavoro
+출산 축하드려요=Congratulazioni per il tuo nuovo bambino
+개업 축하드려요=Congratulazioni per aver aperto la tua attività
+이사 축하해=Congratulazioni per la tua nuova casa
+고생한 보람이 있네=Tutto il tuo duro lavoro è stato ripagato
+네가 해낼 줄 알았어=Sapevo che potevi farcela
+축하 파티 하자=Facciamo una festa

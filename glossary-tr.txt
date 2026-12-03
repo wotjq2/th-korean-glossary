@@ -30961,3 +30961,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 표정을 보니 무슨 일 있구나=Yüzünden bir şeylerin ters gittiğini anlayabiliyorum
 잘 먹는 걸 보니 맛있나 보다=İyi yiyorsun yani tadı da güzel olmalı
 조용한 걸 보니 애들 자나 봐=Ortam sessiz olduğu için çocuklar uyuyor olmalı
+
+# --- 대화 350: 메신저 자주 쓰는 말 230 (축하할 일) (2026-12-03) ---
+합격 축하드려요=Geçtiğiniz için tebrikler
+취업 축하해=İş bulduğun için tebrikler
+출산 축하드려요=Yeni bebeğiniz için tebrikler
+개업 축하드려요=İşletmenizi açtığınız için tebrikler
+이사 축하해=Yeni eviniz için tebrikler
+고생한 보람이 있네=Tüm sıkı çalışmanızın karşılığını aldınız
+네가 해낼 줄 알았어=Bunu yapabileceğini biliyordum
+축하 파티 하자=Hadi bir kutlama partisi yapalım

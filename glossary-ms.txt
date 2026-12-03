@@ -24552,3 +24552,12 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 표정을 보니 무슨 일 있구나=Saya boleh tahu dari muka awak bahawa ada sesuatu yang tidak kena
 잘 먹는 걸 보니 맛있나 보다=Anda makan dengan baik jadi ia mesti rasa sedap
 조용한 걸 보니 애들 자나 봐=Senyap jadi anak-anak mesti tidur
+
+# --- 대화 350: 메신저 자주 쓰는 말 230 (축하할 일) (2026-12-03) ---
+취업 축하해=Tahniah kerana mendapat pekerjaan
+출산 축하드려요=Tahniah pada bayi baru anda
+개업 축하드려요=Tahniah kerana membuka perniagaan anda
+이사 축하해=Tahniah atas rumah baru anda
+고생한 보람이 있네=Semua kerja keras anda membuahkan hasil
+네가 해낼 줄 알았어=Saya tahu awak boleh melakukannya
+축하 파티 하자=Jom buat majlis sambutan

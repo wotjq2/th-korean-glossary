@@ -61519,3 +61519,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 표정을 보니 무슨 일 있구나=Je peux dire à ton visage que quelque chose ne va pas
 잘 먹는 걸 보니 맛있나 보다=Tu manges bien donc ça doit avoir bon goût
 조용한 걸 보니 애들 자나 봐=C'est calme donc les enfants doivent dormir
+
+# --- 대화 350: 메신저 자주 쓰는 말 230 (축하할 일) (2026-12-03) ---
+합격 축하드려요=Félicitations pour votre passage
+취업 축하해=Félicitations pour avoir trouvé un emploi
+출산 축하드려요=Félicitations pour votre nouveau bébé
+개업 축하드려요=Félicitations pour l'ouverture de votre entreprise
+이사 축하해=Félicitations pour votre nouvelle maison
+고생한 보람이 있네=Tout ton travail acharné a payé
+네가 해낼 줄 알았어=Je savais que tu pouvais le faire
+축하 파티 하자=Organisons une fête

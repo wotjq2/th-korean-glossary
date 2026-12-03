@@ -20413,3 +20413,13 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 표정을 보니 무슨 일 있구나=Nakikita ko sa mukha mo na may mali
 잘 먹는 걸 보니 맛있나 보다=Kumakain ka ng maayos kaya dapat masarap ang lasa
 조용한 걸 보니 애들 자나 봐=Tahimik kaya dapat tulog na ang mga bata
+
+# --- 대화 350: 메신저 자주 쓰는 말 230 (축하할 일) (2026-12-03) ---
+합격 축하드려요=Congratulations sa pagpasa
+취업 축하해=Binabati kita sa pagkakaroon ng trabaho
+출산 축하드려요=Binabati kita sa iyong bagong sanggol
+개업 축하드려요=Binabati kita sa pagbubukas ng iyong negosyo
+이사 축하해=Binabati kita sa iyong bagong tahanan
+고생한 보람이 있네=Nagbunga lahat ng pinaghirapan mo
+네가 해낼 줄 알았어=Alam kong kaya mo
+축하 파티 하자=Mag-celebrate party tayo

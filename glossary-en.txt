@@ -66976,3 +66976,13 @@ QR 코드 보내 주세요=Please send me the QR code
 표정을 보니 무슨 일 있구나=I can tell from your face that something is wrong
 잘 먹는 걸 보니 맛있나 보다=You're eating well so it must taste good
 조용한 걸 보니 애들 자나 봐=It's quiet so the kids must be asleep
+
+# --- 대화 350: 메신저 자주 쓰는 말 230 (축하할 일) (2026-12-03) ---
+합격 축하드려요=Congratulations on passing
+취업 축하해=Congratulations on getting a job
+출산 축하드려요=Congratulations on your new baby
+개업 축하드려요=Congratulations on opening your business
+이사 축하해=Congratulations on your new home
+고생한 보람이 있네=All your hard work paid off
+네가 해낼 줄 알았어=I knew you could do it
+축하 파티 하자=Let's have a celebration party

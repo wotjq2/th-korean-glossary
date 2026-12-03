@@ -54731,3 +54731,13 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 표정을 보니 무슨 일 있구나=Tôi có thể nói từ khuôn mặt của bạn rằng có điều gì đó không ổn
 잘 먹는 걸 보니 맛있나 보다=Bạn đang ăn ngon nên nó phải ngon
 조용한 걸 보니 애들 자나 봐=Im lặng nên chắc bọn trẻ đã ngủ rồi
+
+# --- 대화 350: 메신저 자주 쓰는 말 230 (축하할 일) (2026-12-03) ---
+합격 축하드려요=Chúc mừng bạn đã vượt qua
+취업 축하해=Chúc mừng bạn đã có được việc làm
+출산 축하드려요=Chúc mừng em bé mới của bạn
+개업 축하드려요=Chúc mừng bạn khai trương doanh nghiệp
+이사 축하해=Chúc mừng nhà mới của bạn
+고생한 보람이 있네=Tất cả công việc khó khăn của bạn đã được đền đáp
+네가 해낼 줄 알았어=Tôi biết bạn có thể làm được điều đó
+축하 파티 하자=Hãy tổ chức một bữa tiệc mừng
