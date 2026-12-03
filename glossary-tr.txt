@@ -30675,3 +30675,17 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 제일 빠른 방법이 뭐예요=En hızlı yol nedir?
 언제가 제일 좋아요=Sizin için en iyi zaman ne zaman?
 제일 힘들었던 게 뭐예요=En zor kısım neydi?
+
+# --- 대화 324: 메신저 자주 쓰는 말 204 (~지 않으면·안 ~면) (2026-12-03) ---
+서두르지 않으면 늦어=Acele etmezsek geç kalacağız
+안 오면 먼저 갈게=Eğer gelmezsen ilk ben gideceğim
+답장 없으면 전화할게요=Cevap vermezsen seni arayacağım
+지금 안 사면 후회할 거예요=Şimdi almazsan pişman olursun
+시간 안 되면 다음에 봐요=Vaktiniz yoksa bir dahaki sefere buluşalım
+약 안 먹으면 안 나아요=İlaç almazsan iyileşmezsin
+밥 안 먹으면 힘 없어=Yemek yemezsen enerjin kalmaz
+표 없으면 못 들어가요=Bilet olmadan giremezsin
+예약 안 하면 자리 없을 거예요=Rezervasyon yapmazsanız yer kalmayacak
+비 안 오면 갈게요=Yağmur yağmazsa giderim
+일 안 끝나면 못 가=İşimi bitirmezsem gidemem
+안 바쁘면 잠깐 통화할 수 있어=Eğer meşgul değilsen biraz telefonda konuşabilir miyiz?

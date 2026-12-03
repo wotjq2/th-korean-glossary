@@ -20124,3 +20124,17 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 제일 빠른 방법이 뭐예요=Ano ang pinakamabilis na paraan?
 언제가 제일 좋아요=Kailan ang pinakamagandang oras para sa iyo?
 제일 힘들었던 게 뭐예요=Ano ang pinakamahirap na bahagi?
+
+# --- 대화 324: 메신저 자주 쓰는 말 204 (~지 않으면·안 ~면) (2026-12-03) ---
+서두르지 않으면 늦어=Kung hindi tayo magmadali male-late tayo
+안 오면 먼저 갈게=Kung hindi ka sasama mauuna na ako
+답장 없으면 전화할게요=Kapag hindi ka sumagot, tatawagan kita
+지금 안 사면 후회할 거예요=Kung hindi mo ito bibilhin ngayon, magsisisi ka
+시간 안 되면 다음에 봐요=Kung wala kang oras magkita tayo sa susunod
+약 안 먹으면 안 나아요=Hindi ka gagaling kung hindi ka umiinom ng gamot
+밥 안 먹으면 힘 없어=Wala kang lakas kung hindi ka kakain
+표 없으면 못 들어가요=Hindi ka makakapasok nang walang ticket
+예약 안 하면 자리 없을 거예요=Kung hindi ka magbu-book walang anumang upuan
+비 안 오면 갈게요=Kung hindi umuulan pupunta ako
+일 안 끝나면 못 가=Kung hindi ako makatapos ng trabaho hindi ako makakapunta
+안 바쁘면 잠깐 통화할 수 있어=Kung hindi ka busy pwede ba tayong mag usap sa phone saglit?

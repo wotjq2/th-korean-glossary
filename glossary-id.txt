@@ -51497,3 +51497,16 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 제일 빠른 방법이 뭐예요=Apa cara tercepat?
 언제가 제일 좋아요=Kapan waktu terbaik untuk Anda?
 제일 힘들었던 게 뭐예요=Apa bagian tersulitnya?
+
+# --- 대화 324: 메신저 자주 쓰는 말 204 (~지 않으면·안 ~면) (2026-12-03) ---
+서두르지 않으면 늦어=Jika kita tidak bergegas, kita akan terlambat
+안 오면 먼저 갈게=Jika kamu tidak datang aku akan pergi dulu
+지금 안 사면 후회할 거예요=Jika Anda tidak membelinya sekarang, Anda akan menyesalinya
+시간 안 되면 다음에 봐요=Jika Anda tidak punya waktu mari kita bertemu lain kali
+약 안 먹으면 안 나아요=Anda tidak akan sembuh jika tidak minum obat
+밥 안 먹으면 힘 없어=Anda tidak akan punya energi jika tidak makan
+표 없으면 못 들어가요=Anda tidak bisa masuk tanpa tiket
+예약 안 하면 자리 없을 거예요=Jika Anda tidak memesan, tidak akan ada kursi
+비 안 오면 갈게요=Jika tidak hujan aku akan pergi
+일 안 끝나면 못 가=Jika saya tidak menyelesaikan pekerjaan saya tidak bisa pergi
+안 바쁘면 잠깐 통화할 수 있어=Jika Anda tidak sibuk, bisakah kita ngobrol sebentar di telepon?

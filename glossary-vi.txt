@@ -54434,3 +54434,17 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 제일 빠른 방법이 뭐예요=Cách nhanh nhất là gì?
 언제가 제일 좋아요=Khi nào là thời điểm tốt nhất cho bạn?
 제일 힘들었던 게 뭐예요=Phần khó nhất là gì?
+
+# --- 대화 324: 메신저 자주 쓰는 말 204 (~지 않으면·안 ~면) (2026-12-03) ---
+서두르지 않으면 늦어=Nếu chúng ta không nhanh lên chúng ta sẽ muộn mất
+안 오면 먼저 갈게=Nếu bạn không đến tôi sẽ đi trước
+답장 없으면 전화할게요=Nếu bạn không trả lời tôi sẽ gọi cho bạn
+지금 안 사면 후회할 거예요=Nếu không mua bây giờ bạn sẽ hối hận
+시간 안 되면 다음에 봐요=Nếu bạn không có thời gian hãy gặp nhau lần sau nhé
+약 안 먹으면 안 나아요=Bạn sẽ không khỏi bệnh nếu không dùng thuốc
+밥 안 먹으면 힘 없어=Bạn sẽ không có năng lượng nếu không ăn
+표 없으면 못 들어가요=Bạn không thể vào mà không có vé
+예약 안 하면 자리 없을 거예요=Nếu bạn không đặt chỗ sẽ không có chỗ ngồi
+비 안 오면 갈게요=Nếu trời không mưa tôi sẽ đi
+일 안 끝나면 못 가=Nếu tôi không hoàn thành công việc thì tôi không thể đi được
+안 바쁘면 잠깐 통화할 수 있어=Nếu bạn không bận, chúng ta có thể nói chuyện điện thoại một chút được không?

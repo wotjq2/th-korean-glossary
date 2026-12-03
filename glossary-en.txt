@@ -66663,3 +66663,17 @@ QR 코드 보내 주세요=Please send me the QR code
 제일 빠른 방법이 뭐예요=What's the fastest way?
 언제가 제일 좋아요=When is the best time for you?
 제일 힘들었던 게 뭐예요=What was the hardest part?
+
+# --- 대화 324: 메신저 자주 쓰는 말 204 (~지 않으면·안 ~면) (2026-12-03) ---
+서두르지 않으면 늦어=If we don't hurry we'll be late
+안 오면 먼저 갈게=If you don't come I'll go first
+답장 없으면 전화할게요=If you don't reply I'll call you
+지금 안 사면 후회할 거예요=If you don't buy it now you'll regret it
+시간 안 되면 다음에 봐요=If you don't have time let's meet next time
+약 안 먹으면 안 나아요=You won't get better if you don't take medicine
+밥 안 먹으면 힘 없어=You'll have no energy if you don't eat
+표 없으면 못 들어가요=You can't go in without a ticket
+예약 안 하면 자리 없을 거예요=If you don't book there won't be any seats
+비 안 오면 갈게요=If it doesn't rain I'll go
+일 안 끝나면 못 가=If I don't finish work I can't go
+안 바쁘면 잠깐 통화할 수 있어=If you're not busy can we talk on the phone for a bit?

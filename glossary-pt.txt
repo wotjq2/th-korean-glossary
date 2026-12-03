@@ -35842,3 +35842,17 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 제일 빠른 방법이 뭐예요=Qual é o caminho mais rápido?
 언제가 제일 좋아요=Qual é o melhor momento para você?
 제일 힘들었던 게 뭐예요=Qual foi a parte mais difícil?
+
+# --- 대화 324: 메신저 자주 쓰는 말 204 (~지 않으면·안 ~면) (2026-12-03) ---
+서두르지 않으면 늦어=Se não nos apressarmos, chegaremos atrasados
+안 오면 먼저 갈게=Se você não vier eu irei primeiro
+답장 없으면 전화할게요=Se você não responder eu te ligo
+지금 안 사면 후회할 거예요=Se você não comprar agora você vai se arrepender
+시간 안 되면 다음에 봐요=Se você não tem tempo vamos nos encontrar na próxima vez
+약 안 먹으면 안 나아요=Você não vai melhorar se não tomar remédio
+밥 안 먹으면 힘 없어=Você não terá energia se não comer
+표 없으면 못 들어가요=Você não pode entrar sem ingresso
+예약 안 하면 자리 없을 거예요=Se você não reservar não haverá lugares
+비 안 오면 갈게요=Se não chover eu irei
+일 안 끝나면 못 가=Se eu não terminar o trabalho não posso ir
+안 바쁘면 잠깐 통화할 수 있어=Se você não estiver ocupado, podemos conversar um pouco ao telefone?
