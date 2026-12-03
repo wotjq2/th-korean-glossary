@@ -66837,3 +66837,13 @@ QR 코드 보내 주세요=Please send me the QR code
 그런 날도 있는 거지=Some days are just like that
 너무 자책하지 마=Don't blame yourself too much
 너무 자책하지 마세요=Please don't blame yourself too much
+
+# --- 대화 338: 메신저 자주 쓰는 말 218 (확답 못 할 때) (2026-12-03) ---
+장담은 못 해=I can't promise
+장담은 못 해요=I can't promise anything
+약속은 못 하지만 해 볼게=I can't promise but I'll try
+될지 안 될지 모르겠어요=I don't know if it will work out
+확실하게는 말 못 해요=I can't say for sure
+안 되면 어쩔 수 없지=If it is not possible there is nothing we can do
+너무 기대는 하지 마=Don't expect too much
+노력해 볼게요=I'll try my best

@@ -54602,3 +54602,12 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 그런 날도 있는 거지=Có những ngày chỉ như thế
 너무 자책하지 마=Đừng tự trách mình quá nhiều
 너무 자책하지 마세요=Xin đừng tự trách mình quá nhiều
+
+# --- 대화 338: 메신저 자주 쓰는 말 218 (확답 못 할 때) (2026-12-03) ---
+장담은 못 해=tôi không thể hứa
+장담은 못 해요=Tôi không thể hứa bất cứ điều gì
+약속은 못 하지만 해 볼게=Tôi không thể hứa nhưng tôi sẽ cố gắng
+확실하게는 말 못 해요=Tôi không thể nói chắc chắn
+안 되면 어쩔 수 없지=Nếu không thể thì chúng ta không thể làm gì
+너무 기대는 하지 마=Đừng mong đợi quá nhiều
+노력해 볼게요=Tôi sẽ cố gắng hết sức

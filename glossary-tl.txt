@@ -20292,3 +20292,13 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 그런 날도 있는 거지=Ilang araw ay ganoon lang
 너무 자책하지 마=Huwag masyadong sisihin ang sarili mo
 너무 자책하지 마세요=Mangyaring huwag masyadong sisihin ang iyong sarili
+
+# --- 대화 338: 메신저 자주 쓰는 말 218 (확답 못 할 때) (2026-12-03) ---
+장담은 못 해=Hindi ko maipapangako
+장담은 못 해요=Wala akong maipapangako
+약속은 못 하지만 해 볼게=Hindi ko maipapangako pero susubukan ko
+될지 안 될지 모르겠어요=Hindi ko alam kung ito ay gagana
+확실하게는 말 못 해요=Hindi ko masabi ng sigurado
+안 되면 어쩔 수 없지=Kung hindi pwede wala na tayong magagawa
+너무 기대는 하지 마=Huwag masyadong umasa
+노력해 볼게요=I'll try my best

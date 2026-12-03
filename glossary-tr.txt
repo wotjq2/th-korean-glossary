@@ -30834,3 +30834,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 그런 날도 있는 거지=Bazı günler aynen böyle
 너무 자책하지 마=Kendinizi çok fazla suçlamayın
 너무 자책하지 마세요=Lütfen kendinizi çok fazla suçlamayın
+
+# --- 대화 338: 메신저 자주 쓰는 말 218 (확답 못 할 때) (2026-12-03) ---
+장담은 못 해=söz veremem
+장담은 못 해요=Hiçbir şey için söz veremem
+약속은 못 하지만 해 볼게=Söz veremem ama deneyeceğim
+될지 안 될지 모르겠어요=İşe yarayacak mı bilmiyorum
+확실하게는 말 못 해요=kesin olarak söyleyemem
+안 되면 어쩔 수 없지=Eğer mümkün değilse yapabileceğimiz hiçbir şey yok
+너무 기대는 하지 마=Çok fazla beklemeyin
+노력해 볼게요=elimden geleni yapacağım

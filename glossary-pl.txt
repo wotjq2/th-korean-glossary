@@ -36865,3 +36865,13 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 그런 날도 있는 거지=Niektóre dni właśnie tak wyglądają
 너무 자책하지 마=Nie obwiniaj siebie za bardzo
 너무 자책하지 마세요=Proszę, nie obwiniaj się zbytnio
+
+# --- 대화 338: 메신저 자주 쓰는 말 218 (확답 못 할 때) (2026-12-03) ---
+장담은 못 해=Nie mogę obiecać
+장담은 못 해요=Nie mogę niczego obiecać
+약속은 못 하지만 해 볼게=Nie obiecuję, ale spróbuję
+될지 안 될지 모르겠어요=Nie wiem, czy to się sprawdzi
+확실하게는 말 못 해요=Nie mogę tego powiedzieć na pewno
+안 되면 어쩔 수 없지=Jeśli nie jest to możliwe, nic nie możemy zrobić
+너무 기대는 하지 마=Nie oczekuj zbyt wiele
+노력해 볼게요=Zrobię co w mojej mocy
