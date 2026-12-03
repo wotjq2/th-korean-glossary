@@ -36901,3 +36901,12 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 잊어버리기 전에 말할게=Powiem ci zanim zapomnę
 꼭 기억할게요=Na pewno to zapamiętam
 그 일은 잊어=Zapomnij o tym
+
+# --- 대화 341: 메신저 자주 쓰는 말 221 (차례·순서·줄 서기) (2026-12-03) ---
+네 차례야=Twoja kolej
+다음은 누구 차례예요=Czyja kolej teraz?
+이제 내 차례야=Teraz moja kolej
+제가 먼저 할게요=Zrobię to pierwszy
+줄 서세요=Proszę ustawić się w kolejce
+제가 먼저 왔어요=Byłem tu pierwszy
+번호표 뽑으세요=Proszę zabrać bilet z numerem

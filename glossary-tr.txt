@@ -30867,3 +30867,12 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 잊어버리기 전에 말할게=unutmadan önce sana söyleyeceğim
 꼭 기억할게요=Bunu hatırlayacağımdan emin olacağım
 그 일은 잊어=Bunu unut
+
+# --- 대화 341: 메신저 자주 쓰는 말 221 (차례·순서·줄 서기) (2026-12-03) ---
+네 차례야=sıra sende
+다음은 누구 차례예요=Sıra kimin elinde?
+이제 내 차례야=Şimdi sıra bende
+제가 먼저 할게요=ilk ben yapacağım
+줄 서세요=Lütfen sıraya girin
+제가 먼저 왔어요=İlk ben buradaydım
+번호표 뽑으세요=Lütfen bir numara bileti alın

@@ -66873,3 +66873,14 @@ QR 코드 보내 주세요=Please send me the QR code
 잊어버리기 전에 말할게=I'll tell you before I forget
 꼭 기억할게요=I'll be sure to remember it
 그 일은 잊어=Forget about that
+
+# --- 대화 341: 메신저 자주 쓰는 말 221 (차례·순서·줄 서기) (2026-12-03) ---
+네 차례야=It's your turn
+다음은 누구 차례예요=Whose turn is it next?
+이제 내 차례야=Now it's my turn
+제가 먼저 할게요=I'll do it first
+순서대로 해요=Let's take turns in order
+줄 서세요=Please line up
+제가 먼저 왔어요=I was here first
+번호표 뽑으세요=Please take a number ticket
+몇 번째예요=What number am I in line?

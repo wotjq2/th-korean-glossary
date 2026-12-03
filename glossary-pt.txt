@@ -36050,3 +36050,14 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 잊어버리기 전에 말할게=Eu vou te contar antes que eu esqueça
 꼭 기억할게요=Eu vou ter certeza de lembrar disso
 그 일은 잊어=Esqueça isso
+
+# --- 대화 341: 메신저 자주 쓰는 말 221 (차례·순서·줄 서기) (2026-12-03) ---
+네 차례야=É a sua vez
+다음은 누구 차례예요=De quem é a próxima vez?
+이제 내 차례야=Agora é a minha vez
+제가 먼저 할게요=Eu farei isso primeiro
+순서대로 해요=Vamos nos revezar em ordem
+줄 서세요=Por favor, alinhe-se
+제가 먼저 왔어요=Eu estive aqui primeiro
+번호표 뽑으세요=Por favor, pegue um bilhete numérico
+몇 번째예요=Qual número estou na fila?
