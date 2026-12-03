@@ -55054,3 +55054,15 @@ ATM 어디 있어요=ATM ở đâu?
 마지막 회 봤어=Bạn đã xem tập cuối chưa?
 울면서 봤어=Tôi đã khóc khi xem nó
 추천해 줄 영화 있어=Bạn có một bộ phim để giới thiệu?
+
+# --- 대화 383: 메신저 자주 쓰는 말 263 (음악·노래) (2026-12-03) ---
+무슨 노래 좋아해=Bạn thích bài hát nào?
+노래 잘하네=Bạn hát hay
+이 노래 제목이 뭐예요=Tiêu đề của bài hát này là gì?
+이 노래 좋다=Bài hát này hay
+노래 좀 추천해 줘=Giới thiệu cho tôi một số bài hát
+콘서트 가 봤어=Bạn đã từng đến buổi hòa nhạc chưa?
+이 가수 알아=Bạn có biết ca sĩ này không?
+요즘 이 노래만 들어=dạo này tôi chỉ nghe bài này
+볼륨 좀 줄여 줘=Vui lòng giảm âm lượng xuống
+같이 불러요=Hãy cùng nhau hát

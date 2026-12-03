@@ -24869,3 +24869,14 @@ ATM 어디 있어요=Di manakah ATM?
 마지막 회 봤어=Adakah anda melihat episod akhir?
 울면서 봤어=Saya menangis ketika menontonnya
 추천해 줄 영화 있어=Adakah anda mempunyai filem untuk disyorkan?
+
+# --- 대화 383: 메신저 자주 쓰는 말 263 (음악·노래) (2026-12-03) ---
+무슨 노래 좋아해=Apa lagu yang anda suka?
+노래 잘하네=Anda menyanyi dengan baik
+이 노래 제목이 뭐예요=Apakah tajuk lagu ini?
+이 노래 좋다=Sedap lagu ni
+노래 좀 추천해 줘=Cadangkan saya beberapa lagu
+콘서트 가 봤어=Adakah anda pernah ke konsert?
+이 가수 알아=Adakah anda mengenali penyanyi ini?
+볼륨 좀 줄여 줘=Tolong kecilkan kelantangan
+같이 불러요=Mari kita menyanyi bersama

@@ -37312,3 +37312,15 @@ ATM 어디 있어요=Gdzie jest bankomat?
 마지막 회 봤어=Widziałeś ostatni odcinek?
 울면서 봤어=Płakałam podczas oglądania
 추천해 줄 영화 있어=Czy masz film do polecenia?
+
+# --- 대화 383: 메신저 자주 쓰는 말 263 (음악·노래) (2026-12-03) ---
+무슨 노래 좋아해=Jakie piosenki lubisz?
+노래 잘하네=Dobrze śpiewasz
+이 노래 제목이 뭐예요=Jaki jest tytuł tej piosenki?
+이 노래 좋다=Ta piosenka jest dobra
+노래 좀 추천해 줘=Polećcie mi jakieś piosenki
+콘서트 가 봤어=Byłeś na koncercie?
+이 가수 알아=Czy znasz tę piosenkarkę?
+요즘 이 노래만 들어=Ostatnio słucham tylko tej piosenki
+볼륨 좀 줄여 줘=Zmniejsz głośność, proszę
+같이 불러요=Zaśpiewajmy razem
