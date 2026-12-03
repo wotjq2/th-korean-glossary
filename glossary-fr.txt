@@ -62541,3 +62541,11 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 월급날 되려면 아직 멀었네=Le jour de paie est encore loin
 태국어 잘하려면 아직 멀었어=J'ai encore un long chemin à parcourir avec mon Thai
 다 나으려면 좀 걸려요=Il faudra du temps pour récupérer complètement
+
+# --- 대화 449: 메신저 자주 쓰는 말 329 (웬일이야) (2026-12-03) ---
+웬일로 연락했어=Qu’est-ce qui vous a poussé à nous contacter ?
+웬일로 네가 먼저 전화를 다 하고=Tu m'appelles en premier ? C'est nouveau
+웬일로 요리를 했어=Tu as cuisiné ? Quelle est l'occasion ?
+웬일로 청소를 다 했네=Tu as nettoyé ? C'est une première
+오늘 무슨 날이야=Est-ce qu'aujourd'hui est un jour spécial ?
+웬 선물이에요=A quoi sert ce cadeau ?

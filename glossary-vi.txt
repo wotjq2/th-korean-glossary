@@ -55734,3 +55734,12 @@ ATM 어디 있어요=ATM ở đâu?
 월급날 되려면 아직 멀었네=Ngày lĩnh lương vẫn còn rất xa
 태국어 잘하려면 아직 멀었어=Tôi vẫn còn một chặng đường dài để đi với tiếng Thái của mình
 다 나으려면 좀 걸려요=Sẽ mất một thời gian để hồi phục hoàn toàn
+
+# --- 대화 449: 메신저 자주 쓰는 말 329 (웬일이야) (2026-12-03) ---
+웬일이야=Nhân dịp gì thế?
+웬일이야 일찍 왔네=Có chuyện gì vậy? bạn đến sớm
+웬일로 네가 먼저 전화를 다 하고=Cậu gọi cho tôi trước à? Cái đó mới
+웬일로 요리를 했어=Bạn đã nấu ăn? Nhân dịp gì thế?
+웬일로 청소를 다 했네=Bạn đã dọn dẹp chưa? Đó là lần đầu tiên
+오늘 무슨 날이야=Hôm nay có phải là một ngày đặc biệt không?
+웬 선물이에요=Món quà này dùng để làm gì?

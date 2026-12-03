@@ -52792,3 +52792,11 @@ ATM 어디 있어요=Dimana ATMnya?
 월급날 되려면 아직 멀었네=Gajian masih lama
 태국어 잘하려면 아직 멀었어=Jalanku masih panjang dengan bahasa Thai-ku
 다 나으려면 좀 걸려요=Butuh beberapa saat untuk pulih sepenuhnya
+
+# --- 대화 449: 메신저 자주 쓰는 말 329 (웬일이야) (2026-12-03) ---
+웬일이야=Apa acaranya?
+웬일로 네가 먼저 전화를 다 하고=Anda menelepon saya dulu? Itu baru
+웬일로 요리를 했어=Kamu memasak? Apa acaranya?
+웬일로 청소를 다 했네=Anda membersihkan? Itu yang pertama
+오늘 무슨 날이야=Apakah hari ini hari yang spesial?
+웬 선물이에요=Untuk apa hadiah ini?

@@ -38002,3 +38002,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 끝나려면 한참 멀었어=To jeszcze nie koniec
 태국어 잘하려면 아직 멀었어=Nadal mam długą drogę do przebycia z moim Tajlandczykiem
 다 나으려면 좀 걸려요=Pełny powrót do zdrowia zajmie trochę czasu
+
+# --- 대화 449: 메신저 자주 쓰는 말 329 (웬일이야) (2026-12-03) ---
+웬일이야=Jaka to okazja?
+웬일이야 일찍 왔네=Co słychać? Jesteś wcześnie
+웬일로 연락했어=Co skłoniło Was do kontaktu?
+웬일로 네가 먼저 전화를 다 하고=Najpierw do mnie zadzwonisz? To nowe
+웬일로 요리를 했어=Gotowałeś? Jaka to okazja?
+오늘 무슨 날이야=Czy dzisiaj jest wyjątkowy dzień?
+웬 선물이에요=Po co ten prezent?

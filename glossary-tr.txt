@@ -31964,3 +31964,11 @@ ATM 어디 있어요=ATM nerede?
 월급날 되려면 아직 멀었네=Maaş günü hâlâ çok uzakta
 태국어 잘하려면 아직 멀었어=Tayland'ımla daha gidecek çok yolum var
 다 나으려면 좀 걸려요=Tamamen iyileşmek biraz zaman alacak
+
+# --- 대화 449: 메신저 자주 쓰는 말 329 (웬일이야) (2026-12-03) ---
+웬일이야 일찍 왔네=Naber? erken geldin
+웬일로 연락했어=Temas kurmanıza ne sebep oldu?
+웬일로 네가 먼저 전화를 다 하고=İlk önce beni mi aradın? Bu yeni
+웬일로 청소를 다 했네=Temizledin mi? Bu bir ilk
+오늘 무슨 날이야=Bugün özel bir gün mü?
+웬 선물이에요=Bu hediye ne için?
