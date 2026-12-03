@@ -36988,3 +36988,15 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 배려심이 많으시네요=Jesteś bardzo troskliwy
 믿음직스러워요=Jesteś bardzo niezawodny
 유머 감각이 있으시네요=Masz dobre poczucie humoru
+
+# --- 대화 349: 메신저 자주 쓰는 말 229 (짐작의 근거 ~ㄴ 걸 보니) (2026-12-03) ---
+웃는 걸 보니 좋은 일 있나 보네=Uśmiechasz się, więc musiało wydarzyć się coś dobrego
+불이 꺼진 걸 보니 아무도 없나 봐=Światła są wyłączone, więc nikogo nie powinno być w domu
+사람이 많은 걸 보니 맛집인가 봐요=Jest dużo ludzi, więc to musi być dobra restauracja
+답장이 없는 걸 보니 많이 바쁜가 보네=Nie odpowiedziałeś, więc musisz być bardzo zajęty
+하품하는 걸 보니 졸린가 봐=Ziewasz, więc musisz być śpiący
+목소리를 들어 보니 감기 걸렸구나=Brzmisz, jakbyś się przeziębił
+길이 젖은 걸 보니 비가 왔나 봐요=Droga jest mokra, więc musiał padać deszcz
+표정을 보니 무슨 일 있구나=Widzę po twojej twarzy, że coś jest nie tak
+잘 먹는 걸 보니 맛있나 보다=Dobrze jesz, więc musi dobrze smakować
+조용한 걸 보니 애들 자나 봐=Jest cicho, więc dzieci muszą spać

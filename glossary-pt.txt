@@ -36136,3 +36136,15 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 부지런하네=Você é tão diligente
 믿음직스러워요=Você é muito confiável
 유머 감각이 있으시네요=Você tem um bom senso de humor
+
+# --- 대화 349: 메신저 자주 쓰는 말 229 (짐작의 근거 ~ㄴ 걸 보니) (2026-12-03) ---
+웃는 걸 보니 좋은 일 있나 보네=Você está sorrindo, então algo de bom deve ter acontecido
+불이 꺼진 걸 보니 아무도 없나 봐=As luzes estão apagadas, então ninguém deve estar em casa
+사람이 많은 걸 보니 맛집인가 봐요=Tem muita gente então deve ser um bom restaurante
+답장이 없는 걸 보니 많이 바쁜가 보네=Você não respondeu então deve estar muito ocupado
+하품하는 걸 보니 졸린가 봐=Você está bocejando, então deve estar com sono
+목소리를 들어 보니 감기 걸렸구나=Parece que você pegou um resfriado
+길이 젖은 걸 보니 비가 왔나 봐요=A estrada está molhada, então deve ter chovido
+표정을 보니 무슨 일 있구나=Posso dizer pelo seu rosto que algo está errado
+잘 먹는 걸 보니 맛있나 보다=Você está comendo bem, então deve ter um gosto bom
+조용한 걸 보니 애들 자나 봐=Está quieto então as crianças devem estar dormindo

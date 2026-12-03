@@ -38165,3 +38165,14 @@ QR 코드 보내 주세요=Bitte senden Sie mir den QR-Code
 배려심이 많으시네요=Du bist sehr rücksichtsvoll
 믿음직스러워요=Du bist sehr zuverlässig
 유머 감각이 있으시네요=Du hast einen guten Sinn für Humor
+
+# --- 대화 349: 메신저 자주 쓰는 말 229 (짐작의 근거 ~ㄴ 걸 보니) (2026-12-03) ---
+웃는 걸 보니 좋은 일 있나 보네=Du lächelst, also muss etwas Gutes passiert sein
+불이 꺼진 걸 보니 아무도 없나 봐=Das Licht ist aus, also darf niemand zu Hause sein
+사람이 많은 걸 보니 맛집인가 봐요=Es sind viele Leute da, also muss es ein gutes Restaurant sein
+답장이 없는 걸 보니 많이 바쁜가 보네=Du hast nicht geantwortet, also musst du sehr beschäftigt sein
+목소리를 들어 보니 감기 걸렸구나=Du klingst, als hättest du dich erkältet
+길이 젖은 걸 보니 비가 왔나 봐요=Die Straße ist nass, es muss also geregnet haben
+표정을 보니 무슨 일 있구나=Ich kann an deinem Gesicht erkennen, dass etwas nicht stimmt
+잘 먹는 걸 보니 맛있나 보다=Du isst gut, also muss es gut schmecken
+조용한 걸 보니 애들 자나 봐=Es ist ruhig, also müssen die Kinder schlafen

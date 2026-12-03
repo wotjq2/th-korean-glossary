@@ -66964,3 +66964,15 @@ QR 코드 보내 주세요=Please send me the QR code
 배려심이 많으시네요=You're very considerate
 믿음직스러워요=You're very reliable
 유머 감각이 있으시네요=You have a good sense of humor
+
+# --- 대화 349: 메신저 자주 쓰는 말 229 (짐작의 근거 ~ㄴ 걸 보니) (2026-12-03) ---
+웃는 걸 보니 좋은 일 있나 보네=You're smiling so something good must have happened
+불이 꺼진 걸 보니 아무도 없나 봐=The lights are off so nobody must be home
+사람이 많은 걸 보니 맛집인가 봐요=There are a lot of people so it must be a good restaurant
+답장이 없는 걸 보니 많이 바쁜가 보네=You haven't replied so you must be really busy
+하품하는 걸 보니 졸린가 봐=You're yawning so you must be sleepy
+목소리를 들어 보니 감기 걸렸구나=You sound like you've caught a cold
+길이 젖은 걸 보니 비가 왔나 봐요=The road is wet so it must have rained
+표정을 보니 무슨 일 있구나=I can tell from your face that something is wrong
+잘 먹는 걸 보니 맛있나 보다=You're eating well so it must taste good
+조용한 걸 보니 애들 자나 봐=It's quiet so the kids must be asleep

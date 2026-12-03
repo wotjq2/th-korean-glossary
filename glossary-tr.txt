@@ -30950,3 +30950,14 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 배려심이 많으시네요=Çok düşüncelisin
 믿음직스러워요=Çok güvenilirsin
 유머 감각이 있으시네요=İyi bir mizah anlayışın var
+
+# --- 대화 349: 메신저 자주 쓰는 말 229 (짐작의 근거 ~ㄴ 걸 보니) (2026-12-03) ---
+웃는 걸 보니 좋은 일 있나 보네=Gülümsüyorsun yani iyi bir şey olmuş olmalı
+불이 꺼진 걸 보니 아무도 없나 봐=Işıklar kapalı olduğundan evde kimsenin olmaması gerekiyor
+사람이 많은 걸 보니 맛집인가 봐요=Çok fazla insan var, bu yüzden iyi bir restoran olmalı
+하품하는 걸 보니 졸린가 봐=Esniyorsun yani uykulu olmalısın
+목소리를 들어 보니 감기 걸렸구나=Sanki üşütmüşsün gibi konuşuyorsun
+길이 젖은 걸 보니 비가 왔나 봐요=Yol ıslak olduğundan yağmur yağmış olmalı
+표정을 보니 무슨 일 있구나=Yüzünden bir şeylerin ters gittiğini anlayabiliyorum
+잘 먹는 걸 보니 맛있나 보다=İyi yiyorsun yani tadı da güzel olmalı
+조용한 걸 보니 애들 자나 봐=Ortam sessiz olduğu için çocuklar uyuyor olmalı

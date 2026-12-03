@@ -61646,3 +61646,14 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 배려심이 많으시네요=eres muy considerado
 믿음직스러워요=Eres muy confiable
 유머 감각이 있으시네요=Tienes buen sentido del humor.
+
+# --- 대화 349: 메신저 자주 쓰는 말 229 (짐작의 근거 ~ㄴ 걸 보니) (2026-12-03) ---
+웃는 걸 보니 좋은 일 있나 보네=Estás sonriendo, entonces algo bueno debe haber pasado.
+불이 꺼진 걸 보니 아무도 없나 봐=Las luces están apagadas así que nadie debe estar en casa.
+사람이 많은 걸 보니 맛집인가 봐요=Hay mucha gente así que debe ser un buen restaurante.
+하품하는 걸 보니 졸린가 봐=Estás bostezando así que debes tener sueño.
+목소리를 들어 보니 감기 걸렸구나=Suenas como si te hubieras resfriado
+길이 젖은 걸 보니 비가 왔나 봐요=El camino está mojado por lo que debe haber llovido.
+표정을 보니 무슨 일 있구나=Puedo ver por tu cara que algo anda mal
+잘 먹는 걸 보니 맛있나 보다=Estás comiendo bien, así que debe saber bien.
+조용한 걸 보니 애들 자나 봐=Está tranquilo así que los niños deben estar dormidos.
