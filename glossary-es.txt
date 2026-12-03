@@ -62763,3 +62763,14 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 돈을 더 내라는 거예요=¿Estás diciendo que tengo que pagar más?
 무슨 말을 하고 싶은 거야=¿Qué intentas decir?
 그래서 결론이 뭐야=Entonces, ¿cuál es la conclusión?
+
+# --- 대화 459: 메신저 자주 쓰는 말 339 (~고 싶어도) (2026-12-03) ---
+가고 싶어도 못 가=Incluso si quiero ir, no puedo
+먹고 싶어도 참아야 돼=Incluso si quiero comerlo, tengo que contenerme.
+자고 싶어도 잘 수가 없어=Aunque quiera dormir no puedo
+사고 싶어도 돈이 없어=Incluso si quiero comprarlo, no tengo dinero.
+쉬고 싶어도 쉴 수가 없어요=Incluso si quiero descansar, no puedo
+울고 싶어도 참았어=Quería llorar pero lo contuve
+만나고 싶어도 너무 멀어=Incluso si quiero verte, está demasiado lejos
+말하고 싶어도 말 못 해=Incluso si quisiera decírtelo, no puedo.
+보고 싶어도 참을게=Aunque te extraño, aguantaré
