@@ -62548,3 +62548,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 혼자 하기에는 힘들어요=Es muy difícil hacerlo solo
 아이가 보기에는 좀 무서워=Da un poco de miedo que lo vea un niño.
 수영하기에는 물이 차가워=El agua está demasiado fría para nadar.
+
+# --- 대화 436: 메신저 자주 쓰는 말 316 (~ㄴ 줄도 모르고) (2026-12-03) ---
+비 오는 줄도 모르고 우산 안 가져왔어=No sabía que estaba lloviendo así que no traje paraguas.
+시간 가는 줄도 모르고 놀았어=Jugamos y perdimos la noción del tiempo.
+배부른 줄도 모르고 계속 먹었어=Seguí comiendo sin siquiera darme cuenta de que estaba lleno.
+아픈 줄도 모르고 일했어=Seguí trabajando sin darme cuenta que estaba enfermo
+그런 줄도 모르고 미안해=Lo siento, no tenía idea
+네가 기다리는 줄도 모르고=No tenía idea de que estabas esperando

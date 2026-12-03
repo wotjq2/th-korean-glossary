@@ -21273,3 +21273,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 버리기에는 아까워=Napakasarap itapon
 혼자 하기에는 힘들어요=Masyadong mahirap gawin mag-isa
 아이가 보기에는 좀 무서워=Medyo nakakatakot panoorin ng bata
+
+# --- 대화 436: 메신저 자주 쓰는 말 316 (~ㄴ 줄도 모르고) (2026-12-03) ---
+비 오는 줄도 모르고 우산 안 가져왔어=Hindi ko alam na umuulan kaya hindi ako nagdala ng payong
+시간 가는 줄도 모르고 놀았어=Naglaro kami at nawalan ng oras
+배부른 줄도 모르고 계속 먹었어=Nagpatuloy ako sa pagkain nang hindi ko namalayang busog na pala ako
+문 닫은 줄도 모르고 갔어=Pumunta ako doon ng hindi ko alam na sarado na pala
+아픈 줄도 모르고 일했어=Nagpatuloy ako sa pagtatrabaho nang hindi ko namalayang may sakit ako
+돈 다 쓴 줄도 모르고 또 샀어=Bumili ako ng higit pa nang hindi ko namamalayang naubos ko na ang lahat ng pera ko
+네가 기다리는 줄도 모르고=Hindi ko alam na naghihintay ka

@@ -31844,3 +31844,12 @@ ATM 어디 있어요=ATM nerede?
 포기하기에는 아직 일러=Vazgeçmek için henüz çok erken
 혼자 하기에는 힘들어요=Tek başıma yapmam çok zor
 아이가 보기에는 좀 무서워=Bir çocuğun izlemesi biraz korkutucu
+
+# --- 대화 436: 메신저 자주 쓰는 말 316 (~ㄴ 줄도 모르고) (2026-12-03) ---
+비 오는 줄도 모르고 우산 안 가져왔어=Yağmur yağdığını bilmiyordum bu yüzden şemsiye getirmedim
+시간 가는 줄도 모르고 놀았어=Oynadık ve zamanın nasıl geçtiğini anlamadık
+배부른 줄도 모르고 계속 먹었어=Doyduğumun farkına bile varmadan yemeye devam ettim
+문 닫은 줄도 모르고 갔어=Kapalı olduğunu bilmeden oraya gittim
+아픈 줄도 모르고 일했어=Hasta olduğumu fark etmeden çalışmaya devam ettim
+그런 줄도 모르고 미안해=Üzgünüm, hiçbir fikrim yoktu
+네가 기다리는 줄도 모르고=beklediğinden haberim yoktu

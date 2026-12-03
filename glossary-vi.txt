@@ -55612,3 +55612,12 @@ ATM 어디 있어요=ATM ở đâu?
 버리기에는 아까워=Quá tốt để vứt đi
 혼자 하기에는 힘들어요=Tự mình làm khó quá
 아이가 보기에는 좀 무서워=Trẻ con xem thì hơi sợ
+
+# --- 대화 436: 메신저 자주 쓰는 말 316 (~ㄴ 줄도 모르고) (2026-12-03) ---
+비 오는 줄도 모르고 우산 안 가져왔어=Tôi không biết trời mưa nên không mang theo ô
+배부른 줄도 모르고 계속 먹었어=Tôi tiếp tục ăn mà không hề nhận ra mình đã no
+문 닫은 줄도 모르고 갔어=Tôi đến đó mà không biết nó đã đóng cửa
+아픈 줄도 모르고 일했어=Tôi tiếp tục làm việc mà không nhận ra mình bị bệnh
+돈 다 쓴 줄도 모르고 또 샀어=Tôi mua nhiều hơn mà không nhận ra mình đã tiêu hết tiền
+그런 줄도 모르고 미안해=Tôi xin lỗi, tôi không biết
+네가 기다리는 줄도 모르고=Tôi không biết bạn đang chờ đợi
