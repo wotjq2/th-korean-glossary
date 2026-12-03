@@ -35687,3 +35687,16 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 화내지 말고 들어 봐=Não fique com raiva, apenas ouça
 밥 거르지 말고 꼭 챙겨 먹어=Não pule refeições, certifique-se de comer
 혼자 가지 말고 같이 가요=Não vá sozinho, vamos juntos
+
+# --- 대화 312: 메신저 자주 쓰는 말 192 (기대와 다른 결과 ~았는데) (2026-12-03) ---
+전화했는데 왜 안 받았어=Eu liguei para você, por que você não atendeu?
+몇 번이나 전화했는데=Eu te liguei tantas vezes
+기다렸는데 안 왔어=Eu esperei, mas você não veio
+메시지 보냈는데 답이 없어요=Enviei uma mensagem, mas não há resposta
+열심히 했는데 떨어졌어=Trabalhei duro, mas falhei
+일찍 나왔는데 늦었어요=Saí cedo, mas ainda estava atrasado
+약 먹었는데 안 나아요=Tomei remédio, mas não estou melhorando
+분명히 여기 뒀는데 없어=Tenho certeza que coloquei aqui, mas desapareceu
+충전했는데 배터리가 금방 닳아요=Carreguei, mas a bateria acaba rapidamente
+예약했는데 이름이 없대요=Fiz uma reserva, mas dizem que meu nome não está na lista
+돈 보냈는데 아직 안 들어왔대요=Mandei o dinheiro, mas dizem que ainda não chegou

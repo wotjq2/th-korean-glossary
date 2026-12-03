@@ -54277,3 +54277,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 화내지 말고 들어 봐=Đừng giận dữ, hãy lắng nghe
 밥 거르지 말고 꼭 챙겨 먹어=Đừng bỏ bữa, hãy đảm bảo bạn ăn đầy đủ
 혼자 가지 말고 같이 가요=Đừng đi một mình, hãy đi cùng nhau
+
+# --- 대화 312: 메신저 자주 쓰는 말 192 (기대와 다른 결과 ~았는데) (2026-12-03) ---
+전화했는데 왜 안 받았어=Tôi gọi cho bạn, tại sao bạn không trả lời?
+몇 번이나 전화했는데=Tôi đã gọi cho bạn rất nhiều lần
+기다렸는데 안 왔어=Em đợi nhưng anh không đến
+메시지 보냈는데 답이 없어요=Tôi đã gửi tin nhắn nhưng không có hồi âm
+열심히 했는데 떨어졌어=Tôi đã làm việc chăm chỉ nhưng tôi đã thất bại
+약 먹었는데 안 나아요=Tôi đã uống thuốc nhưng không thấy đỡ hơn
+분명히 여기 뒀는데 없어=Tôi chắc chắn tôi đã đặt nó ở đây, nhưng nó đã biến mất
+충전했는데 배터리가 금방 닳아요=Mình sạc rồi nhưng nhanh hết pin
+예약했는데 이름이 없대요=Tôi đã đặt chỗ nhưng họ nói tên tôi không có trong danh sách
+돈 보냈는데 아직 안 들어왔대요=Mình gửi tiền rồi mà họ bảo chưa tới

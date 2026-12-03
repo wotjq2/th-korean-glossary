@@ -66501,3 +66501,16 @@ QR 코드 보내 주세요=Please send me the QR code
 화내지 말고 들어 봐=Don't get angry, just listen
 밥 거르지 말고 꼭 챙겨 먹어=Don't skip meals, make sure you eat
 혼자 가지 말고 같이 가요=Don't go alone, let's go together
+
+# --- 대화 312: 메신저 자주 쓰는 말 192 (기대와 다른 결과 ~았는데) (2026-12-03) ---
+전화했는데 왜 안 받았어=I called you, why didn't you answer?
+몇 번이나 전화했는데=I called you so many times
+기다렸는데 안 왔어=I waited, but you didn't come
+메시지 보냈는데 답이 없어요=I sent a message, but there's no reply
+열심히 했는데 떨어졌어=I worked hard, but I failed
+일찍 나왔는데 늦었어요=I left early, but I was still late
+약 먹었는데 안 나아요=I took medicine, but I'm not getting better
+분명히 여기 뒀는데 없어=I'm sure I put it here, but it's gone
+충전했는데 배터리가 금방 닳아요=I charged it, but the battery runs out quickly
+예약했는데 이름이 없대요=I made a reservation, but they say my name isn't on the list
+돈 보냈는데 아직 안 들어왔대요=I sent the money, but they say it hasn't arrived yet

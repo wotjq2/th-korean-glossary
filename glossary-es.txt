@@ -61202,3 +61202,16 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 화내지 말고 들어 봐=No te enojes, solo escucha
 밥 거르지 말고 꼭 챙겨 먹어=No te saltes comidas, asegúrate de comer
 혼자 가지 말고 같이 가요=No vayas solo, vayamos juntos
+
+# --- 대화 312: 메신저 자주 쓰는 말 192 (기대와 다른 결과 ~았는데) (2026-12-03) ---
+전화했는데 왜 안 받았어=Te llamé, ¿por qué no respondiste?
+몇 번이나 전화했는데=Te llamé tantas veces
+기다렸는데 안 왔어=Esperé, pero no viniste
+메시지 보냈는데 답이 없어요=Envié un mensaje, pero no hay respuesta.
+열심히 했는데 떨어졌어=Trabajé duro, pero fallé
+일찍 나왔는데 늦었어요=Salí temprano, pero aún llegué tarde.
+약 먹었는데 안 나아요=Tomé medicamentos, pero no mejoro.
+분명히 여기 뒀는데 없어=Estoy seguro de que lo puse aquí, pero ya no está.
+충전했는데 배터리가 금방 닳아요=Lo cargué, pero la batería se agota rápidamente.
+예약했는데 이름이 없대요=Hice una reserva, pero dicen que mi nombre no está en la lista.
+돈 보냈는데 아직 안 들어왔대요=Envié el dinero, pero dicen que aún no ha llegado.

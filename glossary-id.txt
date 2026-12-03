@@ -51342,3 +51342,16 @@ QR 코드 보내 주세요=Tolong kirimkan saya kode QR
 화내지 말고 들어 봐=Jangan marah, dengarkan saja
 밥 거르지 말고 꼭 챙겨 먹어=Jangan melewatkan waktu makan, pastikan Anda makan
 혼자 가지 말고 같이 가요=Jangan pergi sendirian, ayo pergi bersama
+
+# --- 대화 312: 메신저 자주 쓰는 말 192 (기대와 다른 결과 ~았는데) (2026-12-03) ---
+전화했는데 왜 안 받았어=Aku meneleponmu, kenapa kamu tidak menjawab?
+몇 번이나 전화했는데=Aku meneleponmu berkali-kali
+기다렸는데 안 왔어=Aku menunggu, tapi kamu tidak datang
+메시지 보냈는데 답이 없어요=Saya mengirim pesan, tetapi tidak ada balasan
+열심히 했는데 떨어졌어=Saya bekerja keras, tetapi saya gagal
+일찍 나왔는데 늦었어요=Saya berangkat lebih awal, tetapi saya masih terlambat
+약 먹었는데 안 나아요=Saya sudah minum obat, tapi tidak kunjung membaik
+분명히 여기 뒀는데 없어=Saya yakin saya menaruhnya di sini, tetapi hilang
+충전했는데 배터리가 금방 닳아요=Saya mengisi dayanya, tetapi baterainya cepat habis
+예약했는데 이름이 없대요=Saya sudah membuat reservasi, tapi mereka bilang nama saya tidak ada dalam daftar
+돈 보냈는데 아직 안 들어왔대요=Saya sudah kirim uangnya, tapi katanya belum sampai

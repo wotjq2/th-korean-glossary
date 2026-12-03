@@ -61068,3 +61068,16 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 화내지 말고 들어 봐=Ne vous fâchez pas, écoutez simplement
 밥 거르지 말고 꼭 챙겨 먹어=Ne sautez pas de repas, assurez-vous de manger
 혼자 가지 말고 같이 가요=N'y allez pas seul, allons-y ensemble
+
+# --- 대화 312: 메신저 자주 쓰는 말 192 (기대와 다른 결과 ~았는데) (2026-12-03) ---
+전화했는데 왜 안 받았어=Je t'ai appelé, pourquoi tu n'as pas répondu ?
+몇 번이나 전화했는데=Je t'ai appelé tellement de fois
+기다렸는데 안 왔어=J'ai attendu, mais tu n'es pas venu
+메시지 보냈는데 답이 없어요=J'ai envoyé un message, mais il n'y a pas de réponse
+열심히 했는데 떨어졌어=J'ai travaillé dur, mais j'ai échoué
+일찍 나왔는데 늦었어요=Je suis parti tôt, mais j'étais encore en retard
+약 먹었는데 안 나아요=J'ai pris des médicaments, mais je ne vais pas mieux
+분명히 여기 뒀는데 없어=Je suis sûr de l'avoir mis ici, mais il n'est plus là
+충전했는데 배터리가 금방 닳아요=Je l'ai chargé, mais la batterie s'épuise rapidement
+예약했는데 이름이 없대요=J'ai fait une réservation, mais ils disent que mon nom n'est pas sur la liste
+돈 보냈는데 아직 안 들어왔대요=J'ai envoyé l'argent, mais ils disent qu'il n'est pas encore arrivé

@@ -30517,3 +30517,16 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 화내지 말고 들어 봐=Kızmayın, sadece dinleyin
 밥 거르지 말고 꼭 챙겨 먹어=Öğün atlamayın, mutlaka yiyin
 혼자 가지 말고 같이 가요=Yalnız gitmeyin, birlikte gidelim
+
+# --- 대화 312: 메신저 자주 쓰는 말 192 (기대와 다른 결과 ~았는데) (2026-12-03) ---
+전화했는데 왜 안 받았어=Seni aradım, neden cevap vermedin?
+몇 번이나 전화했는데=seni defalarca aradım
+기다렸는데 안 왔어=Bekledim ama gelmedin
+메시지 보냈는데 답이 없어요=Mesaj gönderdim ama cevap yok
+열심히 했는데 떨어졌어=Çok çalıştım ama başaramadım
+일찍 나왔는데 늦었어요=Erken çıktım ama yine de geç kaldım
+약 먹었는데 안 나아요=İlaç aldım ama iyileşemiyorum
+분명히 여기 뒀는데 없어=Buraya koyduğuma eminim ama gitmiş
+충전했는데 배터리가 금방 닳아요=Şarj ettim ama pili çabuk bitiyor
+예약했는데 이름이 없대요=Rezervasyon yaptırdım ama ismimin listede olmadığını söylüyorlar
+돈 보냈는데 아직 안 들어왔대요=Parayı gönderdim ama henüz gelmediğini söylüyorlar.

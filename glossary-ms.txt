@@ -24103,3 +24103,16 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 화내지 말고 들어 봐=Jangan marah, dengar sahaja
 밥 거르지 말고 꼭 챙겨 먹어=Jangan skip makan, pastikan anda makan
 혼자 가지 말고 같이 가요=Jangan pergi sendiri, jom pergi sama-sama
+
+# --- 대화 312: 메신저 자주 쓰는 말 192 (기대와 다른 결과 ~았는데) (2026-12-03) ---
+전화했는데 왜 안 받았어=Saya telefon awak, kenapa awak tak jawab?
+몇 번이나 전화했는데=Saya telefon awak banyak kali
+기다렸는데 안 왔어=Saya menunggu, tetapi anda tidak datang
+메시지 보냈는데 답이 없어요=Saya menghantar mesej, tetapi tiada balasan
+열심히 했는데 떨어졌어=Saya bekerja keras, tetapi saya gagal
+일찍 나왔는데 늦었어요=Saya pergi awal, tetapi saya masih lambat
+약 먹었는데 안 나아요=Saya makan ubat, tetapi saya tidak sembuh
+분명히 여기 뒀는데 없어=Saya pasti saya meletakkannya di sini, tetapi ia telah hilang
+충전했는데 배터리가 금방 닳아요=Saya mengecasnya, tetapi bateri cepat habis
+예약했는데 이름이 없대요=Saya telah membuat tempahan, tetapi mereka mengatakan nama saya tiada dalam senarai
+돈 보냈는데 아직 안 들어왔대요=Saya menghantar wang, tetapi mereka mengatakan ia masih belum sampai
