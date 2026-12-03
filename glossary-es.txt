@@ -63034,3 +63034,13 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 모르는 사이에 시간이 다 갔어=El tiempo pasó sin que me diera cuenta
 샤워하는 동안 전화 왔었어=Recibiste una llamada mientras estabas en la ducha.
 방학 동안 뭐 했어=¿Qué hiciste durante las vacaciones?
+
+# --- 대화 489: 메신저 자주 쓰는 말 369 (덕분에·탓에) (2026-12-03) ---
+네 덕분에 살았어=Gracias a ti estoy salvado
+덕분에 잘 먹었어=Gracias a ti comí bien
+덕분에 재밌었어=Gracias a ti me divertí
+덕분에 빨리 끝났어=Gracias a ti, terminó rápidamente.
+비 탓에 못 갔어=No pude ir por la lluvia.
+날씨 탓에 기분이 우울해=El clima me hace sentir deprimido
+늦잠 잔 탓에 지각했어=Llegué tarde porque me quedé dormido
+누구 탓도 아니야=no es culpa de nadie

@@ -35660,3 +35660,13 @@ ATM 어디 있어요=Dov'è un bancomat?
 여행하는 동안 연락 못 해=Non riesco a tenermi in contatto mentre viaggio
 모르는 사이에 시간이 다 갔어=Il tempo è volato senza che me ne accorgessi
 방학 동안 뭐 했어=Cosa hai fatto durante le vacanze?
+
+# --- 대화 489: 메신저 자주 쓰는 말 369 (덕분에·탓에) (2026-12-03) ---
+네 덕분에 살았어=Grazie a te sono salvo
+덕분에 잘 먹었어=Grazie a te ho mangiato bene
+덕분에 재밌었어=Grazie a te mi sono divertito
+덕분에 빨리 끝났어=Grazie a te è finito in fretta
+비 탓에 못 갔어=Non potevo andare a causa della pioggia
+날씨 탓에 기분이 우울해=Il tempo mi fa sentire giù
+늦잠 잔 탓에 지각했어=Ho fatto tardi perché ho dormito troppo
+누구 탓도 아니야=Non è colpa di nessuno

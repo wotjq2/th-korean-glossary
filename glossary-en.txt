@@ -68465,3 +68465,13 @@ ATM 어디 있어요=Where is an ATM?
 모르는 사이에 시간이 다 갔어=Time flew by without me noticing
 샤워하는 동안 전화 왔었어=You got a call while you were in the shower
 방학 동안 뭐 했어=What did you do during the vacation?
+
+# --- 대화 489: 메신저 자주 쓰는 말 369 (덕분에·탓에) (2026-12-03) ---
+네 덕분에 살았어=Thanks to you, I'm saved
+덕분에 잘 먹었어=Thanks to you, I ate well
+덕분에 재밌었어=Thanks to you, I had fun
+덕분에 빨리 끝났어=Thanks to you, it finished quickly
+비 탓에 못 갔어=I couldn't go because of the rain
+날씨 탓에 기분이 우울해=The weather is making me feel down
+늦잠 잔 탓에 지각했어=I was late because I overslept
+누구 탓도 아니야=It's nobody's fault
