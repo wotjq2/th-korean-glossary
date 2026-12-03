@@ -55651,3 +55651,12 @@ ATM 어디 있어요=ATM ở đâu?
 어쨌든 다행이야=Dù sao thì tôi cũng vui
 아무튼 조심해=Dù sao đi nữa, hãy cẩn thận
 어쨌든 해 보자=Dù sao thì hãy thử xem
+
+# --- 대화 440: 메신저 자주 쓰는 말 320 (꼭 ~고 말 거야·결국 ~고 말았어) (2026-12-03) ---
+꼭 이기고 말 거야=Tôi sẽ chiến thắng dù thế nào đi chăng nữa
+이번엔 꼭 성공하고 말 거야=Lần này tôi sẽ thành công dù thế nào đi chăng nữa
+꼭 찾고 말 거야=Tôi sẽ tìm thấy nó dù thế nào đi chăng nữa
+태국어 꼭 배우고 말 거야=Tôi sẽ học tiếng Thái bằng mọi giá
+언젠가 꼭 가고 말 거야=Một ngày nào đó tôi chắc chắn sẽ đi
+결국 울고 말았어=Cuối cùng tôi đã khóc
+결국 다 먹고 말았어=Cuối cùng tôi đã ăn hết

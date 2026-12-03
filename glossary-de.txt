@@ -39114,3 +39114,13 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 어쨌든 다행이야=Ich bin jedenfalls froh
 아무튼 조심해=Seien Sie auf jeden Fall vorsichtig
 어쨌든 해 보자=Versuchen wir es trotzdem
+
+# --- 대화 440: 메신저 자주 쓰는 말 320 (꼭 ~고 말 거야·결국 ~고 말았어) (2026-12-03) ---
+살 빼고 말 거야=Ich werde auf jeden Fall abnehmen
+꼭 이기고 말 거야=Ich werde gewinnen, egal was passiert
+이번엔 꼭 성공하고 말 거야=Dieses Mal werde ich auf jeden Fall Erfolg haben
+꼭 찾고 말 거야=Ich werde es finden, egal was passiert
+태국어 꼭 배우고 말 거야=Ich werde auf jeden Fall Thailändisch lernen
+언젠가 꼭 가고 말 거야=Eines Tages werde ich auf jeden Fall gehen
+결국 울고 말았어=Am Ende habe ich geweint
+결국 다 먹고 말았어=Am Ende habe ich alles gegessen

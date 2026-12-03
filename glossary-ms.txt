@@ -25467,3 +25467,13 @@ ATM 어디 있어요=Di manakah ATM?
 어쨌든 다행이야=Bagaimanapun, saya gembira
 아무튼 조심해=Apa pun, berhati-hati
 어쨌든 해 보자=Jom cuba juga
+
+# --- 대화 440: 메신저 자주 쓰는 말 320 (꼭 ~고 말 거야·결국 ~고 말았어) (2026-12-03) ---
+살 빼고 말 거야=Saya akan menurunkan berat badan tidak kira apa
+꼭 이기고 말 거야=Saya akan menang tidak kira apa
+이번엔 꼭 성공하고 말 거야=Kali ini saya akan berjaya walau apa cara sekalipun
+꼭 찾고 말 거야=Saya akan mencarinya tidak kira apa
+태국어 꼭 배우고 말 거야=Saya akan belajar bahasa Thai tidak kira apa
+언젠가 꼭 가고 말 거야=Suatu hari nanti saya pasti akan pergi
+결국 울고 말았어=Akhirnya saya menangis
+결국 다 먹고 말았어=Akhirnya saya makan semuanya

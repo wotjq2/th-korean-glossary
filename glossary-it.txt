@@ -35192,3 +35192,13 @@ ATM 어디 있어요=Dov'è un bancomat?
 어쨌든 다행이야=Comunque, sono felice
 아무튼 조심해=Comunque, stai attento
 어쨌든 해 보자=Proviamolo comunque
+
+# --- 대화 440: 메신저 자주 쓰는 말 320 (꼭 ~고 말 거야·결국 ~고 말았어) (2026-12-03) ---
+살 빼고 말 거야=Perderò peso, qualunque cosa accada
+꼭 이기고 말 거야=Vincerò, qualunque cosa accada
+이번엔 꼭 성공하고 말 거야=Questa volta ci riuscirò, qualunque cosa accada
+꼭 찾고 말 거야=Lo troverò, qualunque cosa accada
+태국어 꼭 배우고 말 거야=Imparerò il tailandese, qualunque cosa accada
+언젠가 꼭 가고 말 거야=Un giorno andrò sicuramente
+결국 울고 말았어=Alla fine ho finito per piangere
+결국 다 먹고 말았어=Alla fine ho mangiato tutto

@@ -62453,3 +62453,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 어쨌든 다행이야=Quoi qu'il en soit, je suis content
 아무튼 조심해=Quoi qu'il en soit, soyez prudent
 어쨌든 해 보자=Essayons quand même
+
+# --- 대화 440: 메신저 자주 쓰는 말 320 (꼭 ~고 말 거야·결국 ~고 말았어) (2026-12-03) ---
+살 빼고 말 거야=Je vais perdre du poids quoi qu'il arrive
+꼭 이기고 말 거야=Je vais gagner quoi qu'il arrive
+이번엔 꼭 성공하고 말 거야=Cette fois, je vais réussir quoi qu'il arrive
+꼭 찾고 말 거야=Je vais le trouver quoi qu'il arrive
+태국어 꼭 배우고 말 거야=Je vais apprendre le thaï quoi qu'il arrive
+언젠가 꼭 가고 말 거야=Un jour, j'irai certainement
+결국 울고 말았어=A la fin j'ai fini par pleurer
+결국 다 먹고 말았어=A la fin j'ai tout mangé
