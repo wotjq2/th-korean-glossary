@@ -37498,3 +37498,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 먼 것도 아니고 그냥 걸어가=Não é longe, então apenas caminhe
 바쁜 것도 아니면서=Você nem está ocupado
 비싼 것도 아니고 그냥 사=Não é caro, então compre
+
+# --- 대화 482: 메신저 자주 쓰는 말 362 (~만 아니면) (2026-12-03) ---
+일만 아니면 갈 텐데=Eu iria se não fosse pelo trabalho
+너만 아니었으면 늦었을 거야=Se não fosse por você, eu teria chegado atrasado
+날씨만 아니면 완벽했을 텐데=Teria sido perfeito se não fosse o tempo
+거리만 아니면 매일 갈 텐데=Se não fosse tão longe eu iria todos os dias
+가격만 아니면 살 텐데=Se não fosse o preço eu compraria
+오늘만 아니면 돼=Está tudo bem, desde que não seja hoje
+매운 것만 아니면 다 잘 먹어=Eu como qualquer coisa, desde que não seja picante

@@ -21688,3 +21688,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 먼 것도 아니고 그냥 걸어가=Hindi naman kalayuan, kaya lakad lang
 바쁜 것도 아니면서=Hindi ka man lang busy
 비싼 것도 아니고 그냥 사=Hindi naman mahal, kaya bilhin mo na lang
+
+# --- 대화 482: 메신저 자주 쓰는 말 362 (~만 아니면) (2026-12-03) ---
+일만 아니면 갈 텐데=Pupunta ako kung hindi dahil sa trabaho
+너만 아니었으면 늦었을 거야=Kung hindi dahil sayo, male-late na ako
+날씨만 아니면 완벽했을 텐데=Perpekto sana kung hindi dahil sa panahon
+시험만 아니면 놀러 갈 텐데=Kung wala akong exam, lalabas ako
+가격만 아니면 살 텐데=Kung hindi dahil sa presyo, bibilhin ko ito
+오늘만 아니면 돼=Ayos lang basta hindi ngayon
+매운 것만 아니면 다 잘 먹어=Kumakain ako ng kahit ano basta hindi maanghang
