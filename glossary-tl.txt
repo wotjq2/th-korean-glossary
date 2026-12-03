@@ -21935,3 +21935,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 적어도 연락은 해 줘=At least ipaalam mo sa akin
 적어도 한 시간은 걸려=Ito ay tumatagal ng hindi bababa sa isang oras
 적어도 밥은 먹고 가=Kumain man lang bago ka umalis
+
+# --- 대화 509: 메신저 자주 쓰는 말 389 (무조건·절대) (2026-12-04) ---
+무조건 갈게=I'll be there no matter what
+무조건 네 편이야=Nasa tabi mo ako no matter what
+무조건 싼 게 좋은 건 아니야=Ang mas mura ay hindi palaging mas mahusay
+무조건 이거 사=Dapat mo talagang bilhin ito
+절대 포기하지 마=Huwag na huwag kang susuko
+절대 늦으면 안 돼=Talagang hindi ka maaaring ma-late
+절대 말하지 마=Huwag na huwag mong sasabihin kahit kanino

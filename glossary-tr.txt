@@ -32531,3 +32531,14 @@ ATM 어디 있어요=ATM nerede?
 적어도 연락은 해 줘=En azından bana haber ver
 적어도 한 시간은 걸려=En az bir saat sürer
 적어도 밥은 먹고 가=En azından gitmeden önce bir şeyler ye
+
+# --- 대화 509: 메신저 자주 쓰는 말 389 (무조건·절대) (2026-12-04) ---
+무조건 갈게=Ne olursa olsun orada olacağım
+무조건 네 편이야=ne olursa olsun senin yanındayım
+무조건 싼 게 좋은 건 아니야=Daha ucuz her zaman daha iyi değildir
+무조건 이거 사=Bunu kesinlikle satın almalısın
+절대 포기하지 마=Asla pes etme
+절대 다시는 안 해=Bunu bir daha asla yapmayacağım
+절대 아니야=Kesinlikle hayır
+절대 늦으면 안 돼=Kesinlikle geç kalamazsınız
+절대 말하지 마=Asla kimseye söyleme
