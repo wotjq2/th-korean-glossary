@@ -21646,3 +21646,9 @@ ATM 어디 있어요=Nasaan ang ATM?
 아까 말했다시피 내일은 안 돼=Gaya nga ng sinabi ko kanina, hindi ako makakauwi bukas
 들었다시피 일정이 바뀌었어=Tulad ng narinig mo, nagbago ang iskedyul
 거기서 살다시피 해=Doon ako halos nakatira
+
+# --- 대화 477: 메신저 자주 쓰는 말 357 (~가 어때서?) (2026-12-03) ---
+좀 늦으면 어때서=Paano kung medyo na-late ako?
+혼자 먹으면 어때서=Ano bang masama kung kumain ng mag-isa?
+나이가 어때서=Ano ang kinalaman ng edad dito?
+싸면 어때서=Ano ang masama kung ito ay mura?

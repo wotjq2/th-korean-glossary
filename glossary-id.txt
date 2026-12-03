@@ -53061,3 +53061,10 @@ ATM 어디 있어요=Dimana ATMnya?
 아까 말했다시피 내일은 안 돼=Seperti yang saya katakan sebelumnya, saya tidak bisa hadir besok
 들었다시피 일정이 바뀌었어=Seperti yang Anda dengar, jadwalnya berubah
 거기서 살다시피 해=Saya praktis tinggal di sana
+
+# --- 대화 477: 메신저 자주 쓰는 말 357 (~가 어때서?) (2026-12-03) ---
+내가 어때서=Ada apa denganku?
+좀 늦으면 어때서=Jadi bagaimana jika saya sedikit terlambat?
+혼자 먹으면 어때서=Apa salahnya makan sendirian?
+나이가 어때서=Apa hubungannya usia dengan itu?
+싸면 어때서=Apa salahnya kalau harganya murah?

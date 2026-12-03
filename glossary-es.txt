@@ -62929,3 +62929,9 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 아까 말했다시피 내일은 안 돼=Como dije antes, no puedo venir mañana.
 들었다시피 일정이 바뀌었어=Como escuchaste, el horario cambió.
 거기서 살다시피 해=prácticamente vivo allí
+
+# --- 대화 477: 메신저 자주 쓰는 말 357 (~가 어때서?) (2026-12-03) ---
+내가 어때서=¿Qué me pasa?
+좀 늦으면 어때서=¿Y qué si llego un poco tarde?
+혼자 먹으면 어때서=¿Qué hay de malo en comer solo?
+좀 쉬면 어때서=¿Qué tiene de malo descansar un poco?

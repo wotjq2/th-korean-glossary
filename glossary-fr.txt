@@ -62816,3 +62816,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 아까 말했다시피 내일은 안 돼=Comme je l'ai dit plus tôt, je ne peux pas venir demain
 들었다시피 일정이 바뀌었어=Comme vous l'avez entendu, l'horaire a changé
 거기서 살다시피 해=J'y vis pratiquement
+
+# --- 대화 477: 메신저 자주 쓰는 말 357 (~가 어때서?) (2026-12-03) ---
+내가 어때서=Qu'est-ce qui ne va pas chez moi ?
+이게 뭐가 어때서=Qu'est-ce qui ne va pas avec ça ?
+좀 늦으면 어때서=Et si je suis un peu en retard ?
+혼자 먹으면 어때서=Qu'y a-t-il de mal à manger seul ?
+나이가 어때서=Qu’est-ce que l’âge a à voir là-dedans ?
+싸면 어때서=Quel est le problème avec le fait que ce soit bon marché ?
+좀 쉬면 어때서=Qu'y a-t-il de mal à se reposer un peu ?

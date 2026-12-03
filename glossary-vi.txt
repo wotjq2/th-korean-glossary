@@ -55994,3 +55994,11 @@ ATM 어디 있어요=ATM ở đâu?
 보다시피 다 팔렸어=Như bạn thấy, tất cả đã được bán hết
 아까 말했다시피 내일은 안 돼=Như tôi đã nói trước đó, ngày mai tôi không thể đến được
 들었다시피 일정이 바뀌었어=Như bạn đã nghe, lịch trình đã thay đổi
+
+# --- 대화 477: 메신저 자주 쓰는 말 357 (~가 어때서?) (2026-12-03) ---
+내가 어때서=Có chuyện gì với tôi vậy?
+좀 늦으면 어때서=Vậy nếu tôi đến muộn một chút thì sao?
+혼자 먹으면 어때서=Ăn một mình thì có gì sai?
+나이가 어때서=Tuổi tác có liên quan gì đến nó?
+싸면 어때서=Có gì sai khi nó rẻ?
+좀 쉬면 어때서=Nghỉ ngơi một chút thì có gì sai?

@@ -68346,3 +68346,12 @@ ATM 어디 있어요=Where is an ATM?
 아까 말했다시피 내일은 안 돼=As I said earlier, I can't make it tomorrow
 들었다시피 일정이 바뀌었어=As you heard, the schedule changed
 거기서 살다시피 해=I practically live there
+
+# --- 대화 477: 메신저 자주 쓰는 말 357 (~가 어때서?) (2026-12-03) ---
+내가 어때서=What's wrong with me?
+이게 뭐가 어때서=What's wrong with this?
+좀 늦으면 어때서=So what if I'm a little late?
+혼자 먹으면 어때서=What's wrong with eating alone?
+나이가 어때서=What does age have to do with it?
+싸면 어때서=What's wrong with it being cheap?
+좀 쉬면 어때서=What's wrong with resting a little?
