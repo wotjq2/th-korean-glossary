@@ -67431,3 +67431,12 @@ ATM 어디 있어요=Where is an ATM?
 정말 그만둘 거야=Are you really going to quit?
 어떻게 할 거예요=What are you going to do about it?
 이따 뭐 입을 거야=What are you going to wear later?
+
+# --- 대화 392: 메신저 자주 쓰는 말 272 (인터넷 쇼핑) (2026-12-03) ---
+인터넷으로 주문했어=I ordered it online
+사진이랑 너무 달라요=It looks very different from the photo
+장바구니에 담아 놨어=I put it in the cart
+배송비 무료예요=Is shipping free?
+할인 코드 있어=Do you have a discount code?
+리뷰 보고 샀어=I bought it after reading the reviews
+주문 취소했어요=I canceled the order

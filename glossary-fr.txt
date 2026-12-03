@@ -61951,3 +61951,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 정말 그만둘 거야=Allez-vous vraiment arrêter ?
 어떻게 할 거예요=Qu'allez-vous faire à ce sujet ?
 이따 뭐 입을 거야=Qu'est-ce que tu vas porter plus tard ?
+
+# --- 대화 392: 메신저 자주 쓰는 말 272 (인터넷 쇼핑) (2026-12-03) ---
+인터넷으로 주문했어=je l'ai commandé en ligne
+사진이랑 너무 달라요=C'est très différent de la photo
+장바구니에 담아 놨어=je l'ai mis dans le panier
+배송비 무료예요=La livraison est-elle gratuite ?
+할인 코드 있어=Avez-vous un code de réduction ?
+리뷰 보고 샀어=Je l'ai acheté après avoir lu les avis
+주문 취소했어요=J'ai annulé la commande

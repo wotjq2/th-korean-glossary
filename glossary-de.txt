@@ -38603,3 +38603,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 정말 그만둘 거야=Wirst du wirklich aufhören?
 어떻게 할 거예요=Was werden Sie dagegen tun?
 이따 뭐 입을 거야=Was wirst du später anziehen?
+
+# --- 대화 392: 메신저 자주 쓰는 말 272 (인터넷 쇼핑) (2026-12-03) ---
+인터넷으로 주문했어=Ich habe es online bestellt
+사진이랑 너무 달라요=Es sieht ganz anders aus als auf dem Foto
+장바구니에 담아 놨어=Ich habe es in den Warenkorb gelegt
+배송비 무료예요=Ist der Versand kostenlos?
+할인 코드 있어=Haben Sie einen Rabattcode?
+리뷰 보고 샀어=Ich habe es gekauft, nachdem ich die Rezensionen gelesen hatte
+주문 취소했어요=Ich habe die Bestellung storniert

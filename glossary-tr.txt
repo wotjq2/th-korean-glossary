@@ -31377,3 +31377,12 @@ ATM 어디 있어요=ATM nerede?
 누구랑 갈 거야=Kiminle gidiyorsun?
 정말 그만둘 거야=Gerçekten istifa edecek misin?
 이따 뭐 입을 거야=Daha sonra ne giyeceksin?
+
+# --- 대화 392: 메신저 자주 쓰는 말 272 (인터넷 쇼핑) (2026-12-03) ---
+인터넷으로 주문했어=İnternetten sipariş ettim
+사진이랑 너무 달라요=Fotoğraftakinden çok farklı görünüyor
+장바구니에 담아 놨어=Sepete koydum
+배송비 무료예요=Kargo ücretsiz mi?
+할인 코드 있어=İndirim kodunuz var mı?
+리뷰 보고 샀어=Yorumları okuyarak aldım
+주문 취소했어요=Siparişi iptal ettim
