@@ -62463,3 +62463,11 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 언젠가 꼭 가고 말 거야=Un jour, j'irai certainement
 결국 울고 말았어=A la fin j'ai fini par pleurer
 결국 다 먹고 말았어=A la fin j'ai tout mangé
+
+# --- 대화 441: 메신저 자주 쓰는 말 321 (~답다) (2026-12-03) ---
+너답지 않게 왜 그래=Ce n'est pas comme toi, qu'est-ce qui ne va pas ?
+역시 프로답네요=Tu es un vrai pro
+어른답게 행동해=Agir comme un adulte
+나답게 살고 싶어=Je veux vivre à ma manière
+학생답게 공부해=Étudiez comme un étudiant devrait le faire
+봄다운 날씨네=C'est un vrai temps de printemps
