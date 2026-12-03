@@ -20643,3 +20643,9 @@ QR 코드 보내 주세요=Mangyaring ipadala sa akin ang QR code
 면허증 있어요=May driver's license ka ba?
 깜빡이 켜=I-on ang iyong turn signal
 오토바이 타고 갈게=Sasakay ako ng motor
+
+# --- 대화 374: 메신저 자주 쓰는 말 254 (날씨) (2026-12-03) ---
+습해서 끈적거려=Sobrang basang parang malagkit
+햇볕이 너무 강해요=Masyadong malakas ang araw
+에어컨 좀 세게 틀어 줘=Gawing mas malamig ang aircon
+홍수 났대요=Balita ko may baha

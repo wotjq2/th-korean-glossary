@@ -37238,3 +37238,7 @@ QR 코드 보내 주세요=Proszę o przesłanie kodu QR
 면허증 있어요=Czy masz prawo jazdy?
 깜빡이 켜=Włącz kierunkowskaz
 오토바이 타고 갈게=Pojadę motocyklem
+
+# --- 대화 374: 메신저 자주 쓰는 말 254 (날씨) (2026-12-03) ---
+햇볕이 너무 강해요=Słońce jest za mocne
+에어컨 좀 세게 틀어 줘=Spraw, aby klimatyzacja była chłodniejsza

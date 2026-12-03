@@ -61766,3 +61766,10 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 면허증 있어요=Avez-vous un permis de conduire?
 깜빡이 켜=Allumez votre clignotant
 오토바이 타고 갈게=j'irai en moto
+
+# --- 대화 374: 메신저 자주 쓰는 말 254 (날씨) (2026-12-03) ---
+습해서 끈적거려=Il fait si humide que c'est collant
+햇볕이 너무 강해요=Le soleil est trop fort
+에어컨 좀 세게 틀어 줘=Rendre la climatisation plus froide
+천둥 쳐요=C'est tonitruant
+홍수 났대요=J'ai entendu dire qu'il y avait une inondation

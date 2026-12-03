@@ -54975,3 +54975,10 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 면허증 있어요=Bạn có bằng lái xe không?
 깜빡이 켜=Bật tín hiệu rẽ của bạn
 오토바이 타고 갈게=Tôi sẽ đi bằng xe máy
+
+# --- 대화 374: 메신저 자주 쓰는 말 254 (날씨) (2026-12-03) ---
+습해서 끈적거려=Nó ẩm đến mức có cảm giác dính
+햇볕이 너무 강해요=Mặt trời quá mạnh
+에어컨 좀 세게 틀어 줘=Làm cho điều hòa không khí mát hơn
+천둥 쳐요=Trời đang sấm sét
+홍수 났대요=Tôi nghe nói có lũ lụt

@@ -36395,3 +36395,9 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 면허증 있어요=Você tem carteira de motorista?
 깜빡이 켜=Ligue seu sinal de mudança de direção
 오토바이 타고 갈게=vou de moto
+
+# --- 대화 374: 메신저 자주 쓰는 말 254 (날씨) (2026-12-03) ---
+습해서 끈적거려=Está tão úmido que parece pegajoso
+에어컨 좀 세게 틀어 줘=Deixe o ar condicionado mais frio
+천둥 쳐요=Está trovejando
+홍수 났대요=Ouvi dizer que há uma inundação
