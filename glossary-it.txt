@@ -34953,3 +34953,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 한 번 실수했다고 해서 끝난 거 아니야=Fare un errore non significa che sia finita
 말을 못 한다고 해서 모르는 건 아니에요=Non poter parlare non significa che non capisco
 맛있다고 해서 너무 많이 먹지 마=Non mangiare troppo solo perché è gustoso
+
+# --- 대화 417: 메신저 자주 쓰는 말 297 (~거든) (2026-12-03) ---
+도착하거든 연락해=Fammi sapere quando arrivi
+시간 되거든 와=Vieni se hai tempo
+필요하거든 말해=Dimmi se hai bisogno di qualcosa
+궁금한 거 있거든 물어봐=Chiedimi se hai domande
+힘들거든 쉬어=Riposati se è troppo difficile
+마음에 안 들거든 바꿔도 돼=Puoi cambiarlo se non ti piace
+배고프거든 먼저 먹어=Mangia prima se hai fame
+일 끝나거든 전화해=Chiamami quando finisci di lavorare
+무슨 일 있거든 바로 연락해=Contattami subito se succede qualcosa

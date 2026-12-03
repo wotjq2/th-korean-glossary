@@ -25234,3 +25234,14 @@ ATM 어디 있어요=Di manakah ATM?
 한 번 실수했다고 해서 끝난 거 아니야=Membuat satu kesilapan tidak bermakna ia sudah berakhir
 말을 못 한다고 해서 모르는 건 아니에요=Tidak boleh bercakap bukan bermakna saya tidak faham
 맛있다고 해서 너무 많이 먹지 마=Jangan makan terlalu banyak hanya kerana ia sedap
+
+# --- 대화 417: 메신저 자주 쓰는 말 297 (~거든) (2026-12-03) ---
+도착하거든 연락해=Beritahu saya apabila anda tiba
+시간 되거든 와=Datanglah kalau ada masa
+필요하거든 말해=Beritahu saya jika anda memerlukan apa-apa
+궁금한 거 있거든 물어봐=Tanya saya jika anda mempunyai sebarang soalan
+힘들거든 쉬어=Berehat jika terlalu sukar
+마음에 안 들거든 바꿔도 돼=Anda boleh menukarnya jika anda tidak menyukainya
+배고프거든 먼저 먹어=Makan dulu kalau lapar
+일 끝나거든 전화해=Hubungi saya apabila anda selesai kerja
+무슨 일 있거든 바로 연락해=Hubungi saya segera jika apa-apa berlaku

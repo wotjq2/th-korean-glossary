@@ -67711,3 +67711,14 @@ ATM 어디 있어요=Where is an ATM?
 한 번 실수했다고 해서 끝난 거 아니야=Making one mistake doesn't mean it's over
 말을 못 한다고 해서 모르는 건 아니에요=Not being able to speak doesn't mean I don't understand
 맛있다고 해서 너무 많이 먹지 마=Don't eat too much just because it's tasty
+
+# --- 대화 417: 메신저 자주 쓰는 말 297 (~거든) (2026-12-03) ---
+도착하거든 연락해=Let me know when you arrive
+시간 되거든 와=Come if you have time
+필요하거든 말해=Tell me if you need anything
+궁금한 거 있거든 물어봐=Ask me if you have any questions
+힘들거든 쉬어=Take a rest if it's too hard
+마음에 안 들거든 바꿔도 돼=You can exchange it if you don't like it
+배고프거든 먼저 먹어=Eat first if you're hungry
+일 끝나거든 전화해=Call me when you finish work
+무슨 일 있거든 바로 연락해=Contact me right away if anything happens

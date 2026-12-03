@@ -31645,3 +31645,14 @@ ATM 어디 있어요=ATM nerede?
 한 번 실수했다고 해서 끝난 거 아니야=Bir hata yapmak her şeyin bittiği anlamına gelmez
 말을 못 한다고 해서 모르는 건 아니에요=Konuşamıyor olmam anlamadığım anlamına gelmez
 맛있다고 해서 너무 많이 먹지 마=Sırf lezzetli diye çok fazla yemeyin
+
+# --- 대화 417: 메신저 자주 쓰는 말 297 (~거든) (2026-12-03) ---
+도착하거든 연락해=Geldiğinde bana haber ver
+시간 되거든 와=Zamanın varsa gel
+필요하거든 말해=Bir şeye ihtiyacın olursa söyle bana
+궁금한 거 있거든 물어봐=Herhangi bir sorunuz varsa bana sorun
+힘들거든 쉬어=Çok zorsa dinlen
+마음에 안 들거든 바꿔도 돼=Beğenmediğiniz takdirde değiştirebilirsiniz
+배고프거든 먼저 먹어=Açsanız önce yemek yiyin
+일 끝나거든 전화해=İşini bitirince beni ara
+무슨 일 있거든 바로 연락해=Bir şey olursa hemen bana ulaşın

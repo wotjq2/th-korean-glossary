@@ -62353,3 +62353,13 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 한 번 실수했다고 해서 끝난 거 아니야=Cometer un error no significa que se acabó
 말을 못 한다고 해서 모르는 건 아니에요=No poder hablar no significa que no entiendo
 맛있다고 해서 너무 많이 먹지 마=No comas demasiado solo porque es sabroso.
+
+# --- 대화 417: 메신저 자주 쓰는 말 297 (~거든) (2026-12-03) ---
+도착하거든 연락해=Avísame cuando llegues
+시간 되거든 와=Ven si tienes tiempo
+필요하거든 말해=Dime si necesitas algo
+궁금한 거 있거든 물어봐=Pregúntame si tienes alguna pregunta
+힘들거든 쉬어=Descansa si es demasiado difícil.
+배고프거든 먼저 먹어=Come primero si tienes hambre
+일 끝나거든 전화해=Llámame cuando termines de trabajar.
+무슨 일 있거든 바로 연락해=Contáctame de inmediato si pasa algo.

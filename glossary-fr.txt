@@ -62214,3 +62214,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 한 번 실수했다고 해서 끝난 거 아니야=Faire une erreur ne veut pas dire que c'est fini
 말을 못 한다고 해서 모르는 건 아니에요=Ne pas pouvoir parler ne veut pas dire que je ne comprends pas
 맛있다고 해서 너무 많이 먹지 마=Ne mange pas trop juste parce que c'est savoureux
+
+# --- 대화 417: 메신저 자주 쓰는 말 297 (~거든) (2026-12-03) ---
+도착하거든 연락해=Préviens-moi quand tu arriveras
+시간 되거든 와=Viens si tu as le temps
+필요하거든 말해=Dis-moi si tu as besoin de quelque chose
+궁금한 거 있거든 물어봐=Demandez-moi si vous avez des questions
+힘들거든 쉬어=Reposez-vous si c'est trop dur
+마음에 안 들거든 바꿔도 돼=Vous pouvez l'échanger si vous ne l'aimez pas
+배고프거든 먼저 먹어=Mangez d'abord si vous avez faim
+일 끝나거든 전화해=Appelle-moi quand tu auras fini de travailler
+무슨 일 있거든 바로 연락해=Contactez-moi immédiatement si quelque chose arrive

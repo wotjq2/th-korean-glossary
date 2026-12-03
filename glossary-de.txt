@@ -38871,3 +38871,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 한 번 실수했다고 해서 끝난 거 아니야=Einen Fehler zu machen bedeutet nicht, dass es vorbei ist
 말을 못 한다고 해서 모르는 건 아니에요=Nicht sprechen zu können bedeutet nicht, dass ich es nicht verstehe
 맛있다고 해서 너무 많이 먹지 마=Essen Sie nicht zu viel, nur weil es lecker ist
+
+# --- 대화 417: 메신저 자주 쓰는 말 297 (~거든) (2026-12-03) ---
+도착하거든 연락해=Sagen Sie mir Bescheid, wenn Sie ankommen
+시간 되거든 와=Kommen Sie, wenn Sie Zeit haben
+필요하거든 말해=Sagen Sie mir, wenn Sie etwas brauchen
+궁금한 거 있거든 물어봐=Fragen Sie mich, wenn Sie Fragen haben
+힘들거든 쉬어=Machen Sie eine Pause, wenn es zu schwer ist
+마음에 안 들거든 바꿔도 돼=Sie können es umtauschen, wenn es Ihnen nicht gefällt
+배고프거든 먼저 먹어=Wenn Sie hungrig sind, essen Sie zuerst
+일 끝나거든 전화해=Rufen Sie mich an, wenn Sie mit der Arbeit fertig sind
+무슨 일 있거든 바로 연락해=Kontaktieren Sie mich sofort, wenn etwas passiert
