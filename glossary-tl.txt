@@ -21419,3 +21419,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 쉬었더니 오히려 더 피곤해=Nagpahinga ako pero mas pagod talaga ako
 약 먹었더니 오히려 더 아파요=Uminom ako ng gamot pero mas masakit talaga
 천천히 가는 게 오히려 빨라=Ang mabagal ay talagang mas mabilis
+
+# --- 대화 452: 메신저 자주 쓰는 말 332 (아예) (2026-12-03) ---
+아예 처음부터 다시 하자=Magsimula na lang tayo sa simula
+아예 연락이 안 돼=Hindi ko sila maabot
+아예 새로 사는 게 낫겠어=Mas mabuting bumili na lang ng bago
+아예 하루 쉬어=Magpahinga ka lang buong araw
+아예 생각도 못 했어=Hindi man lang sumagi sa isip ko
+아예 안 먹는 게 나아=Mas mabuting huwag na lang kumain
+아예 같이 살자=Magkasama na lang tayo

@@ -31992,3 +31992,12 @@ ATM 어디 있어요=ATM nerede?
 싼 게 오히려 더 좋아=Ucuz olanı aslında daha iyi
 오히려 화를 내네=Şimdi sinirlenen sensin
 천천히 가는 게 오히려 빨라=Yavaş gitmek aslında daha hızlıdır
+
+# --- 대화 452: 메신저 자주 쓰는 말 332 (아예) (2026-12-03) ---
+아예 처음부터 다시 하자=En baştan başlayalım
+아예 몰랐어=hiç bir fikrim yoktu
+아예 연락이 안 돼=Onlara hiçbir şekilde ulaşamıyorum
+아예 새로 사는 게 낫겠어=Yeni bir tane alsan daha iyi olur
+아예 하루 쉬어=Bütün gün izin al
+아예 생각도 못 했어=Aklımın ucundan bile geçmedi
+아예 안 먹는 게 나아=Hiç yememek daha iyi

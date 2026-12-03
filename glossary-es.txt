@@ -62699,3 +62699,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 약 먹었더니 오히려 더 아파요=Tomé medicamento pero en realidad duele más.
 오히려 화를 내네=Ahora eres tú quien se enoja
 천천히 가는 게 오히려 빨라=En realidad, ir despacio es más rápido.
+
+# --- 대화 452: 메신저 자주 쓰는 말 332 (아예) (2026-12-03) ---
+아예 처음부터 다시 하자=Empecemos de nuevo desde el principio.
+아예 몰랐어=No tenía idea en absoluto
+아예 연락이 안 돼=No puedo alcanzarlos en absoluto
+아예 하루 쉬어=Solo tómate todo el día libre
+아예 생각도 못 했어=Ni siquiera se me pasó por la cabeza
+아예 같이 살자=simplemente vivamos juntos

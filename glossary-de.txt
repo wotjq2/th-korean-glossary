@@ -39231,3 +39231,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 싼 게 오히려 더 좋아=Das Billige ist tatsächlich besser
 오히려 화를 내네=Jetzt bist du derjenige, der wütend wird
 천천히 가는 게 오히려 빨라=Langsam zu fahren ist tatsächlich schneller
+
+# --- 대화 452: 메신저 자주 쓰는 말 332 (아예) (2026-12-03) ---
+아예 안 갈래=Ich gehe einfach überhaupt nicht
+아예 처음부터 다시 하자=Fangen wir einfach noch einmal von vorne an
+아예 몰랐어=Ich hatte überhaupt keine Ahnung
+아예 연락이 안 돼=Ich kann sie überhaupt nicht erreichen
+아예 새로 사는 게 낫겠어=Es wäre besser, einfach ein neues zu kaufen
+아예 하루 쉬어=Nehmen Sie sich einfach den ganzen Tag frei
+아예 같이 살자=Lasst uns einfach zusammen leben
