@@ -54378,3 +54378,18 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 오늘만 일찍 가면 안 될까요=Tôi có thể về sớm chỉ trong ngày hôm nay được không?
 그냥 집에 있으면 안 돼=Chúng ta không thể ở nhà được sao?
 조금만 더 자면 안 돼=Tôi có thể ngủ thêm một chút được không?
+
+# --- 대화 320: 메신저 자주 쓰는 말 200 (오해 풀기·번역이 잘못됐을 때) (2026-12-03) ---
+그런 뜻이 아니었어=Đó không phải là ý tôi
+그런 뜻이 아니었어요=Đó không phải là ý tôi
+오해하지 마세요=Xin đừng hiểu lầm tôi
+오해가 있었던 것 같아요=Tôi nghĩ đã có sự hiểu lầm
+제 말은 그게 아니에요=Đó không phải là điều tôi đang nói
+내 말 잘못 이해했어=Bạn đã hiểu lầm những gì tôi nói
+다시 설명할게=Hãy để tôi giải thích lại
+다시 설명해 드릴게요=Hãy để tôi giải thích lại lần nữa
+번역기가 잘못 번역한 것 같아요=Tôi nghĩ ứng dụng dịch đã sai
+번역이 이상하게 됐어=Bản dịch trở nên kỳ lạ
+방금 메시지는 잘못 보낸 거예요=Tôi đã gửi nhầm tin nhắn cuối cùng đó
+무시하려던 게 아니었어=Tôi không có ý phớt lờ bạn
+기분 나쁘게 하려던 건 아니었어요=Tôi không có ý làm bạn khó chịu

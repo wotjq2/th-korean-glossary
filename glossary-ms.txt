@@ -24203,3 +24203,18 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 그냥 집에 있으면 안 돼=Tidak bolehkah kita tinggal di rumah?
 조금만 더 자면 안 돼=Bolehkah saya tidur lebih lama?
 화 풀면 안 돼=Boleh tak awak berhenti marah saya?
+
+# --- 대화 320: 메신저 자주 쓰는 말 200 (오해 풀기·번역이 잘못됐을 때) (2026-12-03) ---
+그런 뜻이 아니었어=Bukan itu yang saya maksudkan
+그런 뜻이 아니었어요=Bukan itu yang saya maksudkan
+오해하지 마세요=Tolong jangan salah faham dengan saya
+오해가 있었던 것 같아요=Saya rasa ada salah faham
+제 말은 그게 아니에요=Bukan itu yang saya katakan
+내 말 잘못 이해했어=Awak salah faham apa yang saya cakap
+다시 설명할게=Biar saya terangkan sekali lagi
+다시 설명해 드릴게요=Biar saya jelaskan sekali lagi
+번역기가 잘못 번역한 것 같아요=Saya rasa apl terjemahan telah salah
+번역이 이상하게 됐어=Terjemahannya keluar pelik
+방금 메시지는 잘못 보낸 거예요=Saya tersilap menghantar mesej terakhir itu
+무시하려던 게 아니었어=Saya tidak bermaksud untuk mengabaikan awak
+기분 나쁘게 하려던 건 아니었어요=Saya tak bermaksud nak marah awak

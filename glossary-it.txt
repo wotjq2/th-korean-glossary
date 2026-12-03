@@ -33894,3 +33894,17 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 그냥 집에 있으면 안 돼=Non possiamo semplicemente restare a casa?
 조금만 더 자면 안 돼=Posso dormire ancora un po'?
 화 풀면 안 돼=Puoi smettere di essere arrabbiato con me?
+
+# --- 대화 320: 메신저 자주 쓰는 말 200 (오해 풀기·번역이 잘못됐을 때) (2026-12-03) ---
+그런 뜻이 아니었어=Non è quello che intendevo
+그런 뜻이 아니었어요=Non è quello che intendevo
+오해하지 마세요=Per favore, non fraintendermi
+오해가 있었던 것 같아요=Penso che ci sia stato un malinteso
+제 말은 그게 아니에요=Non è quello che sto dicendo
+내 말 잘못 이해했어=Hai frainteso quello che ho detto
+다시 설명할게=Lasciami spiegare di nuovo
+다시 설명해 드릴게요=Lasciamelo spiegare di nuovo
+번역기가 잘못 번역한 것 같아요=Penso che l'app di traduzione abbia sbagliato
+번역이 이상하게 됐어=La traduzione è venuta strana
+방금 메시지는 잘못 보낸 거예요=Ho inviato l'ultimo messaggio per errore
+기분 나쁘게 하려던 건 아니었어요=Non volevo turbarti

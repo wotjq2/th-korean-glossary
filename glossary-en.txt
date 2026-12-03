@@ -66606,3 +66606,18 @@ QR 코드 보내 주세요=Please send me the QR code
 그냥 집에 있으면 안 돼=Can't we just stay home?
 조금만 더 자면 안 돼=Can I sleep a little longer?
 화 풀면 안 돼=Can you stop being angry with me?
+
+# --- 대화 320: 메신저 자주 쓰는 말 200 (오해 풀기·번역이 잘못됐을 때) (2026-12-03) ---
+그런 뜻이 아니었어=That's not what I meant
+그런 뜻이 아니었어요=That's not what I meant
+오해하지 마세요=Please don't misunderstand me
+오해가 있었던 것 같아요=I think there was a misunderstanding
+제 말은 그게 아니에요=That's not what I'm saying
+내 말 잘못 이해했어=You misunderstood what I said
+다시 설명할게=Let me explain again
+다시 설명해 드릴게요=Let me explain it again
+번역기가 잘못 번역한 것 같아요=I think the translation app got it wrong
+번역이 이상하게 됐어=The translation came out strange
+방금 메시지는 잘못 보낸 거예요=I sent that last message by mistake
+무시하려던 게 아니었어=I didn't mean to ignore you
+기분 나쁘게 하려던 건 아니었어요=I didn't mean to upset you
