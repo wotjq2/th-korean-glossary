@@ -68546,3 +68546,14 @@ ATM 어디 있어요=Where is an ATM?
 잘까 말까 고민 중이야=I'm deciding whether to go to sleep
 살까 말까 할 때는 사지 마=When you're not sure whether to buy it, don't
 물어볼까 말까 했는데=I wasn't sure whether to ask
+
+# --- 대화 497: 메신저 자주 쓰는 말 377 (아 맞다·하마터면) (2026-12-04) ---
+아 맞다 깜빡했다=Oh right, I forgot
+아 맞다 그거 샀어=Oh right, did you buy that?
+아 맞다 내일 시간 있어=Oh right, do you have time tomorrow?
+아 맞다 할 말 있었는데=Oh right, there was something I wanted to tell you
+하마터면 늦을 뻔했어=I was almost late
+하마터면 넘어질 뻔했어=I almost fell
+하마터면 잊어버릴 뻔했어=I almost forgot
+하마터면 큰일 날 뻔했어=Something terrible almost happened
+하마터면 버스 놓칠 뻔했어=I almost missed the bus

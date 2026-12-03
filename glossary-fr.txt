@@ -62998,3 +62998,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 연락할까 말까 했어=Je ne savais pas si je devais te contacter
 갈까 말까 하다가 안 갔어=J'ai hésité et je n'y suis finalement pas allé
 물어볼까 말까 했는데=Je n'étais pas sûr de devoir demander
+
+# --- 대화 497: 메신저 자주 쓰는 말 377 (아 맞다·하마터면) (2026-12-04) ---
+아 맞다 그거 샀어=Ah oui, tu as acheté ça ?
+아 맞다 내일 시간 있어=Ah oui, as-tu le temps demain ?
+아 맞다 할 말 있었는데=Oh c'est vrai, il y avait quelque chose que je voulais te dire
+하마터면 늦을 뻔했어=j'étais presque en retard
+하마터면 넘어질 뻔했어=J'ai failli tomber
+하마터면 잊어버릴 뻔했어=J'ai presque oublié
+하마터면 큰일 날 뻔했어=Quelque chose de terrible a failli se produire
+하마터면 버스 놓칠 뻔했어=J'ai failli rater le bus

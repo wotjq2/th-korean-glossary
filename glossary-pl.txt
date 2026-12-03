@@ -38462,3 +38462,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 갈까 말까 하다가 안 갔어=Wahałem się i ostatecznie nie poszedłem
 살까 말까 할 때는 사지 마=Jeśli nie jesteś pewien, czy go kupić, nie rób tego
 물어볼까 말까 했는데=Nie byłem pewien, czy pytać
+
+# --- 대화 497: 메신저 자주 쓰는 말 377 (아 맞다·하마터면) (2026-12-04) ---
+아 맞다 그거 샀어=Och, prawda, kupiłeś to?
+아 맞다 내일 시간 있어=Jasne, masz jutro czas?
+하마터면 늦을 뻔했어=Prawie się spóźniłem
+하마터면 넘어질 뻔했어=Prawie upadłem
+하마터면 잊어버릴 뻔했어=Prawie zapomniałem
+하마터면 큰일 날 뻔했어=Prawie wydarzyło się coś strasznego
+하마터면 버스 놓칠 뻔했어=Prawie spóźniłem się na autobus

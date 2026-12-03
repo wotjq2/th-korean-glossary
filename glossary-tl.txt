@@ -21829,3 +21829,14 @@ ATM 어디 있어요=Nasaan ang ATM?
 갈까 말까 하다가 안 갔어=Nagdalawang isip ako at hindi na pumasok sa huli
 살까 말까 할 때는 사지 마=Kapag hindi ka sigurado kung bibilhin mo ito, huwag
 물어볼까 말까 했는데=Hindi ako sigurado kung itatanong ko
+
+# --- 대화 497: 메신저 자주 쓰는 말 377 (아 맞다·하마터면) (2026-12-04) ---
+아 맞다 깜빡했다=O sige, nakalimutan ko
+아 맞다 그거 샀어=Oh diba, binili mo yan?
+아 맞다 내일 시간 있어=O sige, may oras ka ba bukas?
+아 맞다 할 말 있었는데=O sige, may gusto sana akong sabihin sayo
+하마터면 늦을 뻔했어=Muntik na akong ma-late
+하마터면 넘어질 뻔했어=muntik na akong mahulog
+하마터면 잊어버릴 뻔했어=Muntik ko nang makalimutan
+하마터면 큰일 날 뻔했어=Halos may nangyaring kakila-kilabot
+하마터면 버스 놓칠 뻔했어=Muntik na akong maiwan ng bus

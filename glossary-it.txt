@@ -35739,3 +35739,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 잘까 말까 고민 중이야=Sto decidendo se andare a dormire
 살까 말까 할 때는 사지 마=Quando non sei sicuro se acquistarlo, non farlo
 물어볼까 말까 했는데=Non ero sicuro se chiedere
+
+# --- 대화 497: 메신저 자주 쓰는 말 377 (아 맞다·하마터면) (2026-12-04) ---
+아 맞다 깜빡했다=Oh giusto, dimenticavo
+아 맞다 그거 샀어=Oh giusto, l'hai comprato?
+아 맞다 내일 시간 있어=Oh giusto, hai tempo domani?
+아 맞다 할 말 있었는데=Oh giusto, c'era qualcosa che volevo dirti
+하마터면 늦을 뻔했어=Ero quasi in ritardo
+하마터면 넘어질 뻔했어=Sono quasi caduto
+하마터면 잊어버릴 뻔했어=Quasi dimenticavo
+하마터면 큰일 날 뻔했어=È quasi successo qualcosa di terribile
+하마터면 버스 놓칠 뻔했어=Ho quasi perso l'autobus
