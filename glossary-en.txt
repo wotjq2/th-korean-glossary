@@ -68566,3 +68566,12 @@ ATM 어디 있어요=Where is an ATM?
 미리 예약할걸 그랬어=I should have booked in advance
 그냥 집에 있을걸 그랬어=I should have just stayed home
 먼저 물어볼걸 그랬어=I should have asked first
+
+# --- 대화 499: 메신저 자주 쓰는 말 379 (~면 어떡해) (2026-12-04) ---
+이렇게 늦으면 어떡해=You shouldn't be this late!
+그렇게 말하면 어떡해=You shouldn't say things like that!
+말도 없이 가면 어떡해=You shouldn't leave without saying a word!
+길을 잃으면 어떡해=What if we get lost?
+아무도 안 오면 어떡해=What if nobody comes?
+감기 걸리면 어떡해 따뜻하게 입어=You'll catch a cold, so dress warmly
+그거 잃어버리면 어떡해=What if you lose it?

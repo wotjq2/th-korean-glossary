@@ -32436,3 +32436,12 @@ ATM 어디 있어요=ATM nerede?
 미리 예약할걸 그랬어=Önceden rezervasyon yaptırmalıydım
 그냥 집에 있을걸 그랬어=Evde kalmalıydım
 먼저 물어볼걸 그랬어=İlk önce sormalıydım
+
+# --- 대화 499: 메신저 자주 쓰는 말 379 (~면 어떡해) (2026-12-04) ---
+이렇게 늦으면 어떡해=Bu kadar geç kalmamalısın!
+그렇게 말하면 어떡해=Böyle şeyler söylememelisin!
+말도 없이 가면 어떡해=Tek kelime etmeden gitmemelisin!
+길을 잃으면 어떡해=Ya kaybolursak?
+아무도 안 오면 어떡해=Ya kimse gelmezse?
+감기 걸리면 어떡해 따뜻하게 입어=Üşüyeceksin, o yüzden sıkı giyin
+그거 잃어버리면 어떡해=Ya onu kaybedersen?

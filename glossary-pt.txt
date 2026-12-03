@@ -37661,3 +37661,11 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 미리 예약할걸 그랬어=Eu deveria ter reservado com antecedência
 그냥 집에 있을걸 그랬어=Eu deveria ter ficado em casa
 먼저 물어볼걸 그랬어=Eu deveria ter perguntado primeiro
+
+# --- 대화 499: 메신저 자주 쓰는 말 379 (~면 어떡해) (2026-12-04) ---
+이렇게 늦으면 어떡해=Você não deveria estar tão atrasado!
+그렇게 말하면 어떡해=Você não deveria dizer coisas assim!
+말도 없이 가면 어떡해=Você não deveria sair sem dizer uma palavra!
+길을 잃으면 어떡해=E se nos perdermos?
+아무도 안 오면 어떡해=E se ninguém vier?
+감기 걸리면 어떡해 따뜻하게 입어=Você vai pegar um resfriado, então vista-se bem

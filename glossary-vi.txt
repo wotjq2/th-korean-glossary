@@ -56200,3 +56200,12 @@ ATM 어디 있어요=ATM ở đâu?
 미리 예약할걸 그랬어=Đáng lẽ tôi nên đặt trước
 그냥 집에 있을걸 그랬어=Lẽ ra tôi nên ở nhà
 먼저 물어볼걸 그랬어=Lẽ ra tôi nên hỏi trước
+
+# --- 대화 499: 메신저 자주 쓰는 말 379 (~면 어떡해) (2026-12-04) ---
+이렇게 늦으면 어떡해=Bạn không nên đến muộn thế này!
+그렇게 말하면 어떡해=Bạn không nên nói những điều như vậy!
+말도 없이 가면 어떡해=Bạn không nên rời đi mà không nói một lời!
+길을 잃으면 어떡해=Nếu chúng ta bị lạc thì sao?
+아무도 안 오면 어떡해=Nếu không có ai đến thì sao?
+감기 걸리면 어떡해 따뜻하게 입어=Bạn sẽ bị cảm lạnh nên hãy mặc ấm nhé
+그거 잃어버리면 어떡해=Nếu bạn làm mất nó thì sao?

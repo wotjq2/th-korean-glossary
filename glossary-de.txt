@@ -39666,3 +39666,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 미리 예약할걸 그랬어=Ich hätte im Voraus buchen sollen
 그냥 집에 있을걸 그랬어=Ich hätte einfach zu Hause bleiben sollen
 먼저 물어볼걸 그랬어=Ich hätte zuerst fragen sollen
+
+# --- 대화 499: 메신저 자주 쓰는 말 379 (~면 어떡해) (2026-12-04) ---
+이렇게 늦으면 어떡해=Du solltest nicht so spät kommen!
+그렇게 말하면 어떡해=So etwas sollte man nicht sagen!
+말도 없이 가면 어떡해=Du solltest nicht gehen, ohne ein Wort zu sagen!
+길을 잃으면 어떡해=Was ist, wenn wir uns verlaufen?
+아무도 안 오면 어떡해=Was ist, wenn niemand kommt?
+감기 걸리면 어떡해 따뜻하게 입어=Du wirst dich erkälten, also zieh dich warm an
+그거 잃어버리면 어떡해=Was ist, wenn Sie es verlieren?
