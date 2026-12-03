@@ -39252,3 +39252,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 대충 설명해 줘=Erkläre es einfach kurz
 제대로 된 거 하나도 없네=Nichts wird richtig gemacht
 대충 계산해 봤어=Ich habe eine grobe Berechnung durchgeführt
+
+# --- 대화 454: 메신저 자주 쓰는 말 334 (~는 둥 마는 둥) (2026-12-03) ---
+먹는 둥 마는 둥 했어=Ich habe kaum etwas gegessen
+듣는 둥 마는 둥 하네=Du hörst nur halb zu
+자는 둥 마는 둥 했어=Ich habe kaum geschlafen
+보는 둥 마는 둥 했어=Ich habe es mir nur zur Hälfte angeschaut
+대답하는 둥 마는 둥 하더라=Sie antworteten kaum
+청소하는 둥 마는 둥 했네=Du hast kaum geputzt
+씻는 둥 마는 둥 하고 나갔어=Ich habe mich kaum gewaschen und bin rausgegangen

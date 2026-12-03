@@ -35330,3 +35330,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 대충 설명해 줘=Basta spiegarlo brevemente
 제대로 된 거 하나도 없네=Niente è fatto bene
 대충 계산해 봤어=Ho fatto un calcolo approssimativo
+
+# --- 대화 454: 메신저 자주 쓰는 말 334 (~는 둥 마는 둥) (2026-12-03) ---
+먹는 둥 마는 둥 했어=Ho mangiato a malapena qualcosa
+듣는 둥 마는 둥 하네=Stai ascoltando solo a metà
+자는 둥 마는 둥 했어=Ho dormito a malapena
+보는 둥 마는 둥 했어=L'ho guardato solo a metà
+대답하는 둥 마는 둥 하더라=Rispondevano a malapena
+일하는 둥 마는 둥 해=Stai lavorando solo a metà
+씻는 둥 마는 둥 하고 나갔어=Mi sono appena lavato e sono uscito

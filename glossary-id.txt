@@ -52840,3 +52840,13 @@ ATM 어디 있어요=Dimana ATMnya?
 대충 설명해 줘=Jelaskan saja secara singkat
 제대로 된 거 하나도 없네=Tidak ada yang dilakukan dengan benar
 대충 계산해 봤어=Saya melakukan perhitungan kasar
+
+# --- 대화 454: 메신저 자주 쓰는 말 334 (~는 둥 마는 둥) (2026-12-03) ---
+먹는 둥 마는 둥 했어=Saya hampir tidak makan apa pun
+듣는 둥 마는 둥 하네=Anda hanya setengah mendengarkan
+자는 둥 마는 둥 했어=Saya hampir tidak tidur
+보는 둥 마는 둥 했어=Saya hanya setengah menontonnya
+대답하는 둥 마는 둥 하더라=Mereka nyaris tidak menjawab
+청소하는 둥 마는 둥 했네=Anda hampir tidak membersihkan
+일하는 둥 마는 둥 해=Anda hanya setengah bekerja
+씻는 둥 마는 둥 하고 나갔어=Saya hampir tidak mandi dan keluar

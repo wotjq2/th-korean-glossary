@@ -21438,3 +21438,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 대충 설명해 줘=Ipaliwanag mo lang ng maikli
 제대로 된 거 하나도 없네=Walang ginagawang tama
 대충 계산해 봤어=Gumawa ako ng magaspang na pagkalkula
+
+# --- 대화 454: 메신저 자주 쓰는 말 334 (~는 둥 마는 둥) (2026-12-03) ---
+먹는 둥 마는 둥 했어=Halos wala akong kinakain
+듣는 둥 마는 둥 하네=Kalahati ka lang nakikinig
+자는 둥 마는 둥 했어=Halos hindi ako nakatulog
+보는 둥 마는 둥 했어=Kalahati ko lang napanood
+대답하는 둥 마는 둥 하더라=Bahagya silang sumagot
+청소하는 둥 마는 둥 했네=Halos hindi ka naglinis
+일하는 둥 마는 둥 해=Kalahati ka lang nagtatrabaho

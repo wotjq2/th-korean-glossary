@@ -55778,3 +55778,10 @@ ATM 어디 있어요=ATM ở đâu?
 대충 먹자=Chúng ta hãy ăn thứ gì đó đơn giản
 제대로 들었어=Bạn có nghe thấy đúng không?
 제대로 된 거 하나도 없네=Không có gì được thực hiện đúng
+
+# --- 대화 454: 메신저 자주 쓰는 말 334 (~는 둥 마는 둥) (2026-12-03) ---
+먹는 둥 마는 둥 했어=Tôi hầu như không ăn gì cả
+자는 둥 마는 둥 했어=Tôi hầu như không ngủ
+대답하는 둥 마는 둥 하더라=Họ hầu như không trả lời
+청소하는 둥 마는 둥 했네=Bạn hầu như không làm sạch
+씻는 둥 마는 둥 하고 나갔어=Tôi hầu như không rửa sạch và đi ra ngoài

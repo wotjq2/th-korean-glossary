@@ -62590,3 +62590,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 대충 설명해 줘=Explique-le brièvement
 제대로 된 거 하나도 없네=Rien n'est bien fait
 대충 계산해 봤어=j'ai fait un calcul approximatif
+
+# --- 대화 454: 메신저 자주 쓰는 말 334 (~는 둥 마는 둥) (2026-12-03) ---
+먹는 둥 마는 둥 했어=J'ai presque rien mangé
+듣는 둥 마는 둥 하네=Tu n'écoutes qu'à moitié
+자는 둥 마는 둥 했어=J'ai à peine dormi
+보는 둥 마는 둥 했어=Je ne l'ai regardé qu'à moitié
+대답하는 둥 마는 둥 하더라=Ils ont à peine répondu
+청소하는 둥 마는 둥 했네=Tu as à peine nettoyé
+씻는 둥 마는 둥 하고 나갔어=Je me suis à peine lavé et je suis sorti
