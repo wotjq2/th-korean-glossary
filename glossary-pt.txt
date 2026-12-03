@@ -36934,3 +36934,13 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 결과는 뻔해=O resultado é óbvio
 뻔한 얘기야=É a mesma velha história
 안 봐도 뻔해=Eu nem preciso olhar, é óbvio
+
+# --- 대화 424: 메신저 자주 쓰는 말 304 (~다 말고) (2026-12-03) ---
+밥 먹다 말고 어디 가=Aonde você vai no meio da refeição?
+하다 말고 왜 그만둬=Por que você está parando no meio do caminho?
+얘기하다 말고 왜 웃어=Por que você está rindo no meio da conversa?
+자다 말고 깼어=Acordei no meio do meu sono
+보다 말고 꺼 버렸어=desliguei no meio
+가다 말고 다시 돌아왔어=Eu voltei no meio do caminho
+울다 말고 웃네=Você parou de chorar e começou a rir
+읽다 말고 잠들었어=Adormeci no meio da leitura

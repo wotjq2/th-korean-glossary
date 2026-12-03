@@ -21156,3 +21156,14 @@ ATM 어디 있어요=Nasaan ang ATM?
 결과는 뻔해=Ang resulta ay halata
 뻔한 얘기야=Ito ay ang parehong lumang kuwento
 안 봐도 뻔해=Hindi ko na kailangan pang tingnan, halata naman
+
+# --- 대화 424: 메신저 자주 쓰는 말 304 (~다 말고) (2026-12-03) ---
+밥 먹다 말고 어디 가=Saan ka pupunta sa kalagitnaan ng pagkain?
+하다 말고 왜 그만둬=Bakit ka huminto sa kalagitnaan?
+얘기하다 말고 왜 웃어=Bakit ka tumatawa sa gitna ng pagsasalita?
+자다 말고 깼어=Nagising ako sa kalagitnaan ng aking pagtulog
+보다 말고 꺼 버렸어=Pinatay ko ito sa kalagitnaan
+가다 말고 다시 돌아왔어=Lumingon ako pabalik sa kalagitnaan
+울다 말고 웃네=Tumigil ka sa pag-iyak at nagsimulang tumawa
+일하다 말고 어디 갔어=Saan ka nagpunta sa kalagitnaan ng trabaho?
+읽다 말고 잠들었어=Nakatulog ako sa kalagitnaan ng pagbabasa
