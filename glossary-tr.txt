@@ -30543,3 +30543,16 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 충전기 챙겼어=Şarj cihazını getirdin mi?
 에어컨 껐어=Klimayı kapattınız mı?
 지갑 챙겼어=Cüzdanını getirdin mi?
+
+# --- 대화 314: 메신저 자주 쓰는 말 194 (목적 ~려고·~기 위해) (2026-12-03) ---
+살 빼려고 운동해요=Kilo vermek için spor yapıyorum
+돈 모으려고 아르바이트해요=Para biriktirmek için yarı zamanlı bir işte çalışıyorum
+태국어 배우려고 학원 다녀요=Tayca öğrenmek için dil okuluna gidiyorum
+선물 사려고 왔어요=Hediye almaya geldim
+잠깐 쉬려고 앉았어=Biraz dinlenmek için oturdum
+건강을 위해서 매일 걸어요=Sağlığım için her gün yürüyorum
+가족을 위해서 일해요=ailem için çalışıyorum
+그거 뭐 하려고 사=Bunu ne için satın alıyorsun?
+그거 뭐 하려고=Bununla ne yapacaksın?
+얼굴 보려고 왔지=seni görmeye geldim
+늦지 않으려고 일찍 나왔어요=Geç kalmamak için erken çıktım

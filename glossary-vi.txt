@@ -54301,3 +54301,15 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 충전기 챙겼어=Bạn có mang theo bộ sạc không?
 에어컨 껐어=Bạn đã tắt điều hòa chưa?
 지갑 챙겼어=Bạn có mang theo ví của mình không?
+
+# --- 대화 314: 메신저 자주 쓰는 말 194 (목적 ~려고·~기 위해) (2026-12-03) ---
+살 빼려고 운동해요=Tôi đang tập thể dục để giảm cân
+돈 모으려고 아르바이트해요=Tôi đang làm việc bán thời gian để tiết kiệm tiền
+태국어 배우려고 학원 다녀요=Tôi đang đến trường ngoại ngữ để học tiếng Thái
+선물 사려고 왔어요=Tôi đến để mua quà
+잠깐 쉬려고 앉았어=Tôi ngồi xuống nghỉ ngơi một chút
+건강을 위해서 매일 걸어요=Tôi đi bộ mỗi ngày vì sức khỏe của mình
+가족을 위해서 일해요=Tôi làm việc cho gia đình tôi
+그거 뭐 하려고 사=Bạn mua cái đó để làm gì?
+얼굴 보려고 왔지=Tôi đến gặp bạn
+늦지 않으려고 일찍 나왔어요=Tôi đi sớm để không bị trễ

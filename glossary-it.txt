@@ -33819,3 +33819,16 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 충전기 챙겼어=Hai portato il caricabatterie?
 에어컨 껐어=Hai spento il condizionatore?
 지갑 챙겼어=Hai portato il portafoglio?
+
+# --- 대화 314: 메신저 자주 쓰는 말 194 (목적 ~려고·~기 위해) (2026-12-03) ---
+살 빼려고 운동해요=Mi sto allenando per perdere peso
+돈 모으려고 아르바이트해요=Sto facendo un lavoro part-time per risparmiare denaro
+태국어 배우려고 학원 다녀요=Andrò in una scuola di lingue per imparare il tailandese
+선물 사려고 왔어요=Sono venuto a comprare un regalo
+잠깐 쉬려고 앉았어=Mi sono seduto per riposarmi un po'
+건강을 위해서 매일 걸어요=Cammino ogni giorno per la mia salute
+가족을 위해서 일해요=Lavoro per la mia famiglia
+그거 뭐 하려고 사=Per cosa lo stai comprando?
+그거 뭐 하려고=Cosa ne farai?
+얼굴 보려고 왔지=Sono venuto a trovarti
+늦지 않으려고 일찍 나왔어요=Sono partito presto per non arrivare in ritardo
