@@ -25891,3 +25891,13 @@ ATM 어디 있어요=Di manakah ATM?
 비싼 대신 맛있어=Memang mahal, tapi rasanya sedap
 나 대신 가 줄 수 있어=Bolehkah anda pergi ke tempat saya?
 택시 대신 걸어가자=Jom jalan kaki daripada naik teksi
+
+# --- 대화 486: 메신저 자주 쓰는 말 366 (~는 척) (2026-12-03) ---
+자는 척하지 마=Jangan berpura-pura tidur
+괜찮은 척했어=Saya berpura-pura tidak apa-apa
+못 본 척했어=Saya berpura-pura tidak melihatnya
+아픈 척하는 거 아니야=Bukankah anda hanya berpura-pura sakit?
+바쁜 척 좀 그만해=Berhenti berpura-pura sibuk
+아는 척하지 마=Jangan bertindak seperti yang anda tahu
+못 들은 척하지 마=Jangan berpura-pura tidak mendengar saya
+친한 척하지 마=Jangan berlagak seperti kita dekat

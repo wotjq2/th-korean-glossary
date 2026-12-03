@@ -21726,3 +21726,13 @@ ATM 어디 있어요=Nasaan ang ATM?
 비싼 대신 맛있어=Mahal pero masarap ang lasa
 나 대신 가 줄 수 있어=Pwede ka bang pumunta sa pwesto ko?
 택시 대신 걸어가자=Maglakad tayo imbes na mag-taxi
+
+# --- 대화 486: 메신저 자주 쓰는 말 366 (~는 척) (2026-12-03) ---
+자는 척하지 마=Huwag magpanggap na tulog
+괜찮은 척했어=Nagkunwari akong okay
+못 본 척했어=Nagkunwari akong hindi nakita
+아픈 척하는 거 아니야=Hindi ka ba nagpapanggap lang na may sakit?
+바쁜 척 좀 그만해=Itigil ang pagpapanggap na abala
+아는 척하지 마=Wag kang umarte na parang alam mo
+못 들은 척하지 마=Huwag kang magpanggap na hindi mo ako narinig
+친한 척하지 마=Wag kang umarte na parang close tayo

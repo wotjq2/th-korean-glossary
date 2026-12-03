@@ -62896,3 +62896,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 오늘 쉬는 대신 내일 일찍 와=Reposez-vous aujourd'hui, mais venez tôt demain
 비싼 대신 맛있어=C'est cher, mais c'est bon
 택시 대신 걸어가자=Marchons au lieu de prendre un taxi
+
+# --- 대화 486: 메신저 자주 쓰는 말 366 (~는 척) (2026-12-03) ---
+자는 척하지 마=Ne fais pas semblant de dormir
+괜찮은 척했어=J'ai fait semblant d'aller bien
+못 본 척했어=J'ai fait semblant de ne pas le voir
+아픈 척하는 거 아니야=Tu ne fais pas juste semblant d'être malade ?
+바쁜 척 좀 그만해=Arrête de faire semblant d'être occupé
+아는 척하지 마=N'agis pas comme tu le sais
+못 들은 척하지 마=Ne prétends pas que tu ne m'as pas entendu
+친한 척하지 마=N'agis pas comme si nous étions proches
