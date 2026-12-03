@@ -62124,3 +62124,13 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 듣다 보니 좋아졌어=Cuanto más lo escuchaba más me gustaba
 쓰다 보니 익숙해졌어요=Me acostumbré mientras lo seguía usando.
 놀다 보니 숙제를 잊어버렸어=Estaba jugando y olvidé mi tarea.
+
+# --- 대화 396: 메신저 자주 쓰는 말 276 (~ㄴ다는 게) (2026-12-03) ---
+전화한다는 게 깜빡했어=Quería llamar pero se me olvidó
+문자 보낸다는 게 잘못 보냈어=Quería enviarte un mensaje de texto pero se lo envié a la persona equivocada.
+일찍 일어난다는 게 늦잠 잤어=Quise levantarme temprano pero me quedé dormido
+조금만 먹는다는 게 다 먹었어=Quise comer solo un poco pero me lo comí todo.
+소금 넣는다는 게 설탕 넣었어=Quise agregar sal pero agregué azúcar.
+말한다는 게 잊어버렸어요=Quería decírtelo pero lo olvidé
+왼쪽으로 간다는 게 오른쪽으로 갔어=Quise ir a la izquierda pero fui a la derecha
+잠깐 쉰다는 게 잠들었어=Quería descansar un poco pero me quedé dormido.

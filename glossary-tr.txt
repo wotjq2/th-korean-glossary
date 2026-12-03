@@ -31417,3 +31417,13 @@ ATM 어디 있어요=ATM nerede?
 듣다 보니 좋아졌어=Dinledikçe daha da hoşuma gitti
 쓰다 보니 익숙해졌어요=Kullandıkça alıştım
 놀다 보니 숙제를 잊어버렸어=Oyun oynuyordum ve ödevimi unuttum
+
+# --- 대화 396: 메신저 자주 쓰는 말 276 (~ㄴ다는 게) (2026-12-03) ---
+전화한다는 게 깜빡했어=Aramak istemiştim ama unuttum
+문자 보낸다는 게 잘못 보냈어=Sana mesaj atacaktım ama yanlış kişiye gönderdim
+일찍 일어난다는 게 늦잠 잤어=Erken kalkmayı düşünüyordum ama uyuyakalmışım
+조금만 먹는다는 게 다 먹었어=Biraz yemek istemiştim ama hepsini yedim
+소금 넣는다는 게 설탕 넣었어=Tuz eklemek istemiştim ama şeker ekledim
+말한다는 게 잊어버렸어요=sana söyleyecektim ama unuttum
+왼쪽으로 간다는 게 오른쪽으로 갔어=Sola gitmeyi düşünüyordum ama sağa gittim
+잠깐 쉰다는 게 잠들었어=Biraz dinlenmek istiyordum ama uyuyakaldım
