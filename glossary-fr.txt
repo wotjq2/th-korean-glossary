@@ -62433,3 +62433,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 가까우면 몰라도 거긴 너무 멀어=Si c'était proche peut-être, mais c'est trop loin
 급하면 몰라도 내일 해도 돼=Sauf si c'est urgent, tu peux le faire demain
 비가 오면 몰라도 갈 거야=Sauf s'il pleut, j'y vais
+
+# --- 대화 438: 메신저 자주 쓰는 말 318 (툭하면·걸핏하면) (2026-12-03) ---
+툭하면 늦어=Tu es toujours en retard
+걸핏하면 화내=Tu te mets en colère pour chaque petite chose
+툭하면 울어요=Tu pleures si facilement
+툭하면 아프다고 해=Tu dis toujours que tu es malade
+툭하면 인터넷이 끊겨요=Internet continue de se couper
+툭하면 약속을 취소해=Tu annules toujours des projets
+툭하면 배가 아파요=J'ai mal au ventre tout le temps

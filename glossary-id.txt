@@ -52689,3 +52689,13 @@ ATM 어디 있어요=Dimana ATMnya?
 한두 번이면 몰라도 매일은 힘들어=Sekali atau dua kali tidak apa-apa, tetapi setiap hari itu sulit
 싸면 몰라도 이 가격엔 안 사=Kalau murah mungkin, tapi tidak dengan harga segini
 급하면 몰라도 내일 해도 돼=Kecuali mendesak, Anda bisa melakukannya besok
+
+# --- 대화 438: 메신저 자주 쓰는 말 318 (툭하면·걸핏하면) (2026-12-03) ---
+툭하면 늦어=Kamu selalu terlambat
+걸핏하면 화내=Anda marah atas setiap hal kecil
+툭하면 울어요=Kamu mudah sekali menangis
+툭하면 아프다고 해=Kamu selalu bilang kamu sakit
+툭하면 인터넷이 끊겨요=Internet terus terputus
+툭하면 고장 나=Itu rusak sepanjang waktu
+툭하면 약속을 취소해=Anda selalu membatalkan rencana
+툭하면 배가 아파요=Perutku sakit sepanjang waktu

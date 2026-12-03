@@ -37901,3 +37901,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 가까우면 몰라도 거긴 너무 멀어=Może gdyby było blisko, ale jest za daleko
 급하면 몰라도 내일 해도 돼=Jeśli nie jest to pilne, możesz to zrobić jutro
 비가 오면 몰라도 갈 거야=Chyba że będzie padać to jadę
+
+# --- 대화 438: 메신저 자주 쓰는 말 318 (툭하면·걸핏하면) (2026-12-03) ---
+툭하면 늦어=Zawsze się spóźniasz
+걸핏하면 화내=Złościsz się z powodu każdej najmniejszej rzeczy
+툭하면 울어요=Tak łatwo płaczesz
+툭하면 아프다고 해=Zawsze mówisz, że jesteś chory
+툭하면 인터넷이 끊겨요=Internet ciągle się wyłącza
+툭하면 약속을 취소해=Zawsze odwołujesz plany
+툭하면 배가 아파요=Cały czas boli mnie brzuch

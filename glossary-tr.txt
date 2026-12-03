@@ -31863,3 +31863,12 @@ ATM 어디 있어요=ATM nerede?
 가까우면 몰라도 거긴 너무 멀어=Yakın olsaydı belki ama çok uzaktı
 급하면 몰라도 내일 해도 돼=Acil olmadığı sürece yarın yapabilirsiniz
 비가 오면 몰라도 갈 거야=Yağmur yağmazsa gideceğim
+
+# --- 대화 438: 메신저 자주 쓰는 말 318 (툭하면·걸핏하면) (2026-12-03) ---
+툭하면 늦어=Her zaman geç kalıyorsun
+걸핏하면 화내=En ufak şeye sinirleniyorsun
+툭하면 울어요=Çok kolay ağlıyorsun
+툭하면 아프다고 해=Her zaman hasta olduğunu söylüyorsun
+툭하면 인터넷이 끊겨요=İnternet sürekli kesiliyor
+툭하면 약속을 취소해=Planları her zaman iptal ediyorsun
+툭하면 배가 아파요=Karnım sürekli ağrıyor
