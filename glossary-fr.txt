@@ -61892,3 +61892,16 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 작년에 비해 많이 올랐어요=Cela a beaucoup augmenté par rapport à l'année dernière
 한국에 비해 물가가 싸요=Les prix sont bas par rapport à la Corée
 평소에 비해 조용하네=C'est calme par rapport à d'habitude
+
+# --- 대화 387: 메신저 자주 쓰는 말 267 (~라서) (2026-12-03) ---
+주말이라서 사람이 많아요=C'est le week-end donc il y a du monde
+휴일이라서 문 닫았어요=C'est fermé parce que c'est un jour férié
+처음이라서 잘 몰랐어요=C'était ma première fois donc je ne savais pas
+외국인이라서 잘 몰라요=Je suis étranger donc je ne sais pas grand chose
+퇴근 시간이라서 차가 막혀요=C'est l'heure de pointe donc la circulation est mauvaise
+새벽이라서 조용해=C'est tôt le matin donc c'est calme
+비수기라서 싸요=C'est hors saison donc c'est pas cher
+친구라서 하는 말이야=Je dis ça parce que tu es mon ami
+학생이라서 할인돼요=Je bénéficie d'une réduction parce que je suis étudiant
+여름이라서 너무 더워요=C'est l'été donc il fait très chaud
+마지막 날이라서 아쉬워=C'est le dernier jour donc je suis triste de partir

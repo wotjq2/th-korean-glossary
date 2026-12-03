@@ -31321,3 +31321,14 @@ ATM 어디 있어요=ATM nerede?
 크기에 비해 가벼워요=Boyutuna göre hafiftir
 작년에 비해 많이 올랐어요=Geçen yıla göre çok arttı
 한국에 비해 물가가 싸요=Fiyatlar Kore'ye göre düşük
+
+# --- 대화 387: 메신저 자주 쓰는 말 267 (~라서) (2026-12-03) ---
+주말이라서 사람이 많아요=Hafta sonu olduğu için kalabalık
+처음이라서 잘 몰랐어요=İlk seferimdi o yüzden bilmiyordum
+외국인이라서 잘 몰라요=Ben yabancıyım pek bir şey bilmiyorum
+퇴근 시간이라서 차가 막혀요=Yoğun saat olduğu için trafik kötü
+비수기라서 싸요=Sezon dışı olduğu için ucuz
+친구라서 하는 말이야=Bunu söylüyorum çünkü sen benim arkadaşımsın
+학생이라서 할인돼요=Öğrenci olduğum için indirim alıyorum
+여름이라서 너무 더워요=Yaz olduğu için hava çok sıcak
+마지막 날이라서 아쉬워=Bugün son günüm, bu yüzden ayrıldığım için üzgünüm
