@@ -39143,3 +39143,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 그렇게 비쌀 정도는 아니에요=Es ist nicht so teuer
 잘한다고 할 정도는 아니에요=Ich würde nicht sagen, dass ich gut darin bin
 추울 정도는 아니야=Es ist gar nicht so kalt
+
+# --- 대화 443: 메신저 자주 쓰는 말 323 (~ㄴ 셈 치고) (2026-12-03) ---
+속는 셈 치고 믿어 봐=Nutzen Sie einfach die Chance und vertrauen Sie mir
+없는 셈 치자=Tun wir einfach so, als hätten wir es nicht
+못 들은 셈 칠게=Ich tue so, als hätte ich das nicht gehört
+잃어버린 셈 쳐=Betrachten Sie es einfach als verloren
+운동한 셈 치자=Nennen wir es einfach Übung
+비싼 수업료 낸 셈 치자=Nennen wir es eine teure Lektion
+선물한 셈 칠게=Ich werde es einfach als Geschenk betrachten

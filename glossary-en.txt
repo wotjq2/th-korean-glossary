@@ -67993,3 +67993,12 @@ ATM 어디 있어요=Where is an ATM?
 그렇게 비쌀 정도는 아니에요=It's not that expensive
 잘한다고 할 정도는 아니에요=I wouldn't say I'm good at it
 추울 정도는 아니야=It's not all that cold
+
+# --- 대화 443: 메신저 자주 쓰는 말 323 (~ㄴ 셈 치고) (2026-12-03) ---
+속는 셈 치고 믿어 봐=Just take a chance and trust me
+없는 셈 치자=Let's just pretend we don't have it
+못 들은 셈 칠게=I'll pretend I didn't hear that
+잃어버린 셈 쳐=Just consider it lost
+운동한 셈 치자=Let's just call it exercise
+비싼 수업료 낸 셈 치자=Let's call it an expensive lesson
+선물한 셈 칠게=I'll just consider it a gift
