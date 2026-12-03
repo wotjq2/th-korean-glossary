@@ -36655,3 +36655,15 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 안 비싸면 살게요=Eu compro se não for caro
 맵지만 않으면 다 잘 먹어요=Eu como de tudo, desde que não seja picante
 차만 안 막히면 금방 가요=Se não houver trânsito não demorará muito
+
+# --- 대화 399: 메신저 자주 쓰는 말 279 (~게? 되묻기) (2026-12-03) ---
+뭐 하게=O que você vai fazer com isso?
+어디 가게=Onde você está indo?
+그거 사게=Você vai comprar isso?
+벌써 가게=Você já está indo embora?
+혼자 다 먹게=Você vai comer tudo sozinho?
+이 시간에 나가게=Você vai sair a esta hora?
+그걸로 뭐 하시게요=O que você vai fazer com isso?
+진짜 하게=Você realmente vai fazer isso?
+누구 주게=Para quem você vai dar?
+또 시키게=Você está pedindo mais?

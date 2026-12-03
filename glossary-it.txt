@@ -34757,3 +34757,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 안 비싸면 살게요=Lo comprerò se non è caro
 맵지만 않으면 다 잘 먹어요=Mangio tutto purché non sia piccante
 차만 안 막히면 금방 가요=Se non c'è traffico non ci vorrà molto
+
+# --- 대화 399: 메신저 자주 쓰는 말 279 (~게? 되묻기) (2026-12-03) ---
+뭐 하게=Cosa ne farai?
+어디 가게=Dove stai andando?
+벌써 가게=Te ne vai già?
+혼자 다 먹게=Lo mangerai tutto da solo?
+이 시간에 나가게=Esci a quest'ora?
+그걸로 뭐 하시게요=Cosa ne farai?
+진짜 하게=Lo farai davvero?
+누구 주게=A chi lo regalerai?
+또 시키게=Ne stai ordinando di più?

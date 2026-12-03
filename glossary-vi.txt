@@ -55224,3 +55224,12 @@ ATM 어디 있어요=ATM ở đâu?
 멀지만 않으면 걸어갈게=Tôi sẽ đi bộ nếu nó không xa
 안 비싸면 살게요=Tôi sẽ mua nó nếu nó không đắt
 맵지만 않으면 다 잘 먹어요=Tôi ăn mọi thứ miễn là không cay
+
+# --- 대화 399: 메신저 자주 쓰는 말 279 (~게? 되묻기) (2026-12-03) ---
+뭐 하게=Bạn sẽ làm gì với nó?
+어디 가게=Bạn đang đi đâu?
+그거 사게=Bạn có định mua cái đó không?
+혼자 다 먹게=Cậu định tự mình ăn hết à?
+이 시간에 나가게=Bạn có ra ngoài vào giờ này không?
+누구 주게=Bạn sẽ đưa nó cho ai?
+또 시키게=Bạn có đặt hàng nhiều hơn không?

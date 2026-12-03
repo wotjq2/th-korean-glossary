@@ -31449,3 +31449,14 @@ ATM 어디 있어요=ATM nerede?
 안 비싸면 살게요=pahalı değilse alırım
 맵지만 않으면 다 잘 먹어요=Baharatlı olmadığı sürece her şeyi yerim
 차만 안 막히면 금방 가요=Trafik yoksa uzun sürmez
+
+# --- 대화 399: 메신저 자주 쓰는 말 279 (~게? 되묻기) (2026-12-03) ---
+뭐 하게=Bununla ne yapacaksın?
+어디 가게=Nereye gidiyorsun?
+벌써 가게=Zaten gidiyor musun?
+혼자 다 먹게=Hepsini kendin mi yiyeceksin?
+이 시간에 나가게=Bu saatte dışarı mı çıkıyorsun?
+그걸로 뭐 하시게요=Bununla ne yapacaksın?
+진짜 하게=Bunu gerçekten yapacak mısın?
+누구 주게=Kime vereceksin?
+또 시키게=Daha fazla mı sipariş veriyorsunuz?
