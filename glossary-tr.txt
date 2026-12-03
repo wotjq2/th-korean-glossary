@@ -31180,3 +31180,13 @@ QR 코드 보내 주세요=Lütfen bana QR kodunu gönderin
 목이랑 어깨 위주로 해 주세요=Lütfen boynuma ve omuzlarıma odaklanın
 간지러워요=Gıdıklıyor
 너무 아파요 좀 약하게 해 주세요=Çok acıyor, lütfen daha nazik ol
+
+# --- 대화 372: 메신저 자주 쓰는 말 252 (기분 설레·떨려·답답해) (2026-12-03) ---
+내일 여행 가서 설레=Heyecanlıyım çünkü yarın bir geziye çıkıyorum
+발표 때문에 너무 떨려요=Sunum konusunda çok gerginim
+너무 지루해=Çok sıkıcı
+뿌듯해=Gurur duyuyorum
+두근두근해=Kalbim çarpıyor
+마음이 놓여요=rahatlamış hissediyorum
+허무해=Boş hissediyorum
+감동받았어=etkilendim

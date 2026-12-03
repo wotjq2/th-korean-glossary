@@ -61876,3 +61876,12 @@ QR 코드 보내 주세요=Por favor envíame el código QR
 오일 마사지 해 주세요=quisiera un masaje con aceite por favor
 타이 마사지 받아 봤어=¿Has probado un masaje tailandés?
 목이랑 어깨 위주로 해 주세요=Por favor concéntrate en mi cuello y hombros.
+
+# --- 대화 372: 메신저 자주 쓰는 말 252 (기분 설레·떨려·답답해) (2026-12-03) ---
+내일 여행 가서 설레=Estoy emocionado porque mañana me voy de viaje.
+너무 지루해=es tan aburrido
+신난다=estoy emocionado
+뿌듯해=me siento orgulloso
+마음이 놓여요=me siento aliviado
+허무해=me siento vacío
+울컥했어=Me conmovieron hasta las lágrimas

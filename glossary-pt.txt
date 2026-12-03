@@ -36371,3 +36371,14 @@ QR 코드 보내 주세요=Por favor me envie o código QR
 목이랑 어깨 위주로 해 주세요=Por favor, concentre-se no meu pescoço e ombros
 간지러워요=Faz cócegas
 너무 아파요 좀 약하게 해 주세요=Dói muito, por favor, seja mais gentil
+
+# --- 대화 372: 메신저 자주 쓰는 말 252 (기분 설레·떨려·답답해) (2026-12-03) ---
+내일 여행 가서 설레=Estou animado porque vou viajar amanhã
+발표 때문에 너무 떨려요=Estou tão nervoso com a apresentação
+너무 지루해=É tão chato
+신난다=Estou emocionado
+뿌듯해=Eu me sinto orgulhoso
+마음이 놓여요=Eu me sinto aliviado
+허무해=Eu me sinto vazio
+감동받았어=Eu fui tocado
+울컥했어=Fiquei comovido até as lágrimas

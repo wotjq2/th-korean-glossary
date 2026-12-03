@@ -24768,3 +24768,13 @@ QR 코드 보내 주세요=Sila hantar kod QR kepada saya
 목이랑 어깨 위주로 해 주세요=Tolong fokus pada leher dan bahu saya
 간지러워요=Ia menggeletek
 너무 아파요 좀 약하게 해 주세요=Ia terlalu menyakitkan, sila pergi lebih lembut
+
+# --- 대화 372: 메신저 자주 쓰는 말 252 (기분 설레·떨려·답답해) (2026-12-03) ---
+내일 여행 가서 설레=Saya teruja kerana saya akan pergi melancong esok
+너무 지루해=Ia sangat membosankan
+신난다=Saya teruja
+뿌듯해=Saya berasa bangga
+마음이 놓여요=Saya rasa lega
+허무해=saya rasa kosong
+감동받았어=Saya tersentuh
+울컥했어=Saya terharu sehingga menitiskan air mata

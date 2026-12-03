@@ -61746,3 +61746,13 @@ QR 코드 보내 주세요=S'il vous plaît envoyez-moi le code QR
 목이랑 어깨 위주로 해 주세요=S'il te plaît, concentre-toi sur mon cou et mes épaules
 간지러워요=Ça chatouille
 너무 아파요 좀 약하게 해 주세요=Ça fait trop mal, s'il te plaît, vas-y plus doucement
+
+# --- 대화 372: 메신저 자주 쓰는 말 252 (기분 설레·떨려·답답해) (2026-12-03) ---
+내일 여행 가서 설레=Je suis excité parce que je pars en voyage demain
+발표 때문에 너무 떨려요=Je suis tellement nerveux à propos de la présentation
+너무 지루해=C'est tellement ennuyeux
+뿌듯해=je me sens fier
+마음이 놓여요=je me sens soulagé
+허무해=je me sens vide
+감동받았어=j'ai été touché
+울컥했어=J'ai été ému aux larmes
