@@ -62283,3 +62283,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 배고플 만도 하지=Pas étonnant que tu aies faim
 걱정할 만도 해요=C'est compréhensible que tu sois inquiet
 놀랄 만도 하지=Pas étonnant que tu aies été surpris
+
+# --- 대화 423: 메신저 자주 쓰는 말 303 (~ㄹ 게 뻔해) (2026-12-03) ---
+걔 또 늦을 게 뻔해=Ils seront encore en retard, c'est sûr
+또 잊어버릴 게 뻔해=J'oublierai encore, c'est sûr
+안 된다고 할 게 뻔해=Ils diront non, c'est sûr
+지금 가면 사람 많을 게 뻔해=Si nous y allons maintenant, il y aura certainement du monde
+결과는 뻔해=Le résultat est évident
+뻔한 얘기야=C'est la même vieille histoire
+안 봐도 뻔해=Je n'ai même pas besoin de regarder, c'est évident

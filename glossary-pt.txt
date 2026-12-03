@@ -36924,3 +36924,13 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 배고플 만도 하지=Não admira que você esteja com fome
 걱정할 만도 해요=É compreensível que você esteja preocupado
 놀랄 만도 하지=Não admira que você tenha ficado surpreso
+
+# --- 대화 423: 메신저 자주 쓰는 말 303 (~ㄹ 게 뻔해) (2026-12-03) ---
+걔 또 늦을 게 뻔해=Eles vão se atrasar de novo com certeza
+또 잊어버릴 게 뻔해=Vou esquecer de novo com certeza
+비쌀 게 뻔해요=Vai ser caro com certeza
+안 된다고 할 게 뻔해=Eles dirão não com certeza
+지금 가면 사람 많을 게 뻔해=Se formos agora, com certeza estará lotado
+결과는 뻔해=O resultado é óbvio
+뻔한 얘기야=É a mesma velha história
+안 봐도 뻔해=Eu nem preciso olhar, é óbvio

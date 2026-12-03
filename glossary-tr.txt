@@ -31712,3 +31712,14 @@ ATM 어디 있어요=ATM nerede?
 배고플 만도 하지=Aç olmana şaşmamalı
 걱정할 만도 해요=Endişelenmen anlaşılır bir şey
 놀랄 만도 하지=Şaşırmana şaşmamalı
+
+# --- 대화 423: 메신저 자주 쓰는 말 303 (~ㄹ 게 뻔해) (2026-12-03) ---
+걔 또 늦을 게 뻔해=Kesinlikle yine geç kalacaklar
+또 잊어버릴 게 뻔해=Kesinlikle tekrar unutacağım
+비쌀 게 뻔해요=Kesinlikle pahalı olacak
+안 된다고 할 게 뻔해=Kesinlikle hayır diyecekler
+지금 가면 사람 많을 게 뻔해=Şimdi gidersek kesinlikle kalabalık olacak
+혼날 게 뻔해=Kesinlikle azarlanacağım
+결과는 뻔해=Sonuç ortada
+뻔한 얘기야=Bu aynı eski hikaye
+안 봐도 뻔해=Bakmaya bile gerek yok, apaçık ortada
