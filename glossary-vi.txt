@@ -55854,3 +55854,13 @@ ATM 어디 있어요=ATM ở đâu?
 틈틈이 공부하고 있어요=Tôi học bất cứ khi nào tôi có thời gian rảnh
 생각할 틈도 없었어=Tôi thậm chí không có thời gian để suy nghĩ
 화장실 갈 틈도 없었어=Tôi thậm chí còn không có thời gian để đi vệ sinh
+
+# --- 대화 462: 메신저 자주 쓰는 말 342 (그러다 ~) (2026-12-03) ---
+그러다 감기 걸려=Bạn sẽ bị cảm lạnh như thế
+그러다 다쳐=Bạn sẽ bị tổn thương khi làm điều đó
+그러다 늦어=Bạn sẽ bị trễ với tốc độ này
+그러다 배탈 나=Bạn sẽ bị đau bụng khi làm điều đó
+그러다 큰일 나=Bạn sẽ gặp rắc rối lớn khi làm điều đó
+그러다 눈 나빠져=Bạn sẽ làm hỏng đôi mắt của bạn khi làm điều đó
+그러다 살찐다=Bạn sẽ tăng cân như thế
+그러다 혼난다=Bạn sẽ gặp rắc rối vì điều đó

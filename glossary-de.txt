@@ -39327,3 +39327,8 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 틈틈이 공부하고 있어요=Ich lerne, wann immer ich eine freie Minute habe
 생각할 틈도 없었어=Ich hatte nicht einmal Zeit zum Nachdenken
 화장실 갈 틈도 없었어=Ich hatte nicht einmal Zeit, auf die Toilette zu gehen
+
+# --- 대화 462: 메신저 자주 쓰는 말 342 (그러다 ~) (2026-12-03) ---
+그러다 감기 걸려=Du wirst dir so eine Erkältung holen
+그러다 혼난다=Dafür wirst du Ärger bekommen
+그러다 잠 못 자=So wirst du nicht schlafen können

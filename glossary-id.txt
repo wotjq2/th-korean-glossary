@@ -52920,3 +52920,12 @@ ATM 어디 있어요=Dimana ATMnya?
 틈틈이 공부하고 있어요=Saya belajar setiap kali saya punya waktu luang
 생각할 틈도 없었어=Aku bahkan tidak punya waktu untuk berpikir
 화장실 갈 틈도 없었어=Aku bahkan tidak punya waktu untuk pergi ke kamar mandi
+
+# --- 대화 462: 메신저 자주 쓰는 말 342 (그러다 ~) (2026-12-03) ---
+그러다 감기 걸려=Anda akan masuk angin seperti itu
+그러다 다쳐=Anda akan terluka jika melakukan hal itu
+그러다 배탈 나=Anda akan sakit perut jika melakukan hal itu
+그러다 큰일 나=Anda akan mendapat masalah besar saat melakukan hal itu
+그러다 눈 나빠져=Anda akan merusak mata Anda melakukan hal itu
+그러다 살찐다=Berat badan Anda akan bertambah seperti itu
+그러다 혼난다=Anda akan mendapat masalah karenanya
