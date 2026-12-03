@@ -54774,3 +54774,12 @@ QR 코드 보내 주세요=Vui lòng gửi cho tôi mã QR
 그 얘기 하려던 참이었어=Tôi vừa định nói điều đó
 마침 잘 왔어=Bạn đã đến đúng lúc
 마침 잘됐다=Đó là thời điểm hoàn hảo
+
+# --- 대화 354: 메신저 자주 쓰는 말 234 (~던) (2026-12-03) ---
+어제 갔던 식당 기억나=Bạn có nhớ nhà hàng chúng ta đã đến hôm qua không?
+전에 갔던 데 또 가자=Hãy quay lại nơi chúng ta đã đến trước đây
+내가 쓰던 폰이야=Đây là chiếc điện thoại tôi từng sử dụng
+하던 얘기 계속해=Hãy tiếp tục với những gì bạn đang nói
+하던 일 마저 할게요=Tôi sẽ hoàn thành việc tôi đang làm
+예전에 살던 동네예요=Đây là khu phố tôi từng sống
+아까 보던 거 뭐야=Lúc trước bạn đã nhìn thấy gì?

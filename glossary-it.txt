@@ -34295,3 +34295,12 @@ QR 코드 보내 주세요=Per favore, inviami il codice QR
 마침 잘 왔어=Sei arrivato proprio al momento giusto
 마침 잘됐다=E' un tempismo perfetto
 마침 근처에 있어요=Mi trovo nelle vicinanze
+
+# --- 대화 354: 메신저 자주 쓰는 말 234 (~던) (2026-12-03) ---
+어제 갔던 식당 기억나=Ti ricordi il ristorante in cui siamo stati ieri?
+전에 갔던 데 또 가자=Torniamo al posto in cui siamo stati prima
+하던 얘기 계속해=Continua con quello che stavi dicendo
+하던 일 마저 할게요=Finirò quello che stavo facendo
+자주 가던 카페가 없어졌어=Il bar dove andavo spesso non c'è più
+예전에 살던 동네예요=Questo è il quartiere in cui vivevo
+아까 보던 거 뭐야=Cosa stavi guardando prima?
