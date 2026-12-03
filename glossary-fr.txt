@@ -62915,3 +62915,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 어디냬=Ils demandent où tu es
 다음에 만나재=Ils disent, rencontrons-nous la prochaine fois
 벌써 도착했대=Ils ont dit qu'ils étaient déjà arrivés
+
+# --- 대화 488: 메신저 자주 쓰는 말 368 (~사이에·~동안) (2026-12-03) ---
+자는 사이에 비가 왔어=Il a plu pendant que je dormais
+내가 없는 동안 누가 왔어=Est-ce que quelqu'un est venu pendant mon absence ?
+잠깐 한눈판 사이에 없어졌어=Il a disparu pendant que je détournais le regard pendant une seconde
+기다리는 동안 커피 마실래=Voulez-vous un café en attendant ?
+여행하는 동안 연락 못 해=Je ne peux pas rester en contact pendant que je voyage
+모르는 사이에 시간이 다 갔어=Le temps a passé sans que je m'en aperçoive
+방학 동안 뭐 했어=Qu'as-tu fait pendant les vacances ?
