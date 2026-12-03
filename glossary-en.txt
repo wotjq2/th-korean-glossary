@@ -67332,3 +67332,16 @@ ATM 어디 있어요=Where is an ATM?
 요즘 이 노래만 들어=I only listen to this song these days
 볼륨 좀 줄여 줘=Turn down the volume please
 같이 불러요=Let's sing together
+
+# --- 대화 384: 메신저 자주 쓰는 말 264 (~느라고) (2026-12-03) ---
+일하느라 못 봤어=I was working so I didn't see it
+자느라 전화 못 받았어=I was sleeping so I missed your call
+준비하느라 바빴어요=I was busy getting ready
+운전하느라 답장 못 했어=I was driving so I couldn't reply
+밥 먹느라 못 들었어=I was eating so I didn't hear it
+공부하느라 정신없어=I'm swamped with studying
+아이 보느라 힘들었어요=Taking care of the kids wore me out
+이사하느라 연락 못 했어요=I was moving so I couldn't contact you
+샤워하느라 못 받았어=I was in the shower so I missed it
+기다리느라 지쳤어=I'm worn out from waiting
+돈 모으느라 힘들어=Saving money is tough

@@ -24880,3 +24880,14 @@ ATM 어디 있어요=Di manakah ATM?
 이 가수 알아=Adakah anda mengenali penyanyi ini?
 볼륨 좀 줄여 줘=Tolong kecilkan kelantangan
 같이 불러요=Mari kita menyanyi bersama
+
+# --- 대화 384: 메신저 자주 쓰는 말 264 (~느라고) (2026-12-03) ---
+일하느라 못 봤어=Saya bekerja jadi saya tidak melihatnya
+자느라 전화 못 받았어=Saya sedang tidur jadi saya terlepas panggilan awak
+준비하느라 바빴어요=Saya sibuk bersiap
+운전하느라 답장 못 했어=Saya memandu jadi saya tidak dapat membalas
+밥 먹느라 못 들었어=Saya sedang makan jadi saya tidak mendengarnya
+아이 보느라 힘들었어요=Menjaga anak-anak meletihkan saya
+샤워하느라 못 받았어=Saya sedang mandi jadi saya terlepas
+기다리느라 지쳤어=Saya letih menunggu
+돈 모으느라 힘들어=Menyimpan wang adalah sukar

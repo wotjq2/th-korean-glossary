@@ -61857,3 +61857,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 요즘 이 노래만 들어=Je n'écoute que cette chanson ces jours-ci
 볼륨 좀 줄여 줘=Baissez le volume s'il vous plaît
 같이 불러요=Chantons ensemble
+
+# --- 대화 384: 메신저 자주 쓰는 말 264 (~느라고) (2026-12-03) ---
+자느라 전화 못 받았어=Je dormais donc j'ai raté ton appel
+준비하느라 바빴어요=J'étais occupé à me préparer
+운전하느라 답장 못 했어=Je conduisais donc je ne pouvais pas répondre
+밥 먹느라 못 들었어=Je mangeais donc je ne l'ai pas entendu
+아이 보느라 힘들었어요=Prendre soin des enfants m'a épuisé
+이사하느라 연락 못 했어요=Je déménageais donc je ne pouvais pas te contacter
+샤워하느라 못 받았어=J'étais sous la douche donc je l'ai raté
+기다리느라 지쳤어=Je suis épuisé d'attendre
+돈 모으느라 힘들어=Économiser de l'argent est difficile

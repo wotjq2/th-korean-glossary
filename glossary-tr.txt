@@ -31286,3 +31286,16 @@ ATM 어디 있어요=ATM nerede?
 요즘 이 노래만 들어=Bu aralar sadece bu şarkıyı dinliyorum
 볼륨 좀 줄여 줘=Sesi kısın lütfen
 같이 불러요=Hadi birlikte şarkı söyleyelim
+
+# --- 대화 384: 메신저 자주 쓰는 말 264 (~느라고) (2026-12-03) ---
+일하느라 못 봤어=Çalışıyordum o yüzden göremedim
+자느라 전화 못 받았어=Uyuyordum bu yüzden aramanı kaçırdım
+준비하느라 바빴어요=hazırlanmakla meşguldüm
+운전하느라 답장 못 했어=Araba kullanıyordum bu yüzden cevap veremedim
+밥 먹느라 못 들었어=Yemek yiyordum o yüzden duymadım
+공부하느라 정신없어=ders çalışmakla meşgulüm
+아이 보느라 힘들었어요=Çocuklarla ilgilenmek beni yıprattı
+이사하느라 연락 못 했어요=Taşınıyordum bu yüzden seninle iletişime geçemedim
+샤워하느라 못 받았어=Duştaydım o yüzden kaçırdım
+기다리느라 지쳤어=beklemekten yoruldum
+돈 모으느라 힘들어=Para biriktirmek zordur

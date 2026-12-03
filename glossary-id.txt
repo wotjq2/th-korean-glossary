@@ -52120,3 +52120,15 @@ ATM 어디 있어요=Dimana ATMnya?
 요즘 이 노래만 들어=Saya hanya mendengarkan lagu ini hari ini
 볼륨 좀 줄여 줘=Tolong kecilkan volumenya
 같이 불러요=Ayo bernyanyi bersama
+
+# --- 대화 384: 메신저 자주 쓰는 말 264 (~느라고) (2026-12-03) ---
+일하느라 못 봤어=Saya sedang bekerja jadi saya tidak melihatnya
+자느라 전화 못 받았어=Aku sedang tidur jadi aku melewatkan panggilanmu
+준비하느라 바빴어요=Aku sedang sibuk bersiap-siap
+밥 먹느라 못 들었어=Saya sedang makan jadi saya tidak mendengarnya
+공부하느라 정신없어=Aku sibuk dengan belajar
+아이 보느라 힘들었어요=Mengurus anak-anak membuatku lelah
+이사하느라 연락 못 했어요=Aku sedang pindah jadi aku tidak bisa menghubungimu
+샤워하느라 못 받았어=Aku sedang mandi jadi aku melewatkannya
+기다리느라 지쳤어=Aku lelah menunggu
+돈 모으느라 힘들어=Menyimpan uang itu sulit
