@@ -63235,3 +63235,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 절대 다시는 안 해=nunca lo volveré a hacer
 절대 늦으면 안 돼=Absolutamente no puedes llegar tarde
 절대 말하지 마=Nunca le digas a nadie
+
+# --- 대화 510: 메신저 자주 쓰는 말 390 (갑자기·우연히·어쩌다) (2026-12-04) ---
+갑자기 생각났어=De repente me acordé
+갑자기 비가 와=de repente esta lloviendo
+우연히 만났어=Nos encontramos por casualidad
+우연히 봤어=por casualidad lo vi
+우연이네=que coincidencia
+어쩌다 다쳤어=¿Cómo te lastimaste?
+어쩌다 보니 여기까지 왔어=De alguna manera terminé aquí

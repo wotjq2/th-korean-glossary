@@ -37766,3 +37766,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 절대 아니야=Absolutamente não
 절대 늦으면 안 돼=Você absolutamente não pode se atrasar
 절대 말하지 마=Nunca conte a ninguém
+
+# --- 대화 510: 메신저 자주 쓰는 말 390 (갑자기·우연히·어쩌다) (2026-12-04) ---
+갑자기 생각났어=De repente me lembrei
+갑자기 비가 와=De repente está chovendo
+우연히 만났어=Nós nos encontramos por acaso
+우연히 봤어=Aconteceu que eu vi
+우연이네=Que coincidência
+어쩌다 다쳤어=Como você se machucou?
+어쩌다 보니 여기까지 왔어=De alguma forma eu acabei aqui

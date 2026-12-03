@@ -68679,3 +68679,12 @@ ATM 어디 있어요=Where is an ATM?
 절대 아니야=Absolutely not
 절대 늦으면 안 돼=You absolutely can't be late
 절대 말하지 마=Don't ever tell anyone
+
+# --- 대화 510: 메신저 자주 쓰는 말 390 (갑자기·우연히·어쩌다) (2026-12-04) ---
+갑자기 생각났어=I suddenly remembered
+갑자기 비가 와=It's suddenly raining
+우연히 만났어=We ran into each other by chance
+우연히 봤어=I happened to see it
+우연이네=What a coincidence
+어쩌다 다쳤어=How did you get hurt?
+어쩌다 보니 여기까지 왔어=Somehow I ended up here

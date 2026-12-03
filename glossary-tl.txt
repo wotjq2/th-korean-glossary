@@ -21944,3 +21944,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 절대 포기하지 마=Huwag na huwag kang susuko
 절대 늦으면 안 돼=Talagang hindi ka maaaring ma-late
 절대 말하지 마=Huwag na huwag mong sasabihin kahit kanino
+
+# --- 대화 510: 메신저 자주 쓰는 말 390 (갑자기·우연히·어쩌다) (2026-12-04) ---
+갑자기 생각났어=Naalala ko bigla
+갑자기 비가 와=Biglang umulan
+우연히 만났어=Nagkasalubong kami pag nagkataon
+우연이네=Anong coincidence
+어쩌다 다쳤어=Paano ka nasaktan?
+어쩌다 보니 여기까지 왔어=Kahit papaano napunta ako dito

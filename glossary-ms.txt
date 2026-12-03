@@ -26120,3 +26120,12 @@ ATM 어디 있어요=Di manakah ATM?
 절대 아니야=sama sekali tidak
 절대 늦으면 안 돼=Anda sama sekali tidak boleh terlambat
 절대 말하지 마=Jangan sesekali beritahu sesiapa
+
+# --- 대화 510: 메신저 자주 쓰는 말 390 (갑자기·우연히·어쩌다) (2026-12-04) ---
+갑자기 생각났어=Saya tiba-tiba teringat
+갑자기 비가 와=Tiba-tiba hujan
+우연히 만났어=Kami terserempak secara kebetulan
+우연히 봤어=Saya kebetulan melihatnya
+우연이네=Kebetulan sekali
+어쩌다 다쳤어=Bagaimana anda terluka?
+어쩌다 보니 여기까지 왔어=Entah bagaimana saya berakhir di sini

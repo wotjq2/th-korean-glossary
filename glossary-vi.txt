@@ -56310,3 +56310,12 @@ ATM 어디 있어요=ATM ở đâu?
 절대 아니야=Tuyệt đối không
 절대 늦으면 안 돼=Bạn tuyệt đối không thể đến muộn
 절대 말하지 마=Đừng bao giờ nói với ai
+
+# --- 대화 510: 메신저 자주 쓰는 말 390 (갑자기·우연히·어쩌다) (2026-12-04) ---
+갑자기 생각났어=Tôi chợt nhớ tới
+갑자기 비가 와=Trời đột nhiên mưa
+우연히 만났어=Chúng ta tình cờ gặp nhau
+우연히 봤어=Tôi tình cờ nhìn thấy nó
+우연이네=Thật là một sự trùng hợp ngẫu nhiên
+어쩌다 다쳤어=Bạn bị thương như thế nào?
+어쩌다 보니 여기까지 왔어=Bằng cách nào đó tôi đã kết thúc ở đây

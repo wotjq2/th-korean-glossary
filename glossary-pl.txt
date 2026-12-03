@@ -38583,3 +38583,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 절대 아니야=Absolutnie nie
 절대 늦으면 안 돼=Absolutnie nie możesz się spóźnić
 절대 말하지 마=Nigdy nikomu nie mów
+
+# --- 대화 510: 메신저 자주 쓰는 말 390 (갑자기·우연히·어쩌다) (2026-12-04) ---
+갑자기 생각났어=nagle sobie przypomniałem
+갑자기 비가 와=Nagle pada deszcz
+우연히 만났어=Wpadliśmy na siebie przez przypadek
+우연히 봤어=Przypadkiem to widziałem
+우연이네=Co za zbieg okoliczności
+어쩌다 다쳤어=Jak zostałeś ranny?
+어쩌다 보니 여기까지 왔어=Jakimś cudem tu trafiłem
