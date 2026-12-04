@@ -27741,3 +27741,8 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 오늘은 푹 쉬어=Dapatkan rehat yang baik hari ini
 충분히 그럴 수 있어=Itu boleh difahami sepenuhnya
 나는 네 편이야=Saya di pihak awak
+
+# --- 대화 692: 메신저 자주 쓰는 말 572 (혼잣말 ②) (2026-12-04) ---
+뭐 먹지=Apa yang patut saya makan?
+아 출근하기 싫다=Ugh, saya tidak mahu pergi kerja
+오늘 뭐 하지=Apa yang perlu saya lakukan hari ini?

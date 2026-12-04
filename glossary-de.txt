@@ -41427,3 +41427,8 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 오늘은 푹 쉬어=Gönnen Sie sich heute eine gute Erholung
 충분히 그럴 수 있어=Das ist völlig verständlich
 나는 네 편이야=Ich bin auf deiner Seite
+
+# --- 대화 692: 메신저 자주 쓰는 말 572 (혼잣말 ②) (2026-12-04) ---
+뭐 먹지=Was soll ich essen?
+아 출근하기 싫다=Uff, ich will nicht zur Arbeit gehen
+오늘 뭐 하지=Was soll ich heute tun?

@@ -64753,3 +64753,8 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 울고 싶으면 울어도 돼=C'est normal de pleurer si tu veux
 다 지나갈 거야=Cela aussi passera
 오늘은 푹 쉬어=Reposez-vous bien aujourd'hui
+
+# --- 대화 692: 메신저 자주 쓰는 말 572 (혼잣말 ②) (2026-12-04) ---
+뭐 먹지=Que dois-je manger ?
+아 출근하기 싫다=Ugh, je ne veux pas aller travailler
+오늘 뭐 하지=Que dois-je faire aujourd'hui ?
