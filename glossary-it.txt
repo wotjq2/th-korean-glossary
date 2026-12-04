@@ -37514,3 +37514,10 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 뭐 먹지=Cosa dovrei mangiare?
 아 출근하기 싫다=Uffa, non voglio andare a lavorare
 오늘 뭐 하지=Cosa dovrei fare oggi?
+
+# --- 대화 693: 메신저 자주 쓰는 말 573 (감사 ②) (2026-12-04) ---
+덕분에 살았어=Mi hai salvato
+말이라도 고마워=Grazie per aver detto questo, almeno
+뭐라고 감사해야 할지 모르겠어=Non so come ringraziarti
+다음에 꼭 갚을게=La prossima volta ricambierò sicuramente il favore
+멀리까지 와 줘서 고마워=Grazie per aver fatto tanta strada

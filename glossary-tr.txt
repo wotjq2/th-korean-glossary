@@ -34151,3 +34151,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 # --- 대화 692: 메신저 자주 쓰는 말 572 (혼잣말 ②) (2026-12-04) ---
 뭐 먹지=Ne yemeliyim?
 오늘 뭐 하지=Bugün ne yapmalıyım?
+
+# --- 대화 693: 메신저 자주 쓰는 말 573 (감사 ②) (2026-12-04) ---
+덕분에 살았어=Beni kurtardın
+말이라도 고마워=En azından bunu söylediğin için teşekkürler
+뭐라고 감사해야 할지 모르겠어=sana nasıl teşekkür edeceğimi bilmiyorum
+다음에 꼭 갚을게=Bir dahaki sefere iyiliğin karşılığını kesinlikle vereceğim

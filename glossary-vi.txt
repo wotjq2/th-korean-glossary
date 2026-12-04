@@ -57919,3 +57919,10 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 # --- 대화 692: 메신저 자주 쓰는 말 572 (혼잣말 ②) (2026-12-04) ---
 뭐 먹지=Tôi nên ăn gì?
 오늘 뭐 하지=Hôm nay tôi nên làm gì?
+
+# --- 대화 693: 메신저 자주 쓰는 말 573 (감사 ②) (2026-12-04) ---
+덕분에 살았어=Bạn đã cứu tôi
+말이라도 고마워=Cảm ơn vì đã nói điều đó, ít nhất
+뭐라고 감사해야 할지 모르겠어=Tôi không biết làm thế nào để cảm ơn bạn
+다음에 꼭 갚을게=Lần sau nhất định tôi sẽ trả ơn
+멀리까지 와 줘서 고마워=Cảm ơn vì đã đi một chặng đường dài như vậy
