@@ -40743,3 +40743,12 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 꽃샘추위래=Sie sagen, dass es wieder kalt wird, obwohl es Frühling ist
 손이 꽁꽁 얼었어=Meine Hände sind gefroren
 하늘이 꾸물꾸물하네=Es sieht so aus, als würde es regnen
+
+# --- 대화 619: 메신저 자주 쓰는 말 499 (요리할 때) (2026-12-04) ---
+라면 다 불었어=Die Ramen wurden ganz matschig
+밥이 너무 질어=Der Reis ist zu matschig
+고기가 덜 익었어=Das Fleisch ist nicht vollständig gegart
+다 타 버렸어=Das Essen ist völlig verbrannt
+물 끓으면 면 넣어=Fügen Sie die Nudeln hinzu, wenn das Wasser kocht
+양념에 재워 놨어=Ich habe es mariniert
+간장 조금만 더 넣어=Fügen Sie noch etwas Sojasauce hinzu
