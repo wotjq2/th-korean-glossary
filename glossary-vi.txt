@@ -56802,3 +56802,12 @@ ATM 어디 있어요=ATM ở đâu?
 누가 그랬는데=Ai đã nói vậy?
 언제 오냐고 물어봐 줘=Hãy hỏi họ khi nào họ đến
 왜 안 왔냐고 물어봤어=Tôi hỏi tại sao họ không đến
+
+# --- 대화 565: 메신저 자주 쓰는 말 445 (~ㄹ 때마다·~ㄴ 다음에) (2026-12-04) ---
+이 노래 들을 때마다 네 생각 나=Mỗi lần nghe bài hát này tôi lại nghĩ đến bạn
+만날 때마다 늦네=Bạn đến muộn mỗi lần chúng ta gặp nhau
+갈 때마다 사람이 많아=Lần nào đi cũng đông
+볼 때마다 예뻐지네=Em trông xinh hơn mỗi khi anh gặp em
+밥 먹은 다음에 전화할게=Tôi sẽ gọi cho bạn sau khi ăn xong
+일 끝난 다음에 만나자=Hãy gặp nhau sau giờ làm việc
+씻은 다음에 잘게=Tôi sẽ đi ngủ sau khi tắm rửa xong

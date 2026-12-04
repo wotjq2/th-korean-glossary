@@ -26613,3 +26613,8 @@ ATM 어디 있어요=Di manakah ATM?
 누가 그랬는데=Siapa cakap macam tu?
 언제 오냐고 물어봐 줘=Sila tanya mereka bila mereka akan datang
 왜 안 왔냐고 물어봤어=Saya bertanya mengapa mereka tidak datang
+
+# --- 대화 565: 메신저 자주 쓰는 말 445 (~ㄹ 때마다·~ㄴ 다음에) (2026-12-04) ---
+이 노래 들을 때마다 네 생각 나=Setiap kali saya mendengar lagu ini, saya teringat awak
+갈 때마다 사람이 많아=Memang sesak setiap kali saya pergi
+볼 때마다 예뻐지네=Awak kelihatan lebih cantik setiap kali saya melihat awak
