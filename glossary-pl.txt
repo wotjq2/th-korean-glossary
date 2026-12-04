@@ -38735,3 +38735,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 딱 한 번만=Tylko raz
 딱 내 스타일이야=To jest dokładnie to, co lubię
 딱 맞아=Pasuje idealnie
+
+# --- 대화 526: 메신저 자주 쓰는 말 406 (되게·정작) (2026-12-04) ---
+되게 맛있어=To naprawdę pyszne
+되게 오랜만이다=Minęło naprawdę dużo czasu
+되게 웃기다=To naprawdę zabawne
+되게 피곤해=Jestem naprawdę zmęczony
+되게 친절했어=Byli naprawdę mili
+정작 중요한 건 잊었어=Zapomniałem o jednej rzeczy, która naprawdę miała znaczenie
+정작 필요할 때는 없어=Nigdy go nie ma, kiedy go naprawdę potrzebujesz
+정작 본인은 몰라=Sama osoba nie wie
+정작 가 보니 별거 없었어=Kiedy faktycznie poszedłem, nie było to nic specjalnego

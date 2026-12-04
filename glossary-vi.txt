@@ -56468,3 +56468,14 @@ ATM 어디 있어요=ATM ở đâu?
 딱 한 번만=Chỉ một lần thôi
 딱 내 스타일이야=Đó chính xác là những gì tôi thích
 딱 맞아=Nó phù hợp hoàn hảo
+
+# --- 대화 526: 메신저 자주 쓰는 말 406 (되게·정작) (2026-12-04) ---
+되게 맛있어=Nó thực sự rất ngon
+되게 오랜만이다=Đã rất lâu rồi
+되게 웃기다=Điều đó thực sự buồn cười
+되게 피곤해=Tôi thực sự mệt mỏi
+되게 친절했어=Họ thực sự tốt bụng
+정작 중요한 건 잊었어=Tôi đã quên mất một điều thực sự quan trọng
+정작 필요할 때는 없어=Nó không bao giờ ở đó khi bạn thực sự cần nó
+정작 본인은 몰라=Bản thân người đó không biết
+정작 가 보니 별거 없었어=Khi tôi thực sự đi, nó không có gì đặc biệt cả

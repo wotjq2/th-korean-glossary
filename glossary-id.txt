@@ -53526,3 +53526,10 @@ ATM 어디 있어요=Dimana ATMnya?
 딱 한 번만=Sekali saja
 딱 내 스타일이야=Itulah yang saya suka
 딱 맞아=Ini sangat cocok
+
+# --- 대화 526: 메신저 자주 쓰는 말 406 (되게·정작) (2026-12-04) ---
+되게 맛있어=Ini sangat lezat
+되게 오랜만이다=Sudah lama sekali
+정작 중요한 건 잊었어=Saya lupa satu hal yang sebenarnya penting
+정작 필요할 때는 없어=Itu tidak pernah ada saat Anda benar-benar membutuhkannya
+정작 가 보니 별거 없었어=Ketika saya benar-benar pergi, itu bukanlah sesuatu yang istimewa

@@ -63388,3 +63388,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 딱 한 번만=Sólo una vez
 딱 내 스타일이야=Es exactamente lo que me gusta
 딱 맞아=encaja perfectamente
+
+# --- 대화 526: 메신저 자주 쓰는 말 406 (되게·정작) (2026-12-04) ---
+되게 맛있어=Es realmente delicioso
+되게 오랜만이다=Ha pasado mucho tiempo
+되게 친절했어=fueron muy amables
+정작 중요한 건 잊었어=Olvidé lo único que realmente importaba
+정작 필요할 때는 없어=Nunca está ahí cuando realmente lo necesitas
+정작 본인은 몰라=La persona misma no lo sabe.
+정작 가 보니 별거 없었어=Cuando realmente fui, no fue nada especial.

@@ -39919,3 +39919,13 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 딱 좋아=Es ist genau richtig
 딱 한 번만=Nur einmal
 딱 내 스타일이야=Es ist genau das, was ich mag
+
+# --- 대화 526: 메신저 자주 쓰는 말 406 (되게·정작) (2026-12-04) ---
+되게 맛있어=Es ist wirklich köstlich
+되게 오랜만이다=Es ist wirklich lange her
+되게 웃기다=Das ist wirklich lustig
+되게 피곤해=Ich bin wirklich müde
+되게 친절했어=Sie waren wirklich nett
+정작 중요한 건 잊었어=Ich habe das Einzige vergessen, was wirklich wichtig war
+정작 필요할 때는 없어=Es ist nie da, wenn Sie es tatsächlich brauchen
+정작 본인은 몰라=Die Person selbst weiß es nicht

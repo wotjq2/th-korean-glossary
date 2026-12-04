@@ -22090,3 +22090,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 겸사겸사 왔어=Dumating ako para gawin ang ilang bagay nang sabay-sabay
 딱 좋아=Sakto lang
 딱 한 번만=Minsan lang
+
+# --- 대화 526: 메신저 자주 쓰는 말 406 (되게·정작) (2026-12-04) ---
+되게 맛있어=Ang sarap talaga
+되게 오랜만이다=Matagal na talaga
+되게 피곤해=Pagod na talaga ako
+정작 중요한 건 잊었어=Nakalimutan ko ang isang bagay na talagang mahalaga
+정작 필요할 때는 없어=Hindi ito naroroon kapag talagang kailangan mo ito
+정작 본인은 몰라=Ang tao mismo ay hindi alam
+정작 가 보니 별거 없었어=Noong nagpunta talaga ako, wala namang kakaiba
