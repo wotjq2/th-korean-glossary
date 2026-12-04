@@ -39963,3 +39963,11 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 대리 불렀어=Zadzwoniłem do wyznaczonego kierowcy
 졸음운전 조심해=Uważaj, żeby nie jechać sennym
 차 막혀서 늦을 것 같아=Prawdopodobnie spóźnię się z powodu korków
+
+# --- 대화 664: 메신저 자주 쓰는 말 544 (카페 ②) (2026-12-04) ---
+디카페인으로 주세요=Proszę, zrób to bezkofeinowe
+사이즈 업 해 주세요=Poproszę większy rozmiar
+텀블러에 담아 주세요=Proszę, włóż to do mojej szklanki
+연하게 해 주세요=Proszę zmniejszyć moc kawy
+우유는 오트 밀크로 바꿔 주세요=Zmień mleko na owsiane
+가져갈게요=Zabiorę to ze sobą

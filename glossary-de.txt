@@ -41187,3 +41187,11 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 대리 불렀어=Ich rief einen bestimmten Fahrer an
 졸음운전 조심해=Achten Sie darauf, nicht schläfrig zu fahren
 차 막혀서 늦을 것 같아=Ich werde wahrscheinlich wegen des Staus zu spät kommen
+
+# --- 대화 664: 메신저 자주 쓰는 말 544 (카페 ②) (2026-12-04) ---
+디카페인으로 주세요=Bitte machen Sie es entkoffeiniert
+사이즈 업 해 주세요=Ich möchte bitte eine größere Größe
+텀블러에 담아 주세요=Bitte legen Sie es in meinen Becher
+연하게 해 주세요=Bitte stellen Sie den Kaffee weniger stark ein
+우유는 오트 밀크로 바꿔 주세요=Bitte stellen Sie die Milch auf Hafermilch um
+가져갈게요=Ich werde es mitnehmen
