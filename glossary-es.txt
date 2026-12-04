@@ -63517,3 +63517,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 그동안 잘 지냈어=¿Cómo has estado todo este tiempo?
 그동안 고마웠어=Gracias por todo hasta ahora
 그동안 많이 컸네=Has crecido mucho desde la última vez que te vi
+
+# --- 대화 540: 메신저 자주 쓰는 말 420 (어느새·벌써부터) (2026-12-04) ---
+어느새 연말이네=Ya casi termina el año
+어느새 일 년이 지났어=ya ha pasado un año
+벌써부터 걱정돼=ya estoy preocupado por eso
+벌써부터 설레=ya estoy emocionado
+벌써부터 배고파=ya tengo hambre
+벌써부터 포기하면 어떡해=No te rindas tan pronto

@@ -56594,3 +56594,12 @@ ATM 어디 있어요=ATM ở đâu?
 한동안 연락이 없었네=Tôi đã không nghe tin từ bạn trong một thời gian
 그동안 고마웠어=Cảm ơn vì tất cả mọi thứ cho đến bây giờ
 그동안 많이 컸네=Bạn đã trưởng thành rất nhiều kể từ lần cuối tôi gặp bạn
+
+# --- 대화 540: 메신저 자주 쓰는 말 420 (어느새·벌써부터) (2026-12-04) ---
+어느새 연말이네=Đã gần hết năm rồi
+어느새 밤이 됐어=Trước khi tôi kịp nhận ra thì trời đã về đêm
+어느새 일 년이 지났어=Một năm đã trôi qua rồi
+벌써부터 걱정돼=Tôi đã lo lắng về nó rồi
+벌써부터 설레=Tôi đã rất hào hứng rồi
+벌써부터 배고파=Tôi đói rồi
+벌써부터 포기하면 어떡해=Đừng bỏ cuộc sớm thế
