@@ -54641,3 +54641,13 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 올해도 다 갔네=Tahun ini hampir berakhir
 환절기라 감기 조심해=Musim sedang berganti, jadi waspadalah terhadap masuk angin
 송년회 언제 해=Kapan pesta akhir tahunnya?
+
+# --- 대화 650: 메신저 자주 쓰는 말 530 (요즘 말 ㉓ MBTI) (2026-12-04) ---
+너 MBTI 뭐야=Apa tipe MBTI Anda?
+나 극 I야=Saya seorang yang sangat introvert
+나 완전 E야=Saya seorang ekstrover total
+너 T야=Mengapa kamu begitu tidak emosional? Apakah kamu seorang T?
+나는 계획형이야=Saya tipe orang yang merencanakan segalanya
+나는 즉흥형이야=Saya tipe orang yang spontan
+우리 MBTI 잘 맞는다=Tipe MBTI kami cocok dipadukan
+역시 I들은 집이 최고야=Introvert seperti kita senang tinggal di rumah
