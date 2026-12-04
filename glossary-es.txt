@@ -63841,3 +63841,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 소 잃고 외양간 고치는 격이야=Es demasiado tarde para arreglarlo ahora que el daño ya está hecho.
 엎질러진 물이야=Ya sucedió y no se puede deshacer.
 웃는 얼굴에 침 못 뱉지=Es difícil ser malo con alguien que está sonriendo.
+
+# --- 대화 579: 메신저 자주 쓰는 말 459 (속담 ②) (2026-12-04) ---
+꿩 먹고 알 먹고네=Es bueno de dos maneras a la vez.
+누이 좋고 매부 좋고=es bueno para todos
+제 눈에 안경이지=La belleza está en los ojos de quien mira.
+김칫국부터 마시지 마=No te emociones demasiado pronto
+고생 끝에 낙이 온다=Las cosas buenas vienen después de los tiempos difíciles.
+울며 겨자 먹기로 했어=lo hice aunque no queria
+빛 좋은 개살구야=Se ve bien, pero en realidad no es bueno.
