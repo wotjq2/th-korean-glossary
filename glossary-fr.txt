@@ -63522,3 +63522,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 정말 잘됐다=C'est vraiment une excellente nouvelle
 잘됐네 축하해=C'est super, félicitations
 말도 안 돼 진짜야=Pas question, vraiment ?
+
+# --- 대화 554: 메신저 자주 쓰는 말 434 (맞받아치는 말) (2026-12-04) ---
+그래서 뭐=Et alors ?
+어쩌라고=Alors, que veux-tu que je fasse ?
+내가 알 게 뭐야=Comment devrais-je le savoir ?
+됐거든=Oublie ça, je n'en ai pas besoin
+웃기시네=C'est ridicule
+꿈 깨=Arrête de rêver, ça n'arrivera pas
+신경 꺼=Reste en dehors de ça
+상관하지 마=Ce ne sont pas tes affaires
+너나 잘해=Occupez-vous d'abord de vos propres problèmes
