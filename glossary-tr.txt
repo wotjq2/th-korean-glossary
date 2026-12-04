@@ -34062,3 +34062,11 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 현금 영수증 해 주세요=Nakit makbuz istiyorum lütfen
 리뷰 쓰면 적립금 준대=Yorum yazarsanız ödül puanı veriyorlar
 최저가로 샀어=En düşük fiyata aldım
+
+# --- 대화 681: 메신저 자주 쓰는 말 561 (속담 ⑥) (2026-12-04) ---
+돌다리도 두들겨 보고 건너라잖아=Emin olduğunuzda bile dikkatli olun
+아는 길도 물어 가랬어=Bilseniz bile tekrar kontrol etmeniz daha iyi olur
+하나를 보면 열을 안다=Küçük bir şey sana bir insanın nasıl biri olduğunu gösterir
+울고 싶은데 뺨 때려 준 격이야=Bu bana tam ihtiyacım olan bahaneyi verdi
+낫 놓고 기역 자도 몰라=En temel şeyleri bile bilmiyorlar
+급할수록 돌아가라=Ne kadar acilse o kadar dikkatli gitmelisiniz

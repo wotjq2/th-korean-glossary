@@ -23447,3 +23447,11 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 현금 영수증 해 주세요=Gusto ko ng cash receipt, please
 리뷰 쓰면 적립금 준대=Nagbibigay sila ng mga reward point kung susulat ka ng review
 최저가로 샀어=Binili ko ito sa pinakamababang presyo
+
+# --- 대화 681: 메신저 자주 쓰는 말 561 (속담 ⑥) (2026-12-04) ---
+돌다리도 두들겨 보고 건너라잖아=Mag-ingat, kahit na sigurado ka
+아는 길도 물어 가랬어=Kahit alam mo, mas mabuting mag-double check
+하나를 보면 열을 안다=Isang maliit na bagay ang nagpapakita sa iyo kung ano ang isang tao
+목마른 사람이 우물 판다잖아=Kailangang gawin ito ng nangangailangan
+낫 놓고 기역 자도 몰라=Hindi nila alam kahit ang pinakapangunahing mga bagay
+급할수록 돌아가라=Kung mas apurahan ito, mas maingat ka dapat pumunta
