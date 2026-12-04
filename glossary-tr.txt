@@ -34656,3 +34656,12 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 안 간다니까=gitmeyeceğimi söyledim
 맛있다니까 먹어 봐=Sana lezzetli olduğunu söylemiştim, o yüzden dene
 걱정 말라니까=sana endişelenmemeni söylemiştim
+
+# --- 대화 754: 메신저 자주 쓰는 말 634 (~던데) (2026-12-04) ---
+거기 맛있던데=Orası gerçekten çok lezzetliydi
+사람 엄청 많던데=Orada o kadar çok insan vardı ki
+생각보다 멀던데=Düşündüğümden daha uzaktı
+걔 요즘 바쁘던데=Son zamanlarda meşgul görünüyorlardı
+재밌던데 너도 봐=Çok eğlenceliydi siz de izlemelisiniz
+생각보다 비싸던데=Düşündüğümden daha pahalıydı
+분위기 좋던데=Atmosfer güzeldi

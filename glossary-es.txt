@@ -65363,3 +65363,12 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 안 간다니까=dije que no voy
 맛있다니까 먹어 봐=Te dije que está delicioso, así que pruébalo.
 걱정 말라니까=te dije que no te preocuparas
+
+# --- 대화 754: 메신저 자주 쓰는 말 634 (~던데) (2026-12-04) ---
+거기 맛있던데=Ese lugar era muy sabroso.
+사람 엄청 많던데=Había tanta gente allí
+생각보다 멀던데=Estaba más lejos de lo que pensaba
+걔 요즘 바쁘던데=Parecían ocupados últimamente
+재밌던데 너도 봐=Fue divertido, deberías verlo también.
+생각보다 비싸던데=Era más caro de lo que pensaba.
+분위기 좋던데=El ambiente era agradable

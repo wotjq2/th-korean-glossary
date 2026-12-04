@@ -39948,3 +39948,11 @@ TMI인데=Isso é mais do que você precisa saber, mas
 # --- 대화 753: 메신저 자주 쓰는 말 633 (~다니까) (2026-12-04) ---
 맛있다니까 먹어 봐=Eu te disse que é delicioso, então experimente
 걱정 말라니까=Eu disse para você não se preocupar
+
+# --- 대화 754: 메신저 자주 쓰는 말 634 (~던데) (2026-12-04) ---
+사람 엄청 많던데=Havia tantas pessoas lá
+생각보다 멀던데=Foi mais longe do que eu pensava
+걔 요즘 바쁘던데=Eles pareciam ocupados ultimamente
+재밌던데 너도 봐=Foi divertido, você deveria assistir também
+생각보다 비싸던데=Foi mais caro do que eu pensava
+분위기 좋던데=A atmosfera era legal

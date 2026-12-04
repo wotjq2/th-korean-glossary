@@ -55493,3 +55493,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 안 간다니까=Aku bilang aku tidak akan pergi
 맛있다니까 먹어 봐=Sudah kubilang ini enak, jadi cobalah
 걱정 말라니까=Sudah kubilang jangan khawatir
+
+# --- 대화 754: 메신저 자주 쓰는 말 634 (~던데) (2026-12-04) ---
+사람 엄청 많던데=Ada begitu banyak orang di sana
+생각보다 멀던데=Itu lebih jauh dari yang kukira
+걔 요즘 바쁘던데=Mereka tampak sibuk akhir-akhir ini
+재밌던데 너도 봐=Itu menyenangkan, kamu juga harus menontonnya
+생각보다 비싸던데=Itu lebih mahal dari yang saya kira
+분위기 좋던데=Suasananya menyenangkan
