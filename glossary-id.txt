@@ -53710,3 +53710,12 @@ ATM 어디 있어요=Dimana ATMnya?
 건강 잘 챙겨=Jagalah kesehatan Anda dengan baik
 푹 자=Dapatkan tidur malam yang nyenyak
 따뜻하게 입고 다녀=Berpakaianlah dengan hangat saat Anda pergi keluar
+
+# --- 대화 546: 메신저 자주 쓰는 말 426 (참고로·쉽게 말하면) (2026-12-04) ---
+예를 들면 이런 거=Misalnya saja seperti ini
+참고로 나는 안 매운 게 좋아=Asal tahu saja, saya lebih suka makanan yang tidak pedas
+참고로 내일은 휴무야=Asal tahu saja, kami tutup besok
+다시 말해서 안 된다는 거지=Jadi maksudmu itu tidak mungkin?
+쉽게 말하면=Sederhananya
+한마디로 최고야=Singkatnya, itu yang terbaik
+솔직히 말하면 별로야=Sejujurnya, itu tidak bagus

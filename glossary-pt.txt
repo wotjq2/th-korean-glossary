@@ -38109,3 +38109,11 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 건강 잘 챙겨=Cuide bem da sua saúde
 푹 자=Tenha uma boa noite de sono
 따뜻하게 입고 다녀=Vista-se bem quando sair
+
+# --- 대화 546: 메신저 자주 쓰는 말 426 (참고로·쉽게 말하면) (2026-12-04) ---
+예를 들면 이런 거=Por exemplo, algo assim
+참고로 나는 안 매운 게 좋아=Só para você saber, prefiro comida que não seja picante
+참고로 내일은 휴무야=Só para você saber, estaremos fechados amanhã
+다시 말해서 안 된다는 거지=Então você está dizendo que não é possível?
+한마디로 최고야=Em uma palavra, é o melhor
+솔직히 말하면 별로야=Para ser honesto, não é ótimo

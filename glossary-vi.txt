@@ -56649,3 +56649,12 @@ ATM 어디 있어요=ATM ở đâu?
 하루빨리 보고 싶어=Tôi muốn gặp bạn càng sớm càng tốt
 건강 잘 챙겨=Hãy chăm sóc sức khỏe của bạn thật tốt
 따뜻하게 입고 다녀=Mặc ấm khi ra ngoài
+
+# --- 대화 546: 메신저 자주 쓰는 말 426 (참고로·쉽게 말하면) (2026-12-04) ---
+예를 들면 이런 거=Ví dụ, một cái gì đó như thế này
+참고로 나는 안 매운 게 좋아=Bạn biết đấy, tôi thích đồ ăn không cay hơn
+참고로 내일은 휴무야=Bạn biết đấy, ngày mai chúng tôi đóng cửa
+다시 말해서 안 된다는 거지=Vì vậy, bạn đang nói nó là không thể?
+쉽게 말하면=Nói một cách đơn giản
+한마디로 최고야=Nói tóm lại, đó là điều tốt nhất
+솔직히 말하면 별로야=Thành thật mà nói thì nó không tuyệt vời

@@ -40106,3 +40106,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 하루빨리 보고 싶어=Ich möchte dich so schnell wie möglich sehen
 건강 잘 챙겨=Achten Sie gut auf Ihre Gesundheit
 따뜻하게 입고 다녀=Ziehen Sie sich warm an, wenn Sie ausgehen
+
+# --- 대화 546: 메신저 자주 쓰는 말 426 (참고로·쉽게 말하면) (2026-12-04) ---
+예를 들면 이런 거=Zum Beispiel so etwas
+참고로 나는 안 매운 게 좋아=Nur damit Sie es wissen: Ich bevorzuge Essen, das nicht scharf ist
+참고로 내일은 휴무야=Nur damit Sie es wissen: Wir haben morgen geschlossen
+다시 말해서 안 된다는 거지=Sie sagen also, dass es nicht möglich ist?
+쉽게 말하면=Um es einfach auszudrücken
+한마디로 최고야=Mit einem Wort, es ist das Beste
+솔직히 말하면 별로야=Ehrlich gesagt ist es nicht großartig

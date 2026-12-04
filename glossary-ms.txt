@@ -26457,3 +26457,11 @@ ATM 어디 있어요=Di manakah ATM?
 건강 잘 챙겨=Jaga kesihatan anda dengan baik
 푹 자=Dapatkan tidur yang nyenyak
 따뜻하게 입고 다녀=Berpakaian hangat apabila anda keluar
+
+# --- 대화 546: 메신저 자주 쓰는 말 426 (참고로·쉽게 말하면) (2026-12-04) ---
+예를 들면 이런 거=Sebagai contoh, sesuatu seperti ini
+참고로 나는 안 매운 게 좋아=Maklumlah, saya lebih suka makanan yang tidak pedas
+참고로 내일은 휴무야=Untuk pengetahuan anda, kami tutup esok
+다시 말해서 안 된다는 거지=Jadi anda mengatakan ia tidak mungkin?
+한마디로 최고야=Dalam satu perkataan, ia adalah yang terbaik
+솔직히 말하면 별로야=Sejujurnya, ia tidak hebat

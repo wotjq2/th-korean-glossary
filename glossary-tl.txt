@@ -22259,3 +22259,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 하루빨리 보고 싶어=Gusto kitang makita sa lalong madaling panahon
 건강 잘 챙겨=Alagaan mong mabuti ang iyong kalusugan
 따뜻하게 입고 다녀=Magbihis nang mainit kapag lumabas ka
+
+# --- 대화 546: 메신저 자주 쓰는 말 426 (참고로·쉽게 말하면) (2026-12-04) ---
+예를 들면 이런 거=Halimbawa, isang bagay na tulad nito
+참고로 나는 안 매운 게 좋아=Just so you know, mas gusto ko ang pagkain na hindi maanghang
+참고로 내일은 휴무야=Para malaman mo, sarado kami bukas
+다시 말해서 안 된다는 거지=So sinasabi mong hindi pwede?
+쉽게 말하면=Upang ilagay ito nang simple
+한마디로 최고야=Sa madaling salita, ito ang pinakamahusay
+솔직히 말하면 별로야=Upang maging matapat, hindi ito mahusay
