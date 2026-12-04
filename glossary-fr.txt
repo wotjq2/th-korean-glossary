@@ -64852,3 +64852,11 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 기내식 맛있었어=La nourriture dans l'avion était délicieuse
 시차 적응 중이야=Je suis encore en train de m'adapter au décalage horaire
 비행기에서 한숨도 못 잤어=Je n'ai pas dormi du tout dans l'avion
+
+# --- 대화 704: 메신저 자주 쓰는 말 584 (집에 문제 생겼을 때 ②) (2026-12-04) ---
+보일러가 고장 났어=La chaudière est cassée
+집에 벌레 나왔어=Il y a un bug dans la maison
+벽에 곰팡이 폈어=Il y a de la moisissure sur le mur
+문이 잠겨서 못 들어가=La porte est verrouillée et je ne peux pas entrer
+열쇠를 집에 두고 나왔어=J'ai laissé mes clés à la maison
+천장에서 물이 새=L'eau coule du plafond

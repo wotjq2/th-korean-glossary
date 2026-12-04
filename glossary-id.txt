@@ -55081,3 +55081,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 기내식 맛있었어=Makanan di pesawat enak sekali
 시차 적응 중이야=Saya masih menyesuaikan diri dengan perbedaan waktu
 비행기에서 한숨도 못 잤어=Saya tidak tidur sama sekali di pesawat
+
+# --- 대화 704: 메신저 자주 쓰는 말 584 (집에 문제 생겼을 때 ②) (2026-12-04) ---
+보일러가 고장 났어=Ketelnya rusak
+집에 벌레 나왔어=Ada serangga di rumah
+벽에 곰팡이 폈어=Ada jamur di dinding
+문이 잠겨서 못 들어가=Pintunya terkunci dan saya tidak bisa masuk
+열쇠를 집에 두고 나왔어=Saya meninggalkan kunci saya di rumah
+천장에서 물이 새=Air bocor dari langit-langit

@@ -34241,3 +34241,11 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 기내식 맛있었어=Uçaktaki yemekler çok lezzetliydi
 시차 적응 중이야=Hala saat farkına uyum sağlamaya çalışıyorum
 비행기에서 한숨도 못 잤어=Uçakta hiç uyumadım
+
+# --- 대화 704: 메신저 자주 쓰는 말 584 (집에 문제 생겼을 때 ②) (2026-12-04) ---
+보일러가 고장 났어=Sıcak su deposu bozuldu
+집에 벌레 나왔어=Evde bir böcek var
+벽에 곰팡이 폈어=Duvarda küf var
+문이 잠겨서 못 들어가=Kapı kilitli ve içeri giremiyorum
+열쇠를 집에 두고 나왔어=Anahtarlarımı evde bıraktım
+천장에서 물이 새=Tavandan su sızıyor

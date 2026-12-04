@@ -40302,3 +40302,10 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 탑승 시작했어=Rozpoczęło się wejście na pokład
 기내식 맛있었어=Jedzenie w samolocie było pyszne
 비행기에서 한숨도 못 잤어=W samolocie w ogóle nie spałem
+
+# --- 대화 704: 메신저 자주 쓰는 말 584 (집에 문제 생겼을 때 ②) (2026-12-04) ---
+집에 벌레 나왔어=W domu jest błąd
+벽에 곰팡이 폈어=Na ścianie jest pleśń
+문이 잠겨서 못 들어가=Drzwi są zamknięte i nie mogę wejść
+열쇠를 집에 두고 나왔어=Zostawiłem klucze w domu
+천장에서 물이 새=Z sufitu wycieka woda
