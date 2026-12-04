@@ -56690,3 +56690,10 @@ ATM 어디 있어요=ATM ở đâu?
 네가 있어서 든든해=Tôi cảm thấy an toàn khi có bạn ở bên
 밥을 먹었더니 든든해=Tôi đã ăn nên bây giờ tôi cảm thấy no và hài lòng
 아침을 든든하게 먹어=Ăn bữa sáng đầy đủ và ngon miệng
+
+# --- 대화 551: 메신저 자주 쓰는 말 431 (마음 ③ 찝찝해·허전해·막막해) (2026-12-04) ---
+손을 안 씻어서 찝찝해=Tôi cảm thấy ghê tởm vì tôi không rửa tay
+네가 없으니까 허전해=Nó cảm thấy trống rỗng khi không có bạn
+집이 허전하네=Ngôi nhà có cảm giác trống vắng
+앞으로가 막막해=Tôi không biết phải làm gì từ bây giờ
+어디서부터 시작해야 할지 막막해=Tôi thậm chí không biết bắt đầu từ đâu

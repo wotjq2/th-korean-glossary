@@ -38962,3 +38962,11 @@ ATM 어디 있어요=Gdzie jest bankomat?
 네가 있어서 든든해=Czuję się bezpiecznie mając cię w pobliżu
 밥을 먹었더니 든든해=Zjadłam, więc teraz czuję się pełna i usatysfakcjonowana
 아침을 든든하게 먹어=Zjedz dobre, sycące śniadanie
+
+# --- 대화 551: 메신저 자주 쓰는 말 431 (마음 ③ 찝찝해·허전해·막막해) (2026-12-04) ---
+손을 안 씻어서 찝찝해=Czuję się obrzydliwie, bo nie umyłem rąk
+그냥 넘어가기엔 찝찝해=Nie czuję się dobrze, po prostu odpuszczając
+네가 없으니까 허전해=Bez ciebie jest pusto
+앞으로가 막막해=Nie mam pojęcia, co robić od teraz
+어디서부터 시작해야 할지 막막해=Nawet nie wiem od czego zacząć
+마음이 심란해=Mój umysł jest bardzo zmartwiony

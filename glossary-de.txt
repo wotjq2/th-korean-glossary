@@ -40150,3 +40150,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 네가 있어서 든든해=Ich fühle mich sicher, wenn du bei mir bist
 밥을 먹었더니 든든해=Ich habe gegessen und fühle mich jetzt satt und zufrieden
 아침을 든든하게 먹어=Iss ein gutes, sättigendes Frühstück
+
+# --- 대화 551: 메신저 자주 쓰는 말 431 (마음 ③ 찝찝해·허전해·막막해) (2026-12-04) ---
+뭔가 찝찝해=Etwas fühlt sich nicht richtig an
+손을 안 씻어서 찝찝해=Ich fühle mich ekelhaft, weil ich meine Hände nicht gewaschen habe
+네가 없으니까 허전해=Ohne dich fühlt es sich leer an
+집이 허전하네=Das Haus fühlt sich leer an
+앞으로가 막막해=Ich habe keine Ahnung, was ich von nun an tun soll
+어디서부터 시작해야 할지 막막해=Ich weiß gar nicht, wo ich anfangen soll
+마음이 심란해=Mein Verstand ist so beunruhigt
