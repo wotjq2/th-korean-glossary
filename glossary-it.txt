@@ -37238,3 +37238,10 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 마음이 복잡해=Ho molte cose in mente
 미안한 마음뿐이야=Mi sento così dispiaciuto
 그때가 그리워=Mi mancano quei giorni
+
+# --- 대화 660: 메신저 자주 쓰는 말 540 (이야기 듣기) (2026-12-04) ---
+왜 이제 말해=Perché non me l'hai detto prima?
+언제부터 그랬어=Da quando è così?
+걔가 뭐래=Cosa hanno detto?
+진짜? 그래서=Veramente? Allora cosa è successo?
+그게 다야=E' tutto?

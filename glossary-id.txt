@@ -54724,3 +54724,9 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 이제 마음이 놓여=Sekarang saya bisa bersantai
 마음이 복잡해=Aku mempunyai banyak hal dalam pikiranku
 그때가 그리워=Aku rindu hari-hari itu
+
+# --- 대화 660: 메신저 자주 쓰는 말 540 (이야기 듣기) (2026-12-04) ---
+왜 이제 말해=Kenapa kamu tidak memberitahuku lebih awal?
+언제부터 그랬어=Sejak kapan menjadi seperti itu?
+진짜? 그래서=Benar-benar? Jadi apa yang terjadi?
+그게 다야=Apakah itu saja?

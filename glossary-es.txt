@@ -64586,3 +64586,10 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 마음이 복잡해=tengo muchas cosas en la cabeza
 미안한 마음뿐이야=Me siento tan arrepentido
 그때가 그리워=extraño esos dias
+
+# --- 대화 660: 메신저 자주 쓰는 말 540 (이야기 듣기) (2026-12-04) ---
+왜 이제 말해=¿Por qué no me lo dijiste antes?
+언제부터 그랬어=¿Desde cuándo es así?
+걔가 뭐래=¿Qué dijeron?
+진짜? 그래서=¿En realidad? Entonces, ¿qué pasó?
+그게 다야=¿Eso es todo?
