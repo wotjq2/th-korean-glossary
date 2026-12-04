@@ -34036,3 +34036,8 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 국밥 한 그릇 하자=Bir kase pirinç çorbası içelim
 짜장면 시켜 먹자=Haydi siyah fasulyeli erişte sipariş edelim
 김밥 싸 줄게=sana biraz kimbap yapacağım
+
+# --- 대화 678: 메신저 자주 쓰는 말 558 (술자리 ②) (2026-12-04) ---
+나 술 약해=Alkolümü iyi tutamıyorum
+술만 마시면 얼굴이 빨개져=Ne zaman içsem yüzüm kızarıyor
+소맥 말아 줄게=Sana soju ve bira karıştıracağım

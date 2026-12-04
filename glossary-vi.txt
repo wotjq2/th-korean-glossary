@@ -57805,3 +57805,8 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 해장국 먹으러 가자=Hãy đi ăn súp giải rượu nhé
 짜장면 시켜 먹자=Hãy gọi món mì đậu đen
 김밥 싸 줄게=Tôi sẽ làm kimbap cho bạn
+
+# --- 대화 678: 메신저 자주 쓰는 말 558 (술자리 ②) (2026-12-04) ---
+딱 한 잔만 더=Chỉ một ly nữa thôi
+술만 마시면 얼굴이 빨개져=Mặt tôi đỏ bừng mỗi khi uống rượu
+소맥 말아 줄게=Tôi sẽ pha cho bạn rượu soju và bia
