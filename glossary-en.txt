@@ -68943,3 +68943,12 @@ ATM 어디 있어요=Where is an ATM?
 이 근처에 먹을 만한 데 있어=Is there a good place to eat around here?
 쉴 만한 데가 없네=There's nowhere to rest
 읽을 만한 책 있어=Do you have any good books to read?
+
+# --- 대화 536: 메신저 자주 쓰는 말 416 (생각 안 날 때 ~더라?) (2026-12-04) ---
+어디였더라=I can't remember, where was it?
+뭐더라=I can't remember, what was it?
+언제였더라=I can't remember, when was it?
+그 사람 누구였더라=I can't remember, who was that person?
+비밀번호가 뭐였더라=I can't remember, what was the password?
+내가 어디까지 얘기했더라=What was I saying?
+몇 시에 만나기로 했더라=What time did we say we'd meet?

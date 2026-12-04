@@ -40016,3 +40016,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 이 근처에 먹을 만한 데 있어=Gibt es hier in der Gegend einen guten Ort zum Essen?
 쉴 만한 데가 없네=Es gibt keinen Ort zum Ausruhen
 읽을 만한 책 있어=Habt ihr gute Bücher zum Lesen?
+
+# --- 대화 536: 메신저 자주 쓰는 말 416 (생각 안 날 때 ~더라?) (2026-12-04) ---
+어디였더라=Ich kann mich nicht erinnern, wo war es?
+뭐더라=Ich kann mich nicht erinnern, was war das?
+언제였더라=Ich kann mich nicht erinnern, wann war es?
+그 사람 누구였더라=Ich kann mich nicht erinnern, wer war diese Person?
+비밀번호가 뭐였더라=Ich kann mich nicht erinnern, wie lautete das Passwort?
+내가 어디까지 얘기했더라=Was habe ich gesagt?
+몇 시에 만나기로 했더라=Um wie viel Uhr haben wir uns verabredet?

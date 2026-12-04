@@ -32791,3 +32791,11 @@ ATM 어디 있어요=ATM nerede?
 이 근처에 먹을 만한 데 있어=Buralarda yemek yiyebileceğimiz güzel bir yer var mı?
 쉴 만한 데가 없네=Dinlenecek yer yok
 읽을 만한 책 있어=Okuyacak güzel kitaplarınız var mı?
+
+# --- 대화 536: 메신저 자주 쓰는 말 416 (생각 안 날 때 ~더라?) (2026-12-04) ---
+어디였더라=Hatırlayamıyorum, neredeydi?
+뭐더라=Hatırlayamıyorum, neydi?
+언제였더라=Hatırlayamıyorum, ne zamandı?
+그 사람 누구였더라=Hatırlayamıyorum, o kişi kimdi?
+비밀번호가 뭐였더라=Hatırlayamıyorum, şifre neydi?
+몇 시에 만나기로 했더라=Ne zaman buluşacağımızı söylemiştik?

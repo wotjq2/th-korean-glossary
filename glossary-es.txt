@@ -63485,3 +63485,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 이 근처에 먹을 만한 데 있어=¿Hay algún buen lugar para comer por aquí?
 쉴 만한 데가 없네=No hay donde descansar
 읽을 만한 책 있어=¿Tienes algún buen libro para leer?
+
+# --- 대화 536: 메신저 자주 쓰는 말 416 (생각 안 날 때 ~더라?) (2026-12-04) ---
+어디였더라=No lo recuerdo, ¿dónde fue?
+뭐더라=No lo recuerdo, ¿qué fue?
+언제였더라=No recuerdo, ¿cuándo fue?
+그 사람 누구였더라=No recuerdo ¿quién era esa persona?
+비밀번호가 뭐였더라=No recuerdo, ¿cuál era la contraseña?
+몇 시에 만나기로 했더라=¿A qué hora dijimos que nos veríamos?
