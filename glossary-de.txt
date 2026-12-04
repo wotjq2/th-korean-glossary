@@ -40339,3 +40339,9 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 너 눈치가 빠르구나=Sie erkennen die Situation schnell
 나는 뒤끝 없어=Ich hege keinen Groll
 우리 엄마는 손이 커=Meine Mutter macht immer viel zu viel Essen
+
+# --- 대화 574: 메신저 자주 쓰는 말 454 (관용구 ② 쉽다·어렵다) (2026-12-04) ---
+예약하기가 하늘의 별 따기야=Eine Reservierung zu bekommen ist nahezu unmöglich
+나한테는 그림의 떡이야=Für mich ist es etwas, das ich nur anschauen kann, aber nie habe
+이거 손이 많이 가=Das erfordert viel Arbeit
+그건 땅 짚고 헤엄치기야=Das ist so einfach, dass Sie nichts falsch machen können
