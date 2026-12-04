@@ -53447,3 +53447,13 @@ ATM 어디 있어요=Dimana ATMnya?
 시간에 달렸어=Itu tergantung pada waktunya
 상황에 달렸어=Hal ini tergantung pada situasinya
 모든 게 너한테 달렸어=semua terserah padamu
+
+# --- 대화 518: 메신저 자주 쓰는 말 398 (~았다가) (2026-12-04) ---
+샀다가 환불했어=Saya membelinya tetapi kemudian mendapat pengembalian dana
+입었다가 다시 벗었어=Saya memakainya lalu melepasnya lagi
+켰다가 바로 껐어=Saya menyalakannya lalu mematikannya lagi
+약속했다가 취소했어=Saya membuat rencana tetapi kemudian membatalkannya
+갔다가 문이 닫혀서 그냥 왔어=Saya pergi tetapi tutup, jadi saya kembali saja
+누웠다가 다시 일어났어=Aku berbaring lalu bangkit lagi
+말했다가 혼났어=Saya mengatakannya dan dimarahi
+샀다가 후회했어=Saya membelinya dan kemudian menyesalinya

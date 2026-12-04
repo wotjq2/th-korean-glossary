@@ -56386,3 +56386,13 @@ ATM 어디 있어요=ATM ở đâu?
 시간에 달렸어=Nó phụ thuộc vào thời gian
 상황에 달렸어=Nó phụ thuộc vào tình hình
 모든 게 너한테 달렸어=Mọi thứ đều tùy thuộc vào bạn
+
+# --- 대화 518: 메신저 자주 쓰는 말 398 (~았다가) (2026-12-04) ---
+샀다가 환불했어=Mình mua rồi nhưng được hoàn tiền
+입었다가 다시 벗었어=Tôi đeo vào rồi lại cởi ra
+켰다가 바로 껐어=Tôi bật nó lên rồi lại tắt
+약속했다가 취소했어=Tôi đã lên kế hoạch nhưng rồi lại hủy bỏ
+갔다가 문이 닫혀서 그냥 왔어=Mình đi nhưng đóng cửa nên mới về
+누웠다가 다시 일어났어=Tôi nằm xuống rồi lại đứng dậy
+말했다가 혼났어=Tôi nói rồi bị mắng
+샀다가 후회했어=Mình mua rồi hối hận

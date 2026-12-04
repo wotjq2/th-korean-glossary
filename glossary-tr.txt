@@ -32618,3 +32618,12 @@ ATM 어디 있어요=ATM nerede?
 노력하기에 달렸어=Bu ne kadar çabaladığına bağlı
 상황에 달렸어=Duruma bağlı
 모든 게 너한테 달렸어=Her şey sana kalmış
+
+# --- 대화 518: 메신저 자주 쓰는 말 398 (~았다가) (2026-12-04) ---
+샀다가 환불했어=Aldım ama sonra para iadesi aldım
+입었다가 다시 벗었어=Giydim, sonra tekrar çıkardım
+켰다가 바로 껐어=Açtım ve sonra tekrar kapattım
+약속했다가 취소했어=Plan yaptım ama sonra iptal ettim
+갔다가 문이 닫혀서 그냥 왔어=Gittim ama kapalıydı, yeni döndüm
+누웠다가 다시 일어났어=yattım sonra tekrar kalktım
+샀다가 후회했어=Aldım sonra pişman oldum

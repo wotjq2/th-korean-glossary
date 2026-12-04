@@ -63313,3 +63313,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 시간에 달렸어=Depende del tiempo
 상황에 달렸어=Depende de la situación
 모든 게 너한테 달렸어=Todo depende de ti
+
+# --- 대화 518: 메신저 자주 쓰는 말 398 (~았다가) (2026-12-04) ---
+샀다가 환불했어=Lo compré pero luego recibí un reembolso.
+입었다가 다시 벗었어=Me lo puse y luego me lo volví a quitar
+켰다가 바로 껐어=Lo encendí y luego lo apagué de nuevo
+약속했다가 취소했어=Hice planes pero luego cancelé
+갔다가 문이 닫혀서 그냥 왔어=Fui pero estaba cerrado así que regresé
+누웠다가 다시 일어났어=Me acosté y luego me levanté de nuevo
+샀다가 후회했어=Lo compré y luego me arrepentí.
