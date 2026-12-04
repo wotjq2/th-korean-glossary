@@ -41258,3 +41258,12 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 재질 미쳤다=Die Textur ist erstaunlich
 오늘 날씨 미쳤다=Das Wetter heute ist fantastisch
 아 몰라 그냥 잘래=Wie dem auch sei, ich gehe einfach schlafen
+
+# --- 대화 672: 메신저 자주 쓰는 말 552 (요즘 말 ㉖ 옷) (2026-12-04) ---
+이 옷 핏 미쳤다=Dieses Outfit passt perfekt
+오버핏으로 입었어=Ich trage es übergroß
+옷장에 입을 옷이 없어=Ich habe nichts zum Anziehen
+오늘 좀 꾸몄네=Du hast dich heute ein bisschen schick gemacht
+이 옷 어디서 샀어=Wo hast du diese Kleidung gekauft?
+이거 무슨 브랜드야=Welche Marke ist das?
+나는 무채색만 입어=Ich trage nur Schwarz, Weiß und Grau
