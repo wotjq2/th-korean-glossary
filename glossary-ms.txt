@@ -27614,3 +27614,13 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 존댓말 안 써도 돼=Anda tidak perlu bercakap secara formal
 갑자기 왜 존댓말 해=Mengapa anda tiba-tiba bercakap secara formal?
 호칭이 헷갈려=Aku pening nak panggil orang apa
+
+# --- 대화 677: 메신저 자주 쓰는 말 557 (한국 음식 먹고 싶을 때) (2026-12-04) ---
+김치찌개 먹고 싶다=Saya nak rebus kimchi
+삼겹살에 소주 한잔할래=Ingin mempunyai perut babi dan soju?
+떡볶이 땡긴다=Saya mengidam tteokbokki
+라면 끓여 줄까=Nak saya buatkan awak ramen?
+비 오는 날엔 파전에 막걸리지=Hari hujan memanggil penkek bawang hijau dan makgeolli
+해장국 먹으러 가자=Jom pergi makan sup mabuk
+국밥 한 그릇 하자=Jom semangkuk nasi sup
+김밥 싸 줄게=Saya akan buatkan awak kimbap

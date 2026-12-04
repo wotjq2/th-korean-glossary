@@ -54868,3 +54868,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 존댓말 안 써도 돼=Anda tidak perlu berbicara secara formal
 갑자기 왜 존댓말 해=Kenapa kamu tiba-tiba berbicara begitu formal?
 호칭이 헷갈려=Aku bingung harus memanggil orang apa
+
+# --- 대화 677: 메신저 자주 쓰는 말 557 (한국 음식 먹고 싶을 때) (2026-12-04) ---
+삼겹살에 소주 한잔할래=Ingin makan perut babi dan soju?
+라면 끓여 줄까=Mau aku membuatkanmu ramen?
+비 오는 날엔 파전에 막걸리지=Hari hujan membutuhkan pancake daun bawang dan makgeolli
+국밥 한 그릇 하자=Mari kita makan semangkuk sup nasi
+짜장면 시켜 먹자=Ayo pesan mie kacang hitam
+김밥 싸 줄게=Aku akan membuatkanmu kimbap

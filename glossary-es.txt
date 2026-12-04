@@ -64729,3 +64729,11 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 그냥 이름 불러=Sólo llámame por mi nombre
 존댓말 안 써도 돼=No tienes que hablar formalmente.
 갑자기 왜 존댓말 해=¿Por qué de repente hablas tan formalmente?
+
+# --- 대화 677: 메신저 자주 쓰는 말 557 (한국 음식 먹고 싶을 때) (2026-12-04) ---
+김치찌개 먹고 싶다=quiero un guiso de kimchi
+라면 끓여 줄까=¿Quieres que te haga ramen?
+비 오는 날엔 파전에 막걸리지=Los días lluviosos requieren tortitas de cebolla verde y makgeolli
+국밥 한 그릇 하자=Tomemos un plato de sopa de arroz.
+짜장면 시켜 먹자=Pidamos fideos de frijoles negros.
+김밥 싸 줄게=Te haré un poco de kimbap
