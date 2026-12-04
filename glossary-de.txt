@@ -41025,3 +41025,13 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 배달 음식 끊었어=Ich habe aufgehört, Essen per Lieferservice zu bestellen
 요즘 혼자 노는 게 편해=Heutzutage fühle ich mich wohler, wenn ich alleine rumhänge
 주말엔 늦잠이 국룰이지=Am Wochenende ausschlafen ist ein Muss
+
+# --- 대화 646: 메신저 자주 쓰는 말 526 (톡 상황 ②) (2026-12-04) ---
+메시지 잘못 보냈어=Ich habe die Nachricht an die falsche Person gesendet
+방금 보낸 거 무시해=Ignorieren Sie, was ich gerade gesendet habe
+파일이 너무 커서 안 보내져=Die Datei ist zu groß zum Senden
+위치 공유해 줘=Teilen Sie mir Ihren Standort mit
+번호 바꿨어=Ich habe meine Telefonnummer geändert
+걔 차단했어=Ich habe sie blockiert
+알림을 꺼 놨었어=Ich hatte meine Benachrichtigungen deaktiviert
+메시지 취소했어=Ich habe die von mir gesendete Nachricht gelöscht

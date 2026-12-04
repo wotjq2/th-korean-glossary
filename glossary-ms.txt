@@ -27346,3 +27346,13 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 배달 음식 끊었어=Saya berhenti memesan makanan hantaran
 요즘 혼자 노는 게 편해=Hari ini saya lebih selesa melepak seorang diri
 주말엔 늦잠이 국룰이지=Tidur di hujung minggu adalah satu kemestian
+
+# --- 대화 646: 메신저 자주 쓰는 말 526 (톡 상황 ②) (2026-12-04) ---
+메시지 잘못 보냈어=Saya menghantar mesej kepada orang yang salah
+방금 보낸 거 무시해=Abaikan apa yang baru saya hantar
+파일이 너무 커서 안 보내져=Fail terlalu besar untuk dihantar
+위치 공유해 줘=Kongsi lokasi anda dengan saya
+번호 바꿨어=Saya menukar nombor telefon saya
+걔 차단했어=Saya menyekat mereka
+알림을 꺼 놨었어=Saya telah mematikan pemberitahuan saya
+메시지 취소했어=Saya memadam mesej yang saya hantar

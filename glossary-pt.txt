@@ -39034,3 +39034,12 @@ TMI인데=Isso é mais do que você precisa saber, mas
 배달 음식 끊었어=Parei de pedir comida para delivery
 요즘 혼자 노는 게 편해=Hoje em dia estou mais confortável saindo sozinho
 주말엔 늦잠이 국룰이지=Dormir até tarde nos finais de semana é obrigatório
+
+# --- 대화 646: 메신저 자주 쓰는 말 526 (톡 상황 ②) (2026-12-04) ---
+메시지 잘못 보냈어=Enviei a mensagem para a pessoa errada
+방금 보낸 거 무시해=Ignore o que acabei de enviar
+파일이 너무 커서 안 보내져=O arquivo é muito grande para ser enviado
+위치 공유해 줘=Compartilhe sua localização comigo
+번호 바꿨어=mudei meu número de telefone
+걔 차단했어=Eu os bloqueei
+메시지 취소했어=Apaguei a mensagem que enviei

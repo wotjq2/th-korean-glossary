@@ -57533,3 +57533,13 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 배달 음식 끊었어=Tôi bỏ việc gọi đồ ăn giao tận nơi
 요즘 혼자 노는 게 편해=Những ngày này tôi thấy thoải mái hơn khi đi chơi một mình
 주말엔 늦잠이 국룰이지=Ngủ nướng vào cuối tuần là điều bắt buộc
+
+# --- 대화 646: 메신저 자주 쓰는 말 526 (톡 상황 ②) (2026-12-04) ---
+메시지 잘못 보냈어=Tôi đã gửi tin nhắn nhầm người
+방금 보낸 거 무시해=Bỏ qua những gì tôi vừa gửi
+파일이 너무 커서 안 보내져=Tệp quá lớn để gửi
+위치 공유해 줘=Chia sẻ vị trí của bạn với tôi
+번호 바꿨어=Tôi đã thay đổi số điện thoại của mình
+걔 차단했어=Tôi đã chặn họ
+알림을 꺼 놨었어=Tôi đã tắt thông báo của mình
+메시지 취소했어=Tôi đã xóa tin nhắn tôi đã gửi

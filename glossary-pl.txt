@@ -39809,3 +39809,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 요즘 비우는 중이야=Obecnie porządkuję swoje rzeczy
 배달 음식 끊었어=Przestałem zamawiać jedzenie na dowóz
 주말엔 늦잠이 국룰이지=Spanie w weekendy jest koniecznością
+
+# --- 대화 646: 메신저 자주 쓰는 말 526 (톡 상황 ②) (2026-12-04) ---
+메시지 잘못 보냈어=Wysłałem wiadomość do niewłaściwej osoby
+방금 보낸 거 무시해=Zignoruj to, co właśnie wysłałem
+파일이 너무 커서 안 보내져=Plik jest za duży, aby go wysłać
+위치 공유해 줘=Udostępnij mi swoją lokalizację
+번호 바꿨어=Zmieniłem numer telefonu
+걔 차단했어=Zablokowałem je
+메시지 취소했어=Usunąłem wiadomość, którą wysłałem

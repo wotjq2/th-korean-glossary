@@ -64357,3 +64357,13 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 배달 음식 끊었어=J'ai arrêté de commander de la nourriture en livraison
 요즘 혼자 노는 게 편해=Ces jours-ci, je suis plus à l'aise seul
 주말엔 늦잠이 국룰이지=Dormir le week-end est un must
+
+# --- 대화 646: 메신저 자주 쓰는 말 526 (톡 상황 ②) (2026-12-04) ---
+메시지 잘못 보냈어=J'ai envoyé le message à la mauvaise personne
+방금 보낸 거 무시해=Ignore ce que je viens d'envoyer
+파일이 너무 커서 안 보내져=Le fichier est trop gros pour être envoyé
+위치 공유해 줘=Partagez votre position avec moi
+번호 바꿨어=J'ai changé mon numéro de téléphone
+걔 차단했어=je les ai bloqué
+알림을 꺼 놨었어=J'ai désactivé mes notifications
+메시지 취소했어=J'ai supprimé le message que j'ai envoyé

@@ -37112,3 +37112,12 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 배달 음식 끊었어=Ho smesso di ordinare cibo a domicilio
 요즘 혼자 노는 게 편해=In questi giorni mi sento più a mio agio a uscire da solo
 주말엔 늦잠이 국룰이지=Dormire fino a tardi nei fine settimana è un must
+
+# --- 대화 646: 메신저 자주 쓰는 말 526 (톡 상황 ②) (2026-12-04) ---
+메시지 잘못 보냈어=Ho inviato il messaggio alla persona sbagliata
+방금 보낸 거 무시해=Ignora ciò che ho appena inviato
+파일이 너무 커서 안 보내져=Il file è troppo grande per essere inviato
+위치 공유해 줘=Condividi la tua posizione con me
+번호 바꿨어=Ho cambiato il mio numero di telefono
+걔 차단했어=Li ho bloccati
+메시지 취소했어=Ho cancellato il messaggio che avevo inviato
