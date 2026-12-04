@@ -38248,3 +38248,13 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 속이 답답해=Eu me sinto tão frustrado
 연락이 안 돼서 불안해=Estou preocupado porque não consigo alcançá-los
 불안해하지 마=Não fique ansioso
+
+# --- 대화 562: 메신저 자주 쓰는 말 442 (마음 ⑦ 설레·떨려·긴장돼·창피해) (2026-12-04) ---
+내일 여행 갈 생각에 설레=Estou animado com a viagem amanhã
+처음 만나는 거라 설레=Estou animado porque é nosso primeiro encontro
+발표 전이라 떨려=Estou nervoso porque a apresentação está chegando
+너무 떨려서 말이 안 나와=Estou tão nervoso que não consigo pronunciar as palavras
+긴장하지 마=Não fique nervoso
+긴장 풀어=Vá com calma e relaxe
+창피해 죽겠어=Estou tão envergonhado
+사람들 앞에서 넘어져서 창피했어=Fiquei com vergonha porque caí na frente das pessoas
