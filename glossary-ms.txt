@@ -27909,3 +27909,8 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 취향 참 독특하네=Anda mempunyai rasa yang unik
 취향 존중해 줘=Hormati citarasa saya
 나랑 취향이 똑같네=Anda mempunyai citarasa yang sama seperti saya
+
+# --- 대화 714: 메신저 자주 쓰는 말 594 (부탁 ③) (2026-12-04) ---
+짐 좀 봐 줄래=Bolehkah anda menonton beg saya?
+이거 좀 읽어 봐 줄래=Bolehkah anda membaca ini untuk saya?
+나 좀 깨워 줄래=Boleh awak bangunkan saya?

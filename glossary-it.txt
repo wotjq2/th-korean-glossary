@@ -37688,3 +37688,9 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 취향 참 독특하네=Hai un gusto unico
 취향 존중해 줘=Rispetta il mio gusto
 나랑 취향이 똑같네=Hai esattamente i miei stessi gusti
+
+# --- 대화 714: 메신저 자주 쓰는 말 594 (부탁 ③) (2026-12-04) ---
+짐 좀 봐 줄래=Puoi guardare la mia borsa?
+이거 좀 읽어 봐 줄래=Puoi leggerlo per me?
+우리 강아지 좀 맡아 줄래=Puoi prenderti cura del mio cane?
+나 좀 깨워 줄래=Puoi svegliarmi?
