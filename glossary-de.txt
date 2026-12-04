@@ -40496,3 +40496,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 그냥 남사친이야=Er ist nur ein Freund, kein Freund
 그냥 여사친이야=Sie ist nur eine Freundin, keine Freundin
 나는 얼죽아야=Auch im Winter trinke ich eisgekühlten Americano
+
+# --- 대화 593: 메신저 자주 쓰는 말 473 (요즘 말 ③ 쇼핑·가게) (2026-12-04) ---
+가성비 좋다=Das Preis-Leistungs-Verhältnis ist großartig
+가성비 최고야=Es bietet das beste Preis-Leistungs-Verhältnis
+득템했어=Ich habe etwas Tolles gefunden
+내돈내산이야=Ich habe es von meinem eigenen Geld gekauft
+이거 꿀템이야=Dieses Produkt ist wirklich nützlich
+완전 핫플이야=Es ist derzeit ein sehr beliebter Ort
+여기 진짜 맛집이다=Das Essen hier ist wirklich gut
