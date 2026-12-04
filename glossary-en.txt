@@ -70731,3 +70731,13 @@ TMI인데=This is more than you need to know, but
 단추 좀 달아 주세요=Please sew a button on for me
 옷이 구겨졌어=My clothes are wrinkled
 다림질 좀 해야겠다=I need to iron this
+
+# --- 대화 725: 메신저 자주 쓰는 말 605 (폰 고장·수리) (2026-12-04) ---
+폰 액정 깨졌어=My phone screen cracked
+배터리가 너무 빨리 닳아=My battery runs out too fast
+서비스 센터 가 봐야겠어=I should go to the service center
+수리비 얼마래=How much did they say the repair costs?
+사진이 다 날아갔어=All my photos are gone
+폰 바꿀 때 됐어=It's time to get a new phone
+폰에 물 들어갔어=My phone got water in it
+백업은 해 놨어=Did you back it up?

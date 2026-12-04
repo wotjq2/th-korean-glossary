@@ -37771,3 +37771,13 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 단추 좀 달아 주세요=Per favore, cucimi un bottone
 옷이 구겨졌어=I miei vestiti sono spiegazzati
 다림질 좀 해야겠다=Devo stirarlo
+
+# --- 대화 725: 메신저 자주 쓰는 말 605 (폰 고장·수리) (2026-12-04) ---
+폰 액정 깨졌어=Lo schermo del mio telefono si è rotto
+배터리가 너무 빨리 닳아=La mia batteria si scarica troppo velocemente
+서비스 센터 가 봐야겠어=Dovrei andare al centro assistenza
+수리비 얼마래=Quanto hanno detto i costi di riparazione?
+사진이 다 날아갔어=Tutte le mie foto sono sparite
+폰 바꿀 때 됐어=È ora di prendere un nuovo telefono
+폰에 물 들어갔어=Nel mio telefono c'era dell'acqua
+백업은 해 놨어=L'hai eseguito il backup?

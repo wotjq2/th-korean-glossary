@@ -65015,3 +65015,13 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 단추 좀 달아 주세요=S'il vous plaît, cousez-moi un bouton
 옷이 구겨졌어=Mes vêtements sont froissés
 다림질 좀 해야겠다=Je dois repasser ça
+
+# --- 대화 725: 메신저 자주 쓰는 말 605 (폰 고장·수리) (2026-12-04) ---
+폰 액정 깨졌어=L'écran de mon téléphone est fissuré
+배터리가 너무 빨리 닳아=Ma batterie s'épuise trop vite
+서비스 센터 가 봐야겠어=Je devrais aller au centre de service
+수리비 얼마래=À combien s'élèvent les frais de réparation ?
+사진이 다 날아갔어=Toutes mes photos ont disparu
+폰 바꿀 때 됐어=Il est temps d'acheter un nouveau téléphone
+폰에 물 들어갔어=Mon téléphone a de l'eau dedans
+백업은 해 놨어=L'avez-vous sauvegardé ?

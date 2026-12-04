@@ -55246,3 +55246,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 이건 드라이클리닝 해야 돼=Ini perlu dibersihkan secara kering
 단추 좀 달아 주세요=Tolong jahit kancingnya untuk saya
 옷이 구겨졌어=Pakaianku kusut
+
+# --- 대화 725: 메신저 자주 쓰는 말 605 (폰 고장·수리) (2026-12-04) ---
+폰 액정 깨졌어=Layar ponselku retak
+배터리가 너무 빨리 닳아=Baterai saya cepat habis
+서비스 센터 가 봐야겠어=Saya harus pergi ke pusat layanan
+수리비 얼마래=Berapa biaya perbaikan yang mereka katakan?
+사진이 다 날아갔어=Semua fotoku hilang
+폰 바꿀 때 됐어=Saatnya mendapatkan telepon baru
+백업은 해 놨어=Apakah Anda mencadangkannya?

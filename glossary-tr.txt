@@ -34399,3 +34399,13 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 단추 좀 달아 주세요=Lütfen benim için bir düğme dikin
 옷이 구겨졌어=Kıyafetlerim kırışıyor
 다림질 좀 해야겠다=bunu ütülemem lazım
+
+# --- 대화 725: 메신저 자주 쓰는 말 605 (폰 고장·수리) (2026-12-04) ---
+폰 액정 깨졌어=Telefonumun ekranı çatladı
+배터리가 너무 빨리 닳아=Pilim çok çabuk bitiyor
+서비스 센터 가 봐야겠어=Servis merkezine gitmeliyim
+수리비 얼마래=Tamir ücreti ne kadar dediler?
+사진이 다 날아갔어=Bütün fotoğraflarım gitti
+폰 바꿀 때 됐어=Yeni bir telefon almanın zamanı geldi
+폰에 물 들어갔어=Telefonumun içine su girdi
+백업은 해 놨어=Yedeklediniz mi?

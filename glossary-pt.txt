@@ -39692,3 +39692,13 @@ TMI인데=Isso é mais do que você precisa saber, mas
 빨았더니 옷이 줄었어=Minhas roupas encolheram na lavagem
 단추 좀 달아 주세요=Por favor, costure um botão para mim
 옷이 구겨졌어=Minhas roupas estão amassadas
+
+# --- 대화 725: 메신저 자주 쓰는 말 605 (폰 고장·수리) (2026-12-04) ---
+폰 액정 깨졌어=A tela do meu celular quebrou
+배터리가 너무 빨리 닳아=Minha bateria acaba muito rápido
+서비스 센터 가 봐야겠어=Eu deveria ir ao centro de serviço
+수리비 얼마래=Quanto eles disseram que custaria o reparo?
+사진이 다 날아갔어=Todas as minhas fotos sumiram
+폰 바꿀 때 됐어=É hora de comprar um novo telefone
+폰에 물 들어갔어=Meu telefone ficou com água
+백업은 해 놨어=Você fez backup?

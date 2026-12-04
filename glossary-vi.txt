@@ -58170,3 +58170,12 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 단추 좀 달아 주세요=Vui lòng khâu một chiếc cúc cho tôi
 옷이 구겨졌어=Quần áo của tôi bị nhăn
 다림질 좀 해야겠다=Tôi cần ủi cái này
+
+# --- 대화 725: 메신저 자주 쓰는 말 605 (폰 고장·수리) (2026-12-04) ---
+폰 액정 깨졌어=Màn hình điện thoại của tôi bị nứt
+배터리가 너무 빨리 닳아=Pin của tôi hết quá nhanh
+서비스 센터 가 봐야겠어=Tôi nên đến trung tâm dịch vụ
+수리비 얼마래=Họ nói chi phí sửa chữa là bao nhiêu?
+사진이 다 날아갔어=Tất cả ảnh của tôi đều biến mất
+폰 바꿀 때 됐어=Đã đến lúc có một chiếc điện thoại mới
+백업은 해 놨어=Bạn đã sao lưu nó chưa?
