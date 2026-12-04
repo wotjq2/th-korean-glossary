@@ -54631,3 +54631,13 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 물티슈 있어요=Apakah Anda punya tisu basah?
 리필 돼요=Bisakah saya mendapatkan isi ulang?
 이거 안 시켰는데요=Aku tidak memesan ini
+
+# --- 대화 649: 메신저 자주 쓰는 말 529 (계절) (2026-12-04) ---
+벚꽃 보러 가자=Mari kita pergi melihat bunga sakura
+단풍 구경 가자=Mari kita melihat dedaunan musim gugur
+여름휴가 어디로 가=Kemana kamu akan pergi untuk liburan musim panas?
+크리스마스에 뭐 해=Apa yang kamu lakukan untuk Natal?
+눈사람 만들자=Mari kita membuat manusia salju
+올해도 다 갔네=Tahun ini hampir berakhir
+환절기라 감기 조심해=Musim sedang berganti, jadi waspadalah terhadap masuk angin
+송년회 언제 해=Kapan pesta akhir tahunnya?

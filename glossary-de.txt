@@ -41053,3 +41053,13 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 물티슈 있어요=Hast du Feuchttücher?
 리필 돼요=Kann ich eine Nachfüllung bekommen?
 이거 안 시켰는데요=Ich habe das nicht bestellt
+
+# --- 대화 649: 메신저 자주 쓰는 말 529 (계절) (2026-12-04) ---
+벚꽃 보러 가자=Lass uns die Kirschblüten sehen
+단풍 구경 가자=Schauen wir uns die Herbstblätter an
+여름휴가 어디로 가=Wohin gehst du in den Sommerferien?
+크리스마스에 뭐 해=Was machst du zu Weihnachten?
+눈사람 만들자=Lass uns einen Schneemann bauen
+올해도 다 갔네=Dieses Jahr ist fast vorbei
+환절기라 감기 조심해=Die Jahreszeiten ändern sich, achten Sie also auf Erkältungen
+송년회 언제 해=Wann ist die Jahresabschlussparty?

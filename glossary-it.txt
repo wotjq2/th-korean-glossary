@@ -37139,3 +37139,13 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 물티슈 있어요=Hai delle salviettine umidificate?
 리필 돼요=Posso avere una ricarica?
 이거 안 시켰는데요=Non l'ho ordinato
+
+# --- 대화 649: 메신저 자주 쓰는 말 529 (계절) (2026-12-04) ---
+벚꽃 보러 가자=Andiamo a vedere i fiori di ciliegio
+단풍 구경 가자=Andiamo a vedere le foglie autunnali
+여름휴가 어디로 가=Dove andrai per le vacanze estive?
+크리스마스에 뭐 해=Cosa fai per Natale?
+눈사람 만들자=Costruiamo un pupazzo di neve
+올해도 다 갔네=Quest'anno è quasi finito
+환절기라 감기 조심해=Le stagioni stanno cambiando, quindi attenzione ai raffreddori
+송년회 언제 해=Quando sarà la festa di fine anno?

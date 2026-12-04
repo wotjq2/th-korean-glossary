@@ -70055,3 +70055,13 @@ TMI인데=This is more than you need to know, but
 물티슈 있어요=Do you have wet wipes?
 리필 돼요=Can I get a refill?
 이거 안 시켰는데요=I didn't order this
+
+# --- 대화 649: 메신저 자주 쓰는 말 529 (계절) (2026-12-04) ---
+벚꽃 보러 가자=Let's go see the cherry blossoms
+단풍 구경 가자=Let's go see the autumn leaves
+여름휴가 어디로 가=Where are you going for summer vacation?
+크리스마스에 뭐 해=What are you doing for Christmas?
+눈사람 만들자=Let's build a snowman
+올해도 다 갔네=This year is almost over
+환절기라 감기 조심해=The seasons are changing, so watch out for colds
+송년회 언제 해=When's the year-end party?

@@ -64491,3 +64491,13 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 물티슈 있어요=¿Tienes toallitas húmedas?
 리필 돼요=¿Puedo obtener una recarga?
 이거 안 시켰는데요=Yo no ordené esto
+
+# --- 대화 649: 메신저 자주 쓰는 말 529 (계절) (2026-12-04) ---
+벚꽃 보러 가자=Vamos a ver los cerezos en flor.
+단풍 구경 가자=Vamos a ver las hojas de otoño.
+여름휴가 어디로 가=¿Adónde vas de vacaciones de verano?
+크리스마스에 뭐 해=¿Qué vas a hacer para Navidad?
+눈사람 만들자=vamos a construir un muñeco de nieve
+올해도 다 갔네=Este año casi termina
+환절기라 감기 조심해=Las estaciones están cambiando, así que cuidado con los resfriados.
+송년회 언제 해=¿Cuándo es la fiesta de fin de año?
