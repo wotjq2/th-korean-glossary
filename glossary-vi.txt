@@ -58354,3 +58354,11 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 고백했어=Tôi đã thú nhận cảm xúc của mình
 연락 텀이 너무 길어=Họ mất quá nhiều thời gian để trả lời
 우리 오늘 100일이야=Hôm nay là ngày kỷ niệm 100 ngày của chúng tôi
+
+# --- 대화 746: 메신저 자주 쓰는 말 626 (은행 ②) (2026-12-04) ---
+카드가 정지됐어=Thẻ của tôi đã bị chặn
+수수료 얼마예요=Lệ phí là bao nhiêu?
+자동 이체 신청했어=Tôi thiết lập thanh toán tự động
+적금 깼어=Tôi đã hủy kế hoạch tiết kiệm của mình sớm
+이체 한도가 넘었대=Họ nói tôi đã vượt quá giới hạn chuyển khoản
+통장 정리 좀 해야겠다=Tôi cần cập nhật sổ ngân hàng của mình

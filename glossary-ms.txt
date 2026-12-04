@@ -28173,3 +28173,12 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 고백했어=Saya mengaku perasaan saya
 연락 텀이 너무 길어=Mereka mengambil masa terlalu lama untuk membalas
 우리 오늘 100일이야=Hari ini adalah 100 hari ulang tahun kami
+
+# --- 대화 746: 메신저 자주 쓰는 말 626 (은행 ②) (2026-12-04) ---
+카드가 정지됐어=Kad saya disekat
+수수료 얼마예요=Berapa bayarannya?
+자동 이체 신청했어=Saya menyediakan pembayaran automatik
+적금 깼어=Saya membatalkan pelan simpanan saya lebih awal
+이체 한도가 넘었대=Mereka berkata saya melebihi had perpindahan
+대출 받았어=Saya mengambil pinjaman
+통장 정리 좀 해야겠다=Saya perlu mengemas kini buku bank saya

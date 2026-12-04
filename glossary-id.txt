@@ -55425,3 +55425,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 소개팅 했어=Aku pergi kencan buta
 연락 텀이 너무 길어=Mereka membutuhkan waktu terlalu lama untuk membalas
 우리 오늘 100일이야=Hari ini adalah peringatan 100 hari kami
+
+# --- 대화 746: 메신저 자주 쓰는 말 626 (은행 ②) (2026-12-04) ---
+카드가 정지됐어=Kartu saya diblokir
+자동 이체 신청했어=Saya mengatur pembayaran otomatis
+적금 깼어=Saya membatalkan rencana tabungan saya lebih awal
+이체 한도가 넘었대=Mereka bilang saya melampaui batas transfer
+대출 받았어=Saya mengambil pinjaman
+통장 정리 좀 해야겠다=Saya perlu memperbarui buku tabungan saya

@@ -41883,3 +41883,12 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 고백했어=Ich habe meine Gefühle gestanden
 연락 텀이 너무 길어=Es dauert zu lange, bis sie antworten
 우리 오늘 100일이야=Heute ist unser 100-tägiges Jubiläum
+
+# --- 대화 746: 메신저 자주 쓰는 말 626 (은행 ②) (2026-12-04) ---
+카드가 정지됐어=Meine Karte wurde gesperrt
+수수료 얼마예요=Wie hoch ist die Gebühr?
+자동 이체 신청했어=Ich habe automatische Zahlungen eingerichtet
+적금 깼어=Ich habe meinen Sparplan vorzeitig gekündigt
+이체 한도가 넘었대=Sie sagten, ich hätte das Überweisungslimit überschritten
+대출 받았어=Ich habe einen Kredit aufgenommen
+통장 정리 좀 해야겠다=Ich muss mein Sparbuch aktualisieren
