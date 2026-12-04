@@ -27492,3 +27492,10 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 돌잔치에 초대받았어=Saya telah dijemput ke majlis hari jadi pertama bayi
 다음 달에 상견례 해=Keluarga kami bertemu bulan depan sebelum perkahwinan
 신혼여행 어디로 가=Awak nak pergi mana untuk berbulan madu?
+
+# --- 대화 663: 메신저 자주 쓰는 말 543 (운전 ②) (2026-12-04) ---
+내비가 이상해=GPS bertindak pelik
+접촉 사고 났어=Saya mengalami kemalangan kereta kecil
+대리 불렀어=Saya memanggil pemandu yang ditetapkan
+졸음운전 조심해=Berhati-hati supaya tidak memandu mengantuk
+차 막혀서 늦을 것 같아=Saya mungkin akan lambat kerana kesesakan

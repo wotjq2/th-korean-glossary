@@ -41180,3 +41180,10 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 돌잔치에 초대받았어=Ich wurde zur ersten Geburtstagsfeier eines Babys eingeladen
 다음 달에 상견례 해=Unsere Familien treffen sich nächsten Monat vor der Hochzeit
 신혼여행 어디로 가=Wohin gehst du für deine Flitterwochen?
+
+# --- 대화 663: 메신저 자주 쓰는 말 543 (운전 ②) (2026-12-04) ---
+내비가 이상해=Das GPS verhält sich seltsam
+접촉 사고 났어=Ich hatte einen leichten Autounfall
+대리 불렀어=Ich rief einen bestimmten Fahrer an
+졸음운전 조심해=Achten Sie darauf, nicht schläfrig zu fahren
+차 막혀서 늦을 것 같아=Ich werde wahrscheinlich wegen des Staus zu spät kommen

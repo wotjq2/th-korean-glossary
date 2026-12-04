@@ -37264,3 +37264,10 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 돌잔치에 초대받았어=Sono stato invitato alla festa del primo compleanno di un bambino
 다음 달에 상견례 해=Le nostre famiglie si incontreranno il mese prossimo prima del matrimonio
 신혼여행 어디로 가=Dove andrai per la luna di miele?
+
+# --- 대화 663: 메신저 자주 쓰는 말 543 (운전 ②) (2026-12-04) ---
+내비가 이상해=Il GPS si comporta in modo strano
+접촉 사고 났어=Ho avuto un piccolo incidente stradale
+대리 불렀어=Ho chiamato un autista designato
+졸음운전 조심해=Fare attenzione a non guidare assonnati
+차 막혀서 늦을 것 같아=Probabilmente farò tardi a causa del traffico

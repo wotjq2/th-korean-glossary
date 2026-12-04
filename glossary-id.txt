@@ -54749,3 +54749,10 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 돌잔치에 초대받았어=Saya diundang ke pesta ulang tahun pertama bayi
 다음 달에 상견례 해=Keluarga kami akan bertemu bulan depan sebelum pernikahan
 신혼여행 어디로 가=Kemana kamu akan berbulan madu?
+
+# --- 대화 663: 메신저 자주 쓰는 말 543 (운전 ②) (2026-12-04) ---
+내비가 이상해=GPS bertingkah aneh
+접촉 사고 났어=Saya mengalami kecelakaan mobil ringan
+대리 불렀어=Saya menelepon pengemudi yang ditunjuk
+졸음운전 조심해=Hati-hati jangan sampai mengemudi dalam keadaan mengantuk
+차 막혀서 늦을 것 같아=Saya mungkin akan terlambat karena kemacetan
