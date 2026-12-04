@@ -39752,3 +39752,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 관리비가 많이 나왔어=Opłata za utrzymanie jest w tym miesiącu naprawdę wysoka
 윗집에 좀 조용히 해 달라고 했어=Poprosiłem sąsiadów z góry, żeby byli trochę ciszej
 물이 새서 아랫집에서 연락 왔어=Wyciekła woda, więc skontaktował się ze mną sąsiad z dołu
+
+# --- 대화 640: 메신저 자주 쓰는 말 520 (아이 키우기) (2026-12-04) ---
+애 재우는 중이야=Usypiam dziecko
+애가 열이 나=Moje dziecko ma gorączkę
+어린이집에 데리러 가야 돼=Muszę odebrać dziecko z przedszkola
+애가 말을 안 들어=Moje dziecko mnie nie słucha
+애가 처음으로 걸었어=Moje dziecko zrobiło pierwsze kroki
+아기 이가 났어=Dziecko ma ząb
+애가 낮잠 자는 중이야=Moje dziecko śpi

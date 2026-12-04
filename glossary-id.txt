@@ -54541,3 +54541,13 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 관리비가 많이 나왔어=Biaya pemeliharaan sangat tinggi bulan ini
 윗집에 좀 조용히 해 달라고 했어=Saya meminta tetangga di lantai atas untuk sedikit lebih tenang
 물이 새서 아랫집에서 연락 왔어=Air bocor, jadi tetangga di bawah menghubungi saya
+
+# --- 대화 640: 메신저 자주 쓰는 말 520 (아이 키우기) (2026-12-04) ---
+애 재우는 중이야=Aku menidurkan bayi itu
+애가 열이 나=Anak saya demam
+애가 떼써서 힘들어=Anak saya terus mengamuk dan itu melelahkan
+어린이집에 데리러 가야 돼=Aku harus menjemput anakku dari tempat penitipan anak
+애가 말을 안 들어=Anakku tidak mau mendengarkanku
+애가 처음으로 걸었어=Bayi saya mengambil langkah pertamanya
+아기 이가 났어=Bayi itu mendapat gigi
+애가 낮잠 자는 중이야=Anakku sedang tidur siang
