@@ -34597,3 +34597,12 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 이체 한도가 넘었대=Transfer limitini aştığımı söylediler
 대출 받았어=kredi çektim
 통장 정리 좀 해야겠다=Banka defterimi güncellemem gerekiyor
+
+# --- 대화 747: 메신저 자주 쓰는 말 627 (택배 ②) (2026-12-04) ---
+착불로 보내 주세요=Lütfen gönderin, böylece alıcı nakliye ücretini öder
+송장 번호 알려 줘=Takip numarasını bana gönder
+배송이 늦어지고 있어=Teslimat gecikiyor
+반품 접수했어=İade talebinde bulundum
+해외로도 보낼 수 있어요=Yurt dışına da gönderebilir miyim?
+박스 하나 살 수 있어요=Bir kutu satın alabilir miyim?
+경비실에서 찾아가세요=Lütfen güvenlik ofisinden alın

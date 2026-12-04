@@ -41892,3 +41892,12 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 이체 한도가 넘었대=Sie sagten, ich hätte das Überweisungslimit überschritten
 대출 받았어=Ich habe einen Kredit aufgenommen
 통장 정리 좀 해야겠다=Ich muss mein Sparbuch aktualisieren
+
+# --- 대화 747: 메신저 자주 쓰는 말 627 (택배 ②) (2026-12-04) ---
+착불로 보내 주세요=Bitte verschicken Sie es, damit der Empfänger die Versandkosten übernimmt
+송장 번호 알려 줘=Schicken Sie mir die Sendungsverfolgungsnummer
+배송이 늦어지고 있어=Die Lieferung verzögert sich
+반품 접수했어=Ich habe einen Rückgabeantrag gestellt
+해외로도 보낼 수 있어요=Kann ich es auch ins Ausland schicken?
+박스 하나 살 수 있어요=Kann ich eine Box kaufen?
+경비실에서 찾아가세요=Bitte holen Sie es im Sicherheitsbüro ab

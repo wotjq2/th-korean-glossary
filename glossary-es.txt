@@ -65304,3 +65304,12 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 이체 한도가 넘었대=Dijeron que excedí el límite de transferencia.
 대출 받았어=saqué un préstamo
 통장 정리 좀 해야겠다=Necesito actualizar mi libreta bancaria
+
+# --- 대화 747: 메신저 자주 쓰는 말 627 (택배 ②) (2026-12-04) ---
+착불로 보내 주세요=Por favor envíalo para que el destinatario pague el envío.
+송장 번호 알려 줘=Envíame el número de seguimiento
+배송이 늦어지고 있어=La entrega se retrasa
+반품 접수했어=Presenté una solicitud de devolución
+해외로도 보낼 수 있어요=¿Puedo enviarlo al extranjero también?
+박스 하나 살 수 있어요=¿Puedo comprar una caja?
+경비실에서 찾아가세요=Por favor recógelo en la oficina de seguridad.

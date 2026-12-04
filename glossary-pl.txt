@@ -40665,3 +40665,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 이체 한도가 넘었대=Powiedzieli, że przekroczyłem limit transferów
 대출 받았어=Wziąłem pożyczkę
 통장 정리 좀 해야겠다=Muszę zaktualizować moją książeczkę bankową
+
+# --- 대화 747: 메신저 자주 쓰는 말 627 (택배 ②) (2026-12-04) ---
+착불로 보내 주세요=Proszę o przesłanie, aby odbiorca zapłacił za przesyłkę
+송장 번호 알려 줘=Wyślij mi numer śledzenia
+배송이 늦어지고 있어=Dostawa jest opóźniona
+반품 접수했어=Złożyłem prośbę o zwrot
+해외로도 보낼 수 있어요=Czy mogę wysłać go także za granicę?
+박스 하나 살 수 있어요=Czy mogę kupić pudełko?
+경비실에서 찾아가세요=Proszę odebrać go w biurze ochrony

@@ -28182,3 +28182,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 이체 한도가 넘었대=Mereka berkata saya melebihi had perpindahan
 대출 받았어=Saya mengambil pinjaman
 통장 정리 좀 해야겠다=Saya perlu mengemas kini buku bank saya
+
+# --- 대화 747: 메신저 자주 쓰는 말 627 (택배 ②) (2026-12-04) ---
+착불로 보내 주세요=Sila hantar supaya penerima membayar penghantaran
+송장 번호 알려 줘=Hantar saya nombor penjejakan
+배송이 늦어지고 있어=Penghantaran tertangguh
+해외로도 보낼 수 있어요=Bolehkah saya menghantarnya ke luar negara juga?
+박스 하나 살 수 있어요=Bolehkah saya membeli sekotak?
+경비실에서 찾아가세요=Sila ambil di pejabat keselamatan

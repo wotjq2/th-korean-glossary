@@ -58362,3 +58362,12 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 적금 깼어=Tôi đã hủy kế hoạch tiết kiệm của mình sớm
 이체 한도가 넘었대=Họ nói tôi đã vượt quá giới hạn chuyển khoản
 통장 정리 좀 해야겠다=Tôi cần cập nhật sổ ngân hàng của mình
+
+# --- 대화 747: 메신저 자주 쓰는 말 627 (택배 ②) (2026-12-04) ---
+착불로 보내 주세요=Vui lòng gửi nó để người nhận thanh toán phí vận chuyển
+송장 번호 알려 줘=Gửi cho tôi số theo dõi
+배송이 늦어지고 있어=Việc giao hàng bị trì hoãn
+반품 접수했어=Tôi đã gửi yêu cầu trả lại
+해외로도 보낼 수 있어요=Tôi có thể gửi nó ra nước ngoài không?
+박스 하나 살 수 있어요=Tôi có thể mua một hộp được không?
+경비실에서 찾아가세요=Vui lòng nhận tại văn phòng an ninh

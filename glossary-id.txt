@@ -55433,3 +55433,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 이체 한도가 넘었대=Mereka bilang saya melampaui batas transfer
 대출 받았어=Saya mengambil pinjaman
 통장 정리 좀 해야겠다=Saya perlu memperbarui buku tabungan saya
+
+# --- 대화 747: 메신저 자주 쓰는 말 627 (택배 ②) (2026-12-04) ---
+착불로 보내 주세요=Silakan kirimkan agar penerima membayar ongkos kirimnya
+송장 번호 알려 줘=Kirimkan saya nomor pelacakan
+배송이 늦어지고 있어=Pengirimannya tertunda
+반품 접수했어=Saya mengajukan permintaan pengembalian
+해외로도 보낼 수 있어요=Bisakah saya mengirimnya ke luar negeri juga?
+박스 하나 살 수 있어요=Bisakah saya membeli sekotak?
+경비실에서 찾아가세요=Silakan mengambilnya di kantor keamanan
