@@ -64782,3 +64782,12 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 키가 훤칠하네=Eres tan alto y guapo
 머리가 곱슬곱슬해=mi cabello es rizado
 몸이 비실비실해=me siento débil y frágil
+
+# --- 대화 683: 메신저 자주 쓰는 말 563 (약) (2026-12-04) ---
+해열제 있어=¿Tiene medicamentos para la fiebre?
+감기약 먹고 일찍 자=Tome algún medicamento para el resfriado y acuéstese temprano.
+파스 붙였어=Me puse un parche para aliviar el dolor
+연고 발라=Ponle un ungüento
+밴드 붙여=Ponle una venda
+소화제 있어=¿Tienes algo para la indigestión?
+식후 30분에 먹어=Tómalo 30 minutos después de una comida.

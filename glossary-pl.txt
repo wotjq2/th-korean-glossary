@@ -40137,3 +40137,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 머리가 곱슬곱슬해=Moje włosy są kręcone
 반짝반짝 빛나=Świeci jasno
 몸이 비실비실해=Czuję się słaby i kruchy
+
+# --- 대화 683: 메신저 자주 쓰는 말 563 (약) (2026-12-04) ---
+해열제 있어=Czy masz lekarstwo na gorączkę?
+감기약 먹고 일찍 자=Weź lekarstwo na przeziębienie i idź wcześniej spać
+파스 붙였어=Założyłem plaster łagodzący ból
+연고 발라=Nałóż na to trochę maści
+밴드 붙여=Załóż na to bandaż
+소화제 있어=Czy masz coś na niestrawność?
+식후 30분에 먹어=Należy przyjmować 30 minut po posiłku

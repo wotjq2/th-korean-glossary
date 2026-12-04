@@ -41359,3 +41359,10 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 키가 훤칠하네=Du bist so groß und gutaussehend
 머리가 곱슬곱슬해=Meine Haare sind lockig
 몸이 비실비실해=Ich fühle mich schwach und gebrechlich
+
+# --- 대화 683: 메신저 자주 쓰는 말 563 (약) (2026-12-04) ---
+감기약 먹고 일찍 자=Nehmen Sie Erkältungsmedikamente und gehen Sie früh zu Bett
+파스 붙였어=Ich habe ein schmerzlinderndes Pflaster angebracht
+연고 발라=Tragen Sie etwas Salbe darauf auf
+밴드 붙여=Legen Sie einen Verband darauf
+식후 30분에 먹어=Nehmen Sie es 30 Minuten nach einer Mahlzeit ein

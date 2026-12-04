@@ -64687,3 +64687,12 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 머리가 곱슬곱슬해=Mes cheveux sont bouclés
 반짝반짝 빛나=Ça brille de mille feux
 몸이 비실비실해=Je me sens faible et fragile
+
+# --- 대화 683: 메신저 자주 쓰는 말 563 (약) (2026-12-04) ---
+해열제 있어=Avez-vous des médicaments contre la fièvre ?
+감기약 먹고 일찍 자=Prends des médicaments contre le rhume et couche-toi tôt
+파스 붙였어=J'ai mis un patch anti-douleur
+연고 발라=Mets de la pommade dessus
+밴드 붙여=Mets un pansement dessus
+소화제 있어=Avez-vous quelque chose pour l'indigestion ?
+식후 30분에 먹어=Prenez-le 30 minutes après un repas

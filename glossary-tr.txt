@@ -34080,3 +34080,12 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 머리가 곱슬곱슬해=saçlarım kıvırcık
 반짝반짝 빛나=Pırıl pırıl parlıyor
 몸이 비실비실해=Kendimi zayıf ve kırılgan hissediyorum
+
+# --- 대화 683: 메신저 자주 쓰는 말 563 (약) (2026-12-04) ---
+해열제 있어=Ateş ilacınız var mı?
+감기약 먹고 일찍 자=Biraz soğuk algınlığı ilacı al ve erken yat
+파스 붙였어=Ağrı kesici bant koydum
+연고 발라=Üzerine biraz merhem sür
+밴드 붙여=Üzerine bir bandaj koy
+소화제 있어=Hazımsızlık için bir şeyin var mı?
+식후 30분에 먹어=Yemekten 30 dakika sonra alın
