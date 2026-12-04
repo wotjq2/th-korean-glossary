@@ -36321,3 +36321,11 @@ ATM 어디 있어요=Dov'è un bancomat?
 나가기 귀찮아=Sono troppo pigro per uscire
 시간이 아까워=È una perdita di tempo
 돈이 아까워=È uno spreco di soldi
+
+# --- 대화 561: 메신저 자주 쓰는 말 441 (마음 ⑥ 짜증 나·답답해·불안해) (2026-12-04) ---
+진짜 짜증 나게 하네=Mi stai davvero dando sui nervi
+괜히 짜증 내서 미안해=Mi dispiace di essermi arrabbiato con te senza motivo
+말이 안 통해서 답답해=È frustrante che non riusciamo a capirci
+속이 답답해=Mi sento così frustrato
+연락이 안 돼서 불안해=Sono preoccupato perché non riesco a raggiungerli
+불안해하지 마=Non essere ansioso

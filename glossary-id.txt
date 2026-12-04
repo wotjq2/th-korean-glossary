@@ -53837,3 +53837,10 @@ ATM 어디 있어요=Dimana ATMnya?
 씻기 귀찮아=Aku terlalu malas untuk mandi
 시간이 아까워=Ini hanya membuang-buang waktu
 돈이 아까워=Itu membuang-buang uang
+
+# --- 대화 561: 메신저 자주 쓰는 말 441 (마음 ⑥ 짜증 나·답답해·불안해) (2026-12-04) ---
+진짜 짜증 나게 하네=Kamu benar-benar membuatku jengkel
+괜히 짜증 내서 미안해=Maaf sudah membuatmu kesal tanpa alasan
+말이 안 통해서 답답해=Sungguh membuat frustrasi karena kami tidak dapat memahami satu sama lain
+연락이 안 돼서 불안해=Saya khawatir karena saya tidak dapat menjangkau mereka
+불안해하지 마=Jangan cemas
