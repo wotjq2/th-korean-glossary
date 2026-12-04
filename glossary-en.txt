@@ -68830,3 +68830,14 @@ ATM 어디 있어요=Where is an ATM?
 그렇다고 포기할 거야=So you're just going to give up?
 그렇다고 화낼 필요는 없어=There's no need to get angry about it
 그렇다고 싫은 건 아니야=That doesn't mean I don't like it
+
+# --- 대화 525: 메신저 자주 쓰는 말 405 (다행히·겸사겸사·딱) (2026-12-04) ---
+다행히 안 다쳤어=Luckily I didn't get hurt
+다행히 비가 그쳤어=Luckily the rain stopped
+다행히 시간 안에 도착했어=Luckily I arrived in time
+겸사겸사 왔어=I came to do a couple of things at once
+겸사겸사 들렀어=I stopped by since I was nearby anyway
+딱 좋아=It's just right
+딱 한 번만=Just once
+딱 내 스타일이야=It's exactly what I like
+딱 맞아=It fits perfectly

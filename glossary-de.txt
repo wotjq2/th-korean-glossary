@@ -39909,3 +39909,13 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 그렇다고 포기할 거야=Du gibst also einfach auf?
 그렇다고 화낼 필요는 없어=Es besteht kein Grund, sich darüber zu ärgern
 그렇다고 싫은 건 아니야=Das bedeutet nicht, dass es mir nicht gefällt
+
+# --- 대화 525: 메신저 자주 쓰는 말 405 (다행히·겸사겸사·딱) (2026-12-04) ---
+다행히 안 다쳤어=Zum Glück habe ich mich nicht verletzt
+다행히 비가 그쳤어=Zum Glück hörte der Regen auf
+다행히 시간 안에 도착했어=Zum Glück bin ich rechtzeitig angekommen
+겸사겸사 왔어=Ich bin gekommen, um mehrere Dinge gleichzeitig zu erledigen
+겸사겸사 들렀어=Ich kam vorbei, da ich sowieso in der Nähe war
+딱 좋아=Es ist genau richtig
+딱 한 번만=Nur einmal
+딱 내 스타일이야=Es ist genau das, was ich mag
