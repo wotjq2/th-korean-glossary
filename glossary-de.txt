@@ -40059,3 +40059,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 벌써부터 설레=Ich bin schon aufgeregt
 벌써부터 배고파=Ich habe schon Hunger
 벌써부터 포기하면 어떡해=Gib nicht so schnell auf
+
+# --- 대화 541: 메신저 자주 쓰는 말 421 (끝까지·처음부터·중간에) (2026-12-04) ---
+끝까지 해 보자=Lasst uns bis zum Ende weitermachen
+끝까지 들어 봐=Hören Sie zu, bis ich fertig bin
+끝까지 믿을게=Ich werde bis zum Ende an dich glauben
+처음부터 다시 해=Beginnen Sie noch einmal von vorne
+처음부터 알았어=Ich wusste es von Anfang an
+처음부터 마음에 들었어=Es hat mir von Anfang an gefallen
+중간에 나왔어=Ich bin gegangen, bevor es zu Ende war
+중간에 잠들었어=Ich bin eingeschlafen, bevor es zu Ende war
+중간에서 만나자=Treffen wir uns auf halbem Weg

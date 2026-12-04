@@ -38063,3 +38063,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 벌써부터 설레=já estou animado
 벌써부터 배고파=já estou com fome
 벌써부터 포기하면 어떡해=Não desista tão cedo
+
+# --- 대화 541: 메신저 자주 쓰는 말 421 (끝까지·처음부터·중간에) (2026-12-04) ---
+끝까지 해 보자=Vamos continuar até o fim
+끝까지 들어 봐=Ouça até eu terminar
+끝까지 믿을게=Eu acreditarei em você até o fim
+처음부터 다시 해=Recomeçar desde o início
+처음부터 알았어=Eu sabia desde o início
+처음부터 마음에 들었어=gostei desde o começo
+중간에 나왔어=Eu saí antes de terminar
+중간에 잠들었어=Adormeci antes de terminar
+중간에서 만나자=Vamos nos encontrar no meio do caminho
