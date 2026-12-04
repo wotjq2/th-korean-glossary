@@ -56847,3 +56847,9 @@ ATM 어디 있어요=ATM ở đâu?
 울어도 소용없어=Khóc sẽ không giúp ích gì
 다시 할 수밖에 없지=Tôi đoán tôi sẽ phải làm lại lần nữa
 택시 탈 수밖에 없겠다=Có vẻ như chúng ta sẽ phải đi taxi
+
+# --- 대화 571: 메신저 자주 쓰는 말 451 (~는 편이야) (2026-12-04) ---
+나는 잘 먹는 편이야=Tôi là người ăn khá nhiều
+오늘은 사람이 적은 편이네=Hôm nay có ít người hơn thường ngày
+그 정도면 잘한 편이야=Điều đó thực sự khá tốt
+나는 술이 약한 편이야=Tôi khá dễ say

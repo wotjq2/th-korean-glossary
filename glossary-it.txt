@@ -36402,3 +36402,9 @@ ATM 어디 있어요=Dov'è un bancomat?
 울어도 소용없어=Piangere non aiuterà
 다시 할 수밖에 없지=Immagino che dovrò farlo di nuovo
 택시 탈 수밖에 없겠다=Sembra che dovremo prendere un taxi
+
+# --- 대화 571: 메신저 자주 쓰는 말 451 (~는 편이야) (2026-12-04) ---
+나는 잘 먹는 편이야=Sono un mangiatore piuttosto grande
+오늘은 사람이 적은 편이네=Oggi c'è meno gente del solito
+그 정도면 잘한 편이야=In realtà è abbastanza buono
+나는 술이 약한 편이야=Mi ubriaco abbastanza facilmente

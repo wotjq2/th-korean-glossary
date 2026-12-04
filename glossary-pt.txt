@@ -38322,3 +38322,7 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 울어도 소용없어=Chorar não vai ajudar
 다시 할 수밖에 없지=Acho que vou ter que fazer isso de novo
 택시 탈 수밖에 없겠다=Parece que teremos que pegar um táxi
+
+# --- 대화 571: 메신저 자주 쓰는 말 451 (~는 편이야) (2026-12-04) ---
+오늘은 사람이 적은 편이네=Há menos pessoas do que o normal hoje
+나는 술이 약한 편이야=Eu fico bêbado com muita facilidade
