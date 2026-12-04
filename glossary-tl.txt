@@ -22054,3 +22054,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 왠지 오늘 좋은 일이 생길 것 같아=Feeling ko may magandang mangyayari ngayon
 왠지 그럴 것 같았어=I somehow may feeling na magiging ganun
 왠지 낯익어=Parang pamilyar kahit papaano
+
+# --- 대화 522: 메신저 자주 쓰는 말 402 (분명히·확실히) (2026-12-04) ---
+분명히 말했잖아=Malinaw kong sinabi sa iyo
+분명히 여기 뒀는데=Sigurado akong nilagay ko ito dito
+분명히 올 거야=Siguradong darating sila
+확실히 좋아졌어=Siguradong gumanda ito
+확실히 이게 더 맛있어=Siguradong mas masarap ang isang ito
+확실히 알려 줘=Ipaalam sa akin kapag sigurado na
+확실하지는 않아=Hindi ako lubos na sigurado

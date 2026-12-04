@@ -35976,3 +35976,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 왠지 오늘 좋은 일이 생길 것 같아=Ho la sensazione che oggi accadrà qualcosa di bello
 왠지 그럴 것 같았어=In qualche modo avevo la sensazione che sarebbe stato così
 왠지 낯익어=Sembra familiare in qualche modo
+
+# --- 대화 522: 메신저 자주 쓰는 말 402 (분명히·확실히) (2026-12-04) ---
+분명히 말했잖아=Te l'ho detto chiaramente
+분명히 여기 뒀는데=Sono sicuro di averlo messo qui
+분명히 올 거야=Verranno sicuramente
+확실히 좋아졌어=E' decisamente migliorato
+확실히 이게 더 맛있어=Questo ha decisamente un sapore migliore
+확실히 알려 줘=Fammi sapere quando ne avremo la certezza
+확실하지는 않아=Non ne sono completamente sicuro
