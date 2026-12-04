@@ -34624,3 +34624,12 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 예쁘길래 하나 샀어=Çok güzeldi o yüzden bir tane aldım
 바빠 보이길래 말 안 했어=Meşgul görünüyordun bu yüzden hiçbir şey söylemedim
 맛있어 보이길래 시켜 봤어=Lezzetli görünüyordu o yüzden sipariş verdim
+
+# --- 대화 750: 메신저 자주 쓰는 말 630 (~더니) (2026-12-04) ---
+어제는 덥더니 오늘은 춥네=Dün sıcaktı ama bugün soğuk
+약 먹었더니 좀 나아졌어=İlaç aldım ve kendimi biraz daha iyi hissediyorum
+일찍 잤더니 개운해=Erken yattım ve kendimi yenilenmiş hissediyorum
+조용하더니 갑자기 왜 그래=O kadar sessizdin ki birdenbire ne oldu?
+운동했더니 살이 빠졌어=Spor yaptım ve kilo verdim
+많이 먹었더니 배불러=Çok yedim o yüzden toktum
+웃더니 갑자기 울어=Gülüyorlardı ve sonra aniden ağlamaya başladılar

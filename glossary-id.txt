@@ -55460,3 +55460,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 예쁘길래 하나 샀어=Itu cantik jadi saya membelinya
 바빠 보이길래 말 안 했어=Kamu terlihat sibuk jadi aku tidak mengatakan apa-apa
 맛있어 보이길래 시켜 봤어=Kelihatannya enak jadi saya memesannya
+
+# --- 대화 750: 메신저 자주 쓰는 말 630 (~더니) (2026-12-04) ---
+어제는 덥더니 오늘은 춥네=Kemarin panas, tapi hari ini dingin
+약 먹었더니 좀 나아졌어=Saya minum obat dan merasa sedikit lebih baik
+일찍 잤더니 개운해=Saya pergi tidur lebih awal dan merasa segar
+조용하더니 갑자기 왜 그래=Kamu diam saja, ada apa tiba-tiba?
+운동했더니 살이 빠졌어=Saya berolahraga dan menurunkan berat badan
+많이 먹었더니 배불러=Aku makan banyak jadi aku kenyang
+웃더니 갑자기 울어=Mereka tertawa dan tiba-tiba mulai menangis

@@ -39917,3 +39917,12 @@ TMI인데=Isso é mais do que você precisa saber, mas
 예쁘길래 하나 샀어=Ficou lindo então comprei um
 바빠 보이길래 말 안 했어=Você parecia ocupado, então eu não disse nada
 맛있어 보이길래 시켜 봤어=Parecia delicioso então eu pedi
+
+# --- 대화 750: 메신저 자주 쓰는 말 630 (~더니) (2026-12-04) ---
+어제는 덥더니 오늘은 춥네=Ontem estava quente, mas hoje está frio
+약 먹었더니 좀 나아졌어=Tomei remédio e me sinto um pouco melhor
+일찍 잤더니 개운해=Fui para a cama cedo e me sinto revigorado
+조용하더니 갑자기 왜 그래=Você estava tão quieto, o que houve de errado de repente?
+운동했더니 살이 빠졌어=Fiz exercícios e perdi peso
+많이 먹었더니 배불러=Eu comi muito então estou cheio
+웃더니 갑자기 울어=Eles estavam rindo e de repente começaram a chorar
