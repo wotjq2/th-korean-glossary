@@ -40070,3 +40070,13 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 나이에 비해 어려 보여=Wyglądasz młodo jak na swój wiek
 나이는 숫자에 불과해=Wiek to tylko liczba
 벌써 서른이야=Mam już trzydzieści lat
+
+# --- 대화 676: 메신저 자주 쓰는 말 556 (부르는 말·말 놓기) (2026-12-04) ---
+우리 말 놓을까=Czy powinniśmy zacząć rozmawiać swobodnie?
+뭐라고 부르면 돼=Jak mam cię nazywać?
+언니라고 불러도 돼=Czy mogę nazywać cię starszą siostrą?
+오빠라고 불러도 돼=Czy mogę cię nazywać starszym bratem?
+그냥 이름 불러=Po prostu mów do mnie po imieniu
+존댓말 안 써도 돼=Nie musisz rozmawiać formalnie
+갑자기 왜 존댓말 해=Dlaczego nagle mówisz tak formalnie?
+호칭이 헷갈려=Nie mam pojęcia, jak nazywać ludzi

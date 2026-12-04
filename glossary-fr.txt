@@ -64622,3 +64622,13 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 나이에 비해 어려 보여=Tu as l'air jeune pour ton âge
 나이는 숫자에 불과해=L'âge n'est qu'un chiffre
 벌써 서른이야=j'ai déjà trente ans
+
+# --- 대화 676: 메신저 자주 쓰는 말 556 (부르는 말·말 놓기) (2026-12-04) ---
+우리 말 놓을까=Devrions-nous commencer à parler avec désinvolture ?
+뭐라고 부르면 돼=Comment dois-je t'appeler ?
+언니라고 불러도 돼=Puis-je t'appeler grande sœur ?
+오빠라고 불러도 돼=Puis-je t'appeler grand frère ?
+그냥 이름 불러=Appelle-moi juste par mon nom
+존댓말 안 써도 돼=Vous n'êtes pas obligé de parler formellement
+갑자기 왜 존댓말 해=Pourquoi parlez-vous soudainement de manière si formelle ?
+호칭이 헷갈려=Je ne sais pas comment appeler les gens

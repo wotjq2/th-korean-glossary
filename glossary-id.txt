@@ -54859,3 +54859,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 나이에 비해 어려 보여=Anda terlihat muda untuk usia Anda
 나이는 숫자에 불과해=Usia hanyalah angka
 벌써 서른이야=Umurku sudah tiga puluh
+
+# --- 대화 676: 메신저 자주 쓰는 말 556 (부르는 말·말 놓기) (2026-12-04) ---
+우리 말 놓을까=Haruskah kita mulai berbicara dengan santai?
+언니라고 불러도 돼=Bolehkah aku memanggilmu kakak perempuan?
+오빠라고 불러도 돼=Bolehkah aku memanggilmu kakak?
+그냥 이름 불러=Panggil saja aku dengan namaku
+존댓말 안 써도 돼=Anda tidak perlu berbicara secara formal
+갑자기 왜 존댓말 해=Kenapa kamu tiba-tiba berbicara begitu formal?
+호칭이 헷갈려=Aku bingung harus memanggil orang apa

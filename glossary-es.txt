@@ -64720,3 +64720,12 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 나이에 비해 어려 보여=Te ves joven para tu edad
 나이는 숫자에 불과해=La edad es solo un número.
 벌써 서른이야=ya tengo treinta
+
+# --- 대화 676: 메신저 자주 쓰는 말 556 (부르는 말·말 놓기) (2026-12-04) ---
+우리 말 놓을까=¿Deberíamos empezar a hablar casualmente?
+뭐라고 부르면 돼=¿Cómo debería llamarte?
+언니라고 불러도 돼=¿Puedo llamarte hermana mayor?
+오빠라고 불러도 돼=¿Puedo llamarte hermano mayor?
+그냥 이름 불러=Sólo llámame por mi nombre
+존댓말 안 써도 돼=No tienes que hablar formalmente.
+갑자기 왜 존댓말 해=¿Por qué de repente hablas tan formalmente?
