@@ -53719,3 +53719,12 @@ ATM 어디 있어요=Dimana ATMnya?
 쉽게 말하면=Sederhananya
 한마디로 최고야=Singkatnya, itu yang terbaik
 솔직히 말하면 별로야=Sejujurnya, itu tidak bagus
+
+# --- 대화 547: 메신저 자주 쓰는 말 427 (~ㄹ 거라고 생각했어·~ㄹ 줄 알았는데) (2026-12-04) ---
+네가 올 거라고 생각했어=Saya pikir kamu akan datang
+비싸지 않을 거라고 생각했어=Saya pikir itu tidak akan mahal
+쉬울 거라고 생각했어=Saya pikir itu akan mudah
+이길 줄 알았는데=Saya pikir kami akan menang
+끝난 줄 알았는데=Saya pikir semuanya sudah berakhir
+안 올 줄 알았는데 왔네=Saya tidak berpikir Anda akan datang, tetapi ternyata Anda datang
+맛없을 줄 알았는데 맛있네=Saya pikir rasanya tidak enak, tapi ternyata enak
