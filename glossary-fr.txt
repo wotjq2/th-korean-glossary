@@ -63301,3 +63301,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 역시 집이 최고야=Il n'y a pas d'endroit comme à la maison
 역시 한국 음식이 최고야=La cuisine coréenne est vraiment la meilleure
 역시 잘할 줄 알았어=Je savais que tu ferais bien
+
+# --- 대화 529: 메신저 자주 쓰는 말 409 (드디어·차마) (2026-12-04) ---
+드디어 끝났다=C'est enfin fini
+드디어 만났네=Nous nous rencontrons enfin
+드디어 주말이다=C'est enfin le week-end
+드디어 도착했어=Je suis enfin arrivé
+드디어 월급날이다=C'est enfin le jour de paie
+차마 말 못 하겠어=Je ne peux pas me résoudre à le dire
+차마 못 보겠어=Je ne peux pas supporter de regarder
+차마 거절 못 했어=Je ne pouvais pas me résoudre à dire non
+차마 버릴 수가 없어=Je ne peux pas me résoudre à le jeter

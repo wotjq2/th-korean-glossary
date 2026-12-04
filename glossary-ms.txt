@@ -26299,3 +26299,12 @@ ATM 어디 있어요=Di manakah ATM?
 역시 너밖에 없어=Anda adalah yang terbaik, seperti biasa
 역시 집이 최고야=Tiada tempat seperti rumah
 역시 한국 음식이 최고야=Makanan Korea memang terbaik
+
+# --- 대화 529: 메신저 자주 쓰는 말 409 (드디어·차마) (2026-12-04) ---
+드디어 끝났다=Ia akhirnya berakhir
+드디어 만났네=Kami akhirnya bertemu
+드디어 주말이다=Akhirnya hujung minggu
+드디어 도착했어=Saya akhirnya sampai
+드디어 월급날이다=Akhirnya hari gaji
+차마 말 못 하겠어=Saya tidak sampai hati untuk mengatakannya
+차마 못 보겠어=Tak sanggup nak tengok

@@ -56495,3 +56495,13 @@ ATM 어디 있어요=ATM ở đâu?
 역시 너밖에 없어=Bạn là người giỏi nhất, như mọi khi
 역시 집이 최고야=Không có nơi nào như ở nhà
 역시 한국 음식이 최고야=Đồ ăn Hàn Quốc thực sự là ngon nhất
+
+# --- 대화 529: 메신저 자주 쓰는 말 409 (드디어·차마) (2026-12-04) ---
+드디어 끝났다=Cuối cùng cũng kết thúc
+드디어 만났네=Cuối cùng chúng ta cũng gặp nhau
+드디어 주말이다=Cuối cùng cũng là cuối tuần
+드디어 도착했어=Cuối cùng tôi đã đến
+드디어 월급날이다=Cuối cùng cũng đến ngày lãnh lương
+차마 말 못 하겠어=Tôi không thể buộc mình phải nói điều đó
+차마 거절 못 했어=Tôi không thể buộc mình phải nói không
+차마 버릴 수가 없어=Tôi không thể tự mình vứt nó đi

@@ -32724,3 +32724,12 @@ ATM 어디 있어요=ATM nerede?
 역시 집이 최고야=Ev gibisi yok
 역시 한국 음식이 최고야=Kore yemeği gerçekten en iyisi
 역시 잘할 줄 알았어=İyi yapacağını biliyordum
+
+# --- 대화 529: 메신저 자주 쓰는 말 409 (드디어·차마) (2026-12-04) ---
+드디어 끝났다=Nihayet bitti
+드디어 만났네=Sonunda buluştuk
+드디어 주말이다=Nihayet hafta sonu geldi
+드디어 도착했어=sonunda geldim
+드디어 월급날이다=Sonunda maaş günü
+차마 말 못 하겠어=bunu söylemeye cesaret edemiyorum
+차마 못 보겠어=bakmaya dayanamıyorum

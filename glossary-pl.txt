@@ -38763,3 +38763,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 역시 너밖에 없어=Jesteś najlepszy, jak zawsze
 역시 집이 최고야=Nie ma jak w domu
 역시 한국 음식이 최고야=Koreańskie jedzenie jest naprawdę najlepsze
+
+# --- 대화 529: 메신저 자주 쓰는 말 409 (드디어·차마) (2026-12-04) ---
+드디어 끝났다=To już koniec
+드디어 만났네=W końcu się spotykamy
+드디어 주말이다=W końcu jest weekend
+드디어 도착했어=W końcu dotarłem
+드디어 월급날이다=W końcu nadszedł dzień wypłaty
+차마 말 못 하겠어=Nie mogę się zdobyć, żeby to powiedzieć
+차마 못 보겠어=Nie mogę znieść patrzenia
+차마 거절 못 했어=Nie mogłam się zdobyć na to, żeby powiedzieć nie
+차마 버릴 수가 없어=Nie mogę się zdobyć na to, żeby to wyrzucić
