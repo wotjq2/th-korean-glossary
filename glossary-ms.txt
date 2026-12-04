@@ -26346,3 +26346,13 @@ ATM 어디 있어요=Di manakah ATM?
 내가 너무 심했나=Adakah saya terlalu keras?
 벌써 잤나=Adakah mereka sudah tidur?
 혹시 화났나=Mungkinkah mereka marah?
+
+# --- 대화 534: 메신저 자주 쓰는 말 414 (걱정 ~ㄹ라) (2026-12-04) ---
+감기 걸릴라=Berhati-hati, anda akan diserang selsema
+늦을라 빨리 가=Cepat atau anda akan lewat
+넘어질라 조심해=Berhati-hati, anda mungkin jatuh
+체할라 천천히 먹어=Makan perlahan-lahan supaya perut anda tidak meragam
+데일라 조심해=Hati-hati, panas
+다칠라 조심해=Berhati-hati supaya tidak terluka
+잃어버릴라 잘 챙겨=Pastikan ia selamat supaya anda tidak kehilangannya
+식을라 얼른 먹어=Makan sebelum sejuk

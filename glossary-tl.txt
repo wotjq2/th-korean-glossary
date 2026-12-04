@@ -22160,3 +22160,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 내가 너무 심했나=Masyado ba akong harsh?
 길을 잘못 들었나=Nagkamali ba ako ng liko?
 벌써 잤나=Natulog na ba sila?
+
+# --- 대화 534: 메신저 자주 쓰는 말 414 (걱정 ~ㄹ라) (2026-12-04) ---
+늦을라 빨리 가=Bilisan mo baka ma-late ka
+넘어질라 조심해=Mag-ingat ka, baka mahulog ka
+체할라 천천히 먹어=Kumain nang dahan-dahan para hindi masira ang iyong tiyan
+데일라 조심해=Mag-ingat ka, mainit
+다칠라 조심해=Mag-ingat na huwag masaktan
+잃어버릴라 잘 챙겨=Panatilihin itong ligtas para hindi ito mawala
+식을라 얼른 먹어=Kainin mo bago lumamig

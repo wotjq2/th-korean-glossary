@@ -56545,3 +56545,13 @@ ATM 어디 있어요=ATM ở đâu?
 길을 잘못 들었나=Tôi có rẽ nhầm đường không?
 벌써 잤나=Họ đã đi ngủ chưa?
 혹시 화났나=Họ có thể tức giận?
+
+# --- 대화 534: 메신저 자주 쓰는 말 414 (걱정 ~ㄹ라) (2026-12-04) ---
+감기 걸릴라=Cẩn thận, bạn sẽ bị cảm lạnh đấy
+늦을라 빨리 가=Nhanh lên nếu không bạn sẽ bị trễ
+넘어질라 조심해=Hãy cẩn thận, bạn có thể rơi
+체할라 천천히 먹어=Ăn chậm để bụng không khó chịu
+데일라 조심해=Hãy cẩn thận, trời nóng đấy
+다칠라 조심해=Hãy cẩn thận để không bị thương
+잃어버릴라 잘 챙겨=Giữ nó an toàn để bạn không đánh mất nó
+식을라 얼른 먹어=Ăn đi kẻo nguội

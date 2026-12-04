@@ -38812,3 +38812,13 @@ ATM 어디 있어요=Gdzie jest bankomat?
 내가 너무 심했나=Czy byłem zbyt surowy?
 길을 잘못 들었나=Czy skręciłem w złą stronę?
 벌써 잤나=Czy poszli już spać?
+
+# --- 대화 534: 메신저 자주 쓰는 말 414 (걱정 ~ㄹ라) (2026-12-04) ---
+감기 걸릴라=Uważaj, przeziębisz się
+늦을라 빨리 가=Pospiesz się, bo się spóźnisz
+넘어질라 조심해=Uważaj, możesz upaść
+체할라 천천히 먹어=Jedz powoli, żeby nie rozbolał Cię żołądek
+데일라 조심해=Uważaj, jest gorąco
+다칠라 조심해=Uważaj, żeby nie zrobić sobie krzywdy
+잃어버릴라 잘 챙겨=Trzymaj go bezpiecznie, żeby go nie zgubić
+식을라 얼른 먹어=Zjedz zanim wystygnie
