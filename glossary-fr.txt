@@ -63711,3 +63711,11 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 입이 근질근질해=Je veux vraiment le dire à quelqu'un
 손에 땀을 쥐고 봤어=Je l'ai regardé si nerveusement que mes paumes transpiraient
 골치 아파=C'est un tel casse-tête
+
+# --- 대화 577: 메신저 자주 쓰는 말 457 (관용구 ⑤ 사람 사이) (2026-12-04) ---
+한 귀로 듣고 한 귀로 흘려=Ça rentre par une oreille et ça sort par l'autre
+귀에 못이 박히도록 들었어=Je l'ai entendu un million de fois
+친구한테 뒤통수 맞았어=Mon ami m'a trahi
+그 가게는 발을 끊었어=J'ai arrêté d'aller dans ce magasin
+걔가 나한테 등을 돌렸어=Ils m'ont tourné le dos
+사장님 눈 밖에 났어=Le patron ne m'aime plus
