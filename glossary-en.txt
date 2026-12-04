@@ -69239,3 +69239,10 @@ ATM 어디 있어요=Where is an ATM?
 깰까 봐 조용히 들어왔어=I came in quietly so I wouldn't wake you
 혹시 화났을까 봐 걱정했어=I was worried you might be angry
 살찔까 봐 못 먹겠어=I can't eat it because I'm afraid I'll gain weight
+
+# --- 대화 568: 메신저 자주 쓰는 말 448 (~는 김에) (2026-12-04) ---
+마트 간 김에 우유도 사 와=Since you're going to the store, grab some milk too
+나온 김에 커피 한잔하자=Since we're out anyway, let's grab a coffee
+청소하는 김에 빨래도 했어=I did the laundry too while I was cleaning
+생각난 김에 지금 할게=Now that I remember, I'll do it right away
+일어난 김에 물 좀 갖다 줘=Since you're already standing, bring me some water
