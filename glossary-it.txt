@@ -37838,3 +37838,11 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 비밀 지켜 줘서 고마워=Grazie per aver mantenuto il mio segreto
 이미 다 알고 있었어=Sapevo già tutto
 비밀로 해 줄 수 있어=Puoi mantenerlo segreto?
+
+# --- 대화 732: 메신저 자주 쓰는 말 612 (잔소리) (2026-12-04) ---
+몇 번을 말해야 알아듣겠어=Quante volte te lo devo dire?
+다 너 잘되라고 하는 소리야=Lo dico solo per il tuo bene
+그만 좀 해 지겨워=Per favore, smettila, ne sono stanco
+나도 다 알거든=Lo so già, ok
+말 좀 들어=Per favore ascolta quello che dico
+듣기 싫은 소리 해서 미안해=Scusa per aver detto cose che non volevi sentire

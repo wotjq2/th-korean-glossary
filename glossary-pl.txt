@@ -40536,3 +40536,11 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 누가 말한 거야=Kto powiedział?
 이미 다 알고 있었어=Wiedziałem już wszystko
 비밀로 해 줄 수 있어=Czy możesz zachować to w tajemnicy?
+
+# --- 대화 732: 메신저 자주 쓰는 말 612 (잔소리) (2026-12-04) ---
+몇 번을 말해야 알아듣겠어=Ile razy mam ci to powtarzać?
+다 너 잘되라고 하는 소리야=Mówię to tylko dla twojego dobra
+그만 좀 해 지겨워=Proszę, przestań, mam tego dość
+나도 다 알거든=Już wiem, ok
+말 좀 들어=Proszę posłuchać, co mówię
+듣기 싫은 소리 해서 미안해=Przepraszam, że powiedziałem rzeczy, których nie chciałeś usłyszeć

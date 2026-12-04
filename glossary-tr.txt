@@ -34467,3 +34467,13 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 누가 말한 거야=Kim söyledi?
 이미 다 알고 있었어=Zaten her şeyi biliyordum
 비밀로 해 줄 수 있어=Bunu bir sır olarak saklayabilir misin?
+
+# --- 대화 732: 메신저 자주 쓰는 말 612 (잔소리) (2026-12-04) ---
+잔소리 좀 그만해=Sürekli beni dırdır etmeyi bırak
+몇 번을 말해야 알아듣겠어=Sana kaç kez söylemem gerekiyor?
+다 너 잘되라고 하는 소리야=Bunu sadece senin iyiliğin için söylüyorum
+엄마처럼 말하네=Aynı annem gibi konuşuyorsun
+그만 좀 해 지겨워=Lütfen dur artık yoruldum
+나도 다 알거든=Zaten biliyorum, tamam
+말 좀 들어=Lütfen söylediklerimi dinle
+듣기 싫은 소리 해서 미안해=Duymak istemediğin şeyleri söylediğim için özür dilerim
