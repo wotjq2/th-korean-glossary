@@ -56643,3 +56643,9 @@ ATM 어디 있어요=ATM ở đâu?
 있잖아 나 할 말 있어=Này, tôi có chuyện muốn nói với bạn
 있잖아 그거 알아=Này, bạn biết gì không?
 저기 혹시 시간 돼=Ừm, bạn có rảnh một phút không?
+
+# --- 대화 545: 메신저 자주 쓰는 말 425 (챙기는 말) (2026-12-04) ---
+하루빨리 낫길 바라=Tôi hy vọng bạn sẽ khỏe lại càng sớm càng tốt
+하루빨리 보고 싶어=Tôi muốn gặp bạn càng sớm càng tốt
+건강 잘 챙겨=Hãy chăm sóc sức khỏe của bạn thật tốt
+따뜻하게 입고 다녀=Mặc ấm khi ra ngoài

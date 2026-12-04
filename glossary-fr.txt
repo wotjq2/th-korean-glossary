@@ -63447,3 +63447,10 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 있잖아 나 할 말 있어=Hé, j'ai quelque chose à te dire
 있잖아 그거 알아=Hé, tu sais quoi ?
 저기 혹시 시간 돼=Euh, tu as une minute ?
+
+# --- 대화 545: 메신저 자주 쓰는 말 425 (챙기는 말) (2026-12-04) ---
+하루빨리 낫길 바라=J'espère que tu iras mieux le plus vite possible
+하루빨리 보고 싶어=Je veux te voir le plus tôt possible
+건강 잘 챙겨=Prenez bien soin de votre santé
+푹 자=Passez une bonne nuit de sommeil
+따뜻하게 입고 다녀=Habillez-vous chaudement lorsque vous sortez
