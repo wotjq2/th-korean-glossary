@@ -63702,3 +63702,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 눈코 뜰 새 없이 바빠=Je suis tellement occupé que je n'ai pas une seconde à perdre
 하루가 멀다 하고 싸워=Ils se battent presque tous les jours
 정신없이 바빴어=J'ai été extrêmement occupé
+
+# --- 대화 576: 메신저 자주 쓰는 말 456 (관용구 ④ 마음과 몸) (2026-12-04) ---
+발등에 불 떨어졌어=Je suis pressé maintenant, la date limite est très proche
+가슴이 철렁했어=J'ai vraiment eu peur
+아이가 눈에 밟혀=Je ne peux pas arrêter de penser à mon enfant
+머리가 복잡해=J'ai beaucoup de choses en tête
+입이 근질근질해=Je veux vraiment le dire à quelqu'un
+손에 땀을 쥐고 봤어=Je l'ai regardé si nerveusement que mes paumes transpiraient
+골치 아파=C'est un tel casse-tête
