@@ -63564,3 +63564,11 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 그렇게 해서야 되겠어=Pensez-vous que procéder de cette façon fonctionnera ?
 이렇게 비싸서야 누가 사=Qui l'achèterait à ce prix ?
 이렇게 늦어서야 어떡해=Qu'allons-nous faire si vous arrivez si tard ?
+
+# --- 대화 559: 메신저 자주 쓰는 말 439 (~는 통에) (2026-12-04) ---
+애가 우는 통에 한숨도 못 잤어=Je ne pouvais pas dormir du tout parce que le bébé n'arrêtait pas de pleurer
+옆집이 시끄러운 통에 집중을 못 하겠어=Je n'arrive pas à me concentrer parce que les voisins sont trop bruyants
+다들 떠드는 통에 못 들었어=Je n'ai pas entendu parce que tout le monde parlait
+비가 오는 통에 다 젖었어=J'ai été trempé à cause de la pluie
+서두르는 통에 깜빡했어=J'ai oublié parce que j'étais pressé
+길이 막히는 통에 늦었어=J'étais en retard à cause du trafic

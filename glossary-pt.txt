@@ -38223,3 +38223,11 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 그렇게 해서야 되겠어=Você acha que fazer assim vai funcionar?
 이렇게 비싸서야 누가 사=Quem compraria por esse preço?
 이렇게 늦어서야 어떡해=O que faremos se você chegar tão tarde?
+
+# --- 대화 559: 메신저 자주 쓰는 말 439 (~는 통에) (2026-12-04) ---
+애가 우는 통에 한숨도 못 잤어=Eu não consegui dormir porque o bebê não parava de chorar
+옆집이 시끄러운 통에 집중을 못 하겠어=Não consigo me concentrar porque os vizinhos são muito barulhentos
+다들 떠드는 통에 못 들었어=Eu não ouvi porque todo mundo estava falando
+비가 오는 통에 다 젖었어=Fiquei encharcado por causa da chuva
+서두르는 통에 깜빡했어=esqueci porque estava com pressa
+길이 막히는 통에 늦었어=Cheguei atrasado por causa do trânsito

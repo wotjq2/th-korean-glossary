@@ -69161,3 +69161,11 @@ ATM 어디 있어요=Where is an ATM?
 그렇게 해서야 되겠어=Do you think doing it that way will work?
 이렇게 비싸서야 누가 사=Who would buy it at this price?
 이렇게 늦어서야 어떡해=What are we going to do if you're this late?
+
+# --- 대화 559: 메신저 자주 쓰는 말 439 (~는 통에) (2026-12-04) ---
+애가 우는 통에 한숨도 못 잤어=I couldn't sleep at all because the baby kept crying
+옆집이 시끄러운 통에 집중을 못 하겠어=I can't focus because the neighbors are so noisy
+다들 떠드는 통에 못 들었어=I didn't hear because everyone was talking
+비가 오는 통에 다 젖었어=I got soaked because of the rain
+서두르는 통에 깜빡했어=I forgot because I was in a rush
+길이 막히는 통에 늦었어=I was late because of the traffic

@@ -56757,3 +56757,11 @@ ATM 어디 있어요=ATM ở đâu?
 그렇게 해서야 되겠어=Bạn có nghĩ làm theo cách đó sẽ hiệu quả không?
 이렇게 비싸서야 누가 사=Ai sẽ mua nó ở mức giá này?
 이렇게 늦어서야 어떡해=Chúng ta sẽ làm gì nếu bạn đến muộn thế này?
+
+# --- 대화 559: 메신저 자주 쓰는 말 439 (~는 통에) (2026-12-04) ---
+애가 우는 통에 한숨도 못 잤어=Tôi không thể ngủ được vì bé cứ khóc
+옆집이 시끄러운 통에 집중을 못 하겠어=Tôi không thể tập trung vì hàng xóm quá ồn ào
+다들 떠드는 통에 못 들었어=Tôi không nghe thấy vì mọi người đang nói chuyện
+비가 오는 통에 다 젖었어=Tôi bị ướt vì mưa
+서두르는 통에 깜빡했어=Tôi quên mất vì đang vội
+길이 막히는 통에 늦었어=Tôi đến muộn vì tắc đường

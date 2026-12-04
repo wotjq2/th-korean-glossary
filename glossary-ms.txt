@@ -26565,3 +26565,11 @@ ATM 어디 있어요=Di manakah ATM?
 그렇게 해서야 되겠어=Adakah anda fikir melakukannya dengan cara itu akan berkesan?
 이렇게 비싸서야 누가 사=Siapa yang akan membelinya pada harga ini?
 이렇게 늦어서야 어떡해=Apa yang akan kami lakukan jika anda lambat begini?
+
+# --- 대화 559: 메신저 자주 쓰는 말 439 (~는 통에) (2026-12-04) ---
+애가 우는 통에 한숨도 못 잤어=Saya langsung tidak dapat tidur kerana bayi itu terus menangis
+옆집이 시끄러운 통에 집중을 못 하겠어=Tak boleh nak fokus sebab jiran dah bising
+다들 떠드는 통에 못 들었어=Saya tidak mendengar kerana semua orang bercakap
+비가 오는 통에 다 젖었어=Saya basah kuyup kerana hujan
+서두르는 통에 깜빡했어=Saya terlupa kerana saya tergesa-gesa
+길이 막히는 통에 늦었어=Saya lewat kerana kesesakan lalu lintas

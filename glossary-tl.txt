@@ -22370,3 +22370,10 @@ ATM 어디 있어요=Nasaan ang ATM?
 그렇게 해서야 되겠어=Sa palagay mo ba ay gagana ang paggawa nito sa paraang iyon?
 이렇게 비싸서야 누가 사=Sino ang bibili nito sa presyong ito?
 이렇게 늦어서야 어떡해=Anong gagawin natin kung ganito ka late?
+
+# --- 대화 559: 메신저 자주 쓰는 말 439 (~는 통에) (2026-12-04) ---
+애가 우는 통에 한숨도 못 잤어=Hindi ako makatulog dahil patuloy sa pag-iyak ang bata
+다들 떠드는 통에 못 들었어=Hindi ko narinig dahil nag-uusap ang lahat
+비가 오는 통에 다 젖었어=Basang-basa ako dahil sa ulan
+서두르는 통에 깜빡했어=Nakalimutan ko kasi nagmamadali ako
+길이 막히는 통에 늦었어=Na-late ako dahil sa traffic
