@@ -33923,3 +33923,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 텀블러에 담아 주세요=Lütfen onu bardağıma koy
 연하게 해 주세요=Lütfen kahveyi daha az sert yapın
 우유는 오트 밀크로 바꿔 주세요=Lütfen sütü yulaf sütüyle değiştirin
+
+# --- 대화 665: 메신저 자주 쓰는 말 545 (맞장구 ②) (2026-12-04) ---
+선 넘네=Çizgiyi aşıyorsun
+오버하지 마=Aşırı tepki vermeyin
+정색하지 마=Birdenbire bu kadar ciddileşmeyin
+장난인 거 알지=Şaka yaptığımı biliyorsun değil mi?

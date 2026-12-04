@@ -54763,3 +54763,10 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 텀블러에 담아 주세요=Tolong masukkan ke dalam gelasku
 연하게 해 주세요=Tolong buat kopinya kurang kuat
 우유는 오트 밀크로 바꿔 주세요=Silakan ganti susunya dengan susu oat
+
+# --- 대화 665: 메신저 자주 쓰는 말 545 (맞장구 ②) (2026-12-04) ---
+그건 좀 아니다=Menurutku itu tidak benar
+선 넘네=Anda melewati batas
+오버하지 마=Jangan bereaksi berlebihan
+정색하지 마=Jangan tiba-tiba menjadi terlalu serius
+장난인 거 알지=Anda tahu saya bercanda, bukan?

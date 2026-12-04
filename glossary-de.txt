@@ -41195,3 +41195,10 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 연하게 해 주세요=Bitte stellen Sie den Kaffee weniger stark ein
 우유는 오트 밀크로 바꿔 주세요=Bitte stellen Sie die Milch auf Hafermilch um
 가져갈게요=Ich werde es mitnehmen
+
+# --- 대화 665: 메신저 자주 쓰는 말 545 (맞장구 ②) (2026-12-04) ---
+그건 좀 아니다=Ich denke nicht, dass das richtig ist
+선 넘네=Du überschreitest die Grenze
+오버하지 마=Reagieren Sie nicht über
+정색하지 마=Werden Sie nicht plötzlich so ernst
+장난인 거 알지=Du weißt, dass ich Witze mache, oder?

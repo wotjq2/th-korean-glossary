@@ -70204,3 +70204,11 @@ TMI인데=This is more than you need to know, but
 연하게 해 주세요=Please make the coffee less strong
 우유는 오트 밀크로 바꿔 주세요=Please change the milk to oat milk
 가져갈게요=I'll take it with me
+
+# --- 대화 665: 메신저 자주 쓰는 말 545 (맞장구 ②) (2026-12-04) ---
+그건 좀 아니다=I don't think that's right
+선 넘네=You're crossing the line
+오버하지 마=Don't overreact
+정색하지 마=Don't get so serious all of a sudden
+장난인 거 알지=You know I'm kidding, right?
+맞는 말이네=That's true
