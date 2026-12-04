@@ -55169,3 +55169,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 이거 좀 읽어 봐 줄래=Bisakah kamu membacakan ini untukku?
 우리 강아지 좀 맡아 줄래=Bisakah kamu menjaga anjingku?
 나 좀 깨워 줄래=Bisakah kamu membangunkanku?
+
+# --- 대화 715: 메신저 자주 쓰는 말 595 (이유 대기) (2026-12-04) ---
+그럴 만한 이유가 있어=Ada alasan bagus untuk itu
+핑계 대지 마=Jangan membuat alasan
+변명 같지만=Ini mungkin terdengar seperti sebuah alasan, tapi
+말 못 할 사정이 있어=Aku punya alasan yang tidak bisa kubicarakan
+나중에 다 설명할게=Saya akan menjelaskan semuanya nanti
+그게 다 이유가 있었구나=Jadi ada alasan untuk semua itu

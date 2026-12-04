@@ -37694,3 +37694,11 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 이거 좀 읽어 봐 줄래=Puoi leggerlo per me?
 우리 강아지 좀 맡아 줄래=Puoi prenderti cura del mio cane?
 나 좀 깨워 줄래=Puoi svegliarmi?
+
+# --- 대화 715: 메신저 자주 쓰는 말 595 (이유 대기) (2026-12-04) ---
+그럴 만한 이유가 있어=C'è una buona ragione per questo
+핑계 대지 마=Non trovare scuse
+변명 같지만=Potrebbe sembrare una scusa, ma
+말 못 할 사정이 있어=Ho dei motivi di cui non posso parlare
+나중에 다 설명할게=Spiegherò tutto più tardi
+그게 다 이유가 있었구나=Quindi c'era una ragione per tutto ciò

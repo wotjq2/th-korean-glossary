@@ -34324,3 +34324,12 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 이거 좀 읽어 봐 줄래=Bunu benim için tekrar okur musun?
 우리 강아지 좀 맡아 줄래=Köpeğime bakabilir misin?
 나 좀 깨워 줄래=Beni uyandırabilir misin?
+
+# --- 대화 715: 메신저 자주 쓰는 말 595 (이유 대기) (2026-12-04) ---
+그럴 만한 이유가 있어=Bunun iyi bir nedeni var
+사정이 좀 있었어=Bir şey çıktı
+핑계 대지 마=Bahane üretmeyin
+변명 같지만=Bu bir bahane gibi gelebilir ama
+말 못 할 사정이 있어=Hakkında konuşamayacağım nedenlerim var
+나중에 다 설명할게=Her şeyi sonra açıklayacağım
+그게 다 이유가 있었구나=Yani tüm bunların bir nedeni vardı

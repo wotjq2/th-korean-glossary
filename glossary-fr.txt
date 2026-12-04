@@ -64941,3 +64941,11 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 이거 좀 읽어 봐 줄래=Pouvez-vous relire ceci pour moi ?
 우리 강아지 좀 맡아 줄래=Pouvez-vous vous occuper de mon chien ?
 나 좀 깨워 줄래=Peux-tu me réveiller ?
+
+# --- 대화 715: 메신저 자주 쓰는 말 595 (이유 대기) (2026-12-04) ---
+그럴 만한 이유가 있어=Il y a une bonne raison à cela
+핑계 대지 마=Ne cherchez pas d'excuses
+변명 같지만=Cela peut ressembler à une excuse, mais
+말 못 할 사정이 있어=J'ai des raisons dont je ne peux pas parler
+나중에 다 설명할게=je t'expliquerai tout plus tard
+그게 다 이유가 있었구나=Il y avait donc une raison à tout ça

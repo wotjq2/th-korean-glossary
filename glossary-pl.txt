@@ -40387,3 +40387,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 이거 좀 읽어 봐 줄래=Czy możesz mi to przeczytać?
 우리 강아지 좀 맡아 줄래=Czy możesz zaopiekować się moim psem?
 나 좀 깨워 줄래=Czy możesz mnie obudzić?
+
+# --- 대화 715: 메신저 자주 쓰는 말 595 (이유 대기) (2026-12-04) ---
+그럴 만한 이유가 있어=Jest ku temu dobry powód
+사정이 좀 있었어=Coś wyszło
+핑계 대지 마=Nie rób wymówek
+변명 같지만=To może brzmieć jak wymówka, ale
+말 못 할 사정이 있어=Mam powody, o których nie mogę mówić
+나중에 다 설명할게=Wszystko wyjaśnię później
+그게 다 이유가 있었구나=Więc był ku temu powód

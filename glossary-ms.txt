@@ -27914,3 +27914,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 짐 좀 봐 줄래=Bolehkah anda menonton beg saya?
 이거 좀 읽어 봐 줄래=Bolehkah anda membaca ini untuk saya?
 나 좀 깨워 줄래=Boleh awak bangunkan saya?
+
+# --- 대화 715: 메신저 자주 쓰는 말 595 (이유 대기) (2026-12-04) ---
+그럴 만한 이유가 있어=Terdapat sebab yang baik untuk itu
+핑계 대지 마=Jangan buat alasan
+변명 같지만=Ini mungkin terdengar seperti alasan, tetapi
+말 못 할 사정이 있어=Saya mempunyai sebab yang saya tidak boleh bercakap tentang
+나중에 다 설명할게=Nanti saya terangkan semuanya
+그게 다 이유가 있었구나=Jadi ada sebab untuk semua itu
