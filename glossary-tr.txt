@@ -32627,3 +32627,12 @@ ATM 어디 있어요=ATM nerede?
 갔다가 문이 닫혀서 그냥 왔어=Gittim ama kapalıydı, yeni döndüm
 누웠다가 다시 일어났어=yattım sonra tekrar kalktım
 샀다가 후회했어=Aldım sonra pişman oldum
+
+# --- 대화 519: 메신저 자주 쓰는 말 399 (~야말로) (2026-12-04) ---
+너야말로 왜 그래=Hayır, senin sorunun ne?
+나야말로 고마워=Sana teşekkür etmesi gereken kişi benim
+나야말로 미안해=Özür dilemesi gereken kişi benim
+이번에야말로 꼭 할 거야=Bu sefer kesinlikle yapacağım
+이번에야말로 성공하자=Bu sefer kesinlikle çalışmasını sağlayalım
+너야말로 조심해=Dikkatli olması gereken sensin
+그 말이야말로 내가 하고 싶은 말이야=Tam olarak söylemek istediğim buydu
