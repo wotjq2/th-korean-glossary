@@ -53851,3 +53851,12 @@ ATM 어디 있어요=Dimana ATMnya?
 너무 떨려서 말이 안 나와=Aku sangat gugup hingga aku tidak bisa mengeluarkan kata-kata
 긴장하지 마=Jangan gugup
 사람들 앞에서 넘어져서 창피했어=Saya malu karena terjatuh di depan orang
+
+# --- 대화 563: 메신저 자주 쓰는 말 443 (미안해서·고마워서) (2026-12-04) ---
+미안해서 어떡해=Saya merasa sangat buruk tentang hal ini
+너무 고마워서 뭐라고 해야 할지 모르겠어=Aku bersyukur sekali, aku tidak tahu harus berkata apa
+미안해서 말을 못 했어=Aku merasa tidak enak, jadi aku tidak bisa memberitahumu
+고마워서 작은 선물 샀어=Aku membelikanmu hadiah kecil untuk mengucapkan terima kasih
+늘 신세만 져서 미안해=Maaf karena selalu mengandalkanmu
+이렇게까지 해 줄 줄 몰랐어=Aku tidak berharap kamu melakukan sebanyak ini untukku
+말만이라도 고마워=Meski hanya sekedar kata-kata, terima kasih
