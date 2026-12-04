@@ -56358,3 +56358,11 @@ ATM 어디 있어요=ATM ở đâu?
 다음 달에 결혼한다더라=Tôi nghe nói họ sẽ kết hôn vào tháng tới
 그 사람 한국 사람이라던데=Tôi nghe nói người đó là người Hàn Quốc
 오늘 문 닫는다던데=Tôi nghe nói hôm nay nó đóng cửa
+
+# --- 대화 515: 메신저 자주 쓰는 말 395 (~면 됐지·~면 됐어) (2026-12-04) ---
+너만 괜찮으면 됐지=Chỉ cần bạn ổn, đó mới là điều quan trọng
+맛있으면 됐지=Miễn là nó ngon, đó mới là điều quan trọng
+무사히 도착했으면 됐어=Chỉ cần bạn đến đó an toàn, đó mới là điều quan trọng
+건강하면 됐지=Có sức khỏe mới là điều quan trọng
+네가 좋으면 됐어=Chỉ cần em hạnh phúc với anh thế là đủ
+싸면 됐지 뭐=Miễn là rẻ là được

@@ -63284,3 +63284,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 다음 달에 결혼한다더라=Escuché que se casarán el próximo mes.
 그 사람 한국 사람이라던데=Escuché que esa persona es coreana.
 오늘 문 닫는다던데=He oído que está cerrado hoy.
+
+# --- 대화 515: 메신저 자주 쓰는 말 395 (~면 됐지·~면 됐어) (2026-12-04) ---
+너만 괜찮으면 됐지=Mientras estés bien, eso es todo lo que importa.
+맛있으면 됐지=Mientras sepa bien, eso es lo que importa.
+무사히 도착했으면 됐어=Mientras llegues sano y salvo, eso es todo lo que importa.
+재밌었으면 됐지=Mientras te diviertas, eso es lo que importa.
+건강하면 됐지=Estar sano es lo que importa
+네가 좋으면 됐어=Si eres feliz, eso es suficiente para mí.
+싸면 됐지 뭐=Mientras sea barato, está bien.

@@ -32592,3 +32592,10 @@ ATM 어디 있어요=ATM nerede?
 다음 달에 결혼한다더라=Gelecek ay evleneceklerini duydum
 그 사람 한국 사람이라던데=O kişinin Koreli olduğunu duydum
 오늘 문 닫는다던데=Bugün kapalı olduğunu duydum
+
+# --- 대화 515: 메신저 자주 쓰는 말 395 (~면 됐지·~면 됐어) (2026-12-04) ---
+너만 괜찮으면 됐지=Sen iyi olduğun sürece önemli olan bu
+맛있으면 됐지=Tadı güzel olduğu sürece önemli olan bu
+건강하면 됐지=Önemli olan sağlıklı olmak
+네가 좋으면 됐어=Sen mutluysan bu bana yeter
+싸면 됐지 뭐=Ucuz olduğu sürece sorun yok

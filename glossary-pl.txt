@@ -38634,3 +38634,11 @@ ATM 어디 있어요=Gdzie jest bankomat?
 다음 달에 결혼한다더라=Słyszałem, że w przyszłym miesiącu biorą ślub
 그 사람 한국 사람이라던데=Słyszałem, że ta osoba jest Koreańczykiem
 오늘 문 닫는다던데=Słyszałem, że dzisiaj jest zamknięte
+
+# --- 대화 515: 메신저 자주 쓰는 말 395 (~면 됐지·~면 됐어) (2026-12-04) ---
+너만 괜찮으면 됐지=Dopóki wszystko z tobą w porządku, tylko to się liczy
+맛있으면 됐지=Dopóki smakuje dobrze, to się liczy
+무사히 도착했으면 됐어=Tylko to się liczy, dopóki bezpiecznie dotrzesz na miejsce
+건강하면 됐지=Ważne jest, aby być zdrowym
+네가 좋으면 됐어=Jeśli jesteś szczęśliwy, to mi wystarczy
+싸면 됐지 뭐=Pod warunkiem, że jest tani, to w porządku

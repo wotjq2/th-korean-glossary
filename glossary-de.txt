@@ -39817,3 +39817,9 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 다음 달에 결혼한다더라=Ich habe gehört, dass sie nächsten Monat heiraten werden
 그 사람 한국 사람이라던데=Ich habe gehört, dass diese Person Koreaner ist
 오늘 문 닫는다던데=Ich habe gehört, dass es heute geschlossen ist
+
+# --- 대화 515: 메신저 자주 쓰는 말 395 (~면 됐지·~면 됐어) (2026-12-04) ---
+너만 괜찮으면 됐지=Solange es dir gut geht, ist das alles was zählt
+무사히 도착했으면 됐어=Solange Sie sicher dort angekommen sind, ist das alles, was zählt
+네가 좋으면 됐어=Wenn du glücklich bist, reicht mir das
+싸면 됐지 뭐=Solange es günstig ist, ist das in Ordnung

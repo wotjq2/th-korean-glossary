@@ -63169,3 +63169,10 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 이번 주에 세일한다던데=J'ai entendu dire qu'il y avait une vente cette semaine
 다음 달에 결혼한다더라=J'ai entendu dire qu'ils se mariaient le mois prochain
 그 사람 한국 사람이라던데=J'ai entendu dire que cette personne était coréenne
+
+# --- 대화 515: 메신저 자주 쓰는 말 395 (~면 됐지·~면 됐어) (2026-12-04) ---
+너만 괜찮으면 됐지=Tant que tu vas bien, c'est tout ce qui compte
+무사히 도착했으면 됐어=Tant que tu es arrivé sain et sauf, c'est tout ce qui compte
+건강하면 됐지=Être en bonne santé est ce qui compte
+네가 좋으면 됐어=Si tu es heureux, ça me suffit
+싸면 됐지 뭐=Tant que c'est pas cher, c'est bien

@@ -53418,3 +53418,12 @@ ATM 어디 있어요=Dimana ATMnya?
 다음 달에 결혼한다더라=Kudengar mereka akan menikah bulan depan
 그 사람 한국 사람이라던데=Saya mendengar orang itu orang Korea
 오늘 문 닫는다던데=Kudengar hari ini tutup
+
+# --- 대화 515: 메신저 자주 쓰는 말 395 (~면 됐지·~면 됐어) (2026-12-04) ---
+너만 괜찮으면 됐지=Selama kamu baik-baik saja, itu yang terpenting
+맛있으면 됐지=Asalkan rasanya enak, itu yang penting
+무사히 도착했으면 됐어=Selama Anda sampai di sana dengan selamat, itu yang terpenting
+재밌었으면 됐지=Selama Anda bersenang-senang, itulah yang penting
+건강하면 됐지=Menjadi sehat adalah yang terpenting
+네가 좋으면 됐어=Jika kamu bahagia, itu sudah cukup bagiku
+싸면 됐지 뭐=Asalkan murah, tidak apa-apa
