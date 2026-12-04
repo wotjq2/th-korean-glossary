@@ -39818,3 +39818,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 번호 바꿨어=Zmieniłem numer telefonu
 걔 차단했어=Zablokowałem je
 메시지 취소했어=Usunąłem wiadomość, którą wysłałem
+
+# --- 대화 647: 메신저 자주 쓰는 말 527 (응원 ②) (2026-12-04) ---
+너라면 할 수 있어=Jeśli ktokolwiek może to zrobić, to jesteś to ty
+네가 자랑스러워=Jestem z ciebie dumny
+조금만 더 버텨=Pozostań silny jeszcze trochę
+넌 혼자가 아니야=Nie jesteś sam
+결과보다 과정이 중요해=Proces jest ważniejszy niż wynik
+넌 충분히 잘하고 있어=Radzisz sobie już wystarczająco dobrze
+너 덕분에 힘이 나=Dajesz mi siłę
