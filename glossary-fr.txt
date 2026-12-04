@@ -65045,3 +65045,9 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 예방 접종 맞혔어=J'ai fait vacciner mon animal
 강아지가 꼬리를 흔들어=Le chien remue la queue
 고양이 화장실 치워야 돼=Je dois nettoyer la litière du chat
+
+# --- 대화 728: 메신저 자주 쓰는 말 608 (손님 맞기·집들이) (2026-12-04) ---
+신발 벗고 들어와=Enlève tes chaussures et entre
+빈손으로 와도 돼=Vous n'avez rien besoin d'apporter
+집이 좀 지저분해=Ma maison est un peu en désordre
+차린 건 없지만 많이 먹어=Ce n'est rien d'extraordinaire, mais mange autant que tu veux
