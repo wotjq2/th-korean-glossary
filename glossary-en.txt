@@ -69246,3 +69246,11 @@ ATM 어디 있어요=Where is an ATM?
 청소하는 김에 빨래도 했어=I did the laundry too while I was cleaning
 생각난 김에 지금 할게=Now that I remember, I'll do it right away
 일어난 김에 물 좀 갖다 줘=Since you're already standing, bring me some water
+
+# --- 대화 569: 메신저 자주 쓰는 말 449 (~려다가·~다가 말았어) (2026-12-04) ---
+말하려다가 말았어=I was going to say it, but I didn't
+전화하려다가 잊어버렸어=I meant to call you, but I forgot
+사려다가 너무 비싸서 안 샀어=I was going to buy it, but it was too expensive
+먹다가 말았어=I started eating but didn't finish
+보다가 말았어=I started watching but didn't finish
+하다가 말면 안 돼=You can't give up in the middle

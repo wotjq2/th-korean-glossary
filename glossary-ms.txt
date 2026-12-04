@@ -26639,3 +26639,10 @@ ATM 어디 있어요=Di manakah ATM?
 나온 김에 커피 한잔하자=Memandangkan kita keluar pula, marilah kita minum kopi
 청소하는 김에 빨래도 했어=Saya juga mencuci pakaian semasa saya membersihkan
 생각난 김에 지금 할게=Sekarang saya ingat, saya akan melakukannya dengan segera
+
+# --- 대화 569: 메신저 자주 쓰는 말 449 (~려다가·~다가 말았어) (2026-12-04) ---
+전화하려다가 잊어버렸어=Saya ingin menghubungi awak, tetapi saya terlupa
+사려다가 너무 비싸서 안 샀어=Saya akan membelinya, tetapi ia terlalu mahal
+먹다가 말았어=Saya mula makan tetapi tidak habis
+보다가 말았어=Saya mula menonton tetapi tidak habis
+하다가 말면 안 돼=Anda tidak boleh menyerah di tengah

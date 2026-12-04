@@ -53899,3 +53899,11 @@ ATM 어디 있어요=Dimana ATMnya?
 청소하는 김에 빨래도 했어=Aku juga mencuci pakaian saat aku sedang bersih-bersih
 생각난 김에 지금 할게=Sekarang aku ingat, aku akan segera melakukannya
 일어난 김에 물 좀 갖다 줘=Karena kamu sudah berdiri, ambilkan aku air
+
+# --- 대화 569: 메신저 자주 쓰는 말 449 (~려다가·~다가 말았어) (2026-12-04) ---
+말하려다가 말았어=Tadinya aku hendak mengatakannya, tapi ternyata tidak
+전화하려다가 잊어버렸어=Tadinya aku ingin meneleponmu, tapi aku lupa
+사려다가 너무 비싸서 안 샀어=Tadinya saya mau membelinya, tapi harganya terlalu mahal
+먹다가 말았어=Saya mulai makan tetapi tidak selesai
+보다가 말았어=Saya mulai menonton tetapi tidak selesai
+하다가 말면 안 돼=Anda tidak bisa menyerah di tengah-tengah

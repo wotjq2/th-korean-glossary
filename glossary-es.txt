@@ -63764,3 +63764,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 청소하는 김에 빨래도 했어=Yo también lavé la ropa mientras limpiaba.
 생각난 김에 지금 할게=Ahora que lo recuerdo, lo haré ahora mismo.
 일어난 김에 물 좀 갖다 줘=Como ya estás parado, tráeme un poco de agua.
+
+# --- 대화 569: 메신저 자주 쓰는 말 449 (~려다가·~다가 말았어) (2026-12-04) ---
+말하려다가 말았어=Iba a decirlo, pero no lo hice.
+전화하려다가 잊어버렸어=Quería llamarte, pero lo olvidé.
+사려다가 너무 비싸서 안 샀어=Lo iba a comprar, pero era demasiado caro.
+먹다가 말았어=Empecé a comer pero no terminé.
+보다가 말았어=Empecé a mirar pero no terminé.
+하다가 말면 안 돼=No puedes rendirte en el medio
