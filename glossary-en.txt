@@ -68810,3 +68810,14 @@ ATM 어디 있어요=Where is an ATM?
 확실히 이게 더 맛있어=This one definitely tastes better
 확실히 알려 줘=Let me know once it's certain
 확실하지는 않아=I'm not completely sure
+
+# --- 대화 523: 메신저 자주 쓰는 말 403 (맨날·예전에) (2026-12-04) ---
+맨날 늦어=You're always late
+맨날 똑같아=It's the same every day
+맨날 라면만 먹어=I eat nothing but ramen every day
+맨날 집에만 있어=I just stay home all the time
+맨날 그 소리야=You always say that
+예전에 여기 살았어=I used to live here
+예전에 한 번 와 봤어=I've been here once before
+예전 같지 않아=It's not like it used to be
+예전에는 안 그랬잖아=You weren't like this before

@@ -37893,3 +37893,13 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 확실히 이게 더 맛있어=Este definitivamente tem um gosto melhor
 확실히 알려 줘=Me avise quando tiver certeza
 확실하지는 않아=não tenho certeza absoluta
+
+# --- 대화 523: 메신저 자주 쓰는 말 403 (맨날·예전에) (2026-12-04) ---
+맨날 늦어=Você está sempre atrasado
+맨날 똑같아=É a mesma coisa todos os dias
+맨날 라면만 먹어=Eu não como nada além de ramen todos os dias
+맨날 집에만 있어=Eu apenas fico em casa o tempo todo
+맨날 그 소리야=Você sempre diz isso
+예전에 여기 살았어=Eu morava aqui
+예전 같지 않아=Não é como costumava ser
+예전에는 안 그랬잖아=Você não era assim antes

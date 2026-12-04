@@ -32665,3 +32665,14 @@ ATM 어디 있어요=ATM nerede?
 확실히 이게 더 맛있어=Bu kesinlikle daha lezzetli
 확실히 알려 줘=Kesin olunca bana haber ver
 확실하지는 않아=Tamamen emin değilim
+
+# --- 대화 523: 메신저 자주 쓰는 말 403 (맨날·예전에) (2026-12-04) ---
+맨날 늦어=Her zaman geç kalıyorsun
+맨날 똑같아=Her gün aynı
+맨날 라면만 먹어=Her gün ramen dışında hiçbir şey yemiyorum
+맨날 집에만 있어=Sürekli evde kalıyorum
+맨날 그 소리야=Bunu hep söylüyorsun
+예전에 여기 살았어=Burada yaşardım
+예전에 한 번 와 봤어=Buraya daha önce bir kez gelmiştim
+예전 같지 않아=Eskisi gibi değil
+예전에는 안 그랬잖아=önceden böyle değildin
