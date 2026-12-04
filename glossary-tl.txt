@@ -22000,3 +22000,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 건강하면 됐지=Ang pagiging malusog ang mahalaga
 네가 좋으면 됐어=Kung masaya ka, sapat na sa akin
 싸면 됐지 뭐=Basta mura, ayos lang
+
+# --- 대화 516: 메신저 자주 쓰는 말 396 (~기 바빠) (2026-12-04) ---
+먹기 바빠서 사진을 못 찍었어=Busy ako sa pagkain, kaya hindi ako nagpakuha ng litrato
+요즘 일하기 바빠=Busy ako sa trabaho ngayon
+놀기 바빠서 연락을 못 했어=Busy ako sa kasiyahan, kaya hindi kita nakontak
+애들 챙기기 바빠=Busy ako sa pag-aalaga sa mga bata
+이사 준비하기 바빠=Busy ako sa paghahanda para lumipat
+숙제하기 바빠=Busy ako sa paggawa ng takdang-aralin
+변명하기 바쁘네=Ang gagawin mo lang ay magdahilan

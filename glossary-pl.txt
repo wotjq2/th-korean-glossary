@@ -38642,3 +38642,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 건강하면 됐지=Ważne jest, aby być zdrowym
 네가 좋으면 됐어=Jeśli jesteś szczęśliwy, to mi wystarczy
 싸면 됐지 뭐=Pod warunkiem, że jest tani, to w porządku
+
+# --- 대화 516: 메신저 자주 쓰는 말 396 (~기 바빠) (2026-12-04) ---
+먹기 바빠서 사진을 못 찍었어=Byłem zajęty jedzeniem, więc nie zrobiłem zdjęcia
+요즘 일하기 바빠=Obecnie jestem zajęty pracą
+놀기 바빠서 연락을 못 했어=Byłem zajęty zabawą, więc nie kontaktowałem się z tobą
+애들 챙기기 바빠=Jestem zajęty opiekowaniem się dziećmi
+이사 준비하기 바빠=Jestem zajęty przygotowaniami do przeprowadzki
+숙제하기 바빠=Jestem zajęty odrabianiem zadań domowych
+변명하기 바쁘네=Jedyne, co możesz zrobić, to szukać wymówek

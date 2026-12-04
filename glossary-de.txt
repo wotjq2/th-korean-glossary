@@ -39823,3 +39823,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 무사히 도착했으면 됐어=Solange Sie sicher dort angekommen sind, ist das alles, was zählt
 네가 좋으면 됐어=Wenn du glücklich bist, reicht mir das
 싸면 됐지 뭐=Solange es günstig ist, ist das in Ordnung
+
+# --- 대화 516: 메신저 자주 쓰는 말 396 (~기 바빠) (2026-12-04) ---
+먹기 바빠서 사진을 못 찍었어=Da ich mit dem Essen beschäftigt war, habe ich kein Foto gemacht
+요즘 일하기 바빠=Ich bin in diesen Tagen mit der Arbeit beschäftigt
+놀기 바빠서 연락을 못 했어=Ich war damit beschäftigt, Spaß zu haben, deshalb habe ich Sie nicht kontaktiert
+애들 챙기기 바빠=Ich bin damit beschäftigt, mich um die Kinder zu kümmern
+이사 준비하기 바빠=Ich bin damit beschäftigt, mich auf den Umzug vorzubereiten
+숙제하기 바빠=Ich bin damit beschäftigt, Hausaufgaben zu machen
+살기 바빠서=Das Leben hat mich beschäftigt

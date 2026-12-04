@@ -26175,3 +26175,12 @@ ATM 어디 있어요=Di manakah ATM?
 무사히 도착했으면 됐어=Asalkan anda selamat sampai ke sana, itu sahaja yang penting
 재밌었으면 됐지=Asalkan anda berseronok, itulah yang penting
 네가 좋으면 됐어=Jika awak gembira, itu sudah cukup untuk saya
+
+# --- 대화 516: 메신저 자주 쓰는 말 396 (~기 바빠) (2026-12-04) ---
+먹기 바빠서 사진을 못 찍었어=Saya sibuk makan, jadi saya tidak mengambil gambar
+요즘 일하기 바빠=Saya sibuk bekerja hari ini
+놀기 바빠서 연락을 못 했어=Saya sibuk berseronok, jadi saya tidak menghubungi awak
+애들 챙기기 바빠=Saya sibuk menjaga anak-anak
+이사 준비하기 바빠=Saya sedang sibuk bersiap untuk bergerak
+숙제하기 바빠=Saya sibuk membuat kerja rumah
+살기 바빠서=Kehidupan telah membuat saya sibuk
