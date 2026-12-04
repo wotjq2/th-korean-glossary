@@ -54493,3 +54493,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 짐 싸는 중이야=Aku sedang mengemasi tasku
 캠핑 가서 불멍 했어=Kami pergi berkemah dan menatap api unggun
 여행 후유증이 심해=Saya mengalami kesulitan untuk kembali normal setelah perjalanan
+
+# --- 대화 635: 메신저 자주 쓰는 말 515 (요즘 말 ⑲ 기분) (2026-12-04) ---
+텐션 떨어져=Energiku menurun
+기 빨렸어=Aku benar-benar kehabisan tenaga
+현웃 터졌어=Saya sebenarnya tertawa terbahak-bahak
+행복 회로 돌리는 중=Saya hanya membayangkan hasil terbaik
+뇌절하지 마=Berhentilah mengulangi lelucon yang sama berulang kali
+멘탈 나갔어=Saya benar-benar kehilangan ketenangan saya
+기분 좋아지는 노래야=Lagu ini membangkitkan moodku
