@@ -54672,3 +54672,8 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 때는 이때다=Sekarang adalah waktu yang tepat
 날 잡아서 하자=Mari pilih hari dan lakukan
 아직 갈 길이 멀어=Jalan masih panjang
+
+# --- 대화 653: 메신저 자주 쓰는 말 533 (관용구 ㉖ 일·노력) (2026-12-04) ---
+첫술에 배부르랴=Anda tidak bisa mengharapkan hasil yang sempurna dengan segera
+가랑비에 옷 젖는 줄 모른다더니=Hal-hal kecil bertambah sebelum Anda menyadarinya
+이제 손에 익었어=Saya sudah terbiasa sekarang
