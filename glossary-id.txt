@@ -54004,3 +54004,12 @@ ATM 어디 있어요=Dimana ATMnya?
 머리 좀 식히고 올게=Saya akan istirahat sejenak untuk menenangkan diri
 바람 좀 쐬자=Ayo cari udara segar
 기분 전환 좀 하자=Ayo lakukan sesuatu untuk mengubah suasana hati
+
+# --- 대화 582: 메신저 자주 쓰는 말 462 (말 많은 사람·콩깍지) (2026-12-04) ---
+입만 살았어=Anda hanya berbicara dan tidak pernah melakukan apa pun
+말이 씨가 된다=Berhati-hatilah dengan apa yang Anda katakan, itu mungkin menjadi kenyataan
+콩깍지가 씌었네=Anda begitu jatuh cinta sehingga Anda tidak dapat melihat kesalahan mereka
+눈에 넣어도 안 아플 만큼 예뻐=Mereka sangat berharga bagiku
+뒷담화하지 마=Jangan bicara di belakang orang
+쿨하게 넘어가자=Biarkan saja
+뒤끝 있네=Anda benar-benar menyimpan dendam
