@@ -53876,3 +53876,11 @@ ATM 어디 있어요=Dimana ATMnya?
 볼 때마다 예뻐지네=Kamu terlihat lebih cantik setiap kali aku melihatmu
 밥 먹은 다음에 전화할게=Aku akan meneleponmu setelah aku makan
 일 끝난 다음에 만나자=Mari kita bertemu setelah bekerja
+
+# --- 대화 566: 메신저 자주 쓰는 말 446 (~ㄹ 리가 없어) (2026-12-04) ---
+걔가 거짓말할 리가 없어=Tidak mungkin mereka berbohong
+벌써 끝났을 리가 없어=Tidak mungkin ini sudah berakhir
+내가 잊어버렸을 리가 없는데=Tidak mungkin aku lupa
+네가 모를 리가 없잖아=Tidak mungkin kamu tidak tahu
+그렇게 비쌀 리가 없어=Tidak mungkin semahal itu
+문이 잠겼을 리가 없어=Tidak mungkin pintunya terkunci

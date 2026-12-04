@@ -63742,3 +63742,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 밥 먹은 다음에 전화할게=Te llamaré después de comer.
 일 끝난 다음에 만나자=Nos vemos después del trabajo
 씻은 다음에 잘게=Me iré a dormir después de lavarme.
+
+# --- 대화 566: 메신저 자주 쓰는 말 446 (~ㄹ 리가 없어) (2026-12-04) ---
+걔가 거짓말할 리가 없어=No hay manera de que mientan
+벌써 끝났을 리가 없어=No hay manera de que ya haya terminado
+내가 잊어버렸을 리가 없는데=No hay manera de que lo haya olvidado
+네가 모를 리가 없잖아=No hay manera de que no lo sepas
+그렇게 비쌀 리가 없어=No hay manera de que sea tan caro.
+문이 잠겼을 리가 없어=No hay manera de que la puerta esté cerrada

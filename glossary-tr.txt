@@ -33040,3 +33040,11 @@ ATM 어디 있어요=ATM nerede?
 밥 먹은 다음에 전화할게=Yemekten sonra seni arayacağım
 일 끝난 다음에 만나자=İşten sonra buluşalım
 씻은 다음에 잘게=Yıkandıktan sonra uyuyacağım
+
+# --- 대화 566: 메신저 자주 쓰는 말 446 (~ㄹ 리가 없어) (2026-12-04) ---
+걔가 거짓말할 리가 없어=Yalan söylemelerine imkan yok
+벌써 끝났을 리가 없어=Zaten bitmiş olmasının imkanı yok
+내가 잊어버렸을 리가 없는데=Unutmuş olmamın imkanı yok
+네가 모를 리가 없잖아=Bilmemene imkan yok
+그렇게 비쌀 리가 없어=Bu kadar pahalı olmasının imkânı yok
+문이 잠겼을 리가 없어=Kapının kilitli olmasının imkanı yok

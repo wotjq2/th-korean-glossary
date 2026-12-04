@@ -56811,3 +56811,10 @@ ATM 어디 있어요=ATM ở đâu?
 밥 먹은 다음에 전화할게=Tôi sẽ gọi cho bạn sau khi ăn xong
 일 끝난 다음에 만나자=Hãy gặp nhau sau giờ làm việc
 씻은 다음에 잘게=Tôi sẽ đi ngủ sau khi tắm rửa xong
+
+# --- 대화 566: 메신저 자주 쓰는 말 446 (~ㄹ 리가 없어) (2026-12-04) ---
+걔가 거짓말할 리가 없어=Không đời nào họ có thể nói dối
+벌써 끝났을 리가 없어=Không thể nào nó đã kết thúc được
+네가 모를 리가 없잖아=Không có cách nào bạn không biết
+그렇게 비쌀 리가 없어=Không thể nào nó đắt đến thế
+문이 잠겼을 리가 없어=Không thể nào cửa lại bị khóa
