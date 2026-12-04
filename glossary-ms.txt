@@ -26383,3 +26383,13 @@ ATM 어디 있어요=Di manakah ATM?
 이만큼 한 게 어디야=Melakukan banyak ini sudah hebat
 반이라도 받은 게 어디야=Sekurang-kurangnya saya dapat separuh
 기억해 준 게 어디야=Saya gembira anda masih ingat
+
+# --- 대화 538: 메신저 자주 쓰는 말 418 (뭐 어때·까짓것·그만 좀) (2026-12-04) ---
+뭐 어때=Ia bukan masalah besar
+좀 늦으면 뭐 어때=Tak apalah kalau kita lambat sikit
+까짓것 해 보자=Apa kejadahnya, jom cuba
+까짓것 다시 하면 되지=Bukan masalah besar, kita boleh buat lagi
+그만 좀 해=Hentikan sudah
+그만 좀 먹어=Berhenti makan begitu banyak
+그만 좀 울어=Berhenti menangis sekarang
+그만 좀 물어봐=Berhenti bertanya kepada saya

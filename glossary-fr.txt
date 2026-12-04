@@ -63381,3 +63381,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 다친 데 없는 게 어디야=Au moins personne n'a été blessé
 연락해 준 게 어디야=Au moins tu as pris contact
 기억해 준 게 어디야=Je suis content que tu t'en souviennes
+
+# --- 대화 538: 메신저 자주 쓰는 말 418 (뭐 어때·까짓것·그만 좀) (2026-12-04) ---
+좀 늦으면 뭐 어때=Ce n'est pas grave si nous sommes un peu en retard
+까짓것 해 보자=Bon sang, essayons
+까짓것 다시 하면 되지=Ce n'est pas grave, nous pouvons recommencer
+그만 좀 해=Arrête déjà
+그만 좀 먹어=Arrête de manger autant
+그만 좀 울어=Arrête de pleurer maintenant
+그만 좀 물어봐=Arrête de me demander

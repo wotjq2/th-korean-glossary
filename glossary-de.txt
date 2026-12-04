@@ -40031,3 +40031,13 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 다친 데 없는 게 어디야=Wenigstens wurde niemand verletzt
 연락해 준 게 어디야=Zumindest hast du Kontakt aufgenommen
 반이라도 받은 게 어디야=Zumindest habe ich die Hälfte bekommen
+
+# --- 대화 538: 메신저 자주 쓰는 말 418 (뭐 어때·까짓것·그만 좀) (2026-12-04) ---
+뭐 어때=Es ist keine große Sache
+좀 늦으면 뭐 어때=Es ist in Ordnung, wenn wir etwas zu spät kommen
+까짓것 해 보자=Was soll's, lasst es uns versuchen
+까짓것 다시 하면 되지=Keine große Sache, wir können es einfach noch einmal machen
+그만 좀 해=Hör schon damit auf
+그만 좀 먹어=Hör auf, so viel zu essen
+그만 좀 울어=Hör jetzt auf zu weinen
+그만 좀 물어봐=Hör auf, mich zu fragen

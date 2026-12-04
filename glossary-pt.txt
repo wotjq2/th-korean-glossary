@@ -38035,3 +38035,13 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 연락해 준 게 어디야=Pelo menos você entrou em contato
 이만큼 한 게 어디야=Fazer tanto isso já é ótimo
 기억해 준 게 어디야=Estou feliz que você tenha se lembrado
+
+# --- 대화 538: 메신저 자주 쓰는 말 418 (뭐 어때·까짓것·그만 좀) (2026-12-04) ---
+뭐 어때=Não é grande coisa
+좀 늦으면 뭐 어때=Tudo bem se chegarmos um pouco atrasados
+까짓것 해 보자=Que diabos, vamos tentar
+까짓것 다시 하면 되지=Não é grande coisa, podemos fazer isso de novo
+그만 좀 해=Pare já
+그만 좀 먹어=Pare de comer tanto
+그만 좀 울어=Pare de chorar agora
+그만 좀 물어봐=Pare de me perguntar

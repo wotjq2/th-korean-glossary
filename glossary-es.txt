@@ -63497,3 +63497,13 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 # --- 대화 537: 메신저 자주 쓰는 말 417 (~ㄴ 게 어디야) (2026-12-04) ---
 다친 데 없는 게 어디야=Al menos nadie resultó herido
 연락해 준 게 어디야=Al menos te pusiste en contacto
+
+# --- 대화 538: 메신저 자주 쓰는 말 418 (뭐 어때·까짓것·그만 좀) (2026-12-04) ---
+뭐 어때=no es gran cosa
+좀 늦으면 뭐 어때=Está bien si llegamos un poco tarde.
+까짓것 해 보자=Qué diablos, intentémoslo.
+까짓것 다시 하면 되지=No es gran cosa, podemos hacerlo de nuevo.
+그만 좀 해=Detente ya
+그만 좀 먹어=deja de comer tanto
+그만 좀 울어=deja de llorar ahora
+그만 좀 물어봐=Deja de preguntarme
