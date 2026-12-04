@@ -36221,3 +36221,11 @@ ATM 어디 있어요=Dov'è un bancomat?
 그런 말이 어디 있어=È una cosa terribile da dire
 너 같은 친구가 어디 있어=Non c'è nessun amico come te
 이렇게 맛있는 게 어디 있어=Niente è più buono di questo
+
+# --- 대화 549: 메신저 자주 쓰는 말 429 (마음 ① 섭섭해·서운해·억울해·속상해) (2026-12-04) ---
+말도 없이 가서 섭섭해=Mi ferisce che tu te ne sia andato senza dire nulla
+나만 몰랐다니 서운해=Mi fa male il fatto di essere l'unico a non saperlo
+연락이 없어서 좀 섭섭했어=Mi sono sentito un po' ferito perché non mi hai contattato
+억울해 죽겠어=Questo è così ingiusto
+진짜 억울해=È davvero ingiusto
+서운하게 생각하지 마=Per favore, non sentirti ferito

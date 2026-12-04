@@ -38134,3 +38134,13 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 그런 말이 어디 있어=Isso é uma coisa terrível de se dizer
 너 같은 친구가 어디 있어=Não há amigo como você
 이렇게 맛있는 게 어디 있어=Nada tem um gosto tão bom quanto isso
+
+# --- 대화 549: 메신저 자주 쓰는 말 429 (마음 ① 섭섭해·서운해·억울해·속상해) (2026-12-04) ---
+말도 없이 가서 섭섭해=Estou magoado por você ter ido embora sem dizer nada
+나만 몰랐다니 서운해=Estou magoado por ser o único que não sabia
+연락이 없어서 좀 섭섭했어=Fiquei um pouco magoado por você não ter entrado em contato comigo
+나만 혼나서 억울해=É injusto que só eu tenha levado uma bronca
+억울해 죽겠어=Isso é tão injusto
+진짜 억울해=É realmente injusto
+너무 속상해=Estou tão chateado
+서운하게 생각하지 마=Por favor, não se sinta magoado

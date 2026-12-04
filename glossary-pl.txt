@@ -38944,3 +38944,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 그런 말이 어디 있어=To straszne, co mogę powiedzieć
 너 같은 친구가 어디 있어=Nie ma takiego przyjaciela jak ty
 이렇게 맛있는 게 어디 있어=Nic nie smakuje tak dobrze jak to
+
+# --- 대화 549: 메신저 자주 쓰는 말 429 (마음 ① 섭섭해·서운해·억울해·속상해) (2026-12-04) ---
+말도 없이 가서 섭섭해=Jest mi przykro, że odszedłeś bez słowa
+나만 몰랐다니 서운해=Przykro mi, że tylko ja nie wiedziałam
+연락이 없어서 좀 섭섭했어=Poczułam się trochę zraniona, że się ze mną nie skontaktowałeś
+나만 혼나서 억울해=To niesprawiedliwe, że tylko ja zostałem skarcony
+억울해 죽겠어=To takie niesprawiedliwe
+진짜 억울해=To naprawdę niesprawiedliwe
+서운하게 생각하지 마=Proszę, nie czuj się zraniony

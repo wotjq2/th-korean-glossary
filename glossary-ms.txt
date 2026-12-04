@@ -26483,3 +26483,11 @@ ATM 어디 있어요=Di manakah ATM?
 이런 게 어디 있어=Ini tidak betul
 너 같은 친구가 어디 있어=Tiada kawan seperti kamu
 이렇게 맛있는 게 어디 있어=Tidak ada yang sesedap ini
+
+# --- 대화 549: 메신저 자주 쓰는 말 429 (마음 ① 섭섭해·서운해·억울해·속상해) (2026-12-04) ---
+말도 없이 가서 섭섭해=Saya sakit hati kerana awak pergi tanpa berkata apa-apa
+나만 몰랐다니 서운해=Saya terluka kerana saya seorang sahaja yang tidak tahu
+나만 혼나서 억울해=Tidak adil hanya saya yang dimarahi
+억울해 죽겠어=Ini sangat tidak adil
+진짜 억울해=Sungguh tidak adil
+서운하게 생각하지 마=Tolong jangan rasa sakit hati

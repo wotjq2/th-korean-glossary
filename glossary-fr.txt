@@ -63479,3 +63479,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 세상에 공짜가 어디 있어=Rien dans ce monde n'est gratuit
 너 같은 친구가 어디 있어=Il n'y a pas d'ami comme toi
 이렇게 맛있는 게 어디 있어=Rien n'a aussi bon goût que ça
+
+# --- 대화 549: 메신저 자주 쓰는 말 429 (마음 ① 섭섭해·서운해·억울해·속상해) (2026-12-04) ---
+말도 없이 가서 섭섭해=Je suis blessé que tu sois parti sans rien dire
+나만 몰랐다니 서운해=Je suis blessé d'être le seul à ne pas savoir
+연락이 없어서 좀 섭섭했어=Je me suis senti un peu blessé que tu ne m'aies pas contacté
+나만 혼나서 억울해=C'est injuste que je sois le seul à me faire gronder
+억울해 죽겠어=C'est tellement injuste
+진짜 억울해=C'est vraiment injuste
+서운하게 생각하지 마=S'il te plaît, ne te sens pas blessé

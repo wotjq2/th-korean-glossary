@@ -32899,3 +32899,12 @@ ATM 어디 있어요=ATM nerede?
 세상에 공짜가 어디 있어=Bu dünyada hiçbir şey bedava değil
 너 같은 친구가 어디 있어=Senin gibi bir arkadaş yok
 이렇게 맛있는 게 어디 있어=Hiçbir şeyin tadı bu kadar güzel değil
+
+# --- 대화 549: 메신저 자주 쓰는 말 429 (마음 ① 섭섭해·서운해·억울해·속상해) (2026-12-04) ---
+말도 없이 가서 섭섭해=Hiçbir şey söylemeden gittiğin için kırıldım
+나만 몰랐다니 서운해=Bilmeyen tek kişi olduğum için kırıldım
+연락이 없어서 좀 섭섭했어=Benimle iletişime geçmediğin için biraz kırıldım
+나만 혼나서 억울해=Sadece benim azarlanmam haksızlık
+억울해 죽겠어=Bu çok adaletsiz
+진짜 억울해=Bu gerçekten haksızlık
+서운하게 생각하지 마=Lütfen incinmeyin
