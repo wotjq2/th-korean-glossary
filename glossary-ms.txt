@@ -26626,3 +26626,10 @@ ATM 어디 있어요=Di manakah ATM?
 네가 모를 리가 없잖아=Tidak mungkin anda tidak tahu
 그렇게 비쌀 리가 없어=Tidak mungkin ia semahal itu
 문이 잠겼을 리가 없어=Tidak mungkin pintu itu dikunci
+
+# --- 대화 567: 메신저 자주 쓰는 말 447 (~ㄹ까 봐) (2026-12-04) ---
+늦을까 봐 택시 탔어=Saya naik teksi sebab takut lambat
+네가 걱정할까 봐 말 안 했어=Saya tak beritahu awak sebab saya tak nak awak risau
+비 올까 봐 우산 챙겼어=Saya membawa payung sekiranya hujan
+깰까 봐 조용히 들어왔어=Saya masuk secara senyap-senyap supaya saya tidak akan membangunkan awak
+혹시 화났을까 봐 걱정했어=Saya bimbang awak mungkin marah

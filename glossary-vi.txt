@@ -56818,3 +56818,10 @@ ATM 어디 있어요=ATM ở đâu?
 네가 모를 리가 없잖아=Không có cách nào bạn không biết
 그렇게 비쌀 리가 없어=Không thể nào nó đắt đến thế
 문이 잠겼을 리가 없어=Không thể nào cửa lại bị khóa
+
+# --- 대화 567: 메신저 자주 쓰는 말 447 (~ㄹ까 봐) (2026-12-04) ---
+늦을까 봐 택시 탔어=Tôi bắt taxi vì sợ bị trễ
+네가 걱정할까 봐 말 안 했어=Anh không nói với em vì không muốn em lo lắng
+비 올까 봐 우산 챙겼어=Tôi đã mang theo ô phòng trường hợp trời mưa
+깰까 봐 조용히 들어왔어=Tôi đi vào lặng lẽ để không đánh thức bạn
+혹시 화났을까 봐 걱정했어=Tôi đã lo lắng bạn có thể tức giận

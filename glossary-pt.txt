@@ -38293,3 +38293,10 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 네가 모를 리가 없잖아=Não há como você não saber
 그렇게 비쌀 리가 없어=Não tem como ser tão caro
 문이 잠겼을 리가 없어=Não há como a porta estar trancada
+
+# --- 대화 567: 메신저 자주 쓰는 말 447 (~ㄹ까 봐) (2026-12-04) ---
+늦을까 봐 택시 탔어=Peguei um táxi porque estava com medo de me atrasar
+네가 걱정할까 봐 말 안 했어=Eu não te contei porque não queria que você se preocupasse
+비 올까 봐 우산 챙겼어=Trouxe um guarda-chuva caso chova
+깰까 봐 조용히 들어왔어=Entrei silenciosamente para não te acordar
+혹시 화났을까 봐 걱정했어=Eu estava preocupado que você pudesse estar com raiva

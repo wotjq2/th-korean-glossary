@@ -40285,3 +40285,11 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 내가 잊어버렸을 리가 없는데=Ich habe es auf keinen Fall vergessen
 네가 모를 리가 없잖아=Es gibt keine Möglichkeit, dass du es nicht weißt
 그렇게 비쌀 리가 없어=Auf keinen Fall ist es so teuer
+
+# --- 대화 567: 메신저 자주 쓰는 말 447 (~ㄹ까 봐) (2026-12-04) ---
+늦을까 봐 택시 탔어=Ich nahm ein Taxi, weil ich Angst hatte, zu spät zu kommen
+네가 걱정할까 봐 말 안 했어=Ich habe es dir nicht gesagt, weil ich nicht wollte, dass du dir Sorgen machst
+비 올까 봐 우산 챙겼어=Für den Fall, dass es regnet, habe ich einen Regenschirm mitgebracht
+깰까 봐 조용히 들어왔어=Ich bin leise hereingekommen, damit ich dich nicht wecke
+혹시 화났을까 봐 걱정했어=Ich hatte Angst, dass du wütend sein könntest
+살찔까 봐 못 먹겠어=Ich kann es nicht essen, weil ich Angst habe, dass ich zunehme

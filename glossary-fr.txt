@@ -63632,3 +63632,10 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 네가 모를 리가 없잖아=Il n'y a aucun moyen que tu ne saches pas
 그렇게 비쌀 리가 없어=Il n'y a aucune chance que ce soit si cher
 문이 잠겼을 리가 없어=Il n'y a aucun moyen que la porte soit verrouillée
+
+# --- 대화 567: 메신저 자주 쓰는 말 447 (~ㄹ까 봐) (2026-12-04) ---
+늦을까 봐 택시 탔어=J'ai pris un taxi parce que j'avais peur d'être en retard
+네가 걱정할까 봐 말 안 했어=Je ne te l'ai pas dit parce que je ne voulais pas que tu t'inquiètes
+비 올까 봐 우산 챙겼어=J'ai apporté un parapluie au cas où il pleuvrait
+깰까 봐 조용히 들어왔어=Je suis entré tranquillement pour ne pas te réveiller
+혹시 화났을까 봐 걱정했어=J'avais peur que tu sois en colère

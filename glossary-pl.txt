@@ -39095,3 +39095,11 @@ ATM 어디 있어요=Gdzie jest bankomat?
 네가 모를 리가 없잖아=Nie ma mowy, żebyś nie wiedział
 그렇게 비쌀 리가 없어=Niemożliwe, żeby było aż tak drogo
 문이 잠겼을 리가 없어=Nie ma mowy, żeby drzwi były zamknięte
+
+# --- 대화 567: 메신저 자주 쓰는 말 447 (~ㄹ까 봐) (2026-12-04) ---
+늦을까 봐 택시 탔어=Wziąłem taksówkę, bo bałem się, że się spóźnię
+네가 걱정할까 봐 말 안 했어=Nie mówiłem ci, bo nie chciałem, żebyś się martwił
+비 올까 봐 우산 챙겼어=Wziąłem ze sobą parasol na wypadek deszczu
+깰까 봐 조용히 들어왔어=Przyszedłem po cichu, żeby cię nie obudzić
+혹시 화났을까 봐 걱정했어=Martwiłem się, że możesz być zły
+살찔까 봐 못 먹겠어=Nie mogę tego jeść, bo boję się, że przytyję
