@@ -40732,3 +40732,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 재밌던데 너도 봐=Było fajnie, ty też powinieneś to obejrzeć
 생각보다 비싸던데=To było droższe niż myślałem
 분위기 좋던데=Atmosfera była miła
+
+# --- 대화 755: 메신저 자주 쓰는 말 635 (~는 줄 알았어) (2026-12-04) ---
+너인 줄 알았어=Myślałem, że to ty
+장난인 줄 알았어=Myślałem, że żartujesz
+벌써 끝난 줄 알았어=Myślałam, że to już koniec
+오늘이 금요일인 줄 알았어=Myślałam, że dzisiaj jest piątek
+비 안 오는 줄 알았어=Myślałam, że nie będzie padać
+다 먹은 줄 알았어=Myślałam, że zjadłeś wszystko
+죽는 줄 알았어=Myślałam, że umrę

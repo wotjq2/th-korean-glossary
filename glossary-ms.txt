@@ -28247,3 +28247,12 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 재밌던데 너도 봐=Ia menyeronokkan, anda harus menontonnya juga
 생각보다 비싸던데=Ia lebih mahal daripada yang saya fikirkan
 분위기 좋던데=Suasananya bagus
+
+# --- 대화 755: 메신저 자주 쓰는 말 635 (~는 줄 알았어) (2026-12-04) ---
+너인 줄 알았어=Saya fikir itu adalah awak
+장난인 줄 알았어=Saya fikir awak bergurau
+벌써 끝난 줄 알았어=Saya fikir ia sudah berakhir
+오늘이 금요일인 줄 알았어=Saya fikir hari ini hari Jumaat
+비 안 오는 줄 알았어=Saya fikir ia tidak akan hujan
+다 먹은 줄 알았어=Saya fikir anda telah makan semuanya
+죽는 줄 알았어=Saya fikir saya akan mati
