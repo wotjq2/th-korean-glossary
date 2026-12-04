@@ -36408,3 +36408,14 @@ ATM 어디 있어요=Dov'è un bancomat?
 오늘은 사람이 적은 편이네=Oggi c'è meno gente del solito
 그 정도면 잘한 편이야=In realtà è abbastanza buono
 나는 술이 약한 편이야=Mi ubriaco abbastanza facilmente
+
+# --- 대화 572: 메신저 자주 쓰는 말 452 (~고도·~는 척) (2026-12-04) ---
+그렇게 먹고도 또 먹어=Hai mangiato così tanto e mangi ancora?
+자고도 피곤해=Sono ancora stanco anche dopo aver dormito
+듣고도 못 믿겠어=L'ho sentito, ma ancora non riesco a crederci
+보고도 모르겠어=Anche guardandolo non capisco
+약을 먹고도 안 나아=Ho preso la medicina, ma non sto ancora meglio
+그러고도 친구야=E ti definisci un amico?
+못 들은 척했어=Ho fatto finta di non aver sentito
+모르는 척해 줘=Fai solo finta di non saperlo
+바쁜 척하네=Stai fingendo di essere occupato

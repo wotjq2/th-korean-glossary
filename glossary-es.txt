@@ -63782,3 +63782,15 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 # --- 대화 571: 메신저 자주 쓰는 말 451 (~는 편이야) (2026-12-04) ---
 오늘은 사람이 적은 편이네=Hoy hay menos gente de lo habitual.
 나는 술이 약한 편이야=Me emborracho con bastante facilidad
+
+# --- 대화 572: 메신저 자주 쓰는 말 452 (~고도·~는 척) (2026-12-04) ---
+그렇게 먹고도 또 먹어=¿Comiste tanto y estás comiendo de nuevo?
+알고도 모른 척했어=Lo sabía, pero fingí que no lo sabía.
+자고도 피곤해=Todavía estoy cansado incluso después de dormir.
+듣고도 못 믿겠어=Lo escuché, pero todavía no lo puedo creer.
+보고도 모르겠어=Incluso mirándolo no lo entiendo
+약을 먹고도 안 나아=Tomé medicamentos, pero todavía no estoy mejor.
+그러고도 친구야=¿Y te consideras amigo?
+못 들은 척했어=Fingí que no escuché
+모르는 척해 줘=Sólo finge que no lo sabes
+바쁜 척하네=Estás fingiendo estar ocupado

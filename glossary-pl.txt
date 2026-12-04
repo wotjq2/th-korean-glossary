@@ -39129,3 +39129,6 @@ ATM 어디 있어요=Gdzie jest bankomat?
 오늘은 사람이 적은 편이네=Ludzi jest dzisiaj mniej niż zwykle
 그 정도면 잘한 편이야=To właściwie całkiem niezłe
 나는 술이 약한 편이야=Bardzo łatwo się upijam
+
+# --- 대화 572: 메신저 자주 쓰는 말 452 (~고도·~는 척) (2026-12-04) ---
+그렇게 먹고도 또 먹어=Zjadłeś tak dużo i znowu jesz?

@@ -53920,3 +53920,15 @@ ATM 어디 있어요=Dimana ATMnya?
 오늘은 사람이 적은 편이네=Jumlah orang lebih sedikit dari biasanya hari ini
 그 정도면 잘한 편이야=Itu sebenarnya cukup bagus
 나는 술이 약한 편이야=Saya mudah mabuk
+
+# --- 대화 572: 메신저 자주 쓰는 말 452 (~고도·~는 척) (2026-12-04) ---
+그렇게 먹고도 또 먹어=Kamu makan begitu banyak dan kamu makan lagi?
+알고도 모른 척했어=Aku tahu, tapi aku pura-pura tidak tahu
+자고도 피곤해=Aku masih lelah bahkan setelah tidur
+듣고도 못 믿겠어=Aku mendengarnya, tapi aku masih tidak percaya
+보고도 모르겠어=Bahkan melihatnya, aku tidak mengerti
+약을 먹고도 안 나아=Saya sudah minum obat, tapi tetap saja tidak membaik
+그러고도 친구야=Dan Anda menyebut diri Anda seorang teman?
+못 들은 척했어=Aku pura-pura tidak mendengar
+모르는 척해 줘=Anggap saja kamu tidak tahu
+바쁜 척하네=Anda berpura-pura sibuk

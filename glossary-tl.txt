@@ -22466,3 +22466,14 @@ ATM 어디 있어요=Nasaan ang ATM?
 나는 잘 먹는 편이야=Ako ay isang medyo malaking kumakain
 오늘은 사람이 적은 편이네=Mas kaunti ang tao kaysa karaniwan ngayon
 나는 술이 약한 편이야=Madali akong malasing
+
+# --- 대화 572: 메신저 자주 쓰는 말 452 (~고도·~는 척) (2026-12-04) ---
+그렇게 먹고도 또 먹어=Ang dami mong nakain tapos kumakain ka na naman?
+알고도 모른 척했어=Alam ko, pero nagkunwari akong hindi
+자고도 피곤해=Pagod pa rin ako kahit tulog na
+듣고도 못 믿겠어=Narinig ko na, pero hindi pa rin ako makapaniwala
+보고도 모르겠어=Kahit tingnan ko, hindi ko maintindihan
+그러고도 친구야=At tinatawag mo ang iyong sarili bilang isang kaibigan?
+못 들은 척했어=Nagkunwari akong hindi narinig
+모르는 척해 줘=Magpanggap ka na lang na hindi mo alam
+바쁜 척하네=Nagpapanggap ka na busy

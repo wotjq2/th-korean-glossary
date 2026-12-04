@@ -40319,3 +40319,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 오늘은 사람이 적은 편이네=Es sind heute weniger Leute da als sonst
 그 정도면 잘한 편이야=Das ist eigentlich ziemlich gut
 나는 술이 약한 편이야=Ich betrinke mich ziemlich leicht
+
+# --- 대화 572: 메신저 자주 쓰는 말 452 (~고도·~는 척) (2026-12-04) ---
+그렇게 먹고도 또 먹어=Du hast so viel gegessen und isst wieder?
+알고도 모른 척했어=Ich wusste es, aber ich tat so, als ob ich es nicht wüsste
+자고도 피곤해=Auch nach dem Schlafen bin ich immer noch müde
+듣고도 못 믿겠어=Ich habe es gehört, aber ich kann es immer noch nicht glauben
+보고도 모르겠어=Selbst wenn ich es mir ansehe, verstehe ich es nicht
+약을 먹고도 안 나아=Ich habe Medikamente genommen, aber es geht mir immer noch nicht besser
+그러고도 친구야=Und du nennst dich einen Freund?
+못 들은 척했어=Ich tat so, als hätte ich es nicht gehört
+모르는 척해 줘=Tu einfach so, als wüsstest du es nicht

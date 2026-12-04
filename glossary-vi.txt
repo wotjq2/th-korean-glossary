@@ -56853,3 +56853,15 @@ ATM 어디 있어요=ATM ở đâu?
 오늘은 사람이 적은 편이네=Hôm nay có ít người hơn thường ngày
 그 정도면 잘한 편이야=Điều đó thực sự khá tốt
 나는 술이 약한 편이야=Tôi khá dễ say
+
+# --- 대화 572: 메신저 자주 쓰는 말 452 (~고도·~는 척) (2026-12-04) ---
+그렇게 먹고도 또 먹어=Ăn nhiều thế mà lại ăn nữa à?
+알고도 모른 척했어=Tôi biết nhưng tôi giả vờ như không biết
+자고도 피곤해=Tôi vẫn cảm thấy mệt mỏi ngay cả sau khi ngủ
+듣고도 못 믿겠어=Mình nghe rồi nhưng vẫn không thể tin được
+보고도 모르겠어=Nhìn qua cũng không hiểu
+약을 먹고도 안 나아=Tôi đã uống thuốc nhưng vẫn không khá hơn
+그러고도 친구야=Và bạn gọi mình là một người bạn?
+못 들은 척했어=Tôi giả vờ như không nghe thấy
+모르는 척해 줘=Cứ giả vờ như bạn không biết
+바쁜 척하네=Bạn đang giả vờ bận rộn
