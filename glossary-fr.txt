@@ -63831,3 +63831,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 웃프다=C'est drôle mais triste en même temps
 멘붕 왔어=je suis dans une panique totale
 노답이야=C'est désespéré
+
+# --- 대화 592: 메신저 자주 쓰는 말 472 (요즘 말 ② 사람) (2026-12-04) ---
+걔는 완전 인싸야=Ils sont super populaires et sociaux
+너 금사빠구나=Tu tombes amoureux si facilement
+그 사람은 넘사벽이야=Ils sont à un tout autre niveau
+내 최애는 이 사람이야=Cette personne est ma préférée
+그냥 남사친이야=C'est juste un ami, pas un petit ami
+그냥 여사친이야=C'est juste une amie, pas une petite amie
+나는 얼죽아야=Je bois de l'americano glacé même en hiver
