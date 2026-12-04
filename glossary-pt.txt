@@ -39899,3 +39899,11 @@ TMI인데=Isso é mais do que você precisa saber, mas
 반품 접수했어=Apresentei um pedido de devolução
 박스 하나 살 수 있어요=Posso comprar uma caixa?
 경비실에서 찾아가세요=Por favor, pegue-o no escritório de segurança
+
+# --- 대화 748: 메신저 자주 쓰는 말 628 (~는 바람에) (2026-12-04) ---
+알람을 못 듣는 바람에 늦잠 잤어=Dormi demais porque não ouvi meu alarme
+차가 막히는 바람에 못 갔어=Não pude ir por causa do trânsito
+급한 일이 생기는 바람에 취소했어=Cancelei porque surgiu algo urgente
+길을 잘못 드는 바람에 한참 헤맸어=Peguei o caminho errado e fiquei perdido por muito tempo
+깜빡 잠드는 바람에 못 봤어=Eu acidentalmente adormeci e perdi
+버스를 놓치는 바람에 걸어왔어=Perdi o ônibus então vim até aqui

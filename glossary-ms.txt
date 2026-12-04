@@ -28190,3 +28190,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 해외로도 보낼 수 있어요=Bolehkah saya menghantarnya ke luar negara juga?
 박스 하나 살 수 있어요=Bolehkah saya membeli sekotak?
 경비실에서 찾아가세요=Sila ambil di pejabat keselamatan
+
+# --- 대화 748: 메신저 자주 쓰는 말 628 (~는 바람에) (2026-12-04) ---
+비가 오는 바람에 늦었어=Saya lambat kerana hujan
+알람을 못 듣는 바람에 늦잠 잤어=Saya terlebih tidur kerana saya tidak mendengar penggera saya
+급한 일이 생기는 바람에 취소했어=Saya batalkan kerana ada perkara yang mendesak
+길을 잘못 드는 바람에 한참 헤맸어=Saya tersilap pusing dan sesat untuk masa yang lama
+깜빡 잠드는 바람에 못 봤어=Saya secara tidak sengaja tertidur dan terlepas
+버스를 놓치는 바람에 걸어왔어=Saya ketinggalan bas jadi saya berjalan ke sini

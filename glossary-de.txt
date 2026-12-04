@@ -41901,3 +41901,12 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 해외로도 보낼 수 있어요=Kann ich es auch ins Ausland schicken?
 박스 하나 살 수 있어요=Kann ich eine Box kaufen?
 경비실에서 찾아가세요=Bitte holen Sie es im Sicherheitsbüro ab
+
+# --- 대화 748: 메신저 자주 쓰는 말 628 (~는 바람에) (2026-12-04) ---
+비가 오는 바람에 늦었어=Ich kam zu spät, weil es geregnet hat
+알람을 못 듣는 바람에 늦잠 잤어=Ich habe verschlafen, weil ich meinen Wecker nicht gehört habe
+차가 막히는 바람에 못 갔어=Ich konnte wegen des Verkehrs nicht gehen
+급한 일이 생기는 바람에 취소했어=Ich habe abgesagt, weil etwas Dringendes dazwischenkam
+길을 잘못 드는 바람에 한참 헤맸어=Ich bin falsch abgebogen und war lange Zeit verloren
+깜빡 잠드는 바람에 못 봤어=Ich bin versehentlich eingeschlafen und habe es verpasst
+버스를 놓치는 바람에 걸어왔어=Ich habe den Bus verpasst und bin hierher gelaufen

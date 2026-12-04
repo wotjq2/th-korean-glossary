@@ -70946,3 +70946,12 @@ TMI인데=This is more than you need to know, but
 해외로도 보낼 수 있어요=Can I send it overseas too?
 박스 하나 살 수 있어요=Can I buy a box?
 경비실에서 찾아가세요=Please pick it up at the security office
+
+# --- 대화 748: 메신저 자주 쓰는 말 628 (~는 바람에) (2026-12-04) ---
+비가 오는 바람에 늦었어=I was late because it rained
+알람을 못 듣는 바람에 늦잠 잤어=I overslept because I didn't hear my alarm
+차가 막히는 바람에 못 갔어=I couldn't go because of the traffic
+급한 일이 생기는 바람에 취소했어=I canceled because something urgent came up
+길을 잘못 드는 바람에 한참 헤맸어=I took a wrong turn and was lost for a long time
+깜빡 잠드는 바람에 못 봤어=I accidentally fell asleep and missed it
+버스를 놓치는 바람에 걸어왔어=I missed the bus so I walked here

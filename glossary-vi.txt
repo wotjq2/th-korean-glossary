@@ -58371,3 +58371,11 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 해외로도 보낼 수 있어요=Tôi có thể gửi nó ra nước ngoài không?
 박스 하나 살 수 있어요=Tôi có thể mua một hộp được không?
 경비실에서 찾아가세요=Vui lòng nhận tại văn phòng an ninh
+
+# --- 대화 748: 메신저 자주 쓰는 말 628 (~는 바람에) (2026-12-04) ---
+알람을 못 듣는 바람에 늦잠 잤어=Tôi ngủ quên vì không nghe thấy báo thức
+차가 막히는 바람에 못 갔어=Tôi không thể đi vì tắc đường
+급한 일이 생기는 바람에 취소했어=Tôi đã hủy vì có chuyện khẩn cấp xảy ra
+길을 잘못 드는 바람에 한참 헤맸어=Tôi rẽ nhầm và bị lạc từ lâu
+깜빡 잠드는 바람에 못 봤어=Tôi vô tình ngủ quên và bỏ lỡ nó
+버스를 놓치는 바람에 걸어왔어=Tôi bị lỡ xe buýt nên tôi đi bộ tới đây
