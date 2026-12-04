@@ -39360,3 +39360,13 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 요즘 재택근무해=Obecnie pracuję z domu
 사장님 갑질이 심해=Szef naprawdę źle traktuje ludzi
 투잡 뛰고 있어=Pracuję na dwóch etatach
+
+# --- 대화 600: 메신저 자주 쓰는 말 480 (요즘 말 ⑧ 메신저) (2026-12-04) ---
+안읽씹 하지 마=Nie zostawiaj moich wiadomości nieprzeczytanych
+읽씹 당했어=Przeczytali moją wiadomość i nie odpowiedzieli
+프사 바꿨네=Zmieniłeś swoje zdjęcie profilowe
+단톡방에 올려 줘=Proszę opublikować to na czacie grupowym
+단톡방 나갔어=Opuściłem czat grupowy
+이모티콘 귀엽다=Ta emotikona jest urocza
+답장이 왜 이렇게 늦어=Dlaczego odpowiadasz tak późno?
+톡 보냈어=Wysłałem Ci wiadomość
