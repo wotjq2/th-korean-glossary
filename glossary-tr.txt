@@ -32842,3 +32842,13 @@ ATM 어디 있어요=ATM nerede?
 중간에 나왔어=Bitmeden ayrıldım
 중간에 잠들었어=Bitmeden uyuyakaldım
 중간에서 만나자=Yarı yolda buluşalım
+
+# --- 대화 542: 메신저 자주 쓰는 말 422 (마음껏·최대한·조금씩) (2026-12-04) ---
+마음껏 골라=Ne istersen onu seç
+마음껏 즐겨=Doyasıya eğlenin
+최대한 빨리 갈게=Oraya olabildiğince çabuk varacağım
+최대한 노력해 볼게=elimden geleni yapacağım
+조금씩 나아지고 있어=Yavaş yavaş iyileşiyor
+조금씩 먹어=Her seferinde biraz yiyin
+하나씩 해 보자=Birer birer yapalım
+점점 좋아지고 있어=Giderek daha iyiye gidiyor

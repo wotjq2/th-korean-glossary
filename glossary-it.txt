@@ -36163,3 +36163,13 @@ ATM 어디 있어요=Dov'è un bancomat?
 중간에 나왔어=Me ne sono andato prima che finisse
 중간에 잠들었어=Mi sono addormentato prima che finisse
 중간에서 만나자=Incontriamoci a metà strada
+
+# --- 대화 542: 메신저 자주 쓰는 말 422 (마음껏·최대한·조금씩) (2026-12-04) ---
+마음껏 골라=Scegli quello che preferisci
+마음껏 즐겨=Divertiti al massimo
+최대한 빨리 갈게=Arriverò il più velocemente possibile
+최대한 노력해 볼게=Farò del mio meglio
+조금씩 나아지고 있어=Sta migliorando a poco a poco
+조금씩 먹어=Mangia un po' alla volta
+하나씩 해 보자=Facciamolo uno alla volta
+점점 좋아지고 있어=Sta migliorando sempre di più
