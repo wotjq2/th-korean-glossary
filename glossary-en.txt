@@ -68789,3 +68789,14 @@ ATM 어디 있어요=Where is an ATM?
 생각해 보니 좀 이상해=Now that I think about it, it's a bit strange
 다시 생각해 보니 괜찮은 것 같아=On second thought, it seems fine
 생각해 보니 네 말이 맞아=Thinking about it, you're right
+
+# --- 대화 521: 메신저 자주 쓰는 말 401 (도대체·왠지) (2026-12-04) ---
+도대체 왜 그래=Seriously, what's wrong with you?
+도대체 어디야=Seriously, where are you?
+도대체 뭐가 문제야=So what exactly is the problem?
+도대체 언제 와=So when exactly are you coming?
+도대체 무슨 일이야=What exactly is going on?
+왠지 불안해=I feel uneasy for some reason
+왠지 오늘 좋은 일이 생길 것 같아=I have a feeling something good will happen today
+왠지 그럴 것 같았어=I somehow had a feeling it would be like that
+왠지 낯익어=It looks familiar somehow

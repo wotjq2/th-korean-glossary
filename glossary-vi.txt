@@ -56416,3 +56416,14 @@ ATM 어디 있어요=ATM ở đâu?
 생각해 보니 좀 이상해=Giờ nghĩ lại thấy hơi lạ
 다시 생각해 보니 괜찮은 것 같아=Nghĩ lại thì có vẻ ổn
 생각해 보니 네 말이 맞아=Nghĩ lại thì bạn nói đúng
+
+# --- 대화 521: 메신저 자주 쓰는 말 401 (도대체·왠지) (2026-12-04) ---
+도대체 왜 그래=Nghiêm túc mà nói, có chuyện gì với bạn vậy?
+도대체 어디야=Nghiêm túc mà nói, bạn đang ở đâu?
+도대체 뭐가 문제야=Vậy chính xác thì vấn đề là gì?
+도대체 언제 와=Vậy chính xác khi nào bạn sẽ đến?
+도대체 무슨 일이야=Chính xác thì chuyện gì đang xảy ra vậy?
+왠지 불안해=Tôi cảm thấy khó chịu vì lý do nào đó
+왠지 오늘 좋은 일이 생길 것 같아=Tôi có cảm giác hôm nay sẽ có điều gì đó tốt đẹp xảy ra
+왠지 그럴 것 같았어=Bằng cách nào đó tôi đã có cảm giác nó sẽ như thế
+왠지 낯익어=Nó trông quen quen bằng cách nào đó

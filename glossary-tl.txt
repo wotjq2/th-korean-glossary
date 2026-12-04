@@ -22045,3 +22045,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 생각해 보니 좀 이상해=Now that I think about it, medyo kakaiba
 다시 생각해 보니 괜찮은 것 같아=Kung iisipin, mukhang maayos naman
 생각해 보니 네 말이 맞아=Kung iisipin mo, tama ka
+
+# --- 대화 521: 메신저 자주 쓰는 말 401 (도대체·왠지) (2026-12-04) ---
+도대체 어디야=Seryoso, nasaan ka?
+도대체 뭐가 문제야=Kaya ano ba talaga ang problema?
+도대체 언제 와=Kaya kailan ka talaga darating?
+도대체 무슨 일이야=Ano nga ba ang nangyayari?
+왠지 오늘 좋은 일이 생길 것 같아=Feeling ko may magandang mangyayari ngayon
+왠지 그럴 것 같았어=I somehow may feeling na magiging ganun
+왠지 낯익어=Parang pamilyar kahit papaano

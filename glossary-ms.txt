@@ -26222,3 +26222,14 @@ ATM 어디 있어요=Di manakah ATM?
 생각해 보니 좀 이상해=Sekarang saya memikirkannya, ia agak pelik
 다시 생각해 보니 괜찮은 것 같아=Apabila difikirkan semula, ia kelihatan baik
 생각해 보니 네 말이 맞아=Memikirkannya, anda betul
+
+# --- 대화 521: 메신저 자주 쓰는 말 401 (도대체·왠지) (2026-12-04) ---
+도대체 왜 그래=Serius, apa yang salah dengan anda?
+도대체 어디야=Serius, awak kat mana?
+도대체 뭐가 문제야=Jadi apa sebenarnya masalahnya?
+도대체 언제 와=Jadi bila sebenarnya awak akan datang?
+도대체 무슨 일이야=Apa sebenarnya yang sedang berlaku?
+왠지 불안해=Saya berasa tidak selesa entah mengapa
+왠지 오늘 좋은 일이 생길 것 같아=Saya rasa sesuatu yang baik akan berlaku hari ini
+왠지 그럴 것 같았어=Saya entah bagaimana mempunyai perasaan ia akan menjadi seperti itu
+왠지 낯익어=Ia kelihatan biasa entah bagaimana

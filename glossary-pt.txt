@@ -37872,3 +37872,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 생각해 보니 좀 이상해=Agora que penso nisso, é um pouco estranho
 다시 생각해 보니 괜찮은 것 같아=Pensando bem, parece bom
 생각해 보니 네 말이 맞아=Pensando nisso, você está certo
+
+# --- 대화 521: 메신저 자주 쓰는 말 401 (도대체·왠지) (2026-12-04) ---
+도대체 왜 그래=Sério, o que há de errado com você?
+도대체 어디야=Sério, onde você está?
+도대체 뭐가 문제야=Então, qual é exatamente o problema?
+도대체 언제 와=Então, quando exatamente você vem?
+도대체 무슨 일이야=O que exatamente está acontecendo?
+왠지 불안해=Eu me sinto desconfortável por algum motivo
+왠지 오늘 좋은 일이 생길 것 같아=Tenho a sensação de que algo bom vai acontecer hoje
+왠지 그럴 것 같았어=De alguma forma eu tive a sensação de que seria assim
+왠지 낯익어=Parece familiar de alguma forma
