@@ -40701,3 +40701,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 운동했더니 살이 빠졌어=Ćwiczyłam i schudłam
 많이 먹었더니 배불러=Zjadłem dużo, więc jestem pełny
 웃더니 갑자기 울어=Śmiali się, a potem nagle zaczęli płakać
+
+# --- 대화 751: 메신저 자주 쓰는 말 631 (~거든) (2026-12-04) ---
+나 오늘 좀 바쁘거든=Właściwie, jestem dzisiaj trochę zajęty
+나 원래 매운 거 못 먹거든=Właściwie to nie znoszę pikantnego jedzenia
+나 다이어트 중이거든=Właściwie to jestem na diecie
+어제 늦게 잤거든=Właściwie to wczoraj poszłam późno spać
+이따 약속 있거든=Właściwie mam plany na później
+나 그 얘기 처음 듣거든=Właściwie, pierwszy raz to słyszę
+내가 요즘 좀 힘들거든=Właściwie, ostatnio było mi trochę ciężko
