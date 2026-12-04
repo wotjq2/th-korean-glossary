@@ -38793,3 +38793,12 @@ ATM 어디 있어요=Gdzie jest bankomat?
 남편이 미안해해=Mój mąż źle się z tym czuje
 다들 궁금해해=Wszyscy są ciekawi
 동생이 부러워해=Moje młodsze rodzeństwo jest zazdrosne
+
+# --- 대화 532: 메신저 자주 쓰는 말 412 (~ㄹ 때가 됐어) (2026-12-04) ---
+이제 갈 때가 됐어=Już czas, żebym poszedł
+밥 먹을 때가 됐네=Najwyższy czas coś zjeść
+폰 바꿀 때가 됐어=Nadszedł czas na wymianę telefonu
+이제 철들 때도 됐잖아=Najwyższy czas, żebyś dorósł
+연락 올 때가 됐는데=Powinni już się ze mną skontaktować
+도착할 때가 됐는데=Powinni już dotrzeć
+이제 쉴 때도 됐어=Najwyższy czas, żebyś odpoczął
