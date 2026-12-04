@@ -55517,3 +55517,9 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 이렇게 될 줄 몰랐어=Saya tidak tahu akan menjadi seperti ini
 이렇게 오래 걸릴 줄 몰랐어=Aku tidak tahu ini akan memakan waktu selama ini
 네가 그럴 줄 몰랐어=Saya tidak berpikir Anda akan melakukan hal seperti itu
+
+# --- 대화 757: 메신저 자주 쓰는 말 637 (~는 대로) (2026-12-04) ---
+하고 싶은 대로 해=Lakukan apa pun yang Anda inginkan
+생각나는 대로 말해 봐=Katakan saja apa pun yang terlintas dalam pikiran Anda
+받는 대로 보내 줄게=Saya akan mengirimkannya kepada Anda segera setelah saya mendapatkannya
+시간 나는 대로 할게=Saya akan melakukannya segera setelah saya punya waktu
