@@ -54366,3 +54366,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 오늘 하체 운동 했어=Saya melakukan latihan kaki hari ini
 오늘 만 보 걸었어=Saya berjalan sepuluh ribu langkah hari ini
 2킬로 빠졌어=Saya kehilangan dua kilo
+
+# --- 대화 623: 메신저 자주 쓰는 말 503 (어르신께 쓰는 말) (2026-12-04) ---
+편히 주무세요=Selamat tidur dan nyenyak
+연세가 어떻게 되세요=Bolehkah saya menanyakan umur Anda?
+오래오래 건강하세요=Harap tetap sehat selama bertahun-tahun
+댁에 잘 들어가셨어요=Apakah kamu sampai di rumah dengan selamat?
+말씀 편하게 하세요=Silakan berbicara santai dengan saya
+제가 모셔다 드릴게요=Aku akan mengantarmu ke sana
+좋은 말씀 감사합니다=Terima kasih atas kata-kata baik Anda
