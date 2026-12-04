@@ -33108,3 +33108,10 @@ ATM 어디 있어요=ATM nerede?
 예약하기가 하늘의 별 따기야=Rezervasyon almak neredeyse imkansız
 이거 손이 많이 가=Bu çok fazla çalışma gerektiriyor
 그건 땅 짚고 헤엄치기야=Bu o kadar kolay ki yanlış gidemezsin
+
+# --- 대화 575: 메신저 자주 쓰는 말 455 (관용구 ③ 시간·바쁨) (2026-12-04) ---
+눈 깜짝할 사이에 끝났어=Bir anda bitti
+눈코 뜰 새 없이 바빠=O kadar meşgulüm ki ayıracak bir saniyem bile yok
+손꼽아 기다리고 있어=Günleri sayıyorum
+하루가 멀다 하고 싸워=Neredeyse her gün kavga ediyorlar
+정신없이 바빴어=son derece meşguldüm
