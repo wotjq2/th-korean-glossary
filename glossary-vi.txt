@@ -56733,3 +56733,11 @@ ATM 어디 있어요=ATM ở đâu?
 먹을 테면 먹어 봐=Hãy ăn nó nếu bạn có thể
 사람은 다 실수하는 법이야=Mọi người đều mắc sai lầm
 처음엔 다 어려운 법이야=Mọi thứ lúc đầu đều khó khăn
+
+# --- 대화 556: 메신저 자주 쓰는 말 436 (~ㄴ걸·~는걸) (2026-12-04) ---
+생각보다 괜찮은걸=Nó tốt hơn tôi nghĩ
+제법인걸=Không tệ chút nào
+벌써 다 끝났는걸=Mọi chuyện đã xong rồi
+꽤 맛있는걸=Cái này khá ngon
+이미 늦은걸=Đã quá muộn rồi
+나도 모르는걸=Tôi cũng không biết

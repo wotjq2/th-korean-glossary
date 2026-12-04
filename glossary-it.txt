@@ -36281,3 +36281,11 @@ ATM 어디 있어요=Dov'è un bancomat?
 잡을 테면 잡아 봐=Prendimi se puoi
 먹을 테면 먹어 봐=Mangialo se puoi
 사람은 다 실수하는 법이야=Tutti commettono errori
+
+# --- 대화 556: 메신저 자주 쓰는 말 436 (~ㄴ걸·~는걸) (2026-12-04) ---
+생각보다 괜찮은걸=E' meglio di quanto pensassi
+제법인걸=Non è affatto male
+벌써 다 끝났는걸=E' già tutto fatto
+꽤 맛있는걸=Questo è piuttosto gustoso
+이미 늦은걸=È già troppo tardi
+나도 모르는걸=Non lo so neanche io
