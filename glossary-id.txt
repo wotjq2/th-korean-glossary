@@ -55137,3 +55137,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 상사한테 깨졌어=Saya dimarahi oleh bos saya
 야근 수당 나와=Apakah Anda mendapat upah lembur?
 오늘 출근 안 해=Aku tidak akan bekerja hari ini
+
+# --- 대화 711: 메신저 자주 쓰는 말 591 (소문) (2026-12-04) ---
+소문이 쫙 났어=Rumor itu menyebar ke mana-mana
+발 없는 말이 천 리 간다잖아=Rumor menyebar dengan cepat
+이건 우리끼리 비밀이야=Ini adalah rahasia di antara kami
+누가 퍼뜨렸어=Siapa yang menyebarkannya?
+헛소문이야=Itu adalah rumor palsu
+뒷말 나올까 봐 걱정돼=Aku khawatir orang-orang akan membicarakanku di belakangku
