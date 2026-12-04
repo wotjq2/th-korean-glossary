@@ -57503,3 +57503,10 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 이사 업체 불렀어=Tôi đã thuê một công ty chuyển nhà
 여기 역세권이야=Nó gần ga tàu điện ngầm
 월세가 올랐어=Tiền thuê nhà của tôi tăng lên
+
+# --- 대화 643: 메신저 자주 쓰는 말 523 (요즘 말 ㉑ 게임) (2026-12-04) ---
+한 판만 더 하자=Hãy chơi thêm một ván nữa thôi
+렉 걸려=Trò chơi tiếp tục bị lag
+현질했어=Tôi đã chi tiền thật vào trò chơi
+듀오 할래=Bạn muốn chơi như một bộ đôi?
+게임 접속했어=Bạn đã đăng nhập vào trò chơi chưa?
