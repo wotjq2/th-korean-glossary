@@ -32636,3 +32636,12 @@ ATM 어디 있어요=ATM nerede?
 이번에야말로 성공하자=Bu sefer kesinlikle çalışmasını sağlayalım
 너야말로 조심해=Dikkatli olması gereken sensin
 그 말이야말로 내가 하고 싶은 말이야=Tam olarak söylemek istediğim buydu
+
+# --- 대화 520: 메신저 자주 쓰는 말 400 (그러고 보니·생각해 보니) (2026-12-04) ---
+그러고 보니 오랜만이다=Bir düşünün, birbirimizi bir süredir görmüyoruz
+그러고 보니 아직 밥을 안 먹었네=Düşününce henüz yemek yemedim
+그러고 보니 그렇네=Şimdi bahsettiğine göre bu doğru
+그러고 보니 오늘 금요일이네=Düşünsene bugün cuma
+생각해 보니 내가 잘못했어=Bunu düşünerek yanılmışım
+생각해 보니 좀 이상해=Şimdi düşününce biraz tuhaf geldi
+다시 생각해 보니 괜찮은 것 같아=Tekrar düşününce, iyi görünüyor

@@ -37862,3 +37862,13 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 너야말로 조심해=Você é quem deve ter cuidado
 오늘이야말로 일찍 잘 거야=Esta noite eu definitivamente vou dormir cedo
 그 말이야말로 내가 하고 싶은 말이야=Isso é exatamente o que eu queria dizer
+
+# --- 대화 520: 메신저 자주 쓰는 말 400 (그러고 보니·생각해 보니) (2026-12-04) ---
+그러고 보니 오랜만이다=Pensando bem, não nos vemos há algum tempo
+그러고 보니 아직 밥을 안 먹었네=Pensando bem, ainda não comi
+그러고 보니 그렇네=Agora que você mencionou isso, é verdade
+그러고 보니 오늘 금요일이네=Pensando bem, hoje é sexta-feira
+생각해 보니 내가 잘못했어=Pensando nisso, eu estava errado
+생각해 보니 좀 이상해=Agora que penso nisso, é um pouco estranho
+다시 생각해 보니 괜찮은 것 같아=Pensando bem, parece bom
+생각해 보니 네 말이 맞아=Pensando nisso, você está certo
