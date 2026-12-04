@@ -40080,3 +40080,13 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 조금씩 먹어=Essen Sie jeweils ein wenig
 하나씩 해 보자=Machen wir es einzeln
 점점 좋아지고 있어=Es wird immer besser
+
+# --- 대화 543: 메신저 자주 쓰는 말 423 (언젠가·조만간·평생) (2026-12-04) ---
+언젠가 꼭 가 볼 거야=Eines Tages werde ich auf jeden Fall dorthin gehen
+언젠가는 알게 될 거야=Du wirst es eines Tages verstehen
+언젠가 다시 만나자=Lass uns eines Tages wiedersehen
+조만간 한번 보자=Treffen wir uns bald
+조만간 연락할게=Ich melde mich bald bei Ihnen
+평생 잊지 못할 거야=Ich werde es nie vergessen, solange ich lebe
+평생 처음이야=Es ist das erste Mal in meinem Leben
+오래오래 행복하자=Lasst uns für immer glücklich zusammen bleiben

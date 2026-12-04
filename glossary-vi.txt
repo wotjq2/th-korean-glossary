@@ -56624,3 +56624,13 @@ ATM 어디 있어요=ATM ở đâu?
 조금씩 먹어=Mỗi lần ăn một ít
 하나씩 해 보자=Hãy làm từng việc một
 점점 좋아지고 있어=Nó ngày càng tốt hơn
+
+# --- 대화 543: 메신저 자주 쓰는 말 423 (언젠가·조만간·평생) (2026-12-04) ---
+언젠가 꼭 가 볼 거야=Một ngày nào đó tôi chắc chắn sẽ đến đó
+언젠가는 알게 될 거야=Bạn sẽ hiểu một ngày nào đó
+언젠가 다시 만나자=Chúng ta hãy gặp lại nhau vào một ngày nào đó
+조만간 한번 보자=Hãy gặp nhau sớm nhé
+조만간 연락할게=Tôi sẽ liên lạc sớm
+평생 잊지 못할 거야=Tôi sẽ không bao giờ quên nó chừng nào tôi còn sống
+평생 처음이야=Đây là lần đầu tiên trong đời tôi
+오래오래 행복하자=Hãy mãi hạnh phúc bên nhau nhé

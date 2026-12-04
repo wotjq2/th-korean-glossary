@@ -63546,3 +63546,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 조금씩 먹어=Come un poco a la vez
 하나씩 해 보자=Hagámoslo uno a la vez
 점점 좋아지고 있어=Está mejorando cada vez más
+
+# --- 대화 543: 메신저 자주 쓰는 말 423 (언젠가·조만간·평생) (2026-12-04) ---
+언젠가 꼭 가 볼 거야=Algún día definitivamente iré allí.
+언젠가는 알게 될 거야=Lo entenderás algún día
+언젠가 다시 만나자=Nos volveremos a encontrar algún día
+조만간 연락할게=Estaré en contacto pronto
+평생 잊지 못할 거야=Nunca lo olvidaré mientras viva
+평생 처음이야=Es la primera vez en mi vida
+오래오래 행복하자=Seamos felices juntos para siempre.

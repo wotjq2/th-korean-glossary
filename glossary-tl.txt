@@ -22235,3 +22235,13 @@ ATM 어디 있어요=Nasaan ang ATM?
 조금씩 먹어=Kumain ng paunti-unti
 하나씩 해 보자=Gawin natin ito nang paisa-isa
 점점 좋아지고 있어=Paganda nang paganda
+
+# --- 대화 543: 메신저 자주 쓰는 말 423 (언젠가·조만간·평생) (2026-12-04) ---
+언젠가 꼭 가 볼 거야=Balang araw ay tiyak na pupunta ako doon
+언젠가는 알게 될 거야=Maiintindihan mo rin balang araw
+언젠가 다시 만나자=Magkita ulit tayo balang araw
+조만간 한번 보자=Magkita tayo agad
+조만간 연락할게=Malapit na akong makikipag-ugnayan
+평생 잊지 못할 거야=Hinding-hindi ko ito makakalimutan habang nabubuhay ako
+평생 처음이야=Ito ang unang pagkakataon sa aking buhay
+오래오래 행복하자=Manatiling masaya tayong magkasama magpakailanman

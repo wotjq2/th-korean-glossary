@@ -32852,3 +32852,11 @@ ATM 어디 있어요=ATM nerede?
 조금씩 먹어=Her seferinde biraz yiyin
 하나씩 해 보자=Birer birer yapalım
 점점 좋아지고 있어=Giderek daha iyiye gidiyor
+
+# --- 대화 543: 메신저 자주 쓰는 말 423 (언젠가·조만간·평생) (2026-12-04) ---
+언젠가는 알게 될 거야=Bir gün anlayacaksın
+언젠가 다시 만나자=Bir gün tekrar buluşalım
+조만간 한번 보자=Yakında buluşalım
+조만간 연락할게=Yakında iletişime geçeceğim
+평생 처음이야=Hayatımda ilk kez bu
+오래오래 행복하자=Sonsuza kadar birlikte mutlu kalalım
