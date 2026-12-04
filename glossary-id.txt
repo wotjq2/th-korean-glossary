@@ -55033,3 +55033,8 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 돈을 펑펑 썼어=Saya menghabiskan uang seperti orang gila
 꾹 참았어=Saya menanggungnya dengan sabar
 하나도 안 남기고 싹 다 먹었어=Saya memakan semuanya tanpa meninggalkan apa pun
+
+# --- 대화 698: 메신저 자주 쓰는 말 578 (소리·모양 말 ⑩ 놀람·마음) (2026-12-04) ---
+갑자기 울컥했어=Tiba-tiba aku merasa ingin menangis
+화들짝 놀랐어=Saya terkejut
+멈칫했어=Saya ragu-ragu sejenak
