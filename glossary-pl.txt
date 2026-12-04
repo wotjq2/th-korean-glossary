@@ -40765,3 +40765,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 농담했을 뿐이야=Tylko żartowałem
 사실을 말했을 뿐이야=Powiedziałem tylko prawdę
 최선을 다했을 뿐이야=Po prostu zrobiłem wszystko, co w mojej mocy
+
+# --- 대화 759: 메신저 자주 쓰는 말 639 (~기는 한데) (2026-12-04) ---
+좋기는 한데 너무 비싸=To miłe, ale jest za drogie
+맛있기는 한데 좀 짜=Jest smaczne, ale trochę słone
+피곤하기는 한데 괜찮아=Jestem zmęczony, ale wszystko w porządku
+알기는 아는데 설명을 못 하겠어=Wiem o tym, ale nie umiem tego wytłumaczyć
+예쁘기는 한데 불편해=Jest ładny, ale niewygodny
+하기는 했는데 잘 모르겠어=Zrobiłem to, ale nie jestem tego pewien
+먹기는 먹었는데 아직 배고파=Zjadłem, ale nadal jestem głodny

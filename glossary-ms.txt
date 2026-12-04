@@ -28279,3 +28279,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 도와주고 싶었을 뿐이야=Saya cuma nak tolong
 농담했을 뿐이야=Saya hanya bergurau
 최선을 다했을 뿐이야=Saya hanya melakukan yang terbaik
+
+# --- 대화 759: 메신저 자주 쓰는 말 639 (~기는 한데) (2026-12-04) ---
+좋기는 한데 너무 비싸=Ia bagus, tetapi ia terlalu mahal
+맛있기는 한데 좀 짜=Memang sedap, tapi agak masin
+피곤하기는 한데 괜찮아=Saya penat, tetapi saya okay
+알기는 아는데 설명을 못 하겠어=Saya tahu, tetapi saya tidak dapat menjelaskannya
+예쁘기는 한데 불편해=Ia cantik, tetapi tidak selesa
+먹기는 먹었는데 아직 배고파=Saya sudah makan, tetapi saya masih lapar
