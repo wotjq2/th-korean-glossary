@@ -64415,3 +64415,12 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 애가 처음으로 걸었어=Mi bebe dio sus primeros pasos
 아기 이가 났어=Al bebe le salió un diente
 애가 낮잠 자는 중이야=mi hijo esta tomando una siesta
+
+# --- 대화 641: 메신저 자주 쓰는 말 521 (병원 ②) (2026-12-04) ---
+진료 예약했어=Hice una cita con el médico
+피 검사 받았어=me hice un análisis de sangre
+입원했어=he estado hospitalizado
+수술 잘 끝났어=la cirugia salió bien
+엑스레이 찍었어=me hicieron una radiografia
+검사 결과 이상 없대=Dijeron que los resultados de la prueba son normales.
+건강 검진 받으러 가=voy a hacerme un chequeo de salud

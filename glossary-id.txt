@@ -54551,3 +54551,14 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 애가 처음으로 걸었어=Bayi saya mengambil langkah pertamanya
 아기 이가 났어=Bayi itu mendapat gigi
 애가 낮잠 자는 중이야=Anakku sedang tidur siang
+
+# --- 대화 641: 메신저 자주 쓰는 말 521 (병원 ②) (2026-12-04) ---
+진료 예약했어=Saya membuat janji dengan dokter
+피 검사 받았어=Saya menjalani tes darah
+처방전 받았어=Saya mendapat resep
+입원했어=Saya sudah dirawat di rumah sakit
+내일 퇴원해=Aku akan meninggalkan rumah sakit besok
+수술 잘 끝났어=Operasinya berjalan dengan baik
+엑스레이 찍었어=Saya mendapat rontgen
+검사 결과 이상 없대=Katanya hasil tesnya normal
+건강 검진 받으러 가=Saya akan pergi untuk pemeriksaan kesehatan
