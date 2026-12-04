@@ -65232,3 +65232,12 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 길을 잘못 드는 바람에 한참 헤맸어=J'ai pris un mauvais chemin et j'ai été perdu pendant longtemps
 깜빡 잠드는 바람에 못 봤어=Je me suis endormi accidentellement et je l'ai raté
 버스를 놓치는 바람에 걸어왔어=J'ai raté le bus alors j'ai marché jusqu'ici
+
+# --- 대화 749: 메신저 자주 쓰는 말 629 (~길래) (2026-12-04) ---
+배고프길래 먼저 먹었어=J'avais faim alors j'ai mangé en premier
+자길래 안 깨웠어=Tu dormais donc je ne t'ai pas réveillé
+연락이 없길래 걱정했어=Je n'ai pas eu de tes nouvelles donc j'étais inquiet
+비 오길래 우산 가져왔어=Il pleuvait alors j'ai apporté un parapluie
+예쁘길래 하나 샀어=C'était joli alors j'en ai acheté un
+바빠 보이길래 말 안 했어=Tu avais l'air occupé alors je n'ai rien dit
+맛있어 보이길래 시켜 봤어=Il avait l'air délicieux alors je l'ai commandé
