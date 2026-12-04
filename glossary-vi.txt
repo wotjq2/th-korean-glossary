@@ -56664,3 +56664,11 @@ ATM 어디 있어요=ATM ở đâu?
 이길 줄 알았는데=Tôi đã nghĩ chúng tôi sẽ thắng
 안 올 줄 알았는데 왔네=Tôi không nghĩ bạn sẽ đến, nhưng bạn đã làm vậy
 맛없을 줄 알았는데 맛있네=Tôi tưởng nó có vị tệ, nhưng nó ngon
+
+# --- 대화 548: 메신저 자주 쓰는 말 428 (~ㄴ 게 어디 있어) (2026-12-04) ---
+그런 게 어디 있어=Không có chuyện đó
+그런 법이 어디 있어=Điều đó không công bằng
+세상에 공짜가 어디 있어=Không có gì trên thế giới này là miễn phí
+그런 말이 어디 있어=Đó là một điều khủng khiếp để nói
+이런 게 어디 있어=Điều này không đúng
+너 같은 친구가 어디 있어=Không có người bạn nào như bạn

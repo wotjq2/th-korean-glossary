@@ -63472,3 +63472,10 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 끝난 줄 알았는데=Je pensais que c'était fini
 안 올 줄 알았는데 왔네=Je ne pensais pas que tu viendrais, mais tu l'es fait
 맛없을 줄 알았는데 맛있네=Je pensais que ça aurait mauvais goût, mais c'est bon
+
+# --- 대화 548: 메신저 자주 쓰는 말 428 (~ㄴ 게 어디 있어) (2026-12-04) ---
+그런 게 어디 있어=Il n'y a rien de tel
+그런 법이 어디 있어=Ce n'est pas juste
+세상에 공짜가 어디 있어=Rien dans ce monde n'est gratuit
+너 같은 친구가 어디 있어=Il n'y a pas d'ami comme toi
+이렇게 맛있는 게 어디 있어=Rien n'a aussi bon goût que ça

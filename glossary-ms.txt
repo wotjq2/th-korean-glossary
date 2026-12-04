@@ -26474,3 +26474,12 @@ ATM 어디 있어요=Di manakah ATM?
 끝난 줄 알았는데=Saya fikir ia sudah berakhir
 안 올 줄 알았는데 왔네=Saya tidak fikir anda akan datang, tetapi anda datang
 맛없을 줄 알았는데 맛있네=Saya fikir ia akan rasa buruk, tetapi ia adalah baik
+
+# --- 대화 548: 메신저 자주 쓰는 말 428 (~ㄴ 게 어디 있어) (2026-12-04) ---
+그런 게 어디 있어=Tidak ada perkara seperti itu
+그런 법이 어디 있어=Itu tidak adil
+세상에 공짜가 어디 있어=Tiada apa pun di dunia ini yang percuma
+그런 말이 어디 있어=Itu perkara yang mengerikan untuk dikatakan
+이런 게 어디 있어=Ini tidak betul
+너 같은 친구가 어디 있어=Tiada kawan seperti kamu
+이렇게 맛있는 게 어디 있어=Tidak ada yang sesedap ini
