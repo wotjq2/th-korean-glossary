@@ -64263,3 +64263,12 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 노래 미쳤다=esta cancion es increible
 킹정=Absolutamente, estoy de acuerdo
 어쩔티비=No me importa lo que digas
+
+# --- 대화 626: 메신저 자주 쓰는 말 506 (사투리 ① 경상도) (2026-12-04) ---
+뭐라카노=¿Qué estás diciendo?
+밥 뭇나=¿Has comido?
+고마 해라=Detente ya
+니 어데고=¿Dónde estás?
+와 이라노=¿Por qué estás siendo así?
+쪼매만 기다리라=Espera un poquito
+마 됐다=Olvídalo, está bien.
