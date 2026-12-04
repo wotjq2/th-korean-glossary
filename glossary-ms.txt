@@ -26573,3 +26573,12 @@ ATM 어디 있어요=Di manakah ATM?
 비가 오는 통에 다 젖었어=Saya basah kuyup kerana hujan
 서두르는 통에 깜빡했어=Saya terlupa kerana saya tergesa-gesa
 길이 막히는 통에 늦었어=Saya lewat kerana kesesakan lalu lintas
+
+# --- 대화 560: 메신저 자주 쓰는 말 440 (마음 ⑤ 지겨워·귀찮아·아까워) (2026-12-04) ---
+이제 지겨워=Saya sudah bosan dengannya sekarang
+맨날 똑같은 거 먹으니까 지겨워=Saya bosan makan benda yang sama setiap hari
+다 귀찮아=Saya tidak berasa mahu melakukan apa-apa
+나가기 귀찮아=Aku malas nak keluar
+씻기 귀찮아=Aku malas nak cuci
+시간이 아까워=Membazir masa
+돈이 아까워=Membazir duit

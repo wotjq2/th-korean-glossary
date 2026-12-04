@@ -40227,3 +40227,11 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 비가 오는 통에 다 젖었어=Wegen des Regens wurde ich durchnässt
 서두르는 통에 깜빡했어=Ich habe es vergessen, weil ich in Eile war
 길이 막히는 통에 늦었어=Ich kam wegen des Staus zu spät
+
+# --- 대화 560: 메신저 자주 쓰는 말 440 (마음 ⑤ 지겨워·귀찮아·아까워) (2026-12-04) ---
+이제 지겨워=Ich habe es jetzt satt
+맨날 똑같은 거 먹으니까 지겨워=Ich habe es satt, jeden Tag das Gleiche zu essen
+다 귀찮아=Ich habe keine Lust, etwas zu tun
+나가기 귀찮아=Ich bin zu faul, um auszugehen
+시간이 아까워=Es ist Zeitverschwendung
+돈이 아까워=Es ist eine Geldverschwendung
