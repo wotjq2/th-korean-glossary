@@ -36274,3 +36274,10 @@ ATM 어디 있어요=Dov'è un bancomat?
 신경 꺼=Restane fuori
 상관하지 마=Non sono affari tuoi
 너나 잘해=Prenditi cura prima dei tuoi problemi
+
+# --- 대화 555: 메신저 자주 쓰는 말 435 (~ㄹ 테면 ~아 봐·~는 법이야) (2026-12-04) ---
+할 테면 해 봐=Provalo se hai il coraggio
+올 테면 와 봐=Vieni se hai il coraggio
+잡을 테면 잡아 봐=Prendimi se puoi
+먹을 테면 먹어 봐=Mangialo se puoi
+사람은 다 실수하는 법이야=Tutti commettono errori

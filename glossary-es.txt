@@ -63651,3 +63651,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 꿈 깨=Deja de soñar, eso no sucederá
 신경 꺼=Mantente fuera de esto
 너나 잘해=Ocúpate primero de tus propios problemas
+
+# --- 대화 555: 메신저 자주 쓰는 말 435 (~ㄹ 테면 ~아 봐·~는 법이야) (2026-12-04) ---
+할 테면 해 봐=Pruébalo si te atreves
+올 테면 와 봐=Ven si te atreves
+잡을 테면 잡아 봐=Atrápame si puedes
+먹을 테면 먹어 봐=Cómelo si puedes
+사람은 다 실수하는 법이야=Todos cometemos errores
+원래 그런 법이야=Así son las cosas

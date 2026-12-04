@@ -32951,3 +32951,11 @@ ATM 어디 있어요=ATM nerede?
 신경 꺼=Bunun dışında kal
 상관하지 마=Bu seni ilgilendirmez
 너나 잘해=Önce kendi sorunlarınızı halledin
+
+# --- 대화 555: 메신저 자주 쓰는 말 435 (~ㄹ 테면 ~아 봐·~는 법이야) (2026-12-04) ---
+할 테면 해 봐=Cesaretin varsa dene
+올 테면 와 봐=Cesaretin varsa gel
+잡을 테면 잡아 봐=Eğer yapabilirsen beni yakala
+먹을 테면 먹어 봐=İmkanınız varsa yiyin
+사람은 다 실수하는 법이야=Herkes hata yapar
+처음엔 다 어려운 법이야=İlk başta her şey zordur

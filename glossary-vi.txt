@@ -56725,3 +56725,11 @@ ATM 어디 있어요=ATM ở đâu?
 꿈 깨=Đừng mơ nữa, chuyện đó sẽ không xảy ra đâu
 상관하지 마=Đó không phải việc của bạn
 너나 잘해=Hãy giải quyết vấn đề của chính bạn trước
+
+# --- 대화 555: 메신저 자주 쓰는 말 435 (~ㄹ 테면 ~아 봐·~는 법이야) (2026-12-04) ---
+할 테면 해 봐=Hãy thử nếu bạn dám
+올 테면 와 봐=Hãy đến nếu bạn dám
+잡을 테면 잡아 봐=Hãy bắt tôi nếu bạn có thể
+먹을 테면 먹어 봐=Hãy ăn nó nếu bạn có thể
+사람은 다 실수하는 법이야=Mọi người đều mắc sai lầm
+처음엔 다 어려운 법이야=Mọi thứ lúc đầu đều khó khăn

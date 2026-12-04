@@ -53788,3 +53788,11 @@ ATM 어디 있어요=Dimana ATMnya?
 꿈 깨=Berhentilah bermimpi, itu tidak akan terjadi
 상관하지 마=Itu bukan urusanmu
 너나 잘해=Selesaikan dulu masalahmu sendiri
+
+# --- 대화 555: 메신저 자주 쓰는 말 435 (~ㄹ 테면 ~아 봐·~는 법이야) (2026-12-04) ---
+할 테면 해 봐=Cobalah jika Anda berani
+올 테면 와 봐=Datanglah jika kamu berani
+잡을 테면 잡아 봐=Tangkap aku jika kamu bisa
+먹을 테면 먹어 봐=Makanlah jika Anda bisa
+사람은 다 실수하는 법이야=Setiap orang membuat kesalahan
+원래 그런 법이야=Begitulah keadaannya

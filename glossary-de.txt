@@ -40188,3 +40188,10 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 신경 꺼=Halte dich da raus
 상관하지 마=Es geht dich nichts an
 너나 잘해=Kümmere dich zuerst um deine eigenen Probleme
+
+# --- 대화 555: 메신저 자주 쓰는 말 435 (~ㄹ 테면 ~아 봐·~는 법이야) (2026-12-04) ---
+할 테면 해 봐=Versuchen Sie es, wenn Sie sich trauen
+올 테면 와 봐=Kommen Sie, wenn Sie sich trauen
+잡을 테면 잡아 봐=Fang mich, wenn du kannst
+먹을 테면 먹어 봐=Iss es, wenn du kannst
+사람은 다 실수하는 법이야=Jeder macht Fehler

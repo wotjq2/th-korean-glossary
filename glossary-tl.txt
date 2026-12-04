@@ -22337,3 +22337,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 꿈 깨=Stop dreaming, hindi mangyayari yun
 상관하지 마=Ito ay wala sa iyong negosyo
 너나 잘해=Asikasuhin mo muna ang sarili mong problema
+
+# --- 대화 555: 메신저 자주 쓰는 말 435 (~ㄹ 테면 ~아 봐·~는 법이야) (2026-12-04) ---
+할 테면 해 봐=Subukan ito kung maglakas-loob ka
+올 테면 와 봐=Halika kung maglakas-loob ka
+잡을 테면 잡아 봐=Hulihin mo ako kung kaya mo
+먹을 테면 먹어 봐=Kainin mo kung kaya mo
+사람은 다 실수하는 법이야=Lahat ng tao nagkakamali
+처음엔 다 어려운 법이야=Mahirap ang lahat sa una
+원래 그런 법이야=Ganyan talaga ang mga bagay

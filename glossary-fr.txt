@@ -63533,3 +63533,10 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 신경 꺼=Reste en dehors de ça
 상관하지 마=Ce ne sont pas tes affaires
 너나 잘해=Occupez-vous d'abord de vos propres problèmes
+
+# --- 대화 555: 메신저 자주 쓰는 말 435 (~ㄹ 테면 ~아 봐·~는 법이야) (2026-12-04) ---
+할 테면 해 봐=Essayez-le si vous l'osez
+올 테면 와 봐=Viens si tu oses
+잡을 테면 잡아 봐=Attrape-moi si tu peux
+먹을 테면 먹어 봐=Mange-le si tu peux
+사람은 다 실수하는 법이야=Tout le monde fait des erreurs

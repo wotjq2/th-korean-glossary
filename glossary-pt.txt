@@ -38191,3 +38191,11 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 신경 꺼=Fique fora disso
 상관하지 마=Não é da sua conta
 너나 잘해=Cuide primeiro dos seus próprios problemas
+
+# --- 대화 555: 메신저 자주 쓰는 말 435 (~ㄹ 테면 ~아 봐·~는 법이야) (2026-12-04) ---
+할 테면 해 봐=Experimente se tiver coragem
+올 테면 와 봐=Venha se você tiver coragem
+잡을 테면 잡아 봐=Me pegue se puder
+먹을 테면 먹어 봐=Coma se puder
+사람은 다 실수하는 법이야=Todo mundo comete erros
+원래 그런 법이야=É assim que as coisas são

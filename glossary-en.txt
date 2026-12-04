@@ -69126,3 +69126,12 @@ ATM 어디 있어요=Where is an ATM?
 신경 꺼=Stay out of it
 상관하지 마=It's none of your business
 너나 잘해=Take care of your own problems first
+
+# --- 대화 555: 메신저 자주 쓰는 말 435 (~ㄹ 테면 ~아 봐·~는 법이야) (2026-12-04) ---
+할 테면 해 봐=Try it if you dare
+올 테면 와 봐=Come if you dare
+잡을 테면 잡아 봐=Catch me if you can
+먹을 테면 먹어 봐=Eat it if you can
+사람은 다 실수하는 법이야=Everyone makes mistakes
+처음엔 다 어려운 법이야=Everything is hard at first
+원래 그런 법이야=That's just how things are
