@@ -63679,3 +63679,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 못 들은 척했어=J'ai fait semblant de ne pas avoir entendu
 모르는 척해 줘=Fais juste comme si tu ne savais pas
 바쁜 척하네=Tu fais semblant d'être occupé
+
+# --- 대화 573: 메신저 자주 쓰는 말 453 (관용구 ① 사람 됨됨이) (2026-12-04) ---
+그 사람 발이 넓어=Cette personne connaît beaucoup de gens
+너 눈이 너무 높아=Vos normes sont trop élevées
+나는 입이 짧아=je suis un mangeur difficile
+귀가 얇아서 잘 속아=Je suis crédule, donc je me laisse facilement berner
+걔는 입이 무거워=Ils sont doués pour garder des secrets
+너 눈치가 빠르구나=Vous lisez rapidement la situation
+우리 엄마는 손이 커=Ma mère prépare toujours trop de nourriture
