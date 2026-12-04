@@ -37819,3 +37819,13 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 내비가 이상한 데로 안내했어=Il GPS mi ha indirizzato nella direzione sbagliata
 골목이 다 똑같이 생겼어=Tutti i vicoli sembrano uguali
 핀 찍어서 보내 줘=Lascia uno spillo e inviamelo
+
+# --- 대화 730: 메신저 자주 쓰는 말 610 (대중교통) (2026-12-04) ---
+막차 끊겼어=Ho perso l'ultimo treno
+다음 역에서 환승해야 돼=Devo trasferirmi alla prossima stazione
+교통카드 충전해야 돼=Devo ricaricare la mia carta trasporti
+자리가 없어서 서서 왔어=Non c'erano posti a sedere, quindi sono rimasto in piedi per tutto il percorso
+지하철이 너무 붐벼=La metropolitana è così affollata
+이 버스 시내 가요=Questo autobus va in centro?
+두 정거장 지나쳤어=Ho fatto due fermate di troppo
+택시 타는 게 빠르겠다=Sarebbe più veloce prendere un taxi

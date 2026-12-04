@@ -65161,3 +65161,12 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 내비가 이상한 데로 안내했어=El GPS me envió por el camino equivocado
 골목이 다 똑같이 생겼어=Todos los callejones se ven iguales
 핀 찍어서 보내 줘=Deja un pin y envíamelo
+
+# --- 대화 730: 메신저 자주 쓰는 말 610 (대중교통) (2026-12-04) ---
+막차 끊겼어=perdi el ultimo tren
+교통카드 충전해야 돼=Necesito recargar mi tarjeta de tránsito
+지하철이 너무 붐벼=El metro está tan lleno
+버스가 안 와=el autobus no viene
+이 버스 시내 가요=¿Este autobús va al centro?
+두 정거장 지나쳤어=Fui dos paradas demasiado lejos
+택시 타는 게 빠르겠다=Sería más rápido tomar un taxi.

@@ -58217,3 +58217,14 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 내비가 이상한 데로 안내했어=GPS đã gửi nhầm đường cho tôi
 골목이 다 똑같이 생겼어=Mọi con hẻm đều giống nhau
 핀 찍어서 보내 줘=Hãy ghim và gửi cho tôi
+
+# --- 대화 730: 메신저 자주 쓰는 말 610 (대중교통) (2026-12-04) ---
+막차 끊겼어=Tôi đã lỡ chuyến tàu cuối cùng
+다음 역에서 환승해야 돼=Tôi phải chuyển ở ga tiếp theo
+교통카드 충전해야 돼=Tôi cần nạp tiền vào thẻ chuyển tuyến của mình
+자리가 없어서 서서 왔어=Không có chỗ ngồi nên tôi phải đứng suốt đường đi
+지하철이 너무 붐벼=Tàu điện ngầm đông đúc quá
+버스가 안 와=Xe buýt không tới
+이 버스 시내 가요=Xe buýt này có đi vào trung tâm thành phố không?
+두 정거장 지나쳤어=Tôi đã đi quá xa hai điểm dừng
+택시 타는 게 빠르겠다=Sẽ nhanh hơn nếu đi taxi

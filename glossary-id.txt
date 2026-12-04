@@ -55292,3 +55292,13 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 내비가 이상한 데로 안내했어=GPS mengirim saya ke arah yang salah
 골목이 다 똑같이 생겼어=Semua gang terlihat sama
 핀 찍어서 보내 줘=Jatuhkan pin dan kirimkan ke saya
+
+# --- 대화 730: 메신저 자주 쓰는 말 610 (대중교통) (2026-12-04) ---
+막차 끊겼어=Saya ketinggalan kereta terakhir
+다음 역에서 환승해야 돼=Saya harus pindah di stasiun berikutnya
+교통카드 충전해야 돼=Saya perlu mengisi ulang kartu transit saya
+자리가 없어서 서서 왔어=Tidak ada kursi jadi saya berdiri sepanjang jalan
+지하철이 너무 붐벼=Kereta bawah tanah sangat ramai
+버스가 안 와=Busnya tidak datang
+이 버스 시내 가요=Apakah bus ini berangkat ke pusat kota?
+두 정거장 지나쳤어=Saya pergi dua perhentian terlalu jauh

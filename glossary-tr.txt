@@ -34447,3 +34447,14 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 내비가 이상한 데로 안내했어=GPS beni yanlış yola gönderdi
 골목이 다 똑같이 생겼어=Bütün sokaklar aynı görünüyor
 핀 찍어서 보내 줘=Bir pin bırak ve bana gönder
+
+# --- 대화 730: 메신저 자주 쓰는 말 610 (대중교통) (2026-12-04) ---
+막차 끊겼어=Son treni kaçırdım
+다음 역에서 환승해야 돼=Bir sonraki istasyonda aktarma yapmam gerekiyor
+교통카드 충전해야 돼=Toplu taşıma kartıma yükleme yapmam gerekiyor
+자리가 없어서 서서 왔어=Yer yoktu bu yüzden yol boyunca ayakta durdum
+지하철이 너무 붐벼=Metro çok kalabalık
+버스가 안 와=Otobüs gelmiyor
+이 버스 시내 가요=Bu otobüs şehir merkezine gidiyor mu?
+두 정거장 지나쳤어=İki durak fazla ileri gittim
+택시 타는 게 빠르겠다=Taksiye binmek daha hızlı olurdu
