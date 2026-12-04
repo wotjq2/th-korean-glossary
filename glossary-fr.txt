@@ -63437,3 +63437,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 평생 잊지 못할 거야=Je ne l'oublierai jamais aussi longtemps que je vivrai
 평생 처음이야=C'est la première fois de ma vie
 오래오래 행복하자=Restons heureux ensemble pour toujours
+
+# --- 대화 544: 메신저 자주 쓰는 말 424 (말 돌리기·말 꺼내기) (2026-12-04) ---
+그건 그렇고 밥은 먹었어=Quoi qu'il en soit, as-tu mangé ?
+그건 그렇고 내일 뭐 해=Bref, qu'est-ce que tu fais demain ?
+내 말은 그게 아니라=Ce n'est pas ce que je veux dire
+내 말은 조금만 기다리라는 거야=Ce que je veux dire, c'est attendre un peu
+내 말은 같이 가자는 거야=Ce que je dis, c'est allons-y ensemble
+있잖아 나 할 말 있어=Hé, j'ai quelque chose à te dire
+있잖아 그거 알아=Hé, tu sais quoi ?
+저기 혹시 시간 돼=Euh, tu as une minute ?

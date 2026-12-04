@@ -56634,3 +56634,12 @@ ATM 어디 있어요=ATM ở đâu?
 평생 잊지 못할 거야=Tôi sẽ không bao giờ quên nó chừng nào tôi còn sống
 평생 처음이야=Đây là lần đầu tiên trong đời tôi
 오래오래 행복하자=Hãy mãi hạnh phúc bên nhau nhé
+
+# --- 대화 544: 메신저 자주 쓰는 말 424 (말 돌리기·말 꺼내기) (2026-12-04) ---
+그건 그렇고 내일 뭐 해=Dù sao đi nữa, ngày mai bạn sẽ làm gì?
+내 말은 그게 아니라=Ý tôi không phải vậy
+내 말은 조금만 기다리라는 거야=Ý tôi là, đợi một chút
+내 말은 같이 가자는 거야=Điều tôi đang nói là hãy đi cùng nhau
+있잖아 나 할 말 있어=Này, tôi có chuyện muốn nói với bạn
+있잖아 그거 알아=Này, bạn biết gì không?
+저기 혹시 시간 돼=Ừm, bạn có rảnh một phút không?

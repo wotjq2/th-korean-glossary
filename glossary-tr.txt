@@ -32860,3 +32860,12 @@ ATM 어디 있어요=ATM nerede?
 조만간 연락할게=Yakında iletişime geçeceğim
 평생 처음이야=Hayatımda ilk kez bu
 오래오래 행복하자=Sonsuza kadar birlikte mutlu kalalım
+
+# --- 대화 544: 메신저 자주 쓰는 말 424 (말 돌리기·말 꺼내기) (2026-12-04) ---
+그건 그렇고 밥은 먹었어=Neyse, yemek yedin mi?
+그건 그렇고 내일 뭐 해=Neyse, yarın ne yapıyorsun?
+내 말은 그게 아니라=Demek istediğim bu değil
+내 말은 조금만 기다리라는 거야=Demek istediğim, biraz bekle
+내 말은 같이 가자는 거야=Demek istediğim, birlikte gidelim
+있잖아 나 할 말 있어=Hey, sana söylemem gereken bir şey var
+저기 혹시 시간 돼=Bir dakikan var mı?
