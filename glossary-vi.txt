@@ -58228,3 +58228,12 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 이 버스 시내 가요=Xe buýt này có đi vào trung tâm thành phố không?
 두 정거장 지나쳤어=Tôi đã đi quá xa hai điểm dừng
 택시 타는 게 빠르겠다=Sẽ nhanh hơn nếu đi taxi
+
+# --- 대화 731: 메신저 자주 쓰는 말 611 (비밀) (2026-12-04) ---
+너만 알고 있어=Hãy giữ điều này cho riêng mình
+눈치챘어=Bạn có để ý không?
+들킬 뻔했어=Tôi gần như đã bị bắt
+비밀 지켜 줘서 고마워=Cảm ơn vì đã giữ bí mật của tôi
+누가 말한 거야=Ai đã kể?
+이미 다 알고 있었어=Tôi đã biết mọi thứ rồi
+비밀로 해 줄 수 있어=Bạn có thể giữ bí mật được không?

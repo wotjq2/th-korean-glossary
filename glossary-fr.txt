@@ -65072,3 +65072,13 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 이 버스 시내 가요=Ce bus va-t-il au centre-ville ?
 두 정거장 지나쳤어=Je suis allé deux arrêts trop loin
 택시 타는 게 빠르겠다=Ce serait plus rapide de prendre un taxi
+
+# --- 대화 731: 메신저 자주 쓰는 말 611 (비밀) (2026-12-04) ---
+너만 알고 있어=Gardez ça pour vous
+눈치챘어=Avez-vous remarqué ?
+티 났어=Était-ce évident ?
+들킬 뻔했어=J'ai failli me faire prendre
+비밀 지켜 줘서 고마워=Merci d'avoir gardé mon secret
+누가 말한 거야=Qui l'a dit ?
+이미 다 알고 있었어=Je savais déjà tout
+비밀로 해 줄 수 있어=Pouvez-vous garder le secret ?

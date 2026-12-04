@@ -70791,3 +70791,13 @@ TMI인데=This is more than you need to know, but
 이 버스 시내 가요=Does this bus go downtown?
 두 정거장 지나쳤어=I went two stops too far
 택시 타는 게 빠르겠다=It'd be faster to take a taxi
+
+# --- 대화 731: 메신저 자주 쓰는 말 611 (비밀) (2026-12-04) ---
+너만 알고 있어=Keep this to yourself
+눈치챘어=Did you notice?
+티 났어=Was it obvious?
+들킬 뻔했어=I almost got caught
+비밀 지켜 줘서 고마워=Thanks for keeping my secret
+누가 말한 거야=Who told?
+이미 다 알고 있었어=I already knew everything
+비밀로 해 줄 수 있어=Can you keep it a secret?

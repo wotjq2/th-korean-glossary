@@ -28046,3 +28046,12 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 이 버스 시내 가요=Adakah bas ini pergi ke pusat bandar?
 두 정거장 지나쳤어=Saya pergi dua perhentian terlalu jauh
 택시 타는 게 빠르겠다=Lebih cepat naik teksi
+
+# --- 대화 731: 메신저 자주 쓰는 말 611 (비밀) (2026-12-04) ---
+너만 알고 있어=Simpan ini untuk diri sendiri
+눈치챘어=perasan tak?
+들킬 뻔했어=Saya hampir tertangkap
+비밀 지켜 줘서 고마워=Terima kasih kerana menyimpan rahsia saya
+누가 말한 거야=Siapa beritahu?
+이미 다 알고 있었어=Saya sudah tahu segala-galanya
+비밀로 해 줄 수 있어=Bolehkah anda merahsiakannya?

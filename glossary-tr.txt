@@ -34458,3 +34458,12 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 이 버스 시내 가요=Bu otobüs şehir merkezine gidiyor mu?
 두 정거장 지나쳤어=İki durak fazla ileri gittim
 택시 타는 게 빠르겠다=Taksiye binmek daha hızlı olurdu
+
+# --- 대화 731: 메신저 자주 쓰는 말 611 (비밀) (2026-12-04) ---
+너만 알고 있어=Bunu kendine sakla
+눈치챘어=Fark ettin mi?
+들킬 뻔했어=Neredeyse yakalanıyordum
+비밀 지켜 줘서 고마워=Sırrımı sakladığın için teşekkürler
+누가 말한 거야=Kim söyledi?
+이미 다 알고 있었어=Zaten her şeyi biliyordum
+비밀로 해 줄 수 있어=Bunu bir sır olarak saklayabilir misin?
