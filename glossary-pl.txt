@@ -39116,3 +39116,10 @@ ATM 어디 있어요=Gdzie jest bankomat?
 사려다가 너무 비싸서 안 샀어=Chciałem go kupić, ale był za drogi
 먹다가 말았어=Zacząłem jeść, ale nie skończyłem
 보다가 말았어=Zacząłem oglądać, ale nie skończyłem
+
+# --- 대화 570: 메신저 자주 쓰는 말 450 (~아도 소용없어·~ㄹ 수밖에 없어) (2026-12-04) ---
+말해도 소용없어=Nie ma sensu im tego mówić
+이제 와서 후회해도 소용없어=Nie ma sensu teraz tego żałować
+울어도 소용없어=Płacz nie pomoże
+다시 할 수밖에 없지=Chyba będę musiał to zrobić jeszcze raz
+택시 탈 수밖에 없겠다=Wygląda na to, że będziemy musieli wziąć taksówkę

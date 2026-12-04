@@ -40307,3 +40307,9 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 먹다가 말았어=Ich fing an zu essen, kam aber nicht zu Ende
 보다가 말았어=Ich fing an zu schauen, kam aber nicht zu Ende
 하다가 말면 안 돼=Man darf nicht mittendrin aufgeben
+
+# --- 대화 570: 메신저 자주 쓰는 말 450 (~아도 소용없어·~ㄹ 수밖에 없어) (2026-12-04) ---
+말해도 소용없어=Es hat keinen Sinn, es ihnen zu sagen
+이제 와서 후회해도 소용없어=Es hat keinen Sinn, es jetzt zu bereuen
+다시 할 수밖에 없지=Ich schätze, ich muss es einfach noch einmal machen
+택시 탈 수밖에 없겠다=Sieht so aus, als müssten wir ein Taxi nehmen

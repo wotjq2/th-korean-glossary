@@ -56840,3 +56840,10 @@ ATM 어디 있어요=ATM ở đâu?
 먹다가 말았어=Tôi bắt đầu ăn nhưng chưa ăn hết
 보다가 말았어=Tôi đã bắt đầu xem nhưng chưa xem hết
 하다가 말면 안 돼=Bạn không thể bỏ cuộc giữa chừng
+
+# --- 대화 570: 메신저 자주 쓰는 말 450 (~아도 소용없어·~ㄹ 수밖에 없어) (2026-12-04) ---
+말해도 소용없어=Chẳng ích gì khi nói với họ
+이제 와서 후회해도 소용없어=Bây giờ hối tiếc cũng chẳng ích gì
+울어도 소용없어=Khóc sẽ không giúp ích gì
+다시 할 수밖에 없지=Tôi đoán tôi sẽ phải làm lại lần nữa
+택시 탈 수밖에 없겠다=Có vẻ như chúng ta sẽ phải đi taxi

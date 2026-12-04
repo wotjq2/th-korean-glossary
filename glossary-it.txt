@@ -36395,3 +36395,10 @@ ATM 어디 있어요=Dov'è un bancomat?
 먹다가 말았어=Ho iniziato a mangiare ma non ho finito
 보다가 말았어=Ho iniziato a guardare ma non ho finito
 하다가 말면 안 돼=Non puoi arrenderti a metà
+
+# --- 대화 570: 메신저 자주 쓰는 말 450 (~아도 소용없어·~ㄹ 수밖에 없어) (2026-12-04) ---
+말해도 소용없어=È inutile dirglielo
+이제 와서 후회해도 소용없어=È inutile pentirsene adesso
+울어도 소용없어=Piangere non aiuterà
+다시 할 수밖에 없지=Immagino che dovrò farlo di nuovo
+택시 탈 수밖에 없겠다=Sembra che dovremo prendere un taxi

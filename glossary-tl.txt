@@ -22456,3 +22456,8 @@ ATM 어디 있어요=Nasaan ang ATM?
 먹다가 말았어=Nagsimula na akong kumain pero hindi ko natapos
 보다가 말았어=Nagsimula akong manood pero hindi ko natapos
 하다가 말면 안 돼=Hindi ka pwedeng sumuko sa gitna
+
+# --- 대화 570: 메신저 자주 쓰는 말 450 (~아도 소용없어·~ㄹ 수밖에 없어) (2026-12-04) ---
+말해도 소용없어=Walang kwenta kung sabihin sa kanila
+울어도 소용없어=Hindi makakatulong ang pag-iyak
+다시 할 수밖에 없지=Kumbaga kailangan ko na lang ulitin

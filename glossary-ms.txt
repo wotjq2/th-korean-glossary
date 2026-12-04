@@ -26646,3 +26646,10 @@ ATM 어디 있어요=Di manakah ATM?
 먹다가 말았어=Saya mula makan tetapi tidak habis
 보다가 말았어=Saya mula menonton tetapi tidak habis
 하다가 말면 안 돼=Anda tidak boleh menyerah di tengah
+
+# --- 대화 570: 메신저 자주 쓰는 말 450 (~아도 소용없어·~ㄹ 수밖에 없어) (2026-12-04) ---
+말해도 소용없어=Tidak ada gunanya memberitahu mereka
+이제 와서 후회해도 소용없어=Tidak ada gunanya menyesal sekarang
+울어도 소용없어=Menangis tidak akan membantu
+다시 할 수밖에 없지=Saya rasa saya perlu melakukannya sekali lagi
+택시 탈 수밖에 없겠다=Nampaknya kita perlu menaiki teksi

@@ -63654,3 +63654,10 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 먹다가 말았어=J'ai commencé à manger mais je n'ai pas fini
 보다가 말았어=J'ai commencé à regarder mais je n'ai pas fini
 하다가 말면 안 돼=Tu ne peux pas abandonner au milieu
+
+# --- 대화 570: 메신저 자주 쓰는 말 450 (~아도 소용없어·~ㄹ 수밖에 없어) (2026-12-04) ---
+말해도 소용없어=Ça ne sert à rien de leur dire
+이제 와서 후회해도 소용없어=Ça ne sert à rien de le regretter maintenant
+울어도 소용없어=Pleurer n'aidera pas
+다시 할 수밖에 없지=Je suppose que je vais devoir recommencer
+택시 탈 수밖에 없겠다=On dirait que nous devrons prendre un taxi
