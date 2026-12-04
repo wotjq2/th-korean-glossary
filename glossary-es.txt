@@ -63874,3 +63874,10 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 뒷담화하지 마=No hables a espaldas de la gente.
 쿨하게 넘어가자=Dejémoslo ir
 뒤끝 있네=Realmente guardas rencor
+
+# --- 대화 583: 메신저 자주 쓰는 말 463 (관용구 ⑥ 손·발) (2026-12-04) ---
+그 일에서 손을 뗐어=Ya no estoy involucrado en ese trabajo.
+이제 손 놓고 있을 수 없어=Ya no podemos simplemente sentarnos y no hacer nada.
+친구 일이라면 발 벗고 나서=Si un amigo necesita ayuda, haré todo lo que pueda.
+비 때문에 발이 묶였어=Estoy atrapado aquí por la lluvia.
+엄마 손맛이 그리워=Extraño la cocina de mi mamá
