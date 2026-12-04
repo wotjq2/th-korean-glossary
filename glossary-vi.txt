@@ -56555,3 +56555,12 @@ ATM 어디 있어요=ATM ở đâu?
 다칠라 조심해=Hãy cẩn thận để không bị thương
 잃어버릴라 잘 챙겨=Giữ nó an toàn để bạn không đánh mất nó
 식을라 얼른 먹어=Ăn đi kẻo nguội
+
+# --- 대화 535: 메신저 자주 쓰는 말 415 (~ㄹ 만한 데·~ㄹ 만한 거) (2026-12-04) ---
+갈 만한 데 있어=Bạn có biết nơi nào tốt để đi không?
+먹을 만한 거 있어=Có cái gì ngon để ăn không?
+볼 만한 영화 있어=Có phim nào hay để xem không?
+놀 만한 데 추천해 줘=Đề xuất một địa điểm tốt để đi chơi
+이 근처에 먹을 만한 데 있어=Xung quanh đây có chỗ nào ăn ngon không?
+쉴 만한 데가 없네=Không có nơi nào để nghỉ ngơi
+읽을 만한 책 있어=Bạn có cuốn sách nào hay để đọc không?

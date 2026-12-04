@@ -40007,3 +40007,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 다칠라 조심해=Passen Sie auf, dass Sie sich nicht verletzen
 잃어버릴라 잘 챙겨=Bewahren Sie es sicher auf, damit Sie es nicht verlieren
 식을라 얼른 먹어=Iss es, bevor es kalt wird
+
+# --- 대화 535: 메신저 자주 쓰는 말 415 (~ㄹ 만한 데·~ㄹ 만한 거) (2026-12-04) ---
+갈 만한 데 있어=Kennt ihr gute Ausflugsziele?
+볼 만한 영화 있어=Gibt es gute Filme zum Anschauen?
+놀 만한 데 추천해 줘=Empfehlen Sie einen guten Ort zum Abhängen
+살 만한 거 있었어=Gab es etwas, das es wert war, gekauft zu werden?
+이 근처에 먹을 만한 데 있어=Gibt es hier in der Gegend einen guten Ort zum Essen?
+쉴 만한 데가 없네=Es gibt keinen Ort zum Ausruhen
+읽을 만한 책 있어=Habt ihr gute Bücher zum Lesen?

@@ -26356,3 +26356,12 @@ ATM 어디 있어요=Di manakah ATM?
 다칠라 조심해=Berhati-hati supaya tidak terluka
 잃어버릴라 잘 챙겨=Pastikan ia selamat supaya anda tidak kehilangannya
 식을라 얼른 먹어=Makan sebelum sejuk
+
+# --- 대화 535: 메신저 자주 쓰는 말 415 (~ㄹ 만한 데·~ㄹ 만한 거) (2026-12-04) ---
+갈 만한 데 있어=Adakah anda tahu mana-mana tempat yang bagus untuk pergi?
+먹을 만한 거 있어=Ada yang sedap untuk dimakan?
+볼 만한 영화 있어=Adakah terdapat filem yang bagus untuk ditonton?
+놀 만한 데 추천해 줘=Cadangkan tempat yang bagus untuk melepak
+이 근처에 먹을 만한 데 있어=Adakah terdapat tempat makan yang baik di sekitar sini?
+쉴 만한 데가 없네=Tiada tempat untuk berehat
+읽을 만한 책 있어=Adakah anda mempunyai buku yang bagus untuk dibaca?
