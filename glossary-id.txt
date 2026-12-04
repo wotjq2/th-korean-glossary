@@ -55201,3 +55201,10 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 귀담아들어=Dengarkan baik-baik apa yang saya katakan
 한 귀로 듣고 한 귀로 흘리지 마=Jangan sampai masuk ke telinga yang satu dan keluar dari telinga yang lain
 귀가 밝네=Anda memiliki telinga yang tajam
+
+# --- 대화 719: 메신저 자주 쓰는 말 599 (관용구 ㊳ 발) (2026-12-04) ---
+너 발이 넓구나=Anda kenal banyak orang
+발 디딜 틈이 없어=Penuh sesak sehingga tidak ada ruang untuk berdiri
+발 벗고 나서서 도와줬어=Mereka melakukan semua yang mereka bisa untuk membantu saya
+발 동동 굴렀어=Saya sangat cemas sehingga saya tidak tahu harus berbuat apa
+그 사람 발이 빠르네=Mereka cepat bertindak
