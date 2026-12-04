@@ -22319,3 +22319,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 좀 민망하다=Medyo nakakahiya
 처음이라 어색해=Parang ang awkward kasi first time
 둘이 있으니까 어색하다=Ang awkward kasi maging tayong dalawa lang
+
+# --- 대화 553: 메신저 자주 쓰는 말 433 (큰일이다·잘됐다·말도 안 돼) (2026-12-04) ---
+큰일이다 늦었어=Naku, late na ako
+큰일이다 지갑을 두고 왔어=Naku, naiwan ko yung wallet ko
+정말 잘됐다=Iyan ay talagang magandang balita
+잘됐네 축하해=Ang galing, congratulations
+말도 안 돼 진짜야=No way, talaga?
+별일이네=Pambihira yan

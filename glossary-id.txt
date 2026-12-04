@@ -53771,3 +53771,10 @@ ATM 어디 있어요=Dimana ATMnya?
 처음이라 어색해=Rasanya canggung karena ini pertama kalinya
 둘이 있으니까 어색하다=Rasanya canggung jika hanya kita berdua
 어색한 사이 아니잖아=Bukan berarti kita adalah orang asing
+
+# --- 대화 553: 메신저 자주 쓰는 말 433 (큰일이다·잘됐다·말도 안 돼) (2026-12-04) ---
+큰일이다 늦었어=Oh tidak, aku terlambat
+큰일이다 지갑을 두고 왔어=Oh tidak, dompetku tertinggal
+큰일 났다=Kita berada dalam masalah besar
+정말 잘됐다=Itu berita yang sangat bagus
+말도 안 돼 진짜야=Tidak mungkin, benarkah?

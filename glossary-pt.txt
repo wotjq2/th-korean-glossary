@@ -38171,3 +38171,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 민망하게 왜 그래=Pare com isso, você está me envergonhando
 처음이라 어색해=É estranho porque é a primeira vez
 어색한 사이 아니잖아=Não é como se fôssemos estranhos
+
+# --- 대화 553: 메신저 자주 쓰는 말 433 (큰일이다·잘됐다·말도 안 돼) (2026-12-04) ---
+큰일이다 늦었어=Ah não, estou atrasado
+큰일이다 지갑을 두고 왔어=Ah não, deixei minha carteira para trás
+큰일 났다=Estamos em grandes apuros
+정말 잘됐다=Isso é realmente uma ótima notícia
+잘됐네 축하해=Isso é ótimo, parabéns
+말도 안 돼 진짜야=De jeito nenhum, sério?
+별일이네=Isso é incomum

@@ -36255,3 +36255,11 @@ ATM 어디 있어요=Dov'è un bancomat?
 처음이라 어색해=È imbarazzante perché è la prima volta
 둘이 있으니까 어색하다=È imbarazzante essere solo noi due
 어색한 사이 아니잖아=Non è che siamo estranei
+
+# --- 대화 553: 메신저 자주 쓰는 말 433 (큰일이다·잘됐다·말도 안 돼) (2026-12-04) ---
+큰일이다 늦었어=Oh no, sono in ritardo
+큰일이다 지갑을 두고 왔어=Oh no, ho dimenticato il portafoglio
+큰일 났다=Siamo in grossi guai
+정말 잘됐다=E' davvero un'ottima notizia
+잘됐네 축하해=È fantastico, complimenti
+말도 안 돼 진짜야=Assolutamente no, davvero?
