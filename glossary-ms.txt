@@ -28256,3 +28256,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 비 안 오는 줄 알았어=Saya fikir ia tidak akan hujan
 다 먹은 줄 알았어=Saya fikir anda telah makan semuanya
 죽는 줄 알았어=Saya fikir saya akan mati
+
+# --- 대화 756: 메신저 자주 쓰는 말 636 (~ㄹ 줄 몰랐어) (2026-12-04) ---
+이렇게 추울 줄 몰랐어=Saya tidak tahu ia akan menjadi sedingin ini
+네가 올 줄 몰랐어=Saya tak sangka awak datang
+이렇게 될 줄 몰랐어=Saya tidak tahu ia akan menjadi seperti ini
+이렇게 오래 걸릴 줄 몰랐어=Saya tidak tahu ia akan mengambil masa yang lama
+네가 그럴 줄 몰랐어=Saya tak sangka awak akan buat macam tu
+이렇게 재밌을 줄 몰랐어=Saya tidak tahu ia akan menjadi sangat menyeronokkan

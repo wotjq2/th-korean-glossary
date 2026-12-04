@@ -34674,3 +34674,11 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 비 안 오는 줄 알았어=Yağmur yağmayacağını sanıyordum
 다 먹은 줄 알았어=Hepsini yediğini sanıyordum
 죽는 줄 알았어=Öleceğimi sanıyordum
+
+# --- 대화 756: 메신저 자주 쓰는 말 636 (~ㄹ 줄 몰랐어) (2026-12-04) ---
+이렇게 추울 줄 몰랐어=Bu kadar soğuk olacağını bilmiyordum
+네가 올 줄 몰랐어=gelmeni beklemiyordum
+이렇게 될 줄 몰랐어=Böyle sonuçlanacağını bilmiyordum
+이렇게 오래 걸릴 줄 몰랐어=Bu kadar uzun süreceğini bilmiyordum
+네가 그럴 줄 몰랐어=Böyle bir şey yapacağını düşünmemiştim
+이렇게 재밌을 줄 몰랐어=Bu kadar eğlenceli olacağını bilmiyordum

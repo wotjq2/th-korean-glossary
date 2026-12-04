@@ -40741,3 +40741,11 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 비 안 오는 줄 알았어=Myślałam, że nie będzie padać
 다 먹은 줄 알았어=Myślałam, że zjadłeś wszystko
 죽는 줄 알았어=Myślałam, że umrę
+
+# --- 대화 756: 메신저 자주 쓰는 말 636 (~ㄹ 줄 몰랐어) (2026-12-04) ---
+이렇게 추울 줄 몰랐어=Nie wiedziałem, że będzie tak zimno
+네가 올 줄 몰랐어=Nie spodziewałem się, że przyjdziesz
+이렇게 될 줄 몰랐어=Nie wiedziałem, że to się tak potoczy
+이렇게 오래 걸릴 줄 몰랐어=Nie wiedziałem, że to zajmie tyle czasu
+네가 그럴 줄 몰랐어=Nie sądziłem, że zrobisz coś takiego
+이렇게 재밌을 줄 몰랐어=Nie wiedziałem, że to będzie taka świetna zabawa

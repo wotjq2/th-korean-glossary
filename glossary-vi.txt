@@ -58436,3 +58436,10 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 오늘이 금요일인 줄 알았어=Tôi tưởng hôm nay là thứ sáu
 비 안 오는 줄 알았어=Tôi tưởng trời sẽ không mưa
 다 먹은 줄 알았어=Tôi tưởng bạn đã ăn hết rồi
+
+# --- 대화 756: 메신저 자주 쓰는 말 636 (~ㄹ 줄 몰랐어) (2026-12-04) ---
+이렇게 추울 줄 몰랐어=Tôi không biết trời sẽ lạnh thế này
+네가 올 줄 몰랐어=Tôi không mong đợi bạn sẽ đến
+이렇게 될 줄 몰랐어=Tôi không biết nó sẽ diễn ra như thế này
+이렇게 오래 걸릴 줄 몰랐어=Tôi đã không biết nó sẽ mất nhiều thời gian như vậy
+이렇게 재밌을 줄 몰랐어=Tôi không biết nó sẽ vui đến thế này
