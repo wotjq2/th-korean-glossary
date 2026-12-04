@@ -55238,3 +55238,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 야식 땡겨=Saya ingin camilan larut malam
 먹방 보다가 배고파졌어=Saya lapar saat menonton acara makan
 이 집 맛집 인정=Tempat ini memang bagus, saya akui
+
+# --- 대화 724: 메신저 자주 쓰는 말 604 (세탁소·옷 수선) (2026-12-04) ---
+세탁소에 맡겼어=Aku menitipkannya di tempat cuci kering
+바지 길이 좀 줄여 주세요=Tolong perpendek celana ini
+얼룩이 안 빠져=Nodanya tidak akan keluar
+이건 드라이클리닝 해야 돼=Ini perlu dibersihkan secara kering
+단추 좀 달아 주세요=Tolong jahit kancingnya untuk saya
+옷이 구겨졌어=Pakaianku kusut

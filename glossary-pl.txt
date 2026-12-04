@@ -40458,3 +40458,13 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 야식 땡겨=Mam ochotę na przekąskę na późny wieczór
 먹방 보다가 배고파졌어=Zgłodniałem oglądając program o jedzeniu
 이 집 맛집 인정=To miejsce jest naprawdę dobre, przyznaję
+
+# --- 대화 724: 메신저 자주 쓰는 말 604 (세탁소·옷 수선) (2026-12-04) ---
+세탁소에 맡겼어=Zostawiłem go w pralni chemicznej
+바지 길이 좀 줄여 주세요=Proszę skrócić te spodnie
+얼룩이 안 빠져=Plama nie zejdzie
+이건 드라이클리닝 해야 돼=Należy to wyczyścić chemicznie
+빨았더니 옷이 줄었어=Moje ubrania skurczyły się w praniu
+단추 좀 달아 주세요=Proszę, przyszyj mi guzik
+옷이 구겨졌어=Moje ubrania są pogniecione
+다림질 좀 해야겠다=Muszę to wyprasować
