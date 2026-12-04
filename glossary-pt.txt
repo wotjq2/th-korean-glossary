@@ -37903,3 +37903,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 예전에 여기 살았어=Eu morava aqui
 예전 같지 않아=Não é como costumava ser
 예전에는 안 그랬잖아=Você não era assim antes
+
+# --- 대화 524: 메신저 자주 쓰는 말 404 (게다가·그렇다고) (2026-12-04) ---
+게다가 비까지 와=E ainda por cima está chovendo
+게다가 싸=E é barato também
+게다가 친절해=E as pessoas também são amigáveis
+그렇다고 울 건 없잖아=Isso não é motivo para chorar
+그렇다고 포기할 거야=Então você simplesmente vai desistir?
+그렇다고 화낼 필요는 없어=Não há necessidade de ficar com raiva disso
+그렇다고 싫은 건 아니야=Isso não significa que eu não gosto
