@@ -70769,3 +70769,14 @@ TMI인데=This is more than you need to know, but
 집이 좀 지저분해=My house is a bit messy
 차린 건 없지만 많이 먹어=It's nothing fancy, but eat as much as you like
 자고 가도 돼=You can stay the night
+
+# --- 대화 729: 메신저 자주 쓰는 말 609 (길 잃었을 때) (2026-12-04) ---
+지도 좀 보내 줘=Send me a map
+이 길 맞아=Is this the right road?
+한참 돌아왔어=I took a long detour
+반대 방향으로 왔어=I went the wrong way
+근처에 뭐가 보여=What do you see around you?
+거기 가만히 있어 내가 갈게=Stay right there, I'll come to you
+내비가 이상한 데로 안내했어=The GPS sent me the wrong way
+골목이 다 똑같이 생겼어=All the alleys look the same
+핀 찍어서 보내 줘=Drop a pin and send it to me

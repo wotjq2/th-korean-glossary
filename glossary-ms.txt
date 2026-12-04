@@ -28024,3 +28024,14 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 빈손으로 와도 돼=Anda tidak perlu membawa apa-apa
 집이 좀 지저분해=Rumah saya agak bersepah
 차린 건 없지만 많이 먹어=Ia bukan sesuatu yang mewah, tetapi makan sebanyak yang anda suka
+
+# --- 대화 729: 메신저 자주 쓰는 말 609 (길 잃었을 때) (2026-12-04) ---
+지도 좀 보내 줘=Hantarkan saya peta
+이 길 맞아=Adakah ini jalan yang betul?
+한참 돌아왔어=Saya mengambil lencongan yang panjang
+반대 방향으로 왔어=Saya pergi dengan cara yang salah
+근처에 뭐가 보여=Apa yang anda lihat di sekeliling anda?
+거기 가만히 있어 내가 갈게=Tinggal di sana, saya akan datang kepada anda
+내비가 이상한 데로 안내했어=GPS menghantar saya dengan cara yang salah
+골목이 다 똑같이 생겼어=Semua lorong kelihatan sama
+핀 찍어서 보내 줘=Lepaskan pin dan hantar kepada saya

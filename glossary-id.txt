@@ -55281,3 +55281,14 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 집이 좀 지저분해=Rumahku agak berantakan
 차린 건 없지만 많이 먹어=Tidak ada yang mewah, tapi makanlah sebanyak yang Anda suka
 자고 가도 돼=Anda bisa menginap semalam
+
+# --- 대화 729: 메신저 자주 쓰는 말 609 (길 잃었을 때) (2026-12-04) ---
+지도 좀 보내 줘=Kirimi saya peta
+이 길 맞아=Apakah ini jalan yang benar?
+한참 돌아왔어=Saya mengambil jalan memutar yang panjang
+반대 방향으로 왔어=Saya salah jalan
+근처에 뭐가 보여=Apa yang kamu lihat di sekitarmu?
+거기 가만히 있어 내가 갈게=Tetap di sana, aku akan datang kepadamu
+내비가 이상한 데로 안내했어=GPS mengirim saya ke arah yang salah
+골목이 다 똑같이 생겼어=Semua gang terlihat sama
+핀 찍어서 보내 줘=Jatuhkan pin dan kirimkan ke saya

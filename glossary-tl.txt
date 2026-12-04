@@ -23819,3 +23819,12 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 빈손으로 와도 돼=Hindi mo kailangang magdala ng kahit ano
 차린 건 없지만 많이 먹어=Ito ay walang magarbong, ngunit kumain hangga't gusto mo
 자고 가도 돼=Maaari kang manatili sa gabi
+
+# --- 대화 729: 메신저 자주 쓰는 말 609 (길 잃었을 때) (2026-12-04) ---
+지도 좀 보내 줘=Padalhan ako ng mapa
+이 길 맞아=Ito ba ang tamang daan?
+반대 방향으로 왔어=Napunta ako sa maling paraan
+근처에 뭐가 보여=Ano ang nakikita mo sa iyong paligid?
+내비가 이상한 데로 안내했어=Ang GPS ay nagpadala sa akin sa maling paraan
+골목이 다 똑같이 생겼어=Magkamukha lahat ng eskinita
+핀 찍어서 보내 줘=Mag-drop ng pin at ipadala ito sa akin

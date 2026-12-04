@@ -41729,3 +41729,13 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 집이 좀 지저분해=Mein Haus ist etwas unordentlich
 차린 건 없지만 많이 먹어=Es ist nichts Besonderes, aber essen Sie so viel Sie möchten
 자고 가도 돼=Du kannst über Nacht bleiben
+
+# --- 대화 729: 메신저 자주 쓰는 말 609 (길 잃었을 때) (2026-12-04) ---
+지도 좀 보내 줘=Schicken Sie mir eine Karte
+이 길 맞아=Ist das der richtige Weg?
+반대 방향으로 왔어=Ich bin den falschen Weg gegangen
+근처에 뭐가 보여=Was siehst du um dich herum?
+거기 가만히 있어 내가 갈게=Bleib da, ich komme zu dir
+내비가 이상한 데로 안내했어=Das GPS hat mich in die falsche Richtung geschickt
+골목이 다 똑같이 생겼어=Alle Gassen sehen gleich aus
+핀 찍어서 보내 줘=Lass eine Stecknadel fallen und schicke sie mir

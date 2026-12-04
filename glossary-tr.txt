@@ -34437,3 +34437,13 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 집이 좀 지저분해=Evim biraz dağınık
 차린 건 없지만 많이 먹어=Süslü bir şey değil ama istediğin kadar ye
 자고 가도 돼=Gece kalabilirsin
+
+# --- 대화 729: 메신저 자주 쓰는 말 609 (길 잃었을 때) (2026-12-04) ---
+지도 좀 보내 줘=Bana bir harita gönder
+이 길 맞아=Bu doğru yol mu?
+반대 방향으로 왔어=Yanlış yola gittim
+근처에 뭐가 보여=Etrafınızda ne görüyorsunuz?
+거기 가만히 있어 내가 갈게=Sen orada kal, ben sana geleceğim
+내비가 이상한 데로 안내했어=GPS beni yanlış yola gönderdi
+골목이 다 똑같이 생겼어=Bütün sokaklar aynı görünüyor
+핀 찍어서 보내 줘=Bir pin bırak ve bana gönder

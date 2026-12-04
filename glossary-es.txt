@@ -65150,3 +65150,14 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 집이 좀 지저분해=mi casa esta un poco desordenada
 차린 건 없지만 많이 먹어=No es nada especial, pero come todo lo que quieras.
 자고 가도 돼=Puedes quedarte a pasar la noche
+
+# --- 대화 729: 메신저 자주 쓰는 말 609 (길 잃었을 때) (2026-12-04) ---
+지도 좀 보내 줘=Envíame un mapa
+이 길 맞아=¿Es este el camino correcto?
+한참 돌아왔어=tomé un largo desvío
+반대 방향으로 왔어=fui por el camino equivocado
+근처에 뭐가 보여=¿Qué ves a tu alrededor?
+거기 가만히 있어 내가 갈게=Quédate ahí, yo iré a ti
+내비가 이상한 데로 안내했어=El GPS me envió por el camino equivocado
+골목이 다 똑같이 생겼어=Todos los callejones se ven iguales
+핀 찍어서 보내 줘=Deja un pin y envíamelo

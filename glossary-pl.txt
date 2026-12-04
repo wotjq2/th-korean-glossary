@@ -40504,3 +40504,14 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 빈손으로 와도 돼=Nie musisz nic przynosić
 차린 건 없지만 많이 먹어=To nic nadzwyczajnego, ale jedz tyle, ile chcesz
 자고 가도 돼=Możesz zostać na noc
+
+# --- 대화 729: 메신저 자주 쓰는 말 609 (길 잃었을 때) (2026-12-04) ---
+지도 좀 보내 줘=Wyślij mi mapę
+이 길 맞아=Czy to właściwa droga?
+한참 돌아왔어=Zrobiłem długi objazd
+반대 방향으로 왔어=Poszedłem w złą stronę
+근처에 뭐가 보여=Co widzisz wokół siebie?
+거기 가만히 있어 내가 갈게=Zostań tam, przyjdę do ciebie
+내비가 이상한 데로 안내했어=GPS skierował mnie w złą stronę
+골목이 다 똑같이 생겼어=Wszystkie aleje wyglądają tak samo
+핀 찍어서 보내 줘=Wrzuć pinezkę i wyślij do mnie
