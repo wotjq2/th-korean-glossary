@@ -63505,3 +63505,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 앞으로가 막막해=Je ne sais pas quoi faire à partir de maintenant
 어디서부터 시작해야 할지 막막해=Je ne sais même pas par où commencer
 마음이 심란해=Mon esprit est tellement troublé
+
+# --- 대화 552: 메신저 자주 쓰는 말 432 (마음 ④ 부담돼·민망해·어색해) (2026-12-04) ---
+너무 비싼 선물은 부담돼=Des cadeaux aussi chers me mettent mal à l'aise
+부담 갖지 마=Ne ressens aucune pression
+부담돼서 못 받겠어=Je ne peux pas l'accepter, c'est trop
+민망하게 왜 그래=Arrête ça, tu m'embarrasses
+좀 민망하다=C'est un peu gênant
+처음이라 어색해=C'est gênant parce que c'est la première fois
+둘이 있으니까 어색하다=C'est gênant d'être juste nous deux
+어색한 사이 아니잖아=Ce n'est pas comme si nous étions des étrangers

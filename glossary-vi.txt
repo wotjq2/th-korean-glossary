@@ -56697,3 +56697,13 @@ ATM 어디 있어요=ATM ở đâu?
 집이 허전하네=Ngôi nhà có cảm giác trống vắng
 앞으로가 막막해=Tôi không biết phải làm gì từ bây giờ
 어디서부터 시작해야 할지 막막해=Tôi thậm chí không biết bắt đầu từ đâu
+
+# --- 대화 552: 메신저 자주 쓰는 말 432 (마음 ④ 부담돼·민망해·어색해) (2026-12-04) ---
+너무 비싼 선물은 부담돼=Những món quà đắt tiền làm tôi khó chịu
+부담 갖지 마=Đừng cảm thấy áp lực
+부담돼서 못 받겠어=Tôi không thể chấp nhận được, nó quá nhiều
+민망하게 왜 그래=Dừng lại đi, bạn đang làm tôi xấu hổ đấy
+좀 민망하다=Điều đó hơi xấu hổ
+처음이라 어색해=Cảm thấy lúng túng vì đây là lần đầu tiên
+둘이 있으니까 어색하다=Thật khó xử khi chỉ có hai chúng ta
+어색한 사이 아니잖아=Không phải chúng ta là người xa lạ

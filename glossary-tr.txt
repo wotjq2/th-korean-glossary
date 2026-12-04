@@ -32926,3 +32926,9 @@ ATM 어디 있어요=ATM nerede?
 앞으로가 막막해=Şu andan itibaren ne yapacağıma dair hiçbir fikrim yok
 어디서부터 시작해야 할지 막막해=Nereden başlayacağımı bile bilmiyorum
 마음이 심란해=Kafam o kadar dertli ki
+
+# --- 대화 552: 메신저 자주 쓰는 말 432 (마음 ④ 부담돼·민망해·어색해) (2026-12-04) ---
+부담돼서 못 받겠어=Bunu kabul edemem, bu çok fazla
+민망하게 왜 그래=Kes şunu, beni utandırıyorsun
+둘이 있으니까 어색하다=Sadece ikimiz olmak tuhaf
+어색한 사이 아니잖아=Sanki yabancı değiliz
