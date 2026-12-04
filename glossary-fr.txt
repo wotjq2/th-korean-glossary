@@ -63719,3 +63719,11 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 그 가게는 발을 끊었어=J'ai arrêté d'aller dans ce magasin
 걔가 나한테 등을 돌렸어=Ils m'ont tourné le dos
 사장님 눈 밖에 났어=Le patron ne m'aime plus
+
+# --- 대화 578: 메신저 자주 쓰는 말 458 (속담 ①) (2026-12-04) ---
+가는 날이 장날이네=Le timing n'était vraiment pas chanceux
+시작이 반이야=Commencer, c'est déjà la moitié du travail
+백지장도 맞들면 낫지=C'est plus facile quand on le fait ensemble
+소 잃고 외양간 고치는 격이야=Il est trop tard pour le réparer maintenant que le mal est fait
+엎질러진 물이야=C'est déjà arrivé et cela ne peut pas être annulé
+웃는 얼굴에 침 못 뱉지=C'est dur d'être méchant avec quelqu'un qui sourit
