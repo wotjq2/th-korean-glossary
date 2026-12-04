@@ -55089,3 +55089,13 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 문이 잠겨서 못 들어가=Pintunya terkunci dan saya tidak bisa masuk
 열쇠를 집에 두고 나왔어=Saya meninggalkan kunci saya di rumah
 천장에서 물이 새=Air bocor dari langit-langit
+
+# --- 대화 705: 메신저 자주 쓰는 말 585 (요리 묻기) (2026-12-04) ---
+이거 어떻게 만들었어=Bagaimana kamu membuat ini?
+비법이 뭐야=Apa resep rahasiamu?
+생각보다 간단해=Ini lebih sederhana dari yang saya harapkan
+전자레인지에 돌려 먹어=Panaskan dalam microwave
+냉동실에 넣어 놨어=Saya memasukkannya ke dalam freezer
+유통기한 지났어=Ini sudah melewati tanggal kadaluwarsanya
+이거 상한 것 같아=Menurutku makanan ini sudah basi
+남은 반찬으로 볶음밥 했어=Saya membuat nasi goreng dengan sisa lauk pauk
