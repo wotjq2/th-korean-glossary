@@ -57454,3 +57454,10 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 배터리 5퍼센트 남았어=Mình chỉ còn 5% pin thôi
 보조배터리 빌려줄 수 있어=Bạn có thể cho tôi mượn một cục sạc dự phòng được không?
 충전하고 연락할게=Tôi sẽ liên lạc với bạn sau khi tôi sạc điện thoại
+
+# --- 대화 638: 메신저 자주 쓰는 말 518 (사과 ②) (2026-12-04) ---
+앞으로 조심할게=Từ bây giờ tôi sẽ cẩn thận hơn
+기분 나빴으면 미안해=Tôi xin lỗi nếu tôi làm bạn buồn
+내가 말실수했어=Tôi đã nói điều gì đó tôi không nên nói
+내가 다 잘못했어=Tất cả là lỗi của tôi
+일부러 그런 건 아니야=Tôi không cố ý làm điều đó

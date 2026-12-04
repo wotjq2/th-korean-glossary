@@ -27264,3 +27264,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 배터리 5퍼센트 남았어=Saya hanya mempunyai 5% bateri
 보조배터리 빌려줄 수 있어=Bolehkah anda meminjamkan saya bank kuasa?
 충전하고 연락할게=Saya akan menghubungi anda selepas saya mengecas telefon saya
+
+# --- 대화 638: 메신저 자주 쓰는 말 518 (사과 ②) (2026-12-04) ---
+앞으로 조심할게=Saya akan lebih berhati-hati mulai sekarang
+기분 나빴으면 미안해=Saya minta maaf jika saya marahkan awak
+내가 말실수했어=Saya berkata sesuatu yang saya tidak sepatutnya
+변명의 여지가 없어=Saya tiada alasan
+내가 다 잘못했어=Ini semua salah saya
+일부러 그런 건 아니야=Saya tidak melakukannya dengan sengaja

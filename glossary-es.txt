@@ -64386,3 +64386,11 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 폰 꺼질 것 같아=Mi teléfono está a punto de apagarse porque la batería está baja
 배터리 5퍼센트 남았어=solo me queda 5% de bateria
 보조배터리 빌려줄 수 있어=¿Puedes prestarme un power bank?
+
+# --- 대화 638: 메신저 자주 쓰는 말 518 (사과 ②) (2026-12-04) ---
+앞으로 조심할게=seré más cuidadoso a partir de ahora
+기분 나빴으면 미안해=Lo siento si te molesté
+내가 말실수했어=Dije algo que no debería haber hecho
+변명의 여지가 없어=no tengo excusa
+내가 다 잘못했어=todo es mi culpa
+일부러 그런 건 아니야=no lo hice a propósito

@@ -69940,3 +69940,11 @@ TMI인데=This is more than you need to know, but
 배터리 5퍼센트 남았어=I only have 5% battery left
 보조배터리 빌려줄 수 있어=Can you lend me a power bank?
 충전하고 연락할게=I'll contact you after I charge my phone
+
+# --- 대화 638: 메신저 자주 쓰는 말 518 (사과 ②) (2026-12-04) ---
+앞으로 조심할게=I'll be more careful from now on
+기분 나빴으면 미안해=I'm sorry if I upset you
+내가 말실수했어=I said something I shouldn't have
+변명의 여지가 없어=I have no excuse
+내가 다 잘못했어=It's all my fault
+일부러 그런 건 아니야=I didn't do it on purpose

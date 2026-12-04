@@ -33682,3 +33682,10 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 배터리 5퍼센트 남았어=Sadece %5 pilim kaldı
 보조배터리 빌려줄 수 있어=Bana bir güç bankası ödünç verebilir misin?
 충전하고 연락할게=Telefonumu şarj ettikten sonra seninle iletişime geçeceğim
+
+# --- 대화 638: 메신저 자주 쓰는 말 518 (사과 ②) (2026-12-04) ---
+앞으로 조심할게=Bundan sonra daha dikkatli olacağım
+기분 나빴으면 미안해=seni üzdüysem özür dilerim
+내가 말실수했어=Söylememem gereken bir şey söyledim
+변명의 여지가 없어=bahanem yok
+내가 다 잘못했어=Hepsi benim hatam

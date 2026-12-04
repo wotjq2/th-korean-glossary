@@ -23066,3 +23066,10 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 배터리 5퍼센트 남았어=5% na lang battery ko
 보조배터리 빌려줄 수 있어=Pwede mo ba akong pahiram ng power bank?
 충전하고 연락할게=Makikipag-ugnayan ako sa iyo pagkatapos kong i-charge ang aking telepono
+
+# --- 대화 638: 메신저 자주 쓰는 말 518 (사과 ②) (2026-12-04) ---
+앞으로 조심할게=Magiingat na ako simula ngayon
+기분 나빴으면 미안해=Sorry kung nagalit ako sayo
+내가 말실수했어=May sinabi ako na hindi dapat
+내가 다 잘못했어=Kasalanan ko lahat
+일부러 그런 건 아니야=Hindi ko naman sinasadya

@@ -37032,3 +37032,11 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 배터리 5퍼센트 남았어=Mi è rimasto solo il 5% della batteria
 보조배터리 빌려줄 수 있어=Puoi prestarmi un power bank?
 충전하고 연락할게=Ti contatterò dopo aver caricato il telefono
+
+# --- 대화 638: 메신저 자주 쓰는 말 518 (사과 ②) (2026-12-04) ---
+앞으로 조심할게=D'ora in poi starò più attento
+기분 나빴으면 미안해=Mi dispiace se ti ho fatto arrabbiare
+내가 말실수했어=Ho detto qualcosa che non avrei dovuto dire
+변명의 여지가 없어=Non ho scuse
+내가 다 잘못했어=È tutta colpa mia
+일부러 그런 건 아니야=Non l'ho fatto apposta
