@@ -40140,3 +40140,13 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 진짜 억울해=Es ist wirklich unfair
 너무 속상해=Ich bin so verärgert
 서운하게 생각하지 마=Bitte fühlen Sie sich nicht verletzt
+
+# --- 대화 550: 메신저 자주 쓰는 말 430 (마음 ② 뿌듯해·후련해·든든해) (2026-12-04) ---
+다 끝내니까 뿌듯해=Ich bin jetzt stolz, dass alles geschafft ist
+네가 잘해서 뿌듯해=Ich bin stolz auf dich, dass du es so gut gemacht hast
+말하고 나니 후련해=Ich bin jetzt erleichtert, dass ich es gesagt habe
+시험 끝나서 후련해=Ich bin so erleichtert, dass die Prüfung vorbei ist
+속이 다 후련하다=Ich fühle mich jetzt viel besser
+네가 있어서 든든해=Ich fühle mich sicher, wenn du bei mir bist
+밥을 먹었더니 든든해=Ich habe gegessen und fühle mich jetzt satt und zufrieden
+아침을 든든하게 먹어=Iss ein gutes, sättigendes Frühstück

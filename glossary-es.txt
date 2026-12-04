@@ -63605,3 +63605,11 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 진짜 억울해=es realmente injusto
 너무 속상해=estoy tan molesto
 서운하게 생각하지 마=Por favor no te sientas herido
+
+# --- 대화 550: 메신저 자주 쓰는 말 430 (마음 ② 뿌듯해·후련해·든든해) (2026-12-04) ---
+말하고 나니 후련해=Me siento aliviado ahora que lo he dicho.
+시험 끝나서 후련해=Me siento tan aliviado que el examen haya terminado.
+속이 다 후련하다=Me siento mucho mejor ahora
+네가 있어서 든든해=Me siento seguro al tenerte cerca
+밥을 먹었더니 든든해=Comí, así que ahora me siento lleno y satisfecho.
+아침을 든든하게 먹어=Toma un buen desayuno que te llene

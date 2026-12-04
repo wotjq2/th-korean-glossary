@@ -32908,3 +32908,12 @@ ATM 어디 있어요=ATM nerede?
 억울해 죽겠어=Bu çok adaletsiz
 진짜 억울해=Bu gerçekten haksızlık
 서운하게 생각하지 마=Lütfen incinmeyin
+
+# --- 대화 550: 메신저 자주 쓰는 말 430 (마음 ② 뿌듯해·후련해·든든해) (2026-12-04) ---
+네가 잘해서 뿌듯해=Bu kadar iyi iş çıkardığın için seninle gurur duyuyorum
+말하고 나니 후련해=Şimdi bunu söyleyince rahatladım
+시험 끝나서 후련해=Sınav bitti çok rahatladım
+속이 다 후련하다=Şimdi çok daha iyi hissediyorum
+네가 있어서 든든해=Senin yanındayken kendimi güvende hissediyorum
+밥을 먹었더니 든든해=Yedim, şimdi tok ve tatmin olmuş hissediyorum
+아침을 든든하게 먹어=İyi ve doyurucu bir kahvaltı yapın

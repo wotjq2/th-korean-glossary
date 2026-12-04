@@ -53744,3 +53744,12 @@ ATM 어디 있어요=Dimana ATMnya?
 억울해 죽겠어=Ini sangat tidak adil
 진짜 억울해=Ini sungguh tidak adil
 서운하게 생각하지 마=Tolong jangan merasa terluka
+
+# --- 대화 550: 메신저 자주 쓰는 말 430 (마음 ② 뿌듯해·후련해·든든해) (2026-12-04) ---
+다 끝내니까 뿌듯해=Saya merasa bangga sekarang karena semuanya sudah selesai
+말하고 나니 후련해=Saya merasa lega sekarang setelah saya mengatakannya
+시험 끝나서 후련해=Saya merasa sangat lega ujian telah selesai
+속이 다 후련하다=Saya merasa jauh lebih baik sekarang
+네가 있어서 든든해=Aku merasa aman jika kamu ada di dekatku
+밥을 먹었더니 든든해=Saya makan, jadi sekarang saya merasa kenyang dan puas
+아침을 든든하게 먹어=Makanlah sarapan yang enak dan mengenyangkan
