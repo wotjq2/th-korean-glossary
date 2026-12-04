@@ -63947,3 +63947,9 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 맵부심 부리지 마=Ne vous vantez pas de manger des plats épicés
 치맥 할래=Vous voulez du poulet frit et de la bière ?
 야식 먹을까=Devons-nous prendre une collation en fin de soirée ?
+
+# --- 대화 605: 메신저 자주 쓰는 말 485 (요즘 말 ⑩ 감정) (2026-12-04) ---
+보니까 마음이 짠하다=En voyant ça, j'ai pitié d'eux
+이게 찐이다=C'est la vraie affaire
+뼈 때리는 말이네=C'est douloureux à entendre, mais c'est vrai
+짠내 난다=C'est tellement triste et pitoyable

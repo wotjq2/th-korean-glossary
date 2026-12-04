@@ -26938,3 +26938,7 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 치맥 할래=Ingin makan ayam goreng dan bir?
 야식 먹을까=Patutkah kita makan snek lewat malam?
 먹방 보는 중이야=Saya sedang menonton rancangan makan
+
+# --- 대화 605: 메신저 자주 쓰는 말 485 (요즘 말 ⑩ 감정) (2026-12-04) ---
+이게 찐이다=Ini adalah urusan sebenar
+뼈 때리는 말이네=Pedih untuk didengari, tetapi itu benar
