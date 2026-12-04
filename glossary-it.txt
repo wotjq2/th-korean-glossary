@@ -36623,3 +36623,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 혼술 중이야=Sto bevendo da solo
 꿀팁 알려 줄게=Ti darò un consiglio utile
 TMI인데=Questo è più di quello che hai bisogno di sapere, ma
+
+# --- 대화 597: 메신저 자주 쓰는 말 477 (관용구 ⑭ 사람 됨됨이 ②) (2026-12-04) ---
+걔는 입이 가벼워=Non possono mantenere un segreto
+나는 손이 느려=Sono lento a fare le cose
+우리 할머니는 귀가 밝아=Mia nonna ha un udito davvero buono
+귀가 어두우셔서 크게 말해야 해=Hanno problemi di udito, quindi devi parlare ad alta voce
+왜 이렇게 말귀를 못 알아들어=Perché non riesci a capire quello che dico?
+너 진짜 눈치 없다=Davvero non ti accorgi di come si sentono gli altri
+센스 있네=È stata una mossa intelligente e ponderata

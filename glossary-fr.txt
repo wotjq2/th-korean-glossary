@@ -63875,3 +63875,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 혼술 중이야=je bois seul
 꿀팁 알려 줄게=je vais vous donner un conseil utile
 TMI인데=C'est plus que ce que vous devez savoir, mais
+
+# --- 대화 597: 메신저 자주 쓰는 말 477 (관용구 ⑭ 사람 됨됨이 ②) (2026-12-04) ---
+걔는 입이 가벼워=Ils ne peuvent pas garder un secret
+나는 손이 느려=Je suis lent à faire les choses
+우리 할머니는 귀가 밝아=Ma grand-mère a une très bonne audition
+귀가 어두우셔서 크게 말해야 해=Ils sont malentendants, vous devez donc parler fort
+왜 이렇게 말귀를 못 알아들어=Pourquoi tu ne comprends pas ce que je dis ?
+너 진짜 눈치 없다=Tu ne remarques vraiment pas ce que ressentent les autres
+센스 있네=C'était une décision intelligente et réfléchie

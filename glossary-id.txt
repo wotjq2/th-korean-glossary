@@ -54120,3 +54120,11 @@ ATM 어디 있어요=Dimana ATMnya?
 혼술 중이야=Saya minum sendirian
 꿀팁 알려 줄게=Saya akan memberi Anda tip yang berguna
 TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
+
+# --- 대화 597: 메신저 자주 쓰는 말 477 (관용구 ⑭ 사람 됨됨이 ②) (2026-12-04) ---
+걔는 입이 가벼워=Mereka tidak bisa menyimpan rahasia
+나는 손이 느려=Saya lambat dalam melakukan sesuatu
+우리 할머니는 귀가 밝아=Nenek saya memiliki pendengaran yang sangat bagus
+귀가 어두우셔서 크게 말해야 해=Mereka sulit mendengar, jadi Anda perlu berbicara dengan keras
+왜 이렇게 말귀를 못 알아들어=Mengapa Anda tidak mengerti apa yang saya katakan?
+센스 있네=Itu adalah langkah yang cerdas dan bijaksana
