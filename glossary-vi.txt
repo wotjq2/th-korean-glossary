@@ -56793,3 +56793,12 @@ ATM 어디 있어요=ATM ở đâu?
 늘 신세만 져서 미안해=Xin lỗi vì đã luôn dựa dẫm vào bạn
 이렇게까지 해 줄 줄 몰랐어=Tôi không ngờ bạn lại làm nhiều điều này cho tôi
 말만이라도 고마워=Dù chỉ là lời nói cũng cảm ơn
+
+# --- 대화 564: 메신저 자주 쓰는 말 444 (되묻기 ~다며?·~다고?) (2026-12-04) ---
+내일 온다며=Cậu nói ngày mai cậu sẽ đến phải không?
+결혼한다며=Tôi nghe nói bạn sắp kết hôn phải không?
+벌써 다 먹었다고=Bạn đã ăn hết rồi à?
+그걸 혼자 했다고=Bạn đã tự mình làm tất cả điều đó?
+누가 그랬는데=Ai đã nói vậy?
+언제 오냐고 물어봐 줘=Hãy hỏi họ khi nào họ đến
+왜 안 왔냐고 물어봤어=Tôi hỏi tại sao họ không đến

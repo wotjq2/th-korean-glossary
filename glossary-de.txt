@@ -40262,3 +40262,11 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 늘 신세만 져서 미안해=Tut mir leid, dass ich mich immer auf dich verlassen habe
 이렇게까지 해 줄 줄 몰랐어=Ich hätte nicht erwartet, dass du so viel für mich tust
 말만이라도 고마워=Auch wenn es nur Worte sind, danke
+
+# --- 대화 564: 메신저 자주 쓰는 말 444 (되묻기 ~다며?·~다고?) (2026-12-04) ---
+내일 온다며=Du hast doch gesagt, dass du morgen kommst, oder?
+결혼한다며=Ich habe gehört, dass du heiraten willst, oder?
+벌써 다 먹었다고=Du hast schon alles aufgegessen?
+누가 그랬는데=Wer hat das gesagt?
+언제 오냐고 물어봐 줘=Bitte fragen Sie sie, wann sie kommen
+왜 안 왔냐고 물어봤어=Ich fragte, warum sie nicht kamen
