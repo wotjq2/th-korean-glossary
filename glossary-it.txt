@@ -37626,3 +37626,9 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 유통기한 지났어=È passata la data di scadenza
 이거 상한 것 같아=Penso che questo cibo sia andato a male
 남은 반찬으로 볶음밥 했어=Ho preparato il riso fritto con i contorni avanzati
+
+# --- 대화 706: 메신저 자주 쓰는 말 586 (사과 받을 때) (2026-12-04) ---
+괜찮아 이해해=Va tutto bene, capisco
+이미 다 잊었어=Me ne sono già dimenticato
+사과해 줘서 고마워=Grazie per esserti scusato
+우리 그냥 없던 일로 하자=Dimentichiamo semplicemente che sia mai successo

@@ -34258,3 +34258,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 냉동실에 넣어 놨어=Dondurucuya koydum
 이거 상한 것 같아=Bu yemeğin bozulduğunu düşünüyorum
 남은 반찬으로 볶음밥 했어=Arta kalan garnitürlerle kızarmış pilav yaptım
+
+# --- 대화 706: 메신저 자주 쓰는 말 586 (사과 받을 때) (2026-12-04) ---
+괜찮아 이해해=Sorun değil, anlıyorum
+이미 다 잊었어=Onu çoktan unuttum
+사과해 줘서 고마워=Özür dilediğin için teşekkürler
+우리 그냥 없던 일로 하자=Hadi bunun olduğunu unutalım

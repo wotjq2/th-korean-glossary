@@ -55099,3 +55099,10 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 유통기한 지났어=Ini sudah melewati tanggal kadaluwarsanya
 이거 상한 것 같아=Menurutku makanan ini sudah basi
 남은 반찬으로 볶음밥 했어=Saya membuat nasi goreng dengan sisa lauk pauk
+
+# --- 대화 706: 메신저 자주 쓰는 말 586 (사과 받을 때) (2026-12-04) ---
+괜찮아 이해해=Tidak apa-apa, saya mengerti
+이미 다 잊었어=Aku sudah melupakannya
+마음 쓰지 마=Jangan khawatir tentang hal itu
+사과해 줘서 고마워=Terima kasih telah meminta maaf
+우리 그냥 없던 일로 하자=Mari kita lupakan saja hal itu pernah terjadi
