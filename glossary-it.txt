@@ -36521,3 +36521,10 @@ ATM 어디 있어요=Dov'è un bancomat?
 콧대가 너무 높아=Sono troppo arroganti
 귀가 솔깃하네=Sembra allettante
 얼굴이 두껍네=Sei così spudorato
+
+# --- 대화 585: 메신저 자주 쓰는 말 465 (관용구 ⑧ 마음이 움직일 때) (2026-12-04) ---
+가슴이 뭉클했어=Mi ha davvero toccato il cuore
+눈물이 핑 돌았어=Le lacrime mi salirono agli occhi
+식은땀이 났어=Ho iniziato a sudare freddo
+하늘이 무너지는 것 같았어=Sembrava che il mio mondo stesse cadendo a pezzi
+한숨 돌렸어=Ora posso finalmente rilassarmi un po'
