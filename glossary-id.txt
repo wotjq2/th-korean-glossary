@@ -54059,3 +54059,8 @@ ATM 어디 있어요=Dimana ATMnya?
 둘이 죽이 잘 맞아=Mereka rukun
 그 사람한테 푹 빠졌어=Aku benar-benar jatuh cinta pada mereka
 밀당하지 마=Berhentilah mempermainkan perasaanku
+
+# --- 대화 589: 메신저 자주 쓰는 말 469 (관용구 ⑫ 몸이 말할 때) (2026-12-04) ---
+나는 비위가 약해=Saya memiliki perut yang sensitif
+입에 딱 맞아=Ini persis dengan seleraku
+눈에 불을 켜고 찾았어=Saya mencarinya kemana-mana
