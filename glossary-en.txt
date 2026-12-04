@@ -68971,3 +68971,13 @@ ATM 어디 있어요=Where is an ATM?
 그만 좀 먹어=Stop eating so much
 그만 좀 울어=Stop crying now
 그만 좀 물어봐=Stop asking me
+
+# --- 대화 539: 메신저 자주 쓰는 말 419 (당분간·한동안·그동안) (2026-12-04) ---
+당분간 못 만날 것 같아=I don't think we can meet for a while
+당분간 술 끊을 거야=I'm going to stop drinking for a while
+당분간 쉬어=Take a break for a while
+한동안 바빴어=I was busy for a while
+한동안 연락이 없었네=I haven't heard from you in a while
+그동안 잘 지냈어=How have you been all this time?
+그동안 고마웠어=Thank you for everything up to now
+그동안 많이 컸네=You've grown so much since I last saw you

@@ -63390,3 +63390,13 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 그만 좀 먹어=Arrête de manger autant
 그만 좀 울어=Arrête de pleurer maintenant
 그만 좀 물어봐=Arrête de me demander
+
+# --- 대화 539: 메신저 자주 쓰는 말 419 (당분간·한동안·그동안) (2026-12-04) ---
+당분간 못 만날 것 같아=Je ne pense pas que nous puissions nous rencontrer avant un moment
+당분간 술 끊을 거야=Je vais arrêter de boire pendant un moment
+당분간 쉬어=Faites une pause pendant un moment
+한동안 바빴어=J'étais occupé pendant un moment
+한동안 연락이 없었네=Je n'ai pas eu de tes nouvelles depuis un moment
+그동안 잘 지냈어=Comment vas-tu pendant tout ce temps ?
+그동안 고마웠어=Merci pour tout jusqu'à maintenant
+그동안 많이 컸네=Tu as tellement grandi depuis la dernière fois que je t'ai vu

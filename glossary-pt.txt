@@ -38045,3 +38045,13 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 그만 좀 먹어=Pare de comer tanto
 그만 좀 울어=Pare de chorar agora
 그만 좀 물어봐=Pare de me perguntar
+
+# --- 대화 539: 메신저 자주 쓰는 말 419 (당분간·한동안·그동안) (2026-12-04) ---
+당분간 못 만날 것 같아=Eu não acho que podemos nos encontrar por um tempo
+당분간 술 끊을 거야=vou parar de beber por um tempo
+당분간 쉬어=Faça uma pausa por um tempo
+한동안 바빴어=Fiquei ocupado por um tempo
+한동안 연락이 없었네=Faz um tempo que não tenho notícias suas
+그동안 잘 지냈어=Como você tem estado todo esse tempo?
+그동안 고마웠어=Obrigado por tudo até agora
+그동안 많이 컸네=Você cresceu muito desde a última vez que te vi
