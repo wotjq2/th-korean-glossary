@@ -38651,3 +38651,13 @@ ATM 어디 있어요=Gdzie jest bankomat?
 이사 준비하기 바빠=Jestem zajęty przygotowaniami do przeprowadzki
 숙제하기 바빠=Jestem zajęty odrabianiem zadań domowych
 변명하기 바쁘네=Jedyne, co możesz zrobić, to szukać wymówek
+
+# --- 대화 517: 메신저 자주 쓰는 말 397 (~에 달렸어) (2026-12-04) ---
+너한테 달렸어=To zależy od ciebie
+날씨에 달렸어=To zależy od pogody
+가격에 달렸어=To zależy od ceny
+네 선택에 달렸어=To zależy od Twojego wyboru
+노력하기에 달렸어=To zależy od tego, jak bardzo się starasz
+시간에 달렸어=To zależy od czasu
+상황에 달렸어=To zależy od sytuacji
+모든 게 너한테 달렸어=Wszystko zależy od Ciebie

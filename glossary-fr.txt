@@ -63186,3 +63186,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 숙제하기 바빠=je suis occupé à faire mes devoirs
 변명하기 바쁘네=Tout ce que tu fais c'est trouver des excuses
 살기 바빠서=La vie m'a occupé
+
+# --- 대화 517: 메신저 자주 쓰는 말 397 (~에 달렸어) (2026-12-04) ---
+너한테 달렸어=C'est à vous
+날씨에 달렸어=Cela dépend de la météo
+가격에 달렸어=Cela dépend du prix
+네 선택에 달렸어=Cela dépend de votre choix
+시간에 달렸어=Cela dépend du temps
+상황에 달렸어=Cela dépend de la situation
+모든 게 너한테 달렸어=Tout dépend de toi

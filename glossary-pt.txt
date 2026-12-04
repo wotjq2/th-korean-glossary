@@ -37834,3 +37834,12 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 숙제하기 바빠=Estou ocupado fazendo lição de casa
 변명하기 바쁘네=Tudo que você faz é dar desculpas
 살기 바빠서=A vida me manteve ocupado
+
+# --- 대화 517: 메신저 자주 쓰는 말 397 (~에 달렸어) (2026-12-04) ---
+날씨에 달렸어=Depende do clima
+가격에 달렸어=Depende do preço
+네 선택에 달렸어=Depende da sua escolha
+노력하기에 달렸어=Depende de quanto você tenta
+시간에 달렸어=Depende da hora
+상황에 달렸어=Depende da situação
+모든 게 너한테 달렸어=Tudo depende de você

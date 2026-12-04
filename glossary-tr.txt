@@ -32609,3 +32609,12 @@ ATM 어디 있어요=ATM nerede?
 숙제하기 바빠=ödev yapmakla meşgulüm
 변명하기 바쁘네=Tek yaptığın bahane üretmek
 살기 바빠서=Hayat beni meşgul etti
+
+# --- 대화 517: 메신저 자주 쓰는 말 397 (~에 달렸어) (2026-12-04) ---
+너한테 달렸어=O size kalmış
+날씨에 달렸어=Hava durumuna bağlıdır
+가격에 달렸어=Fiyatına bağlıdır
+네 선택에 달렸어=Bu seçiminize bağlıdır
+노력하기에 달렸어=Bu ne kadar çabaladığına bağlı
+상황에 달렸어=Duruma bağlı
+모든 게 너한테 달렸어=Her şey sana kalmış

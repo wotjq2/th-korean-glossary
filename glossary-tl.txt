@@ -22009,3 +22009,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 이사 준비하기 바빠=Busy ako sa paghahanda para lumipat
 숙제하기 바빠=Busy ako sa paggawa ng takdang-aralin
 변명하기 바쁘네=Ang gagawin mo lang ay magdahilan
+
+# --- 대화 517: 메신저 자주 쓰는 말 397 (~에 달렸어) (2026-12-04) ---
+날씨에 달렸어=Depende ito sa panahon
+가격에 달렸어=Depende sa presyo
+네 선택에 달렸어=Depende ito sa iyong pinili
+노력하기에 달렸어=Depende ito sa kung gaano ka nagsisikap
+시간에 달렸어=Depende sa oras
+상황에 달렸어=Depende sa sitwasyon
+모든 게 너한테 달렸어=Ang lahat ay nasa iyo
