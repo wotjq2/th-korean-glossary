@@ -32733,3 +32733,14 @@ ATM 어디 있어요=ATM nerede?
 드디어 월급날이다=Sonunda maaş günü
 차마 말 못 하겠어=bunu söylemeye cesaret edemiyorum
 차마 못 보겠어=bakmaya dayanamıyorum
+
+# --- 대화 530: 메신저 자주 쓰는 말 410 (사실은·여전히) (2026-12-04) ---
+사실은 나도 몰라=Aslında ben de bilmiyorum
+사실은 좀 서운했어=Aslında kendimi biraz hayal kırıklığına uğramış hissettim
+사실은 할 말이 있어=Aslında sana söylemem gereken bir şey var
+사실은 거짓말이었어=Aslında yalandı
+사실은 처음이야=Aslında bu benim ilk seferim
+여전히 예쁘다=Her zamanki kadar güzelsin
+여전히 바빠=Hala meşgul müsün?
+여전히 똑같네=Biraz değişmemişsin
+여전히 거기 살아=Hala orada mı yaşıyorsun?

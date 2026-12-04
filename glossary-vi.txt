@@ -56505,3 +56505,14 @@ ATM 어디 있어요=ATM ở đâu?
 차마 말 못 하겠어=Tôi không thể buộc mình phải nói điều đó
 차마 거절 못 했어=Tôi không thể buộc mình phải nói không
 차마 버릴 수가 없어=Tôi không thể tự mình vứt nó đi
+
+# --- 대화 530: 메신저 자주 쓰는 말 410 (사실은·여전히) (2026-12-04) ---
+사실은 나도 몰라=Thực ra tôi cũng không biết
+사실은 좀 서운했어=Thực ra tôi cảm thấy hơi thất vọng
+사실은 할 말이 있어=Thật ra có điều này tôi cần nói với bạn
+사실은 거짓말이었어=Thực ra đó là một lời nói dối
+사실은 처음이야=Thực ra đây là lần đầu tiên của tôi
+여전히 예쁘다=Bạn vẫn xinh đẹp như mọi khi
+여전히 바빠=Bạn vẫn còn bận à?
+여전히 똑같네=Bạn không hề thay đổi một chút nào
+여전히 거기 살아=Bạn vẫn sống ở đó à?

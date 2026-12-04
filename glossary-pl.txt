@@ -38774,3 +38774,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 차마 못 보겠어=Nie mogę znieść patrzenia
 차마 거절 못 했어=Nie mogłam się zdobyć na to, żeby powiedzieć nie
 차마 버릴 수가 없어=Nie mogę się zdobyć na to, żeby to wyrzucić
+
+# --- 대화 530: 메신저 자주 쓰는 말 410 (사실은·여전히) (2026-12-04) ---
+사실은 나도 몰라=Właściwie to ja też nie wiem
+사실은 좀 서운했어=Rzeczywiście, poczułem się trochę zawiedziony
+사실은 할 말이 있어=Właściwie, jest coś, co muszę ci powiedzieć
+사실은 거짓말이었어=Właściwie to było kłamstwo
+사실은 처음이야=Właściwie to mój pierwszy raz
+여전히 예쁘다=Jesteś piękna jak zawsze
+여전히 바빠=Czy nadal jesteś zajęty?
+여전히 똑같네=Nie zmieniłeś się ani trochę
+여전히 거기 살아=Czy nadal tam mieszkasz?

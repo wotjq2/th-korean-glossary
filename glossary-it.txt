@@ -36054,3 +36054,12 @@ ATM 어디 있어요=Dov'è un bancomat?
 차마 못 보겠어=Non posso sopportare di guardare
 차마 거절 못 했어=Non potevo convincermi a dire di no
 차마 버릴 수가 없어=Non riesco a buttarlo via
+
+# --- 대화 530: 메신저 자주 쓰는 말 410 (사실은·여전히) (2026-12-04) ---
+사실은 나도 몰라=In realtà non lo so neanche io
+사실은 할 말이 있어=In realtà c'è qualcosa che devo dirti
+사실은 거짓말이었어=In realtà era una bugia
+사실은 처음이야=In realtà, è la mia prima volta
+여전히 예쁘다=Sei carina come sempre
+여전히 바빠=Sei ancora occupato?
+여전히 거기 살아=Vivi ancora lì?

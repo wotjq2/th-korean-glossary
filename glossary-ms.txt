@@ -26308,3 +26308,14 @@ ATM 어디 있어요=Di manakah ATM?
 드디어 월급날이다=Akhirnya hari gaji
 차마 말 못 하겠어=Saya tidak sampai hati untuk mengatakannya
 차마 못 보겠어=Tak sanggup nak tengok
+
+# --- 대화 530: 메신저 자주 쓰는 말 410 (사실은·여전히) (2026-12-04) ---
+사실은 나도 몰라=Sebenarnya saya pun tak tahu
+사실은 좀 서운했어=Sebenarnya, saya berasa agak kecewa
+사실은 할 말이 있어=Sebenarnya, ada sesuatu yang saya perlu beritahu awak
+사실은 거짓말이었어=Sebenarnya, ia adalah satu pembohongan
+사실은 처음이야=Sebenarnya, ini kali pertama saya
+여전히 예쁘다=Awak cantik seperti biasa
+여전히 바빠=Adakah anda masih sibuk?
+여전히 똑같네=Awak tidak berubah sedikit pun
+여전히 거기 살아=Adakah anda masih tinggal di sana?

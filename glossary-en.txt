@@ -68882,3 +68882,14 @@ ATM 어디 있어요=Where is an ATM?
 차마 못 보겠어=I can't bear to look
 차마 거절 못 했어=I couldn't bring myself to say no
 차마 버릴 수가 없어=I can't bring myself to throw it away
+
+# --- 대화 530: 메신저 자주 쓰는 말 410 (사실은·여전히) (2026-12-04) ---
+사실은 나도 몰라=Actually, I don't know either
+사실은 좀 서운했어=Actually, I felt a bit let down
+사실은 할 말이 있어=Actually, there's something I need to tell you
+사실은 거짓말이었어=Actually, it was a lie
+사실은 처음이야=Actually, it's my first time
+여전히 예쁘다=You're as pretty as ever
+여전히 바빠=Are you still busy?
+여전히 똑같네=You haven't changed a bit
+여전히 거기 살아=Do you still live there?
