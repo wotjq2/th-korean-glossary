@@ -56534,3 +56534,14 @@ ATM 어디 있어요=ATM ở đâu?
 이제 철들 때도 됐잖아=Đã đến lúc bạn lớn lên
 연락 올 때가 됐는데=Đáng lẽ họ phải liên lạc với tôi bây giờ
 이제 쉴 때도 됐어=Đã đến lúc bạn nên nghỉ ngơi
+
+# --- 대화 533: 메신저 자주 쓰는 말 413 (혼잣말 ~려나·~나?) (2026-12-04) ---
+오늘 오려나=Tôi tự hỏi liệu hôm nay họ có đến không
+비가 오려나=Tôi tự hỏi liệu trời có mưa không
+답장 오려나=Tôi tự hỏi liệu tôi có nhận được câu trả lời không
+맛있으려나=Tôi tự hỏi liệu nó có ngon không
+내가 잘못했나=Tôi đã làm gì sai à?
+내가 너무 심했나=Có phải tôi đã quá khắc nghiệt không?
+길을 잘못 들었나=Tôi có rẽ nhầm đường không?
+벌써 잤나=Họ đã đi ngủ chưa?
+혹시 화났나=Họ có thể tức giận?
