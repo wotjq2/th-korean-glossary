@@ -38755,3 +38755,11 @@ ATM 어디 있어요=Gdzie jest bankomat?
 기껏 만들었는데 안 먹어=Zadałem sobie trud, żeby to zrobić, a ty nie chcesz tego zjeść?
 기껏 해 줬더니 고맙다는 말도 없어=Zrobiłem to dla ciebie, a ty nawet nie podziękowałeś
 기껏해야 한 시간이야=To maksymalnie godzina
+
+# --- 대화 528: 메신저 자주 쓰는 말 408 (얼마든지·역시) (2026-12-04) ---
+얼마든지 먹어=Jedz tyle, ile chcesz
+얼마든지 기다릴 수 있어=Mogę czekać tak długo, jak będzie trzeba
+얼마든지 있어=Jest mnóstwo
+역시 너밖에 없어=Jesteś najlepszy, jak zawsze
+역시 집이 최고야=Nie ma jak w domu
+역시 한국 음식이 최고야=Koreańskie jedzenie jest naprawdę najlepsze

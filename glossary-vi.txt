@@ -56487,3 +56487,11 @@ ATM 어디 있어요=ATM ở đâu?
 기껏 만들었는데 안 먹어=Tôi đã mất công làm nó và bạn không ăn nó?
 기껏 해 줬더니 고맙다는 말도 없어=Tôi đã làm điều đó cho bạn và bạn thậm chí không nói lời cảm ơn
 기껏해야 한 시간이야=Nhiều nhất là một giờ
+
+# --- 대화 528: 메신저 자주 쓰는 말 408 (얼마든지·역시) (2026-12-04) ---
+얼마든지 먹어=Ăn nhiều như bạn muốn
+얼마든지 물어봐=Hãy hỏi tôi bất cứ điều gì
+얼마든지 기다릴 수 있어=Tôi có thể đợi bao lâu cũng được
+역시 너밖에 없어=Bạn là người giỏi nhất, như mọi khi
+역시 집이 최고야=Không có nơi nào như ở nhà
+역시 한국 음식이 최고야=Đồ ăn Hàn Quốc thực sự là ngon nhất

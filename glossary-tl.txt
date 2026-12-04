@@ -22107,3 +22107,11 @@ ATM 어디 있어요=Nasaan ang ATM?
 기껏 만들었는데 안 먹어=Pinaghirapan ko ang paggawa nito at hindi mo ito kakainin?
 기껏 해 줬더니 고맙다는 말도 없어=Ginawa ko ito para sa iyo at hindi ka man lang nagpasalamat
 기껏해야 한 시간이야=Ito ay higit sa isang oras
+
+# --- 대화 528: 메신저 자주 쓰는 말 408 (얼마든지·역시) (2026-12-04) ---
+얼마든지 먹어=Kumain ka hangga't gusto mo
+얼마든지 물어봐=Huwag mag-atubiling magtanong sa akin ng kahit ano
+얼마든지 기다릴 수 있어=Kaya kong maghintay hangga't kinakailangan
+역시 너밖에 없어=Ikaw ang pinakamahusay, gaya ng dati
+역시 집이 최고야=Walang lugar tulad ng tahanan
+역시 한국 음식이 최고야=The best talaga ang Korean food

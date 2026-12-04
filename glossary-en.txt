@@ -68861,3 +68861,13 @@ ATM 어디 있어요=Where is an ATM?
 기껏 만들었는데 안 먹어=I went to the trouble of making it and you won't eat it?
 기껏 해 줬더니 고맙다는 말도 없어=I did it for you and you didn't even say thanks
 기껏해야 한 시간이야=It's an hour at most
+
+# --- 대화 528: 메신저 자주 쓰는 말 408 (얼마든지·역시) (2026-12-04) ---
+얼마든지 먹어=Eat as much as you want
+얼마든지 물어봐=Feel free to ask me anything
+얼마든지 기다릴 수 있어=I can wait as long as it takes
+얼마든지 있어=There's plenty
+역시 너밖에 없어=You're the best, as always
+역시 집이 최고야=There's no place like home
+역시 한국 음식이 최고야=Korean food really is the best
+역시 잘할 줄 알았어=I knew you'd do well
