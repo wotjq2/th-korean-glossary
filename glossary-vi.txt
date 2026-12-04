@@ -56931,3 +56931,10 @@ ATM 어디 있어요=ATM ở đâu?
 눈치 보지 마=Đừng lo lắng về những gì người khác nghĩ
 눈치 보여=Tôi cảm thấy khó chịu về cách người khác nhìn nhận tôi
 기 죽지 마=Đừng cảm thấy chán nản
+
+# --- 대화 581: 메신저 자주 쓰는 말 461 (속 썩이다·머리 식히다·한턱) (2026-12-04) ---
+애가 타서 죽겠어=em lo lắng quá không chịu nổi
+그만 속 썩여=Đừng làm tôi lo lắng nhiều nữa
+자식이 속 썩여=Con tôi đang làm khó tôi
+머리 좀 식히고 올게=Tôi sẽ nghỉ ngơi một lát để bình tĩnh lại
+바람 좀 쐬자=Hãy hít thở không khí trong lành
