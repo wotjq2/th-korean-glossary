@@ -37805,3 +37805,14 @@ ATM 어디 있어요=Onde fica um caixa eletrônico?
 길이 막히는 모양이야=Parece que há trânsito
 잘 지내는 모양이네=Parece que você está indo bem
 마음에 든 모양이야=Parece que eles gostaram
+
+# --- 대화 514: 메신저 자주 쓰는 말 394 (들은 말 ~다더라·~다던데) (2026-12-04) ---
+거기 맛있다더라=Ouvi dizer que a comida lá é boa
+내일 비 온다던데=Ouvi dizer que vai chover amanhã
+거기 사람 많다던데=Ouvi dizer que está lotado lá
+그 영화 재밌다더라=ouvi dizer que esse filme é bom
+요즘 바쁘다던데=Ouvi dizer que você tem estado ocupado ultimamente
+이번 주에 세일한다던데=Ouvi dizer que há uma promoção esta semana
+다음 달에 결혼한다더라=Ouvi dizer que eles vão se casar no próximo mês
+그 사람 한국 사람이라던데=Ouvi dizer que essa pessoa é coreana
+오늘 문 닫는다던데=Ouvi dizer que está fechado hoje

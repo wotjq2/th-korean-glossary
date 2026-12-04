@@ -39806,3 +39806,14 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 길이 막히는 모양이야=Es sieht so aus, als gäbe es Verkehr
 잘 지내는 모양이네=Sieht aus, als ob es dir gut geht
 마음에 든 모양이야=Sieht so aus, als hätte es ihnen gefallen
+
+# --- 대화 514: 메신저 자주 쓰는 말 394 (들은 말 ~다더라·~다던데) (2026-12-04) ---
+거기 맛있다더라=Ich habe gehört, dass das Essen dort gut ist
+내일 비 온다던데=Ich habe gehört, dass es morgen regnen wird
+거기 사람 많다던데=Ich habe gehört, dass es dort voll ist
+그 영화 재밌다더라=Ich habe gehört, dass der Film gut ist
+요즘 바쁘다던데=Ich habe gehört, dass du in letzter Zeit beschäftigt warst
+이번 주에 세일한다던데=Ich habe gehört, dass es diese Woche einen Ausverkauf gibt
+다음 달에 결혼한다더라=Ich habe gehört, dass sie nächsten Monat heiraten werden
+그 사람 한국 사람이라던데=Ich habe gehört, dass diese Person Koreaner ist
+오늘 문 닫는다던데=Ich habe gehört, dass es heute geschlossen ist
