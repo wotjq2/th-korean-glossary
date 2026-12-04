@@ -56479,3 +56479,11 @@ ATM 어디 있어요=ATM ở đâu?
 정작 필요할 때는 없어=Nó không bao giờ ở đó khi bạn thực sự cần nó
 정작 본인은 몰라=Bản thân người đó không biết
 정작 가 보니 별거 없었어=Khi tôi thực sự đi, nó không có gì đặc biệt cả
+
+# --- 대화 527: 메신저 자주 쓰는 말 407 (오죽하면·기껏) (2026-12-04) ---
+오죽하면 그랬겠어=Chắc hẳn phải có lý do chính đáng cho việc đó
+오죽하면 내가 연락했겠어=Tôi chỉ liên lạc với bạn vì nó nghiêm trọng
+기껏 왔는데 문 닫았어=Tôi đã cố gắng đến và nó đã đóng cửa
+기껏 만들었는데 안 먹어=Tôi đã mất công làm nó và bạn không ăn nó?
+기껏 해 줬더니 고맙다는 말도 없어=Tôi đã làm điều đó cho bạn và bạn thậm chí không nói lời cảm ơn
+기껏해야 한 시간이야=Nhiều nhất là một giờ

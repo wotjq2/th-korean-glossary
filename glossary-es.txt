@@ -63397,3 +63397,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 정작 필요할 때는 없어=Nunca está ahí cuando realmente lo necesitas
 정작 본인은 몰라=La persona misma no lo sabe.
 정작 가 보니 별거 없었어=Cuando realmente fui, no fue nada especial.
+
+# --- 대화 527: 메신저 자주 쓰는 말 407 (오죽하면·기껏) (2026-12-04) ---
+오죽하면 그랬겠어=Debe haber habido una buena razón para ello.
+오죽하면 내가 연락했겠어=Sólo me comunico contigo porque es serio.
+오죽 힘들었으면 울었겠어=Debe haber sido muy duro si lloraron.
+기껏 왔는데 문 닫았어=Hice el esfuerzo de venir y está cerrado.
+기껏 만들었는데 안 먹어=¿Me tomé la molestia de hacerlo y no te lo comes?
+기껏 해 줬더니 고맙다는 말도 없어=Lo hice por ti y ni siquiera dijiste gracias.
+기껏해야 한 시간이야=es una hora como mucho

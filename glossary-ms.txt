@@ -26283,3 +26283,11 @@ ATM 어디 있어요=Di manakah ATM?
 정작 필요할 때는 없어=Ia tidak pernah ada apabila anda benar-benar memerlukannya
 정작 본인은 몰라=Orang itu sendiri tidak tahu
 정작 가 보니 별거 없었어=Apabila saya benar-benar pergi, ia bukan sesuatu yang istimewa
+
+# --- 대화 527: 메신저 자주 쓰는 말 407 (오죽하면·기껏) (2026-12-04) ---
+오죽하면 그랬겠어=Pasti ada sebab yang kukuh untuknya
+오죽하면 내가 연락했겠어=Saya hanya menghubungi anda kerana ia serius
+기껏 왔는데 문 닫았어=Saya berusaha untuk datang dan ia ditutup
+기껏 만들었는데 안 먹어=Saya bersusah payah membuatnya dan anda tidak akan memakannya?
+기껏 해 줬더니 고맙다는 말도 없어=Saya buat untuk awak dan awak tak cakap terima kasih pun
+기껏해야 한 시간이야=Ia adalah sejam paling lama
