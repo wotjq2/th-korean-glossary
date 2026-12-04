@@ -27525,3 +27525,14 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 머리 다듬기만 해 주세요=Hanya trim, sila
 오늘 화장 잘 먹었다=Solekan saya berjalan dengan sangat baik hari ini
 지금 쌩얼이야=Saya tidak memakai sebarang solek sekarang
+
+# --- 대화 667: 메신저 자주 쓰는 말 547 (집안일 ③) (2026-12-04) ---
+빨래 개는 중이야=Saya sedang melipat pakaian
+설거지가 쌓였어=Pinggan mangkuk bertimbun
+청소기 돌렸어=Saya vakum
+이불 빨래 해야 돼=Saya perlu mencuci katil
+냉장고 정리했어=Saya menyusun peti ais
+화장실 청소 했어=Saya membersihkan bilik air
+빨래 널어 줘=Sila gantung pakaian untuk dijemur
+걸레질 했어=Saya mengemop lantai
+옷장 정리 했어=Saya menyusun almari saya

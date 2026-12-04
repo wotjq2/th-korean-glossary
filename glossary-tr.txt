@@ -33939,3 +33939,13 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 뿌리 염색 해야 돼=saç köklerimi boyamam lazım
 머리 다듬기만 해 주세요=Sadece uçlarını kesip düzeltin lütfen
 오늘 화장 잘 먹었다=Bugün makyajım çok iyi gitti
+
+# --- 대화 667: 메신저 자주 쓰는 말 547 (집안일 ③) (2026-12-04) ---
+빨래 개는 중이야=çamaşırları katlıyorum
+설거지가 쌓였어=Bulaşıklar birikiyor
+이불 빨래 해야 돼=Yatağı yıkamam lazım
+냉장고 정리했어=Buzdolabını düzenledim
+화장실 청소 했어=banyoyu temizledim
+빨래 널어 줘=Lütfen çamaşırları kuruması için asın
+걸레질 했어=yerleri sildim
+옷장 정리 했어=Dolabımı düzenledim

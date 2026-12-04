@@ -54780,3 +54780,14 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 뿌리 염색 해야 돼=Saya perlu mewarnai akar rambut saya
 오늘 화장 잘 먹었다=Riasanku berjalan dengan sangat baik hari ini
 지금 쌩얼이야=Aku tidak memakai riasan apa pun saat ini
+
+# --- 대화 667: 메신저 자주 쓰는 말 547 (집안일 ③) (2026-12-04) ---
+빨래 개는 중이야=Aku sedang melipat cucian
+설거지가 쌓였어=Piring-piringnya menumpuk
+청소기 돌렸어=Saya menyedot debu
+이불 빨래 해야 돼=Saya perlu mencuci tempat tidur
+냉장고 정리했어=Saya mengatur lemari es
+화장실 청소 했어=Saya membersihkan kamar mandi
+빨래 널어 줘=Harap jemur cucian hingga kering
+걸레질 했어=Saya mengepel lantai
+옷장 정리 했어=Aku mengatur lemariku
