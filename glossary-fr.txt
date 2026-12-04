@@ -63148,3 +63148,14 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 하던 거 마저 할게=Je vais finir ce que je faisais
 마저 얘기해=Finis ce que tu disais
 비마저 오네=Et maintenant il pleut même
+
+# --- 대화 513: 메신저 자주 쓰는 말 393 (~ㄴ 모양이야) (2026-12-04) ---
+바쁜 모양이야=On dirait qu'ils sont occupés
+비가 올 모양이야=On dirait qu'il va pleuvoir
+화난 모양이야=On dirait qu'ils sont en colère
+아직 자는 모양이야=On dirait qu'ils dorment encore
+답장이 없는 걸 보니 바쁜 모양이야=Il n'y a pas de réponse, donc ils doivent être occupés
+문 닫은 모양이야=On dirait que c'est fermé
+길이 막히는 모양이야=On dirait qu'il y a du trafic
+잘 지내는 모양이네=On dirait que tu vas bien
+마음에 든 모양이야=On dirait qu'ils ont aimé

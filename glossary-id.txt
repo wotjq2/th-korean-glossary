@@ -53399,3 +53399,11 @@ ATM 어디 있어요=Dimana ATMnya?
 하던 거 마저 할게=Saya akan menyelesaikan apa yang saya lakukan
 마저 얘기해=Selesaikan apa yang Anda katakan
 비마저 오네=Dan sekarang malah hujan
+
+# --- 대화 513: 메신저 자주 쓰는 말 393 (~ㄴ 모양이야) (2026-12-04) ---
+바쁜 모양이야=Sepertinya mereka sedang sibuk
+비가 올 모양이야=Sepertinya akan turun hujan
+아직 자는 모양이야=Sepertinya mereka masih tertidur
+문 닫은 모양이야=Sepertinya sudah tutup
+길이 막히는 모양이야=Sepertinya ada kemacetan
+마음에 든 모양이야=Sepertinya mereka menyukainya

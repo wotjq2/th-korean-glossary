@@ -56338,3 +56338,12 @@ ATM 어디 있어요=ATM ở đâu?
 하던 거 마저 할게=Tôi sẽ hoàn thành việc tôi đang làm
 마저 얘기해=Hãy kết thúc những gì bạn đang nói
 비마저 오네=Và bây giờ trời thậm chí còn đang mưa
+
+# --- 대화 513: 메신저 자주 쓰는 말 393 (~ㄴ 모양이야) (2026-12-04) ---
+바쁜 모양이야=Có vẻ như họ đang bận
+비가 올 모양이야=Có vẻ như trời sắp mưa
+아직 자는 모양이야=Có vẻ như họ vẫn đang ngủ
+문 닫은 모양이야=Có vẻ như nó đã đóng cửa
+길이 막히는 모양이야=Có vẻ như đang tắc nghẽn giao thông
+잘 지내는 모양이네=Có vẻ như bạn đang làm tốt
+마음에 든 모양이야=Có vẻ như họ thích nó

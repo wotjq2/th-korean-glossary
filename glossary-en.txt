@@ -68708,3 +68708,14 @@ ATM 어디 있어요=Where is an ATM?
 하던 거 마저 할게=I'll finish what I was doing
 마저 얘기해=Finish what you were saying
 비마저 오네=And now it's even raining
+
+# --- 대화 513: 메신저 자주 쓰는 말 393 (~ㄴ 모양이야) (2026-12-04) ---
+바쁜 모양이야=Looks like they're busy
+비가 올 모양이야=It looks like it's going to rain
+화난 모양이야=Looks like they're angry
+아직 자는 모양이야=Looks like they're still asleep
+답장이 없는 걸 보니 바쁜 모양이야=There's no reply, so they must be busy
+문 닫은 모양이야=Looks like it's closed
+길이 막히는 모양이야=Looks like there's traffic
+잘 지내는 모양이네=Looks like you're doing well
+마음에 든 모양이야=Looks like they liked it

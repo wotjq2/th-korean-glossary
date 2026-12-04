@@ -63262,3 +63262,14 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 하던 거 마저 할게=terminaré lo que estaba haciendo
 마저 얘기해=Termina lo que estabas diciendo
 비마저 오네=Y ahora incluso está lloviendo
+
+# --- 대화 513: 메신저 자주 쓰는 말 393 (~ㄴ 모양이야) (2026-12-04) ---
+바쁜 모양이야=Parece que estan ocupados
+비가 올 모양이야=Parece que va a llover
+화난 모양이야=parece que estan enojados
+아직 자는 모양이야=Parece que todavía están dormidos.
+답장이 없는 걸 보니 바쁜 모양이야=No hay respuesta, entonces deben estar ocupados.
+문 닫은 모양이야=Parece que esta cerrado
+길이 막히는 모양이야=Parece que hay tráfico.
+잘 지내는 모양이네=Parece que lo estás haciendo bien
+마음에 든 모양이야=Parece que les gustó

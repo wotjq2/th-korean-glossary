@@ -38612,3 +38612,14 @@ ATM 어디 있어요=Gdzie jest bankomat?
 하던 거 마저 할게=Skończę to, co robiłem
 마저 얘기해=Dokończ, co mówiłeś
 비마저 오네=A teraz nawet pada deszcz
+
+# --- 대화 513: 메신저 자주 쓰는 말 393 (~ㄴ 모양이야) (2026-12-04) ---
+바쁜 모양이야=Wygląda na to, że są zajęci
+비가 올 모양이야=Wygląda na to, że będzie padać
+화난 모양이야=Wygląda na to, że są wściekli
+아직 자는 모양이야=Wygląda na to, że nadal śpią
+답장이 없는 걸 보니 바쁜 모양이야=Nie ma odpowiedzi, więc muszą być zajęci
+문 닫은 모양이야=Wygląda na to, że jest zamknięte
+길이 막히는 모양이야=Wygląda na to, że jest ruch
+잘 지내는 모양이네=Wygląda na to, że masz się dobrze
+마음에 든 모양이야=Wygląda na to, że im się to podobało

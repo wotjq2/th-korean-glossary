@@ -32570,3 +32570,14 @@ ATM 어디 있어요=ATM nerede?
 하던 거 마저 할게=Yaptığım işi bitireceğim
 마저 얘기해=Söylediklerini bitir
 비마저 오네=Ve şimdi yağmur bile yağıyor
+
+# --- 대화 513: 메신저 자주 쓰는 말 393 (~ㄴ 모양이야) (2026-12-04) ---
+바쁜 모양이야=Meşgul gibi görünüyorlar
+비가 올 모양이야=Yağmur yağacak gibi görünüyor
+화난 모양이야=Görünüşe göre kızgınlar
+아직 자는 모양이야=Görünüşe göre hala uyuyorlar
+답장이 없는 걸 보니 바쁜 모양이야=Cevap yok, meşgul olmalılar
+문 닫은 모양이야=Kapalı gibi görünüyor
+길이 막히는 모양이야=Trafik var gibi görünüyor
+잘 지내는 모양이네=İyi gidiyor gibi görünüyorsun
+마음에 든 모양이야=Görünüşe göre hoşlarına gitti
