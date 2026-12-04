@@ -36299,3 +36299,10 @@ ATM 어디 있어요=Dov'è un bancomat?
 아이고 배불러=Oh, sono così pieno
 어머 웬일이야=Oh mio Dio, che sorpresa
 맙소사 진짜야=Oh mio Dio, sul serio?
+
+# --- 대화 558: 메신저 자주 쓰는 말 438 (이래서야 ~겠어?) (2026-12-04) ---
+이래서야 되겠어=Pensi davvero che vada bene?
+이래서야 언제 끝내=Se le cose continuano così, quando mai finiremo?
+그렇게 해서야 되겠어=Pensi che farlo in questo modo funzionerà?
+이렇게 비싸서야 누가 사=Chi lo comprerebbe a questo prezzo?
+이렇게 늦어서야 어떡해=Cosa faremo se sei così in ritardo?

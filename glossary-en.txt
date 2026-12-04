@@ -69154,3 +69154,10 @@ ATM 어디 있어요=Where is an ATM?
 아이고 배불러=Oh, I'm so full
 어머 웬일이야=Oh my, what a surprise
 맙소사 진짜야=Oh my god, seriously?
+
+# --- 대화 558: 메신저 자주 쓰는 말 438 (이래서야 ~겠어?) (2026-12-04) ---
+이래서야 되겠어=Do you really think this is okay?
+이래서야 언제 끝내=If things go on like this, when will we ever finish?
+그렇게 해서야 되겠어=Do you think doing it that way will work?
+이렇게 비싸서야 누가 사=Who would buy it at this price?
+이렇게 늦어서야 어떡해=What are we going to do if you're this late?
