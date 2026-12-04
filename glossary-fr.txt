@@ -64824,3 +64824,13 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 카드값 나가는 날이야=Aujourd'hui c'est mon jour de paiement par carte de crédit
 비상금 꺼냈어=J'ai retiré mon argent d'urgence
 요즘 짠테크 하고 있어=J'économise chaque centime ces jours-ci
+
+# --- 대화 701: 메신저 자주 쓰는 말 581 (사람 정리) (2026-12-04) ---
+그 사람이랑 손절했어=J'ai coupé les ponts avec cette personne
+연락 끊었어=J'ai arrêté de les contacter
+요즘 거리 두는 중이야=Je garde mes distances ces jours-ci
+그런 사람은 멀리해=Reste loin des gens comme ça
+인간관계 정리 중이야=Je fais du tri dans mes relations
+이제 미련 없어=Je n'ai plus de sentiments persistants maintenant
+다시는 안 볼 거야=Je ne veux plus jamais les revoir
+좋은 사람만 곁에 두고 싶어=Je veux seulement de bonnes personnes autour de moi

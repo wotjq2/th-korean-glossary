@@ -55056,3 +55056,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 오늘 월급날이다=Hari ini adalah hari gajian
 카드값 나가는 날이야=Hari ini adalah hari pembayaran kartu kredit saya
 비상금 꺼냈어=Aku mengeluarkan uang daruratku
+
+# --- 대화 701: 메신저 자주 쓰는 말 581 (사람 정리) (2026-12-04) ---
+그 사람이랑 손절했어=Saya memutuskan hubungan dengan orang itu
+연락 끊었어=Saya berhenti menghubungi mereka
+요즘 거리 두는 중이야=Aku menjaga jarak beberapa hari ini
+그런 사람은 멀리해=Jauhi orang-orang seperti itu
+인간관계 정리 중이야=Saya sedang memilah-milah hubungan saya
+다시는 안 볼 거야=Saya tidak ingin melihat mereka lagi
+좋은 사람만 곁에 두고 싶어=Saya hanya ingin orang-orang baik di sekitar saya
