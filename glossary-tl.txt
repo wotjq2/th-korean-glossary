@@ -22355,3 +22355,12 @@ ATM 어디 있어요=Nasaan ang ATM?
 잘 어울리는걸=Mukhang maganda yan sayo
 이미 늦은걸=Huli na ang lahat
 나도 모르는걸=Hindi ko rin alam
+
+# --- 대화 557: 메신저 자주 쓰는 말 437 (놀람 세상에·아이고·맙소사) (2026-12-04) ---
+세상에 이럴 수가=Oh my god, hindi ako makapaniwala dito
+세상에 너무 예쁘다=Oh my gosh, ang ganda
+아이고 깜짝이야=Oh, tinakot mo ako
+아이고 허리야=Ay, ang sakit ng likod ko
+아이고 큰일이네=Oh hindi, ito ay isang problema
+아이고 배불러=Ay, busog na busog ako
+맙소사 진짜야=Oh my god, seryoso?

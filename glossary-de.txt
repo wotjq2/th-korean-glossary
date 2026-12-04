@@ -40203,3 +40203,12 @@ ATM 어디 있어요=Wo ist ein Geldautomat?
 잘 어울리는걸=Das steht dir gut
 이미 늦은걸=Es ist schon zu spät
 나도 모르는걸=Ich weiß es auch nicht
+
+# --- 대화 557: 메신저 자주 쓰는 말 437 (놀람 세상에·아이고·맙소사) (2026-12-04) ---
+세상에 너무 예쁘다=Oh mein Gott, es ist so hübsch
+아이고 깜짝이야=Oh, du hast mir Angst gemacht
+아이고 허리야=Oh, mein Rücken tut weh
+아이고 큰일이네=Oh nein, das ist ein Problem
+아이고 배불러=Oh, ich bin so satt
+어머 웬일이야=Oh mein Gott, was für eine Überraschung
+맙소사 진짜야=Oh mein Gott, im Ernst?

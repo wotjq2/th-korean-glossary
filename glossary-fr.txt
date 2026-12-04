@@ -63548,3 +63548,12 @@ ATM 어디 있어요=Où se trouve un guichet automatique ?
 잘 어울리는걸=Ça te va bien
 이미 늦은걸=C'est déjà trop tard
 나도 모르는걸=je ne sais pas non plus
+
+# --- 대화 557: 메신저 자주 쓰는 말 437 (놀람 세상에·아이고·맙소사) (2026-12-04) ---
+세상에 너무 예쁘다=Oh mon Dieu, c'est si joli
+아이고 깜짝이야=Oh, tu m'as fait peur
+아이고 허리야=Oh, j'ai mal au dos
+아이고 큰일이네=Oh non, c'est un problème
+아이고 배불러=Oh, je suis tellement rassasié
+어머 웬일이야=Oh mon Dieu, quelle surprise
+맙소사 진짜야=Oh mon dieu, sérieusement ?

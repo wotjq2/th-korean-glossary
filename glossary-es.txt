@@ -63667,3 +63667,12 @@ ATM 어디 있어요=¿Dónde hay un cajero automático?
 잘 어울리는걸=Eso te queda bien
 이미 늦은걸=ya es demasiado tarde
 나도 모르는걸=Yo tampoco lo sé
+
+# --- 대화 557: 메신저 자주 쓰는 말 437 (놀람 세상에·아이고·맙소사) (2026-12-04) ---
+세상에 이럴 수가=Dios mío, no puedo creer esto.
+세상에 너무 예쁘다=Dios mío, es tan bonito.
+아이고 허리야=Oh, me duele la espalda
+아이고 큰일이네=Oh no, esto es un problema
+아이고 배불러=Oh, estoy tan lleno
+어머 웬일이야=Madre mía que sorpresa
+맙소사 진짜야=Dios mío, ¿en serio?
