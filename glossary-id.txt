@@ -54071,3 +54071,9 @@ ATM 어디 있어요=Dimana ATMnya?
 국물도 없어=Anda tidak akan mendapatkan apa pun
 뼈를 묻을 각오로 일할게=Saya akan memberikan pekerjaan ini semua yang saya miliki
 머리가 잘 돌아가네=Anda berpikir sangat cepat
+
+# --- 대화 591: 메신저 자주 쓰는 말 471 (요즘 말 ① 분위기) (2026-12-04) ---
+갑분싸네=Suasana tiba-tiba menjadi canggung
+현타 왔어=Tiba-tiba aku menyadari keadaan sebenarnya dan merasa hampa
+이불킥 할 일이야=Aku akan malu setiap kali mengingatnya
+웃프다=Itu lucu tapi menyedihkan pada saat bersamaan
