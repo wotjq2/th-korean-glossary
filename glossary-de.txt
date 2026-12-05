@@ -45488,3 +45488,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 이왕 할 거면 제대로 해=Wenn Sie es trotzdem tun, tun Sie es richtig
 이왕이면 주말에 만나자=Wenn wir können, treffen wir uns am Wochenende
 이왕 늦은 거 천천히 와=Du bist bereits zu spät dran, also nimm dir Zeit
+
+# --- 대화 1246: 메신저 자주 쓰는 말 1126 (정작) (2026-12-06) ---
+정작 중요한 건 따로 있어=Das wirklich Wichtige ist etwas anderes
+정작 할 말은 못 했어=Ich konnte nicht sagen, was ich wirklich sagen wollte
+정작 나는 못 먹었어=Ich habe selbst nicht einmal etwas gegessen
+정작 주인공이 안 왔어=Der Ehrengast erschien nicht einmal
+정작 시험 날엔 아팠어=Am Tag der Prüfung selbst wurde ich krank
+정작 중요한 걸 빼먹었네=Das Wichtigste habe ich weggelassen
