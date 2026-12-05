@@ -46374,3 +46374,12 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 방 번호 말씀해 주세요=Bitte teilen Sie mir Ihre Zimmernummer mit
 조식 추가하면 얼마예요=Wie viel kostet das Frühstück?
 조식이 생각보다 별로였어=Das Frühstück war nicht so gut, wie ich erwartet hatte
+
+# --- 대화 1361: 메신저 자주 쓰는 말 1241 (사우나) (2026-12-06) ---
+사우나 가서 땀 좀 빼자=Lass uns in die Sauna gehen und ausschwitzen
+너무 뜨거워서 못 있겠어=Es ist zu heiß, um hier drin zu bleiben
+냉탕에 들어가 봐=Versuchen Sie, in das kalte Bad zu steigen
+때 밀어 드릴까요=Möchten Sie ein Körperpeeling?
+수건은 어디서 받아요=Wo bekomme ich ein Handtuch?
+사우나 하고 나니까 개운해=Nach der Sauna fühle ich mich erfrischt
+식혜 한 잔 마시자=Lass uns ein Glas Sikhye trinken, den koreanischen süßen Reispunsch
