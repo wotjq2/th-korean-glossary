@@ -69009,3 +69009,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 시소 같이 타자=Montemos juntos en el balancín
 손 씻고 간식 먹자=Lávate las manos y luego tomemos un refrigerio.
 정글짐 올라가지 마, 위험해=No trepes a las trepadoras. es peligroso
+
+# --- 대화 1264: 메신저 자주 쓰는 말 1144 (소풍·수학여행) (2026-12-06) ---
+수학여행 어디로 가=¿A dónde irá tu clase en el viaje escolar?
+엄마, 김밥 싸 줘=Mamá, por favor hazme unos rollitos de gimbap.
+용돈 얼마 가져가=¿Cuánto dinero de bolsillo llevas?
+버스에서 멀미했어=Me sentí mal por el movimiento del autobús.
+소풍 가서 보물찾기 했어=Hicimos una búsqueda del tesoro en el picnic escolar.
+수학여행 가서 밤새 놀았어=Jugamos toda la noche sin dormir en el viaje escolar.

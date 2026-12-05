@@ -45621,3 +45621,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 모래 먹으면 안 돼=Iss den Sand nicht
 시소 같이 타자=Lasst uns gemeinsam Wippe fahren
 손 씻고 간식 먹자=Waschen Sie Ihre Hände und dann lassen Sie uns etwas essen
+
+# --- 대화 1264: 메신저 자주 쓰는 말 1144 (소풍·수학여행) (2026-12-06) ---
+수학여행 어디로 가=Wohin geht Ihre Klasse auf dem Schulausflug?
+엄마, 김밥 싸 줘=Mama, bitte mach mir ein paar Gimbap-Brötchen
+용돈 얼마 가져가=Wie viel Taschengeld nimmst du?
+버스에서 멀미했어=Mir wurde schlecht von der Bewegung des Busses
+소풍 가서 보물찾기 했어=Beim Schulpicknick machten wir eine Schatzsuche
+수학여행 가서 밤새 놀았어=Wir haben die ganze Nacht gespielt, ohne auf dem Schulausflug zu schlafen

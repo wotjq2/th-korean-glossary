@@ -38288,3 +38288,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 시소 같이 타자=Tahterevalliye birlikte binelim
 손 씻고 간식 먹자=Ellerini yıka ve sonra bir şeyler atıştıralım
 정글짐 올라가지 마, 위험해=Orman spor salonuna tırmanmayın. Bu tehlikeli
+
+# --- 대화 1264: 메신저 자주 쓰는 말 1144 (소풍·수학여행) (2026-12-06) ---
+수학여행 어디로 가=Sınıfınız okul gezisinde nereye gidiyor?
+엄마, 김밥 싸 줘=Anne, lütfen bana biraz gimbap rulosu yap
+용돈 얼마 가져가=Ne kadar harçlık alıyorsunuz?
+버스에서 멀미했어=Otobüsün hareketinden midem bulandı
+소풍 가서 보물찾기 했어=Okul pikniğinde hazine avı yaptık
+수학여행 가서 밤새 놀았어=Okul gezisinde bütün gece uyumadan oynadık

@@ -62032,3 +62032,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 시소 같이 타자=Hãy cùng nhau chơi bập bênh
 손 씻고 간식 먹자=Rửa tay rồi đi ăn nhẹ nhé
 정글짐 올라가지 마, 위험해=Đừng leo lên phòng tập thể dục trong rừng. Nó nguy hiểm
+
+# --- 대화 1264: 메신저 자주 쓰는 말 1144 (소풍·수학여행) (2026-12-06) ---
+수학여행 어디로 가=Lớp bạn sẽ đi đâu trong chuyến dã ngoại?
+엄마, 김밥 싸 줘=Mẹ ơi làm cho con vài cuộn gimbap nhé
+용돈 얼마 가져가=Bạn đang lấy bao nhiêu tiền tiêu vặt?
+버스에서 멀미했어=Tôi cảm thấy buồn nôn vì chuyển động của xe buýt
+소풍 가서 보물찾기 했어=Chúng tôi đã có một cuộc săn tìm kho báu trong chuyến dã ngoại ở trường
+수학여행 가서 밤새 놀았어=Chúng tôi chơi suốt đêm không ngủ trong chuyến đi học

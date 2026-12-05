@@ -31880,3 +31880,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 시소 같이 타자=Jom naik jongkang-jongket sama-sama
 손 씻고 간식 먹자=Basuh tangan anda dan kemudian mari kita makan snek
 정글짐 올라가지 마, 위험해=Jangan memanjat gim hutan. Ia berbahaya
+
+# --- 대화 1264: 메신저 자주 쓰는 말 1144 (소풍·수학여행) (2026-12-06) ---
+수학여행 어디로 가=Di mana kelas anda pergi dalam perjalanan sekolah?
+엄마, 김밥 싸 줘=Mak, tolong buatkan saya gimbap rolls
+용돈 얼마 가져가=Berapa banyak wang saku yang anda ambil?
+버스에서 멀미했어=Saya berasa sakit kerana pergerakan bas
+소풍 가서 보물찾기 했어=Kami mengadakan pencarian harta karun di perkelahan sekolah
+수학여행 가서 밤새 놀았어=Kami bermain sepanjang malam tanpa tidur dalam perjalanan sekolah

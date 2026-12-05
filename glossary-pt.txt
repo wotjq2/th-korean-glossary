@@ -43623,3 +43623,9 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 시소 같이 타자=Vamos andar na gangorra juntos
 손 씻고 간식 먹자=Lave as mãos e depois vamos fazer um lanche
 정글짐 올라가지 마, 위험해=Não suba no trepa-trepa. É perigoso
+
+# --- 대화 1264: 메신저 자주 쓰는 말 1144 (소풍·수학여행) (2026-12-06) ---
+수학여행 어디로 가=Para onde sua turma vai na viagem escolar?
+엄마, 김밥 싸 줘=Mãe, por favor, faça alguns rolinhos de gimbap para mim
+소풍 가서 보물찾기 했어=Fizemos uma caça ao tesouro no piquenique da escola
+수학여행 가서 밤새 놀았어=Brincamos a noite toda sem dormir na viagem escolar

@@ -59118,3 +59118,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 시소 같이 타자=Mari kita naik jungkat-jungkit bersama
 손 씻고 간식 먹자=Cuci tanganmu lalu mari kita makan camilan
 정글짐 올라가지 마, 위험해=Jangan memanjat gym hutan. Itu berbahaya
+
+# --- 대화 1264: 메신저 자주 쓰는 말 1144 (소풍·수학여행) (2026-12-06) ---
+수학여행 어디로 가=Kemana tujuan kelasmu saat piknik sekolah?
+엄마, 김밥 싸 줘=Bu, tolong buatkan aku gimbap gulung
+용돈 얼마 가져가=Berapa banyak uang saku yang kamu ambil?
+버스에서 멀미했어=Saya merasa mual karena gerakan bus
+소풍 가서 보물찾기 했어=Kami berburu harta karun di piknik sekolah
+수학여행 가서 밤새 놀았어=Kami bermain sepanjang malam tanpa tidur di piknik sekolah

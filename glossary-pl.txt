@@ -44366,3 +44366,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 모래 먹으면 안 돼=Nie jedz piasku
 손 씻고 간식 먹자=Umyj ręce, a potem zjemy przekąskę
 정글짐 올라가지 마, 위험해=Nie wspinaj się po sali gimnastycznej w dżungli. To jest niebezpieczne
+
+# --- 대화 1264: 메신저 자주 쓰는 말 1144 (소풍·수학여행) (2026-12-06) ---
+수학여행 어디로 가=Dokąd Twoja klasa wybiera się na wycieczkę szkolną?
+엄마, 김밥 싸 줘=Mamo, proszę, zrób mi trochę gimbapów
+용돈 얼마 가져가=Ile kieszonkowego bierzesz?
+버스에서 멀미했어=Zrobiło mi się niedobrze od ruchu autobusu
+소풍 가서 보물찾기 했어=Podczas szkolnego pikniku zorganizowaliśmy poszukiwanie skarbów
+수학여행 가서 밤새 놀았어=Podczas szkolnej wycieczki graliśmy całą noc, nie śpiąc
