@@ -35150,3 +35150,11 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 상자 하나 살 수 있어요=Bir kutu satın alabilir miyim?
 송장 번호 보내 줄게=Size takip numarasını göndereceğim
 언제쯤 도착해요=Yaklaşık ne zaman gelecek?
+
+# --- 대화 810: 메신저 자주 쓰는 말 690 (집 구하기) (2026-12-05) ---
+집 보러 가도 돼요=Burayı görmeye gelebilir miyim?
+계약 기간이 어떻게 돼요=Sözleşme süresi ne kadardır?
+언제부터 들어갈 수 있어요=Ne zaman taşınabilirim?
+햇빛 잘 들어요=Çok fazla güneş ışığı alıyor mu?
+역에서 걸어서 몇 분이에요=İstasyondan yürüyerek kaç dakika uzaklıkta?
+집 계약했어=Yeni bir ev için sözleşme imzaladım

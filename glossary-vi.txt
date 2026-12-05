@@ -58907,3 +58907,11 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 상자 하나 살 수 있어요=Tôi có thể mua một hộp được không?
 송장 번호 보내 줄게=Tôi sẽ gửi cho bạn số theo dõi
 언제쯤 도착해요=Khoảng khi nào nó sẽ đến?
+
+# --- 대화 810: 메신저 자주 쓰는 말 690 (집 구하기) (2026-12-05) ---
+집 보러 가도 돼요=Tôi có thể đến xem chỗ được không?
+계약 기간이 어떻게 돼요=Thời hạn hợp đồng là bao lâu?
+언제부터 들어갈 수 있어요=Khi nào tôi có thể chuyển đến?
+햇빛 잘 들어요=Nó có nhận được nhiều ánh sáng mặt trời không?
+역에서 걸어서 몇 분이에요=Từ nhà ga đi bộ bao nhiêu phút?
+집 계약했어=Tôi đã ký hợp đồng mua nhà mới

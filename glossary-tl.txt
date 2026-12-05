@@ -24515,3 +24515,11 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 깨지는 거예요=Ito ay marupok
 상자 하나 살 수 있어요=Maaari ba akong bumili ng isang kahon?
 송장 번호 보내 줄게=Ipapadala ko sa iyo ang tracking number
+
+# --- 대화 810: 메신저 자주 쓰는 말 690 (집 구하기) (2026-12-05) ---
+집 보러 가도 돼요=Maaari ko bang makita ang lugar?
+계약 기간이 어떻게 돼요=Gaano katagal ang panahon ng kontrata?
+언제부터 들어갈 수 있어요=Kailan ako makakalipat?
+햇빛 잘 들어요=Nakakakuha ba ito ng maraming sikat ng araw?
+역에서 걸어서 몇 분이에요=Ilang minuto ang paglalakad mula sa istasyon?
+집 계약했어=Pumirma ako ng kontrata para sa isang bagong tahanan

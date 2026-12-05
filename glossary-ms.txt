@@ -28728,3 +28728,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 상자 하나 살 수 있어요=Bolehkah saya membeli sekotak?
 송장 번호 보내 줄게=Saya akan menghantar nombor penjejakan kepada anda
 언제쯤 도착해요=Kira-kira bilakah ia akan tiba?
+
+# --- 대화 810: 메신저 자주 쓰는 말 690 (집 구하기) (2026-12-05) ---
+집 보러 가도 돼요=Bolehkah saya datang melihat tempat itu?
+계약 기간이 어떻게 돼요=Berapa lama tempoh kontrak?
+언제부터 들어갈 수 있어요=Bilakah saya boleh berpindah?
+햇빛 잘 들어요=Adakah ia mendapat banyak cahaya matahari?
+역에서 걸어서 몇 분이에요=Berapa minit berjalan kaki dari stesen?
+집 계약했어=Saya menandatangani kontrak untuk rumah baru

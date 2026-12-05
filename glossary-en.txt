@@ -71527,3 +71527,11 @@ TMI인데=This is more than you need to know, but
 상자 하나 살 수 있어요=Can I buy a box?
 송장 번호 보내 줄게=I'll send you the tracking number
 언제쯤 도착해요=About when will it arrive?
+
+# --- 대화 810: 메신저 자주 쓰는 말 690 (집 구하기) (2026-12-05) ---
+집 보러 가도 돼요=Can I come see the place?
+계약 기간이 어떻게 돼요=How long is the contract period?
+언제부터 들어갈 수 있어요=When can I move in?
+햇빛 잘 들어요=Does it get a lot of sunlight?
+역에서 걸어서 몇 분이에요=How many minutes is it on foot from the station?
+집 계약했어=I signed a contract for a new home

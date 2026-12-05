@@ -42454,3 +42454,11 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 상자 하나 살 수 있어요=Kann ich eine Box kaufen?
 송장 번호 보내 줄게=Ich sende Ihnen die Sendungsverfolgungsnummer
 언제쯤 도착해요=Wann wird es ungefähr eintreffen?
+
+# --- 대화 810: 메신저 자주 쓰는 말 690 (집 구하기) (2026-12-05) ---
+집 보러 가도 돼요=Kann ich den Ort besichtigen?
+계약 기간이 어떻게 돼요=Wie lange ist die Vertragslaufzeit?
+언제부터 들어갈 수 있어요=Wann kann ich einziehen?
+햇빛 잘 들어요=Bekommt es viel Sonnenlicht?
+역에서 걸어서 몇 분이에요=Wie viele Minuten sind es zu Fuß vom Bahnhof entfernt?
+집 계약했어=Ich habe einen Vertrag für ein neues Zuhause unterschrieben

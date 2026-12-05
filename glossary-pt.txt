@@ -40447,3 +40447,10 @@ TMI인데=Isso é mais do que você precisa saber, mas
 상자 하나 살 수 있어요=Posso comprar uma caixa?
 송장 번호 보내 줄게=Vou te enviar o número de rastreamento
 언제쯤 도착해요=Mais ou menos quando chegará?
+
+# --- 대화 810: 메신저 자주 쓰는 말 690 (집 구하기) (2026-12-05) ---
+계약 기간이 어떻게 돼요=Quanto tempo dura o período do contrato?
+언제부터 들어갈 수 있어요=Quando posso me mudar?
+햇빛 잘 들어요=Recebe muita luz solar?
+역에서 걸어서 몇 분이에요=Quantos minutos são a pé da estação?
+집 계약했어=Eu assinei um contrato para uma nova casa

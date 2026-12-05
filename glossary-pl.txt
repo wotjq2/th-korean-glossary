@@ -41226,3 +41226,10 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 상자 하나 살 수 있어요=Czy mogę kupić pudełko?
 송장 번호 보내 줄게=Wyślę Ci numer śledzenia
 언제쯤 도착해요=Kiedy mniej więcej dotrze?
+
+# --- 대화 810: 메신저 자주 쓰는 말 690 (집 구하기) (2026-12-05) ---
+계약 기간이 어떻게 돼요=Jak długi jest okres obowiązywania umowy?
+언제부터 들어갈 수 있어요=Kiedy mogę się wprowadzić?
+햇빛 잘 들어요=Czy dostaje dużo światła słonecznego?
+역에서 걸어서 몇 분이에요=Ile minut jest pieszo od stacji?
+집 계약했어=Podpisałem umowę na nowy dom

@@ -65861,3 +65861,10 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 상자 하나 살 수 있어요=¿Puedo comprar una caja?
 송장 번호 보내 줄게=Te enviaré el número de seguimiento.
 언제쯤 도착해요=¿Cuándo llegará aproximadamente?
+
+# --- 대화 810: 메신저 자주 쓰는 말 690 (집 구하기) (2026-12-05) ---
+집 보러 가도 돼요=¿Puedo venir a ver el lugar?
+계약 기간이 어떻게 돼요=¿Cuánto dura el período del contrato?
+언제부터 들어갈 수 있어요=¿Cuándo puedo mudarme?
+햇빛 잘 들어요=¿Le da mucha luz solar?
+역에서 걸어서 몇 분이에요=¿Cuántos minutos hay a pie desde la estación?
