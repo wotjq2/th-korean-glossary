@@ -74352,3 +74352,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 밖에 비 오는걸=Oh, it is raining outside
 벌써 밤 열두 시인걸=It is already midnight
 그 사람 벌써 갔는걸=That person already left
+
+# --- 대화 1208: 메신저 자주 쓰는 말 1088 (~기도 하고 ~기도 해) (2026-12-06) ---
+설레기도 하고 무섭기도 해=I am excited and scared at the same time
+기쁘기도 하고 슬프기도 해=I am both happy and sad
+웃기기도 하고 짠하기도 해=It is funny but also kind of sad
+고맙기도 하고 미안하기도 해=I feel both grateful and sorry
+시원하기도 하고 섭섭하기도 해=I feel relieved but also a bit sad

@@ -31465,3 +31465,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 밖에 비 오는걸=Oh, hujan di luar
 벌써 밤 열두 시인걸=Sekarang sudah tengah malam
 그 사람 벌써 갔는걸=Orang itu sudah pergi
+
+# --- 대화 1208: 메신저 자주 쓰는 말 1088 (~기도 하고 ~기도 해) (2026-12-06) ---
+설레기도 하고 무섭기도 해=Saya teruja dan takut pada masa yang sama
+기쁘기도 하고 슬프기도 해=Saya gembira dan sedih
+웃기기도 하고 짠하기도 해=Ia lucu tetapi juga agak menyedihkan
+고맙기도 하고 미안하기도 해=Saya rasa bersyukur dan menyesal
+시원하기도 하고 섭섭하기도 해=Saya berasa lega tetapi juga agak sedih

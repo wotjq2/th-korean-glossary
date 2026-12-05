@@ -37869,3 +37869,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 밖에 비 오는걸=Ah, dışarıda yağmur yağıyor
 벌써 밤 열두 시인걸=Zaten gece yarısı
 그 사람 벌써 갔는걸=O kişi çoktan gitti
+
+# --- 대화 1208: 메신저 자주 쓰는 말 1088 (~기도 하고 ~기도 해) (2026-12-06) ---
+설레기도 하고 무섭기도 해=Hem heyecanlanıyorum hem de korkuyorum
+기쁘기도 하고 슬프기도 해=Hem mutluyum hem üzgünüm
+웃기기도 하고 짠하기도 해=Komik ama bir o kadar da üzücü
+시원하기도 하고 섭섭하기도 해=Rahatladım ama aynı zamanda biraz da üzgünüm

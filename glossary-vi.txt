@@ -61616,3 +61616,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 밖에 비 오는걸=Ôi, ngoài trời đang mưa
 벌써 밤 열두 시인걸=Bây giờ đã là nửa đêm rồi
 그 사람 벌써 갔는걸=Người đó đã rời đi rồi
+
+# --- 대화 1208: 메신저 자주 쓰는 말 1088 (~기도 하고 ~기도 해) (2026-12-06) ---
+설레기도 하고 무섭기도 해=Tôi vừa phấn khích vừa sợ hãi
+기쁘기도 하고 슬프기도 해=Tôi vừa vui vừa buồn
+웃기기도 하고 짠하기도 해=Thật buồn cười nhưng cũng có chút buồn
+고맙기도 하고 미안하기도 해=Tôi cảm thấy vừa biết ơn vừa có lỗi
+시원하기도 하고 섭섭하기도 해=Tôi cảm thấy nhẹ nhõm nhưng cũng có chút buồn

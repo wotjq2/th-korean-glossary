@@ -45201,3 +45201,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 밖에 비 오는걸=Oh, es regnet draußen
 벌써 밤 열두 시인걸=Es ist bereits Mitternacht
 그 사람 벌써 갔는걸=Diese Person ist bereits gegangen
+
+# --- 대화 1208: 메신저 자주 쓰는 말 1088 (~기도 하고 ~기도 해) (2026-12-06) ---
+설레기도 하고 무섭기도 해=Ich bin aufgeregt und verängstigt zugleich
+기쁘기도 하고 슬프기도 해=Ich bin sowohl glücklich als auch traurig
+웃기기도 하고 짠하기도 해=Es ist lustig, aber auch irgendwie traurig
+시원하기도 하고 섭섭하기도 해=Ich bin erleichtert, aber auch ein bisschen traurig
