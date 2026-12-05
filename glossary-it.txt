@@ -43064,3 +43064,12 @@ PC방 가자=Andiamo a giocare all'internet cafè
 대기 명단에 올려 주세요=Per favore, mettimi nella lista d'attesa
 30분 정도 기다리셔야 해요=Dovrai aspettare circa trenta minuti
 이름 부르면 들어오세요=Per favore, entra quando chiamo il tuo nome
+
+# --- 대화 1439: 메신저 자주 쓰는 말 1319 (키오스크) (2026-12-06) ---
+키오스크로 주문하세요=Si prega di ordinare al chiosco
+사용법을 모르겠어요=Non so come usarlo
+셀프 계산대 어디예요=Dov'è il check-out automatico?
+카드만 돼요=Accetti solo carte?
+화면이 안 넘어가요=Lo schermo non passerà alla pagina successiva
+직원 불러 드릴까요=Dovrei chiamare un membro dello staff per te?
+글씨가 너무 작아서 안 보여요=Il testo è troppo piccolo per poterlo leggere

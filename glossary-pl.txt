@@ -45707,3 +45707,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 대기 명단에 올려 주세요=Proszę o wpisanie mnie na listę oczekujących
 30분 정도 기다리셔야 해요=Będziesz musiał poczekać około trzydziestu minut
 이름 부르면 들어오세요=Proszę, wejdź, kiedy zawołam twoje imię
+
+# --- 대화 1439: 메신저 자주 쓰는 말 1319 (키오스크) (2026-12-06) ---
+키오스크로 주문하세요=Zapraszamy do składania zamówień w kiosku
+사용법을 모르겠어요=Nie wiem jak z tego skorzystać
+셀프 계산대 어디예요=Gdzie jest kasa samoobsługowa?
+카드만 돼요=Czy bierzesz tylko karty?
+화면이 안 넘어가요=Ekran nie przejdzie do następnej strony
+글씨가 너무 작아서 안 보여요=Tekst jest dla mnie za mały, aby go przeczytać

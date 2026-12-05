@@ -46968,3 +46968,12 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 대기 명단에 올려 주세요=Bitte setzen Sie mich auf die Warteliste
 30분 정도 기다리셔야 해요=Sie müssen etwa dreißig Minuten warten
 이름 부르면 들어오세요=Bitte kommen Sie herein, wenn ich Ihren Namen rufe
+
+# --- 대화 1439: 메신저 자주 쓰는 말 1319 (키오스크) (2026-12-06) ---
+키오스크로 주문하세요=Bitte bestellen Sie am Kiosk
+사용법을 모르겠어요=Ich weiß nicht, wie ich es verwenden soll
+셀프 계산대 어디예요=Wo ist der Self-Checkout?
+카드만 돼요=Nimmst du nur Karten?
+화면이 안 넘어가요=Der Bildschirm wechselt nicht zur nächsten Seite
+직원 불러 드릴까요=Soll ich einen Mitarbeiter für Sie anrufen?
+글씨가 너무 작아서 안 보여요=Der Text ist für mich zu klein zum Lesen

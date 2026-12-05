@@ -70309,3 +70309,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 대기 명단에 올려 주세요=S'il vous plaît, mettez-moi sur la liste d'attente
 30분 정도 기다리셔야 해요=Il faudra attendre une trentaine de minutes
 이름 부르면 들어오세요=S'il te plaît, entre quand j'appelle ton nom
+
+# --- 대화 1439: 메신저 자주 쓰는 말 1319 (키오스크) (2026-12-06) ---
+키오스크로 주문하세요=Merci de commander au kiosque
+사용법을 모르겠어요=je ne sais pas comment l'utiliser
+셀프 계산대 어디예요=Où est le guichet automatique ?
+카드만 돼요=Prenez-vous uniquement des cartes ?
+화면이 안 넘어가요=L'écran ne passera pas à la page suivante
+직원 불러 드릴까요=Dois-je appeler un membre du personnel pour vous ?
+글씨가 너무 작아서 안 보여요=Le texte est trop petit pour que je puisse le lire

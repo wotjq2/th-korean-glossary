@@ -28944,3 +28944,11 @@ PC방 가자=Maglaro tayo sa internet cafe
 대기 명단에 올려 주세요=Mangyaring ilagay ako sa listahan ng naghihintay
 30분 정도 기다리셔야 해요=Kailangan mong maghintay ng mga tatlumpung minuto
 이름 부르면 들어오세요=Pumasok ka na kapag tinawag ko ang iyong pangalan
+
+# --- 대화 1439: 메신저 자주 쓰는 말 1319 (키오스크) (2026-12-06) ---
+키오스크로 주문하세요=Mangyaring mag-order sa kiosk
+사용법을 모르겠어요=Hindi ko alam kung paano gamitin ito
+셀프 계산대 어디예요=Nasaan ang self-checkout?
+카드만 돼요=Card lang ba ang kinukuha mo?
+화면이 안 넘어가요=Ang screen ay hindi mapupunta sa susunod na pahina
+글씨가 너무 작아서 안 보여요=Masyadong maliit ang text para mabasa ko

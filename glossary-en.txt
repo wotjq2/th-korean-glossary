@@ -76150,3 +76150,12 @@ PC방 가자=Let's go play games at the internet cafe
 대기 명단에 올려 주세요=Please put me on the waiting list
 30분 정도 기다리셔야 해요=You will have to wait about thirty minutes
 이름 부르면 들어오세요=Please come in when I call your name
+
+# --- 대화 1439: 메신저 자주 쓰는 말 1319 (키오스크) (2026-12-06) ---
+키오스크로 주문하세요=Please order at the kiosk
+사용법을 모르겠어요=I do not know how to use it
+셀프 계산대 어디예요=Where is the self-checkout?
+카드만 돼요=Do you only take cards?
+화면이 안 넘어가요=The screen will not go to the next page
+직원 불러 드릴까요=Should I call a staff member for you?
+글씨가 너무 작아서 안 보여요=The text is too small for me to read
