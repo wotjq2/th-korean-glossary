@@ -43722,3 +43722,7 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 # --- 대화 994: 메신저 자주 쓰는 말 874 (연애 ②) (2026-12-05) ---
 요즘 썸 타는 사람 있어=Es gibt jemanden, den ich in diesen Tagen treffe
 나 좋아하는 사람 생겼어=Ich bin in jemanden verknallt
+
+# --- 대화 995: 메신저 자주 쓰는 말 875 (이별) (2026-12-05) ---
+우리 헤어지자=Lass uns Schluss machen
+다시 만나고 싶어=Ich möchte wieder zusammenkommen
