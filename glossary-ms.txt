@@ -30232,3 +30232,8 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 # --- 대화 1034: 메신저 자주 쓰는 말 914 (~던데) (2026-12-05) ---
 거기 사람 많던데=Sesak di sana ketika saya pergi
 너한테 잘 어울리던데=Ia kelihatan baik pada anda
+
+# --- 대화 1035: 메신저 자주 쓰는 말 915 (~더라고) (2026-12-05) ---
+생각보다 쉽더라고=Ternyata lebih mudah daripada yang saya fikirkan
+거기 진짜 덥더라고=Panas sungguh di sana
+다들 벌써 와 있더라고=Semua orang sudah berada di sana

@@ -43964,3 +43964,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 # --- 대화 1034: 메신저 자주 쓰는 말 914 (~던데) (2026-12-05) ---
 거기 사람 많던데=Es war dort voll, als ich dort war
 너한테 잘 어울리던데=Es stand dir gut
+
+# --- 대화 1035: 메신저 자주 쓰는 말 915 (~더라고) (2026-12-05) ---
+생각보다 쉽더라고=Es stellte sich als einfacher heraus, als ich dachte
+거기 진짜 덥더라고=Es war wirklich heiß dort
+그 사람 착하더라고=Diese Person war wirklich nett
+해 보니까 재밌더라고=Nachdem ich es ausprobiert hatte, hat es Spaß gemacht
+다들 벌써 와 있더라고=Alle waren schon da
