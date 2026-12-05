@@ -44489,3 +44489,11 @@ PC방 가자=Vamos jogar no cibercafé
 장학금 덕분에 등록금 걱정 없어=Graças à bolsa, não preciso me preocupar com mensalidades
 추천서가 필요해=Preciso de uma carta de recomendação
 이번 학기는 장학금 못 받았어=Não consegui bolsa neste semestre
+
+# --- 대화 1375: 메신저 자주 쓰는 말 1255 (승진) (2026-12-06) ---
+승진했어=Fui promovido!
+이번에 과장으로 승진했어=Desta vez fui promovido a gerente
+승진 턱 내야지=Você deve nos tratar para comemorar sua promoção
+승진에서 또 떨어졌어=Não consegui a promoção novamente
+월급도 올랐어=Meu salário também subiu
+책임이 더 커졌어=Minhas responsabilidades cresceram
