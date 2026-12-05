@@ -59305,3 +59305,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 아무 거나 함부로 먹으면 안 돼=Anda tidak boleh makan apa pun
 함부로 판단하지 마=Jangan menilai terlalu cepat
 길에 쓰레기 함부로 버리면 벌금이야=Jika Anda membuang sampah di jalan, Anda akan dikenakan denda
+
+# --- 대화 1289: 메신저 자주 쓰는 말 1169 (억지로) (2026-12-06) ---
+억지로 먹지 마=Jangan memaksakan diri untuk makan
+억지로 웃었어=Aku memaksakan senyum
+억지로 끌려갔어=Saya diseret di luar keinginan saya
+억지로 시키지 마=Jangan memaksaku untuk melakukannya
+억지로 할 필요 없어=Anda tidak perlu memaksakan diri
+문을 억지로 열지 마=Jangan paksa pintu terbuka
