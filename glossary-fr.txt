@@ -69446,3 +69446,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 이 와인이랑 잘 어울리는 음식이 뭐예요=Quel mets accompagne bien ce vin ?
 와인 따개 있어=As-tu un tire-bouchon ?
 너무 달지 않은 걸로 주세요=S'il te plaît, donne-m'en un qui ne soit pas trop sucré
+
+# --- 대화 1328: 메신저 자주 쓰는 말 1208 (피자·패스트푸드) (2026-12-06) ---
+피자 시켜 먹자=Commandons une pizza
+라지 사이즈로 주세요=Une grande taille, s'il vous plaît
+세트로 드릴까요=Vous l’aimeriez sous forme de repas combiné ?
+감자튀김 추가해 주세요=Veuillez ajouter des frites
+콜라는 얼음 빼고 주세요=S'il te plaît, donne-moi le cola sans glace
+반반으로 해 주세요=S'il vous plaît, faites-le moitié-moitié
