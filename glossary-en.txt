@@ -72492,3 +72492,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 울어 봤자 달라지는 거 없어=Crying won't change anything
 후회해 봤자 이미 늦었어=Regretting it won't help, it's already too late
 비싸 봤자 얼마나 비싸겠어=How expensive can it really be?
+
+# --- 대화 939: 메신저 자주 쓰는 말 819 (~길래) (2026-12-05) ---
+비가 오길래 택시 탔어=It was raining, so I took a taxi
+전화를 안 받길래 걱정했어=You did not pick up the phone, so I got worried
+뭐라고 했길래 화가 났어=What did you say to make them so angry?

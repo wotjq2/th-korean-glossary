@@ -59825,3 +59825,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 울어 봤자 달라지는 거 없어=Khóc cũng không thay đổi được gì
 후회해 봤자 이미 늦었어=Hối hận cũng vô ích thôi, đã quá muộn rồi
 비싸 봤자 얼마나 비싸겠어=Nó thực sự có thể đắt đến mức nào?
+
+# --- 대화 939: 메신저 자주 쓰는 말 819 (~길래) (2026-12-05) ---
+비가 오길래 택시 탔어=Trời mưa nên tôi bắt taxi
+전화를 안 받길래 걱정했어=Bạn không bắt máy nên tôi lo lắng
+뭐라고 했길래 화가 났어=Bạn đã nói gì khiến họ tức giận đến vậy?

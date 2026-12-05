@@ -41382,3 +41382,8 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 울어 봤자 달라지는 거 없어=Chorar não vai mudar nada
 후회해 봤자 이미 늦었어=Lamentar não vai ajudar, já é tarde demais
 비싸 봤자 얼마나 비싸겠어=Quão caro pode realmente ser?
+
+# --- 대화 939: 메신저 자주 쓰는 말 819 (~길래) (2026-12-05) ---
+비가 오길래 택시 탔어=Estava chovendo, então peguei um táxi
+전화를 안 받길래 걱정했어=Você não atendeu o telefone, então fiquei preocupado
+뭐라고 했길래 화가 났어=O que você disse para deixá-los tão irritados?

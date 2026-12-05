@@ -42143,3 +42143,8 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 # --- 대화 938: 메신저 자주 쓰는 말 818 (~아 봤자) (2026-12-05) ---
 울어 봤자 달라지는 거 없어=Płacz niczego nie zmieni
 비싸 봤자 얼마나 비싸겠어=Jak drogie to naprawdę może być?
+
+# --- 대화 939: 메신저 자주 쓰는 말 819 (~길래) (2026-12-05) ---
+비가 오길래 택시 탔어=Padało, więc wziąłem taksówkę
+전화를 안 받길래 걱정했어=Nie odebrałeś telefonu, więc się zmartwiłam
+뭐라고 했길래 화가 났어=Co powiedziałeś, że tak ich rozzłościli?
