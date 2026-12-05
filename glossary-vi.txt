@@ -60757,3 +60757,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 식당 예약해 놨어=Tôi đã đặt nhà hàng rồi
 창문 좀 열어 둬=Để cửa sổ mở
 밥 해 놨으니까 먹어=Tôi đã làm đồ ăn rồi, mời mọi người ăn nhé
+
+# --- 대화 1091: 메신저 자주 쓰는 말 971 (~어 보이다) (2026-12-05) ---
+맛있어 보인다=Trông ngon đấy
+오늘 기분 좋아 보이네=Có vẻ như hôm nay bạn đang có tâm trạng tốt
+이거 비싸 보여=Cái này có vẻ đắt
+아파 보여, 괜찮아=Trông bạn ốm quá, bạn ổn chứ?
+살 빠져 보여=Trông bạn như đã giảm cân

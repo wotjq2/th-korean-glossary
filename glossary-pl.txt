@@ -43084,3 +43084,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 창문 좀 열어 둬=Zostaw okno otwarte
 짐 미리 싸 놔=Spakuj swoje torby wcześniej
 밥 해 놨으니까 먹어=Przygotowałem jedzenie, więc proszę, jedz
+
+# --- 대화 1091: 메신저 자주 쓰는 말 971 (~어 보이다) (2026-12-05) ---
+맛있어 보인다=To wygląda smakowicie
+젊어 보이세요=Wyglądasz młodo
+오늘 기분 좋아 보이네=Wyglądasz, jakbyś był dzisiaj w dobrym nastroju
+이거 비싸 보여=To wygląda na drogie
+아파 보여, 괜찮아=Wyglądasz na chorego, wszystko w porządku?
+살 빠져 보여=Wyglądasz, jakbyś schudł

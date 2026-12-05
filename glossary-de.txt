@@ -44333,3 +44333,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 네 거도 사 놨어=Ich habe deine auch gekauft
 창문 좀 열어 둬=Lassen Sie das Fenster offen
 밥 해 놨으니까 먹어=Ich habe Essen gemacht, also iss es bitte
+
+# --- 대화 1091: 메신저 자주 쓰는 말 971 (~어 보이다) (2026-12-05) ---
+맛있어 보인다=Das sieht köstlich aus
+젊어 보이세요=Du siehst jung aus
+오늘 기분 좋아 보이네=Du siehst aus, als wärst du heute gut gelaunt
+이거 비싸 보여=Das sieht teuer aus
+아파 보여, 괜찮아=Du siehst krank aus, geht es dir gut?
+살 빠져 보여=Du siehst aus, als hättest du abgenommen
