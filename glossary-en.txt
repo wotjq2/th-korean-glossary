@@ -72569,3 +72569,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 언제 퇴원해=When are you getting out of the hospital?
 푹 쉬어야 돼=You need to get plenty of rest
 뭐 필요한 거 있어=Is there anything you need?
+
+# --- 대화 951: 메신저 자주 쓰는 말 831 (아기·육아) (2026-12-05) ---
+이유식 시작했어=We started baby food
+애가 밤에 자꾸 깨=My baby keeps waking up at night
+이가 나기 시작했어=The baby started teething
+걸음마 시작했어=The baby started walking
+애 재우고 있어=I'm putting the baby to sleep

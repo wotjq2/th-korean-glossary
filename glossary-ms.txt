@@ -29729,3 +29729,10 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 수술 잘 됐대=Mereka berkata pembedahan berjalan lancar
 푹 쉬어야 돼=Anda perlu banyak berehat
 뭐 필요한 거 있어=Adakah terdapat apa-apa yang anda perlukan?
+
+# --- 대화 951: 메신저 자주 쓰는 말 831 (아기·육아) (2026-12-05) ---
+이유식 시작했어=Kami memulakan makanan bayi
+애가 밤에 자꾸 깨=Bayi saya terus bangun pada waktu malam
+이가 나기 시작했어=Bayi mula tumbuh gigi
+걸음마 시작했어=Bayi itu mula berjalan
+애 재우고 있어=Saya sedang menidurkan bayi itu

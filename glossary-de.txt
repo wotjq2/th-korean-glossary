@@ -43465,3 +43465,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 수술 잘 됐대=Sie sagen, die Operation sei gut verlaufen
 푹 쉬어야 돼=Sie müssen sich ausreichend ausruhen
 뭐 필요한 거 있어=Gibt es etwas, das Sie brauchen?
+
+# --- 대화 951: 메신저 자주 쓰는 말 831 (아기·육아) (2026-12-05) ---
+이유식 시작했어=Wir haben mit Babynahrung begonnen
+애가 밤에 자꾸 깨=Mein Baby wacht nachts ständig auf
+이가 나기 시작했어=Das Baby begann zu zahnen
+걸음마 시작했어=Das Baby begann zu laufen
+애 재우고 있어=Ich lasse das Baby schlafen

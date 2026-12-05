@@ -41458,3 +41458,10 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 언제 퇴원해=Quando você vai sair do hospital?
 푹 쉬어야 돼=Você precisa descansar bastante
 뭐 필요한 거 있어=Há alguma coisa que você precisa?
+
+# --- 대화 951: 메신저 자주 쓰는 말 831 (아기·육아) (2026-12-05) ---
+이유식 시작했어=Começamos a comida para bebê
+애가 밤에 자꾸 깨=Meu bebê continua acordando à noite
+이가 나기 시작했어=O bebê começou a dentição
+걸음마 시작했어=O bebê começou a andar
+애 재우고 있어=Estou colocando o bebê para dormir

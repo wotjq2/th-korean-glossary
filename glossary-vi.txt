@@ -59895,3 +59895,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 언제 퇴원해=Khi nào bạn xuất viện?
 푹 쉬어야 돼=Bạn cần nghỉ ngơi nhiều
 뭐 필요한 거 있어=Bạn có cần gì không?
+
+# --- 대화 951: 메신저 자주 쓰는 말 831 (아기·육아) (2026-12-05) ---
+이유식 시작했어=Chúng tôi bắt đầu thức ăn trẻ em
+애가 밤에 자꾸 깨=Con tôi hay thức giấc vào ban đêm
+이가 나기 시작했어=Bé bắt đầu mọc răng
+걸음마 시작했어=Bé bắt đầu bước đi
+애 재우고 있어=Tôi đang ru em bé ngủ
