@@ -58390,3 +58390,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 눕기 무섭게 잠들었어=Saya tertidur saat saya berbaring
 문 열기 무섭게 손님이 들어왔어=Pelanggan datang saat kami buka
 새 옷 사기 무섭게 살이 쪘어=Segera setelah saya membeli baju baru, berat badan saya bertambah
+
+# --- 대화 1167: 메신저 자주 쓰는 말 1047 (알면서) (2026-12-06) ---
+알면서 왜 물어=Anda sudah tahu, jadi mengapa Anda bertanya?
+알면서 모르는 척하지 마=Jangan berpura-pura tidak tahu
+안 되는 줄 알면서 또 했어=Aku tahu aku tidak seharusnya melakukannya, tapi aku melakukannya lagi
+늦을 줄 알면서 왜 일찍 안 나왔어=Kamu tahu kamu akan terlambat, jadi kenapa kamu tidak berangkat lebih awal?
+다 알면서 모른 척해 줬어=Aku tahu segalanya, tapi aku pura-pura tidak mengetahuinya untukmu

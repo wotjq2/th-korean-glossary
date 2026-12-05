@@ -61310,3 +61310,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 눕기 무섭게 잠들었어=Tôi ngủ thiếp đi ngay khi tôi nằm xuống
 문 열기 무섭게 손님이 들어왔어=Khách hàng đến ngay khi chúng tôi khai trương
 새 옷 사기 무섭게 살이 쪘어=Vừa mua quần áo mới, tôi đã tăng cân
+
+# --- 대화 1167: 메신저 자주 쓰는 말 1047 (알면서) (2026-12-06) ---
+알면서 왜 물어=Biết rồi sao còn hỏi?
+알면서 모르는 척하지 마=Đừng giả vờ như bạn không biết
+안 되는 줄 알면서 또 했어=Tôi biết là không nên nhưng tôi lại làm vậy
+다 알면서 모른 척해 줬어=Anh biết tất cả nhưng anh giả vờ như không biết thay em

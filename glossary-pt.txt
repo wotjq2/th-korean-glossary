@@ -42897,3 +42897,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 눕기 무섭게 잠들었어=Adormeci no momento em que me deitei
 문 열기 무섭게 손님이 들어왔어=Os clientes chegaram no momento em que abrimos
 새 옷 사기 무섭게 살이 쪘어=Assim que comprei roupas novas, ganhei peso
+
+# --- 대화 1167: 메신저 자주 쓰는 말 1047 (알면서) (2026-12-06) ---
+알면서 왜 물어=Você já sabe, então por que está perguntando?
+알면서 모르는 척하지 마=Não finja que não sabe
+안 되는 줄 알면서 또 했어=Eu sabia que não deveria, mas fiz de novo
+늦을 줄 알면서 왜 일찍 안 나왔어=Você sabia que chegaria atrasado, então por que não saiu mais cedo?
+다 알면서 모른 척해 줬어=Eu sabia de tudo, mas fingi não saber para você

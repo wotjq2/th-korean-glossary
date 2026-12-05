@@ -26884,3 +26884,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 수업 끝나기 무섭게 뛰어나갔어=Nang matapos ang klase ay tumakbo na ako palabas
 문 열기 무섭게 손님이 들어왔어=Dumating ang mga customer nang magbukas kami
 새 옷 사기 무섭게 살이 쪘어=Sa sandaling bumili ako ng mga bagong damit, tumaba ako
+
+# --- 대화 1167: 메신저 자주 쓰는 말 1047 (알면서) (2026-12-06) ---
+알면서 왜 물어=Alam mo na, bakit ka nagtatanong?
+알면서 모르는 척하지 마=Huwag kang magpanggap na hindi mo alam
+안 되는 줄 알면서 또 했어=Alam kong hindi dapat, pero ginawa ko ulit
+늦을 줄 알면서 왜 일찍 안 나왔어=Alam mo namang mahuhuli ka kaya bakit hindi ka umalis kanina?
+다 알면서 모른 척해 줬어=Alam ko ang lahat, ngunit nagkunwari akong hindi alam para sa iyo

@@ -74038,3 +74038,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 눕기 무섭게 잠들었어=I fell asleep the moment I lay down
 문 열기 무섭게 손님이 들어왔어=Customers came in the moment we opened
 새 옷 사기 무섭게 살이 쪘어=As soon as I bought new clothes, I gained weight
+
+# --- 대화 1167: 메신저 자주 쓰는 말 1047 (알면서) (2026-12-06) ---
+알면서 왜 물어=You already know, so why are you asking?
+알면서 모르는 척하지 마=Do not pretend you do not know
+안 되는 줄 알면서 또 했어=I knew I should not, but I did it again
+늦을 줄 알면서 왜 일찍 안 나왔어=You knew you would be late, so why didn't you leave earlier?
+다 알면서 모른 척해 줬어=I knew everything, but I pretended not to know for you

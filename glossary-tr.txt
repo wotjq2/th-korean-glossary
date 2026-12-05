@@ -37562,3 +37562,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 눕기 무섭게 잠들었어=Yattığım an uykuya daldım
 문 열기 무섭게 손님이 들어왔어=Açıldığımız anda müşteriler geldi
 새 옷 사기 무섭게 살이 쪘어=Yeni kıyafet alır almaz kilo aldım
+
+# --- 대화 1167: 메신저 자주 쓰는 말 1047 (알면서) (2026-12-06) ---
+알면서 왜 물어=Zaten biliyorsun, peki neden soruyorsun?
+알면서 모르는 척하지 마=Bilmiyormuş gibi davranma
+안 되는 줄 알면서 또 했어=Yapmamam gerektiğini biliyordum ama yine yaptım
+늦을 줄 알면서 왜 일찍 안 나왔어=Geç kalacağını biliyordun, o halde neden daha önce ayrılmadın?
+다 알면서 모른 척해 줬어=Her şeyi biliyordum ama senin için bilmiyormuş gibi davrandım
