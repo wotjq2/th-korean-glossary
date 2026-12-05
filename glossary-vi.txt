@@ -61054,3 +61054,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 링크 다시 보내 주세요=Vui lòng gửi lại liên kết
 지금 제 화면 보이세요=Bạn có thể nhìn thấy màn hình của tôi bây giờ không?
 인터넷이 자꾸 끊겨요=Internet của tôi liên tục bị ngắt kết nối
+
+# --- 대화 1131: 메신저 자주 쓰는 말 1011 (재택근무) (2026-12-05) ---
+집에서 일하니까 편해=Làm việc tại nhà thật thoải mái
+집에 있으면 일에 집중이 안 돼=Tôi không thể tập trung vào công việc ở nhà
+일주일에 두 번 출근해=Tôi đến văn phòng hai lần một tuần
+하루 종일 잠옷 입고 일했어=Tôi làm việc trong bộ đồ ngủ cả ngày
+회의는 온라인으로 해요=Chúng tôi tổ chức các cuộc họp trực tuyến

@@ -26634,3 +26634,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 링크 다시 보내 주세요=Mangyaring ipadala muli ang link
 지금 제 화면 보이세요=Nakikita mo na ba ang screen ko?
 인터넷이 자꾸 끊겨요=Ang aking internet ay patuloy na nadidiskonekta
+
+# --- 대화 1131: 메신저 자주 쓰는 말 1011 (재택근무) (2026-12-05) ---
+집에서 일하니까 편해=Ang pagtatrabaho mula sa bahay ay komportable
+집에 있으면 일에 집중이 안 돼=Hindi ako makapagfocus sa trabaho sa bahay
+일주일에 두 번 출근해=Pumupunta ako sa opisina dalawang beses sa isang linggo
+하루 종일 잠옷 입고 일했어=Nagtrabaho ako sa aking pajama buong araw
+출퇴근 시간이 없어서 좋아=Masarap hindi maglaan ng oras papunta at pauwi sa trabaho
+회의는 온라인으로 해요=Nagdaraos kami ng mga pagpupulong online

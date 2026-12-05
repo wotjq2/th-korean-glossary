@@ -58132,3 +58132,12 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 링크 다시 보내 주세요=Tolong kirim lagi linknya
 지금 제 화면 보이세요=Bisakah kamu melihat layarku sekarang?
 인터넷이 자꾸 끊겨요=Internet saya terus terputus
+
+# --- 대화 1131: 메신저 자주 쓰는 말 1011 (재택근무) (2026-12-05) ---
+오늘 재택근무해=Saya bekerja dari rumah hari ini
+집에서 일하니까 편해=Bekerja dari rumah itu nyaman
+집에 있으면 일에 집중이 안 돼=Saya tidak bisa fokus bekerja di rumah
+일주일에 두 번 출근해=Saya pergi ke kantor dua kali seminggu
+하루 종일 잠옷 입고 일했어=Saya bekerja dengan piyama sepanjang hari
+출퇴근 시간이 없어서 좋아=Senang rasanya tidak menghabiskan waktu berangkat dan pulang kerja
+회의는 온라인으로 해요=Kami mengadakan pertemuan secara online

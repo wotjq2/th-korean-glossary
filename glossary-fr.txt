@@ -67965,3 +67965,12 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 링크 다시 보내 주세요=Veuillez renvoyer le lien
 지금 제 화면 보이세요=Pouvez-vous voir mon écran maintenant ?
 인터넷이 자꾸 끊겨요=Mon Internet continue de se déconnecter
+
+# --- 대화 1131: 메신저 자주 쓰는 말 1011 (재택근무) (2026-12-05) ---
+오늘 재택근무해=Je travaille à domicile aujourd'hui
+집에서 일하니까 편해=Travailler à domicile est confortable
+집에 있으면 일에 집중이 안 돼=Je n'arrive pas à me concentrer sur mon travail à la maison
+일주일에 두 번 출근해=Je vais au bureau deux fois par semaine
+하루 종일 잠옷 입고 일했어=J'ai travaillé en pyjama toute la journée
+출퇴근 시간이 없어서 좋아=C'est bien de ne pas perdre de temps pour aller et revenir du travail
+회의는 온라인으로 해요=Nous organisons des réunions en ligne

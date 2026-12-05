@@ -37305,3 +37305,12 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 링크 다시 보내 주세요=Lütfen bağlantıyı tekrar gönderin
 지금 제 화면 보이세요=Şimdi ekranımı görebiliyor musun?
 인터넷이 자꾸 끊겨요=İnternetim sürekli kesiliyor
+
+# --- 대화 1131: 메신저 자주 쓰는 말 1011 (재택근무) (2026-12-05) ---
+오늘 재택근무해=bugün evden çalışıyorum
+집에서 일하니까 편해=Evden çalışmak rahat
+집에 있으면 일에 집중이 안 돼=Evde işe odaklanamıyorum
+일주일에 두 번 출근해=Haftada iki kez ofise giderim
+하루 종일 잠옷 입고 일했어=Bütün gün pijamalarımla çalıştım
+출퇴근 시간이 없어서 좋아=İşe gidip gelmek için zaman harcamamak güzel
+회의는 온라인으로 해요=Toplantıları çevrimiçi yapıyoruz
