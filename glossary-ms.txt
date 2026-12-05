@@ -28420,3 +28420,13 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 교환 영수증 넣어 놨어=Saya meletakkan resit hadiah supaya anda boleh menukarnya
 진짜 필요했던 건데 고마워=Saya sangat memerlukan ini, terima kasih
 뭐 사 줄까=Awak nak saya belikan apa?
+
+# --- 대화 775: 메신저 자주 쓰는 말 655 (~는 한) (2026-12-05) ---
+네가 있는 한 괜찮아=Selagi awak ada, saya okay
+내가 아는 한 그건 아니야=Setahu saya, itu tidak benar
+할 수 있는 한 도와줄게=Saya akan bantu awak semampu saya
+비만 안 오는 한 갈게=Saya akan pergi selagi tidak hujan
+살아 있는 한 포기 안 해=Saya tidak akan berputus asa selagi saya masih hidup
+시간이 되는 한 갈게=Saya akan pergi selagi saya ada masa
+네가 사과하지 않는 한 용서 못 해=Saya tak boleh maafkan awak melainkan awak minta maaf
+특별한 일이 없는 한 참석할게=Kecuali ada sesuatu yang timbul, saya akan hadir

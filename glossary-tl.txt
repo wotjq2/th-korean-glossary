@@ -24199,3 +24199,12 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 교환 영수증 넣어 놨어=Naglagay ako ng resibo ng regalo para mapalitan mo
 진짜 필요했던 건데 고마워=Kailangan ko talaga ito, salamat
 뭐 사 줄까=Ano gusto mong bilhin kita?
+
+# --- 대화 775: 메신저 자주 쓰는 말 655 (~는 한) (2026-12-05) ---
+네가 있는 한 괜찮아=Basta andito ka, okay lang ako
+내가 아는 한 그건 아니야=Sa pagkakaalam ko, hindi iyon totoo
+할 수 있는 한 도와줄게=Tutulungan kita sa abot ng aking makakaya
+비만 안 오는 한 갈게=Pupunta ako hangga't hindi umuulan
+살아 있는 한 포기 안 해=Hindi ako susuko hangga't nabubuhay ako
+시간이 되는 한 갈게=Pupunta ako hangga't may oras ako
+네가 사과하지 않는 한 용서 못 해=Hindi kita mapapatawad hangga't hindi ka humihingi ng tawad

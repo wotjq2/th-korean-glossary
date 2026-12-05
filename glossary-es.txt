@@ -65544,3 +65544,13 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 교환 영수증 넣어 놨어=Te puse un recibo de regalo para que puedas cambiarlo.
 진짜 필요했던 건데 고마워=Realmente necesitaba esto, gracias
 뭐 사 줄까=¿Qué quieres que te compre?
+
+# --- 대화 775: 메신저 자주 쓰는 말 655 (~는 한) (2026-12-05) ---
+네가 있는 한 괜찮아=Mientras estés aquí, estoy bien
+내가 아는 한 그건 아니야=Hasta donde yo sé, eso no es cierto.
+할 수 있는 한 도와줄게=Te ayudaré tanto como pueda
+비만 안 오는 한 갈게=Iré mientras no llueva
+살아 있는 한 포기 안 해=No me rendiré mientras esté vivo
+시간이 되는 한 갈게=Iré mientras tenga tiempo
+네가 사과하지 않는 한 용서 못 해=No puedo perdonarte a menos que te disculpes
+특별한 일이 없는 한 참석할게=A menos que surja algo, asistiré.

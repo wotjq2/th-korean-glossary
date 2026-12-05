@@ -34834,3 +34834,13 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 교환 영수증 넣어 놨어=Değiştirebilmeniz için hediye makbuzunu koydum
 진짜 필요했던 건데 고마워=Buna gerçekten ihtiyacım vardı, teşekkürler
 뭐 사 줄까=Sana ne almamı istiyorsun?
+
+# --- 대화 775: 메신저 자주 쓰는 말 655 (~는 한) (2026-12-05) ---
+네가 있는 한 괜찮아=Sen burada olduğun sürece ben iyiyim
+내가 아는 한 그건 아니야=Bildiğim kadarıyla bu doğru değil
+할 수 있는 한 도와줄게=elimden geldiğince sana yardım edeceğim
+비만 안 오는 한 갈게=Yağmur yağmadığı sürece gideceğim
+살아 있는 한 포기 안 해=Yaşadığım sürece vazgeçmeyeceğim
+시간이 되는 한 갈게=Vaktim olduğu sürece gideceğim
+네가 사과하지 않는 한 용서 못 해=Özür dilemediğin sürece seni affedemem
+특별한 일이 없는 한 참석할게=Bir aksilik olmazsa katılacağım
