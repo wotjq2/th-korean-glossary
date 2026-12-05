@@ -62798,3 +62798,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이 시리즈 완결됐어=Bộ này đã xong chưa?
 음료는 무료예요=Đồ uống được miễn phí
 신간 나왔대=Họ nói tập mới đã ra rồi
+
+# --- 대화 1364: 메신저 자주 쓰는 말 1244 (방탈출 카페) (2026-12-06) ---
+방탈출 하러 가자=Hãy đi làm một phòng thoát hiểm
+제한 시간은 한 시간이에요=Thời hạn là một giờ
+힌트 하나만 주세요=Xin vui lòng cho chúng tôi chỉ một gợi ý
+이 자물쇠 비밀번호가 뭘까=Mã của ổ khóa này có thể là gì?
+무서운 테마는 싫어=Tôi không thích những chủ đề đáng sợ
+탈출 성공했어=Chúng ta đã trốn thoát thành công!

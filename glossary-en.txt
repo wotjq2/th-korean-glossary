@@ -75569,3 +75569,11 @@ PC방 가자=Let's go play games at the internet cafe
 이 시리즈 완결됐어=Has this series finished?
 음료는 무료예요=Drinks are free
 신간 나왔대=They say the new volume is out
+
+# --- 대화 1364: 메신저 자주 쓰는 말 1244 (방탈출 카페) (2026-12-06) ---
+방탈출 하러 가자=Let's go do an escape room
+제한 시간은 한 시간이에요=The time limit is one hour
+힌트 하나만 주세요=Please give us just one hint
+이 자물쇠 비밀번호가 뭘까=What could the code for this lock be?
+무서운 테마는 싫어=I do not like the scary themes
+탈출 성공했어=We escaped successfully!

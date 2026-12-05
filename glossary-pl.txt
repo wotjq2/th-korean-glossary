@@ -45140,3 +45140,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이 시리즈 완결됐어=Czy ta seria się skończyła?
 음료는 무료예요=Napoje są bezpłatne
 신간 나왔대=Mówią, że wyszedł nowy tom
+
+# --- 대화 1364: 메신저 자주 쓰는 말 1244 (방탈출 카페) (2026-12-06) ---
+방탈출 하러 가자=Chodźmy zrobić escape room
+제한 시간은 한 시간이에요=Limit czasu wynosi jedną godzinę
+힌트 하나만 주세요=Proszę o jedną wskazówkę
+이 자물쇠 비밀번호가 뭘까=Jaki może być kod do tego zamka?
+무서운 테마는 싫어=Nie lubię strasznych tematów
+탈출 성공했어=Udało nam się uciec!

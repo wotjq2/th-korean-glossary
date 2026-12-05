@@ -28376,3 +28376,11 @@ PC방 가자=Maglaro tayo sa internet cafe
 이 시리즈 완결됐어=Natapos na ba ang seryeng ito?
 음료는 무료예요=Libre ang inumin
 신간 나왔대=Lumabas na daw ang bagong volume
+
+# --- 대화 1364: 메신저 자주 쓰는 말 1244 (방탈출 카페) (2026-12-06) ---
+방탈출 하러 가자=Gawa tayo ng escape room
+제한 시간은 한 시간이에요=Ang limitasyon sa oras ay isang oras
+힌트 하나만 주세요=Mangyaring bigyan kami ng isang pahiwatig lamang
+이 자물쇠 비밀번호가 뭘까=Ano kaya ang code para sa lock na ito?
+무서운 테마는 싫어=Hindi ko gusto ang mga nakakatakot na tema
+탈출 성공했어=Matagumpay kaming nakatakas!

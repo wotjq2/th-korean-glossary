@@ -39058,3 +39058,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이 시리즈 완결됐어=Bu dizi bitti mi?
 음료는 무료예요=İçecekler ücretsizdir
 신간 나왔대=Yeni cildin çıktığını söylüyorlar
+
+# --- 대화 1364: 메신저 자주 쓰는 말 1244 (방탈출 카페) (2026-12-06) ---
+방탈출 하러 가자=Hadi gidip bir kaçış odası yapalım
+제한 시간은 한 시간이에요=Zaman sınırı bir saattir
+힌트 하나만 주세요=Lütfen bize tek bir ipucu verin
+이 자물쇠 비밀번호가 뭘까=Bu kilidin kodu ne olabilir?
+무서운 테마는 싫어=Korkutucu temaları sevmiyorum
+탈출 성공했어=Başarıyla kurtulduk!

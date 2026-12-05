@@ -46398,3 +46398,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 하루 종일 만화만 봤어=Ich lese den ganzen Tag Comics
 이 시리즈 완결됐어=Ist diese Serie fertig?
 음료는 무료예요=Getränke sind kostenlos
+
+# --- 대화 1364: 메신저 자주 쓰는 말 1244 (방탈출 카페) (2026-12-06) ---
+방탈출 하러 가자=Lass uns einen Escape Room machen
+제한 시간은 한 시간이에요=Die Frist beträgt eine Stunde
+힌트 하나만 주세요=Bitte geben Sie uns nur einen Hinweis
+이 자물쇠 비밀번호가 뭘까=Wie könnte der Code für dieses Schloss lauten?
+무서운 테마는 싫어=Ich mag die gruseligen Themen nicht
+탈출 성공했어=Wir sind erfolgreich entkommen!

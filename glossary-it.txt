@@ -42493,3 +42493,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이 시리즈 완결됐어=Questa serie è finita?
 음료는 무료예요=Le bevande sono gratuite
 신간 나왔대=Dicono che è uscito il nuovo volume
+
+# --- 대화 1364: 메신저 자주 쓰는 말 1244 (방탈출 카페) (2026-12-06) ---
+방탈출 하러 가자=Andiamo a fare un'escape room
+제한 시간은 한 시간이에요=Il limite temporale è di un'ora
+힌트 하나만 주세요=Per favore, dacci solo un suggerimento
+이 자물쇠 비밀번호가 뭘까=Quale potrebbe essere il codice di questa serratura?
+무서운 테마는 싫어=Non mi piacciono i temi spaventosi
+탈출 성공했어=Siamo fuggiti con successo!
