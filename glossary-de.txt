@@ -46350,3 +46350,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 잠깐 눈 좀 붙일게=Ich werde ein kurzes Nickerchen machen
 잠깐 사이에 다 팔렸어=Es war alles innerhalb kürzester Zeit ausverkauft
 잠깐만 시간 내 줄 수 있어=Können Sie mir einen Moment Zeit nehmen?
+
+# --- 대화 1358: 메신저 자주 쓰는 말 1238 (이삿짐 센터) (2026-12-06) ---
+이삿짐 센터 예약했어=Ich habe eine Umzugsfirma gebucht
+깨지는 물건 조심해 주세요=Bitte seien Sie vorsichtig mit den zerbrechlichen Gegenständen
+사다리차 필요해요=Brauchen wir einen Leiterwagen?
+냉장고는 어디에 둘까요=Wo sollen wir den Kühlschrank aufstellen?
+짐이 생각보다 많네=Ich habe mehr Dinge zu bewegen, als ich dachte

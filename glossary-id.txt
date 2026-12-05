@@ -59846,3 +59846,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 잠깐 눈 좀 붙일게=Saya akan tidur siang sebentar
 잠깐 사이에 다 팔렸어=Semuanya terjual habis dalam waktu singkat
 잠깐만 시간 내 줄 수 있어=Bisakah Anda meluangkan waktu sebentar?
+
+# --- 대화 1358: 메신저 자주 쓰는 말 1238 (이삿짐 센터) (2026-12-06) ---
+이삿짐 센터 예약했어=Saya memesan perusahaan pindahan
+깨지는 물건 조심해 주세요=Harap berhati-hati dengan barang yang rapuh
+사다리차 필요해요=Apakah kita memerlukan truk tangga?
+냉장고는 어디에 둘까요=Di mana sebaiknya kita meletakkan kulkas?
+짐이 생각보다 많네=Saya memiliki lebih banyak hal untuk dipindahkan daripada yang saya kira
