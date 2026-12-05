@@ -42547,3 +42547,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 노트북 좀 봐 줄래=Czy możesz przez chwilę popilnować mojego laptopa?
 조용한 데 없을까=Czy jest gdzieś cicho?
 여기서 공부하면 집중 잘 돼=Ucząc się tutaj, mogę się dobrze skoncentrować
+
+# --- 대화 1009: 메신저 자주 쓰는 말 889 (도서관) (2026-12-05) ---
+책 빌리고 싶어요=Chciałbym pożyczyć książkę
+책 반납하러 왔어요=Przyszedłem zwrócić książkę
+연체됐어요=Termin już minął
+도서관 회원 카드 만들고 싶어요=Chciałbym otrzymać kartę biblioteczną
+몇 권까지 빌릴 수 있어요=Ile książek mogę wypożyczyć?
+이 책 어디 있어요=Gdzie jest ta książka?

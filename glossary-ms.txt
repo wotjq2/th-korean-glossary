@@ -30074,3 +30074,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 노트북 좀 봐 줄래=Bolehkah anda menonton komputer riba saya sebentar?
 조용한 데 없을까=Adakah terdapat tempat yang sunyi?
 여기서 공부하면 집중 잘 돼=Saya boleh menumpukan perhatian dengan baik apabila saya belajar di sini
+
+# --- 대화 1009: 메신저 자주 쓰는 말 889 (도서관) (2026-12-05) ---
+책 빌리고 싶어요=Saya ingin meminjam buku
+책 반납하러 왔어요=Saya datang untuk memulangkan buku
+연체됐어요=Tarikh akhir telah pun berlalu
+도서관 회원 카드 만들고 싶어요=Saya ingin mendapatkan kad perpustakaan
+몇 권까지 빌릴 수 있어요=Berapa banyak buku yang boleh saya pinjam?
+이 책 어디 있어요=Di manakah buku ini?

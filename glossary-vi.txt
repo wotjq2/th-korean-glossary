@@ -60234,3 +60234,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 노트북 좀 봐 줄래=Bạn có thể xem máy tính xách tay của tôi một lát được không?
 조용한 데 없을까=Có nơi nào yên tĩnh không?
 여기서 공부하면 집중 잘 돼=Tôi có thể tập trung tốt khi học ở đây
+
+# --- 대화 1009: 메신저 자주 쓰는 말 889 (도서관) (2026-12-05) ---
+책 빌리고 싶어요=Tôi muốn mượn một cuốn sách
+책 반납하러 왔어요=Tôi đến để trả lại một cuốn sách
+연체됐어요=Ngày đáo hạn đã trôi qua
+도서관 회원 카드 만들고 싶어요=Tôi muốn nhận thẻ thư viện
+몇 권까지 빌릴 수 있어요=Tôi có thể mượn bao nhiêu cuốn sách?
+이 책 어디 있어요=Cuốn sách này ở đâu?

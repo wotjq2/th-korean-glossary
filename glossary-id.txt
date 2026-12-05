@@ -57322,3 +57322,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 여기 자리 있어요=Kursi ini sudah dipesan?
 조용한 데 없을까=Apakah ada tempat yang sepi?
 여기서 공부하면 집중 잘 돼=Saya dapat berkonsentrasi dengan baik ketika saya belajar di sini
+
+# --- 대화 1009: 메신저 자주 쓰는 말 889 (도서관) (2026-12-05) ---
+책 빌리고 싶어요=Saya ingin meminjam buku
+책 반납하러 왔어요=Saya datang untuk mengembalikan buku
+연체됐어요=Tanggal jatuh tempo telah berlalu
+도서관 회원 카드 만들고 싶어요=Saya ingin mendapatkan kartu perpustakaan
+몇 권까지 빌릴 수 있어요=Berapa banyak buku yang bisa saya pinjam?
+이 책 어디 있어요=Dimana buku ini?

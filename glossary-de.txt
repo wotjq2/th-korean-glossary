@@ -43806,3 +43806,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 콘센트 있는 자리 있어요=Gibt es einen Sitzplatz mit Steckdose?
 여기 자리 있어요=Ist dieser Platz belegt?
 여기서 공부하면 집중 잘 돼=Wenn ich hier lerne, kann ich mich gut konzentrieren
+
+# --- 대화 1009: 메신저 자주 쓰는 말 889 (도서관) (2026-12-05) ---
+책 빌리고 싶어요=Ich möchte mir ein Buch ausleihen
+책 반납하러 왔어요=Ich bin gekommen, um ein Buch zurückzugeben
+연체됐어요=Der Fälligkeitstermin ist bereits verstrichen
+도서관 회원 카드 만들고 싶어요=Ich möchte einen Bibliotheksausweis erhalten
+몇 권까지 빌릴 수 있어요=Wie viele Bücher kann ich ausleihen?
+이 책 어디 있어요=Wo ist dieses Buch?

@@ -39889,3 +39889,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 노트북 좀 봐 줄래=Puoi guardare il mio portatile per un momento?
 조용한 데 없을까=C'è un posto tranquillo?
 여기서 공부하면 집중 잘 돼=Riesco a concentrarmi bene quando studio qui
+
+# --- 대화 1009: 메신저 자주 쓰는 말 889 (도서관) (2026-12-05) ---
+책 빌리고 싶어요=Vorrei prendere in prestito un libro
+책 반납하러 왔어요=Sono venuto a restituire un libro
+연체됐어요=La data di scadenza è già passata
+도서관 회원 카드 만들고 싶어요=Vorrei prendere la tessera della biblioteca
+몇 권까지 빌릴 수 있어요=Quanti libri posso prendere in prestito?
+이 책 어디 있어요=Dov'è questo libro?

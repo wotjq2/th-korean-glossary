@@ -41798,3 +41798,11 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 여기 자리 있어요=Este assento está ocupado?
 조용한 데 없을까=Existe algum lugar tranquilo?
 여기서 공부하면 집중 잘 돼=Posso me concentrar bem quando estudo aqui
+
+# --- 대화 1009: 메신저 자주 쓰는 말 889 (도서관) (2026-12-05) ---
+책 빌리고 싶어요=Eu gostaria de pegar um livro emprestado
+책 반납하러 왔어요=vim devolver um livro
+연체됐어요=A data de vencimento já passou
+도서관 회원 카드 만들고 싶어요=Eu gostaria de obter um cartão da biblioteca
+몇 권까지 빌릴 수 있어요=Quantos livros posso emprestar?
+이 책 어디 있어요=Onde está este livro?
