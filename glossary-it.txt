@@ -42451,3 +42451,12 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 사다리차 필요해요=Abbiamo bisogno di un'autoscala?
 냉장고는 어디에 둘까요=Dove dovremmo mettere il frigorifero?
 짐이 생각보다 많네=Ho più cose da spostare di quanto pensassi
+
+# --- 대화 1359: 메신저 자주 쓰는 말 1239 (면세점) (2026-12-06) ---
+면세점에서 화장품 샀어=Ho comprato cosmetici al negozio duty-free
+면세 한도가 얼마예요=Qual è il limite del duty-free?
+출국 전에 찾아가세요=Per favore, ritiralo prima di lasciare il paese
+인도장이 어디예요=Dov'è il banco di ritiro duty-free?
+술은 몇 병까지 돼요=Quante bottiglie di alcol posso portare?
+인터넷 면세점이 더 싸=Il negozio duty-free online è più economico
+면세점 구경하다 비행기 놓칠 뻔했어=Ho quasi perso il volo guardandomi intorno nei negozi duty-free
