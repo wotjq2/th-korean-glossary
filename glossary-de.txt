@@ -43884,3 +43884,7 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 주말 중에 아무 때나 괜찮아=Jeder Zeitpunkt am Wochenende ist in Ordnung
 평일 저녁은 어때=Wie wäre es mit einem Abend unter der Woche?
 그럼 토요일 2시로 하자=Dann machen wir es am Samstag um 14 Uhr
+
+# --- 대화 1022: 메신저 자주 쓰는 말 902 (~면 안 돼?) (2026-12-05) ---
+한 입만 먹으면 안 돼=Kann ich nur einen Bissen haben?
+나도 같이 가면 안 돼=Kann ich auch kommen?

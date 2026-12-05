@@ -57398,3 +57398,8 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 주말 중에 아무 때나 괜찮아=Kapan saja di akhir pekan baik-baik saja
 평일 저녁은 어때=Bagaimana kalau malam hari kerja?
 그럼 토요일 2시로 하자=Kalau begitu ayo kita buat hari Sabtu jam 2
+
+# --- 대화 1022: 메신저 자주 쓰는 말 902 (~면 안 돼?) (2026-12-05) ---
+오늘 자고 가면 안 돼=Bisakah saya menginap malam ini?
+한 입만 먹으면 안 돼=Bolehkah aku makan satu gigitan saja?
+나도 같이 가면 안 돼=Bolehkah saya ikut juga?

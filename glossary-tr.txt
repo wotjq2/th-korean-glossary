@@ -36558,3 +36558,7 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 주말 중에 아무 때나 괜찮아=Hafta sonu herhangi bir saat iyidir
 평일 저녁은 어때=Hafta içi bir akşama ne dersiniz?
 그럼 토요일 2시로 하자=O zaman cumartesi saat 2'de yapalım
+
+# --- 대화 1022: 메신저 자주 쓰는 말 902 (~면 안 돼?) (2026-12-05) ---
+한 입만 먹으면 안 돼=Sadece bir ısırık alabilir miyim?
+나도 같이 가면 안 돼=Ben de gelebilir miyim?

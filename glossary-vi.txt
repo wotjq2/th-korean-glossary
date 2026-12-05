@@ -60311,3 +60311,8 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 주말 중에 아무 때나 괜찮아=Cuối tuần lúc nào cũng được
 평일 저녁은 어때=Thế còn một buổi tối các ngày trong tuần thì sao?
 그럼 토요일 2시로 하자=Vậy thì hãy tổ chức vào thứ bảy lúc 2 giờ nhé
+
+# --- 대화 1022: 메신저 자주 쓰는 말 902 (~면 안 돼?) (2026-12-05) ---
+오늘 자고 가면 안 돼=Tôi có thể ở lại đêm nay được không?
+한 입만 먹으면 안 돼=Tôi có thể ăn một miếng thôi được không?
+나도 같이 가면 안 돼=Tôi cũng có thể đến được chứ?
