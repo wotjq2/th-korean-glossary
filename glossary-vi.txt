@@ -60706,3 +60706,15 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 # --- 대화 1085: 메신저 자주 쓰는 말 965 (~다시피) (2026-12-05) ---
 보시다시피 자리가 없어요=Như bạn có thể thấy, không có chỗ ngồi
 내가 말했다시피 그건 안 돼=Như tôi đã nói, điều đó là không thể
+
+# --- 대화 1086: 메신저 자주 쓰는 말 966 (졸업식) (2026-12-05) ---
+졸업식 언제야=Lễ tốt nghiệp của bạn diễn ra khi nào?
+꽃다발 사 갈게=Tôi sẽ mang theo một bó hoa
+졸업 사진 같이 찍자=Cùng nhau chụp ảnh tốt nghiệp nào
+드디어 졸업이다=Cuối cùng cũng tốt nghiệp
+졸업하고 뭐 할 거야=Bạn định làm gì sau khi tốt nghiệp?
+졸업장 받았어=tôi đã nhận được bằng tốt nghiệp
+학사모 쓰니까 실감 난다=Đội mũ tốt nghiệp khiến bạn có cảm giác như thật
+부모님도 졸업식에 오셔=Bố mẹ bạn cũng đến dự buổi lễ phải không?
+4년이 금방 갔네=Bốn năm trôi qua thật nhanh
+졸업하면 자주 못 보겠다=Chúng ta sẽ không gặp nhau thường xuyên sau khi tốt nghiệp
