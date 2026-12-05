@@ -60431,3 +60431,11 @@ PC방 가자=Ayo main game di warnet
 사진 좀 보내 줘=Tolong kirimkan saya beberapa foto
 약은 저녁에 한 번 먹여 줘=Berikan obatnya satu kali pada malam hari
 열쇠는 경비실에 맡겨 둘게=Saya akan meninggalkan kuncinya di kantor keamanan
+
+# --- 대화 1435: 메신저 자주 쓰는 말 1315 (영수증·환불) (2026-12-06) ---
+영수증 없으면 환불 안 돼요=Anda tidak bisa mendapatkan pengembalian dana tanpa tanda terima
+영수증 버렸어=Saya membuang tanda terimanya
+영수증은 필요 없어요=Saya tidak memerlukan tanda terima
+카드 영수증도 주세요=Tolong berikan saya tanda terima kartunya juga
+금액이 잘못 찍혔어요=Jumlah yang dibebankan salah
+일주일 안에 가져오시면 돼요=Anda dapat mengembalikannya dalam waktu seminggu

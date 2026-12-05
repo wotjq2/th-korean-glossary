@@ -63335,3 +63335,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 사진 좀 보내 줘=Xin vui lòng gửi cho tôi một số hình ảnh
 약은 저녁에 한 번 먹여 줘=Cho nó uống thuốc một lần vào buổi tối
 열쇠는 경비실에 맡겨 둘게=Tôi sẽ để chìa khóa ở văn phòng bảo vệ
+
+# --- 대화 1435: 메신저 자주 쓰는 말 1315 (영수증·환불) (2026-12-06) ---
+영수증 없으면 환불 안 돼요=Bạn không thể nhận được tiền hoàn lại nếu không có biên nhận
+영수증 버렸어=Tôi đã ném biên lai
+영수증은 필요 없어요=Tôi không cần biên lai
+카드 영수증도 주세요=Vui lòng đưa cho tôi biên nhận thẻ nữa
+금액이 잘못 찍혔어요=Số tiền được tính không chính xác
+일주일 안에 가져오시면 돼요=Bạn có thể mang nó trở lại trong vòng một tuần

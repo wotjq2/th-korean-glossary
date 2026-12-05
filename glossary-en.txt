@@ -76120,3 +76120,11 @@ PC방 가자=Let's go play games at the internet cafe
 사진 좀 보내 줘=Please send me some photos
 약은 저녁에 한 번 먹여 줘=Give it its medicine once in the evening
 열쇠는 경비실에 맡겨 둘게=I will leave the key at the security office
+
+# --- 대화 1435: 메신저 자주 쓰는 말 1315 (영수증·환불) (2026-12-06) ---
+영수증 없으면 환불 안 돼요=You cannot get a refund without a receipt
+영수증 버렸어=I threw away the receipt
+영수증은 필요 없어요=I do not need a receipt
+카드 영수증도 주세요=Please give me the card receipt too
+금액이 잘못 찍혔어요=The amount was charged incorrectly
+일주일 안에 가져오시면 돼요=You can bring it back within a week

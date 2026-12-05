@@ -45677,3 +45677,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 사진 좀 보내 줘=Proszę o przesłanie kilku zdjęć
 약은 저녁에 한 번 먹여 줘=Daj mu lekarstwo raz wieczorem
 열쇠는 경비실에 맡겨 둘게=Zostawię klucz w biurze ochrony
+
+# --- 대화 1435: 메신저 자주 쓰는 말 1315 (영수증·환불) (2026-12-06) ---
+영수증 없으면 환불 안 돼요=Bez paragonu nie możesz otrzymać zwrotu pieniędzy
+영수증 버렸어=Wyrzuciłem paragon
+영수증은 필요 없어요=Nie potrzebuję rachunku
+카드 영수증도 주세요=Proszę też o pokwitowanie karty
+금액이 잘못 찍혔어요=Kwota została naliczona błędnie
+일주일 안에 가져오시면 돼요=Możesz go zwrócić w ciągu tygodnia
