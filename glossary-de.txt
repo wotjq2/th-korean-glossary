@@ -43953,3 +43953,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 남도 아니고 그냥 말해=Wir sind keine Fremden, also sag es mir einfach
 매일도 아니고 한 번인데 뭐=Es ist nicht jeden Tag, es ist nur einmal
 공짜도 아니고 돈 냈잖아=Es war nicht kostenlos, ich habe dafür bezahlt
+
+# --- 대화 1033: 메신저 자주 쓰는 말 913 (~기만 하면) (2026-12-05) ---
+합격하기만 하면 소원이 없겠어=Wenn ich einfach bestehe, habe ich keine Wünsche mehr
+시키기만 하면 다 할게=Ich werde tun, was auch immer du von mir verlangst
+주말이 되기만 하면 비가 와=Jedes Mal, wenn das Wochenende kommt, regnet es
+시험 보기만 하면 긴장돼=Ich werde jedes Mal nervös, wenn ich einen Test mache
+돈이 생기기만 하면 다 써 버려=Wann immer ich Geld bekomme, gebe ich alles aus

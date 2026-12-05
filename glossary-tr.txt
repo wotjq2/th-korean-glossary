@@ -36629,3 +36629,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 남도 아니고 그냥 말해=Biz yabancı değiliz, o yüzden söyle bana
 매일도 아니고 한 번인데 뭐=Her gün değil, sadece bir kez
 공짜도 아니고 돈 냈잖아=Bedava değildi, parasını ödedim
+
+# --- 대화 1033: 메신저 자주 쓰는 말 913 (~기만 하면) (2026-12-05) ---
+합격하기만 하면 소원이 없겠어=Eğer geçersem, isteyebileceğim başka bir şey kalmayacak
+시키기만 하면 다 할게=benden ne istersen yapacağım
+주말이 되기만 하면 비가 와=Her hafta sonu geldiğinde yağmur yağar
+돈이 생기기만 하면 다 써 버려=Ne zaman param olsa hepsini harcıyorum
