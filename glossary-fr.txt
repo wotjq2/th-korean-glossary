@@ -66755,3 +66755,11 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 이 정도면 이긴 셈이야=À ce stade, nous avons pratiquement gagné
 결국 내가 산 셈이네=Donc au final, j'ai payé
 매일 본 셈이야=En gros, on se voyait tous les jours
+
+# --- 대화 946: 메신저 자주 쓰는 말 826 (이사 준비) (2026-12-05) ---
+이사 견적 받아 봤어=J'ai reçu un devis d'une entreprise de déménagement
+이삿짐센터 불렀어=J'ai réservé une entreprise de déménagement
+박스가 모자라=je n'ai pas assez de cartons
+버릴 게 너무 많아=Il y a tellement de choses à jeter
+새 집 주소 보내 줄게=je t'enverrai ma nouvelle adresse
+이사 끝나면 집들이 할게=J'organiserai une pendaison de crémaillère après mon déménagement
