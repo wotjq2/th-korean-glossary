@@ -35233,3 +35233,13 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 피곤하긴 한데 괜찮아=Yorgunum ama iyiyim
 하긴 했는데 자신이 없어=Ben yaptım ama bu konuda kendime güvenmiyorum
 먹긴 먹었는데 아직 배고파=Yemek yedim ama hala açım
+
+# --- 대화 820: 메신저 자주 쓰는 말 700 (~ㄴ 듯) (2026-12-05) ---
+내일 비 올 듯=Yarın yağmur yağacak gibi görünüyor
+나 감기 걸린 듯=Sanırım üşüttüm
+걔 화난 듯=Sanırım kızgınlar
+이거 고장 난 듯=sanırım bu bozuldu
+오늘 좀 늦을 듯=Muhtemelen bugün biraz geç kalacağım
+이번 주는 못 만날 듯=Muhtemelen bu hafta buluşamayacağım
+배터리 곧 꺼질 듯=Telefonumun pili neredeyse boş
+이거 대박 날 듯=Bunun büyük bir hit olacağını düşünüyorum

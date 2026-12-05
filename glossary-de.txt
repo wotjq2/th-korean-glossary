@@ -42541,3 +42541,12 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 하긴 했는데 자신이 없어=Ich habe es getan, bin mir aber nicht sicher
 좋긴 좋은데 너무 멀어=Es ist schön, aber es ist zu weit
 먹긴 먹었는데 아직 배고파=Ich habe zwar gegessen, aber ich habe immer noch Hunger
+
+# --- 대화 820: 메신저 자주 쓰는 말 700 (~ㄴ 듯) (2026-12-05) ---
+내일 비 올 듯=Es sieht so aus, als würde es morgen regnen
+나 감기 걸린 듯=Ich glaube, ich habe mich erkältet
+걔 화난 듯=Ich glaube, sie sind wütend
+이거 고장 난 듯=Ich denke, das ist kaputt
+오늘 좀 늦을 듯=Ich komme heute wahrscheinlich etwas zu spät
+이번 주는 못 만날 듯=Ich kann mich diese Woche wahrscheinlich nicht treffen
+배터리 곧 꺼질 듯=Der Akku meines Telefons ist fast leer

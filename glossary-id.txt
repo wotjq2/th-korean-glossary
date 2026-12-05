@@ -56070,3 +56070,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 하긴 했는데 자신이 없어=Aku melakukannya, tapi aku tidak yakin tentang hal itu
 좋긴 좋은데 너무 멀어=Itu bagus, tapi itu terlalu jauh
 먹긴 먹었는데 아직 배고파=Aku sudah makan, tapi aku masih lapar
+
+# --- 대화 820: 메신저 자주 쓰는 말 700 (~ㄴ 듯) (2026-12-05) ---
+내일 비 올 듯=Sepertinya besok akan turun hujan
+나 감기 걸린 듯=Sepertinya aku masuk angin
+걔 화난 듯=Saya pikir mereka marah
+이거 고장 난 듯=Menurutku ini rusak
+오늘 좀 늦을 듯=Saya mungkin akan sedikit terlambat hari ini
+이번 주는 못 만날 듯=Saya mungkin tidak bisa bertemu minggu ini
+배터리 곧 꺼질 듯=Baterai ponselku hampir habis
