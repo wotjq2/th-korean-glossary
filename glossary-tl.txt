@@ -24820,3 +24820,11 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 여기 신호가 약해=Mahina ang signal dito
 핫스팟 좀 켜 줄래=Maaari mo bang ibahagi sa akin ang internet ng iyong telepono?
 공유기 껐다 켜 봐=Subukang i-off at i-on ang router
+
+# --- 대화 848: 메신저 자주 쓰는 말 728 (어린이집·유치원) (2026-12-05) ---
+어린이집에 애 데리러 가야 돼=Kailangan kong kunin ang anak ko sa daycare
+애가 열이 나서 오늘 못 보내요=Nilalagnat ang anak ko kaya hindi ko sila maipadala ngayon
+유치원 버스 몇 시에 와요=Anong oras darating ang kindergarten bus?
+오늘 좀 늦게 데리러 갈게요=Susunduin ko sila ng medyo late ngayon
+애가 적응을 잘하고 있어요=Nasasanay na ba ang anak ko?
+낮잠은 잘 잤어요=Nakatulog ba sila ng maayos?

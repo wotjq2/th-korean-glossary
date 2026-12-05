@@ -29034,3 +29034,10 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 여기 신호가 약해=Isyarat lemah di sini
 핫스팟 좀 켜 줄래=Bolehkah anda berkongsi internet telefon anda dengan saya?
 공유기 껐다 켜 봐=Cuba matikan dan hidupkan penghala
+
+# --- 대화 848: 메신저 자주 쓰는 말 728 (어린이집·유치원) (2026-12-05) ---
+어린이집에 애 데리러 가야 돼=Saya perlu pergi mendapatkan anak saya dari taska
+애가 열이 나서 오늘 못 보내요=Anak saya demam, jadi saya tidak dapat menghantarnya hari ini
+유치원 버스 몇 시에 와요=Pukul berapa bas tadika datang?
+오늘 좀 늦게 데리러 갈게요=Saya akan mengambil mereka lewat sedikit hari ini
+애가 적응을 잘하고 있어요=Adakah anak saya membiasakannya dengan baik?

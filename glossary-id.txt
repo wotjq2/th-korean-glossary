@@ -56289,3 +56289,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 여기 신호가 약해=Sinyalnya lemah di sini
 핫스팟 좀 켜 줄래=Bisakah Anda berbagi internet ponsel Anda dengan saya?
 공유기 껐다 켜 봐=Coba matikan dan hidupkan router
+
+# --- 대화 848: 메신저 자주 쓰는 말 728 (어린이집·유치원) (2026-12-05) ---
+어린이집에 애 데리러 가야 돼=Aku harus menjemput anakku dari tempat penitipan anak
+애가 열이 나서 오늘 못 보내요=Anak saya demam, jadi saya tidak bisa mengirimnya hari ini
+유치원 버스 몇 시에 와요=Jam berapa bus taman kanak-kanak datang?
+오늘 좀 늦게 데리러 갈게요=Aku akan menjemputnya sedikit terlambat hari ini
+애가 적응을 잘하고 있어요=Apakah anak saya sudah terbiasa dengan hal itu?
+낮잠은 잘 잤어요=Apakah mereka tidur siang dengan nyenyak?

@@ -35455,3 +35455,11 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 여기 신호가 약해=Burada sinyal zayıf
 핫스팟 좀 켜 줄래=Telefonunuzun internetini benimle paylaşır mısınız?
 공유기 껐다 켜 봐=Yönlendiriciyi kapatıp açmayı deneyin
+
+# --- 대화 848: 메신저 자주 쓰는 말 728 (어린이집·유치원) (2026-12-05) ---
+어린이집에 애 데리러 가야 돼=Çocuğumu kreşten almam gerekiyor
+애가 열이 나서 오늘 못 보내요=Çocuğumun ateşi var, bu yüzden onları bugün gönderemiyorum
+유치원 버스 몇 시에 와요=Anaokulu otobüsü saat kaçta geliyor?
+오늘 좀 늦게 데리러 갈게요=Bugün onları biraz geç alacağım
+애가 적응을 잘하고 있어요=Çocuğum buna iyi alışıyor mu?
+낮잠은 잘 잤어요=İyi uyudular mı?

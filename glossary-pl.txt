@@ -41530,3 +41530,11 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 여기 신호가 약해=Sygnał jest tutaj słaby
 핫스팟 좀 켜 줄래=Czy możesz udostępnić mi internet w swoim telefonie?
 공유기 껐다 켜 봐=Spróbuj wyłączyć i włączyć router
+
+# --- 대화 848: 메신저 자주 쓰는 말 728 (어린이집·유치원) (2026-12-05) ---
+어린이집에 애 데리러 가야 돼=Muszę odebrać dziecko z przedszkola
+애가 열이 나서 오늘 못 보내요=Moje dziecko ma gorączkę, więc nie mogę ich dzisiaj wysłać
+유치원 버스 몇 시에 와요=O której godzinie przyjeżdża autobus do przedszkola?
+오늘 좀 늦게 데리러 갈게요=Odbiorę je dzisiaj trochę później
+애가 적응을 잘하고 있어요=Czy moje dziecko dobrze się do tego przyzwyczaja?
+낮잠은 잘 잤어요=Czy dobrze spali?
