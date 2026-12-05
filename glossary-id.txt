@@ -59996,3 +59996,12 @@ PC방 가자=Ayo main game di warnet
 월급으로 겨우겨우 살아=Gaji saya hampir tidak cukup untuk hidup
 겨우겨우 잠들었어=Saya akhirnya berhasil tertidur
 막차를 겨우겨우 탔어=Saya hampir tidak naik kereta terakhir
+
+# --- 대화 1377: 메신저 자주 쓰는 말 1257 (이혼) (2026-12-06) ---
+그 부부 이혼했대=Saya mendengar pasangan itu bercerai
+이혼한 지 3년 됐어=Sudah tiga tahun sejak saya bercerai
+양육권은 누가 가졌어=Siapa yang mendapat hak asuh atas anak-anak tersebut?
+성격 차이로 헤어졌대=Mereka bilang mereka berpisah karena perbedaan kepribadian
+재혼할 생각 있어=Apakah Anda berpikir untuk menikah lagi?
+이혼 소송 중이야=Saya sedang dalam proses perceraian
+애들 때문에 참고 살아=Aku menahannya demi anak-anak

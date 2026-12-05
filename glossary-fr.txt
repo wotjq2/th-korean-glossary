@@ -69843,3 +69843,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 월급으로 겨우겨우 살아=Mon salaire est à peine suffisant pour vivre
 겨우겨우 잠들었어=J'ai enfin réussi à m'endormir
 막차를 겨우겨우 탔어=J'ai à peine attrapé le dernier train
+
+# --- 대화 1377: 메신저 자주 쓰는 말 1257 (이혼) (2026-12-06) ---
+그 부부 이혼했대=J'ai entendu dire que le couple avait divorcé
+이혼한 지 3년 됐어=Cela fait trois ans que j'ai divorcé
+양육권은 누가 가졌어=Qui a eu la garde des enfants ?
+성격 차이로 헤어졌대=Ils disent qu'ils se sont séparés à cause de différences de personnalité
+재혼할 생각 있어=Envisagez-vous de vous remarier ?
+이혼 소송 중이야=je suis en pleine procédure de divorce
+애들 때문에 참고 살아=Je supporte ça pour le bien des enfants

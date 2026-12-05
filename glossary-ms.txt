@@ -32757,3 +32757,12 @@ PC방 가자=Jom main game kat internet cafe
 겨우겨우 잠들었어=Saya akhirnya berjaya tertidur
 막차를 겨우겨우 탔어=Saya hampir tidak menangkap kereta api terakhir
 겨우겨우 설득했어=Saya akhirnya berjaya membicarakan orang itu
+
+# --- 대화 1377: 메신저 자주 쓰는 말 1257 (이혼) (2026-12-06) ---
+그 부부 이혼했대=Saya mendengar bahawa pasangan itu telah bercerai
+이혼한 지 3년 됐어=Sudah tiga tahun saya bercerai
+양육권은 누가 가졌어=Siapa yang mendapat hak penjagaan anak-anak?
+성격 차이로 헤어졌대=Mereka kata berpisah kerana perbezaan personaliti
+재혼할 생각 있어=Adakah anda berfikir untuk berkahwin semula?
+이혼 소송 중이야=Saya berada di tengah-tengah prosiding perceraian
+애들 때문에 참고 살아=Saya bersabar demi anak-anak
