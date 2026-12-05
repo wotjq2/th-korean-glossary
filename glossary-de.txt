@@ -42700,3 +42700,10 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 싫다면 억지로 안 해도 돼=Wenn du nicht willst, musst du nicht
 네가 괜찮다면 나도 좋아=Wenn es dir recht ist, geht es mir auch gut
 돈이 많다면 세계 여행 할 거야=Wenn ich viel Geld hätte, würde ich um die Welt reisen
+
+# --- 대화 839: 메신저 자주 쓰는 말 719 (~도 ~지만) (2026-12-05) ---
+맛도 맛이지만 분위기가 좋아=Das Essen ist gut, aber die Atmosphäre ist noch besser
+돈도 돈이지만 시간이 없어=Geld ist ein Problem, aber ich habe auch keine Zeit
+일도 일이지만 건강이 먼저야=Arbeit ist wichtig, aber Ihre Gesundheit steht an erster Stelle
+공부도 공부지만 잠은 자야지=Lernen ist wichtig, aber schlafen muss man trotzdem
+거리도 거리지만 길이 너무 막혀=Es ist weit und außerdem ist der Verkehr schrecklich

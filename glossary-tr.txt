@@ -35392,3 +35392,10 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 싫다면 억지로 안 해도 돼=Eğer istemiyorsan, zorunda değilsin
 네가 괜찮다면 나도 좋아=Senin için sorun yoksa benim için de sorun yok
 돈이 많다면 세계 여행 할 거야=Çok param olsaydı dünyayı dolaşırdım
+
+# --- 대화 839: 메신저 자주 쓰는 말 719 (~도 ~지만) (2026-12-05) ---
+맛도 맛이지만 분위기가 좋아=Yemekler güzel ama atmosfer daha da iyi
+돈도 돈이지만 시간이 없어=Para bir sorun ama aynı zamanda zamanım da yok
+일도 일이지만 건강이 먼저야=İş önemlidir ama sağlığınız her şeyden önce gelir
+공부도 공부지만 잠은 자야지=Ders çalışmak önemli ama yine de uyuman gerekiyor
+거리도 거리지만 길이 너무 막혀=Uzak ve üstelik trafik berbat

@@ -71781,3 +71781,11 @@ TMI인데=This is more than you need to know, but
 싫다면 억지로 안 해도 돼=If you don't want to, you don't have to
 네가 괜찮다면 나도 좋아=If it's okay with you, it's fine with me too
 돈이 많다면 세계 여행 할 거야=If I had a lot of money, I would travel around the world
+
+# --- 대화 839: 메신저 자주 쓰는 말 719 (~도 ~지만) (2026-12-05) ---
+맛도 맛이지만 분위기가 좋아=The food is good, but the atmosphere is even better
+돈도 돈이지만 시간이 없어=Money is one problem, but I also don't have time
+일도 일이지만 건강이 먼저야=Work matters, but your health comes first
+가격도 가격이지만 디자인이 별로야=The price is one thing, but the design isn't good either
+공부도 공부지만 잠은 자야지=Studying matters, but you still need to sleep
+거리도 거리지만 길이 너무 막혀=It's far, and on top of that the traffic is terrible

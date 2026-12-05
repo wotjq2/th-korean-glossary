@@ -56227,3 +56227,9 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 싫다면 억지로 안 해도 돼=Jika Anda tidak mau, Anda tidak perlu melakukannya
 네가 괜찮다면 나도 좋아=Jika kamu tidak keberatan, maka aku juga tidak keberatan
 돈이 많다면 세계 여행 할 거야=Jika saya punya banyak uang, saya akan bepergian keliling dunia
+
+# --- 대화 839: 메신저 자주 쓰는 말 719 (~도 ~지만) (2026-12-05) ---
+돈도 돈이지만 시간이 없어=Uang adalah salah satu masalahnya, tapi saya juga tidak punya waktu
+일도 일이지만 건강이 먼저야=Pekerjaan itu penting, tapi kesehatan Anda adalah yang utama
+공부도 공부지만 잠은 자야지=Belajar itu penting, tapi kamu tetap perlu tidur
+거리도 거리지만 길이 너무 막혀=Jaraknya jauh, dan terlebih lagi lalu lintasnya sangat buruk
