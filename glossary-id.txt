@@ -59420,3 +59420,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 오늘은 야근 없어=Tidak ada lembur hari ini
 야근 좀 그만하고 싶다=Saya ingin berhenti bekerja lembur
 야근 끝나고 같이 밥 먹자=Ayo makan bersama setelah aku selesai bekerja lembur
+
+# --- 대화 1304: 메신저 자주 쓰는 말 1184 (직장 상사·선후배) (2026-12-06) ---
+팀장님이 찾으세요=Pemimpin tim sedang mencari Anda
+상사한테 혼났어=Saya dimarahi oleh bos saya
+신입 사원이 들어왔어=Seorang karyawan baru bergabung
+선배가 많이 도와줬어=Seorang kolega senior banyak membantu saya
+보고서 내일까지 드릴게요=Saya akan memberi Anda laporannya besok

@@ -32182,3 +32182,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 오늘은 야근 없어=Tiada kerja lebih masa hari ini
 야근 좀 그만하고 싶다=Saya mahu berhenti bekerja lebih masa
 야근 끝나고 같이 밥 먹자=Jom makan sama-sama lepas aku habis kerja lambat
+
+# --- 대화 1304: 메신저 자주 쓰는 말 1184 (직장 상사·선후배) (2026-12-06) ---
+팀장님이 찾으세요=Ketua pasukan sedang mencari anda
+상사한테 혼났어=Saya telah dimarahi oleh bos saya
+신입 사원이 들어왔어=Seorang pekerja baru menyertai
+선배가 많이 도와줬어=Seorang rakan sekerja senior banyak membantu saya
+보고서 내일까지 드릴게요=Saya akan memberi anda laporan esok

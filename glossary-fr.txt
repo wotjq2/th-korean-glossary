@@ -69261,3 +69261,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 오늘은 야근 없어=Il n'y a pas d'heures supplémentaires aujourd'hui
 야근 좀 그만하고 싶다=Je veux arrêter de faire des heures supplémentaires
 야근 끝나고 같이 밥 먹자=Mangeons ensemble après avoir fini de travailler tard
+
+# --- 대화 1304: 메신저 자주 쓰는 말 1184 (직장 상사·선후배) (2026-12-06) ---
+팀장님이 찾으세요=Le chef d'équipe vous cherche
+상사한테 혼났어=J'ai été grondé par mon patron
+신입 사원이 들어왔어=Un nouvel employé a rejoint
+선배가 많이 도와줬어=Un collègue senior m'a beaucoup aidé
+보고서 내일까지 드릴게요=je te ferai le rapport demain
