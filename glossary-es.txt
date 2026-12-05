@@ -68764,3 +68764,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 그 사람 이름이 뭐였던가=¿Cómo se llamaba esa persona?
 오늘이 무슨 요일이었던가=¿Qué día de la semana es hoy nuevamente?
 우리 전에 만난 적 있던가=¿Nos hemos conocido antes?
+
+# --- 대화 1232: 메신저 자주 쓰는 말 1112 (무조건) (2026-12-06) ---
+이번엔 무조건 가야 돼=absolutamente tengo que irme esta vez
+나는 무조건 네 편이야=Estoy de tu lado pase lo que pase
+무조건 반대하지 말고 들어 봐=No lo rechaces de plano. escúchame
+아침은 무조건 먹어야 돼=Debes desayunar pase lo que pase.
+무조건 일찍 와야 돼=Tienes que llegar temprano pase lo que pase.
+무조건 믿지는 마=No lo creas a ciegas

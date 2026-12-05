@@ -31638,3 +31638,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 그 사람 이름이 뭐였던가=Siapa nama orang itu lagi?
 오늘이 무슨 요일이었던가=Apa hari dalam seminggu hari ini lagi?
 우리 전에 만난 적 있던가=Adakah kita pernah bertemu sebelum ini?
+
+# --- 대화 1232: 메신저 자주 쓰는 말 1112 (무조건) (2026-12-06) ---
+이번엔 무조건 가야 돼=Saya benar-benar perlu pergi kali ini
+나는 무조건 네 편이야=Saya di sisi awak walau apa pun
+무조건 반대하지 말고 들어 봐=Jangan hanya menolak mentah-mentah. Dengarkan saya
+아침은 무조건 먹어야 돼=Anda mesti bersarapan tidak kira apa pun
+무조건 일찍 와야 돼=Anda perlu datang awal tidak kira apa pun
+무조건 믿지는 마=Jangan percaya membuta tuli
