@@ -39079,3 +39079,9 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 결혼 진심으로 축하해=Congratulazioni per il tuo matrimonio, sul serio
 신랑 신부 잘 어울린다=Gli sposi stanno benissimo insieme
 뷔페 맛있었어=Il buffet era delizioso
+
+# --- 대화 880: 메신저 자주 쓰는 말 760 (조문) (2026-12-05) ---
+조문 가야 돼=Devo andare a porgere i miei rispetti ad un funerale
+갑자기 돌아가셔서 너무 놀랐어=Ero così scioccato che siano morti all'improvviso
+뭐 도울 일 있으면 말해=Se c'è qualcosa che posso fare, dimmelo
+검은 옷 입고 가야 돼=Devo indossare abiti neri

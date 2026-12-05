@@ -66323,3 +66323,10 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 결혼 진심으로 축하해=Félicitations pour votre mariage, je le pense
 신랑 신부 잘 어울린다=Les mariés vont bien ensemble
 뷔페 맛있었어=Le buffet était délicieux
+
+# --- 대화 880: 메신저 자주 쓰는 말 760 (조문) (2026-12-05) ---
+조문 가야 돼=Je dois aller présenter mes respects à un enterrement
+부고 들었어=Avez-vous entendu parler du décès ?
+갑자기 돌아가셔서 너무 놀랐어=J'ai été tellement choqué qu'ils soient décédés subitement
+뭐 도울 일 있으면 말해=Si je peux faire quelque chose, dis-le-moi
+검은 옷 입고 가야 돼=Je dois porter des vêtements noirs

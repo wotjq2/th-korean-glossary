@@ -29262,3 +29262,11 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 결혼 진심으로 축하해=Tahniah atas perkahwinan anda, saya maksudkannya
 신랑 신부 잘 어울린다=Pasangan pengantin kelihatan hebat bersama
 뷔페 맛있었어=Bufetnya sedap
+
+# --- 대화 880: 메신저 자주 쓰는 말 760 (조문) (2026-12-05) ---
+조문 가야 돼=Saya perlu pergi memberi penghormatan di pengebumian
+부고 들었어=Adakah anda mendengar tentang kematian?
+많이 힘들겠다=Ini pasti sangat sukar untuk anda
+갑자기 돌아가셔서 너무 놀랐어=Saya sangat terkejut kerana mereka meninggal dunia secara tiba-tiba
+뭐 도울 일 있으면 말해=Jika ada apa-apa yang boleh saya lakukan, beritahu saya
+검은 옷 입고 가야 돼=Saya perlu memakai pakaian hitam

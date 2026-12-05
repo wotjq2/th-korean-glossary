@@ -42994,3 +42994,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 결혼 진심으로 축하해=Herzlichen Glückwunsch zu Ihrer Hochzeit, das meine ich ernst
 신랑 신부 잘 어울린다=Braut und Bräutigam sehen zusammen großartig aus
 뷔페 맛있었어=Das Buffet war köstlich
+
+# --- 대화 880: 메신저 자주 쓰는 말 760 (조문) (2026-12-05) ---
+조문 가야 돼=Ich muss bei einer Beerdigung meine Aufwartung machen
+부고 들었어=Haben Sie von dem Tod gehört?
+갑자기 돌아가셔서 너무 놀랐어=Ich war so schockiert, dass sie plötzlich starben
+뭐 도울 일 있으면 말해=Wenn ich irgendetwas tun kann, sagen Sie es mir
+검은 옷 입고 가야 돼=Ich muss schwarze Kleidung tragen

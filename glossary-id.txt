@@ -56517,3 +56517,11 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 결혼식에 뭐 입고 가지=Apa yang harus saya kenakan ke pesta pernikahan?
 결혼 진심으로 축하해=Selamat atas pernikahanmu, maksudku
 뷔페 맛있었어=Prasmanannya lezat
+
+# --- 대화 880: 메신저 자주 쓰는 말 760 (조문) (2026-12-05) ---
+조문 가야 돼=Saya harus pergi memberi penghormatan di pemakaman
+부고 들었어=Pernahkah Anda mendengar tentang kematian?
+많이 힘들겠다=Ini pasti sangat sulit bagimu
+갑자기 돌아가셔서 너무 놀랐어=Saya sangat terkejut hingga mereka meninggal secara tiba-tiba
+뭐 도울 일 있으면 말해=Jika ada yang bisa saya lakukan, beri tahu saya
+검은 옷 입고 가야 돼=Saya harus memakai pakaian hitam
