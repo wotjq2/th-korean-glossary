@@ -62489,3 +62489,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 세일 언제까지 해요=Bán đến khi nào?
 면세 받을 수 있어요=Tôi có thể được hoàn thuế không?
 상품권으로 계산할게요=Tôi sẽ thanh toán bằng phiếu quà tặng
+
+# --- 대화 1324: 메신저 자주 쓰는 말 1204 (가스·보일러) (2026-12-06) ---
+보일러가 안 돼요=Hệ thống sưởi không hoạt động
+가스 냄새가 나요=Tôi ngửi thấy mùi gas
+가스 밸브 잠갔어=Bạn đã tắt van gas chưa?
+가스비가 많이 나왔어=Hóa đơn gas thực sự cao
+보일러 좀 틀어 줘=Vui lòng bật máy sưởi

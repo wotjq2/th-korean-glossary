@@ -32336,3 +32336,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 세일 언제까지 해요=Sampai bila sale?
 면세 받을 수 있어요=Bolehkah saya mendapatkan bayaran balik cukai?
 상품권으로 계산할게요=Saya akan membayar dengan sijil hadiah
+
+# --- 대화 1324: 메신저 자주 쓰는 말 1204 (가스·보일러) (2026-12-06) ---
+보일러가 안 돼요=Pemanasan tidak berfungsi
+가스 냄새가 나요=Saya bau gas
+가스 밸브 잠갔어=Adakah anda mematikan injap gas?
+가스비가 많이 나왔어=Bil gas memang tinggi
+보일러 좀 틀어 줘=Sila hidupkan pemanas

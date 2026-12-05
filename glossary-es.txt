@@ -69464,3 +69464,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 세일 언제까지 해요=¿Hasta cuando es la venta?
 면세 받을 수 있어요=¿Puedo obtener un reembolso de impuestos?
 상품권으로 계산할게요=Pagaré con un certificado de regalo.
+
+# --- 대화 1324: 메신저 자주 쓰는 말 1204 (가스·보일러) (2026-12-06) ---
+보일러가 안 돼요=La calefacción no funciona
+가스 냄새가 나요=huelo gas
+가스 밸브 잠갔어=¿Cerraste la válvula del gas?
+가스비가 많이 나왔어=La factura del gas es muy alta.
+보일러 좀 틀어 줘=Por favor enciende la calefacción

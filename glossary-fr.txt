@@ -69417,3 +69417,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 세일 언제까지 해요=Jusqu'à quand est la vente ?
 면세 받을 수 있어요=Puis-je obtenir un remboursement d'impôt ?
 상품권으로 계산할게요=Je paierai avec un chèque cadeau
+
+# --- 대화 1324: 메신저 자주 쓰는 말 1204 (가스·보일러) (2026-12-06) ---
+보일러가 안 돼요=Le chauffage ne fonctionne pas
+가스 냄새가 나요=Je sens du gaz
+가스 밸브 잠갔어=As-tu fermé le robinet de gaz ?
+가스비가 많이 나왔어=La facture de gaz est vraiment élevée
+보일러 좀 틀어 줘=Veuillez allumer le chauffage

@@ -75246,3 +75246,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 세일 언제까지 해요=Until when is the sale?
 면세 받을 수 있어요=Can I get a tax refund?
 상품권으로 계산할게요=I will pay with a gift certificate
+
+# --- 대화 1324: 메신저 자주 쓰는 말 1204 (가스·보일러) (2026-12-06) ---
+보일러가 안 돼요=The heating is not working
+가스 냄새가 나요=I smell gas
+가스 밸브 잠갔어=Did you turn off the gas valve?
+가스비가 많이 나왔어=The gas bill is really high
+보일러 좀 틀어 줘=Please turn on the heating
