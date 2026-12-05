@@ -42105,3 +42105,11 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 밤에 추우니까 두꺼운 옷 챙겨=Nachts wird es kalt, bringen Sie also warme Kleidung mit
 여기 별 진짜 잘 보인다=Hier kann man die Sterne wirklich gut sehen
 비 오면 어떡하지=Was ist, wenn es regnet?
+
+# --- 대화 772: 메신저 자주 쓰는 말 652 (성적·시험 결과) (2026-12-05) ---
+성적 나왔어=Meine Noten kamen heraus
+장학금 받았어=Ich habe ein Stipendium bekommen
+찍은 게 다 맞았어=Alle meine Vermutungen waren richtig
+어제 벼락치기 했어=Ich habe gestern Abend alles in letzter Minute studiert
+생각보다 잘 봤어=Ich habe es besser gemacht, als ich erwartet hatte
+점수가 생각보다 낮아=Meine Punktzahl ist niedriger als ich erwartet hatte
