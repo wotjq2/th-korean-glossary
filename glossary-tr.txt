@@ -37904,3 +37904,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 마침 나도 배고팠어=Ben de acıkmaya başlamıştım
 마침 자리가 하나 남았어=Bir koltuk kalmıştı
 마침 근처에 있어서 들렀어=Yakınlardaydım o yüzden uğradım
+
+# --- 대화 1213: 메신저 자주 쓰는 말 1093 (굳이) (2026-12-06) ---
+왜 굳이 지금 해=Neden şimdi bunu yapmakta ısrar ediyorsun?
+굳이 따라올 필요 없어=Benimle gelmene gerek yok
+굳이 사과할 필요 없어=Özür dilemeye gerek yok
+굳이 택시 탈 필요 없어=Taksiye binmeye gerek yok
+굳이 지금 안 사도 돼=Şu anda satın almanıza gerek yok
+굳이 그 사람한테 말할 필요 있어=O kişiye gerçekten bunu söylemeye gerek var mı?

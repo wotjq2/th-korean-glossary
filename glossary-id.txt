@@ -58735,3 +58735,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 마침 나도 배고팠어=Aku juga merasa lapar
 마침 자리가 하나 남았어=Kebetulan masih ada satu kursi tersisa
 마침 근처에 있어서 들렀어=Saya kebetulan berada di dekatnya, jadi saya mampir
+
+# --- 대화 1213: 메신저 자주 쓰는 말 1093 (굳이) (2026-12-06) ---
+왜 굳이 지금 해=Mengapa Anda bersikeras melakukannya sekarang?
+굳이 따라올 필요 없어=Anda tidak perlu ikut dengan saya
+굳이 사과할 필요 없어=Tidak perlu meminta maaf
+굳이 택시 탈 필요 없어=Tidak perlu naik taksi
+굳이 지금 안 사도 돼=Anda tidak perlu membelinya sekarang
+굳이 그 사람한테 말할 필요 있어=Apakah memang ada kebutuhan untuk memberitahu orang itu?

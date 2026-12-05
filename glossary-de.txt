@@ -45235,3 +45235,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 마침 나도 배고팠어=Ich hatte auch gerade Hunger
 마침 자리가 하나 남았어=Es war zufällig noch ein Platz frei
 마침 근처에 있어서 들렀어=Da ich gerade in der Nähe war, bin ich vorbeigekommen
+
+# --- 대화 1213: 메신저 자주 쓰는 말 1093 (굳이) (2026-12-06) ---
+왜 굳이 지금 해=Warum bestehen Sie darauf, es jetzt zu tun?
+굳이 따라올 필요 없어=Du brauchst nicht mitzukommen
+굳이 사과할 필요 없어=Es besteht kein Grund, sich zu entschuldigen
+굳이 택시 탈 필요 없어=Es besteht keine Notwendigkeit, ein Taxi zu nehmen
+굳이 지금 안 사도 돼=Sie müssen es nicht sofort kaufen
+굳이 그 사람한테 말할 필요 있어=Ist es wirklich nötig, es dieser Person zu sagen?

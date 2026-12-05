@@ -61652,3 +61652,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 마침 나도 배고팠어=Tôi cũng đang đói
 마침 자리가 하나 남았어=Tình cờ còn lại một chỗ
 마침 근처에 있어서 들렀어=Tình cờ tôi ở gần đây nên ghé qua
+
+# --- 대화 1213: 메신저 자주 쓰는 말 1093 (굳이) (2026-12-06) ---
+왜 굳이 지금 해=Tại sao bạn lại nhất quyết làm điều đó vào lúc này?
+굳이 따라올 필요 없어=Bạn không cần phải đi cùng với tôi
+굳이 사과할 필요 없어=Không cần phải xin lỗi
+굳이 택시 탈 필요 없어=Không cần phải đi taxi
+굳이 지금 안 사도 돼=Bạn không cần phải mua nó ngay bây giờ
+굳이 그 사람한테 말할 필요 있어=Có thực sự cần thiết phải nói với người đó không?

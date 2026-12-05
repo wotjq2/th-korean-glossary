@@ -43240,3 +43240,11 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 마침 나도 배고팠어=Eu estava ficando com fome também
 마침 자리가 하나 남았어=Acontece que sobrou um assento
 마침 근처에 있어서 들렀어=Acontece que eu estava por perto, então passei por aqui
+
+# --- 대화 1213: 메신저 자주 쓰는 말 1093 (굳이) (2026-12-06) ---
+왜 굳이 지금 해=Por que você insiste em fazer isso agora?
+굳이 따라올 필요 없어=Você não precisa vir comigo
+굳이 사과할 필요 없어=Não há necessidade de se desculpar
+굳이 택시 탈 필요 없어=Não há necessidade de pegar um táxi
+굳이 지금 안 사도 돼=Você não precisa comprá-lo agora
+굳이 그 사람한테 말할 필요 있어=Existe realmente alguma necessidade de contar a essa pessoa?
