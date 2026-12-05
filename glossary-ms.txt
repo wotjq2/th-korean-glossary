@@ -29918,3 +29918,8 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 
 # --- 대화 983: 메신저 자주 쓰는 말 863 (얼마나 ~는지 몰라) (2026-12-05) ---
 얼마나 기다렸는지 알아=Adakah anda tahu berapa lama saya menunggu?
+
+# --- 대화 984: 메신저 자주 쓰는 말 864 (~ㄹ 정도로) (2026-12-05) ---
+말도 안 될 정도로 비싸=Ia tidak masuk akal mahal
+못 걸을 정도로 아파=Sakit sangat sampai tak boleh jalan
+숨 막힐 정도로 더워=Ia sangat panas sehingga saya sukar bernafas

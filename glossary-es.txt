@@ -67040,3 +67040,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 
 # --- 대화 983: 메신저 자주 쓰는 말 863 (얼마나 ~는지 몰라) (2026-12-05) ---
 얼마나 기다렸는지 알아=¿Sabes cuánto tiempo esperé?
+
+# --- 대화 984: 메신저 자주 쓰는 말 864 (~ㄹ 정도로) (2026-12-05) ---
+말도 안 될 정도로 비싸=Es ridículamente caro
+못 걸을 정도로 아파=Me duele tanto que no puedo caminar
+숨 막힐 정도로 더워=Hace tanto calor que casi no puedo respirar
