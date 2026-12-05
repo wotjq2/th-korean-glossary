@@ -69501,3 +69501,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 감자튀김 추가해 주세요=Por favor agregue papas fritas
 콜라는 얼음 빼고 주세요=Por favor dame la cola sin hielo
 반반으로 해 주세요=Por favor hazlo mitad y mitad
+
+# --- 대화 1329: 메신저 자주 쓰는 말 1209 (과외·개인 레슨) (2026-12-06) ---
+수학 과외 받고 있어=Estoy recibiendo tutoría privada de matemáticas.
+과외비가 얼마예요=¿Cuánto cuesta la tutoría?
+일주일에 두 번 수업해요=Tenemos clases dos veces por semana.
+시범 수업 받아 볼 수 있어요=¿Puedo probar una lección de prueba?
+숙제 내 줄게요=te daré tarea
+오늘 수업은 여기까지=Eso es todo por la clase de hoy.

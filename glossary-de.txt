@@ -46119,3 +46119,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 감자튀김 추가해 주세요=Bitte fügen Sie Pommes Frites hinzu
 콜라는 얼음 빼고 주세요=Bitte gib mir die Cola ohne Eis
 반반으로 해 주세요=Bitte machen Sie es halb und halb
+
+# --- 대화 1329: 메신저 자주 쓰는 말 1209 (과외·개인 레슨) (2026-12-06) ---
+수학 과외 받고 있어=Ich bekomme Privatnachhilfe in Mathematik
+과외비가 얼마예요=Wie hoch ist die Nachhilfegebühr?
+일주일에 두 번 수업해요=Wir haben zweimal pro Woche Unterricht
+시범 수업 받아 볼 수 있어요=Kann ich eine Probestunde ausprobieren?
+숙제 내 줄게요=Ich gebe dir Hausaufgaben
+오늘 수업은 여기까지=Das war's für den heutigen Unterricht
