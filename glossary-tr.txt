@@ -35553,3 +35553,10 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 남 탓 좀 그만해=Başkalarını suçlamayı bırakın
 날씨 탓인지 기운이 없어=Belki havadandır ama enerjim yok
 덕분에 많이 배웠어=Sayende çok şey öğrendim
+
+# --- 대화 862: 메신저 자주 쓰는 말 742 (~에 비해) (2026-12-05) ---
+작년에 비해 많이 올랐어=Geçen yıla göre çok arttı
+가격에 비해 맛있어=Fiyatına göre lezzetli
+생각에 비해 괜찮네=Beklediğimden daha iyi
+키에 비해 발이 커=Ayakları boylarına göre büyük
+노력에 비해 결과가 아쉬워=Sonuç, tüm çabalara rağmen hayal kırıklığı yaratıyor

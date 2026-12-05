@@ -66192,3 +66192,10 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 남 탓 좀 그만해=Arrêtez de blâmer les autres
 날씨 탓인지 기운이 없어=C'est peut-être la météo, mais je n'ai pas d'énergie
 덕분에 많이 배웠어=J'ai beaucoup appris grâce à toi
+
+# --- 대화 862: 메신저 자주 쓰는 말 742 (~에 비해) (2026-12-05) ---
+작년에 비해 많이 올랐어=Cela a beaucoup augmenté par rapport à l'année dernière
+가격에 비해 맛있어=C'est savoureux pour le prix
+생각에 비해 괜찮네=C'est mieux que ce à quoi je m'attendais
+키에 비해 발이 커=Leurs pieds sont grands pour leur taille
+노력에 비해 결과가 아쉬워=Le résultat est décevant malgré tous les efforts
