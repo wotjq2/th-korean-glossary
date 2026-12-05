@@ -61769,3 +61769,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 아예 기대를 안 했어=Tôi không mong đợi bất cứ điều gì cả
 아예 말을 하지 말걸=Đáng lẽ tôi không nên nói bất cứ điều gì
 아예 여기서 자고 가=Tối nay ngủ ở đây nhé
+
+# --- 대화 1229: 메신저 자주 쓰는 말 1109 (도대체) (2026-12-06) ---
+도대체 몇 번을 말해야 돼=Tôi phải nói với bạn bao nhiêu lần đây?
+도대체 이게 뭐야=Chính xác thì đây là gì?
+도대체 누가 그랬어=Chính xác thì ai đã làm điều đó?
+도대체 무슨 생각이야=Chính xác thì bạn đang nghĩ gì?
+도대체 얼마나 기다려야 돼=Tôi phải đợi bao lâu đây?

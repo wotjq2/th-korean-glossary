@@ -68692,3 +68692,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 아예 기대를 안 했어=je ne m'attendais à rien du tout
 아예 말을 하지 말걸=je n'aurais rien dû dire du tout
 아예 여기서 자고 가=Dors ici ce soir
+
+# --- 대화 1229: 메신저 자주 쓰는 말 1109 (도대체) (2026-12-06) ---
+도대체 몇 번을 말해야 돼=Combien de fois dois-je te le dire ?
+도대체 이게 뭐야=Qu'est-ce que c'est exactement ?
+도대체 누가 그랬어=Qui a fait ça exactement ?
+도대체 무슨 생각이야=A quoi penses-tu exactement ?
+도대체 얼마나 기다려야 돼=Combien de temps dois-je attendre ?
