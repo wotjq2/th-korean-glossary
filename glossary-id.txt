@@ -57859,3 +57859,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 아프거나 힘들면 바로 말해=Jika kamu sakit atau mengalami kesulitan, segera beri tahu aku
 커피 마시거나 산책해=Saya minum kopi atau berjalan-jalan
 늦거나 못 오면 연락해=Jika Anda terlambat atau tidak bisa datang, beri tahu saya
+
+# --- 대화 1094: 메신저 자주 쓰는 말 974 (~면서도) (2026-12-05) ---
+알면서도 모른 척했어=Aku tahu tapi pura-pura tidak tahu
+먹으면서도 살찔까 봐 걱정해=Bahkan saat saya sedang makan, saya khawatir berat badan saya bertambah
+미안하면서도 고마워=Aku merasa menyesal dan berterima kasih pada saat yang bersamaan
+힘들면서도 재밌었어=Itu sulit, tapi menyenangkan pada saat bersamaan
+싫다고 하면서도 다 먹었네=Kamu bilang kamu tidak menyukainya, tapi kamu memakan semuanya

@@ -44356,3 +44356,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 아프거나 힘들면 바로 말해=Wenn Sie krank sind oder es Ihnen schwerfällt, sagen Sie es mir sofort
 커피 마시거나 산책해=Ich trinke Kaffee oder gehe spazieren
 늦거나 못 오면 연락해=Wenn Sie zu spät kommen oder nicht kommen können, sagen Sie mir Bescheid
+
+# --- 대화 1094: 메신저 자주 쓰는 말 974 (~면서도) (2026-12-05) ---
+알면서도 모른 척했어=Ich wusste es, tat aber so, als wüsste ich es nicht
+먹으면서도 살찔까 봐 걱정해=Selbst während ich esse, mache ich mir Sorgen, dass ich zunehmen könnte
+미안하면서도 고마워=Es tut mir leid und ich bin gleichzeitig dankbar
+힘들면서도 재밌었어=Es war hart, aber gleichzeitig lustig
+싫다고 하면서도 다 먹었네=Du hast gesagt, dass es dir nicht geschmeckt hat, aber du hast alles aufgegessen

@@ -60779,3 +60779,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 아프거나 힘들면 바로 말해=Nếu bạn ốm đau hay khó khăn hãy nói ngay với tôi
 커피 마시거나 산책해=Tôi uống cà phê hoặc đi dạo
 늦거나 못 오면 연락해=Nếu bạn đến muộn hoặc không thể đến, hãy cho tôi biết
+
+# --- 대화 1094: 메신저 자주 쓰는 말 974 (~면서도) (2026-12-05) ---
+알면서도 모른 척했어=Tôi biết nhưng giả vờ không biết
+먹으면서도 살찔까 봐 걱정해=Ngay cả khi đang ăn tôi cũng lo lắng về việc tăng cân
+미안하면서도 고마워=Tôi cảm thấy tiếc và biết ơn cùng một lúc
+힘들면서도 재밌었어=Điều đó thật khó khăn nhưng đồng thời cũng vui vẻ
+싫다고 하면서도 다 먹었네=Bạn nói bạn không thích nhưng bạn lại ăn hết
