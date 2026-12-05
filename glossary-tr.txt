@@ -37368,3 +37368,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 # --- 대화 1139: 메신저 자주 쓰는 말 1019 (~다가는) (2026-12-05) ---
 이렇게 가다가는 늦겠어=Bu gidişle geç kalacağız
 이렇게 놀다가는 시험 떨어져=Böyle oynamaya devam edersen sınavda başarısız olursun
+
+# --- 대화 1140: 메신저 자주 쓰는 말 1020 (~ㄴ다는 게) (2026-12-05) ---
+소금을 넣는다는 게 설탕을 넣었어=Tuz eklemek istemiştim ama şeker ekledim
+일찍 잔다는 게 또 늦게 잤어=Erken yatmayı düşünüyordum ama yine geç kalktım
+엄마한테 보낸다는 게 친구한테 보냈어=Anneme gönderecektim ama arkadaşıma gönderdim
+잠깐 쉰다는 게 잠들어 버렸어=Biraz dinlenmek istiyordum ama uyuyakaldım
+도와준다는 게 오히려 일을 망쳤어=Yardım etmek istemiştim ama onun yerine her şeyi mahvettim

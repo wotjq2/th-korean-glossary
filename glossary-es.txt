@@ -68092,3 +68092,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 매일 술 마시다가는 몸 망가져=Si bebes todos los días arruinarás tu salud.
 이렇게 돈 쓰다가는 월급 금방 없어지겠다=Si sigo gastando así, mi salario se acabará pronto.
 이렇게 놀다가는 시험 떨어져=Si sigues jugando así, suspenderás el examen.
+
+# --- 대화 1140: 메신저 자주 쓰는 말 1020 (~ㄴ다는 게) (2026-12-05) ---
+소금을 넣는다는 게 설탕을 넣었어=Quería agregar sal, pero agregué azúcar.
+일찍 잔다는 게 또 늦게 잤어=Quería acostarme temprano, pero me quedé despierto hasta tarde otra vez.
+엄마한테 보낸다는 게 친구한테 보냈어=Quería enviárselo a mi mamá, pero se lo envié a mi amiga.
+잠깐 쉰다는 게 잠들어 버렸어=Quise descansar un momento, pero me quedé dormido.
+도와준다는 게 오히려 일을 망쳤어=Quería ayudar, pero en lugar de eso arruiné las cosas.
