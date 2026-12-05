@@ -43479,3 +43479,8 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 내일 소풍 가=Wir machen morgen ein Picknick
 방학 언제부터야=Wann beginnt der Urlaub?
 학원 끝나면 연락해=Rufen Sie mich an, wenn Ihr Unterricht vorbei ist
+
+# --- 대화 953: 메신저 자주 쓰는 말 833 (은행 ATM) (2026-12-05) ---
+돈이 안 나왔어요=Das Geld kam nicht heraus
+계좌 만들고 싶어요=Ich würde gerne ein Konto eröffnen
+카드 분실 신고하려고요=Ich möchte eine verlorene Karte melden

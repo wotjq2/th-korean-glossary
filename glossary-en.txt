@@ -72583,3 +72583,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 내일 소풍 가=We are going on a picnic tomorrow
 방학 언제부터야=When does vacation start?
 학원 끝나면 연락해=Call me when your class is over
+
+# --- 대화 953: 메신저 자주 쓰는 말 833 (은행 ATM) (2026-12-05) ---
+돈이 안 나왔어요=The money didn't come out
+계좌 만들고 싶어요=I'd like to open an account
+카드 분실 신고하려고요=I'd like to report a lost card

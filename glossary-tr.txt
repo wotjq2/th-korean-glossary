@@ -36156,3 +36156,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 내일 소풍 가=yarın pikniğe gidiyoruz
 방학 언제부터야=Tatil ne zaman başlıyor?
 학원 끝나면 연락해=Dersin bittiğinde beni ara
+
+# --- 대화 953: 메신저 자주 쓰는 말 833 (은행 ATM) (2026-12-05) ---
+돈이 안 나왔어요=Para çıkmadı
+계좌 만들고 싶어요=Ben bir hesap açmak istiyorum
+카드 분실 신고하려고요=Kayıp bir kartı bildirmek istiyorum

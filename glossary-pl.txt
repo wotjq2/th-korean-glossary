@@ -42230,3 +42230,7 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 내일 소풍 가=Jutro jedziemy na piknik
 방학 언제부터야=Kiedy zaczynają się wakacje?
 학원 끝나면 연락해=Zadzwoń do mnie, kiedy skończą się twoje zajęcia
+
+# --- 대화 953: 메신저 자주 쓰는 말 833 (은행 ATM) (2026-12-05) ---
+계좌 만들고 싶어요=Chciałbym otworzyć konto
+카드 분실 신고하려고요=Chciałbym zgłosić zagubienie karty

@@ -29743,3 +29743,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 내일 소풍 가=Kami akan pergi berkelah esok
 방학 언제부터야=Bilakah cuti bermula?
 학원 끝나면 연락해=Hubungi saya apabila kelas anda tamat
+
+# --- 대화 953: 메신저 자주 쓰는 말 833 (은행 ATM) (2026-12-05) ---
+돈이 안 나왔어요=Duit tak keluar
+계좌 만들고 싶어요=Saya ingin membuka akaun
+카드 분실 신고하려고요=Saya ingin melaporkan kad yang hilang

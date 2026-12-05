@@ -56996,3 +56996,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 내일 소풍 가=Kami akan piknik besok
 방학 언제부터야=Kapan liburan dimulai?
 학원 끝나면 연락해=Hubungi saya ketika kelas Anda selesai
+
+# --- 대화 953: 메신저 자주 쓰는 말 833 (은행 ATM) (2026-12-05) ---
+돈이 안 나왔어요=Uangnya tidak keluar
+계좌 만들고 싶어요=Saya ingin membuka akun
+카드 분실 신고하려고요=Saya ingin melaporkan kartu yang hilang

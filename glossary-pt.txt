@@ -41471,3 +41471,8 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 숙제 좀 봐 줘=Por favor me ajude com meu dever de casa
 방학 언제부터야=Quando começam as férias?
 학원 끝나면 연락해=Me ligue quando sua aula acabar
+
+# --- 대화 953: 메신저 자주 쓰는 말 833 (은행 ATM) (2026-12-05) ---
+돈이 안 나왔어요=O dinheiro não saiu
+계좌 만들고 싶어요=Eu gostaria de abrir uma conta
+카드 분실 신고하려고요=Gostaria de relatar um cartão perdido

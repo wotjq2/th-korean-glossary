@@ -25507,3 +25507,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 내일 소풍 가=Magpi-picnic kami bukas
 방학 언제부터야=Kailan magsisimula ang bakasyon?
 학원 끝나면 연락해=Tawagan mo ako kapag tapos na ang klase mo
+
+# --- 대화 953: 메신저 자주 쓰는 말 833 (은행 ATM) (2026-12-05) ---
+돈이 안 나왔어요=Hindi lumabas ang pera
+계좌 만들고 싶어요=Gusto kong magbukas ng account
+카드 분실 신고하려고요=Gusto kong mag-ulat ng nawalang card
