@@ -62918,3 +62918,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 병원 가야 해서 일찍 나가야 돼요=Tôi phải về sớm để đến bệnh viện
 애가 아파서 학교에서 데리러 오래요=Nhà trường nhờ tôi đến đón con vì cháu bị ốm
 오후에 다시 들어올게요=Tôi sẽ quay lại vào buổi chiều
+
+# --- 대화 1379: 메신저 자주 쓰는 말 1259 (창업) (2026-12-06) ---
+카페 창업하고 싶어=Tôi muốn mở quán cà phê của riêng mình
+사업자 등록했어=Tôi đã đăng ký kinh doanh
+초기 비용이 많이 들어=Chi phí ban đầu cao
+회사 그만두고 내 가게 차렸어=Tôi nghỉ việc và mở cửa hàng riêng
+투자자를 찾고 있어=Tôi đang tìm kiếm nhà đầu tư
+아직은 적자야=Chúng tôi vẫn đang mất tiền
+장사가 잘돼=Việc kinh doanh có tốt không?
