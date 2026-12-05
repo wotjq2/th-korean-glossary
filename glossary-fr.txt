@@ -68485,3 +68485,9 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 작년만 해도 이렇게 안 비쌌어=Même l'année dernière, ce n'était pas si cher
 아까만 해도 배고팠는데=J'avais faim il y a juste un instant
 서울만 해도 집값이 너무 비싸=À Séoul, par exemple, les maisons sont bien trop chères
+
+# --- 대화 1201: 메신저 자주 쓰는 말 1081 (~는 법이야) (2026-12-06) ---
+처음엔 다 힘든 법이야=Tout est dur au début
+사람은 누구나 실수하는 법이야=Tout le monde fait des erreurs
+힘든 일 뒤엔 좋은 일이 오는 법이야=Les bonnes choses arrivent après des moments difficiles
+급할수록 실수하는 법이야=Plus tu te précipites, plus tu fais d'erreurs
