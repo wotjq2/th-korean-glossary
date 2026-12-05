@@ -36947,3 +36947,6 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 가격은 크기에 따라 달라요=Fiyat boyutuna bağlıdır
 그날 기분에 따라 달라=O günkü ruh halime bağlı
 나라에 따라 문화가 달라=Kültür ülkeye göre değişir
+
+# --- 대화 1084: 메신저 자주 쓰는 말 964 (~아 가지고) (2026-12-05) ---
+너무 웃겨 가지고 계속 웃었어=O kadar komikti ki gülmeye devam ettim
