@@ -59427,3 +59427,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 신입 사원이 들어왔어=Seorang karyawan baru bergabung
 선배가 많이 도와줬어=Seorang kolega senior banyak membantu saya
 보고서 내일까지 드릴게요=Saya akan memberi Anda laporannya besok
+
+# --- 대화 1305: 메신저 자주 쓰는 말 1185 (맥주·술집) (2026-12-06) ---
+맥주 한잔할래=Apakah Anda ingin minum bir?
+생맥주 두 잔 주세요=Tolong dua gelas bir
+안주 뭐 시킬까=Makanan ringan apa yang harus kita pesan dengan minuman kita?
+이 집 몇 시까지 해요=Tempat ini buka sampai jam berapa?
+너무 많이 마셨어=Saya minum terlalu banyak

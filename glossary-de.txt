@@ -45932,3 +45932,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 신입 사원이 들어왔어=Ein neuer Mitarbeiter ist hinzugekommen
 선배가 많이 도와줬어=Ein älterer Kollege hat mir sehr geholfen
 보고서 내일까지 드릴게요=Ich gebe Ihnen den Bericht bis morgen
+
+# --- 대화 1305: 메신저 자주 쓰는 말 1185 (맥주·술집) (2026-12-06) ---
+맥주 한잔할래=Lust auf ein Bier?
+생맥주 두 잔 주세요=Zwei Gläser Fassbier, bitte
+안주 뭐 시킬까=Welche Snacks sollten wir zu unseren Getränken bestellen?
+이 집 몇 시까지 해요=Bis wann ist dieser Ort geöffnet?
+너무 많이 마셨어=Ich habe zu viel getrunken
