@@ -41865,3 +41865,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 조금만 깎아 주세요=Per favore, dammi un piccolo sconto
 현금만 받아요=Accetti solo contanti?
 이거 맛 좀 봐도 돼요=Posso assaggiarlo?
+
+# --- 대화 1284: 메신저 자주 쓰는 말 1164 (쿠킹 클래스) (2026-12-06) ---
+요리 수업 신청했어=Mi sono iscritto ad un corso di cucina
+오늘은 뭐 만들어요=Cosa stiamo facendo oggi?
+앞치마 입으세요=Per favore, mettiti un grembiule
+재료를 먼저 다 썰어 두세요=Per favore, taglia prima tutti gli ingredienti
+집에서도 만들어 볼 거야=Proverò a farlo anche in casa
+칼질이 어려워요=Usare il coltello è difficile per me
