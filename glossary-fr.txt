@@ -65830,3 +65830,13 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 내일 단수된대=Ils disent que l'eau sera coupée demain
 옆집에 이사 왔어요=Je viens d'emménager à côté
 관리비가 또 올랐어=Les frais de maintenance ont encore augmenté
+
+# --- 대화 816: 메신저 자주 쓰는 말 696 (고객센터) (2026-12-05) ---
+상담원 연결해 주세요=Veuillez me mettre en contact avec un agent du service client
+고객센터가 계속 통화 중이야=La ligne du service client est toujours occupée
+환불 요청했어=J'ai demandé un remboursement
+처리 중이래=Ils disent que c'est en cours de traitement
+주문 번호가 어떻게 되세요=Quel est votre numéro de commande ?
+잘못된 물건이 왔어요=J'ai reçu le mauvais article
+언제까지 답변 받을 수 있어요=Quand puis-je obtenir une réponse ?
+채팅 상담은 어디서 해요=Où puis-je discuter avec le service client ?

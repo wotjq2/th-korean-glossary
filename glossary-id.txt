@@ -56036,3 +56036,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 택배가 경비실에 있대=Mereka bilang paket itu ada di kantor keamanan
 내일 단수된대=Mereka bilang airnya akan dimatikan besok
 옆집에 이사 왔어요=Saya baru saja pindah ke rumah sebelah
+
+# --- 대화 816: 메신저 자주 쓰는 말 696 (고객센터) (2026-12-05) ---
+상담원 연결해 주세요=Tolong sambungkan saya ke agen layanan pelanggan
+환불 요청했어=Saya meminta pengembalian dana
+처리 중이래=Mereka bilang itu sedang diproses
+주문 번호가 어떻게 되세요=Berapa nomor pesanan Anda?
+잘못된 물건이 왔어요=Saya menerima barang yang salah
+언제까지 답변 받을 수 있어요=Kapan saya bisa mendapatkan jawabannya?
+채팅 상담은 어디서 해요=Di mana saya bisa ngobrol dengan layanan pelanggan?

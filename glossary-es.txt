@@ -65911,3 +65911,12 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 내일 단수된대=Dicen que mañana cortarán el agua
 옆집에 이사 왔어요=Me acabo de mudar al lado
 관리비가 또 올랐어=La cuota de mantenimiento volvió a subir
+
+# --- 대화 816: 메신저 자주 쓰는 말 696 (고객센터) (2026-12-05) ---
+상담원 연결해 주세요=Por favor conécteme con un agente de servicio al cliente
+환불 요청했어=pedí un reembolso
+처리 중이래=Dicen que está en trámite
+주문 번호가 어떻게 되세요=¿Cuál es su número de pedido?
+잘못된 물건이 왔어요=Recibí el artículo equivocado
+언제까지 답변 받을 수 있어요=¿Cuándo puedo obtener una respuesta?
+채팅 상담은 어디서 해요=¿Dónde puedo chatear con el servicio de atención al cliente?

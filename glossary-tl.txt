@@ -24565,3 +24565,13 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 내일 단수된대=Bukas daw ay patayin ang tubig
 옆집에 이사 왔어요=Kakalipat ko lang
 관리비가 또 올랐어=Tumaas na naman ang maintenance fee
+
+# --- 대화 816: 메신저 자주 쓰는 말 696 (고객센터) (2026-12-05) ---
+상담원 연결해 주세요=Mangyaring ikonekta ako sa isang ahente ng serbisyo sa customer
+고객센터가 계속 통화 중이야=Ang linya ng serbisyo sa customer ay palaging abala
+환불 요청했어=Humingi ako ng refund
+처리 중이래=Pinoproseso na daw
+주문 번호가 어떻게 되세요=Ano ang iyong numero ng order?
+잘못된 물건이 왔어요=Mali ang natanggap kong item
+언제까지 답변 받을 수 있어요=Kailan ako makakakuha ng sagot?
+채팅 상담은 어디서 해요=Saan ako makakapag-chat sa customer service?

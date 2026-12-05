@@ -38586,3 +38586,13 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 내일 단수된대=Dicono che domani chiuderanno l'acqua
 옆집에 이사 왔어요=Mi sono appena trasferito nella porta accanto
 관리비가 또 올랐어=La tassa di manutenzione è aumentata di nuovo
+
+# --- 대화 816: 메신저 자주 쓰는 말 696 (고객센터) (2026-12-05) ---
+상담원 연결해 주세요=Per favore, mettimi in contatto con un agente del servizio clienti
+고객센터가 계속 통화 중이야=La linea del servizio clienti è sempre occupata
+환불 요청했어=Ho chiesto un rimborso
+처리 중이래=Dicono che è in fase di elaborazione
+주문 번호가 어떻게 되세요=Qual è il numero del tuo ordine?
+잘못된 물건이 왔어요=Ho ricevuto l'articolo sbagliato
+언제까지 답변 받을 수 있어요=Quando posso avere una risposta?
+채팅 상담은 어디서 해요=Dove posso chattare con il servizio clienti?

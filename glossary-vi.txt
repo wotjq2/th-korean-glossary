@@ -58956,3 +58956,13 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 내일 단수된대=Họ nói ngày mai nước sẽ bị cắt
 옆집에 이사 왔어요=Tôi mới chuyển đến ở nhà bên cạnh
 관리비가 또 올랐어=Phí bảo trì lại tăng
+
+# --- 대화 816: 메신저 자주 쓰는 말 696 (고객센터) (2026-12-05) ---
+상담원 연결해 주세요=Vui lòng kết nối tôi với đại lý dịch vụ khách hàng
+고객센터가 계속 통화 중이야=Đường dây chăm sóc khách hàng luôn bận rộn
+환불 요청했어=Tôi đã yêu cầu hoàn lại tiền
+처리 중이래=Họ nói nó đang được xử lý
+주문 번호가 어떻게 되세요=Số đơn đặt hàng của bạn là gì?
+잘못된 물건이 왔어요=Tôi đã nhận được mặt hàng sai
+언제까지 답변 받을 수 있어요=Khi nào tôi có thể nhận được câu trả lời?
+채팅 상담은 어디서 해요=Tôi có thể trò chuyện với bộ phận dịch vụ khách hàng ở đâu?

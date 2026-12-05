@@ -71579,3 +71579,13 @@ TMI인데=This is more than you need to know, but
 내일 단수된대=They say the water will be shut off tomorrow
 옆집에 이사 왔어요=I just moved in next door
 관리비가 또 올랐어=The maintenance fee went up again
+
+# --- 대화 816: 메신저 자주 쓰는 말 696 (고객센터) (2026-12-05) ---
+상담원 연결해 주세요=Please connect me to a customer service agent
+고객센터가 계속 통화 중이야=The customer service line is always busy
+환불 요청했어=I asked for a refund
+처리 중이래=They say it's being processed
+주문 번호가 어떻게 되세요=What's your order number?
+잘못된 물건이 왔어요=I received the wrong item
+언제까지 답변 받을 수 있어요=When can I get an answer?
+채팅 상담은 어디서 해요=Where can I chat with customer service?

@@ -41273,3 +41273,11 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 내일 단수된대=Mówią, że jutro wyłączą wodę
 옆집에 이사 왔어요=Właśnie przeprowadziłem się obok
 관리비가 또 올랐어=Opłata za utrzymanie ponownie wzrosła
+
+# --- 대화 816: 메신저 자주 쓰는 말 696 (고객센터) (2026-12-05) ---
+상담원 연결해 주세요=Proszę o połączenie mnie z agentem obsługi klienta
+환불 요청했어=Poprosiłem o zwrot pieniędzy
+처리 중이래=Mówią, że jest to przetwarzane
+주문 번호가 어떻게 되세요=Jaki jest numer Twojego zamówienia?
+잘못된 물건이 왔어요=Otrzymałem niewłaściwy przedmiot
+언제까지 답변 받을 수 있어요=Kiedy mogę otrzymać odpowiedź?
