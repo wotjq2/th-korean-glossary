@@ -40840,3 +40840,10 @@ TMI인데=Isso é mais do que você precisa saber, mas
 문 열어 둔 채로 나왔어=Saí com a porta aberta
 화장한 채로 자면 안 돼=Você não deveria dormir maquiado
 창문 열어 둔 채로 외출했어=Saí com a janela aberta
+
+# --- 대화 859: 메신저 자주 쓰는 말 739 (~자마자) (2026-12-05) ---
+보자마자 알았어=Eu soube disso assim que vi
+도착하자마자 연락할게=Entrarei em contato com você assim que chegar
+눕자마자 잠들었어=Adormeci assim que me deitei
+끝나자마자 갈게=Eu irei assim que acabar
+일어나자마자 폰부터 봐=Eu verifico meu telefone assim que acordo

@@ -59291,3 +59291,10 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 불 켠 채로 잤어=Tôi ngủ với đèn vẫn sáng
 문 열어 둔 채로 나왔어=Tôi rời đi với cánh cửa mở
 창문 열어 둔 채로 외출했어=Tôi đi ra ngoài với cửa sổ mở
+
+# --- 대화 859: 메신저 자주 쓰는 말 739 (~자마자) (2026-12-05) ---
+도착하자마자 연락할게=Tôi sẽ liên lạc với bạn ngay khi tôi đến
+눕자마자 잠들었어=Tôi ngủ ngay khi nằm xuống
+사자마자 고장 났어=Nó bị hỏng ngay sau khi tôi mua nó
+끝나자마자 갈게=Tôi sẽ đi ngay khi nó kết thúc
+일어나자마자 폰부터 봐=Tôi kiểm tra điện thoại ngay khi thức dậy

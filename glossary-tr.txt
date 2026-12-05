@@ -35535,3 +35535,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 문 열어 둔 채로 나왔어=Kapıyı açık bıraktım
 화장한 채로 자면 안 돼=Makyajınla uyumamalısın
 창문 열어 둔 채로 외출했어=Pencere açık dışarı çıktım
+
+# --- 대화 859: 메신저 자주 쓰는 말 739 (~자마자) (2026-12-05) ---
+도착하자마자 연락할게=Gelir gelmez sizinle iletişime geçeceğim
+눕자마자 잠들었어=Yattığım anda uykuya daldım
+사자마자 고장 났어=Aldıktan hemen sonra bozuldu
+일어나자마자 폰부터 봐=Uyanır uyanmaz telefonumu kontrol ederim

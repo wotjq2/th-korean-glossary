@@ -41611,3 +41611,10 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 문 열어 둔 채로 나왔어=Wyszedłem z otwartymi drzwiami
 화장한 채로 자면 안 돼=Nie powinnaś spać w makijażu
 창문 열어 둔 채로 외출했어=Wyszedłem przy otwartym oknie
+
+# --- 대화 859: 메신저 자주 쓰는 말 739 (~자마자) (2026-12-05) ---
+보자마자 알았어=Wiedziałem to, gdy tylko to zobaczyłem
+도착하자마자 연락할게=Skontaktuję się z Tobą zaraz po przybyciu
+눕자마자 잠들었어=Zasnąłem zaraz po tym jak się położyłem
+사자마자 고장 났어=Zepsuł się zaraz po zakupie
+일어나자마자 폰부터 봐=Zaraz po przebudzeniu sprawdzam telefon

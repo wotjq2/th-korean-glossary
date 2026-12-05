@@ -29114,3 +29114,10 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 문 열어 둔 채로 나왔어=Saya pergi dengan pintu terbuka
 화장한 채로 자면 안 돼=Anda tidak sepatutnya tidur dengan solek anda
 창문 열어 둔 채로 외출했어=Aku keluar dengan tingkap terbuka
+
+# --- 대화 859: 메신저 자주 쓰는 말 739 (~자마자) (2026-12-05) ---
+보자마자 알았어=Saya mengetahuinya sebaik sahaja saya melihatnya
+도착하자마자 연락할게=Saya akan menghubungi anda sebaik sahaja saya tiba
+눕자마자 잠들었어=Saya tertidur sebaik sahaja berbaring
+사자마자 고장 났어=Ia rosak selepas saya membelinya
+일어나자마자 폰부터 봐=Saya menyemak telefon saya sebaik sahaja saya bangun

@@ -56369,3 +56369,10 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 문 열어 둔 채로 나왔어=Saya pergi dengan pintu terbuka
 화장한 채로 자면 안 돼=Anda tidak boleh tidur dengan riasan
 창문 열어 둔 채로 외출했어=Saya keluar dengan jendela terbuka
+
+# --- 대화 859: 메신저 자주 쓰는 말 739 (~자마자) (2026-12-05) ---
+보자마자 알았어=Saya mengetahuinya segera setelah saya melihatnya
+도착하자마자 연락할게=Saya akan menghubungi Anda segera setelah saya tiba
+눕자마자 잠들었어=Saya tertidur segera setelah saya berbaring
+사자마자 고장 났어=Itu rusak tepat setelah saya membelinya
+일어나자마자 폰부터 봐=Aku memeriksa ponselku segera setelah aku bangun

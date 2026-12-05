@@ -38927,3 +38927,11 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 불 켠 채로 잤어=Ho dormito con la luce accesa
 화장한 채로 자면 안 돼=Non dovresti dormire truccata
 창문 열어 둔 채로 외출했어=Sono uscito con la finestra aperta
+
+# --- 대화 859: 메신저 자주 쓰는 말 739 (~자마자) (2026-12-05) ---
+보자마자 알았어=L'ho capito appena l'ho visto
+도착하자마자 연락할게=Ti contatterò appena arrivo
+눕자마자 잠들었어=Mi sono addormentato non appena mi sono sdraiato
+사자마자 고장 났어=Si è rotto subito dopo averlo acquistato
+끝나자마자 갈게=Andrò non appena sarà finito
+일어나자마자 폰부터 봐=Controllo il telefono appena mi sveglio
