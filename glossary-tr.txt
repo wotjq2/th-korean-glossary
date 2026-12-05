@@ -37288,3 +37288,12 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 이 빵 안에 뭐 들었어요=Bu ekmeğin içinde ne var?
 크루아상 두 개 주세요=İki kruvasan lütfen
 빵이 아직 따뜻해=Ekmek hâlâ sıcak
+
+# --- 대화 1129: 메신저 자주 쓰는 말 1009 (기내) (2026-12-05) ---
+담요 하나 더 주세요=Lütfen bana bir battaniye daha ver
+자리 바꿀 수 있을까요=Koltukları değiştirebilir miyim?
+가방을 위에 올려 주시겠어요=Çantamı oraya koyabilir misin?
+의자 좀 세워 주세요=Lütfen koltuğunuzu dik konuma getirin
+기내식 언제 나와요=Yemek ne zaman servis edilecek?
+화장실 비었어요=Tuvalet boş mu?
+착륙까지 얼마나 남았어요=Karaya çıkmamız ne kadar sürer?
