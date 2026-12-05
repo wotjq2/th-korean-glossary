@@ -73327,3 +73327,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 심심한데 게임이나 하자=I'm bored, let's play a game
 바람이나 쐬러 가자=Let's go get some fresh air
 청소나 해야겠다=I guess I should clean up
+
+# --- 대화 1073: 메신저 자주 쓰는 말 953 (~밖에) (2026-12-05) ---
+천 원밖에 없어=I only have 1,000 won
+하나밖에 안 남았어=There's only one left
+세 시간밖에 못 잤어=I only got three hours of sleep
+이 방법밖에 없어=This is the only way
+오늘밖에 시간이 없어=Today is the only day I am free

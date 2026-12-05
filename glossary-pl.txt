@@ -42948,3 +42948,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 심심한데 게임이나 하자=Nudzi mi się, zagrajmy w grę
 바람이나 쐬러 가자=Chodźmy zaczerpnąć świeżego powietrza
 청소나 해야겠다=Chyba powinnam posprzątać
+
+# --- 대화 1073: 메신저 자주 쓰는 말 953 (~밖에) (2026-12-05) ---
+천 원밖에 없어=Mam tylko 1000 wygranych
+하나밖에 안 남았어=Został już tylko jeden
+세 시간밖에 못 잤어=Spałem tylko trzy godziny
+이 방법밖에 없어=To jedyny sposób
+오늘밖에 시간이 없어=Dziś jest jedyny dzień, w którym jestem wolny

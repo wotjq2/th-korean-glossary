@@ -30468,3 +30468,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 심심한데 게임이나 하자=Saya bosan, mari kita bermain permainan
 바람이나 쐬러 가자=Mari kita pergi mencari udara segar
 청소나 해야겠다=Saya rasa saya patut bersihkan
+
+# --- 대화 1073: 메신저 자주 쓰는 말 953 (~밖에) (2026-12-05) ---
+천 원밖에 없어=Saya hanya ada 1,000 won
+하나밖에 안 남았어=Hanya tinggal satu
+세 시간밖에 못 잤어=Saya hanya mendapat tiga jam tidur
+이 방법밖에 없어=Ini adalah satu-satunya cara
+오늘밖에 시간이 없어=Hari ini adalah satu-satunya hari saya bebas

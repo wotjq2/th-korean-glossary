@@ -60625,3 +60625,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 심심한데 게임이나 하자=Tôi chán quá, chúng ta chơi một trò chơi nhé
 바람이나 쐬러 가자=Chúng ta hãy đi hít thở không khí trong lành
 청소나 해야겠다=Tôi đoán tôi nên dọn dẹp
+
+# --- 대화 1073: 메신저 자주 쓰는 말 953 (~밖에) (2026-12-05) ---
+천 원밖에 없어=Tôi chỉ có 1.000 won
+하나밖에 안 남았어=Chỉ còn lại một cái
+세 시간밖에 못 잤어=Tôi chỉ ngủ được ba tiếng
+이 방법밖에 없어=Đây là cách duy nhất
