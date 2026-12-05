@@ -60370,3 +60370,12 @@ PC방 가자=Ayo main game di warnet
 처음부터 다시 떠야 돼=Saya harus merajutnya lagi dari awal
 손으로 직접 뜬 거야=Saya merajutnya sendiri dengan tangan
 겨울 전에 다 뜰 수 있을까=Apakah saya bisa menyelesaikan rajutannya sebelum musim dingin?
+
+# --- 대화 1428: 메신저 자주 쓰는 말 1308 (베이킹) (2026-12-06) ---
+쿠키 구웠어=Saya membuat kue
+오븐 예열해 둬=Panaskan ovennya terlebih dahulu
+반죽이 너무 질어=Adonannya terlalu lengket
+빵이 잘 안 부풀었어=Rotinya tidak mengembang dengan baik
+버터를 실온에 꺼내 놔=Keluarkan mentega agar melunak pada suhu ruangan
+케이크가 탔어=Kuenya gosong
+직접 구운 빵이라 더 맛있어=Roti buatan sendiri terasa lebih enak

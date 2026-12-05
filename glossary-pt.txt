@@ -44881,3 +44881,12 @@ PC방 가자=Vamos jogar no cibercafé
 처음부터 다시 떠야 돼=Eu tenho que tricotar de novo desde o começo
 손으로 직접 뜬 거야=Eu mesmo tricotei à mão
 겨울 전에 다 뜰 수 있을까=Conseguirei terminar de tricotar antes do inverno?
+
+# --- 대화 1428: 메신저 자주 쓰는 말 1308 (베이킹) (2026-12-06) ---
+쿠키 구웠어=Eu assei biscoitos
+오븐 예열해 둬=Pré-aqueça o forno
+반죽이 너무 질어=A massa está muito pegajosa
+빵이 잘 안 부풀었어=O pão não cresceu bem
+버터를 실온에 꺼내 놔=Retire a manteiga para que ela amoleça em temperatura ambiente
+케이크가 탔어=O bolo queimou
+직접 구운 빵이라 더 맛있어=Pão caseiro fica ainda melhor

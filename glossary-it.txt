@@ -42973,3 +42973,12 @@ PC방 가자=Andiamo a giocare all'internet cafè
 처음부터 다시 떠야 돼=Devo lavorarlo di nuovo dall'inizio
 손으로 직접 뜬 거야=L'ho lavorato io stesso a mano
 겨울 전에 다 뜰 수 있을까=Riuscirò a finire di lavorarlo prima dell'inverno?
+
+# --- 대화 1428: 메신저 자주 쓰는 말 1308 (베이킹) (2026-12-06) ---
+쿠키 구웠어=Ho preparato i biscotti
+오븐 예열해 둬=Preriscaldare il forno
+반죽이 너무 질어=L'impasto è troppo appiccicoso
+빵이 잘 안 부풀었어=Il pane non è lievitato bene
+버터를 실온에 꺼내 놔=Togliere il burro in modo che possa ammorbidirsi a temperatura ambiente
+케이크가 탔어=La torta si è bruciata
+직접 구운 빵이라 더 맛있어=Il pane fatto in casa è ancora più buono

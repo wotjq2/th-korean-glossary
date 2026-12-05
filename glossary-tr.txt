@@ -39535,3 +39535,12 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 처음부터 다시 떠야 돼=En baştan tekrar örmem gerekiyor
 손으로 직접 뜬 거야=Kendi ellerimle ördüm
 겨울 전에 다 뜰 수 있을까=Kış gelmeden örgüyü bitirebilecek miyim?
+
+# --- 대화 1428: 메신저 자주 쓰는 말 1308 (베이킹) (2026-12-06) ---
+쿠키 구웠어=Kurabiye pişirdim
+오븐 예열해 둬=Fırını önceden ısıtın
+반죽이 너무 질어=Hamur çok yapışkan
+빵이 잘 안 부풀었어=Ekmek iyi kabarmadı
+버터를 실온에 꺼내 놔=Tereyağını çıkarın oda sıcaklığında yumuşasın
+케이크가 탔어=Pasta yandı
+직접 구운 빵이라 더 맛있어=Ev yapımı ekmeğin tadı daha da güzel
