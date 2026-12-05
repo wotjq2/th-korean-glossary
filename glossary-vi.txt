@@ -62878,3 +62878,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 출석 부를게요=Tôi sẽ tham dự
 결석 사유서 내야 해=Tôi phải nộp giấy vắng mặt
 버스를 놓쳐서 지각했어=Tôi đến muộn vì lỡ xe buýt
+
+# --- 대화 1374: 메신저 자주 쓰는 말 1254 (장학금) (2026-12-06) ---
+장학금 신청 기간이 언제야=Thời gian xin học bổng là khi nào?
+성적이 좋아야 받을 수 있어=Bạn cần đạt điểm cao để có được nó
+전액 장학금이야=Đó là học bổng toàn phần
+장학금 덕분에 등록금 걱정 없어=Nhờ có học bổng nên tôi không phải lo lắng về học phí
+추천서가 필요해=Tôi cần một lá thư giới thiệu
+이번 학기는 장학금 못 받았어=Tôi đã không nhận được học bổng trong học kỳ này

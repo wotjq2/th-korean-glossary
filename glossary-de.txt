@@ -46479,3 +46479,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 출석 부를게요=Ich werde anwesend sein
 결석 사유서 내야 해=Ich muss eine Abwesenheitsnotiz einreichen
 버스를 놓쳐서 지각했어=Ich war zu spät, weil ich den Bus verpasst hatte
+
+# --- 대화 1374: 메신저 자주 쓰는 말 1254 (장학금) (2026-12-06) ---
+장학금 신청 기간이 언제야=Wann ist der Bewerbungszeitraum für ein Stipendium?
+성적이 좋아야 받을 수 있어=Dafür braucht man gute Noten
+전액 장학금이야=Es handelt sich um ein Vollstipendium
+장학금 덕분에 등록금 걱정 없어=Dank des Stipendiums muss ich mir keine Sorgen um Studiengebühren machen
+추천서가 필요해=Ich brauche ein Empfehlungsschreiben
+이번 학기는 장학금 못 받았어=Ich habe dieses Semester kein Stipendium bekommen

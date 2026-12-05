@@ -59972,3 +59972,11 @@ PC방 가자=Ayo main game di warnet
 출석 부를게요=Saya akan hadir
 결석 사유서 내야 해=Saya harus menyerahkan surat ketidakhadiran
 버스를 놓쳐서 지각했어=Aku terlambat karena ketinggalan bus
+
+# --- 대화 1374: 메신저 자주 쓰는 말 1254 (장학금) (2026-12-06) ---
+장학금 신청 기간이 언제야=Kapan periode pengajuan beasiswa?
+성적이 좋아야 받을 수 있어=Anda membutuhkan nilai bagus untuk mendapatkannya
+전액 장학금이야=Ini adalah beasiswa penuh
+장학금 덕분에 등록금 걱정 없어=Berkat beasiswa ini, saya tidak perlu khawatir dengan biaya kuliah
+추천서가 필요해=Saya memerlukan surat rekomendasi
+이번 학기는 장학금 못 받았어=Saya tidak mendapatkan beasiswa semester ini

@@ -75651,3 +75651,11 @@ PC방 가자=Let's go play games at the internet cafe
 출석 부를게요=I will take attendance
 결석 사유서 내야 해=I have to submit an absence note
 버스를 놓쳐서 지각했어=I was late because I missed the bus
+
+# --- 대화 1374: 메신저 자주 쓰는 말 1254 (장학금) (2026-12-06) ---
+장학금 신청 기간이 언제야=When is the scholarship application period?
+성적이 좋아야 받을 수 있어=You need good grades to get it
+전액 장학금이야=It is a full scholarship
+장학금 덕분에 등록금 걱정 없어=Thanks to the scholarship, I do not have to worry about tuition
+추천서가 필요해=I need a recommendation letter
+이번 학기는 장학금 못 받았어=I did not get a scholarship this semester

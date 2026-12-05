@@ -69860,3 +69860,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 출석 부를게요=tomaré asistencia
 결석 사유서 내야 해=tengo que presentar una nota de ausencia
 버스를 놓쳐서 지각했어=Llegué tarde porque perdí el autobús
+
+# --- 대화 1374: 메신저 자주 쓰는 말 1254 (장학금) (2026-12-06) ---
+장학금 신청 기간이 언제야=¿Cuándo es el período de solicitud de becas?
+성적이 좋아야 받을 수 있어=Necesitas buenas notas para conseguirlo.
+전액 장학금이야=es una beca completa
+장학금 덕분에 등록금 걱정 없어=Gracias a la beca no tengo que preocuparme por la matrícula.
+추천서가 필요해=necesito una carta de recomendacion
+이번 학기는 장학금 못 받았어=No obtuve una beca este semestre.
