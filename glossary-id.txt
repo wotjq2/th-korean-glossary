@@ -57958,3 +57958,13 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 펭귄 너무 귀여워=Penguinnya lucu sekali
 사자가 자고 있어=Singa sedang tidur
 아이들이 동물을 좋아해=Anak-anak menyukai binatang
+
+# --- 대화 1108: 메신저 자주 쓰는 말 988 (헌혈·예방접종) (2026-12-05) ---
+독감 주사 맞았어=Apakah Anda mendapatkan vaksin flu?
+주사 맞은 데가 아파=Tempat suntikannya sakit
+헌혈하고 왔어=Saya baru saja mendonorkan darah
+오늘은 샤워하지 마세요=Tolong jangan mandi hari ini
+열이 좀 날 수도 있어요=Anda mungkin mengalami sedikit demam
+예방접종 증명서 필요해요=Apakah saya memerlukan sertifikat vaksinasi?
+주사 무서워=Saya takut disuntik
+오늘 아이 예방접종 날이야=Hari ini adalah hari vaksinasi anak saya

@@ -43208,3 +43208,13 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 펭귄 너무 귀여워=Pingwiny są takie urocze
 사자가 자고 있어=Lew śpi
 아이들이 동물을 좋아해=Dzieci kochają zwierzęta
+
+# --- 대화 1108: 메신저 자주 쓰는 말 988 (헌혈·예방접종) (2026-12-05) ---
+독감 주사 맞았어=Czy otrzymałeś szczepionkę przeciw grypie?
+주사 맞은 데가 아파=Miejsce wstrzyknięcia boli
+헌혈하고 왔어=Właśnie oddałam krew
+오늘은 샤워하지 마세요=Proszę, nie bierz dzisiaj prysznica
+열이 좀 날 수도 있어요=Możesz dostać lekkiej gorączki
+예방접종 증명서 필요해요=Czy potrzebuję zaświadczenia o szczepieniu?
+주사 무서워=Boję się zastrzyków
+오늘 아이 예방접종 날이야=Dziś dzień szczepienia mojego dziecka

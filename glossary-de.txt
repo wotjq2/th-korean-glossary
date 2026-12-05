@@ -44458,3 +44458,13 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 펭귄 너무 귀여워=Die Pinguine sind so süß
 사자가 자고 있어=Der Löwe schläft
 아이들이 동물을 좋아해=Die Kinder lieben Tiere
+
+# --- 대화 1108: 메신저 자주 쓰는 말 988 (헌혈·예방접종) (2026-12-05) ---
+독감 주사 맞았어=Haben Sie Ihre Grippeimpfung erhalten?
+주사 맞은 데가 아파=Die Injektionsstelle tut weh
+헌혈하고 왔어=Ich habe gerade Blut gespendet
+오늘은 샤워하지 마세요=Bitte duschen Sie heute nicht
+열이 좀 날 수도 있어요=Möglicherweise bekommen Sie leichtes Fieber
+예방접종 증명서 필요해요=Brauche ich einen Impfnachweis?
+주사 무서워=Ich habe Angst vor Spritzen
+오늘 아이 예방접종 날이야=Heute ist der Impftag meines Kindes
