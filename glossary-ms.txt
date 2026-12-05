@@ -29626,3 +29626,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 왜 나한테 말 안 했어=Kenapa awak tak beritahu saya?
 연락 좀 자주 해=Sentiasa berhubung dengan lebih kerap
 요즘 왜 이렇게 연락이 없어=Kenapa saya tidak mendengar khabar dari awak kebelakangan ini?
+
+# --- 대화 934: 메신저 자주 쓰는 말 814 (환불·교환) (2026-12-05) ---
+사이즈 교환하고 싶어요=Saya ingin menukar ini dengan saiz yang berbeza
+안 입었어요=Saya belum memakainya
+다른 색으로 바꿀 수 있어요=Bolehkah saya menukarnya kepada warna lain?

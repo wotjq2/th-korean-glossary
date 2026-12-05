@@ -39440,3 +39440,10 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 왜 나한테 말 안 했어=Perché non me l'hai detto?
 연락 좀 자주 해=Tenetevi in contatto più spesso
 요즘 왜 이렇게 연락이 없어=Perché non ho tue notizie ultimamente?
+
+# --- 대화 934: 메신저 자주 쓰는 말 814 (환불·교환) (2026-12-05) ---
+사이즈 교환하고 싶어요=Vorrei cambiarlo con una taglia diversa
+안 입었어요=Non l'ho indossato
+불량이에요=E' difettoso
+포장 안 뜯었어요=Non ho aperto il pacco
+다른 색으로 바꿀 수 있어요=Posso cambiarlo con un colore diverso?

@@ -72461,3 +72461,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 왜 나한테 말 안 했어=Why didn't you tell me?
 연락 좀 자주 해=Keep in touch more often
 요즘 왜 이렇게 연락이 없어=Why haven't I heard from you lately?
+
+# --- 대화 934: 메신저 자주 쓰는 말 814 (환불·교환) (2026-12-05) ---
+사이즈 교환하고 싶어요=I'd like to exchange this for a different size
+안 입었어요=I haven't worn it
+불량이에요=It's defective
+포장 안 뜯었어요=I haven't opened the package
+다른 색으로 바꿀 수 있어요=Can I change it to a different color?

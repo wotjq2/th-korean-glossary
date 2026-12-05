@@ -43359,3 +43359,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 왜 나한테 말 안 했어=Warum hast du es mir nicht gesagt?
 연락 좀 자주 해=Bleiben Sie öfter in Kontakt
 요즘 왜 이렇게 연락이 없어=Warum habe ich in letzter Zeit nichts von Ihnen gehört?
+
+# --- 대화 934: 메신저 자주 쓰는 말 814 (환불·교환) (2026-12-05) ---
+사이즈 교환하고 싶어요=Ich würde dies gerne gegen eine andere Größe umtauschen
+안 입었어요=Ich habe es nicht getragen
+불량이에요=Es ist defekt
+포장 안 뜯었어요=Ich habe das Paket nicht geöffnet
+다른 색으로 바꿀 수 있어요=Kann ich es in eine andere Farbe ändern?
