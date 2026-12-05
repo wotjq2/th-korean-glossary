@@ -44186,3 +44186,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 시험 범위가 너무 넓어=Egzamin obejmuje zbyt dużo materiału
 같이 도서관 가서 공부할래=Chcesz razem uczyć się w bibliotece?
 공부한 데서 하나도 안 나왔어=Na egzaminie nie pojawiło się nic, czego się uczyłam
+
+# --- 대화 1240: 메신저 자주 쓰는 말 1120 (전자제품 매장) (2026-12-06) ---
+이 노트북 할인돼요=Czy jest jakaś zniżka na ten laptop?
+보증 기간이 얼마나 돼요=Jak długa jest gwarancja?
+설치도 해 주나요=Czy zajmujesz się również montażem?
+배송은 언제 돼요=Kiedy zostanie dostarczony?
+이거랑 저거 차이가 뭐예요=Jaka jest różnica między tym a tamtym?
+이거 전시 상품이에요=Czy to jest ten używany do ekspozycji w sklepie?

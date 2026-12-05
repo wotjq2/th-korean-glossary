@@ -38107,3 +38107,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 이번엔 벼락치기 안 할 거야=Bu sefer sınavdan önceki geceye kadar çalışmayı bırakmayacağım
 같이 도서관 가서 공부할래=Birlikte kütüphaneye ders çalışmaya gitmek ister misin?
 공부한 데서 하나도 안 나왔어=Sınavda çalıştığım hiçbir şey çıkmadı
+
+# --- 대화 1240: 메신저 자주 쓰는 말 1120 (전자제품 매장) (2026-12-06) ---
+이 노트북 할인돼요=Bu laptopta indirim var mı?
+보증 기간이 얼마나 돼요=Garanti ne kadardır?
+설치도 해 주나요=Montajını da siz mi yapıyorsunuz?
+배송은 언제 돼요=Ne zaman teslim edilecek?
+이거랑 저거 차이가 뭐예요=Bununla bunun arasındaki fark nedir?
+이거 전시 상품이에요=Mağazada sergilemek için kullanılan bu mu?

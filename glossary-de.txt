@@ -45441,3 +45441,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 이번엔 벼락치기 안 할 거야=Dieses Mal werde ich das Lernen erst am Abend vor der Prüfung aufgeben
 시험 범위가 너무 넓어=Die Prüfung umfasst zu viel Stoff
 같이 도서관 가서 공부할래=Wollt ihr gemeinsam in der Bibliothek lernen?
+
+# --- 대화 1240: 메신저 자주 쓰는 말 1120 (전자제품 매장) (2026-12-06) ---
+이 노트북 할인돼요=Gibt es einen Rabatt auf diesen Laptop?
+보증 기간이 얼마나 돼요=Wie lange ist die Garantie?
+설치도 해 주나요=Machen Sie auch die Installation?
+배송은 언제 돼요=Wann wird es geliefert?
+이거랑 저거 차이가 뭐예요=Was ist der Unterschied zwischen diesem und jenem?
+이거 전시 상품이에요=Ist dies diejenige, die zur Präsentation im Laden verwendet wird?

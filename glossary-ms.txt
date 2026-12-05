@@ -31700,3 +31700,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 시험 범위가 너무 넓어=Peperiksaan merangkumi terlalu banyak bahan
 같이 도서관 가서 공부할래=Adakah anda mahu pergi belajar di perpustakaan bersama-sama?
 공부한 데서 하나도 안 나왔어=Tiada apa-apa yang saya pelajari muncul pada peperiksaan
+
+# --- 대화 1240: 메신저 자주 쓰는 말 1120 (전자제품 매장) (2026-12-06) ---
+이 노트북 할인돼요=Adakah terdapat diskaun untuk komputer riba ini?
+보증 기간이 얼마나 돼요=Berapa lama jaminan?
+설치도 해 주나요=Adakah anda juga melakukan pemasangan?
+배송은 언제 돼요=Bilakah ia akan dihantar?
+이거랑 저거 차이가 뭐예요=Apakah perbezaan antara yang ini dan yang itu?
+이거 전시 상품이에요=Adakah ini yang digunakan untuk paparan di kedai?

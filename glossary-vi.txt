@@ -61852,3 +61852,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 이번엔 벼락치기 안 할 거야=Lần này tôi sẽ không nghỉ học cho đến tận đêm trước ngày thi
 같이 도서관 가서 공부할래=Bạn có muốn cùng nhau đi học ở thư viện không?
 공부한 데서 하나도 안 나왔어=Không có gì tôi học xuất hiện trong kỳ thi
+
+# --- 대화 1240: 메신저 자주 쓰는 말 1120 (전자제품 매장) (2026-12-06) ---
+이 노트북 할인돼요=Máy tính xách tay này có giảm giá không?
+보증 기간이 얼마나 돼요=Bảo hành bao lâu?
+설치도 해 주나요=Bạn cũng thực hiện việc cài đặt?
+배송은 언제 돼요=Khi nào nó sẽ được giao?
+이거랑 저거 차이가 뭐예요=Sự khác biệt giữa cái này và cái kia là gì?
+이거 전시 상품이에요=Đây có phải là cái được sử dụng để trưng bày trong cửa hàng không?
