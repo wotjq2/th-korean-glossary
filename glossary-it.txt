@@ -39447,3 +39447,9 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 불량이에요=E' difettoso
 포장 안 뜯었어요=Non ho aperto il pacco
 다른 색으로 바꿀 수 있어요=Posso cambiarlo con un colore diverso?
+
+# --- 대화 935: 메신저 자주 쓰는 말 815 (흥정) (2026-12-05) ---
+좀 깎아 주세요=Per favore, dammi uno sconto
+현금으로 하면 싸게 돼요=Costa meno se pago in contanti?
+다른 데는 더 싸던데요=Altrove costava meno
+이거 얼마까지 돼요=Qual è il prezzo più basso che puoi fare per questo?

@@ -25398,3 +25398,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 안 입었어요=Hindi ko pa nasusuot
 불량이에요=Ito ay may sira
 다른 색으로 바꿀 수 있어요=Maaari ko bang baguhin ito sa ibang kulay?
+
+# --- 대화 935: 메신저 자주 쓰는 말 815 (흥정) (2026-12-05) ---
+좀 깎아 주세요=Mangyaring bigyan ako ng isang diskwento
+현금으로 하면 싸게 돼요=Mas mura ba kung magbabayad ako ng cash?
+다른 데는 더 싸던데요=Ito ay mas mura sa ibang lugar
+이거 얼마까지 돼요=Ano ang pinakamababang presyo na maaari mong gawin para dito?

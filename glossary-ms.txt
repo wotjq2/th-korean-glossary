@@ -29631,3 +29631,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 사이즈 교환하고 싶어요=Saya ingin menukar ini dengan saiz yang berbeza
 안 입었어요=Saya belum memakainya
 다른 색으로 바꿀 수 있어요=Bolehkah saya menukarnya kepada warna lain?
+
+# --- 대화 935: 메신저 자주 쓰는 말 815 (흥정) (2026-12-05) ---
+좀 깎아 주세요=Tolong beri saya diskaun
+현금으로 하면 싸게 돼요=Adakah lebih murah jika saya membayar secara tunai?
+다른 데는 더 싸던데요=Ia lebih murah di tempat lain
+이거 얼마까지 돼요=Apakah harga terendah yang boleh anda lakukan untuk ini?

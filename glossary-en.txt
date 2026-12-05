@@ -72468,3 +72468,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 불량이에요=It's defective
 포장 안 뜯었어요=I haven't opened the package
 다른 색으로 바꿀 수 있어요=Can I change it to a different color?
+
+# --- 대화 935: 메신저 자주 쓰는 말 815 (흥정) (2026-12-05) ---
+좀 깎아 주세요=Please give me a discount
+현금으로 하면 싸게 돼요=Is it cheaper if I pay in cash?
+다른 데는 더 싸던데요=It was cheaper somewhere else
+이거 얼마까지 돼요=What's the lowest price you can do for this?
