@@ -57383,3 +57383,8 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 # --- 대화 1018: 메신저 자주 쓰는 말 898 (부탁 ②) (2026-12-05) ---
 시간 될 때 해 줘=Lakukan kapan pun Anda punya waktu
 사진 좀 보내 줄래=Bisakah Anda mengirimkan saya fotonya?
+
+# --- 대화 1019: 메신저 자주 쓰는 말 899 (칭찬 받을 때) (2026-12-05) ---
+다 운이 좋았어요=Saya hanya beruntung
+아직 많이 부족해요=Saya masih harus banyak belajar
+칭찬해 주시니까 힘이 나요=Kata-kata baikmu sungguh menyemangatiku
