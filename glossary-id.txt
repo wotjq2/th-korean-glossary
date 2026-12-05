@@ -56540,3 +56540,12 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 오늘 알바 대신해 줄 수 있어=Bisakah Anda menutupi shift paruh waktu saya hari ini?
 주말 알바 그만뒀어=Saya berhenti dari pekerjaan paruh waktu akhir pekan saya
 손님이 너무 많아서 정신없었어=Ada begitu banyak pelanggan sehingga kacau balau
+
+# --- 대화 883: 메신저 자주 쓰는 말 763 (이직·퇴사) (2026-12-05) ---
+나 이직했어=Saya berganti pekerjaan
+결국 퇴사했어=Saya akhirnya berhenti dari pekerjaan saya
+새 회사는 어때=Bagaimana perusahaan barumu?
+이직 준비 중이야=Saya bersiap-siap untuk berganti pekerjaan
+연봉 올려서 옮겼어=Saya pindah ke pekerjaan dengan gaji lebih tinggi
+첫 출근이라 떨려=Ini hari pertamaku bekerja, jadi aku gugup
+퇴사하고 좀 쉬려고=Saya akan beristirahat sebentar setelah berhenti

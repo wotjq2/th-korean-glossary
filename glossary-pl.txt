@@ -41781,3 +41781,10 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 알바 끝나고 볼까=Czy spotkamy się po mojej pracy na pół etatu?
 주말 알바 그만뒀어=Zrezygnowałem z weekendowej pracy na pół etatu
 손님이 너무 많아서 정신없었어=Klientów było tak dużo, że panował chaos
+
+# --- 대화 883: 메신저 자주 쓰는 말 763 (이직·퇴사) (2026-12-05) ---
+나 이직했어=Zmieniłem pracę
+결국 퇴사했어=W końcu rzuciłem pracę
+새 회사는 어때=Jak tam twoja nowa firma?
+연봉 올려서 옮겼어=Przeniosłem się do pracy z wyższą płacą
+첫 출근이라 떨려=To mój pierwszy dzień w pracy, więc jestem zdenerwowany

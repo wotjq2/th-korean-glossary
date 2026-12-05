@@ -43017,3 +43017,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 알바 끝나고 볼까=Treffen wir uns nach meinem Nebenjob?
 주말 알바 그만뒀어=Ich habe meinen Wochenend-Teilzeitjob gekündigt
 손님이 너무 많아서 정신없었어=Es waren so viele Kunden da, dass es chaotisch war
+
+# --- 대화 883: 메신저 자주 쓰는 말 763 (이직·퇴사) (2026-12-05) ---
+나 이직했어=Ich habe den Job gewechselt
+결국 퇴사했어=Endlich habe ich meinen Job gekündigt
+새 회사는 어때=Wie geht es Ihrem neuen Unternehmen?
+연봉 올려서 옮겼어=Ich bin zu einem besser bezahlten Job gewechselt
+첫 출근이라 떨려=Es ist mein erster Arbeitstag und ich bin nervös

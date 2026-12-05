@@ -29284,3 +29284,12 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 사장님이 너무 좋아=Bos saya sangat baik
 오늘 알바 대신해 줄 수 있어=Bolehkah anda menampung syif sambilan saya hari ini?
 주말 알바 그만뒀어=Saya berhenti kerja sambilan hujung minggu
+
+# --- 대화 883: 메신저 자주 쓰는 말 763 (이직·퇴사) (2026-12-05) ---
+나 이직했어=Saya bertukar kerja
+결국 퇴사했어=Saya akhirnya berhenti kerja
+새 회사는 어때=Apa khabar syarikat baharu anda?
+이직 준비 중이야=Saya bersiap sedia untuk bertukar kerja
+연봉 올려서 옮겼어=Saya berpindah ke pekerjaan dengan gaji yang lebih tinggi
+첫 출근이라 떨려=Ini hari pertama saya bekerja, jadi saya gementar
+퇴사하고 좀 쉬려고=Saya akan berehat seketika selepas berhenti

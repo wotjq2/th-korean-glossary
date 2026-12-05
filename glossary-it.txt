@@ -39100,3 +39100,11 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 알바 끝나고 볼까=Ci vediamo dopo il mio lavoro part-time?
 주말 알바 그만뒀어=Ho lasciato il lavoro part-time del fine settimana
 손님이 너무 많아서 정신없었어=C'erano così tanti clienti che era caotico
+
+# --- 대화 883: 메신저 자주 쓰는 말 763 (이직·퇴사) (2026-12-05) ---
+나 이직했어=Ho cambiato lavoro
+결국 퇴사했어=Alla fine ho lasciato il lavoro
+새 회사는 어때=Come va la tua nuova compagnia?
+연봉 올려서 옮겼어=Sono passato a un lavoro con una retribuzione più alta
+첫 출근이라 떨려=È il mio primo giorno di lavoro, quindi sono nervoso
+퇴사하고 좀 쉬려고=Mi riposerò un po' dopo aver smesso

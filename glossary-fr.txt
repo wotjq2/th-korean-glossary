@@ -66346,3 +66346,10 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 알바 끝나고 볼까=On se reverra après mon travail à temps partiel ?
 주말 알바 그만뒀어=J'ai quitté mon travail à temps partiel le week-end
 손님이 너무 많아서 정신없었어=Il y avait tellement de clients que c'était chaotique
+
+# --- 대화 883: 메신저 자주 쓰는 말 763 (이직·퇴사) (2026-12-05) ---
+나 이직했어=j'ai changé de boulot
+결국 퇴사했어=J'ai finalement quitté mon travail
+연봉 올려서 옮겼어=J'ai déménagé vers un emploi avec un salaire plus élevé
+첫 출근이라 떨려=C'est mon premier jour de travail, donc je suis nerveux
+퇴사하고 좀 쉬려고=Je vais me reposer un moment après avoir arrêté

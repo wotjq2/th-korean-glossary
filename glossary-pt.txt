@@ -41013,3 +41013,12 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 알바 끝나고 볼까=Vamos nos encontrar depois do meu trabalho de meio período?
 주말 알바 그만뒀어=Eu larguei meu emprego de meio período de fim de semana
 손님이 너무 많아서 정신없었어=Havia tantos clientes que era caótico
+
+# --- 대화 883: 메신저 자주 쓰는 말 763 (이직·퇴사) (2026-12-05) ---
+나 이직했어=Eu mudei de emprego
+결국 퇴사했어=Finalmente larguei meu emprego
+새 회사는 어때=Como está sua nova empresa?
+이직 준비 중이야=Estou me preparando para mudar de emprego
+연봉 올려서 옮겼어=Mudei para um emprego com salário mais alto
+첫 출근이라 떨려=É meu primeiro dia de trabalho, então estou nervoso
+퇴사하고 좀 쉬려고=Vou descansar um pouco depois de desistir
