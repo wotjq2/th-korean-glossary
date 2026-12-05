@@ -59635,3 +59635,11 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 모기약 어디 있어=Bình xịt muỗi ở đâu?
 벌레 너무 싫어=Tôi thực sự ghét bọ
 도마뱀이 벽에 붙어 있어=Có một con thằn lằn trên tường
+
+# --- 대화 907: 메신저 자주 쓰는 말 787 (한국 문화 설명) (2026-12-05) ---
+한국에서는 나이를 자주 물어봐=Ở Hàn Quốc người ta thường hỏi tuổi bạn
+밥 먹었어?는 인사야="Bạn đã ăn gì chưa?" là một lời chào ở Hàn Quốc
+어른한테는 두 손으로 드려=Đưa đồ cho người lớn bằng cả hai tay
+식당에서 반찬은 무료야=Món ăn kèm được miễn phí tại nhà hàng
+한국 사람들은 빨리빨리를 좋아해=Người Hàn Quốc thích làm mọi việc nhanh chóng
+집에 들어갈 때 신발 벗어=Cởi giày khi vào nhà
