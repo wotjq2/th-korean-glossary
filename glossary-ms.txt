@@ -29056,3 +29056,9 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 패딩 꺼낼 때 됐다=Sudah tiba masanya untuk mula memakai kot musim sejuk saya
 눈 와서 길이 미끄러워=Salji turun, jadi jalan licin
 붕어빵 먹고 싶다=Saya nak roti berbentuk ikan
+
+# --- 대화 851: 메신저 자주 쓰는 말 731 (연말) (2026-12-05) ---
+새해 계획 세웠어=Adakah anda membuat sebarang rancangan untuk tahun baru?
+올 한 해 고생 많았어=Anda bekerja keras tahun ini
+내년에는 더 잘될 거야=Tahun depan akan lebih baik
+연말이라 약속이 많아=Saya mempunyai banyak rancangan kerana ia adalah akhir tahun

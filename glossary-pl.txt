@@ -41553,3 +41553,9 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 패딩 꺼낼 때 됐다=Czas zacząć nosić zimowy płaszcz
 눈 와서 길이 미끄러워=Spadł śnieg, więc drogi są śliskie
 붕어빵 먹고 싶다=Chcę trochę chleba w kształcie ryby
+
+# --- 대화 851: 메신저 자주 쓰는 말 731 (연말) (2026-12-05) ---
+새해 계획 세웠어=Czy zrobiłeś jakieś plany na nowy rok?
+올 한 해 고생 많았어=Bardzo ciężko pracowałeś w tym roku
+내년에는 더 잘될 거야=Przyszły rok będzie jeszcze lepszy
+연말이라 약속이 많아=Mam mnóstwo planów, bo to koniec roku

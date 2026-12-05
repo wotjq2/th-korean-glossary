@@ -35476,3 +35476,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 패딩 꺼낼 때 됐다=Kışlık paltomu giymenin zamanı geldi
 눈 와서 길이 미끄러워=Kar yağdığı için yollar kaygan
 붕어빵 먹고 싶다=Balık şeklinde ekmek istiyorum
+
+# --- 대화 851: 메신저 자주 쓰는 말 731 (연말) (2026-12-05) ---
+새해 계획 세웠어=Yeni yıl için herhangi bir plan yaptınız mı?
+올 한 해 고생 많았어=Bu sene çok çalıştın
+내년에는 더 잘될 거야=Gelecek yıl daha da iyi olacak
+연말이라 약속이 많아=Bir sürü planım var çünkü yıl sonu
