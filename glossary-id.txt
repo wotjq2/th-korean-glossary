@@ -59359,3 +59359,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 일어나자마자 곧장 나갔어=Saya keluar segera setelah bangun tidur
 공항에서 곧장 호텔로 갈 거야=Saya akan langsung dari bandara ke hotel
 곧바로 답장해 줘서 고마워=Terima kasih telah membalas segera
+
+# --- 대화 1296: 메신저 자주 쓰는 말 1176 (문득) (2026-12-06) ---
+문득 하늘을 봤어=Tiba-tiba aku melihat ke langit
+문득 그런 생각이 들었어=Pikiran itu tiba-tiba terlintas di benakku
+문득 옛날 생각이 나=Kenangan lama tiba-tiba kembali padaku
+문득 깨달았어=Tiba-tiba aku menyadarinya
+길을 걷다가 문득 멈췄어=Tiba-tiba saya berhenti saat berjalan di jalan

@@ -45864,3 +45864,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 일어나자마자 곧장 나갔어=Ich bin gleich nach dem Aufwachen rausgegangen
 공항에서 곧장 호텔로 갈 거야=Ich fahre direkt vom Flughafen zum Hotel
 곧바로 답장해 줘서 고마워=Vielen Dank, dass Sie sofort geantwortet haben
+
+# --- 대화 1296: 메신저 자주 쓰는 말 1176 (문득) (2026-12-06) ---
+문득 네 생각이 났어=Du kamst mir plötzlich in den Sinn
+문득 하늘을 봤어=Ich blickte plötzlich zum Himmel auf
+문득 그런 생각이 들었어=Dieser Gedanke kam mir plötzlich
+문득 옛날 생각이 나=Alte Erinnerungen kommen plötzlich in mir hoch
+문득 깨달았어=Mir wurde es plötzlich klar
+길을 걷다가 문득 멈췄어=Als ich die Straße entlangging, blieb ich plötzlich stehen

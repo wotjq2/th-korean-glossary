@@ -41955,3 +41955,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 일어나자마자 곧장 나갔어=Sono uscito subito dopo essermi svegliato
 공항에서 곧장 호텔로 갈 거야=Andrò direttamente dall'aeroporto all'hotel
 곧바로 답장해 줘서 고마워=Grazie per aver risposto subito
+
+# --- 대화 1296: 메신저 자주 쓰는 말 1176 (문득) (2026-12-06) ---
+문득 네 생각이 났어=All'improvviso mi sei venuto in mente
+문득 하늘을 봤어=All'improvviso ho alzato lo sguardo al cielo
+문득 그런 생각이 들었어=Questo pensiero mi venne all'improvviso
+문득 옛날 생각이 나=All'improvviso mi ritornano in mente vecchi ricordi
+문득 깨달았어=All'improvviso me ne sono reso conto
+길을 걷다가 문득 멈췄어=Mi sono fermato all'improvviso mentre camminavo per strada
