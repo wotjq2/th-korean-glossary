@@ -62227,3 +62227,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 억지로 시키지 마=Đừng ép tôi phải làm điều đó
 억지로 할 필요 없어=Bạn không cần phải ép buộc bản thân
 문을 억지로 열지 마=Đừng ép mở cửa
+
+# --- 대화 1290: 메신저 자주 쓰는 말 1170 (당장) (2026-12-06) ---
+당장 와=Hãy đến ngay bây giờ
+지금 당장 필요해=Tôi cần nó ngay bây giờ
+당장 그만해=Dừng lại ngay
+당장은 돈이 없어=Hiện tại tôi không có tiền
+당장 내일부터 시작하자=Hãy bắt đầu ngay từ ngày mai
+당장 급한 건 아니야=Hiện tại việc đó không khẩn cấp
