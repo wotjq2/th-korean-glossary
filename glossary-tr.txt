@@ -35902,3 +35902,6 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 여기는 일 년 내내 더워=Burası tüm yıl boyunca sıcak
 세븐일레븐이 어디에나 있어=Her yerde 7-Eleven var
 송크란 때 물총 싸움 했어=Songkran sırasında su savaşı yapmıştık
+
+# --- 대화 910: 메신저 자주 쓰는 말 790 (말 놓기) (2026-12-05) ---
+말 놓을까요=Birbirimizle rahat bir şekilde konuşalım mı?

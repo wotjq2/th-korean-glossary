@@ -43217,3 +43217,7 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 여기는 일 년 내내 더워=Hier ist es das ganze Jahr über heiß
 세븐일레븐이 어디에나 있어=Es gibt überall ein 7-Eleven
 송크란 때 물총 싸움 했어=Während Songkran hatten wir eine Wasserschlacht
+
+# --- 대화 910: 메신저 자주 쓰는 말 790 (말 놓기) (2026-12-05) ---
+말 놓을까요=Sollen wir locker miteinander reden?
+제가 언니예요=Ich bin älter als du

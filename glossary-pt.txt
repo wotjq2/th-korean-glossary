@@ -41210,3 +41210,7 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 여기는 일 년 내내 더워=Faz calor aqui o ano todo
 세븐일레븐이 어디에나 있어=Há um 7-Eleven em todo lugar
 송크란 때 물총 싸움 했어=Tivemos uma briga de água durante Songkran
+
+# --- 대화 910: 메신저 자주 쓰는 말 790 (말 놓기) (2026-12-05) ---
+말 놓을까요=Vamos conversar casualmente um com o outro?
+제가 언니예요=Eu sou mais velho que você
