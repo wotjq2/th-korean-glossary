@@ -45392,3 +45392,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 다음 주에 부산으로 출장 가=W przyszłym tygodniu jadę w podróż służbową do Busan
 매일 밤 열 시까지 일해=Pracuję do dziesiątej każdego wieczoru
 일이 끝이 안 나=Praca nigdy się nie kończy
+
+# --- 대화 1397: 메신저 자주 쓰는 말 1277 (핑계·변명) (2026-12-06) ---
+변명은 그만해=Przestań szukać wymówek
+그건 핑계일 뿐이야=To tylko pretekst
+차가 막혀서 늦었다니까=Mówiłem ci, spóźniłem się z powodu korków
+솔직하게 말해 봐=Po prostu bądź ze mną szczery
