@@ -59351,3 +59351,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 사진이 몽땅 지워졌어=Semua fotonya terhapus
 월급을 몽땅 써 버렸어=Saya menghabiskan seluruh gaji saya
 짐을 몽땅 싸 왔어=Saya mengemasi semua barang saya dan datang
+
+# --- 대화 1295: 메신저 자주 쓰는 말 1175 (곧장·곧바로) (2026-12-06) ---
+곧장 집으로 와=Ayo langsung pulang
+끝나면 곧바로 연락할게=Saya akan menghubungi Anda segera setelah itu berakhir
+이 길로 곧장 가세요=Langsung saja ke jalan ini
+일어나자마자 곧장 나갔어=Saya keluar segera setelah bangun tidur
+공항에서 곧장 호텔로 갈 거야=Saya akan langsung dari bandara ke hotel
+곧바로 답장해 줘서 고마워=Terima kasih telah membalas segera
