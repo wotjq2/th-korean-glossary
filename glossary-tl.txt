@@ -27776,3 +27776,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 열이 40도까지 올랐어요=Umabot sa 40 degrees ang lagnat
 보호자 분 계세요=Mayroon bang miyembro ng pamilya o tagapag-alaga dito?
 다리가 부러진 것 같아요=Nabali yata ang paa ko
+
+# --- 대화 1287: 메신저 자주 쓰는 말 1167 (마트 계산대) (2026-12-06) ---
+포인트 적립하시겠어요=Gusto mo bang mangolekta ng mga puntos?
+카드 되죠=Tumatanggap ka ng mga credit card, tama ba?
+영수증 드릴까요=Gusto mo ba ng resibo?
+이거 바코드가 안 찍혀요=Ang barcode dito ay hindi mai-scan
+셀프 계산대는 어디예요=Nasaan ang self-checkout?
+줄 잘못 섰다=Napunta ako sa maling linya

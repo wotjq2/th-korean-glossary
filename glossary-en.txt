@@ -74956,3 +74956,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 열이 40도까지 올랐어요=The fever went up to 40 degrees
 보호자 분 계세요=Is there a family member or guardian here?
 다리가 부러진 것 같아요=I think my leg is broken
+
+# --- 대화 1287: 메신저 자주 쓰는 말 1167 (마트 계산대) (2026-12-06) ---
+포인트 적립하시겠어요=Would you like to collect points?
+카드 되죠=You accept credit cards, right?
+영수증 드릴까요=Would you like a receipt?
+이거 바코드가 안 찍혀요=The barcode on this will not scan
+셀프 계산대는 어디예요=Where is the self-checkout?
+줄 잘못 섰다=I got in the wrong line

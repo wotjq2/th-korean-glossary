@@ -69132,3 +69132,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 열이 40도까지 올랐어요=La fièvre est montée jusqu'à 40 degrés
 보호자 분 계세요=Y a-t-il un membre de la famille ou un tuteur ici ?
 다리가 부러진 것 같아요=je pense que ma jambe est cassée
+
+# --- 대화 1287: 메신저 자주 쓰는 말 1167 (마트 계산대) (2026-12-06) ---
+포인트 적립하시겠어요=Vous souhaitez cumuler des points ?
+카드 되죠=Vous acceptez les cartes de crédit, n'est-ce pas ?
+영수증 드릴까요=Souhaitez-vous un reçu?
+이거 바코드가 안 찍혀요=Le code-barres ne sera pas scanné
+셀프 계산대는 어디예요=Où est le guichet automatique ?
+줄 잘못 섰다=Je me suis trompé de ligne
