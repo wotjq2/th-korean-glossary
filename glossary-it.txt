@@ -40225,3 +40225,8 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 밤에 좀 조용히 해 줘=Per favore, fai silenzio di notte
 월세 반반 내자=Dividiamo l'affitto a metà
 설거지 좀 바로바로 해=Per favore, lava subito i piatti
+
+# --- 대화 1063: 메신저 자주 쓰는 말 943 (연말) (2026-12-05) ---
+한 해 동안 고마웠어=Grazie per tutto quest'anno
+카운트다운 보러 가자=Andiamo a guardare il conto alla rovescia per il nuovo anno
+올해 제일 기억에 남는 일이 뭐야=Qual è stato il tuo momento più memorabile quest'anno?
