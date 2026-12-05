@@ -38068,3 +38068,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 대충 무슨 말인지 알아=Ne demek istediğini kabaca anlıyorum
 오늘은 대충 먹자=Hadi bugün basit bir şeyler yiyelim
 대충 몇 시쯤 도착해=Ne zaman geleceksin?
+
+# --- 대화 1235: 메신저 자주 쓰는 말 1115 (마음껏) (2026-12-06) ---
+오늘은 마음껏 쉬어=Bugün istediğin kadar dinlen
+마음껏 웃어도 돼=İstediğin kadar gülebilirsin
+하고 싶은 말 마음껏 해=Ne söylemek istersen söyle
+마음껏 구경하세요=Lütfen etrafa bakmaktan çekinmeyin
+마음껏 소리 질러=İstediğiniz kadar yüksek sesle bağırın
+마음껏 놀다 와=Git ve istediğin kadar eğlen

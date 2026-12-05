@@ -45402,3 +45402,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 대충 무슨 말인지 알아=Ich verstehe ungefähr, was du meinst
 오늘은 대충 먹자=Lasst uns heute einfach etwas Einfaches essen
 대충 몇 시쯤 도착해=Um wie viel Uhr werden Sie ankommen?
+
+# --- 대화 1235: 메신저 자주 쓰는 말 1115 (마음껏) (2026-12-06) ---
+오늘은 마음껏 쉬어=Ruhen Sie sich heute so viel aus, wie Sie möchten
+마음껏 웃어도 돼=Du kannst so viel lachen, wie du willst
+하고 싶은 말 마음껏 해=Sagen Sie, was Sie sagen möchten
+마음껏 구경하세요=Schauen Sie sich gerne um
+마음껏 소리 질러=Schreien Sie so laut Sie wollen
+마음껏 놀다 와=Gehen Sie und haben Sie so viel Spaß, wie Sie möchten
