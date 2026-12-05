@@ -60983,3 +60983,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 아무 때나 연락해=Liên hệ với tôi bất cứ lúc nào
 아무 데서나 담배 피우면 안 돼=Bạn không thể hút thuốc ở bất cứ đâu
 아무 버스나 타면 돼요=Bạn có thể đi bất kỳ xe buýt nào
+
+# --- 대화 1122: 메신저 자주 쓰는 말 1002 (얼마나 ~ㄴ데) (2026-12-05) ---
+이거 얼마나 맛있는데=Món này thực sự rất ngon!
+그게 얼마나 비싼데=Điều đó thực sự đắt tiền
+내가 얼마나 기다렸는데=Tôi đã chờ đợi rất lâu
+거기 얼마나 먼데=Nơi đó thật sự rất xa
+걔가 얼마나 착한데=Người đó thật sự rất tốt bụng
