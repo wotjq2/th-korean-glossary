@@ -61444,3 +61444,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 네가 요리를 이렇게 잘할 줄이야=Tôi không bao giờ biết bạn có thể nấu món này ngon
 시험이 이렇게 어려울 줄이야=Tôi chưa bao giờ nghĩ kỳ thi lại khó đến thế
 그 사람이 그럴 줄이야=Tôi chưa bao giờ nghĩ người đó sẽ làm điều đó
+
+# --- 대화 1185: 메신저 자주 쓰는 말 1065 (~ㄹ 테면 ~아 봐) (2026-12-06) ---
+따라올 테면 따라와 봐=Hãy theo tôi nếu bạn có thể
+이길 테면 이겨 봐=Đánh tôi nếu bạn có thể
+먹을 테면 먹어 봐, 엄청 매워=Hãy ăn nó nếu bạn có thể. Nó thực sự rất cay
+말할 테면 말해 봐=Hãy nói đi nếu bạn dám
+가질 테면 가져 봐=Hãy lấy nó nếu bạn có thể

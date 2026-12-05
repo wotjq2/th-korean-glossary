@@ -31292,3 +31292,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 네가 요리를 이렇게 잘할 줄이야=Saya tidak pernah tahu anda boleh memasak dengan baik
 시험이 이렇게 어려울 줄이야=Tak sangka peperiksaan sebegini susah
 그 사람이 그럴 줄이야=Tak sangka orang tu buat macam tu
+
+# --- 대화 1185: 메신저 자주 쓰는 말 1065 (~ㄹ 테면 ~아 봐) (2026-12-06) ---
+따라올 테면 따라와 봐=Ikut saya jika anda boleh
+이길 테면 이겨 봐=Pukul saya jika anda boleh
+먹을 테면 먹어 봐, 엄청 매워=Makanlah kalau boleh. Ia adalah benar-benar pedas
+말할 테면 말해 봐=Katakan jika anda berani
+가질 테면 가져 봐=Ambillah jika boleh

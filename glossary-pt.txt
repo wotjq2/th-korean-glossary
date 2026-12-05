@@ -43033,3 +43033,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 네가 요리를 이렇게 잘할 줄이야=Eu nunca soube que você poderia cozinhar tão bem
 시험이 이렇게 어려울 줄이야=Nunca pensei que o exame seria tão difícil
 그 사람이 그럴 줄이야=Nunca pensei que essa pessoa faria isso
+
+# --- 대화 1185: 메신저 자주 쓰는 말 1065 (~ㄹ 테면 ~아 봐) (2026-12-06) ---
+따라올 테면 따라와 봐=Siga-me se puder
+이길 테면 이겨 봐=Bata-me se puder
+먹을 테면 먹어 봐, 엄청 매워=Coma se puder. É realmente picante
+말할 테면 말해 봐=Diga se tiver coragem
+가질 테면 가져 봐=Pegue se puder

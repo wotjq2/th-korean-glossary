@@ -43773,3 +43773,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 네가 요리를 이렇게 잘할 줄이야=Nie wiedziałem, że potrafisz tak dobrze gotować
 시험이 이렇게 어려울 줄이야=Nigdy nie myślałem, że egzamin będzie tak trudny
 그 사람이 그럴 줄이야=Nigdy nie myślałem, że ta osoba to zrobi
+
+# --- 대화 1185: 메신저 자주 쓰는 말 1065 (~ㄹ 테면 ~아 봐) (2026-12-06) ---
+따라올 테면 따라와 봐=Podążaj za mną, jeśli możesz
+이길 테면 이겨 봐=Pokonaj mnie, jeśli potrafisz
+먹을 테면 먹어 봐, 엄청 매워=Zjedz to, jeśli możesz. Jest naprawdę pikantnie
+말할 테면 말해 봐=Powiedz to, jeśli się odważysz
+가질 테면 가져 봐=Weź to, jeśli możesz
