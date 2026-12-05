@@ -41289,3 +41289,13 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 밤길 조심해=Uważaj, wracając wieczorem do domu
 버스 끊기기 전에 가야 돼=Muszę jechać, zanim autobusy przestaną kursować
 밤새 놀다가 첫차 탔어=Nie było mnie całą noc i pojechałem pierwszym pociągiem do domu
+
+# --- 대화 818: 메신저 자주 쓰는 말 698 (~는 사이에) (2026-12-05) ---
+잠깐 자는 사이에 다 끝났어=Wszystko się skończyło, gdy poszłam na krótką drzemkę
+내가 없는 사이에 무슨 일 있었어=Czy coś się wydarzyło podczas mojej nieobecności?
+한눈판 사이에 애가 없어졌어=Moje dziecko zniknęło, a ja na chwilę odwróciłem wzrok
+씻는 사이에 전화 왔었네=Dostałem telefon, gdy byłem pod prysznicem
+우리 모르는 사이에 많이 컸네=Tak bardzo urosłeś, że tego nie zauważyliśmy
+화장실 간 사이에 버스가 떠났어=Autobus odjechał, kiedy byłem w łazience
+자는 사이에 비가 왔나 봐=Musiało padać, kiedy spałem
+눈 깜짝할 사이에 다 먹었어=Całość zjadłam bardzo szybko
