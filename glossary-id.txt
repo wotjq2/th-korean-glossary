@@ -58045,3 +58045,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 너도 결혼할 때가 됐네=Anda juga berada pada usia untuk menikah
 밥 먹을 때가 됐는데 배 안 고파=Sudah waktunya makan, apakah kamu tidak lapar?
 슬슬 일어날 때가 됐어=Sudah saatnya kita berangkat
+
+# --- 대화 1119: 메신저 자주 쓰는 말 999 (~기 나름이야) (2026-12-05) ---
+다 하기 나름이야=Itu semua tergantung pada apa yang Anda lakukan
+행복은 마음먹기 나름이야=Kebahagiaan tergantung pada pola pikir Anda
+아이는 부모 하기 나름이야=Bagaimana perkembangan anak tergantung pada orang tuanya
+성공은 노력하기 나름이야=Kesuksesan bergantung pada usaha Anda

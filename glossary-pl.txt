@@ -43292,3 +43292,9 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 # --- 대화 1118: 메신저 자주 쓰는 말 998 (~ㄹ 때가 됐어) (2026-12-05) ---
 이제 집에 갈 때가 됐어=Czas już iść do domu
 밥 먹을 때가 됐는데 배 안 고파=Czas coś zjeść, nie jesteś głodny?
+
+# --- 대화 1119: 메신저 자주 쓰는 말 999 (~기 나름이야) (2026-12-05) ---
+다 하기 나름이야=Wszystko zależy od tego, co robisz
+행복은 마음먹기 나름이야=Szczęście zależy od Twojego sposobu myślenia
+아이는 부모 하기 나름이야=To, jak rozwiną się dzieci, zależy od ich rodziców
+성공은 노력하기 나름이야=Sukces zależy od Twojego wysiłku

@@ -44544,3 +44544,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 너도 결혼할 때가 됐네=Du bist auch im Alter zum Heiraten
 밥 먹을 때가 됐는데 배 안 고파=Es ist Zeit zu essen, hast du keinen Hunger?
 슬슬 일어날 때가 됐어=Es ist an der Zeit, dass wir loslegen
+
+# --- 대화 1119: 메신저 자주 쓰는 말 999 (~기 나름이야) (2026-12-05) ---
+다 하기 나름이야=Es hängt alles davon ab, was Sie tun
+행복은 마음먹기 나름이야=Glück hängt von Ihrer Denkweise ab
+아이는 부모 하기 나름이야=Wie sich Kinder entwickeln, hängt von ihren Eltern ab
+성공은 노력하기 나름이야=Der Erfolg hängt von Ihrem Einsatz ab

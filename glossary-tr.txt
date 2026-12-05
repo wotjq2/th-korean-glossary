@@ -37216,3 +37216,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 너도 결혼할 때가 됐네=Sen de evlenecek yaştasın
 밥 먹을 때가 됐는데 배 안 고파=Yemek vakti geldi, aç değil misin?
 슬슬 일어날 때가 됐어=Gitmemizin zamanı geldi
+
+# --- 대화 1119: 메신저 자주 쓰는 말 999 (~기 나름이야) (2026-12-05) ---
+다 하기 나름이야=Her şey ne yaptığınıza bağlı
+행복은 마음먹기 나름이야=Mutluluk zihniyetinize bağlıdır
+아이는 부모 하기 나름이야=Çocukların nasıl olacağı ebeveynlerine bağlıdır
+성공은 노력하기 나름이야=Başarı çabanıza bağlıdır
