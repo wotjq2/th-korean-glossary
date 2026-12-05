@@ -45608,3 +45608,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 고양이가 자꾸 토해요=Meine Katze kotzt ständig
 중성화 수술은 언제 하는 게 좋아요=Wann ist der beste Zeitpunkt für eine Sterilisation oder Kastration?
 발톱 좀 깎아 주세요=Bitte schneiden Sie die Krallen meines Haustiers
+
+# --- 대화 1262: 메신저 자주 쓰는 말 1142 (요리 실패) (2026-12-06) ---
+물을 너무 많이 넣었나 봐=Ich glaube, ich habe zu viel Wasser hineingegeben
+다음엔 잘할 수 있을 거야=Beim nächsten Mal werde ich es besser machen
+간이 하나도 안 돼 있어=Es ist überhaupt nicht gewürzt
+냄비 바닥에 다 눌어붙었어=Alles klebt am Topfboden fest
+이건 버려야겠다=Ich glaube, ich muss das wegwerfen

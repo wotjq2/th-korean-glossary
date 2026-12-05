@@ -68944,3 +68944,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 고양이가 자꾸 토해요=Mon chat n'arrête pas de vomir
 중성화 수술은 언제 하는 게 좋아요=Quel est le meilleur moment pour la castration ou la castration ?
 발톱 좀 깎아 주세요=S'il vous plaît, coupez les griffes de mon animal
+
+# --- 대화 1262: 메신저 자주 쓰는 말 1142 (요리 실패) (2026-12-06) ---
+물을 너무 많이 넣었나 봐=je crois que j'ai mis trop d'eau
+다음엔 잘할 수 있을 거야=je ferai mieux la prochaine fois
+간이 하나도 안 돼 있어=Il n'y a aucun assaisonnement
+냄비 바닥에 다 눌어붙었어=Tout est collé au fond du pot
+이건 버려야겠다=Je pense que je dois jeter ça
