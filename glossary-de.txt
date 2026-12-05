@@ -43524,3 +43524,8 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 # --- 대화 960: 메신저 자주 쓰는 말 840 (~ㄹ 만해) (2026-12-05) ---
 추천할 만한 데 있어=Gibt es einen Ort, den Sie empfehlen würden?
 그 정도면 참을 만해=So viel kann ich ertragen
+
+# --- 대화 961: 메신저 자주 쓰는 말 841 (~지 그랬어) (2026-12-05) ---
+좀 더 자지 그랬어=Du hättest etwas länger schlafen sollen
+나한테 부탁하지 그랬어=Du hättest mich um Hilfe bitten sollen
+먼저 먹지 그랬어=Du hättest zuerst essen sollen

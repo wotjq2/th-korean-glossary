@@ -66844,3 +66844,8 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 
 # --- 대화 960: 메신저 자주 쓰는 말 840 (~ㄹ 만해) (2026-12-05) ---
 추천할 만한 데 있어=Y a-t-il un endroit que vous recommanderiez ?
+
+# --- 대화 961: 메신저 자주 쓰는 말 841 (~지 그랬어) (2026-12-05) ---
+좀 더 자지 그랬어=Tu aurais dû dormir un peu plus longtemps
+나한테 부탁하지 그랬어=Tu aurais dû me demander de l'aide
+먼저 먹지 그랬어=Tu aurais dû manger avant
