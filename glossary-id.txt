@@ -58193,3 +58193,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 이거야말로 내가 찾던 거야=Inilah yang saya cari
 올해야말로 살 뺄 거야=Saya bertekad untuk menurunkan berat badan tahun ini
 건강이야말로 제일 중요해=Kesehatan adalah hal yang paling penting dari semuanya
+
+# --- 대화 1139: 메신저 자주 쓰는 말 1019 (~다가는) (2026-12-05) ---
+그렇게 먹다가는 배탈 나=Jika Anda terus makan seperti itu, perut Anda akan sakit
+이렇게 가다가는 늦겠어=Kalau terus begini, kita akan terlambat
+매일 술 마시다가는 몸 망가져=Jika Anda minum setiap hari, Anda akan merusak kesehatan Anda
+이렇게 돈 쓰다가는 월급 금방 없어지겠다=Jika saya terus belanja seperti ini, gaji saya akan segera habis
+이렇게 놀다가는 시험 떨어져=Jika Anda terus bermain seperti ini, Anda akan gagal dalam ujian

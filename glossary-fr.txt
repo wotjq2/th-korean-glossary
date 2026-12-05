@@ -68026,3 +68026,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 이거야말로 내가 찾던 거야=C'est exactement ce que je cherchais
 올해야말로 살 뺄 거야=Je suis déterminé à perdre du poids cette année
 건강이야말로 제일 중요해=La santé est la chose la plus importante de toutes
+
+# --- 대화 1139: 메신저 자주 쓰는 말 1019 (~다가는) (2026-12-05) ---
+그렇게 먹다가는 배탈 나=Si tu continues à manger comme ça, tu auras mal au ventre
+이렇게 가다가는 늦겠어=A ce rythme là, nous serons en retard
+매일 술 마시다가는 몸 망가져=Si vous buvez tous les jours, vous ruinerez votre santé
+이렇게 돈 쓰다가는 월급 금방 없어지겠다=Si je continue à dépenser comme ça, mon salaire va bientôt disparaître
+이렇게 놀다가는 시험 떨어져=Si tu continues à jouer comme ça, tu échoueras à l'examen
