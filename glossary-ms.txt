@@ -28653,3 +28653,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 고치는 데 얼마나 들어요=Berapakah kos untuk membaikinya?
 익숙해지는 데 한 달 걸렸어=Saya mengambil masa sebulan untuk membiasakannya
 준비하는 데 손이 많이 갔어=Ia mengambil banyak usaha untuk menyediakan
+
+# --- 대화 801: 메신저 자주 쓰는 말 681 (~는 반면에) (2026-12-05) ---
+여기는 싼 반면에 좀 멀어=Tempat ni murah, tapi jauh sikit
+일은 편한 반면에 월급이 적어=Kerjanya mudah, tetapi gajinya rendah
+맛은 있는 반면에 양이 적어=Memang sedap, tapi porsinya kecil
+도시는 편리한 반면에 공기가 안 좋아=Bandar ini selesa, tetapi udaranya buruk
+월급은 많은 반면에 너무 바빠=Gajinya lumayan, tetapi saya terlalu sibuk
+디자인은 예쁜 반면에 불편해=Reka bentuknya cantik, tetapi ia tidak mudah digunakan

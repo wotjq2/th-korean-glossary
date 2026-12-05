@@ -41144,3 +41144,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 고치는 데 얼마나 들어요=Ile kosztuje naprawa tego?
 익숙해지는 데 한 달 걸렸어=Przyzwyczajenie się do tego zajęło mi miesiąc
 준비하는 데 손이 많이 갔어=Przygotowanie wymagało wiele wysiłku
+
+# --- 대화 801: 메신저 자주 쓰는 말 681 (~는 반면에) (2026-12-05) ---
+여기는 싼 반면에 좀 멀어=To miejsce jest tanie, ale trochę daleko
+일은 편한 반면에 월급이 적어=Praca jest łatwa, ale płaca jest niska
+형은 활발한 반면에 나는 조용해=Mój starszy brat jest żywy, ale ja jestem cicha
+맛은 있는 반면에 양이 적어=Jest smacznie, ale porcja jest mała
+도시는 편리한 반면에 공기가 안 좋아=Miasto jest wygodne, ale powietrze jest złe
+월급은 많은 반면에 너무 바빠=Płaca jest dobra, ale jestem zbyt zajęty
+디자인은 예쁜 반면에 불편해=Projekt jest ładny, ale nie jest łatwy w użyciu
