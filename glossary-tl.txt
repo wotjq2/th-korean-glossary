@@ -26573,3 +26573,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 내가 얼마나 기다렸는데=Ang tagal kong naghintay
 거기 얼마나 먼데=Malayo talaga ang lugar na iyon
 걔가 얼마나 착한데=Napakabait talaga ng taong iyon
+
+# --- 대화 1123: 메신저 자주 쓰는 말 1003 (~ㄹ 뿐만 아니라) (2026-12-05) ---
+여기는 쌀 뿐만 아니라 맛있어=Ang lugar na ito ay hindi lamang mura ngunit masarap din
+그 사람은 영어뿐만 아니라 중국어도 해=Ang taong iyon ay nagsasalita hindi lamang ng Ingles kundi pati na rin ng Tsino
+비가 올 뿐만 아니라 바람도 세=Hindi lang umuulan, malakas din ang hangin
+예쁠 뿐만 아니라 성격도 좋아=Ang taong iyon ay hindi lamang maganda ngunit mayroon ding magandang personalidad
+나뿐만 아니라 다들 그렇게 생각해=Hindi lang ako, iniisip ng lahat

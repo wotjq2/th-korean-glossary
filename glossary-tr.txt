@@ -37242,3 +37242,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 내가 얼마나 기다렸는데=Çok uzun süre bekledim
 거기 얼마나 먼데=Orası gerçekten çok uzak
 걔가 얼마나 착한데=Bu kişi gerçekten nazik
+
+# --- 대화 1123: 메신저 자주 쓰는 말 1003 (~ㄹ 뿐만 아니라) (2026-12-05) ---
+여기는 쌀 뿐만 아니라 맛있어=Burası sadece ucuz değil aynı zamanda lezzetli
+그 사람은 영어뿐만 아니라 중국어도 해=Bu kişi sadece İngilizce değil aynı zamanda Çince de konuşuyor
+비가 올 뿐만 아니라 바람도 세=Sadece yağmur yağmıyor, rüzgar da kuvvetli
+예쁠 뿐만 아니라 성격도 좋아=Bu kişi sadece güzel değil aynı zamanda iyi bir kişiliğe de sahip
+나뿐만 아니라 다들 그렇게 생각해=Sadece ben değil herkes öyle düşünüyor

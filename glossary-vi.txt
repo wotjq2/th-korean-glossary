@@ -60990,3 +60990,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 내가 얼마나 기다렸는데=Tôi đã chờ đợi rất lâu
 거기 얼마나 먼데=Nơi đó thật sự rất xa
 걔가 얼마나 착한데=Người đó thật sự rất tốt bụng
+
+# --- 대화 1123: 메신저 자주 쓰는 말 1003 (~ㄹ 뿐만 아니라) (2026-12-05) ---
+여기는 쌀 뿐만 아니라 맛있어=Chỗ này không những rẻ mà còn ngon nữa
+그 사람은 영어뿐만 아니라 중국어도 해=Người đó không chỉ nói tiếng Anh mà còn cả tiếng Trung
+비가 올 뿐만 아니라 바람도 세=Trời không những mưa mà gió còn mạnh
+예쁠 뿐만 아니라 성격도 좋아=Người đó không chỉ xinh đẹp mà còn có nhân cách tốt
+나뿐만 아니라 다들 그렇게 생각해=Không chỉ riêng tôi, mọi người đều nghĩ như vậy

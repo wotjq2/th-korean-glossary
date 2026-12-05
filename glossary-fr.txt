@@ -67903,3 +67903,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 내가 얼마나 기다렸는데=J'ai attendu si longtemps
 거기 얼마나 먼데=Cet endroit est vraiment loin
 걔가 얼마나 착한데=Cette personne est vraiment gentille
+
+# --- 대화 1123: 메신저 자주 쓰는 말 1003 (~ㄹ 뿐만 아니라) (2026-12-05) ---
+여기는 쌀 뿐만 아니라 맛있어=Cet endroit est non seulement bon marché mais aussi délicieux
+그 사람은 영어뿐만 아니라 중국어도 해=Cette personne parle non seulement anglais mais aussi chinois
+비가 올 뿐만 아니라 바람도 세=Non seulement il pleut, mais en plus le vent est fort
+예쁠 뿐만 아니라 성격도 좋아=Cette personne est non seulement jolie mais a aussi une bonne personnalité
+나뿐만 아니라 다들 그렇게 생각해=Pas seulement moi, tout le monde le pense

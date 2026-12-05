@@ -30832,3 +30832,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 내가 얼마나 기다렸는데=Saya menunggu begitu lama
 거기 얼마나 먼데=Jauh betul tempat tu
 걔가 얼마나 착한데=Orang tu memang baik hati
+
+# --- 대화 1123: 메신저 자주 쓰는 말 1003 (~ㄹ 뿐만 아니라) (2026-12-05) ---
+여기는 쌀 뿐만 아니라 맛있어=Tempat ini bukan sahaja murah tetapi juga lazat
+그 사람은 영어뿐만 아니라 중국어도 해=Orang itu bukan sahaja berbahasa Inggeris tetapi juga berbahasa Cina
+비가 올 뿐만 아니라 바람도 세=Bukan sahaja hujan turun, angin juga kuat
+예쁠 뿐만 아니라 성격도 좋아=Orang itu bukan sahaja cantik tetapi juga mempunyai perwatakan yang baik
+나뿐만 아니라 다들 그렇게 생각해=Bukan saya sahaja, semua orang fikir begitu

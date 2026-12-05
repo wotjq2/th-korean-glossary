@@ -58069,3 +58069,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 이거 얼마나 맛있는데=Ini benar-benar enak!
 그게 얼마나 비싼데=Itu sangat mahal
 내가 얼마나 기다렸는데=Saya menunggu begitu lama
+
+# --- 대화 1123: 메신저 자주 쓰는 말 1003 (~ㄹ 뿐만 아니라) (2026-12-05) ---
+여기는 쌀 뿐만 아니라 맛있어=Tempat ini tidak hanya murah tapi juga enak
+그 사람은 영어뿐만 아니라 중국어도 해=Orang itu tidak hanya berbicara bahasa Inggris tetapi juga bahasa Mandarin
+비가 올 뿐만 아니라 바람도 세=Tidak hanya hujan, angin juga kencang
+예쁠 뿐만 아니라 성격도 좋아=Orang tersebut tidak hanya cantik tetapi juga memiliki kepribadian yang baik
+나뿐만 아니라 다들 그렇게 생각해=Bukan hanya saya, semua orang berpendapat demikian
