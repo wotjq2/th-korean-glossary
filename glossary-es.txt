@@ -65819,3 +65819,12 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 앞머리 좀 잘라 주세요=Por favor cortame un poco el flequillo
 파마하려고요=Me gustaría rizarme el pelo
 머리 자르니까 시원하다=Me siento tan ligero después de cortarme el pelo.
+
+# --- 대화 805: 메신저 자주 쓰는 말 685 (중고거래) (2026-12-05) ---
+당근에 올렸어=Lo publiqué en una aplicación de venta de segunda mano.
+아직 판매 중이에요=¿Este artículo todavía está disponible?
+가격 조금만 깎아 주실 수 있어요=¿Podrías bajar un poco el precio?
+직거래 가능해요=¿Podemos reunirnos en persona para negociar?
+택배 거래도 돼요=¿Puedes enviarlo por delivery?
+상태 좋아요=esta en buenas condiciones
+안 쓰는 거 팔아서 용돈 벌었어=Vendí cosas que no uso y gané algo de dinero extra.

@@ -58864,3 +58864,13 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 파마하려고요=Tôi muốn được uốn tóc
 머리 자르니까 시원하다=Tôi cảm thấy thật nhẹ nhàng sau khi cắt tóc
 나 머리 망했어=Kiểu tóc của tôi trở nên khủng khiếp
+
+# --- 대화 805: 메신저 자주 쓰는 말 685 (중고거래) (2026-12-05) ---
+당근에 올렸어=Mình đăng lên app bán đồ cũ
+아직 판매 중이에요=Mặt hàng này còn có không?
+가격 조금만 깎아 주실 수 있어요=Bạn có thể giảm giá một chút được không?
+직거래 가능해요=Chúng ta có thể gặp mặt trực tiếp để giao dịch được không?
+택배 거래도 돼요=Bạn có thể gửi nó bằng đường chuyển phát được không?
+몇 번 안 썼어요=Tôi chỉ sử dụng nó một vài lần
+상태 좋아요=Nó ở trong tình trạng tốt
+안 쓰는 거 팔아서 용돈 벌었어=Tôi đã bán những thứ tôi không sử dụng và kiếm thêm tiền

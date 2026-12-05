@@ -35106,3 +35106,12 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 파마하려고요=saçımı kıvırcık yaptırmak istiyorum
 머리 자르니까 시원하다=Saçımı kestirdikten sonra kendimi çok hafif hissediyorum
 나 머리 망했어=Saç kesimim berbat oldu
+
+# --- 대화 805: 메신저 자주 쓰는 말 685 (중고거래) (2026-12-05) ---
+당근에 올렸어=Bunu ikinci el satış uygulamasında yayınladım
+아직 판매 중이에요=Bu ürün hala mevcut mu?
+가격 조금만 깎아 주실 수 있어요=Fiyatı biraz indirebilir misiniz?
+직거래 가능해요=Ticaret yapmak için yüz yüze görüşebilir miyiz?
+택배 거래도 돼요=Kargoyla gönderebilir misiniz?
+몇 번 안 썼어요=Sadece birkaç kez kullandım
+안 쓰는 거 팔아서 용돈 벌었어=Kullanmadığım şeyleri satıp fazladan para kazandım

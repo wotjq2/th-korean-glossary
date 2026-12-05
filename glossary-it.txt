@@ -38490,3 +38490,13 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 파마하려고요=Vorrei farmi arricciare i capelli
 머리 자르니까 시원하다=Mi sento così leggero dopo essermi tagliato i capelli
 나 머리 망했어=Il mio taglio di capelli è risultato terribile
+
+# --- 대화 805: 메신저 자주 쓰는 말 685 (중고거래) (2026-12-05) ---
+당근에 올렸어=L'ho pubblicato su un'app di vendita di seconda mano
+아직 판매 중이에요=Questo articolo è ancora disponibile?
+가격 조금만 깎아 주실 수 있어요=Potresti abbassare un po' il prezzo?
+직거래 가능해요=Possiamo incontrarci di persona per fare scambi?
+택배 거래도 돼요=Puoi spedirlo tramite consegna?
+몇 번 안 썼어요=L'ho usato solo poche volte
+상태 좋아요=È in buone condizioni
+안 쓰는 거 팔아서 용돈 벌었어=Ho venduto cose che non uso e ho guadagnato qualche soldo extra
