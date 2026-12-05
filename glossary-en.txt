@@ -72904,3 +72904,7 @@ TV 보다가 잠들었어=I fell asleep watching TV
 
 # --- 대화 1005: 메신저 자주 쓰는 말 885 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-05) ---
 화낼래야 화낼 수가 없어=Even if I wanted to be angry, I just can't
+
+# --- 대화 1006: 메신저 자주 쓰는 말 886 (~지 않을래?) (2026-12-05) ---
+잠깐 쉬지 않을래=Why don't we take a short break?
+주말에 우리 집에 오지 않을래=Why don't you come over this weekend?

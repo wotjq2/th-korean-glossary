@@ -30058,3 +30058,7 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 
 # --- 대화 1005: 메신저 자주 쓰는 말 885 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-05) ---
 화낼래야 화낼 수가 없어=Walaupun saya mahu marah, saya tidak boleh
+
+# --- 대화 1006: 메신저 자주 쓰는 말 886 (~지 않을래?) (2026-12-05) ---
+잠깐 쉬지 않을래=Kenapa kita tidak berehat sebentar?
+주말에 우리 집에 오지 않을래=Mengapa anda tidak datang pada hujung minggu ini?

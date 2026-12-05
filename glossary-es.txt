@@ -67176,3 +67176,7 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 
 # --- 대화 1005: 메신저 자주 쓰는 말 885 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-05) ---
 화낼래야 화낼 수가 없어=Incluso si quisiera estar enojado, simplemente no puedo
+
+# --- 대화 1006: 메신저 자주 쓰는 말 886 (~지 않을래?) (2026-12-05) ---
+잠깐 쉬지 않을래=¿Por qué no nos tomamos un breve descanso?
+주말에 우리 집에 오지 않을래=¿Por qué no vienes este fin de semana?
