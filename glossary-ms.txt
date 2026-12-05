@@ -32816,3 +32816,11 @@ PC방 가자=Jom main game kat internet cafe
 장기 투자할 거야=Saya akan melabur untuk jangka masa panjang
 주식 얘기는 그만하자=Mari kita berhenti bercakap tentang saham
 코인은 너무 위험해=Cryptocurrency terlalu berisiko
+
+# --- 대화 1384: 메신저 자주 쓰는 말 1264 (부동산 중개소) (2026-12-06) ---
+이 근처에 원룸 있어요=Adakah terdapat mana-mana pangsapuri studio di sekitar sini?
+역에서 가까운 집 찾고 있어요=Saya sedang mencari tempat yang berdekatan dengan stesen
+집 좀 보여 주세요=Tolong tunjukkan apartmen itu
+중개 수수료는 얼마예요=Berapakah yuran ejen?
+집값이 너무 올랐어=Harga rumah sudah naik terlalu tinggi
+남향이에요=Adakah ia menghadap ke selatan?

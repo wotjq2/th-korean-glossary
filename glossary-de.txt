@@ -46558,3 +46558,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 장기 투자할 거야=Ich werde langfristig investieren
 주식 얘기는 그만하자=Hören wir auf, über Aktien zu reden
 코인은 너무 위험해=Kryptowährung ist zu riskant
+
+# --- 대화 1384: 메신저 자주 쓰는 말 1264 (부동산 중개소) (2026-12-06) ---
+이 근처에 원룸 있어요=Gibt es hier Studio-Apartments?
+역에서 가까운 집 찾고 있어요=Ich suche einen Platz in der Nähe des Bahnhofs
+집 좀 보여 주세요=Bitte zeigen Sie mir die Wohnung
+중개 수수료는 얼마예요=Wie hoch ist die Maklergebühr?
+집값이 너무 올랐어=Die Immobilienpreise sind zu stark gestiegen
+남향이에요=Ist es nach Süden ausgerichtet?

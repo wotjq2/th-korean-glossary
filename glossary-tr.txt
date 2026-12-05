@@ -39219,3 +39219,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 장기 투자할 거야=Uzun vadeli yatırım yapacağım
 주식 얘기는 그만하자=Hisse senetleri hakkında konuşmayı bırakalım
 코인은 너무 위험해=Kripto para birimi çok riskli
+
+# --- 대화 1384: 메신저 자주 쓰는 말 1264 (부동산 중개소) (2026-12-06) ---
+이 근처에 원룸 있어요=Buralarda hiç stüdyo daire var mı?
+역에서 가까운 집 찾고 있어요=İstasyona yakın bir yer arıyorum
+집 좀 보여 주세요=Lütfen bana daireyi göster
+중개 수수료는 얼마예요=Acente ücreti ne kadar?
+집값이 너무 올랐어=Konut fiyatları çok arttı
+남향이에요=Güneye mi bakıyor?
