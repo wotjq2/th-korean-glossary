@@ -61068,3 +61068,13 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 미끼 좀 줘=Cho tôi ít mồi
 잡은 고기 회 떠 먹자=Hãy làm sashimi từ cá chúng ta bắt được
 물고기가 미끼만 먹고 갔어=Con cá vừa ăn mồi rồi bỏ đi
+
+# --- 대화 1133: 메신저 자주 쓰는 말 1013 (화장품 가게) (2026-12-05) ---
+테스트해 봐도 돼요=Tôi có thể dùng thử sản phẩm này được không?
+건성 피부에 좋은 거 있어요=Bạn có thứ gì tốt cho da khô không?
+샘플 좀 주실 수 있어요=Tôi có thể lấy một số mẫu không?
+제 피부톤에 맞는 색 추천해 주세요=Vui lòng giới thiệu màu phù hợp với màu da của tôi
+이거 1+1이에요=Cái này mua một tặng một phải không?
+선크림 어디 있어요=Kem chống nắng ở đâu?
+이거 향이 너무 세요=Mùi này nồng quá
+유통기한 언제까지예요=Khi nào điều này hết hạn?

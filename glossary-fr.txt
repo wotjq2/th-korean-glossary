@@ -67981,3 +67981,13 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 미끼 좀 줘=Donne-moi un appât
 잡은 고기 회 떠 먹자=Faisons du sashimi avec le poisson que nous avons pêché
 물고기가 미끼만 먹고 갔어=Le poisson a juste mangé l'appât et est parti
+
+# --- 대화 1133: 메신저 자주 쓰는 말 1013 (화장품 가게) (2026-12-05) ---
+테스트해 봐도 돼요=Puis-je tester ce produit ?
+건성 피부에 좋은 거 있어요=Avez-vous quelque chose de bon pour la peau sèche ?
+샘플 좀 주실 수 있어요=Puis-je avoir des échantillons ?
+제 피부톤에 맞는 색 추천해 주세요=Veuillez me recommander une couleur qui convient à mon teint
+이거 1+1이에요=Est-ce que c'est un achat, un, un gratuit ?
+선크림 어디 있어요=Où est la crème solaire ?
+이거 향이 너무 세요=Ce parfum est trop fort
+유통기한 언제까지예요=Quand est-ce que cela expire ?

@@ -73786,3 +73786,13 @@ TV 보다가 잠들었어=I fell asleep watching TV
 미끼 좀 줘=Give me some bait
 잡은 고기 회 떠 먹자=Let's make sashimi out of the fish we caught
 물고기가 미끼만 먹고 갔어=The fish just ate the bait and left
+
+# --- 대화 1133: 메신저 자주 쓰는 말 1013 (화장품 가게) (2026-12-05) ---
+테스트해 봐도 돼요=Can I test this product?
+건성 피부에 좋은 거 있어요=Do you have something good for dry skin?
+샘플 좀 주실 수 있어요=Could I get some samples?
+제 피부톤에 맞는 색 추천해 주세요=Please recommend a color that suits my skin tone
+이거 1+1이에요=Is this buy one get one free?
+선크림 어디 있어요=Where is the sunscreen?
+이거 향이 너무 세요=This scent is too strong
+유통기한 언제까지예요=When does this expire?

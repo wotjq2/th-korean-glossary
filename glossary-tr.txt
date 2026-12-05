@@ -37321,3 +37321,12 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 미끼 좀 줘=Bana biraz yem ver
 잡은 고기 회 떠 먹자=Yakaladığımız balıklardan sashimi yapalım
 물고기가 미끼만 먹고 갔어=Balık yemi yedi ve gitti
+
+# --- 대화 1133: 메신저 자주 쓰는 말 1013 (화장품 가게) (2026-12-05) ---
+테스트해 봐도 돼요=Bu ürünü test edebilir miyim?
+건성 피부에 좋은 거 있어요=Kuru cilde iyi gelen bir şey var mı?
+샘플 좀 주실 수 있어요=Birkaç örnek alabilir miyim?
+제 피부톤에 맞는 색 추천해 주세요=Lütfen ten rengime uygun bir renk önerin
+이거 1+1이에요=Bu bir alana bir bedava mı?
+선크림 어디 있어요=Güneş kremi nerede?
+이거 향이 너무 세요=Bu koku çok güçlü
