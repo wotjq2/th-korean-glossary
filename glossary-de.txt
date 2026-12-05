@@ -44511,3 +44511,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 비에다가 바람까지 불어=Es regnet und außerdem ist es windig
 커피에다가 우유 좀 넣어 줘=Gib etwas Milch in meinen Kaffee
 여기에다가 이름 써 주세요=Bitte tragen Sie hier Ihren Namen ein
+
+# --- 대화 1114: 메신저 자주 쓰는 말 994 (~어 버리다) (2026-12-05) ---
+케이크를 혼자 다 먹어 버렸어=Ich habe den ganzen Kuchen alleine gegessen
+버스가 떠나 버렸어=Der Bus ist schon abgefahren
+화가 나서 전화를 끊어 버렸어=Ich wurde wütend und legte auf
+아이스크림이 다 녹아 버렸어=Das Eis ist vollständig geschmolzen
+그냥 다 잊어버려=Vergiss es einfach
