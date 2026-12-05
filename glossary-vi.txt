@@ -62496,3 +62496,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 가스 밸브 잠갔어=Bạn đã tắt van gas chưa?
 가스비가 많이 나왔어=Hóa đơn gas thực sự cao
 보일러 좀 틀어 줘=Vui lòng bật máy sưởi
+
+# --- 대화 1325: 메신저 자주 쓰는 말 1205 (입학·새 학기) (2026-12-06) ---
+입학 축하해=Chúc mừng bạn đã được vào trường
+새 학기라서 설레=Tôi rất phấn khích vì đây là học kỳ mới
+입학식이 언제야=Lễ nhập học diễn ra khi nào?
+교복 맞추러 가야 해=Tôi phải đi thay đồng phục học sinh
+새 친구들 사귀었어=Bạn có kết bạn mới không?
+학용품 사러 가자=Cùng đi mua đồ dùng học tập nhé

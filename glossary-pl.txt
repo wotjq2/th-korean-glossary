@@ -44834,3 +44834,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 가스 밸브 잠갔어=Zakręciłeś zawór gazu?
 가스비가 많이 나왔어=Rachunek za gaz jest naprawdę wysoki
 보일러 좀 틀어 줘=Proszę włączyć ogrzewanie
+
+# --- 대화 1325: 메신저 자주 쓰는 말 1205 (입학·새 학기) (2026-12-06) ---
+입학 축하해=Gratuluję dostania się do szkoły
+새 학기라서 설레=Bardzo się cieszę, bo to nowy semestr
+입학식이 언제야=Kiedy jest ceremonia wejścia?
+교복 맞추러 가야 해=Muszę iść i założyć mundurek szkolny
+새 친구들 사귀었어=Czy poznałeś nowych przyjaciół?
+학용품 사러 가자=Chodźmy kupić przybory szkolne

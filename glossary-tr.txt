@@ -38748,3 +38748,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 가스 밸브 잠갔어=Gaz vanasını kapattınız mı?
 가스비가 많이 나왔어=Doğalgaz faturası gerçekten yüksek
 보일러 좀 틀어 줘=Lütfen ısıtmayı açın
+
+# --- 대화 1325: 메신저 자주 쓰는 말 1205 (입학·새 학기) (2026-12-06) ---
+입학 축하해=Okula başladığınız için tebrikler
+새 학기라서 설레=Yeni bir dönem olduğu için heyecanlıyım
+입학식이 언제야=Giriş töreni ne zaman?
+교복 맞추러 가야 해=Gidip okul formamı giymem lazım
+새 친구들 사귀었어=Yeni arkadaşlar edindin mi?
+학용품 사러 가자=Hadi gidip okul malzemeleri alalım
