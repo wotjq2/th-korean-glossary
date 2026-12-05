@@ -30166,3 +30166,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 문 열자마자 고양이가 나갔어=Kucing itu berlari keluar sebaik sahaja saya membuka pintu
 시작하자마자 끝났어=Ia berakhir sebaik sahaja ia bermula
 일어나자마자 커피부터 마셔=Perkara pertama yang saya lakukan apabila saya bangun adalah minum kopi
+
+# --- 대화 1025: 메신저 자주 쓰는 말 905 (~ㄹ 때마다) (2026-12-05) ---
+만날 때마다 선물을 줘=Mereka memberi saya hadiah setiap kali kita bertemu
+전화할 때마다 안 받아=Setiap kali saya telefon, awak tidak menjawab
+술 마실 때마다 후회해=Saya menyesal setiap kali saya minum
+한국에 갈 때마다 살쪄=Berat badan saya bertambah setiap kali ke Korea
+거울 볼 때마다 한숨 나와=Saya mengeluh setiap kali saya melihat cermin

@@ -60329,3 +60329,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 문 열자마자 고양이가 나갔어=Con mèo chạy ra ngoài ngay khi tôi mở cửa
 시작하자마자 끝났어=Nó kết thúc ngay khi nó bắt đầu
 일어나자마자 커피부터 마셔=Việc đầu tiên tôi làm khi thức dậy là uống cà phê
+
+# --- 대화 1025: 메신저 자주 쓰는 말 905 (~ㄹ 때마다) (2026-12-05) ---
+만날 때마다 선물을 줘=Họ tặng quà cho tôi mỗi lần chúng tôi gặp nhau
+전화할 때마다 안 받아=Mỗi lần anh gọi em đều không trả lời
+술 마실 때마다 후회해=Tôi hối hận mỗi lần uống rượu
+한국에 갈 때마다 살쪄=Tôi tăng cân mỗi lần đến Hàn Quốc
+거울 볼 때마다 한숨 나와=Tôi thở dài mỗi khi nhìn vào gương

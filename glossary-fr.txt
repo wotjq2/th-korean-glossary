@@ -67226,3 +67226,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 문 열자마자 고양이가 나갔어=Le chat s'est enfui dès que j'ai ouvert la porte
 시작하자마자 끝났어=Ça s'est terminé dès que ça a commencé
 일어나자마자 커피부터 마셔=La première chose que je fais quand je me réveille c'est boire du café
+
+# --- 대화 1025: 메신저 자주 쓰는 말 905 (~ㄹ 때마다) (2026-12-05) ---
+만날 때마다 선물을 줘=Ils me donnent un cadeau à chaque fois que nous nous rencontrons
+전화할 때마다 안 받아=Chaque fois que j'appelle, tu ne réponds pas
+술 마실 때마다 후회해=Je le regrette à chaque fois que je bois
+한국에 갈 때마다 살쪄=Je prends du poids à chaque fois que je vais en Corée
+거울 볼 때마다 한숨 나와=Je soupire à chaque fois que je me regarde dans le miroir
