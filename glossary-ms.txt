@@ -29198,3 +29198,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 한국어 학원 다닐까 해=Saya sedang berfikir untuk mengikuti kelas bahasa Korea
 차를 바꿀까 해=Saya sedang berfikir untuk mendapatkan kereta baru
 다음 달에 여행 갈까 해=Saya berfikir untuk melakukan perjalanan bulan depan
+
+# --- 대화 871: 메신저 자주 쓰는 말 751 (~려고 했는데) (2026-12-05) ---
+전화하려고 했는데 깜빡했어=Saya hendak menghubungi awak, tetapi saya terlupa
+가려고 했는데 비가 와서 못 갔어=Saya hendak pergi, tetapi hujan turun jadi saya tidak dapat
+말하려고 했는데 타이밍을 놓쳤어=Saya akan memberitahu anda, tetapi saya terlepas peluang
+일찍 자려고 했는데 또 늦게 잤어=Saya bermaksud untuk tidur awal, tetapi saya tidur lewat lagi
+사려고 했는데 다 팔렸대=Saya akan membelinya, tetapi mereka mengatakan ia telah habis dijual
+연락하려고 했는데 먼저 연락 왔네=Saya hendak menghubungi awak, dan awak menghubungi saya dahulu

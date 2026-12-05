@@ -35618,3 +35618,11 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 한국어 학원 다닐까 해=Korece dersi almayı düşünüyorum
 차를 바꿀까 해=Yeni bir araba almayı düşünüyorum
 다음 달에 여행 갈까 해=Gelecek ay bir geziye çıkmayı düşünüyorum
+
+# --- 대화 871: 메신저 자주 쓰는 말 751 (~려고 했는데) (2026-12-05) ---
+전화하려고 했는데 깜빡했어=Seni arayacaktım ama unuttum
+가려고 했는데 비가 와서 못 갔어=Gidecektim ama yağmur yağdığı için gidemedim
+말하려고 했는데 타이밍을 놓쳤어=Sana söyleyecektim ama fırsatı kaçırdım
+일찍 자려고 했는데 또 늦게 잤어=Erken yatmayı düşünüyordum ama yine geç yattım
+사려고 했는데 다 팔렸대=Alacaktım ama tükendiğini söylüyorlar
+연락하려고 했는데 먼저 연락 왔네=Seninle iletişime geçmek üzereydim ve ilk sen benimle iletişime geçtin
