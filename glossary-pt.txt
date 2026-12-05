@@ -44226,3 +44226,9 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 신분증 가져오셔야 해요=Você precisa trazer sua identidade
 휴대폰을 찾았어요=Encontrei meu telefone!
 택시에 지갑을 놓고 내렸어=Deixei minha carteira no táxi
+
+# --- 대화 1342: 메신저 자주 쓰는 말 1222 (야구장) (2026-12-06) ---
+야구 보러 가자=Vamos assistir a um jogo de beisebol
+홈런이다=É um home run!
+치킨 먹으면서 보자=Vamos assistir enquanto comemos frango
+오늘 경기 이겼어=Ganhamos o jogo de hoje!
