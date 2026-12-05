@@ -62107,3 +62107,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 오죽 배고팠으면 그걸 다 먹었겠어=Chắc bạn đói lắm mới ăn hết chỗ đó
 오죽 급했으면 맨발로 뛰어나왔겠어=Chắc hẳn người đó phải chạy chân trần ra ngoài rất khẩn cấp
 오죽 피곤했으면 서서 잤겠어=Chắc hẳn bạn đã rất mệt nên ngủ quên khi đứng dậy
+
+# --- 대화 1274: 메신저 자주 쓰는 말 1154 (어찌나 ~던지) (2026-12-06) ---
+어찌나 웃기던지 배가 아팠어=Thật buồn cười đến nỗi tôi đau bụng
+어찌나 춥던지 손이 얼 뻔했어=Trời lạnh đến nỗi tay tôi gần như đóng băng
+어찌나 맛있던지 두 그릇이나 먹었어=Nó ngon đến nỗi tôi đã ăn hai bát
+어찌나 사람이 많던지 들어가지도 못했어=Nhiều người đến nỗi tôi không thể vào được
+어찌나 피곤하던지 바로 잠들었어=Tôi mệt quá nên ngủ ngay lập tức

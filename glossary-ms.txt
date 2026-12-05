@@ -31954,3 +31954,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 오죽 배고팠으면 그걸 다 먹었겠어=Mesti korang dah lapar sangat nak makan semua tu
 오죽 급했으면 맨발로 뛰어나왔겠어=Ia pasti sangat mendesak untuk orang itu berlari keluar tanpa alas kaki
 오죽 피곤했으면 서서 잤겠어=Anda pasti sangat letih untuk tertidur berdiri
+
+# --- 대화 1274: 메신저 자주 쓰는 말 1154 (어찌나 ~던지) (2026-12-06) ---
+어찌나 웃기던지 배가 아팠어=Ia sangat lucu sehingga perut saya sakit
+어찌나 춥던지 손이 얼 뻔했어=Ia sangat sejuk sehingga tangan saya hampir beku
+어찌나 맛있던지 두 그릇이나 먹었어=Ia sangat lazat sehingga saya makan dua mangkuk
+어찌나 사람이 많던지 들어가지도 못했어=Terdapat begitu ramai orang sehingga saya tidak dapat masuk
+어찌나 피곤하던지 바로 잠들었어=Saya terlalu letih sehingga saya tertidur dengan segera

@@ -44443,3 +44443,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 오죽 바빴으면 연락도 못 했겠어=Musiałeś być naprawdę zajęty, skoro nie mogłeś nawet zadzwonić
 오죽 급했으면 맨발로 뛰어나왔겠어=To musiało być naprawdę pilne, żeby ta osoba wybiegła boso
 오죽 피곤했으면 서서 잤겠어=Musiałeś być naprawdę zmęczony, żeby zasnąć na stojąco
+
+# --- 대화 1274: 메신저 자주 쓰는 말 1154 (어찌나 ~던지) (2026-12-06) ---
+어찌나 웃기던지 배가 아팠어=To było tak zabawne, że aż rozbolał mnie brzuch
+어찌나 춥던지 손이 얼 뻔했어=Było tak zimno, że prawie zamarzły mi ręce
+어찌나 맛있던지 두 그릇이나 먹었어=Było tak pyszne, że zjadłam dwie miski
+어찌나 사람이 많던지 들어가지도 못했어=Ludzi było tak dużo, że nawet nie udało mi się wejść
+어찌나 피곤하던지 바로 잠들었어=Byłam tak zmęczona, że od razu zasnęłam

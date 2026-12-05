@@ -27679,3 +27679,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 오죽 배고팠으면 그걸 다 먹었겠어=Siguradong gutom na gutom ka na para kainin lahat ng yan
 오죽 급했으면 맨발로 뛰어나왔겠어=Dapat ay talagang urgent para sa taong iyon na tumakbo palabas na nakayapak
 오죽 피곤했으면 서서 잤겠어=Tiyak na napagod ka na matulog sa pagtayo
+
+# --- 대화 1274: 메신저 자주 쓰는 말 1154 (어찌나 ~던지) (2026-12-06) ---
+어찌나 웃기던지 배가 아팠어=Nakakatuwa na sumakit ang tiyan ko
+어찌나 춥던지 손이 얼 뻔했어=Sobrang lamig na halos manigas ang mga kamay ko
+어찌나 맛있던지 두 그릇이나 먹었어=Sa sobrang sarap kumain ako ng dalawang mangkok
+어찌나 사람이 많던지 들어가지도 못했어=Ang daming tao kaya hindi ako makapasok
+어찌나 피곤하던지 바로 잠들었어=Sa sobrang pagod ko ay nakatulog agad ako

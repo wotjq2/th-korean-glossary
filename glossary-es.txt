@@ -69083,3 +69083,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 오죽 바빴으면 연락도 못 했겠어=Debiste haber estado muy ocupado si ni siquiera pudiste llamar.
 오죽 급했으면 맨발로 뛰어나왔겠어=Debió ser muy urgente que esa persona saliera corriendo descalza.
 오죽 피곤했으면 서서 잤겠어=Debes haber estado muy cansado para quedarte dormido de pie.
+
+# --- 대화 1274: 메신저 자주 쓰는 말 1154 (어찌나 ~던지) (2026-12-06) ---
+어찌나 웃기던지 배가 아팠어=Fue tan divertido que me dolía el estómago.
+어찌나 춥던지 손이 얼 뻔했어=Hacía tanto frío que casi se me congelan las manos.
+어찌나 맛있던지 두 그릇이나 먹었어=Estaba tan delicioso que me comí dos tazones.
+어찌나 사람이 많던지 들어가지도 못했어=Había tanta gente que ni siquiera pude entrar.
+어찌나 피곤하던지 바로 잠들었어=Estaba tan cansado que me quedé dormido enseguida.
