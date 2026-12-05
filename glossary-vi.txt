@@ -61360,3 +61360,12 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 줄이 엄청 길다=Dòng này thực sự dài
 길거리 음식이 제일 맛있어=Thức ăn đường phố là ngon nhất
 이거 무슨 고기예요=Đây là loại thịt gì?
+
+# --- 대화 1174: 메신저 자주 쓰는 말 1054 (연차·휴가 신청) (2026-12-06) ---
+다음 주에 연차 쓸 거야=Tôi sẽ nghỉ một ngày vào tuần tới
+휴가 신청했어=Tôi đã nộp đơn xin nghỉ phép
+연차가 며칠 남았어=Bạn còn lại bao nhiêu ngày nghỉ?
+팀장님이 휴가 허락해 주셨어=Trưởng nhóm của tôi đã chấp thuận kỳ nghỉ của tôi
+반차 쓰고 병원 다녀올게=Tôi sẽ nghỉ nửa ngày và đến bệnh viện
+휴가 때 뭐 할 거야=Bạn định làm gì vào kỳ nghỉ của mình?
+휴가 끝나고 출근하기 싫어=Tôi không muốn quay lại làm việc sau kỳ nghỉ

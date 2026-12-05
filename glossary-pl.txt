@@ -43689,3 +43689,12 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 줄이 엄청 길다=Kolejka jest naprawdę długa
 길거리 음식이 제일 맛있어=Uliczne jedzenie jest najsmaczniejsze
 이거 무슨 고기예요=Co to za mięso?
+
+# --- 대화 1174: 메신저 자주 쓰는 말 1054 (연차·휴가 신청) (2026-12-06) ---
+다음 주에 연차 쓸 거야=W przyszłym tygodniu biorę dzień wolny
+휴가 신청했어=Złożyłem wniosek o urlop
+연차가 며칠 남았어=Ile dni urlopu Ci zostało?
+팀장님이 휴가 허락해 주셨어=Lider mojego zespołu zatwierdził moje wakacje
+반차 쓰고 병원 다녀올게=Wezmę pół dnia wolnego i pojadę do szpitala
+휴가 때 뭐 할 거야=Co będziesz robić na wakacjach?
+휴가 끝나고 출근하기 싫어=Nie chcę wracać do pracy po wakacjach
