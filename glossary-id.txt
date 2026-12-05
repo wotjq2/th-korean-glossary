@@ -57112,3 +57112,9 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 같이 게임할래=Ingin bermain game bersama?
 레벨 올렸어=Saya naik satu level dalam permainan
 게임 그만하고 자=Berhenti bermain game dan tidurlah
+
+# --- 대화 974: 메신저 자주 쓰는 말 854 (영화관) (2026-12-05) ---
+영화 예매해 놨어=Saya memesan tiket film
+몇 시 영화야=Jam berapa filmnya?
+광고 끝났어=Apakah iklannya sudah selesai?
+쿠키 영상 있대=Katanya ada adegan pasca-kredit

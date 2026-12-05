@@ -60022,3 +60022,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 같이 게임할래=Bạn muốn chơi một trò chơi cùng nhau?
 레벨 올렸어=Tôi đã lên một cấp độ trong trò chơi
 게임 그만하고 자=Dừng chơi game và đi ngủ
+
+# --- 대화 974: 메신저 자주 쓰는 말 854 (영화관) (2026-12-05) ---
+영화 예매해 놨어=Tôi đã đặt vé xem phim
+몇 시 영화야=Phim chiếu vào lúc mấy giờ?
+광고 끝났어=Quảng cáo đã kết thúc chưa?
+결말이 충격적이었어=Cái kết thật sốc
+쿠키 영상 있대=Họ nói có một cảnh post-credits

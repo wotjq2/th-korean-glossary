@@ -43597,3 +43597,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 같이 게임할래=Möchten Sie gemeinsam ein Spiel spielen?
 레벨 올렸어=Ich bin im Spiel ein Level aufgestiegen
 게임 그만하고 자=Hören Sie auf, Spiele zu spielen, und gehen Sie schlafen
+
+# --- 대화 974: 메신저 자주 쓰는 말 854 (영화관) (2026-12-05) ---
+영화 예매해 놨어=Ich habe die Kinokarten gebucht
+몇 시 영화야=Um wie viel Uhr läuft der Film?
+광고 끝났어=Sind die Anzeigen vorbei?
+결말이 충격적이었어=Das Ende war schockierend
+쿠키 영상 있대=Es heißt, es gäbe eine Post-Credits-Szene

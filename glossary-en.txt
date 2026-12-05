@@ -72705,3 +72705,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 같이 게임할래=Want to play a game together?
 레벨 올렸어=I went up a level in the game
 게임 그만하고 자=Stop playing games and go to sleep
+
+# --- 대화 974: 메신저 자주 쓰는 말 854 (영화관) (2026-12-05) ---
+영화 예매해 놨어=I booked the movie tickets
+몇 시 영화야=What time is the movie?
+광고 끝났어=Are the ads over?
+결말이 충격적이었어=The ending was shocking
+쿠키 영상 있대=They say there's a post-credits scene
