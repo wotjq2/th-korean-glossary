@@ -68263,3 +68263,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 아프면 몰라도 빠지면 안 돼=A menos que estés enfermo, no puedes saltártelo.
 같이 가면 몰라도 혼자는 무서워=Estaría bien si fuéramos juntos, pero tengo miedo de ir solo.
 택시면 몰라도 버스로는 못 가=En taxi tal vez, pero no puedo llegar en autobús.
+
+# --- 대화 1164: 메신저 자주 쓰는 말 1044 (~답시고) (2026-12-06) ---
+동생이 도와준답시고 다 망쳐 놨어=Mi hermano menor intentó ayudar y arruinó todo.
+요리한답시고 부엌을 엉망으로 만들었어=Intenté cocinar y ensucié la cocina.
+공부한답시고 책상에 앉아서 휴대폰만 봤어=Me senté en mi escritorio para estudiar pero solo miré mi teléfono
+다이어트한답시고 굶다가 폭식했어=Me salté comidas en mi dieta y terminé comiendo demasiado.
+아빠가 고친답시고 더 망가뜨렸어=Papá intentó arreglarlo y lo rompió aún más.

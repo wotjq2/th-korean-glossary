@@ -37541,3 +37541,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 아프면 몰라도 빠지면 안 돼=Hasta olmadığınız sürece bunu atlayamazsınız
 같이 가면 몰라도 혼자는 무서워=Birlikte gitsek iyi olurdu ama yalnız gitmekten korkuyorum
 택시면 몰라도 버스로는 못 가=Taksiyle belki ama otobüsle oraya gidemem
+
+# --- 대화 1164: 메신저 자주 쓰는 말 1044 (~답시고) (2026-12-06) ---
+동생이 도와준답시고 다 망쳐 놨어=Küçük kardeşim yardım etmeye çalıştı ve her şeyi mahvetti
+요리한답시고 부엌을 엉망으로 만들었어=Yemek yapmaya çalıştım ve mutfağı berbat ettim
+공부한답시고 책상에 앉아서 휴대폰만 봤어=Ders çalışmak için masama oturdum ama sadece telefonuma baktım
+다이어트한답시고 굶다가 폭식했어=Diyetim için öğünleri atladım ve çok fazla yemek yemeye başladım
+아빠가 고친답시고 더 망가뜨렸어=Babam tamir etmeye çalıştı ama daha da kırdı

@@ -42876,3 +42876,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 아프면 몰라도 빠지면 안 돼=A menos que você esteja doente, você não pode pular
 같이 가면 몰라도 혼자는 무서워=Eu ficaria bem se fôssemos juntos, mas tenho medo de ir sozinho
 택시면 몰라도 버스로는 못 가=De táxi, talvez, mas não consigo chegar de ônibus
+
+# --- 대화 1164: 메신저 자주 쓰는 말 1044 (~답시고) (2026-12-06) ---
+동생이 도와준답시고 다 망쳐 놨어=Meu irmão mais novo tentou ajudar e estragou tudo
+요리한답시고 부엌을 엉망으로 만들었어=Tentei cozinhar e baguncei a cozinha
+공부한답시고 책상에 앉아서 휴대폰만 봤어=Sentei-me na minha mesa para estudar, mas só olhei para o meu telefone
+다이어트한답시고 굶다가 폭식했어=Pulei refeições por causa da minha dieta e acabei comendo demais
+아빠가 고친답시고 더 망가뜨렸어=Papai tentou consertar e quebrou ainda mais

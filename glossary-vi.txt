@@ -61290,3 +61290,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 아프면 몰라도 빠지면 안 돼=Trừ khi bạn bị bệnh, bạn không thể bỏ qua nó
 같이 가면 몰라도 혼자는 무서워=Tôi sẽ ổn nếu chúng ta đi cùng nhau, nhưng tôi sợ đi một mình
 택시면 몰라도 버스로는 못 가=Có thể bằng taxi, nhưng tôi không thể đến đó bằng xe buýt
+
+# --- 대화 1164: 메신저 자주 쓰는 말 1044 (~답시고) (2026-12-06) ---
+요리한답시고 부엌을 엉망으로 만들었어=Tôi đã cố gắng nấu ăn và làm lộn xộn căn bếp
+공부한답시고 책상에 앉아서 휴대폰만 봤어=Tôi ngồi vào bàn học nhưng chỉ nhìn vào điện thoại
+다이어트한답시고 굶다가 폭식했어=Tôi đã bỏ bữa để ăn kiêng và cuối cùng lại ăn quá nhiều
+아빠가 고친답시고 더 망가뜨렸어=Bố đã cố sửa lại mà lại còn gãy nữa
