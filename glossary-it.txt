@@ -38142,3 +38142,13 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 물멍 하고 싶다=Voglio solo fissare l'acqua e rilassarmi
 캠핑 가서 불멍 하자=Andiamo in campeggio e rilassiamoci guardando il fuoco
 미니멀 라이프 시작했어=Ho iniziato a vivere una vita minimalista
+
+# --- 대화 768: 메신저 자주 쓰는 말 648 (주유소·차 관리) (2026-12-05) ---
+기름값 또 올랐어=I prezzi del gas sono saliti di nuovo
+세차 좀 해야겠다=Devo lavare la macchina
+타이어 바람이 빠졌어=Il pneumatico ha perso aria
+계기판에 경고등이 떴어=Nella mia macchina si è accesa una spia
+엔진오일 갈 때 됐어=È ora di cambiare l'olio motore
+차 배터리가 방전됐어=La batteria dell'auto è scarica
+차 수리 맡겼어=Ho lasciato la macchina in officina
+보험 회사에 연락했어=Ho contattato la compagnia assicurativa

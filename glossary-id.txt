@@ -55602,3 +55602,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 캠핑 가서 불멍 하자=Ayo berkemah dan bersantai sambil menatap api unggun
 미니멀 라이프 시작했어=Saya mulai menjalani kehidupan minimalis
 랜선 여행 중이야=Saya menikmati perjalanan melalui video online
+
+# --- 대화 768: 메신저 자주 쓰는 말 648 (주유소·차 관리) (2026-12-05) ---
+세차 좀 해야겠다=Saya perlu mencuci mobil saya
+타이어 바람이 빠졌어=Ban kehilangan udara
+계기판에 경고등이 떴어=Lampu peringatan menyala di mobil saya
+엔진오일 갈 때 됐어=Saatnya mengganti oli mesin
+차 배터리가 방전됐어=Aki mobil sudah mati
+차 수리 맡겼어=Aku meninggalkan mobilku di bengkel
+보험 회사에 연락했어=Saya menghubungi perusahaan asuransi

@@ -65387,3 +65387,12 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 캠핑 가서 불멍 하자=Allons camper et détendons-nous en regardant le feu de camp
 미니멀 라이프 시작했어=J'ai commencé à vivre une vie minimaliste
 랜선 여행 중이야=J'aime voyager grâce aux vidéos en ligne
+
+# --- 대화 768: 메신저 자주 쓰는 말 648 (주유소·차 관리) (2026-12-05) ---
+기름값 또 올랐어=Les prix du gaz ont encore augmenté
+세차 좀 해야겠다=Je dois laver ma voiture
+타이어 바람이 빠졌어=Le pneu a perdu de l'air
+엔진오일 갈 때 됐어=Il est temps de changer l'huile moteur
+차 배터리가 방전됐어=La batterie de la voiture est morte
+차 수리 맡겼어=J'ai laissé ma voiture au garage
+보험 회사에 연락했어=J'ai contacté la compagnie d'assurance

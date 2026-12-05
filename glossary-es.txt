@@ -65478,3 +65478,13 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 물멍 하고 싶다=Sólo quiero mirar el agua y relajarme.
 캠핑 가서 불멍 하자=Vamos a acampar y relajarnos mirando la fogata.
 랜선 여행 중이야=Estoy disfrutando de viajar a través de videos en línea.
+
+# --- 대화 768: 메신저 자주 쓰는 말 648 (주유소·차 관리) (2026-12-05) ---
+기름값 또 올랐어=Los precios del gas volvieron a subir
+세차 좀 해야겠다=necesito lavar mi auto
+타이어 바람이 빠졌어=El neumático ha perdido aire.
+계기판에 경고등이 떴어=Se encendió una luz de advertencia en mi auto
+엔진오일 갈 때 됐어=Es hora de cambiar el aceite del motor.
+차 배터리가 방전됐어=La bateria del auto esta muerta
+차 수리 맡겼어=Dejé mi auto en el taller de reparación
+보험 회사에 연락했어=Me comuniqué con la compañía de seguros.
