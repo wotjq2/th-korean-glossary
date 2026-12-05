@@ -60306,3 +60306,8 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 이번엔 좀 어려울 것 같아=Tôi không nghĩ mình có thể làm được lần này
 다음에 같이 하자=Hãy cùng nhau làm điều đó vào lần sau nhé
 난 괜찮아 너희끼리 가=Tôi ổn, tất cả các bạn đi mà không có tôi
+
+# --- 대화 1021: 메신저 자주 쓰는 말 901 (날짜·시간 정하기) (2026-12-05) ---
+주말 중에 아무 때나 괜찮아=Cuối tuần lúc nào cũng được
+평일 저녁은 어때=Thế còn một buổi tối các ngày trong tuần thì sao?
+그럼 토요일 2시로 하자=Vậy thì hãy tổ chức vào thứ bảy lúc 2 giờ nhé

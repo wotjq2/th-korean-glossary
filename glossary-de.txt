@@ -43878,3 +43878,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 이번엔 좀 어려울 것 같아=Ich glaube nicht, dass ich es dieses Mal schaffe
 다음에 같이 하자=Lass es uns das nächste Mal gemeinsam machen
 난 괜찮아 너희끼리 가=Mir geht es gut, ihr geht alle ohne mich
+
+# --- 대화 1021: 메신저 자주 쓰는 말 901 (날짜·시간 정하기) (2026-12-05) ---
+몇 시쯤 괜찮아=Um wie viel Uhr passt es für Sie?
+주말 중에 아무 때나 괜찮아=Jeder Zeitpunkt am Wochenende ist in Ordnung
+평일 저녁은 어때=Wie wäre es mit einem Abend unter der Woche?
+그럼 토요일 2시로 하자=Dann machen wir es am Samstag um 14 Uhr

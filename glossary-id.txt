@@ -57393,3 +57393,8 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 이번엔 좀 어려울 것 같아=Saya rasa saya tidak bisa melakukannya kali ini
 다음에 같이 하자=Mari kita lakukan bersama-sama lain kali
 난 괜찮아 너희끼리 가=Aku baik-baik saja, kalian semua pergi tanpaku
+
+# --- 대화 1021: 메신저 자주 쓰는 말 901 (날짜·시간 정하기) (2026-12-05) ---
+주말 중에 아무 때나 괜찮아=Kapan saja di akhir pekan baik-baik saja
+평일 저녁은 어때=Bagaimana kalau malam hari kerja?
+그럼 토요일 2시로 하자=Kalau begitu ayo kita buat hari Sabtu jam 2
