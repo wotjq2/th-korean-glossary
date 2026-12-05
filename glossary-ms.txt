@@ -32801,3 +32801,9 @@ PC방 가자=Jom main game kat internet cafe
 이번에 세금 환급받았어=Saya mendapat bayaran balik cukai kali ini
 세금 더 내야 한대=Mereka berkata saya perlu membayar lebih banyak cukai
 세무사한테 맡겼어=Saya serahkan kepada akauntan cukai
+
+# --- 대화 1382: 메신저 자주 쓰는 말 1262 (적금·은행 계좌) (2026-12-06) ---
+계좌 하나 만들고 싶어요=Saya ingin membuka akaun bank
+적금 만기됐어=Pelan simpanan saya telah matang
+매달 50만 원씩 넣고 있어=Saya memasukkan 500,000 won setiap bulan
+통장 비밀번호를 잊어버렸어요=Saya terlupa PIN akaun bank saya

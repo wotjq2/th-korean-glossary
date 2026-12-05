@@ -39204,3 +39204,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이번에 세금 환급받았어=Bu sefer vergi iadesi aldım
 세금 더 내야 한대=Daha fazla vergi ödemem gerektiğini söylüyorlar
 세무사한테 맡겼어=Bunu bir vergi muhasebecisine bıraktım
+
+# --- 대화 1382: 메신저 자주 쓰는 말 1262 (적금·은행 계좌) (2026-12-06) ---
+계좌 하나 만들고 싶어요=Banka hesabı açmak istiyorum
+적금 만기됐어=Tasarruf planım olgunlaştı
+매달 50만 원씩 넣고 있어=Her ay 500.000 won yatırıyorum
+통장 비밀번호를 잊어버렸어요=Banka hesabı PIN'imi unuttum

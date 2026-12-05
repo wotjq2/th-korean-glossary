@@ -45283,3 +45283,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이번에 세금 환급받았어=Tym razem dostałem zwrot podatku
 세금 더 내야 한대=Mówią, że muszę płacić większe podatki
 세무사한테 맡겼어=Zostawiłem to doradcy podatkowemu
+
+# --- 대화 1382: 메신저 자주 쓰는 말 1262 (적금·은행 계좌) (2026-12-06) ---
+계좌 하나 만들고 싶어요=Chciałbym otworzyć konto bankowe
+적금 만기됐어=Mój plan oszczędnościowy dojrzał
+매달 50만 원씩 넣고 있어=Co miesiąc wpłacam 500 000 wonów
+통장 비밀번호를 잊어버렸어요=Zapomniałem PIN-u do konta bankowego

@@ -69927,3 +69927,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 이번에 세금 환급받았어=Recibí un reembolso de impuestos esta vez
 세금 더 내야 한대=Dicen que tengo que pagar más impuestos
 세무사한테 맡겼어=Se lo dejé a un contador fiscal
+
+# --- 대화 1382: 메신저 자주 쓰는 말 1262 (적금·은행 계좌) (2026-12-06) ---
+계좌 하나 만들고 싶어요=Me gustaría abrir una cuenta bancaria
+적금 만기됐어=Mi plan de ahorro ha madurado
+매달 50만 원씩 넣고 있어=Pongo 500.000 wones cada mes
+통장 비밀번호를 잊어버렸어요=Olvidé el PIN de mi cuenta bancaria
