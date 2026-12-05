@@ -25316,3 +25316,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 괜찮은 척하지 마=Huwag kang magpanggap na okay ka
 바쁜 척하지 마=Itigil ang pagpapanggap na abala
 아는 척했어=Nagkunwari akong alam
+
+# --- 대화 920: 메신저 자주 쓰는 말 800 (~ㄹ 걸 그랬어) (2026-12-05) ---
+물어볼 걸 그랬어=Ako dapat ang nagtanong
+사진 찍을 걸 그랬어=Dapat nagpapicture ako
+그냥 말할 걸 그랬어=Dapat sinabi ko na lang

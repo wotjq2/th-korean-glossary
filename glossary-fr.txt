@@ -66602,3 +66602,9 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 괜찮은 척하지 마=Ne fais pas semblant que tu vas bien
 바쁜 척하지 마=Arrête de faire semblant d'être occupé
 아는 척했어=J'ai fait semblant de savoir
+
+# --- 대화 920: 메신저 자주 쓰는 말 800 (~ㄹ 걸 그랬어) (2026-12-05) ---
+물어볼 걸 그랬어=j'aurais dû demander
+더 살 걸 그랬어=j'aurais dû en acheter plus
+사진 찍을 걸 그랬어=j'aurais dû prendre une photo
+그냥 말할 걸 그랬어=j'aurais juste dû le dire

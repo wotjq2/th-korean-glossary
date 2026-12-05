@@ -42035,3 +42035,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 괜찮은 척하지 마=Nie udawaj, że wszystko w porządku
 바쁜 척하지 마=Przestań udawać, że jesteś zajęty
 아는 척했어=Udawałem, że wiem
+
+# --- 대화 920: 메신저 자주 쓰는 말 800 (~ㄹ 걸 그랬어) (2026-12-05) ---
+물어볼 걸 그랬어=Powinienem był zapytać
+더 살 걸 그랬어=Powinienem był kupić więcej
+사진 찍을 걸 그랬어=Powinienem był zrobić zdjęcie
+그냥 말할 걸 그랬어=Powinienem był to po prostu powiedzieć

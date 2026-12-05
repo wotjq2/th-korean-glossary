@@ -59714,3 +59714,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 괜찮은 척하지 마=Đừng giả vờ như bạn ổn
 바쁜 척하지 마=Đừng giả vờ bận rộn nữa
 아는 척했어=Tôi giả vờ biết
+
+# --- 대화 920: 메신저 자주 쓰는 말 800 (~ㄹ 걸 그랬어) (2026-12-05) ---
+물어볼 걸 그랬어=Đáng lẽ tôi nên hỏi
+더 살 걸 그랬어=Lẽ ra tôi nên mua thêm
+사진 찍을 걸 그랬어=Lẽ ra tôi nên chụp một bức ảnh
+그냥 말할 걸 그랬어=Đáng lẽ tôi nên nói điều đó
