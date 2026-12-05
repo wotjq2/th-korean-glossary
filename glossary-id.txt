@@ -58141,3 +58141,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 하루 종일 잠옷 입고 일했어=Saya bekerja dengan piyama sepanjang hari
 출퇴근 시간이 없어서 좋아=Senang rasanya tidak menghabiskan waktu berangkat dan pulang kerja
 회의는 온라인으로 해요=Kami mengadakan pertemuan secara online
+
+# --- 대화 1132: 메신저 자주 쓰는 말 1012 (낚시) (2026-12-05) ---
+주말에 낚시하러 가자=Ayo pergi memancing akhir pekan ini
+큰 거 잡았다=Saya menangkap yang besar!
+미끼 좀 줘=Beri aku umpan
+잡은 고기 회 떠 먹자=Ayo buat sashimi dari ikan yang kita tangkap
+물고기가 미끼만 먹고 갔어=Ikan itu hanya memakan umpannya dan pergi

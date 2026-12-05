@@ -67974,3 +67974,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 하루 종일 잠옷 입고 일했어=J'ai travaillé en pyjama toute la journée
 출퇴근 시간이 없어서 좋아=C'est bien de ne pas perdre de temps pour aller et revenir du travail
 회의는 온라인으로 해요=Nous organisons des réunions en ligne
+
+# --- 대화 1132: 메신저 자주 쓰는 말 1012 (낚시) (2026-12-05) ---
+주말에 낚시하러 가자=Allons pêcher ce week-end
+큰 거 잡았다=J'en ai attrapé un gros !
+미끼 좀 줘=Donne-moi un appât
+잡은 고기 회 떠 먹자=Faisons du sashimi avec le poisson que nous avons pêché
+물고기가 미끼만 먹고 갔어=Le poisson a juste mangé l'appât et est parti
