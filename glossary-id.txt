@@ -59097,3 +59097,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 날씨 좋을 때 공원 가자=Ayo pergi ke taman selagi cuaca bagus
 모기 퇴치제 가져왔어=Apakah Anda membawa obat nyamuk?
 나무 그늘로 가자=Mari kita pergi ke bawah naungan pohon
+
+# --- 대화 1261: 메신저 자주 쓰는 말 1141 (동물병원) (2026-12-06) ---
+강아지가 밥을 안 먹어요=Anjing saya tidak makan
+예방 접종 하러 왔어요=Saya datang untuk vaksinasi hewan peliharaan saya
+고양이가 자꾸 토해요=Kucing saya terus muntah
+중성화 수술은 언제 하는 게 좋아요=Kapan waktu terbaik untuk memandulkan atau mensterilkan?
+발톱 좀 깎아 주세요=Tolong potong cakar hewan peliharaan saya

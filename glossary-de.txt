@@ -45601,3 +45601,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 날씨 좋을 때 공원 가자=Lass uns bei schönem Wetter in den Park gehen
 모기 퇴치제 가져왔어=Haben Sie Mückenschutzmittel mitgebracht?
 나무 그늘로 가자=Gehen wir in den Schatten eines Baumes
+
+# --- 대화 1261: 메신저 자주 쓰는 말 1141 (동물병원) (2026-12-06) ---
+강아지가 밥을 안 먹어요=Mein Hund frisst nicht
+예방 접종 하러 왔어요=Ich kam zur Impfung meines Haustieres
+고양이가 자꾸 토해요=Meine Katze kotzt ständig
+중성화 수술은 언제 하는 게 좋아요=Wann ist der beste Zeitpunkt für eine Sterilisation oder Kastration?
+발톱 좀 깎아 주세요=Bitte schneiden Sie die Krallen meines Haustiers

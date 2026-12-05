@@ -43602,3 +43602,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 날씨 좋을 때 공원 가자=Vamos ao parque enquanto o tempo está bom
 모기 퇴치제 가져왔어=Você trouxe repelente de mosquitos?
 나무 그늘로 가자=Vamos para a sombra de uma árvore
+
+# --- 대화 1261: 메신저 자주 쓰는 말 1141 (동물병원) (2026-12-06) ---
+강아지가 밥을 안 먹어요=Meu cachorro não está comendo
+예방 접종 하러 왔어요=Vim para a vacinação do meu animal de estimação
+고양이가 자꾸 토해요=Meu gato continua vomitando
+중성화 수술은 언제 하는 게 좋아요=Qual é o melhor momento para esterilizar ou castrar?
+발톱 좀 깎아 주세요=Por favor, apare as garras do meu animal de estimação

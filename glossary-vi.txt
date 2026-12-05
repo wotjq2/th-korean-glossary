@@ -62011,3 +62011,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 날씨 좋을 때 공원 가자=Hãy đi đến công viên khi thời tiết đẹp
 모기 퇴치제 가져왔어=Bạn có mang theo thuốc chống muỗi không?
 나무 그늘로 가자=Chúng ta hãy đến dưới bóng cây
+
+# --- 대화 1261: 메신저 자주 쓰는 말 1141 (동물병원) (2026-12-06) ---
+강아지가 밥을 안 먹어요=Con chó của tôi không ăn
+예방 접종 하러 왔어요=Tôi đến để tiêm phòng cho thú cưng của tôi
+고양이가 자꾸 토해요=Con mèo của tôi liên tục nôn mửa
+중성화 수술은 언제 하는 게 좋아요=Khi nào là thời điểm tốt nhất để triệt sản?
+발톱 좀 깎아 주세요=Hãy cắt móng vuốt cho thú cưng của tôi

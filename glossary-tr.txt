@@ -38267,3 +38267,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 날씨 좋을 때 공원 가자=Hava güzelken parka gidelim
 모기 퇴치제 가져왔어=Sivrisinek kovucu getirdin mi?
 나무 그늘로 가자=Bir ağacın gölgesine gidelim
+
+# --- 대화 1261: 메신저 자주 쓰는 말 1141 (동물병원) (2026-12-06) ---
+강아지가 밥을 안 먹어요=Köpeğim yemek yemiyor
+예방 접종 하러 왔어요=Evcil hayvanımın aşısı için geldim
+고양이가 자꾸 토해요=Kedim kusmaya devam ediyor
+중성화 수술은 언제 하는 게 좋아요=Kısırlaştırma veya kısırlaştırma için en uygun zaman ne zamandır?
+발톱 좀 깎아 주세요=Lütfen evcil hayvanımın pençelerini kesin
