@@ -59841,3 +59841,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 많을수록 좋아=Càng nhiều càng tốt
 먹을수록 배고파=Càng ăn càng đói
 나이 들수록 건강이 중요해=Càng lớn tuổi sức khỏe càng quan trọng
+
+# --- 대화 942: 메신저 자주 쓰는 말 822 (~느라) (2026-12-05) ---
+일하느라 메시지 못 봤어=Mình đang làm việc nên không thấy tin nhắn của bạn
+준비하느라 바빴어=Tôi đang bận chuẩn bị
+애 보느라 정신없어=Tôi bận rộn chăm sóc bọn trẻ
+운전하느라 전화 못 받았어=Tôi đang lái xe nên không thể trả lời điện thoại
+공부하느라 밤새웠어=Tôi đã thức cả đêm để học

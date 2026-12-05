@@ -72510,3 +72510,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 많을수록 좋아=The more, the better
 먹을수록 배고파=The more I eat, the hungrier I get
 나이 들수록 건강이 중요해=The older you get, the more important your health is
+
+# --- 대화 942: 메신저 자주 쓰는 말 822 (~느라) (2026-12-05) ---
+일하느라 메시지 못 봤어=I was working, so I didn't see your message
+준비하느라 바빴어=I was busy getting ready
+애 보느라 정신없어=I'm swamped taking care of the kids
+운전하느라 전화 못 받았어=I was driving, so I couldn't answer the phone
+공부하느라 밤새웠어=I stayed up all night studying

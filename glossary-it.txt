@@ -39488,3 +39488,10 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 많을수록 좋아=Più sono, meglio è
 먹을수록 배고파=Più mangio, più ho fame
 나이 들수록 건강이 중요해=Più invecchi, più importante è la tua salute
+
+# --- 대화 942: 메신저 자주 쓰는 말 822 (~느라) (2026-12-05) ---
+일하느라 메시지 못 봤어=Stavo lavorando, quindi non ho visto il tuo messaggio
+준비하느라 바빴어=Ero occupato a prepararmi
+애 보느라 정신없어=Sono sommerso nel prendermi cura dei bambini
+운전하느라 전화 못 받았어=Stavo guidando, quindi non potevo rispondere al telefono
+공부하느라 밤새웠어=Sono rimasto sveglio tutta la notte a studiare

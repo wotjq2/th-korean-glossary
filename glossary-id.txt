@@ -56925,3 +56925,10 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 많을수록 좋아=Semakin banyak, semakin baik
 먹을수록 배고파=Semakin banyak saya makan, semakin saya merasa lapar
 나이 들수록 건강이 중요해=Semakin tua usia Anda, semakin penting kesehatan Anda
+
+# --- 대화 942: 메신저 자주 쓰는 말 822 (~느라) (2026-12-05) ---
+일하느라 메시지 못 봤어=Saya sedang bekerja, jadi saya tidak melihat pesan Anda
+준비하느라 바빴어=Aku sedang sibuk bersiap-siap
+애 보느라 정신없어=Aku sibuk mengurus anak-anak
+운전하느라 전화 못 받았어=Saya sedang mengemudi, jadi saya tidak bisa menjawab telepon
+공부하느라 밤새웠어=Aku begadang semalaman untuk belajar
