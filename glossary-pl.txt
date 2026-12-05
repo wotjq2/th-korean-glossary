@@ -45341,3 +45341,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 수리 기사님 불러 주세요=Proszę wezwać technika zajmującego się naprawą
 아랫집에서 물 샌다고 연락 왔어=Sąsiadka z dołu zadzwoniła i powiedziała, że wycieka woda
 집에 습기가 너무 많아=W domu jest zbyt wilgotno
+
+# --- 대화 1390: 메신저 자주 쓰는 말 1270 (축의금·청첩장) (2026-12-06) ---
+결혼식 못 가서 미안해=Przepraszam, że nie mogłem być na Waszym weselu
+축의금 대신 전해 줄래=Czy możesz przekazać mi pieniądze na prezent ślubny?
+신부 정말 예쁘다=Panna młoda jest naprawdę piękna

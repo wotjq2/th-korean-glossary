@@ -42700,3 +42700,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 수리 기사님 불러 주세요=Si prega di chiamare un tecnico di riparazione
 아랫집에서 물 샌다고 연락 왔어=Il vicino del piano di sotto ha chiamato per dire che c'è una perdita d'acqua
 집에 습기가 너무 많아=È troppo umido in casa
+
+# --- 대화 1390: 메신저 자주 쓰는 말 1270 (축의금·청첩장) (2026-12-06) ---
+결혼식 못 가서 미안해=Mi dispiace, non ho potuto venire al tuo matrimonio
+축의금 대신 전해 줄래=Puoi consegnarmi i soldi del regalo di nozze?
+신부 정말 예쁘다=La sposa è davvero bella
