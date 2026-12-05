@@ -30305,3 +30305,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 힘들더라도 포기하지 마=Walaupun susah, jangan putus asa
 비싸더라도 좋은 걸로 사자=Walaupun mahal, jom beli yang bagus
 무슨 일이 있더라도 네 편이야=Tidak kira apa yang berlaku, saya di sisi awak
+
+# --- 대화 1047: 메신저 자주 쓰는 말 927 (~ㄴ다면) (2026-12-05) ---
+복권에 당첨된다면 뭐 할 거야=Apa yang anda akan lakukan jika anda memenangi loteri?
+다시 태어난다면 뭐가 되고 싶어=Jika anda dilahirkan semula, apakah yang anda mahukan?
+시간이 있다면 같이 가고 싶어=Kalau saya ada masa, saya nak ikut awak
+네가 원한다면 그렇게 할게=Jika itu yang awak mahu, saya akan lakukannya
+내가 너라면 안 할 거야=Kalau saya jadi awak, saya takkan buat

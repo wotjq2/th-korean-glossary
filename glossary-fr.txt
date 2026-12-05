@@ -67365,3 +67365,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 힘들더라도 포기하지 마=Même si c'est dur, n'abandonne pas
 비싸더라도 좋은 걸로 사자=Même si c'est cher, achetons-en un bon
 무슨 일이 있더라도 네 편이야=Quoi qu'il arrive, je suis à tes côtés
+
+# --- 대화 1047: 메신저 자주 쓰는 말 927 (~ㄴ다면) (2026-12-05) ---
+복권에 당첨된다면 뭐 할 거야=Que feriez-vous si vous gagniez à la loterie ?
+다시 태어난다면 뭐가 되고 싶어=Si tu étais né de nouveau, que voudrais-tu être ?
+시간이 있다면 같이 가고 싶어=Si j'avais le temps, j'aimerais venir avec toi
+네가 원한다면 그렇게 할게=Si c'est ce que tu veux, je le ferai
+내가 너라면 안 할 거야=Si j'étais toi, je ne le ferais pas
