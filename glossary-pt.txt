@@ -43295,3 +43295,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 우산을 버스에 두고 내렸어=Deixei meu guarda-chuva no ônibus
 비 그칠 때까지 기다리자=Vamos esperar até a chuva parar
 우산이 뒤집어졌어=Meu guarda-chuva virou do avesso
+
+# --- 대화 1220: 메신저 자주 쓰는 말 1100 (다림질·옷 관리) (2026-12-06) ---
+셔츠 좀 다려 줘=Por favor, passe minha camisa
+이거 손빨래해야 돼=Isso tem que ser lavado à mão
+옷이 줄었어=Minhas roupas encolheram
+옷에 얼룩이 안 빠져=A mancha nas minhas roupas não vai sair
+다리미 어디 있어=Onde está o ferro de passar roupas?

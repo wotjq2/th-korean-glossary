@@ -44038,3 +44038,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 우산을 버스에 두고 내렸어=Zostawiłem parasol w autobusie
 비 그칠 때까지 기다리자=Poczekajmy, aż przestanie padać
 우산이 뒤집어졌어=Mój parasol wywrócił się na lewą stronę
+
+# --- 대화 1220: 메신저 자주 쓰는 말 1100 (다림질·옷 관리) (2026-12-06) ---
+셔츠 좀 다려 줘=Proszę o wyprasowanie mojej koszuli
+이거 손빨래해야 돼=To trzeba prać ręcznie
+옷이 줄었어=Moje ubrania się skurczyły
+옷에 얼룩이 안 빠져=Plama na ubraniach nie zejdzie
+다리미 어디 있어=Gdzie jest żelazko do ubrań?
