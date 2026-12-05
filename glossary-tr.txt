@@ -35361,3 +35361,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 소화제 있어요=Hazımsızlık için ilacın var mı?
 이거 먹으면 졸려요=Bu ilaç uykumu getirir mi?
 알레르기 약 주세요=Alerji ilacı lütfen
+
+# --- 대화 835: 메신저 자주 쓰는 말 715 (~아/어 있어) (2026-12-05) ---
+다들 앉아 있어=Herkes oturuyor
+창문이 닫혀 있어=Pencere kapalı
+가게 문 닫혀 있던데=Dükkan kapatıldı
+아직 살아 있어=Hala hayatta

@@ -59117,3 +59117,12 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 소화제 있어요=Bạn có thuốc chữa khó tiêu không?
 이거 먹으면 졸려요=Thuốc này có làm tôi buồn ngủ không?
 알레르기 약 주세요=Xin thuốc dị ứng
+
+# --- 대화 835: 메신저 자주 쓰는 말 715 (~아/어 있어) (2026-12-05) ---
+문이 열려 있어=Cánh cửa đang mở
+불이 켜져 있어=Đèn đã được bật
+다들 앉아 있어=Mọi người đang ngồi xuống
+창문이 닫혀 있어=Cửa sổ đã đóng
+가게 문 닫혀 있던데=Cửa hàng đã đóng cửa
+이름이 적혀 있어=Tên được viết trên đó
+아직 살아 있어=Nó vẫn còn sống

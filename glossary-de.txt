@@ -42666,3 +42666,11 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 밥 먹고 먹어요=Nehme ich es nach den Mahlzeiten ein?
 이거 먹으면 졸려요=Macht mich dieses Medikament schläfrig?
 알레르기 약 주세요=Allergiemedikamente, bitte
+
+# --- 대화 835: 메신저 자주 쓰는 말 715 (~아/어 있어) (2026-12-05) ---
+문이 열려 있어=Die Tür ist offen
+불이 켜져 있어=Das Licht ist eingeschaltet
+창문이 닫혀 있어=Das Fenster ist geschlossen
+가게 문 닫혀 있던데=Der Laden war geschlossen
+이름이 적혀 있어=Darauf steht der Name
+아직 살아 있어=Es lebt noch

@@ -65991,3 +65991,11 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 밥 먹고 먹어요=Est-ce que je le prends après les repas ?
 이거 먹으면 졸려요=Ce médicament va-t-il me rendre somnolent ?
 알레르기 약 주세요=Médicament contre les allergies, s'il vous plaît
+
+# --- 대화 835: 메신저 자주 쓰는 말 715 (~아/어 있어) (2026-12-05) ---
+문이 열려 있어=La porte est ouverte
+불이 켜져 있어=La lumière est allumée
+창문이 닫혀 있어=La fenêtre est fermée
+가게 문 닫혀 있던데=La boutique était fermée
+이름이 적혀 있어=Le nom est écrit dessus
+아직 살아 있어=C'est toujours vivant

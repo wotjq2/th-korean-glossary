@@ -71746,3 +71746,12 @@ TMI인데=This is more than you need to know, but
 소화제 있어요=Do you have medicine for indigestion?
 이거 먹으면 졸려요=Will this medicine make me sleepy?
 알레르기 약 주세요=Allergy medicine, please
+
+# --- 대화 835: 메신저 자주 쓰는 말 715 (~아/어 있어) (2026-12-05) ---
+문이 열려 있어=The door is open
+불이 켜져 있어=The light is turned on
+다들 앉아 있어=Everyone is sitting down
+창문이 닫혀 있어=The window is closed
+가게 문 닫혀 있던데=The shop was closed
+이름이 적혀 있어=The name is written on it
+아직 살아 있어=It's still alive

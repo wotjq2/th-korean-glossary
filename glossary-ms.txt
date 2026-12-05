@@ -28939,3 +28939,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 밥 먹고 먹어요=Adakah saya mengambilnya selepas makan?
 이거 먹으면 졸려요=Adakah ubat ini akan membuatkan saya mengantuk?
 알레르기 약 주세요=Tolong ubat alahan
+
+# --- 대화 835: 메신저 자주 쓰는 말 715 (~아/어 있어) (2026-12-05) ---
+문이 열려 있어=Pintu terbuka
+불이 켜져 있어=Lampu dihidupkan
+창문이 닫혀 있어=Tingkap ditutup
+가게 문 닫혀 있던데=Kedai dah tutup
+이름이 적혀 있어=Nama tertera di atasnya
+아직 살아 있어=Ia masih hidup

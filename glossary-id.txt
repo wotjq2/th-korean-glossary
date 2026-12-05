@@ -56194,3 +56194,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 소화제 있어요=Apakah Anda punya obat untuk gangguan pencernaan?
 이거 먹으면 졸려요=Apakah obat ini akan membuat saya mengantuk?
 알레르기 약 주세요=Tolong obat alerginya
+
+# --- 대화 835: 메신저 자주 쓰는 말 715 (~아/어 있어) (2026-12-05) ---
+문이 열려 있어=Pintunya terbuka
+불이 켜져 있어=Lampu menyala
+다들 앉아 있어=Semua orang sedang duduk
+창문이 닫혀 있어=Jendelanya tertutup
+가게 문 닫혀 있던데=Toko itu tutup
+이름이 적혀 있어=Namanya tertulis di sana
+아직 살아 있어=Itu masih hidup
