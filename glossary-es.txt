@@ -68445,3 +68445,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 웬일로 네가 설거지를 해=¿Estás lavando los platos? ¿Qué pasó?
 이게 웬일이야, 진짜 맛있다=Vaya, que sorpresa. Esto es realmente delicioso
 웬일로 전화했어=¿Qué te hizo llamar?
+
+# --- 대화 1189: 메신저 자주 쓰는 말 1069 (하긴) (2026-12-06) ---
+하긴 너도 바쁘겠다=Bueno, supongo que tú también debes estar ocupado.
+하긴 비쌀 만하지=Bueno, tiene sentido que sea caro.
+하긴 그 사람이 그럴 리가 없지=Bueno, esa persona nunca haría eso.
+하긴 내가 너라도 그랬겠다=Bueno, si yo fuera tú, habría hecho lo mismo.

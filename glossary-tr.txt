@@ -37724,3 +37724,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 웬일로 일찍 왔어=Bugün erken geldin. Ne oldu?
 웬일로 네가 설거지를 해=Bulaşıkları mı yıkıyorsun? Ne oldu?
 이게 웬일이야, 진짜 맛있다=Vay, ne sürpriz. Bu gerçekten çok lezzetli
+
+# --- 대화 1189: 메신저 자주 쓰는 말 1069 (하긴) (2026-12-06) ---
+하긴 너도 바쁘겠다=Sanırım sen de meşgul olmalısın
+하긴 비쌀 만하지=Peki pahalı olması mantıklı
+하긴 그 사람이 그럴 리가 없지=O kişi bunu asla yapmaz
+하긴 처음엔 다 어렵지=İlk başta her şey zordur
+하긴 내가 너라도 그랬겠다=Peki, senin yerinde olsaydım ben de aynısını yapardım

@@ -43060,3 +43060,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 웬일로 네가 설거지를 해=Você está lavando a louça? O que aconteceu?
 이게 웬일이야, 진짜 맛있다=Uau, que surpresa. Isso é realmente delicioso
 웬일로 전화했어=O que fez você ligar?
+
+# --- 대화 1189: 메신저 자주 쓰는 말 1069 (하긴) (2026-12-06) ---
+하긴 너도 바쁘겠다=Bem, acho que você também deve estar ocupado
+하긴 비쌀 만하지=Bem, faz sentido que seja caro
+하긴 그 사람이 그럴 리가 없지=Bem, essa pessoa nunca faria isso
+하긴 처음엔 다 어렵지=Bem, tudo é difícil no começo
+하긴 내가 너라도 그랬겠다=Bem, se eu fosse você, teria feito o mesmo
