@@ -66768,3 +66768,8 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 집주인한테 연락해 볼게=je vais contacter le propriétaire
 보일러가 고장 났어요=Le chauffe-eau est en panne
 이번 달 월세 조금 늦게 내도 될까요=Pourrais-je payer le loyer de ce mois-ci avec un peu de retard ?
+
+# --- 대화 948: 메신저 자주 쓰는 말 828 (호텔 불편) (2026-12-05) ---
+방 에어컨이 고장 났어요=Le climatiseur de ma chambre est en panne
+방 바꿔 주세요=S'il te plaît, change de chambre
+온수가 안 나와요=Il n'y a pas d'eau chaude

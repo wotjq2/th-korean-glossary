@@ -56964,3 +56964,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 집주인한테 연락해 볼게=Saya akan menghubungi pemiliknya
 보일러가 고장 났어요=Pemanas airnya rusak
 이번 달 월세 조금 늦게 내도 될까요=Bisakah saya membayar sewa bulan ini sedikit terlambat?
+
+# --- 대화 948: 메신저 자주 쓰는 말 828 (호텔 불편) (2026-12-05) ---
+방 에어컨이 고장 났어요=AC di kamar saya rusak
+방 바꿔 주세요=Tolong ganti kamarku
+온수가 안 나와요=Tidak ada air panas

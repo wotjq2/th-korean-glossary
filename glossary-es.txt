@@ -66835,3 +66835,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 집주인한테 연락해 볼게=Me pondré en contacto con el propietario.
 보일러가 고장 났어요=El calentador de agua está roto
 이번 달 월세 조금 늦게 내도 될까요=¿Podría pagar el alquiler de este mes un poco tarde?
+
+# --- 대화 948: 메신저 자주 쓰는 말 828 (호텔 불편) (2026-12-05) ---
+방 에어컨이 고장 났어요=El aire acondicionado de mi habitación está roto
+방 바꿔 주세요=Por favor cambia mi habitación
+온수가 안 나와요=no hay agua caliente

@@ -39528,3 +39528,8 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 집주인한테 연락해 볼게=Contatterò il proprietario
 보일러가 고장 났어요=Lo scaldabagno è rotto
 이번 달 월세 조금 늦게 내도 될까요=Potrei pagare l'affitto di questo mese un po' in ritardo?
+
+# --- 대화 948: 메신저 자주 쓰는 말 828 (호텔 불편) (2026-12-05) ---
+방 에어컨이 고장 났어요=Il condizionatore nella mia stanza è rotto
+방 바꿔 주세요=Per favore, cambia la mia stanza
+온수가 안 나와요=Non c'è acqua calda

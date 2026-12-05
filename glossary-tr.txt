@@ -36123,3 +36123,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 # --- 대화 947: 메신저 자주 쓰는 말 827 (집주인·월세) (2026-12-05) ---
 집주인한테 연락해 볼게=Ev sahibiyle iletişime geçeceğim
 이번 달 월세 조금 늦게 내도 될까요=Bu ayın kirasını biraz geç ödeyebilir miyim?
+
+# --- 대화 948: 메신저 자주 쓰는 말 828 (호텔 불편) (2026-12-05) ---
+방 에어컨이 고장 났어요=Odamın kliması bozuk
+방 바꿔 주세요=Lütfen odamı değiştir
+온수가 안 나와요=Sıcak su yok

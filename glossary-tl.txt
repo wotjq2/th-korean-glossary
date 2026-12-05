@@ -25474,3 +25474,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 집주인한테 연락해 볼게=Makikipag-ugnayan ako sa may-ari
 보일러가 고장 났어요=Sira ang pampainit ng tubig
 이번 달 월세 조금 늦게 내도 될까요=Maaari ba akong magbayad ng upa ngayong buwan nang medyo huli?
+
+# --- 대화 948: 메신저 자주 쓰는 말 828 (호텔 불편) (2026-12-05) ---
+방 에어컨이 고장 났어요=Sira ang aircon sa kwarto ko
+방 바꿔 주세요=Palitan mo na ang kwarto ko
+온수가 안 나와요=Walang mainit na tubig

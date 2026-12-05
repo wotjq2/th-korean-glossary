@@ -72550,3 +72550,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 집주인한테 연락해 볼게=I'll contact the landlord
 보일러가 고장 났어요=The water heater is broken
 이번 달 월세 조금 늦게 내도 될까요=Could I pay this month's rent a little late?
+
+# --- 대화 948: 메신저 자주 쓰는 말 828 (호텔 불편) (2026-12-05) ---
+방 에어컨이 고장 났어요=The air conditioner in my room is broken
+방 바꿔 주세요=Please change my room
+온수가 안 나와요=There's no hot water

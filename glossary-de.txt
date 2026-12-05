@@ -43447,3 +43447,8 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 집주인한테 연락해 볼게=Ich werde den Vermieter kontaktieren
 보일러가 고장 났어요=Der Warmwasserbereiter ist kaputt
 이번 달 월세 조금 늦게 내도 될까요=Könnte ich die Monatsmiete etwas verspätet bezahlen?
+
+# --- 대화 948: 메신저 자주 쓰는 말 828 (호텔 불편) (2026-12-05) ---
+방 에어컨이 고장 났어요=Die Klimaanlage in meinem Zimmer ist kaputt
+방 바꿔 주세요=Bitte ändern Sie mein Zimmer
+온수가 안 나와요=Es gibt kein heißes Wasser
