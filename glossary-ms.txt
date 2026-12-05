@@ -30679,3 +30679,9 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 급한 나머지 신발을 짝짝이로 신었어=Saya terlalu tergesa-gesa sehingga saya memakai kasut yang tidak sepadan
 너무 화난 나머지 말이 안 나왔어=Saya sangat marah saya tidak boleh bercakap
 너무 피곤한 나머지 버스에서 잠들었어=Saya terlalu penat sehingga saya tertidur di dalam bas
+
+# --- 대화 1103: 메신저 자주 쓰는 말 983 (~마저) (2026-12-05) ---
+막차마저 놓쳤어=Saya juga terlepas kereta api terakhir
+마지막 희망마저 사라졌어=Malah harapan terakhir saya hilang
+이름마저 까먹었어=Saya pun lupa nama
+휴대폰마저 꺼졌어=Malah telefon saya ditutup
