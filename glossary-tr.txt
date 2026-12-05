@@ -39502,3 +39502,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 배송 조회 좀 해 볼게=Teslimatı takip edeceğim
 배송 완료라고 뜨는데 물건이 없어=Teslim edildi yazıyor ama paket yok
 내일 도착 예정이래=Yarın gelmesi gerektiğini söylüyorlar
+
+# --- 대화 1424: 메신저 자주 쓰는 말 1304 (스트레칭) (2026-12-06) ---
+허리 좀 펴=Sırtınızı düzeltin
+목이 뻐근해=Boynum sertleşiyor
+운동 전에 꼭 스트레칭 해=Egzersiz yapmadan önce daima esneyin
+손이 발끝에 안 닿아=Ayak parmaklarıma ulaşamıyorum
+하루 종일 앉아 있었더니 온몸이 굳었어=Bütün gün oturdum, bu yüzden tüm vücudum kasıldı

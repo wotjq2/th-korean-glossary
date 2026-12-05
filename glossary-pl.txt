@@ -45583,3 +45583,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 배송 조회 좀 해 볼게=Będę śledzić dostawę
 배송 완료라고 뜨는데 물건이 없어=Pisze, że dostarczono, ale paczki tu nie ma
 내일 도착 예정이래=Mówią, że powinno dotrzeć jutro
+
+# --- 대화 1424: 메신저 자주 쓰는 말 1304 (스트레칭) (2026-12-06) ---
+허리 좀 펴=Wyprostuj plecy
+목이 뻐근해=Moja szyja jest sztywna
+운동 전에 꼭 스트레칭 해=Zawsze rozciągaj się przed ćwiczeniami
+손이 발끝에 안 닿아=Nie mogę dosięgnąć palców u nóg
+하루 종일 앉아 있었더니 온몸이 굳었어=Cały dzień siedziałam, więc całe moje ciało jest zesztywniałe

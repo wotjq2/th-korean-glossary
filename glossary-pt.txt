@@ -44848,3 +44848,10 @@ PC방 가자=Vamos jogar no cibercafé
 배송 조회 좀 해 볼게=vou acompanhar a entrega
 배송 완료라고 뜨는데 물건이 없어=Diz entregue, mas o pacote não está aqui
 내일 도착 예정이래=Dizem que deve chegar amanhã
+
+# --- 대화 1424: 메신저 자주 쓰는 말 1304 (스트레칭) (2026-12-06) ---
+허리 좀 펴=Endireite suas costas
+목이 뻐근해=Meu pescoço parece rígido
+운동 전에 꼭 스트레칭 해=Sempre alongue antes de se exercitar
+손이 발끝에 안 닿아=Não consigo alcançar os dedos dos pés
+하루 종일 앉아 있었더니 온몸이 굳었어=Fiquei sentado o dia todo, então todo o meu corpo está rígido

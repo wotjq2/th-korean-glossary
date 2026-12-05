@@ -70185,3 +70185,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 배송 조회 좀 해 볼게=je suivrai la livraison
 배송 완료라고 뜨는데 물건이 없어=Il est écrit livré, mais le colis n'est pas là
 내일 도착 예정이래=Ils disent que ça devrait arriver demain
+
+# --- 대화 1424: 메신저 자주 쓰는 말 1304 (스트레칭) (2026-12-06) ---
+허리 좀 펴=Redressez votre dos
+목이 뻐근해=Mon cou est raide
+운동 전에 꼭 스트레칭 해=Étirez-vous toujours avant de faire de l'exercice
+손이 발끝에 안 닿아=Je ne peux pas atteindre mes orteils
+하루 종일 앉아 있었더니 온몸이 굳었어=Je suis resté assis toute la journée, donc tout mon corps est raide
