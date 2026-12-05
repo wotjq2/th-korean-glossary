@@ -36786,3 +36786,8 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 오늘 말고 내일 만나자=Bugün değil yarın buluşalım
 걱정 말고 푹 쉬어=Endişelenmeyin, bol bol dinlenin.
 택시 말고 지하철 타자=Taksi yerine metroyu kullanalım
+
+# --- 대화 1058: 메신저 자주 쓰는 말 938 (렌터카) (2026-12-05) ---
+차 빌리고 싶어요=Araba kiralamak istiyorum
+보험 포함이에요=Sigorta dahil mi?
+차에 흠집이 있어요=Arabada çizik var
