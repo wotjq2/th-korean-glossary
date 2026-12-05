@@ -67112,3 +67112,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 # --- 대화 995: 메신저 자주 쓰는 말 875 (이별) (2026-12-05) ---
 우리 헤어지자=vamos a romper
 다시 만나고 싶어=quiero volver a estar juntos
+
+# --- 대화 996: 메신저 자주 쓰는 말 876 (퇴사 ②) (2026-12-05) ---
+회사 그만뒀어=dejé mi trabajo
+사표 냈어=entregué mi renuncia
+마지막 출근이야=Es mi último día en el trabajo.
+당분간 좀 쉬려고=voy a tomar un descanso por un tiempo
