@@ -43081,3 +43081,11 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 더 할 말 없어=Não tenho mais nada a dizer
 여기는 살 게 별로 없네=Não há muito para comprar aqui
 걱정할 게 하나도 없어=Não há nada com que se preocupar
+
+# --- 대화 1192: 메신저 자주 쓰는 말 1072 (세차) (2026-12-06) ---
+손세차 얼마예요=Quanto custa uma lavagem manual de carros?
+실내 청소도 해 주세요=Por favor, limpe o interior do carro também
+세차하자마자 비 오네=Começou a chover logo depois que lavei o carro
+왁스도 해 드릴까요=Quer que enceremos seu carro também?
+세차 다 됐어요=A lavagem do carro foi feita?
+세차장 어디 있어요=Onde fica o lava-rápido?

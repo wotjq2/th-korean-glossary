@@ -37745,3 +37745,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 더 할 말 없어=söyleyecek başka bir şeyim yok
 여기는 살 게 별로 없네=Burada satın alınacak pek bir şey yok
 걱정할 게 하나도 없어=Endişelenecek hiçbir şey yok
+
+# --- 대화 1192: 메신저 자주 쓰는 말 1072 (세차) (2026-12-06) ---
+손세차 얼마예요=El araba yıkama ne kadar?
+실내 청소도 해 주세요=Lütfen arabanın içini de temizleyin
+세차하자마자 비 오네=Arabayı yıkadıktan hemen sonra yağmur yağmaya başladı
+세차 다 됐어요=Araç yıkama işlemi tamamlandı mı?
+세차장 어디 있어요=Araba yıkama nerede?

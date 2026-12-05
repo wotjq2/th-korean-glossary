@@ -61491,3 +61491,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 더 할 말 없어=Tôi không còn gì để nói nữa
 여기는 살 게 별로 없네=Ở đây không có nhiều thứ để mua
 걱정할 게 하나도 없어=Không có gì phải lo lắng cả
+
+# --- 대화 1192: 메신저 자주 쓰는 말 1072 (세차) (2026-12-06) ---
+손세차 얼마예요=Nước rửa xe tay giá bao nhiêu?
+실내 청소도 해 주세요=Hãy vệ sinh cả bên trong xe nữa
+세차하자마자 비 오네=Trời bắt đầu mưa ngay sau khi tôi rửa xe
+세차 다 됐어요=Rửa xe xong chưa?
+세차장 어디 있어요=Rửa xe ở đâu?

@@ -58574,3 +58574,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 더 할 말 없어=Saya tidak punya apa-apa lagi untuk dikatakan
 여기는 살 게 별로 없네=Tidak banyak yang bisa dibeli di sini
 걱정할 게 하나도 없어=Tidak ada yang perlu dikhawatirkan
+
+# --- 대화 1192: 메신저 자주 쓰는 말 1072 (세차) (2026-12-06) ---
+손세차 얼마예요=Berapa harga cuci mobil tangan?
+실내 청소도 해 주세요=Silakan bersihkan bagian dalam mobil juga
+세차하자마자 비 오네=Hujan mulai turun tepat setelah saya mencuci mobil
+왁스도 해 드릴까요=Apakah Anda ingin kami melakukan waxing pada mobil Anda juga?
+세차 다 됐어요=Apakah pencucian mobil sudah selesai?
+세차장 어디 있어요=Dimana tempat cuci mobilnya?
