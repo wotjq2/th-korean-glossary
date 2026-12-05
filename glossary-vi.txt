@@ -63039,3 +63039,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 재수하기로 했어=Tôi quyết định thi lại kỳ thi tuyển sinh vào năm tới
 수능 끝나고 뭐 할 거야=Bạn dự định làm gì sau kỳ thi tuyển sinh đại học?
 과외비가 너무 비싸=Học phí dạy kèm riêng quá đắt
+
+# --- 대화 1395: 메신저 자주 쓰는 말 1275 (이력서) (2026-12-06) ---
+이력서 좀 봐 줄래=Bạn có thể xem qua sơ yếu lý lịch của tôi được không?
+자기소개서 쓰기 너무 어려워=Viết thư xin việc khó quá
+이력서 열 군데 넣었어=Tôi đã gửi sơ yếu lý lịch của mình đến mười nơi
+이력서에 사진 붙여야 돼요=Tôi có cần đính kèm ảnh vào sơ yếu lý lịch của mình không?
+경력이 부족하대=Họ nói tôi không có đủ kinh nghiệm

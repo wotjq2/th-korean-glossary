@@ -39298,3 +39298,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 재수하기로 했어=Gelecek yıl giriş sınavına tekrar girmeye karar verdim
 수능 끝나고 뭐 할 거야=Üniversiteye giriş sınavından sonra ne yapacaksınız?
 과외비가 너무 비싸=Özel ders ücretleri çok pahalı
+
+# --- 대화 1395: 메신저 자주 쓰는 말 1275 (이력서) (2026-12-06) ---
+이력서 좀 봐 줄래=Özgeçmişime bakabilir misiniz?
+자기소개서 쓰기 너무 어려워=Kapak mektubu yazmak çok zor
+이력서 열 군데 넣었어=Özgeçmişimi 10 yere gönderdim
+이력서에 사진 붙여야 돼요=Özgeçmişime fotoğraf eklemem gerekiyor mu?
+경력이 부족하대=Yeterli tecrübem olmadığını söylediler

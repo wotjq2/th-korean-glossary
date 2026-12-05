@@ -46638,3 +46638,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 재수하기로 했어=Ich beschloss, die Aufnahmeprüfung im nächsten Jahr zu wiederholen
 수능 끝나고 뭐 할 거야=Was werden Sie nach der Hochschulaufnahmeprüfung machen?
 과외비가 너무 비싸=Die Gebühren für Privatunterricht sind zu hoch
+
+# --- 대화 1395: 메신저 자주 쓰는 말 1275 (이력서) (2026-12-06) ---
+이력서 좀 봐 줄래=Könnten Sie sich meinen Lebenslauf ansehen?
+자기소개서 쓰기 너무 어려워=Ein Anschreiben zu schreiben ist so schwer
+이력서 열 군데 넣었어=Ich habe meinen Lebenslauf an zehn Orte geschickt
+이력서에 사진 붙여야 돼요=Muss ich meinem Lebenslauf ein Foto beifügen?
+경력이 부족하대=Sie sagten, ich hätte nicht genug Erfahrung

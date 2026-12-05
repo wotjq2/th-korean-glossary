@@ -69980,3 +69980,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 재수하기로 했어=J'ai décidé de repasser l'examen d'entrée l'année prochaine
 수능 끝나고 뭐 할 거야=Qu’allez-vous faire après l’examen d’entrée à l’université ?
 과외비가 너무 비싸=Les frais de cours particuliers sont trop chers
+
+# --- 대화 1395: 메신저 자주 쓰는 말 1275 (이력서) (2026-12-06) ---
+이력서 좀 봐 줄래=Pourriez-vous consulter mon CV ?
+자기소개서 쓰기 너무 어려워=Écrire une lettre de motivation est si difficile
+이력서 열 군데 넣었어=J'ai envoyé mon CV à dix endroits
+이력서에 사진 붙여야 돼요=Dois-je joindre une photo à mon CV ?
+연락 온 데가 하나도 없어=Pas un seul endroit ne m'est revenu
+경력이 부족하대=Ils ont dit que je n'avais pas assez d'expérience

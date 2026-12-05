@@ -60134,3 +60134,10 @@ PC방 가자=Ayo main game di warnet
 재수하기로 했어=Saya memutuskan untuk mengikuti kembali ujian masuk tahun depan
 수능 끝나고 뭐 할 거야=Apa yang akan kamu lakukan setelah ujian masuk perguruan tinggi?
 과외비가 너무 비싸=Biaya les privat terlalu mahal
+
+# --- 대화 1395: 메신저 자주 쓰는 말 1275 (이력서) (2026-12-06) ---
+이력서 좀 봐 줄래=Bisakah Anda memeriksa resume saya?
+자기소개서 쓰기 너무 어려워=Menulis surat lamaran sangat sulit
+이력서 열 군데 넣었어=Saya mengirim resume saya ke sepuluh tempat
+이력서에 사진 붙여야 돼요=Apakah saya perlu melampirkan foto ke resume saya?
+경력이 부족하대=Mereka bilang saya tidak punya cukup pengalaman

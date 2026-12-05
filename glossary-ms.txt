@@ -32895,3 +32895,11 @@ PC방 가자=Jom main game kat internet cafe
 재수하기로 했어=Saya memutuskan untuk mengambil semula peperiksaan kemasukan tahun depan
 수능 끝나고 뭐 할 거야=Apa yang anda akan lakukan selepas peperiksaan kemasukan kolej?
 과외비가 너무 비싸=Yuran pengajaran persendirian terlalu mahal
+
+# --- 대화 1395: 메신저 자주 쓰는 말 1275 (이력서) (2026-12-06) ---
+이력서 좀 봐 줄래=Bolehkah anda melihat resume saya?
+자기소개서 쓰기 너무 어려워=Menulis surat lamaran adalah sangat sukar
+이력서 열 군데 넣었어=Saya menghantar resume saya ke sepuluh tempat
+이력서에 사진 붙여야 돼요=Adakah saya perlu melampirkan foto pada resume saya?
+연락 온 데가 하나도 없어=Tidak ada satu tempat pun yang kembali kepada saya
+경력이 부족하대=Mereka kata saya tidak cukup pengalaman

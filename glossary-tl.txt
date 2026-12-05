@@ -28618,3 +28618,11 @@ PC방 가자=Maglaro tayo sa internet cafe
 재수하기로 했어=Nagpasya akong muling kumuha ng entrance exam sa susunod na taon
 수능 끝나고 뭐 할 거야=Ano ang gagawin mo pagkatapos ng pagsusulit sa pasukan sa kolehiyo?
 과외비가 너무 비싸=Masyadong mahal ang mga bayad sa pribadong pagtuturo
+
+# --- 대화 1395: 메신저 자주 쓰는 말 1275 (이력서) (2026-12-06) ---
+이력서 좀 봐 줄래=Maaari mo bang tingnan ang aking resume?
+자기소개서 쓰기 너무 어려워=Napakahirap magsulat ng cover letter
+이력서 열 군데 넣었어=Ipinadala ko ang aking resume sa sampung lugar
+이력서에 사진 붙여야 돼요=Kailangan ko bang mag-attach ng larawan sa aking resume?
+연락 온 데가 하나도 없어=Wala ni isang lugar ang nakabalik sa akin
+경력이 부족하대=Sinabi nila na wala akong sapat na karanasan

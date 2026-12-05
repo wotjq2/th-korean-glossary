@@ -45377,3 +45377,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 재수하기로 했어=Postanowiłem powtórzyć egzamin wstępny w przyszłym roku
 수능 끝나고 뭐 할 거야=Co będziesz robić po egzaminie wstępnym na studia?
 과외비가 너무 비싸=Opłaty za prywatne korepetycje są zbyt wysokie
+
+# --- 대화 1395: 메신저 자주 쓰는 말 1275 (이력서) (2026-12-06) ---
+이력서 좀 봐 줄래=Czy mógłbyś przejrzeć moje CV?
+자기소개서 쓰기 너무 어려워=Napisanie listu motywacyjnego jest bardzo trudne
+이력서 열 군데 넣었어=Wysłałem CV do dziesięciu miejsc
+이력서에 사진 붙여야 돼요=Czy muszę załączyć zdjęcie do CV?
+연락 온 데가 하나도 없어=Żadne miejsce do mnie nie wróciło
+경력이 부족하대=Powiedzieli, że nie mam wystarczającego doświadczenia

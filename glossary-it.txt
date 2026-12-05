@@ -42736,3 +42736,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 재수하기로 했어=Ho deciso di sostenere nuovamente l'esame di ammissione l'anno prossimo
 수능 끝나고 뭐 할 거야=Cosa farai dopo l'esame di ammissione all'università?
 과외비가 너무 비싸=Le tariffe per le lezioni private sono troppo costose
+
+# --- 대화 1395: 메신저 자주 쓰는 말 1275 (이력서) (2026-12-06) ---
+이력서 좀 봐 줄래=Potresti dare un'occhiata al mio curriculum?
+자기소개서 쓰기 너무 어려워=Scrivere una lettera di presentazione è così difficile
+이력서 열 군데 넣었어=Ho inviato il mio curriculum a dieci posti
+이력서에 사진 붙여야 돼요=Devo allegare una foto al mio curriculum?
+경력이 부족하대=Hanno detto che non ho abbastanza esperienza
