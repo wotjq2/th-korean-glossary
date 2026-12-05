@@ -68769,3 +68769,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 다들 어떻게 지내는지 궁금하다=Je me demande comment tout le monde va
 그때 담임 선생님 기억나=Vous souvenez-vous de notre professeur principal à l'époque ?
 동창회 회비가 얼마야=Combien coûte la réunion de classe ?
+
+# --- 대화 1239: 메신저 자주 쓰는 말 1119 (벼락치기·시험공부) (2026-12-06) ---
+내일이 시험인데 하나도 안 했어=L'examen est demain et je n'ai pas étudié du tout
+이번엔 벼락치기 안 할 거야=Cette fois, je ne quitterai mes études que la veille de l'examen.
+시험 범위가 너무 넓어=L'examen couvre trop de matière
+같이 도서관 가서 공부할래=Voulez-vous aller étudier ensemble à la bibliothèque ?
+공부한 데서 하나도 안 나왔어=Rien de ce que j'ai étudié n'est ressorti à l'examen

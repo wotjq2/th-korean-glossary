@@ -61846,3 +61846,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 다들 어떻게 지내는지 궁금하다=Tôi tự hỏi mọi người thế nào rồi
 그때 담임 선생님 기억나=Bạn có nhớ cô giáo chủ nhiệm của chúng ta hồi đó không?
 동창회 회비가 얼마야=Chi phí họp lớp là bao nhiêu?
+
+# --- 대화 1239: 메신저 자주 쓰는 말 1119 (벼락치기·시험공부) (2026-12-06) ---
+내일이 시험인데 하나도 안 했어=Ngày mai thi rồi và tôi chưa học gì cả
+이번엔 벼락치기 안 할 거야=Lần này tôi sẽ không nghỉ học cho đến tận đêm trước ngày thi
+같이 도서관 가서 공부할래=Bạn có muốn cùng nhau đi học ở thư viện không?
+공부한 데서 하나도 안 나왔어=Không có gì tôi học xuất hiện trong kỳ thi
