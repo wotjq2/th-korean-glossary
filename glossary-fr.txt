@@ -68513,3 +68513,9 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 입어 봐야 알지=Je ne le saurai pas avant de l'avoir essayé
 들어 봐야 알지=Je ne le saurai pas avant de l'entendre
 직접 봐야 알지=Je ne le saurai pas tant que je ne l'aurai pas vu moi-même
+
+# --- 대화 1205: 메신저 자주 쓰는 말 1085 (~ㄹ 따름이야) (2026-12-06) ---
+그저 감사할 따름이에요=Je suis simplement reconnaissant
+저는 최선을 다했을 따름이에요=J'ai simplement fait de mon mieux
+놀라울 따름이야=C'est tout simplement incroyable
+할 일을 했을 따름이에요=J'ai juste fait ce que je devais faire

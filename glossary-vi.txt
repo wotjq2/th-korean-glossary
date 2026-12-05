@@ -61594,3 +61594,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 입어 봐야 알지=Tôi sẽ không biết cho đến khi tôi thử nó
 들어 봐야 알지=Tôi sẽ không biết cho đến khi tôi nghe thấy nó
 직접 봐야 알지=Tôi sẽ không biết cho đến khi tôi tận mắt chứng kiến
+
+# --- 대화 1205: 메신저 자주 쓰는 말 1085 (~ㄹ 따름이야) (2026-12-06) ---
+그저 감사할 따름이에요=Tôi chỉ đơn giản là biết ơn
+저는 최선을 다했을 따름이에요=Đơn giản là tôi đã làm hết sức mình
+놀라울 따름이야=Nó đơn giản là tuyệt vời
+할 일을 했을 따름이에요=Tôi chỉ làm những gì tôi phải làm

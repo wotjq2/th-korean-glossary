@@ -31442,3 +31442,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 입어 봐야 알지=Saya tidak akan tahu sehingga saya mencubanya
 들어 봐야 알지=Saya tidak akan tahu sehingga saya mendengarnya
 직접 봐야 알지=Saya tidak akan tahu sehingga saya melihatnya sendiri
+
+# --- 대화 1205: 메신저 자주 쓰는 말 1085 (~ㄹ 따름이야) (2026-12-06) ---
+그저 감사할 따름이에요=Saya hanya bersyukur
+저는 최선을 다했을 따름이에요=Saya hanya melakukan yang terbaik
+놀라울 따름이야=Ia sangat menakjubkan
+할 일을 했을 따름이에요=Saya hanya melakukan apa yang saya perlu lakukan
+안타까울 따름이야=Ia sangat malang

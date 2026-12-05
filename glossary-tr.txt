@@ -37846,3 +37846,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 입어 봐야 알지=Denemeden bilemeyeceğim
 들어 봐야 알지=Duymadan bilemeyeceğim
 직접 봐야 알지=Kendim görene kadar bilemeyeceğim
+
+# --- 대화 1205: 메신저 자주 쓰는 말 1085 (~ㄹ 따름이야) (2026-12-06) ---
+그저 감사할 따름이에요=Sadece minnettarım
+저는 최선을 다했을 따름이에요=Ben sadece elimden gelenin en iyisini yaptım
+놀라울 따름이야=Tek kelimeyle muhteşem
+할 일을 했을 따름이에요=Sadece yapmam gerekeni yaptım
+안타까울 따름이야=Bu çok talihsiz bir durum
