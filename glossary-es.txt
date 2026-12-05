@@ -68412,3 +68412,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 애 보기 바빠서 연락 못 했어=Estaba ocupada cuidando al bebé, así que no pude contactarte.
 핑계 대기 바쁘네=Estás ocupado poniendo excusas.
 사진 찍기 바빠서 음식이 다 식었어=Estábamos tan ocupados tomando fotos que la comida se enfrió.
+
+# --- 대화 1184: 메신저 자주 쓰는 말 1064 (~ㄹ 줄이야) (2026-12-06) ---
+여기서 너를 만날 줄이야=Nunca pensé que te encontraría aquí
+이렇게 추울 줄이야=Nunca pensé que haría tanto frío.
+네가 요리를 이렇게 잘할 줄이야=Nunca supe que podías cocinar tan bien.
+시험이 이렇게 어려울 줄이야=Nunca pensé que el examen sería tan difícil.
+그 사람이 그럴 줄이야=Nunca pensé que esa persona haría eso.

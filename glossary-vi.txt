@@ -61437,3 +61437,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 애 보기 바빠서 연락 못 했어=Mình bận chăm con nên không liên lạc được với bạn
 핑계 대기 바쁘네=Bạn đang bận kiếm cớ
 사진 찍기 바빠서 음식이 다 식었어=Chúng tôi bận chụp ảnh đến nỗi đồ ăn nguội mất
+
+# --- 대화 1184: 메신저 자주 쓰는 말 1064 (~ㄹ 줄이야) (2026-12-06) ---
+여기서 너를 만날 줄이야=Tôi chưa bao giờ nghĩ sẽ gặp bạn ở đây
+이렇게 추울 줄이야=Tôi chưa bao giờ nghĩ trời sẽ lạnh thế này
+네가 요리를 이렇게 잘할 줄이야=Tôi không bao giờ biết bạn có thể nấu món này ngon
+시험이 이렇게 어려울 줄이야=Tôi chưa bao giờ nghĩ kỳ thi lại khó đến thế
+그 사람이 그럴 줄이야=Tôi chưa bao giờ nghĩ người đó sẽ làm điều đó

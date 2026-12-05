@@ -37691,3 +37691,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 애 보기 바빠서 연락 못 했어=Bebeğe bakmakla meşguldüm bu yüzden seninle iletişime geçemedim
 핑계 대기 바쁘네=Bahaneler üretmekle meşgulsün
 사진 찍기 바빠서 음식이 다 식었어=Fotoğraf çekmekle o kadar meşguldük ki yemek soğudu
+
+# --- 대화 1184: 메신저 자주 쓰는 말 1064 (~ㄹ 줄이야) (2026-12-06) ---
+여기서 너를 만날 줄이야=Seninle burada buluşacağımı hiç düşünmezdim
+이렇게 추울 줄이야=Bu kadar soğuk olacağını hiç düşünmemiştim
+네가 요리를 이렇게 잘할 줄이야=Bu kadar iyi yemek yapabildiğini hiç bilmiyordum
+시험이 이렇게 어려울 줄이야=Sınavın bu kadar zor olacağını hiç düşünmemiştim
+그 사람이 그럴 줄이야=O kişinin bunu yapacağını hiç düşünmemiştim

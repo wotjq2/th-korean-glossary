@@ -31285,3 +31285,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 애 보기 바빠서 연락 못 했어=Saya sibuk menjaga bayi, jadi saya tidak dapat menghubungi anda
 핑계 대기 바쁘네=Anda sibuk membuat alasan
 사진 찍기 바빠서 음식이 다 식었어=Kami terlalu sibuk mengambil gambar sehingga makanan menjadi sejuk
+
+# --- 대화 1184: 메신저 자주 쓰는 말 1064 (~ㄹ 줄이야) (2026-12-06) ---
+여기서 너를 만날 줄이야=Saya tidak pernah menyangka saya akan bertemu dengan awak di sini
+이렇게 추울 줄이야=Tak sangka sedingin ini
+네가 요리를 이렇게 잘할 줄이야=Saya tidak pernah tahu anda boleh memasak dengan baik
+시험이 이렇게 어려울 줄이야=Tak sangka peperiksaan sebegini susah
+그 사람이 그럴 줄이야=Tak sangka orang tu buat macam tu
