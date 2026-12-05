@@ -36052,3 +36052,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 현금으로 하면 싸게 돼요=Nakit ödesem daha mı ucuz olur?
 다른 데는 더 싸던데요=Başka yerde daha ucuzdu
 이거 얼마까지 돼요=Bunun için yapabileceğiniz en düşük fiyat nedir?
+
+# --- 대화 936: 메신저 자주 쓰는 말 816 (~ㄴ 김에) (2026-12-05) ---
+나온 김에 장 보고 가자=Zaten dışarıda olduğumuza göre, hadi market alışverişine gidelim
+말 나온 김에 물어볼게=Madem konuya girmiştik, sana bir şey sorayım
+청소하는 김에 창문도 닦았어=Temizlik yaparken camları da sildim
+한국 간 김에 친구도 만났어=Kore'deyken bir arkadaşımla da buluştum.
+일어난 김에 물 좀 갖다 줄래=Madem kalktın bana biraz su getirebilir misin?

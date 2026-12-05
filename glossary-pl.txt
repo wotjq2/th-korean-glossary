@@ -42127,3 +42127,10 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 현금으로 하면 싸게 돼요=Czy taniej będzie zapłacić gotówką?
 다른 데는 더 싸던데요=Gdzie indziej było taniej
 이거 얼마까지 돼요=Jaka jest najniższa cena, jaką możesz za to zrobić?
+
+# --- 대화 936: 메신저 자주 쓰는 말 816 (~ㄴ 김에) (2026-12-05) ---
+나온 김에 장 보고 가자=Skoro już wyszliśmy, chodźmy na zakupy spożywcze
+말 나온 김에 물어볼게=Skoro już jesteśmy przy tym temacie, pozwól, że cię o coś zapytam
+청소하는 김에 창문도 닦았어=Sprzątając, wycierałem też okna
+한국 간 김에 친구도 만났어=Będąc w Korei spotkałem też znajomego
+일어난 김에 물 좀 갖다 줄래=Skoro już wstałeś, możesz przynieść mi trochę wody?

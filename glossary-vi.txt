@@ -59808,3 +59808,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 현금으로 하면 싸게 돼요=Nếu tôi thanh toán bằng tiền mặt thì có rẻ hơn không?
 다른 데는 더 싸던데요=Ở nơi khác rẻ hơn
 이거 얼마까지 돼요=Mức giá thấp nhất bạn có thể làm cho việc này là bao nhiêu?
+
+# --- 대화 936: 메신저 자주 쓰는 말 816 (~ㄴ 김에) (2026-12-05) ---
+나온 김에 장 보고 가자=Vì chúng ta đã ra ngoài rồi nên hãy đi mua đồ tạp hóa nhé
+말 나온 김에 물어볼게=Vì chúng ta đang nói về chủ đề này, hãy để tôi hỏi bạn một điều
+청소하는 김에 창문도 닦았어=Trong khi tôi đang dọn dẹp, tôi cũng lau cửa sổ
+한국 간 김에 친구도 만났어=Khi ở Hàn Quốc, tôi cũng có gặp một người bạn
+일어난 김에 물 좀 갖다 줄래=Vì cậu đã dậy rồi nên cậu có thể mang cho tôi chút nước được không?

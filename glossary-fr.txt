@@ -66693,3 +66693,10 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 현금으로 하면 싸게 돼요=Est-ce moins cher si je paie en espèces ?
 다른 데는 더 싸던데요=C'était moins cher ailleurs
 이거 얼마까지 돼요=Quel est le prix le plus bas que vous puissiez proposer pour cela ?
+
+# --- 대화 936: 메신저 자주 쓰는 말 816 (~ㄴ 김에) (2026-12-05) ---
+나온 김에 장 보고 가자=Puisque nous sommes déjà sortis, allons faire les courses
+말 나온 김에 물어볼게=Puisque nous sommes sur le sujet, laissez-moi vous demander quelque chose
+청소하는 김에 창문도 닦았어=Pendant que je faisais le ménage, j'ai aussi essuyé les vitres
+한국 간 김에 친구도 만났어=Pendant que j'étais en Corée, j'ai aussi rencontré un ami
+일어난 김에 물 좀 갖다 줄래=Puisque tu es debout, peux-tu m'apporter de l'eau ?

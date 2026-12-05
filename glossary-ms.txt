@@ -29637,3 +29637,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 현금으로 하면 싸게 돼요=Adakah lebih murah jika saya membayar secara tunai?
 다른 데는 더 싸던데요=Ia lebih murah di tempat lain
 이거 얼마까지 돼요=Apakah harga terendah yang boleh anda lakukan untuk ini?
+
+# --- 대화 936: 메신저 자주 쓰는 말 816 (~ㄴ 김에) (2026-12-05) ---
+나온 김에 장 보고 가자=Memandangkan kita sudah keluar, mari kita pergi membeli-belah runcit
+말 나온 김에 물어볼게=Memandangkan kita mengenai perkara ini, izinkan saya bertanya sesuatu
+청소하는 김에 창문도 닦았어=Semasa saya membersihkan, saya juga mengelap tingkap
+한국 간 김에 친구도 만났어=Semasa saya berada di Korea, saya juga bertemu dengan seorang kawan

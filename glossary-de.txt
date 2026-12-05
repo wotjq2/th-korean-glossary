@@ -43372,3 +43372,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 현금으로 하면 싸게 돼요=Ist es günstiger, wenn ich bar bezahle?
 다른 데는 더 싸던데요=Woanders war es billiger
 이거 얼마까지 돼요=Was ist der niedrigste Preis, den Sie dafür erzielen können?
+
+# --- 대화 936: 메신저 자주 쓰는 말 816 (~ㄴ 김에) (2026-12-05) ---
+나온 김에 장 보고 가자=Da wir schon draußen sind, lasst uns einkaufen gehen
+말 나온 김에 물어볼게=Da wir gerade beim Thema sind, möchte ich Sie etwas fragen
+청소하는 김에 창문도 닦았어=Während ich putzte, habe ich auch die Fenster gewischt
+한국 간 김에 친구도 만났어=Während ich in Korea war, habe ich auch einen Freund getroffen
+일어난 김에 물 좀 갖다 줄래=Könntest du mir etwas Wasser bringen, da du wach bist?

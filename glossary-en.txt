@@ -72474,3 +72474,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 현금으로 하면 싸게 돼요=Is it cheaper if I pay in cash?
 다른 데는 더 싸던데요=It was cheaper somewhere else
 이거 얼마까지 돼요=What's the lowest price you can do for this?
+
+# --- 대화 936: 메신저 자주 쓰는 말 816 (~ㄴ 김에) (2026-12-05) ---
+나온 김에 장 보고 가자=Since we're already out, let's go grocery shopping
+말 나온 김에 물어볼게=Since we're on the subject, let me ask you something
+청소하는 김에 창문도 닦았어=While I was cleaning, I also wiped the windows
+한국 간 김에 친구도 만났어=While I was in Korea, I also met up with a friend
+일어난 김에 물 좀 갖다 줄래=Since you're up, can you bring me some water?
