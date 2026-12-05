@@ -67917,3 +67917,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 내일도 문 여나요=Es-tu ouvert demain aussi ?
 오래 기다려야 하나요=Dois-je attendre longtemps ?
 여기서 사진 찍어도 되나요=Puis-je prendre des photos ici ?
+
+# --- 대화 1125: 메신저 자주 쓰는 말 1005 (~ㄴ데요) (2026-12-05) ---
+지금 좀 바쁜데요=je suis un peu occupé en ce moment
+그건 좀 비싼데요=C'est un peu cher
+제가 먼저 왔는데요=J'étais ici en premier
+주문한 게 아직 안 나왔는데요=Ma commande n'est pas encore sortie
+이거 제 건데요=C'est le mien

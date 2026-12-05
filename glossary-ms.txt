@@ -30846,3 +30846,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 내일도 문 여나요=Adakah anda buka esok juga?
 오래 기다려야 하나요=Adakah saya perlu menunggu lama?
 여기서 사진 찍어도 되나요=Bolehkah saya mengambil gambar di sini?
+
+# --- 대화 1125: 메신저 자주 쓰는 말 1005 (~ㄴ데요) (2026-12-05) ---
+지금 좀 바쁜데요=Saya agak sibuk sekarang
+그건 좀 비싼데요=Itu agak mahal
+제가 먼저 왔는데요=Saya di sini dahulu
+주문한 게 아직 안 나왔는데요=Pesanan saya belum keluar lagi
+이거 제 건데요=Ini milik saya
