@@ -37802,3 +37802,12 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 신호 위반했어=Kırmızı ışıkta geçtim
 이번만 봐 주세요=Lütfen bu seferlik bırak gitsin
 범칙금 얼마 나왔어=Ceza ne kadar oldu?
+
+# --- 대화 1199: 메신저 자주 쓰는 말 1079 (중고차) (2026-12-06) ---
+중고차 사려고 해=İkinci el bir araba almayı planlıyorum
+몇 킬로 탔어요=Kaç kilometre yol kat edildi?
+사고 난 적 있어요=Hiç kaza geçirdi mi?
+시운전해 봐도 돼요=Test sürüşüne çıkarabilir miyim?
+몇 년식이에요=Araba hangi yıla ait?
+할부 돼요=Taksitli ödeme yapabilir miyim?
+보험 이전은 어떻게 해요=Sigortayı nasıl devredebilirim?

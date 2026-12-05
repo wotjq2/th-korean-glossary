@@ -61549,3 +61549,12 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 신호 위반했어=Tôi đã vượt đèn đỏ
 이번만 봐 주세요=Xin hãy để nó đi chỉ một lần này thôi
 범칙금 얼마 나왔어=Mức phạt là bao nhiêu?
+
+# --- 대화 1199: 메신저 자주 쓰는 말 1079 (중고차) (2026-12-06) ---
+중고차 사려고 해=Tôi đang có ý định mua một chiếc xe cũ
+몇 킬로 탔어요=Đã chạy được bao nhiêu km?
+사고 난 적 있어요=Nó có từng bị tai nạn không?
+시운전해 봐도 돼요=Tôi có thể mang nó đi lái thử được không?
+몇 년식이에요=Xe đời năm nào?
+할부 돼요=Tôi có thể trả góp được không?
+보험 이전은 어떻게 해요=Làm cách nào để chuyển bảo hiểm?

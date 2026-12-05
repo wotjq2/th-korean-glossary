@@ -68524,3 +68524,12 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 신호 위반했어=Pasé un semáforo en rojo
 이번만 봐 주세요=Por favor, déjalo ir sólo por esta vez.
 범칙금 얼마 나왔어=¿De cuánto fue la multa?
+
+# --- 대화 1199: 메신저 자주 쓰는 말 1079 (중고차) (2026-12-06) ---
+중고차 사려고 해=Estoy pensando en comprar un auto usado.
+몇 킬로 탔어요=¿Cuántos kilómetros ha recorrido?
+사고 난 적 있어요=¿Alguna vez ha tenido un accidente?
+시운전해 봐도 돼요=¿Puedo probarlo?
+몇 년식이에요=¿Qué año es el auto?
+할부 돼요=¿Puedo pagar a plazos?
+보험 이전은 어떻게 해요=¿Cómo transfiero el seguro?

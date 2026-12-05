@@ -43140,3 +43140,12 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 신호 위반했어=Eu passei por um sinal vermelho
 이번만 봐 주세요=Por favor, deixe isso passar só desta vez
 범칙금 얼마 나왔어=Quanto foi a multa?
+
+# --- 대화 1199: 메신저 자주 쓰는 말 1079 (중고차) (2026-12-06) ---
+중고차 사려고 해=Estou planejando comprar um carro usado
+몇 킬로 탔어요=Quantos quilômetros ele percorreu?
+사고 난 적 있어요=Já sofreu algum acidente?
+시운전해 봐도 돼요=Posso fazer um test drive?
+몇 년식이에요=De que ano é o carro?
+할부 돼요=Posso parcelar?
+보험 이전은 어떻게 해요=Como faço para transferir o seguro?

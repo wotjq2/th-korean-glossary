@@ -74284,3 +74284,12 @@ TV 보다가 잠들었어=I fell asleep watching TV
 신호 위반했어=I went through a red light
 이번만 봐 주세요=Please let it go just this once
 범칙금 얼마 나왔어=How much was the fine?
+
+# --- 대화 1199: 메신저 자주 쓰는 말 1079 (중고차) (2026-12-06) ---
+중고차 사려고 해=I am planning to buy a used car
+몇 킬로 탔어요=How many kilometers has it been driven?
+사고 난 적 있어요=Has it ever been in an accident?
+시운전해 봐도 돼요=Can I take it for a test drive?
+몇 년식이에요=What year is the car?
+할부 돼요=Can I pay in installments?
+보험 이전은 어떻게 해요=How do I transfer the insurance?

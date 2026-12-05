@@ -58633,3 +58633,12 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 신호 위반했어=Saya melewati lampu merah
 이번만 봐 주세요=Tolong lepaskan sekali ini saja
 범칙금 얼마 나왔어=Berapa dendanya?
+
+# --- 대화 1199: 메신저 자주 쓰는 말 1079 (중고차) (2026-12-06) ---
+중고차 사려고 해=Saya berencana membeli mobil bekas
+몇 킬로 탔어요=Berapa kilometer yang telah ditempuh?
+사고 난 적 있어요=Apakah pernah mengalami kecelakaan?
+시운전해 봐도 돼요=Bisakah saya membawanya untuk test drive?
+몇 년식이에요=Tahun berapa mobilnya?
+할부 돼요=Bisakah saya membayar dengan mencicil?
+보험 이전은 어떻게 해요=Bagaimana cara mentransfer asuransi?
