@@ -71672,3 +71672,12 @@ TMI인데=This is more than you need to know, but
 저금통이 꽉 찼어=My piggy bank is full
 이걸로 맛있는 거 사 먹어=Buy yourself something tasty with this
 아껴 써=Spend it carefully
+
+# --- 대화 826: 메신저 자주 쓰는 말 706 (경기 보기) (2026-12-05) ---
+골 넣었어=They scored a goal!
+오늘 경기 몇 시야=What time is today's game?
+같이 경기 보자=Let's watch the game together
+직관 가자=Let's go watch the game at the stadium
+심판이 이상해=The referee is making strange calls
+지고 있다가 이겼어=We were losing, but then we won!
+아깝게 졌어=We lost by a tiny margin

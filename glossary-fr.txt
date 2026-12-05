@@ -65921,3 +65921,11 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 저금통이 꽉 찼어=Ma tirelire est pleine
 이걸로 맛있는 거 사 먹어=Achetez-vous quelque chose de savoureux avec ça
 아껴 써=Dépensez-le avec soin
+
+# --- 대화 826: 메신저 자주 쓰는 말 706 (경기 보기) (2026-12-05) ---
+골 넣었어=Ils ont marqué un but !
+오늘 경기 몇 시야=À quelle heure est le match d'aujourd'hui ?
+같이 경기 보자=Regardons le match ensemble
+직관 가자=Allons voir le match au stade
+심판이 이상해=L'arbitre fait des appels étranges
+지고 있다가 이겼어=Nous perdions, mais ensuite nous avons gagné !
