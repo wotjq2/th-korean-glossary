@@ -68079,3 +68079,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 지금 막 나가려던 참이었어=J'étais sur le point de partir
 안 그래도 물어보려던 참이야=J'étais sur le point de te poser des questions à ce sujet
 나도 그 얘기 하려던 참이었어=J'étais sur le point de dire la même chose
+
+# --- 대화 1147: 메신저 자주 쓰는 말 1027 (~ㄴ다면서?) (2026-12-05) ---
+어제 아팠다면서, 좀 나아졌어=J'ai entendu dire que tu étais malade hier. Vous sentez-vous mieux ?
+한국어 배운다면서=Est-il vrai que vous apprenez le coréen ?
+다음 달에 한국 간다면서=Est-il vrai que vous partez en Corée le mois prochain ?
+요즘 바쁘다면서=Est-il vrai que vous êtes occupé ces jours-ci ?
+그 식당 맛있다면서=Est-ce vrai que le restaurant est bon ?
+강아지 키운다면서=Est-ce vrai que tu as un chiot ?

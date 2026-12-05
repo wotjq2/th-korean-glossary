@@ -37416,3 +37416,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 안 그래도 물어보려던 참이야=Ben de tam sana bunu sormak üzereydim
 자려던 참인데 왜=Tam da uyumaya gitmek üzereydim. Neden?
 나도 그 얘기 하려던 참이었어=Ben de tam aynı şeyi söylemek üzereydim
+
+# --- 대화 1147: 메신저 자주 쓰는 말 1027 (~ㄴ다면서?) (2026-12-05) ---
+어제 아팠다면서, 좀 나아졌어=Dün hasta olduğunu duydum. Daha iyi hissediyor musun?
+한국어 배운다면서=Korece öğrendiğiniz doğru mu?
+다음 달에 한국 간다면서=Gelecek ay Kore'ye gideceğiniz doğru mu?
+요즘 바쁘다면서=Bu aralar meşgul olduğun doğru mu?
+그 식당 맛있다면서=Restoranın iyi olduğu doğru mu?
+강아지 키운다면서=Bir köpek yavrusunun olduğu doğru mu?

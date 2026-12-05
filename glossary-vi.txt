@@ -61167,3 +61167,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 안 그래도 물어보려던 참이야=Tôi vừa định hỏi bạn về điều đó
 자려던 참인데 왜=Tôi vừa định đi ngủ. Tại sao?
 나도 그 얘기 하려던 참이었어=Tôi vừa định nói điều tương tự
+
+# --- 대화 1147: 메신저 자주 쓰는 말 1027 (~ㄴ다면서?) (2026-12-05) ---
+어제 아팠다면서, 좀 나아졌어=Tôi nghe nói hôm qua bạn bị ốm. Bạn có cảm thấy tốt hơn không?
+한국어 배운다면서=Có đúng là bạn đang học tiếng Hàn không?
+다음 달에 한국 간다면서=Có đúng là bạn sẽ đến Hàn Quốc vào tháng tới không?
+요즘 바쁘다면서=Có đúng là dạo này bạn bận không?
+그 식당 맛있다면서=Có đúng là nhà hàng đó ngon không?
+강아지 키운다면서=Có đúng là bạn có một con chó con?

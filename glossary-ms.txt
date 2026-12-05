@@ -31008,3 +31008,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 지금 막 나가려던 참이었어=Saya baru sahaja hendak pergi
 안 그래도 물어보려던 참이야=Saya baru nak tanya awak tentang itu
 나도 그 얘기 하려던 참이었어=Saya baru sahaja hendak mengatakan perkara yang sama
+
+# --- 대화 1147: 메신저 자주 쓰는 말 1027 (~ㄴ다면서?) (2026-12-05) ---
+어제 아팠다면서, 좀 나아졌어=Saya dengar awak sakit semalam. Adakah anda berasa lebih baik?
+한국어 배운다면서=Betul ke awak belajar bahasa Korea?
+다음 달에 한국 간다면서=Betul ke awak akan ke Korea bulan depan?
+그 식당 맛있다면서=Adakah benar restoran itu bagus?
+강아지 키운다면서=Adakah benar anda mempunyai anak anjing?
