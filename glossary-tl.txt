@@ -28281,3 +28281,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 차도 배에 실을 수 있어요=Maaari ko bang dalhin ang aking sasakyan sa lantsa?
 갑판에 나가 보자=Lumabas tayo sa deck ng barko
 배에서 일출 봤어=Pinagmasdan ko ang pagsikat ng araw mula sa bangka
+
+# --- 대화 1352: 메신저 자주 쓰는 말 1232 (전동 킥보드) (2026-12-06) ---
+킥보드 타고 가자=Sakay tayo ng electric kick scooter doon
+앱으로 빌리면 돼=Maaari kang magrenta ng isa gamit ang app
+인도에서 타면 안 돼=Hindi ka pinapayagang sumakay ng scooter sa bangketa
+둘이 같이 타면 안 돼=Ang dalawang tao ay hindi maaaring sumakay sa isa nang magkasama
+킥보드 아무 데나 세워 놓지 마=Huwag iparada ang electric scooter kahit saan
+킥보드 타다가 넘어졌어=Nahulog ako habang naka-scooter

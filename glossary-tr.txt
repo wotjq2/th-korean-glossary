@@ -38960,3 +38960,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 차도 배에 실을 수 있어요=Arabamı feribota bindirebilir miyim?
 갑판에 나가 보자=Hadi geminin güvertesine çıkalım
 배에서 일출 봤어=Güneşin doğuşunu tekneden izledim
+
+# --- 대화 1352: 메신저 자주 쓰는 말 1232 (전동 킥보드) (2026-12-06) ---
+킥보드 타고 가자=Hadi orada elektrikli scooterlara binelim
+앱으로 빌리면 돼=Uygulamayla bir tane kiralayabilirsiniz
+인도에서 타면 안 돼=Kaldırımda scooter sürmenize izin verilmiyor
+둘이 같이 타면 안 돼=İki kişi bir arada binemez
+킥보드 아무 데나 세워 놓지 마=Elektrikli scooter'ı herhangi bir yere park etmeyin
+킥보드 타다가 넘어졌어=Scooter sürerken düştüm

@@ -42396,3 +42396,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 차도 배에 실을 수 있어요=Posso portare la mia macchina sul traghetto?
 갑판에 나가 보자=Usciamo sul ponte della nave
 배에서 일출 봤어=Ho guardato l'alba dalla barca
+
+# --- 대화 1352: 메신저 자주 쓰는 말 1232 (전동 킥보드) (2026-12-06) ---
+킥보드 타고 가자=Andiamo lì con i monopattini elettrici
+앱으로 빌리면 돼=Puoi noleggiarne uno tramite l'app
+인도에서 타면 안 돼=Non è consentito guidare uno scooter sul marciapiede
+둘이 같이 타면 안 돼=Due persone non possono cavalcarne una insieme
+킥보드 아무 데나 세워 놓지 마=Non parcheggiare lo scooter elettrico ovunque
+킥보드 타다가 넘어졌어=Sono caduto mentre guidavo lo scooter

@@ -59798,3 +59798,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 차도 배에 실을 수 있어요=Bisakah saya membawa mobil saya dengan feri?
 갑판에 나가 보자=Ayo keluar ke dek kapal
 배에서 일출 봤어=Saya menyaksikan matahari terbit dari atas kapal
+
+# --- 대화 1352: 메신저 자주 쓰는 말 1232 (전동 킥보드) (2026-12-06) ---
+킥보드 타고 가자=Ayo naik skuter listrik ke sana
+앱으로 빌리면 돼=Anda dapat menyewanya dengan aplikasi
+인도에서 타면 안 돼=Anda tidak diperbolehkan mengendarai skuter di trotoar
+둘이 같이 타면 안 돼=Dua orang tidak bisa mengendarainya bersama-sama
+킥보드 아무 데나 세워 놓지 마=Jangan memarkir skuter listrik sembarang tempat
+킥보드 타다가 넘어졌어=Saya terjatuh saat mengendarai skuter
