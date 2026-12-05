@@ -44606,3 +44606,13 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 세탁기가 멈췄어요=Die Waschmaschine blieb stehen
 빨래 다 됐어=Die Wäsche ist fertig
 이 세탁기 사용 중이에요=Ist diese Waschmaschine in Gebrauch?
+
+# --- 대화 1128: 메신저 자주 쓰는 말 1008 (빵집) (2026-12-05) ---
+이거 오늘 구운 거예요=Wurde das heute gebacken?
+식빵 하나 주세요=Ein Laib Brot, bitte
+몇 시에 빵 나와요=Um wie viel Uhr kommt das Brot heraus?
+잘라 주실 수 있어요=Könnten Sie es für mich aufschneiden?
+케이크 예약하고 싶어요=Ich möchte einen Kuchen im Voraus bestellen
+이 빵 안에 뭐 들었어요=Was ist in diesem Brot drin?
+크루아상 두 개 주세요=Zwei Croissants, bitte
+빵이 아직 따뜻해=Das Brot ist noch warm

@@ -67940,3 +67940,12 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 세탁기가 멈췄어요=La machine à laver s'est arrêtée
 빨래 다 됐어=La lessive est faite
 이 세탁기 사용 중이에요=Cette machine à laver est-elle utilisée ?
+
+# --- 대화 1128: 메신저 자주 쓰는 말 1008 (빵집) (2026-12-05) ---
+이거 오늘 구운 거예요=Est-ce que c'est cuit aujourd'hui ?
+식빵 하나 주세요=Une miche de pain, s'il vous plaît
+몇 시에 빵 나와요=A quelle heure sort le pain ?
+케이크 예약하고 싶어요=J'aimerais commander un gâteau à l'avance
+이 빵 안에 뭐 들었어요=Qu'y a-t-il à l'intérieur de ce pain ?
+크루아상 두 개 주세요=Deux croissants, s'il vous plaît
+빵이 아직 따뜻해=Le pain est encore chaud
