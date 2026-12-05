@@ -35015,3 +35015,13 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 이유식 만들었어=Bebek maması yaptım
 아기가 이가 났어=Bebeğin ilk dişi çıktı
 밤에 두 시간마다 깨=Bebek geceleri her iki saatte bir uyanır
+
+# --- 대화 795: 메신저 자주 쓰는 말 675 (컴퓨터·파일) (2026-12-05) ---
+파일 첨부했어=dosyayı ekledim
+링크 좀 공유해 줘=Lütfen bağlantıyı paylaşın
+화면 공유해 줄래=Ekranınızı paylaşabilir misiniz?
+비밀번호 바꿔야 돼=Şifremi değiştirmem gerekiyor
+컴퓨터가 멈췄어=Bilgisayarım dondu
+인쇄 좀 해 줄래=Bunu benim için yazdırabilir misin?
+저장 안 하고 꺼 버렸어=Kaydetmeden kapattım
+용량이 너무 커서 안 보내져=Dosya gönderilemeyecek kadar büyük

@@ -24380,3 +24380,13 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 이유식 만들었어=Nagluto ako ng baby food
 아기가 이가 났어=Pumasok ang unang ngipin ng sanggol
 밤에 두 시간마다 깨=Ang sanggol ay nagigising tuwing dalawang oras sa gabi
+
+# --- 대화 795: 메신저 자주 쓰는 말 675 (컴퓨터·파일) (2026-12-05) ---
+파일 첨부했어=Kinabit ko ang file
+링크 좀 공유해 줘=Mangyaring ibahagi ang link
+화면 공유해 줄래=Maaari mo bang ibahagi ang iyong screen?
+비밀번호 바꿔야 돼=Kailangan kong baguhin ang aking password
+컴퓨터가 멈췄어=Nag-freeze ang computer ko
+인쇄 좀 해 줄래=Maaari mo bang i-print ito para sa akin?
+저장 안 하고 꺼 버렸어=Pinatay ko ito nang hindi nagtitipid
+용량이 너무 커서 안 보내져=Masyadong malaki ang file para ipadala

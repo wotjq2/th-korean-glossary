@@ -58772,3 +58772,13 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 이유식 만들었어=Tôi đã làm đồ ăn cho em bé
 아기가 이가 났어=Chiếc răng đầu tiên của bé đã mọc
 밤에 두 시간마다 깨=Em bé thức dậy hai giờ một lần vào ban đêm
+
+# --- 대화 795: 메신저 자주 쓰는 말 675 (컴퓨터·파일) (2026-12-05) ---
+파일 첨부했어=Tôi đã đính kèm tập tin
+링크 좀 공유해 줘=Vui lòng chia sẻ liên kết
+화면 공유해 줄래=Bạn có thể chia sẻ màn hình của bạn?
+비밀번호 바꿔야 돼=Tôi phải thay đổi mật khẩu của mình
+컴퓨터가 멈췄어=Máy tính của tôi bị treo
+인쇄 좀 해 줄래=Bạn có thể in cái này cho tôi được không?
+저장 안 하고 꺼 버렸어=Tôi đã tắt nó mà không lưu
+용량이 너무 커서 안 보내져=Tệp quá lớn để gửi

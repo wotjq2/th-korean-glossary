@@ -65642,3 +65642,13 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 이유식 만들었어=J'ai préparé de la nourriture pour bébé
 아기가 이가 났어=La première dent du bébé est arrivée
 밤에 두 시간마다 깨=Le bébé se réveille toutes les deux heures la nuit
+
+# --- 대화 795: 메신저 자주 쓰는 말 675 (컴퓨터·파일) (2026-12-05) ---
+파일 첨부했어=je joins le fichier
+링크 좀 공유해 줘=Merci de partager le lien
+화면 공유해 줄래=Pouvez-vous partager votre écran ?
+비밀번호 바꿔야 돼=Je dois changer mon mot de passe
+컴퓨터가 멈췄어=Mon ordinateur s'est figé
+인쇄 좀 해 줄래=Pouvez-vous imprimer ceci pour moi ?
+저장 안 하고 꺼 버렸어=Je l'ai éteint sans enregistrer
+용량이 너무 커서 안 보내져=Le fichier est trop gros pour être envoyé
