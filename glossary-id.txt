@@ -58561,3 +58561,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 하긴 비쌀 만하지=Yah, masuk akal kalau harganya mahal
 하긴 그 사람이 그럴 리가 없지=Ya, orang itu tidak akan pernah melakukan itu
 하긴 내가 너라도 그랬겠다=Nah, jika saya jadi Anda, saya akan melakukan hal yang sama
+
+# --- 대화 1190: 메신저 자주 쓰는 말 1070 (설마) (2026-12-06) ---
+설마 벌써 갔어=Kamu belum pergi, kan?
+설마 그걸 다 먹었어=Anda tidak makan semua itu, bukan?
+설마 잊어버린 건 아니지=Anda tidak lupa, bukan?
+설마 했는데 진짜였어=Saya tidak berpikir itu mungkin benar, tapi itu benar
+설마 비가 오겠어=Tidak akan turun hujan, kan?

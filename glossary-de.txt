@@ -45062,3 +45062,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 하긴 그 사람이 그럴 리가 없지=Nun, diese Person würde das niemals tun
 하긴 처음엔 다 어렵지=Naja, am Anfang ist alles schwer
 하긴 내가 너라도 그랬겠다=Nun, wenn ich du wäre, hätte ich dasselbe getan
+
+# --- 대화 1190: 메신저 자주 쓰는 말 1070 (설마) (2026-12-06) ---
+설마 벌써 갔어=Du bist doch nicht schon gegangen, oder?
+설마 그걸 다 먹었어=Du hast doch nicht alles gegessen, oder?
+설마 잊어버린 건 아니지=Du hast es nicht vergessen, oder?
+설마 했는데 진짜였어=Ich hätte nicht gedacht, dass es wahr sein könnte, aber es war so
+설마 비가 오겠어=Es wird nicht regnen, oder?

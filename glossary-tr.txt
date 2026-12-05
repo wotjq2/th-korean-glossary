@@ -37731,3 +37731,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 하긴 그 사람이 그럴 리가 없지=O kişi bunu asla yapmaz
 하긴 처음엔 다 어렵지=İlk başta her şey zordur
 하긴 내가 너라도 그랬겠다=Peki, senin yerinde olsaydım ben de aynısını yapardım
+
+# --- 대화 1190: 메신저 자주 쓰는 말 1070 (설마) (2026-12-06) ---
+설마 벌써 갔어=Zaten ayrılmadın, değil mi?
+설마 그걸 다 먹었어=Bunların hepsini yemedin değil mi?
+설마 잊어버린 건 아니지=Unutmadın değil mi?
+설마 했는데 진짜였어=Bunun doğru olabileceğini düşünmemiştim ama öyleydi
+설마 비가 오겠어=Yağmur yağmayacak, değil mi?

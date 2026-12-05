@@ -68451,3 +68451,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 하긴 비쌀 만하지=Bueno, tiene sentido que sea caro.
 하긴 그 사람이 그럴 리가 없지=Bueno, esa persona nunca haría eso.
 하긴 내가 너라도 그랬겠다=Bueno, si yo fuera tú, habría hecho lo mismo.
+
+# --- 대화 1190: 메신저 자주 쓰는 말 1070 (설마) (2026-12-06) ---
+설마 벌써 갔어=No te fuiste ya, ¿verdad?
+설마 그걸 다 먹었어=No comiste todo eso, ¿verdad?
+설마 잊어버린 건 아니지=No lo olvidaste, ¿verdad?
+설마 했는데 진짜였어=No pensé que pudiera ser cierto, pero lo fue.
+설마 비가 오겠어=No va a llover, ¿verdad?

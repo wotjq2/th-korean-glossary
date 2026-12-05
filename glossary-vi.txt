@@ -61477,3 +61477,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 하긴 그 사람이 그럴 리가 없지=Chà, người đó sẽ không bao giờ làm điều đó
 하긴 처음엔 다 어렵지=Vâng, mọi thứ lúc đầu đều khó khăn
 하긴 내가 너라도 그랬겠다=Ừ, nếu tôi là bạn, tôi cũng sẽ làm như vậy
+
+# --- 대화 1190: 메신저 자주 쓰는 말 1070 (설마) (2026-12-06) ---
+설마 벌써 갔어=Bạn vẫn chưa rời đi phải không?
+설마 그걸 다 먹었어=Bạn không ăn hết chỗ đó phải không?
+설마 잊어버린 건 아니지=Bạn không quên phải không?
+설마 했는데 진짜였어=Tôi không nghĩ điều đó có thể là sự thật nhưng đó là sự thật
+설마 비가 오겠어=Trời sẽ không mưa phải không?

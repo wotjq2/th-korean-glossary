@@ -68396,3 +68396,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 하긴 그 사람이 그럴 리가 없지=Eh bien, cette personne ne ferait jamais ça
 하긴 처음엔 다 어렵지=Eh bien, tout est difficile au début
 하긴 내가 너라도 그랬겠다=Eh bien, si j'étais toi, j'aurais fait la même chose
+
+# --- 대화 1190: 메신저 자주 쓰는 말 1070 (설마) (2026-12-06) ---
+설마 벌써 갔어=Vous n'êtes pas déjà parti, n'est-ce pas ?
+설마 그걸 다 먹었어=Tu n'as pas mangé tout ça, n'est-ce pas ?
+설마 잊어버린 건 아니지=Vous n'avez pas oublié, n'est-ce pas ?
+설마 했는데 진짜였어=Je ne pensais pas que cela pouvait être vrai, mais c'était le cas
+설마 비가 오겠어=Il ne va pas pleuvoir, n'est-ce pas ?
