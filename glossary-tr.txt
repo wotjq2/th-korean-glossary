@@ -38703,3 +38703,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 거의 잊어버렸어=Neredeyse unuttum
 배터리가 거의 다 됐어=Pil neredeyse bitmiş
 거의 안 먹었어=Neredeyse hiçbir şey yemedim
+
+# --- 대화 1319: 메신저 자주 쓰는 말 1199 (이대로) (2026-12-06) ---
+이대로 좋아=Onu olduğu gibi seviyorum
+이대로 가면 늦어=Böyle devam edersek geç kalacağız
+이대로 포기할 수 없어=bu şekilde vazgeçemem
+이대로 끝내자=Bu işi böyle bitirelim
+이대로 두세요=Lütfen olduğu gibi bırakın
+이대로 있고 싶어=böyle kalmak istiyorum

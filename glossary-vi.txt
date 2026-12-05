@@ -62450,3 +62450,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 거의 잊어버렸어=Tôi gần như đã quên mất
 배터리가 거의 다 됐어=Pin gần như đã hết
 거의 안 먹었어=Tôi hầu như không ăn gì cả
+
+# --- 대화 1319: 메신저 자주 쓰는 말 1199 (이대로) (2026-12-06) ---
+이대로 좋아=Tôi thích nó như vậy thôi
+이대로 가면 늦어=Nếu cứ tiếp tục thế này thì chúng ta sẽ muộn mất
+이대로 포기할 수 없어=Tôi không thể bỏ cuộc như thế này
+이대로 끝내자=Hãy kết thúc nó như thế này
+이대로 두세요=Xin vui lòng để nó như vậy
+이대로 있고 싶어=Tôi muốn ở lại như thế này

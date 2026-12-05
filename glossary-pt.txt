@@ -44044,3 +44044,11 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 거의 잊어버렸어=eu quase esqueci
 배터리가 거의 다 됐어=A bateria está quase descarregada
 거의 안 먹었어=quase não comi nada
+
+# --- 대화 1319: 메신저 자주 쓰는 말 1199 (이대로) (2026-12-06) ---
+이대로 좋아=Eu gosto do jeito que é
+이대로 가면 늦어=Se continuarmos assim, chegaremos atrasados
+이대로 포기할 수 없어=Eu não posso desistir assim
+이대로 끝내자=Vamos terminar assim
+이대로 두세요=Por favor, deixe como está
+이대로 있고 싶어=Eu quero ficar assim
