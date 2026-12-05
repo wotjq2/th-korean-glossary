@@ -58825,3 +58825,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 이거 은근히 재밌다=Ini lebih menyenangkan dari yang saya harapkan
 은근히 기대돼=Saya diam-diam menantikannya
 그 사람 은근히 웃겨=Orang itu lebih lucu dari yang Anda kira
+
+# --- 대화 1225: 메신저 자주 쓰는 말 1105 (그나마) (2026-12-06) ---
+그나마 비가 안 와서 다행이야=Setidaknya tidak turun hujan, syukurlah
+다친 사람이 없어서 그나마 다행이야=Untungnya, setidaknya tidak ada yang terluka
+그나마 남은 게 이거야=Hanya ini yang tersisa
+그나마 주말이라 다행이야=Setidaknya ini akhir pekan, syukurlah

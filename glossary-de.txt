@@ -45328,3 +45328,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 이거 은근히 재밌다=Das macht mehr Spaß, als ich erwartet hatte
 은근히 기대돼=Ich freue mich insgeheim darauf
 그 사람 은근히 웃겨=Diese Person ist lustiger, als man denkt
+
+# --- 대화 1225: 메신저 자주 쓰는 말 1105 (그나마) (2026-12-06) ---
+그나마 비가 안 와서 다행이야=Zumindest hat es nicht geregnet, Gott sei Dank
+다친 사람이 없어서 그나마 다행이야=Zum Glück wurde zumindest niemand verletzt
+그나마 남은 게 이거야=Das ist alles, was übrig bleibt
+그나마 주말이라 다행이야=Zumindest ist es Wochenende, Gott sei Dank
+그나마 이 정도면 괜찮아=So viel ist noch akzeptabel

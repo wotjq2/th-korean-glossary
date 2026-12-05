@@ -37996,3 +37996,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 이거 은근히 재밌다=Bu beklediğimden daha eğlenceli
 은근히 기대돼=Gizlice bunu sabırsızlıkla bekliyorum
 그 사람 은근히 웃겨=Bu kişi düşündüğünüzden daha komik
+
+# --- 대화 1225: 메신저 자주 쓰는 말 1105 (그나마) (2026-12-06) ---
+그나마 비가 안 와서 다행이야=En azından yağmur yağmadı çok şükür
+다친 사람이 없어서 그나마 다행이야=Şans eseri en azından kimse yaralanmadı
+그나마 남은 게 이거야=Geriye kalan tek şey bu
+그나마 이 정도면 괜찮아=Bu kadarı hala kabul edilebilir
