@@ -25523,3 +25523,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 웨딩 사진 찍었어=Kinuha namin ang aming mga larawan sa kasal
 결혼 준비하느라 정신없어=Punong-puno ako ng paghahanda sa kasal
 프러포즈 받았어=Nakatanggap ako ng marriage proposal
+
+# --- 대화 956: 메신저 자주 쓰는 말 836 (경찰·신고) (2026-12-05) ---
+지갑을 도둑맞았어요=Ninakaw ang wallet ko
+신고하고 싶어요=Nais kong iulat ito sa pulisya
+사기당한 것 같아요=Na-scam yata ako
+목격자 있어요=Mayroon bang mga saksi?

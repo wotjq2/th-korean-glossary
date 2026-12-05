@@ -72600,3 +72600,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 웨딩 사진 찍었어=We took our wedding photos
 결혼 준비하느라 정신없어=I'm swamped with wedding preparations
 프러포즈 받았어=I received a marriage proposal
+
+# --- 대화 956: 메신저 자주 쓰는 말 836 (경찰·신고) (2026-12-05) ---
+지갑을 도둑맞았어요=My wallet was stolen
+신고하고 싶어요=I would like to report this to the police
+사기당한 것 같아요=I think I've been scammed
+목격자 있어요=Are there any witnesses?

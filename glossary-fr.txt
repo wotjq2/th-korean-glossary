@@ -66818,3 +66818,9 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 웨딩 사진 찍었어=Nous avons pris nos photos de mariage
 결혼 준비하느라 정신없어=Je suis submergé par les préparatifs du mariage
 프러포즈 받았어=J'ai reçu une demande en mariage
+
+# --- 대화 956: 메신저 자주 쓰는 말 836 (경찰·신고) (2026-12-05) ---
+지갑을 도둑맞았어요=Mon porte-monnaie a été volé
+신고하고 싶어요=Je voudrais signaler cela à la police
+사기당한 것 같아요=je pense que j'ai été victime d'une arnaque
+목격자 있어요=Y-a-t-il des témoins?
