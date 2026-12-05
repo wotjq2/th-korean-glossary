@@ -60870,3 +60870,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 다음 기차는 몇 시예요=Chuyến tàu tiếp theo khởi hành lúc mấy giờ?
 식당칸 있어요=Có toa ăn uống không?
 여기 제 자리인데요=Tôi nghĩ đây là chỗ ngồi của tôi
+
+# --- 대화 1107: 메신저 자주 쓰는 말 987 (동물원·수족관) (2026-12-05) ---
+판다 보러 가자=Hãy đi xem gấu trúc
+먹이 줘도 돼요=Tôi có thể cho chúng ăn được không?
+상어가 제일 무서워=Cá mập là đáng sợ nhất
+펭귄 너무 귀여워=Những chú chim cánh cụt thật dễ thương
+사자가 자고 있어=Sư tử đang ngủ
