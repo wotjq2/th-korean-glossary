@@ -29876,3 +29876,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 3킬로 빠졌어=Saya turun tiga kilo
 탄수화물 줄이는 중이야=Saya kurangkan karbohidrat
 배고파서 미치겠어=Saya sangat lapar saya akan menjadi gila
+
+# --- 대화 976: 메신저 자주 쓰는 말 856 (가을·계절) (2026-12-05) ---
+날씨가 쌀쌀해졌어=Ia menjadi sejuk
+벌써 겨울이네=Sekarang sudah musim sejuk
+봄이 왔나 봐=Saya rasa musim bunga telah tiba

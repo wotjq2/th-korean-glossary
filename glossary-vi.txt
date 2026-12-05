@@ -60035,3 +60035,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 간헐적 단식 하고 있어=Tôi đang thực hiện nhịn ăn gián đoạn
 3킬로 빠졌어=Tôi đã giảm được ba kg
 탄수화물 줄이는 중이야=Tôi đang cắt giảm lượng carb
+
+# --- 대화 976: 메신저 자주 쓰는 말 856 (가을·계절) (2026-12-05) ---
+날씨가 쌀쌀해졌어=Trời trở lạnh rồi
+벌써 겨울이네=Đã là mùa đông rồi
+봄이 왔나 봐=Tôi nghĩ mùa xuân đã đến

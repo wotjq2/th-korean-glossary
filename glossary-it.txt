@@ -39694,3 +39694,8 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 3킬로 빠졌어=Ho perso tre chili
 탄수화물 줄이는 중이야=Sto riducendo i carboidrati
 배고파서 미치겠어=Ho così tanta fame che sto impazzendo
+
+# --- 대화 976: 메신저 자주 쓰는 말 856 (가을·계절) (2026-12-05) ---
+날씨가 쌀쌀해졌어=È diventato freddo
+벌써 겨울이네=È già inverno
+봄이 왔나 봐=Penso che sia arrivata la primavera

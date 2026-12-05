@@ -42355,3 +42355,8 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 3킬로 빠졌어=Schudłam trzy kilo
 탄수화물 줄이는 중이야=Ograniczam węglowodany
 배고파서 미치겠어=Jestem tak głodny, że wariuję
+
+# --- 대화 976: 메신저 자주 쓰는 말 856 (가을·계절) (2026-12-05) ---
+날씨가 쌀쌀해졌어=Zrobiło się chłodno
+벌써 겨울이네=Jest już zima
+봄이 왔나 봐=Myślę, że nadeszła wiosna

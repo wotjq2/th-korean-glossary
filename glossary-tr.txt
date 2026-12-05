@@ -36287,3 +36287,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 3킬로 빠졌어=Üç kilo verdim
 탄수화물 줄이는 중이야=Karbonhidratı azaltıyorum
 배고파서 미치겠어=O kadar açım ki delireceğim
+
+# --- 대화 976: 메신저 자주 쓰는 말 856 (가을·계절) (2026-12-05) ---
+날씨가 쌀쌀해졌어=Hava soğumaya başladı
+벌써 겨울이네=Zaten kış
+봄이 왔나 봐=Sanırım bahar geldi
