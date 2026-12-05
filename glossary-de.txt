@@ -44711,3 +44711,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 방이 좁은 데다가 너무 시끄러워=Das Zimmer ist klein und auch zu laut
 날씨가 더운 데다가 습해=Das Wetter ist heiß und auch feucht
 이 집은 싼 데다가 양도 많아=Dieser Ort ist günstig und die Portionen sind auch groß
+
+# --- 대화 1142: 메신저 자주 쓰는 말 1022 (~아야 ~지) (2026-12-05) ---
+말을 해야 알지=Ich kann es nur wissen, wenn du es mir sagst
+먹어 봐야 알지=Man muss es probieren, um es zu wissen
+돈이 있어야 여행을 가지=Für eine Reise braucht man Geld
+일찍 자야 일찍 일어나지=Um früh aufzustehen, muss man früh zu Bett gehen

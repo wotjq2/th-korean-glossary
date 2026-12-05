@@ -40799,3 +40799,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 방이 좁은 데다가 너무 시끄러워=La stanza è piccola ed è anche troppo rumorosa
 날씨가 더운 데다가 습해=Il clima è caldo e anche umido
 이 집은 싼 데다가 양도 많아=Questo posto è economico e anche le porzioni sono grandi
+
+# --- 대화 1142: 메신저 자주 쓰는 말 1022 (~아야 ~지) (2026-12-05) ---
+말을 해야 알지=Posso saperlo solo se me lo dici
+먹어 봐야 알지=Bisogna assaggiarlo per saperlo
+가 봐야 알 것 같아=Penso che lo saprò solo quando andrò lì
+돈이 있어야 여행을 가지=Hai bisogno di soldi per fare un viaggio
+일찍 자야 일찍 일어나지=Devi andare a letto presto per svegliarti presto

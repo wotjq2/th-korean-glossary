@@ -37381,3 +37381,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 방이 좁은 데다가 너무 시끄러워=Oda küçük ve aynı zamanda çok gürültülü
 날씨가 더운 데다가 습해=Hava hem sıcak hem de nemli
 이 집은 싼 데다가 양도 많아=Burası ucuz ve porsiyonlar da büyük
+
+# --- 대화 1142: 메신저 자주 쓰는 말 1022 (~아야 ~지) (2026-12-05) ---
+말을 해야 알지=Sadece bana söylersen bilebilirim
+먹어 봐야 알지=Bilmek için tatmanız gerekir
+가 봐야 알 것 같아=Sanırım ancak oraya gittiğimde bileceğim
+돈이 있어야 여행을 가지=Seyahate çıkmak için paraya ihtiyacınız var
+일찍 자야 일찍 일어나지=Erken kalkmak için erken yatmalısınız

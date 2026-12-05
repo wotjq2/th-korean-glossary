@@ -58213,3 +58213,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 방이 좁은 데다가 너무 시끄러워=Kamarnya kecil, dan juga terlalu berisik
 날씨가 더운 데다가 습해=Cuacanya panas, dan juga lembab
 이 집은 싼 데다가 양도 많아=Tempat ini murah, dan porsinya juga besar
+
+# --- 대화 1142: 메신저 자주 쓰는 말 1022 (~아야 ~지) (2026-12-05) ---
+말을 해야 알지=Aku hanya bisa tahu jika kamu memberitahuku
+먹어 봐야 알지=Anda harus mencicipinya untuk mengetahuinya
+가 봐야 알 것 같아=Saya pikir saya hanya akan tahu setelah saya pergi ke sana
+돈이 있어야 여행을 가지=Anda butuh uang untuk melakukan perjalanan
+일찍 자야 일찍 일어나지=Anda harus tidur lebih awal untuk bangun lebih awal
