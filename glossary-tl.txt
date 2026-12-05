@@ -24856,3 +24856,10 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 장바구니 챙겼어=Nagdala ka ba ng shopping bag?
 우유 다 떨어졌어=Ubos na kami ng gatas
 계산대 줄이 길다=Mahaba ang linya ng pag-checkout
+
+# --- 대화 853: 메신저 자주 쓰는 말 733 (요리 ②) (2026-12-05) ---
+물 끓으면 넣어=Ilagay ito kapag kumulo na ang tubig
+조금만 더 끓여=Pakuluan ito ng kaunti pa
+양파 좀 썰어 줄래=Maaari mong i-chop ang sibuyas?
+탄 것 같아=Nasusunog yata
+레시피대로 했는데 맛이 이상해=Sinunod ko ang recipe, ngunit kakaiba ang lasa

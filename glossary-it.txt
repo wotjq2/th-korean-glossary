@@ -38885,3 +38885,9 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 우유 다 떨어졌어=Abbiamo finito il latte
 살 거 목록 적어 놨어=Ho scritto un elenco di cose da comprare
 계산대 줄이 길다=La fila alla cassa è lunga
+
+# --- 대화 853: 메신저 자주 쓰는 말 733 (요리 ②) (2026-12-05) ---
+물 끓으면 넣어=Mettilo quando l'acqua bolle
+조금만 더 끓여=Fatelo bollire ancora un po'
+탄 것 같아=Penso che stia bruciando
+레시피대로 했는데 맛이 이상해=Ho seguito la ricetta, ma ha un sapore strano

@@ -42800,3 +42800,10 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 우유 다 떨어졌어=Wir haben keine Milch mehr
 살 거 목록 적어 놨어=Ich habe eine Liste mit Dingen geschrieben, die ich kaufen sollte
 계산대 줄이 길다=Die Schlange an der Kasse ist lang
+
+# --- 대화 853: 메신저 자주 쓰는 말 733 (요리 ②) (2026-12-05) ---
+물 끓으면 넣어=Geben Sie es hinein, wenn das Wasser kocht
+조금만 더 끓여=Etwas länger kochen lassen
+양파 좀 썰어 줄래=Kannst du die Zwiebel hacken?
+탄 것 같아=Ich glaube, es brennt
+레시피대로 했는데 맛이 이상해=Ich habe mich an das Rezept gehalten, aber es schmeckt seltsam

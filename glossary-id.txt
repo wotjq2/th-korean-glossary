@@ -56326,3 +56326,10 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 우유 다 떨어졌어=Kami kehabisan susu
 살 거 목록 적어 놨어=Saya menulis daftar barang yang harus dibeli
 계산대 줄이 길다=Antrean pembayarannya panjang
+
+# --- 대화 853: 메신저 자주 쓰는 말 733 (요리 ②) (2026-12-05) ---
+물 끓으면 넣어=Masukkan ketika air sudah mendidih
+조금만 더 끓여=Rebus sedikit lebih lama
+양파 좀 썰어 줄래=Bisakah kamu memotong bawangnya?
+탄 것 같아=Menurutku itu terbakar
+레시피대로 했는데 맛이 이상해=Saya ikut resepnya, tapi rasanya aneh
