@@ -68176,3 +68176,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 수술 전에 금식해야 돼요=Hay que ayunar antes de la cirugía.
 보호자 있어요=¿Está algún familiar aquí contigo?
 수술 잘 끝났대=Dijeron que la cirugía salió bien.
+
+# --- 대화 1152: 메신저 자주 쓰는 말 1032 (공과금·고지서) (2026-12-06) ---
+수도세 어디서 내요=¿Dónde pago la factura del agua?
+이번 달 관리비 얼마야=¿A cuánto asciende la cuota de mantenimiento este mes?
+자동이체 해 놨어=Configuré el pago automático
+납부 기한이 지났어=El plazo de pago ha pasado
+인터넷 요금 고지서 왔어=Llegó la factura de internet
+관리비에 뭐가 포함돼요=¿Qué está incluido en la cuota de mantenimiento?

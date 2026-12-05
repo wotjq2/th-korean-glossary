@@ -43534,3 +43534,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 보호자 있어요=Czy jest tu z tobą członek rodziny?
 다음 주에 퇴원해=W przyszłym tygodniu opuszczam szpital
 수술 잘 끝났대=Powiedzieli, że operacja przebiegła pomyślnie
+
+# --- 대화 1152: 메신저 자주 쓰는 말 1032 (공과금·고지서) (2026-12-06) ---
+수도세 어디서 내요=Gdzie zapłacić rachunek za wodę?
+이번 달 관리비 얼마야=Ile wynosi opłata za utrzymanie w tym miesiącu?
+자동이체 해 놨어=Ustawiłem płatność automatyczną
+납부 기한이 지났어=Termin płatności minął
+인터넷 요금 고지서 왔어=Przyszedł rachunek za internet
+관리비에 뭐가 포함돼요=Co obejmuje opłata za utrzymanie?

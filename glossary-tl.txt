@@ -26781,3 +26781,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 보호자 있어요=May kapamilya ba dito kasama mo?
 다음 주에 퇴원해=Aalis ako ng ospital sa susunod na linggo
 수술 잘 끝났대=Maayos naman daw ang operasyon
+
+# --- 대화 1152: 메신저 자주 쓰는 말 1032 (공과금·고지서) (2026-12-06) ---
+수도세 어디서 내요=Saan ako magbabayad ng bill ng tubig?
+이번 달 관리비 얼마야=Magkano ang maintenance fee ngayong buwan?
+자동이체 해 놨어=Nag-set up ako ng awtomatikong pagbabayad
+납부 기한이 지났어=Lumipas na ang deadline ng pagbabayad
+인터넷 요금 고지서 왔어=Dumating ang internet bill
+관리비에 뭐가 포함돼요=Ano ang kasama sa maintenance fee?

@@ -31047,3 +31047,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 보호자 있어요=Adakah ahli keluarga di sini bersama anda?
 다음 주에 퇴원해=Saya akan meninggalkan hospital minggu depan
 수술 잘 끝났대=Mereka berkata pembedahan berjalan lancar
+
+# --- 대화 1152: 메신저 자주 쓰는 말 1032 (공과금·고지서) (2026-12-06) ---
+수도세 어디서 내요=Di manakah saya membayar bil air?
+이번 달 관리비 얼마야=Berapakah yuran penyelenggaraan bulan ini?
+자동이체 해 놨어=Saya menyediakan pembayaran automatik
+납부 기한이 지났어=Tarikh akhir pembayaran telah berlalu
+인터넷 요금 고지서 왔어=Bil internet datang
+관리비에 뭐가 포함돼요=Apakah yang termasuk dalam yuran penyelenggaraan?

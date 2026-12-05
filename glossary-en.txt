@@ -73928,3 +73928,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 보호자 있어요=Is a family member here with you?
 다음 주에 퇴원해=I am leaving the hospital next week
 수술 잘 끝났대=They said the surgery went well
+
+# --- 대화 1152: 메신저 자주 쓰는 말 1032 (공과금·고지서) (2026-12-06) ---
+수도세 어디서 내요=Where do I pay the water bill?
+이번 달 관리비 얼마야=How much is the maintenance fee this month?
+자동이체 해 놨어=I set up automatic payment
+납부 기한이 지났어=The payment deadline has passed
+인터넷 요금 고지서 왔어=The internet bill came
+관리비에 뭐가 포함돼요=What is included in the maintenance fee?

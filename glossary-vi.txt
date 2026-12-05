@@ -61207,3 +61207,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 보호자 있어요=Có người thân nào ở đây với bạn không?
 다음 주에 퇴원해=Tôi sẽ xuất viện vào tuần tới
 수술 잘 끝났대=Họ nói cuộc phẫu thuật đã diễn ra tốt đẹp
+
+# --- 대화 1152: 메신저 자주 쓰는 말 1032 (공과금·고지서) (2026-12-06) ---
+수도세 어디서 내요=Tôi thanh toán tiền nước ở đâu?
+이번 달 관리비 얼마야=Phí duy trì tháng này là bao nhiêu?
+자동이체 해 놨어=Tôi thiết lập thanh toán tự động
+납부 기한이 지났어=Thời hạn thanh toán đã qua
+인터넷 요금 고지서 왔어=Hóa đơn internet đã đến
+관리비에 뭐가 포함돼요=Phí bảo trì bao gồm những gì?
