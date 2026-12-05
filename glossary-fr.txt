@@ -68326,3 +68326,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 엄마가 방 치우라고 난리야=Ma mère n'arrête pas de me dire de ranger ma chambre
 강아지가 산책 가자고 난리야=Le chien n'arrête pas de supplier pour aller se promener
 회사에서 실적 올리라고 난리야=L'entreprise ne cesse de nous pousser à améliorer nos résultats de vente
+
+# --- 대화 1180: 메신저 자주 쓰는 말 1060 (~지 않으면 안 돼) (2026-12-06) ---
+오늘까지 끝내지 않으면 안 돼=Je dois le finir d'ici aujourd'hui
+내일 일찍 일어나지 않으면 안 돼=Je dois me lever tôt demain
+약을 꼭 먹지 않으면 안 돼요=Vous devez prendre vos médicaments
+이번엔 가지 않으면 안 될 것 같아=Je pense que je dois vraiment y aller cette fois
+돈을 아끼지 않으면 안 돼=Nous devons économiser de l'argent

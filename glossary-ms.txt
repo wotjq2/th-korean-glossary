@@ -31256,3 +31256,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 엄마가 방 치우라고 난리야=Ibu saya terus menyuruh saya membersihkan bilik saya
 강아지가 산책 가자고 난리야=Anjing itu terus merayu untuk pergi berjalan-jalan
 회사에서 실적 올리라고 난리야=Syarikat terus mendorong kami untuk meningkatkan hasil jualan kami
+
+# --- 대화 1180: 메신저 자주 쓰는 말 1060 (~지 않으면 안 돼) (2026-12-06) ---
+오늘까지 끝내지 않으면 안 돼=Saya perlu menyelesaikannya hari ini
+내일 일찍 일어나지 않으면 안 돼=Esok saya kena bangun awal
+약을 꼭 먹지 않으면 안 돼요=Anda mesti makan ubat anda
+이번엔 가지 않으면 안 될 것 같아=Saya rasa saya perlu pergi kali ini
+돈을 아끼지 않으면 안 돼=Kita kena simpan duit
