@@ -70359,3 +70359,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 화면이 안 넘어가요=La pantalla no pasa a la página siguiente.
 직원 불러 드릴까요=¿Debería llamar a un miembro del personal por usted?
 글씨가 너무 작아서 안 보여요=El texto es demasiado pequeño para que pueda leerlo.
+
+# --- 대화 1440: 메신저 자주 쓰는 말 1320 (장보기 카트) (2026-12-06) ---
+카트 가져올게=conseguiré un carrito de compras
+카트에 동전 넣어야 돼=Tienes que poner una moneda en el carrito.
+살 거 적어 왔어=¿Escribiste lo que necesitamos comprar?
+충동구매 하지 마=No compres por impulso
+시식 코너 가 보자=Echemos un vistazo al mostrador de muestras gratis.

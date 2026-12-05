@@ -43073,3 +43073,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 화면이 안 넘어가요=Lo schermo non passerà alla pagina successiva
 직원 불러 드릴까요=Dovrei chiamare un membro dello staff per te?
 글씨가 너무 작아서 안 보여요=Il testo è troppo piccolo per poterlo leggere
+
+# --- 대화 1440: 메신저 자주 쓰는 말 1320 (장보기 카트) (2026-12-06) ---
+카트 가져올게=Prenderò un carrello della spesa
+카트에 동전 넣어야 돼=Devi mettere una moneta nel carrello
+살 거 적어 왔어=Hai scritto cosa dobbiamo comprare?
+충동구매 하지 마=Non acquistare d'impulso
+시식 코너 가 보자=Diamo un'occhiata al contatore dei campioni gratuiti

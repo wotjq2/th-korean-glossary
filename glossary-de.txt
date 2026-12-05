@@ -46977,3 +46977,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 화면이 안 넘어가요=Der Bildschirm wechselt nicht zur nächsten Seite
 직원 불러 드릴까요=Soll ich einen Mitarbeiter für Sie anrufen?
 글씨가 너무 작아서 안 보여요=Der Text ist für mich zu klein zum Lesen
+
+# --- 대화 1440: 메신저 자주 쓰는 말 1320 (장보기 카트) (2026-12-06) ---
+카트 가져올게=Ich werde einen Einkaufswagen besorgen
+카트에 동전 넣어야 돼=Sie müssen eine Münze in den Warenkorb legen
+살 거 적어 왔어=Haben Sie aufgeschrieben, was wir kaufen müssen?
+충동구매 하지 마=Kaufen Sie nicht spontan
+시식 코너 가 보자=Schauen wir uns den kostenlosen Probenzähler an

@@ -45715,3 +45715,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 카드만 돼요=Czy bierzesz tylko karty?
 화면이 안 넘어가요=Ekran nie przejdzie do następnej strony
 글씨가 너무 작아서 안 보여요=Tekst jest dla mnie za mały, aby go przeczytać
+
+# --- 대화 1440: 메신저 자주 쓰는 말 1320 (장보기 카트) (2026-12-06) ---
+카트 가져올게=Dostanę wózek na zakupy
+카트에 동전 넣어야 돼=Musisz wrzucić monetę do koszyka
+살 거 적어 왔어=Zapisałeś, co musimy kupić?
+충동구매 하지 마=Nie kupuj pod wpływem impulsu
+시식 코너 가 보자=Sprawdźmy darmowy licznik próbek

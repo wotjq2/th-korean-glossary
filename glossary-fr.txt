@@ -70318,3 +70318,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 화면이 안 넘어가요=L'écran ne passera pas à la page suivante
 직원 불러 드릴까요=Dois-je appeler un membre du personnel pour vous ?
 글씨가 너무 작아서 안 보여요=Le texte est trop petit pour que je puisse le lire
+
+# --- 대화 1440: 메신저 자주 쓰는 말 1320 (장보기 카트) (2026-12-06) ---
+카트 가져올게=je vais recevoir un panier
+카트에 동전 넣어야 돼=Vous devez mettre une pièce dans le chariot
+살 거 적어 왔어=Avez-vous noté ce que nous devons acheter ?
+충동구매 하지 마=N'achetez pas de façon impulsive
+시식 코너 가 보자=Jetons un coup d'œil au compteur d'échantillons gratuits

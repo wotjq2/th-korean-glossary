@@ -33225,3 +33225,10 @@ PC방 가자=Jom main game kat internet cafe
 화면이 안 넘어가요=Skrin tidak akan pergi ke halaman seterusnya
 직원 불러 드릴까요=Perlukah saya memanggil seorang kakitangan untuk anda?
 글씨가 너무 작아서 안 보여요=Teksnya terlalu kecil untuk saya baca
+
+# --- 대화 1440: 메신저 자주 쓰는 말 1320 (장보기 카트) (2026-12-06) ---
+카트 가져올게=Saya akan mendapatkan troli beli-belah
+카트에 동전 넣어야 돼=Anda perlu memasukkan syiling ke dalam troli
+살 거 적어 왔어=Adakah anda menulis apa yang perlu kami beli?
+충동구매 하지 마=Jangan membeli secara terdorong
+시식 코너 가 보자=Mari lihat kaunter sampel percuma

@@ -60470,3 +60470,10 @@ PC방 가자=Ayo main game di warnet
 화면이 안 넘어가요=Layar tidak akan melanjutkan ke halaman berikutnya
 직원 불러 드릴까요=Haruskah saya memanggil anggota staf untuk Anda?
 글씨가 너무 작아서 안 보여요=Teksnya terlalu kecil untuk saya baca
+
+# --- 대화 1440: 메신저 자주 쓰는 말 1320 (장보기 카트) (2026-12-06) ---
+카트 가져올게=Saya akan mengambil keranjang belanjaan
+카트에 동전 넣어야 돼=Anda harus memasukkan koin ke dalam keranjang
+살 거 적어 왔어=Apakah Anda menuliskan apa yang perlu kami beli?
+충동구매 하지 마=Jangan membeli secara impulsif
+시식 코너 가 보자=Mari kita periksa penghitung sampel gratis

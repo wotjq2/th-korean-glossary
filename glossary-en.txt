@@ -76159,3 +76159,10 @@ PC방 가자=Let's go play games at the internet cafe
 화면이 안 넘어가요=The screen will not go to the next page
 직원 불러 드릴까요=Should I call a staff member for you?
 글씨가 너무 작아서 안 보여요=The text is too small for me to read
+
+# --- 대화 1440: 메신저 자주 쓰는 말 1320 (장보기 카트) (2026-12-06) ---
+카트 가져올게=I will get a shopping cart
+카트에 동전 넣어야 돼=You have to put a coin in the cart
+살 거 적어 왔어=Did you write down what we need to buy?
+충동구매 하지 마=Do not buy on impulse
+시식 코너 가 보자=Let's check out the free sample counter

@@ -28952,3 +28952,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 카드만 돼요=Card lang ba ang kinukuha mo?
 화면이 안 넘어가요=Ang screen ay hindi mapupunta sa susunod na pahina
 글씨가 너무 작아서 안 보여요=Masyadong maliit ang text para mabasa ko
+
+# --- 대화 1440: 메신저 자주 쓰는 말 1320 (장보기 카트) (2026-12-06) ---
+카트 가져올게=Kukuha ako ng shopping cart
+카트에 동전 넣어야 돼=Kailangan mong maglagay ng barya sa cart
+살 거 적어 왔어=Isinulat mo ba ang kailangan nating bilhin?
+충동구매 하지 마=Huwag bumili sa impulse
+시식 코너 가 보자=Tingnan natin ang libreng sample counter
