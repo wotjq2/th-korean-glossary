@@ -38826,3 +38826,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 요새 운동 시작했어=Yakın zamanda çalışmaya başladım
 요새 물가가 너무 올랐어=Fiyatlar bu aralar çok arttı
 요새 그 노래 자주 들어=Bu şarkıyı bu aralar çok dinliyorum
+
+# --- 대화 1335: 메신저 자주 쓰는 말 1215 (오랜만에) (2026-12-06) ---
+오랜만에 만났네=Son görüşmemizden bu yana epey zaman geçti
+오랜만에 운동했어=Uzun zaman sonra ilk defa çalıştım
+오랜만에 고향에 갔어=Uzun zaman sonra ilk kez memleketime döndüm
+오랜만에 푹 잤어=Uzun zamandır ilk defa iyi uyudum
+오랜만에 연락해서 미안해=Bu kadar uzun süre iletişime geçemediğim için özür dilerim
+정말 오랜만이네요=Birbirimizi son gördüğümüzden bu yana gerçekten uzun zaman geçti

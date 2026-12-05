@@ -46167,3 +46167,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 요새 운동 시작했어=Ich habe vor kurzem angefangen zu trainieren
 요새 물가가 너무 올랐어=Die Preise sind heutzutage so stark gestiegen
 요새 그 노래 자주 들어=Ich höre dieses Lied heutzutage oft
+
+# --- 대화 1335: 메신저 자주 쓰는 말 1215 (오랜만에) (2026-12-06) ---
+오랜만에 만났네=Es ist schon eine Weile her, seit wir uns das letzte Mal trafen
+오랜만에 운동했어=Ich habe zum ersten Mal seit einiger Zeit wieder trainiert
+오랜만에 고향에 갔어=Zum ersten Mal seit langer Zeit kehrte ich in meine Heimatstadt zurück
+오랜만에 푹 잤어=Ich habe zum ersten Mal seit langem wieder gut geschlafen
+오랜만에 연락해서 미안해=Es tut mir leid, dass ich mich so lange nicht gemeldet habe
+정말 오랜만이네요=Es ist wirklich lange her, seit wir uns das letzte Mal gesehen haben

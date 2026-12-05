@@ -32420,3 +32420,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 요새 운동 시작했어=Saya mula bersenam baru-baru ini
 요새 물가가 너무 올랐어=Harga telah naik begitu banyak hari ini
 요새 그 노래 자주 들어=Saya sering mendengar lagu itu hari ini
+
+# --- 대화 1335: 메신저 자주 쓰는 말 1215 (오랜만에) (2026-12-06) ---
+오랜만에 만났네=Sudah agak lama sejak kali terakhir kita bertemu
+오랜만에 운동했어=Saya bersenam buat kali pertama selepas beberapa ketika
+오랜만에 고향에 갔어=Saya pulang ke kampung halaman untuk kali pertama dalam masa yang lama
+오랜만에 푹 잤어=Saya tidur nyenyak buat pertama kali dalam beberapa ketika
+오랜만에 연락해서 미안해=Saya minta maaf kerana sudah lama tidak berhubung
+정말 오랜만이네요=Sungguh sudah lama sejak kali terakhir kita berjumpa
