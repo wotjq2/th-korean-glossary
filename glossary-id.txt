@@ -57284,3 +57284,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 매운 줄 모르고 먹었어=Saya memakannya tanpa sadar rasanya pedas
 시간 가는 줄 모르고 놀았어=Kami bersenang-senang sampai lupa waktu
 네 생일인 줄 모르고 그냥 지나갔어=Aku tidak tahu ini hari ulang tahunmu, jadi kubiarkan saja begitu saja
+
+# --- 대화 1002: 메신저 자주 쓰는 말 882 (~래·~냐고) (2026-12-05) ---
+엄마가 빨리 들어오래=Kata ibu, cepatlah pulang
+어디냐고 물어봤어=Saya bertanya di mana mereka berada
+사장님이 내일 오지 말래=Bos menyuruhku untuk tidak datang besok
+선생님이 숙제 내일까지 내래=Guru mengatakan untuk menyerahkan pekerjaan rumah besok
+몇 시에 오냐고 물어보던데=Mereka menanyakan jam berapa kamu akan datang
+의사가 술 마시지 말래=Dokter menyuruhku untuk tidak minum
