@@ -60344,3 +60344,12 @@ PC방 가자=Ayo main game di warnet
 운동 전에 꼭 스트레칭 해=Selalu lakukan peregangan sebelum berolahraga
 손이 발끝에 안 닿아=Saya tidak bisa mencapai jari kaki saya
 하루 종일 앉아 있었더니 온몸이 굳었어=Aku duduk seharian, jadi seluruh badanku kaku
+
+# --- 대화 1425: 메신저 자주 쓰는 말 1305 (춤) (2026-12-06) ---
+춤 배우고 싶어=Saya ingin belajar menari
+나 몸치야=Saya seorang penari yang buruk
+같이 춤추자=Ayo menari bersama
+춤 진짜 잘 춘다=Anda adalah penari yang sangat baik
+안무 외우기 너무 어려워=Menghafal koreografinya sangat sulit
+박자를 못 맞추겠어=Saya tidak bisa mengikuti iramanya
+댄스 학원 다녀=Saya pergi ke akademi tari

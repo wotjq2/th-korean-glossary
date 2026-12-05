@@ -70192,3 +70192,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 운동 전에 꼭 스트레칭 해=Étirez-vous toujours avant de faire de l'exercice
 손이 발끝에 안 닿아=Je ne peux pas atteindre mes orteils
 하루 종일 앉아 있었더니 온몸이 굳었어=Je suis resté assis toute la journée, donc tout mon corps est raide
+
+# --- 대화 1425: 메신저 자주 쓰는 말 1305 (춤) (2026-12-06) ---
+춤 배우고 싶어=Je veux apprendre à danser
+같이 춤추자=Dansons ensemble
+춤 진짜 잘 춘다=Tu es un très bon danseur
+안무 외우기 너무 어려워=Mémoriser la chorégraphie est si difficile
+박자를 못 맞추겠어=Je n'arrive pas à suivre le rythme
+댄스 학원 다녀=Je vais dans une académie de danse
