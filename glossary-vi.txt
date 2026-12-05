@@ -59191,3 +59191,10 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 학원 끝나고 갈게=Tôi sẽ đến sau giờ học sau giờ học
 학원 가기 싫어=Tôi không muốn đến lớp sau giờ học
 숙제 내일까지야=Bài tập về nhà sẽ đến hạn vào ngày mai
+
+# --- 대화 845: 메신저 자주 쓰는 말 725 (피부·네일) (2026-12-05) ---
+요즘 여드름이 많이 나=dạo này mình nổi mụn nhiều quá
+피부가 너무 건조해=Da của tôi thực sự khô
+선크림 꼭 발라=Hãy chắc chắn rằng bạn đã bôi kem chống nắng
+마스크팩 했어=Tôi đã sử dụng mặt nạ giấy
+피부 진짜 좋아졌다=Da của bạn trông đẹp hơn rất nhiều

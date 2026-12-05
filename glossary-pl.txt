@@ -41509,3 +41509,11 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 학원 끝나고 갈게=Przyjdę po zajęciach po szkole
 학원 가기 싫어=Nie chcę iść na zajęcia po szkole
 숙제 내일까지야=Zadanie domowe należy oddać jutro
+
+# --- 대화 845: 메신저 자주 쓰는 말 725 (피부·네일) (2026-12-05) ---
+네일 받았어=Zrobiłem sobie manicure
+요즘 여드름이 많이 나=Ostatnio mam mnóstwo pryszczy
+피부가 너무 건조해=Moja skóra jest naprawdę sucha
+선크림 꼭 발라=Upewnij się, że nałożyłeś krem przeciwsłoneczny
+마스크팩 했어=Użyłam maski w płachcie
+피부 진짜 좋아졌다=Twoja skóra wygląda o wiele lepiej

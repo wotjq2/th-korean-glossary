@@ -29012,3 +29012,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 학원 끝나고 갈게=Saya akan datang selepas kelas saya selepas sekolah
 학원 가기 싫어=Saya tidak mahu pergi ke kelas selepas sekolah saya
 숙제 내일까지야=Kerja rumah perlu dibuat esok
+
+# --- 대화 845: 메신저 자주 쓰는 말 725 (피부·네일) (2026-12-05) ---
+네일 받았어=Saya mendapat manicure
+요즘 여드름이 많이 나=Saya mempunyai banyak jerawat hari ini
+피부가 너무 건조해=Kulit saya benar-benar kering
+선크림 꼭 발라=Pastikan anda memakai pelindung matahari
+마스크팩 했어=Saya menggunakan topeng lembaran
+피부 진짜 좋아졌다=Kulit anda kelihatan lebih baik
