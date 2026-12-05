@@ -45221,3 +45221,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 약 먹고 오히려 더 아파=Ich habe Medikamente genommen, aber mir geht es noch schlechter
 화내기는커녕 오히려 웃더라=Anstatt wütend zu werden, lachte diese Person tatsächlich
 걱정했는데 오히려 재밌었어=Ich hatte Angst, aber es hat tatsächlich Spaß gemacht
+
+# --- 대화 1211: 메신저 자주 쓰는 말 1091 (하필) (2026-12-06) ---
+왜 하필 나야=Warum muss ich es sein?
+하필 그때 전화가 왔어=Das Telefon klingelte im schlimmsten Moment
+하필 휴가 때 아팠어=Leider wurde ich direkt während meines Urlaubs krank
+하필 제일 비싼 걸 골랐네=Sie haben sich ausgerechnet für das teuerste Modell entschieden
