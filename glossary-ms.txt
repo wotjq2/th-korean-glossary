@@ -31371,3 +31371,12 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 끈 좀 짧게 해 주세요=Sila buat tali lebih pendek
 구두 좀 닦아 주세요=Tolong gilap kasut saya
 가방 손잡이가 떨어졌어요=Pegangannya terlepas dari beg saya
+
+# --- 대화 1196: 메신저 자주 쓰는 말 1076 (가구 조립) (2026-12-06) ---
+설명서대로 했는데 안 맞아=Saya mengikut arahan, tetapi ia tidak sesuai
+나사가 하나 모자라=Satu skru hilang
+드라이버 있어=Adakah anda mempunyai pemutar skru?
+조립하는 데 세 시간 걸렸어=Ia mengambil masa tiga jam untuk disatukan
+혼자 들기엔 너무 무거워=Ia terlalu berat untuk mengangkat seorang diri
+조립 서비스도 있어요=Adakah anda menawarkan perkhidmatan pemasangan?
+이 나사 어디에 끼우는 거야=Ke mana perginya skru ini?

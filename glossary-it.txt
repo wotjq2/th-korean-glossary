@@ -41202,3 +41202,12 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 끈 좀 짧게 해 주세요=Si prega di accorciare la cinghia
 구두 좀 닦아 주세요=Per favore, lucidami le scarpe
 가방 손잡이가 떨어졌어요=La maniglia si è staccata dalla mia borsa
+
+# --- 대화 1196: 메신저 자주 쓰는 말 1076 (가구 조립) (2026-12-06) ---
+설명서대로 했는데 안 맞아=Ho seguito le istruzioni, ma non va bene
+나사가 하나 모자라=Manca una vite
+드라이버 있어=Hai un cacciavite?
+조립하는 데 세 시간 걸렸어=Ci sono volute tre ore per metterlo insieme
+혼자 들기엔 너무 무거워=È troppo pesante per sollevarlo da solo
+조립 서비스도 있어요=Offrite un servizio di montaggio?
+이 나사 어디에 끼우는 거야=Dove va questa vite?
