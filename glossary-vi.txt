@@ -60160,3 +60160,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 마지막 출근이야=Đây là ngày làm việc cuối cùng của tôi
 당분간 좀 쉬려고=Tôi sẽ nghỉ ngơi một thời gian
 다른 데 붙었어=Tôi đã được thuê ở nơi khác
+
+# --- 대화 997: 메신저 자주 쓰는 말 877 (시장) (2026-12-05) ---
+이거 어떻게 먹어요=Làm thế nào để bạn ăn cái này?
+맛 좀 봐도 돼요=Tôi có thể nếm thử được không?
+1킬로에 얼마예요=Bao nhiêu tiền một kg?
+반만 살 수 있어요=Tôi có thể mua chỉ một nửa được không?
+제일 신선한 걸로 주세요=Cho tôi cái mới nhất
+봉지에 담아 주세요=Vui lòng đặt nó trong một túi nhựa
