@@ -45527,3 +45527,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 어느새 밤이 됐네=Es ist Nacht geworden, bevor ich es wusste
 어느새 친구가 됐어=Wir wurden Freunde, bevor wir es wussten
 어느새 비가 그쳤네=Der Regen hat aufgehört, bevor ich es bemerkte
+
+# --- 대화 1251: 메신저 자주 쓰는 말 1131 (자꾸) (2026-12-06) ---
+요즘 자꾸 까먹어=Ich vergesse heutzutage ständig Dinge
+자꾸 연락 와서 귀찮아=Diese Person kontaktiert mich ständig und es ist nervig
+눈이 자꾸 감겨=Meine Augen schließen sich immer wieder
+자꾸 웃음이 나=Ich kann nicht aufhören zu lachen
+자꾸 물어보지 마=Hör auf, mich immer und immer wieder zu fragen
+자꾸 핑계 대지 마=Hören Sie auf, ständig Ausreden zu finden

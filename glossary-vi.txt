@@ -61938,3 +61938,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 어느새 1년이 지났어=Đã một năm trôi qua trước khi tôi biết điều đó
 어느새 친구가 됐어=Chúng ta đã trở thành bạn bè trước khi chúng ta biết điều đó
 어느새 비가 그쳤네=Cơn mưa đã tạnh trước khi tôi nhận ra
+
+# --- 대화 1251: 메신저 자주 쓰는 말 1131 (자꾸) (2026-12-06) ---
+요즘 자꾸 까먹어=Những ngày này tôi cứ quên mọi thứ
+자꾸 연락 와서 귀찮아=Người đó cứ liên lạc với mình, thật khó chịu
+눈이 자꾸 감겨=Mắt tôi cứ nhắm lại
+자꾸 웃음이 나=Tôi không thể ngừng cười
+자꾸 물어보지 마=Đừng hỏi đi hỏi lại tôi nữa
+자꾸 핑계 대지 마=Đừng lúc nào cũng viện cớ

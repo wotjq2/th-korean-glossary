@@ -27506,3 +27506,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 어느새 1년이 지났어=Isang taon na ang lumipas bago ko nalaman
 어느새 친구가 됐어=Naging magkaibigan kami bago pa man namin ito nalaman
 어느새 비가 그쳤네=Tumigil na ang ulan bago ko napansin
+
+# --- 대화 1251: 메신저 자주 쓰는 말 1131 (자꾸) (2026-12-06) ---
+요즘 자꾸 까먹어=Paulit-ulit kong nakakalimutan ang mga bagay sa mga araw na ito
+자꾸 연락 와서 귀찮아=Ang taong iyon ay patuloy na nakikipag-ugnayan sa akin, at ito ay nakakainis
+눈이 자꾸 감겨=Napapikit tuloy ang mga mata ko
+자꾸 웃음이 나=Hindi ko mapigilang tumawa
+자꾸 물어보지 마=Tigilan mo na ang pagtatanong sa akin ng paulit-ulit
+자꾸 핑계 대지 마=Itigil ang paggawa ng mga dahilan sa lahat ng oras
