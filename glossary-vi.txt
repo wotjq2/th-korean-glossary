@@ -60944,3 +60944,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 좀 크게 말해 줘=Nói to hơn một chút
 천천히 조심해서 와=Hãy đến chậm rãi và cẩn thận
 편하게 앉으세요=Xin hãy ngồi thoải mái
+
+# --- 대화 1116: 메신저 자주 쓰는 말 996 (~자고 했어) (2026-12-05) ---
+같이 밥 먹자고 했어=Họ đề nghị chúng tôi đi ăn cùng nhau
+친구가 주말에 만나자고 하더라=Bạn tôi hẹn gặp vào cuối tuần
+여자 친구가 헤어지자고 했어=Bạn gái tôi nói muốn chia tay
+누가 먼저 사귀자고 했어=Ai trong số các bạn yêu cầu bắt đầu hẹn hò trước?
+엄마가 일찍 자자고 하셨어=Mẹ bảo chúng ta nên đi ngủ sớm
