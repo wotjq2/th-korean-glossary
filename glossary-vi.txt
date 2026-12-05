@@ -61458,3 +61458,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 택배 오늘 오려나=Tôi tự hỏi liệu hôm nay gói hàng có đến không?
 이거 맛있으려나=Tôi tự hỏi liệu món này có ngon không?
 엄마가 좋아하시려나=Tôi tự hỏi liệu mẹ có thích nó không?
+
+# --- 대화 1187: 메신저 자주 쓰는 말 1067 (어쩐지) (2026-12-06) ---
+어쩐지 안 보이더라=Không ngạc nhiên khi tôi không nhìn thấy bạn xung quanh
+어쩐지 피곤해 보이더라=Không có gì ngạc nhiên khi trông bạn có vẻ mệt mỏi
+어쩐지 이상하다 했어=Tôi biết có điều gì đó kỳ lạ
+어쩐지 전화를 안 받더라=Chẳng trách bạn không trả lời điện thoại

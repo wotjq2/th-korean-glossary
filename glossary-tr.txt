@@ -37712,3 +37712,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 택배 오늘 오려나=Acaba paket bugün gelecek mi?
 이거 맛있으려나=Acaba bunun tadı güzel olacak mı?
 엄마가 좋아하시려나=Acaba annem bundan hoşlanacak mı?
+
+# --- 대화 1187: 메신저 자주 쓰는 말 1067 (어쩐지) (2026-12-06) ---
+어쩐지 안 보이더라=Seni etrafta görmediğime şaşmamalı
+어쩐지 피곤해 보이더라=Yorgun görünmene şaşmamalı
+어쩐지 이상하다 했어=Bir şeylerin tuhaf olduğunu biliyordum
+어쩐지 사람이 많더라=Bu kadar çok insanın olmasına şaşmamalı
+어쩐지 전화를 안 받더라=Telefona cevap vermemene şaşmamalı

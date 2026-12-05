@@ -45042,3 +45042,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 택배 오늘 오려나=Kommt das Paket heute, frage ich mich?
 이거 맛있으려나=Ob das gut schmeckt, frage ich mich?
 엄마가 좋아하시려나=Wird es Mama gefallen, frage ich mich?
+
+# --- 대화 1187: 메신저 자주 쓰는 말 1067 (어쩐지) (2026-12-06) ---
+어쩐지 안 보이더라=Kein Wunder, dass ich dich nicht gesehen habe
+어쩐지 피곤해 보이더라=Kein Wunder, dass du müde aussahst
+어쩐지 이상하다 했어=Ich wusste, dass etwas seltsam war
+어쩐지 사람이 많더라=Kein Wunder, dass so viele Leute da waren
+어쩐지 전화를 안 받더라=Kein Wunder, dass Sie nicht ans Telefon gegangen sind
