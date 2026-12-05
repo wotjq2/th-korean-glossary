@@ -37297,3 +37297,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 기내식 언제 나와요=Yemek ne zaman servis edilecek?
 화장실 비었어요=Tuvalet boş mu?
 착륙까지 얼마나 남았어요=Karaya çıkmamız ne kadar sürer?
+
+# --- 대화 1130: 메신저 자주 쓰는 말 1010 (화상 회의) (2026-12-05) ---
+화면 공유해 주세요=Lütfen ekranınızı paylaşın
+마이크 좀 꺼 주세요=Lütfen mikrofonunuzun sesini kapatın
+카메라 좀 켜 주실래요=Kameranı açabilir misin?
+링크 다시 보내 주세요=Lütfen bağlantıyı tekrar gönderin
+지금 제 화면 보이세요=Şimdi ekranımı görebiliyor musun?
+인터넷이 자꾸 끊겨요=İnternetim sürekli kesiliyor

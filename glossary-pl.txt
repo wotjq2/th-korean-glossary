@@ -43370,3 +43370,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 의자 좀 세워 주세요=Proszę ustawić swoje siedzenie prosto
 기내식 언제 나와요=Kiedy zostanie podany posiłek?
 화장실 비었어요=Czy toaleta jest pusta?
+
+# --- 대화 1130: 메신저 자주 쓰는 말 1010 (화상 회의) (2026-12-05) ---
+화면 공유해 주세요=Udostępnij swój ekran
+마이크 좀 꺼 주세요=Proszę wyciszyć mikrofon
+카메라 좀 켜 주실래요=Czy mógłbyś włączyć aparat?
+링크 다시 보내 주세요=Proszę o ponowne przesłanie linku
+지금 제 화면 보이세요=Czy widzisz teraz mój ekran?
+인터넷이 자꾸 끊겨요=Mój internet ciągle się rozłącza

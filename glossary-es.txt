@@ -68018,3 +68018,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 기내식 언제 나와요=Cuando se servira la comida?
 화장실 비었어요=¿Está el baño vacío?
 착륙까지 얼마나 남았어요=¿Cuánto tiempo hasta que aterricemos?
+
+# --- 대화 1130: 메신저 자주 쓰는 말 1010 (화상 회의) (2026-12-05) ---
+화면 공유해 주세요=Por favor comparte tu pantalla
+마이크 좀 꺼 주세요=Por favor silencia tu micrófono
+카메라 좀 켜 주실래요=¿Podrías encender tu cámara?
+링크 다시 보내 주세요=Por favor envíe el enlace nuevamente
+지금 제 화면 보이세요=¿Puedes ver mi pantalla ahora?
+인터넷이 자꾸 끊겨요=Mi internet sigue desconectándose

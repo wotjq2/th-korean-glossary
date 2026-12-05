@@ -44623,3 +44623,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 의자 좀 세워 주세요=Bitte stellen Sie Ihren Sitz aufrecht
 기내식 언제 나와요=Wann wird die Mahlzeit serviert werden?
 착륙까지 얼마나 남았어요=Wie lange bis wir landen?
+
+# --- 대화 1130: 메신저 자주 쓰는 말 1010 (화상 회의) (2026-12-05) ---
+화면 공유해 주세요=Bitte teilen Sie Ihren Bildschirm
+마이크 좀 꺼 주세요=Bitte schalten Sie Ihr Mikrofon stumm
+카메라 좀 켜 주실래요=Könnten Sie Ihre Kamera einschalten?
+링크 다시 보내 주세요=Bitte senden Sie den Link erneut
+지금 제 화면 보이세요=Kannst du jetzt meinen Bildschirm sehen?
+인터넷이 자꾸 끊겨요=Mein Internet bricht ständig ab

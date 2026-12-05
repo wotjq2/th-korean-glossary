@@ -26626,3 +26626,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 가방을 위에 올려 주시겠어요=Pwede mo bang ilagay ang bag ko doon?
 의자 좀 세워 주세요=Mangyaring ilagay ang iyong upuan patayo
 기내식 언제 나와요=Kailan ihahain ang pagkain?
+
+# --- 대화 1130: 메신저 자주 쓰는 말 1010 (화상 회의) (2026-12-05) ---
+화면 공유해 주세요=Mangyaring ibahagi ang iyong screen
+마이크 좀 꺼 주세요=Paki-mute ang iyong mikropono
+카메라 좀 켜 주실래요=Maaari mo bang i-on ang iyong camera?
+링크 다시 보내 주세요=Mangyaring ipadala muli ang link
+지금 제 화면 보이세요=Nakikita mo na ba ang screen ko?
+인터넷이 자꾸 끊겨요=Ang aking internet ay patuloy na nadidiskonekta

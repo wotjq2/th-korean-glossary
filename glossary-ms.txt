@@ -30888,3 +30888,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 기내식 언제 나와요=Bilakah hidangan itu akan dihidangkan?
 화장실 비었어요=Adakah tandas kosong?
 착륙까지 얼마나 남았어요=Berapa lama lagi kita akan mendarat?
+
+# --- 대화 1130: 메신저 자주 쓰는 말 1010 (화상 회의) (2026-12-05) ---
+화면 공유해 주세요=Sila kongsi skrin anda
+마이크 좀 꺼 주세요=Sila redamkan mikrofon anda
+카메라 좀 켜 주실래요=Bolehkah anda menghidupkan kamera anda?
+링크 다시 보내 주세요=Sila hantar pautan sekali lagi
+지금 제 화면 보이세요=Bolehkah anda melihat skrin saya sekarang?
+인터넷이 자꾸 끊겨요=Internet saya terus terputus

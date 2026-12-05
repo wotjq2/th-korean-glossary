@@ -61046,3 +61046,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 기내식 언제 나와요=Khi nào bữa ăn sẽ được phục vụ?
 화장실 비었어요=Nhà vệ sinh có trống không?
 착륙까지 얼마나 남았어요=Bao lâu nữa chúng ta sẽ hạ cánh?
+
+# --- 대화 1130: 메신저 자주 쓰는 말 1010 (화상 회의) (2026-12-05) ---
+화면 공유해 주세요=Hãy chia sẻ màn hình của bạn
+마이크 좀 꺼 주세요=Vui lòng tắt tiếng micrô của bạn
+카메라 좀 켜 주실래요=Bạn có thể bật máy ảnh của bạn được không?
+링크 다시 보내 주세요=Vui lòng gửi lại liên kết
+지금 제 화면 보이세요=Bạn có thể nhìn thấy màn hình của tôi bây giờ không?
+인터넷이 자꾸 끊겨요=Internet của tôi liên tục bị ngắt kết nối

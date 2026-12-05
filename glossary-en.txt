@@ -73762,3 +73762,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 기내식 언제 나와요=When will the meal be served?
 화장실 비었어요=Is the restroom vacant?
 착륙까지 얼마나 남았어요=How long until we land?
+
+# --- 대화 1130: 메신저 자주 쓰는 말 1010 (화상 회의) (2026-12-05) ---
+화면 공유해 주세요=Please share your screen
+마이크 좀 꺼 주세요=Please mute your microphone
+카메라 좀 켜 주실래요=Could you turn on your camera?
+링크 다시 보내 주세요=Please send the link again
+지금 제 화면 보이세요=Can you see my screen now?
+인터넷이 자꾸 끊겨요=My internet keeps disconnecting
