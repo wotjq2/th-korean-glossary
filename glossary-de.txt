@@ -45669,3 +45669,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 겸사겸사 좋네=Es ist schön, beides gleichzeitig zu tun
 겸사겸사 얼굴도 볼 겸 왔어=Während ich dabei war, habe ich auch Sie besucht
 출장 가는 김에 겸사겸사 여행도 했어=Ich war auf Geschäftsreise und habe auch etwas Sightseeing gemacht
+
+# --- 대화 1270: 메신저 자주 쓰는 말 1150 (웬만하면) (2026-12-06) ---
+웬만하면 일찍 와=Kommen Sie früh, wenn Sie können
+웬만해선 화 안 내는 사람이야=Diese Person wird kaum jemals wütend
+웬만하면 다음 주에 보자=Wenn möglich, treffen wir uns nächste Woche
+웬만하면 그냥 넘어가=Lass es einfach los, wenn du kannst
+웬만하면 걸어가자=Gehen wir dorthin, wenn wir können
+웬만하면 오늘은 쉬어=Machen Sie heute eine Pause, wenn Sie können

@@ -62079,3 +62079,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 겸사겸사 장도 봤어=Tôi đã đi mua sắm hàng tạp hóa khi ở đó
 겸사겸사 얼굴도 볼 겸 왔어=Tôi cũng đã đến gặp bạn khi tôi ở đó
 출장 가는 김에 겸사겸사 여행도 했어=Tôi đã đi công tác và tham quan một chút
+
+# --- 대화 1270: 메신저 자주 쓰는 말 1150 (웬만하면) (2026-12-06) ---
+웬만하면 일찍 와=Hãy đến sớm nếu bạn có thể
+웬만해선 화 안 내는 사람이야=Người đó hiếm khi tức giận
+웬만하면 다음 주에 보자=Hãy gặp nhau vào tuần tới nếu có thể
+웬만하면 걸어가자=Hãy đi bộ tới đó nếu chúng ta có thể
+웬만하면 오늘은 쉬어=Hãy nghỉ ngơi ngay hôm nay nếu bạn có thể
