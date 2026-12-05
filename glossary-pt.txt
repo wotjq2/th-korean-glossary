@@ -43555,3 +43555,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 안 먹으면 배고플 거 아니야=Se você não comer, ficará com fome
 그렇게 입으면 추울 거 아니야=Você vai sentir frio se se vestir assim
 미리 말해 줬어야 할 거 아니야=Você deveria ter me avisado com antecedência
+
+# --- 대화 1255: 메신저 자주 쓰는 말 1135 (~던 거) (2026-12-06) ---
+이거 먹던 거야=Esse é o que eu estava comendo
+내가 쓰던 거 줄게=Eu vou te dar o que eu costumava usar
+하던 거 마저 해=Termine o que você estava fazendo
+아까 하던 얘기 계속해=Continue com o que você estava dizendo antes
+어릴 때 살던 동네야=Este é o bairro onde morei quando criança

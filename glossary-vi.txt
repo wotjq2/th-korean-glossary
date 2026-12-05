@@ -61966,3 +61966,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 안 먹으면 배고플 거 아니야=Không ăn thì sẽ đói
 그렇게 입으면 추울 거 아니야=Bạn sẽ lạnh nếu ăn mặc như vậy
 미리 말해 줬어야 할 거 아니야=Lẽ ra bạn nên nói với tôi trước
+
+# --- 대화 1255: 메신저 자주 쓰는 말 1135 (~던 거) (2026-12-06) ---
+이거 먹던 거야=Đây là món tôi đang ăn
+내가 쓰던 거 줄게=Tôi sẽ đưa cho bạn cái tôi đã từng sử dụng
+하던 거 마저 해=Hãy hoàn thành việc bạn đang làm
+아까 하던 얘기 계속해=Tiếp tục với những gì bạn đã nói trước đó
+어릴 때 살던 동네야=Đây là khu phố tôi sống khi còn nhỏ
