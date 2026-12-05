@@ -31806,3 +31806,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 너무 많이 먹지 말 걸=Saya tidak sepatutnya makan begitu banyak
 늦게까지 놀지 말 걸=Saya tidak sepatutnya tinggal di luar begitu lewat
 그 사람 믿지 말 걸=Saya tidak sepatutnya mempercayai orang itu
+
+# --- 대화 1254: 메신저 자주 쓰는 말 1134 (~ㄹ 거 아니야) (2026-12-06) ---
+그러다 늦을 거 아니야=Pada kadar ini, anda akan terlambat
+말하면 화낼 거 아니야=Kalau saya beritahu awak, awak akan marah
+안 먹으면 배고플 거 아니야=Jika anda tidak makan, anda akan berasa lapar
+그렇게 입으면 추울 거 아니야=Anda akan menjadi sejuk jika anda berpakaian seperti itu
+미리 말해 줬어야 할 거 아니야=Anda sepatutnya memberitahu saya lebih awal

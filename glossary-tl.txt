@@ -27528,3 +27528,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 너무 많이 먹지 말 걸=Dapat pala hindi na lang ako kumain ng marami
 늦게까지 놀지 말 걸=Hindi dapat ako nagtagal sa labas
 그 사람 믿지 말 걸=Hindi dapat ako nagtiwala sa taong iyon
+
+# --- 대화 1254: 메신저 자주 쓰는 말 1134 (~ㄹ 거 아니야) (2026-12-06) ---
+그러다 늦을 거 아니야=Sa bilis na ito, mahuhuli ka na
+말하면 화낼 거 아니야=Kung sasabihin ko, magagalit ka lang
+안 먹으면 배고플 거 아니야=Kung hindi ka kumain, magugutom ka
+그렇게 입으면 추울 거 아니야=Lalamig ka kung ganyan ang pananamit mo
+미리 말해 줬어야 할 거 아니야=Dapat sinabi mo sa akin ng maaga

@@ -43548,3 +43548,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 너무 많이 먹지 말 걸=Eu não deveria ter comido tanto
 늦게까지 놀지 말 걸=Eu não deveria ter ficado fora até tão tarde
 그 사람 믿지 말 걸=Eu não deveria ter confiado naquela pessoa
+
+# --- 대화 1254: 메신저 자주 쓰는 말 1134 (~ㄹ 거 아니야) (2026-12-06) ---
+그러다 늦을 거 아니야=Nesse ritmo você vai se atrasar
+말하면 화낼 거 아니야=Se eu te contar, você só vai ficar com raiva
+안 먹으면 배고플 거 아니야=Se você não comer, ficará com fome
+그렇게 입으면 추울 거 아니야=Você vai sentir frio se se vestir assim
+미리 말해 줬어야 할 거 아니야=Você deveria ter me avisado com antecedência
