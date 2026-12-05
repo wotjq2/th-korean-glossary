@@ -66372,3 +66372,12 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 배달비가 너무 비싸=Les frais de livraison sont trop chers
 최소 주문 금액이 얼마예요=Quel est le montant minimum de commande ?
 벨 누르지 말아 주세요=S'il te plaît, ne sonne pas à la porte
+
+# --- 대화 887: 메신저 자주 쓰는 말 767 (전시회·박물관) (2026-12-05) ---
+전시회 보러 가자=Allons voir une exposition
+박물관 몇 시에 닫아요=A quelle heure ferme le musée?
+사진 촬영 돼요=Puis-je prendre des photos ici ?
+입장료 얼마예요=Quel est le prix d'entrée ?
+오디오 가이드 있어요=Avez-vous un audioguide ?
+작품 진짜 멋있다=L'œuvre d'art est vraiment incroyable
+미술관 데이트 어때=Que diriez-vous d'un rendez-vous dans une galerie d'art ?

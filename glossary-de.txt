@@ -43043,3 +43043,12 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 배달비가 너무 비싸=Die Liefergebühr ist zu teuer
 최소 주문 금액이 얼마예요=Was ist der Mindestbestellwert?
 벨 누르지 말아 주세요=Bitte klingeln Sie nicht an der Tür
+
+# --- 대화 887: 메신저 자주 쓰는 말 767 (전시회·박물관) (2026-12-05) ---
+전시회 보러 가자=Lass uns eine Ausstellung ansehen
+박물관 몇 시에 닫아요=Um vie viel Uhr schließt das Museum zu?
+사진 촬영 돼요=Kann ich hier Fotos machen?
+입장료 얼마예요=Wie hoch ist der Eintrittspreis?
+오디오 가이드 있어요=Haben Sie einen Audioguide?
+작품 진짜 멋있다=Das Kunstwerk ist wirklich erstaunlich
+미술관 데이트 어때=Wie wäre es mit einem Date in einer Kunstgalerie?

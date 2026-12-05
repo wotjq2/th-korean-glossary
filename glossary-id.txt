@@ -56568,3 +56568,12 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 배달비가 너무 비싸=Biaya pengiriman terlalu mahal
 최소 주문 금액이 얼마예요=Berapa jumlah pesanan minimum?
 벨 누르지 말아 주세요=Tolong jangan membunyikan bel pintu
+
+# --- 대화 887: 메신저 자주 쓰는 말 767 (전시회·박물관) (2026-12-05) ---
+전시회 보러 가자=Mari kita pergi melihat pameran
+박물관 몇 시에 닫아요=Jam berapa museumnya tutup?
+사진 촬영 돼요=Bisakah saya mengambil foto di sini?
+입장료 얼마예요=Berapa biaya masuknya?
+오디오 가이드 있어요=Apakah Anda memiliki panduan audio?
+작품 진짜 멋있다=Karya seninya sungguh menakjubkan
+미술관 데이트 어때=Bagaimana kalau kencan di galeri seni?

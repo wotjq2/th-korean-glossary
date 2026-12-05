@@ -39127,3 +39127,12 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 배달비가 너무 비싸=Le spese di consegna sono troppo costose
 최소 주문 금액이 얼마예요=Qual è l'importo minimo dell'ordine?
 벨 누르지 말아 주세요=Per favore, non suonare il campanello
+
+# --- 대화 887: 메신저 자주 쓰는 말 767 (전시회·박물관) (2026-12-05) ---
+전시회 보러 가자=Andiamo a vedere una mostra
+박물관 몇 시에 닫아요=A che ora chiude il museo?
+사진 촬영 돼요=Posso fare foto qui?
+입장료 얼마예요=Quanto costa l'ammissione?
+오디오 가이드 있어요=Hai un'audioguida?
+작품 진짜 멋있다=L'opera d'arte è davvero sorprendente
+미술관 데이트 어때=Che ne dici di un appuntamento in una galleria d'arte?

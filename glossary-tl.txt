@@ -25094,3 +25094,11 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 배달비가 너무 비싸=Masyadong mahal ang delivery fee
 최소 주문 금액이 얼마예요=Ano ang minimum na halaga ng order?
 벨 누르지 말아 주세요=Mangyaring huwag mag-doorbell
+
+# --- 대화 887: 메신저 자주 쓰는 말 767 (전시회·박물관) (2026-12-05) ---
+박물관 몇 시에 닫아요=Anong oras nagsasara ang museo?
+사진 촬영 돼요=Maaari ba akong kumuha ng litrato dito?
+입장료 얼마예요=Magkano ang admission fee?
+오디오 가이드 있어요=Mayroon ka bang gabay sa audio?
+작품 진짜 멋있다=Nakakamangha talaga ang artwork
+미술관 데이트 어때=Paano ang tungkol sa isang petsa sa isang art gallery?
