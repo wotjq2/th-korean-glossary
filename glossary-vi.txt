@@ -59931,3 +59931,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 신고하고 싶어요=Tôi muốn báo cáo việc này với cảnh sát
 사기당한 것 같아요=Tôi nghĩ tôi đã bị lừa
 목격자 있어요=Có nhân chứng nào không?
+
+# --- 대화 957: 메신저 자주 쓰는 말 837 (명절) (2026-12-05) ---
+설날에 고향 가=Bạn có về quê ăn Tết không?
+용돈 받았어=Tôi có một ít tiền tiêu vặt
+차례 지내야 돼=Chúng ta phải tổ chức nghi thức tưởng nhớ tổ tiên

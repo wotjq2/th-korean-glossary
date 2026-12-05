@@ -39584,3 +39584,8 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 신고하고 싶어요=Vorrei denunciare questo alla polizia
 사기당한 것 같아요=Penso di essere stato truffato
 목격자 있어요=Ci sono testimoni?
+
+# --- 대화 957: 메신저 자주 쓰는 말 837 (명절) (2026-12-05) ---
+설날에 고향 가=Andrai a Capodanno nella tua città natale?
+차례 지내야 돼=Dobbiamo celebrare i riti commemorativi ancestrali
+친척들 다 모였어=Tutti i parenti si sono riuniti

@@ -29766,3 +29766,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 신고하고 싶어요=Saya ingin melaporkan perkara ini kepada polis
 사기당한 것 같아요=Saya rasa saya telah ditipu
 목격자 있어요=Adakah terdapat saksi?
+
+# --- 대화 957: 메신저 자주 쓰는 말 837 (명절) (2026-12-05) ---
+설날에 고향 가=Adakah anda akan ke kampung halaman anda untuk Tahun Baru?
+용돈 받았어=Saya mendapat sedikit wang saku
+차례 지내야 돼=Kita perlu mengadakan upacara peringatan nenek moyang
+친척들 다 모였어=Semua saudara mara berkumpul

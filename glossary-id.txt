@@ -57018,3 +57018,9 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 지갑을 도둑맞았어요=Dompet saya dicuri
 신고하고 싶어요=Saya ingin melaporkan hal ini kepada polisi
 목격자 있어요=Apa ada saksinya?
+
+# --- 대화 957: 메신저 자주 쓰는 말 837 (명절) (2026-12-05) ---
+설날에 고향 가=Apakah Anda akan pulang ke kampung halaman untuk Tahun Baru?
+용돈 받았어=Saya mendapat sejumlah uang saku
+차례 지내야 돼=Kita harus mengadakan upacara peringatan leluhur
+친척들 다 모였어=Semua kerabat berkumpul

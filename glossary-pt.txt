@@ -41493,3 +41493,9 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 지갑을 도둑맞았어요=Roubaram a minha carteira
 신고하고 싶어요=Eu gostaria de denunciar isso à polícia
 목격자 있어요=Existe alguma testemunha?
+
+# --- 대화 957: 메신저 자주 쓰는 말 837 (명절) (2026-12-05) ---
+설날에 고향 가=Você vai para sua cidade natal no Ano Novo?
+용돈 받았어=Eu tenho algum dinheiro de bolso
+차례 지내야 돼=Temos que realizar os ritos memoriais ancestrais
+친척들 다 모였어=Todos os parentes se reuniram

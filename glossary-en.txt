@@ -72606,3 +72606,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 신고하고 싶어요=I would like to report this to the police
 사기당한 것 같아요=I think I've been scammed
 목격자 있어요=Are there any witnesses?
+
+# --- 대화 957: 메신저 자주 쓰는 말 837 (명절) (2026-12-05) ---
+설날에 고향 가=Are you going to your hometown for New Year's?
+용돈 받았어=I got some pocket money
+차례 지내야 돼=We have to hold the ancestral memorial rites
+친척들 다 모였어=All the relatives got together
