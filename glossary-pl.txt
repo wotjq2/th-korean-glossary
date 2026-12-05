@@ -42555,3 +42555,9 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 도서관 회원 카드 만들고 싶어요=Chciałbym otrzymać kartę biblioteczną
 몇 권까지 빌릴 수 있어요=Ile książek mogę wypożyczyć?
 이 책 어디 있어요=Gdzie jest ta książka?
+
+# --- 대화 1010: 메신저 자주 쓰는 말 890 (세탁소·수리) (2026-12-05) ---
+얼룩 지워져요=Czy mogą Państwo wywabić tę plamę?
+폰 수리 맡겼어=Oddałem telefon do naprawy
+수리비 얼마나 나와요=Ile będzie kosztować naprawa?
+고칠 수 있어요=Czy możesz to naprawić?

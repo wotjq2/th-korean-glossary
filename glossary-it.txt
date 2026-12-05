@@ -39897,3 +39897,9 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 도서관 회원 카드 만들고 싶어요=Vorrei prendere la tessera della biblioteca
 몇 권까지 빌릴 수 있어요=Quanti libri posso prendere in prestito?
 이 책 어디 있어요=Dov'è questo libro?
+
+# --- 대화 1010: 메신저 자주 쓰는 말 890 (세탁소·수리) (2026-12-05) ---
+얼룩 지워져요=Si può eliminare questa macchia?
+폰 수리 맡겼어=Ho portato il mio telefono in riparazione
+수리비 얼마나 나와요=Quanto costerà la riparazione?
+고칠 수 있어요=Puoi aggiustarlo?

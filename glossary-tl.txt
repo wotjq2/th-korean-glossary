@@ -25836,3 +25836,8 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 도서관 회원 카드 만들고 싶어요=Gusto kong kumuha ng library card
 몇 권까지 빌릴 수 있어요=Ilang libro ang maaari kong hiramin?
 이 책 어디 있어요=Nasaan ang librong ito?
+
+# --- 대화 1010: 메신저 자주 쓰는 말 890 (세탁소·수리) (2026-12-05) ---
+얼룩 지워져요=Maaalis mo ba ang mantsa na ito?
+수리비 얼마나 나와요=Magkano ang gastos sa pag-aayos?
+고칠 수 있어요=Maaari mo bang ayusin ito?

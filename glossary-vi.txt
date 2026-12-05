@@ -60242,3 +60242,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 도서관 회원 카드 만들고 싶어요=Tôi muốn nhận thẻ thư viện
 몇 권까지 빌릴 수 있어요=Tôi có thể mượn bao nhiêu cuốn sách?
 이 책 어디 있어요=Cuốn sách này ở đâu?
+
+# --- 대화 1010: 메신저 자주 쓰는 말 890 (세탁소·수리) (2026-12-05) ---
+얼룩 지워져요=Bạn có thể tẩy vết bẩn này được không?
+폰 수리 맡겼어=Tôi đã mang điện thoại đi sửa
+수리비 얼마나 나와요=Chi phí sửa chữa sẽ là bao nhiêu?
+고칠 수 있어요=Bạn có thể sửa nó được không?

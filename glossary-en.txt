@@ -72928,3 +72928,9 @@ TV 보다가 잠들었어=I fell asleep watching TV
 도서관 회원 카드 만들고 싶어요=I'd like to get a library card
 몇 권까지 빌릴 수 있어요=How many books can I borrow?
 이 책 어디 있어요=Where is this book?
+
+# --- 대화 1010: 메신저 자주 쓰는 말 890 (세탁소·수리) (2026-12-05) ---
+얼룩 지워져요=Can you get this stain out?
+폰 수리 맡겼어=I took my phone in for repair
+수리비 얼마나 나와요=How much will the repair cost?
+고칠 수 있어요=Can you fix it?

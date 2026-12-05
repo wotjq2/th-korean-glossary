@@ -57330,3 +57330,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 도서관 회원 카드 만들고 싶어요=Saya ingin mendapatkan kartu perpustakaan
 몇 권까지 빌릴 수 있어요=Berapa banyak buku yang bisa saya pinjam?
 이 책 어디 있어요=Dimana buku ini?
+
+# --- 대화 1010: 메신저 자주 쓰는 말 890 (세탁소·수리) (2026-12-05) ---
+얼룩 지워져요=Bisakah kamu menghilangkan noda ini?
+폰 수리 맡겼어=Aku membawa ponselku untuk diperbaiki
+수리비 얼마나 나와요=Berapa biaya perbaikannya?
+고칠 수 있어요=Bisakah Anda memperbaikinya?
