@@ -28746,3 +28746,11 @@ PC방 가자=Maglaro tayo sa internet cafe
 해외로 보낼 수 있어요=Maaari ko bang ipadala ito sa ibang bansa?
 상자 안에 뭐가 들었어요=Ano ang nasa loob ng kahon?
 이 주소로 보내 주세요=Mangyaring ipadala ito sa address na ito
+
+# --- 대화 1414: 메신저 자주 쓰는 말 1294 (편지·엽서) (2026-12-06) ---
+편지 써 줄게=susulatan kita ng sulat
+여행지에서 엽서 보냈어=Nagpadala ako ng postcard mula sa aking paglalakbay
+손편지 받았어=Nakakuha ako ng sulat kamay
+편지 읽고 울었어=Naiyak ako pagkatapos kong basahin ang sulat
+우표 어디서 사요=Saan ako makakabili ng mga selyo?
+요즘 누가 편지를 써=Sino ang nagsusulat ng mga liham ngayon?

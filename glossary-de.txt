@@ -46767,3 +46767,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 상자 안에 뭐가 들었어요=Was ist in der Box?
 우편 요금이 얼마예요=Wie hoch ist das Porto?
 이 주소로 보내 주세요=Bitte senden Sie es an diese Adresse
+
+# --- 대화 1414: 메신저 자주 쓰는 말 1294 (편지·엽서) (2026-12-06) ---
+편지 써 줄게=Ich werde dir einen Brief schreiben
+여행지에서 엽서 보냈어=Ich habe eine Postkarte von meiner Reise geschickt
+손편지 받았어=Ich habe einen handgeschriebenen Brief bekommen
+편지 읽고 울었어=Ich weinte, nachdem ich den Brief gelesen hatte
+우표 어디서 사요=Wo kann ich Briefmarken kaufen?
+요즘 누가 편지를 써=Wer schreibt heutzutage Briefe?

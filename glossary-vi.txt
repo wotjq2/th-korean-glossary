@@ -63168,3 +63168,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 상자 안에 뭐가 들었어요=Bên trong hộp có gì?
 우편 요금이 얼마예요=Bưu phí là bao nhiêu?
 이 주소로 보내 주세요=Xin vui lòng gửi nó đến địa chỉ này
+
+# --- 대화 1414: 메신저 자주 쓰는 말 1294 (편지·엽서) (2026-12-06) ---
+편지 써 줄게=Tôi sẽ viết cho bạn một lá thư
+여행지에서 엽서 보냈어=Tôi đã gửi một tấm bưu thiếp từ chuyến đi của tôi
+손편지 받았어=Tôi nhận được một lá thư viết tay
+편지 읽고 울었어=Tôi đã khóc sau khi đọc lá thư
+우표 어디서 사요=Tôi có thể mua tem ở đâu?
+요즘 누가 편지를 써=Ai viết thư những ngày này?

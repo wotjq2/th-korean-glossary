@@ -33021,3 +33021,10 @@ PC방 가자=Jom main game kat internet cafe
 해외로 보낼 수 있어요=Bolehkah saya menghantarnya ke luar negara?
 상자 안에 뭐가 들었어요=Apa yang ada di dalam kotak?
 이 주소로 보내 주세요=Sila hantar ke alamat ini
+
+# --- 대화 1414: 메신저 자주 쓰는 말 1294 (편지·엽서) (2026-12-06) ---
+편지 써 줄게=Saya akan menulis surat kepada anda
+여행지에서 엽서 보냈어=Saya menghantar poskad dari perjalanan saya
+손편지 받았어=Saya mendapat surat tulisan tangan
+편지 읽고 울었어=Saya menangis selepas membaca surat itu
+우표 어디서 사요=Di mana saya boleh membeli setem?

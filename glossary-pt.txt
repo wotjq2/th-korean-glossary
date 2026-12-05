@@ -44772,3 +44772,11 @@ PC방 가자=Vamos jogar no cibercafé
 상자 안에 뭐가 들었어요=O que há dentro da caixa?
 우편 요금이 얼마예요=Quanto custa a postagem?
 이 주소로 보내 주세요=Por favor envie para este endereço
+
+# --- 대화 1414: 메신저 자주 쓰는 말 1294 (편지·엽서) (2026-12-06) ---
+편지 써 줄게=Eu vou te escrever uma carta
+여행지에서 엽서 보냈어=Enviei um cartão postal da minha viagem
+손편지 받았어=Recebi uma carta manuscrita
+편지 읽고 울었어=Eu chorei depois de ler a carta
+우표 어디서 사요=Onde posso comprar selos?
+요즘 누가 편지를 써=Quem escreve cartas hoje em dia?

@@ -70109,3 +70109,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 상자 안에 뭐가 들었어요=Qu'y a-t-il à l'intérieur de la boîte ?
 우편 요금이 얼마예요=Combien coûtent les frais de port ?
 이 주소로 보내 주세요=Merci de l'envoyer à cette adresse
+
+# --- 대화 1414: 메신저 자주 쓰는 말 1294 (편지·엽서) (2026-12-06) ---
+편지 써 줄게=je t'écrirai une lettre
+여행지에서 엽서 보냈어=J'ai envoyé une carte postale de mon voyage
+손편지 받았어=J'ai reçu une lettre manuscrite
+편지 읽고 울었어=J'ai pleuré après avoir lu la lettre
+우표 어디서 사요=Où puis-je acheter des timbres ?
+요즘 누가 편지를 써=Qui écrit des lettres de nos jours ?

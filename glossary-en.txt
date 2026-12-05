@@ -75947,3 +75947,11 @@ PC방 가자=Let's go play games at the internet cafe
 상자 안에 뭐가 들었어요=What is inside the box?
 우편 요금이 얼마예요=How much is the postage?
 이 주소로 보내 주세요=Please send it to this address
+
+# --- 대화 1414: 메신저 자주 쓰는 말 1294 (편지·엽서) (2026-12-06) ---
+편지 써 줄게=I will write you a letter
+여행지에서 엽서 보냈어=I sent a postcard from my trip
+손편지 받았어=I got a handwritten letter
+편지 읽고 울었어=I cried after reading the letter
+우표 어디서 사요=Where can I buy stamps?
+요즘 누가 편지를 써=Who writes letters these days?

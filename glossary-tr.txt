@@ -39425,3 +39425,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 상자 안에 뭐가 들었어요=Kutunun içinde ne var?
 우편 요금이 얼마예요=Posta ücreti ne kadar?
 이 주소로 보내 주세요=Lütfen bu adrese gönderin
+
+# --- 대화 1414: 메신저 자주 쓰는 말 1294 (편지·엽서) (2026-12-06) ---
+편지 써 줄게=sana bir mektup yazacağım
+여행지에서 엽서 보냈어=Seyahatimden bir kartpostal gönderdim
+손편지 받았어=El yazısıyla yazılmış bir mektup aldım
+편지 읽고 울었어=Mektubu okuduktan sonra ağladım
+우표 어디서 사요=Pulları nereden satın alabilirim?
+요즘 누가 편지를 써=Bugünlerde kim mektup yazıyor?
