@@ -42720,3 +42720,8 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 다리 아파 죽겠어=Bardzo bolą mnie nogi
 귀찮아 죽겠어=To taki kłopot
 추워 죽겠어=Jest lodowato
+
+# --- 대화 1037: 메신저 자주 쓰는 말 917 (~ㄴ다고 해서) (2026-12-05) ---
+바쁘다고 해서 밥을 굶으면 안 돼=Bycie zajętym nie jest powodem do pomijania posiłków
+싸웠다고 해서 헤어지는 건 아니야=To, że się kłócimy, nie oznacza, że się rozstajemy
+외국인이라고 해서 다 영어 하는 건 아니야=Nie każdy cudzoziemiec mówi po angielsku

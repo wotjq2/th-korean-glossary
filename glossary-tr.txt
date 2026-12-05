@@ -36652,3 +36652,8 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 집에 가고 싶어 죽겠어=Eve gitmek için ölüyorum
 다리 아파 죽겠어=Bacaklarım çok ağrıyor
 떨려 죽겠어=çok gerginim
+
+# --- 대화 1037: 메신저 자주 쓰는 말 917 (~ㄴ다고 해서) (2026-12-05) ---
+바쁘다고 해서 밥을 굶으면 안 돼=Meşgul olmak öğün atlamak için bir neden değildir
+싸웠다고 해서 헤어지는 건 아니야=Kavga etmemiz ayrılacağımız anlamına gelmez
+외국인이라고 해서 다 영어 하는 건 아니야=Her yabancı İngilizce konuşmuyor
