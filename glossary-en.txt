@@ -73574,3 +73574,13 @@ TV 보다가 잠들었어=I fell asleep watching TV
 계단으로 가자=Let's take the stairs
 엘리베이터에 갇혔어=I am stuck in the elevator
 주차 도장 찍어 주세요=Please stamp my parking ticket
+
+# --- 대화 1106: 메신저 자주 쓰는 말 986 (기차역) (2026-12-05) ---
+기차표 어디서 사요=Where do I buy a train ticket?
+몇 번 플랫폼이에요=Which platform is it?
+이 기차 방콕 가요=Does this train go to Bangkok?
+침대칸으로 주세요=A sleeper berth, please
+기차가 연착됐대=They say the train is delayed
+다음 기차는 몇 시예요=What time is the next train?
+식당칸 있어요=Is there a dining car?
+여기 제 자리인데요=I think this is my seat

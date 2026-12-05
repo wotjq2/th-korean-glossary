@@ -43190,3 +43190,12 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 계단으로 가자=Chodźmy po schodach
 엘리베이터에 갇혔어=Utknęłam w windzie
 주차 도장 찍어 주세요=Proszę o stemplowanie mojego biletu parkingowego
+
+# --- 대화 1106: 메신저 자주 쓰는 말 986 (기차역) (2026-12-05) ---
+기차표 어디서 사요=Gdzie kupię bilet na pociąg?
+몇 번 플랫폼이에요=Która to platforma?
+이 기차 방콕 가요=Czy ten pociąg jedzie do Bangkoku?
+기차가 연착됐대=Mówią, że pociąg jest opóźniony
+다음 기차는 몇 시예요=O której godzinie jest następny pociąg?
+식당칸 있어요=Czy jest wagon restauracyjny?
+여기 제 자리인데요=Myślę, że to jest moje miejsce

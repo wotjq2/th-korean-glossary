@@ -30700,3 +30700,13 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 계단으로 가자=Jom naik tangga
 엘리베이터에 갇혔어=Saya terperangkap dalam lif
 주차 도장 찍어 주세요=Tolong cop tiket parking saya
+
+# --- 대화 1106: 메신저 자주 쓰는 말 986 (기차역) (2026-12-05) ---
+기차표 어디서 사요=Di mana saya boleh membeli tiket kereta api?
+몇 번 플랫폼이에요=Platform mana itu?
+이 기차 방콕 가요=Adakah kereta api ini pergi ke Bangkok?
+침대칸으로 주세요=Tempat tidur, tolong
+기차가 연착됐대=Mereka mengatakan kereta api ditangguhkan
+다음 기차는 몇 시예요=Pukul berapa kereta api seterusnya?
+식당칸 있어요=Adakah terdapat kereta makan?
+여기 제 자리인데요=Saya rasa ini tempat duduk saya

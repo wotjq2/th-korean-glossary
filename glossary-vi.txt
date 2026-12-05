@@ -60860,3 +60860,13 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 계단으로 가자=Hãy đi cầu thang bộ
 엘리베이터에 갇혔어=Tôi bị kẹt trong thang máy
 주차 도장 찍어 주세요=Vui lòng đóng dấu vé đậu xe của tôi
+
+# --- 대화 1106: 메신저 자주 쓰는 말 986 (기차역) (2026-12-05) ---
+기차표 어디서 사요=Tôi mua vé tàu ở đâu?
+몇 번 플랫폼이에요=Đó là nền tảng nào?
+이 기차 방콕 가요=Tàu này có đi đến Bangkok không?
+침대칸으로 주세요=Xin cho một giường ngủ
+기차가 연착됐대=Họ nói tàu bị trễ
+다음 기차는 몇 시예요=Chuyến tàu tiếp theo khởi hành lúc mấy giờ?
+식당칸 있어요=Có toa ăn uống không?
+여기 제 자리인데요=Tôi nghĩ đây là chỗ ngồi của tôi

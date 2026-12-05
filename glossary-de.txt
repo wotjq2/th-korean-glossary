@@ -44439,3 +44439,13 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 계단으로 가자=Lass uns die Treppe nehmen
 엘리베이터에 갇혔어=Ich stecke im Aufzug fest
 주차 도장 찍어 주세요=Bitte stempeln Sie mein Parkticket ab
+
+# --- 대화 1106: 메신저 자주 쓰는 말 986 (기차역) (2026-12-05) ---
+기차표 어디서 사요=Wo kaufe ich ein Bahnticket?
+몇 번 플랫폼이에요=Um welche Plattform handelt es sich?
+이 기차 방콕 가요=Fährt dieser Zug nach Bangkok?
+침대칸으로 주세요=Ein Schlafplatz, bitte
+기차가 연착됐대=Sie sagen, der Zug habe Verspätung
+다음 기차는 몇 시예요=Wann fährt der nächste Zug?
+식당칸 있어요=Gibt es einen Speisewagen?
+여기 제 자리인데요=Ich glaube, das ist mein Platz

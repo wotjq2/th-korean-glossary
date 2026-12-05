@@ -26442,3 +26442,12 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 계단으로 가자=Umakyat tayo sa hagdan
 엘리베이터에 갇혔어=Natigilan ako sa elevator
 주차 도장 찍어 주세요=Pakitatak ang aking tiket sa paradahan
+
+# --- 대화 1106: 메신저 자주 쓰는 말 986 (기차역) (2026-12-05) ---
+기차표 어디서 사요=Saan ako bibili ng tiket sa tren?
+몇 번 플랫폼이에요=Aling platform ito?
+이 기차 방콕 가요=Pupunta ba ang tren na ito sa Bangkok?
+침대칸으로 주세요=Isang sleeper berth, pakiusap
+다음 기차는 몇 시예요=Anong oras ang susunod na tren?
+식당칸 있어요=Mayroon bang dining car?
+여기 제 자리인데요=Sa tingin ko ito ang upuan ko
