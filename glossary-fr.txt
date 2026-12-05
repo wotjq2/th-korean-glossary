@@ -68491,3 +68491,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 사람은 누구나 실수하는 법이야=Tout le monde fait des erreurs
 힘든 일 뒤엔 좋은 일이 오는 법이야=Les bonnes choses arrivent après des moments difficiles
 급할수록 실수하는 법이야=Plus tu te précipites, plus tu fais d'erreurs
+
+# --- 대화 1202: 메신저 자주 쓰는 말 1082 (~라든가) (2026-12-06) ---
+커피라든가 차라든가 아무거나 줘=Donne-moi n'importe quoi, comme du café ou du thé
+과일이라든가 채소를 많이 먹어=Mangez beaucoup de choses comme des fruits et des légumes
+전화라든가 문자라도 좀 해=Au moins, appelle ou envoie un SMS ou quelque chose du genre
+주말에 영화라든가 보러 갈까=On va voir un film ou autre chose ce week-end ?
+아프다든가 하면 바로 말해=Si tu te sens malade ou quoi que ce soit, dis-le-moi tout de suite
