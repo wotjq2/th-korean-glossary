@@ -70131,3 +70131,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 구명조끼 입어=Mettez un gilet de sauvetage
 파도 풀 재밌다=La piscine à vagues est amusante
 온천물이 너무 뜨거워=L'eau de la source chaude est trop chaude
+
+# --- 대화 1417: 메신저 자주 쓰는 말 1297 (한옥·템플스테이) (2026-12-06) ---
+한옥 마을 가 보자=Visitons le village traditionnel coréen
+한옥에서 하룻밤 자 보고 싶어=Je veux passer une nuit dans une maison traditionnelle coréenne
+템플스테이 해 보고 싶어=Je veux essayer de passer la nuit dans un temple bouddhiste
+새벽 네 시에 일어나야 돼=Nous devons nous lever à quatre heures du matin
+절밥이 생각보다 맛있어=La nourriture du temple est plus savoureuse que je ne le pensais
+마음이 편안해졌어=Je me sens en paix maintenant
+한복 입고 사진 찍자=Prenons des photos en portant un hanbok

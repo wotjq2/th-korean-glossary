@@ -60282,3 +60282,12 @@ PC방 가자=Ayo main game di warnet
 구명조끼 입어=Kenakan jaket pelampung
 파도 풀 재밌다=Kolam ombak itu menyenangkan
 온천물이 너무 뜨거워=Air panasnya terlalu panas
+
+# --- 대화 1417: 메신저 자주 쓰는 말 1297 (한옥·템플스테이) (2026-12-06) ---
+한옥 마을 가 보자=Mari mengunjungi desa rumah tradisional Korea
+한옥에서 하룻밤 자 보고 싶어=Saya ingin bermalam di rumah tradisional Korea
+템플스테이 해 보고 싶어=Saya ingin mencoba bermalam di kuil Budha
+새벽 네 시에 일어나야 돼=Kita harus bangun jam empat pagi
+절밥이 생각보다 맛있어=Makanan kuil lebih enak dari yang saya kira
+마음이 편안해졌어=Saya merasa damai sekarang
+한복 입고 사진 찍자=Ayo berfoto memakai hanbok

@@ -33040,3 +33040,12 @@ PC방 가자=Jom main game kat internet cafe
 구명조끼 입어=Pakai jaket keselamatan
 파도 풀 재밌다=Kolam ombak itu menyeronokkan
 온천물이 너무 뜨거워=Air mata air panas terlalu panas
+
+# --- 대화 1417: 메신저 자주 쓰는 말 1297 (한옥·템플스테이) (2026-12-06) ---
+한옥 마을 가 보자=Jom melawat kampung rumah tradisional Korea
+한옥에서 하룻밤 자 보고 싶어=Saya ingin bermalam di rumah tradisional Korea
+템플스테이 해 보고 싶어=Saya ingin mencuba bermalam di kuil Buddha
+새벽 네 시에 일어나야 돼=Kita kena bangun pukul empat pagi
+절밥이 생각보다 맛있어=Makanan kuil lebih sedap daripada yang saya sangka
+마음이 편안해졌어=Saya rasa tenang sekarang
+한복 입고 사진 찍자=Jom bergambar pakai hanbok
