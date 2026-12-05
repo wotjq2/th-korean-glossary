@@ -35813,3 +35813,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 결국 헤어졌대=Sonunda ayrıldık diyorlar
 결국 다 내가 했어=Sonunda hepsini kendim yaptım
 겨우 이거 하려고 불렀어=Beni buraya bunun için mi çağırdın?
+
+# --- 대화 898: 메신저 자주 쓰는 말 778 (~거든요) (2026-12-05) ---
+제가 오늘 좀 바쁘거든요=bugün biraz meşgulüm
+제가 몰랐거든요=bilmiyordum
+제가 매운 걸 못 먹거든요=Baharatlı yemek yiyemiyorum
+제가 지금 밖이거든요=şu an dışarıdayım
+제가 한국어를 잘 못하거든요=Korecem pek iyi değil

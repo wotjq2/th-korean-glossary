@@ -25175,3 +25175,7 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 결국 헤어졌대=Naghiwalay daw sila sa huli
 결국 다 내가 했어=Sa huli, ginawa ko ang lahat sa aking sarili
 겨우 이거 하려고 불렀어=Pinatawag mo ako dito para lang dito?
+
+# --- 대화 898: 메신저 자주 쓰는 말 778 (~거든요) (2026-12-05) ---
+제가 매운 걸 못 먹거든요=Hindi ako makakain ng maanghang na pagkain
+제가 한국어를 잘 못하거든요=Hindi masyadong magaling ang Korean ko

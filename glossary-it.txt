@@ -39209,3 +39209,10 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 결국 헤어졌대=Dicono che alla fine si sono lasciati
 결국 다 내가 했어=Alla fine ho fatto tutto da solo
 겨우 이거 하려고 불렀어=Mi hai chiamato qui solo per questo?
+
+# --- 대화 898: 메신저 자주 쓰는 말 778 (~거든요) (2026-12-05) ---
+제가 오늘 좀 바쁘거든요=Sono un po' occupato oggi
+여기 처음이거든요=È la mia prima volta qui
+제가 매운 걸 못 먹거든요=Non posso mangiare cibo piccante
+제가 지금 밖이거든요=Sono fuori proprio adesso
+제가 한국어를 잘 못하거든요=Il mio coreano non è molto buono
