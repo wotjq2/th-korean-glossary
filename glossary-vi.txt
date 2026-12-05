@@ -59443,3 +59443,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 갑자기 돌아가셔서 너무 놀랐어=Tôi quá sốc khi họ qua đời đột ngột
 뭐 도울 일 있으면 말해=Nếu tôi có thể làm được điều gì, hãy nói với tôi
 검은 옷 입고 가야 돼=Tôi phải mặc quần áo màu đen
+
+# --- 대화 881: 메신저 자주 쓰는 말 761 (대학 생활) (2026-12-05) ---
+과제 마감이 내일이야=Bài tập sẽ đến hạn vào ngày mai
+조별 과제 너무 힘들어=Các dự án nhóm rất khó khăn
+휴학하기로 했어=Tôi quyết định nghỉ học
+학점 잘 나왔어=Tôi đạt điểm cao
+기숙사 들어가게 됐어=Tôi đã có được một chỗ trong ký túc xá

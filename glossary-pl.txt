@@ -41767,3 +41767,8 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 많이 힘들겠다=To musi być dla ciebie bardzo trudne
 뭐 도울 일 있으면 말해=Jeśli jest coś, co mogę zrobić, powiedz mi
 검은 옷 입고 가야 돼=Muszę nosić czarne ubrania
+
+# --- 대화 881: 메신저 자주 쓰는 말 761 (대학 생활) (2026-12-05) ---
+조별 과제 너무 힘들어=Projekty grupowe są bardzo trudne
+휴학하기로 했어=Postanowiłem zrobić sobie przerwę od szkoły
+기숙사 들어가게 됐어=Dostałem miejsce w akademiku

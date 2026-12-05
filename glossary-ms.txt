@@ -29270,3 +29270,10 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 갑자기 돌아가셔서 너무 놀랐어=Saya sangat terkejut kerana mereka meninggal dunia secara tiba-tiba
 뭐 도울 일 있으면 말해=Jika ada apa-apa yang boleh saya lakukan, beritahu saya
 검은 옷 입고 가야 돼=Saya perlu memakai pakaian hitam
+
+# --- 대화 881: 메신저 자주 쓰는 말 761 (대학 생활) (2026-12-05) ---
+과제 마감이 내일이야=Tugasan akan tamat esok
+조별 과제 너무 힘들어=Projek kumpulan sangat sukar
+휴학하기로 했어=Saya memutuskan untuk berehat dari sekolah
+학점 잘 나왔어=Saya mendapat gred yang baik
+기숙사 들어가게 됐어=Saya mendapat tempat di asrama

@@ -66399,3 +66399,10 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 갑자기 돌아가셔서 너무 놀랐어=Me sorprendió tanto que fallecieron repentinamente.
 뭐 도울 일 있으면 말해=Si hay algo que pueda hacer, dímelo.
 검은 옷 입고 가야 돼=tengo que usar ropa negra
+
+# --- 대화 881: 메신저 자주 쓰는 말 761 (대학 생활) (2026-12-05) ---
+과제 마감이 내일이야=La tarea vence mañana
+조별 과제 너무 힘들어=Los proyectos grupales son muy difíciles.
+휴학하기로 했어=Decidí tomarme un descanso de la escuela.
+학점 잘 나왔어=saqué buenas notas
+기숙사 들어가게 됐어=Conseguí un lugar en el dormitorio
