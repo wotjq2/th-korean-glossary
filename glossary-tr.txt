@@ -36854,3 +36854,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 학교 가는 길에 친구 만났어=Okula giderken bir arkadaşımla karşılaştım
 가는 길에 편의점 들르자=Yolda bir markete uğrayalım
 집에 오는 길에 비 맞았어=Eve giderken yağmura yakalandım
+
+# --- 대화 1069: 메신저 자주 쓰는 말 949 (~다 보니) (2026-12-05) ---
+하다 보니 재밌더라=Devam ettim ve eğlenceli olduğu ortaya çıktı
+살다 보니 별일이 다 있네=Hayatta her türlü tuhaf şey olur
+얘기하다 보니 시간 가는 줄 몰랐어=Konuşuyorduk ve zamanın nasıl geçtiğini anlamadık
+먹다 보니 다 먹어 버렸어=Yemeye devam ettim ve hepsini bitirdim
+걷다 보니 여기까지 왔네=Yürümeye devam ettik ve buraya kadar geldik

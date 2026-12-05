@@ -67505,3 +67505,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 학교 가는 길에 친구 만났어=J'ai rencontré un ami sur le chemin de l'école
 가는 길에 편의점 들르자=Arrêtons-nous dans un dépanneur en chemin
 집에 오는 길에 비 맞았어=J'ai été pris sous la pluie en rentrant chez moi
+
+# --- 대화 1069: 메신저 자주 쓰는 말 949 (~다 보니) (2026-12-05) ---
+하다 보니 재밌더라=J'ai continué et ça s'est avéré amusant
+살다 보니 별일이 다 있네=Toutes sortes de choses étranges arrivent dans la vie
+얘기하다 보니 시간 가는 줄 몰랐어=Nous parlions et avons perdu la notion du temps
+먹다 보니 다 먹어 버렸어=J'ai continué à manger et j'ai tout fini
+걷다 보니 여기까지 왔네=Nous avons continué à marcher et avons fini jusqu'ici
