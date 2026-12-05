@@ -61946,3 +61946,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 자꾸 웃음이 나=Tôi không thể ngừng cười
 자꾸 물어보지 마=Đừng hỏi đi hỏi lại tôi nữa
 자꾸 핑계 대지 마=Đừng lúc nào cũng viện cớ
+
+# --- 대화 1252: 메신저 자주 쓰는 말 1132 (제발) (2026-12-06) ---
+제발 조용히 좀 해=Làm ơn hãy im lặng
+이번엔 제발 늦지 마=Xin đừng đến muộn lần này
+제발 비가 안 왔으면 좋겠다=Tôi thực sự hy vọng trời không mưa
+제발 합격했으면=Tôi thực sự hy vọng tôi đã vượt qua

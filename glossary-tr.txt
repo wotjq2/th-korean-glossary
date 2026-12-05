@@ -38200,3 +38200,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 자꾸 웃음이 나=Gülmeyi bırakamıyorum
 자꾸 물어보지 마=Bana tekrar tekrar sormayı bırak
 자꾸 핑계 대지 마=Sürekli bahane üretmeyi bırakın
+
+# --- 대화 1252: 메신저 자주 쓰는 말 1132 (제발) (2026-12-06) ---
+제발 조용히 좀 해=Lütfen sessiz ol
+제발 부탁이야=sana yalvarıyorum
+이번엔 제발 늦지 마=Lütfen bu sefer geç kalmayın
+제발 비가 안 왔으면 좋겠다=Umarım gerçekten yağmur yağmaz
+제발 합격했으면=Umarım gerçekten geçmişimdir

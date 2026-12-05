@@ -31792,3 +31792,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 자꾸 웃음이 나=Saya tidak boleh berhenti ketawa
 자꾸 물어보지 마=Berhenti bertanya saya berulang kali
 자꾸 핑계 대지 마=Berhenti membuat alasan sepanjang masa
+
+# --- 대화 1252: 메신저 자주 쓰는 말 1132 (제발) (2026-12-06) ---
+제발 조용히 좀 해=Tolong, diam saja
+제발 부탁이야=Saya merayu awak
+이번엔 제발 늦지 마=Tolong jangan lewat kali ini
+제발 비가 안 왔으면 좋겠다=Saya sangat berharap ia tidak hujan
+제발 합격했으면=Saya sangat berharap saya lulus
