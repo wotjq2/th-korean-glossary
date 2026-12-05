@@ -62235,3 +62235,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 당장은 돈이 없어=Hiện tại tôi không có tiền
 당장 내일부터 시작하자=Hãy bắt đầu ngay từ ngày mai
 당장 급한 건 아니야=Hiện tại việc đó không khẩn cấp
+
+# --- 대화 1291: 메신저 자주 쓰는 말 1171 (새삼) (2026-12-06) ---
+새삼 고마워=Tôi biết ơn bạn một lần nữa
+새삼 엄마 생각이 나=Tôi lại nghĩ về mẹ tôi lần nữa
+새삼스럽게 왜 그래=Tại sao bạn lại đưa ra điều đó vào lúc này?
+새삼 느꼈어=Tôi cảm thấy tất cả một lần nữa
+새삼 시간이 빠르다는 걸 느껴=Một lần nữa tôi cảm thấy thời gian trôi nhanh thế nào
+이제 와서 새삼 뭘 그래=Tại sao bây giờ lại làm ầm ĩ về chuyện đó

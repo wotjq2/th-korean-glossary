@@ -41920,3 +41920,8 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 당장은 돈이 없어=Non ho soldi al momento
 당장 내일부터 시작하자=Cominciamo subito, da domani
 당장 급한 건 아니야=Non è urgente in questo momento
+
+# --- 대화 1291: 메신저 자주 쓰는 말 1171 (새삼) (2026-12-06) ---
+새삼 고마워=Vi sono grato ancora una volta
+새삼 엄마 생각이 나=Penso di nuovo a mia madre
+새삼 시간이 빠르다는 걸 느껴=Sento ancora una volta quanto velocemente passa il tempo

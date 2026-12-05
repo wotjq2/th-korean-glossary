@@ -38490,3 +38490,8 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 당장은 돈이 없어=şu anda param yok
 당장 내일부터 시작하자=Yarından itibaren hemen başlayalım
 당장 급한 건 아니야=Şu anda acil değil
+
+# --- 대화 1291: 메신저 자주 쓰는 말 1171 (새삼) (2026-12-06) ---
+새삼 고마워=Sizlere tekrar tekrar minnettarım
+새삼스럽게 왜 그래=Bunu neden şimdi gündeme getiriyorsun?
+새삼 시간이 빠르다는 걸 느껴=Zamanın ne kadar hızlı geçtiğini bir kez daha hissettim
