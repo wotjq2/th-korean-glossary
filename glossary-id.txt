@@ -60218,3 +60218,7 @@ PC방 가자=Ayo main game di warnet
 # --- 대화 1406: 메신저 자주 쓰는 말 1286 (신기·황당·당황) (2026-12-06) ---
 처음 보는 거야=Ini pertama kalinya saya melihat ini
 갑자기 물어봐서 당황했어=Aku jadi bingung karena kamu bertanya begitu tiba-tiba
+
+# --- 대화 1407: 메신저 자주 쓰는 말 1287 (아쉽다) (2026-12-06) ---
+시간이 너무 빨리 갔어=Waktu berlalu begitu cepat
+조금만 더 있다 가=Tinggallah sedikit lebih lama sebelum Anda pergi

@@ -45463,3 +45463,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 너무 당황했어=Byłem bardzo zdenerwowany
 처음 보는 거야=Widzę to po raz pierwszy
 갑자기 물어봐서 당황했어=Zdenerwowałem się, bo tak nagle zapytałeś
+
+# --- 대화 1407: 메신저 자주 쓰는 말 1287 (아쉽다) (2026-12-06) ---
+벌써 가야 돼=Czy musisz już wychodzić?
+시간이 너무 빨리 갔어=Czas mijał bardzo szybko
+조금만 더 있다 가=Zostań trochę dłużej, zanim odejdziesz

@@ -75903,3 +75903,8 @@ PC방 가자=Let's go play games at the internet cafe
 너무 당황했어=I was so flustered
 처음 보는 거야=This is the first time I have seen this
 갑자기 물어봐서 당황했어=I got flustered because you asked so suddenly
+
+# --- 대화 1407: 메신저 자주 쓰는 말 1287 (아쉽다) (2026-12-06) ---
+벌써 가야 돼=Do you have to leave already?
+시간이 너무 빨리 갔어=Time went by so fast
+조금만 더 있다 가=Stay a little longer before you go

@@ -70065,3 +70065,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 진짜 황당하네=C'est tellement absurde que je reste sans voix
 처음 보는 거야=C'est la première fois que je vois ça
 갑자기 물어봐서 당황했어=J'ai été énervé parce que tu as demandé si soudainement
+
+# --- 대화 1407: 메신저 자주 쓰는 말 1287 (아쉽다) (2026-12-06) ---
+벌써 가야 돼=Devez-vous déjà partir ?
+시간이 너무 빨리 갔어=Le temps a passé si vite
+조금만 더 있다 가=Reste encore un peu avant de partir
