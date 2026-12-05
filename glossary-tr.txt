@@ -38842,3 +38842,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 꾸준히 하는 게 제일 중요해=Tutarlı olmak en önemli şeydir
 약을 꾸준히 먹어야 돼=İlacı düzenli olarak kullanmalısınız
 꾸준히 저축하고 있어=Düzenli olarak para biriktiriyorum
+
+# --- 대화 1337: 메신저 자주 쓰는 말 1217 (나도 모르게) (2026-12-06) ---
+나도 모르게 웃었어=farkında olmadan güldüm
+나도 모르게 잠들었어=Farkında olmadan uykuya daldım
+나도 모르게 눈물이 났어=Gözyaşları farkına bile varmadan geldi
+나도 모르게 소리를 질렀어=Farkında olmadan çığlık attım
+나도 모르게 다 먹어 버렸어=Farkında olmadan hepsini yedim
+나도 모르게 한숨이 나와=Farkında olmadan iç çekiyorum

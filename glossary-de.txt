@@ -46183,3 +46183,12 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 꾸준히 하는 게 제일 중요해=Konstanz ist das Wichtigste
 약을 꾸준히 먹어야 돼=Sie müssen das Arzneimittel regelmäßig einnehmen
 꾸준히 저축하고 있어=Ich spare kontinuierlich Geld
+
+# --- 대화 1337: 메신저 자주 쓰는 말 1217 (나도 모르게) (2026-12-06) ---
+나도 모르게 웃었어=Ich lachte, ohne es zu merken
+나도 모르게 잠들었어=Ich bin eingeschlafen, ohne es zu merken
+나도 모르게 눈물이 났어=Die Tränen kamen mir, bevor ich es merkte
+나도 모르게 소리를 질렀어=Ich schrie, ohne es überhaupt zu merken
+나도 모르게 다 먹어 버렸어=Ich habe alles gegessen, ohne es zu merken
+나도 모르게 말이 나왔어=Die Worte sind mir einfach herausgerutscht
+나도 모르게 한숨이 나와=Ich seufze immer wieder, ohne es zu merken

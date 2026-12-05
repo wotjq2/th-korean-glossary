@@ -32436,3 +32436,12 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 꾸준히 하는 게 제일 중요해=Konsisten adalah perkara yang paling penting
 약을 꾸준히 먹어야 돼=Anda perlu makan ubat dengan kerap
 꾸준히 저축하고 있어=Saya menyimpan wang secara berterusan
+
+# --- 대화 1337: 메신저 자주 쓰는 말 1217 (나도 모르게) (2026-12-06) ---
+나도 모르게 웃었어=Aku ketawa tanpa sedar
+나도 모르게 잠들었어=Saya tertidur tanpa disedari
+나도 모르게 눈물이 났어=Air mata mengalir sebelum saya sedar
+나도 모르게 소리를 질렀어=Aku menjerit tanpa sedar
+나도 모르게 다 먹어 버렸어=Saya makan semuanya tanpa saya sedari
+나도 모르게 말이 나왔어=Kata-kata itu terlepas begitu sahaja
+나도 모르게 한숨이 나와=Aku terus mengeluh tanpa sedar
