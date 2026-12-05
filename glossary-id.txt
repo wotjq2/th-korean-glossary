@@ -57159,3 +57159,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 운전하다가 졸았어=Saya tertidur saat mengemudi
 얘기하다가 울었어=Saya menangis saat kami berbicara
 TV 보다가 잠들었어=Saya tertidur saat menonton TV
+
+# --- 대화 982: 메신저 자주 쓰는 말 862 (~았다가) (2026-12-05) ---
+갔다가 바로 왔어=Saya pergi dan segera kembali
+켰다가 다시 껐어=Saya menyalakannya lalu mematikannya lagi
+나갔다가 비 와서 들어왔어=Saya keluar, tetapi hujan turun, jadi saya masuk kembali

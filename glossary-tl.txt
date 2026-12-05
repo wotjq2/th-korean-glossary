@@ -25668,3 +25668,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 운전하다가 졸았어=Nakatulog ako habang nagmamaneho
 얘기하다가 울었어=Umiiyak ako habang nag-uusap kami
 TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
+
+# --- 대화 982: 메신저 자주 쓰는 말 862 (~았다가) (2026-12-05) ---
+갔다가 바로 왔어=Pumunta ako at bumalik agad
+켰다가 다시 껐어=Binuksan ko at pinatay ulit
+나갔다가 비 와서 들어왔어=Lumabas ako, pero umuulan, kaya bumalik ako

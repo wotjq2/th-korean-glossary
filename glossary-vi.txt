@@ -60069,3 +60069,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 운전하다가 졸았어=Tôi ngủ gật khi đang lái xe
 얘기하다가 울었어=Tôi đã khóc khi chúng tôi nói chuyện
 TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
+
+# --- 대화 982: 메신저 자주 쓰는 말 862 (~았다가) (2026-12-05) ---
+갔다가 바로 왔어=Tôi đã đi và quay lại ngay
+켰다가 다시 껐어=Tôi bật nó lên rồi lại tắt
+나갔다가 비 와서 들어왔어=Tôi đi ra ngoài nhưng trời mưa nên tôi quay lại

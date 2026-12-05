@@ -67032,3 +67032,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 운전하다가 졸았어=Me quedé dormido mientras conducía
 얘기하다가 울었어=Lloré mientras hablábamos
 TV 보다가 잠들었어=me quedé dormido viendo la televisión
+
+# --- 대화 982: 메신저 자주 쓰는 말 862 (~았다가) (2026-12-05) ---
+갔다가 바로 왔어=Fui y regresé
+켰다가 다시 껐어=Lo encendí y luego lo volví a apagar
+나갔다가 비 와서 들어왔어=Salí, pero llovió, así que volví a entrar.

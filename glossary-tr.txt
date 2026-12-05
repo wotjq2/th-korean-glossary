@@ -36320,3 +36320,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 운전하다가 졸았어=Araba sürerken uyuyakaldım
 얘기하다가 울었어=Konuşurken ağladım
 TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
+
+# --- 대화 982: 메신저 자주 쓰는 말 862 (~았다가) (2026-12-05) ---
+갔다가 바로 왔어=Gittim ve hemen geri döndüm
+켰다가 다시 껐어=açtım ve tekrar kapattım
+나갔다가 비 와서 들어왔어=Dışarı çıktım ama yağmur yağdı, bu yüzden geri döndüm
