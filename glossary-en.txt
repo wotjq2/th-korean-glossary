@@ -75422,3 +75422,9 @@ TV 보다가 잠들었어=I fell asleep watching TV
 관리비는 매달 내요=I pay the maintenance fee every month
 이번 달 난방비가 많이 나왔어=The heating bill was high this month
 경비실에 택배 맡겨 주세요=Please leave the package with the security guard
+
+# --- 대화 1346: 메신저 자주 쓰는 말 1226 (집 계약) (2026-12-06) ---
+보증금은 얼마예요=How much is the deposit?
+계약서 꼼꼼히 읽어 봐=Read the contract carefully
+언제 입주할 수 있어요=When can I move in?
+계약 기간은 2년이에요=The contract is for two years

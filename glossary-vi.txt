@@ -62658,3 +62658,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 관리비는 매달 내요=Mình đóng phí bảo trì hàng tháng
 이번 달 난방비가 많이 나왔어=Hóa đơn sưởi ấm tháng này cao
 경비실에 택배 맡겨 주세요=Vui lòng để lại gói hàng cho nhân viên bảo vệ
+
+# --- 대화 1346: 메신저 자주 쓰는 말 1226 (집 계약) (2026-12-06) ---
+보증금은 얼마예요=Tiền đặt cọc là bao nhiêu?
+계약서 꼼꼼히 읽어 봐=Đọc kỹ hợp đồng
+언제 입주할 수 있어요=Khi nào tôi có thể chuyển đến?
+계약 기간은 2년이에요=Hợp đồng có thời hạn hai năm

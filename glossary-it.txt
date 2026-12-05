@@ -42347,3 +42347,9 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 관리비는 매달 내요=Pago la quota di mantenimento ogni mese
 이번 달 난방비가 많이 나왔어=La bolletta del riscaldamento questo mese è stata alta
 경비실에 택배 맡겨 주세요=Si prega di lasciare il pacco alla guardia di sicurezza
+
+# --- 대화 1346: 메신저 자주 쓰는 말 1226 (집 계약) (2026-12-06) ---
+보증금은 얼마예요=A quanto ammonta il deposito?
+계약서 꼼꼼히 읽어 봐=Leggi attentamente il contratto
+언제 입주할 수 있어요=Quando posso trasferirmi?
+계약 기간은 2년이에요=Il contratto è di due anni
