@@ -42540,3 +42540,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 다음 역에서 내려요=Wysiadam na następnej stacji
 여기서 갈아타야 돼요=Muszę tu przesiąść się do innego pociągu
 막차 몇 시예요=O której godzinie odjeżdża ostatni pociąg?
+
+# --- 대화 1008: 메신저 자주 쓰는 말 888 (카페에서 공부) (2026-12-05) ---
+콘센트 있는 자리 있어요=Czy jest fotelik z gniazdkiem elektrycznym?
+여기 자리 있어요=Czy to miejsce jest zajęte?
+노트북 좀 봐 줄래=Czy możesz przez chwilę popilnować mojego laptopa?
+조용한 데 없을까=Czy jest gdzieś cicho?
+여기서 공부하면 집중 잘 돼=Ucząc się tutaj, mogę się dobrze skoncentrować

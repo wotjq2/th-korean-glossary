@@ -36475,3 +36475,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 다음 역에서 내려요=Bir sonraki istasyonda iniyorum
 여기서 갈아타야 돼요=Burada tren değiştirmem gerekiyor
 막차 몇 시예요=Son tren saat kaçta?
+
+# --- 대화 1008: 메신저 자주 쓰는 말 888 (카페에서 공부) (2026-12-05) ---
+콘센트 있는 자리 있어요=Elektrik prizi olan bir koltuk var mı?
+여기 자리 있어요=Bu koltuk dolu mu?
+노트북 좀 봐 줄래=Bir dakikalığına dizüstü bilgisayarıma bakabilir misin?
+조용한 데 없을까=Sessiz bir yer var mı?
+여기서 공부하면 집중 잘 돼=Burada çalışırken iyi konsantre olabiliyorum
