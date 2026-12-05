@@ -31776,3 +31776,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 막상 시작하니까 재밌어=Sekarang saya telah bermula, ia adalah menyeronokkan
 막상 혼자 있으니까 심심해=Sekarang saya sebenarnya bersendirian, saya bosan
 막상 그날이 오니까 떨려=Sekarang apabila hari itu tiba, saya gementar
+
+# --- 대화 1250: 메신저 자주 쓰는 말 1130 (어느새) (2026-12-06) ---
+어느새 12월이야=Sebelum saya sedar, sudah pun bulan Disember
+어느새 잠들었어=Saya tertidur tanpa disedari
+어느새 밤이 됐네=Ia telah menjadi malam sebelum saya menyedarinya
+어느새 1년이 지났어=Setahun telah berlalu sebelum saya menyedarinya
+어느새 친구가 됐어=Kami berkawan sebelum kami sedar
+어느새 비가 그쳤네=Hujan telah berhenti sebelum saya perasan

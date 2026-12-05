@@ -44264,3 +44264,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 막상 시작하니까 재밌어=Teraz, kiedy już zacząłem, jest fajnie
 막상 혼자 있으니까 심심해=Teraz, kiedy właściwie jestem sam, nudzę się
 막상 그날이 오니까 떨려=Teraz, kiedy ten dzień rzeczywiście nadszedł, jestem zdenerwowany
+
+# --- 대화 1250: 메신저 자주 쓰는 말 1130 (어느새) (2026-12-06) ---
+어느새 12월이야=Zanim się zorientowałem, był już grudzień
+어느새 잠들었어=Zasnąłem nie zdając sobie z tego sprawy
+어느새 밤이 됐네=Zanim się zorientowałem, zapadła noc
+어느새 1년이 지났어=Minął rok, zanim się zorientowałem
+어느새 친구가 됐어=Zaprzyjaźniliśmy się, zanim się o tym dowiedzieliśmy
+어느새 비가 그쳤네=Deszcz przestał padać, zanim się zorientowałem

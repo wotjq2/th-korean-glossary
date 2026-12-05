@@ -68905,3 +68905,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 막상 시작하니까 재밌어=Ahora que he empezado, es divertido.
 막상 혼자 있으니까 심심해=Ahora que estoy realmente solo, estoy aburrido.
 막상 그날이 오니까 떨려=Ahora que ha llegado el día, estoy nervioso.
+
+# --- 대화 1250: 메신저 자주 쓰는 말 1130 (어느새) (2026-12-06) ---
+어느새 12월이야=Antes de darme cuenta, ya es diciembre.
+어느새 잠들었어=Me quede dormido sin darme cuenta
+어느새 밤이 됐네=Se ha hecho noche antes de que me diera cuenta
+어느새 1년이 지났어=Ha pasado un año antes de que me diera cuenta
+어느새 친구가 됐어=Nos hicimos amigos antes de darnos cuenta.
+어느새 비가 그쳤네=La lluvia se detuvo antes de que me diera cuenta.
