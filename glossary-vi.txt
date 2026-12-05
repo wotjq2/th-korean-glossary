@@ -59820,3 +59820,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 운동도 할 겸 걸어가자=Chúng ta hãy đi bộ đến đó và tập thể dục nhé
 구경도 할 겸 가 봤어=Tôi cũng đến đó để nhìn xung quanh
 얼굴도 볼 겸 한번 만나자=Hãy gặp nhau để tôi có thể nhìn thấy khuôn mặt của bạn
+
+# --- 대화 938: 메신저 자주 쓰는 말 818 (~아 봤자) (2026-12-05) ---
+울어 봤자 달라지는 거 없어=Khóc cũng không thay đổi được gì
+후회해 봤자 이미 늦었어=Hối hận cũng vô ích thôi, đã quá muộn rồi
+비싸 봤자 얼마나 비싸겠어=Nó thực sự có thể đắt đến mức nào?

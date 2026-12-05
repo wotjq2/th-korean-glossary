@@ -36063,3 +36063,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 # --- 대화 937: 메신저 자주 쓰는 말 817 (~ㄹ 겸) (2026-12-05) ---
 운동도 할 겸 걸어가자=Hadi oraya yürüyelim ve biraz egzersiz yapalım
 얼굴도 볼 겸 한번 만나자=Buluşalım da yüzünü göreyim
+
+# --- 대화 938: 메신저 자주 쓰는 말 818 (~아 봤자) (2026-12-05) ---
+울어 봤자 달라지는 거 없어=Ağlamak hiçbir şeyi değiştirmez
+후회해 봤자 이미 늦었어=Pişman olmanın faydası olmayacak, zaten çok geç
+비싸 봤자 얼마나 비싸겠어=Gerçekten ne kadar pahalı olabilir?
