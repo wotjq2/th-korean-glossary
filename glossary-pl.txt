@@ -40884,3 +40884,13 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 찍은 게 다 맞았어=Wszystkie moje domysły były słuszne
 생각보다 잘 봤어=Poradziłem sobie lepiej, niż się spodziewałem
 점수가 생각보다 낮아=Mój wynik jest niższy, niż się spodziewałem
+
+# --- 대화 773: 메신저 자주 쓰는 말 653 (이별) (2026-12-05) ---
+우리 그만 만나자=Przestańmy się widywać.
+좋은 사람 만나=Mam nadzieję, że poznasz dobrego człowieka
+아직 못 잊었어=Wciąż nie mogę o nich zapomnieć
+미련 없어=Nie mam już do nich żadnych uczuć
+우리 친구로 지내자=Bądźmy po prostu przyjaciółmi
+헤어진 지 한 달 됐어=Minął miesiąc od naszego rozstania
+다시 연락하지 마=Nie kontaktuj się ze mną więcej
+나한테 왜 그랬어=Dlaczego więc mi to zrobiłeś?

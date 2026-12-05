@@ -55648,3 +55648,13 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 어제 벼락치기 했어=Saya mempelajari semuanya pada menit terakhir tadi malam
 생각보다 잘 봤어=Saya melakukannya lebih baik dari yang saya harapkan
 점수가 생각보다 낮아=Skor saya lebih rendah dari yang saya harapkan
+
+# --- 대화 773: 메신저 자주 쓰는 말 653 (이별) (2026-12-05) ---
+우리 그만 만나자=Mari kita berhenti bertemu satu sama lain.
+좋은 사람 만나=Saya harap Anda bertemu orang yang baik
+아직 못 잊었어=Aku masih tidak bisa melupakan mereka
+미련 없어=Saya tidak punya perasaan lagi terhadap mereka
+우리 친구로 지내자=Mari kita berteman saja
+헤어진 지 한 달 됐어=Sudah sebulan sejak kami putus
+다시 연락하지 마=Jangan hubungi saya lagi
+나한테 왜 그랬어=Lalu kenapa kamu melakukan itu padaku?
