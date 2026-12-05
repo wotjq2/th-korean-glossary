@@ -42079,3 +42079,6 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 세탁기 다 돌았어=Pralka jest gotowa
 분리수거 하는 날이야=To dzień recyklingu
 화장실 청소 좀 해 줄래=Czy mógłbyś posprzątać łazienkę?
+
+# --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
+하늘이 흐려=Niebo jest pochmurne

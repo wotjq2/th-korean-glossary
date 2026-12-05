@@ -59760,3 +59760,7 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 세탁기 다 돌았어=Máy giặt đã xong
 분리수거 하는 날이야=Đó là ngày tái chế
 화장실 청소 좀 해 줄래=Bạn có thể dọn dẹp phòng tắm được không?
+
+# --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
+갑자기 소나기가 와=Có cơn mưa rào đột ngột
+천둥 쳐=Trời đang sấm sét

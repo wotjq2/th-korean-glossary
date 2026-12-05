@@ -25358,3 +25358,7 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 세탁기 다 돌았어=Tapos na ang washing machine
 분리수거 하는 날이야=Ito ay araw ng pag-recycle
 화장실 청소 좀 해 줄래=Maaari mo bang linisin ang banyo?
+
+# --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
+갑자기 소나기가 와=May biglang shower
+하늘이 흐려=Maulap ang langit

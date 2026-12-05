@@ -36006,3 +36006,6 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 빨래 개는 거 도와줘=Çamaşırları katlamama yardım et
 세탁기 다 돌았어=Çamaşır makinesi bitti
 화장실 청소 좀 해 줄래=Banyoyu temizler misin?
+
+# --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
+하늘이 흐려=Gökyüzü bulutlu

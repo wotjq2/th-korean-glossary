@@ -29590,3 +29590,7 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 세탁기 다 돌았어=Mesin basuh siap
 분리수거 하는 날이야=Hari kitar semula
 화장실 청소 좀 해 줄래=Bolehkah anda membersihkan bilik mandi?
+
+# --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
+갑자기 소나기가 와=Ada mandi mengejut
+하늘이 흐려=Langit mendung

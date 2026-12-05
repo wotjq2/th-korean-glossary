@@ -39404,3 +39404,7 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 세탁기 다 돌았어=La lavatrice è pronta
 분리수거 하는 날이야=È il giorno del riciclaggio
 화장실 청소 좀 해 줄래=Potresti pulire il bagno?
+
+# --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
+천둥 쳐=Sta tuonando
+하늘이 흐려=Il cielo è nuvoloso

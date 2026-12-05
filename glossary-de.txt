@@ -43322,3 +43322,7 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 세탁기 다 돌았어=Die Waschmaschine ist fertig
 분리수거 하는 날이야=Es ist Recyclingtag
 화장실 청소 좀 해 줄래=Könntest du das Badezimmer putzen?
+
+# --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
+갑자기 소나기가 와=Plötzlich regnet es
+하늘이 흐려=Der Himmel ist bewölkt

@@ -72423,3 +72423,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 세탁기 다 돌았어=The washing machine is done
 분리수거 하는 날이야=It's recycling day
 화장실 청소 좀 해 줄래=Could you clean the bathroom?
+
+# --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
+갑자기 소나기가 와=There's a sudden shower
+천둥 쳐=It's thundering
+하늘이 흐려=The sky is cloudy

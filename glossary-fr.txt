@@ -66644,3 +66644,7 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 세탁기 다 돌았어=La machine à laver est terminée
 분리수거 하는 날이야=C'est le jour du recyclage
 화장실 청소 좀 해 줄래=Pourriez-vous nettoyer la salle de bain ?
+
+# --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
+천둥 쳐=C'est tonitruant
+하늘이 흐려=Le ciel est nuageux

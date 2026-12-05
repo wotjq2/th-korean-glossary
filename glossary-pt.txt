@@ -41313,3 +41313,8 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 세탁기 다 돌았어=A máquina de lavar está pronta
 분리수거 하는 날이야=É dia de reciclagem
 화장실 청소 좀 해 줄래=Você poderia limpar o banheiro?
+
+# --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
+갑자기 소나기가 와=Há uma chuva repentina
+천둥 쳐=Está trovejando
+하늘이 흐려=O céu está nublado
