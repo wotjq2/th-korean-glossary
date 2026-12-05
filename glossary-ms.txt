@@ -32248,3 +32248,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 얼떨결에 따라갔어=Saya mengikut tanpa berfikir panjang
 얼떨결에 알겠다고 했어=Saya berkata ya tanpa berfikir
 얼떨결에 사 버렸어=Saya membelinya atas dorongan hati
+
+# --- 대화 1313: 메신저 자주 쓰는 말 1193 (제때) (2026-12-06) ---
+밥은 제때 먹어=Makan makanan anda tepat pada masanya
+제때 도착했어=Saya tiba tepat pada masanya
+약은 제때 먹어야 해=Anda perlu mengambil ubat anda tepat pada masanya
+월세는 제때 내고 있어=Saya membayar sewa tepat pada masanya
+제때 연락 못 해서 미안해=Saya minta maaf kerana saya tidak dapat menghubungi anda tepat pada masanya
+택배가 제때 안 와=Pakej tidak sampai tepat pada masanya
