@@ -41658,3 +41658,9 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 걷기 힘들 정도로 아파=Boli tak bardzo, że ledwo mogę chodzić
 잠이 안 올 정도로 설레=Jestem tak podekscytowana, że nie mogę spać
 믿기 힘들 정도로 싸=Jest tak tani, że aż trudno w to uwierzyć
+
+# --- 대화 866: 메신저 자주 쓰는 말 746 (~는지) (2026-12-05) ---
+언제 오는지 알아=Czy wiesz, kiedy przyjdą?
+어디 사는지 몰라=Nie wiem, gdzie mieszkają
+뭐가 문제인지 모르겠어=Nie wiem, w czym tkwi problem
+얼마인지 물어봐 줄래=Czy możesz zapytać, ile to jest?

@@ -66288,3 +66288,10 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 말 못 할 정도로 바빠=Estoy tan ocupado que ni siquiera puedo describirlo.
 잠이 안 올 정도로 설레=Estoy tan emocionado que no puedo dormir.
 믿기 힘들 정도로 싸=Es tan barato que es difícil de creer.
+
+# --- 대화 866: 메신저 자주 쓰는 말 746 (~는지) (2026-12-05) ---
+언제 오는지 알아=¿Sabes cuándo vendrán?
+어디 사는지 몰라=no se donde viven
+뭐가 문제인지 모르겠어=No se cual es el problema
+얼마인지 물어봐 줄래=¿Puedes preguntar cuánto es?
+문 잠갔는지 기억이 안 나=No recuerdo si cerré la puerta con llave

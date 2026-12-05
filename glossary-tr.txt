@@ -35579,3 +35579,10 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 말 못 할 정도로 바빠=O kadar meşgulüm ki anlatamam
 잠이 안 올 정도로 설레=O kadar heyecanlıyım ki uyuyamıyorum
 믿기 힘들 정도로 싸=O kadar ucuz ki inanması zor
+
+# --- 대화 866: 메신저 자주 쓰는 말 746 (~는지) (2026-12-05) ---
+언제 오는지 알아=Ne zaman geleceklerini biliyor musun?
+어디 사는지 몰라=Nerede yaşadıklarını bilmiyorum
+뭐가 문제인지 모르겠어=Sorunun ne olduğunu bilmiyorum
+얼마인지 물어봐 줄래=Ne kadar olduğunu sorabilir misin?
+문 잠갔는지 기억이 안 나=Kapıyı kilitleyip kilitlemediğimi hatırlamıyorum

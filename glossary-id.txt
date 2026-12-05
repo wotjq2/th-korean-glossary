@@ -56414,3 +56414,10 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 말 못 할 정도로 바빠=Saya sangat sibuk sehingga saya bahkan tidak bisa menggambarkannya
 잠이 안 올 정도로 설레=Aku sangat bersemangat hingga aku tidak bisa tidur
 믿기 힘들 정도로 싸=Ini sangat murah sehingga sulit dipercaya
+
+# --- 대화 866: 메신저 자주 쓰는 말 746 (~는지) (2026-12-05) ---
+언제 오는지 알아=Tahukah kamu kapan mereka akan datang?
+어디 사는지 몰라=Saya tidak tahu di mana mereka tinggal
+뭐가 문제인지 모르겠어=Saya tidak tahu apa masalahnya
+얼마인지 물어봐 줄래=Bisakah Anda bertanya berapa harganya?
+문 잠갔는지 기억이 안 나=Saya tidak ingat apakah saya mengunci pintu
