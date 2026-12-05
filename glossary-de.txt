@@ -45947,3 +45947,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 선크림 발랐어=Hast du Sonnencreme aufgetragen?
 더위 먹은 것 같아=Ich glaube, ich habe einen Hitzschlag
 밖에 나가기 싫을 정도로 더워=Es ist so heiß, dass ich nicht nach draußen gehen möchte
+
+# --- 대화 1307: 메신저 자주 쓰는 말 1187 (버스터미널·장거리 버스) (2026-12-06) ---
+터미널까지 어떻게 가요=Wie komme ich zum Busbahnhof?
+부산 가는 버스 몇 시에 있어요=Wann fährt der Bus nach Busan?
+몇 번 승강장이에요=Um welche Plattform handelt es sich?
+휴게소에서 몇 분 쉬어요=Wie viele Minuten halten wir am Rastplatz?
+짐은 아래 칸에 넣으세요=Bitte verstauen Sie Ihr Gepäck im Fach darunter
+이 버스 우등이에요=Ist das ein Premiumbus?

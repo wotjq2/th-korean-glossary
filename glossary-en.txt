@@ -75111,3 +75111,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 선크림 발랐어=Did you put on sunscreen?
 더위 먹은 것 같아=I think I have heatstroke
 밖에 나가기 싫을 정도로 더워=It is so hot that I do not want to go outside
+
+# --- 대화 1307: 메신저 자주 쓰는 말 1187 (버스터미널·장거리 버스) (2026-12-06) ---
+터미널까지 어떻게 가요=How do I get to the bus terminal?
+부산 가는 버스 몇 시에 있어요=What time is the bus to Busan?
+몇 번 승강장이에요=Which platform is it?
+휴게소에서 몇 분 쉬어요=How many minutes do we stop at the rest area?
+짐은 아래 칸에 넣으세요=Please put your luggage in the compartment underneath
+이 버스 우등이에요=Is this a premium bus?
