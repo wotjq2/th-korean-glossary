@@ -60764,3 +60764,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 이거 비싸 보여=Cái này có vẻ đắt
 아파 보여, 괜찮아=Trông bạn ốm quá, bạn ổn chứ?
 살 빠져 보여=Trông bạn như đã giảm cân
+
+# --- 대화 1092: 메신저 자주 쓰는 말 972 (~는 게 좋겠어) (2026-12-05) ---
+일찍 출발하는 게 좋겠어=Tốt nhất chúng ta nên rời đi sớm
+오늘은 쉬는 게 좋겠어=Tốt nhất hôm nay bạn nên nghỉ ngơi
+미리 예약하는 게 좋겠어요=Sẽ tốt hơn nếu đặt trước
+그냥 솔직하게 말하는 게 좋겠어=Tốt nhất bạn nên thành thật
+오늘은 집에 있는 게 좋겠어=Sẽ tốt hơn nếu hôm nay ở nhà

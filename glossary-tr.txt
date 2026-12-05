@@ -37015,3 +37015,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 이거 비싸 보여=Bu pahalı görünüyor
 아파 보여, 괜찮아=Hasta görünüyorsun, iyi misin?
 살 빠져 보여=Kilo vermiş gibi görünüyorsun
+
+# --- 대화 1092: 메신저 자주 쓰는 말 972 (~는 게 좋겠어) (2026-12-05) ---
+일찍 출발하는 게 좋겠어=Erken ayrılsak iyi olur
+병원에 가 보는 게 좋겠어=Bir doktora gitmelisin
+오늘은 쉬는 게 좋겠어=Bugün dinlensen iyi olur
+미리 예약하는 게 좋겠어요=Önceden rezervasyon yaptırmak daha iyi olur
+그냥 솔직하게 말하는 게 좋겠어=Dürüst olsan iyi olur
+오늘은 집에 있는 게 좋겠어=Bugün evde kalsak daha iyi olur

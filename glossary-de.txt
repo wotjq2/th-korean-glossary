@@ -44341,3 +44341,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 이거 비싸 보여=Das sieht teuer aus
 아파 보여, 괜찮아=Du siehst krank aus, geht es dir gut?
 살 빠져 보여=Du siehst aus, als hättest du abgenommen
+
+# --- 대화 1092: 메신저 자주 쓰는 말 972 (~는 게 좋겠어) (2026-12-05) ---
+일찍 출발하는 게 좋겠어=Wir gehen besser früher
+오늘은 쉬는 게 좋겠어=Du solltest dich heute besser ausruhen
+미리 예약하는 게 좋겠어요=Es wäre besser, im Voraus zu buchen
+그냥 솔직하게 말하는 게 좋겠어=Seien Sie besser einfach ehrlich
+오늘은 집에 있는 게 좋겠어=Es wäre besser, heute zu Hause zu bleiben
