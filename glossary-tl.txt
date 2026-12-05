@@ -25148,3 +25148,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 어차피 늦었어 천천히 가자=We're already late anyway, let's take our time
 어차피 다 똑같아=Pare-pareho lang naman
 어차피 지나간 일이야=Tapos na at tapos na rin
+
+# --- 대화 894: 메신저 자주 쓰는 말 774 (차라리) (2026-12-05) ---
+차라리 집에 있을걸=Dapat pala nanatili na lang ako sa bahay
+차라리 택시 타자=Mag-taxi na lang tayo
+차라리 솔직하게 말해=Just tell me honest instead
+차라리 처음부터 다시 하자=Magsimula na lang tayo sa simula

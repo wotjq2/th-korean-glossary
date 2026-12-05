@@ -35785,3 +35785,11 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 어차피 다 똑같아=Zaten hepsi aynı
 어차피 지나간 일이야=Zaten bitti ve zaten bitti
 어차피 나도 그쪽 가는 길이야=zaten o tarafa doğru gidiyorum
+
+# --- 대화 894: 메신저 자주 쓰는 말 774 (차라리) (2026-12-05) ---
+차라리 집에 있을걸=Evde kalmalıydım
+차라리 내가 할게=Bunu kendim yapmayı tercih ederim
+차라리 택시 타자=Onun yerine taksiye binelim
+차라리 솔직하게 말해=Bunun yerine bana dürüstçe söyle
+차라리 안 사는 게 낫겠다=Hiç almamak daha iyi olur
+차라리 처음부터 다시 하자=En baştan başlayalım

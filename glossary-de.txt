@@ -43098,3 +43098,11 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 어차피 다 똑같아=Es ist sowieso alles das Gleiche
 어차피 지나간 일이야=Es ist sowieso schon vorbei
 어차피 나도 그쪽 가는 길이야=Ich gehe sowieso dorthin
+
+# --- 대화 894: 메신저 자주 쓰는 말 774 (차라리) (2026-12-05) ---
+차라리 집에 있을걸=Ich hätte einfach zu Hause bleiben sollen
+차라리 내가 할게=Ich mache es lieber einfach selbst
+차라리 택시 타자=Nehmen wir stattdessen einfach ein Taxi
+차라리 솔직하게 말해=Sag es mir lieber ehrlich
+차라리 안 사는 게 낫겠다=Es wäre besser, es überhaupt nicht zu kaufen
+차라리 처음부터 다시 하자=Fangen wir einfach noch einmal von vorne an

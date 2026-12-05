@@ -72191,3 +72191,11 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 어차피 다 똑같아=It's all the same anyway
 어차피 지나간 일이야=It's already over and done with anyway
 어차피 나도 그쪽 가는 길이야=I'm heading that way anyway
+
+# --- 대화 894: 메신저 자주 쓰는 말 774 (차라리) (2026-12-05) ---
+차라리 집에 있을걸=I should have just stayed home
+차라리 내가 할게=I'd rather just do it myself
+차라리 택시 타자=Let's just take a taxi instead
+차라리 솔직하게 말해=Just tell me honestly instead
+차라리 안 사는 게 낫겠다=It would be better not to buy it at all
+차라리 처음부터 다시 하자=Let's just start over from the beginning

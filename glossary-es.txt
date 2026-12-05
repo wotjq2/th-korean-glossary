@@ -66497,3 +66497,9 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 어차피 다 똑같아=Es todo lo mismo de todos modos
 어차피 지나간 일이야=Ya está terminado de todos modos
 어차피 나도 그쪽 가는 길이야=Me dirijo hacia allí de todos modos
+
+# --- 대화 894: 메신저 자주 쓰는 말 774 (차라리) (2026-12-05) ---
+차라리 집에 있을걸=debería haberme quedado en casa
+차라리 택시 타자=Mejor tomemos un taxi
+차라리 솔직하게 말해=Sólo dime honestamente en su lugar
+차라리 처음부터 다시 하자=Empecemos de nuevo desde el principio.

@@ -29367,3 +29367,10 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 어차피 늦었어 천천히 가자=Lagipun kita dah lambat, jom luangkan masa
 어차피 지나간 일이야=Ia sudah berakhir dan selesai juga
 어차피 나도 그쪽 가는 길이야=Saya menuju ke arah itu pula
+
+# --- 대화 894: 메신저 자주 쓰는 말 774 (차라리) (2026-12-05) ---
+차라리 집에 있을걸=Saya sepatutnya tinggal di rumah
+차라리 택시 타자=Mari kita naik teksi sahaja
+차라리 솔직하게 말해=Beritahu saya secara jujur sebaliknya
+차라리 안 사는 게 낫겠다=Adalah lebih baik untuk tidak membelinya sama sekali
+차라리 처음부터 다시 하자=Mari kita mulakan semula dari awal
