@@ -67070,3 +67070,9 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 미리 예약하는 게 낫겠어=Nous ferions mieux de réserver à l'avance
 지금 말하는 게 낫겠어=Je ferais mieux de te le dire maintenant
 병원 가 보는 게 낫겠다=Tu ferais mieux de voir un médecin
+
+# --- 대화 999: 메신저 자주 쓰는 말 879 (~ㄹ 줄 알았어) (2026-12-05) ---
+네가 올 줄 알았어=Je savais que tu viendrais
+이렇게 될 줄 알았으면 안 했지=Si j'avais su que ça se passerait comme ça, je ne l'aurais pas fait
+비 올 줄 알았으면 우산 가져왔지=Si j'avais su qu'il pleuvrait, j'aurais apporté un parapluie
+네가 이길 줄 알았어=Je savais que tu gagnerais

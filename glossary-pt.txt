@@ -41741,3 +41741,9 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 미리 예약하는 게 낫겠어=É melhor reservar com antecedência
 지금 말하는 게 낫겠어=É melhor eu te contar agora
 병원 가 보는 게 낫겠다=É melhor você consultar um médico
+
+# --- 대화 999: 메신저 자주 쓰는 말 879 (~ㄹ 줄 알았어) (2026-12-05) ---
+네가 올 줄 알았어=Eu sabia que você viria
+이렇게 될 줄 알았으면 안 했지=Se eu soubesse que seria assim, não teria feito isso
+비 올 줄 알았으면 우산 가져왔지=Se eu soubesse que iria chover, teria trazido um guarda-chuva
+네가 이길 줄 알았어=Eu sabia que você venceria

@@ -42489,3 +42489,9 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 그냥 집에서 먹는 게 낫겠다=Lepiej po prostu zjedzmy w domu
 미리 예약하는 게 낫겠어=Lepiej zarezerwujmy z wyprzedzeniem
 지금 말하는 게 낫겠어=Lepiej powiem ci teraz
+
+# --- 대화 999: 메신저 자주 쓰는 말 879 (~ㄹ 줄 알았어) (2026-12-05) ---
+네가 올 줄 알았어=Wiedziałem, że przyjdziesz
+이렇게 될 줄 알았으면 안 했지=Gdybym wiedział, że tak to się skończy, nie zrobiłbym tego
+비 올 줄 알았으면 우산 가져왔지=Gdybym wiedział, że będzie padać, wziąłbym parasol
+네가 이길 줄 알았어=Wiedziałem, że wygrasz

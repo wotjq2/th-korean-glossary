@@ -25771,3 +25771,9 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 미리 예약하는 게 낫겠어=Mas mabuting mag-book tayo nang maaga
 지금 말하는 게 낫겠어=Mas mabuting sabihin ko na sa iyo ngayon
 병원 가 보는 게 낫겠다=Mas mabuting magpatingin ka sa doktor
+
+# --- 대화 999: 메신저 자주 쓰는 말 879 (~ㄹ 줄 알았어) (2026-12-05) ---
+네가 올 줄 알았어=Alam kong darating ka
+이렇게 될 줄 알았으면 안 했지=Kung alam ko lang na magiging ganito, hindi ko na ginawa
+비 올 줄 알았으면 우산 가져왔지=Kung alam kong uulan, nagdala ako ng payong
+네가 이길 줄 알았어=Alam kong mananalo ka

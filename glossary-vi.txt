@@ -60176,3 +60176,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 미리 예약하는 게 낫겠어=Tốt hơn chúng ta nên đặt trước
 지금 말하는 게 낫겠어=Tốt hơn là tôi nên nói với bạn bây giờ
 병원 가 보는 게 낫겠다=Tốt nhất bạn nên đến gặp bác sĩ
+
+# --- 대화 999: 메신저 자주 쓰는 말 879 (~ㄹ 줄 알았어) (2026-12-05) ---
+네가 올 줄 알았어=Tôi biết bạn sẽ đến
+이렇게 될 줄 알았으면 안 했지=Nếu biết trước mọi chuyện sẽ thành ra thế này thì tôi đã không làm
+비 올 줄 알았으면 우산 가져왔지=Nếu biết trước trời sẽ mưa thì tôi đã mang ô rồi
+네가 이길 줄 알았어=Tôi biết bạn sẽ thắng

@@ -57264,3 +57264,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 미리 예약하는 게 낫겠어=Sebaiknya kita memesan terlebih dahulu
 지금 말하는 게 낫겠어=Sebaiknya aku memberitahumu sekarang
 병원 가 보는 게 낫겠다=Sebaiknya Anda menemui dokter
+
+# --- 대화 999: 메신저 자주 쓰는 말 879 (~ㄹ 줄 알았어) (2026-12-05) ---
+네가 올 줄 알았어=Aku tahu kamu akan datang
+이렇게 될 줄 알았으면 안 했지=Jika aku tahu akan jadi seperti ini, aku tidak akan melakukannya
+비 올 줄 알았으면 우산 가져왔지=Jika saya tahu akan hujan, saya akan membawa payung
+네가 이길 줄 알았어=Aku tahu kamu akan menang
