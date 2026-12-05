@@ -75934,3 +75934,10 @@ PC방 가자=Let's go play games at the internet cafe
 비밀번호 재설정해야 돼=I need to reset my password
 아이디가 뭐였지=What was my username again?
 계정이 잠겼어=My account has been locked
+
+# --- 대화 1412: 메신저 자주 쓰는 말 1292 (프린터·스캔) (2026-12-06) ---
+이거 스캔해 줄 수 있어=Can you scan this for me?
+종이가 걸렸어=The paper is jammed
+컬러로 뽑아 줘=Please print it in color
+열 장 복사해 주세요=Please make ten copies
+파일로 보내 줄게=I will send it to you as a file

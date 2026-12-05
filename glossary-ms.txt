@@ -33009,3 +33009,10 @@ PC방 가자=Jom main game kat internet cafe
 비밀번호 재설정해야 돼=Saya perlu menetapkan semula kata laluan saya
 아이디가 뭐였지=Apakah nama pengguna saya lagi?
 계정이 잠겼어=Akaun saya telah dikunci
+
+# --- 대화 1412: 메신저 자주 쓰는 말 1292 (프린터·스캔) (2026-12-06) ---
+이거 스캔해 줄 수 있어=Bolehkah anda mengimbas ini untuk saya?
+종이가 걸렸어=Kertas itu tersekat
+컬러로 뽑아 줘=Sila cetak dalam warna
+열 장 복사해 주세요=Sila buat sepuluh salinan
+파일로 보내 줄게=Saya akan menghantarnya kepada anda sebagai fail

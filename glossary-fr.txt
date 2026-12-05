@@ -70096,3 +70096,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 비밀번호 재설정해야 돼=Je dois réinitialiser mon mot de passe
 아이디가 뭐였지=Quel était déjà mon nom d'utilisateur ?
 계정이 잠겼어=Mon compte a été verrouillé
+
+# --- 대화 1412: 메신저 자주 쓰는 말 1292 (프린터·스캔) (2026-12-06) ---
+이거 스캔해 줄 수 있어=Pouvez-vous scanner ça pour moi ?
+종이가 걸렸어=Le papier est coincé
+컬러로 뽑아 줘=Merci de l'imprimer en couleur
+열 장 복사해 주세요=Veuillez faire dix copies
+파일로 보내 줄게=je te l'enverrai sous forme de fichier

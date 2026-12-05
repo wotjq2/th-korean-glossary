@@ -60248,3 +60248,10 @@ PC방 가자=Ayo main game di warnet
 비밀번호 재설정해야 돼=Saya perlu mengatur ulang kata sandi saya
 아이디가 뭐였지=Apa nama pengguna saya lagi?
 계정이 잠겼어=Akun saya telah dikunci
+
+# --- 대화 1412: 메신저 자주 쓰는 말 1292 (프린터·스캔) (2026-12-06) ---
+이거 스캔해 줄 수 있어=Bisakah Anda memindai ini untuk saya?
+종이가 걸렸어=Kertasnya macet
+컬러로 뽑아 줘=Silakan cetak dalam warna
+열 장 복사해 주세요=Silakan buat sepuluh salinan
+파일로 보내 줄게=Saya akan mengirimkannya kepada Anda sebagai file

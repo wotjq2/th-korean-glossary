@@ -70135,3 +70135,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 비밀번호 재설정해야 돼=Necesito restablecer mi contraseña
 아이디가 뭐였지=¿Cuál era mi nombre de usuario nuevamente?
 계정이 잠겼어=Mi cuenta ha sido bloqueada
+
+# --- 대화 1412: 메신저 자주 쓰는 말 1292 (프린터·스캔) (2026-12-06) ---
+이거 스캔해 줄 수 있어=¿Puedes escanear esto por mí?
+종이가 걸렸어=El papel esta atascado
+컬러로 뽑아 줘=Por favor imprímelo en color.
+열 장 복사해 주세요=Por favor haga diez copias
+파일로 보내 줄게=Te lo enviaré como un archivo.

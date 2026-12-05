@@ -63155,3 +63155,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 비밀번호 재설정해야 돼=Tôi cần đặt lại mật khẩu của mình
 아이디가 뭐였지=Tên người dùng của tôi là gì?
 계정이 잠겼어=Tài khoản của tôi đã bị khóa
+
+# --- 대화 1412: 메신저 자주 쓰는 말 1292 (프린터·스캔) (2026-12-06) ---
+이거 스캔해 줄 수 있어=Bạn có thể quét cái này cho tôi được không?
+종이가 걸렸어=Giấy bị kẹt
+컬러로 뽑아 줘=Vui lòng in màu
+열 장 복사해 주세요=Hãy sao chép mười bản
+파일로 보내 줄게=Tôi sẽ gửi nó cho bạn dưới dạng file
