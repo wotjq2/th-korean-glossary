@@ -42877,3 +42877,10 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 꿈처럼 지나갔어=Es verging wie im Traum
 평소처럼 하면 돼=Mach es einfach so, wie du es immer tust
 얼음처럼 차가워=Es ist so kalt wie Eis
+
+# --- 대화 864: 메신저 자주 쓰는 말 744 (~만큼) (2026-12-05) ---
+생각만큼 어렵지 않아=Es ist nicht so schwer, wie ich dachte
+너만큼 잘하고 싶어=Ich möchte so gut sein wie du
+할 만큼 했어=Ich habe getan, was ich konnte
+기대만큼은 아니었어=Es war nicht so gut, wie ich erwartet hatte
+너만큼 나도 힘들어=Mir geht es genauso schwer wie dir

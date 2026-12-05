@@ -35568,3 +35568,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 연예인처럼 생겼어=Bir ünlüye benziyorlar
 평소처럼 하면 돼=Her zaman yaptığın gibi yap
 얼음처럼 차가워=Buz kadar soğuk
+
+# --- 대화 864: 메신저 자주 쓰는 말 744 (~만큼) (2026-12-05) ---
+생각만큼 어렵지 않아=Düşündüğüm kadar zor değil
+너만큼 잘하고 싶어=senin kadar iyi olmak istiyorum
+기대만큼은 아니었어=Beklediğim kadar iyi değildi
+너만큼 나도 힘들어=Ben de senin kadar zor zamanlar geçiriyorum
