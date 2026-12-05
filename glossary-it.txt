@@ -39343,3 +39343,8 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 사람이 엄청 많더라=C'erano così tante persone
 그 식당 맛있더라=Il cibo in quel ristorante era delizioso
 날씨가 꽤 춥더라=Fuori faceva piuttosto freddo
+
+# --- 대화 917: 메신저 자주 쓰는 말 797 (~잖아) (2026-12-05) ---
+어제 만났잖아=Ci siamo già incontrati ieri
+네가 하자고 했잖아=Sei tu quello che voleva farlo
+오늘 휴일이잖아=Oggi è festa, dopo tutto

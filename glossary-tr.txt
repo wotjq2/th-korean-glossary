@@ -35947,3 +35947,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 사람이 엄청 많더라=O kadar çok insan vardı ki
 그 식당 맛있더라=O restoranın yemekleri çok lezzetliydi
 날씨가 꽤 춥더라=Dışarısı oldukça soğuktu
+
+# --- 대화 917: 메신저 자주 쓰는 말 797 (~잖아) (2026-12-05) ---
+어제 만났잖아=Dün tanışmıştık zaten
+네가 하자고 했잖아=Bunu yapmak isteyen sensin
+오늘 휴일이잖아=Sonuçta bugün tatil

@@ -72360,3 +72360,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 사람이 엄청 많더라=There were so many people
 그 식당 맛있더라=The food at that restaurant was delicious
 날씨가 꽤 춥더라=It was pretty cold out
+
+# --- 대화 917: 메신저 자주 쓰는 말 797 (~잖아) (2026-12-05) ---
+어제 만났잖아=We already met yesterday
+네가 하자고 했잖아=You're the one who wanted to do it
+오늘 휴일이잖아=Today is a holiday, after all

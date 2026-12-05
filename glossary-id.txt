@@ -56782,3 +56782,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 사람이 엄청 많더라=Ada begitu banyak orang
 그 식당 맛있더라=Makanan di restoran itu enak sekali
 날씨가 꽤 춥더라=Di luar cukup dingin
+
+# --- 대화 917: 메신저 자주 쓰는 말 797 (~잖아) (2026-12-05) ---
+어제 만났잖아=Kami sudah bertemu kemarin
+네가 하자고 했잖아=Kaulah yang ingin melakukannya
+오늘 휴일이잖아=Bagaimanapun, hari ini adalah hari libur
