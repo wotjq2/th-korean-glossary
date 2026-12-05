@@ -46894,3 +46894,12 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 햇빛을 잘 받아야 돼=Es braucht viel Sonnenlicht
 분갈이해야 할 것 같아=Ich glaube, ich muss es umtopfen
 잎이 노랗게 변했어=Die Blätter sind gelb geworden
+
+# --- 대화 1430: 메신저 자주 쓰는 말 1310 (어항) (2026-12-06) ---
+물고기 밥 줬어=Hast du den Fisch gefüttert?
+어항 청소해야 돼=Ich muss das Aquarium reinigen
+물고기가 한 마리 죽었어=Einer der Fische ist gestorben
+물을 너무 자주 갈면 안 돼=Sie sollten das Wasser nicht zu oft wechseln
+금붕어 키워=Ich halte Goldfische
+밥을 너무 많이 주지 마=Überfüttern Sie sie nicht
+수온 좀 확인해 봐=Überprüfen Sie die Wassertemperatur

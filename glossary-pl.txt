@@ -45633,3 +45633,12 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 햇빛을 잘 받아야 돼=Potrzebuje dużo światła słonecznego
 분갈이해야 할 것 같아=Myślę, że muszę to przesadzić
 잎이 노랗게 변했어=Liście zmieniły kolor na żółty
+
+# --- 대화 1430: 메신저 자주 쓰는 말 1310 (어항) (2026-12-06) ---
+물고기 밥 줬어=Karmiłeś ryby?
+어항 청소해야 돼=Muszę wyczyścić akwarium
+물고기가 한 마리 죽었어=Jedna z ryb zdechła
+물을 너무 자주 갈면 안 돼=Nie należy zbyt często zmieniać wody
+금붕어 키워=Trzymam złote rybki
+밥을 너무 많이 주지 마=Nie przekarmiaj ich
+수온 좀 확인해 봐=Sprawdź temperaturę wody

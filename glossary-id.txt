@@ -60388,3 +60388,12 @@ PC방 가자=Ayo main game di warnet
 햇빛을 잘 받아야 돼=Ini membutuhkan banyak sinar matahari
 분갈이해야 할 것 같아=Saya rasa saya perlu merepotingnya
 잎이 노랗게 변했어=Daunnya sudah menguning
+
+# --- 대화 1430: 메신저 자주 쓰는 말 1310 (어항) (2026-12-06) ---
+물고기 밥 줬어=Apakah Anda memberi makan ikannya?
+어항 청소해야 돼=Saya perlu membersihkan tangki ikan
+물고기가 한 마리 죽었어=Salah satu ikannya mati
+물을 너무 자주 갈면 안 돼=Anda sebaiknya tidak mengganti air terlalu sering
+금붕어 키워=Saya memelihara ikan mas
+밥을 너무 많이 주지 마=Jangan memberi mereka makan secara berlebihan
+수온 좀 확인해 봐=Periksa suhu air
