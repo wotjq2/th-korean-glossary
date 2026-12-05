@@ -76142,3 +76142,11 @@ PC방 가자=Let's go play games at the internet cafe
 하나 사면 하나 더 줘요=Buy one, get one free
 세일해서 반값에 샀어=I bought it at half price on sale
 입고되면 연락 주세요=Please let me know when it comes in
+
+# --- 대화 1438: 메신저 자주 쓰는 말 1318 (번호표·대기) (2026-12-06) ---
+앞에 몇 명 남았어요=How many people are ahead of me?
+오래 기다려야 돼요=Do I have to wait long?
+제 번호가 지나갔어요=My number has already been called
+대기 명단에 올려 주세요=Please put me on the waiting list
+30분 정도 기다리셔야 해요=You will have to wait about thirty minutes
+이름 부르면 들어오세요=Please come in when I call your name

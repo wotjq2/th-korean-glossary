@@ -44965,3 +44965,11 @@ PC방 가자=Vamos jogar no cibercafé
 하나 사면 하나 더 줘요=Compre um, ganhe outro grátis
 세일해서 반값에 샀어=Comprei pela metade do preço na promoção
 입고되면 연락 주세요=Por favor me avise quando chegar
+
+# --- 대화 1438: 메신저 자주 쓰는 말 1318 (번호표·대기) (2026-12-06) ---
+앞에 몇 명 남았어요=Quantas pessoas estão à minha frente?
+오래 기다려야 돼요=Eu tenho que esperar muito?
+제 번호가 지나갔어요=Meu número já foi chamado
+대기 명단에 올려 주세요=Por favor, coloque-me na lista de espera
+30분 정도 기다리셔야 해요=Você terá que esperar cerca de trinta minutos
+이름 부르면 들어오세요=Por favor, entre quando eu chamar seu nome

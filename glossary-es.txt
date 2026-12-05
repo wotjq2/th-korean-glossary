@@ -70342,3 +70342,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 하나 사면 하나 더 줘요=Compra uno y llévate otro gratis
 세일해서 반값에 샀어=Lo compré a mitad de precio en oferta.
 입고되면 연락 주세요=Por favor avisame cuando llegue
+
+# --- 대화 1438: 메신저 자주 쓰는 말 1318 (번호표·대기) (2026-12-06) ---
+앞에 몇 명 남았어요=¿Cuántas personas están delante de mí?
+오래 기다려야 돼요=¿Tengo que esperar mucho?
+제 번호가 지나갔어요=Mi número ya ha sido llamado.
+대기 명단에 올려 주세요=Por favor ponme en la lista de espera.
+30분 정도 기다리셔야 해요=Tendrás que esperar unos treinta minutos.
+이름 부르면 들어오세요=Por favor entra cuando diga tu nombre

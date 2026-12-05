@@ -63357,3 +63357,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 하나 사면 하나 더 줘요=Mua một, tặng một
 세일해서 반값에 샀어=Tôi mua nó với giá bằng một nửa giá bán
 입고되면 연락 주세요=Xin vui lòng cho tôi biết khi nó đến
+
+# --- 대화 1438: 메신저 자주 쓰는 말 1318 (번호표·대기) (2026-12-06) ---
+앞에 몇 명 남았어요=Có bao nhiêu người đang ở phía trước tôi?
+오래 기다려야 돼요=Tôi có phải đợi lâu không?
+제 번호가 지나갔어요=Số của tôi đã được gọi rồi
+대기 명단에 올려 주세요=Hãy cho tôi vào danh sách chờ
+30분 정도 기다리셔야 해요=Bạn sẽ phải đợi khoảng ba mươi phút
+이름 부르면 들어오세요=Hãy vào khi tôi gọi tên bạn

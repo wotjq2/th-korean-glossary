@@ -39617,3 +39617,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 하나 사면 하나 더 줘요=Bir tane alana bir tane bedava
 세일해서 반값에 샀어=İndirimde yarı fiyatına aldım
 입고되면 연락 주세요=Lütfen geldiğinde bana haber ver
+
+# --- 대화 1438: 메신저 자주 쓰는 말 1318 (번호표·대기) (2026-12-06) ---
+앞에 몇 명 남았어요=Benden kaç kişi önde?
+오래 기다려야 돼요=Uzun süre beklemem gerekiyor mu?
+제 번호가 지나갔어요=Numaram zaten arandı
+대기 명단에 올려 주세요=Lütfen beni bekleme listesine alın
+30분 정도 기다리셔야 해요=Yaklaşık otuz dakika beklemeniz gerekecek
+이름 부르면 들어오세요=Lütfen adını söylediğimde içeri gir
