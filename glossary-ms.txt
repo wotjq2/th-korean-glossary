@@ -28991,3 +28991,10 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 이게 맞나 싶어=Saya tidak pasti ini betul
 그냥 그만둘까 싶어=Saya fikir saya mungkin berhenti
 바쁜가 싶어서 전화 안 했어=Saya tidak menelefon kerana saya fikir awak mungkin sibuk
+
+# --- 대화 842: 메신저 자주 쓰는 말 722 (~야지) (2026-12-05) ---
+이번엔 꼭 붙어야지=Saya mesti lulus kali ini
+오늘은 일찍 자야지=Saya patut tidur awal hari ini
+엄마한테 전화해야지=Saya patut telefon ibu saya
+다음엔 꼭 이겨야지=Lain kali saya pasti menang
+이제 진짜 공부해야지=Sekarang saya benar-benar perlu belajar
