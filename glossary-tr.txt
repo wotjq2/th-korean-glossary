@@ -38349,3 +38349,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 가뜩이나 돈도 없는데 또 써야 돼=Zaten hiç param yok ve daha fazla harcamam gerekiyor
 가뜩이나 추운데 비까지 오네=Hava zaten soğuk, şimdi de yağmur yağıyor
 가뜩이나 속상한데 그런 말 하지 마=Zaten üzgünüm o yüzden böyle şeyler söyleme
+
+# --- 대화 1272: 메신저 자주 쓰는 말 1152 (덩달아) (2026-12-06) ---
+너 웃으니까 나도 덩달아 기분이 좋아=Sen gülümsüyorsun, bu yüzden ben de iyi hissediyorum
+다들 웃길래 덩달아 웃었어=Herkes gülüyordu, ben de güldüm
+덩달아 나까지 바빠졌어=Bu yüzden ben de meşguldüm
+친구가 사길래 덩달아 샀어=Arkadaşım bir tane aldı, ben de bir tane aldım

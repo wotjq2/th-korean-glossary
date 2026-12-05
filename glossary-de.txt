@@ -45684,3 +45684,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 가뜩이나 돈도 없는데 또 써야 돼=Ich habe bereits kein Geld und muss mehr ausgeben
 가뜩이나 추운데 비까지 오네=Es ist schon kalt und jetzt regnet es auch
 가뜩이나 속상한데 그런 말 하지 마=Ich bin schon verärgert, also sag so etwas nicht
+
+# --- 대화 1272: 메신저 자주 쓰는 말 1152 (덩달아) (2026-12-06) ---
+너 웃으니까 나도 덩달아 기분이 좋아=Du lächelst, also fühle ich mich auch gut
+다들 웃길래 덩달아 웃었어=Alle lachten, also lachte ich mit
+덩달아 나까지 바빠졌어=Aus diesem Grund war ich auch beschäftigt
+친구가 사길래 덩달아 샀어=Mein Freund hat einen gekauft, also habe ich auch einen gekauft
+덩달아 긴장되네=Ich werde genauso nervös wie du
