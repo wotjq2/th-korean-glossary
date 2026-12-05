@@ -42607,3 +42607,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 재혼할 생각 있어=Stai pensando di risposarti?
 이혼 소송 중이야=Sono nel bel mezzo della procedura di divorzio
 애들 때문에 참고 살아=L'ho sopportato per il bene dei bambini
+
+# --- 대화 1378: 메신저 자주 쓰는 말 1258 (조퇴) (2026-12-06) ---
+오늘 조퇴해도 될까요=Posso partire presto oggi?
+몸이 안 좋아서 먼저 들어가 볼게요=Non mi sento bene, quindi prima tornerò a casa
+병원 가야 해서 일찍 나가야 돼요=Devo uscire presto per andare in ospedale
+조퇴증 끊어 줄게=Ti scriverò un permesso per le ferie anticipate
+애가 아파서 학교에서 데리러 오래요=La scuola mi ha chiesto di andare a prendere mio figlio perché è malato
+오후에 다시 들어올게요=Tornerò nel pomeriggio

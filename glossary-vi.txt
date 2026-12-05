@@ -62910,3 +62910,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 재혼할 생각 있어=Bạn đang nghĩ đến việc tái hôn?
 이혼 소송 중이야=Tôi đang làm thủ tục ly hôn
 애들 때문에 참고 살아=Tôi chịu đựng điều đó vì lợi ích của bọn trẻ
+
+# --- 대화 1378: 메신저 자주 쓰는 말 1258 (조퇴) (2026-12-06) ---
+오늘 조퇴해도 될까요=Hôm nay tôi có thể về sớm được không?
+몸이 안 좋아서 먼저 들어가 볼게요=Tôi cảm thấy không khỏe nên tôi sẽ về nhà trước
+반차 쓸게요=Tôi sẽ nghỉ nửa ngày
+병원 가야 해서 일찍 나가야 돼요=Tôi phải về sớm để đến bệnh viện
+애가 아파서 학교에서 데리러 오래요=Nhà trường nhờ tôi đến đón con vì cháu bị ốm
+오후에 다시 들어올게요=Tôi sẽ quay lại vào buổi chiều

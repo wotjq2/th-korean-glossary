@@ -46510,3 +46510,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 재혼할 생각 있어=Denken Sie darüber nach, wieder zu heiraten?
 이혼 소송 중이야=Ich bin mitten im Scheidungsverfahren
 애들 때문에 참고 살아=Ich habe es den Kindern zuliebe in Kauf genommen
+
+# --- 대화 1378: 메신저 자주 쓰는 말 1258 (조퇴) (2026-12-06) ---
+오늘 조퇴해도 될까요=Darf ich heute früher gehen?
+몸이 안 좋아서 먼저 들어가 볼게요=Da es mir nicht gut geht, mache ich mich zunächst auf den Heimweg
+반차 쓸게요=Ich werde mir einen halben Tag frei nehmen
+병원 가야 해서 일찍 나가야 돼요=Ich muss früh gehen, um ins Krankenhaus zu gehen
+애가 아파서 학교에서 데리러 오래요=Die Schule hat mich gebeten, mein Kind abzuholen, weil es krank ist
+오후에 다시 들어올게요=Ich werde am Nachmittag wiederkommen

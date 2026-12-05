@@ -39170,3 +39170,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 재혼할 생각 있어=Yeniden evlenmeyi düşünüyor musun?
 이혼 소송 중이야=Boşanma davasının ortasındayım
 애들 때문에 참고 살아=Çocukların iyiliği için buna katlandım
+
+# --- 대화 1378: 메신저 자주 쓰는 말 1258 (조퇴) (2026-12-06) ---
+오늘 조퇴해도 될까요=Bugün erken çıkabilir miyim?
+몸이 안 좋아서 먼저 들어가 볼게요=Kendimi iyi hissetmiyorum bu yüzden önce eve gideceğim
+반차 쓸게요=yarım gün izin alacağım
+병원 가야 해서 일찍 나가야 돼요=Hastaneye gitmek için erken çıkmam gerekiyor
+애가 아파서 학교에서 데리러 오래요=Çocuk hasta olduğu için okul benden çocuğumu almamı istedi
+오후에 다시 들어올게요=öğleden sonra geri döneceğim
