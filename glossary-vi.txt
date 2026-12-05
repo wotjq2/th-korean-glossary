@@ -60254,3 +60254,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 
 # --- 대화 1012: 메신저 자주 쓰는 말 892 (태국 음식 주문) (2026-12-05) ---
 밥 하나 추가해 주세요=Làm ơn cho thêm một suất cơm nữa
+
+# --- 대화 1013: 메신저 자주 쓰는 말 893 (부모님) (2026-12-05) ---
+효도하고 싶어=Tôi muốn chăm sóc tốt cho bố mẹ tôi
+부모님 모시고 여행 갔어=tôi đưa bố mẹ đi du lịch
+엄마 아빠 보고 싶다=Tôi nhớ bố và mẹ tôi
+부모님한테 용돈 드렸어=Tôi đã đưa cho bố mẹ tôi một ít tiền
+아빠 생신이라 집에 가=Hôm nay là sinh nhật của bố tôi nên tôi sẽ về nhà

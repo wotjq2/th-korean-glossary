@@ -67149,3 +67149,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 
 # --- 대화 1012: 메신저 자주 쓰는 말 892 (태국 음식 주문) (2026-12-05) ---
 밥 하나 추가해 주세요=Encore une portion de riz, s'il vous plaît
+
+# --- 대화 1013: 메신저 자주 쓰는 말 893 (부모님) (2026-12-05) ---
+부모님 건강은 괜찮으셔=Vos parents sont-ils en bonne santé ?
+효도하고 싶어=Je veux bien prendre soin de mes parents
+부모님 모시고 여행 갔어=J'ai emmené mes parents en voyage
+엄마 아빠 보고 싶다=Ma mère et mon père me manquent
+부모님한테 용돈 드렸어=J'ai donné de l'argent à mes parents
+아빠 생신이라 집에 가=C'est l'anniversaire de mon père, alors je rentre à la maison
