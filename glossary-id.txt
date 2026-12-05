@@ -60118,3 +60118,11 @@ PC방 가자=Ayo main game di warnet
 어떻게 집에 왔는지 기억이 안 나=Saya tidak ingat bagaimana saya sampai di rumah
 숙취 해소제 있어=Apakah Anda punya obat mabuk?
 다시는 술 안 마실 거야=Saya tidak pernah minum lagi
+
+# --- 대화 1393: 메신저 자주 쓰는 말 1273 (불면증) (2026-12-06) ---
+요즘 잠을 통 못 자=Saya tidak bisa tidur sama sekali hari ini
+자다가 자꾸 깨=Saya terus terbangun di tengah malam
+수면제 먹어야 할까=Haruskah saya minum obat tidur?
+자기 전에 휴대폰 보지 마=Jangan melihat ponsel Anda sebelum tidur
+한숨도 못 잤어=Saya tidak tidur sekejap pun
+커피를 줄여 봐=Cobalah mengurangi kopi

@@ -69964,3 +69964,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 어떻게 집에 왔는지 기억이 안 나=Je ne me souviens pas comment je suis rentré à la maison
 숙취 해소제 있어=Avez-vous un remède contre la gueule de bois ?
 다시는 술 안 마실 거야=Je ne bois plus jamais
+
+# --- 대화 1393: 메신저 자주 쓰는 말 1273 (불면증) (2026-12-06) ---
+요즘 잠을 통 못 자=Je n'arrive pas à dormir du tout ces jours-ci
+자다가 자꾸 깨=Je n'arrête pas de me réveiller au milieu de la nuit
+수면제 먹어야 할까=Dois-je prendre des somnifères ?
+자기 전에 휴대폰 보지 마=Ne regardez pas votre téléphone avant de vous coucher
+한숨도 못 잤어=Je n'ai pas dormi un clin d'œil
+커피를 줄여 봐=Essayez de réduire votre consommation de café
