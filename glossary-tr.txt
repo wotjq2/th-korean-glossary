@@ -39489,3 +39489,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 비치발리볼 해 본 적 있어=Hiç plaj voleybolu oynadın mı?
 우리 팀 한 명 부족해=Takımımızda bir oyuncu eksiği var
 네트가 너무 높아=Ağ çok yüksek
+
+# --- 대화 1422: 메신저 자주 쓰는 말 1302 (엘리베이터 고장) (2026-12-06) ---
+계단으로 올라가자=Merdivenlerden yukarı çıkalım
+숨차 죽겠어=Tamamen nefessiz kaldım
+엘리베이터에 갇혔어요=Asansörde mahsur kaldım
+비상 버튼 눌러=Acil durum düğmesine basın

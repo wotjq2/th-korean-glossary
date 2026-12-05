@@ -70172,3 +70172,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 비치발리볼 해 본 적 있어=Avez-vous déjà joué au beach-volley ?
 우리 팀 한 명 부족해=Il manque un joueur à notre équipe
 네트가 너무 높아=Le filet est trop haut
+
+# --- 대화 1422: 메신저 자주 쓰는 말 1302 (엘리베이터 고장) (2026-12-06) ---
+계단으로 올라가자=Montons les escaliers
+숨차 죽겠어=je suis complètement essoufflé
+엘리베이터에 갇혔어요=je suis coincé dans l'ascenseur
+비상 버튼 눌러=Appuyez sur le bouton d'urgence

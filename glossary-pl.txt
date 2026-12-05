@@ -45570,3 +45570,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 비치발리볼 해 본 적 있어=Czy grałeś kiedyś w siatkówkę plażową?
 우리 팀 한 명 부족해=W naszym zespole brakuje jednego zawodnika
 네트가 너무 높아=Siatka jest za wysoka
+
+# --- 대화 1422: 메신저 자주 쓰는 말 1302 (엘리베이터 고장) (2026-12-06) ---
+계단으로 올라가자=Wejdźmy po schodach na górę
+숨차 죽겠어=Kompletnie brak mi tchu
+엘리베이터에 갇혔어요=Utknęłam w windzie
+비상 버튼 눌러=Naciśnij przycisk awaryjny

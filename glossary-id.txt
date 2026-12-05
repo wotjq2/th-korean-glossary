@@ -60324,3 +60324,9 @@ PC방 가자=Ayo main game di warnet
 비치발리볼 해 본 적 있어=Pernahkah Anda bermain voli pantai?
 우리 팀 한 명 부족해=Tim kami kekurangan satu pemain
 네트가 너무 높아=Jaringnya terlalu tinggi
+
+# --- 대화 1422: 메신저 자주 쓰는 말 1302 (엘리베이터 고장) (2026-12-06) ---
+계단으로 올라가자=Ayo naik tangga
+숨차 죽겠어=Saya benar-benar kehabisan napas
+엘리베이터에 갇혔어요=Saya terjebak di dalam lift
+비상 버튼 눌러=Tekan tombol darurat
