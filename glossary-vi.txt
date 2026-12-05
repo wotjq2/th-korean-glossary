@@ -62320,3 +62320,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 오디오 가이드 빌릴 수 있어요=Tôi có thể thuê thiết bị hướng dẫn âm thanh không?
 미술관 몇 시에 문 닫아요=Bảo tàng nghệ thuật đóng cửa lúc mấy giờ?
 이 작품 너무 인상적이다=Tác phẩm nghệ thuật này thực sự ấn tượng
+
+# --- 대화 1302: 메신저 자주 쓰는 말 1182 (출장) (2026-12-06) ---
+다음 주에 출장 가=Tôi sẽ đi công tác vào tuần tới
+출장 언제 돌아와=Khi nào bạn trở về sau chuyến công tác?
+출장비 처리해 주세요=Vui lòng xử lý chi phí chuyến công tác của tôi
+갑자기 출장이 잡혔어=Một chuyến công tác bất ngờ ập đến
+출장 가서 선물 사 올게=Tôi sẽ mang về một món quà từ chuyến công tác của tôi
+이번 출장은 3박 4일이야=Chuyến công tác này kéo dài bốn ngày ba đêm

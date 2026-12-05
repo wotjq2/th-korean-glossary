@@ -44656,3 +44656,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 오디오 가이드 빌릴 수 있어요=Czy mogę wypożyczyć audioprzewodnik?
 미술관 몇 시에 문 닫아요=O której godzinie zamykają muzeum sztuki?
 이 작품 너무 인상적이다=To dzieło sztuki naprawdę robi wrażenie
+
+# --- 대화 1302: 메신저 자주 쓰는 말 1182 (출장) (2026-12-06) ---
+다음 주에 출장 가=W przyszłym tygodniu jadę w podróż służbową
+출장 언제 돌아와=Kiedy wracasz z podróży służbowej?
+출장비 처리해 주세요=Proszę o rozpatrzenie moich wydatków związanych z podróżą służbową
+갑자기 출장이 잡혔어=Nagle pojawił się wyjazd służbowy
+출장 가서 선물 사 올게=Przywiozę prezent z podróży służbowej
+이번 출장은 3박 4일이야=Ta podróż służbowa trwa cztery dni i trzy noce

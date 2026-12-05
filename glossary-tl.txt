@@ -27890,3 +27890,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 오디오 가이드 빌릴 수 있어요=Maaari ba akong magrenta ng audio guide?
 미술관 몇 시에 문 닫아요=Anong oras nagsasara ang museo ng sining?
 이 작품 너무 인상적이다=Ang likhang sining na ito ay talagang kahanga-hanga
+
+# --- 대화 1302: 메신저 자주 쓰는 말 1182 (출장) (2026-12-06) ---
+다음 주에 출장 가=Pupunta ako sa isang business trip sa susunod na linggo
+출장 언제 돌아와=Kailan ka babalik mula sa iyong business trip?
+출장비 처리해 주세요=Pakiproseso ang aking mga gastos sa paglalakbay sa negosyo
+갑자기 출장이 잡혔어=Isang business trip ang biglang dumating
+출장 가서 선물 사 올게=Magbabalik ako ng regalo mula sa business trip ko
+이번 출장은 3박 4일이야=Ang business trip na ito ay apat na araw at tatlong gabi

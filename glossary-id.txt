@@ -59405,3 +59405,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 오디오 가이드 빌릴 수 있어요=Bisakah saya menyewa panduan audio?
 미술관 몇 시에 문 닫아요=Jam berapa museum seni tutup?
 이 작품 너무 인상적이다=Karya seni ini sungguh mengesankan
+
+# --- 대화 1302: 메신저 자주 쓰는 말 1182 (출장) (2026-12-06) ---
+다음 주에 출장 가=Saya akan melakukan perjalanan bisnis minggu depan
+출장 언제 돌아와=Kapan Anda kembali dari perjalanan bisnis Anda?
+출장비 처리해 주세요=Tolong proseskan biaya perjalanan bisnis saya
+갑자기 출장이 잡혔어=Perjalanan bisnis tiba-tiba muncul
+출장 가서 선물 사 올게=Saya akan membawa kembali hadiah dari perjalanan bisnis saya
+이번 출장은 3박 4일이야=Perjalanan bisnis ini memakan waktu empat hari tiga malam

@@ -69246,3 +69246,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 오디오 가이드 빌릴 수 있어요=Puis-je louer un audioguide ?
 미술관 몇 시에 문 닫아요=À quelle heure ferme le musée d’art ?
 이 작품 너무 인상적이다=Cette oeuvre est vraiment impressionnante
+
+# --- 대화 1302: 메신저 자주 쓰는 말 1182 (출장) (2026-12-06) ---
+다음 주에 출장 가=Je pars en voyage d'affaires la semaine prochaine
+출장 언제 돌아와=Quand revenez-vous de votre voyage d’affaires ?
+출장비 처리해 주세요=Veuillez traiter mes dépenses de voyage d'affaires
+갑자기 출장이 잡혔어=Un voyage d'affaires est soudainement arrivé
+출장 가서 선물 사 올게=Je rapporterai un cadeau de mon voyage d'affaires
+이번 출장은 3박 4일이야=Ce voyage d'affaires dure quatre jours et trois nuits
