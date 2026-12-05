@@ -66625,3 +66625,9 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 네 잘못 아니야=no es tu culpa
 시간이 해결해 줄 거야=El tiempo se encargará de ello.
 난 항상 네 편이야=siempre estoy a tu lado
+
+# --- 대화 913: 메신저 자주 쓰는 말 793 (약속 미루기 ②) (2026-12-05) ---
+다음으로 미뤄도 될까=¿Podemos posponerlo para la próxima?
+다른 날 다시 잡자=Escojamos otro día
+조금 늦게 만나도 될까=¿Podemos vernos un poco más tarde?
+이번 주는 안 될 것 같아=No creo que esta semana funcione.

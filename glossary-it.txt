@@ -39315,3 +39315,10 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 네 잘못 아니야=Non è colpa tua
 시간이 해결해 줄 거야=Il tempo se ne occuperà
 난 항상 네 편이야=Sono sempre dalla tua parte
+
+# --- 대화 913: 메신저 자주 쓰는 말 793 (약속 미루기 ②) (2026-12-05) ---
+다음으로 미뤄도 될까=Possiamo rimandare alla prossima volta?
+정말 미안한데 오늘 못 가=Mi dispiace davvero, ma non posso andare oggi
+다른 날 다시 잡자=Scegliamo un altro giorno
+조금 늦게 만나도 될까=Possiamo incontrarci un po' più tardi?
+이번 주는 안 될 것 같아=Non penso che questa settimana funzionerà

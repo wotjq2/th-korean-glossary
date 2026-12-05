@@ -59671,3 +59671,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 네 잘못 아니야=Đó không phải lỗi của bạn
 시간이 해결해 줄 거야=Thời gian sẽ giải quyết nó
 난 항상 네 편이야=Tôi luôn ở bên bạn
+
+# --- 대화 913: 메신저 자주 쓰는 말 793 (약속 미루기 ②) (2026-12-05) ---
+다음으로 미뤄도 될까=Chúng ta có thể hoãn nó lại cho lần sau được không?
+정말 미안한데 오늘 못 가=Tôi thực sự xin lỗi, nhưng tôi không thể đi hôm nay
+조금 늦게 만나도 될까=Chúng ta có thể gặp nhau muộn hơn một chút được không?
+이번 주는 안 될 것 같아=Tôi không nghĩ tuần này sẽ hiệu quả

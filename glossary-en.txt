@@ -72332,3 +72332,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 네 잘못 아니야=It's not your fault
 시간이 해결해 줄 거야=Time will take care of it
 난 항상 네 편이야=I'm always on your side
+
+# --- 대화 913: 메신저 자주 쓰는 말 793 (약속 미루기 ②) (2026-12-05) ---
+다음으로 미뤄도 될까=Can we put it off until next time?
+정말 미안한데 오늘 못 가=I'm really sorry, but I can't go today
+다른 날 다시 잡자=Let's pick another day
+조금 늦게 만나도 될까=Can we meet a little later?
+이번 주는 안 될 것 같아=I don't think this week will work

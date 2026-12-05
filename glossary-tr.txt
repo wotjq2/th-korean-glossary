@@ -35919,3 +35919,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 네 잘못 아니야=Bu senin hatan değil
 시간이 해결해 줄 거야=Zaman halledecek
 난 항상 네 편이야=Ben her zaman senin yanındayım
+
+# --- 대화 913: 메신저 자주 쓰는 말 793 (약속 미루기 ②) (2026-12-05) ---
+다음으로 미뤄도 될까=Bir dahaki sefere erteleyebilir miyiz?
+정말 미안한데 오늘 못 가=Gerçekten üzgünüm ama bugün gidemem
+다른 날 다시 잡자=Başka bir gün seçelim
+조금 늦게 만나도 될까=Biraz sonra buluşabilir miyiz?
+이번 주는 안 될 것 같아=Bu haftanın işe yarayacağını düşünmüyorum

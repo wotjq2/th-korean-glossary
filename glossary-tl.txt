@@ -25274,3 +25274,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 다음에 잘하면 돼=Kailangan mo lang gumawa ng mas mahusay sa susunod na pagkakataon
 네 잘못 아니야=Hindi mo kasalanan
 난 항상 네 편이야=Lagi akong nasa tabi mo
+
+# --- 대화 913: 메신저 자주 쓰는 말 793 (약속 미루기 ②) (2026-12-05) ---
+다음으로 미뤄도 될까=Maaari ba nating ipagpaliban ito hanggang sa susunod na pagkakataon?
+다른 날 다시 잡자=Pumili tayo ng ibang araw
+조금 늦게 만나도 될까=Pwede ba tayong magkita mamaya?
+이번 주는 안 될 것 같아=Hindi ko akalain na gagana ang linggong ito
