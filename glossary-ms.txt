@@ -30264,3 +30264,8 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 휴대폰 손전등 켜 봐=Hidupkan lampu suluh telefon anda
 냉장고 음식 다 상하겠다=Semua makanan di dalam peti sejuk akan rosak
 관리실에 전화해 보자=Mari hubungi pejabat pengurusan bangunan
+
+# --- 대화 1041: 메신저 자주 쓰는 말 921 (택배 기사) (2026-12-05) ---
+지금 집에 없어요=Saya tiada di rumah sekarang
+몇 시쯤 도착해요=Kira-kira pukul berapa ia akan tiba?
+배송 완료라는데 택배가 없어요=Ia mengatakan dihantar, tetapi pakej saya tiada di sini

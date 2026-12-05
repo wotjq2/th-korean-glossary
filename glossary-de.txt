@@ -43997,3 +43997,8 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 # --- 대화 1040: 메신저 자주 쓰는 말 920 (정전·단수) (2026-12-05) ---
 휴대폰 손전등 켜 봐=Schalten Sie die Taschenlampe Ihres Telefons ein
 냉장고 음식 다 상하겠다=Alle Lebensmittel im Kühlschrank werden schlecht
+
+# --- 대화 1041: 메신저 자주 쓰는 말 921 (택배 기사) (2026-12-05) ---
+지금 집에 없어요=Ich bin gerade nicht zu Hause
+몇 시쯤 도착해요=Um wie viel Uhr wird es ankommen?
+배송 완료라는데 택배가 없어요=Es heißt geliefert, aber mein Paket ist nicht da

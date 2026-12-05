@@ -57512,3 +57512,8 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 휴대폰 손전등 켜 봐=Nyalakan senter ponsel Anda
 냉장고 음식 다 상하겠다=Semua makanan di lemari es akan menjadi busuk
 관리실에 전화해 보자=Mari kita hubungi kantor manajemen gedung
+
+# --- 대화 1041: 메신저 자주 쓰는 말 921 (택배 기사) (2026-12-05) ---
+지금 집에 없어요=Aku tidak di rumah sekarang
+몇 시쯤 도착해요=Kira-kira jam berapa itu akan tiba?
+배송 완료라는데 택배가 없어요=Katanya sudah terkirim, tapi paket saya tidak ada di sini

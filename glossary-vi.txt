@@ -60428,3 +60428,8 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 휴대폰 손전등 켜 봐=Bật đèn pin điện thoại của bạn
 냉장고 음식 다 상하겠다=Tất cả thức ăn trong tủ lạnh sẽ bị hỏng
 관리실에 전화해 보자=Hãy gọi cho văn phòng quản lý tòa nhà
+
+# --- 대화 1041: 메신저 자주 쓰는 말 921 (택배 기사) (2026-12-05) ---
+지금 집에 없어요=Hiện tại tôi không có ở nhà
+몇 시쯤 도착해요=Khoảng mấy giờ nó sẽ đến?
+배송 완료라는데 택배가 없어요=Nó báo đã giao hàng nhưng gói hàng của tôi không có ở đây

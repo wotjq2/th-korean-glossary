@@ -26017,3 +26017,8 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 휴대폰 손전등 켜 봐=I-on ang flashlight ng iyong telepono
 냉장고 음식 다 상하겠다=Masisira ang lahat ng pagkain sa refrigerator
 관리실에 전화해 보자=Tawagan natin ang opisina ng pamamahala ng gusali
+
+# --- 대화 1041: 메신저 자주 쓰는 말 921 (택배 기사) (2026-12-05) ---
+지금 집에 없어요=Wala ako sa bahay ngayon
+몇 시쯤 도착해요=Mga anong oras ito darating?
+배송 완료라는데 택배가 없어요=Delivered daw, pero wala dito yung package ko

@@ -73121,3 +73121,8 @@ TV 보다가 잠들었어=I fell asleep watching TV
 휴대폰 손전등 켜 봐=Turn on your phone's flashlight
 냉장고 음식 다 상하겠다=All the food in the fridge is going to go bad
 관리실에 전화해 보자=Let's call the building management office
+
+# --- 대화 1041: 메신저 자주 쓰는 말 921 (택배 기사) (2026-12-05) ---
+지금 집에 없어요=I'm not home right now
+몇 시쯤 도착해요=About what time will it arrive?
+배송 완료라는데 택배가 없어요=It says delivered, but my package isn't here

@@ -41995,3 +41995,8 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 휴대폰 손전등 켜 봐=Ligue a lanterna do seu telefone
 냉장고 음식 다 상하겠다=Toda a comida na geladeira vai estragar
 관리실에 전화해 보자=Vamos ligar para o escritório de administração do edifício
+
+# --- 대화 1041: 메신저 자주 쓰는 말 921 (택배 기사) (2026-12-05) ---
+지금 집에 없어요=Eu não estou em casa agora
+몇 시쯤 도착해요=Mais ou menos que horas chegará?
+배송 완료라는데 택배가 없어요=Diz entregue, mas meu pacote não está aqui
