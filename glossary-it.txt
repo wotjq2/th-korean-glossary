@@ -41547,3 +41547,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 산책하기 딱 좋은 날씨다=Il tempo è perfetto per una passeggiata
 같이 뛸 사람 있으면 좋겠다=Vorrei avere qualcuno con cui scappare
 강변 따라 걸었어=Ho camminato lungo il fiume
+
+# --- 대화 1242: 메신저 자주 쓰는 말 1122 (비행기 연착·결항) (2026-12-06) ---
+비행기가 두 시간 연착됐어=Il volo è stato ritardato di due ore
+비행기가 결항됐대요=Dicono che il volo è stato cancellato
+다음 비행기는 언제예요=Quand'è il prossimo volo?
+호텔은 항공사에서 제공해 주나요=La compagnia aerea fornisce un hotel?
+환승 비행기를 놓쳤어요=Ho perso il volo in coincidenza
+탑승구가 바뀌었대요=Dicono che il gate d'imbarco sia cambiato

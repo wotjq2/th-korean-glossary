@@ -61868,3 +61868,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 산책하기 딱 좋은 날씨다=Đó là thời tiết hoàn hảo để đi dạo
 같이 뛸 사람 있으면 좋겠다=Ước gì tôi có ai đó để chạy cùng
 강변 따라 걸었어=Tôi đi dọc bờ sông
+
+# --- 대화 1242: 메신저 자주 쓰는 말 1122 (비행기 연착·결항) (2026-12-06) ---
+비행기가 두 시간 연착됐어=Chuyến bay bị hoãn hai giờ
+비행기가 결항됐대요=Họ nói chuyến bay đã bị hủy
+다음 비행기는 언제예요=Chuyến bay tiếp theo là khi nào?
+호텔은 항공사에서 제공해 주나요=Hãng hàng không có cung cấp khách sạn không?
+환승 비행기를 놓쳤어요=Tôi đã lỡ chuyến bay nối chuyến
+탑승구가 바뀌었대요=Họ nói cổng lên máy bay đã thay đổi
