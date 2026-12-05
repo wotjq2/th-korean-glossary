@@ -38858,3 +38858,12 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 기타 칠 줄 알아=Gitar çalabiliyor musun?
 한자 읽을 줄 몰라=Çince karakterleri okuyamıyorum
 이거 쓸 줄 몰라=Bunu nasıl kullanacağımı bilmiyorum
+
+# --- 대화 1339: 메신저 자주 쓰는 말 1219 (~어 대다) (2026-12-06) ---
+아기가 계속 울어 대=Bebek ağlamaya devam ediyor
+옆집 개가 밤새 짖어 댔어=Komşunun köpeği bütün gece havladı
+왜 자꾸 물어 대=Neden sorup duruyorsun?
+계속 먹어 대더니 배탈 났어=Yemeye devam ettim ve midem bulandı
+친구가 계속 전화해 대=Arkadaşım beni arayıp duruyor
+하루 종일 떠들어 대네=Bütün gün yüksek sesle konuşuyorlardı
+자꾸 웃어 대지 마=Böyle gülmeyi bırak

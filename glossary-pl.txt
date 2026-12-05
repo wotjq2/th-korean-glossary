@@ -44944,3 +44944,12 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 기타 칠 줄 알아=Czy umiesz grać na gitarze?
 한자 읽을 줄 몰라=Nie mogę odczytać chińskich znaków
 이거 쓸 줄 몰라=Nie wiem jak tego użyć
+
+# --- 대화 1339: 메신저 자주 쓰는 말 1219 (~어 대다) (2026-12-06) ---
+아기가 계속 울어 대=Dziecko ciągle płacze
+옆집 개가 밤새 짖어 댔어=Pies sąsiada szczekał całą noc
+왜 자꾸 물어 대=Dlaczego ciągle pytasz?
+계속 먹어 대더니 배탈 났어=Jadłem dalej i dostałem rozstroju żołądka
+친구가 계속 전화해 대=Mój przyjaciel ciągle do mnie dzwoni
+하루 종일 떠들어 대네=Cały dzień głośno rozmawiali
+자꾸 웃어 대지 마=Przestań się tak śmiać

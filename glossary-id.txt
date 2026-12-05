@@ -59692,3 +59692,12 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 기타 칠 줄 알아=Bisakah kamu bermain gitar?
 한자 읽을 줄 몰라=Saya tidak bisa membaca karakter Cina
 이거 쓸 줄 몰라=Saya tidak tahu cara menggunakan ini
+
+# --- 대화 1339: 메신저 자주 쓰는 말 1219 (~어 대다) (2026-12-06) ---
+아기가 계속 울어 대=Bayi itu terus menangis
+옆집 개가 밤새 짖어 댔어=Anjing tetangga menggonggong sepanjang malam
+왜 자꾸 물어 대=Kenapa kamu terus bertanya?
+계속 먹어 대더니 배탈 났어=Saya terus makan dan sakit perut
+친구가 계속 전화해 대=Teman saya terus menelepon saya
+하루 종일 떠들어 대네=Mereka mengobrol keras sepanjang hari
+자꾸 웃어 대지 마=Berhentilah tertawa seperti itu
