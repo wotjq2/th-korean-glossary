@@ -26392,3 +26392,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 시작한 이상 포기 안 해=Ngayong nasimulan ko na, hindi ako susuko
 결정한 이상 후회하지 마=Dahil nakapagdesisyon ka na, huwag kang magsisi
 한국에 온 이상 한국어 배워야지=Ngayong nasa Korea na ako, dapat na akong mag-aral ng Korean
+
+# --- 대화 1099: 메신저 자주 쓰는 말 979 (~는 둥 마는 둥) (2026-12-05) ---
+밥을 먹는 둥 마는 둥 했어=Halos wala akong kinakain
+대답을 하는 둥 마는 둥 해=Sagot nila ng half-hearted
+청소를 하는 둥 마는 둥 했네=Halos hindi ka naglinis
+잠을 자는 둥 마는 둥 했어=Halos hindi ako nakatulog
+인사를 하는 둥 마는 둥 하고 갔어=Umalis sila ng halos walang paalam

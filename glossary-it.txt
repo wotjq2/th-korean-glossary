@@ -40479,3 +40479,8 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 시작한 이상 포기 안 해=Ora che ho iniziato, non mi arrenderò
 결정한 이상 후회하지 마=Visto che hai deciso, non te ne pentirai
 한국에 온 이상 한국어 배워야지=Ora che sono in Corea, dovrei imparare il coreano
+
+# --- 대화 1099: 메신저 자주 쓰는 말 979 (~는 둥 마는 둥) (2026-12-05) ---
+밥을 먹는 둥 마는 둥 했어=Ho mangiato a malapena qualcosa
+잠을 자는 둥 마는 둥 했어=Ho dormito a malapena
+인사를 하는 둥 마는 둥 하고 갔어=Se ne andarono senza nemmeno un arrivederci

@@ -73524,3 +73524,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 시작한 이상 포기 안 해=Now that I've started, I won't give up
 결정한 이상 후회하지 마=Since you've decided, don't regret it
 한국에 온 이상 한국어 배워야지=Now that I'm in Korea, I should learn Korean
+
+# --- 대화 1099: 메신저 자주 쓰는 말 979 (~는 둥 마는 둥) (2026-12-05) ---
+밥을 먹는 둥 마는 둥 했어=I barely ate anything
+대답을 하는 둥 마는 둥 해=They answer half-heartedly
+청소를 하는 둥 마는 둥 했네=You barely cleaned at all
+잠을 자는 둥 마는 둥 했어=I barely slept
+인사를 하는 둥 마는 둥 하고 갔어=They left with barely a goodbye

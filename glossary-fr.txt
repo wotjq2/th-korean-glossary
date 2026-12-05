@@ -67724,3 +67724,9 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 시작한 이상 포기 안 해=Maintenant que j'ai commencé, je n'abandonnerai pas
 결정한 이상 후회하지 마=Puisque tu as décidé, ne le regrette pas
 한국에 온 이상 한국어 배워야지=Maintenant que je suis en Corée, je devrais apprendre le coréen
+
+# --- 대화 1099: 메신저 자주 쓰는 말 979 (~는 둥 마는 둥) (2026-12-05) ---
+밥을 먹는 둥 마는 둥 했어=J'ai presque rien mangé
+청소를 하는 둥 마는 둥 했네=Tu as à peine nettoyé
+잠을 자는 둥 마는 둥 했어=J'ai à peine dormi
+인사를 하는 둥 마는 둥 하고 갔어=Ils sont partis avec à peine un au revoir

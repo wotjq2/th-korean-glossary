@@ -37063,3 +37063,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 시작한 이상 포기 안 해=Artık başladım, pes etmeyeceğim
 결정한 이상 후회하지 마=Madem karar verdin, pişman olma
 한국에 온 이상 한국어 배워야지=Artık Kore'deyim, Korece öğrenmeliyim
+
+# --- 대화 1099: 메신저 자주 쓰는 말 979 (~는 둥 마는 둥) (2026-12-05) ---
+밥을 먹는 둥 마는 둥 했어=Neredeyse hiçbir şey yemedim
+청소를 하는 둥 마는 둥 했네=Neredeyse hiç temizlemedin
+잠을 자는 둥 마는 둥 했어=zar zor uyudum
+인사를 하는 둥 마는 둥 하고 갔어=Zar zor vedalaşarak gittiler

@@ -44389,3 +44389,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 시작한 이상 포기 안 해=Jetzt, wo ich angefangen habe, werde ich nicht aufgeben
 결정한 이상 후회하지 마=Da Sie sich entschieden haben, bereuen Sie es nicht
 한국에 온 이상 한국어 배워야지=Jetzt, wo ich in Korea bin, sollte ich Koreanisch lernen
+
+# --- 대화 1099: 메신저 자주 쓰는 말 979 (~는 둥 마는 둥) (2026-12-05) ---
+밥을 먹는 둥 마는 둥 했어=Ich habe kaum etwas gegessen
+대답을 하는 둥 마는 둥 해=Sie antworten halbherzig
+청소를 하는 둥 마는 둥 했네=Du hast kaum geputzt
+잠을 자는 둥 마는 둥 했어=Ich habe kaum geschlafen
+인사를 하는 둥 마는 둥 하고 갔어=Sie gingen mit kaum einem Abschied
