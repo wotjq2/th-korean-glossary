@@ -69047,3 +69047,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 혹시나 해서 연락처 남겨 둘게=Dejo mi número de contacto por si acaso.
 혹시나 해서 약도 챙겼어=Empaqué algunos medicamentos por si acaso.
 혹시나 해서 한 번 더 확인했어=Lo revisé una vez más por si acaso.
+
+# --- 대화 1269: 메신저 자주 쓰는 말 1149 (겸사겸사) (2026-12-06) ---
+근처에 볼일도 있고 해서 겸사겸사 왔어=Tenía algo que hacer cerca, así que vine también.
+운동도 할 겸 겸사겸사 걸어왔어=También caminé hasta aquí para hacer algo de ejercicio.
+겸사겸사 장도 봤어=Hice algunas compras mientras estaba en eso.
+겸사겸사 얼굴도 볼 겸 왔어=Yo también vine a verte mientras estaba en eso.
+출장 가는 김에 겸사겸사 여행도 했어=Fui de viaje de negocios y también hice algo de turismo.
