@@ -41559,3 +41559,8 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 건배하자=Vamos levantar nossos copos
 술 좀 깨야겠다=Eu preciso deixar o álcool passar um pouco
 한 잔만 더 하자=Vamos tomar só mais uma bebida
+
+# --- 대화 968: 메신저 자주 쓰는 말 848 (피부) (2026-12-05) ---
+피부가 뒤집어졌어=Minha pele estourou muito
+여드름 났어=Eu tenho uma espinha
+너무 타서 따가워=Fiquei tão queimado de sol que dói

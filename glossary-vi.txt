@@ -59992,3 +59992,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 # --- 대화 967: 메신저 자주 쓰는 말 847 (술자리) (2026-12-05) ---
 건배하자=Chúng ta hãy nâng ly
 한 잔만 더 하자=Chúng ta hãy uống thêm một ly nữa
+
+# --- 대화 968: 메신저 자주 쓰는 말 848 (피부) (2026-12-05) ---
+피부가 뒤집어졌어=Da tôi bị bong tróc nặng
+여드름 났어=Tôi bị mụn
+너무 타서 따가워=Tôi bị cháy nắng đến nỗi nhức nhối

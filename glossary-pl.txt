@@ -42315,3 +42315,6 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 # --- 대화 967: 메신저 자주 쓰는 말 847 (술자리) (2026-12-05) ---
 건배하자=Podnieśmy nasze okulary
 한 잔만 더 하자=Wypijmy jeszcze jednego drinka
+
+# --- 대화 968: 메신저 자주 쓰는 말 848 (피부) (2026-12-05) ---
+여드름 났어=Mam pryszcza

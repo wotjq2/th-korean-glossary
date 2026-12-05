@@ -39650,3 +39650,8 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 건배하자=Alziamo i calici
 술 좀 깨야겠다=Devo lasciare che l'alcol svanisca un po'
 한 잔만 더 하자=Beviamo solo un altro drink
+
+# --- 대화 968: 메신저 자주 쓰는 말 848 (피부) (2026-12-05) ---
+피부가 뒤집어졌어=La mia pelle si è rotta gravemente
+여드름 났어=Mi è venuto un brufolo
+너무 타서 따가워=Mi sono così abbronzato che pizzica

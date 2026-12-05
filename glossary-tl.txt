@@ -25592,3 +25592,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 건배하자=Itaas natin ang ating salamin
 술 좀 깨야겠다=Kailangan kong hayaang mawala ng kaunti ang alak
 한 잔만 더 하자=Isang inuman na lang tayo
+
+# --- 대화 968: 메신저 자주 쓰는 말 848 (피부) (2026-12-05) ---
+피부가 뒤집어졌어=Ang aking balat ay nasira nang husto
+여드름 났어=Nagkaroon ako ng pimple
+너무 타서 따가워=Nasunog ako sa araw kaya masakit

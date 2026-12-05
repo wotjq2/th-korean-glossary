@@ -72674,3 +72674,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 건배하자=Let us raise our glasses
 술 좀 깨야겠다=I need to let the alcohol wear off a bit
 한 잔만 더 하자=Let's have just one more drink
+
+# --- 대화 968: 메신저 자주 쓰는 말 848 (피부) (2026-12-05) ---
+피부가 뒤집어졌어=My skin broke out badly
+여드름 났어=I got a pimple
+너무 타서 따가워=I got so sunburned it stings

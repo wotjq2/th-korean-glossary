@@ -29833,3 +29833,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 건배하자=Mari kita angkat cermin mata kita
 술 좀 깨야겠다=Saya perlu membiarkan alkohol hilang sedikit
 한 잔만 더 하자=Jom minum sekali lagi
+
+# --- 대화 968: 메신저 자주 쓰는 말 848 (피부) (2026-12-05) ---
+피부가 뒤집어졌어=Kulit saya pecah dengan teruk
+여드름 났어=Saya mendapat jerawat
+너무 타서 따가워=Saya terbakar matahari sehingga menyengat

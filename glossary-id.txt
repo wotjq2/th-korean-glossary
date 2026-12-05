@@ -57082,3 +57082,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 # --- 대화 967: 메신저 자주 쓰는 말 847 (술자리) (2026-12-05) ---
 건배하자=Mari kita angkat gelas kita
 한 잔만 더 하자=Mari kita minum satu kali lagi
+
+# --- 대화 968: 메신저 자주 쓰는 말 848 (피부) (2026-12-05) ---
+피부가 뒤집어졌어=Kulitku pecah parah
+여드름 났어=Saya punya jerawat
+너무 타서 따가워=Saya terbakar sinar matahari hingga terasa perih
