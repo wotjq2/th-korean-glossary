@@ -25373,3 +25373,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 불 좀 줄여 줘=Hinaan ang apoy sa kalan
 양파 좀 썰어 줘=Mangyaring i-chop ang mga sibuyas
 타는 냄새 나=May amoy na parang nasusunog
+
+# --- 대화 930: 메신저 자주 쓰는 말 810 (반려동물) (2026-12-05) ---
+강아지 키우고 싶어=Gusto kong kumuha ng aso
+강아지 만져 봐도 돼요=Maaari ko bang alagaan ang iyong aso?
+동물병원 데려가야 돼=Kailangan kong dalhin ito sa vet

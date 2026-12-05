@@ -66728,3 +66728,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 불 좀 줄여 줘=Baja el fuego de la estufa
 양파 좀 썰어 줘=Por favor pique las cebollas
 타는 냄새 나=Algo huele a quemado
+
+# --- 대화 930: 메신저 자주 쓰는 말 810 (반려동물) (2026-12-05) ---
+강아지 키우고 싶어=quiero tener un perro
+강아지 만져 봐도 돼요=¿Puedo acariciar a tu perro?
+동물병원 데려가야 돼=necesito llevarlo al veterinario

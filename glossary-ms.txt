@@ -29606,3 +29606,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 불 좀 줄여 줘=Kecilkan api di atas dapur
 양파 좀 썰어 줘=Tolong potong bawang
 타는 냄새 나=Sesuatu berbau seperti terbakar
+
+# --- 대화 930: 메신저 자주 쓰는 말 810 (반려동물) (2026-12-05) ---
+강아지 키우고 싶어=Saya mahu mendapatkan seekor anjing
+강아지 만져 봐도 돼요=Bolehkah saya membelai anjing anda?
+동물병원 데려가야 돼=Saya perlu membawanya ke doktor haiwan

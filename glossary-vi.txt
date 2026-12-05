@@ -59776,3 +59776,7 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 불 좀 줄여 줘=Giảm nhiệt độ trên bếp
 양파 좀 썰어 줘=Hãy cắt hành tây
 타는 냄새 나=Có thứ gì đó có mùi như đang cháy
+
+# --- 대화 930: 메신저 자주 쓰는 말 810 (반려동물) (2026-12-05) ---
+강아지 만져 봐도 돼요=Tôi có thể nuôi chó của bạn được không?
+동물병원 데려가야 돼=Tôi cần đưa nó đến bác sĩ thú y

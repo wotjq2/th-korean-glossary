@@ -56859,3 +56859,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 불 좀 줄여 줘=Kecilkan api kompor
 양파 좀 썰어 줘=Tolong potong bawangnya
 타는 냄새 나=Sesuatu berbau seperti terbakar
+
+# --- 대화 930: 메신저 자주 쓰는 말 810 (반려동물) (2026-12-05) ---
+강아지 키우고 싶어=Saya ingin memelihara seekor anjing
+강아지 만져 봐도 돼요=Bolehkah aku memelihara anjingmu?
+동물병원 데려가야 돼=Saya perlu membawanya ke dokter hewan

@@ -42094,3 +42094,8 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 불 좀 줄여 줘=Zmniejsz ogień na kuchence
 양파 좀 썰어 줘=Proszę posiekać cebulę
 타는 냄새 나=Coś śmierdzi, jakby spalono
+
+# --- 대화 930: 메신저 자주 쓰는 말 810 (반려동물) (2026-12-05) ---
+강아지 키우고 싶어=Chcę mieć psa
+강아지 만져 봐도 돼요=Czy mogę pogłaskać twojego psa?
+동물병원 데려가야 돼=Muszę zabrać to do weterynarza

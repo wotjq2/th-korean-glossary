@@ -66660,3 +66660,8 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 불 좀 줄여 줘=Baissez le feu sur la cuisinière
 양파 좀 썰어 줘=S'il vous plaît, hachez les oignons
 타는 냄새 나=Quelque chose sent le brûlé
+
+# --- 대화 930: 메신저 자주 쓰는 말 810 (반려동물) (2026-12-05) ---
+강아지 키우고 싶어=je veux avoir un chien
+강아지 만져 봐도 돼요=Puis-je caresser votre chien ?
+동물병원 데려가야 돼=Je dois l'emmener chez le vétérinaire

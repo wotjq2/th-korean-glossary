@@ -39420,3 +39420,8 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 불 좀 줄여 줘=Abbassa il fuoco sul fornello
 양파 좀 썰어 줘=Per favore, trita le cipolle
 타는 냄새 나=Qualcosa puzza come se stesse bruciando
+
+# --- 대화 930: 메신저 자주 쓰는 말 810 (반려동물) (2026-12-05) ---
+강아지 키우고 싶어=Voglio prendere un cane
+강아지 만져 봐도 돼요=Posso accarezzare il tuo cane?
+동물병원 데려가야 돼=Devo portarlo dal veterinario
