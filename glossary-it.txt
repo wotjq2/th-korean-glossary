@@ -40565,3 +40565,13 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 열쇠 하나 더 복사해 주세요=Per favore fai un'altra copia di questa chiave
 집에 못 들어가고 있어=Non posso entrare in casa mia
 비밀번호 바꿨어=Ho cambiato la password
+
+# --- 대화 1110: 메신저 자주 쓰는 말 990 (섬 여행·배) (2026-12-05) ---
+배 멀미 나=Ho il mal di mare
+섬까지 배로 얼마나 걸려요=Quanto tempo ci vuole per raggiungere l'isola in barca?
+구명조끼 입으세요=Per favore, mettiti un giubbotto di salvataggio
+마지막 배가 몇 시예요=A che ora parte l'ultima barca?
+물이 정말 맑다=L'acqua è così limpida
+선크림 다시 발라=Metti di nuovo la protezione solare
+물고기가 엄청 많아=Ci sono così tanti pesci
+파도가 세다=Le onde sono forti

@@ -57977,3 +57977,13 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 열쇠 하나 더 복사해 주세요=Silakan buat satu salinan lagi dari kunci ini
 집에 못 들어가고 있어=Saya tidak bisa masuk ke rumah saya
 비밀번호 바꿨어=Saya mengubah kata sandi
+
+# --- 대화 1110: 메신저 자주 쓰는 말 990 (섬 여행·배) (2026-12-05) ---
+배 멀미 나=Saya mabuk laut
+섬까지 배로 얼마나 걸려요=Berapa lama waktu yang dibutuhkan untuk sampai ke pulau dengan perahu?
+구명조끼 입으세요=Silakan kenakan jaket pelampung
+마지막 배가 몇 시예요=Jam berapa kapal terakhir?
+물이 정말 맑다=Airnya sangat jernih
+선크림 다시 발라=Pakai tabir surya lagi
+물고기가 엄청 많아=Ada banyak sekali ikan
+파도가 세다=Ombaknya kuat
