@@ -70031,3 +70031,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 전화로 세 시간이나 얘기했어=Nous avons parlé au téléphone pendant trois heures entières
 커피 마시면서 얘기하자=Parlons autour d'un café
 무슨 얘기 하고 있었어=De quoi parlais-tu ?
+
+# --- 대화 1402: 메신저 자주 쓰는 말 1282 (하소연) (2026-12-06) ---
+내 얘기 좀 들어 줘=S'il te plaît, écoute-moi
+오늘 진짜 힘든 하루였어=Aujourd'hui a été une journée vraiment difficile
+투덜대지 마=Arrête de grogner
+들어 줘서 고마워=Merci d'avoir écouté
+다들 나만 갖고 그래=Tout le monde s'en prend toujours à moi
