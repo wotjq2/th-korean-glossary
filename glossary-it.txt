@@ -42501,3 +42501,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이 자물쇠 비밀번호가 뭘까=Quale potrebbe essere il codice di questa serratura?
 무서운 테마는 싫어=Non mi piacciono i temi spaventosi
 탈출 성공했어=Siamo fuggiti con successo!
+
+# --- 대화 1365: 메신저 자주 쓰는 말 1245 (클라이밍) (2026-12-06) ---
+클라이밍 배우고 있어=Sto imparando l'arrampicata su roccia
+팔에 힘이 하나도 없어=Non ho più forza tra le mie braccia
+암벽화 빌릴 수 있어요=Posso noleggiare le scarpette da arrampicata?
+떨어질까 봐 무서워=Ho paura di cadere
+손에 굳은살이 생겼어=Mi sono venuti i calli sulle mani

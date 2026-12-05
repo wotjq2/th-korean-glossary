@@ -75577,3 +75577,11 @@ PC방 가자=Let's go play games at the internet cafe
 이 자물쇠 비밀번호가 뭘까=What could the code for this lock be?
 무서운 테마는 싫어=I do not like the scary themes
 탈출 성공했어=We escaped successfully!
+
+# --- 대화 1365: 메신저 자주 쓰는 말 1245 (클라이밍) (2026-12-06) ---
+클라이밍 배우고 있어=I am learning rock climbing
+팔에 힘이 하나도 없어=I have no strength left in my arms
+암벽화 빌릴 수 있어요=Can I rent climbing shoes?
+끝까지 올라갔어=I climbed all the way to the top!
+떨어질까 봐 무서워=I am scared I might fall
+손에 굳은살이 생겼어=I got calluses on my hands

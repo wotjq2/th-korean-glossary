@@ -69747,3 +69747,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이 자물쇠 비밀번호가 뭘까=Quel pourrait être le code de cette serrure ?
 무서운 테마는 싫어=Je n'aime pas les thèmes effrayants
 탈출 성공했어=Nous nous sommes échappés avec succès !
+
+# --- 대화 1365: 메신저 자주 쓰는 말 1245 (클라이밍) (2026-12-06) ---
+클라이밍 배우고 있어=J'apprends l'escalade
+팔에 힘이 하나도 없어=Je n'ai plus de force dans mes bras
+암벽화 빌릴 수 있어요=Puis-je louer des chaussures d'escalade ?
+떨어질까 봐 무서워=J'ai peur de tomber
+손에 굳은살이 생겼어=J'ai des callosités sur les mains

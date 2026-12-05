@@ -45148,3 +45148,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이 자물쇠 비밀번호가 뭘까=Jaki może być kod do tego zamka?
 무서운 테마는 싫어=Nie lubię strasznych tematów
 탈출 성공했어=Udało nam się uciec!
+
+# --- 대화 1365: 메신저 자주 쓰는 말 1245 (클라이밍) (2026-12-06) ---
+클라이밍 배우고 있어=Uczę się wspinaczki skałkowej
+팔에 힘이 하나도 없어=Nie mam już siły w ramionach
+암벽화 빌릴 수 있어요=Czy mogę wypożyczyć buty wspinaczkowe?
+떨어질까 봐 무서워=Boję się, że mogę spaść
+손에 굳은살이 생겼어=Mam odciski na rękach
