@@ -42327,3 +42327,7 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 인스타에 사진 올렸어=Opublikowałam zdjęcie na Instagramie
 태그해 줘=Oznacz mnie
 이 사진 올리지 마=Nie publikuj tego zdjęcia
+
+# --- 대화 971: 메신저 자주 쓰는 말 851 (돈 빌리기) (2026-12-05) ---
+지난번에 빌린 돈 보냈어=Wysłałem ci pieniądze, które pożyczyłem ostatnim razem
+돈 계산 나중에 하자=Później rozliczymy pieniądze

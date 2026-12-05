@@ -36257,3 +36257,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 인스타에 사진 올렸어=Instagram'a bir fotoğraf koydum
 태그해 줘=Beni etiketle
 이 사진 올리지 마=Bu resmi yayınlamayın
+
+# --- 대화 971: 메신저 자주 쓰는 말 851 (돈 빌리기) (2026-12-05) ---
+지난번에 빌린 돈 보냈어=Geçen sefer ödünç aldığım parayı sana gönderdim
+월급 들어오면 줄게=Paramı alınca sana vereceğim
+돈 계산 나중에 하자=Parayı sonra halledelim

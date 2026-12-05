@@ -25606,3 +25606,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 인스타에 사진 올렸어=Nagpost ako ng picture sa Instagram
 태그해 줘=Tag mo ako
 이 사진 올리지 마=Huwag i-post ang larawang ito
+
+# --- 대화 971: 메신저 자주 쓰는 말 851 (돈 빌리기) (2026-12-05) ---
+지난번에 빌린 돈 보냈어=Ipinadala ko sa iyo ang perang hiniram ko noong nakaraan
+월급 들어오면 줄게=Ibibigay ko sa iyo kapag nabayaran na ako
+돈 계산 나중에 하자=Ayusin natin ang pera mamaya

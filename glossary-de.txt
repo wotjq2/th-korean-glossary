@@ -43581,3 +43581,8 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 # --- 대화 970: 메신저 자주 쓰는 말 850 (SNS) (2026-12-05) ---
 인스타에 사진 올렸어=Ich habe ein Bild auf Instagram gepostet
 태그해 줘=Markiere mich
+
+# --- 대화 971: 메신저 자주 쓰는 말 851 (돈 빌리기) (2026-12-05) ---
+지난번에 빌린 돈 보냈어=Ich habe dir das Geld geschickt, das ich mir letztes Mal geliehen habe
+월급 들어오면 줄게=Ich gebe es dir, wenn ich bezahlt werde
+돈 계산 나중에 하자=Lass uns das Geld später regeln

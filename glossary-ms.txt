@@ -29847,3 +29847,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 인스타에 사진 올렸어=Saya menyiarkan gambar di Instagram
 태그해 줘=Tag saya
 이 사진 올리지 마=Jangan siarkan gambar ini
+
+# --- 대화 971: 메신저 자주 쓰는 말 851 (돈 빌리기) (2026-12-05) ---
+지난번에 빌린 돈 보냈어=Saya menghantar wang yang saya pinjam kali terakhir
+월급 들어오면 줄게=Saya akan memberikannya kepada anda apabila saya dibayar
+돈 계산 나중에 하자=Biar kami selesaikan wang itu nanti

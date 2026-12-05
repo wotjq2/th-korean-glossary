@@ -72688,3 +72688,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 인스타에 사진 올렸어=I posted a picture on Instagram
 태그해 줘=Tag me
 이 사진 올리지 마=Don't post this picture
+
+# --- 대화 971: 메신저 자주 쓰는 말 851 (돈 빌리기) (2026-12-05) ---
+지난번에 빌린 돈 보냈어=I sent you the money I borrowed last time
+월급 들어오면 줄게=I'll give it to you when I get paid
+돈 계산 나중에 하자=Let us sort out the money later
