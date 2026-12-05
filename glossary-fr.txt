@@ -67430,3 +67430,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 아프거든 참지 말고 말해=Si ça fait mal, ne te retiens pas, dis-le-moi
 그 사람 만나거든 안부 전해 줘=Si vous rencontrez cette personne, présentez-lui mes salutations
 도착하거든 전화해=Appelle-moi quand tu arriveras
+
+# --- 대화 1057: 메신저 자주 쓰는 말 937 (말고) (2026-12-05) ---
+이거 말고 저거 주세요=J'aimerais celui-là, pas celui-là
+커피 말고 차 마실래=je prendrai du thé au lieu du café
+오늘 말고 내일 만나자=Rencontrons-nous demain au lieu d'aujourd'hui
+걱정 말고 푹 쉬어=Ne vous inquiétez pas, reposez-vous simplement
+택시 말고 지하철 타자=Prenons le métro au lieu d'un taxi

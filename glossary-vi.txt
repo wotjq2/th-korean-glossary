@@ -60530,3 +60530,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 아프거든 참지 말고 말해=Nếu đau, đừng giữ nó, hãy nói với anh
 그 사람 만나거든 안부 전해 줘=Nếu bạn gặp người đó, hãy gửi lời hỏi thăm của tôi tới họ
 도착하거든 전화해=Hãy gọi cho tôi khi bạn đến
+
+# --- 대화 1057: 메신저 자주 쓰는 말 937 (말고) (2026-12-05) ---
+이거 말고 저거 주세요=Tôi muốn cái đó, không phải cái này
+커피 말고 차 마실래=Tôi sẽ uống trà thay vì cà phê
+오늘 말고 내일 만나자=Hãy gặp nhau vào ngày mai thay vì hôm nay
+걱정 말고 푹 쉬어=Đừng lo lắng, hãy nghỉ ngơi thật nhiều
+택시 말고 지하철 타자=Hãy đi tàu điện ngầm thay vì taxi

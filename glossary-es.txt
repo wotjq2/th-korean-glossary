@@ -67490,3 +67490,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 아프거든 참지 말고 말해=Si te duele no lo aguantes, dímelo
 그 사람 만나거든 안부 전해 줘=Si conoces a esa persona dale mis saludos.
 도착하거든 전화해=Llámame cuando llegues
+
+# --- 대화 1057: 메신저 자주 쓰는 말 937 (말고) (2026-12-05) ---
+이거 말고 저거 주세요=Me gustaría ese, no este.
+커피 말고 차 마실래=Tomaré té en lugar de café.
+오늘 말고 내일 만나자=Nos vemos mañana en lugar de hoy
+걱정 말고 푹 쉬어=No te preocupes, solo descansa lo suficiente.
+택시 말고 지하철 타자=Tomemos el metro en lugar de un taxi.

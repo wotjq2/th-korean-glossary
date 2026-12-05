@@ -57616,3 +57616,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 아프거든 참지 말고 말해=Jika sakit, jangan ditahan, beritahu aku
 그 사람 만나거든 안부 전해 줘=Jika Anda bertemu orang itu, sampaikan salam saya
 도착하거든 전화해=Hubungi saya ketika Anda tiba
+
+# --- 대화 1057: 메신저 자주 쓰는 말 937 (말고) (2026-12-05) ---
+이거 말고 저거 주세요=Aku ingin yang itu, bukan yang ini
+커피 말고 차 마실래=Saya akan minum teh daripada kopi
+오늘 말고 내일 만나자=Mari kita bertemu besok, bukan hari ini
+걱정 말고 푹 쉬어=Jangan khawatir, cukup istirahat saja
+택시 말고 지하철 타자=Ayo naik kereta bawah tanah daripada taksi
