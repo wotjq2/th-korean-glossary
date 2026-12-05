@@ -25442,3 +25442,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 준비하느라 바빴어=Busy ako sa paghahanda
 운전하느라 전화 못 받았어=Nagda-drive ako, kaya hindi ko masagot ang telepono
 공부하느라 밤새웠어=Buong gabi akong nag-aral
+
+# --- 대화 943: 메신저 자주 쓰는 말 823 (~더니) (2026-12-05) ---
+열심히 하더니 합격했네=Nagsumikap ka at nakapasa
+어제 많이 먹더니 배탈 났어=Masyado akong kumain kahapon at sumakit ang tiyan ko
+잘 되더니 갑자기 고장 났어=Ito ay gumagana nang maayos, pagkatapos ay biglang nasira
+비가 오더니 그쳤어=Umulan ng kaunti at saka huminto

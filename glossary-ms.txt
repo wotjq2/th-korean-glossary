@@ -29679,3 +29679,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 애 보느라 정신없어=Saya kenyang menjaga anak-anak
 운전하느라 전화 못 받았어=Saya sedang memandu, jadi saya tidak dapat menjawab telefon
 공부하느라 밤새웠어=Saya berjaga sepanjang malam untuk belajar
+
+# --- 대화 943: 메신저 자주 쓰는 말 823 (~더니) (2026-12-05) ---
+열심히 하더니 합격했네=Anda bekerja keras dan lulus
+어제 많이 먹더니 배탈 났어=Saya makan terlalu banyak semalam dan sakit perut
+잘 되더니 갑자기 고장 났어=Ia berfungsi dengan baik, kemudian tiba-tiba pecah
+비가 오더니 그쳤어=Hujan turun sekejap kemudian berhenti

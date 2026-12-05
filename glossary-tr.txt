@@ -36092,3 +36092,9 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 애 보느라 정신없어=Çocuklara bakmakla meşgulüm
 운전하느라 전화 못 받았어=Araba kullanıyordum, bu yüzden telefona cevap veremedim
 공부하느라 밤새웠어=Bütün gece ders çalışarak uyanık kaldım
+
+# --- 대화 943: 메신저 자주 쓰는 말 823 (~더니) (2026-12-05) ---
+열심히 하더니 합격했네=Çok çalıştın ve geçtin
+어제 많이 먹더니 배탈 났어=Dün çok yedim ve midem bulandı
+잘 되더니 갑자기 고장 났어=İyi çalışıyordu, sonra aniden bozuldu
+비가 오더니 그쳤어=Bir süre yağmur yağdı, sonra durdu

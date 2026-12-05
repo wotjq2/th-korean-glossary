@@ -72517,3 +72517,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 애 보느라 정신없어=I'm swamped taking care of the kids
 운전하느라 전화 못 받았어=I was driving, so I couldn't answer the phone
 공부하느라 밤새웠어=I stayed up all night studying
+
+# --- 대화 943: 메신저 자주 쓰는 말 823 (~더니) (2026-12-05) ---
+열심히 하더니 합격했네=You worked hard and passed
+어제 많이 먹더니 배탈 났어=I ate too much yesterday and got an upset stomach
+잘 되더니 갑자기 고장 났어=It was working fine, then suddenly broke
+비가 오더니 그쳤어=It rained for a bit and then stopped

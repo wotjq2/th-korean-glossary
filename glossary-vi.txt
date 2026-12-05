@@ -59848,3 +59848,7 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 애 보느라 정신없어=Tôi bận rộn chăm sóc bọn trẻ
 운전하느라 전화 못 받았어=Tôi đang lái xe nên không thể trả lời điện thoại
 공부하느라 밤새웠어=Tôi đã thức cả đêm để học
+
+# --- 대화 943: 메신저 자주 쓰는 말 823 (~더니) (2026-12-05) ---
+어제 많이 먹더니 배탈 났어=Hôm qua tôi đã ăn quá nhiều và bị đau bụng
+비가 오더니 그쳤어=Trời mưa một lúc rồi tạnh

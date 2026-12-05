@@ -43414,3 +43414,9 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 애 보느라 정신없어=Ich bin mit der Betreuung der Kinder überfordert
 운전하느라 전화 못 받았어=Da ich mit dem Auto unterwegs war, konnte ich nicht ans Telefon gehen
 공부하느라 밤새웠어=Ich blieb die ganze Nacht wach und lernte
+
+# --- 대화 943: 메신저 자주 쓰는 말 823 (~더니) (2026-12-05) ---
+열심히 하더니 합격했네=Du hast hart gearbeitet und bestanden
+어제 많이 먹더니 배탈 났어=Ich habe gestern zu viel gegessen und bekam Magenverstimmung
+잘 되더니 갑자기 고장 났어=Es funktionierte gut, dann ging es plötzlich kaputt
+비가 오더니 그쳤어=Es regnete eine Weile und hörte dann auf
