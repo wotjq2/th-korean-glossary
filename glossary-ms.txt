@@ -30729,3 +30729,12 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 예방접종 증명서 필요해요=Adakah saya memerlukan sijil vaksinasi?
 주사 무서워=Saya takut dengan suntikan
 오늘 아이 예방접종 날이야=Hari ini adalah hari vaksinasi anak saya
+
+# --- 대화 1109: 메신저 자주 쓰는 말 989 (열쇠·도어락) (2026-12-05) ---
+열쇠를 안에 두고 나왔어=Saya meninggalkan kunci saya di dalam
+도어락 비밀번호 까먹었어=Saya terlupa kod kunci pintu
+열쇠 수리공 불러야겠어=Saya patut panggil tukang kunci
+도어락 배터리 나갔어=Bateri kunci pintu mati
+열쇠 하나 더 복사해 주세요=Sila buat satu salinan lagi kunci ini
+집에 못 들어가고 있어=Saya tidak boleh masuk ke dalam rumah saya
+비밀번호 바꿨어=Saya menukar kata laluan

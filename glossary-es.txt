@@ -67861,3 +67861,12 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 예방접종 증명서 필요해요=¿Necesito un certificado de vacunación?
 주사 무서워=tengo miedo de las inyecciones
 오늘 아이 예방접종 날이야=Hoy es el día de la vacunación de mi hijo.
+
+# --- 대화 1109: 메신저 자주 쓰는 말 989 (열쇠·도어락) (2026-12-05) ---
+열쇠를 안에 두고 나왔어=Dejé mis llaves adentro
+도어락 비밀번호 까먹었어=Olvidé el código de bloqueo de la puerta
+열쇠 수리공 불러야겠어=debería llamar a un cerrajero
+도어락 배터리 나갔어=La batería de la cerradura de la puerta está agotada
+열쇠 하나 더 복사해 주세요=Por favor haga una copia más de esta clave
+집에 못 들어가고 있어=no puedo entrar a mi casa
+비밀번호 바꿨어=cambié la contraseña

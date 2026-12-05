@@ -43218,3 +43218,12 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 예방접종 증명서 필요해요=Czy potrzebuję zaświadczenia o szczepieniu?
 주사 무서워=Boję się zastrzyków
 오늘 아이 예방접종 날이야=Dziś dzień szczepienia mojego dziecka
+
+# --- 대화 1109: 메신저 자주 쓰는 말 989 (열쇠·도어락) (2026-12-05) ---
+열쇠를 안에 두고 나왔어=Zostawiłem klucze w środku
+도어락 비밀번호 까먹었어=Zapomniałem kodu zamka drzwi
+열쇠 수리공 불러야겠어=Powinienem wezwać ślusarza
+도어락 배터리 나갔어=Bateria zamka drzwi jest wyczerpana
+열쇠 하나 더 복사해 주세요=Proszę wykonać jeszcze jedną kopię tego klucza
+집에 못 들어가고 있어=Nie mogę wejść do mojego domu
+비밀번호 바꿨어=Zmieniłem hasło

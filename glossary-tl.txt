@@ -26470,3 +26470,12 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 예방접종 증명서 필요해요=Kailangan ko ba ng sertipiko ng pagbabakuna?
 주사 무서워=Takot ako sa injection
 오늘 아이 예방접종 날이야=Ngayon ang araw ng pagbabakuna ng aking anak
+
+# --- 대화 1109: 메신저 자주 쓰는 말 989 (열쇠·도어락) (2026-12-05) ---
+열쇠를 안에 두고 나왔어=Naiwan ko ang susi ko sa loob
+도어락 비밀번호 까먹었어=Nakalimutan ko ang lock code ng pinto
+열쇠 수리공 불러야겠어=Dapat tumawag ako ng locksmith
+도어락 배터리 나갔어=Patay ang baterya ng lock ng pinto
+열쇠 하나 더 복사해 주세요=Mangyaring gumawa ng isa pang kopya ng susi na ito
+집에 못 들어가고 있어=Hindi ako makapasok sa bahay ko
+비밀번호 바꿨어=Nagpalit ako ng password
