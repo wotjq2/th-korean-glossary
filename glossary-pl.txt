@@ -43780,3 +43780,9 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 먹을 테면 먹어 봐, 엄청 매워=Zjedz to, jeśli możesz. Jest naprawdę pikantnie
 말할 테면 말해 봐=Powiedz to, jeśli się odważysz
 가질 테면 가져 봐=Weź to, jeśli możesz
+
+# --- 대화 1186: 메신저 자주 쓰는 말 1066 (~려나?) (2026-12-06) ---
+내일 비 오려나=Zastanawiam się, czy jutro będzie padać?
+그 사람 오려나=Zastanawiam się, czy ta osoba przyjdzie?
+이거 맛있으려나=Zastanawiam się, czy to będzie smakować?
+엄마가 좋아하시려나=Zastanawiam się, czy mamie się to spodoba?

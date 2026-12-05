@@ -68369,3 +68369,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 먹을 테면 먹어 봐, 엄청 매워=Mangez-le si vous le pouvez. C'est vraiment épicé
 말할 테면 말해 봐=Dis-le si tu l'oses
 가질 테면 가져 봐=Prends-le si tu peux
+
+# --- 대화 1186: 메신저 자주 쓰는 말 1066 (~려나?) (2026-12-06) ---
+내일 비 오려나=Est-ce qu'il pleuvra demain, je me demande ?
+그 사람 오려나=Cette personne viendra-t-elle, je me demande ?
+택배 오늘 오려나=Le colis arrivera-t-il aujourd'hui, je me demande ?
+이거 맛있으려나=Est-ce que ça aura bon goût, je me demande ?
+엄마가 좋아하시려나=Est-ce que maman aimera ça, je me demande ?

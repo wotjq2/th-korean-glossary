@@ -74184,3 +74184,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 먹을 테면 먹어 봐, 엄청 매워=Eat it if you can. It is really spicy
 말할 테면 말해 봐=Say it if you dare
 가질 테면 가져 봐=Take it if you can
+
+# --- 대화 1186: 메신저 자주 쓰는 말 1066 (~려나?) (2026-12-06) ---
+내일 비 오려나=Will it rain tomorrow, I wonder?
+그 사람 오려나=Will that person come, I wonder?
+택배 오늘 오려나=Will the package come today, I wonder?
+이거 맛있으려나=Will this taste good, I wonder?
+엄마가 좋아하시려나=Will Mom like it, I wonder?

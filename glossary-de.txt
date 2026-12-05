@@ -45035,3 +45035,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 먹을 테면 먹어 봐, 엄청 매워=Iss es, wenn du kannst. Es ist wirklich scharf
 말할 테면 말해 봐=Sag es, wenn du dich traust
 가질 테면 가져 봐=Nimm es, wenn du kannst
+
+# --- 대화 1186: 메신저 자주 쓰는 말 1066 (~려나?) (2026-12-06) ---
+내일 비 오려나=Wird es morgen regnen, frage ich mich?
+그 사람 오려나=Ich frage mich, ob diese Person kommen wird?
+택배 오늘 오려나=Kommt das Paket heute, frage ich mich?
+이거 맛있으려나=Ob das gut schmeckt, frage ich mich?
+엄마가 좋아하시려나=Wird es Mama gefallen, frage ich mich?

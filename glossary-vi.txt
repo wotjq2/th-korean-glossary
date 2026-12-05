@@ -61451,3 +61451,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 먹을 테면 먹어 봐, 엄청 매워=Hãy ăn nó nếu bạn có thể. Nó thực sự rất cay
 말할 테면 말해 봐=Hãy nói đi nếu bạn dám
 가질 테면 가져 봐=Hãy lấy nó nếu bạn có thể
+
+# --- 대화 1186: 메신저 자주 쓰는 말 1066 (~려나?) (2026-12-06) ---
+내일 비 오려나=Tôi tự hỏi liệu ngày mai trời có mưa không?
+그 사람 오려나=Tôi tự hỏi liệu người đó có đến không?
+택배 오늘 오려나=Tôi tự hỏi liệu hôm nay gói hàng có đến không?
+이거 맛있으려나=Tôi tự hỏi liệu món này có ngon không?
+엄마가 좋아하시려나=Tôi tự hỏi liệu mẹ có thích nó không?

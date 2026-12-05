@@ -68426,3 +68426,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 먹을 테면 먹어 봐, 엄청 매워=Cómelo si puedes. es muy picante
 말할 테면 말해 봐=Dilo si te atreves
 가질 테면 가져 봐=Tómalo si puedes
+
+# --- 대화 1186: 메신저 자주 쓰는 말 1066 (~려나?) (2026-12-06) ---
+내일 비 오려나=¿Lloverá mañana?
+그 사람 오려나=¿Vendrá esa persona?
+이거 맛있으려나=¿Esto sabrá bien, me pregunto?
+엄마가 좋아하시려나=¿Le gustará a mamá, me pregunto?

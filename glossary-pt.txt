@@ -43040,3 +43040,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 먹을 테면 먹어 봐, 엄청 매워=Coma se puder. É realmente picante
 말할 테면 말해 봐=Diga se tiver coragem
 가질 테면 가져 봐=Pegue se puder
+
+# --- 대화 1186: 메신저 자주 쓰는 말 1066 (~려나?) (2026-12-06) ---
+내일 비 오려나=Será que choverá amanhã, eu me pergunto?
+그 사람 오려나=Essa pessoa virá, eu me pergunto?
+택배 오늘 오려나=O pacote chegará hoje, eu me pergunto?
+이거 맛있으려나=Será que isso terá um gosto bom, eu me pergunto?
+엄마가 좋아하시려나=Será que mamãe vai gostar, eu me pergunto?

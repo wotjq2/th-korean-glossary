@@ -31299,3 +31299,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 먹을 테면 먹어 봐, 엄청 매워=Makanlah kalau boleh. Ia adalah benar-benar pedas
 말할 테면 말해 봐=Katakan jika anda berani
 가질 테면 가져 봐=Ambillah jika boleh
+
+# --- 대화 1186: 메신저 자주 쓰는 말 1066 (~려나?) (2026-12-06) ---
+내일 비 오려나=Adakah esok hujan, saya tertanya-tanya?
+그 사람 오려나=Adakah orang itu akan datang, saya tertanya-tanya?
+택배 오늘 오려나=Adakah pakej itu akan datang hari ini, saya tertanya-tanya?
+이거 맛있으려나=Adakah ini rasa sedap, saya tertanya-tanya?
+엄마가 좋아하시려나=Adakah ibu akan menyukainya, saya tertanya-tanya?

@@ -58535,3 +58535,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 먹을 테면 먹어 봐, 엄청 매워=Makanlah jika Anda bisa. Ini sangat pedas
 말할 테면 말해 봐=Katakan jika kamu berani
 가질 테면 가져 봐=Ambillah jika Anda bisa
+
+# --- 대화 1186: 메신저 자주 쓰는 말 1066 (~려나?) (2026-12-06) ---
+내일 비 오려나=Apakah besok akan turun hujan, ya?
+그 사람 오려나=Akankah orang itu datang, aku bertanya-tanya?
+택배 오늘 오려나=Apakah paketnya akan datang hari ini, ya?
+이거 맛있으려나=Apakah ini akan terasa enak, aku bertanya-tanya?
+엄마가 좋아하시려나=Akankah Ibu menyukainya, aku bertanya-tanya?
