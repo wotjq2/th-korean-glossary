@@ -67866,3 +67866,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 여자 친구가 헤어지자고 했어=Ma copine a dit qu'elle voulait rompre
 누가 먼저 사귀자고 했어=Lequel d’entre vous a demandé à commencer à sortir avec quelqu’un en premier ?
 엄마가 일찍 자자고 하셨어=Maman a dit qu'on devrait se coucher tôt
+
+# --- 대화 1117: 메신저 자주 쓰는 말 997 (~라고 했잖아) (2026-12-05) ---
+조용히 하라고 했잖아=Je t'ai dit de te taire
+일찍 오라고 했잖아=Je t'ai dit de venir tôt
+그거 먹지 말라고 했잖아=Je t'ai dit de ne pas manger ça
+우산 챙기라고 했잖아=Je t'ai dit d'apporter un parapluie
+선생님이 내일까지 내라고 하셨어=Le professeur nous a dit de le remettre d'ici demain

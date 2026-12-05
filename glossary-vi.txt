@@ -60951,3 +60951,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 여자 친구가 헤어지자고 했어=Bạn gái tôi nói muốn chia tay
 누가 먼저 사귀자고 했어=Ai trong số các bạn yêu cầu bắt đầu hẹn hò trước?
 엄마가 일찍 자자고 하셨어=Mẹ bảo chúng ta nên đi ngủ sớm
+
+# --- 대화 1117: 메신저 자주 쓰는 말 997 (~라고 했잖아) (2026-12-05) ---
+조용히 하라고 했잖아=Tôi đã bảo bạn im lặng
+일찍 오라고 했잖아=Tôi đã bảo bạn đến sớm mà
+그거 먹지 말라고 했잖아=Tôi đã bảo bạn đừng ăn cái đó mà
+우산 챙기라고 했잖아=Tôi đã bảo bạn mang theo ô mà
+선생님이 내일까지 내라고 하셨어=Giáo viên bảo chúng tôi phải nộp nó trước ngày mai

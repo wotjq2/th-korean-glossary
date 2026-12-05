@@ -43281,3 +43281,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 여자 친구가 헤어지자고 했어=Moja dziewczyna powiedziała, że chce się rozstać
 누가 먼저 사귀자고 했어=Które z Was jako pierwsze poprosiło o rozpoczęcie randkowania?
 엄마가 일찍 자자고 하셨어=Mama powiedziała, że powinniśmy wcześniej iść spać
+
+# --- 대화 1117: 메신저 자주 쓰는 말 997 (~라고 했잖아) (2026-12-05) ---
+조용히 하라고 했잖아=Mówiłem ci, żebyś był cicho
+일찍 오라고 했잖아=Mówiłem, żebyś przyszedł wcześniej
+그거 먹지 말라고 했잖아=Mówiłem ci, żebyś tego nie jadł
+우산 챙기라고 했잖아=Mówiłem, żebyś wziął parasol
+선생님이 내일까지 내라고 하셨어=Nauczyciel kazał nam przesłać to do jutra
