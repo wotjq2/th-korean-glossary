@@ -60417,3 +60417,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 상태 어때요=Nó đang ở trong tình trạng nào?
 사진 더 보내 주실 수 있어요=Bạn có thể gửi cho tôi thêm ảnh được không?
 네고 가능해요=Giá có thể thương lượng được không?
+
+# --- 대화 1039: 메신저 자주 쓰는 말 919 (분리수거) (2026-12-05) ---
+분리수거 어떻게 해요=Làm cách nào để phân loại rác để tái chế?
+플라스틱은 여기에 버려요=Vứt nhựa đi ở đây
+음식물 쓰레기는 따로 버려야 돼요=Thức ăn thừa phải được vứt bỏ riêng
+쓰레기 좀 버려 줄래=Bạn có thể đổ rác được không?

@@ -36662,3 +36662,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 상태 어때요=Hangi durumda?
 사진 더 보내 주실 수 있어요=Bana daha fazla fotoğraf gönderebilir misin?
 네고 가능해요=Fiyatta pazarlık yapılabilir mi?
+
+# --- 대화 1039: 메신저 자주 쓰는 말 919 (분리수거) (2026-12-05) ---
+분리수거 어떻게 해요=Çöpleri geri dönüşüm için nasıl ayırabilirim?
+플라스틱은 여기에 버려요=Plastiği buraya atın
+음식물 쓰레기는 따로 버려야 돼요=Yiyecek atıklarının ayrı olarak atılması gerekiyor
+쓰레기 좀 버려 줄래=Çöpü dışarı çıkarabilir misin?

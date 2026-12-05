@@ -57501,3 +57501,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 상태 어때요=Dalam kondisi apa?
 사진 더 보내 주실 수 있어요=Bisakah Anda mengirimkan saya lebih banyak foto?
 네고 가능해요=Apakah harganya bisa dinegosiasikan?
+
+# --- 대화 1039: 메신저 자주 쓰는 말 919 (분리수거) (2026-12-05) ---
+분리수거 어떻게 해요=Bagaimana cara memisahkan sampah untuk didaur ulang?
+쓰레기 버리는 날이 언제예요=Hari apa sampah dikumpulkan?
+플라스틱은 여기에 버려요=Buang plastik di sini
+쓰레기 좀 버려 줄래=Bisakah kamu membuang sampahnya?

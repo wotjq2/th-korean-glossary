@@ -41982,3 +41982,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 상태 어때요=Em que condições está?
 사진 더 보내 주실 수 있어요=Você poderia me enviar mais fotos?
 네고 가능해요=O preço é negociável?
+
+# --- 대화 1039: 메신저 자주 쓰는 말 919 (분리수거) (2026-12-05) ---
+분리수거 어떻게 해요=Como separar o lixo para reciclagem?
+쓰레기 버리는 날이 언제예요=Em que dia o lixo é coletado?
+플라스틱은 여기에 버려요=Jogue fora o plástico aqui
+음식물 쓰레기는 따로 버려야 돼요=Os resíduos alimentares devem ser eliminados separadamente
+쓰레기 좀 버려 줄래=Você pode tirar o lixo?
