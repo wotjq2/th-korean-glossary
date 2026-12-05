@@ -39332,3 +39332,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 앞에서는 웃고 뒤에서는 딴소리해=O kişi yüzünüze gülümsüyor ve arkanızdan başka bir şey söylüyor
 소문이 벌써 다 퍼졌어=Söylenti zaten her yere yayıldı
 나한테 직접 말해=Doğrudan bana söyle
+
+# --- 대화 1400: 메신저 자주 쓰는 말 1280 (삐졌어) (2026-12-06) ---
+너 삐졌어=Somurtuyor musun?
+삐진 거 아니야=somurtmuyorum
+왜 말을 안 해=Neden benimle konuşmuyorsun?
+내가 잘못했어, 풀어=Yanılmışım, lütfen daha fazla üzülme
+금방 삐지네=Çok kolay üzülüyorsun
+맛있는 거 사 줄게, 화 풀어=Sana lezzetli bir şeyler alacağım, o yüzden neşelen

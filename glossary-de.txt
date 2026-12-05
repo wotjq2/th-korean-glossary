@@ -46674,3 +46674,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 앞에서는 웃고 뒤에서는 딴소리해=Diese Person lächelt dir ins Gesicht und sagt hinter deinem Rücken etwas anderes
 소문이 벌써 다 퍼졌어=Das Gerücht hat sich bereits überall herumgesprochen
 나한테 직접 말해=Sag es mir direkt
+
+# --- 대화 1400: 메신저 자주 쓰는 말 1280 (삐졌어) (2026-12-06) ---
+너 삐졌어=Schmollen Sie?
+삐진 거 아니야=Ich schmolle nicht
+왜 말을 안 해=Warum redest du nicht mit mir?
+내가 잘못했어, 풀어=Ich habe mich geirrt, bitte sei nicht mehr verärgert
+맛있는 거 사 줄게, 화 풀어=Ich werde dir etwas Leckeres kaufen, also Kopf hoch

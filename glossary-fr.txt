@@ -70015,3 +70015,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 앞에서는 웃고 뒤에서는 딴소리해=Cette personne vous sourit et dit autre chose dans votre dos
 소문이 벌써 다 퍼졌어=La rumeur s'est déjà répandue partout
 나한테 직접 말해=Dis-moi directement
+
+# --- 대화 1400: 메신저 자주 쓰는 말 1280 (삐졌어) (2026-12-06) ---
+너 삐졌어=Vous boudez ?
+삐진 거 아니야=je ne boude pas
+왜 말을 안 해=Pourquoi tu ne me parles pas ?
+내가 잘못했어, 풀어=J'avais tort, s'il te plaît, ne sois plus en colère
+금방 삐지네=Tu t'énerves si facilement
+맛있는 거 사 줄게, 화 풀어=Je vais t'acheter quelque chose de savoureux, alors remonte le moral

@@ -32930,3 +32930,10 @@ PC방 가자=Jom main game kat internet cafe
 앞에서는 웃고 뒤에서는 딴소리해=Orang itu tersenyum ke muka anda dan mengatakan sesuatu yang lain di belakang anda
 소문이 벌써 다 퍼졌어=Khabar angin itu sudah tersebar di mana-mana
 나한테 직접 말해=Beritahu saya terus
+
+# --- 대화 1400: 메신저 자주 쓰는 말 1280 (삐졌어) (2026-12-06) ---
+삐진 거 아니야=Saya tidak merajuk
+왜 말을 안 해=Kenapa awak tak bercakap dengan saya?
+내가 잘못했어, 풀어=Saya silap, tolong jangan marah lagi
+금방 삐지네=Anda mudah marah
+맛있는 거 사 줄게, 화 풀어=Saya akan belikan awak sesuatu yang sedap, jadi bergembiralah

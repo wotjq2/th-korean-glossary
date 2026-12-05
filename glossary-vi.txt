@@ -63075,3 +63075,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 앞에서는 웃고 뒤에서는 딴소리해=Người đó mỉm cười trước mặt bạn và nói điều gì khác sau lưng bạn
 소문이 벌써 다 퍼졌어=Tin đồn đã lan truyền khắp nơi
 나한테 직접 말해=Hãy nói trực tiếp với tôi
+
+# --- 대화 1400: 메신저 자주 쓰는 말 1280 (삐졌어) (2026-12-06) ---
+너 삐졌어=Bạn đang hờn dỗi phải không?
+삐진 거 아니야=Tôi không hờn dỗi
+왜 말을 안 해=Tại sao bạn không nói chuyện với tôi?
+내가 잘못했어, 풀어=Anh sai rồi em đừng buồn nữa
+맛있는 거 사 줄게, 화 풀어=Anh sẽ mua cho em thứ gì đó ngon, nên hãy vui lên nhé
