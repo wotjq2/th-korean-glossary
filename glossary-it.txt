@@ -42299,3 +42299,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 친구가 계속 전화해 대=Il mio amico continua a chiamarmi
 하루 종일 떠들어 대네=Hanno chiacchierato ad alta voce tutto il giorno
 자꾸 웃어 대지 마=Smettila di ridere così
+
+# --- 대화 1340: 메신저 자주 쓰는 말 1220 (괜스레) (2026-12-06) ---
+괜스레 눈물이 나=Le lacrime arrivano senza motivo
+괜스레 설레=Mi sento emozionato senza motivo
+괜스레 미안해지네=In qualche modo mi sento male per questo
+괜스레 기분이 좋아=Sono di buon umore senza motivo
+괜스레 걱정돼=Mi sento preoccupato senza motivo
+괜스레 짜증 나=Mi sento irritato senza motivo

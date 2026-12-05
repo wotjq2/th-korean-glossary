@@ -62615,3 +62615,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 계속 먹어 대더니 배탈 났어=Tôi tiếp tục ăn và bị đau bụng
 친구가 계속 전화해 대=Bạn tôi liên tục gọi điện cho tôi
 하루 종일 떠들어 대네=Họ đã nói chuyện ồn ào cả ngày
+
+# --- 대화 1340: 메신저 자주 쓰는 말 1220 (괜스레) (2026-12-06) ---
+괜스레 눈물이 나=Nước mắt rơi không vì lý do gì
+괜스레 설레=Tôi cảm thấy phấn khích chẳng vì lý do gì
+괜스레 기분이 좋아=Tôi đang có tâm trạng tốt mà không có lý do
+괜스레 걱정돼=Tôi cảm thấy lo lắng vô cớ
