@@ -44970,3 +44970,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 동생이랑 자주 싸워=Ich streite oft mit meinem jüngeren Geschwister
 우리 오빠는 결혼했어=Mein älterer Bruder ist verheiratet
 언니 옷 몰래 입었어=Ich trug heimlich die Kleidung meiner älteren Schwester
+
+# --- 대화 1177: 메신저 자주 쓰는 말 1057 (독서·책) (2026-12-06) ---
+이 책 진짜 재밌어, 꼭 읽어 봐=Dieses Buch ist wirklich interessant. Du solltest es lesen
+책 읽다가 잠들었어=Ich bin beim Lesen eines Buches eingeschlafen
+한 달에 책 한 권은 읽으려고 해=Ich versuche, mindestens ein Buch pro Monat zu lesen
+이 작가 책은 다 읽었어=Ich habe alle Bücher dieses Autors gelesen
+서점 들렀다 갈래=Möchten Sie in der Buchhandlung vorbeischauen?
+전자책으로 읽어=Ich lese E-Books
