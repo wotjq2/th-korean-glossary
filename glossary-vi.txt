@@ -63343,3 +63343,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 카드 영수증도 주세요=Vui lòng đưa cho tôi biên nhận thẻ nữa
 금액이 잘못 찍혔어요=Số tiền được tính không chính xác
 일주일 안에 가져오시면 돼요=Bạn có thể mang nó trở lại trong vòng một tuần
+
+# --- 대화 1436: 메신저 자주 쓰는 말 1316 (쿠폰·포인트) (2026-12-06) ---
+멤버십 있으세요=Bạn có tư cách thành viên không?
+포인트로 결제할게요=Tôi sẽ thanh toán bằng điểm của mình
+쿠폰 기한이 지났어요=Phiếu giảm giá này đã hết hạn
+도장 열 개 모으면 한 잔 무료예요=Thu thập mười tem và nhận một đồ uống miễn phí
+전화번호로 적립돼요=Tôi có thể tích điểm bằng số điện thoại của mình không?

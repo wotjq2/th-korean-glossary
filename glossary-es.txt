@@ -70328,3 +70328,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 카드 영수증도 주세요=Por favor dame también el recibo de la tarjeta.
 금액이 잘못 찍혔어요=El importe se cobró incorrectamente
 일주일 안에 가져오시면 돼요=Puedes traerlo de vuelta dentro de una semana.
+
+# --- 대화 1436: 메신저 자주 쓰는 말 1316 (쿠폰·포인트) (2026-12-06) ---
+멤버십 있으세요=¿Tienes una membresía?
+포인트로 결제할게요=pagaré con mis puntos
+쿠폰 기한이 지났어요=Este cupón ha caducado
+도장 열 개 모으면 한 잔 무료예요=Recoge diez sellos y consigue una bebida gratis
+전화번호로 적립돼요=¿Puedo acumular puntos con mi número de teléfono?

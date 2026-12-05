@@ -33194,3 +33194,10 @@ PC방 가자=Jom main game kat internet cafe
 카드 영수증도 주세요=Tolong berikan saya resit kad juga
 금액이 잘못 찍혔어요=Jumlah tersebut telah dicaj secara salah
 일주일 안에 가져오시면 돼요=Anda boleh bawa balik dalam masa seminggu
+
+# --- 대화 1436: 메신저 자주 쓰는 말 1316 (쿠폰·포인트) (2026-12-06) ---
+멤버십 있으세요=Adakah anda mempunyai keahlian?
+포인트로 결제할게요=Saya akan membayar dengan mata saya
+쿠폰 기한이 지났어요=Kupon ini telah tamat tempoh
+도장 열 개 모으면 한 잔 무료예요=Kumpul sepuluh setem dan dapatkan satu minuman percuma
+전화번호로 적립돼요=Bolehkah saya mengumpul mata dengan nombor telefon saya?

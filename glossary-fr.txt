@@ -70287,3 +70287,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 카드 영수증도 주세요=S'il vous plaît, donnez-moi également le reçu de la carte
 금액이 잘못 찍혔어요=Le montant a été facturé de manière incorrecte
 일주일 안에 가져오시면 돼요=Vous pouvez le rapporter dans une semaine
+
+# --- 대화 1436: 메신저 자주 쓰는 말 1316 (쿠폰·포인트) (2026-12-06) ---
+멤버십 있으세요=Avez-vous une adhésion ?
+포인트로 결제할게요=je paierai avec mes points
+쿠폰 기한이 지났어요=Ce coupon a expiré
+도장 열 개 모으면 한 잔 무료예요=Collectionnez dix timbres et obtenez une boisson gratuite
+전화번호로 적립돼요=Puis-je cumuler des points avec mon numéro de téléphone ?

@@ -60439,3 +60439,10 @@ PC방 가자=Ayo main game di warnet
 카드 영수증도 주세요=Tolong berikan saya tanda terima kartunya juga
 금액이 잘못 찍혔어요=Jumlah yang dibebankan salah
 일주일 안에 가져오시면 돼요=Anda dapat mengembalikannya dalam waktu seminggu
+
+# --- 대화 1436: 메신저 자주 쓰는 말 1316 (쿠폰·포인트) (2026-12-06) ---
+멤버십 있으세요=Apakah Anda memiliki keanggotaan?
+포인트로 결제할게요=Saya akan membayar dengan poin saya
+쿠폰 기한이 지났어요=Kupon ini telah kedaluwarsa
+도장 열 개 모으면 한 잔 무료예요=Kumpulkan sepuluh prangko dan dapatkan satu minuman gratis
+전화번호로 적립돼요=Bisakah saya mengumpulkan poin dengan nomor telepon saya?

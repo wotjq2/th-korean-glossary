@@ -46946,3 +46946,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 카드 영수증도 주세요=Bitte geben Sie mir auch den Kartenbeleg
 금액이 잘못 찍혔어요=Der Betrag wurde falsch berechnet
 일주일 안에 가져오시면 돼요=Sie können es innerhalb einer Woche zurückbringen
+
+# --- 대화 1436: 메신저 자주 쓰는 말 1316 (쿠폰·포인트) (2026-12-06) ---
+멤버십 있으세요=Haben Sie eine Mitgliedschaft?
+포인트로 결제할게요=Ich werde mit meinen Punkten bezahlen
+쿠폰 기한이 지났어요=Dieser Gutschein ist abgelaufen
+도장 열 개 모으면 한 잔 무료예요=Sammeln Sie zehn Stempel und erhalten Sie ein Getränk gratis
+전화번호로 적립돼요=Kann ich mit meiner Telefonnummer Punkte sammeln?
