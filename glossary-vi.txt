@@ -61323,3 +61323,8 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 사과할 필요 없어=Bạn không cần phải xin lỗi
 예약할 필요 없어요=Bạn không cần đặt trước
 굳이 비싼 거 살 필요 없어=Không cần phải mua một cái đắt tiền
+
+# --- 대화 1169: 메신저 자주 쓰는 말 1049 (~는 셈 치고) (2026-12-06) ---
+속는 셈 치고 한번 해 봐=Hãy tin tôi một lần và thử xem
+수업료 낸 셈 치자=Hãy cứ coi đó như một bài học mà chúng ta đã phải trả giá
+여행 온 셈 치고 즐기자=Hãy tận hưởng nó như thể chúng ta đang đi du lịch
