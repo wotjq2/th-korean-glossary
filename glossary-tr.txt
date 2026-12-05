@@ -34780,3 +34780,10 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 차 배터리가 방전됐어=Arabanın aküsü bitmiş
 차 수리 맡겼어=Arabamı tamirciye bıraktım
 보험 회사에 연락했어=Sigorta şirketiyle iletişime geçtim
+
+# --- 대화 769: 메신저 자주 쓰는 말 649 (편의점) (2026-12-05) ---
+이거 데워 주세요=Lütfen şunu ısıtın
+지금 1+1 행사 중이에요=Şu anda bir alana bir bedava
+삼각김밥 사 왔어=Biraz pirinç topu aldım
+여기 교통카드 충전돼요=Toplu taşıma kartıma buradan yükleme yapabilir miyim?
+젓가락 좀 주세요=Yemek çubukları lütfen

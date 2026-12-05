@@ -42078,3 +42078,11 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 차 배터리가 방전됐어=Die Autobatterie ist leer
 차 수리 맡겼어=Ich habe mein Auto in der Werkstatt gelassen
 보험 회사에 연락했어=Ich habe die Versicherungsgesellschaft kontaktiert
+
+# --- 대화 769: 메신저 자주 쓰는 말 649 (편의점) (2026-12-05) ---
+이거 데워 주세요=Bitte erhitzen Sie dies
+지금 1+1 행사 중이에요=Im Moment heißt es: „Kaufe eins, bekomme eins gratis.“
+영수증은 버려 주세요=Sie können die Quittung wegwerfen
+삼각김밥 사 왔어=Ich habe ein paar Reisbällchen gekauft
+여기 교통카드 충전돼요=Kann ich meine ÖPNV-Karte hier aufladen?
+젓가락 좀 주세요=Stäbchen, bitte

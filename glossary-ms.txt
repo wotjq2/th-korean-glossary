@@ -28362,3 +28362,12 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 차 배터리가 방전됐어=Bateri kereta mati
 차 수리 맡겼어=Saya meninggalkan kereta saya di kedai pembaikan
 보험 회사에 연락했어=Saya menghubungi syarikat insurans
+
+# --- 대화 769: 메신저 자주 쓰는 말 649 (편의점) (2026-12-05) ---
+이거 데워 주세요=Tolong panaskan ini
+지금 1+1 행사 중이에요=Ia beli satu percuma satu sekarang
+영수증은 버려 주세요=Anda boleh membuang resit
+삼각김밥 사 왔어=Saya membeli beberapa bebola nasi
+컵라면 먹을래=Adakah anda mahu mi cawan?
+여기 교통카드 충전돼요=Bolehkah saya menambah nilai kad transit saya di sini?
+젓가락 좀 주세요=Tolong penyepit
