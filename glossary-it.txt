@@ -41220,3 +41220,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 매일 30분씩 연습해=Mi alleno 30 minuti ogni giorno
 한 곡 쳐 줄래=Suonerai una canzone per me?
 노래 반주 좀 해 줘=Per favore, suona l'accompagnamento della mia canzone
+
+# --- 대화 1198: 메신저 자주 쓰는 말 1078 (교통 위반·벌금) (2026-12-06) ---
+과속 딱지 끊겼어=Ho preso una multa per eccesso di velocità
+주차 위반 벌금 나왔어=Ho preso una multa per parcheggio
+벌금 어디서 내요=Dove devo pagare la multa?
+이번만 봐 주세요=Per favore, lascia perdere, solo per questa volta
+범칙금 얼마 나왔어=Quant'è stata la multa?

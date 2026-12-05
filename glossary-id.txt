@@ -58625,3 +58625,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 매일 30분씩 연습해=Saya berlatih 30 menit setiap hari
 한 곡 쳐 줄래=Maukah kamu memainkan sebuah lagu untukku?
 노래 반주 좀 해 줘=Tolong mainkan iringan lagu saya
+
+# --- 대화 1198: 메신저 자주 쓰는 말 1078 (교통 위반·벌금) (2026-12-06) ---
+과속 딱지 끊겼어=Saya mendapat tilang
+주차 위반 벌금 나왔어=Aku mendapat denda parkir
+벌금 어디서 내요=Di mana saya membayar dendanya?
+신호 위반했어=Saya melewati lampu merah
+이번만 봐 주세요=Tolong lepaskan sekali ini saja
+범칙금 얼마 나왔어=Berapa dendanya?

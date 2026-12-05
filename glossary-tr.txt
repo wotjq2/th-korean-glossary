@@ -37794,3 +37794,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 매일 30분씩 연습해=Her gün 30 dakika antrenman yapıyorum
 한 곡 쳐 줄래=Benim için bir şarkı çalar mısın?
 노래 반주 좀 해 줘=Lütfen şarkıma eşlik edin
+
+# --- 대화 1198: 메신저 자주 쓰는 말 1078 (교통 위반·벌금) (2026-12-06) ---
+과속 딱지 끊겼어=Aşırı hız cezası yedim
+주차 위반 벌금 나왔어=Park cezası aldım
+벌금 어디서 내요=Para cezası nerede ödenir?
+신호 위반했어=Kırmızı ışıkta geçtim
+이번만 봐 주세요=Lütfen bu seferlik bırak gitsin
+범칙금 얼마 나왔어=Ceza ne kadar oldu?

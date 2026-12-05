@@ -61541,3 +61541,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 매일 30분씩 연습해=Tôi luyện tập 30 phút mỗi ngày
 한 곡 쳐 줄래=Bạn sẽ chơi một bài hát cho tôi nghe nhé?
 노래 반주 좀 해 줘=Hãy chơi đệm cho bài hát của tôi
+
+# --- 대화 1198: 메신저 자주 쓰는 말 1078 (교통 위반·벌금) (2026-12-06) ---
+과속 딱지 끊겼어=Tôi bị phạt vì chạy quá tốc độ
+주차 위반 벌금 나왔어=Tôi bị phạt đậu xe
+벌금 어디서 내요=Tôi phải trả tiền phạt ở đâu?
+신호 위반했어=Tôi đã vượt đèn đỏ
+이번만 봐 주세요=Xin hãy để nó đi chỉ một lần này thôi
+범칙금 얼마 나왔어=Mức phạt là bao nhiêu?
