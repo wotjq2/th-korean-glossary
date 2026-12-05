@@ -69930,3 +69930,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 여권 사진 두 장 필요해요=Vous avez besoin de deux photos d'identité
 재외국민 등록하러 왔어요=Je suis venu m'inscrire en tant que Coréen vivant à l'étranger
 대사관에 연락해 보세요=Essayez de contacter l'ambassade
+
+# --- 대화 1388: 메신저 자주 쓰는 말 1268 (쓰레기 버리기) (2026-12-06) ---
+쓰레기 어디에 버려요=Où jeter les poubelles ?
+종량제 봉투 어디서 사요=Où puis-je acheter des sacs poubelles officiels ?
+페트병은 라벨 떼고 버려=Retirez l'étiquette avant de jeter les bouteilles en plastique
+쓰레기 좀 내다 버려 줄래=Pouvez-vous sortir les poubelles ?
+길에 쓰레기 버리지 마=Ne jetez pas de déchets dans la rue
+이건 재활용이 안 돼=Cela ne peut pas être recyclé

@@ -75765,3 +75765,11 @@ PC방 가자=Let's go play games at the internet cafe
 여권 사진 두 장 필요해요=You need two passport photos
 재외국민 등록하러 왔어요=I came to register as a Korean living abroad
 대사관에 연락해 보세요=Try contacting the embassy
+
+# --- 대화 1388: 메신저 자주 쓰는 말 1268 (쓰레기 버리기) (2026-12-06) ---
+쓰레기 어디에 버려요=Where do I throw away the trash?
+종량제 봉투 어디서 사요=Where can I buy official trash bags?
+페트병은 라벨 떼고 버려=Remove the label before throwing out plastic bottles
+쓰레기 좀 내다 버려 줄래=Can you take out the trash?
+길에 쓰레기 버리지 마=Do not litter on the street
+이건 재활용이 안 돼=This cannot be recycled

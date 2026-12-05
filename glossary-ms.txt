@@ -32846,3 +32846,11 @@ PC방 가자=Jom main game kat internet cafe
 여권 사진 두 장 필요해요=Anda memerlukan dua gambar pasport
 재외국민 등록하러 왔어요=Saya datang untuk mendaftar sebagai warga Korea yang tinggal di luar negara
 대사관에 연락해 보세요=Cuba hubungi kedutaan
+
+# --- 대화 1388: 메신저 자주 쓰는 말 1268 (쓰레기 버리기) (2026-12-06) ---
+쓰레기 어디에 버려요=Di manakah saya membuang sampah?
+종량제 봉투 어디서 사요=Di manakah saya boleh membeli beg sampah rasmi?
+페트병은 라벨 떼고 버려=Tanggalkan label sebelum membuang botol plastik
+쓰레기 좀 내다 버려 줄래=Bolehkah anda membuang sampah?
+길에 쓰레기 버리지 마=Jangan buang sampah di jalanan
+이건 재활용이 안 돼=Ini tidak boleh dikitar semula

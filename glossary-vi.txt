@@ -62989,3 +62989,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 여권 사진 두 장 필요해요=Bạn cần hai ảnh hộ chiếu
 재외국민 등록하러 왔어요=Tôi đến đăng ký là người Hàn Quốc sống ở nước ngoài
 대사관에 연락해 보세요=Hãy thử liên hệ với đại sứ quán
+
+# --- 대화 1388: 메신저 자주 쓰는 말 1268 (쓰레기 버리기) (2026-12-06) ---
+쓰레기 어디에 버려요=Tôi vứt rác ở đâu?
+종량제 봉투 어디서 사요=Mua túi đựng rác chính hãng ở đâu?
+페트병은 라벨 떼고 버려=Loại bỏ nhãn trước khi vứt chai nhựa
+쓰레기 좀 내다 버려 줄래=Bạn có thể đổ rác được không?
+길에 쓰레기 버리지 마=Đừng xả rác ra đường
+이건 재활용이 안 돼=Cái này không thể tái chế được

@@ -28568,3 +28568,11 @@ PC방 가자=Maglaro tayo sa internet cafe
 여권 사진 두 장 필요해요=Kailangan mo ng dalawang larawan ng pasaporte
 재외국민 등록하러 왔어요=Dumating ako upang magparehistro bilang isang Korean na nakatira sa ibang bansa
 대사관에 연락해 보세요=Subukang makipag-ugnayan sa embahada
+
+# --- 대화 1388: 메신저 자주 쓰는 말 1268 (쓰레기 버리기) (2026-12-06) ---
+쓰레기 어디에 버려요=Saan ko itatapon ang basura?
+종량제 봉투 어디서 사요=Saan ako makakabili ng mga opisyal na bag ng basura?
+페트병은 라벨 떼고 버려=Alisin ang label bago itapon ang mga plastik na bote
+쓰레기 좀 내다 버려 줄래=Kaya mo bang itapon ang basura?
+길에 쓰레기 버리지 마=Huwag magkalat sa kalye
+이건 재활용이 안 돼=Hindi ito maaaring i-recycle

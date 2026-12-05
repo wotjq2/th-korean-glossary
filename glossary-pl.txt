@@ -45327,3 +45327,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 여권 사진 두 장 필요해요=Potrzebujesz dwóch zdjęć paszportowych
 재외국민 등록하러 왔어요=Przyjechałem zarejestrować się jako Koreańczyk mieszkający za granicą
 대사관에 연락해 보세요=Spróbuj skontaktować się z ambasadą
+
+# --- 대화 1388: 메신저 자주 쓰는 말 1268 (쓰레기 버리기) (2026-12-06) ---
+쓰레기 어디에 버려요=Gdzie wyrzucić śmieci?
+종량제 봉투 어디서 사요=Gdzie mogę kupić oficjalne worki na śmieci?
+페트병은 라벨 떼고 버려=Przed wyrzuceniem plastikowych butelek usuń etykietę
+쓰레기 좀 내다 버려 줄래=Czy możesz wynieść śmieci?
+길에 쓰레기 버리지 마=Nie śmieć na ulicy
+이건 재활용이 안 돼=Tego nie można poddać recyklingowi
