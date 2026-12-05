@@ -66030,3 +66030,11 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 전신 나오게 찍어 줘=Por favor toma una foto que muestre todo mi cuerpo.
 역광이라 얼굴이 안 보여=La luz está detrás de ti, así que no puedo ver tu cara.
 보정 좀 해 줘=Por favor edite un poco la foto.
+
+# --- 대화 830: 메신저 자주 쓰는 말 710 (카톡·메신저 ②) (2026-12-05) ---
+상메 봤어=¿Viste mi mensaje de estado?
+이모티콘 샀어=Compré algunos emoticones
+단톡방에서 나갔어=salí del chat grupal
+숫자 1이 안 없어져=Todavía no han leído mi mensaje.
+커피 쿠폰 보냈어=Te envié un cupón de café.
+알림 꺼 놨어=apagué las notificaciones

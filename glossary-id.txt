@@ -56156,3 +56156,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 보정 좀 해 줘=Silakan edit fotonya sedikit
 여기서 찍으면 예쁘겠다=Ini akan menjadi spot yang bagus untuk berfoto
 사진 찍어 드릴까요=Apakah Anda ingin saya mengambil foto untuk Anda?
+
+# --- 대화 830: 메신저 자주 쓰는 말 710 (카톡·메신저 ②) (2026-12-05) ---
+상메 봤어=Apakah Anda melihat pesan status saya?
+이모티콘 샀어=Saya membeli beberapa emoticon
+단톡방에서 나갔어=Saya meninggalkan obrolan grup
+숫자 1이 안 없어져=Mereka masih belum membaca pesanku
+커피 쿠폰 보냈어=Saya mengirimi Anda kupon kopi
+알림 꺼 놨어=Saya mematikan notifikasi

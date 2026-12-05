@@ -42630,3 +42630,10 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 보정 좀 해 줘=Bitte bearbeiten Sie das Foto ein wenig
 여기서 찍으면 예쁘겠다=Das wäre ein schöner Ort für ein Foto
 사진 찍어 드릴까요=Möchten Sie, dass ich ein Foto für Sie mache?
+
+# --- 대화 830: 메신저 자주 쓰는 말 710 (카톡·메신저 ②) (2026-12-05) ---
+상메 봤어=Hast du meine Statusmeldung gesehen?
+이모티콘 샀어=Ich habe ein paar Emoticons gekauft
+단톡방에서 나갔어=Ich habe den Gruppenchat verlassen
+숫자 1이 안 없어져=Sie haben meine Nachricht immer noch nicht gelesen
+커피 쿠폰 보냈어=Ich habe dir einen Kaffee-Gutschein geschickt
