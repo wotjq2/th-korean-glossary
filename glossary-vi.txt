@@ -62744,3 +62744,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 오늘은 특히 피곤하네=Hôm nay tôi đặc biệt mệt mỏi
 특히 너한테 고마워=Tôi đặc biệt biết ơn bạn
 주말에는 특히 사람이 많아=Đặc biệt có rất nhiều người vào cuối tuần
+
+# --- 대화 1357: 메신저 자주 쓰는 말 1237 (잠깐) (2026-12-06) ---
+잠깐 얘기 좀 할 수 있어=Chúng ta có thể nói chuyện một phút được không?
+잠깐 쉬었다 하자=Chúng ta hãy nghỉ ngơi một chút
+잠깐 눈 좀 붙일게=Tôi sẽ ngủ một giấc ngắn
+잠깐 사이에 다 팔렸어=Tất cả đã được bán hết trong thời gian ngắn
+잠깐만 시간 내 줄 수 있어=Bạn có thể dành cho tôi một lát được không?

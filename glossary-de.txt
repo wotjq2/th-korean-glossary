@@ -46343,3 +46343,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 오늘은 특히 피곤하네=Heute bin ich besonders müde
 특히 너한테 고마워=Ich bin Ihnen besonders dankbar
 주말에는 특히 사람이 많아=Besonders viele Menschen sind am Wochenende unterwegs
+
+# --- 대화 1357: 메신저 자주 쓰는 말 1237 (잠깐) (2026-12-06) ---
+잠깐 얘기 좀 할 수 있어=Können wir uns kurz unterhalten?
+잠깐 쉬었다 하자=Machen wir eine kurze Pause
+잠깐 눈 좀 붙일게=Ich werde ein kurzes Nickerchen machen
+잠깐 사이에 다 팔렸어=Es war alles innerhalb kürzester Zeit ausverkauft
+잠깐만 시간 내 줄 수 있어=Können Sie mir einen Moment Zeit nehmen?
