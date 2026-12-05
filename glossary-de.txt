@@ -45711,3 +45711,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 고작 5분 늦었는데 화를 내=Du bist sauer, weil ich nur fünf Minuten zu spät kam?
 고작 천 원 깎아 줬어=Der Verkäufer hat nur 1.000 Won vom Preis abgezogen
 고작 하루 쉬었어=Ich hatte nur einen Tag frei
+
+# --- 대화 1276: 메신저 자주 쓰는 말 1156 (기껏) (2026-12-06) ---
+기껏 왔는데 문이 닫혀 있었어=Ich bin den ganzen Weg hierher gekommen und es war geschlossen
+기껏 사 줬더니 잃어버렸어=Ich habe es für dich gekauft und du hast es verloren?
+기껏 청소했는데 또 어질렀네=Ich habe gerade geputzt und du hast wieder eine Sauerei angerichtet
+기껏 준비했는데 취소됐어=Ich habe alles vorbereitet und es wurde abgesagt
+기껏 일찍 일어났는데 비가 와=Ich habe mir die Mühe gemacht, früh aufzustehen, und es regnet
+기껏 가르쳐 줬더니 또 틀렸어=Ich habe es dir beigebracht, und du hast es wieder falsch verstanden

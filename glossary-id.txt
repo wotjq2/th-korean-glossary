@@ -59207,3 +59207,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 고작 5분 늦었는데 화를 내=Kamu marah karena aku hanya terlambat lima menit?
 고작 하루 쉬었어=Saya hanya mendapat libur satu hari
 고작 그거 때문에 싸웠어=Anda bertengkar hanya karena itu?
+
+# --- 대화 1276: 메신저 자주 쓰는 말 1156 (기껏) (2026-12-06) ---
+기껏 왔는데 문이 닫혀 있었어=Saya datang sejauh ini, dan ternyata tutup
+기껏 사 줬더니 잃어버렸어=Saya membelinya untuk Anda, dan Anda kehilangannya?
+기껏 청소했는데 또 어질렀네=Aku baru saja membersihkannya, dan kamu membuat kekacauan lagi
+기껏 준비했는데 취소됐어=Saya menyiapkan segalanya, dan itu dibatalkan
+기껏 가르쳐 줬더니 또 틀렸어=Saya mengajari Anda, dan Anda salah lagi

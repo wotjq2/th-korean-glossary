@@ -38375,3 +38375,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 고작 5분 늦었는데 화를 내=Sadece beş dakika geç kaldığım için mi kızgınsın?
 고작 천 원 깎아 줬어=Satıcı fiyattan sadece bin won düşürdü
 고작 그거 때문에 싸웠어=Sırf bunun için mi kavga ettin?
+
+# --- 대화 1276: 메신저 자주 쓰는 말 1156 (기껏) (2026-12-06) ---
+기껏 왔는데 문이 닫혀 있었어=Bu kadar yolu geldim ve kapalıydı
+기껏 사 줬더니 잃어버렸어=Onu senin için aldım ve sen onu mu kaybettin?
+기껏 청소했는데 또 어질렀네=Az önce temizledim ve sen yine ortalığı karıştırdın
+기껏 준비했는데 취소됐어=Her şeyi hazırladım ama iptal edildi
+기껏 일찍 일어났는데 비가 와=Erken kalkma zahmetine girdim ve yağmur yağıyor
+기껏 가르쳐 줬더니 또 틀렸어=Sana öğrettim ama yine yanlış anladın

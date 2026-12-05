@@ -62120,3 +62120,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 고작 5분 늦었는데 화를 내=Bạn đang tức giận vì tôi chỉ đến muộn năm phút?
 고작 천 원 깎아 줬어=Người bán chỉ giảm giá một nghìn won
 고작 그거 때문에 싸웠어=Bạn đã chiến đấu chỉ vì điều đó?
+
+# --- 대화 1276: 메신저 자주 쓰는 말 1156 (기껏) (2026-12-06) ---
+기껏 왔는데 문이 닫혀 있었어=Tôi đến tận đây và nó đã đóng cửa
+기껏 사 줬더니 잃어버렸어=Tôi mua nó cho bạn, và bạn đã làm mất nó?
+기껏 청소했는데 또 어질렀네=Tôi vừa dọn dẹp, còn bạn lại làm bừa bộn
+기껏 준비했는데 취소됐어=Tôi đã chuẩn bị mọi thứ nhưng nó lại bị hủy
+기껏 일찍 일어났는데 비가 와=Tôi đã gặp rắc rối khi dậy sớm và trời đang mưa
+기껏 가르쳐 줬더니 또 틀렸어=Tôi đã dạy bạn, và bạn lại mắc lỗi nữa
