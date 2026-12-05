@@ -44286,3 +44286,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 이번엔 제발 늦지 마=Proszę, nie spóźnijcie się tym razem
 제발 비가 안 왔으면 좋겠다=Mam wielką nadzieję, że nie będzie padać
 제발 합격했으면=Mam nadzieję, że zdałem
+
+# --- 대화 1253: 메신저 자주 쓰는 말 1133 (~지 말 걸) (2026-12-06) ---
+그 말 하지 말 걸=Nie powinienem był tego mówić
+이거 사지 말 걸=Nie powinienem był tego kupować
+너무 많이 먹지 말 걸=Nie powinnam była jeść tak dużo
+늦게까지 놀지 말 걸=Nie powinnam była wychodzić tak późno
+그 사람 믿지 말 걸=Nie powinnam była ufać tej osobie

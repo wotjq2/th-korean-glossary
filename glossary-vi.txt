@@ -61952,3 +61952,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 이번엔 제발 늦지 마=Xin đừng đến muộn lần này
 제발 비가 안 왔으면 좋겠다=Tôi thực sự hy vọng trời không mưa
 제발 합격했으면=Tôi thực sự hy vọng tôi đã vượt qua
+
+# --- 대화 1253: 메신저 자주 쓰는 말 1133 (~지 말 걸) (2026-12-06) ---
+그 말 하지 말 걸=Đáng lẽ tôi không nên nói điều đó
+이거 사지 말 걸=Đáng lẽ tôi không nên mua cái này
+너무 많이 먹지 말 걸=Đáng lẽ tôi không nên ăn nhiều như vậy
+늦게까지 놀지 말 걸=Lẽ ra tôi không nên ra ngoài muộn thế này
+그 사람 믿지 말 걸=Đáng lẽ tôi không nên tin tưởng người đó
