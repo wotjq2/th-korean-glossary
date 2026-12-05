@@ -68314,3 +68314,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 이 작가 책은 다 읽었어=J'ai lu tous les livres de cet auteur
 서점 들렀다 갈래=Voulez-vous passer à la librairie?
 전자책으로 읽어=Je lis des livres électroniques
+
+# --- 대화 1178: 메신저 자주 쓰는 말 1058 (~고 말 거야) (2026-12-06) ---
+이번엔 꼭 이기고 말 거야=Je vais gagner cette fois quoi qu'il arrive
+올해 안에 꼭 합격하고 말 거야=Je réussirai cette année quoi qu'il arrive
+끝까지 해내고 말 거야=Je le finirai jusqu'au bout quoi qu'il arrive
+언젠가 꼭 태국에서 살고 말 거야=Un jour, je vivrai en Thaïlande quoi qu'il arrive
+그 사람 마음을 얻고 말 거야=Je gagnerai le cœur de cette personne quoi qu'il arrive

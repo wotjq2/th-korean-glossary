@@ -58479,3 +58479,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 이 작가 책은 다 읽었어=Saya telah membaca semua buku penulis ini
 서점 들렀다 갈래=Apakah Anda ingin mampir ke toko buku?
 전자책으로 읽어=Saya membaca e-book
+
+# --- 대화 1178: 메신저 자주 쓰는 말 1058 (~고 말 거야) (2026-12-06) ---
+이번엔 꼭 이기고 말 거야=Saya akan menang kali ini, apa pun yang terjadi
+올해 안에 꼭 합격하고 말 거야=Saya akan lulus dalam tahun ini apa pun yang terjadi
+끝까지 해내고 말 거야=Saya akan menyelesaikannya sampai akhir, apa pun yang terjadi
+언젠가 꼭 태국에서 살고 말 거야=Suatu hari nanti saya akan tinggal di Thailand, apa pun yang terjadi
+그 사람 마음을 얻고 말 거야=Aku akan memenangkan hati orang itu apapun yang terjadi
