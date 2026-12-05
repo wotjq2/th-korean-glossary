@@ -31108,3 +31108,9 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 길이 젖은 걸 보니 비가 왔나 봐=Jalan basah, jadi mesti hujan
 하품하는 걸 보니 졸린가 보다=Awak terus menguap, jadi saya rasa awak mengantuk
 표정을 보니 무슨 일 있었구나=Melihat wajah anda, pasti ada sesuatu yang berlaku
+
+# --- 대화 1160: 메신저 자주 쓰는 말 1040 (괜히) (2026-12-06) ---
+괜히 왔다=Saya tidak sepatutnya datang
+괜히 너한테 화냈어, 미안해=Saya marah awak tanpa sebab. Maaf
+괜히 물어봤네=Saya tidak sepatutnya bertanya
+괜히 일찍 왔어=Tidak ada gunanya datang awal

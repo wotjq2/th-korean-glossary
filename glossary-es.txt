@@ -68236,3 +68236,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 길이 젖은 걸 보니 비가 왔나 봐=El camino está mojado, entonces debe haber llovido.
 하품하는 걸 보니 졸린가 보다=Sigues bostezando, así que supongo que tienes sueño.
 표정을 보니 무슨 일 있었구나=Mirando tu cara, algo debe haber pasado.
+
+# --- 대화 1160: 메신저 자주 쓰는 말 1040 (괜히) (2026-12-06) ---
+괜히 왔다=no debería haber venido
+괜히 너한테 화냈어, 미안해=Me enojé contigo sin motivo alguno. Lo siento
+괜히 기대했잖아=Me hice ilusiones por nada
+괜히 물어봤네=no debería haber preguntado
+괜히 일찍 왔어=No tenía sentido llegar temprano

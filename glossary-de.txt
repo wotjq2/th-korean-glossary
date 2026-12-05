@@ -44844,3 +44844,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 길이 젖은 걸 보니 비가 왔나 봐=Die Straße ist nass, es muss also geregnet haben
 하품하는 걸 보니 졸린가 보다=Du gähnst ständig, also schätze ich, dass du schläfrig bist
 표정을 보니 무슨 일 있었구나=Wenn ich dir ins Gesicht schaue, muss etwas passiert sein
+
+# --- 대화 1160: 메신저 자주 쓰는 말 1040 (괜히) (2026-12-06) ---
+괜히 왔다=Ich hätte nicht kommen sollen
+괜히 너한테 화냈어, 미안해=Ich war ohne Grund wütend auf dich. Entschuldigung
+괜히 기대했잖아=Ich habe mir umsonst Hoffnungen gemacht
+괜히 물어봤네=Ich hätte nicht fragen sollen

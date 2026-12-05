@@ -61266,3 +61266,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 길이 젖은 걸 보니 비가 왔나 봐=Đường ướt nên chắc trời mưa
 하품하는 걸 보니 졸린가 보다=Bạn ngáp liên tục nên tôi đoán bạn đang buồn ngủ
 표정을 보니 무슨 일 있었구나=Nhìn mặt bạn chắc có chuyện gì đó xảy ra
+
+# --- 대화 1160: 메신저 자주 쓰는 말 1040 (괜히) (2026-12-06) ---
+괜히 왔다=Đáng lẽ tôi không nên đến
+괜히 너한테 화냈어, 미안해=Tôi giận bạn vô cớ. Lấy làm tiếc
+괜히 물어봤네=Đáng lẽ tôi không nên hỏi
+괜히 일찍 왔어=Không có ích gì khi đến sớm

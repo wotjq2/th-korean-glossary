@@ -68180,3 +68180,9 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 길이 젖은 걸 보니 비가 왔나 봐=La route est mouillée, donc il a dû pleuvoir
 하품하는 걸 보니 졸린가 보다=Tu n'arrêtes pas de bâiller, alors je suppose que tu as sommeil
 표정을 보니 무슨 일 있었구나=En regardant ton visage, quelque chose a dû se passer
+
+# --- 대화 1160: 메신저 자주 쓰는 말 1040 (괜히) (2026-12-06) ---
+괜히 왔다=je n'aurais pas dû venir
+괜히 너한테 화냈어, 미안해=Je me suis mis en colère contre toi sans raison. Désolé
+괜히 물어봤네=je n'aurais pas dû demander
+괜히 일찍 왔어=Ça ne servait à rien d'arriver tôt
