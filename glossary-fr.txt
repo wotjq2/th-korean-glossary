@@ -66648,3 +66648,10 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 # --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
 천둥 쳐=C'est tonitruant
 하늘이 흐려=Le ciel est nuageux
+
+# --- 대화 928: 메신저 자주 쓰는 말 808 (헬스·운동 ②) (2026-12-05) ---
+근육통이 심해=Mes muscles sont vraiment douloureux
+살 빼려고 운동해=je fais du sport pour perdre du poids
+요가 배우고 있어=j'apprends le yoga
+매일 만 보 걸어=Je fais dix mille pas chaque jour
+운동 끝나고 샤워했어=Je me suis douché après l'entraînement

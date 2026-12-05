@@ -56847,3 +56847,10 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 # --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
 갑자기 소나기가 와=Tiba-tiba ada hujan
 하늘이 흐려=Langit mendung
+
+# --- 대화 928: 메신저 자주 쓰는 말 808 (헬스·운동 ②) (2026-12-05) ---
+근육통이 심해=Otot-ototku benar-benar sakit
+살 빼려고 운동해=Saya sedang berolahraga untuk menurunkan berat badan
+요가 배우고 있어=Saya sedang belajar yoga
+매일 만 보 걸어=Saya berjalan sepuluh ribu langkah setiap hari
+운동 끝나고 샤워했어=Saya mandi setelah berolahraga

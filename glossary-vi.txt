@@ -59764,3 +59764,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 # --- 대화 927: 메신저 자주 쓰는 말 807 (날씨 ②) (2026-12-05) ---
 갑자기 소나기가 와=Có cơn mưa rào đột ngột
 천둥 쳐=Trời đang sấm sét
+
+# --- 대화 928: 메신저 자주 쓰는 말 808 (헬스·운동 ②) (2026-12-05) ---
+근육통이 심해=Cơ bắp của tôi thực sự rất đau
+살 빼려고 운동해=Tôi đang tập thể dục để giảm cân
+요가 배우고 있어=Tôi đang học yoga
+매일 만 보 걸어=Tôi đi bộ mười ngàn bước mỗi ngày
+운동 끝나고 샤워했어=Tôi tắm sau khi tập luyện

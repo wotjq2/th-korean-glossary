@@ -72428,3 +72428,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 갑자기 소나기가 와=There's a sudden shower
 천둥 쳐=It's thundering
 하늘이 흐려=The sky is cloudy
+
+# --- 대화 928: 메신저 자주 쓰는 말 808 (헬스·운동 ②) (2026-12-05) ---
+근육통이 심해=My muscles are really sore
+살 빼려고 운동해=I'm working out to lose weight
+요가 배우고 있어=I'm learning yoga
+매일 만 보 걸어=I walk ten thousand steps every day
+운동 끝나고 샤워했어=I showered after working out
