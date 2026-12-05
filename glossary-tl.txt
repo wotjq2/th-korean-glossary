@@ -25685,3 +25685,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 # --- 대화 985: 메신저 자주 쓰는 말 865 (~는 대로) (2026-12-05) ---
 결과 나오는 대로 알려 줄게=Ipapaalam ko sa iyo sa sandaling lumabas ang mga resulta
 확인하는 대로 답장할게=Magrereply ako agad pag nagcheck ako
+
+# --- 대화 986: 메신저 자주 쓰는 말 866 (~ㄹ걸) (2026-12-05) ---
+아마 집에 있을걸=Malamang nasa bahay sila
+벌써 잘걸=Malamang tulog na sila
+그거 꽤 비쌀걸=Malamang medyo mahal iyon
+걔도 모를걸=Malamang hindi rin nila alam
+아직 안 끝났을걸=Malamang hindi pa tapos

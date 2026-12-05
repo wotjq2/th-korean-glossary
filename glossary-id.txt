@@ -57176,3 +57176,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 결과 나오는 대로 알려 줄게=Saya akan memberi tahu Anda segera setelah hasilnya keluar
 확인하는 대로 답장할게=Saya akan membalas segera setelah saya memeriksanya
 시간 나는 대로 들를게=Saya akan mampir kapan pun saya punya waktu
+
+# --- 대화 986: 메신저 자주 쓰는 말 866 (~ㄹ걸) (2026-12-05) ---
+아마 집에 있을걸=Mereka mungkin ada di rumah
+그거 꽤 비쌀걸=Itu mungkin cukup mahal
+걔도 모를걸=Mereka mungkin juga tidak mengetahuinya
+아직 안 끝났을걸=Ini mungkin belum berakhir

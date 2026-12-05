@@ -60087,3 +60087,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 결과 나오는 대로 알려 줄게=Tôi sẽ cho bạn biết ngay khi có kết quả
 확인하는 대로 답장할게=Tôi sẽ trả lời ngay khi tôi kiểm tra
 시간 나는 대로 들를게=Tôi sẽ ghé qua bất cứ khi nào tôi có thời gian
+
+# --- 대화 986: 메신저 자주 쓰는 말 866 (~ㄹ걸) (2026-12-05) ---
+아마 집에 있을걸=Có lẽ họ đang ở nhà
+벌써 잘걸=Có lẽ họ đã ngủ rồi
+그거 꽤 비쌀걸=Cái đó có lẽ khá đắt
+걔도 모를걸=Chắc họ cũng không biết
+아직 안 끝났을걸=Có lẽ vẫn chưa kết thúc

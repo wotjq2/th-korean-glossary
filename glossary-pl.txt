@@ -42407,3 +42407,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 결과 나오는 대로 알려 줄게=Dam znać jak tylko pojawią się wyniki
 확인하는 대로 답장할게=Odpowiem jak tylko sprawdzę
 시간 나는 대로 들를게=Wpadnę, kiedy tylko będę miał czas
+
+# --- 대화 986: 메신저 자주 쓰는 말 866 (~ㄹ걸) (2026-12-05) ---
+아마 집에 있을걸=Pewnie są w domu
+벌써 잘걸=Pewnie już śpią
+그거 꽤 비쌀걸=To chyba dość drogie
+걔도 모를걸=Oni pewnie też nie wiedzą
+아직 안 끝났을걸=To chyba jeszcze nie koniec
