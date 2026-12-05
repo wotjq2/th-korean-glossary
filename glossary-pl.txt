@@ -41871,3 +41871,10 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 역시 내 생각이 맞았어=W końcu miałem rację
 역시 전문가는 다르네=Eksperci naprawdę są różni
 역시 엄마 밥이 제일 맛있어=Gotowanie mojej mamy jest naprawdę najlepsze
+
+# --- 대화 896: 메신저 자주 쓰는 말 776 (그래도) (2026-12-05) ---
+그래도 다행이다=Mimo to jest to ulga
+그래도 한번 해 보자=Mimo to spróbujmy
+그래도 고마워=W każdym razie dziękuję
+그래도 가족이잖아=Mimo wszystko jesteśmy rodziną
+그래도 많이 늘었네=Mimo to bardzo się poprawiłeś

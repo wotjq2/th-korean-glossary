@@ -56634,3 +56634,10 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 # --- 대화 895: 메신저 자주 쓰는 말 775 (역시) (2026-12-05) ---
 역시 전문가는 다르네=Para ahli memang berbeda
 역시 엄마 밥이 제일 맛있어=Masakan ibuku benar-benar yang terbaik
+
+# --- 대화 896: 메신저 자주 쓰는 말 776 (그래도) (2026-12-05) ---
+그래도 다행이다=Tetap saja, itu melegakan
+그래도 한번 해 보자=Meski begitu, mari kita mencobanya
+그래도 이건 아니야=Meski begitu, ini tidak benar
+그래도 가족이잖아=Tetap saja, kami adalah keluarga
+그래도 많이 늘었네=Tetap saja, kamu sudah banyak mengalami kemajuan

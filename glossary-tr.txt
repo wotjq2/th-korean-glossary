@@ -35799,3 +35799,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 역시 내 생각이 맞았어=Sonuçta haklıydım
 역시 전문가는 다르네=Uzmanlar gerçekten farklı
 역시 엄마 밥이 제일 맛있어=Annemin yemekleri gerçekten en iyisidir
+
+# --- 대화 896: 메신저 자주 쓰는 말 776 (그래도) (2026-12-05) ---
+그래도 다행이다=Yine de bu bir rahatlama
+그래도 한번 해 보자=Yine de bir deneyelim
+그래도 고마워=Yine de teşekkürler
+그래도 가족이잖아=Yine de biz bir aileyiz
+그래도 많이 늘었네=Yine de çok geliştin
