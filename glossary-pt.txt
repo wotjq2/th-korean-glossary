@@ -43803,3 +43803,11 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 이거 바코드가 안 찍혀요=O código de barras não será lido
 셀프 계산대는 어디예요=Onde fica o auto-checkout?
 줄 잘못 섰다=Entrei na linha errada
+
+# --- 대화 1288: 메신저 자주 쓰는 말 1168 (함부로) (2026-12-06) ---
+함부로 만지지 마=Não toque nele descuidadamente
+남의 물건 함부로 쓰지 마=Não use coisas de outras pessoas sem pedir
+말 함부로 하지 마=Não fale tão descuidadamente
+아무 거나 함부로 먹으면 안 돼=Você não deve comer qualquer coisa
+함부로 판단하지 마=Não julgue muito rapidamente
+길에 쓰레기 함부로 버리면 벌금이야=Se você jogar lixo na rua, leva multa

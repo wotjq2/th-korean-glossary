@@ -62211,3 +62211,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 이거 바코드가 안 찍혀요=Mã vạch trên này sẽ không quét
 셀프 계산대는 어디예요=Tự thanh toán ở đâu?
 줄 잘못 섰다=Tôi vào nhầm dòng
+
+# --- 대화 1288: 메신저 자주 쓰는 말 1168 (함부로) (2026-12-06) ---
+함부로 만지지 마=Đừng chạm vào nó một cách bất cẩn
+남의 물건 함부로 쓰지 마=Không sử dụng đồ của người khác mà không hỏi ý kiến
+말 함부로 하지 마=Đừng nói chuyện bất cẩn thế
+아무 거나 함부로 먹으면 안 돼=Bạn không nên ăn bất cứ thứ gì
+함부로 판단하지 마=Đừng phán xét quá nhanh
+길에 쓰레기 함부로 버리면 벌금이야=Nếu vứt rác ra đường sẽ bị phạt

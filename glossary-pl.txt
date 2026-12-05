@@ -44547,3 +44547,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 이거 바코드가 안 찍혀요=Kod kreskowy na tym urządzeniu nie zostanie zeskanowany
 셀프 계산대는 어디예요=Gdzie jest kasa samoobsługowa?
 줄 잘못 섰다=Znalazłem się w złej kolejce
+
+# --- 대화 1288: 메신저 자주 쓰는 말 1168 (함부로) (2026-12-06) ---
+함부로 만지지 마=Nie dotykaj go bezmyślnie
+남의 물건 함부로 쓰지 마=Nie używaj cudzych rzeczy bez pytania
+말 함부로 하지 마=Nie mów tak beztrosko
+아무 거나 함부로 먹으면 안 돼=Nie należy jeść byle czego
+함부로 판단하지 마=Nie oceniaj zbyt szybko
+길에 쓰레기 함부로 버리면 벌금이야=Jeśli wyrzucisz śmieci na ulicę, grozi Ci kara

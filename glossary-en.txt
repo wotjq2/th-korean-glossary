@@ -74964,3 +74964,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 이거 바코드가 안 찍혀요=The barcode on this will not scan
 셀프 계산대는 어디예요=Where is the self-checkout?
 줄 잘못 섰다=I got in the wrong line
+
+# --- 대화 1288: 메신저 자주 쓰는 말 1168 (함부로) (2026-12-06) ---
+함부로 만지지 마=Do not touch it carelessly
+남의 물건 함부로 쓰지 마=Do not use other people's things without asking
+말 함부로 하지 마=Do not speak so carelessly
+아무 거나 함부로 먹으면 안 돼=You should not eat just anything
+함부로 판단하지 마=Do not judge too quickly
+길에 쓰레기 함부로 버리면 벌금이야=If you throw trash on the street, you get a fine

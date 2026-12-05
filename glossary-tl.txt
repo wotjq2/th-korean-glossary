@@ -27784,3 +27784,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 이거 바코드가 안 찍혀요=Ang barcode dito ay hindi mai-scan
 셀프 계산대는 어디예요=Nasaan ang self-checkout?
 줄 잘못 섰다=Napunta ako sa maling linya
+
+# --- 대화 1288: 메신저 자주 쓰는 말 1168 (함부로) (2026-12-06) ---
+함부로 만지지 마=Huwag hawakan ito nang walang ingat
+남의 물건 함부로 쓰지 마=Huwag gumamit ng mga bagay ng ibang tao nang hindi nagtatanong
+말 함부로 하지 마=Huwag magsalita nang walang ingat
+아무 거나 함부로 먹으면 안 돼=Hindi ka dapat kumain ng kahit ano
+함부로 판단하지 마=Huwag masyadong maghusga
+길에 쓰레기 함부로 버리면 벌금이야=Kung magtapon ka ng basura sa kalye, may multa ka

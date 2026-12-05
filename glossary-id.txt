@@ -59297,3 +59297,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 영수증 드릴까요=Apakah Anda ingin tanda terima?
 이거 바코드가 안 찍혀요=Barcode ini tidak akan dipindai
 셀프 계산대는 어디예요=Di mana pembayaran mandiri?
+
+# --- 대화 1288: 메신저 자주 쓰는 말 1168 (함부로) (2026-12-06) ---
+함부로 만지지 마=Jangan menyentuhnya sembarangan
+남의 물건 함부로 쓰지 마=Jangan menggunakan barang orang lain tanpa diminta
+말 함부로 하지 마=Jangan berbicara sembarangan
+아무 거나 함부로 먹으면 안 돼=Anda tidak boleh makan apa pun
+함부로 판단하지 마=Jangan menilai terlalu cepat
+길에 쓰레기 함부로 버리면 벌금이야=Jika Anda membuang sampah di jalan, Anda akan dikenakan denda

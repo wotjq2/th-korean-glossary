@@ -38466,3 +38466,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 이거 바코드가 안 찍혀요=Bunun üzerindeki barkod taranmayacak
 셀프 계산대는 어디예요=Otomatik ödeme nerede?
 줄 잘못 섰다=Yanlış sıraya girdim
+
+# --- 대화 1288: 메신저 자주 쓰는 말 1168 (함부로) (2026-12-06) ---
+함부로 만지지 마=Dikkatsizce dokunmayın
+남의 물건 함부로 쓰지 마=Başkalarının eşyalarını sormadan kullanmayın
+말 함부로 하지 마=Bu kadar dikkatsizce konuşmayın
+아무 거나 함부로 먹으면 안 돼=Her şeyi yememelisin
+함부로 판단하지 마=Çok çabuk yargılamayın
+길에 쓰레기 함부로 버리면 벌금이야=Sokağa çöp atarsanız ceza alırsınız
