@@ -60688,3 +60688,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 사면 후회할 게 뻔해=Rõ ràng là tôi sẽ hối hận nếu mua nó
 말해 봤자 안 들을 게 뻔해=Rõ ràng là họ sẽ không nghe ngay cả khi tôi nói với họ
 엄마한테 혼날 게 뻔해=Rõ ràng là tôi sẽ bị mẹ mắng
+
+# --- 대화 1083: 메신저 자주 쓰는 말 963 (~에 따라) (2026-12-05) ---
+사람에 따라 달라=Nó phụ thuộc vào người
+날씨에 따라 달라=Nó phụ thuộc vào thời tiết
+가격은 크기에 따라 달라요=Giá cả phụ thuộc vào kích thước
+그날 기분에 따라 달라=Nó phụ thuộc vào tâm trạng của tôi ngày hôm đó
+나라에 따라 문화가 달라=Văn hóa khác nhau tùy theo quốc gia

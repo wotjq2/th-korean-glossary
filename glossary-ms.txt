@@ -30530,3 +30530,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 사면 후회할 게 뻔해=Saya pasti akan menyesal jika saya membelinya
 말해 봤자 안 들을 게 뻔해=Jelas sekali mereka tidak akan mendengar walaupun saya memberitahu mereka
 엄마한테 혼날 게 뻔해=Saya pasti akan dimarahi oleh Ibu
+
+# --- 대화 1083: 메신저 자주 쓰는 말 963 (~에 따라) (2026-12-05) ---
+사람에 따라 달라=Ia bergantung kepada orang itu
+날씨에 따라 달라=Ia bergantung kepada cuaca
+가격은 크기에 따라 달라요=Harga bergantung pada saiz
+그날 기분에 따라 달라=Ia bergantung pada mood saya pada hari itu
+나라에 따라 문화가 달라=Budaya berbeza mengikut negara

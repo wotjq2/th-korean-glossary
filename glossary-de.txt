@@ -44263,3 +44263,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 물어봐도 모른다고 할 게 뻔해=Wenn Sie fragen, werden sie natürlich sagen, dass sie es nicht wissen
 사면 후회할 게 뻔해=Ich werde es natürlich bereuen, wenn ich es kaufe
 엄마한테 혼날 게 뻔해=Natürlich werde ich von Mama ausgeschimpft werden
+
+# --- 대화 1083: 메신저 자주 쓰는 말 963 (~에 따라) (2026-12-05) ---
+사람에 따라 달라=Es hängt von der Person ab
+날씨에 따라 달라=Es kommt auf das Wetter an
+가격은 크기에 따라 달라요=Der Preis richtet sich nach der Größe
+그날 기분에 따라 달라=Es hängt von meiner Stimmung an diesem Tag ab
+나라에 따라 문화가 달라=Die Kultur variiert je nach Land
