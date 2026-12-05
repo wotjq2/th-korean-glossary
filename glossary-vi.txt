@@ -61995,3 +61995,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 풀이랑 가위도 필요해=Tôi cũng cần keo và kéo
 포장지도 팔아요=Bạn có bán giấy gói không?
 이 펜 리필 있어요=Bạn có nạp mực cho cây bút này không?
+
+# --- 대화 1259: 메신저 자주 쓰는 말 1139 (철물점·공구) (2026-12-06) ---
+못 좀 주세요=Xin vui lòng cho tôi một số đinh sắt
+드릴 빌릴 수 있어=Tôi có thể mượn máy khoan điện của bạn được không?
+망치 어디 뒀어=Bạn đã đặt cái búa ở đâu?
+이 나사에 맞는 드라이버 있어요=Bạn có tuốc nơ vít phù hợp với vít này không?
+벽에 구멍 뚫어야 돼=Tôi phải khoan một lỗ trên tường
+이거 사용법 좀 알려 주세요=Xin vui lòng cho tôi biết cách sử dụng công cụ này

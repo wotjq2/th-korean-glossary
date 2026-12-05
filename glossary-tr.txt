@@ -38251,3 +38251,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 풀이랑 가위도 필요해=Ayrıca yapıştırıcı ve makasa da ihtiyacım var
 포장지도 팔아요=Ambalaj kağıdı da mı satıyorsunuz?
 이 펜 리필 있어요=Bu kalemin yedekleri var mı?
+
+# --- 대화 1259: 메신저 자주 쓰는 말 1139 (철물점·공구) (2026-12-06) ---
+못 좀 주세요=Lütfen bana biraz demir çivi ver
+드릴 빌릴 수 있어=Matkabınızı ödünç alabilir miyim?
+망치 어디 뒀어=Çekici nereye koydun?
+이 나사에 맞는 드라이버 있어요=Bu vidaya uygun bir tornavidanız var mı?
+벽에 구멍 뚫어야 돼=Duvarda bir delik açmam gerekiyor
+이거 사용법 좀 알려 주세요=Lütfen bana bu aracı nasıl kullanacağımı söyle

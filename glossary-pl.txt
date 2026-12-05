@@ -44331,3 +44331,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 풀이랑 가위도 필요해=Potrzebuję też kleju i nożyczek
 포장지도 팔아요=Czy sprzedajecie też papier pakowy?
 이 펜 리필 있어요=Czy posiadacie Państwo wkłady do tego pióra?
+
+# --- 대화 1259: 메신저 자주 쓰는 말 1139 (철물점·공구) (2026-12-06) ---
+못 좀 주세요=Proszę, daj mi trochę żelaznych gwoździ
+드릴 빌릴 수 있어=Czy mogę pożyczyć twoją wiertarkę?
+망치 어디 뒀어=Gdzie położyłeś młotek?
+이 나사에 맞는 드라이버 있어요=Czy masz śrubokręt pasujący do tej śruby?
+벽에 구멍 뚫어야 돼=Muszę wywiercić dziurę w ścianie
+이거 사용법 좀 알려 주세요=Powiedz mi, jak korzystać z tego narzędzia
