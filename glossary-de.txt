@@ -45449,3 +45449,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 배송은 언제 돼요=Wann wird es geliefert?
 이거랑 저거 차이가 뭐예요=Was ist der Unterschied zwischen diesem und jenem?
 이거 전시 상품이에요=Ist dies diejenige, die zur Präsentation im Laden verwendet wird?
+
+# --- 대화 1241: 메신저 자주 쓰는 말 1121 (산책·조깅) (2026-12-06) ---
+저녁 먹고 산책할래=Möchten Sie nach dem Abendessen einen Spaziergang machen?
+공원 한 바퀴 돌자=Lass uns eine Runde durch den Park laufen
+숨이 차서 못 뛰겠어=Ich bin außer Atem und kann nicht mehr laufen
+산책하기 딱 좋은 날씨다=Es ist perfektes Wetter für einen Spaziergang
+같이 뛸 사람 있으면 좋겠다=Ich wünschte, ich hätte jemanden, mit dem ich laufen könnte
+강변 따라 걸었어=Ich ging am Fluss entlang

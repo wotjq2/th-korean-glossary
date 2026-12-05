@@ -31708,3 +31708,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 배송은 언제 돼요=Bilakah ia akan dihantar?
 이거랑 저거 차이가 뭐예요=Apakah perbezaan antara yang ini dan yang itu?
 이거 전시 상품이에요=Adakah ini yang digunakan untuk paparan di kedai?
+
+# --- 대화 1241: 메신저 자주 쓰는 말 1121 (산책·조깅) (2026-12-06) ---
+저녁 먹고 산책할래=Adakah anda ingin berjalan-jalan selepas makan malam?
+공원 한 바퀴 돌자=Mari kita berjalan satu pusingan di sekitar taman
+숨이 차서 못 뛰겠어=Saya sesak nafas dan tidak boleh berlari lagi
+산책하기 딱 좋은 날씨다=Ia adalah cuaca yang sesuai untuk berjalan-jalan
+같이 뛸 사람 있으면 좋겠다=Saya harap saya mempunyai seseorang untuk berlari bersama
+강변 따라 걸었어=Saya berjalan di sepanjang sungai
