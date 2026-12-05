@@ -41425,3 +41425,9 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 조식 몇 시까지예요=Do której godziny serwowane jest śniadanie?
 옆방이 너무 시끄러워요=Pokój obok jest zbyt głośny
 방 바꿔 주실 수 있어요=Czy mógłbyś mi dać inny pokój?
+
+# --- 대화 834: 메신저 자주 쓰는 말 714 (약국 ②) (2026-12-05) ---
+반창고 있어요=Czy masz bandaże?
+밥 먹고 먹어요=Czy biorę to po posiłkach?
+소화제 있어요=Czy masz lekarstwo na niestrawność?
+알레르기 약 주세요=Proszę o lekarstwo na alergię

@@ -56188,3 +56188,9 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 조식 몇 시까지예요=Sampai jam berapa sarapan disajikan?
 옆방이 너무 시끄러워요=Kamar sebelah terlalu berisik
 방 바꿔 주실 수 있어요=Bisakah Anda memberi saya ruangan lain?
+
+# --- 대화 834: 메신저 자주 쓰는 말 714 (약국 ②) (2026-12-05) ---
+반창고 있어요=Apakah Anda punya perban?
+소화제 있어요=Apakah Anda punya obat untuk gangguan pencernaan?
+이거 먹으면 졸려요=Apakah obat ini akan membuat saya mengantuk?
+알레르기 약 주세요=Tolong obat alerginya
