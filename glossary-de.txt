@@ -43150,3 +43150,13 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 뒤에서 박았어=Jemand hat mein Auto von hinten angefahren
 차 긁혔어=Mein Auto wurde zerkratzt
 연락처 좀 주세요=Bitte geben Sie mir Ihre Kontaktnummer
+
+# --- 대화 901: 메신저 자주 쓰는 말 781 (병원 접수) (2026-12-05) ---
+통역해 주실 분 있어요=Gibt es jemanden, der für mich dolmetschen kann?
+어느 과로 가야 돼요=In welche Abteilung soll ich gehen?
+약은 하루에 몇 번 먹어요=Wie oft am Tag sollte ich das Arzneimittel einnehmen?
+대기 번호 몇 번이에요=Wie lautet meine Wartenummer?
+보호자 와야 돼요=Muss ich einen Vormund mitbringen?
+진료비 얼마예요=Wie hoch ist die Beratungsgebühr?
+금식해야 돼요=Muss ich fasten?
+여기 아픈 지 일주일 됐어요=Seit einer Woche tut es hier weh

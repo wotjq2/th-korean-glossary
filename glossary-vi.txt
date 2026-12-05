@@ -59589,3 +59589,11 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 뒤에서 박았어=Ai đó đã đâm vào xe tôi từ phía sau
 차 긁혔어=Xe của tôi bị trầy xước
 연락처 좀 주세요=Vui lòng cho tôi số liên lạc của bạn
+
+# --- 대화 901: 메신저 자주 쓰는 말 781 (병원 접수) (2026-12-05) ---
+어느 과로 가야 돼요=Tôi nên đến khoa nào?
+약은 하루에 몇 번 먹어요=Tôi nên uống thuốc bao nhiêu lần một ngày?
+대기 번호 몇 번이에요=Số chờ của tôi là gì?
+보호자 와야 돼요=Tôi có cần mang theo người giám hộ không?
+진료비 얼마예요=Phí tư vấn là bao nhiêu?
+금식해야 돼요=Tôi có phải nhịn ăn không?

@@ -66477,3 +66477,12 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 뒤에서 박았어=Quelqu'un a heurté ma voiture par derrière
 차 긁혔어=Ma voiture a été rayée
 연락처 좀 주세요=Merci de me donner votre numéro de contact
+
+# --- 대화 901: 메신저 자주 쓰는 말 781 (병원 접수) (2026-12-05) ---
+어느 과로 가야 돼요=Dans quel département dois-je m'adresser ?
+약은 하루에 몇 번 먹어요=Combien de fois par jour dois-je prendre le médicament ?
+대기 번호 몇 번이에요=Quel est mon numéro d'attente ?
+보호자 와야 돼요=Dois-je être accompagné d'un tuteur ?
+진료비 얼마예요=Combien coûtent les frais de consultation ?
+금식해야 돼요=Dois-je jeûner ?
+여기 아픈 지 일주일 됐어요=Ça fait une semaine que ça fait mal ici

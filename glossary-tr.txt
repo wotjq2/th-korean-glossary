@@ -35836,3 +35836,13 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 뒤에서 박았어=Birisi arabama arkadan çarptı
 차 긁혔어=Arabam çizildi
 연락처 좀 주세요=Lütfen bana iletişim numaranızı verin
+
+# --- 대화 901: 메신저 자주 쓰는 말 781 (병원 접수) (2026-12-05) ---
+통역해 주실 분 있어요=Bana tercümanlık yapabilecek biri var mı?
+어느 과로 가야 돼요=Hangi bölüme gitmeliyim?
+약은 하루에 몇 번 먹어요=İlacı günde kaç kez almalıyım?
+대기 번호 몇 번이에요=Bekleme numaram nedir?
+보호자 와야 돼요=Yanımda bir vasi getirmem gerekiyor mu?
+진료비 얼마예요=Danışmanlık ücreti ne kadar?
+금식해야 돼요=Oruç tutmam gerekiyor mu?
+여기 아픈 지 일주일 됐어요=Bir haftadır burası ağrıyor

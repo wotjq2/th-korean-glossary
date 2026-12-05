@@ -72244,3 +72244,13 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 뒤에서 박았어=Someone hit my car from behind
 차 긁혔어=My car got scratched
 연락처 좀 주세요=Please give me your contact number
+
+# --- 대화 901: 메신저 자주 쓰는 말 781 (병원 접수) (2026-12-05) ---
+통역해 주실 분 있어요=Is there anyone who can interpret for me?
+어느 과로 가야 돼요=Which department should I go to?
+약은 하루에 몇 번 먹어요=How many times a day should I take the medicine?
+대기 번호 몇 번이에요=What's my waiting number?
+보호자 와야 돼요=Do I need to bring a guardian with me?
+진료비 얼마예요=How much is the consultation fee?
+금식해야 돼요=Do I have to fast?
+여기 아픈 지 일주일 됐어요=It's been hurting here for a week

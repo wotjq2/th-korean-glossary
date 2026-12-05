@@ -66542,3 +66542,11 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 보험 처리하자=Manejémoslo a través del seguro.
 차 긁혔어=mi auto se rayó
 연락처 좀 주세요=Por favor dame tu numero de contacto
+
+# --- 대화 901: 메신저 자주 쓰는 말 781 (병원 접수) (2026-12-05) ---
+어느 과로 가야 돼요=¿A qué departamento debo acudir?
+약은 하루에 몇 번 먹어요=¿Cuántas veces al día debo tomar el medicamento?
+대기 번호 몇 번이에요=¿Cuál es mi número de espera?
+진료비 얼마예요=¿Cuánto cuesta la consulta?
+금식해야 돼요=¿Tengo que ayunar?
+여기 아픈 지 일주일 됐어요=Ha estado doliendo aquí durante una semana.

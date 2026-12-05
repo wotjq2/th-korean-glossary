@@ -39230,3 +39230,12 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 뒤에서 박았어=Qualcuno ha colpito la mia macchina da dietro
 차 긁혔어=La mia macchina si è graffiata
 연락처 좀 주세요=Per favore dammi il tuo numero di contatto
+
+# --- 대화 901: 메신저 자주 쓰는 말 781 (병원 접수) (2026-12-05) ---
+어느 과로 가야 돼요=In quale dipartimento dovrei andare?
+약은 하루에 몇 번 먹어요=Quante volte al giorno dovrei prendere il medicinale?
+대기 번호 몇 번이에요=Qual è il mio numero di attesa?
+보호자 와야 돼요=Devo portare con me un tutore?
+진료비 얼마예요=Quanto costa la consulenza?
+금식해야 돼요=Devo digiunare?
+여기 아픈 지 일주일 됐어요=È una settimana che fa male qui

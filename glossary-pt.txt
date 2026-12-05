@@ -41146,3 +41146,13 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 뒤에서 박았어=Alguém bateu no meu carro por trás
 차 긁혔어=Meu carro foi arranhado
 연락처 좀 주세요=Por favor me passe seu número de contato
+
+# --- 대화 901: 메신저 자주 쓰는 말 781 (병원 접수) (2026-12-05) ---
+통역해 주실 분 있어요=Existe alguém que possa interpretar para mim?
+어느 과로 가야 돼요=Para qual departamento devo ir?
+약은 하루에 몇 번 먹어요=Quantas vezes por dia devo tomar o medicamento?
+대기 번호 몇 번이에요=Qual é o meu número de espera?
+보호자 와야 돼요=Preciso trazer um responsável comigo?
+진료비 얼마예요=Quanto é a taxa de consulta?
+금식해야 돼요=Eu tenho que jejuar?
+여기 아픈 지 일주일 됐어요=Está doendo aqui há uma semana

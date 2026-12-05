@@ -25194,3 +25194,12 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 다친 데 없어요=Nasasaktan ka ba kahit saan?
 뒤에서 박았어=May humarang sa kotse ko mula sa likod
 연락처 좀 주세요=Pakibigay sa akin ang iyong contact number
+
+# --- 대화 901: 메신저 자주 쓰는 말 781 (병원 접수) (2026-12-05) ---
+통역해 주실 분 있어요=Mayroon bang makakapag-interpret para sa akin?
+어느 과로 가야 돼요=Aling departamento ang dapat kong puntahan?
+약은 하루에 몇 번 먹어요=Ilang beses sa isang araw dapat akong uminom ng gamot?
+보호자 와야 돼요=Kailangan ko bang magdala ng tagapag-alaga?
+진료비 얼마예요=Magkano ang consultation fee?
+금식해야 돼요=Kailangan ko bang mag-ayuno?
+여기 아픈 지 일주일 됐어요=Isang linggo nang masakit dito
