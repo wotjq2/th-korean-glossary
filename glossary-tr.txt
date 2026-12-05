@@ -35099,3 +35099,10 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 퍼즐 맞추는 거 좋아해=Bulmaca yapmayı severim
 같이 배울래=Birlikte öğrenmek ister misiniz?
 요즘 낚시 다녀=Bu aralar balığa gidiyorum
+
+# --- 대화 804: 메신저 자주 쓰는 말 684 (미용실 ②) (2026-12-05) ---
+머리 좀 다듬어 주세요=Lütfen saçımı biraz kestir
+앞머리 좀 잘라 주세요=Lütfen kaküllerimi biraz kes
+파마하려고요=saçımı kıvırcık yaptırmak istiyorum
+머리 자르니까 시원하다=Saçımı kestirdikten sonra kendimi çok hafif hissediyorum
+나 머리 망했어=Saç kesimim berbat oldu

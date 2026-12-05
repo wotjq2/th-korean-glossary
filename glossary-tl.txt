@@ -24467,3 +24467,8 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 퍼즐 맞추는 거 좋아해=Mahilig akong gumawa ng mga puzzle
 같이 배울래=Gusto mo bang matutunan ito nang magkasama?
 요즘 낚시 다녀=Mangingisda ako ngayon
+
+# --- 대화 804: 메신저 자주 쓰는 말 684 (미용실 ②) (2026-12-05) ---
+머리 좀 다듬어 주세요=Paki-trim lang ng konti ang buhok ko
+앞머리 좀 잘라 주세요=Putulin ng konti ang bangs ko
+파마하려고요=Gusto kong magpakulot ng buhok

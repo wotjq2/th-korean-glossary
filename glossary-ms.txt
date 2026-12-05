@@ -28677,3 +28677,10 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 식물 키우는 재미에 빠졌어=Saya telah jatuh cinta dengan menanam tumbuhan
 퍼즐 맞추는 거 좋아해=Saya suka membuat teka-teki
 같이 배울래=Adakah anda ingin mempelajarinya bersama-sama?
+
+# --- 대화 804: 메신저 자주 쓰는 말 684 (미용실 ②) (2026-12-05) ---
+머리 좀 다듬어 주세요=Tolong potong rambut saya sedikit
+앞머리 좀 잘라 주세요=Tolong potong poni saya sedikit
+파마하려고요=Saya ingin menggulung rambut saya
+머리 자르니까 시원하다=Saya berasa sangat ringan selepas memotong rambut
+나 머리 망했어=Potongan rambut saya ternyata mengerikan
