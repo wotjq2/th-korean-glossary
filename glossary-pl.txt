@@ -41854,3 +41854,7 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 아무리 연락해도 안 받아=Nieważne ile razy dzwonię, nie odbierają
 아무리 먹어도 살이 안 쪄=Nieważne ile zjem, nie tyję
 아무리 힘들어도 포기하지 마=Nieważne, jak bardzo jest to trudne, nie poddawaj się
+
+# --- 대화 893: 메신저 자주 쓰는 말 773 (어차피) (2026-12-05) ---
+어차피 다 똑같아=I tak to wszystko jest takie samo
+어차피 지나간 일이야=To i tak już się skończyło

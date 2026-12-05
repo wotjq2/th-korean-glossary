@@ -29362,3 +29362,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 아무리 먹어도 살이 안 쪄=Tidak kira berapa banyak saya makan, saya tidak menambah berat badan
 아무리 힘들어도 포기하지 마=Tidak kira betapa sukarnya, jangan berputus asa
 아무리 그래도 그건 아니지=Walaupun begitu, itu tidak betul
+
+# --- 대화 893: 메신저 자주 쓰는 말 773 (어차피) (2026-12-05) ---
+어차피 늦었어 천천히 가자=Lagipun kita dah lambat, jom luangkan masa
+어차피 지나간 일이야=Ia sudah berakhir dan selesai juga
+어차피 나도 그쪽 가는 길이야=Saya menuju ke arah itu pula

@@ -43092,3 +43092,9 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 아무리 연락해도 안 받아=Egal wie oft ich anrufe, sie antworten nicht
 아무리 먹어도 살이 안 쪄=Egal wie viel ich esse, ich nehme nicht zu
 아무리 힘들어도 포기하지 마=Egal wie schwer es ist, gib nicht auf
+
+# --- 대화 893: 메신저 자주 쓰는 말 773 (어차피) (2026-12-05) ---
+어차피 늦었어 천천히 가자=Wir sind sowieso schon spät dran, lassen wir uns Zeit
+어차피 다 똑같아=Es ist sowieso alles das Gleiche
+어차피 지나간 일이야=Es ist sowieso schon vorbei
+어차피 나도 그쪽 가는 길이야=Ich gehe sowieso dorthin

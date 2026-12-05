@@ -25143,3 +25143,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 아무리 먹어도 살이 안 쪄=Kahit anong kain ko, hindi ako tumataba
 아무리 힘들어도 포기하지 마=Kahit gaano kahirap, wag kang susuko
 아무리 그래도 그건 아니지=Ganun pa man, hindi tama iyon
+
+# --- 대화 893: 메신저 자주 쓰는 말 773 (어차피) (2026-12-05) ---
+어차피 늦었어 천천히 가자=We're already late anyway, let's take our time
+어차피 다 똑같아=Pare-pareho lang naman
+어차피 지나간 일이야=Tapos na at tapos na rin
