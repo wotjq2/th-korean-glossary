@@ -68130,3 +68130,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 먼저 사과하지 그래=¿Por qué no te disculpas primero?
 내일 다시 오지 그래=¿Por qué no vuelves mañana?
 그렇게 궁금하면 직접 물어보지 그래=Si tienes tanta curiosidad, ¿por qué no les preguntas directamente?
+
+# --- 대화 1146: 메신저 자주 쓰는 말 1026 (~려던 참이야) (2026-12-05) ---
+나도 전화하려던 참이야=Estaba a punto de llamarte también
+지금 막 나가려던 참이었어=estaba a punto de irme
+자려던 참인데 왜=Estaba a punto de irme a dormir. ¿Por qué?
+나도 그 얘기 하려던 참이었어=Estaba a punto de decir lo mismo.

@@ -68073,3 +68073,9 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 먼저 사과하지 그래=Pourquoi ne t'excuses-tu pas d'abord ?
 내일 다시 오지 그래=Pourquoi ne reviens-tu pas demain ?
 그렇게 궁금하면 직접 물어보지 그래=Si vous êtes si curieux, pourquoi ne leur demandez-vous pas directement ?
+
+# --- 대화 1146: 메신저 자주 쓰는 말 1026 (~려던 참이야) (2026-12-05) ---
+나도 전화하려던 참이야=J'étais sur le point de t'appeler aussi
+지금 막 나가려던 참이었어=J'étais sur le point de partir
+안 그래도 물어보려던 참이야=J'étais sur le point de te poser des questions à ce sujet
+나도 그 얘기 하려던 참이었어=J'étais sur le point de dire la même chose
