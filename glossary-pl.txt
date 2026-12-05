@@ -43606,3 +43606,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 실수할 수도 있지=Każdy może popełnić błąd
 사람이 깜빡할 수도 있지=Ludzie czasem potrafią zapomnieć
 처음이니까 못할 수도 있지=To twój pierwszy raz, więc możesz nie wyjść najlepiej
+
+# --- 대화 1162: 메신저 자주 쓰는 말 1042 (~ㄴ다고 치자) (2026-12-06) ---
+내가 잘못했다고 치자, 그럼 어떻게 할 건데=Powiedzmy, że to była moja wina. Co zamierzasz z tym zrobić?
+오늘 못 간다고 치면 언제 갈 수 있어=Jeśli powiemy, że nie możesz dzisiaj jechać, kiedy możesz jechać?
+돈은 없다고 치고 계획을 세워 보자=Załóżmy, że nie mamy pieniędzy
+비가 온다고 치면 우산이 필요해=Jeśli założymy, że będzie padać, będziemy potrzebować parasoli
+백만 원 있다고 치면 뭐 살 거야=Powiedzmy, że masz milion wonów. Co byś kupił?

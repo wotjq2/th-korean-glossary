@@ -37528,3 +37528,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 사람이 깜빡할 수도 있지=İnsanlar bazen unutabiliyor
 처음이니까 못할 수도 있지=Bu ilk seferin, bu yüzden iyi iş çıkaramayabilirsin
 바쁘면 못 올 수도 있지=Meşgulsen gelemesen de sorun değil
+
+# --- 대화 1162: 메신저 자주 쓰는 말 1042 (~ㄴ다고 치자) (2026-12-06) ---
+내가 잘못했다고 치자, 그럼 어떻게 할 건데=Diyelim ki bu benim hatamdı. Bu konuda ne yapacaksın?
+오늘 못 간다고 치면 언제 갈 수 있어=Bugün gidemezsin dersek ne zaman gidebilirsin?
+돈은 없다고 치고 계획을 세워 보자=Paramız olmadığını varsayarak bir plan yapalım
+비가 온다고 치면 우산이 필요해=Yağmur yağacağını varsayarsak şemsiyeye ihtiyacımız olacak
+백만 원 있다고 치면 뭐 살 거야=Diyelim ki bir milyon won'unuz var. Ne satın alırdın?

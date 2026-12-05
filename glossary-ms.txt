@@ -31121,3 +31121,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 사람이 깜빡할 수도 있지=Orang boleh lupa kadang-kadang
 처음이니까 못할 수도 있지=Ini kali pertama anda, jadi anda mungkin tidak berjaya
 바쁘면 못 올 수도 있지=Jika anda sibuk, tidak mengapa jika anda tidak boleh datang
+
+# --- 대화 1162: 메신저 자주 쓰는 말 1042 (~ㄴ다고 치자) (2026-12-06) ---
+내가 잘못했다고 치자, 그럼 어떻게 할 건데=Katakan itu salah saya. Apa yang anda akan lakukan mengenainya?
+오늘 못 간다고 치면 언제 갈 수 있어=Jika kami katakan anda tidak boleh pergi hari ini, bilakah anda boleh pergi?
+돈은 없다고 치고 계획을 세워 보자=Mari kita buat rancangan dengan andaian kita tiada wang
+비가 온다고 치면 우산이 필요해=Jika kita anggap hujan, kita perlukan payung
+백만 원 있다고 치면 뭐 살 거야=Katakan anda mempunyai satu juta won. Apa yang anda akan beli?

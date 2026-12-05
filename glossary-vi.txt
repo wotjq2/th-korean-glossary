@@ -61278,3 +61278,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 늦을 수도 있지, 괜찮아=Đến muộn cũng không sao đâu
 사람이 깜빡할 수도 있지=Người ta đôi khi có thể quên
 바쁘면 못 올 수도 있지=Nếu bạn bận thì không đến được cũng không sao
+
+# --- 대화 1162: 메신저 자주 쓰는 말 1042 (~ㄴ다고 치자) (2026-12-06) ---
+오늘 못 간다고 치면 언제 갈 수 있어=Nếu chúng tôi nói hôm nay bạn không thể đi thì khi nào bạn có thể đi?
+돈은 없다고 치고 계획을 세워 보자=Hãy lập một kế hoạch giả sử chúng ta không có tiền
+비가 온다고 치면 우산이 필요해=Nếu chúng ta cho rằng trời sẽ mưa, chúng ta sẽ cần ô
+백만 원 있다고 치면 뭐 살 거야=Giả sử bạn có một triệu won. Bạn sẽ mua gì?

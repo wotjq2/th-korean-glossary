@@ -58356,3 +58356,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 늦을 수도 있지, 괜찮아=Terlambat memang terjadi, tidak apa-apa
 처음이니까 못할 수도 있지=Ini pertama kalinya bagimu, jadi kamu mungkin tidak melakukannya dengan baik
 바쁘면 못 올 수도 있지=Jika Anda sibuk, tidak apa-apa jika Anda tidak bisa datang
+
+# --- 대화 1162: 메신저 자주 쓰는 말 1042 (~ㄴ다고 치자) (2026-12-06) ---
+오늘 못 간다고 치면 언제 갈 수 있어=Jika kami bilang Anda tidak bisa pergi hari ini, kapan Anda bisa pergi?
+돈은 없다고 치고 계획을 세워 보자=Mari kita buat rencana dengan asumsi kita tidak punya uang
+비가 온다고 치면 우산이 필요해=Jika kita berasumsi akan hujan, kita membutuhkan payung
+백만 원 있다고 치면 뭐 살 거야=Katakanlah Anda punya satu juta won. Apa yang akan kamu beli?

@@ -40949,3 +40949,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 사람이 깜빡할 수도 있지=Le persone a volte possono dimenticare
 처음이니까 못할 수도 있지=È la tua prima volta, quindi potresti non fare bene
 바쁘면 못 올 수도 있지=Se sei occupato, va bene se non puoi venire
+
+# --- 대화 1162: 메신저 자주 쓰는 말 1042 (~ㄴ다고 치자) (2026-12-06) ---
+내가 잘못했다고 치자, 그럼 어떻게 할 건데=Diciamo che è stata colpa mia. Cosa farai al riguardo?
+오늘 못 간다고 치면 언제 갈 수 있어=Se diciamo che non puoi andare oggi, quando potrai andare?
+돈은 없다고 치고 계획을 세워 보자=Facciamo un piano partendo dal presupposto che non abbiamo soldi
+비가 온다고 치면 우산이 필요해=Se presumiamo che pioverà, avremo bisogno degli ombrelli
+백만 원 있다고 치면 뭐 살 거야=Diciamo che hai un milione di won. Cosa compreresti?
