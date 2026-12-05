@@ -27882,3 +27882,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 숙제는 하고 놀아야지=Kailangan mong gawin ang iyong takdang-aralin bago ka maglaro
 엄마한테 전화 드려야지=Dapat kong tawagan ang aking ina
 이번엔 꼭 합격해야지=This time kailangan ko ng pumasa para sigurado
+
+# --- 대화 1301: 메신저 자주 쓰는 말 1181 (미술관·전시회) (2026-12-06) ---
+전시회 같이 갈래=Gusto mo bang pumunta sa eksibisyon nang magkasama?
+작품에 손대지 마세요=Mangyaring huwag hawakan ang likhang sining
+이 그림 누가 그렸어요=Sino ang nagpinta ng larawang ito?
+오디오 가이드 빌릴 수 있어요=Maaari ba akong magrenta ng audio guide?
+미술관 몇 시에 문 닫아요=Anong oras nagsasara ang museo ng sining?
+이 작품 너무 인상적이다=Ang likhang sining na ito ay talagang kahanga-hanga

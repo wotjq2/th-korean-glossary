@@ -32159,3 +32159,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 숙제는 하고 놀아야지=Anda perlu membuat kerja rumah anda sebelum anda bermain
 엄마한테 전화 드려야지=Saya patut telefon ibu saya
 이번엔 꼭 합격해야지=Kali ini saya mesti lulus
+
+# --- 대화 1301: 메신저 자주 쓰는 말 1181 (미술관·전시회) (2026-12-06) ---
+전시회 같이 갈래=Adakah anda ingin pergi ke pameran bersama?
+작품에 손대지 마세요=Tolong jangan sentuh karya seni itu
+이 그림 누가 그렸어요=Siapa yang melukis gambar ini?
+오디오 가이드 빌릴 수 있어요=Bolehkah saya menyewa panduan audio?
+미술관 몇 시에 문 닫아요=Pukul berapa muzium seni ditutup?
+이 작품 너무 인상적이다=Karya seni ini sangat mengagumkan

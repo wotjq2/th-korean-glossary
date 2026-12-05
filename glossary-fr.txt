@@ -69238,3 +69238,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 숙제는 하고 놀아야지=Vous devez faire vos devoirs avant de jouer
 엄마한테 전화 드려야지=Je devrais appeler ma mère
 이번엔 꼭 합격해야지=Cette fois, je dois passer, c'est sûr
+
+# --- 대화 1301: 메신저 자주 쓰는 말 1181 (미술관·전시회) (2026-12-06) ---
+전시회 같이 갈래=Vous souhaitez aller à l’exposition ensemble ?
+작품에 손대지 마세요=Merci de ne pas toucher à l'œuvre
+이 그림 누가 그렸어요=Qui a peint ce tableau ?
+오디오 가이드 빌릴 수 있어요=Puis-je louer un audioguide ?
+미술관 몇 시에 문 닫아요=À quelle heure ferme le musée d’art ?
+이 작품 너무 인상적이다=Cette oeuvre est vraiment impressionnante
