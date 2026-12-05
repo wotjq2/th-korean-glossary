@@ -42111,3 +42111,9 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 차 빌리고 싶어요=Eu gostaria de alugar um carro
 보험 포함이에요=O seguro está incluído?
 차에 흠집이 있어요=Há um arranhão no carro
+
+# --- 대화 1059: 메신저 자주 쓰는 말 939 (주유소) (2026-12-05) ---
+기름 500바트어치 넣어 주세요=Por favor, coloque 500 baht em combustível
+휘발유예요 경유예요=É gasolina ou diesel?
+기름이 거의 없어=Estamos quase sem combustível
+근처에 주유소 있어요=Existe um posto de gasolina próximo?

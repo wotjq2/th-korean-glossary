@@ -26129,3 +26129,7 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 차 빌리고 싶어요=Gusto kong magrenta ng kotse
 보험 포함이에요=Kasama ba ang insurance?
 차에 흠집이 있어요=May gasgas sa sasakyan
+
+# --- 대화 1059: 메신저 자주 쓰는 말 939 (주유소) (2026-12-05) ---
+기름 500바트어치 넣어 주세요=Mangyaring maglagay ng 500 baht na halaga ng gasolina
+휘발유예요 경유예요=Gasoline ba o diesel?
