@@ -40104,3 +40104,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 골목 안으로 들어가 주세요=Per favore, vai nel vicolo
 짐이 있는데 탈 수 있어요=Ho dei bagagli, posso viaggiare lo stesso?
 오토바이 택시 어디서 타요=Dove posso prendere un mototaxi?
+
+# --- 대화 1044: 메신저 자주 쓰는 말 924 (조문·장례식) (2026-12-05) ---
+갑자기 돌아가셨대=Ho sentito che sono morti all'improvviso
+장례식에 뭐 입고 가야 돼=Cosa devo indossare al funerale?
+부조금은 얼마나 해야 돼=Quanti soldi per le condoglianze dovrei dare?
+뭐라 위로해야 할지 모르겠어=Non so cosa dirti per consolarti
+발인이 언제예요=Quando avrà luogo il corteo funebre?
+상주가 누구예요=Chi è la persona in lutto principale?

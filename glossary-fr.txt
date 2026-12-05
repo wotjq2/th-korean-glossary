@@ -67345,3 +67345,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 짐이 있는데 탈 수 있어요=J'ai des bagages, puis-je quand même voyager ?
 두 명 탈 수 있어요=Deux personnes peuvent-elles rouler ?
 오토바이 택시 어디서 타요=Où puis-je prendre un taxi moto ?
+
+# --- 대화 1044: 메신저 자주 쓰는 말 924 (조문·장례식) (2026-12-05) ---
+갑자기 돌아가셨대=J'ai entendu dire qu'ils sont décédés subitement
+장례식에 뭐 입고 가야 돼=Que dois-je porter aux funérailles ?
+부조금은 얼마나 해야 돼=Combien d’argent de condoléances dois-je donner ?
+뭐라 위로해야 할지 모르겠어=Je ne sais pas quoi dire pour te réconforter
+발인이 언제예요=Quand a lieu le cortège funèbre ?

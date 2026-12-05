@@ -57531,3 +57531,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 꽉 잡으세요=Pegang erat-erat
 두 명 탈 수 있어요=Bisakah dua orang berkendara?
 오토바이 택시 어디서 타요=Di mana saya bisa naik ojek?
+
+# --- 대화 1044: 메신저 자주 쓰는 말 924 (조문·장례식) (2026-12-05) ---
+갑자기 돌아가셨대=Saya mendengar mereka meninggal secara tiba-tiba
+장례식에 뭐 입고 가야 돼=Apa yang harus saya kenakan ke pemakaman?
+부조금은 얼마나 해야 돼=Berapa banyak uang belasungkawa yang harus saya berikan?
+뭐라 위로해야 할지 모르겠어=Aku tidak tahu harus berkata apa untuk menghiburmu
+발인이 언제예요=Kapan prosesi pemakamannya?

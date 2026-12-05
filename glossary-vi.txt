@@ -60446,3 +60446,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 짐이 있는데 탈 수 있어요=Tôi có hành lý, tôi vẫn có thể đi xe chứ?
 두 명 탈 수 있어요=Hai người có thể đi xe được không?
 오토바이 택시 어디서 타요=Tôi có thể bắt xe ôm ở đâu?
+
+# --- 대화 1044: 메신저 자주 쓰는 말 924 (조문·장례식) (2026-12-05) ---
+갑자기 돌아가셨대=Tôi nghe nói họ qua đời đột ngột
+장례식에 뭐 입고 가야 돼=Tôi nên mặc gì đến đám tang?
+부조금은 얼마나 해야 돼=Tôi nên đưa bao nhiêu tiền chia buồn?
+뭐라 위로해야 할지 모르겠어=Tôi không biết phải nói gì để an ủi bạn
+발인이 언제예요=Lễ rước tang lễ diễn ra khi nào?

@@ -44015,3 +44015,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 짐이 있는데 탈 수 있어요=Ich habe Gepäck, kann ich trotzdem fahren?
 꽉 잡으세요=Halten Sie sich fest
 오토바이 택시 어디서 타요=Wo nehme ich ein Motorradtaxi?
+
+# --- 대화 1044: 메신저 자주 쓰는 말 924 (조문·장례식) (2026-12-05) ---
+갑자기 돌아가셨대=Ich habe gehört, dass sie plötzlich gestorben sind
+장례식에 뭐 입고 가야 돼=Was soll ich zur Beerdigung anziehen?
+부조금은 얼마나 해야 돼=Wie viel Kondolenzgeld soll ich geben?
+뭐라 위로해야 할지 모르겠어=Ich weiß nicht, was ich sagen soll, um dich zu trösten
+발인이 언제예요=Wann ist der Trauerzug?
