@@ -60261,3 +60261,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 엄마 아빠 보고 싶다=Tôi nhớ bố và mẹ tôi
 부모님한테 용돈 드렸어=Tôi đã đưa cho bố mẹ tôi một ít tiền
 아빠 생신이라 집에 가=Hôm nay là sinh nhật của bố tôi nên tôi sẽ về nhà
+
+# --- 대화 1014: 메신저 자주 쓰는 말 894 (아침) (2026-12-05) ---
+아침 뭐 먹었어=Bạn đã ăn gì cho bữa sáng?
+출근 준비 중이야=Tôi đang chuẩn bị đi làm
+알람 다섯 번 껐어=Tôi đã tắt báo thức năm lần
+커피 없으면 못 살아=Tôi không thể sống thiếu cà phê
+아침부터 정신없다=Nhộn nhịp từ sáng tới giờ

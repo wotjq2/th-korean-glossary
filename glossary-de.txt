@@ -43834,3 +43834,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 엄마 아빠 보고 싶다=Ich vermisse meine Mama und meinen Papa
 부모님한테 용돈 드렸어=Ich habe meinen Eltern etwas Geld gegeben
 아빠 생신이라 집에 가=Es ist der Geburtstag meines Vaters, also gehe ich nach Hause
+
+# --- 대화 1014: 메신저 자주 쓰는 말 894 (아침) (2026-12-05) ---
+아침 뭐 먹었어=Was gab es zum Frühstück?
+출근 준비 중이야=Ich bereite mich auf die Arbeit vor
+알람 다섯 번 껐어=Ich habe meinen Wecker fünfmal ausgeschaltet
+커피 없으면 못 살아=Ich kann nicht ohne Kaffee leben
+아침부터 정신없다=Seit dem Morgen ist es hektisch

@@ -57350,3 +57350,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 엄마 아빠 보고 싶다=Aku rindu ibu dan ayahku
 부모님한테 용돈 드렸어=Saya memberi orang tua saya sejumlah uang
 아빠 생신이라 집에 가=Ini hari ulang tahun ayahku, jadi aku akan pulang
+
+# --- 대화 1014: 메신저 자주 쓰는 말 894 (아침) (2026-12-05) ---
+아침 뭐 먹었어=Apa yang kamu sarapan tadi?
+출근 준비 중이야=Saya bersiap-siap untuk bekerja
+알람 다섯 번 껐어=Saya mematikan alarm saya lima kali
+커피 없으면 못 살아=Saya tidak bisa hidup tanpa kopi
+아침부터 정신없다=Sudah sibuk sejak pagi
