@@ -42284,3 +42284,11 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 내가 데리러 갈 테니까 거기 있어=Przyjadę po ciebie, więc zostań tam
 다 알아서 할 테니까 걱정 마=Zajmę się wszystkim, więc nie martw się
 연락할 테니까 기다려 줘=Skontaktuję się z Tobą, więc proszę czekać
+
+# --- 대화 963: 메신저 자주 쓰는 말 843 (~ㄴ다더니) (2026-12-05) ---
+온다더니 안 왔어=Powiedzieli, że przyjdą, ale tak się nie stało
+끊는다더니 또 피우네=Mówiłeś, że rzucisz palenie, ale znowu palisz
+비 온다더니 맑네=Mówili, że będzie padać, ale jest słonecznie
+다이어트 한다더니 또 먹어=Mówiłaś, że byłaś na diecie i znowu jesz?
+금방 끝난다더니 아직이야=Mówiłeś, że to wkrótce będzie zrobione, a nadal tak nie jest?
+맛있다더니 별로네=Powiedzieli, że było dobrze, ale nie było wspaniale

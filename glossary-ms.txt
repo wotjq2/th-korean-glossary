@@ -29799,3 +29799,11 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 내가 데리러 갈 테니까 거기 있어=Saya akan datang menjemput awak, jadi tinggal di sana
 다 알아서 할 테니까 걱정 마=Saya akan uruskan semuanya, jadi jangan risau
 연락할 테니까 기다려 줘=Saya akan menghubungi anda, jadi sila tunggu
+
+# --- 대화 963: 메신저 자주 쓰는 말 843 (~ㄴ다더니) (2026-12-05) ---
+온다더니 안 왔어=Mereka berkata mereka akan datang, tetapi mereka tidak
+끊는다더니 또 피우네=Anda berkata anda akan berhenti, tetapi anda merokok lagi
+비 온다더니 맑네=Mereka berkata akan hujan, tetapi ia cerah
+다이어트 한다더니 또 먹어=Awak kata awak sedang berdiet, dan awak makan lagi?
+금방 끝난다더니 아직이야=Anda berkata ia akan selesai tidak lama lagi, dan masih belum?
+맛있다더니 별로네=Mereka berkata ia bagus, tetapi ia tidak bagus

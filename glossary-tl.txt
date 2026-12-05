@@ -25559,3 +25559,11 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 내가 데리러 갈 테니까 거기 있어=Susunduin kita, kaya manatili ka diyan
 다 알아서 할 테니까 걱정 마=Ako na ang bahala sa lahat, kaya huwag kang mag-alala
 연락할 테니까 기다려 줘=Makikipag-ugnayan ako sa iyo, kaya mangyaring maghintay
+
+# --- 대화 963: 메신저 자주 쓰는 말 843 (~ㄴ다더니) (2026-12-05) ---
+온다더니 안 왔어=Sabi nila pupunta sila, pero hindi
+끊는다더니 또 피우네=Sabi mo titigil ka na, pero naninigarilyo ka na naman
+비 온다더니 맑네=Uulan daw, pero maaraw
+다이어트 한다더니 또 먹어=Sinabi mo na nagda-diet ka, at kumakain ka na naman?
+금방 끝난다더니 아직이야=Sinabi mo na malapit na itong matapos, at hindi pa rin?
+맛있다더니 별로네=Sinabi nila na ito ay mabuti, ngunit hindi ito mahusay

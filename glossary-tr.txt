@@ -36212,3 +36212,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 내가 데리러 갈 테니까 거기 있어=Seni almaya geleceğim o yüzden orada kal
 다 알아서 할 테니까 걱정 마=Her şeyle ben ilgileneceğim, o yüzden endişelenme
 연락할 테니까 기다려 줘=Sizinle iletişime geçeceğim, lütfen bekleyin
+
+# --- 대화 963: 메신저 자주 쓰는 말 843 (~ㄴ다더니) (2026-12-05) ---
+온다더니 안 왔어=Geleceklerini söylediler ama gelmediler
+비 온다더니 맑네=Yağmur yağacak dediler ama hava güneşli
+다이어트 한다더니 또 먹어=Diyette olduğunu söyledin ve yine yemek mi yiyorsun?
+금방 끝난다더니 아직이야=Yakında tamamlanacağını söyledin ama hâlâ bitmedi mi?
+맛있다더니 별로네=İyi olduğunu söylediler ama harika değil

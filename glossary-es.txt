@@ -66922,3 +66922,11 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 내가 데리러 갈 테니까 거기 있어=Iré a recogerte, así que quédate ahí.
 다 알아서 할 테니까 걱정 마=Yo me encargaré de todo, así que no te preocupes.
 연락할 테니까 기다려 줘=Me pondré en contacto contigo, así que espera.
+
+# --- 대화 963: 메신저 자주 쓰는 말 843 (~ㄴ다더니) (2026-12-05) ---
+온다더니 안 왔어=Dijeron que vendrían, pero no lo hicieron.
+끊는다더니 또 피우네=Dijiste que dejarías de fumar, pero estás fumando otra vez.
+비 온다더니 맑네=Dijeron que llovería, pero hace sol.
+다이어트 한다더니 또 먹어=¿Dijiste que estabas a dieta y estás comiendo de nuevo?
+금방 끝난다더니 아직이야=¿Dijiste que lo harías pronto y todavía no lo es?
+맛있다더니 별로네=Dijeron que era bueno, pero no es genial.

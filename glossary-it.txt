@@ -39616,3 +39616,11 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 내가 데리러 갈 테니까 거기 있어=Verrò a prenderti, quindi resta lì
 다 알아서 할 테니까 걱정 마=Mi prenderò cura di tutto, quindi non preoccuparti
 연락할 테니까 기다려 줘=Ti contatterò, quindi per favore aspetta
+
+# --- 대화 963: 메신저 자주 쓰는 말 843 (~ㄴ다더니) (2026-12-05) ---
+온다더니 안 왔어=Dissero che sarebbero venuti, ma non lo fecero
+끊는다더니 또 피우네=Hai detto che avresti smesso, ma stai fumando di nuovo
+비 온다더니 맑네=Hanno detto che avrebbe piovuto, ma c'è il sole
+다이어트 한다더니 또 먹어=Hai detto che eri a dieta e mangi di nuovo?
+금방 끝난다더니 아직이야=Hai detto che sarebbe stato fatto presto, e ancora non è così?
+맛있다더니 별로네=Hanno detto che era buono, ma non è eccezionale

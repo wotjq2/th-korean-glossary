@@ -59962,3 +59962,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 내가 데리러 갈 테니까 거기 있어=Tôi sẽ đến đón bạn nên hãy ở yên đó nhé
 다 알아서 할 테니까 걱정 마=Tôi sẽ lo mọi việc nên đừng lo lắng
 연락할 테니까 기다려 줘=Tôi sẽ liên lạc với bạn, vì vậy vui lòng đợi
+
+# --- 대화 963: 메신저 자주 쓰는 말 843 (~ㄴ다더니) (2026-12-05) ---
+온다더니 안 왔어=Họ nói họ sẽ đến nhưng họ không đến
+끊는다더니 또 피우네=Bạn nói bạn sẽ bỏ thuốc nhưng bạn lại hút thuốc
+다이어트 한다더니 또 먹어=Bạn nói bạn đang ăn kiêng và bạn lại ăn nữa?
+금방 끝난다더니 아직이야=Bạn nói sẽ xong sớm mà vẫn chưa được?
+맛있다더니 별로네=Họ nói nó tốt nhưng nó không tuyệt vời
