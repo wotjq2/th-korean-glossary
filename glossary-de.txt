@@ -43604,3 +43604,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 광고 끝났어=Sind die Anzeigen vorbei?
 결말이 충격적이었어=Das Ende war schockierend
 쿠키 영상 있대=Es heißt, es gäbe eine Post-Credits-Szene
+
+# --- 대화 975: 메신저 자주 쓰는 말 855 (다이어트 ②) (2026-12-05) ---
+야식 끊었어=Ich habe spät abends aufgehört zu essen
+간헐적 단식 하고 있어=Ich mache intermittierendes Fasten
+3킬로 빠졌어=Ich habe drei Kilo abgenommen
+탄수화물 줄이는 중이야=Ich reduziere meine Kohlenhydrate
+배고파서 미치겠어=Ich habe so großen Hunger, dass ich verrückt werde
