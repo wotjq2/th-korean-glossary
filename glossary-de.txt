@@ -46240,3 +46240,12 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 결혼 날짜도 정했어=Wir legen auch den Hochzeitstermin fest
 우리 부모님께 인사드려=Geh und grüße meine Eltern
 상견례 장소 어디로 할까=Wo sollen wir das Familientreffen abhalten?
+
+# --- 대화 1344: 메신저 자주 쓰는 말 1224 (돌잔치) (2026-12-06) ---
+조카 돌잔치에 가=Ich gehe zur ersten Geburtstagsfeier meiner Nichte
+돌잡이로 뭐 잡았어=Was hat das Baby bei der ersten Geburtstagszeremonie mitgenommen?
+돌 선물 뭐가 좋을까=Was wäre ein gutes Geschenk zum ersten Geburtstag?
+돈을 잡았어=Das Baby hat das Geld abgeholt!
+아기가 벌써 한 살이야=Das Baby ist bereits ein Jahr alt
+금반지 하나 준비했어=Ich habe einen goldenen Ring vorbereitet
+아기 한복 너무 귀엽다=Der Hanbok des Babys ist so süß
