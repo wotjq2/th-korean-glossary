@@ -60104,3 +60104,11 @@ PC방 가자=Ayo main game di warnet
 결혼식 못 가서 미안해=Maaf aku tidak bisa hadir di pernikahanmu
 축의금 대신 전해 줄래=Bisakah kamu menyerahkan uang hadiah pernikahanku untukku?
 신부 정말 예쁘다=Pengantin wanitanya sungguh cantik
+
+# --- 대화 1391: 메신저 자주 쓰는 말 1271 (금연·금주) (2026-12-06) ---
+술 끊기로 했어=Saya memutuskan untuk berhenti minum
+담배 한 대만 피우고 올게=Aku akan pergi merokok sebentar
+금연한 지 1년 됐어=Sudah setahun sejak saya berhenti merokok
+여기는 금연 구역이에요=Ini adalah kawasan bebas rokok
+옷에서 담배 냄새 나=Pakaianmu berbau rokok
+오늘은 한 잔도 안 마실 거야=Saya tidak akan minum satu gelas pun hari ini

@@ -69949,3 +69949,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 결혼식 못 가서 미안해=Désolé, je n'ai pas pu assister à ton mariage
 축의금 대신 전해 줄래=Pouvez-vous me remettre l’argent de mon cadeau de mariage ?
 신부 정말 예쁘다=La mariée est vraiment magnifique
+
+# --- 대화 1391: 메신저 자주 쓰는 말 1271 (금연·금주) (2026-12-06) ---
+술 끊기로 했어=J'ai décidé d'arrêter de boire
+담배 한 대만 피우고 올게=je vais aller fumer rapidement
+금연한 지 1년 됐어=Cela fait un an que j'ai arrêté de fumer
+여기는 금연 구역이에요=Ceci est un espace non-fumeur
+옷에서 담배 냄새 나=Tes vêtements sentent la cigarette
+오늘은 한 잔도 안 마실 거야=Je ne vais pas boire un seul verre aujourd'hui
