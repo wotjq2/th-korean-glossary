@@ -46414,3 +46414,12 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 끝까지 올라갔어=Ich bin bis ganz nach oben geklettert!
 떨어질까 봐 무서워=Ich habe Angst, ich könnte fallen
 손에 굳은살이 생겼어=Ich habe Schwielen an meinen Händen
+
+# --- 대화 1366: 메신저 자주 쓰는 말 1246 (서핑) (2026-12-06) ---
+서핑 처음 해 봐=Dies ist das erste Mal, dass ich surfe
+보드 위에 일어서는 게 어려워=Auf dem Brett zu stehen ist schwer
+오늘 파도 좋다=Die Wellen sind heute großartig
+서핑 강습 받을 수 있어요=Kann ich eine Surfstunde nehmen?
+웻슈트 입어야 돼=Sie müssen einen Neoprenanzug tragen
+계속 물에 빠졌어=Ich fiel immer wieder ins Wasser
+드디어 파도를 탔어=Endlich habe ich eine Welle erwischt!

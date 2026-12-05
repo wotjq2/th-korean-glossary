@@ -42508,3 +42508,12 @@ PC방 가자=Andiamo a giocare all'internet cafè
 암벽화 빌릴 수 있어요=Posso noleggiare le scarpette da arrampicata?
 떨어질까 봐 무서워=Ho paura di cadere
 손에 굳은살이 생겼어=Mi sono venuti i calli sulle mani
+
+# --- 대화 1366: 메신저 자주 쓰는 말 1246 (서핑) (2026-12-06) ---
+서핑 처음 해 봐=Questa è la prima volta che navigo
+보드 위에 일어서는 게 어려워=Stare in piedi sulla scacchiera è difficile
+오늘 파도 좋다=Le onde sono fantastiche oggi
+서핑 강습 받을 수 있어요=Posso prendere una lezione di surf?
+웻슈트 입어야 돼=È necessario indossare una muta
+계속 물에 빠졌어=Continuavo a cadere in acqua
+드디어 파도를 탔어=Finalmente ho preso un'onda!

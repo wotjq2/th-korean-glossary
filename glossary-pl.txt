@@ -45155,3 +45155,12 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 암벽화 빌릴 수 있어요=Czy mogę wypożyczyć buty wspinaczkowe?
 떨어질까 봐 무서워=Boję się, że mogę spaść
 손에 굳은살이 생겼어=Mam odciski na rękach
+
+# --- 대화 1366: 메신저 자주 쓰는 말 1246 (서핑) (2026-12-06) ---
+서핑 처음 해 봐=To mój pierwszy raz, kiedy surfuję
+보드 위에 일어서는 게 어려워=Stanie na desce jest trudne
+오늘 파도 좋다=Fale są dzisiaj świetne
+서핑 강습 받을 수 있어요=Czy mogę wziąć lekcję surfingu?
+웻슈트 입어야 돼=Musisz założyć kombinezon
+계속 물에 빠졌어=Ciągle wpadałam do wody
+드디어 파도를 탔어=W końcu złapałem falę!

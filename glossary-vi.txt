@@ -62814,3 +62814,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 끝까지 올라갔어=Tôi đã leo lên tận đỉnh!
 떨어질까 봐 무서워=Tôi sợ tôi có thể bị ngã
 손에 굳은살이 생겼어=Tôi có vết chai trên tay
+
+# --- 대화 1366: 메신저 자주 쓰는 말 1246 (서핑) (2026-12-06) ---
+서핑 처음 해 봐=Đây là lần đầu tiên tôi lướt web
+보드 위에 일어서는 게 어려워=Đứng trên bảng thật khó
+오늘 파도 좋다=Sóng hôm nay lớn quá
+서핑 강습 받을 수 있어요=Tôi có thể học lướt sóng được không?
+웻슈트 입어야 돼=Bạn cần mặc đồ lặn
+계속 물에 빠졌어=Tôi liên tục rơi xuống nước
+드디어 파도를 탔어=Cuối cùng tôi đã bắt được một làn sóng!

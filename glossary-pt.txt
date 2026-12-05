@@ -44416,3 +44416,12 @@ PC방 가자=Vamos jogar no cibercafé
 암벽화 빌릴 수 있어요=Posso alugar sapatos de escalada?
 떨어질까 봐 무서워=Estou com medo de cair
 손에 굳은살이 생겼어=Eu tenho calos nas mãos
+
+# --- 대화 1366: 메신저 자주 쓰는 말 1246 (서핑) (2026-12-06) ---
+서핑 처음 해 봐=Esta é minha primeira vez surfando
+보드 위에 일어서는 게 어려워=Ficar de pé no tabuleiro é difícil
+오늘 파도 좋다=As ondas estão ótimas hoje
+서핑 강습 받을 수 있어요=Posso fazer uma aula de surf?
+웻슈트 입어야 돼=Você precisa usar uma roupa de neoprene
+계속 물에 빠졌어=Eu continuei caindo na água
+드디어 파도를 탔어=Finalmente peguei uma onda!

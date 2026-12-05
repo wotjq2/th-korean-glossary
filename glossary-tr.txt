@@ -39074,3 +39074,12 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 끝까지 올라갔어=En tepeye kadar tırmandım!
 떨어질까 봐 무서워=Düşebilirim diye korkuyorum
 손에 굳은살이 생겼어=ellerimde nasırlar var
+
+# --- 대화 1366: 메신저 자주 쓰는 말 1246 (서핑) (2026-12-06) ---
+서핑 처음 해 봐=Bu benim ilk sörfüm
+보드 위에 일어서는 게 어려워=Tahtada ayakta durmak zor
+오늘 파도 좋다=Bugün dalgalar harika
+서핑 강습 받을 수 있어요=Sörf dersi alabilir miyim?
+웻슈트 입어야 돼=Wetsuit giymeniz gerekiyor
+계속 물에 빠졌어=Sürekli suya düşüyordum
+드디어 파도를 탔어=Sonunda bir dalga yakaladım!
