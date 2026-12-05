@@ -67803,3 +67803,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 웃겨서 눈물이 날 지경이야=Es tan gracioso que estoy a punto de llorar.
 발이 아파서 못 걸을 지경이야=Me duelen tanto los pies que apenas puedo caminar
 추워서 얼어 죽을 지경이야=Hace tanto frío que podría morir congelado
+
+# --- 대화 1102: 메신저 자주 쓰는 말 982 (~ㄴ 나머지) (2026-12-05) ---
+너무 긴장한 나머지 다 잊어버렸어=Estaba tan nervioso que lo olvidé todo.
+너무 기쁜 나머지 울었어=Estaba tan feliz que lloré
+급한 나머지 신발을 짝짝이로 신었어=Tenía tanta prisa que me puse zapatos que no combinaban
+너무 화난 나머지 말이 안 나왔어=Estaba tan enojado que no podía hablar.
+너무 피곤한 나머지 버스에서 잠들었어=Estaba tan cansado que me quedé dormido en el autobús.
