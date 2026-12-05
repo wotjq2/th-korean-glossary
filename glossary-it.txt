@@ -42873,3 +42873,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 편지 읽고 울었어=Ho pianto dopo aver letto la lettera
 우표 어디서 사요=Dove posso acquistare i francobolli?
 요즘 누가 편지를 써=Chi scrive lettere oggigiorno?
+
+# --- 대화 1415: 메신저 자주 쓰는 말 1295 (서점·미술관) (2026-12-06) ---
+이 책 재고 있어요=Hai questo libro in magazzino?
+베스트셀러 코너가 어디예요=Dov'è la sezione dei bestseller?
+작품 설명이 너무 어려워=Le descrizioni delle opere sono troppo difficili da comprendere

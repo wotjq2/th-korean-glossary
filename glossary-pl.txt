@@ -45515,3 +45515,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 편지 읽고 울었어=Po przeczytaniu listu płakałam
 우표 어디서 사요=Gdzie mogę kupić znaczki?
 요즘 누가 편지를 써=Kto w dzisiejszych czasach pisze listy?
+
+# --- 대화 1415: 메신저 자주 쓰는 말 1295 (서점·미술관) (2026-12-06) ---
+서점 구경하자=Przejrzyjmy księgarnię
+이 책 재고 있어요=Czy masz tę książkę w magazynie?
+베스트셀러 코너가 어디예요=Gdzie jest sekcja bestsellerów?
+작품 설명이 너무 어려워=Opisy dzieł sztuki są zbyt trudne do zrozumienia

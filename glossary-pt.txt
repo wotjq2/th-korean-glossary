@@ -44780,3 +44780,9 @@ PC방 가자=Vamos jogar no cibercafé
 편지 읽고 울었어=Eu chorei depois de ler a carta
 우표 어디서 사요=Onde posso comprar selos?
 요즘 누가 편지를 써=Quem escreve cartas hoje em dia?
+
+# --- 대화 1415: 메신저 자주 쓰는 말 1295 (서점·미술관) (2026-12-06) ---
+서점 구경하자=Vamos navegar na livraria
+이 책 재고 있어요=Você tem esse livro em estoque?
+베스트셀러 코너가 어디예요=Onde está a seção de best-sellers?
+작품 설명이 너무 어려워=As descrições das obras de arte são muito difíceis de entender

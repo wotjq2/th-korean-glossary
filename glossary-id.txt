@@ -60268,3 +60268,9 @@ PC방 가자=Ayo main game di warnet
 손편지 받았어=Saya mendapat surat tulisan tangan
 편지 읽고 울었어=Aku menangis setelah membaca surat itu
 우표 어디서 사요=Dimana saya bisa membeli prangko?
+
+# --- 대화 1415: 메신저 자주 쓰는 말 1295 (서점·미술관) (2026-12-06) ---
+서점 구경하자=Ayo jelajahi toko buku
+이 책 재고 있어요=Apakah Anda memiliki stok buku ini?
+베스트셀러 코너가 어디예요=Di mana bagian buku terlaris?
+작품 설명이 너무 어려워=Deskripsi karya seni terlalu sulit untuk dipahami

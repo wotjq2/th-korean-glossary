@@ -63176,3 +63176,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 편지 읽고 울었어=Tôi đã khóc sau khi đọc lá thư
 우표 어디서 사요=Tôi có thể mua tem ở đâu?
 요즘 누가 편지를 써=Ai viết thư những ngày này?
+
+# --- 대화 1415: 메신저 자주 쓰는 말 1295 (서점·미술관) (2026-12-06) ---
+서점 구경하자=Hãy dạo qua hiệu sách
+이 책 재고 있어요=Bạn có cuốn sách này trong kho không?
+작품 설명이 너무 어려워=Mô tả của tác phẩm nghệ thuật quá khó hiểu

@@ -33028,3 +33028,7 @@ PC방 가자=Jom main game kat internet cafe
 손편지 받았어=Saya mendapat surat tulisan tangan
 편지 읽고 울었어=Saya menangis selepas membaca surat itu
 우표 어디서 사요=Di mana saya boleh membeli setem?
+
+# --- 대화 1415: 메신저 자주 쓰는 말 1295 (서점·미술관) (2026-12-06) ---
+이 책 재고 있어요=Adakah anda mempunyai stok buku ini?
+작품 설명이 너무 어려워=Penerangan tentang karya seni terlalu sukar untuk difahami

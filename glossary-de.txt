@@ -46775,3 +46775,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 편지 읽고 울었어=Ich weinte, nachdem ich den Brief gelesen hatte
 우표 어디서 사요=Wo kann ich Briefmarken kaufen?
 요즘 누가 편지를 써=Wer schreibt heutzutage Briefe?
+
+# --- 대화 1415: 메신저 자주 쓰는 말 1295 (서점·미술관) (2026-12-06) ---
+서점 구경하자=Lasst uns im Buchladen stöbern
+이 책 재고 있어요=Haben Sie dieses Buch auf Lager?
+베스트셀러 코너가 어디예요=Wo ist die Bestseller-Sektion?
+작품 설명이 너무 어려워=Die Beschreibungen der Kunstwerke sind zu schwer zu verstehen
