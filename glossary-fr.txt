@@ -67062,3 +67062,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 반만 살 수 있어요=Puis-je en acheter seulement la moitié ?
 제일 신선한 걸로 주세요=Donne-moi le plus frais
 봉지에 담아 주세요=Veuillez le mettre dans un sac en plastique
+
+# --- 대화 998: 메신저 자주 쓰는 말 878 (~는 게 낫겠어) (2026-12-05) ---
+택시 타는 게 낫겠어=Nous ferions mieux de prendre un taxi
+내일 하는 게 낫겠어=Ce serait mieux de le faire demain
+그냥 집에서 먹는 게 낫겠다=Nous ferions mieux de manger à la maison
+미리 예약하는 게 낫겠어=Nous ferions mieux de réserver à l'avance
+지금 말하는 게 낫겠어=Je ferais mieux de te le dire maintenant
+병원 가 보는 게 낫겠다=Tu ferais mieux de voir un médecin

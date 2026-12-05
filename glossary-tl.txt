@@ -25763,3 +25763,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 반만 살 수 있어요=Pwede bang kalahati lang ang bilhin ko?
 제일 신선한 걸로 주세요=Bigyan mo ako ng pinakasariwa
 봉지에 담아 주세요=Mangyaring ilagay ito sa isang plastic bag
+
+# --- 대화 998: 메신저 자주 쓰는 말 878 (~는 게 낫겠어) (2026-12-05) ---
+택시 타는 게 낫겠어=Magta-taxi nalang tayo
+내일 하는 게 낫겠어=Mas mabuting gawin ito bukas
+그냥 집에서 먹는 게 낫겠다=Mas mabuti pang kumain na lang tayo sa bahay
+미리 예약하는 게 낫겠어=Mas mabuting mag-book tayo nang maaga
+지금 말하는 게 낫겠어=Mas mabuting sabihin ko na sa iyo ngayon
+병원 가 보는 게 낫겠다=Mas mabuting magpatingin ka sa doktor

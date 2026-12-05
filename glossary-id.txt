@@ -57256,3 +57256,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 반만 살 수 있어요=Bisakah saya membeli setengahnya saja?
 제일 신선한 걸로 주세요=Beri aku yang paling segar
 봉지에 담아 주세요=Silakan masukkan ke dalam kantong plastik
+
+# --- 대화 998: 메신저 자주 쓰는 말 878 (~는 게 낫겠어) (2026-12-05) ---
+택시 타는 게 낫겠어=Sebaiknya kita naik taksi
+내일 하는 게 낫겠어=Akan lebih baik melakukannya besok
+그냥 집에서 먹는 게 낫겠다=Sebaiknya kita makan di rumah saja
+미리 예약하는 게 낫겠어=Sebaiknya kita memesan terlebih dahulu
+지금 말하는 게 낫겠어=Sebaiknya aku memberitahumu sekarang
+병원 가 보는 게 낫겠다=Sebaiknya Anda menemui dokter
