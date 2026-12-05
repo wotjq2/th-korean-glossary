@@ -67883,3 +67883,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 # --- 대화 1119: 메신저 자주 쓰는 말 999 (~기 나름이야) (2026-12-05) ---
 다 하기 나름이야=Tout dépend de ce que tu fais
 성공은 노력하기 나름이야=Le succès dépend de vos efforts
+
+# --- 대화 1120: 메신저 자주 쓰는 말 1000 (~ㄹ 게 아니라) (2026-12-05) ---
+기다릴 게 아니라 전화해 보자=Au lieu d'attendre, appelons-les
+울 게 아니라 방법을 찾아 보자=Au lieu de pleurer, trouvons un moyen
+말로만 할 게 아니라 행동으로 보여 줘=Ne te contente pas de parler, montre-moi par des actions
+그냥 버릴 게 아니라 고쳐서 쓰자=Au lieu de le jeter, réparons-le et utilisons-le
+혼자 고민할 게 아니라 같이 얘기해 보자=Au lieu de nous inquiéter seuls, parlons-en ensemble

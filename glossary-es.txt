@@ -67944,3 +67944,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 행복은 마음먹기 나름이야=La felicidad depende de tu forma de pensar.
 아이는 부모 하기 나름이야=El desarrollo de los niños depende de sus padres
 성공은 노력하기 나름이야=El éxito depende de tu esfuerzo.
+
+# --- 대화 1120: 메신저 자주 쓰는 말 1000 (~ㄹ 게 아니라) (2026-12-05) ---
+기다릴 게 아니라 전화해 보자=En lugar de esperar, llamémosles
+울 게 아니라 방법을 찾아 보자=En lugar de llorar, encontremos una manera.
+말로만 할 게 아니라 행동으로 보여 줘=No solo hables, muéstramelo con acciones.
+그냥 버릴 게 아니라 고쳐서 쓰자=En lugar de tirarlo, arreglémoslo y usémoslo.
+혼자 고민할 게 아니라 같이 얘기해 보자=En lugar de preocuparnos solos, hablemos de ello juntos.

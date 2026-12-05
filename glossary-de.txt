@@ -44550,3 +44550,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 행복은 마음먹기 나름이야=Glück hängt von Ihrer Denkweise ab
 아이는 부모 하기 나름이야=Wie sich Kinder entwickeln, hängt von ihren Eltern ab
 성공은 노력하기 나름이야=Der Erfolg hängt von Ihrem Einsatz ab
+
+# --- 대화 1120: 메신저 자주 쓰는 말 1000 (~ㄹ 게 아니라) (2026-12-05) ---
+기다릴 게 아니라 전화해 보자=Anstatt zu warten, rufen wir sie an
+울 게 아니라 방법을 찾아 보자=Anstatt zu weinen, lasst uns einen Weg finden
+말로만 할 게 아니라 행동으로 보여 줘=Reden Sie nicht nur, sondern zeigen Sie es mir durch Taten
+그냥 버릴 게 아니라 고쳐서 쓰자=Anstatt es wegzuwerfen, sollten wir es reparieren und verwenden
+혼자 고민할 게 아니라 같이 얘기해 보자=Anstatt uns alleine Sorgen zu machen, reden wir gemeinsam darüber

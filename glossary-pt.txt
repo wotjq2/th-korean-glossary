@@ -42550,3 +42550,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 다 하기 나름이야=Tudo depende do que você faz
 행복은 마음먹기 나름이야=A felicidade depende da sua mentalidade
 성공은 노력하기 나름이야=O sucesso depende do seu esforço
+
+# --- 대화 1120: 메신저 자주 쓰는 말 1000 (~ㄹ 게 아니라) (2026-12-05) ---
+기다릴 게 아니라 전화해 보자=Em vez de esperar, vamos ligar para eles
+울 게 아니라 방법을 찾아 보자=Em vez de chorar, vamos encontrar um jeito
+말로만 할 게 아니라 행동으로 보여 줘=Não apenas fale, mostre-me com ações
+그냥 버릴 게 아니라 고쳐서 쓰자=Em vez de jogar fora, vamos consertar e usar
+혼자 고민할 게 아니라 같이 얘기해 보자=Em vez de nos preocuparmos sozinhos, vamos conversar sobre isso juntos
