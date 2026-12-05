@@ -42179,3 +42179,11 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 코가 꽉 막혔어=Meine Nase ist völlig verstopft
 약 먹고 푹 잤더니 나았어=Ich habe Medikamente genommen und gut geschlafen, und jetzt geht es mir besser
 목소리가 안 나와=Ich habe meine Stimme verloren
+
+# --- 대화 780: 메신저 자주 쓰는 말 660 (할인·가격) (2026-12-05) ---
+30% 할인한대=Sie sagen, es gibt 30 % Rabatt
+두 개 사면 하나 더 준대=Man sagt, wenn man zwei kauft, bekommt man eins geschenkt
+반값이야=Es ist der halbe Preis
+정가가 얼마예요=Was ist der reguläre Preis?
+세금 포함이에요=Einschließlich Steuer?
+할인 받으니까 거의 공짜네=Mit dem Rabatt ist es fast kostenlos

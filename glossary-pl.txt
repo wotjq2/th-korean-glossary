@@ -40953,3 +40953,10 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 코가 꽉 막혔어=Nos mam całkowicie zatkany
 약 먹고 푹 잤더니 나았어=Wziąłem leki, spałem dobrze i teraz jest już lepiej
 목소리가 안 나와=Straciłem głos
+
+# --- 대화 780: 메신저 자주 쓰는 말 660 (할인·가격) (2026-12-05) ---
+30% 할인한대=Mówią, że jest 30% taniej
+두 개 사면 하나 더 준대=Mówią, że jeśli kupisz dwa, jeden dostaniesz gratis
+정가가 얼마예요=Jaka jest cena regularna?
+세금 포함이에요=Czy podatek jest wliczony w cenę?
+할인 받으니까 거의 공짜네=Ze zniżką jest prawie za darmo

@@ -28467,3 +28467,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 코가 꽉 막혔어=Hidung saya tersumbat sepenuhnya
 약 먹고 푹 잤더니 나았어=Saya makan ubat dan tidur nyenyak, dan sekarang saya lebih baik
 목소리가 안 나와=Saya telah kehilangan suara saya
+
+# --- 대화 780: 메신저 자주 쓰는 말 660 (할인·가격) (2026-12-05) ---
+30% 할인한대=Mereka mengatakan ia diskaun 30%.
+두 개 사면 하나 더 준대=Mereka berkata jika anda membeli dua, anda dapat satu percuma
+반값이야=Ia separuh harga
+정가가 얼마예요=Berapa harga biasa?
+세금 포함이에요=Adakah cukai termasuk?
+할인 받으니까 거의 공짜네=Dengan diskaun ia hampir percuma

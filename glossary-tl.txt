@@ -24246,3 +24246,11 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 코가 꽉 막혔어=Punong-puno na ang ilong ko
 약 먹고 푹 잤더니 나았어=Uminom ako ng gamot at nakatulog ako ng maayos, at ngayon ay bumuti na ako
 목소리가 안 나와=Nawalan ako ng boses
+
+# --- 대화 780: 메신저 자주 쓰는 말 660 (할인·가격) (2026-12-05) ---
+30% 할인한대=Sabi nila 30% off daw
+두 개 사면 하나 더 준대=Sabi nila kapag bumili ka ng dalawa, libre mo ang isa
+반값이야=Ito ay kalahating presyo
+정가가 얼마예요=Ano ang regular na presyo?
+세금 포함이에요=Kasama ba ang buwis?
+할인 받으니까 거의 공짜네=Sa discount ay halos libre na
