@@ -43052,3 +43052,12 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 오디오 가이드 있어요=Haben Sie einen Audioguide?
 작품 진짜 멋있다=Das Kunstwerk ist wirklich erstaunlich
 미술관 데이트 어때=Wie wäre es mit einem Date in einer Kunstgalerie?
+
+# --- 대화 888: 메신저 자주 쓰는 말 768 (아이와 나들이) (2026-12-05) ---
+아이들이랑 수족관 갔어=Ich ging mit den Kindern ins Aquarium
+놀이터에서 놀자=Lass uns auf dem Spielplatz spielen
+미끄럼틀 타자=Lass uns auf die Folie gehen
+그네 밀어 줄게=Ich werde dich auf der Schaukel schieben
+손 꼭 잡고 다녀=Halte meine Hand fest
+아이가 너무 신났어=Das Kind ist so aufgeregt
+이제 집에 갈 시간이야=Es ist jetzt Zeit, nach Hause zu gehen

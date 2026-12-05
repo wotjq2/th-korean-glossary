@@ -35741,3 +35741,12 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 입장료 얼마예요=Giriş ücreti ne kadar?
 오디오 가이드 있어요=Sesli rehberiniz var mı?
 미술관 데이트 어때=Bir sanat galerisinde randevuya ne dersin?
+
+# --- 대화 888: 메신저 자주 쓰는 말 768 (아이와 나들이) (2026-12-05) ---
+아이들이랑 수족관 갔어=Çocuklarla akvaryuma gittim
+놀이터에서 놀자=Haydi oyun alanında oynayalım
+미끄럼틀 타자=Hadi slayta geçelim
+그네 밀어 줄게=Seni salıncakta iteceğim
+손 꼭 잡고 다녀=Elimi sıkı tut
+아이가 너무 신났어=Çocuk çok heyecanlı
+이제 집에 갈 시간이야=Artık eve gitme zamanı
