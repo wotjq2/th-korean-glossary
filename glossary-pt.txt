@@ -41257,3 +41257,9 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 어제 만났잖아=Já nos conhecemos ontem
 네가 하자고 했잖아=Você é quem queria fazer isso
 오늘 휴일이잖아=Afinal hoje é feriado
+
+# --- 대화 918: 메신저 자주 쓰는 말 798 (~다니까) (2026-12-05) ---
+이미 했다니까=Eu te disse que já fiz isso
+나 아니라니까=Eu te disse que não fui eu
+싫다니까=eu disse não
+다 먹었다니까=Eu te disse que comi tudo

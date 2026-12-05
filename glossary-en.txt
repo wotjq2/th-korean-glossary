@@ -72365,3 +72365,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 어제 만났잖아=We already met yesterday
 네가 하자고 했잖아=You're the one who wanted to do it
 오늘 휴일이잖아=Today is a holiday, after all
+
+# --- 대화 918: 메신저 자주 쓰는 말 798 (~다니까) (2026-12-05) ---
+이미 했다니까=I told you I already did it
+나 아니라니까=I told you it wasn't me
+싫다니까=I said no
+다 먹었다니까=I told you I ate it all

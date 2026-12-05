@@ -25305,3 +25305,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 어제 만났잖아=Nagkita na kami kahapon
 네가 하자고 했잖아=Ikaw ang gustong gumawa nito
 오늘 휴일이잖아=Ngayon ay isang holiday, pagkatapos ng lahat
+
+# --- 대화 918: 메신저 자주 쓰는 말 798 (~다니까) (2026-12-05) ---
+이미 했다니까=Sabi ko sayo nagawa ko na
+나 아니라니까=Sabi ko sayo hindi ako yun
+싫다니까=sabi ko hindi
+다 먹었다니까=Sabi ko kinain ko lahat

@@ -66656,3 +66656,9 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 # --- 대화 917: 메신저 자주 쓰는 말 797 (~잖아) (2026-12-05) ---
 어제 만났잖아=ya nos conocimos ayer
 오늘 휴일이잖아=Hoy es feriado, después de todo.
+
+# --- 대화 918: 메신저 자주 쓰는 말 798 (~다니까) (2026-12-05) ---
+이미 했다니까=te dije que ya lo hice
+나 아니라니까=Te dije que no era yo
+싫다니까=dije que no
+다 먹었다니까=Te dije que me lo comí todo

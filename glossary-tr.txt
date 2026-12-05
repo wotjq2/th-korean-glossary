@@ -35952,3 +35952,9 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 어제 만났잖아=Dün tanışmıştık zaten
 네가 하자고 했잖아=Bunu yapmak isteyen sensin
 오늘 휴일이잖아=Sonuçta bugün tatil
+
+# --- 대화 918: 메신저 자주 쓰는 말 798 (~다니까) (2026-12-05) ---
+이미 했다니까=sana bunu zaten yaptığımı söyledim
+나 아니라니까=sana ben olmadığımı söyledim
+싫다니까=hayır dedim
+다 먹었다니까=Hepsini yediğimi söylemiştim
