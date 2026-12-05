@@ -42902,3 +42902,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 비가 그칠 때까지 기다리자=Poczekajmy, aż przestanie padać
 우리 동네 홍수 났어=Zalała nasza dzielnica
 비행기 결항됐어=Mój lot został odwołany
+
+# --- 대화 1066: 메신저 자주 쓰는 말 946 (운전면허) (2026-12-05) ---
+운전면허 따려고 학원 다녀=Biorę lekcje jazdy, żeby zrobić prawo jazdy
+필기시험 붙었어=Zdałem egzamin pisemny
+주행 시험 떨어졌어=Nie zdałem egzaminu drogowego
+아직 운전이 서툴러=Nadal nie jestem dobry w prowadzeniu
+주차가 제일 어려워=Parkowanie jest najtrudniejszą częścią
+초보 운전이에요=Jestem początkującym kierowcą

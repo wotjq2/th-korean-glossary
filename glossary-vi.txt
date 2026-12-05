@@ -60581,3 +60581,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 비가 그칠 때까지 기다리자=Hãy đợi cho đến khi tạnh mưa
 우리 동네 홍수 났어=Khu phố của chúng tôi bị ngập lụt
 비행기 결항됐어=Chuyến bay của tôi đã bị hủy
+
+# --- 대화 1066: 메신저 자주 쓰는 말 946 (운전면허) (2026-12-05) ---
+운전면허 따려고 학원 다녀=Tôi đang học lái xe để lấy bằng
+필기시험 붙었어=Tôi đã vượt qua bài kiểm tra viết
+주행 시험 떨어졌어=Tôi đã trượt bài kiểm tra trên đường
+아직 운전이 서툴러=Tôi vẫn chưa giỏi lái xe
+주차가 제일 어려워=Đỗ xe là phần khó nhất
+초보 운전이에요=Tôi là người mới bắt đầu lái xe
