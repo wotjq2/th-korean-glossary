@@ -60805,3 +60805,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 버릴 바에야 나 줘=Nếu bạn định vứt nó đi, hãy đưa nó cho tôi
 혼자 갈 바에야 안 갈래=Tôi thà không đi còn hơn đi một mình
 비싸게 살 바에야 인터넷으로 사=Thay vì trả nhiều tiền hơn, hãy mua nó trực tuyến
+
+# --- 대화 1098: 메신저 자주 쓰는 말 978 (~ㄴ 이상) (2026-12-05) ---
+여기까지 온 이상 끝까지 해 보자=Vì chúng ta đã đi xa đến mức này rồi, hãy kết thúc nó thôi
+시작한 이상 포기 안 해=Bây giờ tôi đã bắt đầu, tôi sẽ không bỏ cuộc
+결정한 이상 후회하지 마=Đã quyết định thì đừng hối hận
+한국에 온 이상 한국어 배워야지=Bây giờ tôi đang ở Hàn Quốc, tôi nên học tiếng Hàn
