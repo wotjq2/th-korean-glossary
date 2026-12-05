@@ -75726,3 +75726,12 @@ PC방 가자=Let's go play games at the internet cafe
 적금 만기됐어=My savings plan has matured
 매달 50만 원씩 넣고 있어=I put in 500,000 won every month
 통장 비밀번호를 잊어버렸어요=I forgot my bank account PIN
+
+# --- 대화 1383: 메신저 자주 쓰는 말 1263 (주식·코인) (2026-12-06) ---
+너 주식 해=Do you invest in stocks?
+주식이 많이 떨어졌어=My stocks have dropped a lot
+주식으로 돈 좀 벌었어=I made some money on stocks
+주식으로 다 날렸어=I lost everything in the stock market
+장기 투자할 거야=I am going to invest for the long term
+주식 얘기는 그만하자=Let's stop talking about stocks
+코인은 너무 위험해=Cryptocurrency is too risky

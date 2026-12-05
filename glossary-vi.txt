@@ -62950,3 +62950,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 적금 만기됐어=Kế hoạch tiết kiệm của tôi đã đáo hạn
 매달 50만 원씩 넣고 있어=Tôi gửi 500.000 won mỗi tháng
 통장 비밀번호를 잊어버렸어요=Tôi quên mã PIN tài khoản ngân hàng của mình
+
+# --- 대화 1383: 메신저 자주 쓰는 말 1263 (주식·코인) (2026-12-06) ---
+너 주식 해=Bạn có đầu tư vào cổ phiếu không?
+주식이 많이 떨어졌어=Cổ phiếu của tôi đã giảm rất nhiều
+주식으로 돈 좀 벌었어=Tôi đã kiếm được một số tiền từ cổ phiếu
+주식으로 다 날렸어=Tôi đã mất tất cả trên thị trường chứng khoán
+장기 투자할 거야=Tôi sẽ đầu tư lâu dài
+주식 얘기는 그만하자=Hãy ngừng nói về cổ phiếu
+코인은 너무 위험해=Tiền điện tử quá rủi ro

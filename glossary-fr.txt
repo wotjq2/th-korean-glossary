@@ -69892,3 +69892,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 적금 만기됐어=Mon plan d'épargne est arrivé à échéance
 매달 50만 원씩 넣고 있어=Je mets 500 000 wons chaque mois
 통장 비밀번호를 잊어버렸어요=J'ai oublié le code PIN de mon compte bancaire
+
+# --- 대화 1383: 메신저 자주 쓰는 말 1263 (주식·코인) (2026-12-06) ---
+너 주식 해=Investissez-vous en actions ?
+주식이 많이 떨어졌어=Mes stocks ont beaucoup baissé
+주식으로 돈 좀 벌었어=J'ai gagné de l'argent avec les actions
+주식으로 다 날렸어=J'ai tout perdu en bourse
+장기 투자할 거야=Je vais investir sur le long terme
+주식 얘기는 그만하자=Arrêtons de parler d'actions
+코인은 너무 위험해=La crypto-monnaie est trop risquée

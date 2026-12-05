@@ -69933,3 +69933,12 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 적금 만기됐어=Mi plan de ahorro ha madurado
 매달 50만 원씩 넣고 있어=Pongo 500.000 wones cada mes
 통장 비밀번호를 잊어버렸어요=Olvidé el PIN de mi cuenta bancaria
+
+# --- 대화 1383: 메신저 자주 쓰는 말 1263 (주식·코인) (2026-12-06) ---
+너 주식 해=¿Inviertes en acciones?
+주식이 많이 떨어졌어=Mis acciones han bajado mucho
+주식으로 돈 좀 벌었어=Hice algo de dinero con acciones
+주식으로 다 날렸어=Lo perdí todo en la bolsa
+장기 투자할 거야=Voy a invertir a largo plazo.
+주식 얘기는 그만하자=Dejemos de hablar de acciones
+코인은 너무 위험해=La criptomoneda es demasiado arriesgada

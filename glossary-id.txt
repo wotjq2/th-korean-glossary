@@ -60046,3 +60046,12 @@ PC방 가자=Ayo main game di warnet
 적금 만기됐어=Rencana tabungan saya telah matang
 매달 50만 원씩 넣고 있어=Saya menyetor 500.000 won setiap bulan
 통장 비밀번호를 잊어버렸어요=Saya lupa PIN rekening bank saya
+
+# --- 대화 1383: 메신저 자주 쓰는 말 1263 (주식·코인) (2026-12-06) ---
+너 주식 해=Apakah Anda berinvestasi di saham?
+주식이 많이 떨어졌어=Saham saya turun drastis
+주식으로 돈 좀 벌었어=Saya menghasilkan uang dari saham
+주식으로 다 날렸어=Saya kehilangan segalanya di pasar saham
+장기 투자할 거야=Saya akan berinvestasi untuk jangka panjang
+주식 얘기는 그만하자=Mari kita berhenti bicara tentang saham
+코인은 너무 위험해=Cryptocurrency terlalu berisiko
