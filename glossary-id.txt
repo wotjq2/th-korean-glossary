@@ -57107,3 +57107,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 마이크 줘=Berikan aku mikrofonnya
 나 노래 못해=Saya tidak bisa bernyanyi
 한 시간 연장하자=Mari kita perpanjang satu jam lagi
+
+# --- 대화 973: 메신저 자주 쓰는 말 853 (게임) (2026-12-05) ---
+같이 게임할래=Ingin bermain game bersama?
+레벨 올렸어=Saya naik satu level dalam permainan
+게임 그만하고 자=Berhenti bermain game dan tidurlah

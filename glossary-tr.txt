@@ -36268,3 +36268,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 마이크 줘=Bana mikrofonu ver
 나 노래 못해=şarkı söyleyemem
 한 시간 연장하자=Bir saat daha uzatalım
+
+# --- 대화 973: 메신저 자주 쓰는 말 853 (게임) (2026-12-05) ---
+같이 게임할래=Birlikte oyun oynamak ister misiniz?
+레벨 올렸어=Oyunda bir seviye yükseldim
+게임 그만하고 자=Oyun oynamayı bırak ve uyu

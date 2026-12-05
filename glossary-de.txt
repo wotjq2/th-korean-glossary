@@ -43592,3 +43592,8 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 마이크 줘=Gib mir das Mikrofon
 나 노래 못해=Ich kann nicht singen
 한 시간 연장하자=Lassen Sie uns noch eine Stunde verlängern
+
+# --- 대화 973: 메신저 자주 쓰는 말 853 (게임) (2026-12-05) ---
+같이 게임할래=Möchten Sie gemeinsam ein Spiel spielen?
+레벨 올렸어=Ich bin im Spiel ein Level aufgestiegen
+게임 그만하고 자=Hören Sie auf, Spiele zu spielen, und gehen Sie schlafen

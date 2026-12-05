@@ -66978,3 +66978,9 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 마이크 줘=dame el microfono
 나 노래 못해=no puedo cantar
 한 시간 연장하자=Extendamos una hora más.
+
+# --- 대화 973: 메신저 자주 쓰는 말 853 (게임) (2026-12-05) ---
+렉 걸렸어=esta retrasado
+같이 게임할래=¿Quieres jugar un juego juntos?
+레벨 올렸어=subí un nivel en el juego
+게임 그만하고 자=deja de jugar y vete a dormir

@@ -25616,3 +25616,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 이 노래 불러 줘=Kantahan mo ako ng kantang ito
 마이크 줘=Ibigay mo sa akin ang mikropono
 한 시간 연장하자=Mag-extend tayo ng isa pang oras
+
+# --- 대화 973: 메신저 자주 쓰는 말 853 (게임) (2026-12-05) ---
+같이 게임할래=Gusto mong maglaro ng magkasama?
+레벨 올렸어=Umakyat ako ng isang level sa laro
+게임 그만하고 자=Tumigil sa paglalaro at matulog

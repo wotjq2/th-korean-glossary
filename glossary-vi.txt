@@ -60017,3 +60017,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 마이크 줘=Đưa micro cho tôi
 나 노래 못해=tôi không thể hát
 한 시간 연장하자=Hãy kéo dài thêm một giờ nữa
+
+# --- 대화 973: 메신저 자주 쓰는 말 853 (게임) (2026-12-05) ---
+같이 게임할래=Bạn muốn chơi một trò chơi cùng nhau?
+레벨 올렸어=Tôi đã lên một cấp độ trong trò chơi
+게임 그만하고 자=Dừng chơi game và đi ngủ
