@@ -25378,3 +25378,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 강아지 키우고 싶어=Gusto kong kumuha ng aso
 강아지 만져 봐도 돼요=Maaari ko bang alagaan ang iyong aso?
 동물병원 데려가야 돼=Kailangan kong dalhin ito sa vet
+
+# --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
+옷 잘 어울린다=Ang damit na iyon ay mukhang maganda sa iyo
+요리 잘한다=Magaling kang magluto
+일 잘한다=Magaling ka sa trabaho mo

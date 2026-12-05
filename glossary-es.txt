@@ -66733,3 +66733,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 강아지 키우고 싶어=quiero tener un perro
 강아지 만져 봐도 돼요=¿Puedo acariciar a tu perro?
 동물병원 데려가야 돼=necesito llevarlo al veterinario
+
+# --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
+옷 잘 어울린다=Ese outfit te queda genial
+요리 잘한다=eres un buen cocinero
+일 잘한다=Eres bueno en tu trabajo

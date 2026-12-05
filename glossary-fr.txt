@@ -66665,3 +66665,7 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 강아지 키우고 싶어=je veux avoir un chien
 강아지 만져 봐도 돼요=Puis-je caresser votre chien ?
 동물병원 데려가야 돼=Je dois l'emmener chez le vétérinaire
+
+# --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
+요리 잘한다=Tu es un bon cuisinier
+일 잘한다=Tu es bon dans ton travail

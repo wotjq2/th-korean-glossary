@@ -56864,3 +56864,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 강아지 키우고 싶어=Saya ingin memelihara seekor anjing
 강아지 만져 봐도 돼요=Bolehkah aku memelihara anjingmu?
 동물병원 데려가야 돼=Saya perlu membawanya ke dokter hewan
+
+# --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
+옷 잘 어울린다=Pakaian itu terlihat bagus untukmu
+요리 잘한다=Anda seorang juru masak yang baik
+일 잘한다=Anda bagus dalam pekerjaan Anda

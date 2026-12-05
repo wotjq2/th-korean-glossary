@@ -39425,3 +39425,8 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 강아지 키우고 싶어=Voglio prendere un cane
 강아지 만져 봐도 돼요=Posso accarezzare il tuo cane?
 동물병원 데려가야 돼=Devo portarlo dal veterinario
+
+# --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
+옷 잘 어울린다=Quel vestito ti sta benissimo
+요리 잘한다=Sei un bravo cuoco
+일 잘한다=Sei bravo nel tuo lavoro

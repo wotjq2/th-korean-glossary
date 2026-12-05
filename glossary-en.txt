@@ -72445,3 +72445,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 강아지 키우고 싶어=I want to get a dog
 강아지 만져 봐도 돼요=Can I pet your dog?
 동물병원 데려가야 돼=I need to take it to the vet
+
+# --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
+옷 잘 어울린다=That outfit looks great on you
+요리 잘한다=You're a good cook
+일 잘한다=You're good at your job

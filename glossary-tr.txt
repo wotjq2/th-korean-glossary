@@ -36025,3 +36025,7 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 강아지 키우고 싶어=Bir köpek almak istiyorum
 강아지 만져 봐도 돼요=Köpeğinizi sevebilir miyim?
 동물병원 데려가야 돼=Veterinere götürmem lazım
+
+# --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
+요리 잘한다=Sen iyi bir aşçısın
+일 잘한다=İşinde iyisin

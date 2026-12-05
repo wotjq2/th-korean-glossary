@@ -59780,3 +59780,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 # --- 대화 930: 메신저 자주 쓰는 말 810 (반려동물) (2026-12-05) ---
 강아지 만져 봐도 돼요=Tôi có thể nuôi chó của bạn được không?
 동물병원 데려가야 돼=Tôi cần đưa nó đến bác sĩ thú y
+
+# --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
+옷 잘 어울린다=Bộ trang phục đó trông rất hợp với bạn
+요리 잘한다=Bạn là một đầu bếp giỏi
+일 잘한다=Bạn làm tốt công việc của mình

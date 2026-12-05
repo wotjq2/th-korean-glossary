@@ -29611,3 +29611,7 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 강아지 키우고 싶어=Saya mahu mendapatkan seekor anjing
 강아지 만져 봐도 돼요=Bolehkah saya membelai anjing anda?
 동물병원 데려가야 돼=Saya perlu membawanya ke doktor haiwan
+
+# --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
+옷 잘 어울린다=Pakaian itu kelihatan hebat pada anda
+일 잘한다=Anda bagus dalam kerja anda
