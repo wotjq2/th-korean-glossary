@@ -72455,3 +72455,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 내 생각이 짧았어=I didn't think it through
 기분 상하게 해서 미안해=Sorry for hurting your feelings
 용서해 줄래=Will you forgive me?
+
+# --- 대화 933: 메신저 자주 쓰는 말 813 (서운함) (2026-12-05) ---
+좀 서운해=I'm a little hurt
+왜 나한테 말 안 했어=Why didn't you tell me?
+연락 좀 자주 해=Keep in touch more often
+요즘 왜 이렇게 연락이 없어=Why haven't I heard from you lately?

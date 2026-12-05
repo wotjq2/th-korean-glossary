@@ -39434,3 +39434,9 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 # --- 대화 932: 메신저 자주 쓰는 말 812 (사과 ②) (2026-12-05) ---
 기분 상하게 해서 미안해=Mi spiace di aver ferito i tuoi sentimenti
 용서해 줄래=Mi perdonerai?
+
+# --- 대화 933: 메신저 자주 쓰는 말 813 (서운함) (2026-12-05) ---
+좀 서운해=Sono un po' ferito
+왜 나한테 말 안 했어=Perché non me l'hai detto?
+연락 좀 자주 해=Tenetevi in contatto più spesso
+요즘 왜 이렇게 연락이 없어=Perché non ho tue notizie ultimamente?

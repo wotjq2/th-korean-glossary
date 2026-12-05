@@ -59790,3 +59790,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 내 생각이 짧았어=Tôi đã không nghĩ thông suốt
 기분 상하게 해서 미안해=Xin lỗi vì đã làm tổn thương cảm xúc của bạn
 용서해 줄래=Bạn sẽ tha thứ cho tôi chứ?
+
+# --- 대화 933: 메신저 자주 쓰는 말 813 (서운함) (2026-12-05) ---
+좀 서운해=Tôi hơi bị tổn thương
+왜 나한테 말 안 했어=Tại sao bạn không nói với tôi?
+연락 좀 자주 해=Giữ liên lạc thường xuyên hơn
+요즘 왜 이렇게 연락이 없어=Tại sao gần đây tôi không nhận được tin tức gì từ bạn?

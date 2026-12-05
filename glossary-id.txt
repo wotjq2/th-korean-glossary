@@ -56873,3 +56873,9 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 # --- 대화 932: 메신저 자주 쓰는 말 812 (사과 ②) (2026-12-05) ---
 기분 상하게 해서 미안해=Maaf telah menyakiti perasaanmu
 용서해 줄래=Maukah kamu memaafkanku?
+
+# --- 대화 933: 메신저 자주 쓰는 말 813 (서운함) (2026-12-05) ---
+좀 서운해=Saya sedikit terluka
+왜 나한테 말 안 했어=Kenapa kamu tidak memberitahuku?
+연락 좀 자주 해=Tetap berhubungan lebih sering
+요즘 왜 이렇게 연락이 없어=Mengapa akhir-akhir ini aku tidak mendengar kabar darimu?

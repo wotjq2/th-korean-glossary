@@ -66743,3 +66743,9 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 내 생각이 짧았어=No lo pensé bien
 기분 상하게 해서 미안해=Perdón por herir tus sentimientos
 용서해 줄래=¿Me perdonarás?
+
+# --- 대화 933: 메신저 자주 쓰는 말 813 (서운함) (2026-12-05) ---
+좀 서운해=estoy un poco herido
+왜 나한테 말 안 했어=¿Por qué no me lo dijiste?
+연락 좀 자주 해=Manténgase en contacto más a menudo
+요즘 왜 이렇게 연락이 없어=¿Por qué no he sabido nada de ti últimamente?

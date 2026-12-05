@@ -36034,3 +36034,9 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 내 생각이 짧았어=iyice düşünmedim
 기분 상하게 해서 미안해=Duygularını incittiğim için özür dilerim
 용서해 줄래=Beni affedecek misin?
+
+# --- 대화 933: 메신저 자주 쓰는 말 813 (서운함) (2026-12-05) ---
+좀 서운해=biraz incindim
+왜 나한테 말 안 했어=Neden bana söylemedin?
+연락 좀 자주 해=Daha sık iletişim halinde olun
+요즘 왜 이렇게 연락이 없어=Neden son zamanlarda senden haber alamadım?
