@@ -25383,3 +25383,6 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 옷 잘 어울린다=Ang damit na iyon ay mukhang maganda sa iyo
 요리 잘한다=Magaling kang magluto
 일 잘한다=Magaling ka sa trabaho mo
+
+# --- 대화 932: 메신저 자주 쓰는 말 812 (사과 ②) (2026-12-05) ---
+내 생각이 짧았어=Hindi ko pinag-isipan

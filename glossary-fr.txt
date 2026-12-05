@@ -66669,3 +66669,8 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 # --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
 요리 잘한다=Tu es un bon cuisinier
 일 잘한다=Tu es bon dans ton travail
+
+# --- 대화 932: 메신저 자주 쓰는 말 812 (사과 ②) (2026-12-05) ---
+내 생각이 짧았어=Je n'y ai pas réfléchi
+기분 상하게 해서 미안해=Désolé d'avoir blessé tes sentiments
+용서해 줄래=Veux-tu me pardonner ?

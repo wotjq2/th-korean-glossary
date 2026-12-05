@@ -42104,3 +42104,8 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 옷 잘 어울린다=Świetnie na Tobie wygląda ten strój
 요리 잘한다=Jesteś dobrym kucharzem
 일 잘한다=Jesteś dobry w swojej pracy
+
+# --- 대화 932: 메신저 자주 쓰는 말 812 (사과 ②) (2026-12-05) ---
+내 생각이 짧았어=Nie przemyślałem tego
+기분 상하게 해서 미안해=Przepraszam, że zraniłem Twoje uczucia
+용서해 줄래=Wybaczysz mi?

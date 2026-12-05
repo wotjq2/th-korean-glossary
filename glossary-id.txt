@@ -56869,3 +56869,7 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 옷 잘 어울린다=Pakaian itu terlihat bagus untukmu
 요리 잘한다=Anda seorang juru masak yang baik
 일 잘한다=Anda bagus dalam pekerjaan Anda
+
+# --- 대화 932: 메신저 자주 쓰는 말 812 (사과 ②) (2026-12-05) ---
+기분 상하게 해서 미안해=Maaf telah menyakiti perasaanmu
+용서해 줄래=Maukah kamu memaafkanku?

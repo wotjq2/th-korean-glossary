@@ -41340,3 +41340,8 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 옷 잘 어울린다=Essa roupa fica ótima em você
 요리 잘한다=Você é um bom cozinheiro
 일 잘한다=Você é bom no seu trabalho
+
+# --- 대화 932: 메신저 자주 쓰는 말 812 (사과 ②) (2026-12-05) ---
+내 생각이 짧았어=Eu não pensei nisso
+기분 상하게 해서 미안해=Desculpe por ferir seus sentimentos
+용서해 줄래=Você vai me perdoar?

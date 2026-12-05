@@ -36029,3 +36029,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 # --- 대화 931: 메신저 자주 쓰는 말 811 (칭찬 ②) (2026-12-05) ---
 요리 잘한다=Sen iyi bir aşçısın
 일 잘한다=İşinde iyisin
+
+# --- 대화 932: 메신저 자주 쓰는 말 812 (사과 ②) (2026-12-05) ---
+내 생각이 짧았어=iyice düşünmedim
+기분 상하게 해서 미안해=Duygularını incittiğim için özür dilerim
+용서해 줄래=Beni affedecek misin?

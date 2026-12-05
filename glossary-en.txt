@@ -72450,3 +72450,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 옷 잘 어울린다=That outfit looks great on you
 요리 잘한다=You're a good cook
 일 잘한다=You're good at your job
+
+# --- 대화 932: 메신저 자주 쓰는 말 812 (사과 ②) (2026-12-05) ---
+내 생각이 짧았어=I didn't think it through
+기분 상하게 해서 미안해=Sorry for hurting your feelings
+용서해 줄래=Will you forgive me?
