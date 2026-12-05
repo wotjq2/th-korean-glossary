@@ -43676,3 +43676,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 심심할까 해서 전화했어=Ich habe angerufen, falls Sie sich langweilen
 추울까 해서 담요 가져왔어=Ich habe eine Decke mitgebracht, falls dir kalt wird
 혹시나 해서 물어봤어=Ich habe nur für den Fall gefragt
+
+# --- 대화 988: 메신저 자주 쓰는 말 868 (사무실) (2026-12-05) ---
+회의 자료 준비했어=Ich habe die Besprechungsmaterialien vorbereitet
+복사 좀 해 줄래=Könnten Sie ein paar Kopien anfertigen?
+결재 올렸어=Ich habe es zur Genehmigung eingereicht
+메일로 보내 드릴게요=Ich schicke es Ihnen per E-Mail
+반차 썼어=Ich habe mir einen halben Tag frei genommen

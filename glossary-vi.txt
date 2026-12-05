@@ -60101,3 +60101,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 심심할까 해서 전화했어=Tôi gọi trong trường hợp bạn đang buồn chán
 추울까 해서 담요 가져왔어=Tôi mang theo chăn phòng trường hợp bạn cảm thấy lạnh
 혹시나 해서 물어봤어=Tôi hỏi chỉ trong trường hợp
+
+# --- 대화 988: 메신저 자주 쓰는 말 868 (사무실) (2026-12-05) ---
+회의 자료 준비했어=Tôi đã chuẩn bị tài liệu cuộc họp
+복사 좀 해 줄래=Bạn có thể sao chép vài bản được không?
+결재 올렸어=Tôi đã gửi nó để phê duyệt
+메일로 보내 드릴게요=Tôi sẽ gửi nó cho bạn qua email
+반차 썼어=Tôi đã nghỉ nửa ngày
