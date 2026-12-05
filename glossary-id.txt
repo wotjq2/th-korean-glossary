@@ -58891,3 +58891,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 슬슬 준비해야겠다=Saya harus mulai bersiap-siap
 슬슬 짜증 나려고 해=Saya mulai merasa kesal
 슬슬 잘 준비 하자=Mari kita mulai bersiap-siap untuk tidur
+
+# --- 대화 1234: 메신저 자주 쓰는 말 1114 (대충) (2026-12-06) ---
+대충 하지 마=Jangan melakukannya dengan setengah hati
+대충 무슨 말인지 알아=Saya kira-kira mengerti maksud Anda
+오늘은 대충 먹자=Mari kita makan sesuatu yang sederhana hari ini
+대충 몇 시쯤 도착해=Sekitar jam berapa Anda akan tiba?

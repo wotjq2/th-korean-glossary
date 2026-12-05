@@ -45396,3 +45396,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 슬슬 준비해야겠다=Ich sollte anfangen, mich fertig zu machen
 슬슬 짜증 나려고 해=Ich fange an, mich zu ärgern
 슬슬 잘 준비 하자=Fangen wir an, uns fürs Bett fertig zu machen
+
+# --- 대화 1234: 메신저 자주 쓰는 말 1114 (대충) (2026-12-06) ---
+대충 하지 마=Tun Sie es nicht halbherzig
+대충 무슨 말인지 알아=Ich verstehe ungefähr, was du meinst
+오늘은 대충 먹자=Lasst uns heute einfach etwas Einfaches essen
+대충 몇 시쯤 도착해=Um wie viel Uhr werden Sie ankommen?

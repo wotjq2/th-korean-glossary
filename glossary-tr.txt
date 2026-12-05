@@ -38062,3 +38062,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 슬슬 준비해야겠다=hazırlanmaya başlamalıyım
 슬슬 짜증 나려고 해=sinirlenmeye başlıyorum
 슬슬 잘 준비 하자=Yatmaya hazırlanmaya başlayalım
+
+# --- 대화 1234: 메신저 자주 쓰는 말 1114 (대충) (2026-12-06) ---
+대충 하지 마=Bunu gönülsüzce yapmayın
+대충 무슨 말인지 알아=Ne demek istediğini kabaca anlıyorum
+오늘은 대충 먹자=Hadi bugün basit bir şeyler yiyelim
+대충 몇 시쯤 도착해=Ne zaman geleceksin?

@@ -61806,3 +61806,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 슬슬 준비해야겠다=Tôi nên bắt đầu chuẩn bị
 슬슬 짜증 나려고 해=Tôi bắt đầu thấy khó chịu
 슬슬 잘 준비 하자=Hãy bắt đầu chuẩn bị đi ngủ
+
+# --- 대화 1234: 메신저 자주 쓰는 말 1114 (대충) (2026-12-06) ---
+대충 하지 마=Đừng làm nửa vời
+대충 무슨 말인지 알아=đại khái hiểu ý bạn rồi
+오늘은 대충 먹자=Hôm nay chúng ta hãy ăn thứ gì đó đơn giản
+대충 몇 시쯤 도착해=Bạn sẽ đến nơi vào khoảng mấy giờ?
+청소 대충 끝났어=Tôi hầu như đã hoàn thành việc dọn dẹp

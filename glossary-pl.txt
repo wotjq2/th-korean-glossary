@@ -44140,3 +44140,9 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 슬슬 준비해야겠다=Powinienem zacząć się przygotowywać
 슬슬 짜증 나려고 해=Zaczynam się denerwować
 슬슬 잘 준비 하자=Zacznijmy przygotowywać się do snu
+
+# --- 대화 1234: 메신저 자주 쓰는 말 1114 (대충) (2026-12-06) ---
+대충 하지 마=Nie rób tego połowicznie
+대충 무슨 말인지 알아=Mniej więcej rozumiem, co masz na myśli
+오늘은 대충 먹자=Zjedzmy dzisiaj coś prostego
+대충 몇 시쯤 도착해=Mniej więcej o której godzinie przyjedziesz?
