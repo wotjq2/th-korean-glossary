@@ -56409,3 +56409,8 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 할 만큼 했어=Saya melakukan semua yang saya bisa
 기대만큼은 아니었어=Itu tidak sebaik yang saya harapkan
 너만큼 나도 힘들어=Aku juga mengalami masa sulit seperti kamu
+
+# --- 대화 865: 메신저 자주 쓰는 말 745 (~ㄹ 정도로) (2026-12-05) ---
+말 못 할 정도로 바빠=Saya sangat sibuk sehingga saya bahkan tidak bisa menggambarkannya
+잠이 안 올 정도로 설레=Aku sangat bersemangat hingga aku tidak bisa tidur
+믿기 힘들 정도로 싸=Ini sangat murah sehingga sulit dipercaya

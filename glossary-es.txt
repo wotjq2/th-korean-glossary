@@ -66283,3 +66283,8 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 할 만큼 했어=hice todo lo que pude
 기대만큼은 아니었어=No fue tan bueno como esperaba
 너만큼 나도 힘들어=Estoy pasando por un momento tan difícil como tú
+
+# --- 대화 865: 메신저 자주 쓰는 말 745 (~ㄹ 정도로) (2026-12-05) ---
+말 못 할 정도로 바빠=Estoy tan ocupado que ni siquiera puedo describirlo.
+잠이 안 올 정도로 설레=Estoy tan emocionado que no puedo dormir.
+믿기 힘들 정도로 싸=Es tan barato que es difícil de creer.

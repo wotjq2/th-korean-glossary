@@ -35574,3 +35574,8 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 너만큼 잘하고 싶어=senin kadar iyi olmak istiyorum
 기대만큼은 아니었어=Beklediğim kadar iyi değildi
 너만큼 나도 힘들어=Ben de senin kadar zor zamanlar geçiriyorum
+
+# --- 대화 865: 메신저 자주 쓰는 말 745 (~ㄹ 정도로) (2026-12-05) ---
+말 못 할 정도로 바빠=O kadar meşgulüm ki anlatamam
+잠이 안 올 정도로 설레=O kadar heyecanlıyım ki uyuyamıyorum
+믿기 힘들 정도로 싸=O kadar ucuz ki inanması zor
