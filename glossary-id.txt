@@ -55994,3 +55994,13 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 햇빛 잘 들어요=Apakah mendapat banyak sinar matahari?
 역에서 걸어서 몇 분이에요=Berapa menit berjalan kaki dari stasiun?
 집 계약했어=Saya menandatangani kontrak untuk rumah baru
+
+# --- 대화 811: 메신저 자주 쓰는 말 691 (맛집 웨이팅·리뷰) (2026-12-05) ---
+웨이팅 너무 길다=Antrean tunggu terlalu panjang
+번호표 뽑았어=Saya mengambil nomor tunggu
+몇 팀 남았어요=Berapa banyak kelompok yang berada di depan kita?
+리뷰 쓰면 음료수 준대=Mereka bilang Anda mendapat minuman gratis jika menulis ulasan
+별점 다섯 개 줬어=Saya memberinya lima bintang
+여기 맛집이래=Katanya tempat ini terkenal dengan makanannya yang enak
+줄 서서 먹을 만해=Ada baiknya menunggu dalam antrean
+리뷰만 보고 왔는데 별로네=Saya datang karena ulasannya, tapi tidak terlalu bagus

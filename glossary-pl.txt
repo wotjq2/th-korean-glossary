@@ -41233,3 +41233,13 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 햇빛 잘 들어요=Czy dostaje dużo światła słonecznego?
 역에서 걸어서 몇 분이에요=Ile minut jest pieszo od stacji?
 집 계약했어=Podpisałem umowę na nowy dom
+
+# --- 대화 811: 메신저 자주 쓰는 말 691 (맛집 웨이팅·리뷰) (2026-12-05) ---
+웨이팅 너무 길다=Kolejka oczekujących jest stanowczo za długa
+번호표 뽑았어=Wziąłem numer oczekujący
+몇 팀 남았어요=Ile grup jest przed nami?
+리뷰 쓰면 음료수 준대=Mówią, że jeśli napiszesz recenzję, dostaniesz darmowego drinka
+별점 다섯 개 줬어=Dałem mu pięć gwiazdek
+여기 맛집이래=Mówią, że to miejsce słynie z dobrego jedzenia
+줄 서서 먹을 만해=Warto poczekać w kolejce
+리뷰만 보고 왔는데 별로네=Przyszedłem ze względu na recenzje, ale nie jest tak dobrze
