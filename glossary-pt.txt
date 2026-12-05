@@ -44766,3 +44766,9 @@ PC방 가자=Vamos jogar no cibercafé
 컬러로 뽑아 줘=Por favor imprima em cores
 열 장 복사해 주세요=Por favor, faça dez cópias
 파일로 보내 줄게=Vou enviar para você como um arquivo
+
+# --- 대화 1413: 메신저 자주 쓰는 말 1293 (우체국·소포) (2026-12-06) ---
+해외로 보낼 수 있어요=Posso enviar para o exterior?
+상자 안에 뭐가 들었어요=O que há dentro da caixa?
+우편 요금이 얼마예요=Quanto custa a postagem?
+이 주소로 보내 주세요=Por favor envie para este endereço

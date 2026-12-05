@@ -28741,3 +28741,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 컬러로 뽑아 줘=Mangyaring i-print ito sa kulay
 열 장 복사해 주세요=Mangyaring gumawa ng sampung kopya
 파일로 보내 줄게=Ipapadala ko ito sa iyo bilang isang file
+
+# --- 대화 1413: 메신저 자주 쓰는 말 1293 (우체국·소포) (2026-12-06) ---
+해외로 보낼 수 있어요=Maaari ko bang ipadala ito sa ibang bansa?
+상자 안에 뭐가 들었어요=Ano ang nasa loob ng kahon?
+이 주소로 보내 주세요=Mangyaring ipadala ito sa address na ito

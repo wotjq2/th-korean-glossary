@@ -33016,3 +33016,8 @@ PC방 가자=Jom main game kat internet cafe
 컬러로 뽑아 줘=Sila cetak dalam warna
 열 장 복사해 주세요=Sila buat sepuluh salinan
 파일로 보내 줄게=Saya akan menghantarnya kepada anda sebagai fail
+
+# --- 대화 1413: 메신저 자주 쓰는 말 1293 (우체국·소포) (2026-12-06) ---
+해외로 보낼 수 있어요=Bolehkah saya menghantarnya ke luar negara?
+상자 안에 뭐가 들었어요=Apa yang ada di dalam kotak?
+이 주소로 보내 주세요=Sila hantar ke alamat ini

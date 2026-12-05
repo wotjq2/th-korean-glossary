@@ -60255,3 +60255,9 @@ PC방 가자=Ayo main game di warnet
 컬러로 뽑아 줘=Silakan cetak dalam warna
 열 장 복사해 주세요=Silakan buat sepuluh salinan
 파일로 보내 줄게=Saya akan mengirimkannya kepada Anda sebagai file
+
+# --- 대화 1413: 메신저 자주 쓰는 말 1293 (우체국·소포) (2026-12-06) ---
+해외로 보낼 수 있어요=Bisakah saya mengirimnya ke luar negeri?
+상자 안에 뭐가 들었어요=Apa yang ada di dalam kotak itu?
+우편 요금이 얼마예요=Berapa ongkos kirimnya?
+이 주소로 보내 주세요=Silakan kirimkan ke alamat ini

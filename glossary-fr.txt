@@ -70103,3 +70103,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 컬러로 뽑아 줘=Merci de l'imprimer en couleur
 열 장 복사해 주세요=Veuillez faire dix copies
 파일로 보내 줄게=je te l'enverrai sous forme de fichier
+
+# --- 대화 1413: 메신저 자주 쓰는 말 1293 (우체국·소포) (2026-12-06) ---
+해외로 보낼 수 있어요=Puis-je l'envoyer à l'étranger ?
+상자 안에 뭐가 들었어요=Qu'y a-t-il à l'intérieur de la boîte ?
+우편 요금이 얼마예요=Combien coûtent les frais de port ?
+이 주소로 보내 주세요=Merci de l'envoyer à cette adresse

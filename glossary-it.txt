@@ -42859,3 +42859,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 컬러로 뽑아 줘=Si prega di stamparlo a colori
 열 장 복사해 주세요=Si prega di fare dieci copie
 파일로 보내 줄게=Te lo invierò come file
+
+# --- 대화 1413: 메신저 자주 쓰는 말 1293 (우체국·소포) (2026-12-06) ---
+해외로 보낼 수 있어요=Posso inviarlo all'estero?
+상자 안에 뭐가 들었어요=Cosa c'è dentro la scatola?
+우편 요금이 얼마예요=Quanto costa la spedizione?
+이 주소로 보내 주세요=Per favore invialo a questo indirizzo

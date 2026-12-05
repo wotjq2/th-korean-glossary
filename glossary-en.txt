@@ -75941,3 +75941,9 @@ PC방 가자=Let's go play games at the internet cafe
 컬러로 뽑아 줘=Please print it in color
 열 장 복사해 주세요=Please make ten copies
 파일로 보내 줄게=I will send it to you as a file
+
+# --- 대화 1413: 메신저 자주 쓰는 말 1293 (우체국·소포) (2026-12-06) ---
+해외로 보낼 수 있어요=Can I send it overseas?
+상자 안에 뭐가 들었어요=What is inside the box?
+우편 요금이 얼마예요=How much is the postage?
+이 주소로 보내 주세요=Please send it to this address
