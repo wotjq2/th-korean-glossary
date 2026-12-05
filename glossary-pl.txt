@@ -41939,3 +41939,10 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 문법이 헷갈려=Gramatyka jest myląca
 말하기가 제일 어려워=Mówienie jest najtrudniejszą częścią
 틀려도 괜찮아 계속 말해 봐=Popełnianie błędów jest w porządku, mów dalej
+
+# --- 대화 905: 메신저 자주 쓰는 말 785 (더위·습도) (2026-12-05) ---
+너무 습해=Jest tak wilgotno
+선풍기 좀 켜 줘=Proszę włączyć wentylator
+더워서 잠을 못 잤어=Było tak gorąco, że nie mogłam spać
+그늘로 가자=Przejdźmy do cienia
+찬물로 샤워하고 싶어=Chcę wziąć zimny prysznic

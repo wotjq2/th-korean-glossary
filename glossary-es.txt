@@ -66571,3 +66571,11 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 문법이 헷갈려=La gramática es confusa.
 말하기가 제일 어려워=Hablar es la parte más difícil.
 틀려도 괜찮아 계속 말해 봐=Está bien cometer errores, sigue hablando.
+
+# --- 대화 905: 메신저 자주 쓰는 말 785 (더위·습도) (2026-12-05) ---
+너무 습해=esta tan humedo
+선풍기 좀 켜 줘=Por favor enciende el ventilador
+땀이 계속 나=sigo sudando
+더워서 잠을 못 잤어=Hacía tanto calor que no podía dormir
+그늘로 가자=vamos a la sombra
+찬물로 샤워하고 싶어=quiero darme una ducha fria

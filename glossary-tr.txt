@@ -35869,3 +35869,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 문법이 헷갈려=Gramer kafa karıştırıcı
 말하기가 제일 어려워=Konuşmak işin en zor kısmı
 틀려도 괜찮아 계속 말해 봐=Hata yapmak sorun değil, konuşmaya devam et
+
+# --- 대화 905: 메신저 자주 쓰는 말 785 (더위·습도) (2026-12-05) ---
+선풍기 좀 켜 줘=Lütfen fanı açın
+땀이 계속 나=Terlemeye devam ediyorum
+더워서 잠을 못 잤어=Hava o kadar sıcaktı ki uyuyamadım
+그늘로 가자=Haydi gölgeye gidelim
+찬물로 샤워하고 싶어=Soğuk bir duş almak istiyorum
