@@ -62533,3 +62533,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 일주일에 두 번 수업해요=Chúng tôi có lớp học hai lần một tuần
 시범 수업 받아 볼 수 있어요=Tôi có thể học thử một buổi được không?
 숙제 내 줄게요=Tôi sẽ giao bài tập về nhà cho bạn
+
+# --- 대화 1330: 메신저 자주 쓰는 말 1210 (게스트하우스·숙소) (2026-12-06) ---
+도미토리 침대 하나 있어요=Bạn có sẵn giường ký túc xá không?
+공용 주방 써도 돼요=Tôi có thể sử dụng bếp chung không?
+수건 빌려 주세요=Vui lòng cho tôi mượn chiếc khăn
+체크아웃 시간 좀 늦출 수 있어요=Tôi có thể trả phòng muộn hơn một chút được không?
+여자 전용 방 있어요=Bạn có phòng chỉ dành cho nữ không?
+몇 인실이에요=Có bao nhiêu người ở chung phòng?
