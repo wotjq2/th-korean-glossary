@@ -72562,3 +72562,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 가방이 파손됐어요=My bag got damaged
 짐 찾는 곳이 어디예요=Where is baggage claim?
 환승 어디서 해요=Where do I transfer?
+
+# --- 대화 950: 메신저 자주 쓰는 말 830 (병문안) (2026-12-05) ---
+병문안 가자=Let's go visit them in the hospital
+수술 잘 됐대=They say the surgery went well
+언제 퇴원해=When are you getting out of the hospital?
+푹 쉬어야 돼=You need to get plenty of rest
+뭐 필요한 거 있어=Is there anything you need?

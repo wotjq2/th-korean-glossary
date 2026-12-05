@@ -66847,3 +66847,10 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 가방이 파손됐어요=mi bolso se dañó
 짐 찾는 곳이 어디예요=¿Dónde está el reclamo de equipaje?
 환승 어디서 해요=¿Dónde hago la transferencia?
+
+# --- 대화 950: 메신저 자주 쓰는 말 830 (병문안) (2026-12-05) ---
+병문안 가자=Vamos a visitarlos al hospital.
+수술 잘 됐대=Dicen que la operación salió bien.
+언제 퇴원해=¿Cuándo saldrás del hospital?
+푹 쉬어야 돼=Necesitas descansar mucho
+뭐 필요한 거 있어=¿Hay algo que necesites?

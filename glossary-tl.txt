@@ -25486,3 +25486,10 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 가방이 파손됐어요=Nasira ang bag ko
 짐 찾는 곳이 어디예요=Nasaan ang baggage claim?
 환승 어디서 해요=Saan ako lilipat?
+
+# --- 대화 950: 메신저 자주 쓰는 말 830 (병문안) (2026-12-05) ---
+병문안 가자=Tara puntahan natin sila sa ospital
+수술 잘 됐대=Maayos naman daw ang operasyon
+언제 퇴원해=Kailan ka lalabas ng ospital?
+푹 쉬어야 돼=Kailangan mo ng maraming pahinga
+뭐 필요한 거 있어=May kailangan ka ba?

@@ -36135,3 +36135,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 가방이 파손됐어요=Çantam hasar gördü
 짐 찾는 곳이 어디예요=Bagaj teslimi nerede?
 환승 어디서 해요=Nereye transfer edeceğim?
+
+# --- 대화 950: 메신저 자주 쓰는 말 830 (병문안) (2026-12-05) ---
+병문안 가자=Hadi gidip onları hastanede ziyaret edelim
+수술 잘 됐대=Ameliyatın iyi geçtiğini söylüyorlar
+언제 퇴원해=Hastaneden ne zaman çıkıyorsun?
+푹 쉬어야 돼=Bol bol dinlenmeye ihtiyacın var
+뭐 필요한 거 있어=İhtiyacınız olan bir şey var mı?

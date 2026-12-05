@@ -59888,3 +59888,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 수하물 무게 초과예요=Hành lý của tôi quá cân
 가방이 파손됐어요=Túi của tôi bị hỏng
 환승 어디서 해요=Tôi chuyển khoản ở đâu?
+
+# --- 대화 950: 메신저 자주 쓰는 말 830 (병문안) (2026-12-05) ---
+병문안 가자=Chúng ta hãy đến thăm họ trong bệnh viện
+수술 잘 됐대=Họ nói cuộc phẫu thuật đã diễn ra tốt đẹp
+언제 퇴원해=Khi nào bạn xuất viện?
+푹 쉬어야 돼=Bạn cần nghỉ ngơi nhiều
+뭐 필요한 거 있어=Bạn có cần gì không?
