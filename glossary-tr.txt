@@ -35905,3 +35905,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 
 # --- 대화 910: 메신저 자주 쓰는 말 790 (말 놓기) (2026-12-05) ---
 말 놓을까요=Birbirimizle rahat bir şekilde konuşalım mı?
+
+# --- 대화 911: 메신저 자주 쓰는 말 791 (그런데·그러면) (2026-12-05) ---
+그런데 왜 안 왔어=Ama neden gelmedin?
+그러면 내일 보자=O zaman yarın buluşalım
+왜냐하면 너무 바빴거든=Çünkü çok meşguldüm
+그러면 내가 갈게=Sonra gideceğim
+그런데 이거 얼마야=Bu arada bu ne kadar?

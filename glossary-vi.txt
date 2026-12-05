@@ -59657,3 +59657,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 
 # --- 대화 910: 메신저 자주 쓰는 말 790 (말 놓기) (2026-12-05) ---
 제가 언니예요=Tôi lớn tuổi hơn bạn
+
+# --- 대화 911: 메신저 자주 쓰는 말 791 (그런데·그러면) (2026-12-05) ---
+그런데 왜 안 왔어=Nhưng tại sao bạn không đến?
+그러면 내일 보자=Vậy ngày mai chúng ta gặp nhau nhé
+그런데 있잖아=Nhưng nghe này
+그러면 내가 갈게=Sau đó tôi sẽ đi
+그런데 이거 얼마야=Nhân tiện, cái này bao nhiêu?

@@ -66546,3 +66546,9 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 # --- 대화 910: 메신저 자주 쓰는 말 790 (말 놓기) (2026-12-05) ---
 말 놓을까요=Devons-nous nous parler avec désinvolture ?
 제가 언니예요=je suis plus vieux que toi
+
+# --- 대화 911: 메신저 자주 쓰는 말 791 (그런데·그러면) (2026-12-05) ---
+그런데 왜 안 왔어=Mais pourquoi n'es-tu pas venu ?
+그러면 내일 보자=Alors retrouvons-nous demain
+왜냐하면 너무 바빴거든=Parce que j'étais trop occupé
+그런데 있잖아=Mais écoute

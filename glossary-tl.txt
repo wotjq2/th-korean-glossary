@@ -25260,3 +25260,11 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 # --- 대화 910: 메신저 자주 쓰는 말 790 (말 놓기) (2026-12-05) ---
 말 놓을까요=Mag-usap ba tayo ng basta-basta sa isa't isa?
 제가 언니예요=mas matanda ako sayo
+
+# --- 대화 911: 메신저 자주 쓰는 말 791 (그런데·그러면) (2026-12-05) ---
+그런데 왜 안 왔어=Pero bakit hindi ka dumating?
+그러면 내일 보자=Tapos magkita tayo bukas
+왜냐하면 너무 바빴거든=Dahil masyado akong naging abala
+그런데 있잖아=Pero makinig ka
+그러면 내가 갈게=Tapos pupunta ako
+그런데 이거 얼마야=By the way, magkano ito?

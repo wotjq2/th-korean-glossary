@@ -43221,3 +43221,11 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 # --- 대화 910: 메신저 자주 쓰는 말 790 (말 놓기) (2026-12-05) ---
 말 놓을까요=Sollen wir locker miteinander reden?
 제가 언니예요=Ich bin älter als du
+
+# --- 대화 911: 메신저 자주 쓰는 말 791 (그런데·그러면) (2026-12-05) ---
+그런데 왜 안 왔어=Aber warum bist du nicht gekommen?
+그러면 내일 보자=Dann treffen wir uns morgen
+왜냐하면 너무 바빴거든=Weil ich zu beschäftigt war
+그런데 있잖아=Aber hör zu
+그러면 내가 갈게=Dann gehe ich
+그런데 이거 얼마야=Übrigens, wie viel kostet das?

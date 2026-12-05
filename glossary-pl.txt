@@ -41977,3 +41977,11 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 # --- 대화 910: 메신저 자주 쓰는 말 790 (말 놓기) (2026-12-05) ---
 말 놓을까요=Porozmawiamy ze sobą swobodnie?
 제가 언니예요=Jestem starszy od ciebie
+
+# --- 대화 911: 메신저 자주 쓰는 말 791 (그런데·그러면) (2026-12-05) ---
+그런데 왜 안 왔어=Ale dlaczego nie przyszedłeś?
+그러면 내일 보자=W takim razie spotkajmy się jutro
+왜냐하면 너무 바빴거든=Ponieważ byłem zbyt zajęty
+그런데 있잖아=Ale posłuchaj
+그러면 내가 갈게=Potem pójdę
+그런데 이거 얼마야=Swoją drogą, ile to jest?
