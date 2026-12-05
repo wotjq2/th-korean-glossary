@@ -63016,3 +63016,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 여기는 금연 구역이에요=Đây là khu vực cấm hút thuốc
 옷에서 담배 냄새 나=Quần áo của bạn có mùi như thuốc lá
 오늘은 한 잔도 안 마실 거야=Hôm nay tôi sẽ không uống một ly nào
+
+# --- 대화 1392: 메신저 자주 쓰는 말 1272 (숙취) (2026-12-06) ---
+숙취 때문에 머리가 깨질 것 같아=Đầu tôi đang tách ra vì nôn nao
+어제 너무 많이 마셨어=Hôm qua tôi đã uống quá nhiều
+어떻게 집에 왔는지 기억이 안 나=Tôi không nhớ mình đã về nhà bằng cách nào
+숙취 해소제 있어=Bạn có thuốc chữa nôn nao không?
+다시는 술 안 마실 거야=Tôi không bao giờ uống rượu nữa

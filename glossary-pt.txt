@@ -44621,3 +44621,10 @@ PC방 가자=Vamos jogar no cibercafé
 여기는 금연 구역이에요=Esta é uma área para não fumantes
 옷에서 담배 냄새 나=Suas roupas cheiram a cigarro
 오늘은 한 잔도 안 마실 거야=Eu não vou beber um único copo hoje
+
+# --- 대화 1392: 메신저 자주 쓰는 말 1272 (숙취) (2026-12-06) ---
+숙취 때문에 머리가 깨질 것 같아=Minha cabeça está dividida por causa da ressaca
+어제 너무 많이 마셨어=Eu bebi demais ontem
+어떻게 집에 왔는지 기억이 안 나=Não me lembro como cheguei em casa
+숙취 해소제 있어=Você tem remédio para ressaca?
+다시는 술 안 마실 거야=nunca mais vou beber
