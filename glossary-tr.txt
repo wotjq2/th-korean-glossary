@@ -36059,3 +36059,7 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 청소하는 김에 창문도 닦았어=Temizlik yaparken camları da sildim
 한국 간 김에 친구도 만났어=Kore'deyken bir arkadaşımla da buluştum.
 일어난 김에 물 좀 갖다 줄래=Madem kalktın bana biraz su getirebilir misin?
+
+# --- 대화 937: 메신저 자주 쓰는 말 817 (~ㄹ 겸) (2026-12-05) ---
+운동도 할 겸 걸어가자=Hadi oraya yürüyelim ve biraz egzersiz yapalım
+얼굴도 볼 겸 한번 만나자=Buluşalım da yüzünü göreyim

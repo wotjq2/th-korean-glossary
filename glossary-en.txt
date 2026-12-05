@@ -72481,3 +72481,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 청소하는 김에 창문도 닦았어=While I was cleaning, I also wiped the windows
 한국 간 김에 친구도 만났어=While I was in Korea, I also met up with a friend
 일어난 김에 물 좀 갖다 줄래=Since you're up, can you bring me some water?
+
+# --- 대화 937: 메신저 자주 쓰는 말 817 (~ㄹ 겸) (2026-12-05) ---
+운동도 할 겸 걸어가자=Let's walk there and get some exercise too
+구경도 할 겸 가 봤어=I went there to look around too
+공부도 할 겸 한국 드라마 봐=I watch Korean dramas to study Korean at the same time
+얼굴도 볼 겸 한번 만나자=Let's meet up so I can see your face

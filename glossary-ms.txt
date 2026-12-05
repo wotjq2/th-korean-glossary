@@ -29643,3 +29643,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 말 나온 김에 물어볼게=Memandangkan kita mengenai perkara ini, izinkan saya bertanya sesuatu
 청소하는 김에 창문도 닦았어=Semasa saya membersihkan, saya juga mengelap tingkap
 한국 간 김에 친구도 만났어=Semasa saya berada di Korea, saya juga bertemu dengan seorang kawan
+
+# --- 대화 937: 메신저 자주 쓰는 말 817 (~ㄹ 겸) (2026-12-05) ---
+운동도 할 겸 걸어가자=Mari kita berjalan ke sana dan bersenam juga
+구경도 할 겸 가 봤어=Saya pergi ke sana untuk melihat sekeliling juga
+공부도 할 겸 한국 드라마 봐=Saya menonton drama Korea untuk belajar bahasa Korea pada masa yang sama
+얼굴도 볼 겸 한번 만나자=Mari kita berjumpa supaya saya dapat melihat wajah awak

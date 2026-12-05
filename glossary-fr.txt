@@ -66700,3 +66700,9 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 청소하는 김에 창문도 닦았어=Pendant que je faisais le ménage, j'ai aussi essuyé les vitres
 한국 간 김에 친구도 만났어=Pendant que j'étais en Corée, j'ai aussi rencontré un ami
 일어난 김에 물 좀 갖다 줄래=Puisque tu es debout, peux-tu m'apporter de l'eau ?
+
+# --- 대화 937: 메신저 자주 쓰는 말 817 (~ㄹ 겸) (2026-12-05) ---
+운동도 할 겸 걸어가자=Allons y marcher et faire de l'exercice aussi
+구경도 할 겸 가 봤어=J'y suis allé pour regarder autour de moi aussi
+공부도 할 겸 한국 드라마 봐=Je regarde des dramas coréens pour étudier le coréen en même temps
+얼굴도 볼 겸 한번 만나자=Rencontrons-nous pour que je puisse voir ton visage

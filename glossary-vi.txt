@@ -59815,3 +59815,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 청소하는 김에 창문도 닦았어=Trong khi tôi đang dọn dẹp, tôi cũng lau cửa sổ
 한국 간 김에 친구도 만났어=Khi ở Hàn Quốc, tôi cũng có gặp một người bạn
 일어난 김에 물 좀 갖다 줄래=Vì cậu đã dậy rồi nên cậu có thể mang cho tôi chút nước được không?
+
+# --- 대화 937: 메신저 자주 쓰는 말 817 (~ㄹ 겸) (2026-12-05) ---
+운동도 할 겸 걸어가자=Chúng ta hãy đi bộ đến đó và tập thể dục nhé
+구경도 할 겸 가 봤어=Tôi cũng đến đó để nhìn xung quanh
+얼굴도 볼 겸 한번 만나자=Hãy gặp nhau để tôi có thể nhìn thấy khuôn mặt của bạn

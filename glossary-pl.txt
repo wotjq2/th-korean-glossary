@@ -42134,3 +42134,8 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 청소하는 김에 창문도 닦았어=Sprzątając, wycierałem też okna
 한국 간 김에 친구도 만났어=Będąc w Korei spotkałem też znajomego
 일어난 김에 물 좀 갖다 줄래=Skoro już wstałeś, możesz przynieść mi trochę wody?
+
+# --- 대화 937: 메신저 자주 쓰는 말 817 (~ㄹ 겸) (2026-12-05) ---
+구경도 할 겸 가 봤어=Ja też tam poszłam, żeby się rozejrzeć
+공부도 할 겸 한국 드라마 봐=Oglądam koreańskie dramy, jednocześnie studiując koreański
+얼굴도 볼 겸 한번 만나자=Spotkajmy się, żebym mógł zobaczyć twoją twarz
