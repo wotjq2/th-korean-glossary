@@ -42153,3 +42153,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 쭉 걷다 보면 보일 거야=Jeśli będziesz szedł prosto, zobaczysz to
 얘기하다 보면 시간 가는 줄 몰라=Kiedy rozmawiamy, tracimy poczucie czasu
 듣다 보면 익숙해질 거야=Przyzwyczaisz się do tego, słuchając dalej
+
+# --- 대화 941: 메신저 자주 쓰는 말 821 (~ㄹ수록) (2026-12-05) ---
+생각할수록 화나=Im więcej o tym myślę, tym bardziej jestem zły
+많을수록 좋아=Im więcej, tym lepiej
+먹을수록 배고파=Im więcej jem, tym bardziej jestem głodny
+나이 들수록 건강이 중요해=Im jesteś starszy, tym ważniejsze jest twoje zdrowie

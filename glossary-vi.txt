@@ -59835,3 +59835,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 쭉 걷다 보면 보일 거야=Nếu bạn tiếp tục đi thẳng, bạn sẽ thấy nó
 얘기하다 보면 시간 가는 줄 몰라=Khi nói chuyện, chúng ta quên mất thời gian
 듣다 보면 익숙해질 거야=Bạn sẽ quen với nó khi bạn tiếp tục nghe
+
+# --- 대화 941: 메신저 자주 쓰는 말 821 (~ㄹ수록) (2026-12-05) ---
+생각할수록 화나=Càng nghĩ về điều đó, tôi càng tức giận
+많을수록 좋아=Càng nhiều càng tốt
+먹을수록 배고파=Càng ăn càng đói
+나이 들수록 건강이 중요해=Càng lớn tuổi sức khỏe càng quan trọng

@@ -56919,3 +56919,9 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 자꾸 보다 보면 정들어=Semakin sering Anda melihatnya, Anda akan semakin menyukainya
 얘기하다 보면 시간 가는 줄 몰라=Saat kita berbicara, kita lupa waktu
 듣다 보면 익숙해질 거야=Anda akan terbiasa saat Anda terus mendengarkan
+
+# --- 대화 941: 메신저 자주 쓰는 말 821 (~ㄹ수록) (2026-12-05) ---
+생각할수록 화나=Semakin aku memikirkannya, semakin aku marah
+많을수록 좋아=Semakin banyak, semakin baik
+먹을수록 배고파=Semakin banyak saya makan, semakin saya merasa lapar
+나이 들수록 건강이 중요해=Semakin tua usia Anda, semakin penting kesehatan Anda

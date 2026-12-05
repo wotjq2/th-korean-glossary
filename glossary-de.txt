@@ -43401,3 +43401,9 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 자꾸 보다 보면 정들어=Je mehr Sie es sehen, desto mehr wird es Ihnen gefallen
 얘기하다 보면 시간 가는 줄 몰라=Wenn wir reden, verlieren wir den Überblick über die Zeit
 듣다 보면 익숙해질 거야=Sie werden sich daran gewöhnen, wenn Sie weiter zuhören
+
+# --- 대화 941: 메신저 자주 쓰는 말 821 (~ㄹ수록) (2026-12-05) ---
+생각할수록 화나=Je mehr ich darüber nachdenke, desto wütender werde ich
+많을수록 좋아=Je mehr, desto besser
+먹을수록 배고파=Je mehr ich esse, desto hungriger werde ich
+나이 들수록 건강이 중요해=Je älter Sie werden, desto wichtiger ist Ihre Gesundheit

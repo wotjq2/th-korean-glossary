@@ -41392,3 +41392,10 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 쭉 걷다 보면 보일 거야=Se você continuar andando em linha reta, você verá
 얘기하다 보면 시간 가는 줄 몰라=Quando conversamos, perdemos a noção do tempo
 듣다 보면 익숙해질 거야=Você vai se acostumar enquanto continua ouvindo
+
+# --- 대화 941: 메신저 자주 쓰는 말 821 (~ㄹ수록) (2026-12-05) ---
+갈수록 어려워져=Está cada vez mais difícil
+생각할수록 화나=Quanto mais penso nisso, mais raiva fico
+많을수록 좋아=Quanto mais, melhor
+먹을수록 배고파=Quanto mais como, mais fome fico
+나이 들수록 건강이 중요해=Quanto mais você envelhece, mais importante é sua saúde
