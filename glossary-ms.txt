@@ -31176,3 +31176,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 수업료 낸 셈 치자=Anggap saja ia sebagai pelajaran yang kita bayar
 여행 온 셈 치고 즐기자=Mari kita nikmatinya seolah-olah kita dalam perjalanan
 없는 셈 치고 저금해=Simpan ia seolah-olah anda tidak pernah memilikinya
+
+# --- 대화 1170: 메신저 자주 쓰는 말 1050 (보험) (2026-12-06) ---
+이거 보험 처리 돼요=Adakah ini dilindungi oleh insurans?
+여행자 보험 들었어=Adakah anda mendapat insurans perjalanan?
+보험 청구하려면 뭐가 필요해요=Apakah yang saya perlukan untuk memfailkan tuntutan insurans?
+보험료가 또 올랐어=Premium insurans saya naik semula
+보험 회사에 전화해 봐=Hubungi syarikat insurans
+보험 기간이 언제까지예요=Bilakah perlindungan insurans tamat?

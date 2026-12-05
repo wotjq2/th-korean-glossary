@@ -61328,3 +61328,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 속는 셈 치고 한번 해 봐=Hãy tin tôi một lần và thử xem
 수업료 낸 셈 치자=Hãy cứ coi đó như một bài học mà chúng ta đã phải trả giá
 여행 온 셈 치고 즐기자=Hãy tận hưởng nó như thể chúng ta đang đi du lịch
+
+# --- 대화 1170: 메신저 자주 쓰는 말 1050 (보험) (2026-12-06) ---
+이거 보험 처리 돼요=Điều này có được bảo hiểm chi trả không?
+여행자 보험 들었어=Bạn đã nhận được bảo hiểm du lịch chưa?
+보험 청구하려면 뭐가 필요해요=Tôi cần những gì để nộp đơn yêu cầu bảo hiểm?
+보험료가 또 올랐어=Phí bảo hiểm của tôi lại tăng lên
+보험 회사에 전화해 봐=Gọi cho công ty bảo hiểm
+보험 기간이 언제까지예요=Khi nào phạm vi bảo hiểm kết thúc?

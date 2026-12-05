@@ -44911,3 +44911,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 수업료 낸 셈 치자=Betrachten wir es einfach als eine Lektion, für die wir bezahlt haben
 여행 온 셈 치고 즐기자=Lasst es uns genießen, als wären wir auf einer Reise
 없는 셈 치고 저금해=Speichern Sie es, als hätten Sie es nie gehabt
+
+# --- 대화 1170: 메신저 자주 쓰는 말 1050 (보험) (2026-12-06) ---
+이거 보험 처리 돼요=Ist dies durch eine Versicherung abgedeckt?
+여행자 보험 들었어=Haben Sie eine Reiseversicherung abgeschlossen?
+보험 청구하려면 뭐가 필요해요=Was benötige ich, um einen Versicherungsanspruch einzureichen?
+보험료가 또 올랐어=Meine Versicherungsprämie ist erneut gestiegen
+보험 회사에 전화해 봐=Rufen Sie die Versicherungsgesellschaft an
+보험 기간이 언제까지예요=Wann endet der Versicherungsschutz?

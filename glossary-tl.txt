@@ -26905,3 +26905,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 수업료 낸 셈 치자=Isipin na lang natin ito bilang isang aral na binayaran natin
 여행 온 셈 치고 즐기자=I-enjoy natin ito na parang nasa biyahe
 없는 셈 치고 저금해=I-save ito na parang hindi mo ito nakuha
+
+# --- 대화 1170: 메신저 자주 쓰는 말 1050 (보험) (2026-12-06) ---
+이거 보험 처리 돼요=Saklaw ba ito ng insurance?
+여행자 보험 들었어=Kumuha ka ba ng travel insurance?
+보험 청구하려면 뭐가 필요해요=Ano ang kailangan kong maghain ng claim sa seguro?
+보험료가 또 올랐어=Tumaas na naman ang insurance premium ko
+보험 회사에 전화해 봐=Tawagan ang kompanya ng seguro
+보험 기간이 언제까지예요=Kailan matatapos ang insurance coverage?

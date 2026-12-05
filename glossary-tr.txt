@@ -37582,3 +37582,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 수업료 낸 셈 치자=Bunu parasını ödediğimiz bir ders olarak düşünelim
 여행 온 셈 치고 즐기자=Seyahatteymişiz gibi tadını çıkaralım
 없는 셈 치고 저금해=Sanki hiç sahip olmamışsın gibi sakla
+
+# --- 대화 1170: 메신저 자주 쓰는 말 1050 (보험) (2026-12-06) ---
+이거 보험 처리 돼요=Bu sigorta kapsamında mı?
+여행자 보험 들었어=Seyahat sigortası yaptırdınız mı?
+보험 청구하려면 뭐가 필요해요=Sigorta talebinde bulunmak için neye ihtiyacım var?
+보험료가 또 올랐어=Sigorta primim yine arttı
+보험 회사에 전화해 봐=Sigorta şirketini arayın
+보험 기간이 언제까지예요=Sigorta teminatı ne zaman sona erer?
