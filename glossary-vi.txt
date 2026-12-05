@@ -59943,3 +59943,7 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 못 갈지도 몰라=Có thể tôi không đi được
 네 말이 맞을지도 몰라=Bạn có thể đúng
 다음 달에 한국 갈지도 몰라=Tôi có thể đi Hàn Quốc vào tháng tới
+
+# --- 대화 959: 메신저 자주 쓰는 말 839 (~ㄹ 리가 없어) (2026-12-05) ---
+내가 잊어버릴 리가 없지=Không đời nào tôi có thể quên được
+모를 리가 없잖아=Không thể nào họ không biết

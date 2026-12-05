@@ -72620,3 +72620,7 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 못 갈지도 몰라=I might not be able to go
 네 말이 맞을지도 몰라=You might be right
 다음 달에 한국 갈지도 몰라=I might go to Korea next month
+
+# --- 대화 959: 메신저 자주 쓰는 말 839 (~ㄹ 리가 없어) (2026-12-05) ---
+내가 잊어버릴 리가 없지=There's no way I'd forget
+모를 리가 없잖아=There's no way they don't know
