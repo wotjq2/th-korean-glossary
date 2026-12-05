@@ -28745,3 +28745,12 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 별점 다섯 개 줬어=Saya memberikannya lima bintang
 여기 맛집이래=Mereka mengatakan tempat ini terkenal dengan makanan yang sedap
 리뷰만 보고 왔는데 별로네=Saya datang kerana ulasan, tetapi ia tidak begitu baik
+
+# --- 대화 812: 메신저 자주 쓰는 말 692 (소개팅) (2026-12-05) ---
+소개팅 해 줄까=Adakah anda mahu saya menetapkan anda dengan seseorang?
+소개팅 어땠어=Bagaimana tarikh buta anda?
+그 사람한테 끌리지 않아=Saya tidak tertarik dengan orang itu
+대화가 잘 통했어=Kami bercakap dengan mudah dan bergaul dengan baik
+사진이랑 너무 달라=Mereka kelihatan sangat berbeza daripada foto mereka
+한 번 더 만나 볼까=Patutkah saya berjumpa dengan mereka sekali lagi?
+첫인상이 좋았어=Kesan pertama saya adalah baik
