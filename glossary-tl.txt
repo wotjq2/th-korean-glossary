@@ -25611,3 +25611,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 지난번에 빌린 돈 보냈어=Ipinadala ko sa iyo ang perang hiniram ko noong nakaraan
 월급 들어오면 줄게=Ibibigay ko sa iyo kapag nabayaran na ako
 돈 계산 나중에 하자=Ayusin natin ang pera mamaya
+
+# --- 대화 972: 메신저 자주 쓰는 말 852 (노래방) (2026-12-05) ---
+이 노래 불러 줘=Kantahan mo ako ng kantang ito
+마이크 줘=Ibigay mo sa akin ang mikropono
+한 시간 연장하자=Mag-extend tayo ng isa pang oras

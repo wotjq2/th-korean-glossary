@@ -57101,3 +57101,9 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 지난번에 빌린 돈 보냈어=Saya mengirimi Anda uang yang saya pinjam terakhir kali
 월급 들어오면 줄게=Saya akan memberikannya kepada Anda ketika saya dibayar
 돈 계산 나중에 하자=Mari kita urutkan uangnya nanti
+
+# --- 대화 972: 메신저 자주 쓰는 말 852 (노래방) (2026-12-05) ---
+이 노래 불러 줘=Nyanyikan lagu ini untukku
+마이크 줘=Berikan aku mikrofonnya
+나 노래 못해=Saya tidak bisa bernyanyi
+한 시간 연장하자=Mari kita perpanjang satu jam lagi

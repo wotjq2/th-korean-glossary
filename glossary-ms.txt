@@ -29852,3 +29852,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 지난번에 빌린 돈 보냈어=Saya menghantar wang yang saya pinjam kali terakhir
 월급 들어오면 줄게=Saya akan memberikannya kepada anda apabila saya dibayar
 돈 계산 나중에 하자=Biar kami selesaikan wang itu nanti
+
+# --- 대화 972: 메신저 자주 쓰는 말 852 (노래방) (2026-12-05) ---
+이 노래 불러 줘=Nyanyikan lagu ini untuk saya
+마이크 줘=Berikan saya mikrofon
+나 노래 못해=Saya tidak boleh menyanyi

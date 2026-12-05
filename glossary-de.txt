@@ -43586,3 +43586,9 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 지난번에 빌린 돈 보냈어=Ich habe dir das Geld geschickt, das ich mir letztes Mal geliehen habe
 월급 들어오면 줄게=Ich gebe es dir, wenn ich bezahlt werde
 돈 계산 나중에 하자=Lass uns das Geld später regeln
+
+# --- 대화 972: 메신저 자주 쓰는 말 852 (노래방) (2026-12-05) ---
+이 노래 불러 줘=Singe dieses Lied für mich
+마이크 줘=Gib mir das Mikrofon
+나 노래 못해=Ich kann nicht singen
+한 시간 연장하자=Lassen Sie uns noch eine Stunde verlängern

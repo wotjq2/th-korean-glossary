@@ -72693,3 +72693,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 지난번에 빌린 돈 보냈어=I sent you the money I borrowed last time
 월급 들어오면 줄게=I'll give it to you when I get paid
 돈 계산 나중에 하자=Let us sort out the money later
+
+# --- 대화 972: 메신저 자주 쓰는 말 852 (노래방) (2026-12-05) ---
+이 노래 불러 줘=Sing this song for me
+마이크 줘=Give me the microphone
+나 노래 못해=I can't sing
+한 시간 연장하자=Let's extend for another hour

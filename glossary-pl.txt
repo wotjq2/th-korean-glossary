@@ -42331,3 +42331,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 # --- 대화 971: 메신저 자주 쓰는 말 851 (돈 빌리기) (2026-12-05) ---
 지난번에 빌린 돈 보냈어=Wysłałem ci pieniądze, które pożyczyłem ostatnim razem
 돈 계산 나중에 하자=Później rozliczymy pieniądze
+
+# --- 대화 972: 메신저 자주 쓰는 말 852 (노래방) (2026-12-05) ---
+이 노래 불러 줘=Zaśpiewaj mi tę piosenkę
+마이크 줘=Daj mi mikrofon
+나 노래 못해=Nie umiem śpiewać
+한 시간 연장하자=Przedłużmy o kolejną godzinę

@@ -60011,3 +60011,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 지난번에 빌린 돈 보냈어=Tôi đã gửi cho bạn số tiền tôi mượn lần trước
 월급 들어오면 줄게=Tôi sẽ đưa nó cho bạn khi tôi được trả tiền
 돈 계산 나중에 하자=Hãy để chúng tôi sắp xếp tiền sau
+
+# --- 대화 972: 메신저 자주 쓰는 말 852 (노래방) (2026-12-05) ---
+이 노래 불러 줘=Hát bài hát này cho tôi
+마이크 줘=Đưa micro cho tôi
+나 노래 못해=tôi không thể hát
+한 시간 연장하자=Hãy kéo dài thêm một giờ nữa
