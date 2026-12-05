@@ -60662,3 +60662,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 그냥 버스 타지 뭐=Ồ, tôi sẽ đi xe buýt
 지갑을 두고 왔지 뭐야=Cuối cùng tôi đã để lại ví của mình
 다음에 또 오지 뭐=Chúng ta có thể quay lại lần sau
+
+# --- 대화 1079: 메신저 자주 쓰는 말 959 (~ㄴ다니) (2026-12-05) ---
+벌써 끝났다니 아쉽다=Tôi buồn vì nó đã kết thúc rồi
+네가 결혼한다니 믿기지 않아=Tôi không thể tin được là bạn sắp kết hôn
+그 사람이 그랬다니 놀랍다=Tôi ngạc nhiên là người đó đã làm điều đó
+혼자 다 했다니 대단하다=Bạn đã tự mình làm tất cả? Tuyệt vời
