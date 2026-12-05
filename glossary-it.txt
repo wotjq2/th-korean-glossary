@@ -41881,3 +41881,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 연기가 나요=C'è fumo
 화재 경보가 울렸어=È scattato l'allarme antincendio
 젖은 수건으로 입을 막아=Copriti la bocca con un asciugamano bagnato
+
+# --- 대화 1286: 메신저 자주 쓰는 말 1166 (응급실) (2026-12-06) ---
+응급실이 어디예요=Dov'è il pronto soccorso?
+얼마나 기다려야 해요=Quanto tempo devo aspettare?
+열이 40도까지 올랐어요=La febbre salì fino a 40 gradi
+보호자 분 계세요=C'è un membro della famiglia o un tutore qui?
+다리가 부러진 것 같아요=Penso che la mia gamba sia rotta

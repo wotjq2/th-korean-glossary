@@ -62196,3 +62196,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 연기가 나요=Có khói
 화재 경보가 울렸어=Chuông báo cháy đã tắt
 젖은 수건으로 입을 막아=Che miệng bằng khăn ướt
+
+# --- 대화 1286: 메신저 자주 쓰는 말 1166 (응급실) (2026-12-06) ---
+응급실이 어디예요=Phòng cấp cứu ở đâu?
+얼마나 기다려야 해요=Tôi phải đợi bao lâu?
+열이 40도까지 올랐어요=Sốt lên tới 40 độ
+보호자 분 계세요=Có thành viên gia đình hoặc người giám hộ ở đây không?
+다리가 부러진 것 같아요=Tôi nghĩ chân tôi bị gãy

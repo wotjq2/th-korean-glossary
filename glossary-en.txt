@@ -74949,3 +74949,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 연기가 나요=There is smoke
 화재 경보가 울렸어=The fire alarm went off
 젖은 수건으로 입을 막아=Cover your mouth with a wet towel
+
+# --- 대화 1286: 메신저 자주 쓰는 말 1166 (응급실) (2026-12-06) ---
+응급실이 어디예요=Where is the emergency room?
+얼마나 기다려야 해요=How long do I have to wait?
+열이 40도까지 올랐어요=The fever went up to 40 degrees
+보호자 분 계세요=Is there a family member or guardian here?
+다리가 부러진 것 같아요=I think my leg is broken

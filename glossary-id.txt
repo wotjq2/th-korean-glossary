@@ -59283,3 +59283,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 연기가 나요=Ada asap
 화재 경보가 울렸어=Alarm kebakaran berbunyi
 젖은 수건으로 입을 막아=Tutupi mulut Anda dengan handuk basah
+
+# --- 대화 1286: 메신저 자주 쓰는 말 1166 (응급실) (2026-12-06) ---
+응급실이 어디예요=Di mana ruang gawat darurat?
+얼마나 기다려야 해요=Berapa lama saya harus menunggu?
+열이 40도까지 올랐어요=Demamnya naik hingga 40 derajat
+보호자 분 계세요=Apakah ada anggota keluarga atau wali di sini?
+다리가 부러진 것 같아요=Saya pikir kaki saya patah

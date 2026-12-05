@@ -27769,3 +27769,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 연기가 나요=May usok
 화재 경보가 울렸어=Tumunog ang alarma ng sunog
 젖은 수건으로 입을 막아=Takpan ang iyong bibig ng basang tuwalya
+
+# --- 대화 1286: 메신저 자주 쓰는 말 1166 (응급실) (2026-12-06) ---
+응급실이 어디예요=Nasaan ang emergency room?
+얼마나 기다려야 해요=Gaano katagal ako maghihintay?
+열이 40도까지 올랐어요=Umabot sa 40 degrees ang lagnat
+보호자 분 계세요=Mayroon bang miyembro ng pamilya o tagapag-alaga dito?
+다리가 부러진 것 같아요=Nabali yata ang paa ko

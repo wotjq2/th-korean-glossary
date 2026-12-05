@@ -44532,3 +44532,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 연기가 나요=Jest dym
 화재 경보가 울렸어=Włączył się alarm pożarowy
 젖은 수건으로 입을 막아=Zakryj usta mokrym ręcznikiem
+
+# --- 대화 1286: 메신저 자주 쓰는 말 1166 (응급실) (2026-12-06) ---
+응급실이 어디예요=Gdzie jest pogotowie?
+얼마나 기다려야 해요=Jak długo muszę czekać?
+열이 40도까지 올랐어요=Gorączka wzrosła do 40 stopni
+보호자 분 계세요=Czy jest tu ktoś z rodziny lub opiekun?
+다리가 부러진 것 같아요=Myślę, że moja noga jest złamana
