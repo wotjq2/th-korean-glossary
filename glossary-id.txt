@@ -58961,3 +58961,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 호텔은 항공사에서 제공해 주나요=Apakah maskapai penerbangan menyediakan hotel?
 환승 비행기를 놓쳤어요=Saya ketinggalan penerbangan lanjutan
 탑승구가 바뀌었대요=Mereka bilang gerbang keberangkatan telah berubah
+
+# --- 대화 1243: 메신저 자주 쓰는 말 1123 (그림 그리기) (2026-12-06) ---
+너 그림 진짜 잘 그린다=Kamu sangat pandai menggambar
+요즘 그림 배우고 있어=Saya sedang belajar menggambar hari ini
+이거 내가 그렸어=Saya sendiri yang menggambarnya
+색칠하는 게 제일 재밌어=Mewarnai adalah bagian yang paling menyenangkan
+그림 그리면 마음이 편해져=Menggambar membuatku merasa tenang
+연필로 스케치부터 해=Mulailah dengan membuat sketsa dengan pensil
