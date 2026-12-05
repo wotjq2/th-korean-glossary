@@ -43789,3 +43789,6 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 밥 먹으면서 보자=Schauen wir es uns beim Essen an
 음악 들으면서 공부해=Ich lerne, während ich Musik höre
 일하면서 학교 다녀=Ich gehe während der Arbeit zur Schule
+
+# --- 대화 1005: 메신저 자주 쓰는 말 885 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-05) ---
+화낼래야 화낼 수가 없어=Auch wenn ich wütend sein wollte, ich kann es einfach nicht

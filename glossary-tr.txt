@@ -36463,3 +36463,6 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 밥 먹으면서 보자=Yemek yerken izleyelim
 음악 들으면서 공부해=Müzik dinlerken ders çalışıyorum
 일하면서 학교 다녀=Çalışırken okula gidiyorum
+
+# --- 대화 1005: 메신저 자주 쓰는 말 885 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-05) ---
+화낼래야 화낼 수가 없어=Kızmak istesem de yapamıyorum

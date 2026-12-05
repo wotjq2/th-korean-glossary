@@ -42528,3 +42528,6 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 밥 먹으면서 보자=Obejrzyjmy to podczas jedzenia
 음악 들으면서 공부해=Uczę się słuchając muzyki
 일하면서 학교 다녀=Chodzę do szkoły, pracując
+
+# --- 대화 1005: 메신저 자주 쓰는 말 885 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-05) ---
+화낼래야 화낼 수가 없어=Nawet gdybym chciała się złościć, po prostu nie mogę

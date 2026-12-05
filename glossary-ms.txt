@@ -30055,3 +30055,6 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 밥 먹으면서 보자=Jom tonton sambil makan
 음악 들으면서 공부해=Saya belajar sambil mendengar muzik
 일하면서 학교 다녀=Saya pergi ke sekolah sambil bekerja
+
+# --- 대화 1005: 메신저 자주 쓰는 말 885 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-05) ---
+화낼래야 화낼 수가 없어=Walaupun saya mahu marah, saya tidak boleh

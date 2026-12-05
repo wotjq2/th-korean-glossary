@@ -60215,3 +60215,6 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 밥 먹으면서 보자=Hãy xem nó trong khi chúng ta ăn
 음악 들으면서 공부해=Tôi vừa học vừa nghe nhạc
 일하면서 학교 다녀=Tôi đi học trong khi làm việc
+
+# --- 대화 1005: 메신저 자주 쓰는 말 885 (~ㄹ래야 ~ㄹ 수가 없어) (2026-12-05) ---
+화낼래야 화낼 수가 없어=Dù muốn nổi giận nhưng tôi cũng không thể
