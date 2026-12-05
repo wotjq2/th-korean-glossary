@@ -46249,3 +46249,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 아기가 벌써 한 살이야=Das Baby ist bereits ein Jahr alt
 금반지 하나 준비했어=Ich habe einen goldenen Ring vorbereitet
 아기 한복 너무 귀엽다=Der Hanbok des Babys ist so süß
+
+# --- 대화 1345: 메신저 자주 쓰는 말 1225 (아파트 관리비) (2026-12-06) ---
+관리비가 너무 많이 나왔어=Die Wartungsgebühr für die Wohnung fiel sehr hoch aus
+관리비는 매달 내요=Die Wartungsgebühr zahle ich jeden Monat
+이번 달 난방비가 많이 나왔어=Die Heizkostenrechnung war diesen Monat hoch
+경비실에 택배 맡겨 주세요=Bitte hinterlassen Sie das Paket beim Wachmann

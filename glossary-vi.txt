@@ -62651,3 +62651,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 아기가 벌써 한 살이야=Bé đã được một tuổi rồi
 금반지 하나 준비했어=Tôi đã chuẩn bị sẵn một chiếc nhẫn vàng
 아기 한복 너무 귀엽다=Hanbok của bé dễ thương quá
+
+# --- 대화 1345: 메신저 자주 쓰는 말 1225 (아파트 관리비) (2026-12-06) ---
+관리비가 너무 많이 나왔어=Phí bảo trì căn hộ thực sự cao
+관리사무소에 물어볼게=Tôi sẽ hỏi văn phòng quản lý
+관리비는 매달 내요=Mình đóng phí bảo trì hàng tháng
+이번 달 난방비가 많이 나왔어=Hóa đơn sưởi ấm tháng này cao
+경비실에 택배 맡겨 주세요=Vui lòng để lại gói hàng cho nhân viên bảo vệ

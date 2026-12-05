@@ -38904,3 +38904,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 아기가 벌써 한 살이야=Bebek zaten bir yaşında
 금반지 하나 준비했어=Altın bir yüzüğüm hazır
 아기 한복 너무 귀엽다=Bebeğin hanbok'u çok tatlı
+
+# --- 대화 1345: 메신저 자주 쓰는 말 1225 (아파트 관리비) (2026-12-06) ---
+관리비가 너무 많이 나왔어=Apartman bakım ücreti gerçekten yüksek çıktı
+관리사무소에 물어볼게=Yönetim ofisine soracağım
+관리비는 매달 내요=Her ay bakım ücretini ödüyorum
+이번 달 난방비가 많이 나왔어=Bu ay ısınma faturası yüksek geldi
+경비실에 택배 맡겨 주세요=Lütfen paketi güvenlik görevlisine bırakın.
