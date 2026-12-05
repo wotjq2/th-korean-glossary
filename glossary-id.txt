@@ -58376,3 +58376,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 공부한답시고 책상에 앉아서 휴대폰만 봤어=Saya duduk di meja saya untuk belajar tetapi hanya melihat ponsel saya
 다이어트한답시고 굶다가 폭식했어=Saya melewatkan waktu makan untuk diet dan akhirnya makan terlalu banyak
 아빠가 고친답시고 더 망가뜨렸어=Ayah mencoba memperbaikinya dan semakin merusaknya
+
+# --- 대화 1165: 메신저 자주 쓰는 말 1045 (~다 말고) (2026-12-06) ---
+말하다 말고 왜 그래=Mengapa Anda berhenti bicara di tengah jalan?
+자다 말고 일어났어=Saya terbangun di tengah malam
+일하다 말고 전화를 받았어=Saya berhenti bekerja untuk menjawab telepon
+영화 보다 말고 잠들었어=Saya tertidur di tengah-tengah film
+샤워하다 말고 나왔어=Saya berhenti mandi di tengah jalan dan keluar

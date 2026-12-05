@@ -37548,3 +37548,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 공부한답시고 책상에 앉아서 휴대폰만 봤어=Ders çalışmak için masama oturdum ama sadece telefonuma baktım
 다이어트한답시고 굶다가 폭식했어=Diyetim için öğünleri atladım ve çok fazla yemek yemeye başladım
 아빠가 고친답시고 더 망가뜨렸어=Babam tamir etmeye çalıştı ama daha da kırdı
+
+# --- 대화 1165: 메신저 자주 쓰는 말 1045 (~다 말고) (2026-12-06) ---
+말하다 말고 왜 그래=Neden yarı yolda konuşmayı bıraktın?
+자다 말고 일어났어=Gecenin ortasında uyandım
+일하다 말고 전화를 받았어=Telefona cevap vermek için çalışmayı bıraktım
+영화 보다 말고 잠들었어=Filmin ortasında uyuyakaldım
+샤워하다 말고 나왔어=Yarısında duş almayı bıraktım ve dışarı çıktım

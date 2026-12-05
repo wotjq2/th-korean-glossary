@@ -40969,3 +40969,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 공부한답시고 책상에 앉아서 휴대폰만 봤어=Mi sono seduto alla scrivania per studiare ma guardavo solo il telefono
 다이어트한답시고 굶다가 폭식했어=Ho saltato i pasti per la mia dieta e ho finito per mangiare troppo
 아빠가 고친답시고 더 망가뜨렸어=Papà ha provato ad aggiustarlo e l'ha rotto ancora di più
+
+# --- 대화 1165: 메신저 자주 쓰는 말 1045 (~다 말고) (2026-12-06) ---
+말하다 말고 왜 그래=Perché hai smesso di parlare a metà?
+자다 말고 일어났어=Mi sono svegliato nel cuore della notte
+일하다 말고 전화를 받았어=Ho smesso di lavorare per rispondere al telefono
+영화 보다 말고 잠들었어=Mi sono addormentato a metà del film
+샤워하다 말고 나왔어=Ho smesso di farmi la doccia a metà e sono uscito
