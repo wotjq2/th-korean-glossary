@@ -36582,3 +36582,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 술 마실 때마다 후회해=Her içtiğimde pişman oluyorum
 한국에 갈 때마다 살쪄=Kore'ye her gidişimde kilo alıyorum
 거울 볼 때마다 한숨 나와=Aynaya her baktığımda iç çekiyorum
+
+# --- 대화 1026: 메신저 자주 쓰는 말 906 (~는데도) (2026-12-05) ---
+약을 먹었는데도 안 나아=İlaç aldım ama hâlâ iyileşemedim
+열심히 했는데도 떨어졌어=Çok çalışmama rağmen başarısız oldum
+일찍 나왔는데도 늦었어=Erken çıkmama rağmen geç kaldım
+말했는데도 안 들어=Söylediğim halde dinlemiyorlar

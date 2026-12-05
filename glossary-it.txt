@@ -39992,3 +39992,9 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 술 마실 때마다 후회해=Me ne pento ogni volta che bevo
 한국에 갈 때마다 살쪄=Ingrasso ogni volta che vado in Corea
 거울 볼 때마다 한숨 나와=Sospiro ogni volta che mi guardo allo specchio
+
+# --- 대화 1026: 메신저 자주 쓰는 말 906 (~는데도) (2026-12-05) ---
+약을 먹었는데도 안 나아=Ho preso la medicina, ma non sto ancora meglio
+열심히 했는데도 떨어졌어=Ho fallito anche se ho lavorato duro
+일찍 나왔는데도 늦었어=Ho fatto tardi anche se sono partito presto
+말했는데도 안 들어=Anche se gliel'ho detto, non ascoltano

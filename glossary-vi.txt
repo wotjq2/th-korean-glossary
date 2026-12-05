@@ -60336,3 +60336,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 술 마실 때마다 후회해=Tôi hối hận mỗi lần uống rượu
 한국에 갈 때마다 살쪄=Tôi tăng cân mỗi lần đến Hàn Quốc
 거울 볼 때마다 한숨 나와=Tôi thở dài mỗi khi nhìn vào gương
+
+# --- 대화 1026: 메신저 자주 쓰는 말 906 (~는데도) (2026-12-05) ---
+약을 먹었는데도 안 나아=Tôi đã uống thuốc nhưng vẫn không khá hơn
+열심히 했는데도 떨어졌어=Tôi đã thất bại mặc dù tôi đã làm việc chăm chỉ
+일찍 나왔는데도 늦었어=Tôi đã đến muộn mặc dù tôi đã về sớm
+말했는데도 안 들어=Dù tôi đã nói với họ nhưng họ cũng không nghe.

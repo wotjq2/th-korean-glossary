@@ -67233,3 +67233,9 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 술 마실 때마다 후회해=Je le regrette à chaque fois que je bois
 한국에 갈 때마다 살쪄=Je prends du poids à chaque fois que je vais en Corée
 거울 볼 때마다 한숨 나와=Je soupire à chaque fois que je me regarde dans le miroir
+
+# --- 대화 1026: 메신저 자주 쓰는 말 906 (~는데도) (2026-12-05) ---
+약을 먹었는데도 안 나아=J'ai pris des médicaments, mais je ne vais toujours pas mieux
+열심히 했는데도 떨어졌어=J'ai échoué même si j'ai travaillé dur
+일찍 나왔는데도 늦었어=J'étais en retard même si je suis parti tôt
+말했는데도 안 들어=Même si je leur ai dit, ils n'écoutent pas
