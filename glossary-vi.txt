@@ -59285,3 +59285,9 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 아직 화 안 풀렸어=Tôi vẫn còn tức giận
 우리 대화 좀 하자=Chúng ta hãy nói chuyện
 부부싸움은 칼로 물 베기래=Người ta nói vợ chồng cãi nhau không bao giờ kéo dài
+
+# --- 대화 858: 메신저 자주 쓰는 말 738 (~채로) (2026-12-05) ---
+신발 신은 채로 들어오지 마=Đừng đi giày vào
+불 켠 채로 잤어=Tôi ngủ với đèn vẫn sáng
+문 열어 둔 채로 나왔어=Tôi rời đi với cánh cửa mở
+창문 열어 둔 채로 외출했어=Tôi đi ra ngoài với cửa sổ mở
