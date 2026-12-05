@@ -42423,3 +42423,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 마지막 희망마저 사라졌어=Até minha última esperança se foi
 이름마저 까먹었어=até esqueci o nome
 휴대폰마저 꺼졌어=Até meu telefone desligou
+
+# --- 대화 1104: 메신저 자주 쓰는 말 984 (~ㄴ지 알아?) (2026-12-05) ---
+지금 몇 시인지 알아=Você sabe que horas são?
+내가 얼마나 걱정했는지 알아=Você sabe o quanto eu estava preocupado?
+이게 얼마인지 알아=Você sabe quanto isso custa?
+그 사람이 누군지 알아=Você sabe quem é essa pessoa?
+거기 어떻게 가는지 알아=Você sabe como chegar lá?
