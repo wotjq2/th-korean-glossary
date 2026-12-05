@@ -39062,3 +39062,11 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 울고 나니까 좀 나아=Mi sento un po' meglio dopo aver pianto
 끝내고 나니까 허전하다=Adesso che è finita mi sento un po' vuota
 씻고 나니까 개운해=Mi sento riposato dopo aver lavato i piatti
+
+# --- 대화 878: 메신저 자주 쓰는 말 758 (분실·도난) (2026-12-05) ---
+지갑 도둑맞았어요=Il mio portafoglio è stato rubato
+가방을 택시에 두고 내렸어요=Ho lasciato la borsa nel taxi
+경찰에 신고해야 돼요=Devo denunciarlo alla polizia?
+카드 정지해야겠다=Devo bloccare la mia carta
+CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della telecamera di sicurezza?
+찾으면 연락 주세요=Per favore contattami se lo trovi

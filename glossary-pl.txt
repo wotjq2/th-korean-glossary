@@ -41743,3 +41743,11 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 울고 나니까 좀 나아=Po płaczu czuję się trochę lepiej
 끝내고 나니까 허전하다=Teraz, kiedy to się skończyło, czuję się trochę pusty
 씻고 나니까 개운해=Po umyciu czuję się odświeżony
+
+# --- 대화 878: 메신저 자주 쓰는 말 758 (분실·도난) (2026-12-05) ---
+지갑 도둑맞았어요=Skradziono mi portfel
+가방을 택시에 두고 내렸어요=Zostawiłem torbę w taksówce
+경찰에 신고해야 돼요=Czy muszę to zgłosić na policję?
+카드 정지해야겠다=Muszę zablokować moją kartę
+CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer ochrony?
+찾으면 연락 주세요=Proszę o kontakt, jeśli go znajdziesz

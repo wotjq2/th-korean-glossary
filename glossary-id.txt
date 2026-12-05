@@ -56501,3 +56501,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 울고 나니까 좀 나아=Saya merasa sedikit lebih baik setelah menangis
 끝내고 나니까 허전하다=Sekarang setelah semuanya berakhir, aku merasa agak hampa
 씻고 나니까 개운해=Saya merasa segar setelah mandi
+
+# --- 대화 878: 메신저 자주 쓰는 말 758 (분실·도난) (2026-12-05) ---
+지갑 도둑맞았어요=Dompet saya dicuri
+가방을 택시에 두고 내렸어요=Aku meninggalkan tasku di dalam taksi
+경찰에 신고해야 돼요=Apakah saya perlu melaporkannya ke polisi?
+카드 정지해야겠다=Saya perlu memblokir kartu saya
+CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keamanan?
+찾으면 연락 주세요=Silakan hubungi saya jika Anda menemukannya

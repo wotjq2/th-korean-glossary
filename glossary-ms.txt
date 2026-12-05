@@ -29245,3 +29245,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 울고 나니까 좀 나아=Saya berasa lebih baik selepas menangis
 끝내고 나니까 허전하다=Sekarang dah habis, aku rasa macam hampa
 씻고 나니까 개운해=Saya berasa segar selepas mencuci
+
+# --- 대화 878: 메신저 자주 쓰는 말 758 (분실·도난) (2026-12-05) ---
+지갑 도둑맞았어요=Dompet saya telah dicuri
+가방을 택시에 두고 내렸어요=Saya tinggalkan beg saya di dalam teksi
+경찰에 신고해야 돼요=Adakah saya perlu melaporkannya kepada polis?
+카드 정지해야겠다=Saya perlu menyekat kad saya
+CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera keselamatan?
+찾으면 연락 주세요=Sila hubungi saya jika anda menemuinya

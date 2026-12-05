@@ -35666,3 +35666,11 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 울고 나니까 좀 나아=Ağladıktan sonra biraz daha iyi hissediyorum
 끝내고 나니까 허전하다=Artık bitti, kendimi biraz boş hissediyorum
 씻고 나니까 개운해=Yıkandıktan sonra kendimi yenilenmiş hissediyorum
+
+# --- 대화 878: 메신저 자주 쓰는 말 758 (분실·도난) (2026-12-05) ---
+지갑 도둑맞았어요=Cüzdanım çalındı
+가방을 택시에 두고 내렸어요=Çantamı takside bıraktım
+경찰에 신고해야 돼요=Bunu polise bildirmem gerekiyor mu?
+카드 정지해야겠다=Kartımı bloke etmem gerekiyor
+CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol edebilir misiniz?
+찾으면 연락 주세요=Bulursanız lütfen benimle iletişime geçin

@@ -25028,3 +25028,11 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 먹고 나니까 졸려=Inaantok ako pagkatapos kumain
 울고 나니까 좀 나아=Medyo gumaan ang pakiramdam ko pagkatapos umiyak
 끝내고 나니까 허전하다=Ngayong tapos na, parang wala akong laman
+
+# --- 대화 878: 메신저 자주 쓰는 말 758 (분실·도난) (2026-12-05) ---
+지갑 도둑맞았어요=Ninakaw ang wallet ko
+가방을 택시에 두고 내렸어요=Naiwan ko yung bag ko sa taxi
+경찰에 신고해야 돼요=Kailangan ko bang i-report ito sa pulis?
+카드 정지해야겠다=Kailangan kong i-block ang card ko
+CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng security camera?
+찾으면 연락 주세요=Mangyaring makipag-ugnayan sa akin kung mahanap mo ito
