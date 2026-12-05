@@ -55802,3 +55802,13 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 오늘 재택이야=Saya bekerja dari rumah hari ini
 연봉 협상 잘 됐어=Negosiasi gaji saya berjalan dengan baik
 출근하자마자 퇴근하고 싶다=Saya ingin pulang segera setelah saya sampai di tempat kerja
+
+# --- 대화 790: 메신저 자주 쓰는 말 670 (노래방) (2026-12-05) ---
+네 18번 불러 봐=Nyanyikan lagu favorit Anda
+마이크 좀 넘겨 줘=Berikan aku mikrofonnya
+점수 몇 점 나왔어=Berapa skor yang kamu peroleh?
+시간 추가할까=Haruskah kita menambah waktu lagi?
+고음이 안 올라가=Aku tidak bisa mencapai nada tinggi
+음정이 하나도 안 맞아=Aku bernyanyi sepenuhnya tidak selaras
+이 노래 같이 부르자=Mari kita nyanyikan lagu ini bersama-sama
+목 다 쉬었어=Suaraku serak
