@@ -38243,3 +38243,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 허리가 안 좋아서 침 맞았어=Sırtım ağrıyordu, bu yüzden akupunktur yaptırdım
 한약은 하루에 몇 번 먹어요=Bu bitkisel ilacı günde kaç kez almalıyım?
 한의원 예약했어=Kore tıbbı kliniğinden randevu aldım
+
+# --- 대화 1258: 메신저 자주 쓰는 말 1138 (문구점) (2026-12-06) ---
+볼펜 어디 있어요=Tükenmez kalemler nerede?
+공책 두 권 주세요=Lütfen bana iki defter ver
+테이프 있어요=Kasetiniz var mı?
+풀이랑 가위도 필요해=Ayrıca yapıştırıcı ve makasa da ihtiyacım var
+포장지도 팔아요=Ambalaj kağıdı da mı satıyorsunuz?
+이 펜 리필 있어요=Bu kalemin yedekleri var mı?

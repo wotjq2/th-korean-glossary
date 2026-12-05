@@ -68913,3 +68913,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 침 맞으면 아파=Est-ce que l'acupuncture fait mal ?
 한약은 하루에 몇 번 먹어요=Combien de fois par jour dois-je prendre ce médicament à base de plantes ?
 한의원 예약했어=J'ai pris rendez-vous à la clinique de médecine coréenne
+
+# --- 대화 1258: 메신저 자주 쓰는 말 1138 (문구점) (2026-12-06) ---
+볼펜 어디 있어요=Où sont les stylos à bille ?
+공책 두 권 주세요=S'il vous plaît, donnez-moi deux cahiers
+테이프 있어요=Avez-vous du ruban adhésif ?
+풀이랑 가위도 필요해=J'ai aussi besoin de colle et de ciseaux
+포장지도 팔아요=Vendez-vous aussi du papier d'emballage ?
+이 펜 리필 있어요=Avez-vous des recharges pour ce stylo ?

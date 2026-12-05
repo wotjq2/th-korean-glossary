@@ -43578,3 +43578,11 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 침 맞으면 아파=Fazer acupuntura dói?
 한약은 하루에 몇 번 먹어요=Quantas vezes por dia devo tomar este medicamento fitoterápico?
 한의원 예약했어=Marquei uma consulta na clínica de medicina coreana
+
+# --- 대화 1258: 메신저 자주 쓰는 말 1138 (문구점) (2026-12-06) ---
+볼펜 어디 있어요=Onde estão as canetas esferográficas?
+공책 두 권 주세요=Por favor, me dê dois cadernos
+테이프 있어요=Você tem fita?
+풀이랑 가위도 필요해=Também preciso de cola e tesoura
+포장지도 팔아요=Você vende papel de embrulho também?
+이 펜 리필 있어요=Você tem recargas para esta caneta?

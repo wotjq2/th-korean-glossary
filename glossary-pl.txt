@@ -44323,3 +44323,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 침 맞으면 아파=Czy wykonanie akupunktury boli?
 한약은 하루에 몇 번 먹어요=Ile razy dziennie powinienem zażywać ten lek ziołowy?
 한의원 예약했어=Zarezerwowałem wizytę w klinice medycyny koreańskiej
+
+# --- 대화 1258: 메신저 자주 쓰는 말 1138 (문구점) (2026-12-06) ---
+볼펜 어디 있어요=Gdzie są długopisy?
+공책 두 권 주세요=Proszę, daj mi dwa zeszyty
+테이프 있어요=Czy masz taśmę?
+풀이랑 가위도 필요해=Potrzebuję też kleju i nożyczek
+포장지도 팔아요=Czy sprzedajecie też papier pakowy?
+이 펜 리필 있어요=Czy posiadacie Państwo wkłady do tego pióra?

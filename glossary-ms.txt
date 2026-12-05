@@ -31835,3 +31835,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 침 맞으면 아파=Adakah mendapat akupunktur menyakitkan?
 한약은 하루에 몇 번 먹어요=Berapa kali sehari saya perlu makan jamu ini?
 한의원 예약했어=Saya menempah temujanji di klinik perubatan Korea
+
+# --- 대화 1258: 메신저 자주 쓰는 말 1138 (문구점) (2026-12-06) ---
+볼펜 어디 있어요=Di manakah pen bola mata?
+공책 두 권 주세요=Tolong berikan saya dua buku nota
+테이프 있어요=Adakah anda mempunyai pita?
+풀이랑 가위도 필요해=Saya juga memerlukan gam dan gunting
+포장지도 팔아요=Adakah anda menjual kertas pembalut juga?
+이 펜 리필 있어요=Adakah anda mempunyai isi semula untuk pen ini?
