@@ -60405,3 +60405,12 @@ PC방 가자=Ayo main game di warnet
 털이 너무 많이 빠져=Ia melepaskan begitu banyak bulu
 모래 갈아 줘야 돼=Saya perlu mengganti kotoran kucing
 골골송 부르고 있어=Kucing itu mendengkur
+
+# --- 대화 1432: 메신저 자주 쓰는 말 1312 (강아지 산책) (2026-12-06) ---
+강아지 산책시키고 올게=Aku akan mengajak anjing jalan-jalan
+목줄 꼭 해 주세요=Harap ikat anjing Anda
+이 강아지 물어요=Apakah anjing ini menggigit?
+만져 봐도 돼요=Bolehkah saya mengelusnya?
+배변 봉투 챙겼어=Apakah Anda membawa tas kotoran?
+산책 가자고 하면 엄청 좋아해=Anjing itu menjadi gila karena gembira ketika saya menyuruh kita jalan-jalan
+다른 개만 보면 짖어=Anjing itu menggonggong setiap kali melihat anjing lain
