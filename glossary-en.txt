@@ -72734,3 +72734,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 내일부터 일찍 일어나야지=I'm going to get up early from tomorrow
 밥은 먹고 가야지=You should eat before you go
 그럼 내가 참아야지=Then I'll just have to put up with it
+
+# --- 대화 979: 메신저 자주 쓰는 말 859 (~고 말았어) (2026-12-05) ---
+영화 보다가 잠들고 말았어=I fell asleep while watching the movie
+또 충동구매 하고 말았어=I made another impulse purchase
+비밀을 말해 버렸어=I accidentally told the secret
+약속을 깜빡하고 말았어=I completely forgot about our plans

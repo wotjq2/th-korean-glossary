@@ -43625,3 +43625,9 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 이제 가야지=Ich sollte jetzt loslegen
 내일부터 일찍 일어나야지=Ich werde ab morgen früh aufstehen
 밥은 먹고 가야지=Sie sollten essen, bevor Sie gehen
+
+# --- 대화 979: 메신저 자주 쓰는 말 859 (~고 말았어) (2026-12-05) ---
+영화 보다가 잠들고 말았어=Ich bin beim Ansehen des Films eingeschlafen
+또 충동구매 하고 말았어=Ich habe einen weiteren Impulskauf getätigt
+비밀을 말해 버렸어=Ich habe das Geheimnis versehentlich verraten
+약속을 깜빡하고 말았어=Ich habe unsere Pläne völlig vergessen

@@ -60050,3 +60050,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 내일부터 일찍 일어나야지=Tôi sẽ dậy sớm từ ngày mai
 밥은 먹고 가야지=Bạn nên ăn trước khi đi
 그럼 내가 참아야지=Thế thì tôi sẽ phải chịu đựng nó thôi
+
+# --- 대화 979: 메신저 자주 쓰는 말 859 (~고 말았어) (2026-12-05) ---
+영화 보다가 잠들고 말았어=Tôi đã ngủ quên khi đang xem phim
+또 충동구매 하고 말았어=Tôi đã thực hiện một giao dịch mua hàng ngẫu hứng khác
+비밀을 말해 버렸어=Tôi vô tình nói ra bí mật
+약속을 깜빡하고 말았어=Tôi hoàn toàn quên mất kế hoạch của chúng ta

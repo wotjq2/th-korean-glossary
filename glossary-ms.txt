@@ -29891,3 +29891,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 내일부터 일찍 일어나야지=Saya akan bangun awal dari esok
 밥은 먹고 가야지=Anda perlu makan sebelum anda pergi
 그럼 내가 참아야지=Kemudian saya hanya perlu bersabar dengannya
+
+# --- 대화 979: 메신저 자주 쓰는 말 859 (~고 말았어) (2026-12-05) ---
+영화 보다가 잠들고 말았어=Saya tertidur semasa menonton filem
+또 충동구매 하고 말았어=Saya membuat pembelian impuls lagi
+비밀을 말해 버렸어=Saya secara tidak sengaja memberitahu rahsia itu
+약속을 깜빡하고 말았어=Saya benar-benar lupa tentang rancangan kita

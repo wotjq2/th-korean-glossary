@@ -42370,3 +42370,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 내일부터 일찍 일어나야지=Od jutra zamierzam wcześnie wstawać
 밥은 먹고 가야지=Powinieneś zjeść przed wyjazdem
 그럼 내가 참아야지=Wtedy będę musiał to po prostu znieść
+
+# --- 대화 979: 메신저 자주 쓰는 말 859 (~고 말았어) (2026-12-05) ---
+영화 보다가 잠들고 말았어=Oglądając film zasnąłem
+또 충동구매 하고 말았어=Dokonałam kolejnego impulsowego zakupu
+비밀을 말해 버렸어=Przez przypadek wyjawiłem sekret
+약속을 깜빡하고 말았어=Zupełnie zapomniałam o naszych planach
