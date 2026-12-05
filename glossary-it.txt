@@ -41369,3 +41369,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 할머니 약 드실 시간이에요=Nonna, è ora di prendere la medicina
 넘어지지 않게 조심하세요=Per favore, fai attenzione a non cadere
 할머니가 자꾸 깜빡하셔=La nonna continua a dimenticare le cose
+
+# --- 대화 1218: 메신저 자주 쓰는 말 1098 (앱 업데이트·설치) (2026-12-06) ---
+이 앱 어떻게 깔아=Come installo questa app?
+업데이트하고 나서 안 돼=Ha smesso di funzionare dopo l'aggiornamento
+저장 공간이 부족하대=Dice che non c'è abbastanza spazio di archiviazione
+앱을 지웠다가 다시 깔아 봐=Prova a eliminare l'app e a installarla di nuovo
+자동 업데이트 꺼 놨어=Ho disattivato gli aggiornamenti automatici
+최신 버전으로 업데이트해=Aggiornalo all'ultima versione

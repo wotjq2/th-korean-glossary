@@ -45275,3 +45275,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 할머니 약 드실 시간이에요=Oma, es ist Zeit, deine Medizin einzunehmen
 넘어지지 않게 조심하세요=Bitte achten Sie darauf, nicht zu fallen
 할머니가 자꾸 깜빡하셔=Oma vergisst ständig Dinge
+
+# --- 대화 1218: 메신저 자주 쓰는 말 1098 (앱 업데이트·설치) (2026-12-06) ---
+이 앱 어떻게 깔아=Wie installiere ich diese App?
+업데이트하고 나서 안 돼=Nach dem Update funktionierte es nicht mehr
+저장 공간이 부족하대=Es heißt, es sei nicht genügend Speicherplatz vorhanden
+앱을 지웠다가 다시 깔아 봐=Versuchen Sie, die App zu löschen und erneut zu installieren
+자동 업데이트 꺼 놨어=Ich habe automatische Updates deaktiviert
+최신 버전으로 업데이트해=Aktualisieren Sie es auf die neueste Version

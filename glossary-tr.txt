@@ -37944,3 +37944,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 할머니 약 드실 시간이에요=Büyükanne, ilacını alma vaktin geldi
 넘어지지 않게 조심하세요=Lütfen düşmemeye dikkat edin
 할머니가 자꾸 깜빡하셔=Büyükanne bazı şeyleri unutup duruyor
+
+# --- 대화 1218: 메신저 자주 쓰는 말 1098 (앱 업데이트·설치) (2026-12-06) ---
+이 앱 어떻게 깔아=Bu uygulamayı nasıl yüklerim?
+업데이트하고 나서 안 돼=Güncellemeden sonra çalışmayı durdurdu
+저장 공간이 부족하대=Yeterli depolama alanı yok diyor
+앱을 지웠다가 다시 깔아 봐=Uygulamayı silip tekrar yüklemeyi deneyin
+자동 업데이트 꺼 놨어=Otomatik güncellemeleri kapattım
+최신 버전으로 업데이트해=En son sürüme güncelleyin

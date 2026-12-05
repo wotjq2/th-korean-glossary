@@ -58775,3 +58775,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 할머니 약 드실 시간이에요=Nenek, ini waktunya minum obat
 넘어지지 않게 조심하세요=Harap berhati-hati agar tidak terjatuh
 할머니가 자꾸 깜빡하셔=Nenek terus-menerus melupakan banyak hal
+
+# --- 대화 1218: 메신저 자주 쓰는 말 1098 (앱 업데이트·설치) (2026-12-06) ---
+이 앱 어떻게 깔아=Bagaimana cara menginstal aplikasi ini?
+업데이트하고 나서 안 돼=Itu berhenti berfungsi setelah pembaruan
+저장 공간이 부족하대=Dikatakan tidak ada cukup ruang penyimpanan
+앱을 지웠다가 다시 깔아 봐=Coba hapus aplikasi dan pasang kembali
+자동 업데이트 꺼 놨어=Saya mematikan pembaruan otomatis
+최신 버전으로 업데이트해=Perbarui ke versi terbaru
