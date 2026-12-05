@@ -66937,3 +66937,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 다시 하는 수밖에 없어=no me queda otra que hacerlo de nuevo
 솔직하게 말하는 수밖에 없어=No tengo más remedio que ser honesto.
 새로 사는 수밖에 없겠다=Supongo que tendré que comprar uno nuevo.
+
+# --- 대화 965: 메신저 자주 쓰는 말 845 (보나 마나) (2026-12-05) ---
+물어보나 마나 싫다고 할 거야=No es necesario preguntar, dirán que no.
+해 보나 마나야=No tiene sentido ni siquiera intentarlo
+말하나 마나 안 들을 거야=No escucharán de todos modos, lo diga o no.

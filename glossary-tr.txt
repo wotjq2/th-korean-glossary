@@ -36227,3 +36227,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 참는 수밖에 없지=Sadece buna katlanmak zorundayım
 솔직하게 말하는 수밖에 없어=Dürüst olmaktan başka seçeneğim yok
 새로 사는 수밖에 없겠다=Sanırım yeni bir tane almam gerekecek
+
+# --- 대화 965: 메신저 자주 쓰는 말 845 (보나 마나) (2026-12-05) ---
+물어보나 마나 싫다고 할 거야=Sormaya gerek yok, hayır diyecekler
+해 보나 마나야=Denemenin bile bir anlamı yok
+말하나 마나 안 들을 거야=Söylesem de söylemesem de dinlemeyecekler

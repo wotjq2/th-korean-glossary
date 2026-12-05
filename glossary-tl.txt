@@ -25575,3 +25575,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 참는 수밖에 없지=Kailangan ko lang magtiis
 솔직하게 말하는 수밖에 없어=I have no choice but to be honest
 새로 사는 수밖에 없겠다=Kailangan ko yata bumili ng bago
+
+# --- 대화 965: 메신저 자주 쓰는 말 845 (보나 마나) (2026-12-05) ---
+물어보나 마나 싫다고 할 거야=Hindi na kailangang magtanong, sasabihin nilang hindi
+해 보나 마나야=Walang kwenta kahit subukan
+말하나 마나 안 들을 거야=Hindi pa rin sila makikinig, sabihin ko man o hindi

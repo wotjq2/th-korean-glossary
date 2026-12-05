@@ -42298,3 +42298,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 걸어가는 수밖에 없어=Nie pozostaje nam nic innego jak iść pieszo
 다시 하는 수밖에 없어=Nie pozostaje mi nic innego, jak zrobić to jeszcze raz
 새로 사는 수밖에 없겠다=Chyba będę musiał kupić nowy
+
+# --- 대화 965: 메신저 자주 쓰는 말 845 (보나 마나) (2026-12-05) ---
+물어보나 마나 싫다고 할 거야=Nie ma potrzeby pytać, powiedzą nie
+해 보나 마나야=Nie ma sensu nawet próbować
+가 보나 마나 사람 많을 거야=Jasne, że będzie tłoczno
+말하나 마나 안 들을 거야=I tak nie będą mnie słuchać, niezależnie od tego, czy to powiem, czy nie

@@ -59977,3 +59977,7 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 참는 수밖에 없지=Tôi chỉ cần phải chịu đựng nó
 솔직하게 말하는 수밖에 없어=Tôi không có lựa chọn nào khác ngoài thành thật mà nói
 새로 사는 수밖에 없겠다=chắc tôi phải mua cái mới
+
+# --- 대화 965: 메신저 자주 쓰는 말 845 (보나 마나) (2026-12-05) ---
+해 보나 마나야=Cố gắng cũng chẳng ích gì
+말하나 마나 안 들을 거야=Dù sao họ cũng sẽ không nghe, dù tôi có nói hay không

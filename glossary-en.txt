@@ -72656,3 +72656,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 참는 수밖에 없지=I just have to put up with it
 솔직하게 말하는 수밖에 없어=I have no choice but to be honest
 새로 사는 수밖에 없겠다=I guess I'll have to buy a new one
+
+# --- 대화 965: 메신저 자주 쓰는 말 845 (보나 마나) (2026-12-05) ---
+물어보나 마나 싫다고 할 거야=No need to ask, they'll say no
+해 보나 마나야=There's no point even trying
+가 보나 마나 사람 많을 거야=Obviously it'll be crowded
+말하나 마나 안 들을 거야=They won't listen anyway, whether I say it or not
