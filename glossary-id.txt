@@ -59142,3 +59142,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 그나저나 큰일이네=Bagaimanapun, ini adalah masalah besar
 그나저나 그 사람은 요즘 뭐 해=Ngomong-ngomong, apa yang sedang dilakukan orang itu akhir-akhir ini?
 그나저나 언제 이사 가=Ngomong-ngomong, kapan kamu pindah?
+
+# --- 대화 1267: 메신저 자주 쓰는 말 1147 (아무튼) (2026-12-06) ---
+아무튼 잘 됐다=Bagaimanapun, itu berhasil dengan baik
+아무튼 내일 보자=Pokoknya, sampai jumpa besok
+어쨌든 끝났으니까 됐어=Bagaimanapun, ini sudah berakhir, jadi begitulah
+아무튼 조심해서 가=Pokoknya, pulanglah dengan selamat
+아무튼 잘 생각해 봐=Bagaimanapun, pikirkan baik-baik
+어쨌든 내 잘못은 아니야=Bagaimanapun, ini bukan salahku

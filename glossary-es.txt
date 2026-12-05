@@ -69032,3 +69032,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 그나저나 큰일이네=De todos modos, este es un gran problema.
 그나저나 그 사람은 요즘 뭐 해=Por cierto, ¿qué hace esa persona estos días?
 그나저나 언제 이사 가=Por cierto, ¿cuándo te mudas?
+
+# --- 대화 1267: 메신저 자주 쓰는 말 1147 (아무튼) (2026-12-06) ---
+아무튼 잘 됐다=De todos modos, funcionó bien.
+아무튼 내일 보자=De todos modos, nos vemos mañana.
+어쨌든 끝났으니까 됐어=De todos modos, se acabó, así que eso es todo.
+아무튼 잘 생각해 봐=De todos modos, piénsalo bien.
+어쨌든 내 잘못은 아니야=De todos modos no es mi culpa
