@@ -45615,3 +45615,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 간이 하나도 안 돼 있어=Es ist überhaupt nicht gewürzt
 냄비 바닥에 다 눌어붙었어=Alles klebt am Topfboden fest
 이건 버려야겠다=Ich glaube, ich muss das wegwerfen
+
+# --- 대화 1263: 메신저 자주 쓰는 말 1143 (놀이터) (2026-12-06) ---
+순서 지켜야지=Du musst warten, bis du an der Reihe bist
+모래 먹으면 안 돼=Iss den Sand nicht
+시소 같이 타자=Lasst uns gemeinsam Wippe fahren
+손 씻고 간식 먹자=Waschen Sie Ihre Hände und dann lassen Sie uns etwas essen
