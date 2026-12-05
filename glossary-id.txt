@@ -57523,3 +57523,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 여권 사본이 필요해요=Saya memerlukan salinan paspor saya
 체류 기간이 얼마나 돼요=Berapa lama saya bisa tinggal?
 서류가 하나 빠졌어요=Satu dokumen hilang
+
+# --- 대화 1043: 메신저 자주 쓰는 말 923 (오토바이 택시) (2026-12-05) ---
+헬멧 있어요=Apakah Anda punya helm?
+골목 안으로 들어가 주세요=Silakan masuk ke dalam gang
+짐이 있는데 탈 수 있어요=Saya punya bagasi, apakah saya masih bisa berkendara?
+꽉 잡으세요=Pegang erat-erat
+두 명 탈 수 있어요=Bisakah dua orang berkendara?
+오토바이 택시 어디서 타요=Di mana saya bisa naik ojek?

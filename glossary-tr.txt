@@ -36685,3 +36685,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 여권 사본이 필요해요=Pasaportumun bir kopyasına ihtiyacım var
 체류 기간이 얼마나 돼요=Ne kadar kalabilirim?
 서류가 하나 빠졌어요=Bir belge eksik
+
+# --- 대화 1043: 메신저 자주 쓰는 말 923 (오토바이 택시) (2026-12-05) ---
+헬멧 있어요=Kaskın var mı?
+골목 안으로 들어가 주세요=Lütfen ara sokağa girin
+짐이 있는데 탈 수 있어요=Bagajım var, yine de binebilir miyim?
+꽉 잡으세요=sıkı tutun
+두 명 탈 수 있어요=İki kişi binebilir mi?
+오토바이 택시 어디서 타요=Nerede motosiklet taksisine binebilirim?

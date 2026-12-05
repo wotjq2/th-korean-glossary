@@ -26028,3 +26028,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 여권 사본이 필요해요=Kailangan ko ng kopya ng aking pasaporte
 체류 기간이 얼마나 돼요=Gaano ako katagal mananatili?
 서류가 하나 빠졌어요=Isang dokumento ang nawawala
+
+# --- 대화 1043: 메신저 자주 쓰는 말 923 (오토바이 택시) (2026-12-05) ---
+헬멧 있어요=May helmet ka ba?
+골목 안으로 들어가 주세요=Mangyaring pumunta sa eskinita
+짐이 있는데 탈 수 있어요=May bagahe ako, pwede pa ba akong sumakay?
+꽉 잡으세요=Kumapit ka ng mahigpit
+두 명 탈 수 있어요=Pwede bang sumakay ang dalawang tao?
+오토바이 택시 어디서 타요=Saan ako makakasakay ng motorbike taxi?

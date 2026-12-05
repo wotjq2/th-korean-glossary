@@ -44008,3 +44008,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 여권 사본이 필요해요=Ich brauche eine Kopie meines Reisepasses
 체류 기간이 얼마나 돼요=Wie lange kann ich bleiben?
 서류가 하나 빠졌어요=Ein Dokument fehlt
+
+# --- 대화 1043: 메신저 자주 쓰는 말 923 (오토바이 택시) (2026-12-05) ---
+헬멧 있어요=Hast du einen Helm?
+골목 안으로 들어가 주세요=Bitte gehen Sie in die Gasse
+짐이 있는데 탈 수 있어요=Ich habe Gepäck, kann ich trotzdem fahren?
+꽉 잡으세요=Halten Sie sich fest
+오토바이 택시 어디서 타요=Wo nehme ich ein Motorradtaxi?

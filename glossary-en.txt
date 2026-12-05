@@ -73132,3 +73132,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 여권 사본이 필요해요=I need a copy of my passport
 체류 기간이 얼마나 돼요=How long can I stay?
 서류가 하나 빠졌어요=One document is missing
+
+# --- 대화 1043: 메신저 자주 쓰는 말 923 (오토바이 택시) (2026-12-05) ---
+헬멧 있어요=Do you have a helmet?
+골목 안으로 들어가 주세요=Please go into the alley
+짐이 있는데 탈 수 있어요=I have luggage, can I still ride?
+꽉 잡으세요=Hold on tight
+두 명 탈 수 있어요=Can two people ride?
+오토바이 택시 어디서 타요=Where do I catch a motorbike taxi?

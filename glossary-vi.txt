@@ -60439,3 +60439,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 여권 사본이 필요해요=Tôi cần một bản sao hộ chiếu của tôi
 체류 기간이 얼마나 돼요=Tôi có thể ở lại bao lâu?
 서류가 하나 빠졌어요=Một tài liệu bị thiếu
+
+# --- 대화 1043: 메신저 자주 쓰는 말 923 (오토바이 택시) (2026-12-05) ---
+헬멧 있어요=Bạn có mũ bảo hiểm không?
+골목 안으로 들어가 주세요=Vui lòng đi vào ngõ
+짐이 있는데 탈 수 있어요=Tôi có hành lý, tôi vẫn có thể đi xe chứ?
+두 명 탈 수 있어요=Hai người có thể đi xe được không?
+오토바이 택시 어디서 타요=Tôi có thể bắt xe ôm ở đâu?
