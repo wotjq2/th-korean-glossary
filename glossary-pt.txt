@@ -41879,3 +41879,9 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 
 # --- 대화 1022: 메신저 자주 쓰는 말 902 (~면 안 돼?) (2026-12-05) ---
 한 입만 먹으면 안 돼=Posso dar apenas uma mordida?
+
+# --- 대화 1023: 메신저 자주 쓰는 말 903 (하루 마무리) (2026-12-05) ---
+오늘 수고 많았어=Você trabalhou duro hoje
+내일 또 연락할게=Falo com você novamente amanhã
+푹 자고 내일 봐=Durma bem e até amanhã
+내일도 힘내자=Vamos fazer o nosso melhor amanhã também

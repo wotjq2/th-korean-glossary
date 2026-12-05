@@ -39973,3 +39973,8 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 오늘 자고 가면 안 돼=Posso restare stasera?
 한 입만 먹으면 안 돼=Posso avere solo un boccone?
 나도 같이 가면 안 돼=Posso venire anch'io?
+
+# --- 대화 1023: 메신저 자주 쓰는 말 903 (하루 마무리) (2026-12-05) ---
+오늘 수고 많았어=Hai lavorato duro oggi
+푹 자고 내일 봐=Dormi bene e ci vediamo domani
+내일도 힘내자=Facciamo del nostro meglio anche domani

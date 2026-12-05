@@ -57403,3 +57403,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 오늘 자고 가면 안 돼=Bisakah saya menginap malam ini?
 한 입만 먹으면 안 돼=Bolehkah aku makan satu gigitan saja?
 나도 같이 가면 안 돼=Bolehkah saya ikut juga?
+
+# --- 대화 1023: 메신저 자주 쓰는 말 903 (하루 마무리) (2026-12-05) ---
+오늘 수고 많았어=Anda bekerja keras hari ini
+내일 또 연락할게=Saya akan berbicara dengan Anda lagi besok
+푹 자고 내일 봐=Tidur nyenyak dan sampai jumpa besok
+내일도 힘내자=Ayo lakukan yang terbaik besok juga

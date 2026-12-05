@@ -67272,3 +67272,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 # --- 대화 1022: 메신저 자주 쓰는 말 902 (~면 안 돼?) (2026-12-05) ---
 오늘 자고 가면 안 돼=¿Puedo quedarme esta noche?
 한 입만 먹으면 안 돼=¿Puedo comer solo un bocado?
+
+# --- 대화 1023: 메신저 자주 쓰는 말 903 (하루 마무리) (2026-12-05) ---
+오늘 수고 많았어=Trabajaste duro hoy
+내일 또 연락할게=mañana volveré a hablar contigo
+푹 자고 내일 봐=Que duermas bien y nos vemos mañana.
+내일도 힘내자=Hagamos lo mejor que podamos mañana también
