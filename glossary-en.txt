@@ -75127,3 +75127,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 방학 때 기숙사 비워야 해=We have to move out of the dorm during vacation
 기숙사비가 얼마야=How much is the dorm fee?
 세탁실은 지하에 있어=The laundry room is in the basement
+
+# --- 대화 1309: 메신저 자주 쓰는 말 1189 (프린터·인쇄) (2026-12-06) ---
+이거 출력해 주세요=Please print this out
+컬러로 뽑아 주세요=Please print it in color
+프린터에 종이가 걸렸어=Paper got stuck in the printer
+양면으로 복사해 주세요=Please make double-sided copies
+잉크가 다 떨어졌어=The ink has run out
+스캔도 돼요=Can you scan too?

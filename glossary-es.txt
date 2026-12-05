@@ -69345,3 +69345,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 방학 때 기숙사 비워야 해=Tenemos que mudarnos del dormitorio durante las vacaciones.
 기숙사비가 얼마야=¿Cuánto cuesta la tarifa del dormitorio?
 세탁실은 지하에 있어=El lavadero está en el sótano.
+
+# --- 대화 1309: 메신저 자주 쓰는 말 1189 (프린터·인쇄) (2026-12-06) ---
+이거 출력해 주세요=Por favor imprima esto
+컬러로 뽑아 주세요=Por favor imprímelo en color.
+프린터에 종이가 걸렸어=El papel se atascó en la impresora.
+양면으로 복사해 주세요=Por favor haga copias a doble cara.
+잉크가 다 떨어졌어=La tinta se ha acabado
+스캔도 돼요=¿Puedes escanear también?

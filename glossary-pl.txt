@@ -44709,3 +44709,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 방학 때 기숙사 비워야 해=Na czas wakacji musimy wyprowadzić się z akademika
 기숙사비가 얼마야=Ile wynosi opłata za akademik?
 세탁실은 지하에 있어=Pralnia znajduje się w piwnicy
+
+# --- 대화 1309: 메신저 자주 쓰는 말 1189 (프린터·인쇄) (2026-12-06) ---
+이거 출력해 주세요=Proszę to wydrukować
+컬러로 뽑아 주세요=Proszę wydrukować go w kolorze
+프린터에 종이가 걸렸어=Papier utknął w drukarce
+양면으로 복사해 주세요=Prosimy o wykonanie kopii dwustronnych
+잉크가 다 떨어졌어=Skończył się atrament
+스캔도 돼요=Czy możesz też zeskanować?
