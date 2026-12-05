@@ -39473,3 +39473,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 포장마차에서 한잔하자=Sokak yemeği çadırında bir içki içelim
 겨울엔 군고구마지=Kavrulmuş tatlı patates kışın en iyisidir
 어묵 국물 좀 더 주세요=Lütfen bana biraz daha balık köftesi suyu ver
+
+# --- 대화 1420: 메신저 자주 쓰는 말 1300 (스노클링) (2026-12-06) ---
+스노클링 하러 가자=Hadi şnorkelli yüzmeye gidelim
+물고기 진짜 많다=O kadar çok balık var ki
+산호가 너무 예뻐=Mercan çok güzel
+발이 바닥에 안 닿아=Ayaklarım tabana dokunamıyor
+구명조끼 입고 들어가=İçeri girdiğinizde can yeleği giyin
+거북이 봤어=Deniz kaplumbağası gördüm!

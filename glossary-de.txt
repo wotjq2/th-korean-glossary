@@ -46815,3 +46815,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 포장마차에서 한잔하자=Lass uns in einem Streetfood-Zelt etwas trinken
 겨울엔 군고구마지=Im Winter schmecken geröstete Süßkartoffeln am besten
 어묵 국물 좀 더 주세요=Bitte gib mir noch etwas Fischfrikadellenbrühe
+
+# --- 대화 1420: 메신저 자주 쓰는 말 1300 (스노클링) (2026-12-06) ---
+스노클링 하러 가자=Lass uns schnorcheln gehen
+물고기 진짜 많다=Es gibt so viele Fische
+산호가 너무 예뻐=Die Koralle ist so schön
+발이 바닥에 안 닿아=Meine Füße können den Boden nicht berühren
+구명조끼 입고 들어가=Tragen Sie beim Betreten eine Schwimmweste
+거북이 봤어=Ich habe eine Meeresschildkröte gesehen!

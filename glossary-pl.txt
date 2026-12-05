@@ -45554,3 +45554,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 포장마차에서 한잔하자=Napijmy się w namiocie z ulicznym jedzeniem
 겨울엔 군고구마지=Zimą najlepsze są pieczone bataty
 어묵 국물 좀 더 주세요=Proszę, daj mi jeszcze trochę bulionu z ciasta rybnego
+
+# --- 대화 1420: 메신저 자주 쓰는 말 1300 (스노클링) (2026-12-06) ---
+스노클링 하러 가자=Chodźmy na snorkeling
+물고기 진짜 많다=Jest tak wiele ryb
+산호가 너무 예뻐=Koral jest taki piękny
+발이 바닥에 안 닿아=Moje stopy nie mogą dotknąć dna
+구명조끼 입고 들어가=Wchodząc do środka, załóż kamizelkę ratunkową
+거북이 봤어=Widziałem żółwia morskiego!

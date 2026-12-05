@@ -70155,3 +70155,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 포장마차에서 한잔하자=Prenons un verre dans une tente de street food
 겨울엔 군고구마지=Les patates douces rôties sont les meilleures en hiver
 어묵 국물 좀 더 주세요=S'il vous plaît, donnez-moi encore un peu de bouillon de gâteau de poisson.
+
+# --- 대화 1420: 메신저 자주 쓰는 말 1300 (스노클링) (2026-12-06) ---
+스노클링 하러 가자=Allons faire de la plongée en apnée
+물고기 진짜 많다=Il y a tellement de poissons
+산호가 너무 예뻐=Le corail est si beau
+발이 바닥에 안 닿아=Mes pieds ne peuvent pas toucher le fond
+구명조끼 입고 들어가=Portez un gilet de sauvetage lorsque vous entrez
+거북이 봤어=J'ai vu une tortue de mer !

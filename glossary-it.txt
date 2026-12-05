@@ -42912,3 +42912,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 포장마차에서 한잔하자=Prendiamo qualcosa da bere in un tendone dello street food
 겨울엔 군고구마지=Le patate dolci arrosto sono le migliori in inverno
 어묵 국물 좀 더 주세요=Per favore, dammi dell'altro brodo di torta di pesce
+
+# --- 대화 1420: 메신저 자주 쓰는 말 1300 (스노클링) (2026-12-06) ---
+스노클링 하러 가자=Andiamo a fare snorkeling
+물고기 진짜 많다=Ci sono così tanti pesci
+산호가 너무 예뻐=Il corallo è così bello
+발이 바닥에 안 닿아=I miei piedi non possono toccare il fondo
+구명조끼 입고 들어가=Indossa un giubbotto di salvataggio quando entri
+거북이 봤어=Ho visto una tartaruga marina!

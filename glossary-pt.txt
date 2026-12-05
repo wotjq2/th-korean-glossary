@@ -44818,3 +44818,11 @@ PC방 가자=Vamos jogar no cibercafé
 포장마차에서 한잔하자=Vamos tomar uma bebida em uma barraca de comida de rua
 겨울엔 군고구마지=Batata-doce assada é a melhor no inverno
 어묵 국물 좀 더 주세요=Por favor, me dê mais caldo de bolo de peixe
+
+# --- 대화 1420: 메신저 자주 쓰는 말 1300 (스노클링) (2026-12-06) ---
+스노클링 하러 가자=Vamos mergulhar
+물고기 진짜 많다=Há tantos peixes
+산호가 너무 예뻐=O coral é tão lindo
+발이 바닥에 안 닿아=Meus pés não podem tocar o fundo
+구명조끼 입고 들어가=Use um colete salva-vidas quando entrar
+거북이 봤어=Eu vi uma tartaruga marinha!
