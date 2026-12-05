@@ -57517,3 +57517,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 지금 집에 없어요=Aku tidak di rumah sekarang
 몇 시쯤 도착해요=Kira-kira jam berapa itu akan tiba?
 배송 완료라는데 택배가 없어요=Katanya sudah terkirim, tapi paket saya tidak ada di sini
+
+# --- 대화 1042: 메신저 자주 쓰는 말 922 (비자·출입국) (2026-12-05) ---
+비자 연장하러 왔어요=Saya di sini untuk memperpanjang visa saya
+여권 사본이 필요해요=Saya memerlukan salinan paspor saya
+체류 기간이 얼마나 돼요=Berapa lama saya bisa tinggal?
+서류가 하나 빠졌어요=Satu dokumen hilang

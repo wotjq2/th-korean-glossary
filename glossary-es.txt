@@ -67391,3 +67391,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 지금 집에 없어요=no estoy en casa ahora
 몇 시쯤 도착해요=¿A qué hora llegará aproximadamente?
 배송 완료라는데 택배가 없어요=Dice entregado, pero mi paquete no está aquí.
+
+# --- 대화 1042: 메신저 자주 쓰는 말 922 (비자·출입국) (2026-12-05) ---
+비자 연장하러 왔어요=Estoy aquí para extender mi visa.
+여권 사본이 필요해요=necesito una copia de mi pasaporte
+체류 기간이 얼마나 돼요=¿Cuánto tiempo puedo quedarme?
+서류가 하나 빠졌어요=falta un documento
