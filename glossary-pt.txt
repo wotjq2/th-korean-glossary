@@ -41511,3 +41511,6 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 # --- 대화 959: 메신저 자주 쓰는 말 839 (~ㄹ 리가 없어) (2026-12-05) ---
 내가 잊어버릴 리가 없지=Não há como eu esquecer
 모를 리가 없잖아=Não há como eles não saberem
+
+# --- 대화 960: 메신저 자주 쓰는 말 840 (~ㄹ 만해) (2026-12-05) ---
+추천할 만한 데 있어=Existe algum lugar que você recomendaria?

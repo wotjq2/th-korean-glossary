@@ -57035,3 +57035,7 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 # --- 대화 959: 메신저 자주 쓰는 말 839 (~ㄹ 리가 없어) (2026-12-05) ---
 내가 잊어버릴 리가 없지=Tidak mungkin aku lupa
 모를 리가 없잖아=Tidak mungkin mereka tidak tahu
+
+# --- 대화 960: 메신저 자주 쓰는 말 840 (~ㄹ 만해) (2026-12-05) ---
+추천할 만한 데 있어=Apakah ada tempat yang Anda rekomendasikan?
+그 정도면 참을 만해=Saya bisa bertahan dengan sebanyak itu
