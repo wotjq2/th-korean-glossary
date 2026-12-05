@@ -70335,3 +70335,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 쿠폰 기한이 지났어요=Este cupón ha caducado
 도장 열 개 모으면 한 잔 무료예요=Recoge diez sellos y consigue una bebida gratis
 전화번호로 적립돼요=¿Puedo acumular puntos con mi número de teléfono?
+
+# --- 대화 1437: 메신저 자주 쓰는 말 1317 (세일·품절) (2026-12-06) ---
+다 품절됐어요=Todo esta agotado
+재입고 언제 돼요=¿Cuándo volverá a estar disponible?
+하나 사면 하나 더 줘요=Compra uno y llévate otro gratis
+세일해서 반값에 샀어=Lo compré a mitad de precio en oferta.
+입고되면 연락 주세요=Por favor avisame cuando llegue

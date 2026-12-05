@@ -44958,3 +44958,10 @@ PC방 가자=Vamos jogar no cibercafé
 쿠폰 기한이 지났어요=Este cupom expirou
 도장 열 개 모으면 한 잔 무료예요=Colete dez selos e ganhe uma bebida grátis
 전화번호로 적립돼요=Posso acumular pontos com meu número de telefone?
+
+# --- 대화 1437: 메신저 자주 쓰는 말 1317 (세일·품절) (2026-12-06) ---
+다 품절됐어요=Está tudo esgotado
+재입고 언제 돼요=Quando estará de volta ao estoque?
+하나 사면 하나 더 줘요=Compre um, ganhe outro grátis
+세일해서 반값에 샀어=Comprei pela metade do preço na promoção
+입고되면 연락 주세요=Por favor me avise quando chegar

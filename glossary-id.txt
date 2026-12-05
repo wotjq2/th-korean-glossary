@@ -60446,3 +60446,10 @@ PC방 가자=Ayo main game di warnet
 쿠폰 기한이 지났어요=Kupon ini telah kedaluwarsa
 도장 열 개 모으면 한 잔 무료예요=Kumpulkan sepuluh prangko dan dapatkan satu minuman gratis
 전화번호로 적립돼요=Bisakah saya mengumpulkan poin dengan nomor telepon saya?
+
+# --- 대화 1437: 메신저 자주 쓰는 말 1317 (세일·품절) (2026-12-06) ---
+다 품절됐어요=Semuanya terjual habis
+재입고 언제 돼요=Kapan stoknya kembali?
+하나 사면 하나 더 줘요=Beli satu, gratis satu
+세일해서 반값에 샀어=Saya membelinya dengan setengah harga saat dijual
+입고되면 연락 주세요=Tolong beri tahu saya jika sudah masuk
