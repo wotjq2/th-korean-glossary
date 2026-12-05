@@ -39355,3 +39355,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 투덜대지 마=Şikayet etmeyi bırak
 들어 줘서 고마워=Dinlediğiniz için teşekkürler
 다들 나만 갖고 그래=Herkes her zaman beni seçiyor
+
+# --- 대화 1403: 메신저 자주 쓰는 말 1283 (감동·실망) (2026-12-06) ---
+좀 실망했어=biraz hayal kırıklığına uğradım
+기대가 너무 컸나 봐=Belki çok fazla şey bekledim
+눈물 날 뻔했어=neredeyse ağlıyordum
+너한테 실망이야=senin hakkında hayal kırıklığına uğradım
+이런 선물은 처음이야=Daha önce hiç böyle bir hediye almamıştım

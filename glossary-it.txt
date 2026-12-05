@@ -42794,3 +42794,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 투덜대지 마=Smettila di lamentarti
 들어 줘서 고마워=Grazie per l'ascolto
 다들 나만 갖고 그래=Tutti se la prendono sempre con me
+
+# --- 대화 1403: 메신저 자주 쓰는 말 1283 (감동·실망) (2026-12-06) ---
+좀 실망했어=Sono un po' deluso
+기대가 너무 컸나 봐=Forse mi aspettavo troppo
+눈물 날 뻔했어=Ho quasi pianto
+너한테 실망이야=Sono deluso da te
+이런 선물은 처음이야=Non ho mai ricevuto un regalo come questo prima

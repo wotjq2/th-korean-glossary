@@ -32952,3 +32952,10 @@ PC방 가자=Jom main game kat internet cafe
 투덜대지 마=Berhenti merungut
 들어 줘서 고마워=Terima kasih kerana mendengar
 다들 나만 갖고 그래=Semua orang selalu memilih saya
+
+# --- 대화 1403: 메신저 자주 쓰는 말 1283 (감동·실망) (2026-12-06) ---
+좀 실망했어=Saya agak kecewa
+기대가 너무 컸나 봐=Mungkin saya terlalu mengharapkan
+눈물 날 뻔했어=Saya hampir menangis
+너한테 실망이야=Saya kecewa dengan awak
+이런 선물은 처음이야=Saya tidak pernah mendapat hadiah seperti ini sebelum ini
