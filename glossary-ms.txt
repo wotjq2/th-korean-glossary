@@ -28788,3 +28788,10 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 잘못된 물건이 왔어요=Saya terima barang yang salah
 언제까지 답변 받을 수 있어요=Bilakah saya boleh mendapatkan jawapan?
 채팅 상담은 어디서 해요=Di mana saya boleh berbual dengan perkhidmatan pelanggan?
+
+# --- 대화 817: 메신저 자주 쓰는 말 697 (막차·밤길) (2026-12-05) ---
+막차 몇 시야=Pukul berapa kereta api terakhir?
+첫차 타고 갈게=Saya akan menaiki kereta api pertama pada waktu pagi
+밤길 조심해=Berhati-hati berjalan pulang pada waktu malam
+버스 끊기기 전에 가야 돼=Saya perlu pergi sebelum bas berhenti berjalan
+밤새 놀다가 첫차 탔어=Saya tinggal di luar sepanjang malam dan menaiki kereta api pertama pulang

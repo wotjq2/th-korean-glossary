@@ -24575,3 +24575,11 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 잘못된 물건이 왔어요=Mali ang natanggap kong item
 언제까지 답변 받을 수 있어요=Kailan ako makakakuha ng sagot?
 채팅 상담은 어디서 해요=Saan ako makakapag-chat sa customer service?
+
+# --- 대화 817: 메신저 자주 쓰는 말 697 (막차·밤길) (2026-12-05) ---
+막차 몇 시야=Anong oras ang huling tren?
+첫차 타고 갈게=Sa umaga ako sasakay sa unang tren
+택시 잡기 힘들다=Ang hirap mag taxi
+밤길 조심해=Mag-ingat sa paglalakad pauwi sa gabi
+버스 끊기기 전에 가야 돼=Kailangan kong pumunta bago tumigil ang mga bus sa pagtakbo
+밤새 놀다가 첫차 탔어=Nanatili ako buong gabi at sumakay sa unang tren pauwi

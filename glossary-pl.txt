@@ -41281,3 +41281,11 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 주문 번호가 어떻게 되세요=Jaki jest numer Twojego zamówienia?
 잘못된 물건이 왔어요=Otrzymałem niewłaściwy przedmiot
 언제까지 답변 받을 수 있어요=Kiedy mogę otrzymać odpowiedź?
+
+# --- 대화 817: 메신저 자주 쓰는 말 697 (막차·밤길) (2026-12-05) ---
+막차 몇 시야=O której godzinie odjeżdża ostatni pociąg?
+첫차 타고 갈게=Rano pojadę pierwszym pociągiem
+택시 잡기 힘들다=Trudno jest złapać taksówkę
+밤길 조심해=Uważaj, wracając wieczorem do domu
+버스 끊기기 전에 가야 돼=Muszę jechać, zanim autobusy przestaną kursować
+밤새 놀다가 첫차 탔어=Nie było mnie całą noc i pojechałem pierwszym pociągiem do domu

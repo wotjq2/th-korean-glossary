@@ -40505,3 +40505,11 @@ TMI인데=Isso é mais do que você precisa saber, mas
 주문 번호가 어떻게 되세요=Qual é o seu número de pedido?
 잘못된 물건이 왔어요=Recebi o item errado
 언제까지 답변 받을 수 있어요=Quando posso obter uma resposta?
+
+# --- 대화 817: 메신저 자주 쓰는 말 697 (막차·밤길) (2026-12-05) ---
+막차 몇 시야=A que horas é o último trem?
+첫차 타고 갈게=Vou pegar o primeiro trem pela manhã
+택시 잡기 힘들다=É difícil conseguir um táxi
+밤길 조심해=Tenha cuidado ao caminhar para casa à noite
+버스 끊기기 전에 가야 돼=Eu tenho que ir antes que os ônibus parem de circular
+밤새 놀다가 첫차 탔어=Fiquei fora a noite toda e peguei o primeiro trem para casa

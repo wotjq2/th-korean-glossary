@@ -58966,3 +58966,11 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 잘못된 물건이 왔어요=Tôi đã nhận được mặt hàng sai
 언제까지 답변 받을 수 있어요=Khi nào tôi có thể nhận được câu trả lời?
 채팅 상담은 어디서 해요=Tôi có thể trò chuyện với bộ phận dịch vụ khách hàng ở đâu?
+
+# --- 대화 817: 메신저 자주 쓰는 말 697 (막차·밤길) (2026-12-05) ---
+막차 몇 시야=Chuyến tàu cuối cùng chạy lúc mấy giờ?
+첫차 타고 갈게=Tôi sẽ bắt chuyến tàu đầu tiên vào buổi sáng
+택시 잡기 힘들다=Thật khó để bắt được một chiếc taxi
+밤길 조심해=Hãy cẩn thận khi đi bộ về nhà vào ban đêm
+버스 끊기기 전에 가야 돼=Tôi phải đi trước khi xe buýt ngừng chạy
+밤새 놀다가 첫차 탔어=Tôi thức suốt đêm và bắt chuyến tàu đầu tiên về nhà

@@ -42515,3 +42515,11 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 잘못된 물건이 왔어요=Ich habe den falschen Artikel erhalten
 언제까지 답변 받을 수 있어요=Wann kann ich eine Antwort bekommen?
 채팅 상담은 어디서 해요=Wo kann ich mit dem Kundenservice chatten?
+
+# --- 대화 817: 메신저 자주 쓰는 말 697 (막차·밤길) (2026-12-05) ---
+막차 몇 시야=Wann fährt der letzte Zug?
+첫차 타고 갈게=Ich nehme morgen früh den ersten Zug
+택시 잡기 힘들다=Es ist schwierig, ein Taxi zu bekommen
+밤길 조심해=Seien Sie vorsichtig, wenn Sie nachts nach Hause gehen
+버스 끊기기 전에 가야 돼=Ich muss gehen, bevor die Busse aufhören zu fahren
+밤새 놀다가 첫차 탔어=Ich blieb die ganze Nacht draußen und nahm den ersten Zug nach Hause

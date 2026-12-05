@@ -71589,3 +71589,11 @@ TMI인데=This is more than you need to know, but
 잘못된 물건이 왔어요=I received the wrong item
 언제까지 답변 받을 수 있어요=When can I get an answer?
 채팅 상담은 어디서 해요=Where can I chat with customer service?
+
+# --- 대화 817: 메신저 자주 쓰는 말 697 (막차·밤길) (2026-12-05) ---
+막차 몇 시야=What time is the last train?
+첫차 타고 갈게=I'll take the first train in the morning
+택시 잡기 힘들다=It's hard to get a taxi
+밤길 조심해=Be careful walking home at night
+버스 끊기기 전에 가야 돼=I have to go before the buses stop running
+밤새 놀다가 첫차 탔어=I stayed out all night and took the first train home
