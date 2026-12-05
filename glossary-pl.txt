@@ -43347,3 +43347,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 오늘은 공기가 좋네=Powietrze jest dzisiaj czyste
 미세먼지 때문에 밖에 못 나가겠어=Nie mogę wyjść na zewnątrz ze względu na zanieczyszczenie powietrza
 눈이 따가워=Pieką mnie oczy
+
+# --- 대화 1127: 메신저 자주 쓰는 말 1007 (빨래방) (2026-12-05) ---
+건조기 몇 분 돌려요=Na ile minut powinienem uruchomić suszarkę do ubrań?
+세제 어디서 사요=Gdzie mogę kupić detergent?
+세탁기가 멈췄어요=Pralka zatrzymała się
+빨래 다 됐어=Pranie jest zrobione
+이 세탁기 사용 중이에요=Czy ta pralka jest używana?

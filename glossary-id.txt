@@ -58099,3 +58099,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 오늘은 공기가 좋네=Udaranya bersih hari ini
 미세먼지 때문에 밖에 못 나가겠어=Saya tidak bisa keluar rumah karena polusi udara
 눈이 따가워=Mataku perih
+
+# --- 대화 1127: 메신저 자주 쓰는 말 1007 (빨래방) (2026-12-05) ---
+건조기 몇 분 돌려요=Berapa menit saya harus menjalankan pengering pakaian?
+세제 어디서 사요=Dimana saya bisa membeli deterjen?
+세탁기가 멈췄어요=Mesin cuci berhenti
+빨래 다 됐어=Binatu sudah selesai
+이 세탁기 사용 중이에요=Apakah mesin cuci ini sedang digunakan?

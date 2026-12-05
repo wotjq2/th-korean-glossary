@@ -37272,3 +37272,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 오늘은 공기가 좋네=Bugün hava temiz
 미세먼지 때문에 밖에 못 나가겠어=Hava kirliliğinden dolayı dışarı çıkamıyorum
 눈이 따가워=Gözlerim acıyor
+
+# --- 대화 1127: 메신저 자주 쓰는 말 1007 (빨래방) (2026-12-05) ---
+세제 어디서 사요=Deterjanı nereden satın alabilirim?
+세탁기가 멈췄어요=Çamaşır makinesi durdu
+빨래 다 됐어=Çamaşırhane bitti
+이 세탁기 사용 중이에요=Bu çamaşır makinesi kullanılıyor mu?

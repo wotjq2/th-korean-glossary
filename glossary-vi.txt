@@ -61020,3 +61020,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 오늘은 공기가 좋네=Không khí hôm nay trong lành
 미세먼지 때문에 밖에 못 나가겠어=Tôi không thể ra ngoài vì ô nhiễm không khí
 눈이 따가워=Mắt tôi cay cay
+
+# --- 대화 1127: 메신저 자주 쓰는 말 1007 (빨래방) (2026-12-05) ---
+건조기 몇 분 돌려요=Tôi nên chạy máy sấy quần áo bao nhiêu phút?
+세제 어디서 사요=Tôi có thể mua chất tẩy rửa ở đâu?
+세탁기가 멈췄어요=Máy giặt đã dừng
+빨래 다 됐어=Việc giặt đã xong
+이 세탁기 사용 중이에요=Máy giặt này có đang được sử dụng không?

@@ -44600,3 +44600,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 오늘은 공기가 좋네=Die Luft ist heute sauber
 미세먼지 때문에 밖에 못 나가겠어=Wegen der Luftverschmutzung kann ich nicht nach draußen gehen
 눈이 따가워=Meine Augen brennen
+
+# --- 대화 1127: 메신저 자주 쓰는 말 1007 (빨래방) (2026-12-05) ---
+세제 어디서 사요=Wo kann ich Waschmittel kaufen?
+세탁기가 멈췄어요=Die Waschmaschine blieb stehen
+빨래 다 됐어=Die Wäsche ist fertig
+이 세탁기 사용 중이에요=Ist diese Waschmaschine in Gebrauch?

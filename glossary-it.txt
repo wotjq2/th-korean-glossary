@@ -40689,3 +40689,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 오늘은 공기가 좋네=L'aria è pulita oggi
 미세먼지 때문에 밖에 못 나가겠어=Non posso uscire a causa dell'inquinamento atmosferico
 눈이 따가워=Mi bruciano gli occhi
+
+# --- 대화 1127: 메신저 자주 쓰는 말 1007 (빨래방) (2026-12-05) ---
+건조기 몇 분 돌려요=Per quanti minuti devo far funzionare l'asciugatrice?
+세제 어디서 사요=Dove posso acquistare il detersivo?
+세탁기가 멈췄어요=La lavatrice si è fermata
+빨래 다 됐어=Il bucato è finito
+이 세탁기 사용 중이에요=Questa lavatrice è in uso?
