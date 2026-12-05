@@ -63150,3 +63150,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 여기서 충전할 수 있어요=Tôi có thể sạc điện thoại ở đây không?
 배터리 10퍼센트 남았어=Tôi còn 10% pin
 콘센트 어디 있어요=Ổ cắm điện ở đâu?
+
+# --- 대화 1411: 메신저 자주 쓰는 말 1291 (비밀번호·로그인) (2026-12-06) ---
+비밀번호 재설정해야 돼=Tôi cần đặt lại mật khẩu của mình
+아이디가 뭐였지=Tên người dùng của tôi là gì?
+계정이 잠겼어=Tài khoản của tôi đã bị khóa

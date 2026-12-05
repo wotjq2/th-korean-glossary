@@ -42847,3 +42847,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 여기서 충전할 수 있어요=Posso caricare il mio telefono qui?
 배터리 10퍼센트 남았어=Mi resta il dieci per cento della batteria
 콘센트 어디 있어요=Dov'è la presa di corrente?
+
+# --- 대화 1411: 메신저 자주 쓰는 말 1291 (비밀번호·로그인) (2026-12-06) ---
+비밀번호 재설정해야 돼=Ho bisogno di reimpostare la mia password
+아이디가 뭐였지=Qual era il mio nome utente?
+계정이 잠겼어=Il mio account è stato bloccato

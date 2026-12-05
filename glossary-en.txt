@@ -75929,3 +75929,8 @@ PC방 가자=Let's go play games at the internet cafe
 여기서 충전할 수 있어요=Can I charge my phone here?
 배터리 10퍼센트 남았어=I have ten percent battery left
 콘센트 어디 있어요=Where is the power outlet?
+
+# --- 대화 1411: 메신저 자주 쓰는 말 1291 (비밀번호·로그인) (2026-12-06) ---
+비밀번호 재설정해야 돼=I need to reset my password
+아이디가 뭐였지=What was my username again?
+계정이 잠겼어=My account has been locked

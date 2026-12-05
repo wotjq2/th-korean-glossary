@@ -33004,3 +33004,8 @@ PC방 가자=Jom main game kat internet cafe
 여기서 충전할 수 있어요=Bolehkah saya mengecas telefon saya di sini?
 배터리 10퍼센트 남았어=Saya mempunyai baki sepuluh peratus bateri
 콘센트 어디 있어요=Di manakah salur keluar kuasa?
+
+# --- 대화 1411: 메신저 자주 쓰는 말 1291 (비밀번호·로그인) (2026-12-06) ---
+비밀번호 재설정해야 돼=Saya perlu menetapkan semula kata laluan saya
+아이디가 뭐였지=Apakah nama pengguna saya lagi?
+계정이 잠겼어=Akaun saya telah dikunci
