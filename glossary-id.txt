@@ -57456,3 +57456,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 내 할 일을 했을 뿐이에요=Saya hanya melakukan pekerjaan saya
 조금 피곤할 뿐이야=Aku hanya sedikit lelah
 걱정돼서 그럴 뿐이야=Aku hanya mengatakan ini karena aku khawatir
+
+# --- 대화 1031: 메신저 자주 쓰는 말 911 (~치고) (2026-12-05) ---
+초보치고 잘하네=Anda melakukannya dengan baik untuk pemula
+가격치고 맛있어=Rasanya enak untuk harganya
+외국인치고 한국말 잘하네=Anda berbicara bahasa Korea dengan baik, mengingat Anda orang asing
+겨울치고 따뜻하네=Cuacanya hangat, mengingat ini musim dingin

@@ -67267,3 +67267,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 내 할 일을 했을 뿐이에요=Je faisais seulement mon travail
 조금 피곤할 뿐이야=je suis juste un peu fatigué
 걱정돼서 그럴 뿐이야=Je dis ça seulement parce que je suis inquiet
+
+# --- 대화 1031: 메신저 자주 쓰는 말 911 (~치고) (2026-12-05) ---
+초보치고 잘하네=Tu te débrouilles bien pour un débutant
+가격치고 맛있어=C'est savoureux pour le prix
+외국인치고 한국말 잘하네=Vous parlez bien coréen, étant donné que vous êtes étranger
+겨울치고 따뜻하네=Il fait chaud, étant donné que c'est l'hiver
+처음치고 괜찮았어=Ce n'était pas mal, étant donné que c'était la première fois

@@ -60370,3 +60370,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 내 할 일을 했을 뿐이에요=Tôi chỉ đang làm công việc của mình
 조금 피곤할 뿐이야=Tôi chỉ hơi mệt thôi
 걱정돼서 그럴 뿐이야=Tôi chỉ nói điều này vì tôi lo lắng
+
+# --- 대화 1031: 메신저 자주 쓰는 말 911 (~치고) (2026-12-05) ---
+가격치고 맛있어=Nó ngon so với giá
+외국인치고 한국말 잘하네=Bạn nói tiếng Hàn tốt, coi bạn là người nước ngoài
+겨울치고 따뜻하네=Trời ấm áp vì đang là mùa đông
+처음치고 괜찮았어=Nó không tệ, vì đây là lần đầu tiên
