@@ -62541,3 +62541,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 체크아웃 시간 좀 늦출 수 있어요=Tôi có thể trả phòng muộn hơn một chút được không?
 여자 전용 방 있어요=Bạn có phòng chỉ dành cho nữ không?
 몇 인실이에요=Có bao nhiêu người ở chung phòng?
+
+# --- 대화 1331: 메신저 자주 쓰는 말 1211 (자동차 정비) (2026-12-06) ---
+엔진오일 갈아야 해요=Tôi cần thay dầu động cơ
+타이어 바람 좀 넣어 주세요=Làm ơn bơm chút không khí vào lốp xe
+브레이크에서 소리가 나요=Phanh đang phát ra tiếng ồn
+수리 얼마나 걸려요=Việc sửa chữa sẽ mất bao lâu?
+배터리가 방전됐어요=Pin đã chết

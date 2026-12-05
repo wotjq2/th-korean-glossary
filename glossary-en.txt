@@ -75299,3 +75299,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 체크아웃 시간 좀 늦출 수 있어요=Can I check out a little later?
 여자 전용 방 있어요=Do you have a women-only room?
 몇 인실이에요=How many people share the room?
+
+# --- 대화 1331: 메신저 자주 쓰는 말 1211 (자동차 정비) (2026-12-06) ---
+엔진오일 갈아야 해요=I need to change the engine oil
+타이어 바람 좀 넣어 주세요=Please put some air in the tires
+브레이크에서 소리가 나요=The brakes are making a noise
+수리 얼마나 걸려요=How long will the repair take?
+배터리가 방전됐어요=The battery is dead

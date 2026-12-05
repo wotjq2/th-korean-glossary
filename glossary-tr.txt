@@ -38793,3 +38793,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 체크아웃 시간 좀 늦출 수 있어요=Biraz sonra kontrol edebilir miyim?
 여자 전용 방 있어요=Sadece kadınlara özel bir odanız var mı?
 몇 인실이에요=Odayı kaç kişi paylaşıyor?
+
+# --- 대화 1331: 메신저 자주 쓰는 말 1211 (자동차 정비) (2026-12-06) ---
+엔진오일 갈아야 해요=Motor yağını değiştirmem gerekiyor
+타이어 바람 좀 넣어 주세요=Lütfen lastiklere biraz hava koyun
+브레이크에서 소리가 나요=Frenler ses çıkarıyor
+수리 얼마나 걸려요=Onarım ne kadar sürecek?
+배터리가 방전됐어요=Pil bitmiş

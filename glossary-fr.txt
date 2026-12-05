@@ -69470,3 +69470,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 체크아웃 시간 좀 늦출 수 있어요=Puis-je partir un peu plus tard ?
 여자 전용 방 있어요=Avez-vous une chambre réservée aux femmes ?
 몇 인실이에요=Combien de personnes partagent la salle ?
+
+# --- 대화 1331: 메신저 자주 쓰는 말 1211 (자동차 정비) (2026-12-06) ---
+엔진오일 갈아야 해요=je dois changer l'huile moteur
+타이어 바람 좀 넣어 주세요=S'il vous plaît, mettez un peu d'air dans les pneus
+브레이크에서 소리가 나요=Les freins font du bruit
+수리 얼마나 걸려요=Combien de temps prendra la réparation ?
+배터리가 방전됐어요=La batterie est morte

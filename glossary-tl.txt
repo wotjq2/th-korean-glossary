@@ -28112,3 +28112,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 체크아웃 시간 좀 늦출 수 있어요=Maaari ko bang tingnan mamaya?
 여자 전용 방 있어요=Mayroon ka bang kwartong pambabae lamang?
 몇 인실이에요=Ilang tao ang nakikibahagi sa silid?
+
+# --- 대화 1331: 메신저 자주 쓰는 말 1211 (자동차 정비) (2026-12-06) ---
+엔진오일 갈아야 해요=Kailangan kong magpalit ng langis ng makina
+타이어 바람 좀 넣어 주세요=Mangyaring maglagay ng hangin sa mga gulong
+브레이크에서 소리가 나요=Ang mga preno ay gumagawa ng ingay
+수리 얼마나 걸려요=Gaano katagal ang pag-aayos?
+배터리가 방전됐어요=Patay ang baterya

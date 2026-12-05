@@ -42225,3 +42225,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 체크아웃 시간 좀 늦출 수 있어요=Posso fare il check-out un po' più tardi?
 여자 전용 방 있어요=Hai una stanza per sole donne?
 몇 인실이에요=Quante persone condividono la stanza?
+
+# --- 대화 1331: 메신저 자주 쓰는 말 1211 (자동차 정비) (2026-12-06) ---
+엔진오일 갈아야 해요=Devo cambiare l'olio motore
+타이어 바람 좀 넣어 주세요=Per favore, metti un po' d'aria nelle gomme
+브레이크에서 소리가 나요=I freni fanno rumore
+수리 얼마나 걸려요=Quanto tempo richiederà la riparazione?
+배터리가 방전됐어요=La batteria è scarica

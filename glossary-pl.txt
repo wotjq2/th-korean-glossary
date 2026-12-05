@@ -44879,3 +44879,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 체크아웃 시간 좀 늦출 수 있어요=Czy mogę wymeldować się trochę później?
 여자 전용 방 있어요=Masz pokój tylko dla kobiet?
 몇 인실이에요=Ile osób dzieli pokój?
+
+# --- 대화 1331: 메신저 자주 쓰는 말 1211 (자동차 정비) (2026-12-06) ---
+엔진오일 갈아야 해요=Muszę wymienić olej silnikowy
+타이어 바람 좀 넣어 주세요=Proszę napompować opony
+브레이크에서 소리가 나요=Hamulce wydają dźwięk
+수리 얼마나 걸려요=Jak długo potrwa naprawa?
+배터리가 방전됐어요=Bateria jest martwa
