@@ -65979,3 +65979,9 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 무게 초과예요=Est-ce au-delà de la limite de poids ?
 면세점 구경하고 갈게=Je vais d'abord faire un tour dans la boutique hors taxes
 환승 시간이 너무 짧아=Je n'ai pas beaucoup de temps pour changer d'avion
+
+# --- 대화 833: 메신저 자주 쓰는 말 713 (호텔 ②) (2026-12-05) ---
+룸서비스 시킬까=Devons-nous commander le service de chambre ?
+조식 몇 시까지예요=Jusqu'à quelle heure le petit-déjeuner est-il servi ?
+옆방이 너무 시끄러워요=La chambre d'à côté est trop bruyante
+방 바꿔 주실 수 있어요=Pourriez-vous me donner une autre chambre ?

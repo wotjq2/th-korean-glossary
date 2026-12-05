@@ -24712,3 +24712,9 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 무게 초과예요=Lampas ba ito sa limitasyon ng timbang?
 면세점 구경하고 갈게=Titingin muna ako sa duty-free shop
 환승 시간이 너무 짧아=Wala akong masyadong oras para magpalit ng eroplano
+
+# --- 대화 833: 메신저 자주 쓰는 말 713 (호텔 ②) (2026-12-05) ---
+룸서비스 시킬까=Dapat ba tayong umorder ng room service?
+조식 몇 시까지예요=Hanggang anong oras inihahain ang almusal?
+옆방이 너무 시끄러워요=Masyadong maingay ang katabi nitong kwarto
+방 바꿔 주실 수 있어요=Pwede mo ba akong bigyan ng ibang kwarto?

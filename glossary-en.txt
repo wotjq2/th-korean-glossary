@@ -71733,3 +71733,9 @@ TMI인데=This is more than you need to know, but
 무게 초과예요=Is it over the weight limit?
 면세점 구경하고 갈게=I'll look around the duty-free shop first
 환승 시간이 너무 짧아=I don't have much time to change planes
+
+# --- 대화 833: 메신저 자주 쓰는 말 713 (호텔 ②) (2026-12-05) ---
+룸서비스 시킬까=Should we order room service?
+조식 몇 시까지예요=Until what time is breakfast served?
+옆방이 너무 시끄러워요=The room next door is too noisy
+방 바꿔 주실 수 있어요=Could you give me a different room?

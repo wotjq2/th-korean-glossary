@@ -59104,3 +59104,9 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 무게 초과예요=Có vượt quá giới hạn trọng lượng không?
 면세점 구경하고 갈게=Đầu tiên tôi sẽ đi dạo quanh cửa hàng miễn thuế
 환승 시간이 너무 짧아=Tôi không có nhiều thời gian để đổi máy bay
+
+# --- 대화 833: 메신저 자주 쓰는 말 713 (호텔 ②) (2026-12-05) ---
+룸서비스 시킬까=Chúng ta có nên đặt dịch vụ phòng không?
+조식 몇 시까지예요=Bữa sáng được phục vụ đến mấy giờ?
+옆방이 너무 시끄러워요=Phòng bên cạnh ồn ào quá
+방 바꿔 주실 수 있어요=Bạn có thể cho tôi một phòng khác được không?

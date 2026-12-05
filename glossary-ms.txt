@@ -28927,3 +28927,9 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 무게 초과예요=Adakah ia melebihi had berat?
 면세점 구경하고 갈게=Saya akan melihat sekeliling kedai bebas cukai itu dahulu
 환승 시간이 너무 짧아=Saya tidak mempunyai banyak masa untuk menukar kapal terbang
+
+# --- 대화 833: 메신저 자주 쓰는 말 713 (호텔 ②) (2026-12-05) ---
+룸서비스 시킬까=Patutkah kita memesan perkhidmatan bilik?
+조식 몇 시까지예요=Sampai pukul berapa sarapan dihidangkan?
+옆방이 너무 시끄러워요=Bilik sebelah terlalu bising
+방 바꿔 주실 수 있어요=Bolehkah anda memberi saya bilik yang berbeza?
