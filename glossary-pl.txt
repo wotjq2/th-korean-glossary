@@ -42381,3 +42381,11 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 걱정할까 봐 말 안 했어=Nie mówiłem ci, bo nie chciałem, żebyś się martwił
 화낼까 봐 무서워=Boję się, że będziesz zły
 떨어질까 봐 걱정돼=Martwię się, że mi się nie uda
+
+# --- 대화 981: 메신저 자주 쓰는 말 861 (~다가) (2026-12-05) ---
+걸어가다가 넘어졌어=Upadłem podczas spaceru
+하다가 말았어=Zacząłem, ale nie skończyłem
+밥 먹다가 전화 받았어=Dostałem telefon, gdy jadłem
+운전하다가 졸았어=Zasnąłem w czasie jazdy
+얘기하다가 울었어=Płakałam, kiedy rozmawialiśmy
+TV 보다가 잠들었어=Zasnąłem oglądając telewizję

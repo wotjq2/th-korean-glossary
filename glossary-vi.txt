@@ -60061,3 +60061,11 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 걱정할까 봐 말 안 했어=Anh không nói với em vì không muốn em lo lắng
 화낼까 봐 무서워=Tôi sợ bạn sẽ tức giận
 떨어질까 봐 걱정돼=Tôi lo lắng mình sẽ thất bại
+
+# --- 대화 981: 메신저 자주 쓰는 말 861 (~다가) (2026-12-05) ---
+걸어가다가 넘어졌어=Tôi bị ngã khi đang đi bộ
+하다가 말았어=Tôi đã bắt đầu nhưng chưa kết thúc
+밥 먹다가 전화 받았어=Tôi nhận được một cuộc gọi khi đang ăn
+운전하다가 졸았어=Tôi ngủ gật khi đang lái xe
+얘기하다가 울었어=Tôi đã khóc khi chúng tôi nói chuyện
+TV 보다가 잠들었어=Tôi ngủ quên khi xem TV

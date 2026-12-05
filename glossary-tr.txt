@@ -36313,3 +36313,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 걱정할까 봐 말 안 했어=Sana söylemedim çünkü endişelenmeni istemedim
 화낼까 봐 무서워=sinirlenirsin diye korkuyorum
 떨어질까 봐 걱정돼=Başarısız olacağımdan endişeleniyorum
+
+# --- 대화 981: 메신저 자주 쓰는 말 861 (~다가) (2026-12-05) ---
+걸어가다가 넘어졌어=yürürken düştüm
+하다가 말았어=başladım ama bitiremedim
+운전하다가 졸았어=Araba sürerken uyuyakaldım
+얘기하다가 울었어=Konuşurken ağladım
+TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım

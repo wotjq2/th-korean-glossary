@@ -72745,3 +72745,11 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 걱정할까 봐 말 안 했어=I didn't tell you because I didn't want you to worry
 화낼까 봐 무서워=I'm scared you'll get angry
 떨어질까 봐 걱정돼=I'm worried I'll fail
+
+# --- 대화 981: 메신저 자주 쓰는 말 861 (~다가) (2026-12-05) ---
+걸어가다가 넘어졌어=I fell while I was walking
+하다가 말았어=I started but didn't finish
+밥 먹다가 전화 받았어=I got a call while I was eating
+운전하다가 졸았어=I dozed off while driving
+얘기하다가 울었어=I cried while we were talking
+TV 보다가 잠들었어=I fell asleep watching TV

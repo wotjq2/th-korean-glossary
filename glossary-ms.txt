@@ -29902,3 +29902,11 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 걱정할까 봐 말 안 했어=Saya tak beritahu awak sebab saya tak nak awak risau
 화낼까 봐 무서워=Saya takut awak akan marah
 떨어질까 봐 걱정돼=Saya bimbang saya akan gagal
+
+# --- 대화 981: 메신저 자주 쓰는 말 861 (~다가) (2026-12-05) ---
+걸어가다가 넘어졌어=Saya terjatuh semasa saya berjalan
+하다가 말았어=Saya mulakan tetapi tidak selesai
+밥 먹다가 전화 받았어=Saya mendapat panggilan semasa saya sedang makan
+운전하다가 졸았어=Saya mengantuk semasa memandu
+얘기하다가 울었어=Saya menangis semasa kami bercakap
+TV 보다가 잠들었어=Saya tertidur menonton TV

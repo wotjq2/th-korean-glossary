@@ -66957,3 +66957,11 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 # --- 대화 980: 메신저 자주 쓰는 말 860 (~ㄹ까 봐) (2026-12-05) ---
 걱정할까 봐 말 안 했어=Je ne te l'ai pas dit parce que je ne voulais pas que tu t'inquiètes
 화낼까 봐 무서워=J'ai peur que tu sois en colère
+
+# --- 대화 981: 메신저 자주 쓰는 말 861 (~다가) (2026-12-05) ---
+걸어가다가 넘어졌어=Je suis tombé en marchant
+하다가 말았어=J'ai commencé mais je n'ai pas fini
+밥 먹다가 전화 받았어=J'ai reçu un appel pendant que je mangeais
+운전하다가 졸았어=Je me suis assoupi en conduisant
+얘기하다가 울었어=J'ai pleuré pendant que nous parlions
+TV 보다가 잠들었어=Je me suis endormi en regardant la télé
