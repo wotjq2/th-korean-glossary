@@ -43484,3 +43484,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 돈이 안 나왔어요=Das Geld kam nicht heraus
 계좌 만들고 싶어요=Ich würde gerne ein Konto eröffnen
 카드 분실 신고하려고요=Ich möchte eine verlorene Karte melden
+
+# --- 대화 954: 메신저 자주 쓰는 말 834 (컴퓨터 고장) (2026-12-05) ---
+파일이 다 날아갔어=Alle meine Dateien sind weg
+백업해 놨어=Hast du es gesichert?
+프린터가 안 돼=Der Drucker funktioniert nicht
+노트북 충전기 놓고 왔어=Ich habe mein Laptop-Ladegerät zurückgelassen
+키보드에 커피 쏟았어=Ich habe Kaffee auf meiner Tastatur verschüttet

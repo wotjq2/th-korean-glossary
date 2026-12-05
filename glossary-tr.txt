@@ -36161,3 +36161,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 돈이 안 나왔어요=Para çıkmadı
 계좌 만들고 싶어요=Ben bir hesap açmak istiyorum
 카드 분실 신고하려고요=Kayıp bir kartı bildirmek istiyorum
+
+# --- 대화 954: 메신저 자주 쓰는 말 834 (컴퓨터 고장) (2026-12-05) ---
+파일이 다 날아갔어=Bütün dosyalarım gitti
+백업해 놨어=Yedeklediniz mi?
+프린터가 안 돼=Yazıcı çalışmıyor
+노트북 충전기 놓고 왔어=Dizüstü bilgisayar şarj cihazımı geride bıraktım
+키보드에 커피 쏟았어=klavyeme kahve döktüm

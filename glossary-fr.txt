@@ -66806,3 +66806,10 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 돈이 안 나왔어요=L'argent n'est pas sorti
 계좌 만들고 싶어요=Je voudrais ouvrir un compte
 카드 분실 신고하려고요=Je souhaite signaler une carte perdue
+
+# --- 대화 954: 메신저 자주 쓰는 말 834 (컴퓨터 고장) (2026-12-05) ---
+파일이 다 날아갔어=Tous mes fichiers ont disparu
+백업해 놨어=L'avez-vous sauvegardé ?
+프린터가 안 돼=L'imprimante ne fonctionne pas
+노트북 충전기 놓고 왔어=J'ai laissé mon chargeur d'ordinateur portable derrière moi
+키보드에 커피 쏟았어=J'ai renversé du café sur mon clavier

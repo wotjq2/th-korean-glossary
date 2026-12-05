@@ -72588,3 +72588,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 돈이 안 나왔어요=The money didn't come out
 계좌 만들고 싶어요=I'd like to open an account
 카드 분실 신고하려고요=I'd like to report a lost card
+
+# --- 대화 954: 메신저 자주 쓰는 말 834 (컴퓨터 고장) (2026-12-05) ---
+파일이 다 날아갔어=All my files are gone
+백업해 놨어=Did you back it up?
+프린터가 안 돼=The printer isn't working
+노트북 충전기 놓고 왔어=I left my laptop charger behind
+키보드에 커피 쏟았어=I spilled coffee on my keyboard

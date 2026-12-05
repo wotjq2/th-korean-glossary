@@ -59913,3 +59913,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 # --- 대화 953: 메신저 자주 쓰는 말 833 (은행 ATM) (2026-12-05) ---
 계좌 만들고 싶어요=Tôi muốn mở một tài khoản
 카드 분실 신고하려고요=Tôi muốn báo mất thẻ
+
+# --- 대화 954: 메신저 자주 쓰는 말 834 (컴퓨터 고장) (2026-12-05) ---
+파일이 다 날아갔어=Tất cả các tập tin của tôi đã biến mất
+백업해 놨어=Bạn đã sao lưu nó chưa?
+프린터가 안 돼=Máy in không hoạt động
+노트북 충전기 놓고 왔어=Tôi đã để lại bộ sạc máy tính xách tay của mình
+키보드에 커피 쏟았어=Tôi làm đổ cà phê lên bàn phím
