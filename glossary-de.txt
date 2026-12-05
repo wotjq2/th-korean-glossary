@@ -44657,3 +44657,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 선크림 어디 있어요=Wo ist die Sonnencreme?
 이거 향이 너무 세요=Dieser Duft ist zu stark
 유통기한 언제까지예요=Wann läuft dies ab?
+
+# --- 대화 1134: 메신저 자주 쓰는 말 1014 (~았더라면) (2026-12-05) ---
+조금만 일찍 왔더라면 만났을 텐데=Wenn Sie etwas früher gekommen wären, hätten Sie sie getroffen
+미리 알았더라면 안 샀을 거야=Wenn ich es vorher gewusst hätte, hätte ich es nicht gekauft
+그때 열심히 공부했더라면 좋았을 텐데=Ich wünschte, ich hätte damals fleißig gelernt
+네가 없었더라면 큰일 날 뻔했어=Wenn du nicht dort gewesen wärst, wäre ich in großen Schwierigkeiten gewesen
+우산을 챙겼더라면 안 젖었을 텐데=Wenn ich einen Regenschirm mitgebracht hätte, wäre ich nicht nass geworden
