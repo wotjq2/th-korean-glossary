@@ -32748,3 +32748,12 @@ PC방 가자=Jom main game kat internet cafe
 승진 턱 내야지=Anda patut melayan kami untuk meraikan kenaikan pangkat anda
 월급도 올랐어=Gaji saya pun naik
 책임이 더 커졌어=Tanggungjawab saya telah berkembang
+
+# --- 대화 1376: 메신저 자주 쓰는 말 1256 (겨우겨우) (2026-12-06) ---
+겨우겨우 시간 맞춰 왔어=Saya hampir tidak sampai tepat pada masanya
+겨우겨우 합격했어=Saya lulus peperiksaan, tetapi hampir sahaja
+겨우겨우 참았어=Saya hampir tidak berjaya menahan diri
+월급으로 겨우겨우 살아=Gaji saya hampir tidak cukup untuk hidup
+겨우겨우 잠들었어=Saya akhirnya berjaya tertidur
+막차를 겨우겨우 탔어=Saya hampir tidak menangkap kereta api terakhir
+겨우겨우 설득했어=Saya akhirnya berjaya membicarakan orang itu

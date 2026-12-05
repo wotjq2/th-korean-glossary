@@ -45233,3 +45233,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 승진에서 또 떨어졌어=Znów nie dostałem awansu
 월급도 올랐어=Wzrosła też moja pensja
 책임이 더 커졌어=Moje obowiązki wzrosły
+
+# --- 대화 1376: 메신저 자주 쓰는 말 1256 (겨우겨우) (2026-12-06) ---
+겨우겨우 시간 맞춰 왔어=Ledwo zdążyłem na czas
+겨우겨우 합격했어=Zdałem egzamin, ale ledwo
+겨우겨우 참았어=Ledwo udało mi się powstrzymać
+월급으로 겨우겨우 살아=Moja pensja ledwo wystarcza na życie
+겨우겨우 잠들었어=W końcu udało mi się zasnąć
