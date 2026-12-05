@@ -56469,3 +56469,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 해 보니까 생각보다 쉬워=Saya mencobanya, dan ternyata lebih mudah dari yang saya kira
 입어 보니까 좀 작아=Saya mencobanya, dan ukurannya agak kecil
 얘기해 보니까 착한 사람이더라=Setelah berbicara dengan mereka, saya mengetahui bahwa mereka adalah orang baik
+
+# --- 대화 873: 메신저 자주 쓰는 말 753 (~다고 해서) (2026-12-05) ---
+비 온다고 해서 우산 가져왔어=Mereka bilang akan hujan, jadi saya membawa payung
+맛있다고 해서 와 봤어=Saya dengar itu enak, jadi saya datang untuk mencobanya
+네가 아프다고 해서 걱정했어=Aku dengar kamu sakit, jadi aku khawatir
+싸다고 해서 샀는데 별로야=Saya membelinya karena katanya murah, tapi tidak bagus
+늦는다고 해서 먼저 먹었어=Mereka bilang akan terlambat, jadi aku makan dulu
+바쁘다고 해서 연락 안 했어=Kamu bilang kamu sibuk, jadi aku tidak menghubungimu
