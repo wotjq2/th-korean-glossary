@@ -62064,3 +62064,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 아무튼 조심해서 가=Dù sao thì hãy về nhà an toàn nhé
 아무튼 잘 생각해 봐=Dù sao hãy suy nghĩ thật kỹ
 어쨌든 내 잘못은 아니야=Dù sao thì đó cũng không phải lỗi của tôi
+
+# --- 대화 1268: 메신저 자주 쓰는 말 1148 (혹시나 해서) (2026-12-06) ---
+혹시나 해서 우산 챙겼어=Tôi đã mang theo một chiếc ô để đề phòng
+혹시나 해서 물어보는 건데=Tôi chỉ hỏi trong trường hợp
+혹시나 해서 두 개 샀어=Tôi đã mua hai cái để đề phòng
+혹시나 해서 연락처 남겨 둘게=Tôi sẽ để lại số liên lạc của tôi trong trường hợp
+혹시나 해서 약도 챙겼어=Tôi đã đóng gói một ít thuốc phòng trường hợp
+혹시나 해서 한 번 더 확인했어=Tôi đã kiểm tra lại một lần nữa để đề phòng
