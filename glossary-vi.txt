@@ -60752,3 +60752,8 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 물에 뜨는 것부터 배워야 해=Bạn phải học cách nổi trước tiên
 귀에 물 들어갔어=Tôi bị nước vào tai
 자유형밖에 못 해=Tôi chỉ có thể làm tự do
+
+# --- 대화 1090: 메신저 자주 쓰는 말 970 (~어 놓다·~어 두다) (2026-12-05) ---
+식당 예약해 놨어=Tôi đã đặt nhà hàng rồi
+창문 좀 열어 둬=Để cửa sổ mở
+밥 해 놨으니까 먹어=Tôi đã làm đồ ăn rồi, mời mọi người ăn nhé
