@@ -67713,3 +67713,8 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 태국어는 발음하기 어려워=Le thaï est difficile à prononcer
 이 책은 읽기 쉬워=Ce livre est facile à lire
 겨울엔 감기 걸리기 쉬워=Il est facile d'attraper froid en hiver
+
+# --- 대화 1097: 메신저 자주 쓰는 말 977 (~ㄹ 바에야) (2026-12-05) ---
+기다릴 바에야 걸어가자=Plutôt que d'attendre, marchons
+혼자 갈 바에야 안 갈래=Je préfère ne pas y aller plutôt que d'y aller seul
+비싸게 살 바에야 인터넷으로 사=Plutôt que de payer plus cher, achetez-le en ligne
