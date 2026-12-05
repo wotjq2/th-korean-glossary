@@ -29583,3 +29583,10 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 과속 카메라 있어=Ada kamera laju
 대리 불러야겠다=Saya harus memanggil pemandu yang ditetapkan
 면허 따는 중이야=Saya sedang mendapatkan lesen memandu saya
+
+# --- 대화 926: 메신저 자주 쓰는 말 806 (빨래·집안일) (2026-12-05) ---
+빨래 돌려 놨어=Saya memulakan mesin basuh
+빨래 개는 거 도와줘=Bantu saya melipat pakaian
+세탁기 다 돌았어=Mesin basuh siap
+분리수거 하는 날이야=Hari kitar semula
+화장실 청소 좀 해 줄래=Bolehkah anda membersihkan bilik mandi?

@@ -43315,3 +43315,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 내비 찍어 봐=Geben Sie die Adresse in das GPS ein
 과속 카메라 있어=Es gibt eine Radarkamera
 면허 따는 중이야=Ich mache meinen Führerschein
+
+# --- 대화 926: 메신저 자주 쓰는 말 806 (빨래·집안일) (2026-12-05) ---
+빨래 돌려 놨어=Ich habe die Waschmaschine gestartet
+빨래 개는 거 도와줘=Hilf mir, die Wäsche zusammenzulegen
+세탁기 다 돌았어=Die Waschmaschine ist fertig
+분리수거 하는 날이야=Es ist Recyclingtag
+화장실 청소 좀 해 줄래=Könntest du das Badezimmer putzen?

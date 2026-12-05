@@ -42072,3 +42072,10 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 내비 찍어 봐=Wpisz adres w GPS
 과속 카메라 있어=Jest fotoradar
 면허 따는 중이야=Odbieram prawo jazdy
+
+# --- 대화 926: 메신저 자주 쓰는 말 806 (빨래·집안일) (2026-12-05) ---
+빨래 돌려 놨어=Uruchomiłem pralkę
+빨래 개는 거 도와줘=Pomóż mi złożyć pranie
+세탁기 다 돌았어=Pralka jest gotowa
+분리수거 하는 날이야=To dzień recyklingu
+화장실 청소 좀 해 줄래=Czy mógłbyś posprzątać łazienkę?

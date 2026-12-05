@@ -66637,3 +66637,10 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 내비 찍어 봐=Mettez l'adresse dans le GPS
 대리 불러야겠다=Je devrais appeler un chauffeur désigné
 면허 따는 중이야=je passe mon permis de conduire
+
+# --- 대화 926: 메신저 자주 쓰는 말 806 (빨래·집안일) (2026-12-05) ---
+빨래 돌려 놨어=J'ai démarré la machine à laver
+빨래 개는 거 도와줘=Aide-moi à plier le linge
+세탁기 다 돌았어=La machine à laver est terminée
+분리수거 하는 날이야=C'est le jour du recyclage
+화장실 청소 좀 해 줄래=Pourriez-vous nettoyer la salle de bain ?

@@ -72416,3 +72416,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 과속 카메라 있어=There's a speed camera
 대리 불러야겠다=I should call a designated driver
 면허 따는 중이야=I'm getting my driver's license
+
+# --- 대화 926: 메신저 자주 쓰는 말 806 (빨래·집안일) (2026-12-05) ---
+빨래 돌려 놨어=I started the washing machine
+빨래 개는 거 도와줘=Help me fold the laundry
+세탁기 다 돌았어=The washing machine is done
+분리수거 하는 날이야=It's recycling day
+화장실 청소 좀 해 줄래=Could you clean the bathroom?

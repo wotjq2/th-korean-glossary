@@ -59753,3 +59753,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 과속 카메라 있어=Có camera đo tốc độ
 대리 불러야겠다=Tôi nên gọi cho tài xế được chỉ định
 면허 따는 중이야=Tôi đang lấy bằng lái xe
+
+# --- 대화 926: 메신저 자주 쓰는 말 806 (빨래·집안일) (2026-12-05) ---
+빨래 돌려 놨어=Tôi khởi động máy giặt
+빨래 개는 거 도와줘=Giúp tôi gấp đồ giặt
+세탁기 다 돌았어=Máy giặt đã xong
+분리수거 하는 날이야=Đó là ngày tái chế
+화장실 청소 좀 해 줄래=Bạn có thể dọn dẹp phòng tắm được không?

@@ -66704,3 +66704,10 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 내비 찍어 봐=Pon la dirección en el GPS.
 과속 카메라 있어=Hay una cámara de velocidad
 면허 따는 중이야=Estoy sacando mi licencia de conducir
+
+# --- 대화 926: 메신저 자주 쓰는 말 806 (빨래·집안일) (2026-12-05) ---
+빨래 돌려 놨어=encendí la lavadora
+빨래 개는 거 도와줘=Ayúdame a doblar la ropa
+세탁기 다 돌았어=La lavadora esta lista.
+분리수거 하는 날이야=es el día del reciclaje
+화장실 청소 좀 해 줄래=¿Podrías limpiar el baño?
