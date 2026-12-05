@@ -68527,3 +68527,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 비행기 타 본 적 없어요=Je n'ai jamais pris l'avion
 이런 거 해 본 적 있어=Avez-vous déjà fait quelque chose comme ça ?
 혼자 여행해 본 적 있어=Avez-vous déjà voyagé seul ?
+
+# --- 대화 1207: 메신저 자주 쓰는 말 1087 (~는걸) (2026-12-06) ---
+생각보다 맛있는걸=C'est plus savoureux que ce à quoi je m'attendais
+벌써 다 했는걸=J'ai déjà tout fini
+너 꽤 잘하는걸=Tu es plutôt doué pour ça
+밖에 비 오는걸=Oh, il pleut dehors
+벌써 밤 열두 시인걸=Il est déjà minuit
+그 사람 벌써 갔는걸=Cette personne est déjà partie

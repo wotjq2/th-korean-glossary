@@ -37861,3 +37861,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 비행기 타 본 적 없어요=Hiç uçağa binmedim
 이런 거 해 본 적 있어=Hiç böyle bir şey yaptın mı?
 혼자 여행해 본 적 있어=Hiç yalnız seyahat ettiniz mi?
+
+# --- 대화 1207: 메신저 자주 쓰는 말 1087 (~는걸) (2026-12-06) ---
+생각보다 맛있는걸=Bu beklediğimden daha lezzetli
+벌써 다 했는걸=hepsini bitirdim zaten
+너 꽤 잘하는걸=Bu konuda oldukça iyisin
+밖에 비 오는걸=Ah, dışarıda yağmur yağıyor
+벌써 밤 열두 시인걸=Zaten gece yarısı
+그 사람 벌써 갔는걸=O kişi çoktan gitti
