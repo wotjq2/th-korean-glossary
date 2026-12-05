@@ -40070,3 +40070,8 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 바쁘다고 해서 밥을 굶으면 안 돼=Essere occupati non è un motivo per saltare i pasti
 싸웠다고 해서 헤어지는 건 아니야=Litigare non significa che ci stiamo lasciando
 외국인이라고 해서 다 영어 하는 건 아니야=Non tutti gli stranieri parlano inglese
+
+# --- 대화 1038: 메신저 자주 쓰는 말 918 (중고 거래) (2026-12-05) ---
+상태 어때요=In che condizioni è?
+사진 더 보내 주실 수 있어요=Potresti mandarmi altre foto?
+네고 가능해요=Il prezzo è negoziabile?
