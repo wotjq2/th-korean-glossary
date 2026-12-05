@@ -71842,3 +71842,9 @@ TMI인데=This is more than you need to know, but
 액정 깨졌어=My phone screen is cracked
 폰 물에 빠뜨렸어=I dropped my phone in the water
 껐다 켜 봐=Try turning it off and on again
+
+# --- 대화 847: 메신저 자주 쓰는 말 727 (와이파이·인터넷 ②) (2026-12-05) ---
+와이파이가 안 잡혀=I can't connect to the Wi-Fi
+여기 신호가 약해=The signal is weak here
+핫스팟 좀 켜 줄래=Can you share your phone's internet with me?
+공유기 껐다 켜 봐=Try turning the router off and on

@@ -35449,3 +35449,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 액정 깨졌어=Telefonumun ekranı çatladı
 폰 물에 빠뜨렸어=Telefonumu suya düşürdüm
 껐다 켜 봐=Kapatıp tekrar açmayı deneyin
+
+# --- 대화 847: 메신저 자주 쓰는 말 727 (와이파이·인터넷 ②) (2026-12-05) ---
+와이파이가 안 잡혀=Wi-Fi'ye bağlanamıyorum
+여기 신호가 약해=Burada sinyal zayıf
+핫스팟 좀 켜 줄래=Telefonunuzun internetini benimle paylaşır mısınız?
+공유기 껐다 켜 봐=Yönlendiriciyi kapatıp açmayı deneyin

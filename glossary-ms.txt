@@ -29028,3 +29028,9 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 액정 깨졌어=Skrin telefon saya retak
 폰 물에 빠뜨렸어=Saya menjatuhkan telefon saya ke dalam air
 껐다 켜 봐=Cuba matikan dan hidupkan semula
+
+# --- 대화 847: 메신저 자주 쓰는 말 727 (와이파이·인터넷 ②) (2026-12-05) ---
+와이파이가 안 잡혀=Saya tidak dapat menyambung ke Wi-Fi
+여기 신호가 약해=Isyarat lemah di sini
+핫스팟 좀 켜 줄래=Bolehkah anda berkongsi internet telefon anda dengan saya?
+공유기 껐다 켜 봐=Cuba matikan dan hidupkan penghala

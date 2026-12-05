@@ -40752,3 +40752,9 @@ TMI인데=Isso é mais do que você precisa saber, mas
 액정 깨졌어=A tela do meu celular está quebrada
 폰 물에 빠뜨렸어=Deixei cair meu telefone na água
 껐다 켜 봐=Tente desligar e ligar novamente
+
+# --- 대화 847: 메신저 자주 쓰는 말 727 (와이파이·인터넷 ②) (2026-12-05) ---
+와이파이가 안 잡혀=Não consigo me conectar ao Wi-Fi
+여기 신호가 약해=O sinal está fraco aqui
+핫스팟 좀 켜 줄래=Você pode compartilhar a internet do seu telefone comigo?
+공유기 껐다 켜 봐=Tente desligar e ligar o roteador

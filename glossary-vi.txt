@@ -59206,3 +59206,9 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 액정 깨졌어=Màn hình điện thoại của tôi bị nứt
 폰 물에 빠뜨렸어=Tôi làm rơi điện thoại xuống nước
 껐다 켜 봐=Hãy thử tắt đi và bật lại
+
+# --- 대화 847: 메신저 자주 쓰는 말 727 (와이파이·인터넷 ②) (2026-12-05) ---
+와이파이가 안 잡혀=Tôi không thể kết nối với Wi-Fi
+여기 신호가 약해=Tín hiệu ở đây yếu
+핫스팟 좀 켜 줄래=Bạn có thể chia sẻ internet điện thoại của bạn với tôi không?
+공유기 껐다 켜 봐=Hãy thử tắt và bật bộ định tuyến

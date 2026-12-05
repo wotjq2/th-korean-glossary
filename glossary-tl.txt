@@ -24814,3 +24814,9 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 액정 깨졌어=Nabasag ang screen ng phone ko
 폰 물에 빠뜨렸어=Binaba ko ang phone ko sa tubig
 껐다 켜 봐=Subukan itong i-off at i-on muli
+
+# --- 대화 847: 메신저 자주 쓰는 말 727 (와이파이·인터넷 ②) (2026-12-05) ---
+와이파이가 안 잡혀=Hindi ako makakonekta sa Wi-Fi
+여기 신호가 약해=Mahina ang signal dito
+핫스팟 좀 켜 줄래=Maaari mo bang ibahagi sa akin ang internet ng iyong telepono?
+공유기 껐다 켜 봐=Subukang i-off at i-on ang router
