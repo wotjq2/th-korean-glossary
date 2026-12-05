@@ -76018,3 +76018,10 @@ PC방 가자=Let's go play games at the internet cafe
 숨차 죽겠어=I am completely out of breath
 엘리베이터에 갇혔어요=I am stuck in the elevator
 비상 버튼 눌러=Press the emergency button
+
+# --- 대화 1423: 메신저 자주 쓰는 말 1303 (택배 배송 지연) (2026-12-06) ---
+택배가 아직 안 왔어=My package has not arrived yet
+택배함에 넣어 주세요=Please put it in the parcel locker
+배송 조회 좀 해 볼게=I will track the delivery
+배송 완료라고 뜨는데 물건이 없어=It says delivered, but the package is not here
+내일 도착 예정이래=They say it should arrive tomorrow

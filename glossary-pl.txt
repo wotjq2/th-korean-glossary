@@ -45576,3 +45576,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 숨차 죽겠어=Kompletnie brak mi tchu
 엘리베이터에 갇혔어요=Utknęłam w windzie
 비상 버튼 눌러=Naciśnij przycisk awaryjny
+
+# --- 대화 1423: 메신저 자주 쓰는 말 1303 (택배 배송 지연) (2026-12-06) ---
+택배가 아직 안 왔어=Moja paczka jeszcze nie dotarła
+택배함에 넣어 주세요=Prosimy o włożenie go do paczkomatu
+배송 조회 좀 해 볼게=Będę śledzić dostawę
+배송 완료라고 뜨는데 물건이 없어=Pisze, że dostarczono, ale paczki tu nie ma
+내일 도착 예정이래=Mówią, że powinno dotrzeć jutro

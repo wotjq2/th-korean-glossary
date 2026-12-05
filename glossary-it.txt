@@ -42935,3 +42935,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 숨차 죽겠어=Sono completamente senza fiato
 엘리베이터에 갇혔어요=Sono bloccato nell'ascensore
 비상 버튼 눌러=Premere il pulsante di emergenza
+
+# --- 대화 1423: 메신저 자주 쓰는 말 1303 (택배 배송 지연) (2026-12-06) ---
+택배가 아직 안 왔어=Il mio pacco non è ancora arrivato
+택배함에 넣어 주세요=Per favore, mettilo nell'armadietto dei pacchi
+배송 조회 좀 해 볼게=Traccerò la consegna
+배송 완료라고 뜨는데 물건이 없어=Dice consegnato, ma il pacco non è qui
+내일 도착 예정이래=Dicono che dovrebbe arrivare domani

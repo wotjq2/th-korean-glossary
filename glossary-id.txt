@@ -60330,3 +60330,10 @@ PC방 가자=Ayo main game di warnet
 숨차 죽겠어=Saya benar-benar kehabisan napas
 엘리베이터에 갇혔어요=Saya terjebak di dalam lift
 비상 버튼 눌러=Tekan tombol darurat
+
+# --- 대화 1423: 메신저 자주 쓰는 말 1303 (택배 배송 지연) (2026-12-06) ---
+택배가 아직 안 왔어=Paket saya belum sampai
+택배함에 넣어 주세요=Silakan simpan di loker parsel
+배송 조회 좀 해 볼게=Saya akan melacak pengirimannya
+배송 완료라고 뜨는데 물건이 없어=Katanya sudah terkirim, tapi paketnya tidak ada
+내일 도착 예정이래=Mereka bilang itu akan tiba besok

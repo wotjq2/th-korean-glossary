@@ -70218,3 +70218,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 숨차 죽겠어=estoy completamente sin aliento
 엘리베이터에 갇혔어요=estoy atrapado en el ascensor
 비상 버튼 눌러=Presione el botón de emergencia
+
+# --- 대화 1423: 메신저 자주 쓰는 말 1303 (택배 배송 지연) (2026-12-06) ---
+택배가 아직 안 왔어=Mi paquete aún no ha llegado
+택배함에 넣어 주세요=Por favor, póngalo en el casillero de paquetes.
+배송 조회 좀 해 볼게=haré un seguimiento de la entrega
+배송 완료라고 뜨는데 물건이 없어=Dice entregado pero el paquete no está aquí.
+내일 도착 예정이래=Dicen que debería llegar mañana

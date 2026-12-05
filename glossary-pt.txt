@@ -44841,3 +44841,10 @@ PC방 가자=Vamos jogar no cibercafé
 숨차 죽겠어=Estou completamente sem fôlego
 엘리베이터에 갇혔어요=Estou preso no elevador
 비상 버튼 눌러=Pressione o botão de emergência
+
+# --- 대화 1423: 메신저 자주 쓰는 말 1303 (택배 배송 지연) (2026-12-06) ---
+택배가 아직 안 왔어=Meu pacote ainda não chegou
+택배함에 넣어 주세요=Por favor, coloque-o no armário de pacotes
+배송 조회 좀 해 볼게=vou acompanhar a entrega
+배송 완료라고 뜨는데 물건이 없어=Diz entregue, mas o pacote não está aqui
+내일 도착 예정이래=Dizem que deve chegar amanhã

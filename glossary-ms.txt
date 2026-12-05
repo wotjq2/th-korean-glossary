@@ -33086,3 +33086,10 @@ PC방 가자=Jom main game kat internet cafe
 숨차 죽겠어=Saya benar-benar kehabisan nafas
 엘리베이터에 갇혔어요=Saya terperangkap dalam lif
 비상 버튼 눌러=Tekan butang kecemasan
+
+# --- 대화 1423: 메신저 자주 쓰는 말 1303 (택배 배송 지연) (2026-12-06) ---
+택배가 아직 안 왔어=Bungkusan saya belum sampai lagi
+택배함에 넣어 주세요=Sila masukkan ke dalam loker bungkusan
+배송 조회 좀 해 볼게=Saya akan mengesan penghantaran
+배송 완료라고 뜨는데 물건이 없어=Ia mengatakan dihantar, tetapi bungkusan itu tiada di sini
+내일 도착 예정이래=Mereka berkata ia sepatutnya tiba esok
