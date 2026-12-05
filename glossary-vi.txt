@@ -61892,3 +61892,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 진작부터 알고 있었어=Tôi đã biết từ lâu
 진작 병원에 갈걸=Lẽ ra tôi nên đến bệnh viện sớm hơn
 진작 이렇게 할걸=Lẽ ra tôi nên làm theo cách này ngay từ đầu
+
+# --- 대화 1245: 메신저 자주 쓰는 말 1125 (이왕이면) (2026-12-06) ---
+이왕이면 큰 걸로 주세요=Nếu có thể, tôi muốn cái lớn hơn
+이왕 온 김에 밥 먹고 가=Vì bạn đã ở đây nên hãy ăn trước khi đi
+이왕 할 거면 제대로 해=Nếu bạn vẫn định làm điều đó, hãy làm nó đúng cách
+이왕이면 주말에 만나자=Nếu có thể thì cuối tuần hãy gặp nhau nhé
+이왕 늦은 거 천천히 와=Bạn đã muộn rồi, vì vậy hãy dành thời gian

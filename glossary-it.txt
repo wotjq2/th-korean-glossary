@@ -41571,3 +41571,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 진작부터 알고 있었어=Lo so da molto tempo
 진작 병원에 갈걸=Avrei dovuto andare in ospedale prima
 진작 이렇게 할걸=Avrei dovuto farlo in questo modo fin dall'inizio
+
+# --- 대화 1245: 메신저 자주 쓰는 말 1125 (이왕이면) (2026-12-06) ---
+이왕이면 큰 걸로 주세요=Se possibile, vorrei quello più grande
+이왕 온 김에 밥 먹고 가=Dato che sei già qui, mangia prima di andare
+이왕 할 거면 제대로 해=Se hai intenzione di farlo comunque, fallo correttamente
+이왕이면 주말에 만나자=Se possiamo, incontriamoci nel fine settimana
+이왕 늦은 거 천천히 와=Sei già in ritardo, quindi prenditi il tuo tempo
