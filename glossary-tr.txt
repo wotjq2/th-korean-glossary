@@ -35115,3 +35115,10 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 택배 거래도 돼요=Kargoyla gönderebilir misiniz?
 몇 번 안 썼어요=Sadece birkaç kez kullandım
 안 쓰는 거 팔아서 용돈 벌었어=Kullanmadığım şeyleri satıp fazladan para kazandım
+
+# --- 대화 806: 메신저 자주 쓰는 말 686 (회식·술자리) (2026-12-05) ---
+오늘 회식이래=Bugün şirket yemeğimiz olduğunu söylüyorlar
+나 술 잘 못 마셔=fazla içemiyorum
+나 먼저 일어날게=İlk önce dışarı çıkacağım
+술 그만 마셔=Artık içmeyi bırak
+필름 끊겼어=Dün geceden hiçbir şey hatırlamıyorum

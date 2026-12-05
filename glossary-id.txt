@@ -55953,3 +55953,10 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 몇 번 안 썼어요=Saya hanya menggunakannya beberapa kali
 상태 좋아요=Kondisinya baik
 안 쓰는 거 팔아서 용돈 벌었어=Saya menjual barang-barang yang tidak saya gunakan dan menghasilkan uang tambahan
+
+# --- 대화 806: 메신저 자주 쓰는 말 686 (회식·술자리) (2026-12-05) ---
+오늘 회식이래=Mereka bilang kita ada makan malam perusahaan hari ini
+나 술 잘 못 마셔=Saya tidak bisa minum banyak
+나 먼저 일어날게=Aku akan keluar dulu
+술 그만 마셔=Berhenti minum sekarang
+필름 끊겼어=Aku tidak bisa mengingat apa pun dari tadi malam
