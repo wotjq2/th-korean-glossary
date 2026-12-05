@@ -44776,3 +44776,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 주인공 연기 진짜 잘한다=Die schauspielerische Leistung des Hauptdarstellers ist wirklich gut
 밤새 정주행했어=Ich habe alle Folgen an einem Abend gesehen
 그 배우 요즘 인기 많아=Dieser Schauspieler ist heutzutage sehr beliebt
+
+# --- 대화 1151: 메신저 자주 쓰는 말 1031 (입원·수술) (2026-12-06) ---
+며칠 입원해야 돼요=Wie viele Tage muss ich im Krankenhaus bleiben?
+수술 전에 금식해야 돼요=Vor der Operation müssen Sie nüchtern sein
+보호자 있어요=Ist ein Familienmitglied bei Ihnen?
+다음 주에 퇴원해=Ich verlasse das Krankenhaus nächste Woche
+수술 잘 끝났대=Sie sagten, die Operation sei gut verlaufen

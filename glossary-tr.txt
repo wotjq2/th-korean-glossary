@@ -37448,3 +37448,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 주인공 연기 진짜 잘한다=Başrol oyuncusunun oyunculuğu gerçekten çok iyi
 밤새 정주행했어=Bütün bölümleri bir gecede izledim
 그 배우 요즘 인기 많아=Bu aktör bugünlerde gerçekten popüler
+
+# --- 대화 1151: 메신저 자주 쓰는 말 1031 (입원·수술) (2026-12-06) ---
+수술 날짜 잡혔어=Ameliyat tarihi belirlendi
+며칠 입원해야 돼요=Hastanede kaç gün kalmam gerekiyor?
+수술 전에 금식해야 돼요=Ameliyattan önce oruç tutmalısınız
+보호자 있어요=Burada yanınızda bir aile üyesi var mı?
+다음 주에 퇴원해=Gelecek hafta hastaneden ayrılıyorum
+수술 잘 끝났대=Ameliyatın iyi geçtiğini söylediler

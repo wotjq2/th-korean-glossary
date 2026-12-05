@@ -68111,3 +68111,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 주인공 연기 진짜 잘한다=Le jeu de l'acteur principal est vraiment bon
 밤새 정주행했어=J'ai regardé tous les épisodes en une nuit
 그 배우 요즘 인기 많아=Cet acteur est vraiment populaire ces jours-ci
+
+# --- 대화 1151: 메신저 자주 쓰는 말 1031 (입원·수술) (2026-12-06) ---
+수술 날짜 잡혔어=La date de l'intervention chirurgicale a été fixée
+며칠 입원해야 돼요=Combien de jours dois-je rester à l’hôpital ?
+수술 전에 금식해야 돼요=Il faut jeûner avant l'opération
+보호자 있어요=Un membre de votre famille est-il ici avec vous ?
+다음 주에 퇴원해=je sors de l'hôpital la semaine prochaine
+수술 잘 끝났대=Ils ont dit que l'opération s'était bien passée
