@@ -60792,3 +60792,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 아기가 걷기 시작했어=Bé đã bắt đầu biết đi
 한국 드라마 보기 시작했어=Tôi bắt đầu xem phim truyền hình Hàn Quốc
 배가 아프기 시작했어=Bụng tôi bắt đầu đau
+
+# --- 대화 1096: 메신저 자주 쓰는 말 976 (~기 쉬워·~기 어려워) (2026-12-05) ---
+이거 헷갈리기 쉬워=Rất dễ bị nhầm lẫn về điều này
+이 길은 잃어버리기 쉬워=Rất dễ bị lạc trên con đường này
+태국어는 발음하기 어려워=Tiếng Thái khó phát âm
+이 책은 읽기 쉬워=Cuốn sách này rất dễ đọc
+겨울엔 감기 걸리기 쉬워=Mùa đông rất dễ bị cảm lạnh

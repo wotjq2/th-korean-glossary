@@ -67706,3 +67706,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 아기가 걷기 시작했어=Le bébé a commencé à marcher
 한국 드라마 보기 시작했어=J'ai commencé à regarder des drames coréens
 배가 아프기 시작했어=Mon estomac a commencé à me faire mal
+
+# --- 대화 1096: 메신저 자주 쓰는 말 976 (~기 쉬워·~기 어려워) (2026-12-05) ---
+이거 헷갈리기 쉬워=Il est facile de se perdre à ce sujet
+이 길은 잃어버리기 쉬워=C'est facile de se perdre sur cette route
+태국어는 발음하기 어려워=Le thaï est difficile à prononcer
+이 책은 읽기 쉬워=Ce livre est facile à lire
+겨울엔 감기 걸리기 쉬워=Il est facile d'attraper froid en hiver

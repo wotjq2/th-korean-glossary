@@ -37043,3 +37043,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 아기가 걷기 시작했어=Bebek yürümeye başladı
 한국 드라마 보기 시작했어=Kore dizilerini izlemeye başladım
 배가 아프기 시작했어=Midem ağrımaya başladı
+
+# --- 대화 1096: 메신저 자주 쓰는 말 976 (~기 쉬워·~기 어려워) (2026-12-05) ---
+이거 헷갈리기 쉬워=Bu konuda kafanın karışması kolaydır
+이 길은 잃어버리기 쉬워=Bu yolda kaybolmak kolaydır
+태국어는 발음하기 어려워=Tayca'nın telaffuzu zor
+이 책은 읽기 쉬워=Bu kitabın okunması kolaydır
+겨울엔 감기 걸리기 쉬워=Kışın soğuk algınlığına yakalanmak kolaydır
