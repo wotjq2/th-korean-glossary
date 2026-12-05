@@ -62188,3 +62188,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 재료를 먼저 다 썰어 두세요=Hãy cắt nhỏ tất cả nguyên liệu trước
 집에서도 만들어 볼 거야=Mình cũng đang định thử làm ở nhà
 칼질이 어려워요=Dùng dao thật khó đối với tôi
+
+# --- 대화 1285: 메신저 자주 쓰는 말 1165 (화재·소방 안전) (2026-12-06) ---
+119에 신고해=Gọi 119 cho sở cứu hỏa
+엘리베이터 타지 말고 계단으로 가=Đừng đi thang máy. Sử dụng cầu thang
+소화기 사용법 알아=Bạn có biết cách sử dụng bình chữa cháy không?
+연기가 나요=Có khói
+화재 경보가 울렸어=Chuông báo cháy đã tắt
+젖은 수건으로 입을 막아=Che miệng bằng khăn ướt

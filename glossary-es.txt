@@ -69164,3 +69164,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 재료를 먼저 다 썰어 두세요=Primero corta todos los ingredientes.
 집에서도 만들어 볼 거야=Voy a intentar hacerlo en casa también.
 칼질이 어려워요=Usar el cuchillo es difícil para mí.
+
+# --- 대화 1285: 메신저 자주 쓰는 말 1165 (화재·소방 안전) (2026-12-06) ---
+119에 신고해=Llama al 119 de los bomberos.
+엘리베이터 타지 말고 계단으로 가=No tomes el ascensor. usa las escaleras
+소화기 사용법 알아=¿Sabes utilizar un extintor de incendios?
+연기가 나요=hay humo
+화재 경보가 울렸어=La alarma de incendio se disparó
+젖은 수건으로 입을 막아=Cúbrete la boca con una toalla mojada.
