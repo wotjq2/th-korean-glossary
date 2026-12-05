@@ -37967,3 +37967,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 옷이 줄었어=Kıyafetlerim küçüldü
 옷에 얼룩이 안 빠져=Elbisemdeki leke çıkmıyor
 다리미 어디 있어=Çamaşır ütüsü nerede?
+
+# --- 대화 1221: 메신저 자주 쓰는 말 1101 (반찬가게) (2026-12-06) ---
+반찬 좀 사 왔어=Biraz meze aldım
+이거 오늘 만든 거예요=Bu bugün mü yapıldı?
+조금씩 담아 주세요=Lütfen her birinden biraz koyun
+세 개에 만 원이에요=Bunlardan üçünün maliyeti 10.000 Kore wonu
+이거 얼마나 보관할 수 있어요=Bunu ne kadar süre saklayabilirim?
+이 반찬 맵나요=Bu garnitür baharatlı mı?

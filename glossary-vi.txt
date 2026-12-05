@@ -61715,3 +61715,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 옷이 줄었어=Quần áo của tôi co lại
 옷에 얼룩이 안 빠져=Vết bẩn trên quần áo của tôi sẽ không biến mất
 다리미 어디 있어=Bàn ủi quần áo ở đâu?
+
+# --- 대화 1221: 메신저 자주 쓰는 말 1101 (반찬가게) (2026-12-06) ---
+반찬 좀 사 왔어=Tôi đã mua một số món ăn kèm
+이거 오늘 만든 거예요=Cái này có phải được làm hôm nay không?
+조금씩 담아 주세요=Vui lòng cho vào mỗi thứ một ít
+세 개에 만 원이에요=Ba trong số này có giá 10.000 won Hàn Quốc
+이거 얼마나 보관할 수 있어요=Tôi có thể giữ cái này được bao lâu?
+이 반찬 맵나요=Món ăn kèm này có cay không?

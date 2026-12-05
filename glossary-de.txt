@@ -45298,3 +45298,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 옷이 줄었어=Meine Kleidung ist geschrumpft
 옷에 얼룩이 안 빠져=Der Fleck auf meiner Kleidung geht nicht heraus
 다리미 어디 있어=Wo ist das Bügeleisen?
+
+# --- 대화 1221: 메신저 자주 쓰는 말 1101 (반찬가게) (2026-12-06) ---
+반찬 좀 사 왔어=Ich habe ein paar Beilagen gekauft
+이거 오늘 만든 거예요=Wurde das heute gemacht?
+조금씩 담아 주세요=Bitte geben Sie jeweils etwas hinein
+세 개에 만 원이에요=Drei davon kosten 10.000 koreanische Won
+이거 얼마나 보관할 수 있어요=Wie lange kann ich das aufbewahren?
+이 반찬 맵나요=Ist diese Beilage scharf?
