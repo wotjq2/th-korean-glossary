@@ -42046,3 +42046,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 휴게소에서 몇 분 쉬어요=Quanti minuti ci fermiamo nell'area di sosta?
 짐은 아래 칸에 넣으세요=Per favore, metti i tuoi bagagli nello scompartimento sottostante
 이 버스 우등이에요=È un autobus premium?
+
+# --- 대화 1308: 메신저 자주 쓰는 말 1188 (기숙사) (2026-12-06) ---
+기숙사 통금이 몇 시야=A che ora c'è il coprifuoco nel dormitorio?
+기숙사 신청했어=Hai fatto domanda per il dormitorio?
+기숙사에서는 요리 못 해=Non puoi cucinare nel dormitorio
+방학 때 기숙사 비워야 해=Dobbiamo lasciare il dormitorio durante le vacanze
+기숙사비가 얼마야=Quanto costa il dormitorio?
+세탁실은 지하에 있어=La lavanderia è nel seminterrato

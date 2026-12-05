@@ -27935,3 +27935,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 휴게소에서 몇 분 쉬어요=Ilang minuto tayo huminto sa rest area?
 짐은 아래 칸에 넣으세요=Mangyaring ilagay ang iyong bagahe sa kompartamento sa ilalim
 이 버스 우등이에요=Ito ba ay isang premium na bus?
+
+# --- 대화 1308: 메신저 자주 쓰는 말 1188 (기숙사) (2026-12-06) ---
+기숙사 통금이 몇 시야=Anong oras ang curfew sa dorm?
+기숙사 신청했어=Nag-apply ka ba sa dorm?
+기숙사에서는 요리 못 해=Hindi ka maaaring magluto sa dorm
+방학 때 기숙사 비워야 해=Kailangan naming umalis ng dorm kapag bakasyon
+기숙사비가 얼마야=Magkano ang bayad sa dorm?
+세탁실은 지하에 있어=Nasa basement ang laundry room

@@ -62365,3 +62365,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 휴게소에서 몇 분 쉬어요=Chúng ta dừng lại ở khu vực nghỉ ngơi bao nhiêu phút?
 짐은 아래 칸에 넣으세요=Vui lòng để hành lý của bạn vào ngăn bên dưới
 이 버스 우등이에요=Đây có phải là xe buýt cao cấp không?
+
+# --- 대화 1308: 메신저 자주 쓰는 말 1188 (기숙사) (2026-12-06) ---
+기숙사 통금이 몇 시야=Giờ giới nghiêm của ký túc xá là mấy giờ?
+기숙사 신청했어=Bạn đã đăng ký vào ký túc xá chưa?
+기숙사에서는 요리 못 해=Bạn không thể nấu ăn trong ký túc xá
+방학 때 기숙사 비워야 해=Chúng tôi phải rời khỏi ký túc xá trong kỳ nghỉ
+기숙사비가 얼마야=Phí ký túc xá là bao nhiêu?
+세탁실은 지하에 있어=Phòng giặt nằm ở tầng hầm
