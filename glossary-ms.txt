@@ -30200,3 +30200,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 샤워하고 나서 잘게=Saya akan tidur selepas saya mandi
 생각해 보고 나서 알려 줄게=Saya akan memberitahu anda selepas saya memikirkannya
 결혼하고 나서 많이 변했어=Awak dah banyak berubah sejak awak kahwin
+
+# --- 대화 1030: 메신저 자주 쓰는 말 910 (~ㄹ 뿐이야) (2026-12-05) ---
+그냥 물어봤을 뿐이야=Saya hanya bertanya
+친구일 뿐이야=Kami hanya kawan
+내 할 일을 했을 뿐이에요=Saya hanya melakukan kerja saya
+조금 피곤할 뿐이야=Saya hanya sedikit letih
+걱정돼서 그럴 뿐이야=Saya hanya berkata ini kerana saya bimbang

@@ -43934,3 +43934,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 샤워하고 나서 잘게=Ich gehe nach dem Duschen ins Bett
 생각해 보고 나서 알려 줄게=Ich sage dir Bescheid, nachdem ich darüber nachgedacht habe
 결혼하고 나서 많이 변했어=Du hast dich seit deiner Heirat sehr verändert
+
+# --- 대화 1030: 메신저 자주 쓰는 말 910 (~ㄹ 뿐이야) (2026-12-05) ---
+친구일 뿐이야=Wir sind nur Freunde
+내 할 일을 했을 뿐이에요=Ich habe nur meinen Job gemacht
+조금 피곤할 뿐이야=Ich bin nur ein bisschen müde
+걱정돼서 그럴 뿐이야=Ich sage das nur, weil ich mir Sorgen mache
