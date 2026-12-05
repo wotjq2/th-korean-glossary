@@ -29301,3 +29301,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 아직 비밀이야 말하지 마=Itu masih rahsia, jangan beritahu sesiapa
 불 끄고 기다리자=Mari kita tutup lampu dan tunggu
 진짜 감동이야=Saya benar-benar terharu
+
+# --- 대화 885: 메신저 자주 쓰는 말 765 (카페 주문 ②) (2026-12-05) ---
+디카페인 있어요=Adakah anda mempunyai kafein?
+제일 작은 사이즈로 주세요=Saiz terkecil, sila
+우유 대신 두유로 바꿔 주세요=Sila gunakan susu soya sebagai ganti susu
+여기서 먹고 갈게요=Saya akan memilikinya di sini

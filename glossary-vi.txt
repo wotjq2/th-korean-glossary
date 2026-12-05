@@ -59475,3 +59475,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 아직 비밀이야 말하지 마=Đó vẫn là một bí mật, đừng nói cho ai biết nhé
 불 끄고 기다리자=Hãy tắt đèn và chờ đợi
 진짜 감동이야=Tôi thực sự cảm động
+
+# --- 대화 885: 메신저 자주 쓰는 말 765 (카페 주문 ②) (2026-12-05) ---
+디카페인 있어요=Bạn có decaf không?
+제일 작은 사이즈로 주세요=Cho xin kích thước nhỏ nhất
+우유 대신 두유로 바꿔 주세요=Hãy sử dụng sữa đậu nành thay vì sữa
+여기서 먹고 갈게요=Tôi sẽ có nó ở đây

@@ -41029,3 +41029,9 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 풍선 좀 불어 줘=Por favor, exploda os balões
 아직 비밀이야 말하지 마=Ainda é um segredo, não conte a ninguém
 불 끄고 기다리자=Vamos apagar as luzes e esperar
+
+# --- 대화 885: 메신저 자주 쓰는 말 765 (카페 주문 ②) (2026-12-05) ---
+디카페인 있어요=Você tem descafeinado?
+제일 작은 사이즈로 주세요=O menor tamanho, por favor
+우유 대신 두유로 바꿔 주세요=Por favor, use leite de soja em vez de leite
+여기서 먹고 갈게요=Eu vou ter isso aqui

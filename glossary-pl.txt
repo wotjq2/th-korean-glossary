@@ -41796,3 +41796,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 아직 비밀이야 말하지 마=To wciąż tajemnica, nikomu nie mów
 불 끄고 기다리자=Wyłączmy światła i poczekajmy
 진짜 감동이야=Jestem naprawdę wzruszony
+
+# --- 대화 885: 메신저 자주 쓰는 말 765 (카페 주문 ②) (2026-12-05) ---
+디카페인 있어요=Czy masz bezkofeinową?
+제일 작은 사이즈로 주세요=Proszę o najmniejszy rozmiar
+우유 대신 두유로 바꿔 주세요=Zamiast mleka proszę używać mleka sojowego
+여기서 먹고 갈게요=Będę to miał tutaj
