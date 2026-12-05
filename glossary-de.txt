@@ -46058,3 +46058,12 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 여태 안 자고 있었어=Du bist noch nicht eingeschlafen?
 여태 기다렸어=Ich habe die ganze Zeit gewartet
 이미 계산했어요=Ich habe bereits bezahlt
+
+# --- 대화 1321: 메신저 자주 쓰는 말 1201 (언제든지·뭐든지) (2026-12-06) ---
+언제든지 놀러 와=Kommen Sie jederzeit vorbei
+필요한 거 있으면 뭐든지 말해=Wenn Sie etwas brauchen, sagen Sie es mir einfach
+언제든지 환영이야=Sie sind jederzeit herzlich willkommen
+뭐든지 할 수 있어=Ich kann alles tun
+언제든지 바꿔 줄게=Ich werde es jederzeit für Sie umtauschen
+누구든지 참여할 수 있어요=Mitmachen kann jeder
+뭐든지 다 잘 어울려=Alles steht dir gut

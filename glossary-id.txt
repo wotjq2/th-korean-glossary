@@ -59551,3 +59551,12 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 여태 안 자고 있었어=Kamu belum tidur?
 여태 기다렸어=Saya telah menunggu selama ini
 이미 계산했어요=Saya sudah bayar
+
+# --- 대화 1321: 메신저 자주 쓰는 말 1201 (언제든지·뭐든지) (2026-12-06) ---
+언제든지 놀러 와=Datanglah kapan saja
+필요한 거 있으면 뭐든지 말해=Jika kamu butuh sesuatu, katakan saja padaku
+언제든지 환영이야=Sama-sama kapan saja
+뭐든지 할 수 있어=Saya bisa melakukan apa saja
+언제든지 바꿔 줄게=Saya akan menukarkannya untuk Anda kapan saja
+누구든지 참여할 수 있어요=Siapa pun dapat mengambil bagian
+뭐든지 다 잘 어울려=Apa pun terlihat bagus untukmu

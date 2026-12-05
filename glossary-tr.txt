@@ -38719,3 +38719,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 여태 안 자고 있었어=Henüz uyumadın mı?
 여태 기다렸어=Bunca zamandır bekliyordum
 이미 계산했어요=Ben zaten ödedim
+
+# --- 대화 1321: 메신저 자주 쓰는 말 1201 (언제든지·뭐든지) (2026-12-06) ---
+언제든지 놀러 와=İstediğin zaman gel
+필요한 거 있으면 뭐든지 말해=Bir şeye ihtiyacın olursa bana söylemen yeterli
+언제든지 환영이야=İstediğiniz zaman hoş geldiniz
+뭐든지 할 수 있어=her şeyi yapabilirim
+누구든지 참여할 수 있어요=Herkes katılabilir
