@@ -70060,3 +70060,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 혼자 밥 먹기 싫어=Je ne veux pas manger seul
 주말에 뭐 하고 놀지=Que devrions-nous faire pour nous amuser ce week-end ?
 연락할 사람이 없어=Je n'ai personne à appeler
+
+# --- 대화 1406: 메신저 자주 쓰는 말 1286 (신기·황당·당황) (2026-12-06) ---
+진짜 황당하네=C'est tellement absurde que je reste sans voix
+처음 보는 거야=C'est la première fois que je vois ça
+갑자기 물어봐서 당황했어=J'ai été énervé parce que tu as demandé si soudainement

@@ -75897,3 +75897,9 @@ PC방 가자=Let's go play games at the internet cafe
 혼자 밥 먹기 싫어=I do not want to eat alone
 주말에 뭐 하고 놀지=What should we do for fun this weekend?
 연락할 사람이 없어=I have no one to call
+
+# --- 대화 1406: 메신저 자주 쓰는 말 1286 (신기·황당·당황) (2026-12-06) ---
+진짜 황당하네=This is so absurd that I am speechless
+너무 당황했어=I was so flustered
+처음 보는 거야=This is the first time I have seen this
+갑자기 물어봐서 당황했어=I got flustered because you asked so suddenly

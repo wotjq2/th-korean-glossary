@@ -42816,3 +42816,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 혼자 밥 먹기 싫어=Non voglio mangiare da solo
 주말에 뭐 하고 놀지=Cosa dovremmo fare per divertirci questo fine settimana?
 연락할 사람이 없어=Non ho nessuno da chiamare
+
+# --- 대화 1406: 메신저 자주 쓰는 말 1286 (신기·황당·당황) (2026-12-06) ---
+진짜 황당하네=E' così assurdo che sono senza parole
+처음 보는 거야=Questa è la prima volta che lo vedo
+갑자기 물어봐서 당황했어=Mi sono agitato perché me lo hai chiesto così all'improvviso

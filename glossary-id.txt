@@ -60214,3 +60214,7 @@ PC방 가자=Ayo main game di warnet
 혼자 밥 먹기 싫어=Saya tidak ingin makan sendirian
 주말에 뭐 하고 놀지=Apa yang harus kita lakukan untuk bersenang-senang akhir pekan ini?
 연락할 사람이 없어=Saya tidak punya siapa pun untuk dihubungi
+
+# --- 대화 1406: 메신저 자주 쓰는 말 1286 (신기·황당·당황) (2026-12-06) ---
+처음 보는 거야=Ini pertama kalinya saya melihat ini
+갑자기 물어봐서 당황했어=Aku jadi bingung karena kamu bertanya begitu tiba-tiba
