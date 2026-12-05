@@ -36635,3 +36635,8 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 시키기만 하면 다 할게=benden ne istersen yapacağım
 주말이 되기만 하면 비가 와=Her hafta sonu geldiğinde yağmur yağar
 돈이 생기기만 하면 다 써 버려=Ne zaman param olsa hepsini harcıyorum
+
+# --- 대화 1034: 메신저 자주 쓰는 말 914 (~던데) (2026-12-05) ---
+그 식당 맛있던데=Gittiğimde o restoran iyiydi
+거기 사람 많던데=Gittiğimde orası kalabalıktı
+너한테 잘 어울리던데=Sana yakıştı
