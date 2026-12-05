@@ -40439,3 +40439,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 미리 예약하는 게 좋겠어요=Sarebbe meglio prenotare in anticipo
 그냥 솔직하게 말하는 게 좋겠어=Faresti meglio ad essere onesto
 오늘은 집에 있는 게 좋겠어=Sarebbe meglio restare a casa oggi
+
+# --- 대화 1093: 메신저 자주 쓰는 말 973 (~거나) (2026-12-05) ---
+주말엔 보통 자거나 영화 봐=Nei fine settimana di solito dormo o guardo film
+버스 타거나 걸어가면 돼=Puoi prendere l'autobus o camminare
+스트레스 받으면 먹거나 자=Quando sono stressato, mangio o dormo
+아프거나 힘들면 바로 말해=Se sei malato o stai attraversando un periodo difficile, dimmelo subito
+늦거나 못 오면 연락해=Se sei in ritardo o non puoi venire, fammi sapere
