@@ -72389,3 +72389,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 술 줄이기로 했어=I decided to drink less
 여기서 일하기로 했어=I decided to work here
 같이 살기로 했어=We decided to live together
+
+# --- 대화 922: 메신저 자주 쓰는 말 802 (~게 됐어) (2026-12-05) ---
+태국에서 일하게 됐어=I ended up getting a job in Thailand
+같이 가게 됐어=It turns out we will be going together
+한국에 다시 가게 됐어=I get to go back to Korea
+출장 가게 됐어=I have to go on a business trip
+그렇게 알게 됐어=That's how I found out

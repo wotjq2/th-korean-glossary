@@ -29556,3 +29556,10 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 술 줄이기로 했어=Saya memutuskan untuk minum lebih sedikit
 여기서 일하기로 했어=Saya memutuskan untuk bekerja di sini
 같이 살기로 했어=Kami memutuskan untuk tinggal bersama
+
+# --- 대화 922: 메신저 자주 쓰는 말 802 (~게 됐어) (2026-12-05) ---
+태국에서 일하게 됐어=Saya akhirnya mendapat pekerjaan di Thailand
+같이 가게 됐어=Ternyata kita akan pergi bersama
+한국에 다시 가게 됐어=Saya akan pulang ke Korea
+출장 가게 됐어=Saya perlu pergi dalam perjalanan perniagaan
+그렇게 알게 됐어=Itulah cara saya mengetahui

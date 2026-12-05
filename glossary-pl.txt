@@ -42048,3 +42048,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 술 줄이기로 했어=Postanowiłem pić mniej
 여기서 일하기로 했어=Zdecydowałem się tu pracować
 같이 살기로 했어=Postanowiliśmy zamieszkać razem
+
+# --- 대화 922: 메신저 자주 쓰는 말 802 (~게 됐어) (2026-12-05) ---
+태국에서 일하게 됐어=W końcu znalazłem pracę w Tajlandii
+한국에 다시 가게 됐어=Muszę wrócić do Korei
+출장 가게 됐어=Muszę jechać w podróż służbową
+그렇게 알게 됐어=Tak się dowiedziałem
