@@ -60500,3 +60500,8 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 처음이라서 그런지 긴장돼=Tôi lo lắng, có lẽ vì đây là lần đầu tiên tôi
 잠을 못 자서 그런지 눈이 아파=Mắt tôi đau quá, có lẽ vì tôi không ngủ
 방학이라서 그런지 애들이 많네=Có rất nhiều trẻ em, có lẽ vì đang là kì nghỉ học
+
+# --- 대화 1052: 메신저 자주 쓰는 말 932 (~ㄹ까 말까) (2026-12-05) ---
+살까 말까 하다가 샀어=Mình đi đi lại lại rồi mua
+먹을까 말까=Tôi có nên ăn nó hay không?
+연락할까 말까 망설였어=Tôi do dự không biết có nên liên lạc với bạn không

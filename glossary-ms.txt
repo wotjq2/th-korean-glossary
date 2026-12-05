@@ -30339,3 +30339,8 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 처음이라서 그런지 긴장돼=Saya gementar, mungkin kerana ini kali pertama saya
 잠을 못 자서 그런지 눈이 아파=Mata saya sakit, mungkin kerana saya tidak tidur
 방학이라서 그런지 애들이 많네=Anak ramai, mungkin sebab cuti sekolah
+
+# --- 대화 1052: 메신저 자주 쓰는 말 932 (~ㄹ까 말까) (2026-12-05) ---
+살까 말까 하다가 샀어=Saya pergi ke sana ke mari, kemudian membelinya
+먹을까 말까=Perlukah saya makan atau tidak?
+연락할까 말까 망설였어=Saya teragak-agak sama ada untuk menghubungi anda

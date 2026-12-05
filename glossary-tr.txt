@@ -36748,3 +36748,8 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 너무 많이 먹어서 그런지 속이 안 좋아=Midem kötü hissediyor, belki de çok yediğim için
 잠을 못 자서 그런지 눈이 아파=Uyuyamadığım için gözlerim ağrıyor olabilir
 방학이라서 그런지 애들이 많네=Bir sürü çocuk var, belki okul tatil olduğundandır
+
+# --- 대화 1052: 메신저 자주 쓰는 말 932 (~ㄹ까 말까) (2026-12-05) ---
+살까 말까 하다가 샀어=İleri geri gittim, sonra satın aldım
+먹을까 말까=Yemeli miyim yememeli miyim?
+연락할까 말까 망설였어=Seninle iletişime geçip geçmeme konusunda tereddüt ettim

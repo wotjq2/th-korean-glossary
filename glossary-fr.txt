@@ -67399,3 +67399,8 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 처음이라서 그런지 긴장돼=Je suis nerveux, peut-être parce que c'est ma première fois
 잠을 못 자서 그런지 눈이 아파=J'ai mal aux yeux, peut-être parce que je n'ai pas dormi
 방학이라서 그런지 애들이 많네=Il y a beaucoup d'enfants, peut-être parce que c'est les vacances scolaires
+
+# --- 대화 1052: 메신저 자주 쓰는 말 932 (~ㄹ까 말까) (2026-12-05) ---
+살까 말까 하다가 샀어=J'ai fait des allers-retours, puis je l'ai acheté
+먹을까 말까=Dois-je en manger ou pas ?
+연락할까 말까 망설였어=J'ai hésité à vous contacter
