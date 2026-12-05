@@ -66915,3 +66915,10 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 좀 더 자지 그랬어=Deberías haber dormido un poco más
 나한테 부탁하지 그랬어=Debiste pedirme ayuda
 먼저 먹지 그랬어=deberías haber comido primero
+
+# --- 대화 962: 메신저 자주 쓰는 말 842 (~ㄹ 테니까) (2026-12-05) ---
+금방 갈 테니까 기다려=Estaré allí pronto, así que espera.
+내가 살 테니까 많이 먹어=Es mi regalo, así que come mucho.
+내가 데리러 갈 테니까 거기 있어=Iré a recogerte, así que quédate ahí.
+다 알아서 할 테니까 걱정 마=Yo me encargaré de todo, así que no te preocupes.
+연락할 테니까 기다려 줘=Me pondré en contacto contigo, así que espera.

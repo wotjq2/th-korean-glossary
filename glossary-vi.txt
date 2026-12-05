@@ -59955,3 +59955,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 좀 더 자지 그랬어=Lẽ ra bạn nên ngủ lâu hơn một chút
 나한테 부탁하지 그랬어=Lẽ ra bạn nên nhờ tôi giúp đỡ
 먼저 먹지 그랬어=Đáng lẽ bạn nên ăn trước
+
+# --- 대화 962: 메신저 자주 쓰는 말 842 (~ㄹ 테니까) (2026-12-05) ---
+금방 갈 테니까 기다려=Tôi sẽ đến đó sớm nên hãy đợi nhé
+내가 살 테니까 많이 먹어=Đó là món của tôi nên hãy ăn nhiều vào nhé
+내가 데리러 갈 테니까 거기 있어=Tôi sẽ đến đón bạn nên hãy ở yên đó nhé
+다 알아서 할 테니까 걱정 마=Tôi sẽ lo mọi việc nên đừng lo lắng
+연락할 테니까 기다려 줘=Tôi sẽ liên lạc với bạn, vì vậy vui lòng đợi

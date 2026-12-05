@@ -72633,3 +72633,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 좀 더 자지 그랬어=You should have slept a little longer
 나한테 부탁하지 그랬어=You should have asked me for help
 먼저 먹지 그랬어=You should have eaten first
+
+# --- 대화 962: 메신저 자주 쓰는 말 842 (~ㄹ 테니까) (2026-12-05) ---
+금방 갈 테니까 기다려=I'll be there soon, so wait
+내가 살 테니까 많이 먹어=It's my treat, so eat a lot
+내가 데리러 갈 테니까 거기 있어=I'll come pick you up, so stay there
+다 알아서 할 테니까 걱정 마=I'll take care of everything, so don't worry
+연락할 테니까 기다려 줘=I'll contact you, so please wait

@@ -25553,3 +25553,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 # --- 대화 961: 메신저 자주 쓰는 말 841 (~지 그랬어) (2026-12-05) ---
 나한테 부탁하지 그랬어=Dapat humingi ka sa akin ng tulong
 먼저 먹지 그랬어=Dapat kumain ka muna
+
+# --- 대화 962: 메신저 자주 쓰는 말 842 (~ㄹ 테니까) (2026-12-05) ---
+내가 살 테니까 많이 먹어=It's my treat, kaya kumain ng marami
+내가 데리러 갈 테니까 거기 있어=Susunduin kita, kaya manatili ka diyan
+다 알아서 할 테니까 걱정 마=Ako na ang bahala sa lahat, kaya huwag kang mag-alala
+연락할 테니까 기다려 줘=Makikipag-ugnayan ako sa iyo, kaya mangyaring maghintay

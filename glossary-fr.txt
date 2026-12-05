@@ -66849,3 +66849,10 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 좀 더 자지 그랬어=Tu aurais dû dormir un peu plus longtemps
 나한테 부탁하지 그랬어=Tu aurais dû me demander de l'aide
 먼저 먹지 그랬어=Tu aurais dû manger avant
+
+# --- 대화 962: 메신저 자주 쓰는 말 842 (~ㄹ 테니까) (2026-12-05) ---
+금방 갈 테니까 기다려=Je serai bientôt là, alors attends
+내가 살 테니까 많이 먹어=C'est mon régal, alors mange beaucoup
+내가 데리러 갈 테니까 거기 있어=Je viendrai te chercher, alors reste là
+다 알아서 할 테니까 걱정 마=Je m'occupe de tout, alors ne t'inquiète pas
+연락할 테니까 기다려 줘=Je vous contacterai, alors attendez s'il vous plaît

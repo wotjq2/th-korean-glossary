@@ -57044,3 +57044,10 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 좀 더 자지 그랬어=Anda seharusnya tidur lebih lama
 나한테 부탁하지 그랬어=Anda seharusnya meminta bantuan saya
 먼저 먹지 그랬어=Seharusnya kamu makan dulu
+
+# --- 대화 962: 메신저 자주 쓰는 말 842 (~ㄹ 테니까) (2026-12-05) ---
+금방 갈 테니까 기다려=Aku akan segera ke sana, jadi tunggu
+내가 살 테니까 많이 먹어=Ini traktiranku, jadi makanlah yang banyak
+내가 데리러 갈 테니까 거기 있어=Aku akan menjemputmu, jadi tetaplah di sana
+다 알아서 할 테니까 걱정 마=Aku akan mengurus semuanya, jadi jangan khawatir
+연락할 테니까 기다려 줘=Saya akan menghubungi Anda, jadi harap tunggu
