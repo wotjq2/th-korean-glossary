@@ -42965,3 +42965,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 악보를 못 읽어=Non riesco a leggere gli spartiti
 다음 달에 발표회가 있어=Ho un recital il mese prossimo
 기타 줄이 끊어졌어=La corda della mia chitarra si è rotta
+
+# --- 대화 1427: 메신저 자주 쓰는 말 1307 (뜨개질) (2026-12-06) ---
+목도리 떠 줄게=Ti farò una sciarpa
+뜨개질 배우는 중이야=Sto imparando a lavorare a maglia
+털실 색깔 골라 줘=Aiutami a scegliere un colore del filato
+처음부터 다시 떠야 돼=Devo lavorarlo di nuovo dall'inizio
+손으로 직접 뜬 거야=L'ho lavorato io stesso a mano
+겨울 전에 다 뜰 수 있을까=Riuscirò a finire di lavorarlo prima dell'inverno?

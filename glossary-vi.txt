@@ -63266,3 +63266,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 악보를 못 읽어=Tôi không thể đọc được bản nhạc
 다음 달에 발표회가 있어=Tôi có buổi biểu diễn vào tháng tới
 기타 줄이 끊어졌어=Dây đàn guitar của tôi bị đứt
+
+# --- 대화 1427: 메신저 자주 쓰는 말 1307 (뜨개질) (2026-12-06) ---
+목도리 떠 줄게=Tôi sẽ đan cho bạn một chiếc khăn quàng cổ
+뜨개질 배우는 중이야=Tôi đang học đan
+코가 하나 빠졌어=Tôi đã đánh rơi một mũi khâu
+털실 색깔 골라 줘=Giúp tôi chọn màu sợi
+처음부터 다시 떠야 돼=Tôi phải đan lại từ đầu
+손으로 직접 뜬 거야=Tôi tự tay đan nó
+겨울 전에 다 뜰 수 있을까=Liệu tôi có thể đan xong trước mùa đông không?

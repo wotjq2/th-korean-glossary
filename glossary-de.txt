@@ -46868,3 +46868,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 악보를 못 읽어=Ich kann keine Noten lesen
 다음 달에 발표회가 있어=Ich habe nächsten Monat ein Konzert
 기타 줄이 끊어졌어=Meine Gitarrensaite ist gerissen
+
+# --- 대화 1427: 메신저 자주 쓰는 말 1307 (뜨개질) (2026-12-06) ---
+목도리 떠 줄게=Ich werde dir einen Schal stricken
+뜨개질 배우는 중이야=Ich lerne Stricken
+털실 색깔 골라 줘=Helfen Sie mir, eine Garnfarbe auszuwählen
+처음부터 다시 떠야 돼=Ich muss es noch einmal von vorne stricken
+손으로 직접 뜬 거야=Ich habe es selbst von Hand gestrickt
+겨울 전에 다 뜰 수 있을까=Kann ich es vor dem Winter fertig stricken?

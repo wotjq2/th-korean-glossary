@@ -70208,3 +70208,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 악보를 못 읽어=Je n'arrive pas à lire les partitions
 다음 달에 발표회가 있어=J'ai un récital le mois prochain
 기타 줄이 끊어졌어=Ma corde de guitare s'est cassée
+
+# --- 대화 1427: 메신저 자주 쓰는 말 1307 (뜨개질) (2026-12-06) ---
+목도리 떠 줄게=je vais te tricoter une écharpe
+뜨개질 배우는 중이야=j'apprends à tricoter
+코가 하나 빠졌어=J'ai laissé tomber un point
+털실 색깔 골라 줘=Aide-moi à choisir une couleur de fil
+처음부터 다시 떠야 돼=Je dois le retricoter depuis le début
+손으로 직접 뜬 거야=Je l'ai tricoté moi-même à la main
+겨울 전에 다 뜰 수 있을까=Est-ce que je pourrai finir de le tricoter avant l'hiver ?
