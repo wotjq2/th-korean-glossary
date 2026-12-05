@@ -62845,3 +62845,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 공이 너무 빨라=Bóng đi quá nhanh
 탁구 꽤 잘 치네=Bạn chơi bóng bàn khá giỏi
 한 세트만 더 하자=Hãy chơi thêm một bộ nữa thôi
+
+# --- 대화 1370: 메신저 자주 쓰는 말 1250 (프러포즈) (2026-12-06) ---
+프러포즈할 거야=Tôi định cầu hôn
+반지 준비했어=Tôi đã chuẩn bị sẵn chiếc nhẫn
+어떻게 프러포즈하면 좋을까=Tôi nên cầu hôn như thế nào?
+너무 감동해서 울었어=Tôi cảm động đến mức bật khóc
+깜짝 이벤트 도와줄래=Bạn sẽ giúp tôi lên kế hoạch cho một điều bất ngờ chứ?
+무릎 꿇고 반지를 내밀었어=Tôi quỳ một chân xuống và giơ chiếc nhẫn ra
