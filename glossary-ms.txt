@@ -29238,3 +29238,10 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 안 먹을 거면 나 줘=Jika anda tidak mahu memakannya, berikan kepada saya
 늦을 거면 연락해=Jika anda akan lewat, beritahu saya
 그럴 거면 처음부터 하지 마=Kalau macam tu, jangan mulakan sama sekali
+
+# --- 대화 877: 메신저 자주 쓰는 말 757 (~고 나니까) (2026-12-05) ---
+자고 나니까 괜찮아졌어=Saya berasa lebih baik selepas saya tidur
+먹고 나니까 졸려=Saya mengantuk selepas makan
+울고 나니까 좀 나아=Saya berasa lebih baik selepas menangis
+끝내고 나니까 허전하다=Sekarang dah habis, aku rasa macam hampa
+씻고 나니까 개운해=Saya berasa segar selepas mencuci

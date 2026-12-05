@@ -35658,3 +35658,11 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 안 먹을 거면 나 줘=Yemeyeceksen bana ver
 늦을 거면 연락해=Eğer geç kalacaksan bana haber ver
 그럴 거면 처음부터 하지 마=Eğer böyle olacaksa hiç başlamayın
+
+# --- 대화 877: 메신저 자주 쓰는 말 757 (~고 나니까) (2026-12-05) ---
+자고 나니까 괜찮아졌어=Uyuduktan sonra kendimi daha iyi hissettim
+말하고 나니까 속이 시원해=Şimdi bunu söyleyince rahatladım
+먹고 나니까 졸려=Yemek yedikten sonra uykum geliyor
+울고 나니까 좀 나아=Ağladıktan sonra biraz daha iyi hissediyorum
+끝내고 나니까 허전하다=Artık bitti, kendimi biraz boş hissediyorum
+씻고 나니까 개운해=Yıkandıktan sonra kendimi yenilenmiş hissediyorum
