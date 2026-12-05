@@ -66646,3 +66646,9 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 떨어뜨릴 뻔했어=casi lo dejo caer
 잠들 뻔했어=casi me quedo dormido
 놓칠 뻔했어=casi me lo pierdo
+
+# --- 대화 916: 메신저 자주 쓰는 말 796 (~더라) (2026-12-05) ---
+그 영화 재밌더라=esa pelicula fue divertida
+사람이 엄청 많더라=Había tanta gente
+그 식당 맛있더라=La comida en ese restaurante estaba deliciosa.
+날씨가 꽤 춥더라=hacía bastante frío afuera

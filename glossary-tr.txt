@@ -35941,3 +35941,9 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 떨어뜨릴 뻔했어=Neredeyse düşürüyordum
 잠들 뻔했어=Neredeyse uykuya daldım
 놓칠 뻔했어=Neredeyse kaçırdım
+
+# --- 대화 916: 메신저 자주 쓰는 말 796 (~더라) (2026-12-05) ---
+그 영화 재밌더라=O film eğlenceliydi
+사람이 엄청 많더라=O kadar çok insan vardı ki
+그 식당 맛있더라=O restoranın yemekleri çok lezzetliydi
+날씨가 꽤 춥더라=Dışarısı oldukça soğuktu

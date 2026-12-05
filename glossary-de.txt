@@ -43258,3 +43258,9 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 떨어뜨릴 뻔했어=Ich hätte es fast fallen lassen
 잠들 뻔했어=Ich bin fast eingeschlafen
 놓칠 뻔했어=Ich hätte es fast verpasst
+
+# --- 대화 916: 메신저 자주 쓰는 말 796 (~더라) (2026-12-05) ---
+그 영화 재밌더라=Der Film hat Spaß gemacht
+사람이 엄청 많더라=Es waren so viele Leute da
+그 식당 맛있더라=Das Essen in diesem Restaurant war köstlich
+날씨가 꽤 춥더라=Es war ziemlich kalt draußen

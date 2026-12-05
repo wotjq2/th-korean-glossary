@@ -42013,3 +42013,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 떨어뜨릴 뻔했어=Prawie to upuściłem
 잠들 뻔했어=Prawie zasnąłem
 놓칠 뻔했어=Prawie to przegapiłem
+
+# --- 대화 916: 메신저 자주 쓰는 말 796 (~더라) (2026-12-05) ---
+그 영화 재밌더라=Ten film był fajny
+사람이 엄청 많더라=Było tak wielu ludzi
+그 식당 맛있더라=Jedzenie w tej restauracji było pyszne
+날씨가 꽤 춥더라=Na zewnątrz było całkiem zimno

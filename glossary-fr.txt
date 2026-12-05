@@ -66580,3 +66580,9 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 지각할 뻔했어=j'étais presque en retard
 잠들 뻔했어=Je me suis presque endormi
 놓칠 뻔했어=J'ai failli le rater
+
+# --- 대화 916: 메신저 자주 쓰는 말 796 (~더라) (2026-12-05) ---
+그 영화 재밌더라=Ce film était amusant
+사람이 엄청 많더라=Il y avait tellement de monde
+그 식당 맛있더라=La nourriture dans ce restaurant était délicieuse
+날씨가 꽤 춥더라=Il faisait assez froid dehors

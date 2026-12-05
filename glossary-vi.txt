@@ -59692,3 +59692,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 떨어뜨릴 뻔했어=Tôi gần như đánh rơi nó
 잠들 뻔했어=Tôi gần như ngủ quên
 놓칠 뻔했어=Tôi gần như đã bỏ lỡ nó
+
+# --- 대화 916: 메신저 자주 쓰는 말 796 (~더라) (2026-12-05) ---
+그 영화 재밌더라=Phim đó vui lắm
+사람이 엄청 많더라=Có rất nhiều người
+그 식당 맛있더라=Đồ ăn ở nhà hàng đó rất ngon
+날씨가 꽤 춥더라=Ngoài trời khá lạnh
