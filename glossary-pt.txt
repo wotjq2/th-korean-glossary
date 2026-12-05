@@ -44541,3 +44541,11 @@ PC방 가자=Vamos jogar no cibercafé
 보너스는 다 저축할 거야=Vou colocar todo o meu bônus na poupança
 명절 보너스 받았어=Você recebeu um bônus de férias?
 보너스 받으면 한턱낼게=Eu tratarei você quando receber meu bônus
+
+# --- 대화 1381: 메신저 자주 쓰는 말 1261 (세금·연말정산) (2026-12-06) ---
+세금 신고 했어=Você declarou seus impostos?
+연말정산 서류 냈어=Você enviou seus documentos de liquidação de impostos de final de ano?
+세금을 너무 많이 떼=Eles cobram muito em impostos
+이번에 세금 환급받았어=Eu recebi uma restituição de imposto desta vez
+세금 더 내야 한대=Dizem que tenho que pagar mais impostos
+세무사한테 맡겼어=Deixei isso para um contador fiscal

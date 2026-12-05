@@ -60032,3 +60032,11 @@ PC방 가자=Ayo main game di warnet
 보너스는 다 저축할 거야=Saya akan memasukkan semua bonus saya ke dalam tabungan
 명절 보너스 받았어=Apakah Anda mendapat bonus liburan?
 보너스 받으면 한턱낼게=Saya akan mentraktir Anda ketika saya mendapatkan bonus saya
+
+# --- 대화 1381: 메신저 자주 쓰는 말 1261 (세금·연말정산) (2026-12-06) ---
+세금 신고 했어=Apakah Anda sudah mengajukan pajak?
+연말정산 서류 냈어=Apakah Anda sudah menyerahkan dokumen pelunasan pajak akhir tahun?
+세금을 너무 많이 떼=Mereka mengambil terlalu banyak pajak
+이번에 세금 환급받았어=Saya mendapat pengembalian pajak kali ini
+세금 더 내야 한대=Mereka bilang saya harus membayar pajak lebih banyak
+세무사한테 맡겼어=Saya serahkan pada akuntan pajak

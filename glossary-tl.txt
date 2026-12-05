@@ -28515,3 +28515,11 @@ PC방 가자=Maglaro tayo sa internet cafe
 보너스는 다 저축할 거야=Ilalagay ko lahat ng bonus ko sa ipon
 명절 보너스 받았어=Nakakuha ka ba ng holiday bonus?
 보너스 받으면 한턱낼게=Treat kita kapag nakuha ko na ang bonus ko
+
+# --- 대화 1381: 메신저 자주 쓰는 말 1261 (세금·연말정산) (2026-12-06) ---
+세금 신고 했어=Nai-file mo ba ang iyong mga buwis?
+연말정산 서류 냈어=Naisumite mo ba ang iyong mga dokumento sa pagbabayad ng buwis sa katapusan ng taon?
+세금을 너무 많이 떼=Masyado silang kumukuha ng buwis
+이번에 세금 환급받았어=Nakatanggap ako ng tax refund sa pagkakataong ito
+세금 더 내야 한대=Sabi nila kailangan kong magbayad ng mas maraming buwis
+세무사한테 맡겼어=Iniwan ko ito sa isang tax accountant

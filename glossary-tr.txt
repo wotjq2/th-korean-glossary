@@ -39196,3 +39196,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 보너스는 다 저축할 거야=Bonusumun tamamını birikime yatıracağım
 명절 보너스 받았어=Bayram ikramiyesi aldınız mı?
 보너스 받으면 한턱낼게=Bonusumu alınca seni tedavi edeceğim
+
+# --- 대화 1381: 메신저 자주 쓰는 말 1261 (세금·연말정산) (2026-12-06) ---
+세금 신고 했어=Vergilerinizi beyan ettiniz mi?
+연말정산 서류 냈어=Yıl sonu vergi uzlaşma belgelerinizi teslim ettiniz mi?
+세금을 너무 많이 떼=Çok fazla vergi alıyorlar
+이번에 세금 환급받았어=Bu sefer vergi iadesi aldım
+세금 더 내야 한대=Daha fazla vergi ödemem gerektiğini söylüyorlar
+세무사한테 맡겼어=Bunu bir vergi muhasebecisine bıraktım

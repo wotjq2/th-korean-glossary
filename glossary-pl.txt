@@ -45275,3 +45275,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 보너스는 다 저축할 거야=Całą premię zamierzam przeznaczyć na oszczędności
 명절 보너스 받았어=Dostałeś premię wakacyjną?
 보너스 받으면 한턱낼게=Zajmę się tobą, kiedy dostanę premię
+
+# --- 대화 1381: 메신저 자주 쓰는 말 1261 (세금·연말정산) (2026-12-06) ---
+세금 신고 했어=Czy złożyłeś zeznanie podatkowe?
+연말정산 서류 냈어=Czy złożyłeś dokumenty dotyczące rozliczenia podatkowego na koniec roku?
+세금을 너무 많이 떼=Pobierają za dużo podatków
+이번에 세금 환급받았어=Tym razem dostałem zwrot podatku
+세금 더 내야 한대=Mówią, że muszę płacić większe podatki
+세무사한테 맡겼어=Zostawiłem to doradcy podatkowemu

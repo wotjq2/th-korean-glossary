@@ -62936,3 +62936,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 보너스는 다 저축할 거야=Tôi sẽ gửi tất cả tiền thưởng của mình vào tiền tiết kiệm
 명절 보너스 받았어=Bạn có nhận được tiền thưởng kỳ nghỉ không?
 보너스 받으면 한턱낼게=Tôi sẽ đãi bạn khi tôi nhận được tiền thưởng
+
+# --- 대화 1381: 메신저 자주 쓰는 말 1261 (세금·연말정산) (2026-12-06) ---
+세금 신고 했어=Bạn đã nộp thuế của bạn?
+연말정산 서류 냈어=Bạn đã nộp hồ sơ quyết toán thuế cuối năm chưa?
+세금을 너무 많이 떼=Họ thu quá nhiều tiền thuế
+이번에 세금 환급받았어=Lần này tôi đã được hoàn thuế
+세금 더 내야 한대=Họ nói tôi phải đóng nhiều thuế hơn
+세무사한테 맡겼어=Tôi để nó cho kế toán thuế

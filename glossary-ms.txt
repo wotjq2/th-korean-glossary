@@ -32793,3 +32793,11 @@ PC방 가자=Jom main game kat internet cafe
 보너스는 다 저축할 거야=Saya akan meletakkan semua bonus saya ke dalam simpanan
 명절 보너스 받았어=Adakah anda mendapat bonus percutian?
 보너스 받으면 한턱낼게=Saya akan melayan anda apabila saya mendapat bonus saya
+
+# --- 대화 1381: 메신저 자주 쓰는 말 1261 (세금·연말정산) (2026-12-06) ---
+세금 신고 했어=Adakah anda memfailkan cukai anda?
+연말정산 서류 냈어=Adakah anda menyerahkan dokumen penyelesaian cukai akhir tahun anda?
+세금을 너무 많이 떼=Mereka mengeluarkan terlalu banyak cukai
+이번에 세금 환급받았어=Saya mendapat bayaran balik cukai kali ini
+세금 더 내야 한대=Mereka berkata saya perlu membayar lebih banyak cukai
+세무사한테 맡겼어=Saya serahkan kepada akauntan cukai

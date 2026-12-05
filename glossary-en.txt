@@ -75712,3 +75712,11 @@ PC방 가자=Let's go play games at the internet cafe
 보너스는 다 저축할 거야=I am going to put all of my bonus into savings
 명절 보너스 받았어=Did you get a holiday bonus?
 보너스 받으면 한턱낼게=I will treat you when I get my bonus
+
+# --- 대화 1381: 메신저 자주 쓰는 말 1261 (세금·연말정산) (2026-12-06) ---
+세금 신고 했어=Did you file your taxes?
+연말정산 서류 냈어=Did you submit your year-end tax settlement documents?
+세금을 너무 많이 떼=They take out too much in taxes
+이번에 세금 환급받았어=I got a tax refund this time
+세금 더 내야 한대=They say I have to pay more taxes
+세무사한테 맡겼어=I left it to a tax accountant

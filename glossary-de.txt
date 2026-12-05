@@ -46535,3 +46535,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 성과급이 생각보다 많아=Der Leistungsbonus ist größer als ich erwartet hatte
 보너스는 다 저축할 거야=Ich werde meinen gesamten Bonus in Ersparnisse stecken
 보너스 받으면 한턱낼게=Ich werde dich behandeln, wenn ich meinen Bonus bekomme
+
+# --- 대화 1381: 메신저 자주 쓰는 말 1261 (세금·연말정산) (2026-12-06) ---
+세금 신고 했어=Haben Sie Ihre Steuererklärung eingereicht?
+연말정산 서류 냈어=Haben Sie Ihre Steuerabrechnungsunterlagen zum Jahresende eingereicht?
+세금을 너무 많이 떼=Sie nehmen zu viel Steuern ein
+이번에 세금 환급받았어=Diesmal habe ich eine Steuerrückerstattung erhalten
+세금 더 내야 한대=Sie sagen, ich muss mehr Steuern zahlen
+세무사한테 맡겼어=Ich habe es einem Steuerberater überlassen
