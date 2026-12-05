@@ -66469,3 +66469,10 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 가구 배치 바꿨어=reorganicé los muebles
 조명 하나 사야겠다=debería comprar una lámpara
 방이 훨씬 넓어 보여=La habitación parece mucho más grande.
+
+# --- 대화 890: 메신저 자주 쓰는 말 770 (김장·반찬) (2026-12-05) ---
+반찬 좀 싸 줄게=Te prepararé algunas guarniciones.
+김치 다 떨어졌어=Se nos acabó el kimchi
+엄마 반찬이 제일 맛있어=Las guarniciones de mi mamá son las mejores.
+김치가 너무 시었어=El kimchi se ha vuelto demasiado amargo.
+반찬 몇 개만 더 만들자=Hagamos algunas guarniciones más.

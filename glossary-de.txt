@@ -43070,3 +43070,11 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 가구 배치 바꿨어=Ich habe die Möbel umgestellt
 조명 하나 사야겠다=Ich sollte eine Lampe kaufen
 방이 훨씬 넓어 보여=Der Raum sieht viel größer aus
+
+# --- 대화 890: 메신저 자주 쓰는 말 770 (김장·반찬) (2026-12-05) ---
+김장했어=Wir haben Kimchi für den Winter gemacht
+반찬 좀 싸 줄게=Ich packe ein paar Beilagen für dich ein
+김치 다 떨어졌어=Wir haben kein Kimchi mehr
+엄마 반찬이 제일 맛있어=Die Beilagen meiner Mutter sind die besten
+김치가 너무 시었어=Das Kimchi ist zu sauer geworden
+반찬 몇 개만 더 만들자=Lass uns noch ein paar Beilagen zubereiten

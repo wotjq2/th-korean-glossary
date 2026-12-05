@@ -59511,3 +59511,11 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 가구 배치 바꿨어=Tôi đã sắp xếp lại đồ đạc
 조명 하나 사야겠다=Tôi nên mua một chiếc đèn
 방이 훨씬 넓어 보여=Căn phòng trông rộng hơn nhiều
+
+# --- 대화 890: 메신저 자주 쓰는 말 770 (김장·반찬) (2026-12-05) ---
+김장했어=Chúng tôi làm kim chi cho mùa đông
+반찬 좀 싸 줄게=Tôi sẽ gói một số món ăn phụ cho bạn
+김치 다 떨어졌어=Chúng tôi hết kim chi rồi
+엄마 반찬이 제일 맛있어=Món ăn kèm của mẹ tôi là ngon nhất
+김치가 너무 시었어=Kimchi chua quá
+반찬 몇 개만 더 만들자=Hãy làm thêm vài món phụ nữa nhé

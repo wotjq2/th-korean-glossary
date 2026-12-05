@@ -39154,3 +39154,9 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 가구 배치 바꿨어=Ho riorganizzato i mobili
 조명 하나 사야겠다=Dovrei comprare una lampada
 방이 훨씬 넓어 보여=La stanza sembra molto più grande
+
+# --- 대화 890: 메신저 자주 쓰는 말 770 (김장·반찬) (2026-12-05) ---
+반찬 좀 싸 줄게=Ti preparo dei contorni
+김치 다 떨어졌어=Abbiamo finito il kimchi
+엄마 반찬이 제일 맛있어=I contorni di mia madre sono i migliori
+김치가 너무 시었어=Il kimchi è diventato troppo acido

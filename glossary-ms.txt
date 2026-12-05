@@ -29339,3 +29339,11 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 가구 배치 바꿨어=Saya menyusun semula perabot
 조명 하나 사야겠다=Saya patut beli lampu
 방이 훨씬 넓어 보여=Bilik itu kelihatan jauh lebih besar
+
+# --- 대화 890: 메신저 자주 쓰는 말 770 (김장·반찬) (2026-12-05) ---
+김장했어=Kami membuat kimchi untuk musim sejuk
+반찬 좀 싸 줄게=Saya akan membungkus beberapa lauk untuk awak
+김치 다 떨어졌어=Kami kehabisan kimchi
+엄마 반찬이 제일 맛있어=Lauk mak saya memang terbaik
+김치가 너무 시었어=Kimchi telah menjadi terlalu masam
+반찬 몇 개만 더 만들자=Jom buat beberapa lauk lagi

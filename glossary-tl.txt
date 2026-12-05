@@ -25119,3 +25119,11 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 벽 색깔 바꾸고 싶어=Gusto kong baguhin ang kulay ng dingding
 가구 배치 바꿨어=Inayos ko ulit ang mga kasangkapan
 조명 하나 사야겠다=Dapat bumili ako ng lampara
+
+# --- 대화 890: 메신저 자주 쓰는 말 770 (김장·반찬) (2026-12-05) ---
+김장했어=Gumawa kami ng kimchi para sa taglamig
+반찬 좀 싸 줄게=Mag-iimpake ako ng mga side dishes para sa iyo
+김치 다 떨어졌어=Nakalabas na kami ng kimchi
+엄마 반찬이 제일 맛있어=The best ang side dishes ng nanay ko
+김치가 너무 시었어=Masyadong umasim ang kimchi
+반찬 몇 개만 더 만들자=Gumawa pa tayo ng ilang side dishes

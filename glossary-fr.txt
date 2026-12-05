@@ -66399,3 +66399,11 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 가구 배치 바꿨어=J'ai réorganisé les meubles
 조명 하나 사야겠다=je devrais acheter une lampe
 방이 훨씬 넓어 보여=La pièce paraît beaucoup plus grande
+
+# --- 대화 890: 메신저 자주 쓰는 말 770 (김장·반찬) (2026-12-05) ---
+김장했어=Nous avons fait du kimchi pour l'hiver
+반찬 좀 싸 줄게=Je vais te préparer quelques plats d'accompagnement
+김치 다 떨어졌어=Nous n'avons plus de kimchi
+엄마 반찬이 제일 맛있어=Les plats d'accompagnement de ma mère sont les meilleurs
+김치가 너무 시었어=Le kimchi est devenu trop acide
+반찬 몇 개만 더 만들자=Préparons quelques plats d'accompagnement supplémentaires
