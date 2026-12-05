@@ -36701,3 +36701,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 뭐라 위로해야 할지 모르겠어=Seni rahatlatmak için ne söyleyeceğimi bilmiyorum
 발인이 언제예요=Cenaze alayı ne zaman?
 상주가 누구예요=Baş yas tutan kim?
+
+# --- 대화 1045: 메신저 자주 쓰는 말 925 (이웃·층간소음) (2026-12-05) ---
+윗집이 너무 시끄러워=Üst kattaki komşular çok gürültülü
+밤늦게 좀 조용히 해 주세요=Lütfen gece geç saatlerde sessiz olun
+이웃이랑 인사했어=Komşulara merhaba dedim
+옆집에 누가 이사 왔어=Birisi yan eve taşınmış
+강아지가 계속 짖어=Köpek havlamaya devam ediyor
+쓰레기를 복도에 두지 마세요=Lütfen koridorda çöp bırakmayın

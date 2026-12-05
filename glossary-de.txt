@@ -44022,3 +44022,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 부조금은 얼마나 해야 돼=Wie viel Kondolenzgeld soll ich geben?
 뭐라 위로해야 할지 모르겠어=Ich weiß nicht, was ich sagen soll, um dich zu trösten
 발인이 언제예요=Wann ist der Trauerzug?
+
+# --- 대화 1045: 메신저 자주 쓰는 말 925 (이웃·층간소음) (2026-12-05) ---
+윗집이 너무 시끄러워=Die Nachbarn im Obergeschoss sind zu laut
+밤늦게 좀 조용히 해 주세요=Bitte seien Sie spät in der Nacht ruhig
+이웃이랑 인사했어=Ich sagte Hallo zu den Nachbarn
+옆집에 누가 이사 왔어=Jemand ist nebenan eingezogen
+강아지가 계속 짖어=Der Hund bellt weiter
+쓰레기를 복도에 두지 마세요=Bitte hinterlassen Sie keinen Müll im Flur
