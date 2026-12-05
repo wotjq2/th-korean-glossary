@@ -44538,3 +44538,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 그거 먹지 말라고 했잖아=Ich habe dir gesagt, dass du das nicht essen sollst
 우산 챙기라고 했잖아=Ich habe dir gesagt, du sollst einen Regenschirm mitbringen
 선생님이 내일까지 내라고 하셨어=Der Lehrer sagte uns, wir sollten es bis morgen abgeben
+
+# --- 대화 1118: 메신저 자주 쓰는 말 998 (~ㄹ 때가 됐어) (2026-12-05) ---
+이제 집에 갈 때가 됐어=Es ist jetzt Zeit, nach Hause zu gehen
+너도 결혼할 때가 됐네=Du bist auch im Alter zum Heiraten
+밥 먹을 때가 됐는데 배 안 고파=Es ist Zeit zu essen, hast du keinen Hunger?
+슬슬 일어날 때가 됐어=Es ist an der Zeit, dass wir loslegen
