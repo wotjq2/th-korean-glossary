@@ -44206,3 +44206,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 세 시간밖에 못 잤어=Ich habe nur drei Stunden geschlafen
 이 방법밖에 없어=Dies ist der einzige Weg
 오늘밖에 시간이 없어=Heute ist der einzige Tag, an dem ich frei bin
+
+# --- 대화 1074: 메신저 자주 쓰는 말 954 (~도록) (2026-12-05) ---
+늦지 않도록 일찍 나와=Gehen Sie früh, damit Sie nicht zu spät kommen
+잊지 않도록 메모해 둬=Schreiben Sie es auf, damit Sie es nicht vergessen
+감기 안 걸리도록 조심해=Achten Sie darauf, sich nicht zu erkälten
+아이들이 볼 수 있도록 크게 써 줘=Schreiben Sie es groß, damit die Kinder es sehen können
+밤새도록 얘기했어=Wir haben die ganze Nacht geredet

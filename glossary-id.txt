@@ -57709,3 +57709,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 세 시간밖에 못 잤어=Saya hanya tidur tiga jam
 이 방법밖에 없어=Ini adalah satu-satunya cara
 오늘밖에 시간이 없어=Hari ini adalah satu-satunya hari saya bebas
+
+# --- 대화 1074: 메신저 자주 쓰는 말 954 (~도록) (2026-12-05) ---
+늦지 않도록 일찍 나와=Berangkat lebih awal agar tidak terlambat
+잊지 않도록 메모해 둬=Tuliskan agar Anda tidak lupa
+감기 안 걸리도록 조심해=Hati-hati jangan sampai masuk angin
+아이들이 볼 수 있도록 크게 써 줘=Tulislah besar-besar agar anak-anak dapat melihatnya
+밤새도록 얘기했어=Kami berbicara sepanjang malam
