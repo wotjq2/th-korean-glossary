@@ -42843,3 +42843,9 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 그 사람이 나를 화나게 했어=Ta osoba mnie zdenerwowała
 엄마가 나를 일찍 들어오게 했어=Mama kazała mi wcześniej wrócić do domu
 다시는 울게 하지 않을게=Nigdy więcej nie doprowadzę cię do płaczu
+
+# --- 대화 1056: 메신저 자주 쓰는 말 936 (~거든) (2026-12-05) ---
+시간 있거든 들러=Wpadnij, jeśli masz czas
+아프거든 참지 말고 말해=Jeśli boli, nie ukrywaj tego, powiedz mi
+그 사람 만나거든 안부 전해 줘=Jeśli spotkasz tę osobę, przekaż jej moje pozdrowienia
+도착하거든 전화해=Zadzwoń do mnie, kiedy przyjedziesz
