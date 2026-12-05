@@ -59187,3 +59187,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 덩달아 나까지 바빠졌어=Karena itu, aku juga sibuk
 친구가 사길래 덩달아 샀어=Teman saya membeli satu, jadi saya juga membelinya
 덩달아 긴장되네=Aku menjadi gugup bersamamu
+
+# --- 대화 1273: 메신저 자주 쓰는 말 1153 (오죽하면) (2026-12-06) ---
+오죽 답답했으면 나한테 전화했겠어=Orang itu pasti sangat frustasi menelepon saya
+오죽 배고팠으면 그걸 다 먹었겠어=Anda pasti sangat lapar untuk memakan semua itu
+오죽 바빴으면 연락도 못 했겠어=Anda pasti sangat sibuk jika Anda bahkan tidak bisa menelepon
+오죽 급했으면 맨발로 뛰어나왔겠어=Pasti sangat mendesak bagi orang itu untuk keluar tanpa alas kaki
+오죽 피곤했으면 서서 잤겠어=Anda pasti sangat lelah hingga tertidur sambil berdiri

@@ -45691,3 +45691,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 덩달아 나까지 바빠졌어=Aus diesem Grund war ich auch beschäftigt
 친구가 사길래 덩달아 샀어=Mein Freund hat einen gekauft, also habe ich auch einen gekauft
 덩달아 긴장되네=Ich werde genauso nervös wie du
+
+# --- 대화 1273: 메신저 자주 쓰는 말 1153 (오죽하면) (2026-12-06) ---
+오죽 답답했으면 나한테 전화했겠어=Diese Person muss wirklich frustriert gewesen sein, mich anzurufen
+오죽 배고팠으면 그걸 다 먹었겠어=Du musst wirklich hungrig gewesen sein, das alles zu essen
+오죽 바빴으면 연락도 못 했겠어=Sie müssen sehr beschäftigt gewesen sein, wenn Sie nicht einmal anrufen konnten
+오죽 급했으면 맨발로 뛰어나왔겠어=Für diese Person muss es wirklich dringend gewesen sein, barfuß hinauszulaufen
+오죽 피곤했으면 서서 잤겠어=Du musst wirklich müde gewesen sein, im Stehen einzuschlafen

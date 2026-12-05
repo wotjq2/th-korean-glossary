@@ -62100,3 +62100,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 덩달아 나까지 바빠졌어=Vì thế mà tôi cũng bận
 친구가 사길래 덩달아 샀어=Bạn tôi mua một cái nên tôi cũng mua một cái
 덩달아 긴장되네=Tôi đang cảm thấy lo lắng cùng với bạn
+
+# --- 대화 1273: 메신저 자주 쓰는 말 1153 (오죽하면) (2026-12-06) ---
+오죽 답답했으면 나한테 전화했겠어=Người đó chắc hẳn đã rất bực bội khi gọi cho tôi
+오죽하면 회사를 그만뒀겠어=Chắc hẳn mọi chuyện đã rất tồi tệ nên người đó mới bỏ việc
+오죽 배고팠으면 그걸 다 먹었겠어=Chắc bạn đói lắm mới ăn hết chỗ đó
+오죽 급했으면 맨발로 뛰어나왔겠어=Chắc hẳn người đó phải chạy chân trần ra ngoài rất khẩn cấp
+오죽 피곤했으면 서서 잤겠어=Chắc hẳn bạn đã rất mệt nên ngủ quên khi đứng dậy
