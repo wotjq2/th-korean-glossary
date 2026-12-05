@@ -60044,3 +60044,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 # --- 대화 977: 메신저 자주 쓰는 말 857 (생일 ②) (2026-12-05) ---
 케이크에 초 몇 개 꽂아=Tôi nên đặt bao nhiêu ngọn nến trên bánh?
 생일 잊어버려서 미안해=Xin lỗi tôi đã quên sinh nhật của bạn
+
+# --- 대화 978: 메신저 자주 쓰는 말 858 (~야지) (2026-12-05) ---
+이제 가야지=Tôi nên đi ngay bây giờ
+내일부터 일찍 일어나야지=Tôi sẽ dậy sớm từ ngày mai
+밥은 먹고 가야지=Bạn nên ăn trước khi đi
+그럼 내가 참아야지=Thế thì tôi sẽ phải chịu đựng nó thôi

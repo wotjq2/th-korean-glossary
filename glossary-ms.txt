@@ -29885,3 +29885,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 # --- 대화 977: 메신저 자주 쓰는 말 857 (생일 ②) (2026-12-05) ---
 케이크에 초 몇 개 꽂아=Berapa banyak lilin yang perlu saya letakkan pada kek?
 생일 잊어버려서 미안해=Maaf saya terlupa hari lahir awak
+
+# --- 대화 978: 메신저 자주 쓰는 말 858 (~야지) (2026-12-05) ---
+이제 가야지=Saya patut pergi sekarang
+내일부터 일찍 일어나야지=Saya akan bangun awal dari esok
+밥은 먹고 가야지=Anda perlu makan sebelum anda pergi
+그럼 내가 참아야지=Kemudian saya hanya perlu bersabar dengannya

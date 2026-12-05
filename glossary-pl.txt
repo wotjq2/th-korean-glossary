@@ -42364,3 +42364,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 # --- 대화 977: 메신저 자주 쓰는 말 857 (생일 ②) (2026-12-05) ---
 케이크에 초 몇 개 꽂아=Ile świeczek umieścić na torcie?
 생일 잊어버려서 미안해=Przepraszam, że zapomniałem o twoich urodzinach
+
+# --- 대화 978: 메신저 자주 쓰는 말 858 (~야지) (2026-12-05) ---
+이제 가야지=Powinienem już iść
+내일부터 일찍 일어나야지=Od jutra zamierzam wcześnie wstawać
+밥은 먹고 가야지=Powinieneś zjeść przed wyjazdem
+그럼 내가 참아야지=Wtedy będę musiał to po prostu znieść

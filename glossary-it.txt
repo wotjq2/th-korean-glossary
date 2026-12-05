@@ -39703,3 +39703,9 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 # --- 대화 977: 메신저 자주 쓰는 말 857 (생일 ②) (2026-12-05) ---
 케이크에 초 몇 개 꽂아=Quante candeline devo mettere sulla torta?
 생일 잊어버려서 미안해=Scusa, ho dimenticato il tuo compleanno
+
+# --- 대화 978: 메신저 자주 쓰는 말 858 (~야지) (2026-12-05) ---
+이제 가야지=Dovrei andare adesso
+내일부터 일찍 일어나야지=Da domani mi alzerò presto
+밥은 먹고 가야지=Dovresti mangiare prima di andare
+그럼 내가 참아야지=Allora dovrò semplicemente sopportarlo

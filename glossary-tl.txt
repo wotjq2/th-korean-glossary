@@ -25644,3 +25644,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 # --- 대화 977: 메신저 자주 쓰는 말 857 (생일 ②) (2026-12-05) ---
 케이크에 초 몇 개 꽂아=Ilang kandila ang dapat kong ilagay sa cake?
 생일 잊어버려서 미안해=Sorry nakalimutan ko birthday mo
+
+# --- 대화 978: 메신저 자주 쓰는 말 858 (~야지) (2026-12-05) ---
+이제 가야지=Dapat umalis na ako ngayon
+내일부터 일찍 일어나야지=Maaga akong gigising simula bukas
+밥은 먹고 가야지=Dapat kumain ka muna bago ka umalis
+그럼 내가 참아야지=Tapos pagtitiisan ko na lang
