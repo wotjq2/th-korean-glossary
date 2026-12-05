@@ -45420,3 +45420,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 내가 잘못했어, 풀어=Myliłem się, proszę, nie denerwuj się już
 금방 삐지네=Tak łatwo się denerwujesz
 맛있는 거 사 줄게, 화 풀어=Kupię ci coś smacznego, więc bądź dobrej myśli
+
+# --- 대화 1401: 메신저 자주 쓰는 말 1281 (수다) (2026-12-06) ---
+수다 떨자=Porozmawiajmy
+한참 수다 떨었어=Rozmawialiśmy długo
+말이 끝이 없네=Nigdy nie przestajesz mówić
+전화로 세 시간이나 얘기했어=Rozmawialiśmy przez telefon całe trzy godziny
+커피 마시면서 얘기하자=Porozmawiajmy przy kawie
+무슨 얘기 하고 있었어=O czym mówiłeś?

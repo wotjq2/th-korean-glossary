@@ -39340,3 +39340,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 내가 잘못했어, 풀어=Yanılmışım, lütfen daha fazla üzülme
 금방 삐지네=Çok kolay üzülüyorsun
 맛있는 거 사 줄게, 화 풀어=Sana lezzetli bir şeyler alacağım, o yüzden neşelen
+
+# --- 대화 1401: 메신저 자주 쓰는 말 1281 (수다) (2026-12-06) ---
+수다 떨자=Haydi sohbet edelim
+한참 수다 떨었어=Uzun süre sohbet ettik
+말이 끝이 없네=Asla konuşmayı bırakmıyorsun
+전화로 세 시간이나 얘기했어=Tam üç saat boyunca telefonda konuştuk
+커피 마시면서 얘기하자=Kahve içerken konuşalım
+무슨 얘기 하고 있었어=Sen neden bahsediyordun?

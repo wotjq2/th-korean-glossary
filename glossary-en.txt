@@ -75860,3 +75860,11 @@ PC방 가자=Let's go play games at the internet cafe
 내가 잘못했어, 풀어=I was wrong, please do not be upset anymore
 금방 삐지네=You get upset so easily
 맛있는 거 사 줄게, 화 풀어=I will buy you something tasty, so cheer up
+
+# --- 대화 1401: 메신저 자주 쓰는 말 1281 (수다) (2026-12-06) ---
+수다 떨자=Let's chat
+한참 수다 떨었어=We chatted for a long time
+말이 끝이 없네=You never stop talking
+전화로 세 시간이나 얘기했어=We talked on the phone for three whole hours
+커피 마시면서 얘기하자=Let's talk over coffee
+무슨 얘기 하고 있었어=What were you talking about?
