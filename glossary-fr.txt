@@ -66226,3 +66226,9 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 뭐가 문제인지 모르겠어=Je ne sais pas quel est le problème
 얼마인지 물어봐 줄래=Pouvez-vous demander combien cela coûte ?
 문 잠갔는지 기억이 안 나=Je ne me souviens pas si j'ai verrouillé la porte
+
+# --- 대화 867: 메신저 자주 쓰는 말 747 (~조차) (2026-12-05) ---
+생각조차 하기 싫어=Je ne veux même pas y penser
+인사조차 안 하더라=Ils n'ont même pas dit bonjour
+쉴 시간조차 없어=Je n'ai même pas le temps de me reposer
+상상조차 못 했어=Je ne pouvais même pas l'imaginer

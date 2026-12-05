@@ -71985,3 +71985,9 @@ TMI인데=This is more than you need to know, but
 뭐가 문제인지 모르겠어=I don't know what the problem is
 얼마인지 물어봐 줄래=Can you ask how much it is?
 문 잠갔는지 기억이 안 나=I can't remember if I locked the door
+
+# --- 대화 867: 메신저 자주 쓰는 말 747 (~조차) (2026-12-05) ---
+생각조차 하기 싫어=I don't even want to think about it
+인사조차 안 하더라=They didn't even say hello
+쉴 시간조차 없어=I don't even have time to rest
+상상조차 못 했어=I couldn't even imagine it

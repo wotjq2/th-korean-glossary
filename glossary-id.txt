@@ -56421,3 +56421,9 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 뭐가 문제인지 모르겠어=Saya tidak tahu apa masalahnya
 얼마인지 물어봐 줄래=Bisakah Anda bertanya berapa harganya?
 문 잠갔는지 기억이 안 나=Saya tidak ingat apakah saya mengunci pintu
+
+# --- 대화 867: 메신저 자주 쓰는 말 747 (~조차) (2026-12-05) ---
+생각조차 하기 싫어=Aku bahkan tidak ingin memikirkannya
+인사조차 안 하더라=Mereka bahkan tidak menyapa
+쉴 시간조차 없어=Aku bahkan tidak punya waktu untuk istirahat
+상상조차 못 했어=Aku bahkan tidak bisa membayangkannya

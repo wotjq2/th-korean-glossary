@@ -24950,3 +24950,9 @@ TMI인데=Ito ay higit pa sa kailangan mong malaman, ngunit
 뭐가 문제인지 모르겠어=Hindi ko alam kung ano ang problema
 얼마인지 물어봐 줄래=Pwede magtanong kung magkano?
 문 잠갔는지 기억이 안 나=Hindi ko maalala kung ni-lock ko ang pinto
+
+# --- 대화 867: 메신저 자주 쓰는 말 747 (~조차) (2026-12-05) ---
+생각조차 하기 싫어=Ayoko na rin isipin
+인사조차 안 하더라=Hindi man lang sila nag-hello
+쉴 시간조차 없어=Wala na akong oras para magpahinga
+상상조차 못 했어=Hindi ko man lang maisip

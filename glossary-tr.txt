@@ -35586,3 +35586,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 뭐가 문제인지 모르겠어=Sorunun ne olduğunu bilmiyorum
 얼마인지 물어봐 줄래=Ne kadar olduğunu sorabilir misin?
 문 잠갔는지 기억이 안 나=Kapıyı kilitleyip kilitlemediğimi hatırlamıyorum
+
+# --- 대화 867: 메신저 자주 쓰는 말 747 (~조차) (2026-12-05) ---
+생각조차 하기 싫어=Bunu düşünmek bile istemiyorum
+인사조차 안 하더라=Merhaba bile demediler
+쉴 시간조차 없어=Dinlenmeye bile vaktim yok
+상상조차 못 했어=Bunu hayal bile edemezdim

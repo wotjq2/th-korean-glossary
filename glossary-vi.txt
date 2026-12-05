@@ -59340,3 +59340,9 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 뭐가 문제인지 모르겠어=Tôi không biết vấn đề là gì
 얼마인지 물어봐 줄래=Bạn có thể hỏi nó là bao nhiêu không?
 문 잠갔는지 기억이 안 나=Tôi không thể nhớ mình đã khóa cửa chưa
+
+# --- 대화 867: 메신저 자주 쓰는 말 747 (~조차) (2026-12-05) ---
+생각조차 하기 싫어=Tôi thậm chí không muốn nghĩ về nó
+인사조차 안 하더라=Họ thậm chí không nói xin chào
+쉴 시간조차 없어=Tôi thậm chí không có thời gian để nghỉ ngơi
+상상조차 못 했어=Tôi thậm chí không thể tưởng tượng được nó
