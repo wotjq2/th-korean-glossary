@@ -60613,3 +60613,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 내가 쓰던 폰 줄게=Tôi sẽ đưa cho bạn chiếc điện thoại tôi đã từng sử dụng
 하던 일 계속해=Hãy tiếp tục làm những gì bạn đang làm
 우리가 살던 동네에 가 봤어=Tôi đến thăm khu phố nơi chúng tôi từng sống
+
+# --- 대화 1071: 메신저 자주 쓰는 말 951 (~(이)라도) (2026-12-05) ---
+늦게라도 와=Hãy đến dù muộn màng
+사진이라도 보내 줘=Ít nhất hãy gửi cho tôi một bức ảnh
+물이라도 한 잔 드릴까요=Ít nhất tôi có thể lấy cho bạn một cốc nước được không?
+주말에라도 쉬어=Ít nhất hãy nghỉ ngơi vào cuối tuần
