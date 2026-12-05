@@ -39042,3 +39042,8 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 # --- 대화 874: 메신저 자주 쓰는 말 754 (~지 말고) (2026-12-05) ---
 울지 말고 말해 봐=Smettila di piangere e dimmelo
 혼자 고민하지 말고 얘기해=Non preoccuparti da solo, parla con me
+
+# --- 대화 875: 메신저 자주 쓰는 말 755 (~는 대신) (2026-12-05) ---
+돈 대신 선물로 줄게=Ti farò un regalo invece del denaro
+비싼 대신 오래 써=È costoso, ma dura a lungo
+내가 운전하는 대신 네가 길 찾아=Io guiderò e tu troverai la strada

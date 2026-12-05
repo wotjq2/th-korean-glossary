@@ -56481,3 +56481,8 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 # --- 대화 874: 메신저 자주 쓰는 말 754 (~지 말고) (2026-12-05) ---
 울지 말고 말해 봐=Berhentilah menangis dan beritahu aku
 혼자 고민하지 말고 얘기해=Jangan khawatir tentang hal itu sendirian, bicaralah padaku
+
+# --- 대화 875: 메신저 자주 쓰는 말 755 (~는 대신) (2026-12-05) ---
+돈 대신 선물로 줄게=Aku akan memberimu hadiah, bukan uang
+비싼 대신 오래 써=Memang mahal, tapi tahan lama
+내가 운전하는 대신 네가 길 찾아=Saya akan mengemudi, dan Anda menemukan jalannya
