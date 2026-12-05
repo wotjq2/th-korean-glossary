@@ -72724,3 +72724,7 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 날씨가 쌀쌀해졌어=It's gotten chilly
 벌써 겨울이네=It's already winter
 봄이 왔나 봐=I think spring has come
+
+# --- 대화 977: 메신저 자주 쓰는 말 857 (생일 ②) (2026-12-05) ---
+케이크에 초 몇 개 꽂아=How many candles should I put on the cake?
+생일 잊어버려서 미안해=Sorry I forgot your birthday

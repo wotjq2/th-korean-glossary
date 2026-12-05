@@ -36292,3 +36292,7 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 날씨가 쌀쌀해졌어=Hava soğumaya başladı
 벌써 겨울이네=Zaten kış
 봄이 왔나 봐=Sanırım bahar geldi
+
+# --- 대화 977: 메신저 자주 쓰는 말 857 (생일 ②) (2026-12-05) ---
+케이크에 초 몇 개 꽂아=Pastanın üzerine kaç tane mum koymalıyım?
+생일 잊어버려서 미안해=Üzgünüm doğum gününü unuttum

@@ -39699,3 +39699,7 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 날씨가 쌀쌀해졌어=È diventato freddo
 벌써 겨울이네=È già inverno
 봄이 왔나 봐=Penso che sia arrivata la primavera
+
+# --- 대화 977: 메신저 자주 쓰는 말 857 (생일 ②) (2026-12-05) ---
+케이크에 초 몇 개 꽂아=Quante candeline devo mettere sulla torta?
+생일 잊어버려서 미안해=Scusa, ho dimenticato il tuo compleanno

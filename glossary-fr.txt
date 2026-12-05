@@ -66937,3 +66937,7 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 날씨가 쌀쌀해졌어=Il fait froid
 벌써 겨울이네=C'est déjà l'hiver
 봄이 왔나 봐=je pense que le printemps est arrivé
+
+# --- 대화 977: 메신저 자주 쓰는 말 857 (생일 ②) (2026-12-05) ---
+케이크에 초 몇 개 꽂아=Combien de bougies dois-je mettre sur le gâteau ?
+생일 잊어버려서 미안해=Désolé j'ai oublié ton anniversaire
