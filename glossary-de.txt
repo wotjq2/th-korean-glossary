@@ -43777,3 +43777,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 선생님이 숙제 내일까지 내래=Der Lehrer sagt, ich solle die Hausaufgaben bis morgen abgeben
 몇 시에 오냐고 물어보던데=Sie fragten, wann Sie kommen
 의사가 술 마시지 말래=Der Arzt sagte mir, ich solle nicht trinken
+
+# --- 대화 1003: 메신저 자주 쓰는 말 883 (~기 전에·~ㄴ 후에) (2026-12-05) ---
+밥 먹은 후에 약 먹어=Nehmen Sie Ihr Arzneimittel nach dem Essen ein
+늦기 전에 가자=Lass uns gehen, bevor es spät wird
+식기 전에 먹어=Iss es, bevor es kalt wird
+비 오기 전에 들어가자=Gehen wir rein, bevor es regnet
+일 끝난 후에 만나자=Treffen wir uns nach der Arbeit

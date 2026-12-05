@@ -39859,3 +39859,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 선생님이 숙제 내일까지 내래=L'insegnante dice di consegnare i compiti entro domani
 몇 시에 오냐고 물어보던데=Stavano chiedendo a che ora verrai
 의사가 술 마시지 말래=Il dottore mi ha detto di non bere
+
+# --- 대화 1003: 메신저 자주 쓰는 말 883 (~기 전에·~ㄴ 후에) (2026-12-05) ---
+밥 먹은 후에 약 먹어=Prendi la medicina dopo aver mangiato
+늦기 전에 가자=Andiamo prima che faccia tardi
+식기 전에 먹어=Mangiatelo prima che si raffreddi
+비 오기 전에 들어가자=Entriamo prima che piova
+일 끝난 후에 만나자=Incontriamoci dopo il lavoro

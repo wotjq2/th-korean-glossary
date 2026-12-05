@@ -60203,3 +60203,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 선생님이 숙제 내일까지 내래=Giáo viên bảo phải nộp bài tập về nhà trước ngày mai
 몇 시에 오냐고 물어보던데=Họ đang hỏi mấy giờ bạn sẽ đến
 의사가 술 마시지 말래=Bác sĩ bảo tôi không được uống
+
+# --- 대화 1003: 메신저 자주 쓰는 말 883 (~기 전에·~ㄴ 후에) (2026-12-05) ---
+밥 먹은 후에 약 먹어=Uống thuốc sau khi ăn
+늦기 전에 가자=Hãy đi trước khi trời muộn
+식기 전에 먹어=Ăn đi kẻo nguội
+비 오기 전에 들어가자=Hãy vào trong trước khi trời mưa
+일 끝난 후에 만나자=Hãy gặp nhau sau giờ làm việc

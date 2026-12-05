@@ -30043,3 +30043,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 선생님이 숙제 내일까지 내래=Guru berkata untuk menyerahkan kerja rumah sebelum esok
 몇 시에 오냐고 물어보던데=Mereka bertanya pukul berapa anda akan datang
 의사가 술 마시지 말래=Doktor suruh saya jangan minum
+
+# --- 대화 1003: 메신저 자주 쓰는 말 883 (~기 전에·~ㄴ 후에) (2026-12-05) ---
+밥 먹은 후에 약 먹어=Ambil ubat anda selepas anda makan
+늦기 전에 가자=Jom pergi sebelum terlambat
+식기 전에 먹어=Makan sebelum sejuk
+비 오기 전에 들어가자=Jom masuk sebelum hujan
+일 끝난 후에 만나자=Jom jumpa lepas kerja
