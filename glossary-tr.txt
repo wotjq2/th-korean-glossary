@@ -39318,3 +39318,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 그건 핑계일 뿐이야=Bu sadece bir bahane
 차가 막혀서 늦었다니까=Sana söylemiştim, trafik yüzünden geciktim
 솔직하게 말해 봐=Sadece bana karşı dürüst ol
+
+# --- 대화 1398: 메신저 자주 쓰는 말 1278 (존댓말·반말) (2026-12-06) ---
+말 편하게 해도 돼요=Seninle gelişigüzel konuşsam sorun olur mu?
+편하게 말해=Benimle gelişigüzel konuşmaktan çekinmeyin
+우리 말 놓자=Formaliteleri bir kenara bırakalım ve rahat konuşalım
+반말해서 죄송해요=Seninle bu kadar sıradan konuştuğum için özür dilerim

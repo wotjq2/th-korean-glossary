@@ -45398,3 +45398,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 그건 핑계일 뿐이야=To tylko pretekst
 차가 막혀서 늦었다니까=Mówiłem ci, spóźniłem się z powodu korków
 솔직하게 말해 봐=Po prostu bądź ze mną szczery
+
+# --- 대화 1398: 메신저 자주 쓰는 말 1278 (존댓말·반말) (2026-12-06) ---
+말 편하게 해도 돼요=Czy będzie w porządku, jeśli porozmawiam z tobą swobodnie?
+우리 말 놓자=Porzućmy formalności i porozmawiajmy luźno
+어른한테는 존댓말 써야지=Powinieneś grzecznie rozmawiać ze starszymi
+반말해서 죄송해요=Przepraszam, że rozmawiam z tobą tak swobodnie

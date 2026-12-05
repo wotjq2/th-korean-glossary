@@ -46659,3 +46659,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 차가 막혀서 늦었다니까=Ich habe dir gesagt, dass ich wegen des Staus zu spät kam
 핑계도 가지가지다=Du hast sicher alle möglichen Ausreden
 솔직하게 말해 봐=Sei einfach ehrlich zu mir
+
+# --- 대화 1398: 메신저 자주 쓰는 말 1278 (존댓말·반말) (2026-12-06) ---
+말 편하게 해도 돼요=Ist es in Ordnung, wenn ich beiläufig mit Ihnen spreche?
+편하게 말해=Sprechen Sie gerne ungezwungen mit mir
+우리 말 놓자=Lassen wir die Formalitäten beiseite und reden wir locker
+어른한테는 존댓말 써야지=Sie sollten höflich mit Ihren Älteren sprechen
+반말해서 죄송해요=Es tut mir leid, dass ich so beiläufig mit Ihnen gesprochen habe

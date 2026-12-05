@@ -70001,3 +70001,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 그건 핑계일 뿐이야=C'est juste une excuse
 차가 막혀서 늦었다니까=Je te l'ai dit, j'étais en retard à cause du trafic
 솔직하게 말해 봐=Sois juste honnête avec moi
+
+# --- 대화 1398: 메신저 자주 쓰는 말 1278 (존댓말·반말) (2026-12-06) ---
+편하게 말해=N'hésitez pas à me parler avec désinvolture
+우리 말 놓자=Laissons tomber les formalités et parlons avec désinvolture
+어른한테는 존댓말 써야지=Vous devriez parler poliment à vos aînés
+반말해서 죄송해요=Je suis désolé de te parler avec tant de désinvolture
