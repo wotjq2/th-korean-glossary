@@ -66432,3 +66432,9 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 차라리 솔직하게 말해=Dis-le-moi honnêtement à la place
 차라리 안 사는 게 낫겠다=Il vaudrait mieux ne pas l'acheter du tout
 차라리 처음부터 다시 하자=Recommençons depuis le début
+
+# --- 대화 895: 메신저 자주 쓰는 말 775 (역시) (2026-12-05) ---
+역시 비싸네=Comme prévu, c'est cher
+역시 내 생각이 맞았어=J'avais raison après tout
+역시 전문가는 다르네=Les experts sont vraiment différents
+역시 엄마 밥이 제일 맛있어=La cuisine de ma mère est vraiment la meilleure

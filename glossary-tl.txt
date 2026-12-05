@@ -25154,3 +25154,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 차라리 택시 타자=Mag-taxi na lang tayo
 차라리 솔직하게 말해=Just tell me honest instead
 차라리 처음부터 다시 하자=Magsimula na lang tayo sa simula
+
+# --- 대화 895: 메신저 자주 쓰는 말 775 (역시) (2026-12-05) ---
+역시 비싸네=As expected, mahal
+역시 내 생각이 맞았어=Tama ako kung tutuusin
+역시 전문가는 다르네=Iba talaga ang mga eksperto
+역시 엄마 밥이 제일 맛있어=The best talaga ang luto ng nanay ko

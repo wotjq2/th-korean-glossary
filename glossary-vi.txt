@@ -59547,3 +59547,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 차라리 솔직하게 말해=Thay vào đó hãy nói thật lòng với tôi
 차라리 안 사는 게 낫겠다=Sẽ tốt hơn nếu không mua nó
 차라리 처음부터 다시 하자=Hãy bắt đầu lại từ đầu nhé
+
+# --- 대화 895: 메신저 자주 쓰는 말 775 (역시) (2026-12-05) ---
+역시 비싸네=Đúng như dự đoán, nó đắt
+역시 내 생각이 맞았어=Rốt cuộc thì tôi đã đúng
+역시 전문가는 다르네=Các chuyên gia thực sự khác biệt
+역시 엄마 밥이 제일 맛있어=Mẹ tôi nấu ăn thực sự là ngon nhất

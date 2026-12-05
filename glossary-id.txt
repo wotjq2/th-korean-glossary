@@ -56630,3 +56630,7 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 차라리 택시 타자=Ayo naik taksi saja
 차라리 안 사는 게 낫겠다=Lebih baik tidak membelinya sama sekali
 차라리 처음부터 다시 하자=Mari kita mulai lagi dari awal
+
+# --- 대화 895: 메신저 자주 쓰는 말 775 (역시) (2026-12-05) ---
+역시 전문가는 다르네=Para ahli memang berbeda
+역시 엄마 밥이 제일 맛있어=Masakan ibuku benar-benar yang terbaik

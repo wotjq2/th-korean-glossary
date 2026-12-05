@@ -29374,3 +29374,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 차라리 솔직하게 말해=Beritahu saya secara jujur sebaliknya
 차라리 안 사는 게 낫겠다=Adalah lebih baik untuk tidak membelinya sama sekali
 차라리 처음부터 다시 하자=Mari kita mulakan semula dari awal
+
+# --- 대화 895: 메신저 자주 쓰는 말 775 (역시) (2026-12-05) ---
+역시 비싸네=Seperti yang dijangka, ia mahal
+역시 전문가는 다르네=Pakar benar-benar berbeza
+역시 엄마 밥이 제일 맛있어=Masakan mak memang terbaik
