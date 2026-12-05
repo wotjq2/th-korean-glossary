@@ -25217,3 +25217,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 안경 어디 뒀지=Saan ko nilagay ang salamin ko?
 안경 벗으면 하나도 안 보여=Wala akong makita kung wala ang salamin ko
 라식 수술 받을까 해=Iniisip kong magpa-laser eye surgery
+
+# --- 대화 904: 메신저 자주 쓰는 말 784 (외국어 공부) (2026-12-05) ---
+발음이 너무 어려워=Napakahirap ng pagbigkas
+문법이 헷갈려=Nakakalito ang grammar
+말하기가 제일 어려워=Ang pagsasalita ay ang pinakamahirap na bahagi
+틀려도 괜찮아 계속 말해 봐=Okay lang magkamali, magsalita ka pa

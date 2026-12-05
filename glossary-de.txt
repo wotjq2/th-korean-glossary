@@ -43176,3 +43176,9 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 안경 어디 뒀지=Wo habe ich meine Brille hingelegt?
 안경 벗으면 하나도 안 보여=Ohne meine Brille kann ich nichts sehen
 라식 수술 받을까 해=Ich denke über eine Augenlaseroperation nach
+
+# --- 대화 904: 메신저 자주 쓰는 말 784 (외국어 공부) (2026-12-05) ---
+발음이 너무 어려워=Die Aussprache ist so schwer
+문법이 헷갈려=Die Grammatik ist verwirrend
+말하기가 제일 어려워=Sprechen ist der schwierigste Teil
+틀려도 괜찮아 계속 말해 봐=Es ist in Ordnung, Fehler zu machen, reden Sie weiter

@@ -41933,3 +41933,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 안경 어디 뒀지=Gdzie położyłem okulary?
 안경 벗으면 하나도 안 보여=Bez okularów nic nie widzę
 라식 수술 받을까 해=Zastanawiam się nad laserową korekcją wzroku
+
+# --- 대화 904: 메신저 자주 쓰는 말 784 (외국어 공부) (2026-12-05) ---
+발음이 너무 어려워=Wymowa jest taka trudna
+문법이 헷갈려=Gramatyka jest myląca
+말하기가 제일 어려워=Mówienie jest najtrudniejszą częścią
+틀려도 괜찮아 계속 말해 봐=Popełnianie błędów jest w porządku, mów dalej

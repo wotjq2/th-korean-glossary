@@ -72270,3 +72270,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 안경 어디 뒀지=Where did I put my glasses?
 안경 벗으면 하나도 안 보여=I can't see anything without my glasses
 라식 수술 받을까 해=I'm thinking of getting laser eye surgery
+
+# --- 대화 904: 메신저 자주 쓰는 말 784 (외국어 공부) (2026-12-05) ---
+단어 외우는 중이야=I'm memorizing vocabulary
+발음이 너무 어려워=The pronunciation is so hard
+문법이 헷갈려=The grammar is confusing
+말하기가 제일 어려워=Speaking is the hardest part
+틀려도 괜찮아 계속 말해 봐=It's okay to make mistakes, keep talking

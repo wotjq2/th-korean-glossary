@@ -56697,3 +56697,10 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 안경 어디 뒀지=Dimana aku menaruh kacamataku?
 안경 벗으면 하나도 안 보여=Aku tidak bisa melihat apa pun tanpa kacamataku
 라식 수술 받을까 해=Saya sedang berpikir untuk menjalani operasi mata laser
+
+# --- 대화 904: 메신저 자주 쓰는 말 784 (외국어 공부) (2026-12-05) ---
+단어 외우는 중이야=Saya sedang menghafal kosa kata
+발음이 너무 어려워=Pengucapannya sangat sulit
+문법이 헷갈려=Tata bahasanya membingungkan
+말하기가 제일 어려워=Berbicara adalah bagian tersulit
+틀려도 괜찮아 계속 말해 봐=Tidak apa-apa membuat kesalahan, teruslah bicara

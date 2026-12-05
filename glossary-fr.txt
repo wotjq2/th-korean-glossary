@@ -66501,3 +66501,9 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 안경 어디 뒀지=Où ai-je mis mes lunettes ?
 안경 벗으면 하나도 안 보여=Je ne vois rien sans mes lunettes
 라식 수술 받을까 해=Je pense me faire opérer des yeux au laser
+
+# --- 대화 904: 메신저 자주 쓰는 말 784 (외국어 공부) (2026-12-05) ---
+발음이 너무 어려워=La prononciation est si difficile
+문법이 헷갈려=La grammaire prête à confusion
+말하기가 제일 어려워=Parler est la partie la plus difficile
+틀려도 괜찮아 계속 말해 봐=C'est normal de faire des erreurs, continue de parler

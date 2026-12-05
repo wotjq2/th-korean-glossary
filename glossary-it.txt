@@ -39254,3 +39254,10 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 안경 어디 뒀지=Dove ho messo gli occhiali?
 안경 벗으면 하나도 안 보여=Non riesco a vedere nulla senza gli occhiali
 라식 수술 받을까 해=Sto pensando di sottopormi ad un intervento chirurgico agli occhi con il laser
+
+# --- 대화 904: 메신저 자주 쓰는 말 784 (외국어 공부) (2026-12-05) ---
+단어 외우는 중이야=Sto memorizzando il vocabolario
+발음이 너무 어려워=La pronuncia è così difficile
+문법이 헷갈려=La grammatica è confusa
+말하기가 제일 어려워=Parlare è la parte più difficile
+틀려도 괜찮아 계속 말해 봐=Va bene commettere errori, continua a parlare

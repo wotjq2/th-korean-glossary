@@ -41170,3 +41170,10 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 안경 어디 뒀지=Onde coloquei meus óculos?
 안경 벗으면 하나도 안 보여=Não consigo ver nada sem meus óculos
 라식 수술 받을까 해=Estou pensando em fazer uma cirurgia ocular a laser
+
+# --- 대화 904: 메신저 자주 쓰는 말 784 (외국어 공부) (2026-12-05) ---
+단어 외우는 중이야=Estou memorizando vocabulário
+발음이 너무 어려워=A pronúncia é tão difícil
+문법이 헷갈려=A gramática é confusa
+말하기가 제일 어려워=Falar é a parte mais difícil
+틀려도 괜찮아 계속 말해 봐=Não há problema em cometer erros, continue falando

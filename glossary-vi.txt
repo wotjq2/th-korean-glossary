@@ -59612,3 +59612,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 안경 어디 뒀지=Tôi đã để kính của tôi ở đâu?
 안경 벗으면 하나도 안 보여=Tôi không thể nhìn thấy gì nếu không có kính
 라식 수술 받을까 해=Tôi đang nghĩ đến việc phẫu thuật mắt bằng laser
+
+# --- 대화 904: 메신저 자주 쓰는 말 784 (외국어 공부) (2026-12-05) ---
+단어 외우는 중이야=Tôi đang ghi nhớ từ vựng
+발음이 너무 어려워=Phát âm khó quá
+문법이 헷갈려=Ngữ pháp thật khó hiểu
+말하기가 제일 어려워=Nói là phần khó nhất
+틀려도 괜찮아 계속 말해 봐=Có lỗi cũng không sao, cứ nói tiếp

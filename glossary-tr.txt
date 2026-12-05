@@ -35862,3 +35862,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 안경 어디 뒀지=Gözlüklerimi nereye koydum?
 안경 벗으면 하나도 안 보여=Gözlüklerim olmadan hiçbir şey göremiyorum
 라식 수술 받을까 해=Lazer göz ameliyatı olmayı düşünüyorum
+
+# --- 대화 904: 메신저 자주 쓰는 말 784 (외국어 공부) (2026-12-05) ---
+단어 외우는 중이야=Kelime ezberliyorum
+발음이 너무 어려워=Telaffuzu çok zor
+문법이 헷갈려=Gramer kafa karıştırıcı
+말하기가 제일 어려워=Konuşmak işin en zor kısmı
+틀려도 괜찮아 계속 말해 봐=Hata yapmak sorun değil, konuşmaya devam et
