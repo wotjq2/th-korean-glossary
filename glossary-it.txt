@@ -42670,3 +42670,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 벌금이 얼마야=Di quanto è la multa?
 여기 주차하면 견인돼요=La tua auto verrà rimorchiata se parcheggi qui
 과태료는 기한 내에 내야 돼=Devi pagare la multa entro la scadenza
+
+# --- 대화 1386: 메신저 자주 쓰는 말 1266 (경찰서) (2026-12-06) ---
+신고하러 왔어요=Sono venuto a sporgere denuncia alla polizia
+언제 어디서 잃어버리셨어요=Quando e dove l'hai perso?
+도난 신고서 써 주세요=Per favore, compili la denuncia di furto
+보험 처리하려면 경찰 확인서가 필요해요=Ho bisogno di un verbale della polizia per la richiesta di risarcimento all'assicurazione
+통역해 줄 사람 있어요=C'è qualcuno che può interpretarmi?

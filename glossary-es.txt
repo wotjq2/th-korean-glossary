@@ -69956,3 +69956,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 벌금이 얼마야=¿De cuánto es la multa?
 여기 주차하면 견인돼요=Tu coche será remolcado si aparcas aquí.
 과태료는 기한 내에 내야 돼=Tienes que pagar la multa antes de la fecha límite.
+
+# --- 대화 1386: 메신저 자주 쓰는 말 1266 (경찰서) (2026-12-06) ---
+신고하러 왔어요=Vine a presentar un informe policial.
+언제 어디서 잃어버리셨어요=¿Cuándo y dónde lo perdiste?
+도난 신고서 써 주세요=Por favor, haga una denuncia de robo
+보험 처리하려면 경찰 확인서가 필요해요=Necesito un informe policial para el reclamo del seguro.

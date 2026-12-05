@@ -39233,3 +39233,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 벌금이 얼마야=Ne kadarı sizin için iyi?
 여기 주차하면 견인돼요=Buraya park ederseniz arabanız çekilir
 과태료는 기한 내에 내야 돼=Cezayı son ödeme tarihine kadar ödemeniz gerekiyor
+
+# --- 대화 1386: 메신저 자주 쓰는 말 1266 (경찰서) (2026-12-06) ---
+신고하러 왔어요=Polise rapor vermeye geldim
+언제 어디서 잃어버리셨어요=Onu ne zaman ve nerede kaybettin?
+도난 신고서 써 주세요=Lütfen hırsızlık tutanağını doldurun
+보험 처리하려면 경찰 확인서가 필요해요=Sigorta talebi için polis raporuna ihtiyacım var
+통역해 줄 사람 있어요=Bana tercümanlık yapabilecek biri var mı?

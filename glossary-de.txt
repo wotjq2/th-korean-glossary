@@ -46572,3 +46572,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 벌금이 얼마야=Wie viel ist die Geldstrafe?
 여기 주차하면 견인돼요=Wenn Sie hier parken, wird Ihr Auto abgeschleppt
 과태료는 기한 내에 내야 돼=Sie müssen das Bußgeld fristgerecht bezahlen
+
+# --- 대화 1386: 메신저 자주 쓰는 말 1266 (경찰서) (2026-12-06) ---
+신고하러 왔어요=Ich bin gekommen, um einen Polizeibericht einzureichen
+언제 어디서 잃어버리셨어요=Wann und wo hast du es verloren?
+도난 신고서 써 주세요=Bitte füllen Sie eine Diebstahlsanzeige aus
+보험 처리하려면 경찰 확인서가 필요해요=Ich benötige für den Versicherungsanspruch einen Polizeibericht
+통역해 줄 사람 있어요=Gibt es jemanden, der für mich dolmetschen kann?

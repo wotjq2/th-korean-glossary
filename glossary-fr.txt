@@ -69915,3 +69915,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 벌금이 얼마야=Combien coûte l'amende?
 여기 주차하면 견인돼요=Votre voiture sera remorquée si vous vous garez ici
 과태료는 기한 내에 내야 돼=Vous devez payer l'amende avant la date limite
+
+# --- 대화 1386: 메신저 자주 쓰는 말 1266 (경찰서) (2026-12-06) ---
+신고하러 왔어요=Je suis venu déposer un rapport à la police
+언제 어디서 잃어버리셨어요=Quand et où l'as-tu perdu ?
+도난 신고서 써 주세요=S'il vous plaît, remplissez un rapport de vol
+보험 처리하려면 경찰 확인서가 필요해요=J'ai besoin d'un rapport de police pour la réclamation d'assurance

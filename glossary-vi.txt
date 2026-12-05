@@ -62973,3 +62973,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 벌금이 얼마야=Mức phạt là bao nhiêu?
 여기 주차하면 견인돼요=Xe của bạn sẽ bị kéo đi nếu bạn đỗ xe ở đây
 과태료는 기한 내에 내야 돼=Bạn phải nộp phạt trước thời hạn
+
+# --- 대화 1386: 메신저 자주 쓰는 말 1266 (경찰서) (2026-12-06) ---
+신고하러 왔어요=Tôi đến để báo cảnh sát
+언제 어디서 잃어버리셨어요=Bạn đã đánh mất nó khi nào và ở đâu?
+도난 신고서 써 주세요=Vui lòng điền vào báo cáo hành vi trộm cắp
+보험 처리하려면 경찰 확인서가 필요해요=Tôi cần báo cáo của cảnh sát về yêu cầu bồi thường bảo hiểm
+통역해 줄 사람 있어요=Có ai có thể thông dịch cho tôi không?

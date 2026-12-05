@@ -44578,3 +44578,10 @@ PC방 가자=Vamos jogar no cibercafé
 벌금이 얼마야=Quanto é a multa?
 여기 주차하면 견인돼요=Seu carro será rebocado se você estacionar aqui
 과태료는 기한 내에 내야 돼=Você tem que pagar a multa dentro do prazo
+
+# --- 대화 1386: 메신저 자주 쓰는 말 1266 (경찰서) (2026-12-06) ---
+신고하러 왔어요=Vim registrar um boletim de ocorrência
+언제 어디서 잃어버리셨어요=Quando e onde você o perdeu?
+도난 신고서 써 주세요=Favor preencher o boletim de ocorrência de furto
+보험 처리하려면 경찰 확인서가 필요해요=Preciso de um boletim de ocorrência para o sinistro
+통역해 줄 사람 있어요=Existe alguém que possa interpretar para mim?

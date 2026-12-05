@@ -45311,3 +45311,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 속도위반으로 걸렸어=Dostałem mandat za przekroczenie prędkości
 벌금이 얼마야=Ile wynosi kara?
 여기 주차하면 견인돼요=Jeśli tu zaparkujesz, Twój samochód zostanie odholowany
+
+# --- 대화 1386: 메신저 자주 쓰는 말 1266 (경찰서) (2026-12-06) ---
+신고하러 왔어요=Przyszedłem złożyć doniesienie na policję
+언제 어디서 잃어버리셨어요=Kiedy i gdzie to zgubiłeś?
+도난 신고서 써 주세요=Proszę wypełnić zgłoszenie kradzieży
+보험 처리하려면 경찰 확인서가 필요해요=Potrzebuję raportu policyjnego w związku z roszczeniem ubezpieczeniowym
+통역해 줄 사람 있어요=Czy jest ktoś, kto może mi to zinterpretować?
