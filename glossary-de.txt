@@ -46743,3 +46743,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 뚜껑 열고 돌려=Nehmen Sie den Deckel ab, bevor Sie es in die Mikrowelle stellen
 냉장고에 남은 거 있어=Ist noch etwas im Kühlschrank?
 이거 유통기한 지났어=Das Ablaufdatum ist abgelaufen
+
+# --- 대화 1410: 메신저 자주 쓰는 말 1290 (충전) (2026-12-06) ---
+보조 배터리 빌려줄래=Kann ich mir Ihre Powerbank ausleihen?
+여기서 충전할 수 있어요=Kann ich mein Telefon hier aufladen?
+배터리 10퍼센트 남았어=Ich habe noch zehn Prozent Batterie übrig
+콘센트 어디 있어요=Wo ist die Steckdose?

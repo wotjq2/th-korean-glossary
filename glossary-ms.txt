@@ -32998,3 +32998,9 @@ PC방 가자=Jom main game kat internet cafe
 뚜껑 열고 돌려=Tanggalkan penutup sebelum anda memasukkannya ke dalam ketuhar gelombang mikro
 냉장고에 남은 거 있어=Adakah terdapat apa-apa lagi di dalam peti sejuk?
 이거 유통기한 지났어=Ini melepasi tarikh luputnya
+
+# --- 대화 1410: 메신저 자주 쓰는 말 1290 (충전) (2026-12-06) ---
+보조 배터리 빌려줄래=Bolehkah saya meminjam bank kuasa anda?
+여기서 충전할 수 있어요=Bolehkah saya mengecas telefon saya di sini?
+배터리 10퍼센트 남았어=Saya mempunyai baki sepuluh peratus bateri
+콘센트 어디 있어요=Di manakah salur keluar kuasa?
