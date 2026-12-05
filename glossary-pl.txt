@@ -45164,3 +45164,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 웻슈트 입어야 돼=Musisz założyć kombinezon
 계속 물에 빠졌어=Ciągle wpadałam do wody
 드디어 파도를 탔어=W końcu złapałem falę!
+
+# --- 대화 1367: 메신저 자주 쓰는 말 1247 (축구) (2026-12-06) ---
+축구 경기 보러 가자=Chodźmy obejrzeć mecz piłki nożnej
+지금 몇 대 몇이야=Jaki jest teraz wynik?
+오프사이드야=To jest spalony
+페널티킥이다=To jest rzut karny!
+우리 팀이 졌어=Nasz zespół przegrał
+주말에 같이 공 차자=W ten weekend zagrajmy razem w piłkę nożną

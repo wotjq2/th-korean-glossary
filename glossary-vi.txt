@@ -62823,3 +62823,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 웻슈트 입어야 돼=Bạn cần mặc đồ lặn
 계속 물에 빠졌어=Tôi liên tục rơi xuống nước
 드디어 파도를 탔어=Cuối cùng tôi đã bắt được một làn sóng!
+
+# --- 대화 1367: 메신저 자주 쓰는 말 1247 (축구) (2026-12-06) ---
+축구 경기 보러 가자=Chúng ta hãy đi xem một trận bóng đá
+지금 몇 대 몇이야=Tỉ số bây giờ là bao nhiêu?
+오프사이드야=Đó là việt vị
+페널티킥이다=Đó là một quả đá phạt đền!
+우리 팀이 졌어=Đội của chúng tôi đã thua
+주말에 같이 공 차자=Cuối tuần này chúng ta cùng nhau chơi bóng đá nhé

@@ -69763,3 +69763,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 웻슈트 입어야 돼=Vous devez porter une combinaison
 계속 물에 빠졌어=Je n'arrêtais pas de tomber dans l'eau
 드디어 파도를 탔어=J'ai enfin attrapé une vague !
+
+# --- 대화 1367: 메신저 자주 쓰는 말 1247 (축구) (2026-12-06) ---
+축구 경기 보러 가자=Allons regarder un match de football
+지금 몇 대 몇이야=Quel est le score maintenant ?
+오프사이드야=C'est hors-jeu
+페널티킥이다=C'est un penalty !
+우리 팀이 졌어=Notre équipe a perdu
+주말에 같이 공 차자=Jouons au football ensemble ce week-end

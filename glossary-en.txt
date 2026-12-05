@@ -75594,3 +75594,11 @@ PC방 가자=Let's go play games at the internet cafe
 웻슈트 입어야 돼=You need to wear a wetsuit
 계속 물에 빠졌어=I kept falling into the water
 드디어 파도를 탔어=I finally caught a wave!
+
+# --- 대화 1367: 메신저 자주 쓰는 말 1247 (축구) (2026-12-06) ---
+축구 경기 보러 가자=Let's go watch a soccer game
+지금 몇 대 몇이야=What is the score now?
+오프사이드야=That is offside
+페널티킥이다=It is a penalty kick!
+우리 팀이 졌어=Our team lost
+주말에 같이 공 차자=Let's play soccer together this weekend
