@@ -73289,3 +73289,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 아직 운전이 서툴러=I'm still not good at driving
 주차가 제일 어려워=Parking is the hardest part
 초보 운전이에요=I'm a beginner driver
+
+# --- 대화 1067: 메신저 자주 쓰는 말 947 (사진관) (2026-12-05) ---
+증명사진 찍으러 왔어요=I'm here to have ID photos taken
+여권 사진도 돼요=Can you do passport photos too?
+보정 좀 해 주세요=Please retouch it a little
+파일로도 받을 수 있어요=Can I get it as a file too?
+몇 장 나와요=How many photos do I get?

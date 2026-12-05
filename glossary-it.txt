@@ -40250,3 +40250,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 주행 시험 떨어졌어=Non ho superato la prova su strada
 아직 운전이 서툴러=Non sono ancora bravo a guidare
 주차가 제일 어려워=Il parcheggio è la parte più difficile
+
+# --- 대화 1067: 메신저 자주 쓰는 말 947 (사진관) (2026-12-05) ---
+증명사진 찍으러 왔어요=Sono qui per fare delle foto identificative
+여권 사진도 돼요=Puoi fare anche fototessere?
+보정 좀 해 주세요=Per favore, ritoccalo un po'
+파일로도 받을 수 있어요=Posso averlo anch'io come file?
+몇 장 나와요=Quante foto ottengo?

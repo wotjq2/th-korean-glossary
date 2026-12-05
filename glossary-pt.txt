@@ -42161,3 +42161,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 아직 운전이 서툴러=Ainda não sou bom em dirigir
 주차가 제일 어려워=Estacionar é a parte mais difícil
 초보 운전이에요=Sou um motorista iniciante
+
+# --- 대화 1067: 메신저 자주 쓰는 말 947 (사진관) (2026-12-05) ---
+증명사진 찍으러 왔어요=Estou aqui para tirar fotos de identificação
+여권 사진도 돼요=Você também pode tirar fotos para passaporte?
+보정 좀 해 주세요=Por favor retoque um pouco
+파일로도 받을 수 있어요=Posso obtê-lo como um arquivo também?
+몇 장 나와요=Quantas fotos eu recebo?

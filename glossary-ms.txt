@@ -30430,3 +30430,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 주행 시험 떨어졌어=Saya gagal dalam ujian jalan raya
 주차가 제일 어려워=Tempat letak kereta adalah bahagian yang paling sukar
 초보 운전이에요=Saya pemandu pemula
+
+# --- 대화 1067: 메신저 자주 쓰는 말 947 (사진관) (2026-12-05) ---
+증명사진 찍으러 왔어요=Saya di sini untuk mengambil gambar ID
+여권 사진도 돼요=Bolehkah anda membuat gambar pasport juga?
+보정 좀 해 주세요=Tolong retouch sikit
+파일로도 받을 수 있어요=Bolehkah saya mendapatkannya sebagai fail juga?
+몇 장 나와요=Berapa banyak gambar yang saya dapat?

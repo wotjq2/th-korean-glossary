@@ -60589,3 +60589,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 아직 운전이 서툴러=Tôi vẫn chưa giỏi lái xe
 주차가 제일 어려워=Đỗ xe là phần khó nhất
 초보 운전이에요=Tôi là người mới bắt đầu lái xe
+
+# --- 대화 1067: 메신저 자주 쓰는 말 947 (사진관) (2026-12-05) ---
+증명사진 찍으러 왔어요=Tôi đến đây để chụp ảnh giấy tờ tùy thân
+여권 사진도 돼요=Bạn có thể chụp ảnh hộ chiếu không?
+보정 좀 해 주세요=Vui lòng chỉnh sửa lại một chút
+파일로도 받을 수 있어요=Tôi có thể lấy nó dưới dạng tập tin không?
+몇 장 나와요=Tôi nhận được bao nhiêu bức ảnh?

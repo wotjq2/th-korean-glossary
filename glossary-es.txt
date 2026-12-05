@@ -67552,3 +67552,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 아직 운전이 서툴러=Todavía no soy bueno conduciendo
 주차가 제일 어려워=Aparcar es la parte más difícil.
 초보 운전이에요=soy un conductor principiante
+
+# --- 대화 1067: 메신저 자주 쓰는 말 947 (사진관) (2026-12-05) ---
+여권 사진도 돼요=¿Puedes hacer fotos de pasaporte también?
+보정 좀 해 주세요=Por favor retocalo un poco
+파일로도 받을 수 있어요=¿Puedo obtenerlo también como un archivo?
+몇 장 나와요=¿Cuántas fotos obtengo?
