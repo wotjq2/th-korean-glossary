@@ -74396,3 +74396,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 굳이 택시 탈 필요 없어=There is no need to take a taxi
 굳이 지금 안 사도 돼=You do not have to buy it right now
 굳이 그 사람한테 말할 필요 있어=Is there really any need to tell that person?
+
+# --- 대화 1214: 메신저 자주 쓰는 말 1094 (은행 대출) (2026-12-06) ---
+대출 받을 수 있어요=Can I get a loan?
+이자가 몇 퍼센트예요=What is the interest rate?
+대출금 갚느라 힘들어=Paying back my loan is tough
+한 달에 얼마씩 갚아야 해요=How much do I have to pay back each month?
+대출 심사에서 떨어졌어=My loan application was rejected
+보증인이 필요해요=Do I need a guarantor?

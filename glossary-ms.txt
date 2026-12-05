@@ -31507,3 +31507,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 굳이 택시 탈 필요 없어=Tak perlu naik teksi
 굳이 지금 안 사도 돼=Anda tidak perlu membelinya sekarang
 굳이 그 사람한테 말할 필요 있어=Adakah benar-benar perlu untuk memberitahu orang itu?
+
+# --- 대화 1214: 메신저 자주 쓰는 말 1094 (은행 대출) (2026-12-06) ---
+대출 받을 수 있어요=Bolehkah saya mendapatkan pinjaman?
+이자가 몇 퍼센트예요=Apakah kadar faedah?
+대출금 갚느라 힘들어=Membayar balik pinjaman saya adalah sukar
+한 달에 얼마씩 갚아야 해요=Berapa banyak yang perlu saya bayar balik setiap bulan?
+대출 심사에서 떨어졌어=Permohonan pinjaman saya ditolak
+보증인이 필요해요=Adakah saya memerlukan penjamin?

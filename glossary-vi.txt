@@ -61660,3 +61660,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 굳이 택시 탈 필요 없어=Không cần phải đi taxi
 굳이 지금 안 사도 돼=Bạn không cần phải mua nó ngay bây giờ
 굳이 그 사람한테 말할 필요 있어=Có thực sự cần thiết phải nói với người đó không?
+
+# --- 대화 1214: 메신저 자주 쓰는 말 1094 (은행 대출) (2026-12-06) ---
+대출 받을 수 있어요=Tôi có thể vay được không?
+이자가 몇 퍼센트예요=Lãi suất là bao nhiêu?
+대출금 갚느라 힘들어=Việc trả lại khoản vay của tôi thật khó khăn
+한 달에 얼마씩 갚아야 해요=Mỗi tháng tôi phải trả lại bao nhiêu?
+대출 심사에서 떨어졌어=Đơn xin vay của tôi bị từ chối
+보증인이 필요해요=Tôi có cần người bảo lãnh không?

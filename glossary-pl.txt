@@ -43990,3 +43990,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 굳이 택시 탈 필요 없어=Nie ma potrzeby korzystania z taksówki
 굳이 지금 안 사도 돼=Nie musisz go kupować już teraz
 굳이 그 사람한테 말할 필요 있어=Czy naprawdę trzeba o tym mówić tej osobie?
+
+# --- 대화 1214: 메신저 자주 쓰는 말 1094 (은행 대출) (2026-12-06) ---
+대출 받을 수 있어요=Czy mogę otrzymać pożyczkę?
+이자가 몇 퍼센트예요=Jaka jest stopa procentowa?
+대출금 갚느라 힘들어=Spłata pożyczki jest trudna
+한 달에 얼마씩 갚아야 해요=Ile muszę spłacać co miesiąc?
+대출 심사에서 떨어졌어=Mój wniosek o pożyczkę został odrzucony
+보증인이 필요해요=Czy potrzebuję gwaranta?
