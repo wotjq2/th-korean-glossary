@@ -36458,3 +36458,8 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 식기 전에 먹어=Soğumadan yiyin
 비 오기 전에 들어가자=Yağmur yağmadan içeri girelim
 일 끝난 후에 만나자=İşten sonra buluşalım
+
+# --- 대화 1004: 메신저 자주 쓰는 말 884 (~면서) (2026-12-05) ---
+밥 먹으면서 보자=Yemek yerken izleyelim
+음악 들으면서 공부해=Müzik dinlerken ders çalışıyorum
+일하면서 학교 다녀=Çalışırken okula gidiyorum

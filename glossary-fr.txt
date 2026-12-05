@@ -67105,3 +67105,8 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 식기 전에 먹어=Mangez-le avant qu'il ne refroidisse
 비 오기 전에 들어가자=Rentrons à l'intérieur avant qu'il ne pleuve
 일 끝난 후에 만나자=Rencontrons-nous après le travail
+
+# --- 대화 1004: 메신저 자주 쓰는 말 884 (~면서) (2026-12-05) ---
+밥 먹으면서 보자=Regardons-le pendant que nous mangeons
+음악 들으면서 공부해=J'étudie en écoutant de la musique
+일하면서 학교 다녀=Je vais à l'école en travaillant

@@ -43784,3 +43784,8 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 식기 전에 먹어=Iss es, bevor es kalt wird
 비 오기 전에 들어가자=Gehen wir rein, bevor es regnet
 일 끝난 후에 만나자=Treffen wir uns nach der Arbeit
+
+# --- 대화 1004: 메신저 자주 쓰는 말 884 (~면서) (2026-12-05) ---
+밥 먹으면서 보자=Schauen wir es uns beim Essen an
+음악 들으면서 공부해=Ich lerne, während ich Musik höre
+일하면서 학교 다녀=Ich gehe während der Arbeit zur Schule

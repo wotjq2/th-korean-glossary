@@ -25804,3 +25804,8 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 식기 전에 먹어=Kainin mo bago lumamig
 비 오기 전에 들어가자=Pumasok na tayo sa loob bago pa umulan
 일 끝난 후에 만나자=Magkita tayo pagkatapos ng trabaho
+
+# --- 대화 1004: 메신저 자주 쓰는 말 884 (~면서) (2026-12-05) ---
+밥 먹으면서 보자=Panoorin natin ito habang kumakain
+음악 들으면서 공부해=Nag-aaral ako habang nakikinig ng music
+일하면서 학교 다녀=Pumapasok ako sa paaralan habang nagtatrabaho

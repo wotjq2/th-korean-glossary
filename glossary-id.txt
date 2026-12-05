@@ -57299,3 +57299,8 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 식기 전에 먹어=Makanlah sebelum menjadi dingin
 비 오기 전에 들어가자=Ayo masuk ke dalam sebelum hujan
 일 끝난 후에 만나자=Mari kita bertemu setelah bekerja
+
+# --- 대화 1004: 메신저 자주 쓰는 말 884 (~면서) (2026-12-05) ---
+밥 먹으면서 보자=Mari kita tonton sambil makan
+음악 들으면서 공부해=Saya belajar sambil mendengarkan musik
+일하면서 학교 다녀=Saya bersekolah sambil bekerja
