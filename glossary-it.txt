@@ -39533,3 +39533,10 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 방 에어컨이 고장 났어요=Il condizionatore nella mia stanza è rotto
 방 바꿔 주세요=Per favore, cambia la mia stanza
 온수가 안 나와요=Non c'è acqua calda
+
+# --- 대화 949: 메신저 자주 쓰는 말 829 (공항 짐) (2026-12-05) ---
+제 짐이 안 나왔어요=Il mio bagaglio non è uscito
+수하물 무게 초과예요=Il mio bagaglio è in sovrappeso
+가방이 파손됐어요=La mia borsa si è danneggiata
+짐 찾는 곳이 어디예요=Dov'è il ritiro bagagli?
+환승 어디서 해요=Dove trasferisco?

@@ -59882,3 +59882,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 방 에어컨이 고장 났어요=Máy điều hòa trong phòng tôi bị hỏng
 방 바꿔 주세요=Làm ơn đổi phòng cho tôi
 온수가 안 나와요=Không có nước nóng
+
+# --- 대화 949: 메신저 자주 쓰는 말 829 (공항 짐) (2026-12-05) ---
+제 짐이 안 나왔어요=Hành lý của tôi không xuất hiện
+수하물 무게 초과예요=Hành lý của tôi quá cân
+가방이 파손됐어요=Túi của tôi bị hỏng
+환승 어디서 해요=Tôi chuyển khoản ở đâu?

@@ -66773,3 +66773,10 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 방 에어컨이 고장 났어요=Le climatiseur de ma chambre est en panne
 방 바꿔 주세요=S'il te plaît, change de chambre
 온수가 안 나와요=Il n'y a pas d'eau chaude
+
+# --- 대화 949: 메신저 자주 쓰는 말 829 (공항 짐) (2026-12-05) ---
+제 짐이 안 나왔어요=Mes bagages ne sont pas sortis
+수하물 무게 초과예요=Mes bagages sont en surpoids
+가방이 파손됐어요=Mon sac a été endommagé
+짐 찾는 곳이 어디예요=Où est la récupération des bagages ?
+환승 어디서 해요=Où dois-je transférer ?

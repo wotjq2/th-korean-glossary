@@ -36128,3 +36128,10 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 방 에어컨이 고장 났어요=Odamın kliması bozuk
 방 바꿔 주세요=Lütfen odamı değiştir
 온수가 안 나와요=Sıcak su yok
+
+# --- 대화 949: 메신저 자주 쓰는 말 829 (공항 짐) (2026-12-05) ---
+제 짐이 안 나왔어요=bagajım çıkmadı
+수하물 무게 초과예요=Bagajım fazla kilolu
+가방이 파손됐어요=Çantam hasar gördü
+짐 찾는 곳이 어디예요=Bagaj teslimi nerede?
+환승 어디서 해요=Nereye transfer edeceğim?

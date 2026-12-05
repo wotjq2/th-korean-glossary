@@ -42202,3 +42202,10 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 방 에어컨이 고장 났어요=Klimatyzator w moim pokoju jest zepsuty
 방 바꿔 주세요=Proszę, zmień mój pokój
 온수가 안 나와요=Nie ma ciepłej wody
+
+# --- 대화 949: 메신저 자주 쓰는 말 829 (공항 짐) (2026-12-05) ---
+제 짐이 안 나왔어요=Mój bagaż nie wyszedł
+수하물 무게 초과예요=Mój bagaż ma nadwagę
+가방이 파손됐어요=Moja torba uległa uszkodzeniu
+짐 찾는 곳이 어디예요=Gdzie jest odbiór bagażu?
+환승 어디서 해요=Gdzie mam się przenieść?

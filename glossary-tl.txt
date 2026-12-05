@@ -25479,3 +25479,10 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 방 에어컨이 고장 났어요=Sira ang aircon sa kwarto ko
 방 바꿔 주세요=Palitan mo na ang kwarto ko
 온수가 안 나와요=Walang mainit na tubig
+
+# --- 대화 949: 메신저 자주 쓰는 말 829 (공항 짐) (2026-12-05) ---
+제 짐이 안 나왔어요=Hindi lumabas ang bagahe ko
+수하물 무게 초과예요=Sobra ang bigat ng bagahe ko
+가방이 파손됐어요=Nasira ang bag ko
+짐 찾는 곳이 어디예요=Nasaan ang baggage claim?
+환승 어디서 해요=Saan ako lilipat?

@@ -41444,3 +41444,10 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 방 에어컨이 고장 났어요=O ar condicionado do meu quarto está quebrado
 방 바꿔 주세요=Por favor, mude meu quarto
 온수가 안 나와요=Não há água quente
+
+# --- 대화 949: 메신저 자주 쓰는 말 829 (공항 짐) (2026-12-05) ---
+제 짐이 안 나왔어요=Minha bagagem não saiu
+수하물 무게 초과예요=Minha bagagem está acima do peso
+가방이 파손됐어요=Minha bolsa foi danificada
+짐 찾는 곳이 어디예요=Onde fica a retirada de bagagem?
+환승 어디서 해요=Para onde posso transferir?
