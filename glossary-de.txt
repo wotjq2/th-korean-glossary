@@ -45894,3 +45894,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 돈이 많다고 해도 행복한 건 아니야=Selbst wenn Sie viel Geld haben, heißt das nicht, dass Sie glücklich sind
 바쁘다고 해도 밥은 먹어=Auch wenn Sie beschäftigt sind, essen Sie etwas
 사실이라고 해도 믿기 힘들어=Auch wenn es wahr ist, ist es kaum zu glauben
+
+# --- 대화 1300: 메신저 자주 쓰는 말 1180 (~어야지) (2026-12-06) ---
+밥은 먹어야지=Du musst essen
+약속은 지켜야지=Du musst dein Versprechen halten
+고마우면 고맙다고 해야지=Wenn Sie dankbar sind, sollten Sie Danke sagen
+숙제는 하고 놀아야지=Du musst deine Hausaufgaben machen, bevor du spielst
+엄마한테 전화 드려야지=Ich sollte meine Mutter anrufen
+이번엔 꼭 합격해야지=Diesmal muss ich auf jeden Fall bestehen
