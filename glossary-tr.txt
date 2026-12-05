@@ -36807,3 +36807,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 오늘 환율이 어떻게 돼요=Bugünün döviz kuru nedir?
 한국으로 돈 보내고 싶어요=Kore'ye para göndermek istiyorum
 작은 돈으로 바꿔 주세요=Lütfen onu bana küçük banknotlar halinde ver
+
+# --- 대화 1062: 메신저 자주 쓰는 말 942 (룸메이트) (2026-12-05) ---
+화장실 청소 순서 정하자=Sırayla banyoyu temizleyelim
+친구 데려와도 돼=Bir arkadaşımı getirebilir miyim?
+내 음식 먹었어=Yemeğimi yedin mi?
+밤에 좀 조용히 해 줘=Lütfen geceleri sessiz olun
+월세 반반 내자=Kirayı yarıya bölelim
+설거지 좀 바로바로 해=Lütfen bulaşıkları hemen yıkayın

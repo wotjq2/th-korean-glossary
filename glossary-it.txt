@@ -40217,3 +40217,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 오늘 환율이 어떻게 돼요=Qual è il tasso di cambio odierno?
 한국으로 돈 보내고 싶어요=Voglio inviare denaro in Corea
 작은 돈으로 바꿔 주세요=Per favore, dammelo in piccole banconote
+
+# --- 대화 1062: 메신저 자주 쓰는 말 942 (룸메이트) (2026-12-05) ---
+화장실 청소 순서 정하자=Facciamo a turno a pulire il bagno
+친구 데려와도 돼=Posso portare un amico?
+내 음식 먹었어=Hai mangiato il mio cibo?
+밤에 좀 조용히 해 줘=Per favore, fai silenzio di notte
+월세 반반 내자=Dividiamo l'affitto a metà
+설거지 좀 바로바로 해=Per favore, lava subito i piatti
