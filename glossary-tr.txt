@@ -39324,3 +39324,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 편하게 말해=Benimle gelişigüzel konuşmaktan çekinmeyin
 우리 말 놓자=Formaliteleri bir kenara bırakalım ve rahat konuşalım
 반말해서 죄송해요=Seninle bu kadar sıradan konuştuğum için özür dilerim
+
+# --- 대화 1399: 메신저 자주 쓰는 말 1279 (뒷담화) (2026-12-06) ---
+뒤에서 욕하지 마=İnsanların arkasından kötü konuşmayın
+내 얘기 하고 다녔대=O kişinin benim hakkımda konuştuğunu duydum
+그런 말 한 적 없어=Ben asla böyle bir şey söylemedim
+앞에서는 웃고 뒤에서는 딴소리해=O kişi yüzünüze gülümsüyor ve arkanızdan başka bir şey söylüyor
+소문이 벌써 다 퍼졌어=Söylenti zaten her yere yayıldı
+나한테 직접 말해=Doğrudan bana söyle

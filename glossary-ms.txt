@@ -32922,3 +32922,11 @@ PC방 가자=Jom main game kat internet cafe
 우리 말 놓자=Mari kita tinggalkan formaliti dan bercakap santai
 어른한테는 존댓말 써야지=Anda harus bercakap dengan sopan kepada orang yang lebih tua
 반말해서 죄송해요=Saya minta maaf kerana bercakap dengan awak secara bersahaja
+
+# --- 대화 1399: 메신저 자주 쓰는 말 1279 (뒷담화) (2026-12-06) ---
+뒤에서 욕하지 마=Jangan bercakap buruk tentang orang di belakang mereka
+내 얘기 하고 다녔대=Saya mendengar orang itu bercakap tentang saya
+그런 말 한 적 없어=Saya tidak pernah berkata seperti itu
+앞에서는 웃고 뒤에서는 딴소리해=Orang itu tersenyum ke muka anda dan mengatakan sesuatu yang lain di belakang anda
+소문이 벌써 다 퍼졌어=Khabar angin itu sudah tersebar di mana-mana
+나한테 직접 말해=Beritahu saya terus

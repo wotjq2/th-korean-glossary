@@ -46666,3 +46666,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 우리 말 놓자=Lassen wir die Formalitäten beiseite und reden wir locker
 어른한테는 존댓말 써야지=Sie sollten höflich mit Ihren Älteren sprechen
 반말해서 죄송해요=Es tut mir leid, dass ich so beiläufig mit Ihnen gesprochen habe
+
+# --- 대화 1399: 메신저 자주 쓰는 말 1279 (뒷담화) (2026-12-06) ---
+뒤에서 욕하지 마=Reden Sie nicht schlecht über Menschen hinter ihrem Rücken
+내 얘기 하고 다녔대=Ich habe gehört, dass diese Person über mich gesprochen hat
+그런 말 한 적 없어=So etwas habe ich nie gesagt
+앞에서는 웃고 뒤에서는 딴소리해=Diese Person lächelt dir ins Gesicht und sagt hinter deinem Rücken etwas anderes
+소문이 벌써 다 퍼졌어=Das Gerücht hat sich bereits überall herumgesprochen
+나한테 직접 말해=Sag es mir direkt

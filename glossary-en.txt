@@ -75844,3 +75844,11 @@ PC방 가자=Let's go play games at the internet cafe
 우리 말 놓자=Let's drop the formalities and talk casually
 어른한테는 존댓말 써야지=You should speak politely to your elders
 반말해서 죄송해요=I am sorry for speaking to you so casually
+
+# --- 대화 1399: 메신저 자주 쓰는 말 1279 (뒷담화) (2026-12-06) ---
+뒤에서 욕하지 마=Do not talk badly about people behind their backs
+내 얘기 하고 다녔대=I heard that person has been talking about me
+그런 말 한 적 없어=I never said anything like that
+앞에서는 웃고 뒤에서는 딴소리해=That person smiles to your face and says something else behind your back
+소문이 벌써 다 퍼졌어=The rumor has already spread everywhere
+나한테 직접 말해=Tell me directly

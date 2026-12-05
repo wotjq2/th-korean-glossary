@@ -60161,3 +60161,11 @@ PC방 가자=Ayo main game di warnet
 우리 말 놓자=Mari kita hilangkan formalitas dan berbicara santai
 어른한테는 존댓말 써야지=Anda harus berbicara dengan sopan kepada orang yang lebih tua
 반말해서 죄송해요=Saya minta maaf karena berbicara dengan Anda begitu santai
+
+# --- 대화 1399: 메신저 자주 쓰는 말 1279 (뒷담화) (2026-12-06) ---
+뒤에서 욕하지 마=Jangan membicarakan hal buruk tentang orang di belakang mereka
+내 얘기 하고 다녔대=Saya mendengar orang itu berbicara tentang saya
+그런 말 한 적 없어=Saya tidak pernah mengatakan hal seperti itu
+앞에서는 웃고 뒤에서는 딴소리해=Orang itu tersenyum di depan Anda dan mengatakan hal lain di belakang Anda
+소문이 벌써 다 퍼졌어=Rumornya sudah menyebar kemana-mana
+나한테 직접 말해=Katakan padaku secara langsung
