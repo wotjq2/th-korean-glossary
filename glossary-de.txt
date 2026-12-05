@@ -42985,3 +42985,12 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 카드 정지해야겠다=Ich muss meine Karte sperren
 CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwachungskamera ansehen?
 찾으면 연락 주세요=Bitte kontaktieren Sie mich, wenn Sie es finden
+
+# --- 대화 879: 메신저 자주 쓰는 말 759 (결혼식 하객) (2026-12-05) ---
+결혼식 몇 시야=Wann ist die Hochzeit?
+부케 받았어=Ich habe den Blumenstrauß der Braut gefangen
+신부 진짜 예쁘다=Die Braut ist wirklich wunderschön
+결혼식에 뭐 입고 가지=Was soll ich zur Hochzeit anziehen?
+결혼 진심으로 축하해=Herzlichen Glückwunsch zu Ihrer Hochzeit, das meine ich ernst
+신랑 신부 잘 어울린다=Braut und Bräutigam sehen zusammen großartig aus
+뷔페 맛있었어=Das Buffet war köstlich

@@ -66314,3 +66314,12 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 카드 정지해야겠다=Je dois bloquer ma carte
 CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des caméras de sécurité ?
 찾으면 연락 주세요=Merci de me contacter si vous le trouvez
+
+# --- 대화 879: 메신저 자주 쓰는 말 759 (결혼식 하객) (2026-12-05) ---
+결혼식 몇 시야=A quelle heure est le mariage ?
+부케 받았어=J'ai attrapé le bouquet de la mariée
+신부 진짜 예쁘다=La mariée est vraiment magnifique
+결혼식에 뭐 입고 가지=Que dois-je porter au mariage ?
+결혼 진심으로 축하해=Félicitations pour votre mariage, je le pense
+신랑 신부 잘 어울린다=Les mariés vont bien ensemble
+뷔페 맛있었어=Le buffet était délicieux

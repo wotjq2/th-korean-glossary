@@ -56509,3 +56509,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 카드 정지해야겠다=Saya perlu memblokir kartu saya
 CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keamanan?
 찾으면 연락 주세요=Silakan hubungi saya jika Anda menemukannya
+
+# --- 대화 879: 메신저 자주 쓰는 말 759 (결혼식 하객) (2026-12-05) ---
+결혼식 몇 시야=Jam berapa pernikahannya?
+부케 받았어=Aku menangkap buket pengantin wanita
+신부 진짜 예쁘다=Pengantin wanitanya sungguh cantik
+결혼식에 뭐 입고 가지=Apa yang harus saya kenakan ke pesta pernikahan?
+결혼 진심으로 축하해=Selamat atas pernikahanmu, maksudku
+뷔페 맛있었어=Prasmanannya lezat
