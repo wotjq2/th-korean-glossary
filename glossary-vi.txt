@@ -60702,3 +60702,7 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 급해 가지고 그냥 왔어=Tôi đang vội nên mới tới
 너무 웃겨 가지고 계속 웃었어=Thật là buồn cười tôi cứ cười mãi
 차가 막혀 가지고 늦었어=Tôi đến muộn vì tắc đường
+
+# --- 대화 1085: 메신저 자주 쓰는 말 965 (~다시피) (2026-12-05) ---
+보시다시피 자리가 없어요=Như bạn có thể thấy, không có chỗ ngồi
+내가 말했다시피 그건 안 돼=Như tôi đã nói, điều đó là không thể
