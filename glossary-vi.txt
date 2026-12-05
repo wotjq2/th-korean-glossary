@@ -61175,3 +61175,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 요즘 바쁘다면서=Có đúng là dạo này bạn bận không?
 그 식당 맛있다면서=Có đúng là nhà hàng đó ngon không?
 강아지 키운다면서=Có đúng là bạn có một con chó con?
+
+# --- 대화 1148: 메신저 자주 쓰는 말 1028 (절·사원 방문) (2026-12-06) ---
+사원에 들어갈 때 신발 벗어야 돼요=Tôi có cần cởi giày khi vào chùa không?
+스님께 어떻게 인사해요=Làm thế nào để chào đón một nhà sư?
+여기서 향 피워도 돼요=Tôi có thể thắp hương ở đây được không?
+시주는 어디에 하면 돼요=Tôi có thể cúng dường ở đâu?
+사원 안에서 사진 찍어도 돼요=Tôi có thể chụp ảnh bên trong chùa không?
