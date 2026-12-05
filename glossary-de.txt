@@ -42533,3 +42533,11 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 화장실 간 사이에 버스가 떠났어=Der Bus fuhr ab, während ich auf der Toilette war
 자는 사이에 비가 왔나 봐=Es muss geregnet haben, während ich geschlafen habe
 눈 깜짝할 사이에 다 먹었어=Ich habe alles sehr schnell gegessen
+
+# --- 대화 819: 메신저 자주 쓰는 말 699 (~긴 한데) (2026-12-05) ---
+맛있긴 한데 좀 비싸=Es ist lecker, aber etwas teuer
+가고 싶긴 한데 시간이 없어=Ich möchte gehen, aber ich habe keine Zeit
+피곤하긴 한데 괜찮아=Ich bin müde, aber mir geht es gut
+하긴 했는데 자신이 없어=Ich habe es getan, bin mir aber nicht sicher
+좋긴 좋은데 너무 멀어=Es ist schön, aber es ist zu weit
+먹긴 먹었는데 아직 배고파=Ich habe zwar gegessen, aber ich habe immer noch Hunger

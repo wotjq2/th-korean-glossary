@@ -56062,3 +56062,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 화장실 간 사이에 버스가 떠났어=Bus berangkat saat saya berada di kamar mandi
 자는 사이에 비가 왔나 봐=Pasti hujan saat aku tertidur
 눈 깜짝할 사이에 다 먹었어=Saya memakan semuanya dengan sangat cepat
+
+# --- 대화 819: 메신저 자주 쓰는 말 699 (~긴 한데) (2026-12-05) ---
+맛있긴 한데 좀 비싸=Rasanya enak, tapi harganya agak mahal
+가고 싶긴 한데 시간이 없어=Aku ingin pergi, tapi aku tidak punya waktu
+피곤하긴 한데 괜찮아=Aku lelah, tapi aku baik-baik saja
+하긴 했는데 자신이 없어=Aku melakukannya, tapi aku tidak yakin tentang hal itu
+좋긴 좋은데 너무 멀어=Itu bagus, tapi itu terlalu jauh
+먹긴 먹었는데 아직 배고파=Aku sudah makan, tapi aku masih lapar

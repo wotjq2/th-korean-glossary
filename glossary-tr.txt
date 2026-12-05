@@ -35227,3 +35227,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 화장실 간 사이에 버스가 떠났어=Ben banyodayken otobüs kalktı
 자는 사이에 비가 왔나 봐=Ben uyurken yağmur yağmış olmalı
 눈 깜짝할 사이에 다 먹었어=Hepsini çok hızlı yedim
+
+# --- 대화 819: 메신저 자주 쓰는 말 699 (~긴 한데) (2026-12-05) ---
+가고 싶긴 한데 시간이 없어=Gitmek istiyorum ama zamanım yok
+피곤하긴 한데 괜찮아=Yorgunum ama iyiyim
+하긴 했는데 자신이 없어=Ben yaptım ama bu konuda kendime güvenmiyorum
+먹긴 먹었는데 아직 배고파=Yemek yedim ama hala açım

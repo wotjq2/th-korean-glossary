@@ -41299,3 +41299,11 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 화장실 간 사이에 버스가 떠났어=Autobus odjechał, kiedy byłem w łazience
 자는 사이에 비가 왔나 봐=Musiało padać, kiedy spałem
 눈 깜짝할 사이에 다 먹었어=Całość zjadłam bardzo szybko
+
+# --- 대화 819: 메신저 자주 쓰는 말 699 (~긴 한데) (2026-12-05) ---
+맛있긴 한데 좀 비싸=Jest smacznie, ale trochę drogo
+가고 싶긴 한데 시간이 없어=Chcę jechać, ale nie mam czasu
+피곤하긴 한데 괜찮아=Jestem zmęczony, ale wszystko w porządku
+하긴 했는데 자신이 없어=Zrobiłem to, ale nie jestem co do tego pewien
+좋긴 좋은데 너무 멀어=Miło, ale to za daleko
+먹긴 먹었는데 아직 배고파=Zjadłem, ale nadal jestem głodny
