@@ -73245,3 +73245,8 @@ TV 보다가 잠들었어=I fell asleep watching TV
 휘발유예요 경유예요=Is it gasoline or diesel?
 기름이 거의 없어=We're almost out of fuel
 근처에 주유소 있어요=Is there a gas station nearby?
+
+# --- 대화 1060: 메신저 자주 쓰는 말 940 (놀이공원) (2026-12-05) ---
+줄이 너무 길다=The line is too long
+퍼레이드 몇 시에 해요=What time is the parade?
+회전목마 타고 싶어=I want to ride the carousel

@@ -60547,3 +60547,7 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 기름 500바트어치 넣어 주세요=Vui lòng đổ thêm nhiên liệu trị giá 500 baht vào
 휘발유예요 경유예요=Đó là xăng hay dầu diesel?
 근처에 주유소 있어요=Có trạm xăng nào gần đây không?
+
+# --- 대화 1060: 메신저 자주 쓰는 말 940 (놀이공원) (2026-12-05) ---
+줄이 너무 길다=Dòng này quá dài
+퍼레이드 몇 시에 해요=Cuộc diễu hành diễn ra lúc mấy giờ?

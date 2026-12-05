@@ -26133,3 +26133,8 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 # --- 대화 1059: 메신저 자주 쓰는 말 939 (주유소) (2026-12-05) ---
 기름 500바트어치 넣어 주세요=Mangyaring maglagay ng 500 baht na halaga ng gasolina
 휘발유예요 경유예요=Gasoline ba o diesel?
+
+# --- 대화 1060: 메신저 자주 쓰는 말 940 (놀이공원) (2026-12-05) ---
+줄이 너무 길다=Masyadong mahaba ang pila
+퍼레이드 몇 시에 해요=Anong oras ang parada?
+회전목마 타고 싶어=Gusto kong sumakay sa carousel

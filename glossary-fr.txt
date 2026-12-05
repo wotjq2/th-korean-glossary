@@ -67448,3 +67448,8 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 휘발유예요 경유예요=C'est de l'essence ou du diesel ?
 기름이 거의 없어=Nous sommes presque à court de carburant
 근처에 주유소 있어요=Y a-t-il une station-service à proximité ?
+
+# --- 대화 1060: 메신저 자주 쓰는 말 940 (놀이공원) (2026-12-05) ---
+줄이 너무 길다=La file est trop longue
+퍼레이드 몇 시에 해요=A quelle heure est le défilé ?
+회전목마 타고 싶어=Je veux monter sur le carrousel
