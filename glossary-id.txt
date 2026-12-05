@@ -58811,3 +58811,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 차마 볼 수가 없었어=Saya tidak tahan melihatnya
 차마 버리지 못했어=Saya tidak sanggup membuangnya
 차마 깨울 수가 없었어=Aku tidak tega membangunkanmu
+
+# --- 대화 1223: 메신저 자주 쓰는 말 1103 (일부러) (2026-12-06) ---
+너 보려고 일부러 왔어=Aku datang sejauh ini hanya untuk menemuimu
+일부러 져 줬어=Aku sengaja membiarkanmu menang
+일부러 늦게 간 거야=Aku sengaja datang terlambat
+일부러 모르는 척했어=Aku sengaja pura-pura tidak tahu
+일부러 천천히 걸었어=Aku sengaja berjalan perlahan
+일부러 전화 안 받은 거 아니야=Saya tidak sengaja mengabaikan panggilan Anda

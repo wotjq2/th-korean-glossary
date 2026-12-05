@@ -27303,3 +27303,8 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 # --- 대화 1222: 메신저 자주 쓰는 말 1102 (차마) (2026-12-06) ---
 차마 버리지 못했어=Hindi ko napigilang itapon ito
 차마 깨울 수가 없었어=Wala akong puso na gisingin ka
+
+# --- 대화 1223: 메신저 자주 쓰는 말 1103 (일부러) (2026-12-06) ---
+너 보려고 일부러 왔어=Pumunta ako dito para lang makita ka
+일부러 늦게 간 거야=Na-late ako ng kusa
+일부러 천천히 걸었어=Mabagal ang lakad ko ng kusa

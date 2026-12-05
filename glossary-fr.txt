@@ -68649,3 +68649,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 차마 거절을 못 하겠어=Je ne peux tout simplement pas me résoudre à dire non
 차마 버리지 못했어=Je n'ai pas pu me résoudre à le jeter
 차마 깨울 수가 없었어=Je n'ai pas eu le cœur de te réveiller
+
+# --- 대화 1223: 메신저 자주 쓰는 말 1103 (일부러) (2026-12-06) ---
+너 보려고 일부러 왔어=Je suis venu jusqu'ici juste pour te voir
+일부러 져 줬어=Je t'ai laissé gagner exprès
+일부러 늦게 간 거야=Je suis parti exprès en retard
+일부러 천천히 걸었어=J'ai marché lentement exprès
+일부러 전화 안 받은 거 아니야=Je n'ai pas volontairement ignoré ton appel

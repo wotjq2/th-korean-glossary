@@ -45313,3 +45313,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 차마 거절을 못 하겠어=Ich kann mich einfach nicht dazu durchringen, Nein zu sagen
 차마 버리지 못했어=Ich konnte mich nicht dazu durchringen, es wegzuwerfen
 차마 깨울 수가 없었어=Ich hatte es nicht übers Herz, dich aufzuwecken
+
+# --- 대화 1223: 메신저 자주 쓰는 말 1103 (일부러) (2026-12-06) ---
+너 보려고 일부러 왔어=Ich bin den ganzen Weg hierher gekommen, nur um dich zu sehen
+일부러 져 줬어=Ich habe dich absichtlich gewinnen lassen
+일부러 늦게 간 거야=Ich bin absichtlich zu spät gekommen
+일부러 모르는 척했어=Ich habe absichtlich so getan, als wüsste ich es nicht
+일부러 천천히 걸었어=Ich ging absichtlich langsam
+일부러 전화 안 받은 거 아니야=Ich habe Ihren Anruf nicht absichtlich ignoriert
