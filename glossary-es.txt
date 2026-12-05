@@ -68222,3 +68222,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 그 사람이 좋아할지 모르겠어=No estoy seguro si a esa persona le gustará.
 시간 안에 끝낼 수 있을지 모르겠어=No estoy seguro de poder terminarlo a tiempo.
 뭐부터 해야 할지 모르겠어=no se por donde empezar
+
+# --- 대화 1158: 메신저 자주 쓰는 말 1038 (~고서야) (2026-12-06) ---
+잃어버리고서야 소중한 걸 알았어=Sólo después de perderlo me di cuenta de lo valioso que era.
+아프고서야 건강이 중요한 걸 알았어=Sólo después de enfermarme me di cuenta de que la salud es importante
+직접 해 보고서야 얼마나 힘든지 알았어=Sólo después de hacerlo yo mismo supe lo difícil que es.
+다 먹고서야 사진 안 찍은 게 생각났어=Sólo después de comerlo todo recordé que no había tomado una foto.
+부모가 되고서야 부모님 마음을 알겠어=Sólo ahora que soy padre entiendo a mis padres.

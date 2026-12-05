@@ -37502,3 +37502,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 그 사람이 좋아할지 모르겠어=O kişinin hoşuna gideceğinden emin değilim
 시간 안에 끝낼 수 있을지 모르겠어=Zamanında bitirebileceğimden emin değilim
 뭐부터 해야 할지 모르겠어=Nereden başlayacağımı bilmiyorum
+
+# --- 대화 1158: 메신저 자주 쓰는 말 1038 (~고서야) (2026-12-06) ---
+잃어버리고서야 소중한 걸 알았어=Ne kadar değerli olduğunu ancak onu kaybettikten sonra anladım.
+아프고서야 건강이 중요한 걸 알았어=Ancak hastalandıktan sonra sağlığın önemli olduğunu anladım
+직접 해 보고서야 얼마나 힘든지 알았어=Ancak bunu kendim yaptıktan sonra ne kadar zor olduğunu anladım
+다 먹고서야 사진 안 찍은 게 생각났어=Ancak hepsini yedikten sonra fotoğraf çekmediğimi hatırladım
+부모가 되고서야 부모님 마음을 알겠어=Ancak şimdi ebeveyn olduğum için ailemi anlayabiliyorum

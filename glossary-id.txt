@@ -58331,3 +58331,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 그 사람이 좋아할지 모르겠어=Saya tidak yakin apakah orang itu akan menyukainya
 시간 안에 끝낼 수 있을지 모르겠어=Saya tidak yakin apakah saya bisa menyelesaikannya tepat waktu
 뭐부터 해야 할지 모르겠어=Saya tidak tahu harus mulai dari mana
+
+# --- 대화 1158: 메신저 자주 쓰는 말 1038 (~고서야) (2026-12-06) ---
+잃어버리고서야 소중한 걸 알았어=Baru setelah kehilangannya saya menyadari betapa berharganya itu
+아프고서야 건강이 중요한 걸 알았어=Baru setelah sakit saya menyadari kesehatan itu penting
+직접 해 보고서야 얼마나 힘든지 알았어=Hanya setelah melakukannya sendiri saya tahu betapa sulitnya
+다 먹고서야 사진 안 찍은 게 생각났어=Baru setelah makan semuanya saya ingat saya belum mengambil foto
+부모가 되고서야 부모님 마음을 알겠어=Hanya sekarang setelah saya menjadi orang tua, saya memahami orang tua saya
