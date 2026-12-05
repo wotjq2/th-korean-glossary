@@ -42921,3 +42921,11 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 남편이 설거지 했어=Mein Mann hat den Abwasch gemacht
 와이프 몰래 샀어=Ich habe es gekauft, ohne dass meine Frau davon wusste
 결혼한 지 10년 됐어=Wir sind seit zehn Jahren verheiratet
+
+# --- 대화 870: 메신저 자주 쓰는 말 750 (~ㄹ까 해) (2026-12-05) ---
+주말에 영화 볼까 해=Ich denke darüber nach, dieses Wochenende einen Film anzusehen
+이번에 이사할까 해=Diesmal denke ich über einen Umzug nach
+오늘은 그냥 집에 있을까 해=Ich denke darüber nach, heute einfach zu Hause zu bleiben
+한국어 학원 다닐까 해=Ich denke darüber nach, einen Koreanischkurs zu belegen
+차를 바꿀까 해=Ich denke darüber nach, mir ein neues Auto anzuschaffen
+다음 달에 여행 갈까 해=Ich denke darüber nach, nächsten Monat eine Reise zu machen

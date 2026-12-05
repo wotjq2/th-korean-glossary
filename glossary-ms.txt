@@ -29190,3 +29190,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 남편이 설거지 했어=Suami saya yang membasuh pinggan
 와이프 몰래 샀어=Saya membelinya tanpa diketahui oleh isteri saya
 결혼한 지 10년 됐어=Kami telah berkahwin selama sepuluh tahun
+
+# --- 대화 870: 메신저 자주 쓰는 말 750 (~ㄹ까 해) (2026-12-05) ---
+주말에 영화 볼까 해=Saya berfikir untuk menonton filem hujung minggu ini
+이번에 이사할까 해=Saya berfikir untuk bergerak kali ini
+오늘은 그냥 집에 있을까 해=Saya berfikir untuk tinggal di rumah hari ini
+한국어 학원 다닐까 해=Saya sedang berfikir untuk mengikuti kelas bahasa Korea
+차를 바꿀까 해=Saya sedang berfikir untuk mendapatkan kereta baru
+다음 달에 여행 갈까 해=Saya berfikir untuk melakukan perjalanan bulan depan
