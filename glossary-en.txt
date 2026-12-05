@@ -74880,3 +74880,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 기껏 준비했는데 취소됐어=I prepared everything, and it got canceled
 기껏 일찍 일어났는데 비가 와=I went to the trouble of getting up early, and it is raining
 기껏 가르쳐 줬더니 또 틀렸어=I taught you, and you got it wrong again
+
+# --- 대화 1277: 메신저 자주 쓰는 말 1157 (도무지) (2026-12-06) ---
+도무지 모르겠어=I have no idea at all
+도무지 잠이 안 와=I just cannot fall asleep
+도무지 이해가 안 돼=I just cannot understand it
+도무지 연락이 안 돼=I cannot reach that person at all
+도무지 집중이 안 돼=I just cannot concentrate

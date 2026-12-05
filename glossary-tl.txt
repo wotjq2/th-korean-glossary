@@ -27701,3 +27701,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 기껏 준비했는데 취소됐어=Inihanda ko ang lahat, at nakansela ito
 기껏 일찍 일어났는데 비가 와=Nahirapan akong gumising ng maaga, at umuulan
 기껏 가르쳐 줬더니 또 틀렸어=Tinuruan kita, at nagkamali ka na naman
+
+# --- 대화 1277: 메신저 자주 쓰는 말 1157 (도무지) (2026-12-06) ---
+도무지 모르겠어=Wala akong ideya sa lahat
+도무지 잠이 안 와=Hindi lang ako makatulog
+도무지 이해가 안 돼=Hindi ko lang maintindihan
+도무지 연락이 안 돼=Hindi ko talaga maabot ang taong iyon
+도무지 집중이 안 돼=Hindi lang ako makapag-concentrate

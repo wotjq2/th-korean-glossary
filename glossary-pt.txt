@@ -43719,3 +43719,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 기껏 준비했는데 취소됐어=Preparei tudo e foi cancelado
 기껏 일찍 일어났는데 비가 와=Me dei ao trabalho de acordar cedo e está chovendo
 기껏 가르쳐 줬더니 또 틀렸어=Eu te ensinei e você errou de novo
+
+# --- 대화 1277: 메신저 자주 쓰는 말 1157 (도무지) (2026-12-06) ---
+도무지 모르겠어=Eu não tenho ideia alguma
+도무지 잠이 안 와=Eu simplesmente não consigo dormir
+도무지 이해가 안 돼=Eu simplesmente não consigo entender isso
+도무지 연락이 안 돼=Não consigo alcançar essa pessoa de jeito nenhum
+도무지 집중이 안 돼=Eu simplesmente não consigo me concentrar

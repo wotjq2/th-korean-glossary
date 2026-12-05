@@ -62128,3 +62128,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 기껏 준비했는데 취소됐어=Tôi đã chuẩn bị mọi thứ nhưng nó lại bị hủy
 기껏 일찍 일어났는데 비가 와=Tôi đã gặp rắc rối khi dậy sớm và trời đang mưa
 기껏 가르쳐 줬더니 또 틀렸어=Tôi đã dạy bạn, và bạn lại mắc lỗi nữa
+
+# --- 대화 1277: 메신저 자주 쓰는 말 1157 (도무지) (2026-12-06) ---
+도무지 모르겠어=Tôi không biết gì cả
+도무지 잠이 안 와=Tôi chỉ không thể ngủ được
+도무지 이해가 안 돼=Tôi chỉ không thể hiểu được nó
+도무지 연락이 안 돼=Tôi không thể liên lạc được với người đó
+도무지 집중이 안 돼=Tôi chỉ không thể tập trung
