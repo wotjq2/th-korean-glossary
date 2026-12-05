@@ -43038,3 +43038,8 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 제일 작은 사이즈로 주세요=Bitte die kleinste Größe
 우유 대신 두유로 바꿔 주세요=Bitte verwenden Sie Sojamilch anstelle von Milch
 여기서 먹고 갈게요=Ich werde es hier haben
+
+# --- 대화 886: 메신저 자주 쓰는 말 766 (배달 ②) (2026-12-05) ---
+배달비가 너무 비싸=Die Liefergebühr ist zu teuer
+최소 주문 금액이 얼마예요=Was ist der Mindestbestellwert?
+벨 누르지 말아 주세요=Bitte klingeln Sie nicht an der Tür

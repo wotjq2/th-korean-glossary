@@ -66367,3 +66367,8 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 제일 작은 사이즈로 주세요=La plus petite taille, s'il vous plaît
 우유 대신 두유로 바꿔 주세요=Veuillez utiliser du lait de soja au lieu du lait
 여기서 먹고 갈게요=je l'aurai ici
+
+# --- 대화 886: 메신저 자주 쓰는 말 766 (배달 ②) (2026-12-05) ---
+배달비가 너무 비싸=Les frais de livraison sont trop chers
+최소 주문 금액이 얼마예요=Quel est le montant minimum de commande ?
+벨 누르지 말아 주세요=S'il te plaît, ne sonne pas à la porte

@@ -59481,3 +59481,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 제일 작은 사이즈로 주세요=Cho xin kích thước nhỏ nhất
 우유 대신 두유로 바꿔 주세요=Hãy sử dụng sữa đậu nành thay vì sữa
 여기서 먹고 갈게요=Tôi sẽ có nó ở đây
+
+# --- 대화 886: 메신저 자주 쓰는 말 766 (배달 ②) (2026-12-05) ---
+배달비가 너무 비싸=Phí giao hàng đắt quá
+최소 주문 금액이 얼마예요=Số tiền đặt hàng tối thiểu là bao nhiêu?
+벨 누르지 말아 주세요=Xin đừng bấm chuông cửa
