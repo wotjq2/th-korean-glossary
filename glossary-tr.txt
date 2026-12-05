@@ -36741,3 +36741,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 살 빼려면 운동해야 돼=Kilo vermek istiyorsanız spor yapmalısınız
 잘하려면 연습이 필요해=Bu konuda iyi olmak için pratik yapmanız gerekir
 표를 사려면 줄 서야 돼요=Bilet almak için sıra beklemeniz gerekiyor
+
+# --- 대화 1051: 메신저 자주 쓰는 말 931 (~아서 그런지) (2026-12-05) ---
+오랜만이라서 그런지 어색하다=Tuhaf hissettiriyor, belki de üzerinden uzun zaman geçtiği için
+날씨가 추워서 그런지 감기 걸린 사람이 많아=Belki hava soğuk olduğu için birçok insan soğuk algınlığı yaşıyor
+너무 많이 먹어서 그런지 속이 안 좋아=Midem kötü hissediyor, belki de çok yediğim için
+잠을 못 자서 그런지 눈이 아파=Uyuyamadığım için gözlerim ağrıyor olabilir
+방학이라서 그런지 애들이 많네=Bir sürü çocuk var, belki okul tatil olduğundandır

@@ -57577,3 +57577,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 살 빼려면 운동해야 돼=Jika Anda ingin menurunkan berat badan, Anda harus berolahraga
 잘하려면 연습이 필요해=Untuk menjadi ahli, Anda perlu latihan
 표를 사려면 줄 서야 돼요=Anda harus mengantri untuk membeli tiket
+
+# --- 대화 1051: 메신저 자주 쓰는 말 931 (~아서 그런지) (2026-12-05) ---
+오랜만이라서 그런지 어색하다=Rasanya janggal, mungkin karena sudah lama sekali
+날씨가 추워서 그런지 감기 걸린 사람이 많아=Mungkin karena dingin, banyak orang yang masuk angin
+너무 많이 먹어서 그런지 속이 안 좋아=Perutku terasa tidak enak, mungkin karena aku makan terlalu banyak
+처음이라서 그런지 긴장돼=Aku gugup, mungkin karena ini pertama kalinya bagiku
+잠을 못 자서 그런지 눈이 아파=Mataku sakit, mungkin karena aku kurang tidur
+방학이라서 그런지 애들이 많네=Anaknya banyak, mungkin karena sedang liburan sekolah

@@ -44062,3 +44062,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 살 빼려면 운동해야 돼=Wer abnehmen will, muss Sport treiben
 잘하려면 연습이 필요해=Um gut darin zu werden, braucht man Übung
 표를 사려면 줄 서야 돼요=Um ein Ticket zu kaufen, muss man in der Schlange stehen
+
+# --- 대화 1051: 메신저 자주 쓰는 말 931 (~아서 그런지) (2026-12-05) ---
+오랜만이라서 그런지 어색하다=Es fühlt sich seltsam an, vielleicht weil es schon eine Weile her ist
+날씨가 추워서 그런지 감기 걸린 사람이 많아=Vielleicht sind viele Menschen erkältet, weil es kalt ist
+너무 많이 먹어서 그런지 속이 안 좋아=Mein Magen fühlt sich schlecht an, vielleicht weil ich zu viel gegessen habe
+처음이라서 그런지 긴장돼=Ich bin nervös, vielleicht weil es mein erstes Mal ist
+잠을 못 자서 그런지 눈이 아파=Meine Augen schmerzten, vielleicht weil ich nicht geschlafen habe
+방학이라서 그런지 애들이 많네=Es sind viele Kinder da, vielleicht weil gerade Schulferien sind
