@@ -38891,3 +38891,9 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 조금만 더 끓여=Fatelo bollire ancora un po'
 탄 것 같아=Penso che stia bruciando
 레시피대로 했는데 맛이 이상해=Ho seguito la ricetta, ma ha un sapore strano
+
+# --- 대화 854: 메신저 자주 쓰는 말 734 (식당 주문 ②) (2026-12-05) ---
+설탕 조금만 넣어 주세요=Per favore aggiungi solo un po' di zucchero
+이거 많이 매워요=È molto piccante?
+양 많이 주세요=Per favore, dammi una porzione abbondante
+따로 담아 주세요=Per favore metteteli in contenitori separati

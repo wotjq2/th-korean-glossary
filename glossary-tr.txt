@@ -35498,3 +35498,9 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 양파 좀 썰어 줄래=Soğanı doğrayabilir misin?
 탄 것 같아=Sanırım yanıyor
 레시피대로 했는데 맛이 이상해=Tarifi uyguladım ama tadı garip
+
+# --- 대화 854: 메신저 자주 쓰는 말 734 (식당 주문 ②) (2026-12-05) ---
+설탕 조금만 넣어 주세요=Lütfen biraz şeker ekleyin
+이거 많이 매워요=Bu çok mu baharatlı?
+양 많이 주세요=Lütfen bana büyük bir porsiyon ver
+따로 담아 주세요=Lütfen bunları ayrı kaplara koyun

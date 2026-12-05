@@ -56333,3 +56333,9 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 양파 좀 썰어 줄래=Bisakah kamu memotong bawangnya?
 탄 것 같아=Menurutku itu terbakar
 레시피대로 했는데 맛이 이상해=Saya ikut resepnya, tapi rasanya aneh
+
+# --- 대화 854: 메신저 자주 쓰는 말 734 (식당 주문 ②) (2026-12-05) ---
+설탕 조금만 넣어 주세요=Silakan tambahkan sedikit gula saja
+이거 많이 매워요=Apakah ini sangat pedas?
+양 많이 주세요=Tolong beri saya porsi besar
+따로 담아 주세요=Harap masukkan ke dalam wadah terpisah

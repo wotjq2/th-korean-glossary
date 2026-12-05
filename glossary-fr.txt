@@ -66135,3 +66135,9 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 양파 좀 썰어 줄래=Pouvez-vous hacher l'oignon ?
 탄 것 같아=je pense que ça brûle
 레시피대로 했는데 맛이 이상해=J'ai suivi la recette, mais ça a un goût étrange
+
+# --- 대화 854: 메신저 자주 쓰는 말 734 (식당 주문 ②) (2026-12-05) ---
+설탕 조금만 넣어 주세요=S'il vous plaît, ajoutez juste un peu de sucre
+이거 많이 매워요=Est-ce très épicé ?
+양 많이 주세요=S'il te plaît, donne-moi une grande portion
+따로 담아 주세요=Veuillez les mettre dans des conteneurs séparés
