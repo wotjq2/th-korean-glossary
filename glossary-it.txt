@@ -41594,3 +41594,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 어쩌다 그 사람이랑 친해졌어=Come ti sei avvicinato a quella persona?
 어쩌다 한국에 오게 됐어요=Come sei finito in Corea?
 어쩌다 이 일을 시작했어요=Come hai iniziato a fare questo lavoro?
+
+# --- 대화 1248: 메신저 자주 쓰는 말 1128 (하도) (2026-12-06) ---
+하도 많이 먹어서 움직일 수가 없어=Ho mangiato così tanto che non riesco a muovermi
+하도 안 와서 전화했어=Ci hai messo così tanto tempo che ho chiamato
+하도 시끄러워서 잠을 못 잤어=Era così rumoroso che non riuscivo a dormire
+하도 걸어서 다리가 아파=Ho camminato così tanto che mi facevano male le gambe
+하도 오랜만이라 못 알아봤어=È passato così tanto tempo che non ti riconoscevo
+하도 추워서 밖에 못 나가겠어=Fa così freddo che non posso uscire
