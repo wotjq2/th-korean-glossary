@@ -57171,3 +57171,8 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 # --- 대화 984: 메신저 자주 쓰는 말 864 (~ㄹ 정도로) (2026-12-05) ---
 못 걸을 정도로 아파=Sakit sekali sampai aku tidak bisa berjalan
 숨 막힐 정도로 더워=Panas sekali hingga aku sulit bernapas
+
+# --- 대화 985: 메신저 자주 쓰는 말 865 (~는 대로) (2026-12-05) ---
+결과 나오는 대로 알려 줄게=Saya akan memberi tahu Anda segera setelah hasilnya keluar
+확인하는 대로 답장할게=Saya akan membalas segera setelah saya memeriksanya
+시간 나는 대로 들를게=Saya akan mampir kapan pun saya punya waktu

@@ -39740,3 +39740,8 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 말도 안 될 정도로 비싸=È ridicolmente costoso
 못 걸을 정도로 아파=Fa così male che non riesco a camminare
 숨 막힐 정도로 더워=Fa così caldo che quasi non riesco a respirare
+
+# --- 대화 985: 메신저 자주 쓰는 말 865 (~는 대로) (2026-12-05) ---
+결과 나오는 대로 알려 줄게=Ti farò sapere non appena usciranno i risultati
+확인하는 대로 답장할게=Risponderò non appena controllo
+시간 나는 대로 들를게=Mi fermerò ogni volta che avrò tempo

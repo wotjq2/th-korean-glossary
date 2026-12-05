@@ -29923,3 +29923,8 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 말도 안 될 정도로 비싸=Ia tidak masuk akal mahal
 못 걸을 정도로 아파=Sakit sangat sampai tak boleh jalan
 숨 막힐 정도로 더워=Ia sangat panas sehingga saya sukar bernafas
+
+# --- 대화 985: 메신저 자주 쓰는 말 865 (~는 대로) (2026-12-05) ---
+결과 나오는 대로 알려 줄게=Saya akan memberitahu anda sebaik sahaja keputusan keluar
+확인하는 대로 답장할게=Saya akan membalas sebaik saya menyemak
+시간 나는 대로 들를게=Saya akan singgah bila-bila masa saya

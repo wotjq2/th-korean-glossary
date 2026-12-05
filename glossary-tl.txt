@@ -25681,3 +25681,7 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 말도 안 될 정도로 비싸=Ito ay katawa-tawa na mahal
 못 걸을 정도로 아파=Sobrang sakit kaya hindi ako makalakad
 숨 막힐 정도로 더워=Sobrang init halos hindi ako makahinga
+
+# --- 대화 985: 메신저 자주 쓰는 말 865 (~는 대로) (2026-12-05) ---
+결과 나오는 대로 알려 줄게=Ipapaalam ko sa iyo sa sandaling lumabas ang mga resulta
+확인하는 대로 답장할게=Magrereply ako agad pag nagcheck ako
