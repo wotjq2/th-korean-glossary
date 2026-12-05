@@ -26433,3 +26433,12 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 이게 얼마인지 알아=Alam mo ba kung magkano ang halaga nito?
 그 사람이 누군지 알아=Alam mo ba kung sino ang taong iyon?
 거기 어떻게 가는지 알아=Alam mo ba kung paano makarating doon?
+
+# --- 대화 1105: 메신저 자주 쓰는 말 985 (엘리베이터·주차장) (2026-12-05) ---
+엘리베이터 고장 났어=Sira ang elevator
+주차할 자리가 없어=Walang parking space
+몇 층에 주차했지=Saang palapag tayo nagpark?
+엘리베이터 좀 잡아 주세요=Mangyaring panatilihing bukas ang pinto ng elevator para sa akin
+계단으로 가자=Umakyat tayo sa hagdan
+엘리베이터에 갇혔어=Natigilan ako sa elevator
+주차 도장 찍어 주세요=Pakitatak ang aking tiket sa paradahan

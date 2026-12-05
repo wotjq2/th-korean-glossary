@@ -57931,3 +57931,12 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 이게 얼마인지 알아=Tahukah Anda berapa biayanya?
 그 사람이 누군지 알아=Tahukah kamu siapa orang itu?
 거기 어떻게 가는지 알아=Apakah Anda tahu bagaimana menuju ke sana?
+
+# --- 대화 1105: 메신저 자주 쓰는 말 985 (엘리베이터·주차장) (2026-12-05) ---
+엘리베이터 고장 났어=Liftnya rusak
+주차할 자리가 없어=Tidak ada tempat parkir
+몇 층에 주차했지=Di lantai berapa kita parkir?
+엘리베이터 좀 잡아 주세요=Tolong biarkan pintu lift tetap terbuka untukku
+계단으로 가자=Ayo naik tangga
+엘리베이터에 갇혔어=Saya terjebak di dalam lift
+주차 도장 찍어 주세요=Tolong stempel tiket parkir saya

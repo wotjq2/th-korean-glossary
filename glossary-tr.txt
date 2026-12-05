@@ -37103,3 +37103,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 이게 얼마인지 알아=Bunun maliyetinin ne kadar olduğunu biliyor musun?
 그 사람이 누군지 알아=O kişinin kim olduğunu biliyor musun?
 거기 어떻게 가는지 알아=Oraya nasıl gidileceğini biliyor musun?
+
+# --- 대화 1105: 메신저 자주 쓰는 말 985 (엘리베이터·주차장) (2026-12-05) ---
+엘리베이터 고장 났어=Asansör bozuldu
+몇 층에 주차했지=Hangi kata park ettik?
+엘리베이터 좀 잡아 주세요=Lütfen asansör kapısını benim için açık tutun
+계단으로 가자=Hadi merdivenleri kullanalım
+엘리베이터에 갇혔어=Asansörde mahsur kaldım
+주차 도장 찍어 주세요=Lütfen park biletimi damgalayın

@@ -43181,3 +43181,12 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 이게 얼마인지 알아=Czy wiesz, ile to kosztuje?
 그 사람이 누군지 알아=Czy wiesz kim jest ta osoba?
 거기 어떻게 가는지 알아=Czy wiesz jak się tam dostać?
+
+# --- 대화 1105: 메신저 자주 쓰는 말 985 (엘리베이터·주차장) (2026-12-05) ---
+엘리베이터 고장 났어=Winda jest zepsuta
+주차할 자리가 없어=Nie ma miejsca parkingowego
+몇 층에 주차했지=Na którym piętrze zaparkowaliśmy?
+엘리베이터 좀 잡아 주세요=Proszę, nie zamykaj mi drzwi windy
+계단으로 가자=Chodźmy po schodach
+엘리베이터에 갇혔어=Utknęłam w windzie
+주차 도장 찍어 주세요=Proszę o stemplowanie mojego biletu parkingowego

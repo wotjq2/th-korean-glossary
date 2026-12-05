@@ -60851,3 +60851,12 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 이게 얼마인지 알아=Bạn có biết cái này giá bao nhiêu không?
 그 사람이 누군지 알아=Bạn có biết người đó là ai không?
 거기 어떻게 가는지 알아=Bạn có biết cách đến đó không?
+
+# --- 대화 1105: 메신저 자주 쓰는 말 985 (엘리베이터·주차장) (2026-12-05) ---
+엘리베이터 고장 났어=Thang máy bị hỏng
+주차할 자리가 없어=Không có chỗ đậu xe
+몇 층에 주차했지=Chúng ta đã đỗ xe ở tầng nào?
+엘리베이터 좀 잡아 주세요=Vui lòng giữ cửa thang máy mở cho tôi
+계단으로 가자=Hãy đi cầu thang bộ
+엘리베이터에 갇혔어=Tôi bị kẹt trong thang máy
+주차 도장 찍어 주세요=Vui lòng đóng dấu vé đậu xe của tôi
