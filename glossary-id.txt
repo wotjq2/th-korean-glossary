@@ -55707,3 +55707,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 비가 올락 말락 해=Sepertinya akan turun hujan kapan saja
 잠들락 말락 할 때 전화 왔어=Telepon berdering tepat saat aku tertidur
 먹어 대더니 결국 배탈 났어=Mereka terus makan dan berakhir dengan sakit perut
+
+# --- 대화 779: 메신저 자주 쓰는 말 659 (감기 걸렸을 때) (2026-12-05) ---
+콧물이 계속 나=Lendir terus keluar dari hidungku
+몸살 기운이 있어=Seluruh tubuhku sakit, sepertinya aku sakit
+열이 올랐다 내렸다 해=Demamku terus naik turun
+코가 꽉 막혔어=Hidungku benar-benar tersumbat
+약 먹고 푹 잤더니 나았어=Saya minum obat dan tidur nyenyak, dan sekarang saya lebih baik
+목소리가 안 나와=Aku kehilangan suaraku
