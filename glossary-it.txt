@@ -42477,3 +42477,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 수건은 어디서 받아요=Dove posso prendere un asciugamano?
 사우나 하고 나니까 개운해=Mi sento riposato dopo la sauna
 식혜 한 잔 마시자=Prendiamo un bicchiere di sikhye, il punch di riso dolce coreano
+
+# --- 대화 1362: 메신저 자주 쓰는 말 1242 (PC방) (2026-12-06) ---
+PC방 가자=Andiamo a giocare all'internet cafè
+몇 시간 할 거야=Quante ore giocherai?
+자리 바꿔 주세요=Per favore, cambia il mio posto
+라면 하나 주문할게요=Ordinerò un ramen
+시간 다 됐어=Il tempo è scaduto

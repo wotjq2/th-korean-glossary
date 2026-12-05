@@ -46383,3 +46383,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 수건은 어디서 받아요=Wo bekomme ich ein Handtuch?
 사우나 하고 나니까 개운해=Nach der Sauna fühle ich mich erfrischt
 식혜 한 잔 마시자=Lass uns ein Glas Sikhye trinken, den koreanischen süßen Reispunsch
+
+# --- 대화 1362: 메신저 자주 쓰는 말 1242 (PC방) (2026-12-06) ---
+PC방 가자=Lass uns im Internetcafé spielen gehen
+몇 시간 할 거야=Wie viele Stunden wirst du spielen?
+자리 바꿔 주세요=Bitte ändern Sie meinen Sitzplatz
+라면 하나 주문할게요=Ich werde ein Ramen bestellen
+시간 다 됐어=Die Zeit ist um

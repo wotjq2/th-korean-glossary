@@ -39042,3 +39042,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 수건은 어디서 받아요=Nereden havlu alabilirim?
 사우나 하고 나니까 개운해=Saunadan sonra kendimi yenilenmiş hissediyorum
 식혜 한 잔 마시자=Hadi bir bardak sikhye içelim, Kore tatlı pirinç kokteyli
+
+# --- 대화 1362: 메신저 자주 쓰는 말 1242 (PC방) (2026-12-06) ---
+PC방 가자=Haydi internet kafede oyun oynayalım
+몇 시간 할 거야=Kaç saat oynayacaksınız?
+자리 바꿔 주세요=Lütfen koltuğumu değiştir
+라면 하나 주문할게요=Ramen sipariş edeceğim
+시간 다 됐어=Zaman doldu
