@@ -38756,3 +38756,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 교복 맞추러 가야 해=Gidip okul formamı giymem lazım
 새 친구들 사귀었어=Yeni arkadaşlar edindin mi?
 학용품 사러 가자=Hadi gidip okul malzemeleri alalım
+
+# --- 대화 1326: 메신저 자주 쓰는 말 1206 (방학) (2026-12-06) ---
+방학 동안 뭐 할 거야=Tatilde ne yapacaksın?
+방학 숙제 다 했어=Tatil ödevini bitirdin mi?
+방학이 너무 짧아=Tatil çok kısa
+방학 때 할머니 댁에 가=Tatilde büyükannemin evine gidiyorum
+방학 끝나기 싫어=Tatilin bitmesini istemiyorum

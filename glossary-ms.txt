@@ -32350,3 +32350,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 교복 맞추러 가야 해=Saya kena pergi pasang baju sekolah
 새 친구들 사귀었어=Adakah anda mendapat kawan baru?
 학용품 사러 가자=Jom pergi beli barang sekolah
+
+# --- 대화 1326: 메신저 자주 쓰는 말 1206 (방학) (2026-12-06) ---
+방학 동안 뭐 할 거야=Apa yang anda akan lakukan semasa bercuti?
+방학 숙제 다 했어=Adakah anda telah menyelesaikan kerja rumah percutian anda?
+방학이 너무 짧아=Percutian terlalu singkat
+방학 때 할머니 댁에 가=Saya akan ke rumah nenek saya semasa bercuti
+방학 끝나기 싫어=Saya tidak mahu percutian itu tamat

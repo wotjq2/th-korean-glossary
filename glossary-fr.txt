@@ -69432,3 +69432,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 교복 맞추러 가야 해=Je dois aller faire ajuster mon uniforme scolaire
 새 친구들 사귀었어=Vous êtes-vous fait de nouveaux amis ?
 학용품 사러 가자=Allons acheter des fournitures scolaires
+
+# --- 대화 1326: 메신저 자주 쓰는 말 1206 (방학) (2026-12-06) ---
+방학 동안 뭐 할 거야=Qu'allez-vous faire pendant les vacances ?
+방학 숙제 다 했어=As-tu fini tes devoirs de vacances ?
+방학이 너무 짧아=Les vacances sont trop courtes
+방학 때 할머니 댁에 가=Je vais chez ma grand-mère pendant les vacances
+방학 끝나기 싫어=Je ne veux pas que les vacances se terminent
