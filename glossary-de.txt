@@ -45473,3 +45473,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 색칠하는 게 제일 재밌어=Das Ausmalen macht am meisten Spaß
 그림 그리면 마음이 편해져=Durch das Zeichnen fühle ich mich ruhig
 연필로 스케치부터 해=Beginnen Sie mit einer Bleistiftskizze
+
+# --- 대화 1244: 메신저 자주 쓰는 말 1124 (진작) (2026-12-06) ---
+진작 알았으면 좋았을걸=Ich wünschte, ich hätte es früher gewusst
+진작 올걸 그랬어=Ich hätte früher kommen sollen
+진작 끝냈어야 했는데=Es hätte längst fertig sein sollen
+진작부터 알고 있었어=Ich weiß es schon lange
+진작 병원에 갈걸=Ich hätte früher ins Krankenhaus gehen sollen
+진작 이렇게 할걸=Ich hätte es von Anfang an so machen sollen
