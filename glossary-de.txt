@@ -46320,3 +46320,8 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 반대 방향으로 탔어=Ich bin in die falsche Richtung in den Zug eingestiegen
 막차 놓치면 안 돼=Wir dürfen den letzten Zug nicht verpassen
 몇 번 출구로 나가요=Welche Ausgangsnummer soll ich aus dem Bahnhof nehmen?
+
+# --- 대화 1354: 메신저 자주 쓰는 말 1234 (그럭저럭) (2026-12-06) ---
+맛은 그럭저럭 괜찮아=Der Geschmack ist nicht schlecht
+그럭저럭 살 만해=Das Leben ist erträglich genug
+일은 그럭저럭 끝냈어=Ich habe es irgendwie geschafft, die Arbeit zu Ende zu bringen

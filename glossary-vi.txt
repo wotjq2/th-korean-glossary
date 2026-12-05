@@ -62719,3 +62719,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 반대 방향으로 탔어=Tôi lên tàu đi sai đường
 막차 놓치면 안 돼=Chúng ta không thể lỡ chuyến tàu cuối cùng
 몇 번 출구로 나가요=Tôi nên đi theo lối ra nào khi ra khỏi nhà ga?
+
+# --- 대화 1354: 메신저 자주 쓰는 말 1234 (그럭저럭) (2026-12-06) ---
+그럭저럭 지내=Tôi đang ổn thôi
+시험은 그럭저럭 봤어=Kỳ thi diễn ra ổn
+맛은 그럭저럭 괜찮아=Hương vị không tệ
+그럭저럭 살 만해=Cuộc sống đủ sức chịu đựng
+일은 그럭저럭 끝냈어=Bằng cách nào đó tôi đã hoàn thành được công việc

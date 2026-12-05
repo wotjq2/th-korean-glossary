@@ -75487,3 +75487,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 반대 방향으로 탔어=I got on the train going the wrong way
 막차 놓치면 안 돼=We cannot miss the last train
 몇 번 출구로 나가요=Which exit number should I take out of the station?
+
+# --- 대화 1354: 메신저 자주 쓰는 말 1234 (그럭저럭) (2026-12-06) ---
+그럭저럭 지내=I am getting by okay
+시험은 그럭저럭 봤어=The exam went okay
+맛은 그럭저럭 괜찮아=The taste is not bad
+그럭저럭 살 만해=Life is bearable enough
+일은 그럭저럭 끝냈어=I somehow managed to finish the work
+그럭저럭 버티고 있어=I am hanging in there

@@ -59814,3 +59814,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 반대 방향으로 탔어=Saya naik kereta dengan arah yang salah
 막차 놓치면 안 돼=Kita tidak bisa ketinggalan kereta terakhir
 몇 번 출구로 나가요=Nomor keluar mana yang harus saya keluarkan dari stasiun?
+
+# --- 대화 1354: 메신저 자주 쓰는 말 1234 (그럭저럭) (2026-12-06) ---
+그럭저럭 지내=Saya baik-baik saja
+시험은 그럭저럭 봤어=Ujiannya berjalan baik-baik saja
+맛은 그럭저럭 괜찮아=Rasanya tidak buruk
+그럭저럭 살 만해=Hidup cukup tertahankan
+일은 그럭저럭 끝냈어=Saya entah bagaimana berhasil menyelesaikan pekerjaan itu
+그럭저럭 버티고 있어=Saya bertahan di sana

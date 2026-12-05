@@ -69701,3 +69701,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 반대 방향으로 탔어=Me subí al tren yendo en sentido contrario
 막차 놓치면 안 돼=No podemos perder el último tren.
 몇 번 출구로 나가요=¿Qué número de salida debo tomar para salir de la estación?
+
+# --- 대화 1354: 메신저 자주 쓰는 말 1234 (그럭저럭) (2026-12-06) ---
+그럭저럭 지내=me las estoy arreglando bien
+시험은 그럭저럭 봤어=el examen salió bien
+맛은 그럭저럭 괜찮아=El sabor no es malo
+일은 그럭저럭 끝냈어=De alguna manera logré terminar el trabajo.
+그럭저럭 버티고 있어=Estoy aguantando ahí

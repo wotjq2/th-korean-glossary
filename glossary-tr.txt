@@ -38976,3 +38976,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 반대 방향으로 탔어=Yanlış yöne giden trene bindim
 막차 놓치면 안 돼=Son treni kaçıramayız
 몇 번 출구로 나가요=İstasyondan hangi çıkış numarasını almalıyım?
+
+# --- 대화 1354: 메신저 자주 쓰는 말 1234 (그럭저럭) (2026-12-06) ---
+그럭저럭 지내=idare ediyorum tamam
+시험은 그럭저럭 봤어=Sınav iyi geçti
+맛은 그럭저럭 괜찮아=Tadı fena değil
+그럭저럭 살 만해=Hayat yeterince katlanılabilir
+일은 그럭저럭 끝냈어=Bir şekilde işi bitirmeyi başardım
+그럭저럭 버티고 있어=orada takılıyorum
