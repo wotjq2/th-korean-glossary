@@ -39160,3 +39160,12 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 김치 다 떨어졌어=Abbiamo finito il kimchi
 엄마 반찬이 제일 맛있어=I contorni di mia madre sono i migliori
 김치가 너무 시었어=Il kimchi è diventato troppo acido
+
+# --- 대화 891: 메신저 자주 쓰는 말 771 (꽃·선물 ②) (2026-12-05) ---
+꽃다발 샀어=Ho comprato un mazzo di fiori
+꽃집 어디 있어=Dov'è il negozio di fiori?
+향초 선물 받았어=Ho ricevuto in regalo una candela profumata
+꽃 너무 예쁘다 고마워=I fiori sono così carini, grazie
+화분 하나 선물하려고=Regalerò una pianta in vaso
+포장 예쁘게 해 주세요=Per favore, avvolgilo bene
+카드도 같이 넣어 주세요=Si prega di includere una carta con esso

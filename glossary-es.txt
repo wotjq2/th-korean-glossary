@@ -66476,3 +66476,11 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 엄마 반찬이 제일 맛있어=Las guarniciones de mi mamá son las mejores.
 김치가 너무 시었어=El kimchi se ha vuelto demasiado amargo.
 반찬 몇 개만 더 만들자=Hagamos algunas guarniciones más.
+
+# --- 대화 891: 메신저 자주 쓰는 말 771 (꽃·선물 ②) (2026-12-05) ---
+꽃다발 샀어=compré un ramo de flores
+꽃집 어디 있어=¿Dónde está la floristería?
+꽃 너무 예쁘다 고마워=Las flores son muy bonitas, gracias.
+화분 하나 선물하려고=Voy a regalar una planta en maceta.
+포장 예쁘게 해 주세요=Por favor envuélvelo bien
+카드도 같이 넣어 주세요=Por favor incluya una tarjeta con ella.
