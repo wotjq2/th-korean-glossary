@@ -66180,3 +66180,9 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 사자마자 고장 났어=Il s'est cassé juste après l'avoir acheté
 끝나자마자 갈게=J'y vais dès que c'est fini
 일어나자마자 폰부터 봐=Je vérifie mon téléphone dès que je me réveille
+
+# --- 대화 860: 메신저 자주 쓰는 말 740 (~ㄹ 때마다) (2026-12-05) ---
+갈 때마다 사 와=J'en achète à chaque fois que j'y vais
+비 올 때마다 무릎이 아파=J'ai mal aux genoux à chaque fois qu'il pleut
+만날 때마다 싸워=Nous nous battons à chaque fois que nous nous rencontrons
+올 때마다 뭘 사 와=Pourquoi apportez-vous quelque chose à chaque fois que vous venez ?
