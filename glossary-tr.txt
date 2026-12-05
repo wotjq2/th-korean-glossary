@@ -37952,3 +37952,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 앱을 지웠다가 다시 깔아 봐=Uygulamayı silip tekrar yüklemeyi deneyin
 자동 업데이트 꺼 놨어=Otomatik güncellemeleri kapattım
 최신 버전으로 업데이트해=En son sürüme güncelleyin
+
+# --- 대화 1219: 메신저 자주 쓰는 말 1099 (우산·비 올 때) (2026-12-06) ---
+우산 좀 빌려줄 수 있어=Bana bir şemsiye ödünç verebilir misin?
+비 맞아서 다 젖었어=Yağmura yakalandım ve sırılsıklam oldum
+우산 같이 쓰자=Şemsiyeyi paylaşalım
+우산을 버스에 두고 내렸어=Şemsiyemi otobüste unuttum
+비 그칠 때까지 기다리자=Yağmur durana kadar bekleyelim
+우산이 뒤집어졌어=Şemsiyem ters döndü
