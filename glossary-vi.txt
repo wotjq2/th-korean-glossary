@@ -62997,3 +62997,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 쓰레기 좀 내다 버려 줄래=Bạn có thể đổ rác được không?
 길에 쓰레기 버리지 마=Đừng xả rác ra đường
 이건 재활용이 안 돼=Cái này không thể tái chế được
+
+# --- 대화 1389: 메신저 자주 쓰는 말 1269 (누수·곰팡이) (2026-12-06) ---
+벽에 곰팡이가 폈어=Nấm mốc đã phát triển trên tường
+수리 기사님 불러 주세요=Hãy gọi thợ sửa chữa
+아랫집에서 물 샌다고 연락 왔어=Hàng xóm tầng dưới gọi điện báo nước bị rò rỉ
+집에 습기가 너무 많아=Trong nhà quá ẩm ướt

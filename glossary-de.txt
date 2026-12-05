@@ -46596,3 +46596,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 쓰레기 좀 내다 버려 줄래=Kannst du den Müll rausbringen?
 길에 쓰레기 버리지 마=Werfen Sie keinen Müll auf die Straße
 이건 재활용이 안 돼=Dies kann nicht recycelt werden
+
+# --- 대화 1389: 메신저 자주 쓰는 말 1269 (누수·곰팡이) (2026-12-06) ---
+벽에 곰팡이가 폈어=An der Wand hat sich Schimmel gebildet
+수리 기사님 불러 주세요=Bitte rufen Sie einen Reparaturtechniker an
+아랫집에서 물 샌다고 연락 왔어=Der Nachbar von unten rief an und sagte, dass Wasser ausläuft
+집에 습기가 너무 많아=Es ist zu feucht im Haus
