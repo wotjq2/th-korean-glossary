@@ -67556,3 +67556,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 심심하고 해서 전화했어=Je m'ennuyais, alors je t'ai appelé
 오랜만이고 해서 연락했어=Cela fait un moment, alors je vous ai contacté
 돈도 없고 해서 안 갔어=Je n'avais pas d'argent, donc je n'y suis pas allé
+
+# --- 대화 1077: 메신저 자주 쓰는 말 957 (~답다) (2026-12-05) ---
+역시 너답다=Comme on l'attend de toi
+봄답게 날씨가 따뜻하네=Il fait beau et chaud, comme le printemps devrait l'être
+선생님다운 말씀이네요=Cela ressemble à quelque chose qu'un professeur dirait
+너다운 선택이야=C'est exactement le genre de choix que tu ferais
+프로답게 해결했네=Tu l'as géré comme un pro

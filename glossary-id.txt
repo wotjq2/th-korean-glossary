@@ -57728,3 +57728,8 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 심심하고 해서 전화했어=Aku bosan, jadi aku meneleponmu
 오랜만이고 해서 연락했어=Sudah lama tidak bertemu, jadi saya menghubungi Anda
 돈도 없고 해서 안 갔어=Saya tidak punya uang, jadi saya tidak pergi
+
+# --- 대화 1077: 메신저 자주 쓰는 말 957 (~답다) (2026-12-05) ---
+역시 너답다=Seperti yang diharapkan darimu
+봄답게 날씨가 따뜻하네=Nyaman dan hangat, seperti musim semi yang seharusnya
+선생님다운 말씀이네요=Kedengarannya seperti sesuatu yang dikatakan seorang guru
