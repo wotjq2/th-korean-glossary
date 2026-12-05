@@ -40438,3 +40438,12 @@ TMI인데=Isso é mais do que você precisa saber, mas
 전 부치느라 힘들었어=Eu estava cansado de fritar panquecas coreanas o dia todo
 연휴가 너무 짧아=O feriado é muito curto
 성묘 다녀왔어=Visitei os túmulos dos meus antepassados
+
+# --- 대화 809: 메신저 자주 쓰는 말 689 (우체국) (2026-12-05) ---
+소포 보내려고요=Gostaria de enviar um pacote
+해외로 보내면 얼마예요=Quanto custa enviar para o exterior?
+안에 뭐 들었어요=O que há dentro?
+깨지는 거예요=É frágil
+상자 하나 살 수 있어요=Posso comprar uma caixa?
+송장 번호 보내 줄게=Vou te enviar o número de rastreamento
+언제쯤 도착해요=Mais ou menos quando chegará?

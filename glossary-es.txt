@@ -65852,3 +65852,12 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 전 부치느라 힘들었어=Estaba cansada de freír panqueques coreanos todo el día.
 연휴가 너무 짧아=Las vacaciones son demasiado cortas.
 성묘 다녀왔어=Visité las tumbas de mis antepasados
+
+# --- 대화 809: 메신저 자주 쓰는 말 689 (우체국) (2026-12-05) ---
+소포 보내려고요=Me gustaría enviar un paquete
+해외로 보내면 얼마예요=¿Cuánto cuesta enviarlo al extranjero?
+안에 뭐 들었어요=¿Qué hay dentro?
+깨지는 거예요=Es frágil
+상자 하나 살 수 있어요=¿Puedo comprar una caja?
+송장 번호 보내 줄게=Te enviaré el número de seguimiento.
+언제쯤 도착해요=¿Cuándo llegará aproximadamente?

@@ -35141,3 +35141,12 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 전 부치느라 힘들었어=Bütün gün Kore krepleri kızartmaktan yorulmuştum
 연휴가 너무 짧아=Tatil çok kısa
 성묘 다녀왔어=Atalarımın mezarlarını ziyaret ettim
+
+# --- 대화 809: 메신저 자주 쓰는 말 689 (우체국) (2026-12-05) ---
+소포 보내려고요=Bir paket göndermek istiyorum
+해외로 보내면 얼마예요=Yurt dışına göndermenin maliyeti ne kadar?
+안에 뭐 들었어요=İçinde ne var?
+깨지는 거예요=Kırılabilir
+상자 하나 살 수 있어요=Bir kutu satın alabilir miyim?
+송장 번호 보내 줄게=Size takip numarasını göndereceğim
+언제쯤 도착해요=Yaklaşık ne zaman gelecek?

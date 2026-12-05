@@ -55977,3 +55977,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 전 부치느라 힘들었어=Saya lelah karena menggoreng pancake Korea sepanjang hari
 연휴가 너무 짧아=Liburan ini terlalu singkat
 성묘 다녀왔어=Saya mengunjungi makam leluhur saya
+
+# --- 대화 809: 메신저 자주 쓰는 말 689 (우체국) (2026-12-05) ---
+소포 보내려고요=Saya ingin mengirim paket
+해외로 보내면 얼마예요=Berapa biaya kirimnya ke luar negeri?
+안에 뭐 들었어요=Apa yang ada di dalamnya?
+깨지는 거예요=Itu rapuh
+상자 하나 살 수 있어요=Bisakah saya membeli sekotak?
+송장 번호 보내 줄게=Saya akan mengirimkan nomor pelacakannya kepada Anda
+언제쯤 도착해요=Tentang kapan itu akan tiba?

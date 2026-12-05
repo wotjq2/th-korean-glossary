@@ -28719,3 +28719,12 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 전 부치느라 힘들었어=Saya sudah letih kerana menggoreng pancake Korea sepanjang hari
 연휴가 너무 짧아=Cuti terlalu singkat
 성묘 다녀왔어=Saya menziarahi kubur nenek moyang saya
+
+# --- 대화 809: 메신저 자주 쓰는 말 689 (우체국) (2026-12-05) ---
+소포 보내려고요=Saya ingin menghantar pakej
+해외로 보내면 얼마예요=Berapakah kos untuk menghantarnya ke luar negara?
+안에 뭐 들었어요=Apa yang ada di dalam?
+깨지는 거예요=Ia rapuh
+상자 하나 살 수 있어요=Bolehkah saya membeli sekotak?
+송장 번호 보내 줄게=Saya akan menghantar nombor penjejakan kepada anda
+언제쯤 도착해요=Kira-kira bilakah ia akan tiba?
