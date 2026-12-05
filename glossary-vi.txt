@@ -60188,3 +60188,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 여기까지 왔네=Chúng ta đã đi xa đến thế này
 다 네 덕분이야=Tất cả là nhờ có bạn
 오늘은 축하하자=Hãy ăn mừng ngày hôm nay
+
+# --- 대화 1001: 메신저 자주 쓰는 말 881 (~는 줄 모르고) (2026-12-05) ---
+네가 온 줄 모르고 먼저 먹었어=Tôi không biết bạn sẽ đến nên tôi đã ăn trước
+비싼 줄 모르고 샀어=Mua mà không biết nó đắt
+매운 줄 모르고 먹었어=Tôi ăn mà không biết nó cay
+시간 가는 줄 모르고 놀았어=Chúng ta đã vui quá đến nỗi quên cả thời gian
+네 생일인 줄 모르고 그냥 지나갔어=Anh không biết hôm nay là sinh nhật em nên anh đã để nó trôi qua

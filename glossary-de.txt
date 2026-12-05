@@ -43762,3 +43762,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 다 네 덕분이야=Es ist alles Ihnen zu verdanken
 앞으로도 잘 부탁해=Auch ich zähle von nun an auf Dich
 오늘은 축하하자=Lasst uns heute feiern
+
+# --- 대화 1001: 메신저 자주 쓰는 말 881 (~는 줄 모르고) (2026-12-05) ---
+네가 온 줄 모르고 먼저 먹었어=Ich wusste nicht, dass du kommst, also habe ich zuerst gegessen
+비싼 줄 모르고 샀어=Ich habe es gekauft, ohne zu wissen, dass es teuer ist
+매운 줄 모르고 먹었어=Ich habe es gegessen, ohne zu wissen, dass es scharf war
+시간 가는 줄 모르고 놀았어=Wir hatten so viel Spaß, dass wir das Zeitgefühl verloren haben
+네 생일인 줄 모르고 그냥 지나갔어=Ich wusste nicht, dass du Geburtstag hast, also habe ich es verstreichen lassen

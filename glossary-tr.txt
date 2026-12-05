@@ -36436,3 +36436,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 다 네 덕분이야=Hepsi senin sayende
 앞으로도 잘 부탁해=Ben de bundan sonra sana güveniyorum
 오늘은 축하하자=Bugün kutlayalım
+
+# --- 대화 1001: 메신저 자주 쓰는 말 881 (~는 줄 모르고) (2026-12-05) ---
+네가 온 줄 모르고 먼저 먹었어=Geleceğini bilmiyordum o yüzden önce ben yedim
+비싼 줄 모르고 샀어=Pahalı olduğunu bilmeden aldım
+매운 줄 모르고 먹었어=Baharatlı olduğunu bilmeden yedim
+시간 가는 줄 모르고 놀았어=O kadar eğlendik ki zamanın nasıl geçtiğini anlamadık
+네 생일인 줄 모르고 그냥 지나갔어=Doğum günün olduğunu bilmiyordum o yüzden akışına bıraktım
