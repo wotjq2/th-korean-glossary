@@ -40960,3 +40960,12 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 정가가 얼마예요=Jaka jest cena regularna?
 세금 포함이에요=Czy podatek jest wliczony w cenę?
 할인 받으니까 거의 공짜네=Ze zniżką jest prawie za darmo
+
+# --- 대화 781: 메신저 자주 쓰는 말 661 (운·꿈) (2026-12-05) ---
+오늘 운이 좋았어=Dzisiaj miałem szczęście
+어젯밤에 돼지꿈 꿨어=Wczoraj w nocy miałem szczęśliwy sen o świni
+로또 사 볼까=Czy powinienem kupić los na loterię?
+꿈자리가 사나워=Miałem niepokojący sen
+올해 운세 봤어=Czy sprawdziłeś swój los na ten rok?
+나 징크스가 있어=Mam co do tego przesąd
+오늘 재수 없네=Mam dzisiaj pecha
