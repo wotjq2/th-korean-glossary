@@ -60301,3 +60301,8 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 다 운이 좋았어요=Tôi chỉ may mắn thôi
 아직 많이 부족해요=Tôi vẫn còn rất nhiều điều để học hỏi
 칭찬해 주시니까 힘이 나요=Những lời tốt đẹp của bạn thực sự khuyến khích tôi
+
+# --- 대화 1020: 메신저 자주 쓰는 말 900 (거절) (2026-12-05) ---
+이번엔 좀 어려울 것 같아=Tôi không nghĩ mình có thể làm được lần này
+다음에 같이 하자=Hãy cùng nhau làm điều đó vào lần sau nhé
+난 괜찮아 너희끼리 가=Tôi ổn, tất cả các bạn đi mà không có tôi

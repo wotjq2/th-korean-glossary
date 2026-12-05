@@ -36548,3 +36548,8 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 다 운이 좋았어요=Ben sadece şanslıydım
 아직 많이 부족해요=Hala öğrenecek çok şeyim var
 칭찬해 주시니까 힘이 나요=Nazik sözleriniz beni gerçekten cesaretlendiriyor
+
+# --- 대화 1020: 메신저 자주 쓰는 말 900 (거절) (2026-12-05) ---
+이번엔 좀 어려울 것 같아=Bu sefer başarabileceğimi sanmıyorum
+다음에 같이 하자=Bir dahaki sefere birlikte yapalım
+난 괜찮아 너희끼리 가=Ben iyiyim, hepiniz bensiz gidin
