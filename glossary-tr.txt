@@ -39187,3 +39187,12 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 투자자를 찾고 있어=Yatırımcı arıyorum
 아직은 적자야=Hala para kaybediyoruz
 장사가 잘돼=İşler iyi gidiyor mu?
+
+# --- 대화 1380: 메신저 자주 쓰는 말 1260 (보너스) (2026-12-06) ---
+보너스 나왔어=Bonusumu aldım
+올해는 보너스가 없대=Bu sene ikramiye yok diyorlar
+보너스로 뭐 살 거야=Bonusunuzla ne satın alacaksınız?
+성과급이 생각보다 많아=Performans bonusu beklediğimden daha büyük
+보너스는 다 저축할 거야=Bonusumun tamamını birikime yatıracağım
+명절 보너스 받았어=Bayram ikramiyesi aldınız mı?
+보너스 받으면 한턱낼게=Bonusumu alınca seni tedavi edeceğim

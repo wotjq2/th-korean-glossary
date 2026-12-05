@@ -44532,3 +44532,12 @@ PC방 가자=Vamos jogar no cibercafé
 투자자를 찾고 있어=Procuro investidores
 아직은 적자야=Ainda estamos perdendo dinheiro
 장사가 잘돼=Os negócios estão indo bem?
+
+# --- 대화 1380: 메신저 자주 쓰는 말 1260 (보너스) (2026-12-06) ---
+보너스 나왔어=Recebi meu bônus
+올해는 보너스가 없대=Dizem que não há bônus este ano
+보너스로 뭐 살 거야=O que você vai comprar com seu bônus?
+성과급이 생각보다 많아=O bônus de desempenho é maior do que eu esperava
+보너스는 다 저축할 거야=Vou colocar todo o meu bônus na poupança
+명절 보너스 받았어=Você recebeu um bônus de férias?
+보너스 받으면 한턱낼게=Eu tratarei você quando receber meu bônus
