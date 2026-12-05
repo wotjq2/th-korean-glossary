@@ -41186,3 +41186,12 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 불고기용으로 주세요=Per favore, taglialo per il bulgogi
 소고기 어느 부위가 맛있어요=Quale taglio di manzo è buono?
 고기 좀 다져 주세요=Per favore, macinami la carne
+
+# --- 대화 1194: 메신저 자주 쓰는 말 1074 (수산시장) (2026-12-06) ---
+이 생선 싱싱해요=Questo pesce è fresco?
+회 떠 주세요=Per favore, affettatelo crudo per il sashimi
+새우 1킬로에 얼마예요=Quanto costa un chilo di gamberetti?
+손질해 주세요=Si prega di pulire il pesce ed eliminare le interiora
+이거 살아 있는 거예요=E' ancora vivo?
+얼음 좀 넣어 주세요=Per favore, riempilo di ghiaccio
+조개 해감된 거예요=Queste vongole sono state ripulite dalla sabbia?

@@ -68427,3 +68427,12 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 불고기용으로 주세요=S'il te plaît, coupe-le pour le bulgogi
 소고기 어느 부위가 맛있어요=Quelle coupe de bœuf est bonne ?
 고기 좀 다져 주세요=S'il te plaît, hache-moi la viande
+
+# --- 대화 1194: 메신저 자주 쓰는 말 1074 (수산시장) (2026-12-06) ---
+이 생선 싱싱해요=Ce poisson est-il frais ?
+회 떠 주세요=S'il vous plaît, coupez-le cru pour le sashimi
+새우 1킬로에 얼마예요=Combien coûte un kilo de crevettes ?
+손질해 주세요=Veuillez nettoyer le poisson et retirer l'intérieur
+이거 살아 있는 거예요=Est-ce toujours vivant ?
+얼음 좀 넣어 주세요=S'il vous plaît, emballez-le avec de la glace
+조개 해감된 거예요=Ces palourdes ont-elles été nettoyées du sable ?

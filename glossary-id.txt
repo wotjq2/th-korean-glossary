@@ -58591,3 +58591,12 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 불고기용으로 주세요=Tolong potong untuk bulgogi
 소고기 어느 부위가 맛있어요=Potongan daging sapi mana yang enak?
 고기 좀 다져 주세요=Tolong giling dagingnya untuk saya
+
+# --- 대화 1194: 메신저 자주 쓰는 말 1074 (수산시장) (2026-12-06) ---
+이 생선 싱싱해요=Apakah ikan ini segar?
+회 떠 주세요=Silakan iris mentah untuk sashimi
+새우 1킬로에 얼마예요=Berapa harga satu kilo udang?
+손질해 주세요=Silakan bersihkan ikannya dan keluarkan bagian dalamnya
+이거 살아 있는 거예요=Apakah ini masih hidup?
+얼음 좀 넣어 주세요=Silakan bungkus dengan es
+조개 해감된 거예요=Apakah kerang ini sudah dibersihkan dari pasirnya?

@@ -45093,3 +45093,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 불고기용으로 주세요=Bitte schneiden Sie es für Bulgogi
 소고기 어느 부위가 맛있어요=Welches Stück Rindfleisch ist gut?
 고기 좀 다져 주세요=Bitte zerkleinern Sie das Fleisch für mich
+
+# --- 대화 1194: 메신저 자주 쓰는 말 1074 (수산시장) (2026-12-06) ---
+이 생선 싱싱해요=Ist dieser Fisch frisch?
+회 떠 주세요=Bitte schneiden Sie es für Sashimi roh in Scheiben
+새우 1킬로에 얼마예요=Wie viel kostet ein Kilo Garnelen?
+손질해 주세요=Bitte reinigen Sie den Fisch und nehmen Sie das Innere heraus
+이거 살아 있는 거예요=Lebt das noch?
+얼음 좀 넣어 주세요=Bitte packen Sie es mit Eis ein
