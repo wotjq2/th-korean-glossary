@@ -41661,3 +41661,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 그거 꽤 비쌀걸=Provavelmente é muito caro
 걔도 모를걸=Eles provavelmente também não sabem
 아직 안 끝났을걸=Provavelmente ainda não acabou
+
+# --- 대화 987: 메신저 자주 쓰는 말 867 (~나 해서) (2026-12-05) ---
+혹시 필요할까 해서 가져왔어=Eu trouxe caso você precise
+배고플까 해서 간식 샀어=Comprei salgadinhos caso você fique com fome
+심심할까 해서 전화했어=Eu liguei caso você estivesse entediado
+추울까 해서 담요 가져왔어=Eu trouxe um cobertor caso você sinta frio
+혹시나 해서 물어봤어=Eu perguntei apenas no caso

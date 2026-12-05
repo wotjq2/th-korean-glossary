@@ -67057,3 +67057,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 그거 꽤 비쌀걸=Probablemente sea bastante caro
 걔도 모를걸=Probablemente ellos tampoco lo sepan
 아직 안 끝났을걸=Probablemente aún no haya terminado
+
+# --- 대화 987: 메신저 자주 쓰는 말 867 (~나 해서) (2026-12-05) ---
+혹시 필요할까 해서 가져왔어=Lo traje por si lo necesitas.
+배고플까 해서 간식 샀어=Compré bocadillos por si tienes hambre.
+심심할까 해서 전화했어=Te llamé por si estabas aburrido
+추울까 해서 담요 가져왔어=Traje una manta por si sientes frío.
+혹시나 해서 물어봤어=pregunté por si acaso

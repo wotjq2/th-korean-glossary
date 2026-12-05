@@ -29935,3 +29935,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 그거 꽤 비쌀걸=Itu mungkin agak mahal
 걔도 모를걸=Mereka juga mungkin tidak tahu
 아직 안 끝났을걸=Ia mungkin belum berakhir
+
+# --- 대화 987: 메신저 자주 쓰는 말 867 (~나 해서) (2026-12-05) ---
+혹시 필요할까 해서 가져왔어=Saya membawanya sekiranya anda memerlukannya
+배고플까 해서 간식 샀어=Saya membeli makanan ringan sekiranya anda lapar
+심심할까 해서 전화했어=Saya telefon sekiranya awak bosan
+추울까 해서 담요 가져왔어=Saya membawa selimut sekiranya anda berasa sejuk
+혹시나 해서 물어봤어=Saya bertanya untuk berjaga-jaga
