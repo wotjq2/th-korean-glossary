@@ -32175,3 +32175,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 갑자기 출장이 잡혔어=Perjalanan perniagaan tiba-tiba datang
 출장 가서 선물 사 올게=Saya akan membawa balik hadiah dari perjalanan perniagaan saya
 이번 출장은 3박 4일이야=Perjalanan perniagaan ini adalah empat hari tiga malam
+
+# --- 대화 1303: 메신저 자주 쓰는 말 1183 (야근) (2026-12-06) ---
+이번 주 내내 야근했어=Saya bekerja lebih masa sepanjang minggu ini
+야근하느라 저녁도 못 먹었어=Saya bekerja lewat, jadi saya tidak boleh makan malam
+오늘은 야근 없어=Tiada kerja lebih masa hari ini
+야근 좀 그만하고 싶다=Saya mahu berhenti bekerja lebih masa
+야근 끝나고 같이 밥 먹자=Jom makan sama-sama lepas aku habis kerja lambat

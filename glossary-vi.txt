@@ -62328,3 +62328,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 갑자기 출장이 잡혔어=Một chuyến công tác bất ngờ ập đến
 출장 가서 선물 사 올게=Tôi sẽ mang về một món quà từ chuyến công tác của tôi
 이번 출장은 3박 4일이야=Chuyến công tác này kéo dài bốn ngày ba đêm
+
+# --- 대화 1303: 메신저 자주 쓰는 말 1183 (야근) (2026-12-06) ---
+이번 주 내내 야근했어=Tôi đã làm việc ngoài giờ cả tuần nay
+야근하느라 저녁도 못 먹었어=Tôi làm việc muộn nên tôi thậm chí không thể ăn tối
+오늘은 야근 없어=Hôm nay không có làm thêm giờ
+야근 좀 그만하고 싶다=Tôi muốn ngừng làm thêm giờ
+야근 끝나고 같이 밥 먹자=Hãy cùng ăn sau khi tôi làm việc muộn nhé

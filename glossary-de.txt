@@ -45918,3 +45918,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 갑자기 출장이 잡혔어=Plötzlich stand eine Geschäftsreise an
 출장 가서 선물 사 올게=Ich werde von meiner Geschäftsreise ein Geschenk mitbringen
 이번 출장은 3박 4일이야=Diese Geschäftsreise dauert vier Tage und drei Nächte
+
+# --- 대화 1303: 메신저 자주 쓰는 말 1183 (야근) (2026-12-06) ---
+이번 주 내내 야근했어=Ich habe die ganze Woche Überstunden gemacht
+야근하느라 저녁도 못 먹었어=Da ich lange arbeitete, konnte ich nicht einmal zu Abend essen
+오늘은 야근 없어=Heute gibt es keine Überstunden
+야근 좀 그만하고 싶다=Ich möchte keine Überstunden mehr machen
+야근 끝나고 같이 밥 먹자=Lass uns zusammen essen, nachdem ich spät mit der Arbeit fertig bin
