@@ -38968,3 +38968,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 둘이 같이 타면 안 돼=İki kişi bir arada binemez
 킥보드 아무 데나 세워 놓지 마=Elektrikli scooter'ı herhangi bir yere park etmeyin
 킥보드 타다가 넘어졌어=Scooter sürerken düştüm
+
+# --- 대화 1353: 메신저 자주 쓰는 말 1233 (지하철 환승) (2026-12-06) ---
+다음 역에서 2호선으로 갈아타=Bir sonraki istasyonda Hat 2'ye transfer
+환승하면 요금이 할인돼요=Transfer yaparsanız ücret indirimi alırsınız
+환승 통로가 너무 길어=Metro hatlarını değiştirmek için yürüyüş yolu çok uzun
+반대 방향으로 탔어=Yanlış yöne giden trene bindim
+막차 놓치면 안 돼=Son treni kaçıramayız
+몇 번 출구로 나가요=İstasyondan hangi çıkış numarasını almalıyım?

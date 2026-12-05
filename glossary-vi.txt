@@ -62712,3 +62712,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 인도에서 타면 안 돼=Bạn không được phép đi xe máy trên vỉa hè
 둘이 같이 타면 안 돼=Hai người không thể đi cùng nhau
 킥보드 타다가 넘어졌어=Tôi bị ngã khi đang đi xe máy
+
+# --- 대화 1353: 메신저 자주 쓰는 말 1233 (지하철 환승) (2026-12-06) ---
+다음 역에서 2호선으로 갈아타=Chuyển sang Tuyến 2 ở ga tiếp theo
+환승 통로가 너무 길어=Lối đi chuyển tuyến tàu điện ngầm quá dài
+반대 방향으로 탔어=Tôi lên tàu đi sai đường
+막차 놓치면 안 돼=Chúng ta không thể lỡ chuyến tàu cuối cùng
+몇 번 출구로 나가요=Tôi nên đi theo lối ra nào khi ra khỏi nhà ga?

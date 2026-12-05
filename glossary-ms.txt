@@ -32565,3 +32565,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 둘이 같이 타면 안 돼=Dua orang tidak boleh menaiki satu bersama-sama
 킥보드 아무 데나 세워 놓지 마=Jangan letak skuter elektrik di mana-mana sahaja
 킥보드 타다가 넘어졌어=Saya terjatuh semasa menunggang skuter
+
+# --- 대화 1353: 메신저 자주 쓰는 말 1233 (지하철 환승) (2026-12-06) ---
+다음 역에서 2호선으로 갈아타=Berpindah ke Laluan 2 di stesen seterusnya
+환승하면 요금이 할인돼요=Anda mendapat diskaun tambang jika anda memindahkan
+환승 통로가 너무 길어=Laluan untuk menukar laluan kereta api bawah tanah adalah begitu panjang
+반대 방향으로 탔어=Saya naik kereta api pergi dengan cara yang salah
+막차 놓치면 안 돼=Kami tidak boleh ketinggalan kereta api terakhir
+몇 번 출구로 나가요=Nombor keluar yang manakah harus saya keluarkan dari stesen?

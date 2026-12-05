@@ -75479,3 +75479,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 둘이 같이 타면 안 돼=Two people cannot ride on one together
 킥보드 아무 데나 세워 놓지 마=Do not park the electric scooter just anywhere
 킥보드 타다가 넘어졌어=I fell while riding the scooter
+
+# --- 대화 1353: 메신저 자주 쓰는 말 1233 (지하철 환승) (2026-12-06) ---
+다음 역에서 2호선으로 갈아타=Transfer to Line 2 at the next station
+환승하면 요금이 할인돼요=You get a fare discount if you transfer
+환승 통로가 너무 길어=The walkway for changing subway lines is so long
+반대 방향으로 탔어=I got on the train going the wrong way
+막차 놓치면 안 돼=We cannot miss the last train
+몇 번 출구로 나가요=Which exit number should I take out of the station?

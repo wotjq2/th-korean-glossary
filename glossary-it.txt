@@ -42404,3 +42404,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 둘이 같이 타면 안 돼=Due persone non possono cavalcarne una insieme
 킥보드 아무 데나 세워 놓지 마=Non parcheggiare lo scooter elettrico ovunque
 킥보드 타다가 넘어졌어=Sono caduto mentre guidavo lo scooter
+
+# --- 대화 1353: 메신저 자주 쓰는 말 1233 (지하철 환승) (2026-12-06) ---
+다음 역에서 2호선으로 갈아타=Trasferimento sulla Linea 2 alla stazione successiva
+환승하면 요금이 할인돼요=Ottieni uno sconto sulla tariffa se trasferisci
+환승 통로가 너무 길어=La passerella per cambiare linea della metropolitana è lunghissima
+반대 방향으로 탔어=Sono salito sul treno andando nella direzione sbagliata
+막차 놓치면 안 돼=Non possiamo perdere l'ultimo treno
+몇 번 출구로 나가요=Quale numero di uscita devo prendere uscendo dalla stazione?

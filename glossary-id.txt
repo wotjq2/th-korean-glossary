@@ -59806,3 +59806,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 둘이 같이 타면 안 돼=Dua orang tidak bisa mengendarainya bersama-sama
 킥보드 아무 데나 세워 놓지 마=Jangan memarkir skuter listrik sembarang tempat
 킥보드 타다가 넘어졌어=Saya terjatuh saat mengendarai skuter
+
+# --- 대화 1353: 메신저 자주 쓰는 말 1233 (지하철 환승) (2026-12-06) ---
+다음 역에서 2호선으로 갈아타=Transfer ke Jalur 2 di stasiun berikutnya
+환승하면 요금이 할인돼요=Anda mendapatkan diskon tarif jika Anda transfer
+환승 통로가 너무 길어=Jalan untuk berpindah jalur kereta bawah tanah sangat panjang
+반대 방향으로 탔어=Saya naik kereta dengan arah yang salah
+막차 놓치면 안 돼=Kita tidak bisa ketinggalan kereta terakhir
+몇 번 출구로 나가요=Nomor keluar mana yang harus saya keluarkan dari stasiun?
