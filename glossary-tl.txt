@@ -28882,3 +28882,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 금붕어 키워=Nag-iingat ako ng goldpis
 밥을 너무 많이 주지 마=Huwag labis na pakainin ang mga ito
 수온 좀 확인해 봐=Suriin ang temperatura ng tubig
+
+# --- 대화 1431: 메신저 자주 쓰는 말 1311 (고양이) (2026-12-06) ---
+고양이 간식 줄까=Dapat ko bang bigyan ang pusa?
+고양이가 키보드 위에 앉았어=Nakaupo ang pusa sa keyboard ko
+모래 갈아 줘야 돼=Kailangan kong palitan ang cat litter
+골골송 부르고 있어=Ang pusa ay umuungol

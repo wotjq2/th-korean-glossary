@@ -46903,3 +46903,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 금붕어 키워=Ich halte Goldfische
 밥을 너무 많이 주지 마=Überfüttern Sie sie nicht
 수온 좀 확인해 봐=Überprüfen Sie die Wassertemperatur
+
+# --- 대화 1431: 메신저 자주 쓰는 말 1311 (고양이) (2026-12-06) ---
+고양이가 자꾸 할퀴어=Die Katze kratzt mich ständig
+고양이 간식 줄까=Soll ich der Katze ein Leckerli geben?
+고양이가 키보드 위에 앉았어=Die Katze saß auf meiner Tastatur
+털이 너무 많이 빠져=Es wirft so viel Fell ab
+모래 갈아 줘야 돼=Ich muss das Katzenstreu wechseln
+골골송 부르고 있어=Die Katze schnurrt

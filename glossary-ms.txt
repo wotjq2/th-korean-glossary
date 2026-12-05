@@ -33152,3 +33152,11 @@ PC방 가자=Jom main game kat internet cafe
 금붕어 키워=Saya memelihara ikan emas
 밥을 너무 많이 주지 마=Jangan beri mereka makan secara berlebihan
 수온 좀 확인해 봐=Periksa suhu air
+
+# --- 대화 1431: 메신저 자주 쓰는 말 1311 (고양이) (2026-12-06) ---
+고양이가 자꾸 할퀴어=Kucing itu terus menggaru saya
+고양이 간식 줄까=Patutkah saya memberi kucing itu hadiah?
+고양이가 키보드 위에 앉았어=Kucing itu duduk di atas papan kekunci saya
+털이 너무 많이 빠져=Ia menumpahkan begitu banyak bulu
+모래 갈아 줘야 돼=Saya perlu menukar sampah kucing
+골골송 부르고 있어=Kucing mendengkur
