@@ -32983,3 +32983,10 @@ PC방 가자=Jom main game kat internet cafe
 # --- 대화 1407: 메신저 자주 쓰는 말 1287 (아쉽다) (2026-12-06) ---
 벌써 가야 돼=Adakah anda perlu pergi sudah?
 시간이 너무 빨리 갔어=Masa berlalu begitu pantas
+
+# --- 대화 1408: 메신저 자주 쓰는 말 1288 (설거지·청소기) (2026-12-06) ---
+먼지가 너무 많아=Terdapat begitu banyak habuk
+고무장갑 어디 있어=Di manakah sarung tangan getah?
+그릇은 건조대에 올려놔=Letakkan pinggan di atas rak pengeringan
+세제가 다 떨어졌어=Kami kehabisan sabun pinggan mangkuk
+바닥 좀 닦아 줄래=Bolehkah anda mengemop lantai?

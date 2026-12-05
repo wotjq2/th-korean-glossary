@@ -70109,3 +70109,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 # --- 대화 1407: 메신저 자주 쓰는 말 1287 (아쉽다) (2026-12-06) ---
 시간이 너무 빨리 갔어=El tiempo pasó tan rápido
 조금만 더 있다 가=Quédate un poco más antes de irte.
+
+# --- 대화 1408: 메신저 자주 쓰는 말 1288 (설거지·청소기) (2026-12-06) ---
+먼지가 너무 많아=hay tanto polvo
+고무장갑 어디 있어=¿Dónde están los guantes de goma?
+그릇은 건조대에 올려놔=Pon los platos en el tendedero.
+세제가 다 떨어졌어=Nos hemos quedado sin jabón para platos
+바닥 좀 닦아 줄래=¿Podrías trapear el piso?

@@ -60222,3 +60222,10 @@ PC방 가자=Ayo main game di warnet
 # --- 대화 1407: 메신저 자주 쓰는 말 1287 (아쉽다) (2026-12-06) ---
 시간이 너무 빨리 갔어=Waktu berlalu begitu cepat
 조금만 더 있다 가=Tinggallah sedikit lebih lama sebelum Anda pergi
+
+# --- 대화 1408: 메신저 자주 쓰는 말 1288 (설거지·청소기) (2026-12-06) ---
+먼지가 너무 많아=Ada banyak sekali debu
+고무장갑 어디 있어=Dimana sarung tangan karetnya?
+그릇은 건조대에 올려놔=Letakkan piring di rak pengering
+세제가 다 떨어졌어=Kami kehabisan sabun cuci piring
+바닥 좀 닦아 줄래=Bisakah kamu mengepel lantai?

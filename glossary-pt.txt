@@ -44734,3 +44734,10 @@ PC방 가자=Vamos jogar no cibercafé
 벌써 가야 돼=Você já tem que sair?
 시간이 너무 빨리 갔어=O tempo passou tão rápido
 조금만 더 있다 가=Fique mais um pouco antes de ir
+
+# --- 대화 1408: 메신저 자주 쓰는 말 1288 (설거지·청소기) (2026-12-06) ---
+먼지가 너무 많아=Há tanta poeira
+고무장갑 어디 있어=Onde estão as luvas de borracha?
+그릇은 건조대에 올려놔=Coloque a louça no escorredor
+세제가 다 떨어졌어=Estamos sem sabão em pó
+바닥 좀 닦아 줄래=Você poderia esfregar o chão?

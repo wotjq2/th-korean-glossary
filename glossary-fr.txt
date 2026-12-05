@@ -70070,3 +70070,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 벌써 가야 돼=Devez-vous déjà partir ?
 시간이 너무 빨리 갔어=Le temps a passé si vite
 조금만 더 있다 가=Reste encore un peu avant de partir
+
+# --- 대화 1408: 메신저 자주 쓰는 말 1288 (설거지·청소기) (2026-12-06) ---
+먼지가 너무 많아=Il y a tellement de poussière
+고무장갑 어디 있어=Où sont les gants en caoutchouc ?
+그릇은 건조대에 올려놔=Mettez la vaisselle sur l'égouttoir
+세제가 다 떨어졌어=Nous n'avons plus de savon à vaisselle
+바닥 좀 닦아 줄래=Pourriez-vous nettoyer le sol ?
