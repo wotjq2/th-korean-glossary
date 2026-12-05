@@ -41586,3 +41586,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 정작 주인공이 안 왔어=L'ospite d'onore non si è nemmeno presentato
 정작 시험 날엔 아팠어=Il giorno stesso dell'esame mi sono ammalato
 정작 중요한 걸 빼먹었네=Ho tralasciato la cosa più importante
+
+# --- 대화 1247: 메신저 자주 쓰는 말 1127 (어쩌다) (2026-12-06) ---
+어쩌다 알게 됐어=L'ho scoperto per caso
+어쩌다 한 번 만나=Ci incontriamo solo una volta ogni tanto
+어쩌다 보니 여기까지 왔네=In qualche modo sono finito fin qui
+어쩌다 그 사람이랑 친해졌어=Come ti sei avvicinato a quella persona?
+어쩌다 한국에 오게 됐어요=Come sei finito in Corea?
+어쩌다 이 일을 시작했어요=Come hai iniziato a fare questo lavoro?

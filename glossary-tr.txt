@@ -38160,3 +38160,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 정작 나는 못 먹었어=Kendim bile yemek yiyemedim
 정작 시험 날엔 아팠어=Sınav günü hastalandım
 정작 중요한 걸 빼먹었네=En önemli şeyi atladım
+
+# --- 대화 1247: 메신저 자주 쓰는 말 1127 (어쩌다) (2026-12-06) ---
+어쩌다 알게 됐어=tesadüfen öğrendim
+어쩌다 한 번 만나=Sadece arada bir buluşuyoruz
+어쩌다 보니 여기까지 왔네=Bir şekilde buraya kadar geldim
+어쩌다 그 사람이랑 친해졌어=O kişiye nasıl yaklaştınız?
+어쩌다 한국에 오게 됐어요=Kore'ye nasıl geldin?
+어쩌다 이 일을 시작했어요=Bu işe nasıl başladınız?

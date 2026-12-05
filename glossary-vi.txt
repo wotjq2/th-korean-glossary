@@ -61907,3 +61907,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 정작 주인공이 안 왔어=Vị khách danh dự thậm chí còn không xuất hiện
 정작 시험 날엔 아팠어=Vào ngày thi, tôi bị ốm
 정작 중요한 걸 빼먹었네=Tôi đã bỏ qua điều quan trọng nhất
+
+# --- 대화 1247: 메신저 자주 쓰는 말 1127 (어쩌다) (2026-12-06) ---
+어쩌다 알게 됐어=Tôi tình cờ biết được
+어쩌다 한 번 만나=Chúng ta chỉ thỉnh thoảng gặp nhau
+어쩌다 보니 여기까지 왔네=Bằng cách nào đó tôi đã kết thúc chặng đường ở đây
+어쩌다 그 사람이랑 친해졌어=Bạn đã đến gần người đó bằng cách nào?
+어쩌다 한국에 오게 됐어요=Cuối cùng bạn đến Hàn Quốc bằng cách nào?
+어쩌다 이 일을 시작했어요=Bạn bắt đầu công việc này như thế nào?
