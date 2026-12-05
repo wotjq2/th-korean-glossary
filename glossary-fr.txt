@@ -69078,3 +69078,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 어르신들께 도시락을 배달했어=J'ai livré des boîtes à lunch aux personnes âgées
 유기견 보호소에서 봉사했어=Je me suis porté volontaire dans un refuge pour animaux pour chiens abandonnés
 다음 달에도 같이 봉사하러 갈래=Voulez-vous faire à nouveau du bénévolat ensemble le mois prochain ?
+
+# --- 대화 1280: 메신저 자주 쓰는 말 1160 (주민센터·민원) (2026-12-06) ---
+주민센터가 어디예요=Où se trouve le centre de services communautaires ?
+서류 떼러 왔어요=Je suis venu chercher un certificat
+번호표를 뽑으세요=Veuillez prendre un ticket numéroté
+신분증 가져오셨어요=Avez-vous apporté votre pièce d'identité ?
+전입 신고 하러 왔어요=Je suis venu enregistrer ma nouvelle adresse
+등본 한 통 떼 주세요=Veuillez délivrer une copie de mon certificat d'enregistrement de résident

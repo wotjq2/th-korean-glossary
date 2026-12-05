@@ -44486,3 +44486,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 어르신들께 도시락을 배달했어=Dostarczałem pudełka na lunch osobom starszym
 유기견 보호소에서 봉사했어=Byłam wolontariuszką w schronisku dla porzuconych psów
 다음 달에도 같이 봉사하러 갈래=Czy chcesz ponownie zostać wolontariuszem w przyszłym miesiącu?
+
+# --- 대화 1280: 메신저 자주 쓰는 말 1160 (주민센터·민원) (2026-12-06) ---
+주민센터가 어디예요=Gdzie jest centrum usług społecznych?
+서류 떼러 왔어요=Przyszedłem odebrać certyfikat
+번호표를 뽑으세요=Proszę zabrać bilet z numerem
+신분증 가져오셨어요=Przyniosłeś dowód osobisty?
+전입 신고 하러 왔어요=Przyszedłem zarejestrować nowy adres

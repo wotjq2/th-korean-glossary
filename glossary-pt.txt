@@ -43741,3 +43741,11 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 어르신들께 도시락을 배달했어=Entreguei marmitas para idosos
 유기견 보호소에서 봉사했어=Fui voluntário em um abrigo de animais para cães abandonados
 다음 달에도 같이 봉사하러 갈래=Você quer ser voluntário novamente no próximo mês?
+
+# --- 대화 1280: 메신저 자주 쓰는 말 1160 (주민센터·민원) (2026-12-06) ---
+주민센터가 어디예요=Onde fica o centro de serviço comunitário?
+서류 떼러 왔어요=Eu vim pegar um certificado
+번호표를 뽑으세요=Por favor, pegue um bilhete numérico
+신분증 가져오셨어요=Você trouxe sua identidade?
+전입 신고 하러 왔어요=Vim registrar meu novo endereço
+등본 한 통 떼 주세요=Por favor, emita uma cópia do meu certificado de registro de residente

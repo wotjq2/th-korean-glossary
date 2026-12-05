@@ -59236,3 +59236,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 어르신들께 도시락을 배달했어=Saya mengantarkan kotak makan siang kepada orang-orang lanjut usia
 유기견 보호소에서 봉사했어=Saya menjadi sukarelawan di penampungan hewan untuk anjing-anjing terlantar
 다음 달에도 같이 봉사하러 갈래=Apakah Anda ingin menjadi sukarelawan bersama lagi bulan depan?
+
+# --- 대화 1280: 메신저 자주 쓰는 말 1160 (주민센터·민원) (2026-12-06) ---
+주민센터가 어디예요=Dimana pusat pelayanan masyarakatnya?
+서류 떼러 왔어요=Saya datang untuk mengambil sertifikat
+번호표를 뽑으세요=Silakan ambil tiket nomor
+신분증 가져오셨어요=Apakah Anda membawa ID Anda?
+전입 신고 하러 왔어요=Saya datang untuk mendaftarkan alamat baru saya
+등본 한 통 떼 주세요=Tolong terbitkan satu salinan sertifikat pendaftaran penduduk saya

@@ -62150,3 +62150,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 어르신들께 도시락을 배달했어=Tôi giao hộp cơm trưa cho người già
 유기견 보호소에서 봉사했어=Tôi tình nguyện làm việc tại một nơi trú ẩn động vật dành cho những chú chó bị bỏ rơi
 다음 달에도 같이 봉사하러 갈래=Bạn có muốn cùng nhau tham gia tình nguyện vào tháng tới không?
+
+# --- 대화 1280: 메신저 자주 쓰는 말 1160 (주민센터·민원) (2026-12-06) ---
+주민센터가 어디예요=Trung tâm dịch vụ cộng đồng ở đâu?
+서류 떼러 왔어요=Tôi đến để lấy chứng chỉ
+신분증 가져오셨어요=Bạn có mang theo giấy tờ tùy thân của mình không?
+전입 신고 하러 왔어요=Tôi đến để đăng ký địa chỉ mới
+등본 한 통 떼 주세요=Vui lòng cấp một bản sao giấy chứng nhận đăng ký cư trú của tôi

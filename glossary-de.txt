@@ -45741,3 +45741,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 어르신들께 도시락을 배달했어=Ich habe Lunchpakete an ältere Menschen verteilt
 유기견 보호소에서 봉사했어=Ich arbeitete ehrenamtlich in einem Tierheim für ausgesetzte Hunde
 다음 달에도 같이 봉사하러 갈래=Möchtest du nächsten Monat wieder gemeinsam ehrenamtlich tätig sein?
+
+# --- 대화 1280: 메신저 자주 쓰는 말 1160 (주민센터·민원) (2026-12-06) ---
+주민센터가 어디예요=Wo ist das Gemeindedienstzentrum?
+서류 떼러 왔어요=Ich bin gekommen, um ein Zertifikat abzuholen
+번호표를 뽑으세요=Bitte nehmen Sie ein Nummernticket
+신분증 가져오셨어요=Hast du deinen Ausweis mitgebracht?
+전입 신고 하러 왔어요=Ich bin gekommen, um meine neue Adresse zu registrieren
+등본 한 통 떼 주세요=Bitte stellen Sie mir eine Kopie meiner Meldebescheinigung aus
