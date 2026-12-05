@@ -31769,3 +31769,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 하도 시끄러워서 잠을 못 잤어=Ia sangat bising sehingga saya tidak dapat tidur
 하도 걸어서 다리가 아파=Saya berjalan terlalu banyak sehingga kaki saya sakit
 하도 추워서 밖에 못 나가겠어=Ia sangat sejuk sehingga saya tidak boleh keluar
+
+# --- 대화 1249: 메신저 자주 쓰는 말 1129 (막상) (2026-12-06) ---
+막상 만나니까 할 말이 없더라=Apabila kami benar-benar bertemu, saya tidak mempunyai apa-apa untuk dikatakan
+막상 떠나려니 아쉽다=Sekarang saya benar-benar pergi, saya berasa sedih
+막상 시작하니까 재밌어=Sekarang saya telah bermula, ia adalah menyeronokkan
+막상 혼자 있으니까 심심해=Sekarang saya sebenarnya bersendirian, saya bosan
+막상 그날이 오니까 떨려=Sekarang apabila hari itu tiba, saya gementar
