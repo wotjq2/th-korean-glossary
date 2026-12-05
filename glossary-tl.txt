@@ -25321,3 +25321,10 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 물어볼 걸 그랬어=Ako dapat ang nagtanong
 사진 찍을 걸 그랬어=Dapat nagpapicture ako
 그냥 말할 걸 그랬어=Dapat sinabi ko na lang
+
+# --- 대화 921: 메신저 자주 쓰는 말 801 (~기로 했어) (2026-12-05) ---
+내일부터 운동하기로 했어=Nagpasya akong magsimulang mag-ehersisyo bukas
+다음 달에 만나기로 했어=Napagkasunduan naming magkita sa susunod na buwan
+술 줄이기로 했어=Nagpasya akong uminom ng mas kaunti
+여기서 일하기로 했어=Nagpasya akong magtrabaho dito
+같이 살기로 했어=Nagpasya kaming mamuhay nang magkasama

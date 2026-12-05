@@ -43285,3 +43285,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 더 살 걸 그랬어=Ich hätte mehr kaufen sollen
 사진 찍을 걸 그랬어=Ich hätte ein Foto machen sollen
 그냥 말할 걸 그랬어=Ich hätte es einfach sagen sollen
+
+# --- 대화 921: 메신저 자주 쓰는 말 801 (~기로 했어) (2026-12-05) ---
+내일부터 운동하기로 했어=Ich beschloss, morgen mit dem Training zu beginnen
+다음 달에 만나기로 했어=Wir haben vereinbart, uns nächsten Monat zu treffen
+술 줄이기로 했어=Ich beschloss, weniger zu trinken
+여기서 일하기로 했어=Ich habe mich entschieden, hier zu arbeiten
+같이 살기로 했어=Wir beschlossen, zusammen zu leben

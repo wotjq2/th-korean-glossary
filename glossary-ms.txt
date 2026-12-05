@@ -29549,3 +29549,10 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 더 살 걸 그랬어=Saya sepatutnya membeli lebih banyak
 사진 찍을 걸 그랬어=Saya sepatutnya mengambil gambar
 그냥 말할 걸 그랬어=Saya sepatutnya mengatakannya
+
+# --- 대화 921: 메신저 자주 쓰는 말 801 (~기로 했어) (2026-12-05) ---
+내일부터 운동하기로 했어=Saya memutuskan untuk mula bersenam esok
+다음 달에 만나기로 했어=Kami bersetuju untuk bertemu bulan depan
+술 줄이기로 했어=Saya memutuskan untuk minum lebih sedikit
+여기서 일하기로 했어=Saya memutuskan untuk bekerja di sini
+같이 살기로 했어=Kami memutuskan untuk tinggal bersama

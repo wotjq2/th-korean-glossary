@@ -72382,3 +72382,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 더 살 걸 그랬어=I should have bought more
 사진 찍을 걸 그랬어=I should have taken a picture
 그냥 말할 걸 그랬어=I should have just said it
+
+# --- 대화 921: 메신저 자주 쓰는 말 801 (~기로 했어) (2026-12-05) ---
+내일부터 운동하기로 했어=I decided to start working out tomorrow
+다음 달에 만나기로 했어=We agreed to meet next month
+술 줄이기로 했어=I decided to drink less
+여기서 일하기로 했어=I decided to work here
+같이 살기로 했어=We decided to live together
