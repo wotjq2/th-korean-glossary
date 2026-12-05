@@ -39393,3 +39393,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 그릇은 건조대에 올려놔=Bulaşıkları kurutma rafına koyun
 세제가 다 떨어졌어=Bulaşık sabunumuz bitti
 바닥 좀 닦아 줄래=Yeri paspaslayabilir misin?
+
+# --- 대화 1409: 메신저 자주 쓰는 말 1289 (전자레인지·냉동실) (2026-12-06) ---
+냉동실에 넣어 둬=Dondurucuya koy
+먼저 해동해야 돼=Önce onu eritmen lazım
+몇 분 돌려야 돼=Mikrodalga fırına kaç dakika koymalıyım?
+뚜껑 열고 돌려=Mikrodalgaya koymadan önce kapağını çıkarın
+냉장고에 남은 거 있어=Buzdolabında bir şey kaldı mı?
+이거 유통기한 지났어=Bunun son kullanma tarihi geçmiş

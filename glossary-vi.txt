@@ -63136,3 +63136,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 그릇은 건조대에 올려놔=Đặt bát đĩa lên giá phơi
 세제가 다 떨어졌어=Chúng tôi hết xà phòng rửa bát rồi
 바닥 좀 닦아 줄래=Bạn có thể lau sàn được không?
+
+# --- 대화 1409: 메신저 자주 쓰는 말 1289 (전자레인지·냉동실) (2026-12-06) ---
+냉동실에 넣어 둬=Đặt nó trong tủ đông
+먼저 해동해야 돼=Bạn cần rã đông nó trước
+몇 분 돌려야 돼=Tôi nên cho vào lò vi sóng bao nhiêu phút?
+뚜껑 열고 돌려=Mở nắp trước khi cho vào lò vi sóng
+냉장고에 남은 거 있어=Có còn gì trong tủ lạnh không?
+이거 유통기한 지났어=Cái này đã quá hạn sử dụng

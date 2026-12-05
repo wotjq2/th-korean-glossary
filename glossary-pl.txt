@@ -45475,3 +45475,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 그릇은 건조대에 올려놔=Połóż naczynia na suszarce
 세제가 다 떨어졌어=Skończyło nam się mydło do naczyń
 바닥 좀 닦아 줄래=Czy mógłbyś umyć podłogę?
+
+# --- 대화 1409: 메신저 자주 쓰는 말 1289 (전자레인지·냉동실) (2026-12-06) ---
+냉동실에 넣어 둬=Włóż go do zamrażarki
+먼저 해동해야 돼=Najpierw musisz go rozmrozić
+몇 분 돌려야 돼=Ile minut powinienem go podgrzewać w kuchence mikrofalowej?
+뚜껑 열고 돌려=Zdejmij pokrywkę przed włączeniem mikrofalówki
+냉장고에 남은 거 있어=Czy zostało coś w lodówce?
+이거 유통기한 지났어=To już minęła data ważności

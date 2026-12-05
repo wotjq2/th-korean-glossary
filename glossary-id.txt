@@ -60229,3 +60229,11 @@ PC방 가자=Ayo main game di warnet
 그릇은 건조대에 올려놔=Letakkan piring di rak pengering
 세제가 다 떨어졌어=Kami kehabisan sabun cuci piring
 바닥 좀 닦아 줄래=Bisakah kamu mengepel lantai?
+
+# --- 대화 1409: 메신저 자주 쓰는 말 1289 (전자레인지·냉동실) (2026-12-06) ---
+냉동실에 넣어 둬=Masukkan ke dalam freezer
+먼저 해동해야 돼=Anda harus mencairkannya terlebih dahulu
+몇 분 돌려야 돼=Berapa menit saya harus memasukkannya ke microwave?
+뚜껑 열고 돌려=Buka tutupnya sebelum Anda memasukkannya ke dalam microwave
+냉장고에 남은 거 있어=Apakah masih ada yang tersisa di lemari es?
+이거 유통기한 지났어=Ini sudah melewati tanggal kadaluwarsanya

@@ -44741,3 +44741,11 @@ PC방 가자=Vamos jogar no cibercafé
 그릇은 건조대에 올려놔=Coloque a louça no escorredor
 세제가 다 떨어졌어=Estamos sem sabão em pó
 바닥 좀 닦아 줄래=Você poderia esfregar o chão?
+
+# --- 대화 1409: 메신저 자주 쓰는 말 1289 (전자레인지·냉동실) (2026-12-06) ---
+냉동실에 넣어 둬=Coloque no freezer
+먼저 해동해야 돼=Você precisa descongelar primeiro
+몇 분 돌려야 돼=Quantos minutos devo colocar no microondas?
+뚜껑 열고 돌려=Retire a tampa antes de colocá-lo no microondas
+냉장고에 남은 거 있어=Sobrou alguma coisa na geladeira?
+이거 유통기한 지났어=Já passou da data de validade

@@ -46735,3 +46735,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 그릇은 건조대에 올려놔=Stellen Sie das Geschirr auf den Wäscheständer
 세제가 다 떨어졌어=Wir haben kein Spülmittel mehr
 바닥 좀 닦아 줄래=Könnten Sie den Boden wischen?
+
+# --- 대화 1409: 메신저 자주 쓰는 말 1289 (전자레인지·냉동실) (2026-12-06) ---
+냉동실에 넣어 둬=Legen Sie es in den Gefrierschrank
+먼저 해동해야 돼=Sie müssen es zuerst auftauen
+몇 분 돌려야 돼=Wie viele Minuten sollte ich es in der Mikrowelle erhitzen?
+뚜껑 열고 돌려=Nehmen Sie den Deckel ab, bevor Sie es in die Mikrowelle stellen
+냉장고에 남은 거 있어=Ist noch etwas im Kühlschrank?
+이거 유통기한 지났어=Das Ablaufdatum ist abgelaufen
