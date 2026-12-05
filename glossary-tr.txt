@@ -39464,3 +39464,12 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 자주 오시네요=Buraya sık sık geliyorsun
 늘 먹던 걸로 주세요=her zamanki gibi yiyeceğim
 사장님 인심이 좋으시네요=Sahibi çok cömert
+
+# --- 대화 1419: 메신저 자주 쓰는 말 1299 (길거리 음식) (2026-12-06) ---
+떡볶이 먹자=Hadi baharatlı pirinç keki yiyelim
+붕어빵 세 개 주세요=Üç balık şeklinde hamur işi lütfen
+호떡 너무 뜨거워=Tatlı gözleme çok sıcak
+순대도 같이 주세요=Lütfen bana da biraz kan sosisi ver
+포장마차에서 한잔하자=Sokak yemeği çadırında bir içki içelim
+겨울엔 군고구마지=Kavrulmuş tatlı patates kışın en iyisidir
+어묵 국물 좀 더 주세요=Lütfen bana biraz daha balık köftesi suyu ver

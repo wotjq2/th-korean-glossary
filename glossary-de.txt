@@ -46806,3 +46806,12 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 자주 오시네요=Du kommst oft hierher
 늘 먹던 걸로 주세요=Ich werde mein Übliches haben
 사장님 인심이 좋으시네요=Der Besitzer ist sehr großzügig
+
+# --- 대화 1419: 메신저 자주 쓰는 말 1299 (길거리 음식) (2026-12-06) ---
+떡볶이 먹자=Lass uns würzige Reiskuchen essen
+붕어빵 세 개 주세요=Drei Gebäckstücke in Fischform, bitte
+호떡 너무 뜨거워=Der süße Pfannkuchen ist zu heiß
+순대도 같이 주세요=Bitte gib mir auch etwas Blutwurst
+포장마차에서 한잔하자=Lass uns in einem Streetfood-Zelt etwas trinken
+겨울엔 군고구마지=Im Winter schmecken geröstete Süßkartoffeln am besten
+어묵 국물 좀 더 주세요=Bitte gib mir noch etwas Fischfrikadellenbrühe

@@ -45545,3 +45545,12 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 많이 주세요=Proszę, daj mi dużą porcję
 자주 오시네요=Często tu przychodzisz
 사장님 인심이 좋으시네요=Właściciel jest bardzo hojny
+
+# --- 대화 1419: 메신저 자주 쓰는 말 1299 (길거리 음식) (2026-12-06) ---
+떡볶이 먹자=Zjedzmy pikantne wafle ryżowe
+붕어빵 세 개 주세요=Poproszę trzy ciastka w kształcie ryby
+호떡 너무 뜨거워=Słodki naleśnik jest za gorący
+순대도 같이 주세요=Proszę, daj mi też trochę kaszanki
+포장마차에서 한잔하자=Napijmy się w namiocie z ulicznym jedzeniem
+겨울엔 군고구마지=Zimą najlepsze są pieczone bataty
+어묵 국물 좀 더 주세요=Proszę, daj mi jeszcze trochę bulionu z ciasta rybnego
