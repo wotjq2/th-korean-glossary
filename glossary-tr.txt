@@ -36922,3 +36922,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 그 사람이 그랬다니 놀랍다=O kişinin bunu yapmasına şaşırdım
 혼자 다 했다니 대단하다=Hepsini kendi başına mı yaptın? İnanılmaz
 이 가격이라니 말도 안 돼=Bu fiyat çok saçma
+
+# --- 대화 1080: 메신저 자주 쓰는 말 960 (~ㄹ 생각이야) (2026-12-05) ---
+언제 갈 생각이야=Ne zaman gitmeyi düşünüyorsun?
+이번 주말엔 그냥 쉴 생각이야=Bu hafta sonu dinlenmeyi planlıyorum
+여기서 계속 살 생각이야=Burada yaşamaya devam etmeyi planlıyor musun?
+회사 그만둘 생각은 없어=İşimi bırakmayı planlamıyorum
+뭐 먹을 생각이야=Ne yemeyi planlıyorsun?

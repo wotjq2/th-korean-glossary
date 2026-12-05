@@ -30510,3 +30510,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 네가 결혼한다니 믿기지 않아=Saya tidak percaya anda akan berkahwin
 그 사람이 그랬다니 놀랍다=Saya terkejut orang itu berbuat demikian
 이 가격이라니 말도 안 돼=Harga ini tidak masuk akal
+
+# --- 대화 1080: 메신저 자주 쓰는 말 960 (~ㄹ 생각이야) (2026-12-05) ---
+언제 갈 생각이야=Bilakah anda berfikir untuk pergi?
+이번 주말엔 그냥 쉴 생각이야=Saya bercadang untuk berehat sahaja hujung minggu ini
+여기서 계속 살 생각이야=Adakah anda merancang untuk terus tinggal di sini?
+회사 그만둘 생각은 없어=Saya tidak bercadang untuk berhenti kerja
+뭐 먹을 생각이야=Apa yang anda merancang untuk makan?

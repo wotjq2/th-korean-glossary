@@ -44244,3 +44244,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 네가 결혼한다니 믿기지 않아=Ich kann nicht glauben, dass du heiratest
 그 사람이 그랬다니 놀랍다=Ich bin überrascht, dass diese Person das getan hat
 이 가격이라니 말도 안 돼=Dieser Preis ist lächerlich
+
+# --- 대화 1080: 메신저 자주 쓰는 말 960 (~ㄹ 생각이야) (2026-12-05) ---
+언제 갈 생각이야=Wann gedenkst du zu gehen?
+이번 주말엔 그냥 쉴 생각이야=Ich habe vor, dieses Wochenende einfach auszuruhen
+여기서 계속 살 생각이야=Planen Sie, weiterhin hier zu leben?
+회사 그만둘 생각은 없어=Ich habe nicht vor, meinen Job zu kündigen
+뭐 먹을 생각이야=Was hast du vor zu essen?
