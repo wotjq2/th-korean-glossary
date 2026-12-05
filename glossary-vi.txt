@@ -61516,3 +61516,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 이거 살아 있는 거예요=Cái này còn sống không?
 얼음 좀 넣어 주세요=Vui lòng gói nó với nước đá
 조개 해감된 거예요=Những con nghêu này đã được làm sạch cát chưa?
+
+# --- 대화 1195: 메신저 자주 쓰는 말 1075 (구두·가방 수선) (2026-12-06) ---
+구두 굽 갈아 주세요=Hãy thay gót giày của tôi
+가방 지퍼가 고장 났어요=Dây kéo túi của tôi bị hỏng
+끈 좀 짧게 해 주세요=Vui lòng làm cho dây đeo ngắn hơn
+구두 좀 닦아 주세요=Hãy đánh giày cho tôi
+가방 손잡이가 떨어졌어요=Tay cầm rơi ra khỏi túi của tôi

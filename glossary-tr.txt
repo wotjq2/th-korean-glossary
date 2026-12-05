@@ -37769,3 +37769,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 손질해 주세요=Lütfen balıkları temizleyip içini çıkarın
 이거 살아 있는 거예요=Bu hala hayatta mı?
 얼음 좀 넣어 주세요=Lütfen buzla paketleyin
+
+# --- 대화 1195: 메신저 자주 쓰는 말 1075 (구두·가방 수선) (2026-12-06) ---
+구두 굽 갈아 주세요=Lütfen ayakkabımın topuklarını değiştirin
+가방 지퍼가 고장 났어요=Çantamın fermuarı bozuk
+끈 좀 짧게 해 주세요=Lütfen askıyı kısaltın
+구두 좀 닦아 주세요=Lütfen ayakkabılarımı cilala
+가방 손잡이가 떨어졌어요=Çantamın sapı çıktı

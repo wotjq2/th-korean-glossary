@@ -41195,3 +41195,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 이거 살아 있는 거예요=E' ancora vivo?
 얼음 좀 넣어 주세요=Per favore, riempilo di ghiaccio
 조개 해감된 거예요=Queste vongole sono state ripulite dalla sabbia?
+
+# --- 대화 1195: 메신저 자주 쓰는 말 1075 (구두·가방 수선) (2026-12-06) ---
+구두 굽 갈아 주세요=Per favore, sostituisci i tacchi delle mie scarpe
+가방 지퍼가 고장 났어요=La cerniera della mia borsa è rotta
+끈 좀 짧게 해 주세요=Si prega di accorciare la cinghia
+구두 좀 닦아 주세요=Per favore, lucidami le scarpe
+가방 손잡이가 떨어졌어요=La maniglia si è staccata dalla mia borsa
