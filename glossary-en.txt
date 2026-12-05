@@ -72576,3 +72576,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 이가 나기 시작했어=The baby started teething
 걸음마 시작했어=The baby started walking
 애 재우고 있어=I'm putting the baby to sleep
+
+# --- 대화 952: 메신저 자주 쓰는 말 832 (학교·학부모) (2026-12-05) ---
+담임 선생님이랑 상담 있어=I have a meeting with my child's teacher
+숙제 좀 봐 줘=Please help me with my homework
+내일 소풍 가=We are going on a picnic tomorrow
+방학 언제부터야=When does vacation start?
+학원 끝나면 연락해=Call me when your class is over

@@ -66794,3 +66794,10 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 이가 나기 시작했어=Le bébé a commencé à faire ses dents
 걸음마 시작했어=Le bébé a commencé à marcher
 애 재우고 있어=j'endors le bébé
+
+# --- 대화 952: 메신저 자주 쓰는 말 832 (학교·학부모) (2026-12-05) ---
+담임 선생님이랑 상담 있어=J'ai un rendez-vous avec le professeur de mon enfant
+숙제 좀 봐 줘=S'il vous plaît, aidez-moi avec mes devoirs
+내일 소풍 가=Nous allons pique-niquer demain
+방학 언제부터야=Quand commencent les vacances ?
+학원 끝나면 연락해=Appelle-moi quand ton cours est terminé
