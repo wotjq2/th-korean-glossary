@@ -43796,3 +43796,8 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 # --- 대화 1006: 메신저 자주 쓰는 말 886 (~지 않을래?) (2026-12-05) ---
 잠깐 쉬지 않을래=Warum machen wir nicht eine kurze Pause?
 주말에 우리 집에 오지 않을래=Warum kommst du nicht dieses Wochenende vorbei?
+
+# --- 대화 1007: 메신저 자주 쓰는 말 887 (버스·지하철 ②) (2026-12-05) ---
+다음 역에서 내려요=Ich steige an der nächsten Station aus
+여기서 갈아타야 돼요=Ich muss hier umsteigen
+막차 몇 시예요=Wann fährt der letzte Zug?
