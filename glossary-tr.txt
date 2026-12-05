@@ -38369,3 +38369,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 어찌나 맛있던지 두 그릇이나 먹었어=O kadar lezzetliydi ki iki kase yedim
 어찌나 사람이 많던지 들어가지도 못했어=O kadar çok insan vardı ki giremedim bile
 어찌나 피곤하던지 바로 잠들었어=O kadar yorgundum ki hemen uyudum
+
+# --- 대화 1275: 메신저 자주 쓰는 말 1155 (고작) (2026-12-06) ---
+고작 이거야=Hepsi bu mu?
+고작 5분 늦었는데 화를 내=Sadece beş dakika geç kaldığım için mi kızgınsın?
+고작 천 원 깎아 줬어=Satıcı fiyattan sadece bin won düşürdü
+고작 그거 때문에 싸웠어=Sırf bunun için mi kavga ettin?

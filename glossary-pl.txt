@@ -44450,3 +44450,9 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 어찌나 맛있던지 두 그릇이나 먹었어=Było tak pyszne, że zjadłam dwie miski
 어찌나 사람이 많던지 들어가지도 못했어=Ludzi było tak dużo, że nawet nie udało mi się wejść
 어찌나 피곤하던지 바로 잠들었어=Byłam tak zmęczona, że od razu zasnęłam
+
+# --- 대화 1275: 메신저 자주 쓰는 말 1155 (고작) (2026-12-06) ---
+고작 이거야=Czy to wszystko?
+고작 5분 늦었는데 화를 내=Jesteś zły, bo spóźniłem się tylko pięć minut?
+고작 천 원 깎아 줬어=Sprzedawca obniżył cenę tylko o tysiąc wonów
+고작 하루 쉬었어=Dostałem tylko jeden dzień wolny

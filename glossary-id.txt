@@ -59201,3 +59201,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 어찌나 맛있던지 두 그릇이나 먹었어=Enak sekali sampai saya makan dua mangkuk
 어찌나 사람이 많던지 들어가지도 못했어=Ada begitu banyak orang sehingga saya bahkan tidak bisa masuk
 어찌나 피곤하던지 바로 잠들었어=Saya sangat lelah sehingga saya langsung tertidur
+
+# --- 대화 1275: 메신저 자주 쓰는 말 1155 (고작) (2026-12-06) ---
+고작 이거야=Apakah hanya ini yang ada?
+고작 5분 늦었는데 화를 내=Kamu marah karena aku hanya terlambat lima menit?
+고작 하루 쉬었어=Saya hanya mendapat libur satu hari
+고작 그거 때문에 싸웠어=Anda bertengkar hanya karena itu?
