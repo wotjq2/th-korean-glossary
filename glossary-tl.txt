@@ -25179,3 +25179,11 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 # --- 대화 898: 메신저 자주 쓰는 말 778 (~거든요) (2026-12-05) ---
 제가 매운 걸 못 먹거든요=Hindi ako makakain ng maanghang na pagkain
 제가 한국어를 잘 못하거든요=Hindi masyadong magaling ang Korean ko
+
+# --- 대화 899: 메신저 자주 쓰는 말 779 (~였으면 좋겠다) (2026-12-05) ---
+오늘이 금요일이었으면 좋겠다=Sana Friday na ngayon
+이게 다 꿈이었으면 좋겠어=Sana panaginip lang ang lahat ng ito
+조금만 더 젊었으면 좋겠다=Mas bata sana ako ng konti
+내가 부자였으면 좋겠다=Sana mayaman ako
+매일이 주말이었으면 좋겠어=Sana araw-araw ay weekend
+네가 여기 있었으면 좋겠다=Sana nandito ka

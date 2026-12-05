@@ -56655,3 +56655,11 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 제가 매운 걸 못 먹거든요=Saya tidak bisa makan makanan pedas
 제가 지금 밖이거든요=Saya di luar sekarang
 제가 한국어를 잘 못하거든요=Bahasa Koreaku tidak terlalu bagus
+
+# --- 대화 899: 메신저 자주 쓰는 말 779 (~였으면 좋겠다) (2026-12-05) ---
+오늘이 금요일이었으면 좋겠다=Saya berharap hari ini adalah hari Jumat
+이게 다 꿈이었으면 좋겠어=Aku berharap ini semua hanya mimpi
+조금만 더 젊었으면 좋겠다=Saya berharap saya sedikit lebih muda
+내가 부자였으면 좋겠다=Saya berharap saya kaya
+매일이 주말이었으면 좋겠어=Saya berharap setiap hari adalah akhir pekan
+네가 여기 있었으면 좋겠다=Saya berharap Anda ada di sini

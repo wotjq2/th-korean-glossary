@@ -72228,3 +72228,11 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 제가 매운 걸 못 먹거든요=I can't eat spicy food
 제가 지금 밖이거든요=I'm outside right now
 제가 한국어를 잘 못하거든요=My Korean isn't very good
+
+# --- 대화 899: 메신저 자주 쓰는 말 779 (~였으면 좋겠다) (2026-12-05) ---
+오늘이 금요일이었으면 좋겠다=I wish today were Friday
+이게 다 꿈이었으면 좋겠어=I wish this were all a dream
+조금만 더 젊었으면 좋겠다=I wish I were a little younger
+내가 부자였으면 좋겠다=I wish I were rich
+매일이 주말이었으면 좋겠어=I wish every day were the weekend
+네가 여기 있었으면 좋겠다=I wish you were here

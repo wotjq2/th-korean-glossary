@@ -35820,3 +35820,11 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 제가 매운 걸 못 먹거든요=Baharatlı yemek yiyemiyorum
 제가 지금 밖이거든요=şu an dışarıdayım
 제가 한국어를 잘 못하거든요=Korecem pek iyi değil
+
+# --- 대화 899: 메신저 자주 쓰는 말 779 (~였으면 좋겠다) (2026-12-05) ---
+오늘이 금요일이었으면 좋겠다=Keşke bugün Cuma olsaydı
+이게 다 꿈이었으면 좋겠어=Keşke bunların hepsi bir rüya olsaydı
+조금만 더 젊었으면 좋겠다=Keşke biraz daha genç olsaydım
+내가 부자였으면 좋겠다=Keşke zengin olsaydım
+매일이 주말이었으면 좋겠어=Keşke her gün hafta sonu olsaydı
+네가 여기 있었으면 좋겠다=Keşke burada Olsaydın

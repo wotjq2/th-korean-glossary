@@ -43135,3 +43135,11 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 제가 매운 걸 못 먹거든요=Ich kann kein scharfes Essen essen
 제가 지금 밖이거든요=Ich bin gerade draußen
 제가 한국어를 잘 못하거든요=Mein Koreanisch ist nicht sehr gut
+
+# --- 대화 899: 메신저 자주 쓰는 말 779 (~였으면 좋겠다) (2026-12-05) ---
+오늘이 금요일이었으면 좋겠다=Ich wünschte, heute wäre Freitag
+이게 다 꿈이었으면 좋겠어=Ich wünschte, das wäre alles ein Traum
+조금만 더 젊었으면 좋겠다=Ich wünschte, ich wäre etwas jünger
+내가 부자였으면 좋겠다=Ich wünschte, ich wäre reich
+매일이 주말이었으면 좋겠어=Ich wünschte, jeder Tag wäre Wochenende
+네가 여기 있었으면 좋겠다=Ich wünschte, du wärst hier
