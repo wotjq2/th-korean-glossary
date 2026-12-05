@@ -59543,3 +59543,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 이대로 끝내자=Mari kita akhiri seperti ini
 이대로 두세요=Silakan biarkan apa adanya
 이대로 있고 싶어=Saya ingin tetap seperti ini
+
+# --- 대화 1320: 메신저 자주 쓰는 말 1200 (이미·여태) (2026-12-06) ---
+이미 끝났어=Ini sudah berakhir
+이미 알고 있었어=Saya sudah tahu
+여태 뭐 했어=Apa yang kamu lakukan selama ini?
+여태 안 자고 있었어=Kamu belum tidur?
+여태 기다렸어=Saya telah menunggu selama ini
+이미 계산했어요=Saya sudah bayar

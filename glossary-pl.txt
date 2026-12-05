@@ -44795,3 +44795,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 이대로 끝내자=Zakończmy to w ten sposób
 이대로 두세요=Proszę zostawić to tak jak jest
 이대로 있고 싶어=Chcę tak pozostać
+
+# --- 대화 1320: 메신저 자주 쓰는 말 1200 (이미·여태) (2026-12-06) ---
+이미 끝났어=To już koniec
+이미 알고 있었어=Już wiedziałem
+여태 뭐 했어=Co robiłeś przez ten cały czas?
+여태 안 자고 있었어=Nie poszedłeś jeszcze spać?
+여태 기다렸어=Czekałem cały ten czas
+이미 계산했어요=Już zapłaciłem

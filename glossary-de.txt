@@ -46050,3 +46050,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 이대로 끝내자=Beenden wir es so
 이대로 두세요=Bitte lassen Sie es so wie es ist
 이대로 있고 싶어=Ich möchte so bleiben
+
+# --- 대화 1320: 메신저 자주 쓰는 말 1200 (이미·여태) (2026-12-06) ---
+이미 끝났어=Es ist bereits vorbei
+이미 알고 있었어=Ich wusste es schon
+여태 뭐 했어=Was hast du die ganze Zeit gemacht?
+여태 안 자고 있었어=Du bist noch nicht eingeschlafen?
+여태 기다렸어=Ich habe die ganze Zeit gewartet
+이미 계산했어요=Ich habe bereits bezahlt

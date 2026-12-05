@@ -38711,3 +38711,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 이대로 끝내자=Bu işi böyle bitirelim
 이대로 두세요=Lütfen olduğu gibi bırakın
 이대로 있고 싶어=böyle kalmak istiyorum
+
+# --- 대화 1320: 메신저 자주 쓰는 말 1200 (이미·여태) (2026-12-06) ---
+이미 끝났어=Zaten bitti
+이미 알고 있었어=zaten biliyordum
+여태 뭐 했어=Bunca zamandır ne yapıyordun?
+여태 안 자고 있었어=Henüz uyumadın mı?
+여태 기다렸어=Bunca zamandır bekliyordum
+이미 계산했어요=Ben zaten ödedim
