@@ -44213,3 +44213,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 감기 안 걸리도록 조심해=Achten Sie darauf, sich nicht zu erkälten
 아이들이 볼 수 있도록 크게 써 줘=Schreiben Sie es groß, damit die Kinder es sehen können
 밤새도록 얘기했어=Wir haben die ganze Nacht geredet
+
+# --- 대화 1075: 메신저 자주 쓰는 말 955 (~기는요) (2026-12-05) ---
+잘하기는요, 아직 멀었어요=Mir geht es nicht so gut, ich habe noch einen langen Weg vor mir
+바쁘기는요, 괜찮아요=Ich bin überhaupt nicht beschäftigt, es ist in Ordnung
+수고는요, 당연한 거죠=Es war kein Problem, ich habe es gerne gemacht
+늦기는요, 딱 맞춰 왔어요=Du kommst nicht zu spät, du bist pünktlich

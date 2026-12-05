@@ -30482,3 +30482,9 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 감기 안 걸리도록 조심해=Berhati-hati agar tidak diserang selsema
 아이들이 볼 수 있도록 크게 써 줘=Tulis besar-besaran supaya anak-anak dapat melihatnya
 밤새도록 얘기했어=Kami bercakap sepanjang malam
+
+# --- 대화 1075: 메신저 자주 쓰는 말 955 (~기는요) (2026-12-05) ---
+잘하기는요, 아직 멀었어요=Saya tidak begitu baik, perjalanan saya masih jauh
+바쁘기는요, 괜찮아요=Saya tidak sibuk langsung, tidak mengapa
+수고는요, 당연한 거죠=Ia tidak menjadi masalah, saya gembira melakukannya
+늦기는요, 딱 맞춰 왔어요=Anda tidak terlambat, anda tepat pada masanya

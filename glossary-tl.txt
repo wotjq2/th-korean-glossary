@@ -26225,3 +26225,8 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 감기 안 걸리도록 조심해=Mag-ingat na hindi magkaroon ng sipon
 아이들이 볼 수 있도록 크게 써 줘=Isulat ito ng malaki para makita ito ng mga bata
 밤새도록 얘기했어=Nag-usap kami buong magdamag
+
+# --- 대화 1075: 메신저 자주 쓰는 말 955 (~기는요) (2026-12-05) ---
+잘하기는요, 아직 멀었어요=Hindi ako ganoon kagaling, malayo pa ang lalakbayin ko
+바쁘기는요, 괜찮아요=Hindi naman ako busy, ayos lang
+늦기는요, 딱 맞춰 왔어요=Hindi ka late, tama ka sa oras

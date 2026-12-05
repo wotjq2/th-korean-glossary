@@ -36892,3 +36892,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 감기 안 걸리도록 조심해=Soğuk algınlığına yakalanmamaya dikkat edin
 아이들이 볼 수 있도록 크게 써 줘=Çocukların görebilmesi için büyük yazın
 밤새도록 얘기했어=Bütün gece konuştuk
+
+# --- 대화 1075: 메신저 자주 쓰는 말 955 (~기는요) (2026-12-05) ---
+잘하기는요, 아직 멀었어요=O kadar iyi değilim, hala gidecek uzun bir yolum var
+바쁘기는요, 괜찮아요=Hiç meşgul değilim, sorun değil
+수고는요, 당연한 거죠=Hiçbir sorun olmadı, bunu yapmaktan mutlu oldum
+늦기는요, 딱 맞춰 왔어요=Geç kalmadın, tam zamanında geldin
