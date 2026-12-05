@@ -61153,3 +61153,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 비 때문에 여행 망치게 생겼어=Chuyến đi sẽ bị hủy hoại vì mưa
 이번 달 월세 못 내게 생겼어=Tôi có thể không trả được tiền thuê nhà tháng này
 혼자 다 하게 생겼네=Có vẻ như tôi sẽ phải tự mình làm tất cả
+
+# --- 대화 1145: 메신저 자주 쓰는 말 1025 (~지 그래?) (2026-12-05) ---
+그냥 솔직하게 말하지 그래=Tại sao bạn không nói sự thật?
+병원에 가 보지 그래=Tại sao bạn không đi khám bác sĩ?
+먼저 사과하지 그래=Tại sao bạn không xin lỗi trước?
+내일 다시 오지 그래=Tại sao bạn không quay lại vào ngày mai?
+그렇게 궁금하면 직접 물어보지 그래=Nếu bạn tò mò đến vậy, tại sao bạn không hỏi trực tiếp họ?

@@ -26730,3 +26730,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 비 때문에 여행 망치게 생겼어=Masisira ang biyahe dahil sa ulan
 이번 달 월세 못 내게 생겼어=Baka hindi ako makabayad ng renta ngayong buwan
 혼자 다 하게 생겼네=Mukhang kailangan kong gawin ang lahat nang mag-isa
+
+# --- 대화 1145: 메신저 자주 쓰는 말 1025 (~지 그래?) (2026-12-05) ---
+그냥 솔직하게 말하지 그래=Bakit hindi mo na lang sabihin ang totoo?
+병원에 가 보지 그래=Bakit hindi ka magpatingin sa doktor?
+먼저 사과하지 그래=Bakit hindi ka muna humingi ng tawad?
+내일 다시 오지 그래=Bakit hindi ka bumalik bukas?
+그렇게 궁금하면 직접 물어보지 그래=Kung ganoon ka ka-curious, bakit hindi mo sila tanungin ng diretso?

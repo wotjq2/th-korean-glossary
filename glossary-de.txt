@@ -44729,3 +44729,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 다 굶게 생겼어=Wir werden alle hungern
 이번 달 월세 못 내게 생겼어=Möglicherweise kann ich diesen Monat die Miete nicht bezahlen
 혼자 다 하게 생겼네=Es sieht so aus, als müsste ich alles alleine machen
+
+# --- 대화 1145: 메신저 자주 쓰는 말 1025 (~지 그래?) (2026-12-05) ---
+그냥 솔직하게 말하지 그래=Warum sagst du nicht einfach die Wahrheit?
+병원에 가 보지 그래=Warum gehst du nicht zum Arzt?
+먼저 사과하지 그래=Warum entschuldigst du dich nicht zuerst?
+내일 다시 오지 그래=Warum kommst du morgen nicht wieder?
+그렇게 궁금하면 직접 물어보지 그래=Wenn Sie so neugierig sind, warum fragen Sie sie dann nicht direkt?
