@@ -57357,3 +57357,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 알람 다섯 번 껐어=Saya mematikan alarm saya lima kali
 커피 없으면 못 살아=Saya tidak bisa hidup tanpa kopi
 아침부터 정신없다=Sudah sibuk sejak pagi
+
+# --- 대화 1015: 메신저 자주 쓰는 말 895 (퇴근 후) (2026-12-05) ---
+드디어 퇴근이다=Akhirnya, pekerjaan untuk hari ini selesai
+집에 가서 씻고 잘래=Aku akan pulang, mandi, dan tidur
+오늘 하루 너무 길었어=Hari ini adalah hari yang panjang
+퇴근길에 장 봤어=Saya pergi berbelanja bahan makanan dalam perjalanan pulang
+맥주 한 캔 하고 싶다=Saya ingin minum sekaleng bir

@@ -60268,3 +60268,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 알람 다섯 번 껐어=Tôi đã tắt báo thức năm lần
 커피 없으면 못 살아=Tôi không thể sống thiếu cà phê
 아침부터 정신없다=Nhộn nhịp từ sáng tới giờ
+
+# --- 대화 1015: 메신저 자주 쓰는 말 895 (퇴근 후) (2026-12-05) ---
+드디어 퇴근이다=Cuối cùng công việc trong ngày cũng kết thúc
+집에 가서 씻고 잘래=Tôi về nhà tắm rửa rồi đi ngủ
+오늘 하루 너무 길었어=Hôm nay quả là một ngày dài
+퇴근길에 장 봤어=Tôi đi mua hàng tạp hóa trên đường về nhà
+맥주 한 캔 하고 싶다=Tôi muốn uống một lon bia
