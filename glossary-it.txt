@@ -40915,3 +40915,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 수영하기에는 물이 너무 차가워=L'acqua è troppo fredda per nuotare
 이 가방은 여행 가기에는 너무 작아=Questa borsa è troppo piccola per un viaggio
 이 방은 둘이 쓰기에는 좁아=Questa stanza è troppo piccola per due persone
+
+# --- 대화 1157: 메신저 자주 쓰는 말 1037 (~ㄹ지 모르겠어) (2026-12-06) ---
+내일 갈 수 있을지 모르겠어=Non sono sicuro di poter andare domani
+이게 맞는지 모르겠어=Non sono sicuro che sia giusto
+그 사람이 좋아할지 모르겠어=Non sono sicuro che a quella persona piacerà
+시간 안에 끝낼 수 있을지 모르겠어=Non sono sicuro di riuscire a finirlo in tempo
+뭐부터 해야 할지 모르겠어=Non so da dove cominciare

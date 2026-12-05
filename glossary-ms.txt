@@ -31087,3 +31087,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 수영하기에는 물이 너무 차가워=Airnya terlalu sejuk untuk berenang
 이 가방은 여행 가기에는 너무 작아=Beg ini terlalu kecil untuk perjalanan
 이 방은 둘이 쓰기에는 좁아=Bilik ini terlalu kecil untuk dua orang
+
+# --- 대화 1157: 메신저 자주 쓰는 말 1037 (~ㄹ지 모르겠어) (2026-12-06) ---
+내일 갈 수 있을지 모르겠어=Saya tidak pasti sama ada saya boleh pergi esok
+이게 맞는지 모르겠어=Saya tidak pasti sama ada ini betul
+그 사람이 좋아할지 모르겠어=Saya tidak pasti sama ada orang itu akan menyukainya
+시간 안에 끝낼 수 있을지 모르겠어=Saya tidak pasti sama ada saya boleh menyelesaikannya tepat pada masanya
+뭐부터 해야 할지 모르겠어=Tak tahu nak mula dari mana
