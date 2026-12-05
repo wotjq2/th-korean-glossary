@@ -41325,3 +41325,8 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 요가 배우고 있어=Estou aprendendo ioga
 매일 만 보 걸어=Eu ando dez mil passos todos os dias
 운동 끝나고 샤워했어=Tomei banho depois de malhar
+
+# --- 대화 929: 메신저 자주 쓰는 말 809 (요리) (2026-12-05) ---
+불 좀 줄여 줘=Abaixe o fogo do fogão
+양파 좀 썰어 줘=Por favor pique as cebolas
+타는 냄새 나=Algo cheira como se estivesse queimando

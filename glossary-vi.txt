@@ -59771,3 +59771,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 요가 배우고 있어=Tôi đang học yoga
 매일 만 보 걸어=Tôi đi bộ mười ngàn bước mỗi ngày
 운동 끝나고 샤워했어=Tôi tắm sau khi tập luyện
+
+# --- 대화 929: 메신저 자주 쓰는 말 809 (요리) (2026-12-05) ---
+불 좀 줄여 줘=Giảm nhiệt độ trên bếp
+양파 좀 썰어 줘=Hãy cắt hành tây
+타는 냄새 나=Có thứ gì đó có mùi như đang cháy

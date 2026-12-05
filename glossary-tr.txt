@@ -36015,3 +36015,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 요가 배우고 있어=Yoga öğreniyorum
 매일 만 보 걸어=Her gün on bin adım yürüyorum
 운동 끝나고 샤워했어=Spor yaptıktan sonra duş aldım
+
+# --- 대화 929: 메신저 자주 쓰는 말 809 (요리) (2026-12-05) ---
+불 좀 줄여 줘=Ocağın ısısını kısın
+양파 좀 썰어 줘=Lütfen soğanları doğrayın
+타는 냄새 나=Bir şey yanıyormuş gibi kokuyor
