@@ -25203,3 +25203,11 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 진료비 얼마예요=Magkano ang consultation fee?
 금식해야 돼요=Kailangan ko bang mag-ayuno?
 여기 아픈 지 일주일 됐어요=Isang linggo nang masakit dito
+
+# --- 대화 902: 메신저 자주 쓰는 말 782 (치과) (2026-12-05) ---
+충치 생겼대=May cavity daw ako
+사랑니 뽑았어=Binunot ko ang wisdom tooth ko
+스케일링 받았어=Naglinis ako ng ngipin
+잇몸에서 피가 나=Dumudugo ang gilagid ko
+치과 가기 무서워=Natatakot akong pumunta sa dentista
+교정하고 있어=Nagpa-braces ako

@@ -39239,3 +39239,11 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 진료비 얼마예요=Quanto costa la consulenza?
 금식해야 돼요=Devo digiunare?
 여기 아픈 지 일주일 됐어요=È una settimana che fa male qui
+
+# --- 대화 902: 메신저 자주 쓰는 말 782 (치과) (2026-12-05) ---
+충치 생겼대=Dicono che ho una carie
+사랑니 뽑았어=Mi hanno estratto il dente del giudizio
+스케일링 받았어=Mi sono fatto pulire i denti
+잇몸에서 피가 나=Le mie gengive sanguinano
+치과 가기 무서워=Ho paura di andare dal dentista
+교정하고 있어=Mi sto mettendo l'apparecchio

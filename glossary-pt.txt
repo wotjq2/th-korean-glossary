@@ -41156,3 +41156,10 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 진료비 얼마예요=Quanto é a taxa de consulta?
 금식해야 돼요=Eu tenho que jejuar?
 여기 아픈 지 일주일 됐어요=Está doendo aqui há uma semana
+
+# --- 대화 902: 메신저 자주 쓰는 말 782 (치과) (2026-12-05) ---
+충치 생겼대=Dizem que tenho uma cárie
+스케일링 받았어=Eu limpei meus dentes
+잇몸에서 피가 나=Minhas gengivas estão sangrando
+치과 가기 무서워=Estou com medo de ir ao dentista
+교정하고 있어=Estou usando aparelho

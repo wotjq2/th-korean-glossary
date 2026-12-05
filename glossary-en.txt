@@ -72254,3 +72254,11 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 진료비 얼마예요=How much is the consultation fee?
 금식해야 돼요=Do I have to fast?
 여기 아픈 지 일주일 됐어요=It's been hurting here for a week
+
+# --- 대화 902: 메신저 자주 쓰는 말 782 (치과) (2026-12-05) ---
+충치 생겼대=They say I have a cavity
+사랑니 뽑았어=I had my wisdom tooth pulled
+스케일링 받았어=I had my teeth cleaned
+잇몸에서 피가 나=My gums are bleeding
+치과 가기 무서워=I'm scared of going to the dentist
+교정하고 있어=I'm getting braces

@@ -41917,3 +41917,11 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 진료비 얼마예요=Ile wynosi opłata za konsultację?
 금식해야 돼요=Czy muszę pościć?
 여기 아픈 지 일주일 됐어요=Boli mnie tu od tygodnia
+
+# --- 대화 902: 메신저 자주 쓰는 말 782 (치과) (2026-12-05) ---
+충치 생겼대=Mówią, że mam próchnicę
+사랑니 뽑았어=Wyrwano mi ząb mądrości
+스케일링 받았어=Wyczyściłem zęby
+잇몸에서 피가 나=Moje dziąsła krwawią
+치과 가기 무서워=Boję się iść do dentysty
+교정하고 있어=Zakładam aparat ortodontyczny

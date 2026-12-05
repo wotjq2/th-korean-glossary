@@ -66486,3 +66486,11 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 진료비 얼마예요=Combien coûtent les frais de consultation ?
 금식해야 돼요=Dois-je jeûner ?
 여기 아픈 지 일주일 됐어요=Ça fait une semaine que ça fait mal ici
+
+# --- 대화 902: 메신저 자주 쓰는 말 782 (치과) (2026-12-05) ---
+충치 생겼대=Ils disent que j'ai une carie
+사랑니 뽑았어=on m'a arraché une dent de sagesse
+스케일링 받았어=je me suis fait nettoyer les dents
+잇몸에서 피가 나=Mes gencives saignent
+치과 가기 무서워=j'ai peur d'aller chez le dentiste
+교정하고 있어=je porte un appareil dentaire

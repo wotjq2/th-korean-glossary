@@ -59597,3 +59597,11 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 보호자 와야 돼요=Tôi có cần mang theo người giám hộ không?
 진료비 얼마예요=Phí tư vấn là bao nhiêu?
 금식해야 돼요=Tôi có phải nhịn ăn không?
+
+# --- 대화 902: 메신저 자주 쓰는 말 782 (치과) (2026-12-05) ---
+충치 생겼대=Họ nói tôi bị sâu răng
+사랑니 뽑았어=Tôi đã nhổ chiếc răng khôn
+스케일링 받았어=Tôi đã làm sạch răng của mình
+잇몸에서 피가 나=Nướu của tôi đang chảy máu
+치과 가기 무서워=Tôi sợ đi đến nha sĩ
+교정하고 있어=Tôi đang niềng răng

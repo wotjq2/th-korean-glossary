@@ -56681,3 +56681,11 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 진료비 얼마예요=Berapa biaya konsultasinya?
 금식해야 돼요=Apakah saya harus berpuasa?
 여기 아픈 지 일주일 됐어요=Sudah seminggu ini terasa sakit
+
+# --- 대화 902: 메신저 자주 쓰는 말 782 (치과) (2026-12-05) ---
+충치 생겼대=Mereka bilang aku punya rongga
+사랑니 뽑았어=Saya telah mencabut gigi bungsu saya
+스케일링 받았어=Aku sudah membersihkan gigiku
+잇몸에서 피가 나=Gusi saya berdarah
+치과 가기 무서워=Saya takut pergi ke dokter gigi
+교정하고 있어=Aku akan memasang kawat gigi

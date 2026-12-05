@@ -35846,3 +35846,11 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 진료비 얼마예요=Danışmanlık ücreti ne kadar?
 금식해야 돼요=Oruç tutmam gerekiyor mu?
 여기 아픈 지 일주일 됐어요=Bir haftadır burası ağrıyor
+
+# --- 대화 902: 메신저 자주 쓰는 말 782 (치과) (2026-12-05) ---
+충치 생겼대=Bir çürüğüm olduğunu söylüyorlar
+사랑니 뽑았어=Yirmilik dişimi çektirdim
+스케일링 받았어=Dişlerimi temizlettim
+잇몸에서 피가 나=Diş etlerim kanıyor
+치과 가기 무서워=Dişçiye gitmekten korkuyorum
+교정하고 있어=Diş teli alıyorum
