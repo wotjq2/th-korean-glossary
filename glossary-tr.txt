@@ -37719,3 +37719,8 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 어쩐지 이상하다 했어=Bir şeylerin tuhaf olduğunu biliyordum
 어쩐지 사람이 많더라=Bu kadar çok insanın olmasına şaşmamalı
 어쩐지 전화를 안 받더라=Telefona cevap vermemene şaşmamalı
+
+# --- 대화 1188: 메신저 자주 쓰는 말 1068 (웬일이야) (2026-12-06) ---
+웬일로 일찍 왔어=Bugün erken geldin. Ne oldu?
+웬일로 네가 설거지를 해=Bulaşıkları mı yıkıyorsun? Ne oldu?
+이게 웬일이야, 진짜 맛있다=Vay, ne sürpriz. Bu gerçekten çok lezzetli

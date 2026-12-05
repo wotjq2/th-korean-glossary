@@ -58549,3 +58549,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 어쩐지 이상하다 했어=Aku tahu ada sesuatu yang aneh
 어쩐지 사람이 많더라=Tidak heran ada begitu banyak orang
 어쩐지 전화를 안 받더라=Tidak heran Anda tidak menjawab telepon
+
+# --- 대화 1188: 메신저 자주 쓰는 말 1068 (웬일이야) (2026-12-06) ---
+웬일로 일찍 왔어=Anda datang lebih awal hari ini. Apa yang telah terjadi?
+웬일로 네가 설거지를 해=Anda sedang mencuci piring? Apa yang telah terjadi?
+이게 웬일이야, 진짜 맛있다=Wah, sungguh mengejutkan. Ini sungguh enak
+웬일로 전화했어=Apa yang membuatmu menelepon?

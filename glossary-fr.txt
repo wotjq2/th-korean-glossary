@@ -68383,3 +68383,9 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 어쩐지 이상하다 했어=Je savais que quelque chose était étrange
 어쩐지 사람이 많더라=Pas étonnant qu'il y ait autant de monde
 어쩐지 전화를 안 받더라=Pas étonnant que tu n'aies pas répondu au téléphone
+
+# --- 대화 1188: 메신저 자주 쓰는 말 1068 (웬일이야) (2026-12-06) ---
+웬일로 일찍 왔어=Vous êtes arrivé tôt aujourd'hui. Ce qui s'est passé?
+웬일로 네가 설거지를 해=Vous faites la vaisselle ? Ce qui s'est passé?
+이게 웬일이야, 진짜 맛있다=Wow, quelle surprise. C'est vraiment délicieux
+웬일로 전화했어=Qu'est-ce qui vous a poussé à appeler ?

@@ -61464,3 +61464,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 어쩐지 피곤해 보이더라=Không có gì ngạc nhiên khi trông bạn có vẻ mệt mỏi
 어쩐지 이상하다 했어=Tôi biết có điều gì đó kỳ lạ
 어쩐지 전화를 안 받더라=Chẳng trách bạn không trả lời điện thoại
+
+# --- 대화 1188: 메신저 자주 쓰는 말 1068 (웬일이야) (2026-12-06) ---
+웬일로 일찍 왔어=Hôm nay bạn đến sớm. Chuyện gì đã xảy ra thế?
+웬일로 네가 설거지를 해=Bạn đang rửa bát à? Chuyện gì đã xảy ra thế?
+이게 웬일이야, 진짜 맛있다=Ôi, thật bất ngờ. Món này thực sự rất ngon
+웬일로 전화했어=Điều gì đã khiến bạn gọi?

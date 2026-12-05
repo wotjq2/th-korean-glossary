@@ -31313,3 +31313,9 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 어쩐지 이상하다 했어=Saya tahu ada sesuatu yang pelik
 어쩐지 사람이 많더라=Tidak hairanlah terdapat begitu ramai orang
 어쩐지 전화를 안 받더라=Tidak hairanlah anda tidak menjawab telefon
+
+# --- 대화 1188: 메신저 자주 쓰는 말 1068 (웬일이야) (2026-12-06) ---
+웬일로 일찍 왔어=Awak datang awal hari ini. Apa yang berlaku?
+웬일로 네가 설거지를 해=Awak basuh pinggan? Apa yang berlaku?
+이게 웬일이야, 진짜 맛있다=Wah, terkejutnya. Ini memang sedap
+웬일로 전화했어=Apa yang membuatkan awak menelefon?
