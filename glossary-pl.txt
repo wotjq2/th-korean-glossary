@@ -41946,3 +41946,10 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 더워서 잠을 못 잤어=Było tak gorąco, że nie mogłam spać
 그늘로 가자=Przejdźmy do cienia
 찬물로 샤워하고 싶어=Chcę wziąć zimny prysznic
+
+# --- 대화 906: 메신저 자주 쓰는 말 786 (벌레) (2026-12-05) ---
+바퀴벌레 나왔어=Pojawił się karaluch
+벌레 좀 잡아 줘=Proszę, złap dla mnie tego owada
+모기약 어디 있어=Gdzie jest spray na komary?
+벌레 너무 싫어=Naprawdę nienawidzę błędów
+도마뱀이 벽에 붙어 있어=Na ścianie jest jaszczurka

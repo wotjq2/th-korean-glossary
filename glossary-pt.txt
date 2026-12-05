@@ -41183,3 +41183,11 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 땀이 계속 나=Eu continuo suando
 더워서 잠을 못 잤어=Estava tão quente que não consegui dormir
 찬물로 샤워하고 싶어=Eu quero tomar um banho frio
+
+# --- 대화 906: 메신저 자주 쓰는 말 786 (벌레) (2026-12-05) ---
+바퀴벌레 나왔어=Uma barata apareceu
+벌레 좀 잡아 줘=Por favor, pegue esse inseto para mim
+방충망 닫아=Feche a tela contra insetos na janela
+모기약 어디 있어=Onde está o spray contra mosquitos?
+벌레 너무 싫어=Eu realmente odeio insetos
+도마뱀이 벽에 붙어 있어=Há um lagarto na parede

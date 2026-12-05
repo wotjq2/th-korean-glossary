@@ -29457,3 +29457,11 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 더워서 잠을 못 잤어=Panas sangat sampai tak boleh tidur
 그늘로 가자=Mari pergi ke tempat teduh
 찬물로 샤워하고 싶어=Saya mahu mandi air sejuk
+
+# --- 대화 906: 메신저 자주 쓰는 말 786 (벌레) (2026-12-05) ---
+바퀴벌레 나왔어=Seekor lipas muncul
+벌레 좀 잡아 줘=Tolong tangkap serangga ini untuk saya
+방충망 닫아=Tutup skrin serangga pada tingkap
+모기약 어디 있어=Di manakah semburan nyamuk?
+벌레 너무 싫어=Saya sangat benci pepijat
+도마뱀이 벽에 붙어 있어=Ada cicak kat dinding

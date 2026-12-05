@@ -66579,3 +66579,11 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 더워서 잠을 못 잤어=Hacía tanto calor que no podía dormir
 그늘로 가자=vamos a la sombra
 찬물로 샤워하고 싶어=quiero darme una ducha fria
+
+# --- 대화 906: 메신저 자주 쓰는 말 786 (벌레) (2026-12-05) ---
+바퀴벌레 나왔어=apareció una cucaracha
+벌레 좀 잡아 줘=Por favor atrapa este insecto por mí.
+방충망 닫아=Cierra la mosquitera de la ventana.
+모기약 어디 있어=¿Dónde está el repelente de mosquitos?
+벌레 너무 싫어=Realmente odio los insectos
+도마뱀이 벽에 붙어 있어=Hay un lagarto en la pared.

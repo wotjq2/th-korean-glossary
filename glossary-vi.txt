@@ -59627,3 +59627,11 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 더워서 잠을 못 잤어=Trời nóng quá tôi không thể ngủ được
 그늘로 가자=Chúng ta hãy đi vào bóng râm
 찬물로 샤워하고 싶어=Tôi muốn tắm nước lạnh
+
+# --- 대화 906: 메신저 자주 쓰는 말 786 (벌레) (2026-12-05) ---
+바퀴벌레 나왔어=Một con gián xuất hiện
+벌레 좀 잡아 줘=Hãy bắt con côn trùng này giúp tôi nhé
+방충망 닫아=Đóng màn chắn côn trùng trên cửa sổ
+모기약 어디 있어=Bình xịt muỗi ở đâu?
+벌레 너무 싫어=Tôi thực sự ghét bọ
+도마뱀이 벽에 붙어 있어=Có một con thằn lằn trên tường

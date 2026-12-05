@@ -72285,3 +72285,11 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 더워서 잠을 못 잤어=It was so hot I couldn't sleep
 그늘로 가자=Let's go into the shade
 찬물로 샤워하고 싶어=I want to take a cold shower
+
+# --- 대화 906: 메신저 자주 쓰는 말 786 (벌레) (2026-12-05) ---
+바퀴벌레 나왔어=A cockroach showed up
+벌레 좀 잡아 줘=Please catch this insect for me
+방충망 닫아=Close the insect screen on the window
+모기약 어디 있어=Where is the mosquito spray?
+벌레 너무 싫어=I really hate bugs
+도마뱀이 벽에 붙어 있어=There's a lizard on the wall
