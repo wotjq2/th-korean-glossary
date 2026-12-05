@@ -57898,3 +57898,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 대답을 하는 둥 마는 둥 해=Mereka menjawab dengan setengah hati
 잠을 자는 둥 마는 둥 했어=Saya hampir tidak tidur
 인사를 하는 둥 마는 둥 하고 갔어=Mereka pergi tanpa mengucapkan selamat tinggal
+
+# --- 대화 1100: 메신저 자주 쓰는 말 980 (~기 일쑤야) (2026-12-05) ---
+늦잠 자기 일쑤야=Saya sering bangun terlambat
+우산을 잃어버리기 일쑤야=Aku selalu kehilangan payungku
+약속을 잊어버리기 일쑤야=Saya sering lupa janji
+바쁘면 밥 거르기 일쑤야=Ketika saya sibuk, saya sering melewatkan waktu makan
+이 길은 막히기 일쑤야=Jalan ini sering macet

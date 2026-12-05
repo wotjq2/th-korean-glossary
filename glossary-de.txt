@@ -44396,3 +44396,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 청소를 하는 둥 마는 둥 했네=Du hast kaum geputzt
 잠을 자는 둥 마는 둥 했어=Ich habe kaum geschlafen
 인사를 하는 둥 마는 둥 하고 갔어=Sie gingen mit kaum einem Abschied
+
+# --- 대화 1100: 메신저 자주 쓰는 말 980 (~기 일쑤야) (2026-12-05) ---
+늦잠 자기 일쑤야=Ich wache oft spät auf
+우산을 잃어버리기 일쑤야=Ich verliere ständig meinen Regenschirm
+약속을 잊어버리기 일쑤야=Ich vergesse oft Termine
+바쁘면 밥 거르기 일쑤야=Wenn ich beschäftigt bin, lasse ich oft Mahlzeiten aus
+이 길은 막히기 일쑤야=Diese Straße ist oft verstopft

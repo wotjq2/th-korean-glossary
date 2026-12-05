@@ -67730,3 +67730,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 청소를 하는 둥 마는 둥 했네=Tu as à peine nettoyé
 잠을 자는 둥 마는 둥 했어=J'ai à peine dormi
 인사를 하는 둥 마는 둥 하고 갔어=Ils sont partis avec à peine un au revoir
+
+# --- 대화 1100: 메신저 자주 쓰는 말 980 (~기 일쑤야) (2026-12-05) ---
+늦잠 자기 일쑤야=Je me réveille souvent tard
+우산을 잃어버리기 일쑤야=Je perds toujours mon parapluie
+약속을 잊어버리기 일쑤야=J'oublie souvent les rendez-vous
+바쁘면 밥 거르기 일쑤야=Quand je suis occupé, je saute souvent des repas
+이 길은 막히기 일쑤야=Cette route est souvent bloquée

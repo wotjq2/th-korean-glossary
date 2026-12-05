@@ -43147,3 +43147,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 청소를 하는 둥 마는 둥 했네=Prawie w ogóle nie sprzątałeś
 잠을 자는 둥 마는 둥 했어=Prawie nie spałem
 인사를 하는 둥 마는 둥 하고 갔어=Wyszli z ledwie pożegnalnym pożegnaniem
+
+# --- 대화 1100: 메신저 자주 쓰는 말 980 (~기 일쑤야) (2026-12-05) ---
+늦잠 자기 일쑤야=Często budzę się późno
+우산을 잃어버리기 일쑤야=Zawsze gubię parasolkę
+약속을 잊어버리기 일쑤야=Często zapominam o spotkaniach
+바쁘면 밥 거르기 일쑤야=Kiedy jestem zajęty, często pomijam posiłki
+이 길은 막히기 일쑤야=Ta droga jest często zakorkowana

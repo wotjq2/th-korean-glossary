@@ -60817,3 +60817,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 대답을 하는 둥 마는 둥 해=Họ trả lời nửa vời
 잠을 자는 둥 마는 둥 했어=Tôi hầu như không ngủ
 인사를 하는 둥 마는 둥 하고 갔어=Họ ra đi không một lời tạm biệt
+
+# --- 대화 1100: 메신저 자주 쓰는 말 980 (~기 일쑤야) (2026-12-05) ---
+늦잠 자기 일쑤야=Tôi thường thức dậy muộn
+우산을 잃어버리기 일쑤야=Tôi luôn làm mất chiếc ô của mình
+약속을 잊어버리기 일쑤야=Tôi thường quên những cuộc hẹn
+바쁘면 밥 거르기 일쑤야=Khi bận, tôi thường bỏ bữa
+이 길은 막히기 일쑤야=Con đường này thường xuyên bị kẹt xe
