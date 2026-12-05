@@ -28559,3 +28559,12 @@ PC방 가자=Maglaro tayo sa internet cafe
 도난 신고서 써 주세요=Mangyaring punan ang isang ulat ng pagnanakaw
 보험 처리하려면 경찰 확인서가 필요해요=Kailangan ko ng police report para sa insurance claim
 통역해 줄 사람 있어요=Mayroon bang makakapag-interpret para sa akin?
+
+# --- 대화 1387: 메신저 자주 쓰는 말 1267 (대사관) (2026-12-06) ---
+한국 대사관이 어디예요=Nasaan ang Korean embassy?
+임시 여권 발급받을 수 있어요=Maaari ba akong makakuha ng pansamantalang pasaporte na inisyu?
+영사관 업무 시간이 언제예요=Ano ang oras ng opisina ng konsulado?
+대사관은 예약하고 가야 돼요=Kailangan ko ba ng appointment para bumisita sa embahada?
+여권 사진 두 장 필요해요=Kailangan mo ng dalawang larawan ng pasaporte
+재외국민 등록하러 왔어요=Dumating ako upang magparehistro bilang isang Korean na nakatira sa ibang bansa
+대사관에 연락해 보세요=Subukang makipag-ugnayan sa embahada

@@ -69962,3 +69962,12 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 언제 어디서 잃어버리셨어요=¿Cuándo y dónde lo perdiste?
 도난 신고서 써 주세요=Por favor, haga una denuncia de robo
 보험 처리하려면 경찰 확인서가 필요해요=Necesito un informe policial para el reclamo del seguro.
+
+# --- 대화 1387: 메신저 자주 쓰는 말 1267 (대사관) (2026-12-06) ---
+한국 대사관이 어디예요=¿Dónde está la embajada de Corea?
+임시 여권 발급받을 수 있어요=¿Puedo obtener un pasaporte temporal?
+영사관 업무 시간이 언제예요=¿Cuáles son los horarios de atención del consulado?
+대사관은 예약하고 가야 돼요=¿Necesito una cita para visitar la embajada?
+여권 사진 두 장 필요해요=Necesitas dos fotografías de pasaporte.
+재외국민 등록하러 왔어요=Vine a registrarme como coreano residente en el extranjero.
+대사관에 연락해 보세요=Intenta contactar con la embajada

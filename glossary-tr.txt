@@ -39240,3 +39240,12 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 도난 신고서 써 주세요=Lütfen hırsızlık tutanağını doldurun
 보험 처리하려면 경찰 확인서가 필요해요=Sigorta talebi için polis raporuna ihtiyacım var
 통역해 줄 사람 있어요=Bana tercümanlık yapabilecek biri var mı?
+
+# --- 대화 1387: 메신저 자주 쓰는 말 1267 (대사관) (2026-12-06) ---
+한국 대사관이 어디예요=Kore büyükelçiliği nerede?
+임시 여권 발급받을 수 있어요=Geçici pasaport alabilir miyim?
+영사관 업무 시간이 언제예요=Konsolosluğun çalışma saatleri nelerdir?
+대사관은 예약하고 가야 돼요=Büyükelçiliği ziyaret etmek için randevu almam gerekiyor mu?
+여권 사진 두 장 필요해요=İki adet vesikalık fotoğrafa ihtiyacınız var
+재외국민 등록하러 왔어요=Yurt dışında yaşayan bir Koreli olarak kayıt olmaya geldim
+대사관에 연락해 보세요=Büyükelçilikle iletişime geçmeyi deneyin

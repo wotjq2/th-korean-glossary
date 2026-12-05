@@ -69921,3 +69921,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 언제 어디서 잃어버리셨어요=Quand et où l'as-tu perdu ?
 도난 신고서 써 주세요=S'il vous plaît, remplissez un rapport de vol
 보험 처리하려면 경찰 확인서가 필요해요=J'ai besoin d'un rapport de police pour la réclamation d'assurance
+
+# --- 대화 1387: 메신저 자주 쓰는 말 1267 (대사관) (2026-12-06) ---
+한국 대사관이 어디예요=Où est l'ambassade de Corée ?
+임시 여권 발급받을 수 있어요=Puis-je obtenir un passeport temporaire?
+영사관 업무 시간이 언제예요=Quelles sont les heures d'ouverture du consulat ?
+대사관은 예약하고 가야 돼요=Ai-je besoin d’un rendez-vous pour visiter l’ambassade ?
+여권 사진 두 장 필요해요=Vous avez besoin de deux photos d'identité
+재외국민 등록하러 왔어요=Je suis venu m'inscrire en tant que Coréen vivant à l'étranger
+대사관에 연락해 보세요=Essayez de contacter l'ambassade
