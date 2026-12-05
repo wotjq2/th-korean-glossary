@@ -35330,3 +35330,12 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 숫자 1이 안 없어져=Hala mesajımı okumadılar
 커피 쿠폰 보냈어=sana kahve kuponu gönderdim
 알림 꺼 놨어=Bildirimleri kapattım
+
+# --- 대화 831: 메신저 자주 쓰는 말 711 (유튜브) (2026-12-05) ---
+구독 좋아요 눌러 줘=Lütfen abone olun ve beğenin
+알림 설정해 놨어=Bildirimleri açtım
+유튜브 보다가 밤새웠어=Bütün gece YouTube'u izledim ve uyumadım
+추천 영상에 떴어=Önerilen videolarımda göründü
+광고가 너무 많아=Çok fazla reklam var
+이 영상 봤어=Bu videoyu gördün mü?
+유튜브 시작해 볼까=YouTube kanalı açmalı mıyım?

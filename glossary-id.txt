@@ -56164,3 +56164,12 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 숫자 1이 안 없어져=Mereka masih belum membaca pesanku
 커피 쿠폰 보냈어=Saya mengirimi Anda kupon kopi
 알림 꺼 놨어=Saya mematikan notifikasi
+
+# --- 대화 831: 메신저 자주 쓰는 말 711 (유튜브) (2026-12-05) ---
+구독 좋아요 눌러 줘=Silakan berlangganan dan suka
+알림 설정해 놨어=Saya menyalakan notifikasi
+유튜브 보다가 밤새웠어=Saya menonton YouTube sepanjang malam dan tidak tidur
+추천 영상에 떴어=Itu muncul di video yang saya rekomendasikan
+광고가 너무 많아=Ada terlalu banyak iklan
+이 영상 봤어=Apakah Anda melihat video ini?
+유튜브 시작해 볼까=Haruskah saya memulai saluran YouTube?

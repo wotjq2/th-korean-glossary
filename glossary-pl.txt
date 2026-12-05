@@ -41402,3 +41402,11 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 숫자 1이 안 없어져=Nadal nie przeczytali mojej wiadomości
 커피 쿠폰 보냈어=Wysłałem ci kupon na kawę
 알림 꺼 놨어=Wyłączyłem powiadomienia
+
+# --- 대화 831: 메신저 자주 쓰는 말 711 (유튜브) (2026-12-05) ---
+구독 좋아요 눌러 줘=Proszę o subskrypcję i polubienie
+알림 설정해 놨어=Włączyłem powiadomienia
+유튜브 보다가 밤새웠어=Całą noc oglądałem YouTube'a i nie spałem
+추천 영상에 떴어=Pojawiło się w polecanych przeze mnie filmach
+광고가 너무 많아=Jest za dużo reklam
+유튜브 시작해 볼까=Czy powinienem założyć kanał na YouTube?

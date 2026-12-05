@@ -28909,3 +28909,12 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 숫자 1이 안 없어져=Mereka masih belum membaca mesej saya
 커피 쿠폰 보냈어=Saya menghantar kupon kopi kepada anda
 알림 꺼 놨어=Saya mematikan pemberitahuan
+
+# --- 대화 831: 메신저 자주 쓰는 말 711 (유튜브) (2026-12-05) ---
+구독 좋아요 눌러 줘=Sila subscribe dan like
+알림 설정해 놨어=Saya menghidupkan pemberitahuan
+유튜브 보다가 밤새웠어=Saya menonton YouTube sepanjang malam dan tidak tidur
+추천 영상에 떴어=Ia muncul dalam video disyorkan saya
+광고가 너무 많아=Terdapat terlalu banyak iklan
+이 영상 봤어=Adakah anda melihat video ini?
+유튜브 시작해 볼까=Perlukah saya memulakan saluran YouTube?
