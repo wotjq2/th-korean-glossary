@@ -59872,3 +59872,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 버릴 게 너무 많아=Có quá nhiều thứ để vứt đi
 새 집 주소 보내 줄게=Tôi sẽ gửi cho bạn địa chỉ mới của tôi
 이사 끝나면 집들이 할게=Tôi sẽ tổ chức tiệc tân gia sau khi chuyển đi
+
+# --- 대화 947: 메신저 자주 쓰는 말 827 (집주인·월세) (2026-12-05) ---
+집주인한테 연락해 볼게=Tôi sẽ liên hệ với chủ nhà
+보일러가 고장 났어요=Máy nước nóng bị hỏng
+이번 달 월세 조금 늦게 내도 될까요=Tôi có thể trả tiền thuê nhà tháng này muộn một chút được không?

@@ -42193,3 +42193,7 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 버릴 게 너무 많아=Jest tyle do wyrzucenia
 새 집 주소 보내 줄게=Wyślę ci mój nowy adres
 이사 끝나면 집들이 할게=Po przeprowadzce urządzę parapetówkę
+
+# --- 대화 947: 메신저 자주 쓰는 말 827 (집주인·월세) (2026-12-05) ---
+집주인한테 연락해 볼게=Skontaktuję się z właścicielem
+이번 달 월세 조금 늦게 내도 될까요=Czy mogę zapłacić czynsz za ten miesiąc trochę później?

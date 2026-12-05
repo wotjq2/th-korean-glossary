@@ -36119,3 +36119,7 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 버릴 게 너무 많아=Atılacak o kadar çok şey var ki
 새 집 주소 보내 줄게=sana yeni adresimi göndereceğim
 이사 끝나면 집들이 할게=Taşındıktan sonra yeni eve taşınma partisi yapacağım
+
+# --- 대화 947: 메신저 자주 쓰는 말 827 (집주인·월세) (2026-12-05) ---
+집주인한테 연락해 볼게=Ev sahibiyle iletişime geçeceğim
+이번 달 월세 조금 늦게 내도 될까요=Bu ayın kirasını biraz geç ödeyebilir miyim?

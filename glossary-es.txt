@@ -66830,3 +66830,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 버릴 게 너무 많아=Hay mucho que tirar
 새 집 주소 보내 줄게=Te enviaré mi nueva dirección.
 이사 끝나면 집들이 할게=Tendré una fiesta de inauguración después de mudarme.
+
+# --- 대화 947: 메신저 자주 쓰는 말 827 (집주인·월세) (2026-12-05) ---
+집주인한테 연락해 볼게=Me pondré en contacto con el propietario.
+보일러가 고장 났어요=El calentador de agua está roto
+이번 달 월세 조금 늦게 내도 될까요=¿Podría pagar el alquiler de este mes un poco tarde?

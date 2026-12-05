@@ -29707,3 +29707,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 버릴 게 너무 많아=Terlalu banyak yang perlu dibuang
 새 집 주소 보내 줄게=Saya akan menghantar alamat baru saya kepada anda
 이사 끝나면 집들이 할게=Saya akan mengadakan parti pindah rumah selepas saya berpindah
+
+# --- 대화 947: 메신저 자주 쓰는 말 827 (집주인·월세) (2026-12-05) ---
+집주인한테 연락해 볼게=Saya akan menghubungi tuan rumah
+보일러가 고장 났어요=Pemanas air rosak
+이번 달 월세 조금 늦게 내도 될까요=Bolehkah saya membayar sewa bulan ini lewat sedikit?

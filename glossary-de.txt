@@ -43442,3 +43442,8 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 버릴 게 너무 많아=Es gibt so viel wegzuwerfen
 새 집 주소 보내 줄게=Ich schicke Ihnen meine neue Adresse
 이사 끝나면 집들이 할게=Nach meinem Umzug werde ich eine Einweihungsparty veranstalten
+
+# --- 대화 947: 메신저 자주 쓰는 말 827 (집주인·월세) (2026-12-05) ---
+집주인한테 연락해 볼게=Ich werde den Vermieter kontaktieren
+보일러가 고장 났어요=Der Warmwasserbereiter ist kaputt
+이번 달 월세 조금 늦게 내도 될까요=Könnte ich die Monatsmiete etwas verspätet bezahlen?

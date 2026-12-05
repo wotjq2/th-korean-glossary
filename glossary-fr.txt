@@ -66763,3 +66763,8 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 버릴 게 너무 많아=Il y a tellement de choses à jeter
 새 집 주소 보내 줄게=je t'enverrai ma nouvelle adresse
 이사 끝나면 집들이 할게=J'organiserai une pendaison de crémaillère après mon déménagement
+
+# --- 대화 947: 메신저 자주 쓰는 말 827 (집주인·월세) (2026-12-05) ---
+집주인한테 연락해 볼게=je vais contacter le propriétaire
+보일러가 고장 났어요=Le chauffe-eau est en panne
+이번 달 월세 조금 늦게 내도 될까요=Pourrais-je payer le loyer de ce mois-ci avec un peu de retard ?
