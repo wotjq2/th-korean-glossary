@@ -36735,3 +36735,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 의자에 가방이 놓여 있어=Sandalyenin üzerinde bir çanta var
 벽에 사진이 걸려 있어=Duvarda asılı bir resim var
 가게 문이 닫혀 있어=Dükkan kapalı
+
+# --- 대화 1050: 메신저 자주 쓰는 말 930 (~려면) (2026-12-05) ---
+비자 받으려면 뭐가 필요해요=Vize almak için neye ihtiyacım var?
+살 빼려면 운동해야 돼=Kilo vermek istiyorsanız spor yapmalısınız
+잘하려면 연습이 필요해=Bu konuda iyi olmak için pratik yapmanız gerekir
+표를 사려면 줄 서야 돼요=Bilet almak için sıra beklemeniz gerekiyor
