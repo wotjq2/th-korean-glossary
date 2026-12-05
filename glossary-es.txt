@@ -66783,3 +66783,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 비가 오길래 택시 탔어=Estaba lloviendo así que tomé un taxi.
 전화를 안 받길래 걱정했어=No contestaste el teléfono, así que me preocupé.
 뭐라고 했길래 화가 났어=¿Qué dijiste para enojarlos tanto?
+
+# --- 대화 940: 메신저 자주 쓰는 말 820 (~다 보면) (2026-12-05) ---
+쭉 걷다 보면 보일 거야=Si sigues caminando derecho lo verás.
+얘기하다 보면 시간 가는 줄 몰라=Cuando hablamos, perdemos la noción del tiempo.
+듣다 보면 익숙해질 거야=Te acostumbrarás a medida que sigas escuchando.

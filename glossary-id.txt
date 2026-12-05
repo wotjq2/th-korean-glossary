@@ -56913,3 +56913,9 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 비가 오길래 택시 탔어=Saat itu hujan, jadi saya naik taksi
 전화를 안 받길래 걱정했어=Anda tidak mengangkat telepon, jadi saya khawatir
 뭐라고 했길래 화가 났어=Apa yang Anda katakan hingga membuat mereka begitu marah?
+
+# --- 대화 940: 메신저 자주 쓰는 말 820 (~다 보면) (2026-12-05) ---
+쭉 걷다 보면 보일 거야=Jika Anda terus berjalan lurus, Anda akan melihatnya
+자꾸 보다 보면 정들어=Semakin sering Anda melihatnya, Anda akan semakin menyukainya
+얘기하다 보면 시간 가는 줄 몰라=Saat kita berbicara, kita lupa waktu
+듣다 보면 익숙해질 거야=Anda akan terbiasa saat Anda terus mendengarkan
