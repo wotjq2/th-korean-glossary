@@ -37569,3 +37569,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 안 되는 줄 알면서 또 했어=Yapmamam gerektiğini biliyordum ama yine yaptım
 늦을 줄 알면서 왜 일찍 안 나왔어=Geç kalacağını biliyordun, o halde neden daha önce ayrılmadın?
 다 알면서 모른 척해 줬어=Her şeyi biliyordum ama senin için bilmiyormuş gibi davrandım
+
+# --- 대화 1168: 메신저 자주 쓰는 말 1048 (~ㄹ 필요 없어) (2026-12-06) ---
+올 필요 없어=gelmene gerek yok
+걱정할 필요 없어=Endişelenmeye gerek yok
+사과할 필요 없어=Özür dilemene gerek yok
+예약할 필요 없어요=Rezervasyona ihtiyacınız yok
+굳이 비싼 거 살 필요 없어=Pahalı bir tane almaya gerek yok

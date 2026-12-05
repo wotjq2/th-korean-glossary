@@ -26891,3 +26891,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 안 되는 줄 알면서 또 했어=Alam kong hindi dapat, pero ginawa ko ulit
 늦을 줄 알면서 왜 일찍 안 나왔어=Alam mo namang mahuhuli ka kaya bakit hindi ka umalis kanina?
 다 알면서 모른 척해 줬어=Alam ko ang lahat, ngunit nagkunwari akong hindi alam para sa iyo
+
+# --- 대화 1168: 메신저 자주 쓰는 말 1048 (~ㄹ 필요 없어) (2026-12-06) ---
+올 필요 없어=Hindi mo kailangang sumama
+걱정할 필요 없어=Walang dapat ikabahala
+사과할 필요 없어=Hindi mo kailangang humingi ng tawad
+예약할 필요 없어요=Hindi mo kailangan ng reserbasyon
+굳이 비싼 거 살 필요 없어=Hindi na kailangang bumili ng mahal

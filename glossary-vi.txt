@@ -61316,3 +61316,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 알면서 모르는 척하지 마=Đừng giả vờ như bạn không biết
 안 되는 줄 알면서 또 했어=Tôi biết là không nên nhưng tôi lại làm vậy
 다 알면서 모른 척해 줬어=Anh biết tất cả nhưng anh giả vờ như không biết thay em
+
+# --- 대화 1168: 메신저 자주 쓰는 말 1048 (~ㄹ 필요 없어) (2026-12-06) ---
+올 필요 없어=Bạn không cần phải đến
+걱정할 필요 없어=Không cần phải lo lắng
+사과할 필요 없어=Bạn không cần phải xin lỗi
+예약할 필요 없어요=Bạn không cần đặt trước
+굳이 비싼 거 살 필요 없어=Không cần phải mua một cái đắt tiền

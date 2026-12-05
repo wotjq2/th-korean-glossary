@@ -68291,3 +68291,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 안 되는 줄 알면서 또 했어=Sabía que no debía hacerlo, pero lo hice de nuevo.
 늦을 줄 알면서 왜 일찍 안 나왔어=Sabías que llegarías tarde, ¿por qué no te fuiste antes?
 다 알면서 모른 척해 줬어=Lo sabía todo, pero fingí no saberlo por ti.
+
+# --- 대화 1168: 메신저 자주 쓰는 말 1048 (~ㄹ 필요 없어) (2026-12-06) ---
+올 필요 없어=no necesitas venir
+걱정할 필요 없어=No hay necesidad de preocuparse
+사과할 필요 없어=No necesitas disculparte
+예약할 필요 없어요=No necesitas reserva
+굳이 비싼 거 살 필요 없어=No es necesario comprar uno caro.

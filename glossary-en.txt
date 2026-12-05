@@ -74045,3 +74045,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 안 되는 줄 알면서 또 했어=I knew I should not, but I did it again
 늦을 줄 알면서 왜 일찍 안 나왔어=You knew you would be late, so why didn't you leave earlier?
 다 알면서 모른 척해 줬어=I knew everything, but I pretended not to know for you
+
+# --- 대화 1168: 메신저 자주 쓰는 말 1048 (~ㄹ 필요 없어) (2026-12-06) ---
+올 필요 없어=You do not need to come
+걱정할 필요 없어=There is no need to worry
+사과할 필요 없어=You do not need to apologize
+예약할 필요 없어요=You do not need a reservation
+굳이 비싼 거 살 필요 없어=There is no need to buy an expensive one
