@@ -68929,3 +68929,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 이 나사에 맞는 드라이버 있어요=Avez-vous un tournevis adapté à cette vis ?
 벽에 구멍 뚫어야 돼=Je dois percer un trou dans le mur
 이거 사용법 좀 알려 주세요=S'il vous plaît dites-moi comment utiliser cet outil
+
+# --- 대화 1260: 메신저 자주 쓰는 말 1140 (피크닉) (2026-12-06) ---
+돗자리 챙겼어=Avez-vous apporté le tapis de pique-nique ?
+도시락 싸 갈까=Dois-je préparer un déjeuner ?
+여기 자리 펴자=Étalons notre tapis ici
+날씨 좋을 때 공원 가자=Allons au parc pendant qu'il fait beau
+모기 퇴치제 가져왔어=Avez-vous apporté un anti-moustique ?
+나무 그늘로 가자=Allons à l'ombre d'un arbre

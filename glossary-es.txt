@@ -68980,3 +68980,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 이 나사에 맞는 드라이버 있어요=¿Tienes un destornillador que se ajuste a este tornillo?
 벽에 구멍 뚫어야 돼=tengo que hacer un agujero en la pared
 이거 사용법 좀 알려 주세요=Por favor dime cómo utilizar esta herramienta.
+
+# --- 대화 1260: 메신저 자주 쓰는 말 1140 (피크닉) (2026-12-06) ---
+돗자리 챙겼어=¿Trajiste la estera de picnic?
+도시락 싸 갈까=¿Preparo un almuerzo?
+여기 자리 펴자=Extendamos nuestra estera aquí.
+날씨 좋을 때 공원 가자=Vamos al parque mientras hace buen tiempo.
+모기 퇴치제 가져왔어=¿Trajiste repelente de mosquitos?
+나무 그늘로 가자=Vamos a la sombra de un árbol.
