@@ -43613,3 +43613,8 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 돈은 없다고 치고 계획을 세워 보자=Załóżmy, że nie mamy pieniędzy
 비가 온다고 치면 우산이 필요해=Jeśli założymy, że będzie padać, będziemy potrzebować parasoli
 백만 원 있다고 치면 뭐 살 거야=Powiedzmy, że masz milion wonów. Co byś kupił?
+
+# --- 대화 1163: 메신저 자주 쓰는 말 1043 (~면 몰라도) (2026-12-06) ---
+아프면 몰라도 빠지면 안 돼=Jeśli nie jesteś chory, nie możesz tego pominąć
+같이 가면 몰라도 혼자는 무서워=Nie miałabym nic przeciwko, gdybyśmy poszli razem, ale boję się iść sama
+택시면 몰라도 버스로는 못 가=Może taksówką, ale autobusem nie mogę dojechać

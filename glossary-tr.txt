@@ -37535,3 +37535,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 돈은 없다고 치고 계획을 세워 보자=Paramız olmadığını varsayarak bir plan yapalım
 비가 온다고 치면 우산이 필요해=Yağmur yağacağını varsayarsak şemsiyeye ihtiyacımız olacak
 백만 원 있다고 치면 뭐 살 거야=Diyelim ki bir milyon won'unuz var. Ne satın alırdın?
+
+# --- 대화 1163: 메신저 자주 쓰는 말 1043 (~면 몰라도) (2026-12-06) ---
+네가 간다면 몰라도 난 안 가=Sen gitmedikçe ben gitmiyorum
+아프면 몰라도 빠지면 안 돼=Hasta olmadığınız sürece bunu atlayamazsınız
+같이 가면 몰라도 혼자는 무서워=Birlikte gitsek iyi olurdu ama yalnız gitmekten korkuyorum
+택시면 몰라도 버스로는 못 가=Taksiyle belki ama otobüsle oraya gidemem

@@ -61284,3 +61284,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 돈은 없다고 치고 계획을 세워 보자=Hãy lập một kế hoạch giả sử chúng ta không có tiền
 비가 온다고 치면 우산이 필요해=Nếu chúng ta cho rằng trời sẽ mưa, chúng ta sẽ cần ô
 백만 원 있다고 치면 뭐 살 거야=Giả sử bạn có một triệu won. Bạn sẽ mua gì?
+
+# --- 대화 1163: 메신저 자주 쓰는 말 1043 (~면 몰라도) (2026-12-06) ---
+네가 간다면 몰라도 난 안 가=Trừ khi bạn đi, tôi sẽ không đi
+아프면 몰라도 빠지면 안 돼=Trừ khi bạn bị bệnh, bạn không thể bỏ qua nó
+같이 가면 몰라도 혼자는 무서워=Tôi sẽ ổn nếu chúng ta đi cùng nhau, nhưng tôi sợ đi một mình
+택시면 몰라도 버스로는 못 가=Có thể bằng taxi, nhưng tôi không thể đến đó bằng xe buýt
