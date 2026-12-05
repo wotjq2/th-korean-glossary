@@ -67246,3 +67246,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 아무도 없나 봐=Il semble que personne n'est ici
 가게 문 닫았나 봐=On dirait que le magasin est fermé
 둘이 사귀나 봐=On dirait que ces deux-là sortent ensemble
+
+# --- 대화 1028: 메신저 자주 쓰는 말 908 (~ㄹ 텐데) (2026-12-05) ---
+많이 바쁠 텐데 고마워=Tu dois être occupé, alors merci
+지금 가면 차 막힐 텐데=Il y aura probablement du trafic si nous y allons maintenant
+피곤할 텐데 좀 쉬어=Tu dois être fatigué, alors repose-toi
+미리 말했으면 좋았을 텐데=Ça aurait été bien si tu me l'avais dit plus tôt
+추울 텐데 옷 따뜻하게 입어=Il fera probablement froid, alors habille-toi chaudement
