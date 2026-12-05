@@ -38076,3 +38076,12 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 마음껏 구경하세요=Lütfen etrafa bakmaktan çekinmeyin
 마음껏 소리 질러=İstediğiniz kadar yüksek sesle bağırın
 마음껏 놀다 와=Git ve istediğin kadar eğlen
+
+# --- 대화 1236: 메신저 자주 쓰는 말 1116 (옷 가게·탈의실) (2026-12-06) ---
+한 치수 큰 거 있어요=Bunun bir beden büyüğü var mı?
+좀 끼는 것 같아요=biraz sıkı sanırım
+이거 세일하는 거예요=Bu indirimde mi?
+거울 어디 있어요=Ayna nerede?
+이거 너무 커요=Bu çok büyük
+이 바지 기장 줄일 수 있어요=Bu pantolonu kısaltabilir misin?
+이 색깔 저한테 어울려요=Bu renk bana yakışıyor mu?

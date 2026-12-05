@@ -45410,3 +45410,12 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 마음껏 구경하세요=Schauen Sie sich gerne um
 마음껏 소리 질러=Schreien Sie so laut Sie wollen
 마음껏 놀다 와=Gehen Sie und haben Sie so viel Spaß, wie Sie möchten
+
+# --- 대화 1236: 메신저 자주 쓰는 말 1116 (옷 가게·탈의실) (2026-12-06) ---
+한 치수 큰 거 있어요=Hast du diese eine Nummer größer?
+좀 끼는 것 같아요=Ich denke, es ist etwas eng
+이거 세일하는 거예요=Ist das im Angebot?
+거울 어디 있어요=Wo ist der Spiegel?
+이거 너무 커요=Das ist zu groß
+이 바지 기장 줄일 수 있어요=Kann man diese Hose kürzen?
+이 색깔 저한테 어울려요=Steht mir diese Farbe gut?

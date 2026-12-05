@@ -58905,3 +58905,12 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 마음껏 구경하세요=Silakan melihat-lihat
 마음껏 소리 질러=Berteriaklah sekeras yang Anda mau
 마음껏 놀다 와=Pergi dan bersenang-senanglah sebanyak yang Anda mau
+
+# --- 대화 1236: 메신저 자주 쓰는 말 1116 (옷 가게·탈의실) (2026-12-06) ---
+한 치수 큰 거 있어요=Apakah Anda memiliki ukuran yang lebih besar?
+좀 끼는 것 같아요=Menurutku ini agak ketat
+이거 세일하는 거예요=Apakah ini sedang dijual?
+거울 어디 있어요=Dimana cerminnya?
+이거 너무 커요=Ini terlalu besar
+이 바지 기장 줄일 수 있어요=Bisakah kamu memendekkan celana ini?
+이 색깔 저한테 어울려요=Apakah warna ini cocok untukku?
