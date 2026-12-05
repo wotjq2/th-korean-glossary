@@ -69810,3 +69810,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 항상 네 편이야=je suis toujours à tes côtés
 결과는 신경 쓰지 말고 최선을 다해=Ne vous inquiétez pas du résultat et faites de votre mieux
 너라면 잘할 거야=Tu feras du bien
+
+# --- 대화 1373: 메신저 자주 쓰는 말 1253 (지각·결석) (2026-12-06) ---
+또 지각했어=J'étais encore en retard
+오늘 학교 못 갈 것 같아요=Je ne pense pas pouvoir aller à l'école aujourd'hui
+아파서 결석했어=J'étais absent parce que j'étais malade
+지각하면 벌점이야=Vous obtenez des points de pénalité si vous êtes en retard
+출석 부를게요=je prendrai la participation
+결석 사유서 내야 해=Je dois soumettre une note d'absence
+버스를 놓쳐서 지각했어=J'étais en retard parce que j'avais raté le bus

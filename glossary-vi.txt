@@ -62869,3 +62869,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 항상 네 편이야=Tôi luôn ở bên cạnh bạn
 결과는 신경 쓰지 말고 최선을 다해=Đừng lo lắng về kết quả và chỉ cần cố gắng hết sức
 너라면 잘할 거야=Bạn sẽ làm rất tốt
+
+# --- 대화 1373: 메신저 자주 쓰는 말 1253 (지각·결석) (2026-12-06) ---
+또 지각했어=tôi lại đến trễ nữa
+오늘 학교 못 갈 것 같아요=Tôi không nghĩ hôm nay tôi có thể đến trường
+아파서 결석했어=Tôi vắng mặt vì tôi bị ốm
+지각하면 벌점이야=Bạn sẽ bị phạt điểm nếu đến muộn
+출석 부를게요=Tôi sẽ tham dự
+결석 사유서 내야 해=Tôi phải nộp giấy vắng mặt
+버스를 놓쳐서 지각했어=Tôi đến muộn vì lỡ xe buýt

@@ -39128,3 +39128,12 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 항상 네 편이야=Ben her zaman senin yanındayım
 결과는 신경 쓰지 말고 최선을 다해=Sonuç hakkında endişelenmeyin ve elinizden gelenin en iyisini yapın
 너라면 잘할 거야=Harika yapacaksın
+
+# --- 대화 1373: 메신저 자주 쓰는 말 1253 (지각·결석) (2026-12-06) ---
+또 지각했어=yine geç kaldım
+오늘 학교 못 갈 것 같아요=Bugün okula gidebileceğimi sanmıyorum
+아파서 결석했어=Hasta olduğum için yoktum
+지각하면 벌점이야=Geç kalırsanız ceza puanı alırsınız
+출석 부를게요=katılım alacağım
+결석 사유서 내야 해=Devamsızlık notu göndermem gerekiyor
+버스를 놓쳐서 지각했어=Otobüsü kaçırdığım için geç kaldım

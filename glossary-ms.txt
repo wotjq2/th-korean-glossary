@@ -32724,3 +32724,12 @@ PC방 가자=Jom main game kat internet cafe
 항상 네 편이야=Saya sentiasa di sisi awak
 결과는 신경 쓰지 말고 최선을 다해=Jangan risau tentang hasilnya dan lakukan yang terbaik
 너라면 잘할 거야=Anda akan melakukan yang hebat
+
+# --- 대화 1373: 메신저 자주 쓰는 말 1253 (지각·결석) (2026-12-06) ---
+또 지각했어=Saya lambat lagi
+오늘 학교 못 갈 것 같아요=Saya tidak fikir saya boleh pergi ke sekolah hari ini
+아파서 결석했어=Saya tidak hadir kerana saya sakit
+지각하면 벌점이야=Anda mendapat mata penalti jika anda lewat
+출석 부를게요=Saya akan mengambil kehadiran
+결석 사유서 내야 해=Saya perlu menyerahkan nota ketidakhadiran
+버스를 놓쳐서 지각했어=Saya lambat kerana saya ketinggalan bas
