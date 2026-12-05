@@ -28303,3 +28303,10 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 볼 낯이 없어=Saya terlalu malu untuk berhadapan dengan awak
 얼굴 보기 힘드네=Sukar untuk berjumpa dengan anda hari ini
 얼굴에 다 쓰여 있어=Saya boleh tahu hanya dengan melihat wajah awak
+
+# --- 대화 762: 메신저 자주 쓰는 말 642 (관용구 ㊹ 손 ③) (2026-12-05) ---
+요즘 일손이 모자라=Kami kekurangan pekerja hari ini
+그 일에서 손 떼=Berhenti terlibat dalam itu
+손에 안 잡혀=Saya tidak boleh fokus pada apa-apa
+손이 빠르네=Awak kerja cepat
+손이 커서 늘 많이 만들어=Saya selalu membuat terlalu banyak makanan
