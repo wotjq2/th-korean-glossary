@@ -58684,3 +58684,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 저는 최선을 다했을 따름이에요=Saya hanya melakukan yang terbaik
 놀라울 따름이야=Sungguh menakjubkan
 할 일을 했을 따름이에요=Saya hanya melakukan apa yang harus saya lakukan
+
+# --- 대화 1206: 메신저 자주 쓰는 말 1086 (~ㄴ 적 있어?) (2026-12-06) ---
+이거 먹어 본 적 있어=Pernahkah Anda mencoba makanan ini?
+그 사람 만난 적 있어=Pernahkah Anda bertemu orang itu?
+한 번도 본 적 없어=Saya belum pernah melihatnya sekali pun
+비행기 타 본 적 없어요=Saya belum pernah naik pesawat
+이런 거 해 본 적 있어=Pernahkah Anda melakukan hal seperti ini?
+혼자 여행해 본 적 있어=Pernahkah Anda bepergian sendirian?

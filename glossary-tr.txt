@@ -37853,3 +37853,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 놀라울 따름이야=Tek kelimeyle muhteşem
 할 일을 했을 따름이에요=Sadece yapmam gerekeni yaptım
 안타까울 따름이야=Bu çok talihsiz bir durum
+
+# --- 대화 1206: 메신저 자주 쓰는 말 1086 (~ㄴ 적 있어?) (2026-12-06) ---
+이거 먹어 본 적 있어=Bu yemeği hiç denediniz mi?
+그 사람 만난 적 있어=O kişiyle hiç tanıştın mı?
+한 번도 본 적 없어=Bir kere bile görmedim
+비행기 타 본 적 없어요=Hiç uçağa binmedim
+이런 거 해 본 적 있어=Hiç böyle bir şey yaptın mı?
+혼자 여행해 본 적 있어=Hiç yalnız seyahat ettiniz mi?
