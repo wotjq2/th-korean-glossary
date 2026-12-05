@@ -29828,3 +29828,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 쿠폰 쓰니까 반값이야=Dengan kupon, ia separuh harga
 사진이랑 실물이 달라=Ia kelihatan berbeza dari foto
 주문 취소했어=Saya membatalkan pesanan itu
+
+# --- 대화 967: 메신저 자주 쓰는 말 847 (술자리) (2026-12-05) ---
+건배하자=Mari kita angkat cermin mata kita
+술 좀 깨야겠다=Saya perlu membiarkan alkohol hilang sedikit
+한 잔만 더 하자=Jom minum sekali lagi

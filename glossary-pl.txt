@@ -42311,3 +42311,7 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 쿠폰 쓰니까 반값이야=Z kuponem cena jest o połowę niższa
 사진이랑 실물이 달라=Wygląda inaczej niż na zdjęciu
 주문 취소했어=Anulowałem zamówienie
+
+# --- 대화 967: 메신저 자주 쓰는 말 847 (술자리) (2026-12-05) ---
+건배하자=Podnieśmy nasze okulary
+한 잔만 더 하자=Wypijmy jeszcze jednego drinka

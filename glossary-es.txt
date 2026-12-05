@@ -66949,3 +66949,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 쿠폰 쓰니까 반값이야=Con el cupón sale a mitad de precio.
 사진이랑 실물이 달라=Se ve diferente a la foto.
 주문 취소했어=cancelé el pedido
+
+# --- 대화 967: 메신저 자주 쓰는 말 847 (술자리) (2026-12-05) ---
+건배하자=Levantemos nuestras copas
+술 좀 깨야겠다=Necesito dejar que el alcohol desaparezca un poco.
+한 잔만 더 하자=Tomemos sólo un trago más

@@ -43564,3 +43564,7 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 배송비 무료야=Ist der Versand kostenlos?
 사진이랑 실물이 달라=Es sieht anders aus als auf dem Foto
 주문 취소했어=Ich habe die Bestellung storniert
+
+# --- 대화 967: 메신저 자주 쓰는 말 847 (술자리) (2026-12-05) ---
+건배하자=Lasst uns unsere Gläser erheben
+한 잔만 더 하자=Lass uns noch einen Drink trinken

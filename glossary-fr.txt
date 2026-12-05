@@ -66883,3 +66883,8 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 쿠폰 쓰니까 반값이야=Avec le coupon, c'est à moitié prix
 사진이랑 실물이 달라=C'est différent de la photo
 주문 취소했어=J'ai annulé la commande
+
+# --- 대화 967: 메신저 자주 쓰는 말 847 (술자리) (2026-12-05) ---
+건배하자=Levons nos verres
+술 좀 깨야겠다=Je dois laisser l'alcool s'estomper un peu
+한 잔만 더 하자=Prenons juste un verre de plus

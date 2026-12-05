@@ -36238,3 +36238,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 배송비 무료야=Kargo ücretsiz mi?
 사진이랑 실물이 달라=Fotoğraftakinden farklı görünüyor
 주문 취소했어=Siparişi iptal ettim
+
+# --- 대화 967: 메신저 자주 쓰는 말 847 (술자리) (2026-12-05) ---
+건배하자=Hadi kadehlerimizi kaldıralım
+술 좀 깨야겠다=Alkolün biraz etkisini kaybetmesine izin vermem gerekiyor
+한 잔만 더 하자=Hadi bir içki daha içelim
