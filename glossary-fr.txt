@@ -66337,3 +66337,12 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 휴학하기로 했어=J'ai décidé de faire une pause dans mes études
 학점 잘 나왔어=j'ai eu de bonnes notes
 기숙사 들어가게 됐어=J'ai une place dans le dortoir
+
+# --- 대화 882: 메신저 자주 쓰는 말 762 (알바 ②) (2026-12-05) ---
+알바 구했어=J'ai trouvé un emploi à temps partiel
+시급 얼마야=Quel est le salaire horaire ?
+사장님이 너무 좋아=Mon patron est vraiment sympa
+오늘 알바 대신해 줄 수 있어=Pouvez-vous assurer mon quart de travail à temps partiel aujourd'hui ?
+알바 끝나고 볼까=On se reverra après mon travail à temps partiel ?
+주말 알바 그만뒀어=J'ai quitté mon travail à temps partiel le week-end
+손님이 너무 많아서 정신없었어=Il y avait tellement de clients que c'était chaotique

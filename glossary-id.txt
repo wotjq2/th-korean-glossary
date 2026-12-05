@@ -56532,3 +56532,11 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 휴학하기로 했어=Aku memutuskan untuk istirahat dari sekolah
 학점 잘 나왔어=Saya mendapat nilai bagus
 기숙사 들어가게 됐어=Saya mendapat tempat di asrama
+
+# --- 대화 882: 메신저 자주 쓰는 말 762 (알바 ②) (2026-12-05) ---
+알바 구했어=Saya menemukan pekerjaan paruh waktu
+시급 얼마야=Berapa gaji per jamnya?
+사장님이 너무 좋아=Bos saya sangat baik
+오늘 알바 대신해 줄 수 있어=Bisakah Anda menutupi shift paruh waktu saya hari ini?
+주말 알바 그만뒀어=Saya berhenti dari pekerjaan paruh waktu akhir pekan saya
+손님이 너무 많아서 정신없었어=Ada begitu banyak pelanggan sehingga kacau balau

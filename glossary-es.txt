@@ -66406,3 +66406,12 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 휴학하기로 했어=Decidí tomarme un descanso de la escuela.
 학점 잘 나왔어=saqué buenas notas
 기숙사 들어가게 됐어=Conseguí un lugar en el dormitorio
+
+# --- 대화 882: 메신저 자주 쓰는 말 762 (알바 ②) (2026-12-05) ---
+알바 구했어=encontré un trabajo a tiempo parcial
+시급 얼마야=¿A cuánto asciende el salario por hora?
+사장님이 너무 좋아=Mi jefe es muy agradable
+오늘 알바 대신해 줄 수 있어=¿Pueden cubrir mi turno de medio tiempo hoy?
+알바 끝나고 볼까=¿Nos vemos después de mi trabajo a tiempo parcial?
+주말 알바 그만뒀어=Dejé mi trabajo a tiempo parcial de fin de semana
+손님이 너무 많아서 정신없었어=Había tantos clientes que era un caos.
