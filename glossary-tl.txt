@@ -27164,3 +27164,11 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 좀 친해졌다 싶으면 연락이 끊겨=Kapag naisip kong naging close na kami, hindi na ako kinokontak ng tao
 비싸다 싶으면 사지 마=Kung ito ay mukhang masyadong mahal, huwag bilhin ito
 배부르다 싶으면 그만 먹어=Kung pakiramdam mo ay busog ka, itigil ang pagkain
+
+# --- 대화 1204: 메신저 자주 쓰는 말 1084 (~아 봐야 알지) (2026-12-06) ---
+가 봐야 알지=Hindi ko malalaman hanggang sa pumunta ako
+만나 봐야 알지=Hindi ko masasabi hangga't hindi ko nakikita ang taong iyon
+해 봐야 알지=Hindi mo malalaman hangga't hindi mo sinusubukan
+입어 봐야 알지=Hindi ko malalaman hangga't hindi ko susubukan
+들어 봐야 알지=Hindi ko malalaman hangga't hindi ko naririnig
+직접 봐야 알지=Hindi ko malalaman hangga't hindi ko nakikita ang sarili ko

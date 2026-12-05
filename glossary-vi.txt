@@ -61586,3 +61586,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 좀 친해졌다 싶으면 연락이 끊겨=Ngay khi tôi nghĩ chúng tôi đã thân thiết hơn thì người đó lại ngừng liên lạc với tôi
 비싸다 싶으면 사지 마=Nếu thấy đắt quá thì đừng mua
 배부르다 싶으면 그만 먹어=Nếu bạn cảm thấy no, hãy ngừng ăn
+
+# --- 대화 1204: 메신저 자주 쓰는 말 1084 (~아 봐야 알지) (2026-12-06) ---
+가 봐야 알지=Tôi sẽ không biết cho đến khi tôi đi
+만나 봐야 알지=Tôi không thể nói cho đến khi tôi gặp người đó
+해 봐야 알지=Bạn sẽ không biết cho đến khi bạn thử
+입어 봐야 알지=Tôi sẽ không biết cho đến khi tôi thử nó
+들어 봐야 알지=Tôi sẽ không biết cho đến khi tôi nghe thấy nó
+직접 봐야 알지=Tôi sẽ không biết cho đến khi tôi tận mắt chứng kiến

@@ -31434,3 +31434,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 좀 친해졌다 싶으면 연락이 끊겨=Hanya apabila saya rasa kita sudah rapat, orang itu berhenti menghubungi saya
 비싸다 싶으면 사지 마=Jika ia kelihatan terlalu mahal, jangan beli
 배부르다 싶으면 그만 먹어=Jika anda rasa kenyang, berhenti makan
+
+# --- 대화 1204: 메신저 자주 쓰는 말 1084 (~아 봐야 알지) (2026-12-06) ---
+가 봐야 알지=Saya tidak akan tahu sehingga saya pergi
+만나 봐야 알지=Saya tidak boleh memberitahu sehingga saya bertemu orang itu
+해 봐야 알지=Anda tidak akan tahu sehingga anda mencuba
+입어 봐야 알지=Saya tidak akan tahu sehingga saya mencubanya
+들어 봐야 알지=Saya tidak akan tahu sehingga saya mendengarnya
+직접 봐야 알지=Saya tidak akan tahu sehingga saya melihatnya sendiri

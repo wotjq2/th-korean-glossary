@@ -68505,3 +68505,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 좀 친해졌다 싶으면 연락이 끊겨=Juste au moment où je pense que nous nous sommes rapprochés, la personne arrête de me contacter
 비싸다 싶으면 사지 마=Si cela vous semble trop cher, ne l'achetez pas
 배부르다 싶으면 그만 먹어=Si vous vous sentez rassasié, arrêtez de manger
+
+# --- 대화 1204: 메신저 자주 쓰는 말 1084 (~아 봐야 알지) (2026-12-06) ---
+가 봐야 알지=Je ne le saurai pas avant de partir
+만나 봐야 알지=Je ne peux pas le dire avant de rencontrer cette personne
+해 봐야 알지=Vous ne le saurez pas tant que vous n'aurez pas essayé
+입어 봐야 알지=Je ne le saurai pas avant de l'avoir essayé
+들어 봐야 알지=Je ne le saurai pas avant de l'entendre
+직접 봐야 알지=Je ne le saurai pas tant que je ne l'aurai pas vu moi-même

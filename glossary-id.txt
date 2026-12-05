@@ -58670,3 +58670,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 좀 친해졌다 싶으면 연락이 끊겨=Saat aku mengira kami sudah dekat, orang itu berhenti menghubungiku
 비싸다 싶으면 사지 마=Jika dirasa terlalu mahal, jangan membelinya
 배부르다 싶으면 그만 먹어=Jika Anda merasa kenyang, berhentilah makan
+
+# --- 대화 1204: 메신저 자주 쓰는 말 1084 (~아 봐야 알지) (2026-12-06) ---
+가 봐야 알지=Saya tidak akan tahu sampai saya pergi
+만나 봐야 알지=Saya tidak tahu sampai saya bertemu orang itu
+해 봐야 알지=Anda tidak akan tahu sampai Anda mencobanya
+입어 봐야 알지=Saya tidak akan tahu sampai saya mencobanya
+들어 봐야 알지=Saya tidak akan tahu sampai saya mendengarnya
+직접 봐야 알지=Saya tidak akan tahu sampai saya melihatnya sendiri
