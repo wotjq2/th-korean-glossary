@@ -70261,3 +70261,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 배변 봉투 챙겼어=As-tu apporté des sacs à crottes ?
 산책 가자고 하면 엄청 좋아해=Le chien devient fou de joie quand je dis allons nous promener
 다른 개만 보면 짖어=Le chien aboie dès qu'il voit un autre chien
+
+# --- 대화 1433: 메신저 자주 쓰는 말 1313 (유기견 입양) (2026-12-06) ---
+유기견 입양했어=J'ai adopté un chien de sauvetage
+보호소에서 데려왔어=Je l'ai ramené du refuge
+중성화 수술 했어=A-t-il été castré ou castré ?
+예방 접종 다 맞혔어=Il a eu tous ses vaccins
+처음엔 사람을 무서워했어=Au début, j'avais peur des gens
+사지 말고 입양하세요=Adoptez, n'achetez pas
+이름 뭐라고 지었어=Comment l'as-tu nommé ?

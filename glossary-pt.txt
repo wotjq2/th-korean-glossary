@@ -44925,3 +44925,12 @@ PC방 가자=Vamos jogar no cibercafé
 배변 봉투 챙겼어=Você trouxe sacos de cocô?
 산책 가자고 하면 엄청 좋아해=O cachorro enlouquece de alegria quando eu digo vamos passear
 다른 개만 보면 짖어=O cachorro late sempre que vê outro cachorro
+
+# --- 대화 1433: 메신저 자주 쓰는 말 1313 (유기견 입양) (2026-12-06) ---
+유기견 입양했어=Adotei um cachorro resgatado
+보호소에서 데려왔어=Eu trouxe para casa do abrigo
+중성화 수술 했어=Foi esterilizado ou castrado?
+예방 접종 다 맞혔어=Já tomou todas as vacinas
+처음엔 사람을 무서워했어=No começo tinha medo das pessoas
+사지 말고 입양하세요=Adote, não compre
+이름 뭐라고 지었어=Como você nomeou isso?

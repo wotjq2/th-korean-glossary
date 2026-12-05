@@ -43017,3 +43017,12 @@ PC방 가자=Andiamo a giocare all'internet cafè
 배변 봉투 챙겼어=Hai portato i sacchetti per le deiezioni?
 산책 가자고 하면 엄청 좋아해=Il cane impazzisce di gioia quando dico andiamo a fare una passeggiata
 다른 개만 보면 짖어=Il cane abbaia ogni volta che vede un altro cane
+
+# --- 대화 1433: 메신저 자주 쓰는 말 1313 (유기견 입양) (2026-12-06) ---
+유기견 입양했어=Ho adottato un cane da salvataggio
+보호소에서 데려왔어=L'ho portato a casa dal rifugio
+중성화 수술 했어=E' stato sterilizzato o castrato?
+예방 접종 다 맞혔어=Ha fatto tutte le vaccinazioni
+처음엔 사람을 무서워했어=All'inizio aveva paura delle persone
+사지 말고 입양하세요=Adotta, non comprare
+이름 뭐라고 지었어=Come l'hai chiamato?

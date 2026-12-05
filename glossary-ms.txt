@@ -33168,3 +33168,12 @@ PC방 가자=Jom main game kat internet cafe
 배변 봉투 챙겼어=Adakah anda membawa beg tahi?
 산책 가자고 하면 엄청 좋아해=Anjing itu menjadi gila kegembiraan apabila saya berkata mari kita pergi berjalan-jalan
 다른 개만 보면 짖어=Anjing itu menyalak apabila melihat anjing lain
+
+# --- 대화 1433: 메신저 자주 쓰는 말 1313 (유기견 입양) (2026-12-06) ---
+유기견 입양했어=Saya mengambil anjing penyelamat
+보호소에서 데려왔어=Saya membawanya pulang dari rumah perlindungan
+중성화 수술 했어=Adakah ia telah dimandulkan atau dikebiri?
+예방 접종 다 맞혔어=Ia telah mendapat semua vaksinasinya
+처음엔 사람을 무서워했어=Mula-mula takut dengan orang
+사지 말고 입양하세요=Mengamalkan, jangan berbelanja
+이름 뭐라고 지었어=Apa yang anda namakan?

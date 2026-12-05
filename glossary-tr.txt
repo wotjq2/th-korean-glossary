@@ -39578,3 +39578,12 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 배변 봉투 챙겼어=Kaka torbalarını getirdin mi?
 산책 가자고 하면 엄청 좋아해=Yürüyüşe çıkalım dediğimde köpek sevinçten çılgına dönüyor
 다른 개만 보면 짖어=Köpek başka bir köpek gördüğünde havlıyor
+
+# --- 대화 1433: 메신저 자주 쓰는 말 1313 (유기견 입양) (2026-12-06) ---
+유기견 입양했어=Bir kurtarma köpeği sahiplendim
+보호소에서 데려왔어=Barınaktan eve getirdim
+중성화 수술 했어=Kısırlaştırıldı mı yoksa kısırlaştırıldı mı?
+예방 접종 다 맞혔어=Tüm aşıları yapıldı
+처음엔 사람을 무서워했어=İlk başta insanlardan korkuyordu
+사지 말고 입양하세요=Sahiplenin, alışveriş yapmayın
+이름 뭐라고 지었어=Adını ne koydun?

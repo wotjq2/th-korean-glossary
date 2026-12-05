@@ -28896,3 +28896,12 @@ PC방 가자=Maglaro tayo sa internet cafe
 배변 봉투 챙겼어=Nagdala ka ba ng poop bags?
 산책 가자고 하면 엄청 좋아해=Nababaliw ang aso sa tuwa kapag sinabi kong mamasyal tayo
 다른 개만 보면 짖어=Tumahol ang aso sa tuwing nakakakita ng ibang aso
+
+# --- 대화 1433: 메신저 자주 쓰는 말 1313 (유기견 입양) (2026-12-06) ---
+유기견 입양했어=Nag-ampon ako ng rescue dog
+보호소에서 데려왔어=Iniuwi ko ito mula sa kanlungan
+중성화 수술 했어=Na-spay na ba ito o na-neuter?
+예방 접종 다 맞혔어=Nakuha na nito ang lahat ng pagbabakuna nito
+처음엔 사람을 무서워했어=Noong una ay takot ito sa mga tao
+사지 말고 입양하세요=Mag-ampon, huwag mamili
+이름 뭐라고 지었어=Ano ang ipinangalan mo dito?

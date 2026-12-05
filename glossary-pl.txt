@@ -45659,3 +45659,12 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 배변 봉투 챙겼어=Przyniosłeś torby na odchody?
 산책 가자고 하면 엄청 좋아해=Pies szaleje z radości, gdy mówię chodźmy na spacer
 다른 개만 보면 짖어=Pies szczeka, gdy widzi innego psa
+
+# --- 대화 1433: 메신저 자주 쓰는 말 1313 (유기견 입양) (2026-12-06) ---
+유기견 입양했어=Adoptowałem psa ratowniczego
+보호소에서 데려왔어=Przywiozłam go do domu ze schroniska
+중성화 수술 했어=Czy był wysterylizowany lub wykastrowany?
+예방 접종 다 맞혔어=Posiada wszystkie szczepienia
+처음엔 사람을 무서워했어=Na początku bał się ludzi
+사지 말고 입양하세요=Adoptuj, nie kupuj
+이름 뭐라고 지었어=Jak to nazwałeś?

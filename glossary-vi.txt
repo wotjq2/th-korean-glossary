@@ -63317,3 +63317,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 배변 봉투 챙겼어=Bạn có mang theo túi đựng phân không?
 산책 가자고 하면 엄청 좋아해=Con chó phát điên lên vì sung sướng khi tôi bảo chúng ta đi dạo
 다른 개만 보면 짖어=Con chó sủa mỗi khi nhìn thấy con chó khác
+
+# --- 대화 1433: 메신저 자주 쓰는 말 1313 (유기견 입양) (2026-12-06) ---
+유기견 입양했어=Tôi đã nhận nuôi một chú chó cứu hộ
+보호소에서 데려왔어=Tôi đã mang nó về nhà từ nơi trú ẩn
+중성화 수술 했어=Nó đã bị thiến hay bị thiến chưa?
+예방 접종 다 맞혔어=Nó đã được tiêm chủng đầy đủ
+처음엔 사람을 무서워했어=Lúc đầu nó sợ người
+사지 말고 입양하세요=Nhận nuôi, không mua sắm
+이름 뭐라고 지었어=Bạn đã đặt tên nó là gì?
