@@ -43718,3 +43718,7 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 아무것도 하기 싫어=Ich möchte nichts tun
 다 때려치우고 싶어=Ich möchte alles aufgeben
 여행 가서 쉬고 싶다=Ich möchte einen Ausflug machen und mich ausruhen
+
+# --- 대화 994: 메신저 자주 쓰는 말 874 (연애 ②) (2026-12-05) ---
+요즘 썸 타는 사람 있어=Es gibt jemanden, den ich in diesen Tagen treffe
+나 좋아하는 사람 생겼어=Ich bin in jemanden verknallt

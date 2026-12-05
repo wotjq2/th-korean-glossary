@@ -57232,3 +57232,8 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 아무것도 하기 싫어=Saya tidak ingin melakukan apa pun
 다 때려치우고 싶어=Saya ingin berhenti dari segalanya
 여행 가서 쉬고 싶다=Saya ingin melakukan perjalanan dan beristirahat
+
+# --- 대화 994: 메신저 자주 쓰는 말 874 (연애 ②) (2026-12-05) ---
+우리 사귈래=Maukah kamu berkencan denganku?
+요즘 썸 타는 사람 있어=Ada seseorang yang kulihat hari ini
+나 좋아하는 사람 생겼어=Saya naksir seseorang
