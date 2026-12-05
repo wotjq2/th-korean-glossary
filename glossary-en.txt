@@ -73250,3 +73250,8 @@ TV 보다가 잠들었어=I fell asleep watching TV
 줄이 너무 길다=The line is too long
 퍼레이드 몇 시에 해요=What time is the parade?
 회전목마 타고 싶어=I want to ride the carousel
+
+# --- 대화 1061: 메신저 자주 쓰는 말 941 (환전·송금) (2026-12-05) ---
+오늘 환율이 어떻게 돼요=What's today's exchange rate?
+한국으로 돈 보내고 싶어요=I want to send money to Korea
+작은 돈으로 바꿔 주세요=Please give it to me in small bills

@@ -60551,3 +60551,8 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 # --- 대화 1060: 메신저 자주 쓰는 말 940 (놀이공원) (2026-12-05) ---
 줄이 너무 길다=Dòng này quá dài
 퍼레이드 몇 시에 해요=Cuộc diễu hành diễn ra lúc mấy giờ?
+
+# --- 대화 1061: 메신저 자주 쓰는 말 941 (환전·송금) (2026-12-05) ---
+오늘 환율이 어떻게 돼요=Tỷ giá hối đoái hôm nay là bao nhiêu?
+한국으로 돈 보내고 싶어요=Tôi muốn gửi tiền đến Hàn Quốc
+작은 돈으로 바꿔 주세요=Vui lòng đưa cho tôi bằng hóa đơn nhỏ

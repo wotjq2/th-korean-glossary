@@ -44123,3 +44123,8 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 줄이 너무 길다=Die Schlange ist zu lang
 퍼레이드 몇 시에 해요=Um wie viel Uhr findet die Parade statt?
 회전목마 타고 싶어=Ich möchte Karussell fahren
+
+# --- 대화 1061: 메신저 자주 쓰는 말 941 (환전·송금) (2026-12-05) ---
+오늘 환율이 어떻게 돼요=Wie hoch ist der heutige Wechselkurs?
+한국으로 돈 보내고 싶어요=Ich möchte Geld nach Korea senden
+작은 돈으로 바꿔 주세요=Bitte gebt es mir in kleinen Scheinen

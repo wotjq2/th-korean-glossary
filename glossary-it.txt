@@ -40212,3 +40212,8 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 줄이 너무 길다=La fila è troppo lunga
 퍼레이드 몇 시에 해요=A che ora è la sfilata?
 회전목마 타고 싶어=Voglio fare un giro sulla giostra
+
+# --- 대화 1061: 메신저 자주 쓰는 말 941 (환전·송금) (2026-12-05) ---
+오늘 환율이 어떻게 돼요=Qual è il tasso di cambio odierno?
+한국으로 돈 보내고 싶어요=Voglio inviare denaro in Corea
+작은 돈으로 바꿔 주세요=Per favore, dammelo in piccole banconote
