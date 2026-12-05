@@ -45887,3 +45887,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 마냥 놀 수만은 없잖아=Wir können nicht einfach weiter herumspielen
 마냥 어린 줄 알았는데 다 컸네=Ich dachte, du wärst noch ein kleines Kind, aber du bist jetzt erwachsen
 마냥 웃고 있을 때가 아니야=Dies ist keine Zeit, einfach weiter zu lachen
+
+# --- 대화 1299: 메신저 자주 쓰는 말 1179 (~ㄴ다고 해도) (2026-12-06) ---
+비가 온다고 해도 갈 거야=Auch wenn es regnet, werde ich gehen
+네가 싫다고 해도 할 거야=Selbst wenn du Nein sagst, werde ich es tun
+돈이 많다고 해도 행복한 건 아니야=Selbst wenn Sie viel Geld haben, heißt das nicht, dass Sie glücklich sind
+바쁘다고 해도 밥은 먹어=Auch wenn Sie beschäftigt sind, essen Sie etwas
+사실이라고 해도 믿기 힘들어=Auch wenn es wahr ist, ist es kaum zu glauben
