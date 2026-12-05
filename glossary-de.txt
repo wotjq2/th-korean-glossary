@@ -42621,3 +42621,12 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 과속 단속 카메라 있어=Es gibt eine Radarkamera
 속도위반으로 벌금 나왔어=Ich bekam eine Geldstrafe wegen Geschwindigkeitsüberschreitung
 주차 어디에 해=Wo soll ich parken?
+
+# --- 대화 829: 메신저 자주 쓰는 말 709 (사진 찍기) (2026-12-05) ---
+한 장만 더 찍어 줘=Bitte machen Sie noch ein Foto
+눈 감았어 다시 찍자=Meine Augen waren geschlossen, lass es uns noch einmal machen
+전신 나오게 찍어 줘=Bitte machen Sie ein Foto, das meinen ganzen Körper zeigt
+역광이라 얼굴이 안 보여=Das Licht ist hinter dir, also kann ich dein Gesicht nicht sehen
+보정 좀 해 줘=Bitte bearbeiten Sie das Foto ein wenig
+여기서 찍으면 예쁘겠다=Das wäre ein schöner Ort für ein Foto
+사진 찍어 드릴까요=Möchten Sie, dass ich ein Foto für Sie mache?

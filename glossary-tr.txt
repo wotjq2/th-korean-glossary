@@ -35313,3 +35313,12 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 과속 단속 카메라 있어=Hız kamerası var
 속도위반으로 벌금 나왔어=Aşırı hızdan ceza yedim
 주차 어디에 해=Nereye park etmeliyim?
+
+# --- 대화 829: 메신저 자주 쓰는 말 709 (사진 찍기) (2026-12-05) ---
+한 장만 더 찍어 줘=Lütfen bir fotoğraf daha çekin
+눈 감았어 다시 찍자=Gözlerim kapalı, tekrar alalım
+전신 나오게 찍어 줘=Lütfen tüm vücudumu gösteren bir fotoğraf çekin
+역광이라 얼굴이 안 보여=Işık arkanda, bu yüzden yüzünü göremiyorum
+보정 좀 해 줘=Lütfen fotoğrafı biraz düzenleyin
+여기서 찍으면 예쁘겠다=Burası bir fotoğraf için güzel bir yer olurdu
+사진 찍어 드릴까요=Senin için bir fotoğraf çekmemi ister misin?

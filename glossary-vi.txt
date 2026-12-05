@@ -59070,3 +59070,12 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 과속 단속 카메라 있어=Có camera đo tốc độ
 속도위반으로 벌금 나왔어=Tôi bị phạt vì chạy quá tốc độ
 주차 어디에 해=Tôi nên đỗ xe ở đâu?
+
+# --- 대화 829: 메신저 자주 쓰는 말 709 (사진 찍기) (2026-12-05) ---
+한 장만 더 찍어 줘=Vui lòng chụp thêm một bức ảnh nữa
+눈 감았어 다시 찍자=Mắt tôi đã nhắm lại, hãy thử lại lần nữa
+전신 나오게 찍어 줘=Vui lòng chụp một bức ảnh cho thấy toàn bộ cơ thể của tôi
+역광이라 얼굴이 안 보여=Ánh sáng ở phía sau bạn, vì vậy tôi không thể nhìn thấy khuôn mặt của bạn
+보정 좀 해 줘=Hãy chỉnh sửa ảnh một chút
+여기서 찍으면 예쁘겠다=Đây sẽ là một địa điểm đẹp để chụp ảnh
+사진 찍어 드릴까요=Bạn có muốn tôi chụp ảnh cho bạn không?

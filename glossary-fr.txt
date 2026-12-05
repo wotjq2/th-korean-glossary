@@ -65945,3 +65945,12 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 주유소 먼저 가자=Allons d'abord à la station-service
 속도위반으로 벌금 나왔어=J'ai reçu une amende pour excès de vitesse
 주차 어디에 해=Où dois-je me garer ?
+
+# --- 대화 829: 메신저 자주 쓰는 말 709 (사진 찍기) (2026-12-05) ---
+한 장만 더 찍어 줘=S'il vous plaît, prenez une autre photo
+눈 감았어 다시 찍자=Mes yeux étaient fermés, reprenons
+전신 나오게 찍어 줘=S'il vous plaît, prenez une photo qui montre tout mon corps
+역광이라 얼굴이 안 보여=La lumière est derrière toi, donc je ne peux pas voir ton visage
+보정 좀 해 줘=Merci de modifier un peu la photo
+여기서 찍으면 예쁘겠다=Ce serait un bel endroit pour une photo
+사진 찍어 드릴까요=Voudrais-tu que je prenne une photo pour toi ?

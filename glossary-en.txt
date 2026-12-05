@@ -71698,3 +71698,12 @@ TMI인데=This is more than you need to know, but
 과속 단속 카메라 있어=There's a speed camera
 속도위반으로 벌금 나왔어=I got a fine for speeding
 주차 어디에 해=Where should I park?
+
+# --- 대화 829: 메신저 자주 쓰는 말 709 (사진 찍기) (2026-12-05) ---
+한 장만 더 찍어 줘=Please take one more photo
+눈 감았어 다시 찍자=My eyes were closed, let's take it again
+전신 나오게 찍어 줘=Please take a photo that shows my whole body
+역광이라 얼굴이 안 보여=The light is behind you, so I can't see your face
+보정 좀 해 줘=Please edit the photo a little
+여기서 찍으면 예쁘겠다=This would be a nice spot for a photo
+사진 찍어 드릴까요=Would you like me to take a photo for you?

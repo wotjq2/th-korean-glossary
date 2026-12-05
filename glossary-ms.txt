@@ -28892,3 +28892,12 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 과속 단속 카메라 있어=Ada kamera laju
 속도위반으로 벌금 나왔어=Saya kena denda kerana memandu laju
 주차 어디에 해=Di mana saya harus meletak kereta?
+
+# --- 대화 829: 메신저 자주 쓰는 말 709 (사진 찍기) (2026-12-05) ---
+한 장만 더 찍어 줘=Sila ambil satu lagi foto
+눈 감았어 다시 찍자=Mata saya tertutup, mari kita ambil lagi
+전신 나오게 찍어 줘=Sila ambil gambar yang menunjukkan seluruh badan saya
+역광이라 얼굴이 안 보여=Cahaya ada di belakang awak, jadi saya tidak dapat melihat wajah awak
+보정 좀 해 줘=Tolong edit sikit gambar tu
+여기서 찍으면 예쁘겠다=Ini akan menjadi tempat yang bagus untuk bergambar
+사진 찍어 드릴까요=Adakah anda mahu saya mengambil gambar untuk anda?

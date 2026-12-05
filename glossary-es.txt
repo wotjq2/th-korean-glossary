@@ -66023,3 +66023,10 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 과속 단속 카메라 있어=Hay una cámara de velocidad
 속도위반으로 벌금 나왔어=me multaron por exceso de velocidad
 주차 어디에 해=¿Dónde debo estacionar?
+
+# --- 대화 829: 메신저 자주 쓰는 말 709 (사진 찍기) (2026-12-05) ---
+한 장만 더 찍어 줘=Por favor toma una foto más
+눈 감았어 다시 찍자=Mis ojos estaban cerrados, hagámoslo de nuevo.
+전신 나오게 찍어 줘=Por favor toma una foto que muestre todo mi cuerpo.
+역광이라 얼굴이 안 보여=La luz está detrás de ti, así que no puedo ver tu cara.
+보정 좀 해 줘=Por favor edite un poco la foto.
