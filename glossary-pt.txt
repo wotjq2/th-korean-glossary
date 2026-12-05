@@ -41139,3 +41139,10 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 조금만 더 젊었으면 좋겠다=Eu gostaria de ser um pouco mais jovem
 매일이 주말이었으면 좋겠어=Eu queria que todos os dias fossem fim de semana
 네가 여기 있었으면 좋겠다=queria que você estivesse aqui
+
+# --- 대화 900: 메신저 자주 쓰는 말 780 (접촉 사고) (2026-12-05) ---
+블랙박스 확인해 보자=Vamos verificar a câmera do painel
+다친 데 없어요=Você está ferido em algum lugar?
+뒤에서 박았어=Alguém bateu no meu carro por trás
+차 긁혔어=Meu carro foi arranhado
+연락처 좀 주세요=Por favor me passe seu número de contato

@@ -59581,3 +59581,11 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 내가 부자였으면 좋겠다=Tôi ước gì tôi giàu có
 매일이 주말이었으면 좋겠어=Tôi ước gì ngày nào cũng là cuối tuần
 네가 여기 있었으면 좋겠다=tôi ước gì bạn ở đây
+
+# --- 대화 900: 메신저 자주 쓰는 말 780 (접촉 사고) (2026-12-05) ---
+블랙박스 확인해 보자=Hãy kiểm tra camera hành trình
+보험 처리하자=Hãy giải quyết nó thông qua bảo hiểm
+다친 데 없어요=Bạn có bị thương ở đâu không?
+뒤에서 박았어=Ai đó đã đâm vào xe tôi từ phía sau
+차 긁혔어=Xe của tôi bị trầy xước
+연락처 좀 주세요=Vui lòng cho tôi số liên lạc của bạn

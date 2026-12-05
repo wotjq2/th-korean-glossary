@@ -66469,3 +66469,11 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 내가 부자였으면 좋겠다=J'aimerais être riche
 매일이 주말이었으면 좋겠어=J'aimerais que chaque jour soit le week-end
 네가 여기 있었으면 좋겠다=J'aimerais que vous soyez ici
+
+# --- 대화 900: 메신저 자주 쓰는 말 780 (접촉 사고) (2026-12-05) ---
+블랙박스 확인해 보자=Vérifions la caméra du tableau de bord
+보험 처리하자=Gérons-le avec une assurance
+다친 데 없어요=Êtes-vous blessé quelque part ?
+뒤에서 박았어=Quelqu'un a heurté ma voiture par derrière
+차 긁혔어=Ma voiture a été rayée
+연락처 좀 주세요=Merci de me donner votre numéro de contact

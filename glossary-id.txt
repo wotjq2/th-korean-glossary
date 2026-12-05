@@ -56663,3 +56663,11 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 내가 부자였으면 좋겠다=Saya berharap saya kaya
 매일이 주말이었으면 좋겠어=Saya berharap setiap hari adalah akhir pekan
 네가 여기 있었으면 좋겠다=Saya berharap Anda ada di sini
+
+# --- 대화 900: 메신저 자주 쓰는 말 780 (접촉 사고) (2026-12-05) ---
+블랙박스 확인해 보자=Mari kita periksa kamera dasbor
+보험 처리하자=Mari kita atasi melalui asuransi
+다친 데 없어요=Apakah kamu terluka di suatu tempat?
+뒤에서 박았어=Seseorang menabrak mobilku dari belakang
+차 긁혔어=Mobil saya tergores
+연락처 좀 주세요=Tolong beri saya nomor kontak Anda

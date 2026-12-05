@@ -35828,3 +35828,11 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 내가 부자였으면 좋겠다=Keşke zengin olsaydım
 매일이 주말이었으면 좋겠어=Keşke her gün hafta sonu olsaydı
 네가 여기 있었으면 좋겠다=Keşke burada Olsaydın
+
+# --- 대화 900: 메신저 자주 쓰는 말 780 (접촉 사고) (2026-12-05) ---
+블랙박스 확인해 보자=Kontrol paneli kamerasını kontrol edelim
+보험 처리하자=Sigorta yoluyla halledelim
+다친 데 없어요=Herhangi bir yerin yaralandı mı?
+뒤에서 박았어=Birisi arabama arkadan çarptı
+차 긁혔어=Arabam çizildi
+연락처 좀 주세요=Lütfen bana iletişim numaranızı verin
