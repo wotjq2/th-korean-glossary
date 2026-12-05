@@ -55832,3 +55832,13 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 기념품 사 가자=Ayo beli oleh-oleh
 머리띠 하나씩 사자=Mari kita masing-masing membeli ikat kepala
 한 번 더 타고 싶어=Saya ingin mengendarainya sekali lagi
+
+# --- 대화 793: 메신저 자주 쓰는 말 673 (결혼 준비) (2026-12-05) ---
+상견례 했어=Keluarga kami bertemu untuk pertama kalinya
+청첩장 나왔어=Undangan pernikahan sudah siap
+예식장 잡았어=Kami memesan aula pernikahan
+축의금 얼마 내야 돼=Berapa banyak uang yang harus saya berikan sebagai hadiah pernikahan?
+웨딩 촬영했어=Kami melakukan pemotretan pernikahan kami
+드레스 고르러 가=Aku akan memilih gaun pengantin
+결혼 날짜 잡았어=Kami menetapkan tanggal pernikahan
+결혼식 준비 너무 힘들어=Mempersiapkan pernikahan sungguh melelahkan
