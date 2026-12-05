@@ -66879,3 +66879,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 프린터가 안 돼=La impresora no funciona
 노트북 충전기 놓고 왔어=Dejé el cargador de mi computadora portátil
 키보드에 커피 쏟았어=Derramé café en mi teclado
+
+# --- 대화 955: 메신저 자주 쓰는 말 835 (결혼 준비) (2026-12-05) ---
+웨딩 사진 찍었어=Hicimos las fotos de nuestra boda.
+결혼 준비하느라 정신없어=Estoy abrumado con los preparativos de la boda.
+프러포즈 받았어=Recibí una propuesta de matrimonio

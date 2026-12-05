@@ -72595,3 +72595,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 프린터가 안 돼=The printer isn't working
 노트북 충전기 놓고 왔어=I left my laptop charger behind
 키보드에 커피 쏟았어=I spilled coffee on my keyboard
+
+# --- 대화 955: 메신저 자주 쓰는 말 835 (결혼 준비) (2026-12-05) ---
+웨딩 사진 찍었어=We took our wedding photos
+결혼 준비하느라 정신없어=I'm swamped with wedding preparations
+프러포즈 받았어=I received a marriage proposal

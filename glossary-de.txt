@@ -43491,3 +43491,8 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 프린터가 안 돼=Der Drucker funktioniert nicht
 노트북 충전기 놓고 왔어=Ich habe mein Laptop-Ladegerät zurückgelassen
 키보드에 커피 쏟았어=Ich habe Kaffee auf meiner Tastatur verschüttet
+
+# --- 대화 955: 메신저 자주 쓰는 말 835 (결혼 준비) (2026-12-05) ---
+웨딩 사진 찍었어=Wir haben unsere Hochzeitsfotos gemacht
+결혼 준비하느라 정신없어=Ich bin mit Hochzeitsvorbereitungen überhäuft
+프러포즈 받았어=Ich habe einen Heiratsantrag erhalten

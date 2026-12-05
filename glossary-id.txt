@@ -57008,3 +57008,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 프린터가 안 돼=Printer tidak berfungsi
 노트북 충전기 놓고 왔어=Saya meninggalkan pengisi daya laptop saya
 키보드에 커피 쏟았어=Saya menumpahkan kopi di keyboard saya
+
+# --- 대화 955: 메신저 자주 쓰는 말 835 (결혼 준비) (2026-12-05) ---
+웨딩 사진 찍었어=Kami mengambil foto pernikahan kami
+결혼 준비하느라 정신없어=Aku sibuk dengan persiapan pernikahan
+프러포즈 받았어=Saya menerima lamaran pernikahan

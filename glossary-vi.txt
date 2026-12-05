@@ -59920,3 +59920,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 프린터가 안 돼=Máy in không hoạt động
 노트북 충전기 놓고 왔어=Tôi đã để lại bộ sạc máy tính xách tay của mình
 키보드에 커피 쏟았어=Tôi làm đổ cà phê lên bàn phím
+
+# --- 대화 955: 메신저 자주 쓰는 말 835 (결혼 준비) (2026-12-05) ---
+웨딩 사진 찍었어=Chúng tôi đã chụp ảnh cưới
+결혼 준비하느라 정신없어=Tôi đang ngập trong việc chuẩn bị cho đám cưới
+프러포즈 받았어=Tôi nhận được lời cầu hôn
