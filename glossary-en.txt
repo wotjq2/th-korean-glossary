@@ -72648,3 +72648,11 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 다이어트 한다더니 또 먹어=You said you were on a diet, and you're eating again?
 금방 끝난다더니 아직이야=You said it'd be done soon, and it's still not?
 맛있다더니 별로네=They said it was good, but it's not great
+
+# --- 대화 964: 메신저 자주 쓰는 말 844 (~는 수밖에 없어) (2026-12-05) ---
+기다리는 수밖에 없어=All we can do is wait
+걸어가는 수밖에 없어=We have no choice but to walk
+다시 하는 수밖에 없어=I have no choice but to do it again
+참는 수밖에 없지=I just have to put up with it
+솔직하게 말하는 수밖에 없어=I have no choice but to be honest
+새로 사는 수밖에 없겠다=I guess I'll have to buy a new one

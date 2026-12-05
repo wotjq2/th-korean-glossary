@@ -59969,3 +59969,11 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 다이어트 한다더니 또 먹어=Bạn nói bạn đang ăn kiêng và bạn lại ăn nữa?
 금방 끝난다더니 아직이야=Bạn nói sẽ xong sớm mà vẫn chưa được?
 맛있다더니 별로네=Họ nói nó tốt nhưng nó không tuyệt vời
+
+# --- 대화 964: 메신저 자주 쓰는 말 844 (~는 수밖에 없어) (2026-12-05) ---
+기다리는 수밖에 없어=Tất cả những gì chúng ta có thể làm là chờ đợi
+걸어가는 수밖에 없어=Chúng ta không có lựa chọn nào khác ngoài việc đi bộ
+다시 하는 수밖에 없어=Tôi không còn lựa chọn nào khác ngoài việc làm lại lần nữa
+참는 수밖에 없지=Tôi chỉ cần phải chịu đựng nó
+솔직하게 말하는 수밖에 없어=Tôi không có lựa chọn nào khác ngoài thành thật mà nói
+새로 사는 수밖에 없겠다=chắc tôi phải mua cái mới

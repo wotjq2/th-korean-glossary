@@ -29807,3 +29807,11 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 다이어트 한다더니 또 먹어=Awak kata awak sedang berdiet, dan awak makan lagi?
 금방 끝난다더니 아직이야=Anda berkata ia akan selesai tidak lama lagi, dan masih belum?
 맛있다더니 별로네=Mereka berkata ia bagus, tetapi ia tidak bagus
+
+# --- 대화 964: 메신저 자주 쓰는 말 844 (~는 수밖에 없어) (2026-12-05) ---
+기다리는 수밖에 없어=Apa yang boleh kita lakukan ialah menunggu
+걸어가는 수밖에 없어=Kami tiada pilihan selain berjalan
+다시 하는 수밖에 없어=Saya tiada pilihan selain melakukannya sekali lagi
+참는 수밖에 없지=Saya hanya perlu bersabar dengannya
+솔직하게 말하는 수밖에 없어=Saya tiada pilihan selain berterus terang
+새로 사는 수밖에 없겠다=Saya rasa saya perlu membeli yang baru

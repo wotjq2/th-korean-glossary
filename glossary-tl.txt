@@ -25567,3 +25567,11 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 다이어트 한다더니 또 먹어=Sinabi mo na nagda-diet ka, at kumakain ka na naman?
 금방 끝난다더니 아직이야=Sinabi mo na malapit na itong matapos, at hindi pa rin?
 맛있다더니 별로네=Sinabi nila na ito ay mabuti, ngunit hindi ito mahusay
+
+# --- 대화 964: 메신저 자주 쓰는 말 844 (~는 수밖에 없어) (2026-12-05) ---
+기다리는 수밖에 없어=Ang magagawa lang natin ay maghintay
+걸어가는 수밖에 없어=Wala kaming choice kundi ang maglakad
+다시 하는 수밖에 없어=Wala akong choice kundi gawin ulit
+참는 수밖에 없지=Kailangan ko lang magtiis
+솔직하게 말하는 수밖에 없어=I have no choice but to be honest
+새로 사는 수밖에 없겠다=Kailangan ko yata bumili ng bago

@@ -66863,3 +66863,11 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 비 온다더니 맑네=Ils ont dit qu'il pleuvrait, mais il fait beau
 다이어트 한다더니 또 먹어=Vous avez dit que vous suiviez un régime et vous mangez à nouveau ?
 맛있다더니 별로네=Ils ont dit que c'était bien, mais ce n'est pas génial
+
+# --- 대화 964: 메신저 자주 쓰는 말 844 (~는 수밖에 없어) (2026-12-05) ---
+기다리는 수밖에 없어=Tout ce que nous pouvons faire c'est attendre
+걸어가는 수밖에 없어=Nous n'avons pas d'autre choix que de marcher
+다시 하는 수밖에 없어=Je n'ai pas d'autre choix que de recommencer
+참는 수밖에 없지=Je dois juste le supporter
+솔직하게 말하는 수밖에 없어=Je n'ai pas d'autre choix que d'être honnête
+새로 사는 수밖에 없겠다=Je suppose que je vais devoir en acheter un nouveau

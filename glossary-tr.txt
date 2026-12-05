@@ -36219,3 +36219,11 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 다이어트 한다더니 또 먹어=Diyette olduğunu söyledin ve yine yemek mi yiyorsun?
 금방 끝난다더니 아직이야=Yakında tamamlanacağını söyledin ama hâlâ bitmedi mi?
 맛있다더니 별로네=İyi olduğunu söylediler ama harika değil
+
+# --- 대화 964: 메신저 자주 쓰는 말 844 (~는 수밖에 없어) (2026-12-05) ---
+기다리는 수밖에 없어=Tek yapabileceğimiz beklemek
+걸어가는 수밖에 없어=Yürümekten başka çaremiz yok
+다시 하는 수밖에 없어=Tekrar yapmaktan başka çarem yok
+참는 수밖에 없지=Sadece buna katlanmak zorundayım
+솔직하게 말하는 수밖에 없어=Dürüst olmaktan başka seçeneğim yok
+새로 사는 수밖에 없겠다=Sanırım yeni bir tane almam gerekecek
