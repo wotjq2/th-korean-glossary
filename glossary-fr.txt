@@ -70140,3 +70140,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 절밥이 생각보다 맛있어=La nourriture du temple est plus savoureuse que je ne le pensais
 마음이 편안해졌어=Je me sens en paix maintenant
 한복 입고 사진 찍자=Prenons des photos en portant un hanbok
+
+# --- 대화 1418: 메신저 자주 쓰는 말 1298 (단골·덤) (2026-12-06) ---
+여기 단골이에요=je suis un habitué ici
+덤으로 하나 더 드릴게요=J'en ajouterai un de plus gratuitement
+자주 오시네요=Tu viens souvent ici
+사장님 인심이 좋으시네요=Le propriétaire est très généreux
