@@ -61127,3 +61127,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 엄마한테 보낸다는 게 친구한테 보냈어=Tôi định gửi nó cho mẹ tôi, nhưng tôi lại gửi nó cho bạn tôi
 잠깐 쉰다는 게 잠들어 버렸어=Tôi định nghỉ ngơi một lúc nhưng tôi đã ngủ quên
 도와준다는 게 오히려 일을 망쳤어=Tôi định giúp đỡ nhưng thay vào đó tôi lại phá hỏng mọi thứ
+
+# --- 대화 1141: 메신저 자주 쓰는 말 1021 (~ㄴ 데다가) (2026-12-05) ---
+그 사람은 착한 데다가 잘생겼어=Anh ấy vừa tốt bụng vừa đẹp trai nữa
+방이 좁은 데다가 너무 시끄러워=Căn phòng nhỏ và cũng quá ồn ào
+날씨가 더운 데다가 습해=Thời tiết cũng nóng và ẩm
+이 집은 싼 데다가 양도 많아=Nơi này rẻ và khẩu phần ăn cũng rất lớn

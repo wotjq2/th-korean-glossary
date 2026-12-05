@@ -42708,3 +42708,9 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 엄마한테 보낸다는 게 친구한테 보냈어=Eu queria mandar para minha mãe, mas mandei para meu amigo
 잠깐 쉰다는 게 잠들어 버렸어=Eu queria descansar um pouco, mas adormeci
 도와준다는 게 오히려 일을 망쳤어=Eu queria ajudar, mas em vez disso estraguei as coisas
+
+# --- 대화 1141: 메신저 자주 쓰는 말 1021 (~ㄴ 데다가) (2026-12-05) ---
+길이 막히는 데다가 비까지 와=O trânsito está ruim e ainda por cima está chovendo
+그 사람은 착한 데다가 잘생겼어=Ele é gentil e bonito também
+날씨가 더운 데다가 습해=O clima está quente e úmido também
+이 집은 싼 데다가 양도 많아=Este lugar é barato e as porções também são grandes

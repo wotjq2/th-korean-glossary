@@ -30968,3 +30968,9 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 엄마한테 보낸다는 게 친구한테 보냈어=Saya ingin menghantarnya kepada ibu saya, tetapi saya menghantarnya kepada rakan saya
 잠깐 쉰다는 게 잠들어 버렸어=Saya ingin berehat sebentar, tetapi saya tertidur
 도와준다는 게 오히려 일을 망쳤어=Saya bermaksud untuk membantu, tetapi saya merosakkan perkara sebaliknya
+
+# --- 대화 1141: 메신저 자주 쓰는 말 1021 (~ㄴ 데다가) (2026-12-05) ---
+그 사람은 착한 데다가 잘생겼어=Dia baik, dan kacak juga
+방이 좁은 데다가 너무 시끄러워=Biliknya kecil, dan terlalu bising juga
+날씨가 더운 데다가 습해=Cuaca panas, dan juga lembap
+이 집은 싼 데다가 양도 많아=Tempat ini murah, dan bahagiannya juga besar

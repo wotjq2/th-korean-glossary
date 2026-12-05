@@ -73845,3 +73845,10 @@ TV 보다가 잠들었어=I fell asleep watching TV
 엄마한테 보낸다는 게 친구한테 보냈어=I meant to send it to my mom, but I sent it to my friend
 잠깐 쉰다는 게 잠들어 버렸어=I meant to rest for a moment, but I fell asleep
 도와준다는 게 오히려 일을 망쳤어=I meant to help, but I ruined things instead
+
+# --- 대화 1141: 메신저 자주 쓰는 말 1021 (~ㄴ 데다가) (2026-12-05) ---
+길이 막히는 데다가 비까지 와=The traffic is bad, and it is raining on top of that
+그 사람은 착한 데다가 잘생겼어=He is kind, and handsome too
+방이 좁은 데다가 너무 시끄러워=The room is small, and it is too noisy as well
+날씨가 더운 데다가 습해=The weather is hot, and humid too
+이 집은 싼 데다가 양도 많아=This place is cheap, and the portions are big too

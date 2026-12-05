@@ -37375,3 +37375,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 엄마한테 보낸다는 게 친구한테 보냈어=Anneme gönderecektim ama arkadaşıma gönderdim
 잠깐 쉰다는 게 잠들어 버렸어=Biraz dinlenmek istiyordum ama uyuyakaldım
 도와준다는 게 오히려 일을 망쳤어=Yardım etmek istemiştim ama onun yerine her şeyi mahvettim
+
+# --- 대화 1141: 메신저 자주 쓰는 말 1021 (~ㄴ 데다가) (2026-12-05) ---
+그 사람은 착한 데다가 잘생겼어=O nazik ve aynı zamanda yakışıklı
+방이 좁은 데다가 너무 시끄러워=Oda küçük ve aynı zamanda çok gürültülü
+날씨가 더운 데다가 습해=Hava hem sıcak hem de nemli
+이 집은 싼 데다가 양도 많아=Burası ucuz ve porsiyonlar da büyük

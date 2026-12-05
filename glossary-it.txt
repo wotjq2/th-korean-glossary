@@ -40793,3 +40793,9 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 엄마한테 보낸다는 게 친구한테 보냈어=Volevo mandarlo a mia mamma, ma l'ho mandato al mio amico
 잠깐 쉰다는 게 잠들어 버렸어=Volevo riposarmi un attimo, ma mi sono addormentato
 도와준다는 게 오히려 일을 망쳤어=Volevo aiutare, ma invece ho rovinato tutto
+
+# --- 대화 1141: 메신저 자주 쓰는 말 1021 (~ㄴ 데다가) (2026-12-05) ---
+그 사람은 착한 데다가 잘생겼어=È gentile e anche bello
+방이 좁은 데다가 너무 시끄러워=La stanza è piccola ed è anche troppo rumorosa
+날씨가 더운 데다가 습해=Il clima è caldo e anche umido
+이 집은 싼 데다가 양도 많아=Questo posto è economico e anche le porzioni sono grandi
