@@ -38800,3 +38800,12 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 브레이크에서 소리가 나요=Frenler ses çıkarıyor
 수리 얼마나 걸려요=Onarım ne kadar sürecek?
 배터리가 방전됐어요=Pil bitmiş
+
+# --- 대화 1332: 메신저 자주 쓰는 말 1212 (그다지) (2026-12-06) ---
+그다지 안 좋아해=o kadar sevmiyorum
+그다지 비싸지 않아=O kadar pahalı değil
+그다지 어렵지 않았어=O kadar da zor değildi
+그다지 배고프지 않아=O kadar aç değilim
+그 영화 그다지 재미없었어=O film o kadar da eğlenceli değildi
+그다지 멀지 않아요=O kadar uzak değil
+그다지 신경 안 써=o kadar da umurumda değil

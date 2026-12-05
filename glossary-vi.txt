@@ -62548,3 +62548,12 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 브레이크에서 소리가 나요=Phanh đang phát ra tiếng ồn
 수리 얼마나 걸려요=Việc sửa chữa sẽ mất bao lâu?
 배터리가 방전됐어요=Pin đã chết
+
+# --- 대화 1332: 메신저 자주 쓰는 말 1212 (그다지) (2026-12-06) ---
+그다지 안 좋아해=Tôi không thích nó nhiều lắm
+그다지 비싸지 않아=Nó không đắt đến thế
+그다지 어렵지 않았어=Nó không khó lắm
+그다지 배고프지 않아=Tôi không đói lắm
+그 영화 그다지 재미없었어=Bộ phim đó không vui chút nào
+그다지 멀지 않아요=Nó không xa đến thế
+그다지 신경 안 써=Tôi không quan tâm đến nó nhiều lắm
