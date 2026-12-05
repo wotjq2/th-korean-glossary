@@ -61980,3 +61980,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 그러게 조심하라고 했잖아=Thấy chưa, tôi đã bảo bạn phải cẩn thận
 그러게, 시간 진짜 빠르다=Đúng rồi thời gian trôi nhanh thật
 그러게 내 말 듣지=Lẽ ra bạn nên nghe tôi
+
+# --- 대화 1257: 메신저 자주 쓰는 말 1137 (한의원) (2026-12-06) ---
+한의원에 침 맞으러 가=Tôi đang đến phòng khám y học Hàn Quốc để châm cứu
+한약 지어 왔어=Tôi được kê đơn thuốc thảo dược tại phòng khám y học Hàn Quốc
+허리가 안 좋아서 침 맞았어=Lưng tôi bị đau nên tôi phải châm cứu
+한약은 하루에 몇 번 먹어요=Tôi nên dùng thuốc thảo dược này bao nhiêu lần một ngày?
+한의원 예약했어=Tôi đã đặt lịch hẹn tại phòng khám y học Hàn Quốc

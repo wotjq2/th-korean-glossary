@@ -59066,3 +59066,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 그러게 조심하라고 했잖아=Lihat, aku sudah bilang padamu untuk berhati-hati
 그러게, 시간 진짜 빠르다=Benar, waktu berjalan sangat cepat
 그러게 내 말 듣지=Anda seharusnya mendengarkan saya
+
+# --- 대화 1257: 메신저 자주 쓰는 말 1137 (한의원) (2026-12-06) ---
+한의원에 침 맞으러 가=Saya pergi ke klinik pengobatan Korea untuk mendapatkan akupunktur
+한약 지어 왔어=Saya mendapat resep obat herbal di klinik pengobatan Korea
+허리가 안 좋아서 침 맞았어=Punggung saya sakit, jadi saya menjalani akupunktur
+한약은 하루에 몇 번 먹어요=Berapa kali sehari saya harus minum obat herbal ini?
+한의원 예약했어=Saya membuat janji temu di klinik pengobatan Korea

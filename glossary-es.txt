@@ -68956,3 +68956,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 그러게, 나도 몰랐어=Cierto, yo tampoco lo sabía
 그러게 조심하라고 했잖아=Mira, te dije que tuvieras cuidado.
 그러게 내 말 듣지=Deberías haberme escuchado
+
+# --- 대화 1257: 메신저 자주 쓰는 말 1137 (한의원) (2026-12-06) ---
+한의원에 침 맞으러 가=Voy a una clínica de medicina coreana para recibir acupuntura.
+한약 지어 왔어=Me recetaron hierbas medicinales en una clínica de medicina coreana.
+허리가 안 좋아서 침 맞았어=Me dolía la espalda, así que me hice acupuntura.
+침 맞으면 아파=¿Duele recibir acupuntura?
+한약은 하루에 몇 번 먹어요=¿Cuántas veces al día debo tomar este medicamento a base de hierbas?
+한의원 예약했어=Reservé una cita en la clínica de medicina coreana.
