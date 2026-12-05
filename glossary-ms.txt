@@ -29435,3 +29435,10 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 잇몸에서 피가 나=Gusi saya berdarah
 치과 가기 무서워=Saya takut pergi ke doktor gigi
 교정하고 있어=Saya mendapat pendakap gigi
+
+# --- 대화 903: 메신저 자주 쓰는 말 783 (안경·눈) (2026-12-05) ---
+안경 새로 맞췄어=Saya mendapat cermin mata baru
+렌즈 사러 가야 돼=Saya perlu pergi membeli kanta sentuh
+안경 어디 뒀지=Di manakah saya meletakkan cermin mata saya?
+안경 벗으면 하나도 안 보여=Saya tidak dapat melihat apa-apa tanpa cermin mata saya
+라식 수술 받을까 해=Saya sedang berfikir untuk menjalani pembedahan mata laser

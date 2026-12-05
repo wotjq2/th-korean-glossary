@@ -41925,3 +41925,11 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 잇몸에서 피가 나=Moje dziąsła krwawią
 치과 가기 무서워=Boję się iść do dentysty
 교정하고 있어=Zakładam aparat ortodontyczny
+
+# --- 대화 903: 메신저 자주 쓰는 말 783 (안경·눈) (2026-12-05) ---
+시력이 떨어졌어=Mój wzrok się pogorszył
+안경 새로 맞췄어=Dostałem nowe okulary
+렌즈 사러 가야 돼=Muszę kupić soczewki kontaktowe
+안경 어디 뒀지=Gdzie położyłem okulary?
+안경 벗으면 하나도 안 보여=Bez okularów nic nie widzę
+라식 수술 받을까 해=Zastanawiam się nad laserową korekcją wzroku
