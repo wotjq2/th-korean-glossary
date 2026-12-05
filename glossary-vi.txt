@@ -60681,3 +60681,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 시간이 지나면 잊히기 마련이야=Mọi thứ mờ dần theo thời gian
 처음엔 다 어렵기 마련이야=Mọi thứ lúc đầu đều khó khăn
 비싼 건 다 이유가 있기 마련이야=Những thứ đắt tiền đều có lý do
+
+# --- 대화 1082: 메신저 자주 쓰는 말 962 (~ㄹ 게 뻔해) (2026-12-05) ---
+또 늦을 게 뻔해=Rõ ràng là họ sẽ lại trễ nữa
+물어봐도 모른다고 할 게 뻔해=Nếu bạn hỏi, rõ ràng họ sẽ nói rằng họ không biết.
+사면 후회할 게 뻔해=Rõ ràng là tôi sẽ hối hận nếu mua nó
+말해 봤자 안 들을 게 뻔해=Rõ ràng là họ sẽ không nghe ngay cả khi tôi nói với họ
+엄마한테 혼날 게 뻔해=Rõ ràng là tôi sẽ bị mẹ mắng

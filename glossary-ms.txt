@@ -30523,3 +30523,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 시간이 지나면 잊히기 마련이야=Perkara pudar dengan masa
 처음엔 다 어렵기 마련이야=Semuanya susah pada mulanya
 비싼 건 다 이유가 있기 마련이야=Benda mahal mahal ada sebab
+
+# --- 대화 1082: 메신저 자주 쓰는 말 962 (~ㄹ 게 뻔해) (2026-12-05) ---
+또 늦을 게 뻔해=Mereka pasti akan terlambat lagi
+물어봐도 모른다고 할 게 뻔해=Jika anda bertanya, mereka pasti akan mengatakan mereka tidak tahu
+사면 후회할 게 뻔해=Saya pasti akan menyesal jika saya membelinya
+말해 봤자 안 들을 게 뻔해=Jelas sekali mereka tidak akan mendengar walaupun saya memberitahu mereka
+엄마한테 혼날 게 뻔해=Saya pasti akan dimarahi oleh Ibu

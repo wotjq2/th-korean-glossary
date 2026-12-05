@@ -36935,3 +36935,8 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 시간이 지나면 잊히기 마련이야=Zamanla bazı şeyler kaybolur
 처음엔 다 어렵기 마련이야=İlk başta her şey zordur
 비싼 건 다 이유가 있기 마련이야=Pahalı şeylerin bir sebepten dolayı pahalı olması
+
+# --- 대화 1082: 메신저 자주 쓰는 말 962 (~ㄹ 게 뻔해) (2026-12-05) ---
+물어봐도 모른다고 할 게 뻔해=Sorsan belli ki bilmediklerini söyleyecekler
+사면 후회할 게 뻔해=Alırsam kesinlikle pişman olurum
+엄마한테 혼날 게 뻔해=Belli ki annem tarafından azarlanacağım

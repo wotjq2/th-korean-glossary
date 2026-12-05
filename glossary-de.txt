@@ -44257,3 +44257,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 시간이 지나면 잊히기 마련이야=Die Dinge verblassen mit der Zeit
 처음엔 다 어렵기 마련이야=Am Anfang ist alles schwer
 비싼 건 다 이유가 있기 마련이야=Teure Dinge sind nicht ohne Grund teuer
+
+# --- 대화 1082: 메신저 자주 쓰는 말 962 (~ㄹ 게 뻔해) (2026-12-05) ---
+또 늦을 게 뻔해=Sie werden offensichtlich wieder zu spät kommen
+물어봐도 모른다고 할 게 뻔해=Wenn Sie fragen, werden sie natürlich sagen, dass sie es nicht wissen
+사면 후회할 게 뻔해=Ich werde es natürlich bereuen, wenn ich es kaufe
+엄마한테 혼날 게 뻔해=Natürlich werde ich von Mama ausgeschimpft werden
