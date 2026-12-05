@@ -60675,3 +60675,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 여기서 계속 살 생각이야=Bạn có dự định tiếp tục sống ở đây không?
 회사 그만둘 생각은 없어=Tôi không có ý định nghỉ việc
 뭐 먹을 생각이야=Bạn dự định ăn gì?
+
+# --- 대화 1081: 메신저 자주 쓰는 말 961 (~기 마련이야) (2026-12-05) ---
+누구나 실수하기 마련이야=Mọi người đều mắc sai lầm
+시간이 지나면 잊히기 마련이야=Mọi thứ mờ dần theo thời gian
+처음엔 다 어렵기 마련이야=Mọi thứ lúc đầu đều khó khăn
+비싼 건 다 이유가 있기 마련이야=Những thứ đắt tiền đều có lý do
