@@ -72396,3 +72396,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 한국에 다시 가게 됐어=I get to go back to Korea
 출장 가게 됐어=I have to go on a business trip
 그렇게 알게 됐어=That's how I found out
+
+# --- 대화 923: 메신저 자주 쓰는 말 803 (휴대폰) (2026-12-05) ---
+배터리 거의 없어=My battery is almost dead
+휴대폰 바꿨어=I got a new phone
+폰이 자꾸 꺼져=My phone keeps turning off
+문자 확인해 봐=Check your text messages

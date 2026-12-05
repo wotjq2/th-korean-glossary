@@ -41287,3 +41287,8 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 같이 가게 됐어=Acontece que iremos juntos
 한국에 다시 가게 됐어=Eu posso voltar para a Coreia
 출장 가게 됐어=Eu tenho que fazer uma viagem de negócios
+
+# --- 대화 923: 메신저 자주 쓰는 말 803 (휴대폰) (2026-12-05) ---
+배터리 거의 없어=Minha bateria está quase acabando
+폰이 자꾸 꺼져=Meu telefone continua desligando
+문자 확인해 봐=Verifique suas mensagens de texto

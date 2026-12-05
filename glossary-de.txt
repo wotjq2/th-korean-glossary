@@ -43297,3 +43297,9 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 태국에서 일하게 됐어=Am Ende bekam ich einen Job in Thailand
 한국에 다시 가게 됐어=Ich darf nach Korea zurückkehren
 출장 가게 됐어=Ich muss eine Geschäftsreise machen
+
+# --- 대화 923: 메신저 자주 쓰는 말 803 (휴대폰) (2026-12-05) ---
+배터리 거의 없어=Meine Batterie ist fast leer
+휴대폰 바꿨어=Ich habe ein neues Telefon bekommen
+폰이 자꾸 꺼져=Mein Telefon schaltet sich ständig aus
+문자 확인해 봐=Überprüfen Sie Ihre Textnachrichten

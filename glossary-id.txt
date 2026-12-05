@@ -56817,3 +56817,9 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 한국에 다시 가게 됐어=Aku harus kembali ke Korea
 출장 가게 됐어=Saya harus melakukan perjalanan bisnis
 그렇게 알게 됐어=Begitulah cara saya mengetahuinya
+
+# --- 대화 923: 메신저 자주 쓰는 말 803 (휴대폰) (2026-12-05) ---
+배터리 거의 없어=Baterai saya hampir habis
+휴대폰 바꿨어=Saya mendapat telepon baru
+폰이 자꾸 꺼져=Ponselku terus mati
+문자 확인해 봐=Periksa pesan teks Anda

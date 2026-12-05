@@ -29563,3 +29563,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 한국에 다시 가게 됐어=Saya akan pulang ke Korea
 출장 가게 됐어=Saya perlu pergi dalam perjalanan perniagaan
 그렇게 알게 됐어=Itulah cara saya mengetahui
+
+# --- 대화 923: 메신저 자주 쓰는 말 803 (휴대폰) (2026-12-05) ---
+배터리 거의 없어=Bateri saya hampir mati
+휴대폰 바꿨어=Saya mendapat telefon baru
+폰이 자꾸 꺼져=Telefon saya terus dimatikan
+문자 확인해 봐=Semak mesej teks anda

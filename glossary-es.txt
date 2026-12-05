@@ -66686,3 +66686,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 한국에 다시 가게 됐어=Puedo volver a Corea
 출장 가게 됐어=tengo que irme de viaje de negocios
 그렇게 알게 됐어=Así fue como me enteré
+
+# --- 대화 923: 메신저 자주 쓰는 말 803 (휴대폰) (2026-12-05) ---
+배터리 거의 없어=Mi bateria esta casi agotada
+폰이 자꾸 꺼져=Mi teléfono sigue apagándose
+문자 확인해 봐=Revisa tus mensajes de texto
