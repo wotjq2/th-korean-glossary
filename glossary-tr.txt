@@ -35025,3 +35025,14 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 인쇄 좀 해 줄래=Bunu benim için yazdırabilir misin?
 저장 안 하고 꺼 버렸어=Kaydetmeden kapattım
 용량이 너무 커서 안 보내져=Dosya gönderilemeyecek kadar büyük
+
+# --- 대화 796: 메신저 자주 쓰는 말 676 (날씨 ③) (2026-12-05) ---
+요즘 일교차가 커=Bu günlerde gece ile gündüz arasındaki sıcaklık farkı büyük
+체감 온도는 영하래=Donma noktasının altındaymış gibi hissettirdiğini söylüyorlar
+폭염 주의보 내렸대=Sıcak hava dalgası uyarısı olduğunu söylüyorlar
+장마 시작했대=Yağmur sezonunun başladığını söylüyorlar
+태풍 온대=Tayfun geliyor diyorlar
+첫눈 왔어=Yılın ilk karı düştü
+눈이 많이 쌓였어=Çok kar birikti
+길이 꽁꽁 얼었어=Yollar donmuş
+황사 때문에 하늘이 뿌예=Sarı toz yüzünden gökyüzü puslu

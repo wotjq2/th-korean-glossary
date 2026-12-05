@@ -41096,3 +41096,13 @@ TMI인데=To więcej, niż musisz wiedzieć, ale
 인쇄 좀 해 줄래=Możesz mi to wydrukować?
 저장 안 하고 꺼 버렸어=Wyłączyłem bez zapisywania
 용량이 너무 커서 안 보내져=Plik jest za duży, aby go wysłać
+
+# --- 대화 796: 메신저 자주 쓰는 말 676 (날씨 ③) (2026-12-05) ---
+요즘 일교차가 커=Różnica temperatur między dniem i nocą jest obecnie duża
+체감 온도는 영하래=Mówią, że odczuwa się temperaturę poniżej zera
+폭염 주의보 내렸대=Mówią, że jest ostrzeżenie przed falą upałów
+장마 시작했대=Mówią, że zaczęła się pora deszczowa
+태풍 온대=Mówią, że nadchodzi tajfun
+첫눈 왔어=Spadł pierwszy śnieg w tym roku
+눈이 많이 쌓였어=Nazbierało się dużo śniegu
+황사 때문에 하늘이 뿌예=Niebo jest zamglone z powodu żółtego pyłu
