@@ -67924,3 +67924,12 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 제가 먼저 왔는데요=J'étais ici en premier
 주문한 게 아직 안 나왔는데요=Ma commande n'est pas encore sortie
 이거 제 건데요=C'est le mien
+
+# --- 대화 1126: 메신저 자주 쓰는 말 1006 (미세먼지) (2026-12-05) ---
+오늘 미세먼지 심하다=La qualité de l'air est vraiment mauvaise aujourd'hui
+마스크 꼭 쓰고 나가=Assurez-vous de porter un masque lorsque vous sortez
+공기청정기 틀어=Allumez le purificateur d'air
+하늘이 뿌옇다=Le ciel est brumeux
+오늘은 공기가 좋네=L'air est pur aujourd'hui
+미세먼지 때문에 밖에 못 나가겠어=Je ne peux pas sortir à cause de la pollution de l'air
+눈이 따가워=Mes yeux piquent
