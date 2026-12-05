@@ -44586,3 +44586,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 슬쩍 봤어=Rzuciłem okiem
 슬쩍 물어봐 줘=Proszę, mimochodem, zapytaj o to tę osobę w moim imieniu
 살짝 늦을 것 같아=Myślę, że się trochę spóźnię
+
+# --- 대화 1293: 메신저 자주 쓰는 말 1173 (꼼짝) (2026-12-06) ---
+하루 종일 꼼짝도 안 했어=Nie ruszałem się przez cały dzień
+차가 막혀서 꼼짝도 못 해=Ruch jest tak duży, że w ogóle nie możemy się ruszyć
+너무 아파서 꼼짝도 못 하겠어=Boli tak bardzo, że nie mogę się ruszyć
+눈 때문에 집에서 꼼짝 못 했어=Z powodu śniegu utknąłem w domu
+꼼짝 말고 거기 있어=Zostań tam i nie ruszaj się

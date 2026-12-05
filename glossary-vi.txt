@@ -62251,3 +62251,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 슬쩍 봤어=Tôi nhìn nhanh
 슬쩍 물어봐 줘=Hãy tình cờ hỏi người đó về điều đó giúp tôi
 살짝 늦을 것 같아=Tôi nghĩ tôi sẽ đến muộn một chút
+
+# --- 대화 1293: 메신저 자주 쓰는 말 1173 (꼼짝) (2026-12-06) ---
+하루 종일 꼼짝도 안 했어=Tôi đã không di chuyển cả ngày
+차가 막혀서 꼼짝도 못 해=Giao thông tệ đến mức chúng tôi không thể di chuyển chút nào
+너무 아파서 꼼짝도 못 하겠어=Đau đến nỗi tôi không thể cử động được
+눈 때문에 집에서 꼼짝 못 했어=Vì tuyết nên tôi bị kẹt ở nhà
+꼼짝 말고 거기 있어=Ở yên đó và không di chuyển

@@ -41932,3 +41932,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 문을 살짝 열었어=Ho aperto leggermente la porta
 슬쩍 봤어=Ho dato una rapida occhiata
 살짝 늦을 것 같아=Penso che arriverò un po' in ritardo
+
+# --- 대화 1293: 메신저 자주 쓰는 말 1173 (꼼짝) (2026-12-06) ---
+하루 종일 꼼짝도 안 했어=Non mi sono mosso tutto il giorno
+차가 막혀서 꼼짝도 못 해=Il traffico è così intenso che non possiamo muoverci affatto
+너무 아파서 꼼짝도 못 하겠어=Fa così male che non riesco a muovermi
+눈 때문에 집에서 꼼짝 못 했어=A causa della neve sono rimasto chiuso in casa
+꼼짝 말고 거기 있어=Rimani lì e non muoverti
