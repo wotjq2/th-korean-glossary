@@ -60290,3 +60290,8 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 어렸을 때 이거 자주 먹었어=Hồi nhỏ tôi hay ăn món này lắm
 어렸을 때 사진 보여 줄게=Tôi sẽ cho bạn xem những bức ảnh thời thơ ấu của tôi
 어렸을 때는 몰랐어=Ngày còn bé tôi đã không nhận ra điều đó
+
+# --- 대화 1018: 메신저 자주 쓰는 말 898 (부탁 ②) (2026-12-05) ---
+부탁 하나만 들어줄래=Bạn có thể giúp tôi một việc được không?
+시간 될 때 해 줘=Làm điều đó bất cứ khi nào bạn có thời gian
+사진 좀 보내 줄래=Bạn có thể gửi cho tôi những bức ảnh được không?
