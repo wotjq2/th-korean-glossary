@@ -44999,3 +44999,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 약을 꼭 먹지 않으면 안 돼요=Sie müssen Ihre Medikamente einnehmen
 이번엔 가지 않으면 안 될 것 같아=Ich glaube, ich muss dieses Mal wirklich gehen
 돈을 아끼지 않으면 안 돼=Wir müssen Geld sparen
+
+# --- 대화 1181: 메신저 자주 쓰는 말 1061 (틀림없어) (2026-12-06) ---
+그 사람이 범인이 틀림없어=Diese Person muss der Täter sein
+내일 비 오는 게 틀림없어=Morgen wird es auf jeden Fall regnen
+여기가 틀림없어=Das muss der Ort sein
+걔가 거짓말한 게 틀림없어=Diese Person muss gelogen haben
+이건 엄마 솜씨가 틀림없어=Das muss Mamas Küche sein

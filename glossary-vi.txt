@@ -61415,3 +61415,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 약을 꼭 먹지 않으면 안 돼요=Bạn phải uống thuốc
 이번엔 가지 않으면 안 될 것 같아=Tôi nghĩ lần này tôi thực sự phải đi
 돈을 아끼지 않으면 안 돼=Chúng ta phải tiết kiệm tiền
+
+# --- 대화 1181: 메신저 자주 쓰는 말 1061 (틀림없어) (2026-12-06) ---
+그 사람이 범인이 틀림없어=Người đó chắc chắn là thủ phạm
+내일 비 오는 게 틀림없어=Chắc chắn ngày mai trời sẽ mưa
+여기가 틀림없어=Đây chắc hẳn là nơi
+걔가 거짓말한 게 틀림없어=Chắc chắn người đó đã nói dối
+이건 엄마 솜씨가 틀림없어=Chắc đây là món mẹ nấu
