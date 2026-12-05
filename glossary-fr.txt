@@ -66829,3 +66829,11 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 설날에 고향 가=Allez-vous dans votre ville natale pour le Nouvel An ?
 차례 지내야 돼=Nous devons organiser les rites commémoratifs ancestraux
 친척들 다 모였어=Tous les proches se sont réunis
+
+# --- 대화 958: 메신저 자주 쓰는 말 838 (~ㄹ지도 몰라) (2026-12-05) ---
+비가 올지도 몰라=Il pourrait pleuvoir
+벌써 갔을지도 몰라=Ils sont peut-être déjà partis
+문 닫았을지도 몰라=Il est peut-être déjà fermé
+못 갈지도 몰라=Je ne pourrai peut-être pas y aller
+네 말이 맞을지도 몰라=Tu as peut-être raison
+다음 달에 한국 갈지도 몰라=Je pourrais aller en Corée le mois prochain

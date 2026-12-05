@@ -29772,3 +29772,11 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 용돈 받았어=Saya mendapat sedikit wang saku
 차례 지내야 돼=Kita perlu mengadakan upacara peringatan nenek moyang
 친척들 다 모였어=Semua saudara mara berkumpul
+
+# --- 대화 958: 메신저 자주 쓰는 말 838 (~ㄹ지도 몰라) (2026-12-05) ---
+비가 올지도 몰라=Mungkin hujan
+벌써 갔을지도 몰라=Mereka mungkin sudah pergi
+문 닫았을지도 몰라=Ia mungkin sudah ditutup
+못 갈지도 몰라=Saya mungkin tidak dapat pergi
+네 말이 맞을지도 몰라=Anda mungkin betul
+다음 달에 한국 갈지도 몰라=Saya mungkin pergi ke Korea bulan depan

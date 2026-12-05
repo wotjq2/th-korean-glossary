@@ -25534,3 +25534,10 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 설날에 고향 가=Pupunta ka ba sa iyong bayan para sa Bagong Taon?
 차례 지내야 돼=Kailangan nating isagawa ang ancestral memorial rites
 친척들 다 모였어=Nagsama-sama ang lahat ng mga kamag-anak
+
+# --- 대화 958: 메신저 자주 쓰는 말 838 (~ㄹ지도 몰라) (2026-12-05) ---
+비가 올지도 몰라=Baka umulan
+벌써 갔을지도 몰라=Baka nakaalis na sila
+못 갈지도 몰라=Baka hindi ako makapunta
+네 말이 맞을지도 몰라=Baka tama ka
+다음 달에 한국 갈지도 몰라=Baka pumunta ako ng Korea next month

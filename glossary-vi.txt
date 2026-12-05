@@ -59936,3 +59936,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 설날에 고향 가=Bạn có về quê ăn Tết không?
 용돈 받았어=Tôi có một ít tiền tiêu vặt
 차례 지내야 돼=Chúng ta phải tổ chức nghi thức tưởng nhớ tổ tiên
+
+# --- 대화 958: 메신저 자주 쓰는 말 838 (~ㄹ지도 몰라) (2026-12-05) ---
+비가 올지도 몰라=Trời có thể mưa
+문 닫았을지도 몰라=Có thể nó đã đóng cửa rồi
+못 갈지도 몰라=Có thể tôi không đi được
+네 말이 맞을지도 몰라=Bạn có thể đúng
+다음 달에 한국 갈지도 몰라=Tôi có thể đi Hàn Quốc vào tháng tới

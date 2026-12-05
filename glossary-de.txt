@@ -43508,3 +43508,11 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 용돈 받았어=Ich habe etwas Taschengeld bekommen
 차례 지내야 돼=Wir müssen die Ahnengedenkriten abhalten
 친척들 다 모였어=Alle Verwandten kamen zusammen
+
+# --- 대화 958: 메신저 자주 쓰는 말 838 (~ㄹ지도 몰라) (2026-12-05) ---
+비가 올지도 몰라=Es könnte regnen
+벌써 갔을지도 몰라=Möglicherweise sind sie bereits gegangen
+문 닫았을지도 몰라=Möglicherweise ist es bereits geschlossen
+못 갈지도 몰라=Ich kann vielleicht nicht gehen
+네 말이 맞을지도 몰라=Vielleicht hast du recht
+다음 달에 한국 갈지도 몰라=Vielleicht fliege ich nächsten Monat nach Korea
