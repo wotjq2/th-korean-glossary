@@ -56203,3 +56203,11 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 가게 문 닫혀 있던데=Toko itu tutup
 이름이 적혀 있어=Namanya tertulis di sana
 아직 살아 있어=Itu masih hidup
+
+# --- 대화 836: 메신저 자주 쓰는 말 716 (~아/어졌어) (2026-12-05) ---
+날씨가 따뜻해졌어=Cuaca menjadi lebih hangat
+많이 예뻐졌다=Kamu menjadi jauh lebih cantik
+갑자기 추워졌어=Tiba-tiba menjadi dingin
+우리 많이 가까워졌다=Kami menjadi lebih dekat
+얼굴이 좋아졌네=Anda terlihat lebih sehat
+물가가 너무 비싸졌어=Harga sudah naik sedemikian rupa

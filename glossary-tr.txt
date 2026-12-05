@@ -35367,3 +35367,13 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 창문이 닫혀 있어=Pencere kapalı
 가게 문 닫혀 있던데=Dükkan kapatıldı
 아직 살아 있어=Hala hayatta
+
+# --- 대화 836: 메신저 자주 쓰는 말 716 (~아/어졌어) (2026-12-05) ---
+날씨가 따뜻해졌어=Havalar ısındı
+많이 예뻐졌다=Çok daha güzelleşmişsin
+한국어 실력이 좋아졌어=Koreceniz daha iyi hale geldi
+갑자기 추워졌어=Aniden soğudu
+벌써 어두워졌네=Zaten karanlık
+우리 많이 가까워졌다=Çok daha yakınlaştık
+얼굴이 좋아졌네=Daha sağlıklı görünüyorsun
+물가가 너무 비싸졌어=Fiyatlar çok arttı

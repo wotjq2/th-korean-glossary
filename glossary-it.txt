@@ -38757,3 +38757,13 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 가게 문 닫혀 있던데=Il negozio era chiuso
 이름이 적혀 있어=Il nome è scritto sopra
 아직 살아 있어=È ancora vivo
+
+# --- 대화 836: 메신저 자주 쓰는 말 716 (~아/어졌어) (2026-12-05) ---
+날씨가 따뜻해졌어=Il tempo è diventato più caldo
+많이 예뻐졌다=Sei diventata molto più carina
+한국어 실력이 좋아졌어=Il tuo coreano è migliorato
+갑자기 추워졌어=All'improvviso è diventato freddo
+벌써 어두워졌네=È già buio
+우리 많이 가까워졌다=Siamo diventati molto più vicini
+얼굴이 좋아졌네=Sembri più sano
+물가가 너무 비싸졌어=I prezzi sono aumentati così tanto
