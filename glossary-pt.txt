@@ -41683,3 +41683,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 물이 진짜 맑다=A água é realmente clara
 깊은 데 가지 마=Não entre em águas profundas
 모래가 뜨거워=A areia está quente
+
+# --- 대화 990: 메신저 자주 쓰는 말 870 (캠핑) (2026-12-05) ---
+텐트 치자=Vamos montar a barraca
+불 피우자=Vamos fazer uma fogueira
+고기 구울까=Vamos grelhar um pouco de carne?
+밤에 추울 거야=Estará frio à noite
+침낭 챙겼어=Você trouxe seu saco de dormir?

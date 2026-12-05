@@ -57204,3 +57204,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 물이 진짜 맑다=Airnya sangat jernih
 깊은 데 가지 마=Jangan masuk ke perairan yang dalam
 모래가 뜨거워=Pasirnya panas
+
+# --- 대화 990: 메신저 자주 쓰는 말 870 (캠핑) (2026-12-05) ---
+텐트 치자=Mari kita dirikan tendanya
+불 피우자=Mari kita membuat api unggun
+밤에 추울 거야=Ini akan menjadi dingin di malam hari
+침낭 챙겼어=Apakah kamu membawa kantong tidurmu?
