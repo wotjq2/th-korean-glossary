@@ -37395,3 +37395,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 그게 내 잘못이라는 거야=Bunun benim hatam olduğunu mu söylüyorsun?
 결국 안 된다는 거네=Yani sonunda bunun mümkün olmadığını söylüyorsun
 다 먹었다는 거야=Hepsini yediğini mi söylüyorsun?
+
+# --- 대화 1144: 메신저 자주 쓰는 말 1024 (~게 생겼어) (2026-12-05) ---
+이러다 지각하게 생겼어=Bu gidişle geç kalacağım
+다 굶게 생겼어=Hepimiz aç kalacağız
+비 때문에 여행 망치게 생겼어=Yağmur yüzünden yolculuk mahvolacak
+이번 달 월세 못 내게 생겼어=Bu ay kirayı ödeyemeyebilirim
+혼자 다 하게 생겼네=Görünüşe göre her şeyi tek başıma yapmak zorunda kalacağım
