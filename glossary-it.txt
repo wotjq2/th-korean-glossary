@@ -38229,3 +38229,12 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 언제까지 기다려야 돼=Quanto tempo devo aspettare?
 될 때까지 해 볼 거야=Continuerò a provare finché non funzionerà
 연락 올 때까지 기다려 보자=Aspettiamo finché non si mettono in contatto
+
+# --- 대화 777: 메신저 자주 쓰는 말 657 (~기 십상이야·~는 수가 있어) (2026-12-05) ---
+서두르면 실수하기 십상이야=Se hai fretta, probabilmente commetterai degli errori
+밤새우면 지각하기 십상이야=Se non dormi affatto stanotte, probabilmente farai tardi
+그러다 다치는 수가 있어=Potresti farti male facendolo
+늦으면 못 들어가는 수가 있어=Se arrivi in ritardo, potresti non essere lasciato entrare
+그렇게 믿다가는 큰코다쳐=Se ti fidi di loro in quel modo, te ne pentirai molto
+방심하면 지기 쉬워=Se abbassi la guardia, puoi perdere facilmente
+잘못하면 돈만 날린다=Se va storto, perderai solo soldi

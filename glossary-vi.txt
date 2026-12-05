@@ -58616,3 +58616,11 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 언제까지 기다려야 돼=Tôi phải đợi bao lâu?
 될 때까지 해 볼 거야=Tôi sẽ tiếp tục cố gắng cho đến khi nó thành công
 연락 올 때까지 기다려 보자=Hãy đợi cho đến khi họ liên lạc được
+
+# --- 대화 777: 메신저 자주 쓰는 말 657 (~기 십상이야·~는 수가 있어) (2026-12-05) ---
+서두르면 실수하기 십상이야=Nếu vội vàng, có thể bạn sẽ mắc sai lầm
+그러다 다치는 수가 있어=Bạn có thể bị tổn thương khi làm điều đó
+늦으면 못 들어가는 수가 있어=Nếu bạn đến muộn, bạn có thể không được vào
+그렇게 믿다가는 큰코다쳐=Nếu bạn tin tưởng họ như thế, bạn sẽ hối hận nặng nề
+방심하면 지기 쉬워=Nếu bạn mất cảnh giác, bạn có thể dễ dàng bị mất
+잘못하면 돈만 날린다=Nếu sai thì bạn sẽ mất tiền
