@@ -69813,3 +69813,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 페널티킥이다=¡Es un tiro penal!
 우리 팀이 졌어=Nuestro equipo perdió
 주말에 같이 공 차자=Juguemos al fútbol juntos este fin de semana.
+
+# --- 대화 1368: 메신저 자주 쓰는 말 1248 (농구) (2026-12-06) ---
+농구 한 게임 할래=¿Quieres jugar un partido de baloncesto?
+패스해=¡Pásame la pelota!
+키가 커서 농구 잘하겠다=Eres alto, entonces debes ser bueno en el baloncesto.
+덩크 할 수 있어=¿Puedes encestar?

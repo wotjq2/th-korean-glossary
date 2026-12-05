@@ -69771,3 +69771,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 페널티킥이다=C'est un penalty !
 우리 팀이 졌어=Notre équipe a perdu
 주말에 같이 공 차자=Jouons au football ensemble ce week-end
+
+# --- 대화 1368: 메신저 자주 쓰는 말 1248 (농구) (2026-12-06) ---
+농구 한 게임 할래=Voulez-vous jouer à un match de basket-ball?
+슛 진짜 잘 쏜다=Tu es vraiment doué pour tirer des paniers
+패스해=Passe-moi le ballon !
+키가 커서 농구 잘하겠다=Tu es grand, donc tu dois être bon au basket
+덩크 할 수 있어=Pouvez-vous tremper ?
+3점 슛 들어갔다=Le tir à trois points est entré !

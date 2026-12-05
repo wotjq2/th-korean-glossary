@@ -62831,3 +62831,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 페널티킥이다=Đó là một quả đá phạt đền!
 우리 팀이 졌어=Đội của chúng tôi đã thua
 주말에 같이 공 차자=Cuối tuần này chúng ta cùng nhau chơi bóng đá nhé
+
+# --- 대화 1368: 메신저 자주 쓰는 말 1248 (농구) (2026-12-06) ---
+농구 한 게임 할래=Bạn có muốn chơi một trận bóng rổ không?
+슛 진짜 잘 쏜다=Bạn bắn rổ giỏi thật
+키가 커서 농구 잘하겠다=Bạn cao nên chắc chắn bạn chơi bóng rổ giỏi
+덩크 할 수 있어=Bạn có thể ngâm mình không?
+3점 슛 들어갔다=Cú sút ba điểm đã thành công!

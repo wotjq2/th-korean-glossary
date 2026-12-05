@@ -45172,3 +45172,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 페널티킥이다=To jest rzut karny!
 우리 팀이 졌어=Nasz zespół przegrał
 주말에 같이 공 차자=W ten weekend zagrajmy razem w piłkę nożną
+
+# --- 대화 1368: 메신저 자주 쓰는 말 1248 (농구) (2026-12-06) ---
+농구 한 게임 할래=Czy chcesz zagrać w koszykówkę?
+패스해=Podaj mi piłkę!
+키가 커서 농구 잘하겠다=Jesteś wysoki, więc musisz być dobry w koszykówkę
+덩크 할 수 있어=Umiesz wsadzać?
+3점 슛 들어갔다=Rzut za trzy punkty wpadł!

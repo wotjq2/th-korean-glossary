@@ -75602,3 +75602,11 @@ PC방 가자=Let's go play games at the internet cafe
 페널티킥이다=It is a penalty kick!
 우리 팀이 졌어=Our team lost
 주말에 같이 공 차자=Let's play soccer together this weekend
+
+# --- 대화 1368: 메신저 자주 쓰는 말 1248 (농구) (2026-12-06) ---
+농구 한 게임 할래=Do you want to play a game of basketball?
+슛 진짜 잘 쏜다=You are really good at shooting baskets
+패스해=Pass me the ball!
+키가 커서 농구 잘하겠다=You are tall, so you must be good at basketball
+덩크 할 수 있어=Can you dunk?
+3점 슛 들어갔다=The three-point shot went in!

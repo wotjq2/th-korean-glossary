@@ -59926,3 +59926,9 @@ PC방 가자=Ayo main game di warnet
 페널티킥이다=Itu adalah tendangan penalti!
 우리 팀이 졌어=Tim kami kalah
 주말에 같이 공 차자=Mari kita bermain sepak bola bersama akhir pekan ini
+
+# --- 대화 1368: 메신저 자주 쓰는 말 1248 (농구) (2026-12-06) ---
+농구 한 게임 할래=Apakah Anda ingin bermain bola basket?
+키가 커서 농구 잘하겠다=Kamu tinggi, jadi kamu pasti pandai bermain basket
+덩크 할 수 있어=Bisakah kamu melakukan dunk?
+3점 슛 들어갔다=Tembakan tiga angka masuk!
