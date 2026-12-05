@@ -43250,3 +43250,11 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 급하게 나오는 바람에 지갑을 두고 왔어=Ich habe mein Portemonnaie zurückgelassen, weil ich es eilig hatte
 배터리가 나가는 바람에 연락을 못 했어=Ich konnte Sie nicht kontaktieren, weil meine Batterie leer war
 감기에 걸리는 바람에 일주일 쉬었어=Da ich mich erkältet hatte, nahm ich mir eine Woche frei
+
+# --- 대화 915: 메신저 자주 쓰는 말 795 (~ㄹ 뻔했어) (2026-12-05) ---
+길을 잃을 뻔했어=Ich hätte mich fast verlaufen
+차에 치일 뻔했어=Ich wurde fast von einem Auto angefahren
+지각할 뻔했어=Ich war fast zu spät
+떨어뜨릴 뻔했어=Ich hätte es fast fallen lassen
+잠들 뻔했어=Ich bin fast eingeschlafen
+놓칠 뻔했어=Ich hätte es fast verpasst

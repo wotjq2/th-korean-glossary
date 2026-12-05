@@ -66638,3 +66638,11 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 급하게 나오는 바람에 지갑을 두고 왔어=Dejé mi billetera porque salí con prisa
 배터리가 나가는 바람에 연락을 못 했어=No pude comunicarme con ustedes porque se me agotó la batería.
 감기에 걸리는 바람에 일주일 쉬었어=Me resfrié, así que me tomé una semana libre.
+
+# --- 대화 915: 메신저 자주 쓰는 말 795 (~ㄹ 뻔했어) (2026-12-05) ---
+길을 잃을 뻔했어=casi me pierdo
+차에 치일 뻔했어=Casi me atropella un auto
+지각할 뻔했어=casi llego tarde
+떨어뜨릴 뻔했어=casi lo dejo caer
+잠들 뻔했어=casi me quedo dormido
+놓칠 뻔했어=casi me lo pierdo

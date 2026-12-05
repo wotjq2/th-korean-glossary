@@ -66573,3 +66573,10 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 급하게 나오는 바람에 지갑을 두고 왔어=J'ai laissé mon portefeuille derrière moi parce que je suis parti précipitamment
 배터리가 나가는 바람에 연락을 못 했어=Je n'ai pas pu te contacter car ma batterie est morte
 감기에 걸리는 바람에 일주일 쉬었어=J'ai attrapé froid, alors j'ai pris une semaine de congé
+
+# --- 대화 915: 메신저 자주 쓰는 말 795 (~ㄹ 뻔했어) (2026-12-05) ---
+길을 잃을 뻔했어=J'ai failli me perdre
+차에 치일 뻔했어=J'ai failli me faire renverser par une voiture
+지각할 뻔했어=j'étais presque en retard
+잠들 뻔했어=Je me suis presque endormi
+놓칠 뻔했어=J'ai failli le rater
