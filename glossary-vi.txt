@@ -59709,3 +59709,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 나 아니라니까=Tôi đã nói với bạn đó không phải là tôi
 싫다니까=Tôi đã nói không
 다 먹었다니까=Tôi đã nói với bạn là tôi đã ăn hết rồi
+
+# --- 대화 919: 메신저 자주 쓰는 말 799 (~는 척하다) (2026-12-05) ---
+괜찮은 척하지 마=Đừng giả vờ như bạn ổn
+바쁜 척하지 마=Đừng giả vờ bận rộn nữa
+아는 척했어=Tôi giả vờ biết

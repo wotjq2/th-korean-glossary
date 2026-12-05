@@ -66662,3 +66662,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 나 아니라니까=Te dije que no era yo
 싫다니까=dije que no
 다 먹었다니까=Te dije que me lo comí todo
+
+# --- 대화 919: 메신저 자주 쓰는 말 799 (~는 척하다) (2026-12-05) ---
+괜찮은 척하지 마=No finjas que estás bien
+바쁜 척하지 마=Deja de fingir que estás ocupado
+아는 척했어=fingí saber

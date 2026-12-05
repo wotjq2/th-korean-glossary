@@ -39354,3 +39354,8 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 나 아니라니까=Te l'avevo detto che non ero io
 싫다니까=Ho detto di no
 다 먹었다니까=Te l'avevo detto che l'ho mangiato tutto
+
+# --- 대화 919: 메신저 자주 쓰는 말 799 (~는 척하다) (2026-12-05) ---
+괜찮은 척하지 마=Non fingere che stai bene
+바쁜 척하지 마=Smettila di fingere di essere occupato
+아는 척했어=Ho finto di saperlo

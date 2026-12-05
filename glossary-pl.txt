@@ -42030,3 +42030,8 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 나 아니라니까=Mówiłem ci, że to nie byłem ja
 싫다니까=Powiedziałem nie
 다 먹었다니까=Mówiłem ci, że zjadłem wszystko
+
+# --- 대화 919: 메신저 자주 쓰는 말 799 (~는 척하다) (2026-12-05) ---
+괜찮은 척하지 마=Nie udawaj, że wszystko w porządku
+바쁜 척하지 마=Przestań udawać, że jesteś zajęty
+아는 척했어=Udawałem, że wiem

@@ -43275,3 +43275,7 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 나 아니라니까=Ich habe dir gesagt, dass ich es nicht war
 싫다니까=Ich sagte nein
 다 먹었다니까=Ich habe dir gesagt, dass ich alles gegessen habe
+
+# --- 대화 919: 메신저 자주 쓰는 말 799 (~는 척하다) (2026-12-05) ---
+괜찮은 척하지 마=Tu nicht so, als ob es dir gut geht
+바쁜 척하지 마=Hören Sie auf, so zu tun, als wären Sie beschäftigt

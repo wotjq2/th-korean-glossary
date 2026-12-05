@@ -56792,3 +56792,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 이미 했다니까=Sudah kubilang aku sudah melakukannya
 싫다니까=Saya bilang tidak
 다 먹었다니까=Sudah kubilang aku memakan semuanya
+
+# --- 대화 919: 메신저 자주 쓰는 말 799 (~는 척하다) (2026-12-05) ---
+괜찮은 척하지 마=Jangan berpura-pura kamu baik-baik saja
+바쁜 척하지 마=Berhentilah berpura-pura sibuk
+아는 척했어=Aku pura-pura tahu

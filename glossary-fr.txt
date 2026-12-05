@@ -66597,3 +66597,8 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 나 아니라니까=Je t'ai dit que ce n'était pas moi
 싫다니까=J'ai dit non
 다 먹었다니까=Je t'ai dit que j'avais tout mangé
+
+# --- 대화 919: 메신저 자주 쓰는 말 799 (~는 척하다) (2026-12-05) ---
+괜찮은 척하지 마=Ne fais pas semblant que tu vas bien
+바쁜 척하지 마=Arrête de faire semblant d'être occupé
+아는 척했어=J'ai fait semblant de savoir
