@@ -28885,3 +28885,10 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 다 같이 노래 따라 불렀어=Kami semua menyanyikan lagu tersebut bersama-sama
 무대 진짜 멋있었어=Persembahannya sungguh menakjubkan
 자리가 너무 멀어=Tempat duduk kami terlalu jauh
+
+# --- 대화 828: 메신저 자주 쓰는 말 708 (운전 ②) (2026-12-05) ---
+나 초보 운전이야=Saya pemandu baru
+내비 좀 찍어 줘=Sila tetapkan navigasi
+과속 단속 카메라 있어=Ada kamera laju
+속도위반으로 벌금 나왔어=Saya kena denda kerana memandu laju
+주차 어디에 해=Di mana saya harus meletak kereta?
