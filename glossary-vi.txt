@@ -61738,3 +61738,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 일부러 모르는 척했어=Tôi cố tình giả vờ không biết
 일부러 천천히 걸었어=Tôi cố tình bước đi chậm rãi
 일부러 전화 안 받은 거 아니야=Tôi không cố ý phớt lờ cuộc gọi của bạn
+
+# --- 대화 1224: 메신저 자주 쓰는 말 1104 (은근히) (2026-12-06) ---
+여기 은근히 비싸=Nơi này đắt đến mức đáng ngạc nhiên
+이거 은근히 재밌다=Điều này thú vị hơn tôi mong đợi
+은근히 기대돼=Tôi đang thầm mong đợi nó
+그 사람 은근히 웃겨=Người đó vui tính hơn bạn nghĩ

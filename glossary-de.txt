@@ -45321,3 +45321,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 일부러 모르는 척했어=Ich habe absichtlich so getan, als wüsste ich es nicht
 일부러 천천히 걸었어=Ich ging absichtlich langsam
 일부러 전화 안 받은 거 아니야=Ich habe Ihren Anruf nicht absichtlich ignoriert
+
+# --- 대화 1224: 메신저 자주 쓰는 말 1104 (은근히) (2026-12-06) ---
+은근히 신경 쓰여=Es stört mich irgendwie
+여기 은근히 비싸=Dieser Ort ist überraschend teuer
+이거 은근히 재밌다=Das macht mehr Spaß, als ich erwartet hatte
+은근히 기대돼=Ich freue mich insgeheim darauf
+그 사람 은근히 웃겨=Diese Person ist lustiger, als man denkt
