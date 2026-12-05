@@ -61558,3 +61558,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 몇 년식이에요=Xe đời năm nào?
 할부 돼요=Tôi có thể trả góp được không?
 보험 이전은 어떻게 해요=Làm cách nào để chuyển bảo hiểm?
+
+# --- 대화 1200: 메신저 자주 쓰는 말 1080 (~만 해도) (2026-12-06) ---
+어제만 해도 멀쩡했는데=Nó hoàn toàn ổn chỉ mới ngày hôm qua
+나만 해도 그래=Đối với tôi cũng vậy
+작년만 해도 이렇게 안 비쌌어=Ngay cả năm ngoái nó cũng không đắt đến mức này
+아까만 해도 배고팠는데=Vừa nãy tôi đã đói rồi
+서울만 해도 집값이 너무 비싸=Ví dụ như ở Seoul, nhà ở quá đắt

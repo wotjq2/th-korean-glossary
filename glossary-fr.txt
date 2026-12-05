@@ -68478,3 +68478,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 몇 년식이에요=De quelle année est la voiture ?
 할부 돼요=Puis-je payer en plusieurs fois ?
 보험 이전은 어떻게 해요=Comment transférer l'assurance ?
+
+# --- 대화 1200: 메신저 자주 쓰는 말 1080 (~만 해도) (2026-12-06) ---
+어제만 해도 멀쩡했는데=C'était parfaitement bien hier
+나만 해도 그래=C'est pareil pour moi aussi
+작년만 해도 이렇게 안 비쌌어=Même l'année dernière, ce n'était pas si cher
+아까만 해도 배고팠는데=J'avais faim il y a juste un instant
+서울만 해도 집값이 너무 비싸=À Séoul, par exemple, les maisons sont bien trop chères
