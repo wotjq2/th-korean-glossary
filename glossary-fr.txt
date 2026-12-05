@@ -70054,3 +70054,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 가족 목소리 듣고 싶어=Je veux entendre les voix de ma famille
 한국 음식이 너무 먹고 싶어=La cuisine coréenne me manque vraiment
 언제 집에 갈 수 있을까=Quand pourrai-je rentrer chez moi ?
+
+# --- 대화 1405: 메신저 자주 쓰는 말 1285 (외로움·심심) (2026-12-06) ---
+할 게 하나도 없어=Il n'y a rien à faire du tout
+혼자 밥 먹기 싫어=Je ne veux pas manger seul
+주말에 뭐 하고 놀지=Que devrions-nous faire pour nous amuser ce week-end ?
+연락할 사람이 없어=Je n'ai personne à appeler

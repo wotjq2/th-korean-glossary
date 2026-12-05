@@ -28693,3 +28693,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 가족 목소리 듣고 싶어=Gusto kong marinig ang boses ng pamilya ko
 한국 음식이 너무 먹고 싶어=Miss na miss ko na ang Korean food
 언제 집에 갈 수 있을까=Kailan kaya ako makakauwi?
+
+# --- 대화 1405: 메신저 자주 쓰는 말 1285 (외로움·심심) (2026-12-06) ---
+혼자 밥 먹기 싫어=Ayokong kumain mag-isa
+주말에 뭐 하고 놀지=Ano ang dapat nating gawin para sa kasiyahan ngayong katapusan ng linggo?
+연락할 사람이 없어=Wala akong matatawagan

@@ -39371,3 +39371,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 가족 목소리 듣고 싶어=Ailemin sesini duymak istiyorum
 한국 음식이 너무 먹고 싶어=Kore yemeklerini gerçekten özledim
 언제 집에 갈 수 있을까=Ne zaman eve gidebileceğim?
+
+# --- 대화 1405: 메신저 자주 쓰는 말 1285 (외로움·심심) (2026-12-06) ---
+할 게 하나도 없어=yapacak hiçbir şey yok
+혼자 밥 먹기 싫어=Yalnız yemek istemiyorum
+주말에 뭐 하고 놀지=Bu hafta sonu eğlenmek için ne yapmalıyız?
+연락할 사람이 없어=arayacak kimsem yok

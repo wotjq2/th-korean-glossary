@@ -63113,3 +63113,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 가족 목소리 듣고 싶어=Tôi muốn nghe giọng nói của gia đình tôi
 한국 음식이 너무 먹고 싶어=Tôi thực sự nhớ món ăn Hàn Quốc
 언제 집에 갈 수 있을까=Khi nào tôi mới có thể về nhà?
+
+# --- 대화 1405: 메신저 자주 쓰는 말 1285 (외로움·심심) (2026-12-06) ---
+할 게 하나도 없어=Chẳng có gì để làm cả
+혼자 밥 먹기 싫어=Tôi không muốn ăn một mình
+주말에 뭐 하고 놀지=Cuối tuần này chúng ta nên làm gì để giải trí?
+연락할 사람이 없어=Tôi không có ai để gọi

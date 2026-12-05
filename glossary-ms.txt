@@ -32968,3 +32968,9 @@ PC방 가자=Jom main game kat internet cafe
 가족 목소리 듣고 싶어=Saya mahu mendengar suara keluarga saya
 한국 음식이 너무 먹고 싶어=Saya sangat merindui makanan Korea
 언제 집에 갈 수 있을까=Bilakah saya boleh pulang ke rumah?
+
+# --- 대화 1405: 메신저 자주 쓰는 말 1285 (외로움·심심) (2026-12-06) ---
+할 게 하나도 없어=Tiada apa yang perlu dilakukan sama sekali
+혼자 밥 먹기 싫어=Saya tidak mahu makan seorang diri
+주말에 뭐 하고 놀지=Apa yang patut kita lakukan untuk berseronok hujung minggu ini?
+연락할 사람이 없어=Saya tiada sesiapa untuk dihubungi
