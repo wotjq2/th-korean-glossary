@@ -59997,3 +59997,7 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 피부가 뒤집어졌어=Da tôi bị bong tróc nặng
 여드름 났어=Tôi bị mụn
 너무 타서 따가워=Tôi bị cháy nắng đến nỗi nhức nhối
+
+# --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
+푹 잤어=tôi ngủ ngon
+요즘 잠을 너무 많이 자=dạo này tôi ngủ nhiều quá

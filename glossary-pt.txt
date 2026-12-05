@@ -41564,3 +41564,7 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 피부가 뒤집어졌어=Minha pele estourou muito
 여드름 났어=Eu tenho uma espinha
 너무 타서 따가워=Fiquei tão queimado de sol que dói
+
+# --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
+푹 잤어=eu dormi bem
+요즘 잠을 너무 많이 자=Estou dormindo demais esses dias

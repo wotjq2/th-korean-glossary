@@ -25597,3 +25597,7 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 피부가 뒤집어졌어=Ang aking balat ay nasira nang husto
 여드름 났어=Nagkaroon ako ng pimple
 너무 타서 따가워=Nasunog ako sa araw kaya masakit
+
+# --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
+푹 잤어=nakatulog ako ng maayos
+요즘 잠을 너무 많이 자=Masyado akong nakatulog nitong mga araw na ito

@@ -43573,3 +43573,7 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 피부가 뒤집어졌어=Meine Haut ist stark ausgebrochen
 여드름 났어=Ich habe einen Pickel bekommen
 너무 타서 따가워=Ich habe einen solchen Sonnenbrand bekommen, dass es brennt
+
+# --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
+푹 잤어=ich habe gut geschlafen
+요즘 잠을 너무 많이 자=Ich schlafe heutzutage zu viel

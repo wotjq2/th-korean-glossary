@@ -57087,3 +57087,7 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 피부가 뒤집어졌어=Kulitku pecah parah
 여드름 났어=Saya punya jerawat
 너무 타서 따가워=Saya terbakar sinar matahari hingga terasa perih
+
+# --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
+푹 잤어=Saya tidur nyenyak
+요즘 잠을 너무 많이 자=Aku terlalu banyak tidur akhir-akhir ini

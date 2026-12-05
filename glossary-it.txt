@@ -39655,3 +39655,7 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 피부가 뒤집어졌어=La mia pelle si è rotta gravemente
 여드름 났어=Mi è venuto un brufolo
 너무 타서 따가워=Mi sono così abbronzato che pizzica
+
+# --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
+푹 잤어=Ho dormito bene
+요즘 잠을 너무 많이 자=Sto dormendo troppo in questi giorni

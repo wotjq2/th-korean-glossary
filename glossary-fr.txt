@@ -66892,3 +66892,7 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 # --- 대화 968: 메신저 자주 쓰는 말 848 (피부) (2026-12-05) ---
 피부가 뒤집어졌어=Ma peau s'est gravement éclatée
 너무 타서 따가워=J'ai tellement eu un coup de soleil que ça pique
+
+# --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
+푹 잤어=j'ai bien dormi
+요즘 잠을 너무 많이 자=Je dors trop ces jours-ci

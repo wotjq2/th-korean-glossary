@@ -36248,3 +36248,7 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 피부가 뒤집어졌어=cildim çok kötü bozuldu
 여드름 났어=sivilcem var
 너무 타서 따가워=Güneşte o kadar yandım ki canımı acıtıyor
+
+# --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
+푹 잤어=iyi uyudum
+요즘 잠을 너무 많이 자=Bu aralar çok fazla uyuyorum

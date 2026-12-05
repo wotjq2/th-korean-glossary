@@ -72679,3 +72679,7 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 피부가 뒤집어졌어=My skin broke out badly
 여드름 났어=I got a pimple
 너무 타서 따가워=I got so sunburned it stings
+
+# --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
+푹 잤어=I slept well
+요즘 잠을 너무 많이 자=I'm sleeping too much these days
