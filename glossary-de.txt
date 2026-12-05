@@ -43120,3 +43120,10 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 그래도 이건 아니야=Trotzdem ist das nicht richtig
 그래도 가족이잖아=Trotzdem sind wir eine Familie
 그래도 많이 늘었네=Trotzdem hast du dich sehr verbessert
+
+# --- 대화 897: 메신저 자주 쓰는 말 777 (결국·겨우) (2026-12-05) ---
+겨우 시간 맞춰 도착했어=Ich habe es kaum rechtzeitig geschafft
+결국 내 말이 맞았지=Am Ende hatte ich also recht, oder?
+결국 헤어졌대=Sie sagen, sie hätten sich am Ende getrennt
+결국 다 내가 했어=Am Ende habe ich alles selbst gemacht
+겨우 이거 하려고 불렀어=Du hast mich nur deswegen hierher gerufen?

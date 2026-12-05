@@ -39202,3 +39202,10 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 그래도 이건 아니야=Anche così, questo non è giusto
 그래도 가족이잖아=Eppure siamo una famiglia
 그래도 많이 늘었네=Comunque sei migliorato molto
+
+# --- 대화 897: 메신저 자주 쓰는 말 777 (결국·겨우) (2026-12-05) ---
+겨우 시간 맞춰 도착했어=Sono arrivato a malapena in tempo
+결국 내 말이 맞았지=Quindi alla fine avevo ragione, no?
+결국 헤어졌대=Dicono che alla fine si sono lasciati
+결국 다 내가 했어=Alla fine ho fatto tutto da solo
+겨우 이거 하려고 불렀어=Mi hai chiamato qui solo per questo?

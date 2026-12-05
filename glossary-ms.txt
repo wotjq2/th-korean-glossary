@@ -29387,3 +29387,10 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 그래도 이건 아니야=Walaupun begitu, ini tidak betul
 그래도 가족이잖아=Namun, kami sekeluarga
 그래도 많이 늘었네=Namun, anda telah banyak bertambah baik
+
+# --- 대화 897: 메신저 자주 쓰는 말 777 (결국·겨우) (2026-12-05) ---
+겨우 시간 맞춰 도착했어=Saya hampir tidak sampai tepat pada masanya
+결국 내 말이 맞았지=Jadi saya betul pada akhirnya, bukan?
+결국 헤어졌대=Mereka mengatakan mereka berpisah akhirnya
+결국 다 내가 했어=Pada akhirnya, saya melakukan semuanya sendiri
+겨우 이거 하려고 불렀어=Awak panggil saya ke sini hanya untuk ini?

@@ -41117,3 +41117,10 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 그래도 이건 아니야=Mesmo assim, isso não está certo
 그래도 가족이잖아=Ainda assim, somos uma família
 그래도 많이 늘었네=Mesmo assim você melhorou muito
+
+# --- 대화 897: 메신저 자주 쓰는 말 777 (결국·겨우) (2026-12-05) ---
+겨우 시간 맞춰 도착했어=Eu mal cheguei a tempo
+결국 내 말이 맞았지=Então eu estava certo no final, não estava?
+결국 헤어졌대=Eles dizem que terminaram no final
+결국 다 내가 했어=No final, eu fiz tudo sozinho
+겨우 이거 하려고 불렀어=Você me chamou aqui só para isso?
