@@ -58383,3 +58383,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 일하다 말고 전화를 받았어=Saya berhenti bekerja untuk menjawab telepon
 영화 보다 말고 잠들었어=Saya tertidur di tengah-tengah film
 샤워하다 말고 나왔어=Saya berhenti mandi di tengah jalan dan keluar
+
+# --- 대화 1166: 메신저 자주 쓰는 말 1046 (~기 무섭게) (2026-12-06) ---
+월급 받기 무섭게 다 써 버려=Begitu saya dibayar, saya menghabiskan semuanya
+수업 끝나기 무섭게 뛰어나갔어=Begitu kelas berakhir, saya berlari keluar
+눕기 무섭게 잠들었어=Saya tertidur saat saya berbaring
+문 열기 무섭게 손님이 들어왔어=Pelanggan datang saat kami buka
+새 옷 사기 무섭게 살이 쪘어=Segera setelah saya membeli baju baru, berat badan saya bertambah

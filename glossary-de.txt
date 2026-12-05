@@ -44883,3 +44883,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 일하다 말고 전화를 받았어=Ich hörte auf zu arbeiten, um ans Telefon zu gehen
 영화 보다 말고 잠들었어=Ich bin mitten im Film eingeschlafen
 샤워하다 말고 나왔어=Ich hörte auf halbem Weg mit dem Duschen auf und kam heraus
+
+# --- 대화 1166: 메신저 자주 쓰는 말 1046 (~기 무섭게) (2026-12-06) ---
+월급 받기 무섭게 다 써 버려=Sobald ich bezahlt werde, gebe ich alles aus
+수업 끝나기 무섭게 뛰어나갔어=Sobald der Unterricht zu Ende war, rannte ich raus
+눕기 무섭게 잠들었어=Ich bin sofort eingeschlafen, als ich mich hingelegt habe
+문 열기 무섭게 손님이 들어왔어=Als wir eröffneten, kamen die Kunden
+새 옷 사기 무섭게 살이 쪘어=Sobald ich neue Kleidung kaufte, nahm ich zu

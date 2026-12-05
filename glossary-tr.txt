@@ -37555,3 +37555,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 일하다 말고 전화를 받았어=Telefona cevap vermek için çalışmayı bıraktım
 영화 보다 말고 잠들었어=Filmin ortasında uyuyakaldım
 샤워하다 말고 나왔어=Yarısında duş almayı bıraktım ve dışarı çıktım
+
+# --- 대화 1166: 메신저 자주 쓰는 말 1046 (~기 무섭게) (2026-12-06) ---
+월급 받기 무섭게 다 써 버려=Ödeme alır almaz hepsini harcıyorum
+수업 끝나기 무섭게 뛰어나갔어=Ders biter bitmez koşarak dışarı çıktım.
+눕기 무섭게 잠들었어=Yattığım an uykuya daldım
+문 열기 무섭게 손님이 들어왔어=Açıldığımız anda müşteriler geldi
+새 옷 사기 무섭게 살이 쪘어=Yeni kıyafet alır almaz kilo aldım
