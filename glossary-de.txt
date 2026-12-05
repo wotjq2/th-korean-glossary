@@ -46175,3 +46175,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 오랜만에 푹 잤어=Ich habe zum ersten Mal seit langem wieder gut geschlafen
 오랜만에 연락해서 미안해=Es tut mir leid, dass ich mich so lange nicht gemeldet habe
 정말 오랜만이네요=Es ist wirklich lange her, seit wir uns das letzte Mal gesehen haben
+
+# --- 대화 1336: 메신저 자주 쓰는 말 1216 (꾸준히) (2026-12-06) ---
+꾸준히 운동해=Treiben Sie regelmäßig Sport
+매일 꾸준히 공부하고 있어=Ich lerne jeden Tag kontinuierlich
+꾸준히 연락하자=Bleiben wir in Kontakt
+꾸준히 하는 게 제일 중요해=Konstanz ist das Wichtigste
+약을 꾸준히 먹어야 돼=Sie müssen das Arzneimittel regelmäßig einnehmen
+꾸준히 저축하고 있어=Ich spare kontinuierlich Geld
