@@ -68722,3 +68722,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 # --- 대화 1225: 메신저 자주 쓰는 말 1105 (그나마) (2026-12-06) ---
 그나마 남은 게 이거야=esto es todo lo que queda
 그나마 주말이라 다행이야=Al menos es fin de semana, gracias a Dios.
+
+# --- 대화 1226: 메신저 자주 쓰는 말 1106 (워낙) (2026-12-06) ---
+걔가 워낙 착해서 그래=Es porque esa persona es tan amable.
+그 사람은 워낙 말이 없어=Esa persona es muy tranquila por naturaleza.
+워낙 멀어서 자주 못 가=Es tan lejos que no puedo ir seguido.
+워낙 인기가 많아서 표가 없어=Es tan popular que no quedan entradas.
+요즘 워낙 정신이 없어서=Las cosas han estado tan agitadas últimamente.
