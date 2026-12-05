@@ -59852,3 +59852,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 # --- 대화 943: 메신저 자주 쓰는 말 823 (~더니) (2026-12-05) ---
 어제 많이 먹더니 배탈 났어=Hôm qua tôi đã ăn quá nhiều và bị đau bụng
 비가 오더니 그쳤어=Trời mưa một lúc rồi tạnh
+
+# --- 대화 944: 메신저 자주 쓰는 말 824 (~기는커녕) (2026-12-05) ---
+고맙다기는커녕 화를 내더라=Thay vì cảm ơn tôi, họ lại tức giận
+돈 벌기는커녕 손해 봤어=Thay vì kiếm tiền, tôi lại mất tiền
+살 빼기는커녕 더 쪘어=Thay vì giảm cân, tôi lại tăng cân nhiều hơn
+사과하기는커녕 연락도 없어=Thay vì xin lỗi, họ thậm chí còn không liên lạc với tôi
+도와주기는커녕 방해만 해=Thay vì giúp đỡ, họ chỉ cản đường

@@ -43420,3 +43420,11 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 어제 많이 먹더니 배탈 났어=Ich habe gestern zu viel gegessen und bekam Magenverstimmung
 잘 되더니 갑자기 고장 났어=Es funktionierte gut, dann ging es plötzlich kaputt
 비가 오더니 그쳤어=Es regnete eine Weile und hörte dann auf
+
+# --- 대화 944: 메신저 자주 쓰는 말 824 (~기는커녕) (2026-12-05) ---
+고맙다기는커녕 화를 내더라=Anstatt mir zu danken, wurden sie wütend
+쉬기는커녕 더 바빠=Weit davon entfernt, mich auszuruhen, bin ich sogar noch beschäftigter
+돈 벌기는커녕 손해 봤어=Anstatt Geld zu verdienen, habe ich Geld verloren
+살 빼기는커녕 더 쪘어=Anstatt abzunehmen, habe ich mehr zugenommen
+사과하기는커녕 연락도 없어=Weit davon entfernt, sich zu entschuldigen, haben sie mich noch nicht einmal kontaktiert
+도와주기는커녕 방해만 해=Anstatt zu helfen, stehen sie nur im Weg

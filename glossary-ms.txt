@@ -29685,3 +29685,11 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 어제 많이 먹더니 배탈 났어=Saya makan terlalu banyak semalam dan sakit perut
 잘 되더니 갑자기 고장 났어=Ia berfungsi dengan baik, kemudian tiba-tiba pecah
 비가 오더니 그쳤어=Hujan turun sekejap kemudian berhenti
+
+# --- 대화 944: 메신저 자주 쓰는 말 824 (~기는커녕) (2026-12-05) ---
+고맙다기는커녕 화를 내더라=Daripada berterima kasih kepada saya, mereka marah
+쉬기는커녕 더 바빠=Jauh dari berehat, saya lebih sibuk
+돈 벌기는커녕 손해 봤어=Daripada buat duit, saya rugi
+살 빼기는커녕 더 쪘어=Daripada menurunkan berat badan, saya mendapat lebih banyak
+사과하기는커녕 연락도 없어=Jauh sekali meminta maaf, mereka tidak menghubungi saya pun
+도와주기는커녕 방해만 해=Daripada membantu, mereka hanya menghalang

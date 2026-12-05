@@ -36098,3 +36098,11 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 어제 많이 먹더니 배탈 났어=Dün çok yedim ve midem bulandı
 잘 되더니 갑자기 고장 났어=İyi çalışıyordu, sonra aniden bozuldu
 비가 오더니 그쳤어=Bir süre yağmur yağdı, sonra durdu
+
+# --- 대화 944: 메신저 자주 쓰는 말 824 (~기는커녕) (2026-12-05) ---
+고맙다기는커녕 화를 내더라=Bana teşekkür etmek yerine kızdılar
+쉬기는커녕 더 바빠=Dinlenmek bir yana, daha da meşgulüm
+돈 벌기는커녕 손해 봤어=Para kazanmak yerine para kaybettim
+살 빼기는커녕 더 쪘어=Kilo vermek yerine daha çok aldım
+사과하기는커녕 연락도 없어=Özür dilemek şöyle dursun benimle iletişime bile geçmediler
+도와주기는커녕 방해만 해=Yardım etmek yerine engel oluyorlar

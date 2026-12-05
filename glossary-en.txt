@@ -72523,3 +72523,11 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 어제 많이 먹더니 배탈 났어=I ate too much yesterday and got an upset stomach
 잘 되더니 갑자기 고장 났어=It was working fine, then suddenly broke
 비가 오더니 그쳤어=It rained for a bit and then stopped
+
+# --- 대화 944: 메신저 자주 쓰는 말 824 (~기는커녕) (2026-12-05) ---
+고맙다기는커녕 화를 내더라=Instead of thanking me, they got angry
+쉬기는커녕 더 바빠=Far from resting, I'm even busier
+돈 벌기는커녕 손해 봤어=Instead of making money, I lost money
+살 빼기는커녕 더 쪘어=Instead of losing weight, I gained more
+사과하기는커녕 연락도 없어=Far from apologizing, they haven't even contacted me
+도와주기는커녕 방해만 해=Instead of helping, they just get in the way
