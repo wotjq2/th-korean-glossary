@@ -44500,3 +44500,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 이제 네 차례야=Teraz twoja kolej
 주사위 던져=Rzuć kostką
 반칙하지 마=Nie oszukuj
+
+# --- 대화 1282: 메신저 자주 쓰는 말 1162 (가전 고장) (2026-12-06) ---
+세탁기가 안 돌아가=Pralka nie będzie działać
+냉장고가 시원하지 않아=Lodówka nie jest wystarczająco zimna
+에어컨에서 물이 새=Z klimatyzatora wycieka woda
+보증 기간 지났어요=Czy gwarancja wygasła?
+전자레인지가 고장 났어=Zepsuła się kuchenka mikrofalowa
+출장 수리비가 얼마예요=Ile wynosi opłata za wizytę naprawczą w domu?

@@ -69140,3 +69140,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 이제 네 차례야=Ahora es tu turno
 주사위 던져=tira los dados
 반칙하지 마=no hagas trampa
+
+# --- 대화 1282: 메신저 자주 쓰는 말 1162 (가전 고장) (2026-12-06) ---
+세탁기가 안 돌아가=La lavadora no funciona
+냉장고가 시원하지 않아=El frigorífico no enfría lo suficiente.
+에어컨에서 물이 새=Sale agua del aire acondicionado
+보증 기간 지났어요=¿Ha caducado la garantía?
+전자레인지가 고장 났어=El microondas se estropeó
+출장 수리비가 얼마예요=¿Cuánto cuesta una visita de reparación de vivienda?

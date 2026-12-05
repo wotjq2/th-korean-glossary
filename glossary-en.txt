@@ -74917,3 +74917,11 @@ TV 보다가 잠들었어=I fell asleep watching TV
 이제 네 차례야=Now it is your turn
 주사위 던져=Roll the dice
 반칙하지 마=Do not cheat
+
+# --- 대화 1282: 메신저 자주 쓰는 말 1162 (가전 고장) (2026-12-06) ---
+세탁기가 안 돌아가=The washing machine will not run
+냉장고가 시원하지 않아=The fridge is not cold enough
+에어컨에서 물이 새=Water is leaking from the air conditioner
+보증 기간 지났어요=Has the warranty expired?
+전자레인지가 고장 났어=The microwave broke down
+출장 수리비가 얼마예요=How much is the fee for a home repair visit?
