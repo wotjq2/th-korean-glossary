@@ -62482,3 +62482,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 대략 백 명 정도 왔어=Khoảng một trăm người đã đến
 대략적인 가격 알려 주세요=Xin vui lòng cho tôi biết giá gần đúng
 한 다섯 시쯤 갈게=Tôi sẽ đi vào khoảng năm giờ
+
+# --- 대화 1323: 메신저 자주 쓰는 말 1203 (백화점) (2026-12-06) ---
+백화점 몇 시에 열어요=Cửa hàng bách hóa mở cửa lúc mấy giờ?
+식품관은 지하에 있어요=Phòng ăn nằm ở tầng hầm
+세일 언제까지 해요=Bán đến khi nào?
+면세 받을 수 있어요=Tôi có thể được hoàn thuế không?
+상품권으로 계산할게요=Tôi sẽ thanh toán bằng phiếu quà tặng

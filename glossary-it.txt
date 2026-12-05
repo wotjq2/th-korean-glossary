@@ -42165,3 +42165,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 대략 백 명 정도 왔어=Sono arrivate circa un centinaio di persone
 대략적인 가격 알려 주세요=Per favore dimmi il prezzo approssimativo
 한 다섯 시쯤 갈게=Andrò verso le cinque
+
+# --- 대화 1323: 메신저 자주 쓰는 말 1203 (백화점) (2026-12-06) ---
+백화점 몇 시에 열어요=A che ora apre il grande magazzino?
+식품관은 지하에 있어요=La sala ristorazione è nel seminterrato
+세일 언제까지 해요=Fino a quando c'è la vendita?
+면세 받을 수 있어요=Posso ottenere un rimborso fiscale?
+상품권으로 계산할게요=Pagherò con un buono regalo

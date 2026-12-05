@@ -59568,3 +59568,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 대략 백 명 정도 왔어=Sekitar seratus orang datang
 대략적인 가격 알려 주세요=Tolong beritahu saya perkiraan harganya
 한 다섯 시쯤 갈게=Saya akan pergi sekitar jam lima
+
+# --- 대화 1323: 메신저 자주 쓰는 말 1203 (백화점) (2026-12-06) ---
+백화점 몇 시에 열어요=Jam berapa department store buka?
+식품관은 지하에 있어요=Ruang makan ada di ruang bawah tanah
+세일 언제까지 해요=Sampai kapan penjualannya?
+면세 받을 수 있어요=Bisakah saya mendapatkan pengembalian pajak?
+상품권으로 계산할게요=Saya akan membayar dengan sertifikat hadiah
