@@ -66390,3 +66390,12 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 손 꼭 잡고 다녀=Tiens ma main fermement
 아이가 너무 신났어=L'enfant est tellement excité
 이제 집에 갈 시간이야=Il est temps de rentrer à la maison maintenant
+
+# --- 대화 889: 메신저 자주 쓰는 말 769 (집 꾸미기) (2026-12-05) ---
+인테리어 바꿨어=J'ai changé la décoration intérieure
+소파 새로 샀어=J'ai acheté un nouveau canapé
+커튼 달았어=J'ai accroché les rideaux
+벽 색깔 바꾸고 싶어=Je veux changer la couleur du mur
+가구 배치 바꿨어=J'ai réorganisé les meubles
+조명 하나 사야겠다=je devrais acheter une lampe
+방이 훨씬 넓어 보여=La pièce paraît beaucoup plus grande

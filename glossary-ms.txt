@@ -29330,3 +29330,12 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 손 꼭 잡고 다녀=Pegang erat tangan saya
 아이가 너무 신났어=Kanak-kanak itu sangat teruja
 이제 집에 갈 시간이야=Sudah tiba masanya untuk pulang sekarang
+
+# --- 대화 889: 메신저 자주 쓰는 말 769 (집 꾸미기) (2026-12-05) ---
+인테리어 바꿨어=Saya menukar hiasan dalaman
+소파 새로 샀어=Saya membeli sofa baru
+커튼 달았어=Saya menyidai langsir
+벽 색깔 바꾸고 싶어=Saya ingin menukar warna dinding
+가구 배치 바꿨어=Saya menyusun semula perabot
+조명 하나 사야겠다=Saya patut beli lampu
+방이 훨씬 넓어 보여=Bilik itu kelihatan jauh lebih besar

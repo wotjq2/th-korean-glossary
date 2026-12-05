@@ -35750,3 +35750,12 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 손 꼭 잡고 다녀=Elimi sıkı tut
 아이가 너무 신났어=Çocuk çok heyecanlı
 이제 집에 갈 시간이야=Artık eve gitme zamanı
+
+# --- 대화 889: 메신저 자주 쓰는 말 769 (집 꾸미기) (2026-12-05) ---
+인테리어 바꿨어=İç dekorasyonunu değiştirdim
+소파 새로 샀어=Yeni bir kanepe aldım
+커튼 달았어=Perdeleri astım
+벽 색깔 바꾸고 싶어=Duvar rengini değiştirmek istiyorum
+가구 배치 바꿨어=Mobilyaları yeniden düzenledim
+조명 하나 사야겠다=Bir lamba almalıyım
+방이 훨씬 넓어 보여=Oda çok daha büyük görünüyor
