@@ -31380,3 +31380,12 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 혼자 들기엔 너무 무거워=Ia terlalu berat untuk mengangkat seorang diri
 조립 서비스도 있어요=Adakah anda menawarkan perkhidmatan pemasangan?
 이 나사 어디에 끼우는 거야=Ke mana perginya skru ini?
+
+# --- 대화 1197: 메신저 자주 쓰는 말 1077 (악기 배우기) (2026-12-06) ---
+요즘 기타 배우고 있어=Saya belajar gitar hari ini
+손가락이 너무 아파=Jari saya sakit sangat
+피아노 몇 년 쳤어=Berapa tahun anda bermain piano?
+악보 볼 줄 알아=Bolehkah anda membaca muzik lembaran?
+매일 30분씩 연습해=Saya berlatih 30 minit setiap hari
+한 곡 쳐 줄래=Adakah anda akan memainkan lagu untuk saya?
+노래 반주 좀 해 줘=Tolong mainkan iringan lagu saya
