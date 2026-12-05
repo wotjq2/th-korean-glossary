@@ -27731,3 +27731,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 신분증 가져오셨어요=Dinala mo ba ang iyong ID?
 전입 신고 하러 왔어요=Dumating ako upang irehistro ang aking bagong address
 등본 한 통 떼 주세요=Mangyaring magbigay ng isang kopya ng aking sertipiko ng pagpaparehistro ng residente
+
+# --- 대화 1281: 메신저 자주 쓰는 말 1161 (보드게임) (2026-12-06) ---
+보드게임 하자=Maglaro tayo ng board game
+규칙 좀 설명해 줘=Pakipaliwanag sa akin ang mga patakaran
+이제 네 차례야=Ngayon ay iyong turn
+주사위 던져=Roll ang dice
+반칙하지 마=Huwag kang mandaya

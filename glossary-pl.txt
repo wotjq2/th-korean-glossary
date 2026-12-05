@@ -44493,3 +44493,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 번호표를 뽑으세요=Proszę zabrać bilet z numerem
 신분증 가져오셨어요=Przyniosłeś dowód osobisty?
 전입 신고 하러 왔어요=Przyszedłem zarejestrować nowy adres
+
+# --- 대화 1281: 메신저 자주 쓰는 말 1161 (보드게임) (2026-12-06) ---
+보드게임 하자=Zagrajmy w grę planszową
+규칙 좀 설명해 줘=Proszę o wyjaśnienie mi zasad
+이제 네 차례야=Teraz twoja kolej
+주사위 던져=Rzuć kostką
+반칙하지 마=Nie oszukuj

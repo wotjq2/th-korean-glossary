@@ -43749,3 +43749,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 신분증 가져오셨어요=Você trouxe sua identidade?
 전입 신고 하러 왔어요=Vim registrar meu novo endereço
 등본 한 통 떼 주세요=Por favor, emita uma cópia do meu certificado de registro de residente
+
+# --- 대화 1281: 메신저 자주 쓰는 말 1161 (보드게임) (2026-12-06) ---
+보드게임 하자=Vamos jogar um jogo de tabuleiro
+규칙 좀 설명해 줘=Por favor, explique as regras para mim
+이제 네 차례야=Agora é a sua vez
+주사위 던져=Jogue os dados
+반칙하지 마=Não trapaceie

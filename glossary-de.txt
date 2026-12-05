@@ -45749,3 +45749,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 신분증 가져오셨어요=Hast du deinen Ausweis mitgebracht?
 전입 신고 하러 왔어요=Ich bin gekommen, um meine neue Adresse zu registrieren
 등본 한 통 떼 주세요=Bitte stellen Sie mir eine Kopie meiner Meldebescheinigung aus
+
+# --- 대화 1281: 메신저 자주 쓰는 말 1161 (보드게임) (2026-12-06) ---
+보드게임 하자=Lass uns ein Brettspiel spielen
+규칙 좀 설명해 줘=Bitte erklären Sie mir die Regeln
+이제 네 차례야=Jetzt sind Sie an der Reihe
+주사위 던져=Lass die Würfel rollen
+반칙하지 마=Betrüge nicht

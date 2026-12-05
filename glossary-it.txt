@@ -41842,3 +41842,10 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 신분증 가져오셨어요=Hai portato la tua carta d'identità?
 전입 신고 하러 왔어요=Sono venuto per registrare il mio nuovo indirizzo
 등본 한 통 떼 주세요=Si prega di rilasciare una copia del mio certificato di registrazione di residenza
+
+# --- 대화 1281: 메신저 자주 쓰는 말 1161 (보드게임) (2026-12-06) ---
+보드게임 하자=Facciamo un gioco da tavolo
+규칙 좀 설명해 줘=Per favore spiegami le regole
+이제 네 차례야=Ora è il tuo turno
+주사위 던져=Lancia i dadi
+반칙하지 마=Non imbrogliare

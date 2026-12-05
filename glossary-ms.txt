@@ -32004,3 +32004,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 신분증 가져오셨어요=Adakah anda membawa ID anda?
 전입 신고 하러 왔어요=Saya datang untuk mendaftar alamat baru saya
 등본 한 통 떼 주세요=Sila keluarkan satu salinan sijil pendaftaran pemastautin saya
+
+# --- 대화 1281: 메신저 자주 쓰는 말 1161 (보드게임) (2026-12-06) ---
+보드게임 하자=Mari kita bermain permainan papan
+규칙 좀 설명해 줘=Tolong jelaskan peraturannya kepada saya
+이제 네 차례야=Sekarang giliran anda
+주사위 던져=Melempar dadu
+반칙하지 마=Jangan menipu

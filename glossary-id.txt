@@ -59244,3 +59244,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 신분증 가져오셨어요=Apakah Anda membawa ID Anda?
 전입 신고 하러 왔어요=Saya datang untuk mendaftarkan alamat baru saya
 등본 한 통 떼 주세요=Tolong terbitkan satu salinan sertifikat pendaftaran penduduk saya
+
+# --- 대화 1281: 메신저 자주 쓰는 말 1161 (보드게임) (2026-12-06) ---
+보드게임 하자=Mari kita bermain permainan papan
+규칙 좀 설명해 줘=Tolong jelaskan aturannya kepada saya
+이제 네 차례야=Sekarang giliran Anda
+주사위 던져=Gulung dadu
+반칙하지 마=Jangan selingkuh
