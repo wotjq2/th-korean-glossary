@@ -43927,3 +43927,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 피곤할 텐데 좀 쉬어=Sie müssen müde sein, also ruhen Sie sich etwas aus
 미리 말했으면 좋았을 텐데=Es wäre gut gewesen, wenn du es mir früher gesagt hättest
 추울 텐데 옷 따뜻하게 입어=Es wird wahrscheinlich kalt sein, also ziehen Sie sich warm an
+
+# --- 대화 1029: 메신저 자주 쓰는 말 909 (~고 나서) (2026-12-05) ---
+밥 먹고 나서 약 먹어=Nehmen Sie das Arzneimittel nach dem Essen ein
+일 끝나고 나서 만나자=Treffen wir uns nach der Arbeit
+샤워하고 나서 잘게=Ich gehe nach dem Duschen ins Bett
+생각해 보고 나서 알려 줄게=Ich sage dir Bescheid, nachdem ich darüber nachgedacht habe
+결혼하고 나서 많이 변했어=Du hast dich seit deiner Heirat sehr verändert

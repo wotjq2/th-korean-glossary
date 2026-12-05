@@ -57442,3 +57442,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 피곤할 텐데 좀 쉬어=Kamu pasti lelah, jadi istirahatlah
 미리 말했으면 좋았을 텐데=Akan lebih baik jika kamu memberitahuku lebih awal
 추울 텐데 옷 따뜻하게 입어=Mungkin cuacanya dingin, jadi kenakan pakaian yang hangat
+
+# --- 대화 1029: 메신저 자주 쓰는 말 909 (~고 나서) (2026-12-05) ---
+밥 먹고 나서 약 먹어=Minumlah obatnya setelah Anda makan
+일 끝나고 나서 만나자=Mari kita bertemu setelah bekerja
+샤워하고 나서 잘게=Aku akan tidur setelah aku mandi
+생각해 보고 나서 알려 줄게=Saya akan memberi tahu Anda setelah saya memikirkannya
+결혼하고 나서 많이 변했어=Kamu telah banyak berubah sejak menikah
