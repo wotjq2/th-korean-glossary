@@ -43820,3 +43820,6 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 폰 수리 맡겼어=Ich habe mein Telefon zur Reparatur gebracht
 수리비 얼마나 나와요=Wie viel wird die Reparatur kosten?
 고칠 수 있어요=Können Sie es reparieren?
+
+# --- 대화 1011: 메신저 자주 쓰는 말 891 (마사지 ②) (2026-12-05) ---
+발 마사지 한 시간 얼마예요=Wie viel kostet eine einstündige Fußmassage?

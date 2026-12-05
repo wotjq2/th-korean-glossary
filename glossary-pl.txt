@@ -42561,3 +42561,6 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 폰 수리 맡겼어=Oddałem telefon do naprawy
 수리비 얼마나 나와요=Ile będzie kosztować naprawa?
 고칠 수 있어요=Czy możesz to naprawić?
+
+# --- 대화 1011: 메신저 자주 쓰는 말 891 (마사지 ②) (2026-12-05) ---
+발 마사지 한 시간 얼마예요=Ile kosztuje godzinny masaż stóp?

@@ -60248,3 +60248,6 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 폰 수리 맡겼어=Tôi đã mang điện thoại đi sửa
 수리비 얼마나 나와요=Chi phí sửa chữa sẽ là bao nhiêu?
 고칠 수 있어요=Bạn có thể sửa nó được không?
+
+# --- 대화 1011: 메신저 자주 쓰는 말 891 (마사지 ②) (2026-12-05) ---
+발 마사지 한 시간 얼마예요=Massage chân một giờ giá bao nhiêu?
