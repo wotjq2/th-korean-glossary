@@ -36898,3 +36898,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 바쁘기는요, 괜찮아요=Hiç meşgul değilim, sorun değil
 수고는요, 당연한 거죠=Hiçbir sorun olmadı, bunu yapmaktan mutlu oldum
 늦기는요, 딱 맞춰 왔어요=Geç kalmadın, tam zamanında geldin
+
+# --- 대화 1076: 메신저 자주 쓰는 말 956 (~고 해서) (2026-12-05) ---
+피곤하고 해서 일찍 잤어=Biraz yorgundum o yüzden erken yattım
+심심하고 해서 전화했어=Canım sıkıldı o yüzden seni aradım
+오랜만이고 해서 연락했어=Uzun zaman oldu, bu yüzden seninle iletişime geçtim
+돈도 없고 해서 안 갔어=Param yoktu o yüzden gitmedim

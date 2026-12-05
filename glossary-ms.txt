@@ -30488,3 +30488,8 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 바쁘기는요, 괜찮아요=Saya tidak sibuk langsung, tidak mengapa
 수고는요, 당연한 거죠=Ia tidak menjadi masalah, saya gembira melakukannya
 늦기는요, 딱 맞춰 왔어요=Anda tidak terlambat, anda tepat pada masanya
+
+# --- 대화 1076: 메신저 자주 쓰는 말 956 (~고 해서) (2026-12-05) ---
+피곤하고 해서 일찍 잤어=Saya agak letih, jadi saya tidur awal
+심심하고 해서 전화했어=Saya bosan, jadi saya telefon awak
+돈도 없고 해서 안 갔어=Saya tidak mempunyai wang, jadi saya tidak pergi

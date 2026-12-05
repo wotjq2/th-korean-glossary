@@ -42968,3 +42968,9 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 바쁘기는요, 괜찮아요=Wcale nie jestem zajęty, jest w porządku
 수고는요, 당연한 거죠=Nie był to żaden problem, byłem szczęśliwy, że to zrobiłem
 늦기는요, 딱 맞춰 왔어요=Nie spóźniłeś się, jesteś na czas
+
+# --- 대화 1076: 메신저 자주 쓰는 말 956 (~고 해서) (2026-12-05) ---
+피곤하고 해서 일찍 잤어=Byłam trochę zmęczona, więc poszłam wcześnie spać
+심심하고 해서 전화했어=Nudziło mi się, więc zadzwoniłem do ciebie
+오랜만이고 해서 연락했어=Minęło trochę czasu, więc skontaktowałem się z Tobą
+돈도 없고 해서 안 갔어=Nie miałem pieniędzy, więc nie poszedłem

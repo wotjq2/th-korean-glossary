@@ -44219,3 +44219,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 바쁘기는요, 괜찮아요=Ich bin überhaupt nicht beschäftigt, es ist in Ordnung
 수고는요, 당연한 거죠=Es war kein Problem, ich habe es gerne gemacht
 늦기는요, 딱 맞춰 왔어요=Du kommst nicht zu spät, du bist pünktlich
+
+# --- 대화 1076: 메신저 자주 쓰는 말 956 (~고 해서) (2026-12-05) ---
+피곤하고 해서 일찍 잤어=Ich war ziemlich müde, also ging ich früh zu Bett
+심심하고 해서 전화했어=Mir war langweilig, also habe ich dich angerufen
+오랜만이고 해서 연락했어=Es ist schon eine Weile her, also habe ich Sie kontaktiert
+돈도 없고 해서 안 갔어=Da ich kein Geld hatte, bin ich nicht hingegangen

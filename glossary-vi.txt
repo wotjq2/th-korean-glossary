@@ -60644,3 +60644,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 바쁘기는요, 괜찮아요=Tôi không bận chút nào, không sao cả
 수고는요, 당연한 거죠=Không có gì khó khăn, tôi rất vui khi làm điều đó
 늦기는요, 딱 맞춰 왔어요=Bạn không muộn, bạn đúng giờ
+
+# --- 대화 1076: 메신저 자주 쓰는 말 956 (~고 해서) (2026-12-05) ---
+피곤하고 해서 일찍 잤어=Tôi hơi mệt nên đi ngủ sớm
+심심하고 해서 전화했어=Tôi chán quá nên tôi gọi cho bạn
+오랜만이고 해서 연락했어=Đã lâu rồi nên tôi liên lạc với bạn
+돈도 없고 해서 안 갔어=Tôi không có tiền nên tôi không đi
