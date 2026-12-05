@@ -44652,3 +44652,10 @@ PC방 가자=Vamos jogar no cibercafé
 이력서에 사진 붙여야 돼요=Preciso anexar uma foto ao meu currículo?
 연락 온 데가 하나도 없어=Nem um único lugar voltou para mim
 경력이 부족하대=Eles disseram que eu não tenho experiência suficiente
+
+# --- 대화 1396: 메신저 자주 쓰는 말 1276 (야근·출장) (2026-12-06) ---
+오늘 또 야근이야=Eu tenho que trabalhar até tarde novamente hoje
+야근 수당 나와요=Somos pagos por horas extras?
+다음 주에 부산으로 출장 가=Vou em viagem de negócios para Busan na próxima semana
+매일 밤 열 시까지 일해=Eu trabalho até as dez todas as noites
+일이 끝이 안 나=O trabalho nunca acaba

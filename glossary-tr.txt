@@ -39305,3 +39305,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이력서 열 군데 넣었어=Özgeçmişimi 10 yere gönderdim
 이력서에 사진 붙여야 돼요=Özgeçmişime fotoğraf eklemem gerekiyor mu?
 경력이 부족하대=Yeterli tecrübem olmadığını söylediler
+
+# --- 대화 1396: 메신저 자주 쓰는 말 1276 (야근·출장) (2026-12-06) ---
+오늘 또 야근이야=Bugün yine geç saatlere kadar çalışmam gerekiyor
+야근 수당 나와요=Fazla mesai ücreti alıyor muyuz?
+다음 주에 부산으로 출장 가=Gelecek hafta Busan'a iş gezisine gidiyorum
+매일 밤 열 시까지 일해=Her gece saat 10'a kadar çalışıyorum
+일이 끝이 안 나=İş asla bitmez

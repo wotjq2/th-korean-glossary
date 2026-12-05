@@ -32903,3 +32903,10 @@ PC방 가자=Jom main game kat internet cafe
 이력서에 사진 붙여야 돼요=Adakah saya perlu melampirkan foto pada resume saya?
 연락 온 데가 하나도 없어=Tidak ada satu tempat pun yang kembali kepada saya
 경력이 부족하대=Mereka kata saya tidak cukup pengalaman
+
+# --- 대화 1396: 메신저 자주 쓰는 말 1276 (야근·출장) (2026-12-06) ---
+오늘 또 야근이야=Saya terpaksa bekerja lewat lagi hari ini
+야근 수당 나와요=Adakah kita dibayar untuk kerja lebih masa?
+다음 주에 부산으로 출장 가=Saya akan melakukan perjalanan perniagaan ke Busan minggu depan
+매일 밤 열 시까지 일해=Saya bekerja sehingga sepuluh setiap malam
+일이 끝이 안 나=Kerja tidak pernah berakhir
