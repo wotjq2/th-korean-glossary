@@ -59527,3 +59527,9 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 꽃 너무 예쁘다 고마워=Hoa đẹp quá cảm ơn bạn nhé
 화분 하나 선물하려고=Tôi định tặng một chậu cây làm quà
 포장 예쁘게 해 주세요=Hãy gói nó thật đẹp nhé
+
+# --- 대화 892: 메신저 자주 쓰는 말 772 (아무리 ~아도) (2026-12-05) ---
+아무리 생각해도 이상해=Dù tôi có nghĩ về nó bao nhiêu đi chăng nữa, nó vẫn kỳ lạ
+아무리 연락해도 안 받아=Dù tôi có gọi bao nhiêu lần họ cũng không trả lời
+아무리 먹어도 살이 안 쪄=Ăn bao nhiêu cũng không tăng cân
+아무리 힘들어도 포기하지 마=Dù khó khăn thế nào cũng đừng bỏ cuộc

@@ -35774,3 +35774,9 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 꽃 너무 예쁘다 고마워=Çiçekler çok güzel, teşekkürler
 화분 하나 선물하려고=Saksı bitkisini hediye edeceğim
 포장 예쁘게 해 주세요=Lütfen güzelce sarın
+
+# --- 대화 892: 메신저 자주 쓰는 말 772 (아무리 ~아도) (2026-12-05) ---
+아무리 생각해도 이상해=Ne kadar düşünürsem düşüneyim, bu çok tuhaf
+아무리 연락해도 안 받아=Kaç kere aramama rağmen cevap vermiyorlar
+아무리 먹어도 살이 안 쪄=Ne kadar yersem yiyeyim kilo alamıyorum
+아무리 힘들어도 포기하지 마=Ne kadar zor olursa olsun pes etme

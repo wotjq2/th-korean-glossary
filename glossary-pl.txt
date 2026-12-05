@@ -41848,3 +41848,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 꽃 너무 예쁘다 고마워=Kwiaty są bardzo ładne, dziękuję
 화분 하나 선물하려고=W prezencie podaruję roślinę doniczkową
 포장 예쁘게 해 주세요=Proszę to ładnie owinąć
+
+# --- 대화 892: 메신저 자주 쓰는 말 772 (아무리 ~아도) (2026-12-05) ---
+아무리 생각해도 이상해=Nieważne, jak dużo o tym myślę, jest to dziwne
+아무리 연락해도 안 받아=Nieważne ile razy dzwonię, nie odbierają
+아무리 먹어도 살이 안 쪄=Nieważne ile zjem, nie tyję
+아무리 힘들어도 포기하지 마=Nieważne, jak bardzo jest to trudne, nie poddawaj się

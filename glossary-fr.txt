@@ -66415,3 +66415,8 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 꽃 너무 예쁘다 고마워=Les fleurs sont si jolies, merci
 화분 하나 선물하려고=Je vais offrir une plante en pot en cadeau
 포장 예쁘게 해 주세요=S'il vous plaît, enveloppez-le bien
+
+# --- 대화 892: 메신저 자주 쓰는 말 772 (아무리 ~아도) (2026-12-05) ---
+아무리 생각해도 이상해=Peu importe combien j'y pense, c'est étrange
+아무리 먹어도 살이 안 쪄=Peu importe combien je mange, je ne prends pas de poids
+아무리 힘들어도 포기하지 마=Peu importe à quel point c'est dur, n'abandonne pas

@@ -56612,3 +56612,9 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 화분 하나 선물하려고=Saya akan memberikan tanaman pot sebagai hadiah
 포장 예쁘게 해 주세요=Tolong bungkus dengan baik
 카드도 같이 넣어 주세요=Harap sertakan kartu dengannya
+
+# --- 대화 892: 메신저 자주 쓰는 말 772 (아무리 ~아도) (2026-12-05) ---
+아무리 생각해도 이상해=Tidak peduli seberapa banyak aku memikirkannya, itu aneh
+아무리 연락해도 안 받아=Berapa kalipun aku menelpon, mereka tidak menjawab
+아무리 먹어도 살이 안 쪄=Tidak peduli berapa banyak saya makan, berat badan saya tidak bertambah
+아무리 힘들어도 포기하지 마=Betapapun sulitnya, jangan menyerah

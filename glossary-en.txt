@@ -72178,3 +72178,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 화분 하나 선물하려고=I'm going to give a potted plant as a gift
 포장 예쁘게 해 주세요=Please wrap it nicely
 카드도 같이 넣어 주세요=Please include a card with it
+
+# --- 대화 892: 메신저 자주 쓰는 말 772 (아무리 ~아도) (2026-12-05) ---
+아무리 생각해도 이상해=No matter how much I think about it, it's strange
+아무리 연락해도 안 받아=No matter how many times I call, they don't answer
+아무리 먹어도 살이 안 쪄=No matter how much I eat, I don't gain weight
+아무리 힘들어도 포기하지 마=No matter how hard it is, don't give up
+아무리 그래도 그건 아니지=Even so, that's just not right

@@ -41084,3 +41084,9 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 화분 하나 선물하려고=Vou dar um vaso de planta de presente
 포장 예쁘게 해 주세요=Por favor, embrulhe-o bem
 카드도 같이 넣어 주세요=Por favor inclua um cartão com ele
+
+# --- 대화 892: 메신저 자주 쓰는 말 772 (아무리 ~아도) (2026-12-05) ---
+아무리 생각해도 이상해=Não importa o quanto eu pense sobre isso, é estranho
+아무리 연락해도 안 받아=Não importa quantas vezes eu ligue, eles não atendem
+아무리 먹어도 살이 안 쪄=Não importa o quanto eu coma, não ganho peso
+아무리 힘들어도 포기하지 마=Não importa o quão difícil seja, não desista
