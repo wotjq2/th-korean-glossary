@@ -69972,3 +69972,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 자기 전에 휴대폰 보지 마=Ne regardez pas votre téléphone avant de vous coucher
 한숨도 못 잤어=Je n'ai pas dormi un clin d'œil
 커피를 줄여 봐=Essayez de réduire votre consommation de café
+
+# --- 대화 1394: 메신저 자주 쓰는 말 1274 (과외·수능) (2026-12-06) ---
+과외 선생님 구해요=Je recherche un professeur particulier
+수능이 한 달 남았어=Il reste un mois avant l'examen d'entrée au collège
+수능 잘 봐=Bonne chance pour ton examen d'entrée à l'université !
+재수하기로 했어=J'ai décidé de repasser l'examen d'entrée l'année prochaine
+수능 끝나고 뭐 할 거야=Qu’allez-vous faire après l’examen d’entrée à l’université ?
+과외비가 너무 비싸=Les frais de cours particuliers sont trop chers

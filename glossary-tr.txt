@@ -39290,3 +39290,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 수면제 먹어야 할까=Uyku hapı almalı mıyım?
 자기 전에 휴대폰 보지 마=Yatmadan önce telefonunuza bakmayın
 커피를 줄여 봐=Kahveyi azaltmayı deneyin
+
+# --- 대화 1394: 메신저 자주 쓰는 말 1274 (과외·수능) (2026-12-06) ---
+과외 선생님 구해요=Özel öğretmen arıyorum
+수능이 한 달 남았어=Üniversiteye giriş sınavına 1 ay kaldı
+수능 잘 봐=Üniversiteye giriş sınavınızda iyi şanslar!
+재수하기로 했어=Gelecek yıl giriş sınavına tekrar girmeye karar verdim
+수능 끝나고 뭐 할 거야=Üniversiteye giriş sınavından sonra ne yapacaksınız?
+과외비가 너무 비싸=Özel ders ücretleri çok pahalı

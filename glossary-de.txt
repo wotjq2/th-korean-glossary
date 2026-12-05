@@ -46630,3 +46630,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 자기 전에 휴대폰 보지 마=Schauen Sie vor dem Schlafengehen nicht auf Ihr Telefon
 한숨도 못 잤어=Ich habe kein Auge zugetan
 커피를 줄여 봐=Versuchen Sie, den Kaffeekonsum einzuschränken
+
+# --- 대화 1394: 메신저 자주 쓰는 말 1274 (과외·수능) (2026-12-06) ---
+과외 선생님 구해요=Ich suche einen Privatlehrer
+수능이 한 달 남았어=Bis zur Hochschulaufnahmeprüfung bleibt noch ein Monat
+수능 잘 봐=Viel Glück bei Ihrer Hochschulaufnahmeprüfung!
+재수하기로 했어=Ich beschloss, die Aufnahmeprüfung im nächsten Jahr zu wiederholen
+수능 끝나고 뭐 할 거야=Was werden Sie nach der Hochschulaufnahmeprüfung machen?
+과외비가 너무 비싸=Die Gebühren für Privatunterricht sind zu hoch

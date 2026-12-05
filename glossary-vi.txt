@@ -63031,3 +63031,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 자기 전에 휴대폰 보지 마=Đừng nhìn vào điện thoại trước khi đi ngủ
 한숨도 못 잤어=Tôi đã không ngủ một giây phút nào
 커피를 줄여 봐=Hãy thử cắt giảm lượng cà phê
+
+# --- 대화 1394: 메신저 자주 쓰는 말 1274 (과외·수능) (2026-12-06) ---
+과외 선생님 구해요=Tôi đang tìm một gia sư riêng
+수능이 한 달 남았어=Còn một tháng nữa là đến kỳ thi tuyển sinh đại học
+수능 잘 봐=Chúc may mắn trong kỳ thi tuyển sinh đại học của bạn!
+재수하기로 했어=Tôi quyết định thi lại kỳ thi tuyển sinh vào năm tới
+수능 끝나고 뭐 할 거야=Bạn dự định làm gì sau kỳ thi tuyển sinh đại học?
+과외비가 너무 비싸=Học phí dạy kèm riêng quá đắt
