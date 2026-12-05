@@ -39439,3 +39439,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이 책 재고 있어요=Bu kitap stokta var mı?
 베스트셀러 코너가 어디예요=Çok satanlar bölümü nerede?
 작품 설명이 너무 어려워=Sanat eserlerinin açıklamalarını anlamak çok zor
+
+# --- 대화 1416: 메신저 자주 쓰는 말 1296 (워터파크·온천) (2026-12-06) ---
+워터파크 가자=Su parkına gidelim
+온천에 몸 담그니까 좋다=Kaplıcada ıslanmak çok güzel bir duygu
+워터 슬라이드 타자=Su parkındaki su kaydırağına binelim
+구명조끼 입어=Can yeleği giyin
+파도 풀 재밌다=Dalga havuzu çok eğlenceli
+온천물이 너무 뜨거워=Kaplıca suyu çok sıcak

@@ -33032,3 +33032,11 @@ PC방 가자=Jom main game kat internet cafe
 # --- 대화 1415: 메신저 자주 쓰는 말 1295 (서점·미술관) (2026-12-06) ---
 이 책 재고 있어요=Adakah anda mempunyai stok buku ini?
 작품 설명이 너무 어려워=Penerangan tentang karya seni terlalu sukar untuk difahami
+
+# --- 대화 1416: 메신저 자주 쓰는 말 1296 (워터파크·온천) (2026-12-06) ---
+워터파크 가자=Jom pergi taman air
+온천에 몸 담그니까 좋다=Sedap sangat rasanya berendam dalam air panas
+워터 슬라이드 타자=Jom naik gelongsor air di taman air
+구명조끼 입어=Pakai jaket keselamatan
+파도 풀 재밌다=Kolam ombak itu menyeronokkan
+온천물이 너무 뜨거워=Air mata air panas terlalu panas

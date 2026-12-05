@@ -45521,3 +45521,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이 책 재고 있어요=Czy masz tę książkę w magazynie?
 베스트셀러 코너가 어디예요=Gdzie jest sekcja bestsellerów?
 작품 설명이 너무 어려워=Opisy dzieł sztuki są zbyt trudne do zrozumienia
+
+# --- 대화 1416: 메신저 자주 쓰는 말 1296 (워터파크·온천) (2026-12-06) ---
+워터파크 가자=Chodźmy do parku wodnego
+온천에 몸 담그니까 좋다=Miło jest zanurzyć się w gorącym źródle
+워터 슬라이드 타자=Pojeździjmy na zjeżdżalni wodnej w parku wodnym
+구명조끼 입어=Załóż kamizelkę ratunkową
+파도 풀 재밌다=Basen ze sztucznymi falami to świetna zabawa
+온천물이 너무 뜨거워=Gorąca woda źródlana jest zbyt gorąca

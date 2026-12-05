@@ -70123,3 +70123,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이 책 재고 있어요=Avez-vous ce livre en stock ?
 베스트셀러 코너가 어디예요=Où se trouve la section best-sellers ?
 작품 설명이 너무 어려워=Les descriptions des œuvres sont trop difficiles à comprendre
+
+# --- 대화 1416: 메신저 자주 쓰는 말 1296 (워터파크·온천) (2026-12-06) ---
+워터파크 가자=Allons au parc aquatique
+온천에 몸 담그니까 좋다=C'est si bon de se baigner dans la source chaude
+워터 슬라이드 타자=Montons sur le toboggan aquatique au parc aquatique
+구명조끼 입어=Mettez un gilet de sauvetage
+파도 풀 재밌다=La piscine à vagues est amusante
+온천물이 너무 뜨거워=L'eau de la source chaude est trop chaude

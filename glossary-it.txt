@@ -42878,3 +42878,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이 책 재고 있어요=Hai questo libro in magazzino?
 베스트셀러 코너가 어디예요=Dov'è la sezione dei bestseller?
 작품 설명이 너무 어려워=Le descrizioni delle opere sono troppo difficili da comprendere
+
+# --- 대화 1416: 메신저 자주 쓰는 말 1296 (워터파크·온천) (2026-12-06) ---
+워터파크 가자=Andiamo al parco acquatico
+온천에 몸 담그니까 좋다=È così bello immergersi nella primavera calda
+워터 슬라이드 타자=Facciamo un giro sullo scivolo acquatico al parco acquatico
+구명조끼 입어=Indossa un giubbotto di salvataggio
+파도 풀 재밌다=La piscina con le onde è divertente
+온천물이 너무 뜨거워=L'acqua termale è troppo calda
