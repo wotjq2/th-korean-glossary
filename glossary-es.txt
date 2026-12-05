@@ -67037,3 +67037,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 갔다가 바로 왔어=Fui y regresé
 켰다가 다시 껐어=Lo encendí y luego lo volví a apagar
 나갔다가 비 와서 들어왔어=Salí, pero llovió, así que volví a entrar.
+
+# --- 대화 983: 메신저 자주 쓰는 말 863 (얼마나 ~는지 몰라) (2026-12-05) ---
+얼마나 기다렸는지 알아=¿Sabes cuánto tiempo esperé?

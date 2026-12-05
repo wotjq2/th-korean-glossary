@@ -25673,3 +25673,6 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 갔다가 바로 왔어=Pumunta ako at bumalik agad
 켰다가 다시 껐어=Binuksan ko at pinatay ulit
 나갔다가 비 와서 들어왔어=Lumabas ako, pero umuulan, kaya bumalik ako
+
+# --- 대화 983: 메신저 자주 쓰는 말 863 (얼마나 ~는지 몰라) (2026-12-05) ---
+얼마나 기다렸는지 알아=Alam mo ba kung gaano ako katagal naghintay?

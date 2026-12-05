@@ -29915,3 +29915,6 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 갔다가 바로 왔어=Saya pergi dan kembali segera
 켰다가 다시 껐어=Saya menghidupkannya dan kemudian mematikannya semula
 나갔다가 비 와서 들어왔어=Saya keluar, tetapi hujan, jadi saya masuk semula
+
+# --- 대화 983: 메신저 자주 쓰는 말 863 (얼마나 ~는지 몰라) (2026-12-05) ---
+얼마나 기다렸는지 알아=Adakah anda tahu berapa lama saya menunggu?

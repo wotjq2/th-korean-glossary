@@ -66970,3 +66970,6 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 갔다가 바로 왔어=J'y suis allé et je suis revenu tout de suite
 켰다가 다시 껐어=Je l'ai allumé puis éteint à nouveau
 나갔다가 비 와서 들어왔어=Je suis sorti, mais il a plu, alors je suis rentré
+
+# --- 대화 983: 메신저 자주 쓰는 말 863 (얼마나 ~는지 몰라) (2026-12-05) ---
+얼마나 기다렸는지 알아=Savez-vous combien de temps j'ai attendu ?
