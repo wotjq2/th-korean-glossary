@@ -45306,3 +45306,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 중개 수수료는 얼마예요=Ile wynosi wynagrodzenie agenta?
 집값이 너무 올랐어=Ceny mieszkań poszły za bardzo w górę
 남향이에요=Czy jest skierowany na południe?
+
+# --- 대화 1385: 메신저 자주 쓰는 말 1265 (과태료·딱지) (2026-12-06) ---
+속도위반으로 걸렸어=Dostałem mandat za przekroczenie prędkości
+벌금이 얼마야=Ile wynosi kara?
+여기 주차하면 견인돼요=Jeśli tu zaparkujesz, Twój samochód zostanie odholowany

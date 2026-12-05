@@ -75743,3 +75743,9 @@ PC방 가자=Let's go play games at the internet cafe
 중개 수수료는 얼마예요=How much is the agent fee?
 집값이 너무 올랐어=Housing prices have gone up too much
 남향이에요=Does it face south?
+
+# --- 대화 1385: 메신저 자주 쓰는 말 1265 (과태료·딱지) (2026-12-06) ---
+속도위반으로 걸렸어=I got a speeding ticket
+벌금이 얼마야=How much is the fine?
+여기 주차하면 견인돼요=Your car will be towed if you park here
+과태료는 기한 내에 내야 돼=You have to pay the fine by the deadline

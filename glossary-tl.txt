@@ -28546,3 +28546,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 중개 수수료는 얼마예요=Magkano ang bayad sa ahente?
 집값이 너무 올랐어=Masyadong tumaas ang mga presyo ng pabahay
 남향이에요=Nakaharap ba ito sa timog?
+
+# --- 대화 1385: 메신저 자주 쓰는 말 1265 (과태료·딱지) (2026-12-06) ---
+속도위반으로 걸렸어=Nakakuha ako ng speeding ticket
+벌금이 얼마야=Magkano ang multa?
+여기 주차하면 견인돼요=Hihilahin ang iyong sasakyan kung dito ka pumarada
+과태료는 기한 내에 내야 돼=Kailangan mong bayaran ang multa sa deadline

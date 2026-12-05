@@ -69950,3 +69950,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 중개 수수료는 얼마예요=¿A cuánto asciende el honorario del agente?
 집값이 너무 올랐어=Los precios de la vivienda han subido demasiado
 남향이에요=¿Está orientada al sur?
+
+# --- 대화 1385: 메신저 자주 쓰는 말 1265 (과태료·딱지) (2026-12-06) ---
+속도위반으로 걸렸어=Recibí una multa por exceso de velocidad
+벌금이 얼마야=¿De cuánto es la multa?
+여기 주차하면 견인돼요=Tu coche será remolcado si aparcas aquí.
+과태료는 기한 내에 내야 돼=Tienes que pagar la multa antes de la fecha límite.

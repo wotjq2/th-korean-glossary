@@ -62967,3 +62967,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 중개 수수료는 얼마예요=Phí đại lý là bao nhiêu?
 집값이 너무 올랐어=Giá nhà đất tăng quá nhiều
 남향이에요=Nó có hướng về phía nam không?
+
+# --- 대화 1385: 메신저 자주 쓰는 말 1265 (과태료·딱지) (2026-12-06) ---
+속도위반으로 걸렸어=Tôi bị phạt vì chạy quá tốc độ
+벌금이 얼마야=Mức phạt là bao nhiêu?
+여기 주차하면 견인돼요=Xe của bạn sẽ bị kéo đi nếu bạn đỗ xe ở đây
+과태료는 기한 내에 내야 돼=Bạn phải nộp phạt trước thời hạn

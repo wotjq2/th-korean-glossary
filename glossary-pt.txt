@@ -44572,3 +44572,9 @@ PC방 가자=Vamos jogar no cibercafé
 중개 수수료는 얼마예요=Quanto é a taxa do agente?
 집값이 너무 올랐어=Os preços da habitação subiram muito
 남향이에요=Está voltado para o sul?
+
+# --- 대화 1385: 메신저 자주 쓰는 말 1265 (과태료·딱지) (2026-12-06) ---
+속도위반으로 걸렸어=Eu tenho uma multa por excesso de velocidade
+벌금이 얼마야=Quanto é a multa?
+여기 주차하면 견인돼요=Seu carro será rebocado se você estacionar aqui
+과태료는 기한 내에 내야 돼=Você tem que pagar a multa dentro do prazo

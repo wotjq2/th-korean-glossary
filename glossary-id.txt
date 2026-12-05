@@ -60063,3 +60063,9 @@ PC방 가자=Ayo main game di warnet
 중개 수수료는 얼마예요=Berapa biaya agennya?
 집값이 너무 올랐어=Harga rumah telah naik terlalu tinggi
 남향이에요=Apakah menghadap ke selatan?
+
+# --- 대화 1385: 메신저 자주 쓰는 말 1265 (과태료·딱지) (2026-12-06) ---
+속도위반으로 걸렸어=Saya mendapat tilang
+벌금이 얼마야=Berapa dendanya?
+여기 주차하면 견인돼요=Mobil Anda akan ditarik jika Anda parkir di sini
+과태료는 기한 내에 내야 돼=Anda harus membayar denda sesuai tenggat waktu
