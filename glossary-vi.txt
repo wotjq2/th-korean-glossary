@@ -63326,3 +63326,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 처음엔 사람을 무서워했어=Lúc đầu nó sợ người
 사지 말고 입양하세요=Nhận nuôi, không mua sắm
 이름 뭐라고 지었어=Bạn đã đặt tên nó là gì?
+
+# --- 대화 1434: 메신저 자주 쓰는 말 1314 (펫시터) (2026-12-06) ---
+여행 가는 동안 고양이 좀 봐 줄래=Bạn có thể chăm sóc con mèo của tôi khi tôi đi du lịch không?
+하루에 두 번 밥 주면 돼=Bạn chỉ cần cho nó ăn hai lần một ngày
+펫시터 구했어=Tôi đã tìm thấy một người trông thú cưng
+애견 호텔에 맡겼어=Tôi đã để con chó của mình ở khách sạn thú cưng
+사진 좀 보내 줘=Xin vui lòng gửi cho tôi một số hình ảnh
+약은 저녁에 한 번 먹여 줘=Cho nó uống thuốc một lần vào buổi tối
+열쇠는 경비실에 맡겨 둘게=Tôi sẽ để chìa khóa ở văn phòng bảo vệ
