@@ -44837,3 +44837,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 직접 해 보고서야 얼마나 힘든지 알았어=Erst nachdem ich es selbst gemacht hatte, wusste ich, wie schwer es ist
 다 먹고서야 사진 안 찍은 게 생각났어=Erst nachdem ich alles gegessen hatte, fiel mir ein, dass ich kein Foto gemacht hatte
 부모가 되고서야 부모님 마음을 알겠어=Erst jetzt, wo ich Eltern bin, verstehe ich meine Eltern
+
+# --- 대화 1159: 메신저 자주 쓰는 말 1039 (~는 걸 보니) (2026-12-06) ---
+웃는 걸 보니 좋은 일 있나 봐=Als ich dich lächeln sah, muss etwas Gutes passiert sein
+사람이 많은 걸 보니 맛집인가 봐=Es sind so viele Leute da, also muss es ein gutes Restaurant sein
+길이 젖은 걸 보니 비가 왔나 봐=Die Straße ist nass, es muss also geregnet haben
+하품하는 걸 보니 졸린가 보다=Du gähnst ständig, also schätze ich, dass du schläfrig bist
+표정을 보니 무슨 일 있었구나=Wenn ich dir ins Gesicht schaue, muss etwas passiert sein
