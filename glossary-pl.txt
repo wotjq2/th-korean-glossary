@@ -44382,3 +44382,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 이불 개고 나와=Złóż koc, zanim wyjdziesz
 이불이 너무 얇아=Koc jest za cienki
 전기장판 켜고 자=Włącz koc elektryczny przed snem
+
+# --- 대화 1266: 메신저 자주 쓰는 말 1146 (그나저나) (2026-12-06) ---
+그나저나 그 일은 어떻게 됐어=Swoją drogą, co się stało z tą sprawą?
+그나저나 내일 시간 있어=Swoją drogą, masz jutro czas?
+그나저나 날씨가 많이 추워졌네=Swoją drogą, zrobiło się znacznie zimniej
+그나저나 큰일이네=Tak czy inaczej jest to duży problem
+그나저나 그 사람은 요즘 뭐 해=Swoją drogą, co ta osoba robi obecnie?
+그나저나 언제 이사 가=Swoją drogą, kiedy się przeprowadzasz?

@@ -38304,3 +38304,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 이불 개고 나와=Dışarı çıkmadan önce battaniyenizi katlayın
 이불이 너무 얇아=Battaniye çok ince
 전기장판 켜고 자=Uyumadan önce elektrikli battaniyeyi açın
+
+# --- 대화 1266: 메신저 자주 쓰는 말 1146 (그나저나) (2026-12-06) ---
+그나저나 그 일은 어떻게 됐어=Bu arada bu olayda ne oldu?
+그나저나 내일 시간 있어=Bu arada, yarın vaktin var mı?
+그나저나 날씨가 많이 추워졌네=Bu arada hava çok daha soğuk oldu
+그나저나 큰일이네=Neyse bu büyük bir sorun
+그나저나 그 사람은 요즘 뭐 해=Bu arada, bu kişi bu aralar ne yapıyor?
+그나저나 언제 이사 가=Bu arada, ne zaman taşınıyorsun?

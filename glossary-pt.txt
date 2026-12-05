@@ -43637,3 +43637,11 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 이불 개고 나와=Dobre seu cobertor antes de sair
 이불이 너무 얇아=O cobertor é muito fino
 전기장판 켜고 자=Ligue o cobertor elétrico antes de dormir
+
+# --- 대화 1266: 메신저 자주 쓰는 말 1146 (그나저나) (2026-12-06) ---
+그나저나 그 일은 어떻게 됐어=A propósito, o que aconteceu com esse assunto?
+그나저나 내일 시간 있어=A propósito, você tem tempo amanhã?
+그나저나 날씨가 많이 추워졌네=A propósito, ficou muito mais frio
+그나저나 큰일이네=De qualquer forma, isso é um grande problema
+그나저나 그 사람은 요즘 뭐 해=Aliás, o que essa pessoa está fazendo hoje em dia?
+그나저나 언제 이사 가=A propósito, quando você vai se mudar?

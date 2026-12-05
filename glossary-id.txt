@@ -59134,3 +59134,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 이불 개고 나와=Lipat selimut Anda sebelum Anda keluar
 이불이 너무 얇아=Selimutnya terlalu tipis
 전기장판 켜고 자=Nyalakan selimut listrik sebelum Anda tidur
+
+# --- 대화 1266: 메신저 자주 쓰는 말 1146 (그나저나) (2026-12-06) ---
+그나저나 그 일은 어떻게 됐어=Ngomong-ngomong, apa yang terjadi dengan hal itu?
+그나저나 내일 시간 있어=Ngomong-ngomong, apakah kamu punya waktu besok?
+그나저나 날씨가 많이 추워졌네=Ngomong-ngomong, cuaca menjadi jauh lebih dingin
+그나저나 큰일이네=Bagaimanapun, ini adalah masalah besar
+그나저나 그 사람은 요즘 뭐 해=Ngomong-ngomong, apa yang sedang dilakukan orang itu akhir-akhir ini?
+그나저나 언제 이사 가=Ngomong-ngomong, kapan kamu pindah?
