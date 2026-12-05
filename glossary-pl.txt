@@ -45179,3 +45179,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 키가 커서 농구 잘하겠다=Jesteś wysoki, więc musisz być dobry w koszykówkę
 덩크 할 수 있어=Umiesz wsadzać?
 3점 슛 들어갔다=Rzut za trzy punkty wpadł!
+
+# --- 대화 1369: 메신저 자주 쓰는 말 1249 (탁구) (2026-12-06) ---
+탁구 치러 가자=Chodźmy zagrać w ping-ponga
+공이 너무 빨라=Piłka jest za szybka
+탁구 꽤 잘 치네=Całkiem nieźle grasz w ping-ponga
+한 세트만 더 하자=Zagrajmy jeszcze tylko jednego seta
+공이 네트에 걸렸어=Piłka trafiła do siatki

@@ -46438,3 +46438,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 키가 커서 농구 잘하겠다=Du bist groß, also musst du gut im Basketball sein
 덩크 할 수 있어=Kannst du eintauchen?
 3점 슛 들어갔다=Der Dreipunktschuss ging rein!
+
+# --- 대화 1369: 메신저 자주 쓰는 말 1249 (탁구) (2026-12-06) ---
+탁구 치러 가자=Lass uns Tischtennis spielen gehen
+서브 넣어=Servieren Sie den Ball
+공이 너무 빨라=Der Ball ist zu schnell
+탁구 꽤 잘 치네=Du bist ziemlich gut im Tischtennis
+한 세트만 더 하자=Lass uns noch einen Satz spielen
+공이 네트에 걸렸어=Der Ball landete im Netz

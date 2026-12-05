@@ -44440,3 +44440,11 @@ PC방 가자=Vamos jogar no cibercafé
 키가 커서 농구 잘하겠다=Você é alto, então deve ser bom no basquete
 덩크 할 수 있어=Você pode enterrar?
 3점 슛 들어갔다=O chute de três pontos entrou!
+
+# --- 대화 1369: 메신저 자주 쓰는 말 1249 (탁구) (2026-12-06) ---
+탁구 치러 가자=Vamos jogar pingue-pongue
+서브 넣어=Sirva a bola
+공이 너무 빨라=A bola é muito rápida
+탁구 꽤 잘 치네=Você é muito bom no pingue-pongue
+한 세트만 더 하자=Vamos jogar só mais um set
+공이 네트에 걸렸어=A bola bateu na rede

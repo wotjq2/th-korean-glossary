@@ -75610,3 +75610,11 @@ PC방 가자=Let's go play games at the internet cafe
 키가 커서 농구 잘하겠다=You are tall, so you must be good at basketball
 덩크 할 수 있어=Can you dunk?
 3점 슛 들어갔다=The three-point shot went in!
+
+# --- 대화 1369: 메신저 자주 쓰는 말 1249 (탁구) (2026-12-06) ---
+탁구 치러 가자=Let's go play ping-pong
+서브 넣어=Serve the ball
+공이 너무 빨라=The ball is too fast
+탁구 꽤 잘 치네=You are pretty good at ping-pong
+한 세트만 더 하자=Let's play just one more set
+공이 네트에 걸렸어=The ball hit the net

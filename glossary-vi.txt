@@ -62838,3 +62838,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 키가 커서 농구 잘하겠다=Bạn cao nên chắc chắn bạn chơi bóng rổ giỏi
 덩크 할 수 있어=Bạn có thể ngâm mình không?
 3점 슛 들어갔다=Cú sút ba điểm đã thành công!
+
+# --- 대화 1369: 메신저 자주 쓰는 말 1249 (탁구) (2026-12-06) ---
+탁구 치러 가자=Chúng ta đi chơi bóng bàn nhé
+서브 넣어=Giao bóng
+공이 너무 빨라=Bóng đi quá nhanh
+탁구 꽤 잘 치네=Bạn chơi bóng bàn khá giỏi
+한 세트만 더 하자=Hãy chơi thêm một bộ nữa thôi

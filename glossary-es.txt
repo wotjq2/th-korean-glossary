@@ -69819,3 +69819,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 패스해=¡Pásame la pelota!
 키가 커서 농구 잘하겠다=Eres alto, entonces debes ser bueno en el baloncesto.
 덩크 할 수 있어=¿Puedes encestar?
+
+# --- 대화 1369: 메신저 자주 쓰는 말 1249 (탁구) (2026-12-06) ---
+탁구 치러 가자=vamos a jugar al ping-pong
+서브 넣어=Hacer el saque
+공이 너무 빨라=La pelota es demasiado rápida.
+탁구 꽤 잘 치네=Eres bastante bueno jugando al ping-pong.
+한 세트만 더 하자=Juguemos solo un set más
+공이 네트에 걸렸어=El balón pegó en la red.
