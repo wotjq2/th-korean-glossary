@@ -40033,3 +40033,9 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 외국인치고 한국말 잘하네=Parli bene il coreano, considerando che sei straniero
 겨울치고 따뜻하네=Fa caldo, considerando che è inverno
 처음치고 괜찮았어=Non era male, considerando che era la prima volta
+
+# --- 대화 1032: 메신저 자주 쓰는 말 912 (~도 아니고) (2026-12-05) ---
+처음도 아니고 또 늦었어=Non è la prima volta e sei di nuovo in ritardo?
+남도 아니고 그냥 말해=Non siamo estranei, quindi dimmelo e basta
+매일도 아니고 한 번인데 뭐=Non capita tutti i giorni, capita solo una volta
+공짜도 아니고 돈 냈잖아=Non era gratis, l'ho pagato

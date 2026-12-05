@@ -60376,3 +60376,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 외국인치고 한국말 잘하네=Bạn nói tiếng Hàn tốt, coi bạn là người nước ngoài
 겨울치고 따뜻하네=Trời ấm áp vì đang là mùa đông
 처음치고 괜찮았어=Nó không tệ, vì đây là lần đầu tiên
+
+# --- 대화 1032: 메신저 자주 쓰는 말 912 (~도 아니고) (2026-12-05) ---
+처음도 아니고 또 늦었어=Đây không phải là lần đầu tiên và bạn lại đến muộn?
+남도 아니고 그냥 말해=Chúng ta không phải người lạ nên hãy nói cho tôi biết
+매일도 아니고 한 번인데 뭐=Không phải mỗi ngày, chỉ một lần thôi
+공짜도 아니고 돈 냈잖아=Nó không miễn phí, tôi đã trả tiền cho nó

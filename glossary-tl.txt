@@ -25967,3 +25967,9 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 외국인치고 한국말 잘하네=Magaling ka magsalita ng Korean, considering na foreigner ka
 겨울치고 따뜻하네=Ito ay mainit-init, isinasaalang-alang ito ay taglamig
 처음치고 괜찮았어=Ito ay hindi masama, isinasaalang-alang ito ay ang unang pagkakataon
+
+# --- 대화 1032: 메신저 자주 쓰는 말 912 (~도 아니고) (2026-12-05) ---
+처음도 아니고 또 늦었어=Hindi ito ang unang pagkakataon, at huli ka na naman?
+남도 아니고 그냥 말해=Hindi naman tayo strangers kaya sabihin mo lang
+매일도 아니고 한 번인데 뭐=Hindi naman araw-araw, minsan lang
+공짜도 아니고 돈 냈잖아=Hindi ito libre, binayaran ko ito

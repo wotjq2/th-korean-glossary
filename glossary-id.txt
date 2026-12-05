@@ -57462,3 +57462,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 가격치고 맛있어=Rasanya enak untuk harganya
 외국인치고 한국말 잘하네=Anda berbicara bahasa Korea dengan baik, mengingat Anda orang asing
 겨울치고 따뜻하네=Cuacanya hangat, mengingat ini musim dingin
+
+# --- 대화 1032: 메신저 자주 쓰는 말 912 (~도 아니고) (2026-12-05) ---
+처음도 아니고 또 늦었어=Ini bukan pertama kalinya, dan kamu terlambat lagi?
+남도 아니고 그냥 말해=Kami bukan orang asing, jadi katakan saja padaku
+매일도 아니고 한 번인데 뭐=Tidak setiap hari, hanya sekali saja
+공짜도 아니고 돈 냈잖아=Itu tidak gratis, saya membayarnya

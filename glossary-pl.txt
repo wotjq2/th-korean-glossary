@@ -42688,3 +42688,9 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 외국인치고 한국말 잘하네=Dobrze mówisz po koreańsku, biorąc pod uwagę, że jesteś obcokrajowcem
 겨울치고 따뜻하네=Jest ciepło, biorąc pod uwagę, że jest zima
 처음치고 괜찮았어=Nie było źle, biorąc pod uwagę, że był to pierwszy raz
+
+# --- 대화 1032: 메신저 자주 쓰는 말 912 (~도 아니고) (2026-12-05) ---
+처음도 아니고 또 늦었어=To nie pierwszy raz i znowu się spóźniasz?
+남도 아니고 그냥 말해=Nie jesteśmy sobie obcy, więc po prostu mi powiedz
+매일도 아니고 한 번인데 뭐=Nie zdarza się to codziennie, zdarza się tylko raz
+공짜도 아니고 돈 냈잖아=Nie było to darmowe, zapłaciłem za to

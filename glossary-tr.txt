@@ -36623,3 +36623,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 외국인치고 한국말 잘하네=Yabancı olduğunuza göre Koreceyi iyi konuşuyorsunuz
 겨울치고 따뜻하네=Kış olduğu için hava sıcak
 처음치고 괜찮았어=İlk sefer olduğu düşünülürse fena değildi
+
+# --- 대화 1032: 메신저 자주 쓰는 말 912 (~도 아니고) (2026-12-05) ---
+처음도 아니고 또 늦었어=Bu ilk sefer değil ve yine mi geç kaldın?
+남도 아니고 그냥 말해=Biz yabancı değiliz, o yüzden söyle bana
+매일도 아니고 한 번인데 뭐=Her gün değil, sadece bir kez
+공짜도 아니고 돈 냈잖아=Bedava değildi, parasını ödedim
