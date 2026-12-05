@@ -37975,3 +37975,9 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 세 개에 만 원이에요=Bunlardan üçünün maliyeti 10.000 Kore wonu
 이거 얼마나 보관할 수 있어요=Bunu ne kadar süre saklayabilirim?
 이 반찬 맵나요=Bu garnitür baharatlı mı?
+
+# --- 대화 1222: 메신저 자주 쓰는 말 1102 (차마) (2026-12-06) ---
+차마 볼 수가 없었어=bakmaya dayanamadım
+차마 거절을 못 하겠어=Kendimi hayır demeye ikna edemiyorum
+차마 버리지 못했어=onu atmaya cesaret edemedim
+차마 깨울 수가 없었어=Seni uyandırmaya yüreğim el vermedi

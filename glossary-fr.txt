@@ -68642,3 +68642,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 세 개에 만 원이에요=Trois d'entre eux coûtent 10 000 won coréens.
 이거 얼마나 보관할 수 있어요=Combien de temps puis-je garder ça ?
 이 반찬 맵나요=Ce plat d'accompagnement est-il épicé ?
+
+# --- 대화 1222: 메신저 자주 쓰는 말 1102 (차마) (2026-12-06) ---
+차마 말을 못 했어=Je n'ai pas pu me résoudre à le dire
+차마 볼 수가 없었어=Je ne pouvais pas supporter de regarder
+차마 거절을 못 하겠어=Je ne peux tout simplement pas me résoudre à dire non
+차마 버리지 못했어=Je n'ai pas pu me résoudre à le jeter
+차마 깨울 수가 없었어=Je n'ai pas eu le cœur de te réveiller

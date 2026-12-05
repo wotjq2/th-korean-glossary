@@ -31570,3 +31570,9 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 세 개에 만 원이에요=Tiga daripada ini berharga 10,000 won Korea
 이거 얼마나 보관할 수 있어요=Berapa lama saya boleh menyimpan ini?
 이 반찬 맵나요=Adakah lauk ini pedas?
+
+# --- 대화 1222: 메신저 자주 쓰는 말 1102 (차마) (2026-12-06) ---
+차마 볼 수가 없었어=Saya tidak sanggup melihat
+차마 거절을 못 하겠어=Saya tidak boleh menahan diri untuk mengatakan tidak
+차마 버리지 못했어=Saya tidak sanggup untuk membuangnya
+차마 깨울 수가 없었어=Saya tidak sampai hati untuk membangunkan awak
