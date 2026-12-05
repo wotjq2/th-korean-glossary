@@ -39509,3 +39509,9 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 살 빼기는커녕 더 쪘어=Invece di perdere peso, ho guadagnato di più
 사과하기는커녕 연락도 없어=Lungi dal scusarsi, non mi hanno nemmeno contattato
 도와주기는커녕 방해만 해=Invece di aiutare, si mettono solo in mezzo
+
+# --- 대화 945: 메신저 자주 쓰는 말 825 (~ㄴ 셈이야) (2026-12-05) ---
+거의 공짜인 셈이야=È praticamente gratuito
+이 정도면 이긴 셈이야=A questo punto abbiamo praticamente vinto
+결국 내가 산 셈이네=Quindi alla fine ho praticamente pagato
+매일 본 셈이야=Praticamente ci vedevamo tutti i giorni

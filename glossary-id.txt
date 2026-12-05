@@ -56945,3 +56945,9 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 돈 벌기는커녕 손해 봤어=Alih-alih menghasilkan uang, saya malah kehilangan uang
 살 빼기는커녕 더 쪘어=Alih-alih menurunkan berat badan, saya malah menambah berat badan
 사과하기는커녕 연락도 없어=Bukannya meminta maaf, mereka bahkan belum menghubungi saya
+
+# --- 대화 945: 메신저 자주 쓰는 말 825 (~ㄴ 셈이야) (2026-12-05) ---
+거의 공짜인 셈이야=Ini praktis gratis
+이 정도면 이긴 셈이야=Pada titik ini, pada dasarnya kami sudah menang
+결국 내가 산 셈이네=Jadi pada akhirnya, saya pada dasarnya membayar
+매일 본 셈이야=Kami pada dasarnya bertemu satu sama lain setiap hari

@@ -66816,3 +66816,9 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 살 빼기는커녕 더 쪘어=En lugar de perder peso, gané más
 사과하기는커녕 연락도 없어=Lejos de disculparse ni siquiera me han contactado
 도와주기는커녕 방해만 해=En lugar de ayudar, simplemente estorban.
+
+# --- 대화 945: 메신저 자주 쓰는 말 825 (~ㄴ 셈이야) (2026-12-05) ---
+거의 공짜인 셈이야=Es practicamente gratis
+이 정도면 이긴 셈이야=En este punto, básicamente hemos ganado
+결국 내가 산 셈이네=Así que al final básicamente pagué
+매일 본 셈이야=Básicamente nos veíamos todos los días.

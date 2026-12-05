@@ -42179,3 +42179,9 @@ CCTV 확인해 주실 수 있어요=Czy mógłbyś sprawdzić nagrania z kamer o
 살 빼기는커녕 더 쪘어=Zamiast schudnąć, przytyłam jeszcze więcej
 사과하기는커녕 연락도 없어=Dalecy od przeprosin, nawet się ze mną nie skontaktowali
 도와주기는커녕 방해만 해=Zamiast pomagać, po prostu przeszkadzają
+
+# --- 대화 945: 메신저 자주 쓰는 말 825 (~ㄴ 셈이야) (2026-12-05) ---
+거의 공짜인 셈이야=To praktycznie darmowe
+이 정도면 이긴 셈이야=W tym momencie w zasadzie wygraliśmy
+결국 내가 산 셈이네=Więc ostatecznie zapłaciłem
+매일 본 셈이야=W zasadzie widywaliśmy się codziennie

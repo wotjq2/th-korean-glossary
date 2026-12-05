@@ -72531,3 +72531,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 살 빼기는커녕 더 쪘어=Instead of losing weight, I gained more
 사과하기는커녕 연락도 없어=Far from apologizing, they haven't even contacted me
 도와주기는커녕 방해만 해=Instead of helping, they just get in the way
+
+# --- 대화 945: 메신저 자주 쓰는 말 825 (~ㄴ 셈이야) (2026-12-05) ---
+거의 공짜인 셈이야=It's practically free
+이 정도면 이긴 셈이야=At this point, we've basically won
+결국 내가 산 셈이네=So in the end, I basically paid
+매일 본 셈이야=We basically saw each other every day

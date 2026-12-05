@@ -29693,3 +29693,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 살 빼기는커녕 더 쪘어=Daripada menurunkan berat badan, saya mendapat lebih banyak
 사과하기는커녕 연락도 없어=Jauh sekali meminta maaf, mereka tidak menghubungi saya pun
 도와주기는커녕 방해만 해=Daripada membantu, mereka hanya menghalang
+
+# --- 대화 945: 메신저 자주 쓰는 말 825 (~ㄴ 셈이야) (2026-12-05) ---
+거의 공짜인 셈이야=Ia boleh dikatakan percuma
+이 정도면 이긴 셈이야=Pada ketika ini, kami pada dasarnya telah menang
+결국 내가 산 셈이네=Jadi pada akhirnya, saya pada dasarnya membayar
+매일 본 셈이야=Kami pada dasarnya melihat satu sama lain setiap hari

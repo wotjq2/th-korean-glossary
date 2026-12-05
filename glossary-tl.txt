@@ -25456,3 +25456,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 살 빼기는커녕 더 쪘어=Imbes na pumayat ako, lalo akong tumaba
 사과하기는커녕 연락도 없어=Malayo sa paghingi ng tawad, hindi man lang nila ako kinokontak
 도와주기는커녕 방해만 해=Imbes na tumulong, humaharang lang sila
+
+# --- 대화 945: 메신저 자주 쓰는 말 825 (~ㄴ 셈이야) (2026-12-05) ---
+이 정도면 이긴 셈이야=Sa puntong ito, kami ay karaniwang nanalo
+결국 내가 산 셈이네=So in the end, binayaran ko talaga
+매일 본 셈이야=Talagang nagkikita kami araw-araw

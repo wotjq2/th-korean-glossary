@@ -59859,3 +59859,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 살 빼기는커녕 더 쪘어=Thay vì giảm cân, tôi lại tăng cân nhiều hơn
 사과하기는커녕 연락도 없어=Thay vì xin lỗi, họ thậm chí còn không liên lạc với tôi
 도와주기는커녕 방해만 해=Thay vì giúp đỡ, họ chỉ cản đường
+
+# --- 대화 945: 메신저 자주 쓰는 말 825 (~ㄴ 셈이야) (2026-12-05) ---
+이 정도면 이긴 셈이야=Tại thời điểm này, về cơ bản chúng ta đã thắng
+결국 내가 산 셈이네=Vì vậy, cuối cùng, về cơ bản tôi đã trả tiền
+매일 본 셈이야=Về cơ bản chúng tôi đã gặp nhau mỗi ngày
