@@ -40883,3 +40883,12 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 납부 기한이 지났어=Il termine per il pagamento è scaduto
 인터넷 요금 고지서 왔어=È arrivata la bolletta di Internet
 관리비에 뭐가 포함돼요=Cosa è compreso nel canone di manutenzione?
+
+# --- 대화 1153: 메신저 자주 쓰는 말 1033 (택시 앱) (2026-12-06) ---
+앱으로 택시 불렀어=Ho chiamato un taxi con l'app
+기사님이 위치를 못 찾으신대=L'autista non riesce a trovare la mia posizione
+2분 후에 도착한대=Dice che l'auto arriva tra due minuti
+차 번호가 뭐예요=Qual è il numero di targa?
+기사님이 취소했어=L'autista ha annullato
+카드로 결제했어요=Ho pagato con carta
+목적지를 잘못 찍었어=Ho inserito la destinazione sbagliata

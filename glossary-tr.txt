@@ -37464,3 +37464,12 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 납부 기한이 지났어=Ödeme tarihi geçti
 인터넷 요금 고지서 왔어=İnternet faturası geldi
 관리비에 뭐가 포함돼요=Bakım ücretine neler dahildir?
+
+# --- 대화 1153: 메신저 자주 쓰는 말 1033 (택시 앱) (2026-12-06) ---
+앱으로 택시 불렀어=Uygulamayı kullanarak taksi çağırdım
+기사님이 위치를 못 찾으신대=Sürücü konumumu bulamıyor
+2분 후에 도착한대=Arabanın iki dakika içinde geleceğini söylüyor
+차 번호가 뭐예요=Plaka numarası nedir?
+기사님이 취소했어=Sürücü iptal etti
+카드로 결제했어요=Kartla ödedim
+목적지를 잘못 찍었어=Yanlış hedefe girdim

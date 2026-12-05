@@ -58294,3 +58294,12 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 납부 기한이 지났어=Batas waktu pembayaran telah berlalu
 인터넷 요금 고지서 왔어=Tagihan internet datang
 관리비에 뭐가 포함돼요=Apa saja yang termasuk dalam biaya pemeliharaan?
+
+# --- 대화 1153: 메신저 자주 쓰는 말 1033 (택시 앱) (2026-12-06) ---
+앱으로 택시 불렀어=Saya menelepon taksi dengan aplikasi
+기사님이 위치를 못 찾으신대=Pengemudi tidak dapat menemukan lokasi saya
+2분 후에 도착한대=Dikatakan mobil tiba dalam dua menit
+차 번호가 뭐예요=Berapa nomor platnya?
+기사님이 취소했어=Sopir membatalkan
+카드로 결제했어요=Saya membayar dengan kartu
+목적지를 잘못 찍었어=Saya salah memasukkan tujuan

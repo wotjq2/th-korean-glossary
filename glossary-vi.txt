@@ -61215,3 +61215,12 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 납부 기한이 지났어=Thời hạn thanh toán đã qua
 인터넷 요금 고지서 왔어=Hóa đơn internet đã đến
 관리비에 뭐가 포함돼요=Phí bảo trì bao gồm những gì?
+
+# --- 대화 1153: 메신저 자주 쓰는 말 1033 (택시 앱) (2026-12-06) ---
+앱으로 택시 불렀어=Tôi gọi taxi bằng ứng dụng
+기사님이 위치를 못 찾으신대=Người lái xe không thể tìm thấy vị trí của tôi
+2분 후에 도착한대=Nó nói xe sẽ đến trong hai phút nữa
+차 번호가 뭐예요=Biển số xe là gì?
+기사님이 취소했어=Tài xế đã hủy
+카드로 결제했어요=Tôi đã thanh toán bằng thẻ
+목적지를 잘못 찍었어=Tôi đã nhập sai điểm đến

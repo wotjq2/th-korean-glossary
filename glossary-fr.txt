@@ -68127,3 +68127,12 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 납부 기한이 지났어=Le délai de paiement est dépassé
 인터넷 요금 고지서 왔어=La facture Internet est arrivée
 관리비에 뭐가 포함돼요=Qu'est-ce qui est inclus dans les frais de maintenance ?
+
+# --- 대화 1153: 메신저 자주 쓰는 말 1033 (택시 앱) (2026-12-06) ---
+앱으로 택시 불렀어=J'ai appelé un taxi avec l'application
+기사님이 위치를 못 찾으신대=Le chauffeur ne trouve pas ma position
+2분 후에 도착한대=Il dit que la voiture arrive dans deux minutes
+차 번호가 뭐예요=Quel est le numéro de plaque d'immatriculation ?
+기사님이 취소했어=Le chauffeur a annulé
+카드로 결제했어요=J'ai payé par carte
+목적지를 잘못 찍었어=J'ai entré la mauvaise destination

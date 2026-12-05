@@ -26789,3 +26789,12 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 납부 기한이 지났어=Lumipas na ang deadline ng pagbabayad
 인터넷 요금 고지서 왔어=Dumating ang internet bill
 관리비에 뭐가 포함돼요=Ano ang kasama sa maintenance fee?
+
+# --- 대화 1153: 메신저 자주 쓰는 말 1033 (택시 앱) (2026-12-06) ---
+앱으로 택시 불렀어=Tumawag ako ng taxi gamit ang app
+기사님이 위치를 못 찾으신대=Hindi mahanap ng driver ang lokasyon ko
+2분 후에 도착한대=Ang sabi nito ay darating ang sasakyan sa loob ng dalawang minuto
+차 번호가 뭐예요=Ano ang numero ng plaka?
+기사님이 취소했어=Kinansela ng driver
+카드로 결제했어요=Nagbayad ako gamit ang card
+목적지를 잘못 찍었어=Maling destinasyon ang pinasok ko
