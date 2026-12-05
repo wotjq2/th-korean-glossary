@@ -37249,3 +37249,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 비가 올 뿐만 아니라 바람도 세=Sadece yağmur yağmıyor, rüzgar da kuvvetli
 예쁠 뿐만 아니라 성격도 좋아=Bu kişi sadece güzel değil aynı zamanda iyi bir kişiliğe de sahip
 나뿐만 아니라 다들 그렇게 생각해=Sadece ben değil herkes öyle düşünüyor
+
+# --- 대화 1124: 메신저 자주 쓰는 말 1004 (~나요?) (2026-12-05) ---
+이거 많이 맵나요=Bu çok mu baharatlı?
+혹시 한국 분이신가요=Koreli misin acaba?
+내일도 문 여나요=Yarın da açık mısın?
+오래 기다려야 하나요=Uzun süre beklemem gerekiyor mu?
+여기서 사진 찍어도 되나요=Burada fotoğraf çekebilir miyim?
