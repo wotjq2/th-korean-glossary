@@ -37752,3 +37752,12 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 세차하자마자 비 오네=Arabayı yıkadıktan hemen sonra yağmur yağmaya başladı
 세차 다 됐어요=Araç yıkama işlemi tamamlandı mı?
 세차장 어디 있어요=Araba yıkama nerede?
+
+# --- 대화 1193: 메신저 자주 쓰는 말 1073 (정육점) (2026-12-06) ---
+삼겹살 한 근 주세요=Lütfen bana 600 gram domuz göbeği verin
+이거 국내산이에요=Bu et yerli üretim mi?
+얇게 썰어 주세요=Lütfen ince dilimleyin
+기름 좀 떼 주세요=Lütfen yağın bir kısmını kesin
+불고기용으로 주세요=Lütfen bulgogi için kesin
+소고기 어느 부위가 맛있어요=Hangi sığır eti kesimi iyidir?
+고기 좀 다져 주세요=Lütfen eti benim için öğütün

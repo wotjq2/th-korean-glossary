@@ -43828,3 +43828,12 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 왁스도 해 드릴까요=Chcesz żebyśmy woskowali również Twój samochód?
 세차 다 됐어요=Czy mycie samochodu się skończyło?
 세차장 어디 있어요=Gdzie jest myjnia samochodowa?
+
+# --- 대화 1193: 메신저 자주 쓰는 말 1073 (정육점) (2026-12-06) ---
+삼겹살 한 근 주세요=Proszę, daj mi 600 gramów boczku wieprzowego
+이거 국내산이에요=Czy to mięso jest produkowane lokalnie?
+얇게 썰어 주세요=Proszę pokroić go cienko
+기름 좀 떼 주세요=Proszę odciąć część tłuszczu
+불고기용으로 주세요=Proszę, wytnij to dla bulgogi
+소고기 어느 부위가 맛있어요=Który kawałek wołowiny jest dobry?
+고기 좀 다져 주세요=Proszę, zmiel dla mnie mięso

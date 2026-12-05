@@ -43089,3 +43089,12 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 왁스도 해 드릴까요=Quer que enceremos seu carro também?
 세차 다 됐어요=A lavagem do carro foi feita?
 세차장 어디 있어요=Onde fica o lava-rápido?
+
+# --- 대화 1193: 메신저 자주 쓰는 말 1073 (정육점) (2026-12-06) ---
+삼겹살 한 근 주세요=Por favor, me dê 600 gramas de barriga de porco
+이거 국내산이에요=Esta carne é produzida localmente?
+얇게 썰어 주세요=Por favor, corte-o em fatias finas
+기름 좀 떼 주세요=Por favor, corte um pouco da gordura
+불고기용으로 주세요=Por favor, corte para bulgogi
+소고기 어느 부위가 맛있어요=Qual corte de carne é bom?
+고기 좀 다져 주세요=Por favor, moa a carne para mim

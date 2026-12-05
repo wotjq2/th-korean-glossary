@@ -45084,3 +45084,12 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 왁스도 해 드릴까요=Möchten Sie, dass wir auch Ihr Auto wachsen lassen?
 세차 다 됐어요=Ist die Autowäsche fertig?
 세차장 어디 있어요=Wo ist die Autowaschanlage?
+
+# --- 대화 1193: 메신저 자주 쓰는 말 1073 (정육점) (2026-12-06) ---
+삼겹살 한 근 주세요=Bitte geben Sie mir 600 Gramm Schweinebauch
+이거 국내산이에요=Ist dieses Fleisch lokal produziert?
+얇게 썰어 주세요=Bitte schneiden Sie es in dünne Scheiben
+기름 좀 떼 주세요=Bitte etwas Fett abschneiden
+불고기용으로 주세요=Bitte schneiden Sie es für Bulgogi
+소고기 어느 부위가 맛있어요=Welches Stück Rindfleisch ist gut?
+고기 좀 다져 주세요=Bitte zerkleinern Sie das Fleisch für mich

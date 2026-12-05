@@ -41177,3 +41177,12 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 왁스도 해 드릴까요=Vuoi che facciamo la ceratura anche alla tua auto?
 세차 다 됐어요=L'autolavaggio è finito?
 세차장 어디 있어요=Dov'è l'autolavaggio?
+
+# --- 대화 1193: 메신저 자주 쓰는 말 1073 (정육점) (2026-12-06) ---
+삼겹살 한 근 주세요=Per favore dammi 600 grammi di pancetta di maiale
+이거 국내산이에요=Questa carne è di produzione locale?
+얇게 썰어 주세요=Per favore, affettatelo sottile
+기름 좀 떼 주세요=Per favore, taglia via un po' di grasso
+불고기용으로 주세요=Per favore, taglialo per il bulgogi
+소고기 어느 부위가 맛있어요=Quale taglio di manzo è buono?
+고기 좀 다져 주세요=Per favore, macinami la carne

@@ -61498,3 +61498,12 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 세차하자마자 비 오네=Trời bắt đầu mưa ngay sau khi tôi rửa xe
 세차 다 됐어요=Rửa xe xong chưa?
 세차장 어디 있어요=Rửa xe ở đâu?
+
+# --- 대화 1193: 메신저 자주 쓰는 말 1073 (정육점) (2026-12-06) ---
+삼겹살 한 근 주세요=Cho em xin 600 gram thịt ba chỉ
+이거 국내산이에요=Thịt này có được sản xuất tại địa phương không?
+얇게 썰어 주세요=Xin hãy thái mỏng
+기름 좀 떼 주세요=Vui lòng cắt bớt một ít chất béo
+불고기용으로 주세요=Hãy cắt nó cho bulgogi
+소고기 어느 부위가 맛있어요=Thịt bò cắt miếng nào ngon?
+고기 좀 다져 주세요=Hãy xay thịt cho tôi nhé

@@ -58582,3 +58582,12 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 왁스도 해 드릴까요=Apakah Anda ingin kami melakukan waxing pada mobil Anda juga?
 세차 다 됐어요=Apakah pencucian mobil sudah selesai?
 세차장 어디 있어요=Dimana tempat cuci mobilnya?
+
+# --- 대화 1193: 메신저 자주 쓰는 말 1073 (정육점) (2026-12-06) ---
+삼겹살 한 근 주세요=Tolong beri saya 600 gram perut babi
+이거 국내산이에요=Apakah daging ini diproduksi secara lokal?
+얇게 썰어 주세요=Silakan diiris tipis-tipis
+기름 좀 떼 주세요=Tolong potong sebagian lemaknya
+불고기용으로 주세요=Tolong potong untuk bulgogi
+소고기 어느 부위가 맛있어요=Potongan daging sapi mana yang enak?
+고기 좀 다져 주세요=Tolong giling dagingnya untuk saya
