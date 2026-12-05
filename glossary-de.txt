@@ -43993,3 +43993,7 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 플라스틱은 여기에 버려요=Werfen Sie hier Plastik weg
 음식물 쓰레기는 따로 버려야 돼요=Lebensmittelabfälle müssen separat entsorgt werden
 쓰레기 좀 버려 줄래=Kannst du den Müll rausbringen?
+
+# --- 대화 1040: 메신저 자주 쓰는 말 920 (정전·단수) (2026-12-05) ---
+휴대폰 손전등 켜 봐=Schalten Sie die Taschenlampe Ihres Telefons ein
+냉장고 음식 다 상하겠다=Alle Lebensmittel im Kühlschrank werden schlecht

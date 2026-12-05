@@ -57507,3 +57507,8 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 쓰레기 버리는 날이 언제예요=Hari apa sampah dikumpulkan?
 플라스틱은 여기에 버려요=Buang plastik di sini
 쓰레기 좀 버려 줄래=Bisakah kamu membuang sampahnya?
+
+# --- 대화 1040: 메신저 자주 쓰는 말 920 (정전·단수) (2026-12-05) ---
+휴대폰 손전등 켜 봐=Nyalakan senter ponsel Anda
+냉장고 음식 다 상하겠다=Semua makanan di lemari es akan menjadi busuk
+관리실에 전화해 보자=Mari kita hubungi kantor manajemen gedung

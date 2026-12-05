@@ -42737,3 +42737,9 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 플라스틱은 여기에 버려요=Wyrzuć tutaj plastik
 음식물 쓰레기는 따로 버려야 돼요=Odpady spożywcze należy wyrzucać oddzielnie
 쓰레기 좀 버려 줄래=Czy możesz wynieść śmieci?
+
+# --- 대화 1040: 메신저 자주 쓰는 말 920 (정전·단수) (2026-12-05) ---
+언제 전기 들어와요=Kiedy wróci prąd?
+휴대폰 손전등 켜 봐=Włącz latarkę w telefonie
+냉장고 음식 다 상하겠다=Całe jedzenie w lodówce się zepsuje
+관리실에 전화해 보자=Zadzwońmy do kierownictwa budynku
