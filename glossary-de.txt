@@ -42962,3 +42962,10 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 돈 대신 선물로 줄게=Ich gebe dir ein Geschenk statt Geld
 비싼 대신 오래 써=Es ist teuer, aber es hält lange
 내가 운전하는 대신 네가 길 찾아=Ich fahre und du findest den Weg
+
+# --- 대화 876: 메신저 자주 쓰는 말 756 (~ㄹ 거면) (2026-12-05) ---
+올 거면 미리 말해=Wenn Sie kommen, sagen Sie es mir im Voraus
+할 거면 제대로 해=Wenn Sie es tun wollen, dann machen Sie es richtig
+안 먹을 거면 나 줘=Wenn du es nicht essen willst, gib es mir
+늦을 거면 연락해=Wenn Sie zu spät kommen, sagen Sie mir Bescheid
+그럴 거면 처음부터 하지 마=Wenn es so sein wird, fangen Sie überhaupt nicht damit an

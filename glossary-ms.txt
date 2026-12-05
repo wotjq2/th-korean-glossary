@@ -29231,3 +29231,10 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 돈 대신 선물로 줄게=Saya akan memberi anda hadiah dan bukannya wang
 비싼 대신 오래 써=Ia mahal, tetapi ia tahan lama
 내가 운전하는 대신 네가 길 찾아=Saya akan memandu, dan anda mencari jalannya
+
+# --- 대화 876: 메신저 자주 쓰는 말 756 (~ㄹ 거면) (2026-12-05) ---
+올 거면 미리 말해=Jika anda datang, beritahu saya lebih awal
+할 거면 제대로 해=Jika anda akan melakukannya, lakukan dengan betul
+안 먹을 거면 나 줘=Jika anda tidak mahu memakannya, berikan kepada saya
+늦을 거면 연락해=Jika anda akan lewat, beritahu saya
+그럴 거면 처음부터 하지 마=Kalau macam tu, jangan mulakan sama sekali

@@ -35651,3 +35651,10 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 돈 대신 선물로 줄게=Sana para yerine hediye vereceğim
 비싼 대신 오래 써=Pahalıdır ama uzun süre dayanır
 내가 운전하는 대신 네가 길 찾아=Ben sürerim, sen de yolu bulursun
+
+# --- 대화 876: 메신저 자주 쓰는 말 756 (~ㄹ 거면) (2026-12-05) ---
+올 거면 미리 말해=Geleceksen bana önceden söyle
+할 거면 제대로 해=Eğer yapacaksan düzgün yap
+안 먹을 거면 나 줘=Yemeyeceksen bana ver
+늦을 거면 연락해=Eğer geç kalacaksan bana haber ver
+그럴 거면 처음부터 하지 마=Eğer böyle olacaksa hiç başlamayın

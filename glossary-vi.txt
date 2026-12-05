@@ -59404,3 +59404,10 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 돈 대신 선물로 줄게=Tôi sẽ tặng bạn một món quà thay vì tiền
 비싼 대신 오래 써=Nó đắt tiền, nhưng nó tồn tại rất lâu
 내가 운전하는 대신 네가 길 찾아=Anh sẽ lái xe và em sẽ tìm đường
+
+# --- 대화 876: 메신저 자주 쓰는 말 756 (~ㄹ 거면) (2026-12-05) ---
+올 거면 미리 말해=Nếu bạn đến, hãy báo trước cho tôi
+할 거면 제대로 해=Nếu bạn định làm điều đó, hãy làm nó đúng cách
+안 먹을 거면 나 줘=Nếu bạn không ăn thì đưa cho tôi
+늦을 거면 연락해=Nếu bạn đến muộn, hãy cho tôi biết
+그럴 거면 처음부터 하지 마=Nếu mọi chuyện đã như vậy thì đừng bắt đầu nữa
