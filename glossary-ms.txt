@@ -28371,3 +28371,13 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 컵라면 먹을래=Adakah anda mahu mi cawan?
 여기 교통카드 충전돼요=Bolehkah saya menambah nilai kad transit saya di sini?
 젓가락 좀 주세요=Tolong penyepit
+
+# --- 대화 770: 메신저 자주 쓰는 말 650 (영화관·공연) (2026-12-05) ---
+영화 예매했어=Saya menempah tiket wayang
+우리 자리 어디야=Di mana tempat duduk kita?
+팝콘 살까=Patutkah kita dapatkan popcorn?
+끝나고 쿠키 영상 있대=Mereka mengatakan ada babak bonus selepas kredit
+표가 다 매진됐대=Mereka kata tiket semua habis dijual
+앞자리라 목 아팠어=Kami duduk di barisan hadapan, jadi leher saya sakit
+공연 곧 시작해=Pertunjukan akan bermula tidak lama lagi
+배우 연기 대박이었어=Persembahan pelakon itu sangat mengagumkan

@@ -40077,3 +40077,13 @@ TMI인데=Isso é mais do que você precisa saber, mas
 영수증은 버려 주세요=Você pode jogar fora o recibo
 여기 교통카드 충전돼요=Posso recarregar meu cartão de transporte público aqui?
 젓가락 좀 주세요=Pauzinhos, por favor
+
+# --- 대화 770: 메신저 자주 쓰는 말 650 (영화관·공연) (2026-12-05) ---
+영화 예매했어=Reservei os ingressos de cinema
+우리 자리 어디야=Onde estão nossos assentos?
+팝콘 살까=Devemos comprar pipoca?
+끝나고 쿠키 영상 있대=Dizem que tem cena bônus depois dos créditos
+표가 다 매진됐대=Dizem que os ingressos estão todos esgotados
+앞자리라 목 아팠어=Sentamos na primeira fila, então meu pescoço doeu
+공연 곧 시작해=O show começará em breve
+배우 연기 대박이었어=A atuação do ator foi incrível

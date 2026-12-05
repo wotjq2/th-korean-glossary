@@ -71140,3 +71140,13 @@ TMI인데=This is more than you need to know, but
 컵라면 먹을래=Do you want some cup noodles?
 여기 교통카드 충전돼요=Can I top up my transit card here?
 젓가락 좀 주세요=Chopsticks, please
+
+# --- 대화 770: 메신저 자주 쓰는 말 650 (영화관·공연) (2026-12-05) ---
+영화 예매했어=I booked the movie tickets
+우리 자리 어디야=Where are our seats?
+팝콘 살까=Should we get popcorn?
+끝나고 쿠키 영상 있대=They say there's a bonus scene after the credits
+표가 다 매진됐대=They say the tickets are all sold out
+앞자리라 목 아팠어=We sat in the front row, so my neck hurt
+공연 곧 시작해=The show is starting soon
+배우 연기 대박이었어=The actor's performance was amazing
