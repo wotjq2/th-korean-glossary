@@ -70325,3 +70325,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 살 거 적어 왔어=Avez-vous noté ce que nous devons acheter ?
 충동구매 하지 마=N'achetez pas de façon impulsive
 시식 코너 가 보자=Jetons un coup d'œil au compteur d'échantillons gratuits
+
+# --- 대화 1441: 메신저 자주 쓰는 말 1321 (노점) (2026-12-06) ---
+길에서 산 거야=Je l'ai acheté dans un stand de rue
+두 개 사면 깎아 줄게요=Je vous ferai une réduction si vous en achetez deux
+이거 직접 만드신 거예요=L'avez-vous fait vous-même ?
+내일도 여기서 장사하세요=Allez-vous vendre ici aussi demain ?

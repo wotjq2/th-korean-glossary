@@ -33232,3 +33232,9 @@ PC방 가자=Jom main game kat internet cafe
 살 거 적어 왔어=Adakah anda menulis apa yang perlu kami beli?
 충동구매 하지 마=Jangan membeli secara terdorong
 시식 코너 가 보자=Mari lihat kaunter sampel percuma
+
+# --- 대화 1441: 메신저 자주 쓰는 말 1321 (노점) (2026-12-06) ---
+길에서 산 거야=Saya membelinya dari gerai jalanan
+두 개 사면 깎아 줄게요=Saya bagi diskaun kalau beli dua
+이거 직접 만드신 거예요=Adakah anda membuat ini sendiri?
+내일도 여기서 장사하세요=Adakah anda akan menjual di sini esok juga?
