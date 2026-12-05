@@ -29842,3 +29842,8 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 # --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
 푹 잤어=Saya tidur lena
 요즘 잠을 너무 많이 자=Saya terlalu banyak tidur hari ini
+
+# --- 대화 970: 메신저 자주 쓰는 말 850 (SNS) (2026-12-05) ---
+인스타에 사진 올렸어=Saya menyiarkan gambar di Instagram
+태그해 줘=Tag saya
+이 사진 올리지 마=Jangan siarkan gambar ini

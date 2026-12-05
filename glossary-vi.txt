@@ -60001,3 +60001,8 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 # --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
 푹 잤어=tôi ngủ ngon
 요즘 잠을 너무 많이 자=dạo này tôi ngủ nhiều quá
+
+# --- 대화 970: 메신저 자주 쓰는 말 850 (SNS) (2026-12-05) ---
+인스타에 사진 올렸어=Tôi đã đăng một bức ảnh lên Instagram
+태그해 줘=Gắn thẻ tôi
+이 사진 올리지 마=Đừng đăng ảnh này

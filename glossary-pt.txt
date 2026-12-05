@@ -41568,3 +41568,8 @@ CCTV 확인해 주실 수 있어요=Você poderia verificar as imagens da câmer
 # --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
 푹 잤어=eu dormi bem
 요즘 잠을 너무 많이 자=Estou dormindo demais esses dias
+
+# --- 대화 970: 메신저 자주 쓰는 말 850 (SNS) (2026-12-05) ---
+인스타에 사진 올렸어=Postei uma foto no Instagram
+태그해 줘=Marque-me
+이 사진 올리지 마=Não poste essa foto

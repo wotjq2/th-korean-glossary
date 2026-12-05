@@ -25601,3 +25601,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 # --- 대화 969: 메신저 자주 쓰는 말 849 (잠) (2026-12-05) ---
 푹 잤어=nakatulog ako ng maayos
 요즘 잠을 너무 많이 자=Masyado akong nakatulog nitong mga araw na ito
+
+# --- 대화 970: 메신저 자주 쓰는 말 850 (SNS) (2026-12-05) ---
+인스타에 사진 올렸어=Nagpost ako ng picture sa Instagram
+태그해 줘=Tag mo ako
+이 사진 올리지 마=Huwag i-post ang larawang ito
