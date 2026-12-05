@@ -68136,3 +68136,12 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 기사님이 취소했어=Le chauffeur a annulé
 카드로 결제했어요=J'ai payé par carte
 목적지를 잘못 찍었어=J'ai entré la mauvaise destination
+
+# --- 대화 1154: 메신저 자주 쓰는 말 1034 (식물 키우기) (2026-12-06) ---
+화분에 물 줘야 돼=Je dois arroser les plantes
+잎이 누렇게 변했어=Les feuilles sont devenues jaunes
+이 식물은 햇빛을 많이 받아야 돼=Cette plante a besoin de beaucoup de soleil
+물을 너무 많이 줘서 죽었어=La plante est morte parce que je l'ai trop arrosée
+꽃이 피었어=Les fleurs ont fleuri
+분갈이 해 줘야겠다=Je devrais déplacer cette plante dans un pot plus grand
+선인장은 물을 자주 안 줘도 돼=Vous n'avez pas besoin d'arroser un cactus souvent
