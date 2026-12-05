@@ -30936,3 +30936,8 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 다시 생각하고 보니 내가 잘못했어=Difikirkan semula, saya yang salah
 사고 보니 사이즈가 안 맞아=Selepas membelinya, saya mendapati saiznya tidak sesuai
 끝나고 보니 벌써 밤이었어=Apabila sudah selesai, saya sedar sudah malam
+
+# --- 대화 1136: 메신저 자주 쓰는 말 1016 (~고말고) (2026-12-05) ---
+그럼, 가고말고=Sudah tentu saya akan pergi
+당연히 도와주고말고=Sudah tentu saya akan membantu anda
+알고말고, 걱정 마=Sudah tentu saya tahu, jangan risau

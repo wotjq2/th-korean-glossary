@@ -44671,3 +44671,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 다시 생각하고 보니 내가 잘못했어=Wenn ich noch einmal darüber nachdenke, war ich derjenige, der Unrecht hatte
 사고 보니 사이즈가 안 맞아=Nach dem Kauf stellte ich fest, dass die Größe nicht passte
 끝나고 보니 벌써 밤이었어=Als es vorbei war, wurde mir klar, dass es bereits Nacht war
+
+# --- 대화 1136: 메신저 자주 쓰는 말 1016 (~고말고) (2026-12-05) ---
+그럼, 가고말고=Natürlich werde ich gehen
+당연히 도와주고말고=Natürlich werde ich Ihnen helfen
+맛있고말고요=Natürlich ist es köstlich
+알고말고, 걱정 마=Natürlich weiß ich es, keine Sorge
+그럼, 되고말고=Natürlich ist es möglich
