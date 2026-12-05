@@ -59677,3 +59677,10 @@ CCTV 확인해 주실 수 있어요=Bạn có thể kiểm tra đoạn phim came
 정말 미안한데 오늘 못 가=Tôi thực sự xin lỗi, nhưng tôi không thể đi hôm nay
 조금 늦게 만나도 될까=Chúng ta có thể gặp nhau muộn hơn một chút được không?
 이번 주는 안 될 것 같아=Tôi không nghĩ tuần này sẽ hiệu quả
+
+# --- 대화 914: 메신저 자주 쓰는 말 794 (~는 바람에) (2026-12-05) ---
+늦잠 자는 바람에 늦었어=Tôi đến muộn vì tôi ngủ quên
+비가 오는 바람에 취소됐어=Nó đã bị hủy vì trời mưa
+급하게 나오는 바람에 지갑을 두고 왔어=Tôi đã để quên ví vì vội vã rời đi
+배터리가 나가는 바람에 연락을 못 했어=Tôi không thể liên lạc với bạn vì pin của tôi đã hết
+감기에 걸리는 바람에 일주일 쉬었어=Tôi bị cảm nên phải nghỉ một tuần
