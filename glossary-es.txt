@@ -68208,3 +68208,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 결혼한 지 벌써 10년이야=Ya han pasado 10 años desde que nos casamos.
 기념일 선물 뭐 받고 싶어=¿Qué quieres para nuestro aniversario?
 분위기 좋은 레스토랑 예약했어=Reservé un restaurante con un ambiente agradable.
+
+# --- 대화 1156: 메신저 자주 쓰는 말 1036 (~기에는) (2026-12-06) ---
+걸어가기에는 너무 멀어=Está demasiado lejos para caminar
+그냥 버리기에는 아까워=Es demasiado bueno para simplemente tirarlo.
+수영하기에는 물이 너무 차가워=El agua está demasiado fría para nadar.
+이 가방은 여행 가기에는 너무 작아=Esta bolsa es demasiado pequeña para un viaje.
+이 방은 둘이 쓰기에는 좁아=Esta habitación es demasiado pequeña para dos personas.

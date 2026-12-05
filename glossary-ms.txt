@@ -31080,3 +31080,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 기념일 선물 뭐 받고 싶어=Apa yang anda mahukan untuk ulang tahun kami?
 기념일 까먹어서 혼났어=Saya lupa ulang tahun kita dan dimarahi
 분위기 좋은 레스토랑 예약했어=Saya menempah restoran dengan suasana yang menyenangkan
+
+# --- 대화 1156: 메신저 자주 쓰는 말 1036 (~기에는) (2026-12-06) ---
+걸어가기에는 너무 멀어=Ia terlalu jauh untuk berjalan
+그냥 버리기에는 아까워=Ia terlalu baik untuk dibuang begitu sahaja
+수영하기에는 물이 너무 차가워=Airnya terlalu sejuk untuk berenang
+이 가방은 여행 가기에는 너무 작아=Beg ini terlalu kecil untuk perjalanan
+이 방은 둘이 쓰기에는 좁아=Bilik ini terlalu kecil untuk dua orang

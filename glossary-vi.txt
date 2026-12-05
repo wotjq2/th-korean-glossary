@@ -61240,3 +61240,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 기념일 선물 뭐 받고 싶어=Bạn muốn gì cho ngày kỷ niệm của chúng tôi?
 기념일 까먹어서 혼났어=Tôi quên mất ngày kỷ niệm của chúng ta và bị mắng
 분위기 좋은 레스토랑 예약했어=Tôi đã đặt một nhà hàng có bầu không khí đẹp
+
+# --- 대화 1156: 메신저 자주 쓰는 말 1036 (~기에는) (2026-12-06) ---
+걸어가기에는 너무 멀어=Nó quá xa để đi bộ
+그냥 버리기에는 아까워=Quá tốt để vứt đi
+수영하기에는 물이 너무 차가워=Nước quá lạnh để bơi
+이 가방은 여행 가기에는 너무 작아=Chiếc túi này quá nhỏ cho một chuyến đi
+이 방은 둘이 쓰기에는 좁아=Căn phòng này quá nhỏ cho hai người
