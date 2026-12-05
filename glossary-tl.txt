@@ -25345,3 +25345,9 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 옆집 개가 계속 짖어=Patuloy na tumatahol ang aso ng kapitbahay
 쿵쿵거리는 소리 때문에 잠을 못 자=Hindi ako makatulog dahil sa ingay
 옆집에 새로 이사 왔어요=Kakalipat ko lang
+
+# --- 대화 925: 메신저 자주 쓰는 말 805 (운전) (2026-12-05) ---
+내비 찍어 봐=Ilagay ang address sa GPS
+과속 카메라 있어=May speed camera
+대리 불러야겠다=Dapat tumawag ako ng nakatalagang driver
+면허 따는 중이야=Kukuha ako ng driver's license ko

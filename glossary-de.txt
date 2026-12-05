@@ -43310,3 +43310,8 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 쿵쿵거리는 소리 때문에 잠을 못 자=Ich kann wegen des pochenden Geräusches nicht schlafen
 이웃이랑 친하게 지내=Sind Sie mit Ihren Nachbarn freundschaftlich verbunden?
 옆집에 새로 이사 왔어요=Ich bin gerade nebenan eingezogen
+
+# --- 대화 925: 메신저 자주 쓰는 말 805 (운전) (2026-12-05) ---
+내비 찍어 봐=Geben Sie die Adresse in das GPS ein
+과속 카메라 있어=Es gibt eine Radarkamera
+면허 따는 중이야=Ich mache meinen Führerschein

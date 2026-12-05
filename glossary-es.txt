@@ -66699,3 +66699,8 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 쿵쿵거리는 소리 때문에 잠을 못 자=No puedo dormir por el ruido sordo
 이웃이랑 친하게 지내=¿Tiene usted una relación amistosa con sus vecinos?
 옆집에 새로 이사 왔어요=Me acabo de mudar al lado
+
+# --- 대화 925: 메신저 자주 쓰는 말 805 (운전) (2026-12-05) ---
+내비 찍어 봐=Pon la dirección en el GPS.
+과속 카메라 있어=Hay una cámara de velocidad
+면허 따는 중이야=Estoy sacando mi licencia de conducir

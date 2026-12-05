@@ -29577,3 +29577,9 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 쿵쿵거리는 소리 때문에 잠을 못 자=Saya tidak boleh tidur kerana bunyi dentuman
 이웃이랑 친하게 지내=Adakah anda mesra dengan jiran anda?
 옆집에 새로 이사 왔어요=Saya baru berpindah di sebelah
+
+# --- 대화 925: 메신저 자주 쓰는 말 805 (운전) (2026-12-05) ---
+내비 찍어 봐=Masukkan alamat ke dalam GPS
+과속 카메라 있어=Ada kamera laju
+대리 불러야겠다=Saya harus memanggil pemandu yang ditetapkan
+면허 따는 중이야=Saya sedang mendapatkan lesen memandu saya

@@ -72410,3 +72410,9 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 쿵쿵거리는 소리 때문에 잠을 못 자=I can't sleep because of the thumping noise
 이웃이랑 친하게 지내=Are you on friendly terms with your neighbors?
 옆집에 새로 이사 왔어요=I just moved in next door
+
+# --- 대화 925: 메신저 자주 쓰는 말 805 (운전) (2026-12-05) ---
+내비 찍어 봐=Put the address into the GPS
+과속 카메라 있어=There's a speed camera
+대리 불러야겠다=I should call a designated driver
+면허 따는 중이야=I'm getting my driver's license

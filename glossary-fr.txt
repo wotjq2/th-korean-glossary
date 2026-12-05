@@ -66632,3 +66632,8 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 관리실에 말해 볼게=Je parlerai au bureau de gestion du bâtiment
 쿵쿵거리는 소리 때문에 잠을 못 자=Je n'arrive pas à dormir à cause du bruit sourd
 옆집에 새로 이사 왔어요=Je viens d'emménager à côté
+
+# --- 대화 925: 메신저 자주 쓰는 말 805 (운전) (2026-12-05) ---
+내비 찍어 봐=Mettez l'adresse dans le GPS
+대리 불러야겠다=Je devrais appeler un chauffeur désigné
+면허 따는 중이야=je passe mon permis de conduire
