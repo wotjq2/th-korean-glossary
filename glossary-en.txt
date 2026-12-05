@@ -71819,3 +71819,10 @@ TMI인데=This is more than you need to know, but
 집이 엉망이야=The house is a mess
 화분에 물 좀 줘=Please water the plants
 집안일은 나눠서 하자=Let's split the housework
+
+# --- 대화 844: 메신저 자주 쓰는 말 724 (학원·숙제) (2026-12-05) ---
+숙제 좀 도와줘=Help me with my homework
+수학 학원 다니기 시작했어=I started going to an after-school math class
+학원 끝나고 갈게=I'll come after my after-school class
+학원 가기 싫어=I don't want to go to my after-school class
+숙제 내일까지야=The homework is due tomorrow

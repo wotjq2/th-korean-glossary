@@ -40730,3 +40730,9 @@ TMI인데=Isso é mais do que você precisa saber, mas
 집이 엉망이야=A casa está uma bagunça
 화분에 물 좀 줘=Por favor regue as plantas
 집안일은 나눠서 하자=Vamos dividir o trabalho doméstico
+
+# --- 대화 844: 메신저 자주 쓰는 말 724 (학원·숙제) (2026-12-05) ---
+숙제 좀 도와줘=Ajude-me com meu dever de casa
+수학 학원 다니기 시작했어=Comecei a frequentar uma aula de matemática depois da escola
+학원 가기 싫어=Eu não quero ir para minha aula depois da escola
+숙제 내일까지야=A lição de casa é para amanhã

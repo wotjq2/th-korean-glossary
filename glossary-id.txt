@@ -56260,3 +56260,10 @@ TMI인데=Ini lebih dari yang perlu Anda ketahui, tapi
 이번 주말에 대청소하자=Mari kita bersihkan seluruh rumah akhir pekan ini
 집이 엉망이야=Rumahnya berantakan
 화분에 물 좀 줘=Tolong sirami tanamannya
+
+# --- 대화 844: 메신저 자주 쓰는 말 724 (학원·숙제) (2026-12-05) ---
+숙제 좀 도와줘=Bantu aku mengerjakan pekerjaan rumahku
+수학 학원 다니기 시작했어=Saya mulai mengikuti kelas matematika sepulang sekolah
+학원 끝나고 갈게=Aku akan datang setelah kelas sepulang sekolah
+학원 가기 싫어=Aku tidak ingin pergi ke kelas sepulang sekolah
+숙제 내일까지야=Pekerjaan rumahnya harus diselesaikan besok

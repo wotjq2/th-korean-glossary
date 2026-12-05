@@ -59184,3 +59184,10 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 빨래 좀 널어 줘=Vui lòng phơi quần áo ra ngoài cho khô
 화분에 물 좀 줘=Hãy tưới nước cho cây
 집안일은 나눠서 하자=Hãy chia việc nhà
+
+# --- 대화 844: 메신저 자주 쓰는 말 724 (학원·숙제) (2026-12-05) ---
+숙제 좀 도와줘=Giúp tôi làm bài tập về nhà
+수학 학원 다니기 시작했어=Tôi bắt đầu tham gia lớp học toán sau giờ học
+학원 끝나고 갈게=Tôi sẽ đến sau giờ học sau giờ học
+학원 가기 싫어=Tôi không muốn đến lớp sau giờ học
+숙제 내일까지야=Bài tập về nhà sẽ đến hạn vào ngày mai

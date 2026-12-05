@@ -35426,3 +35426,10 @@ TMI인데=Bu bilmeniz gerekenden daha fazlası, ama
 집이 엉망이야=Ev bir karmaşa
 화분에 물 좀 줘=Lütfen bitkileri sulayın
 집안일은 나눠서 하자=Ev işlerini paylaşalım
+
+# --- 대화 844: 메신저 자주 쓰는 말 724 (학원·숙제) (2026-12-05) ---
+숙제 좀 도와줘=Ödevimde bana yardım et
+수학 학원 다니기 시작했어=Okul sonrası matematik dersine gitmeye başladım
+학원 끝나고 갈게=Okul sonrası dersimden sonra geleceğim
+학원 가기 싫어=Okul sonrası dersime gitmek istemiyorum
+숙제 내일까지야=Ödev yarın teslim edilecek

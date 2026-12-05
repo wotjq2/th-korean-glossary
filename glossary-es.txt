@@ -66137,3 +66137,9 @@ TMI인데=Esto es más de lo que necesitas saber, pero
 빨래 좀 널어 줘=Por favor, cuelga la ropa para que se seque.
 화분에 물 좀 줘=Por favor riega las plantas
 집안일은 나눠서 하자=Dividamos las tareas del hogar.
+
+# --- 대화 844: 메신저 자주 쓰는 말 724 (학원·숙제) (2026-12-05) ---
+숙제 좀 도와줘=Ayúdame con mi tarea
+수학 학원 다니기 시작했어=Empecé a ir a una clase de matemáticas después de la escuela.
+학원 가기 싫어=No quiero ir a mi clase después de la escuela.
+숙제 내일까지야=La tarea es para mañana
