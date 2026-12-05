@@ -72740,3 +72740,8 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 또 충동구매 하고 말았어=I made another impulse purchase
 비밀을 말해 버렸어=I accidentally told the secret
 약속을 깜빡하고 말았어=I completely forgot about our plans
+
+# --- 대화 980: 메신저 자주 쓰는 말 860 (~ㄹ까 봐) (2026-12-05) ---
+걱정할까 봐 말 안 했어=I didn't tell you because I didn't want you to worry
+화낼까 봐 무서워=I'm scared you'll get angry
+떨어질까 봐 걱정돼=I'm worried I'll fail

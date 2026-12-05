@@ -43631,3 +43631,8 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 또 충동구매 하고 말았어=Ich habe einen weiteren Impulskauf getätigt
 비밀을 말해 버렸어=Ich habe das Geheimnis versehentlich verraten
 약속을 깜빡하고 말았어=Ich habe unsere Pläne völlig vergessen
+
+# --- 대화 980: 메신저 자주 쓰는 말 860 (~ㄹ까 봐) (2026-12-05) ---
+걱정할까 봐 말 안 했어=Ich habe es dir nicht gesagt, weil ich nicht wollte, dass du dir Sorgen machst
+화낼까 봐 무서워=Ich habe Angst, dass du wütend wirst
+떨어질까 봐 걱정돼=Ich habe Angst, dass ich scheitere

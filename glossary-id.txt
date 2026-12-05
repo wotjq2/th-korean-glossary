@@ -57146,3 +57146,8 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 또 충동구매 하고 말았어=Saya melakukan pembelian impulsif lagi
 비밀을 말해 버렸어=Saya tidak sengaja menceritakan rahasianya
 약속을 깜빡하고 말았어=Aku benar-benar lupa tentang rencana kita
+
+# --- 대화 980: 메신저 자주 쓰는 말 860 (~ㄹ까 봐) (2026-12-05) ---
+걱정할까 봐 말 안 했어=Aku tidak memberitahumu karena aku tidak ingin kamu khawatir
+화낼까 봐 무서워=Aku takut kamu akan marah
+떨어질까 봐 걱정돼=Saya khawatir saya akan gagal

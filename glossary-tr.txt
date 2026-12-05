@@ -36308,3 +36308,8 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 또 충동구매 하고 말았어=Başka bir dürtü satın alımı yaptım
 비밀을 말해 버렸어=Yanlışlıkla sırrını söyledim
 약속을 깜빡하고 말았어=Planlarımızı tamamen unuttum
+
+# --- 대화 980: 메신저 자주 쓰는 말 860 (~ㄹ까 봐) (2026-12-05) ---
+걱정할까 봐 말 안 했어=Sana söylemedim çünkü endişelenmeni istemedim
+화낼까 봐 무서워=sinirlenirsin diye korkuyorum
+떨어질까 봐 걱정돼=Başarısız olacağımdan endişeleniyorum

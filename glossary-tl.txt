@@ -25655,3 +25655,8 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 영화 보다가 잠들고 말았어=Nakatulog ako habang nanonood ng movie
 또 충동구매 하고 말았어=Gumawa ako ng isa pang impulse purchase
 약속을 깜빡하고 말았어=Nakalimutan ko na ang mga plano natin
+
+# --- 대화 980: 메신저 자주 쓰는 말 860 (~ㄹ까 봐) (2026-12-05) ---
+걱정할까 봐 말 안 했어=Hindi ko sinabi sayo dahil ayokong mag-alala ka
+화낼까 봐 무서워=Natatakot akong magalit ka
+떨어질까 봐 걱정돼=Nag-aalala akong mabibigo ako

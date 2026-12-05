@@ -39715,3 +39715,7 @@ CCTV 확인해 주실 수 있어요=Potresti controllare il filmato della teleca
 또 충동구매 하고 말았어=Ho fatto un altro acquisto d'impulso
 비밀을 말해 버렸어=Ho accidentalmente rivelato il segreto
 약속을 깜빡하고 말았어=Mi ero completamente dimenticato dei nostri piani
+
+# --- 대화 980: 메신저 자주 쓰는 말 860 (~ㄹ까 봐) (2026-12-05) ---
+걱정할까 봐 말 안 했어=Non te l'ho detto perché non volevo che ti preoccupassi
+화낼까 봐 무서워=Ho paura che ti arrabbi
