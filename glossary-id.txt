@@ -56823,3 +56823,10 @@ CCTV 확인해 주실 수 있어요=Bisakah Anda memeriksa rekaman kamera keaman
 휴대폰 바꿨어=Saya mendapat telepon baru
 폰이 자꾸 꺼져=Ponselku terus mati
 문자 확인해 봐=Periksa pesan teks Anda
+
+# --- 대화 924: 메신저 자주 쓰는 말 804 (층간소음·이웃) (2026-12-05) ---
+위층이 너무 시끄러워=Orang-orang di atas sangat berisik
+관리실에 말해 볼게=Saya akan berbicara dengan kantor manajemen gedung
+옆집 개가 계속 짖어=Anjing tetangga terus menggonggong
+쿵쿵거리는 소리 때문에 잠을 못 자=Saya tidak bisa tidur karena suara dentuman
+옆집에 새로 이사 왔어요=Saya baru saja pindah ke rumah sebelah

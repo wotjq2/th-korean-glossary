@@ -29569,3 +29569,11 @@ CCTV 확인해 주실 수 있어요=Bolehkah anda menyemak rakaman kamera kesela
 휴대폰 바꿨어=Saya mendapat telefon baru
 폰이 자꾸 꺼져=Telefon saya terus dimatikan
 문자 확인해 봐=Semak mesej teks anda
+
+# --- 대화 924: 메신저 자주 쓰는 말 804 (층간소음·이웃) (2026-12-05) ---
+위층이 너무 시끄러워=Orang di tingkat atas sangat bising
+관리실에 말해 볼게=Saya akan bercakap dengan pejabat pengurusan bangunan
+옆집 개가 계속 짖어=Anjing jiran terus menyalak
+쿵쿵거리는 소리 때문에 잠을 못 자=Saya tidak boleh tidur kerana bunyi dentuman
+이웃이랑 친하게 지내=Adakah anda mesra dengan jiran anda?
+옆집에 새로 이사 왔어요=Saya baru berpindah di sebelah

@@ -66626,3 +66626,9 @@ CCTV 확인해 주실 수 있어요=Pourriez-vous vérifier les images des camé
 배터리 거의 없어=Ma batterie est presque morte
 폰이 자꾸 꺼져=Mon téléphone n'arrête pas de s'éteindre
 문자 확인해 봐=Vérifiez vos messages texte
+
+# --- 대화 924: 메신저 자주 쓰는 말 804 (층간소음·이웃) (2026-12-05) ---
+위층이 너무 시끄러워=Les gens à l'étage sont tellement bruyants
+관리실에 말해 볼게=Je parlerai au bureau de gestion du bâtiment
+쿵쿵거리는 소리 때문에 잠을 못 자=Je n'arrive pas à dormir à cause du bruit sourd
+옆집에 새로 이사 왔어요=Je viens d'emménager à côté

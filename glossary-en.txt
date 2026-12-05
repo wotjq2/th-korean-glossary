@@ -72402,3 +72402,11 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 휴대폰 바꿨어=I got a new phone
 폰이 자꾸 꺼져=My phone keeps turning off
 문자 확인해 봐=Check your text messages
+
+# --- 대화 924: 메신저 자주 쓰는 말 804 (층간소음·이웃) (2026-12-05) ---
+위층이 너무 시끄러워=The people upstairs are so noisy
+관리실에 말해 볼게=I'll talk to the building management office
+옆집 개가 계속 짖어=The neighbor's dog keeps barking
+쿵쿵거리는 소리 때문에 잠을 못 자=I can't sleep because of the thumping noise
+이웃이랑 친하게 지내=Are you on friendly terms with your neighbors?
+옆집에 새로 이사 왔어요=I just moved in next door

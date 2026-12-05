@@ -35986,3 +35986,11 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 배터리 거의 없어=Pilim neredeyse bitti
 폰이 자꾸 꺼져=Telefonum sürekli kapanıyor
 문자 확인해 봐=Kısa mesajlarınızı kontrol edin
+
+# --- 대화 924: 메신저 자주 쓰는 말 804 (층간소음·이웃) (2026-12-05) ---
+위층이 너무 시끄러워=Üst kattaki insanlar çok gürültülü
+관리실에 말해 볼게=Bina yönetim ofisi ile konuşacağım
+옆집 개가 계속 짖어=Komşunun köpeği havlamaya devam ediyor
+쿵쿵거리는 소리 때문에 잠을 못 자=Gürültüden uyuyamıyorum
+이웃이랑 친하게 지내=Komşularınızla dostane ilişkiler içinde misiniz?
+옆집에 새로 이사 왔어요=yan eve yeni taşındım
