@@ -71834,3 +71834,11 @@ TMI인데=This is more than you need to know, but
 선크림 꼭 발라=Make sure you put on sunscreen
 마스크팩 했어=I used a sheet mask
 피부 진짜 좋아졌다=Your skin looks so much better
+
+# --- 대화 846: 메신저 자주 쓰는 말 726 (폰 문제 ②) (2026-12-05) ---
+비밀번호 까먹었어=I forgot my password
+업데이트하고 나서 이상해=It's acting strange since the update
+저장 공간이 꽉 찼어=My phone storage is full
+액정 깨졌어=My phone screen is cracked
+폰 물에 빠뜨렸어=I dropped my phone in the water
+껐다 켜 봐=Try turning it off and on again

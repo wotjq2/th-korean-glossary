@@ -42749,3 +42749,11 @@ TMI인데=Das ist mehr als Sie wissen müssen, aber
 선크림 꼭 발라=Stellen Sie sicher, dass Sie Sonnenschutzmittel auftragen
 마스크팩 했어=Ich habe eine Blattmaske verwendet
 피부 진짜 좋아졌다=Ihre Haut sieht viel besser aus
+
+# --- 대화 846: 메신저 자주 쓰는 말 726 (폰 문제 ②) (2026-12-05) ---
+비밀번호 까먹었어=Ich habe mein Passwort vergessen
+업데이트하고 나서 이상해=Seit dem Update verhält es sich seltsam
+저장 공간이 꽉 찼어=Mein Telefonspeicher ist voll
+액정 깨졌어=Der Bildschirm meines Telefons ist gesprungen
+폰 물에 빠뜨렸어=Ich habe mein Handy ins Wasser fallen lassen
+껐다 켜 봐=Versuchen Sie, es aus- und wieder einzuschalten

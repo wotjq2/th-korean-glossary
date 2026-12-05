@@ -59198,3 +59198,11 @@ TMI인데=Đây là nhiều hơn những gì bạn cần biết, nhưng
 선크림 꼭 발라=Hãy chắc chắn rằng bạn đã bôi kem chống nắng
 마스크팩 했어=Tôi đã sử dụng mặt nạ giấy
 피부 진짜 좋아졌다=Da của bạn trông đẹp hơn rất nhiều
+
+# --- 대화 846: 메신저 자주 쓰는 말 726 (폰 문제 ②) (2026-12-05) ---
+비밀번호 까먹었어=Tôi quên mật khẩu
+업데이트하고 나서 이상해=Nó hoạt động kỳ lạ kể từ khi cập nhật
+저장 공간이 꽉 찼어=Bộ nhớ điện thoại của tôi đã đầy
+액정 깨졌어=Màn hình điện thoại của tôi bị nứt
+폰 물에 빠뜨렸어=Tôi làm rơi điện thoại xuống nước
+껐다 켜 봐=Hãy thử tắt đi và bật lại

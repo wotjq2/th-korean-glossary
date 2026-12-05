@@ -38834,3 +38834,11 @@ TMI인데=Questo è più di quello che hai bisogno di sapere, ma
 선크림 꼭 발라=Assicurati di mettere la protezione solare
 마스크팩 했어=Ho usato una maschera in tessuto
 피부 진짜 좋아졌다=La tua pelle sembra molto migliore
+
+# --- 대화 846: 메신저 자주 쓰는 말 726 (폰 문제 ②) (2026-12-05) ---
+비밀번호 까먹었어=Ho dimenticato la password
+업데이트하고 나서 이상해=Si comporta in modo strano dopo l'aggiornamento
+저장 공간이 꽉 찼어=La memoria del mio telefono è piena
+액정 깨졌어=Lo schermo del mio telefono è rotto
+폰 물에 빠뜨렸어=Ho lasciato cadere il telefono in acqua
+껐다 켜 봐=Prova a spegnerlo e riaccenderlo

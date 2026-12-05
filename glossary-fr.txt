@@ -66077,3 +66077,11 @@ TMI인데=C'est plus que ce que vous devez savoir, mais
 선크림 꼭 발라=Assurez-vous de mettre de la crème solaire
 마스크팩 했어=J'ai utilisé un masque en tissu
 피부 진짜 좋아졌다=Votre peau est tellement meilleure
+
+# --- 대화 846: 메신저 자주 쓰는 말 726 (폰 문제 ②) (2026-12-05) ---
+비밀번호 까먹었어=J'ai oublié mon mot de passe
+업데이트하고 나서 이상해=Ça fait bizarre depuis la mise à jour
+저장 공간이 꽉 찼어=La mémoire de mon téléphone est pleine
+액정 깨졌어=L'écran de mon téléphone est fissuré
+폰 물에 빠뜨렸어=J'ai laissé tomber mon téléphone dans l'eau
+껐다 켜 봐=Essayez de l'éteindre et de le rallumer
