@@ -40120,3 +40120,9 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 옆집에 누가 이사 왔어=Qualcuno si è trasferito nella porta accanto
 강아지가 계속 짖어=Il cane continua ad abbaiare
 쓰레기를 복도에 두지 마세요=Per favore, non lasciare la spazzatura nel corridoio
+
+# --- 대화 1046: 메신저 자주 쓰는 말 926 (~더라도) (2026-12-05) ---
+비가 오더라도 갈 거야=Anche se piove, andrò
+힘들더라도 포기하지 마=Anche se è difficile, non arrenderti
+비싸더라도 좋은 걸로 사자=Anche se è costoso, compriamone uno buono
+무슨 일이 있더라도 네 편이야=Qualunque cosa accada, sono dalla tua parte
