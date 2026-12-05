@@ -57409,3 +57409,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 내일 또 연락할게=Saya akan berbicara dengan Anda lagi besok
 푹 자고 내일 봐=Tidur nyenyak dan sampai jumpa besok
 내일도 힘내자=Ayo lakukan yang terbaik besok juga
+
+# --- 대화 1024: 메신저 자주 쓰는 말 904 (~자마자) (2026-12-05) ---
+밥 먹자마자 배가 아팠어=Perutku sakit setelah aku makan
+월급 받자마자 다 썼어=Saya menghabiskan semuanya segera setelah saya dibayar
+문 열자마자 고양이가 나갔어=Kucing itu berlari keluar begitu saya membuka pintu
+시작하자마자 끝났어=Itu berakhir segera setelah dimulai
+일어나자마자 커피부터 마셔=Hal pertama yang saya lakukan ketika bangun tidur adalah minum kopi

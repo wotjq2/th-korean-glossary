@@ -60322,3 +60322,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 내일 또 연락할게=Tôi sẽ nói chuyện lại với bạn vào ngày mai
 푹 자고 내일 봐=Ngủ ngon và hẹn gặp lại vào ngày mai
 내일도 힘내자=Ngày mai chúng ta cũng hãy cố gắng hết sức nhé
+
+# --- 대화 1024: 메신저 자주 쓰는 말 904 (~자마자) (2026-12-05) ---
+밥 먹자마자 배가 아팠어=Bụng tôi đau ngay sau khi ăn
+월급 받자마자 다 썼어=Tôi đã tiêu hết ngay khi nhận được tiền
+문 열자마자 고양이가 나갔어=Con mèo chạy ra ngoài ngay khi tôi mở cửa
+시작하자마자 끝났어=Nó kết thúc ngay khi nó bắt đầu
+일어나자마자 커피부터 마셔=Việc đầu tiên tôi làm khi thức dậy là uống cà phê
