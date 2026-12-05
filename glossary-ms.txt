@@ -32618,3 +32618,11 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 술은 몇 병까지 돼요=Berapa banyak botol alkohol boleh saya bawa?
 인터넷 면세점이 더 싸=Kedai bebas cukai dalam talian lebih murah
 면세점 구경하다 비행기 놓칠 뻔했어=Saya hampir terlepas penerbangan melihat-lihat kedai bebas cukai
+
+# --- 대화 1360: 메신저 자주 쓰는 말 1240 (호텔 조식) (2026-12-06) ---
+조식 먹으러 가자=Jom pergi sarapan
+뷔페 종류가 엄청 많아=Terdapat begitu banyak pilihan bufet
+오믈렛 만들어 주세요=Tolong buatkan saya telur dadar
+방 번호 말씀해 주세요=Tolong beritahu saya nombor bilik anda
+조식 추가하면 얼마예요=Berapa harga untuk menambah sarapan pagi?
+조식이 생각보다 별로였어=Sarapan pagi tidak seindah yang saya jangkakan

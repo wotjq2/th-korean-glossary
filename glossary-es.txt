@@ -69749,3 +69749,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 술은 몇 병까지 돼요=¿Cuántas botellas de alcohol puedo llevar?
 인터넷 면세점이 더 싸=La tienda duty free online es más barata
 면세점 구경하다 비행기 놓칠 뻔했어=Casi pierdo mi vuelo mirando las tiendas libres de impuestos.
+
+# --- 대화 1360: 메신저 자주 쓰는 말 1240 (호텔 조식) (2026-12-06) ---
+조식 먹으러 가자=vamos a desayunar
+뷔페 종류가 엄청 많아=Hay tantas opciones de buffet.
+오믈렛 만들어 주세요=Por favor hazme una tortilla
+방 번호 말씀해 주세요=Por favor dime tu número de habitación.
+조식 추가하면 얼마예요=¿Cuanto cuesta agregarle el desayuno?
+조식이 생각보다 별로였어=El desayuno no fue tan bueno como esperaba.

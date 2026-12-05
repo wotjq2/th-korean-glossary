@@ -69706,3 +69706,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 술은 몇 병까지 돼요=Combien de bouteilles d'alcool puis-je apporter ?
 인터넷 면세점이 더 싸=La boutique hors taxes en ligne est moins chère
 면세점 구경하다 비행기 놓칠 뻔했어=J'ai failli rater mon vol en fouillant dans les boutiques hors taxes
+
+# --- 대화 1360: 메신저 자주 쓰는 말 1240 (호텔 조식) (2026-12-06) ---
+조식 먹으러 가자=Allons prendre le petit déjeuner
+뷔페 종류가 엄청 많아=Il y a tellement d'options de buffet
+오믈렛 만들어 주세요=S'il te plaît, fais-moi une omelette
+방 번호 말씀해 주세요=S'il vous plaît dites-moi votre numéro de chambre
+조식 추가하면 얼마예요=Combien coûte l'ajout du petit-déjeuner ?
+조식이 생각보다 별로였어=Le petit déjeuner n'était pas aussi bon que ce à quoi je m'attendais

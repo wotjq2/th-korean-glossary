@@ -45107,3 +45107,11 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 술은 몇 병까지 돼요=Ile butelek alkoholu mogę zabrać ze sobą?
 인터넷 면세점이 더 싸=Sklep wolnocłowy online jest tańszy
 면세점 구경하다 비행기 놓칠 뻔했어=Prawie spóźniłem się na lot, rozglądając się po sklepach wolnocłowych
+
+# --- 대화 1360: 메신저 자주 쓰는 말 1240 (호텔 조식) (2026-12-06) ---
+조식 먹으러 가자=Chodźmy zjeść śniadanie
+뷔페 종류가 엄청 많아=Jest tak wiele opcji w formie bufetu
+오믈렛 만들어 주세요=Proszę, zrób mi omlet
+방 번호 말씀해 주세요=Proszę podać numer swojego pokoju
+조식 추가하면 얼마예요=Ile kosztuje dodanie śniadania?
+조식이 생각보다 별로였어=Śniadanie nie było tak dobre, jak się spodziewałem
