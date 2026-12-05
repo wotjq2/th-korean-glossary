@@ -67685,3 +67685,13 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 부모님도 졸업식에 오셔=¿Tus padres también vendrán a la ceremonia?
 4년이 금방 갔네=Cuatro años pasaron tan rápido
 졸업하면 자주 못 보겠다=No nos veremos a menudo después de la graduación.
+
+# --- 대화 1087: 메신저 자주 쓰는 말 967 (건강검진) (2026-12-05) ---
+건강검진 받으러 왔어요=Estoy aquí para un chequeo de salud.
+결과는 언제 나와요=¿Cuándo saldrán los resultados?
+수면 내시경으로 해 주세요=Me gustaría que me seden para la endoscopia.
+콜레스테롤 수치가 높대=Dicen que tengo el colesterol alto
+물도 마시면 안 돼요=¿Tampoco está permitido beber agua?
+혈압이 좀 높게 나왔어요=Mi presion arterial salio un poco alta
+재검 받으래=Me dijeron que me hiciera otra prueba
+다행히 다 정상이래=Por suerte todo es normal.
