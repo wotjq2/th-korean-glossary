@@ -62789,3 +62789,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 자리 바꿔 주세요=Làm ơn đổi chỗ cho tôi
 라면 하나 주문할게요=Tôi sẽ gọi một suất ramen
 시간 다 됐어=Đã hết thời gian
+
+# --- 대화 1363: 메신저 자주 쓰는 말 1243 (만화카페) (2026-12-06) ---
+만화카페 가 본 적 있어=Bạn đã từng đến quán cà phê truyện tranh chưa?
+이 만화 다음 권 어디 있어요=Tập tiếp theo của truyện tranh này ở đâu?
+누워서 볼 수 있는 자리 있어요=Có chỗ nào để tôi có thể nằm đọc sách không?
+하루 종일 만화만 봤어=Tôi đọc truyện tranh cả ngày
+이 시리즈 완결됐어=Bộ này đã xong chưa?
+음료는 무료예요=Đồ uống được miễn phí
+신간 나왔대=Họ nói tập mới đã ra rồi

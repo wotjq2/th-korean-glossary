@@ -45131,3 +45131,12 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 자리 바꿔 주세요=Proszę zmienić moje miejsce
 라면 하나 주문할게요=Zamówię ramen
 시간 다 됐어=Czas minął
+
+# --- 대화 1363: 메신저 자주 쓰는 말 1243 (만화카페) (2026-12-06) ---
+만화카페 가 본 적 있어=Czy byłeś kiedyś w kawiarni z komiksami?
+이 만화 다음 권 어디 있어요=Gdzie jest kolejny tom tego komiksu?
+누워서 볼 수 있는 자리 있어요=Czy jest miejsce, gdzie mogę się położyć i poczytać?
+하루 종일 만화만 봤어=Czytam komiksy całymi dniami
+이 시리즈 완결됐어=Czy ta seria się skończyła?
+음료는 무료예요=Napoje są bezpłatne
+신간 나왔대=Mówią, że wyszedł nowy tom

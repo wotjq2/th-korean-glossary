@@ -32642,3 +32642,12 @@ PC방 가자=Jom main game kat internet cafe
 자리 바꿔 주세요=Tolong tukar tempat duduk saya
 라면 하나 주문할게요=Saya akan memesan ramen
 시간 다 됐어=Masa sudah tamat
+
+# --- 대화 1363: 메신저 자주 쓰는 말 1243 (만화카페) (2026-12-06) ---
+만화카페 가 본 적 있어=Adakah anda pernah ke kafe buku komik?
+이 만화 다음 권 어디 있어요=Di manakah volume seterusnya komik ini?
+누워서 볼 수 있는 자리 있어요=Adakah terdapat tempat di mana saya boleh berbaring dan membaca?
+하루 종일 만화만 봤어=Saya membaca komik sepanjang hari
+이 시리즈 완결됐어=Adakah siri ini sudah tamat?
+음료는 무료예요=Minuman adalah percuma
+신간 나왔대=Mereka mengatakan jilid baru sudah keluar

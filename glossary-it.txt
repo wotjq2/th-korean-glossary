@@ -42484,3 +42484,12 @@ PC방 가자=Andiamo a giocare all'internet cafè
 자리 바꿔 주세요=Per favore, cambia il mio posto
 라면 하나 주문할게요=Ordinerò un ramen
 시간 다 됐어=Il tempo è scaduto
+
+# --- 대화 1363: 메신저 자주 쓰는 말 1243 (만화카페) (2026-12-06) ---
+만화카페 가 본 적 있어=Sei mai stato in un bar dei fumetti?
+이 만화 다음 권 어디 있어요=Dov'è il prossimo volume di questo fumetto?
+누워서 볼 수 있는 자리 있어요=C'è un posto dove posso sdraiarmi e leggere?
+하루 종일 만화만 봤어=Leggo fumetti tutto il giorno
+이 시리즈 완결됐어=Questa serie è finita?
+음료는 무료예요=Le bevande sono gratuite
+신간 나왔대=Dicono che è uscito il nuovo volume

@@ -46390,3 +46390,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 자리 바꿔 주세요=Bitte ändern Sie meinen Sitzplatz
 라면 하나 주문할게요=Ich werde ein Ramen bestellen
 시간 다 됐어=Die Zeit ist um
+
+# --- 대화 1363: 메신저 자주 쓰는 말 1243 (만화카페) (2026-12-06) ---
+만화카페 가 본 적 있어=Waren Sie schon einmal in einem Comic-Café?
+이 만화 다음 권 어디 있어요=Wo ist der nächste Band dieses Comics?
+누워서 볼 수 있는 자리 있어요=Gibt es einen Platz, wo ich mich hinlegen und lesen kann?
+하루 종일 만화만 봤어=Ich lese den ganzen Tag Comics
+이 시리즈 완결됐어=Ist diese Serie fertig?
+음료는 무료예요=Getränke sind kostenlos

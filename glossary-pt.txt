@@ -44392,3 +44392,12 @@ PC방 가자=Vamos jogar no cibercafé
 자리 바꿔 주세요=Por favor, mude meu lugar
 라면 하나 주문할게요=vou pedir um ramen
 시간 다 됐어=O tempo acabou
+
+# --- 대화 1363: 메신저 자주 쓰는 말 1243 (만화카페) (2026-12-06) ---
+만화카페 가 본 적 있어=Você já esteve em um café de quadrinhos?
+이 만화 다음 권 어디 있어요=Onde está o próximo volume desta história em quadrinhos?
+누워서 볼 수 있는 자리 있어요=Existe algum lugar onde eu possa deitar e ler?
+하루 종일 만화만 봤어=Eu leio quadrinhos o dia todo
+이 시리즈 완결됐어=Essa série terminou?
+음료는 무료예요=As bebidas são gratuitas
+신간 나왔대=Dizem que o novo volume saiu
