@@ -67091,3 +67091,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 다리가 후들거려=Mis piernas tiemblan
 내려갈 때가 더 힘들어=Bajar es más difícil
 물 좀 줘=Dame un poco de agua
+
+# --- 대화 992: 메신저 자주 쓰는 말 872 (콘서트) (2026-12-05) ---
+티켓팅 실패했어=no pude conseguir boletos
+앞자리 잡았어=tengo asientos en primera fila
+다 같이 따라 불렀어=Todos cantaron
+콘서트 진짜 최고였어=El concierto fue el mejor.
+목이 다 쉬었어=mi voz se ha vuelto ronca

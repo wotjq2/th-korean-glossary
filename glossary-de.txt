@@ -43705,3 +43705,9 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 다리가 후들거려=Meine Beine zittern
 내려갈 때가 더 힘들어=Der Abstieg ist schwieriger
 물 좀 줘=Gib mir etwas Wasser
+
+# --- 대화 992: 메신저 자주 쓰는 말 872 (콘서트) (2026-12-05) ---
+앞자리 잡았어=Ich bekam Sitzplätze in der ersten Reihe
+다 같이 따라 불렀어=Alle sangen mit
+콘서트 진짜 최고였어=Das Konzert war das Beste
+목이 다 쉬었어=Meine Stimme ist heiser geworden
