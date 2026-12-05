@@ -40257,3 +40257,9 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 보정 좀 해 주세요=Per favore, ritoccalo un po'
 파일로도 받을 수 있어요=Posso averlo anch'io come file?
 몇 장 나와요=Quante foto ottengo?
+
+# --- 대화 1068: 메신저 자주 쓰는 말 948 (~는 길에) (2026-12-05) ---
+출근하는 길에 사고 봤어=Ho visto un incidente mentre andavo al lavoro
+학교 가는 길에 친구 만났어=Ho incontrato un amico mentre andavo a scuola
+가는 길에 편의점 들르자=Fermiamoci in un minimarket lungo la strada
+집에 오는 길에 비 맞았어=Sono rimasto sorpreso dalla pioggia mentre tornavo a casa

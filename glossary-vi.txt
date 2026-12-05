@@ -60596,3 +60596,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 보정 좀 해 주세요=Vui lòng chỉnh sửa lại một chút
 파일로도 받을 수 있어요=Tôi có thể lấy nó dưới dạng tập tin không?
 몇 장 나와요=Tôi nhận được bao nhiêu bức ảnh?
+
+# --- 대화 1068: 메신저 자주 쓰는 말 948 (~는 길에) (2026-12-05) ---
+출근하는 길에 사고 봤어=Tôi nhìn thấy một tai nạn trên đường đi làm
+학교 가는 길에 친구 만났어=Tôi gặp một người bạn trên đường đến trường
+가는 길에 편의점 들르자=Hãy ghé qua một cửa hàng tiện lợi trên đường đi
+집에 오는 길에 비 맞았어=Tôi bị mắc mưa trên đường về nhà

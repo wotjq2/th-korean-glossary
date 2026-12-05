@@ -57672,3 +57672,9 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 보정 좀 해 주세요=Tolong perbaiki sedikit
 파일로도 받을 수 있어요=Bisakah saya mendapatkannya sebagai file juga?
 몇 장 나와요=Berapa banyak foto yang saya dapatkan?
+
+# --- 대화 1068: 메신저 자주 쓰는 말 948 (~는 길에) (2026-12-05) ---
+출근하는 길에 사고 봤어=Saya melihat kecelakaan dalam perjalanan ke tempat kerja
+학교 가는 길에 친구 만났어=Saya bertemu dengan seorang teman dalam perjalanan ke sekolah
+가는 길에 편의점 들르자=Mari mampir ke toko serba ada dalam perjalanan
+집에 오는 길에 비 맞았어=Aku terjebak dalam hujan dalam perjalanan pulang

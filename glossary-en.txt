@@ -73296,3 +73296,9 @@ TV 보다가 잠들었어=I fell asleep watching TV
 보정 좀 해 주세요=Please retouch it a little
 파일로도 받을 수 있어요=Can I get it as a file too?
 몇 장 나와요=How many photos do I get?
+
+# --- 대화 1068: 메신저 자주 쓰는 말 948 (~는 길에) (2026-12-05) ---
+출근하는 길에 사고 봤어=I saw an accident on my way to work
+학교 가는 길에 친구 만났어=I met a friend on my way to school
+가는 길에 편의점 들르자=Let's stop by a convenience store on the way
+집에 오는 길에 비 맞았어=I got caught in the rain on my way home

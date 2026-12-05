@@ -67558,3 +67558,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 보정 좀 해 주세요=Por favor retocalo un poco
 파일로도 받을 수 있어요=¿Puedo obtenerlo también como un archivo?
 몇 장 나와요=¿Cuántas fotos obtengo?
+
+# --- 대화 1068: 메신저 자주 쓰는 말 948 (~는 길에) (2026-12-05) ---
+출근하는 길에 사고 봤어=Vi un accidente camino al trabajo.
+학교 가는 길에 친구 만났어=Me encontré con un amigo camino a la escuela.
+가는 길에 편의점 들르자=Paseemos por una tienda de conveniencia en el camino.
+집에 오는 길에 비 맞았어=Me atrapó la lluvia camino a casa
