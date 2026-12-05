@@ -31820,3 +31820,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 하던 거 마저 해=Selesaikan apa yang anda lakukan
 아까 하던 얘기 계속해=Teruskan dengan apa yang anda katakan tadi
 어릴 때 살던 동네야=Ini adalah kawasan kejiranan yang saya tinggal semasa kecil
+
+# --- 대화 1256: 메신저 자주 쓰는 말 1136 (그러게) (2026-12-06) ---
+그러게 내가 뭐랬어=Lihat, saya memberitahu anda begitu
+그러게, 나도 몰랐어=Betul, saya pun tak tahu
+그러게 조심하라고 했잖아=Lihat, saya memberitahu anda untuk berhati-hati
+그러게, 시간 진짜 빠르다=Betul, cepat betul masa berlalu
+그러게 내 말 듣지=Anda sepatutnya mendengar saya
