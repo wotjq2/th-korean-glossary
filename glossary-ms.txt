@@ -28344,3 +28344,11 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 득근했어=Adakah anda mendapat otot?
 요즘 갓생 살고 있어=Saya menjalani kehidupan yang sangat berdisiplin hari ini
 오늘은 진짜 하기 싫다=Saya benar-benar tidak berasa mahu melakukannya hari ini
+
+# --- 대화 767: 메신저 자주 쓰는 말 647 (요즘 말 ㉟ 혼자 사는 생활) (2026-12-05) ---
+자취한 지 3년 됐어=Saya telah hidup sendiri selama tiga tahun
+주말 내내 집콕했어=Saya tinggal di rumah sepanjang hujung minggu
+물멍 하고 싶다=Saya mahu hanya merenung air dan berehat
+캠핑 가서 불멍 하자=Mari pergi berkhemah dan berehat sambil menatap unggun api
+미니멀 라이프 시작했어=Saya mula menjalani kehidupan minimalis
+랜선 여행 중이야=Saya menikmati perjalanan melalui video dalam talian
