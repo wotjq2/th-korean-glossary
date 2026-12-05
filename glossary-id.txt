@@ -60316,3 +60316,11 @@ PC방 가자=Ayo main game di warnet
 발이 바닥에 안 닿아=Kakiku tidak bisa menyentuh dasar
 구명조끼 입고 들어가=Kenakan jaket pelampung saat Anda masuk
 거북이 봤어=Saya melihat penyu!
+
+# --- 대화 1421: 메신저 자주 쓰는 말 1301 (배구) (2026-12-06) ---
+배구 하자=Ayo bermain bola voli
+공 받아=Dapatkan bolanya!
+손목이 너무 아파=Pergelangan tanganku sangat sakit
+비치발리볼 해 본 적 있어=Pernahkah Anda bermain voli pantai?
+우리 팀 한 명 부족해=Tim kami kekurangan satu pemain
+네트가 너무 높아=Jaringnya terlalu tinggi

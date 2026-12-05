@@ -63222,3 +63222,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 발이 바닥에 안 닿아=Chân tôi không thể chạm tới đáy
 구명조끼 입고 들어가=Mặc áo phao khi vào
 거북이 봤어=Tôi đã nhìn thấy một con rùa biển!
+
+# --- 대화 1421: 메신저 자주 쓰는 말 1301 (배구) (2026-12-06) ---
+배구 하자=Hãy chơi bóng chuyền
+스파이크 진짜 멋있다=Cú ném bóng chuyền đó thực sự tuyệt vời
+공 받아=Lấy bóng!
+손목이 너무 아파=Cổ tay tôi đau quá
+비치발리볼 해 본 적 있어=Bạn đã bao giờ chơi bóng chuyền bãi biển chưa?
+우리 팀 한 명 부족해=Đội của chúng tôi đang thiếu một người chơi
+네트가 너무 높아=Lưới quá cao

@@ -45562,3 +45562,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 발이 바닥에 안 닿아=Moje stopy nie mogą dotknąć dna
 구명조끼 입고 들어가=Wchodząc do środka, załóż kamizelkę ratunkową
 거북이 봤어=Widziałem żółwia morskiego!
+
+# --- 대화 1421: 메신저 자주 쓰는 말 1301 (배구) (2026-12-06) ---
+배구 하자=Zagrajmy w siatkówkę
+공 받아=Zdobądź piłkę!
+손목이 너무 아파=Bardzo bolały mnie nadgarstki
+비치발리볼 해 본 적 있어=Czy grałeś kiedyś w siatkówkę plażową?
+우리 팀 한 명 부족해=W naszym zespole brakuje jednego zawodnika
+네트가 너무 높아=Siatka jest za wysoka

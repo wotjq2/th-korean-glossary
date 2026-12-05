@@ -70163,3 +70163,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 발이 바닥에 안 닿아=Mes pieds ne peuvent pas toucher le fond
 구명조끼 입고 들어가=Portez un gilet de sauvetage lorsque vous entrez
 거북이 봤어=J'ai vu une tortue de mer !
+
+# --- 대화 1421: 메신저 자주 쓰는 말 1301 (배구) (2026-12-06) ---
+배구 하자=Jouons au volley-ball
+스파이크 진짜 멋있다=Cette pointe de volley-ball était vraiment géniale
+공 받아=Récupérez le ballon !
+손목이 너무 아파=Mes poignets me font tellement mal
+비치발리볼 해 본 적 있어=Avez-vous déjà joué au beach-volley ?
+우리 팀 한 명 부족해=Il manque un joueur à notre équipe
+네트가 너무 높아=Le filet est trop haut
