@@ -38296,3 +38296,11 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 버스에서 멀미했어=Otobüsün hareketinden midem bulandı
 소풍 가서 보물찾기 했어=Okul pikniğinde hazine avı yaptık
 수학여행 가서 밤새 놀았어=Okul gezisinde bütün gece uyumadan oynadık
+
+# --- 대화 1265: 메신저 자주 쓰는 말 1145 (이불·침구) (2026-12-06) ---
+베개가 너무 높아=Yastık çok yüksek
+겨울 이불 꺼내자=Kışlık battaniyeleri çıkaralım
+침대 시트 갈았어=Çarşafları değiştirdim
+이불 개고 나와=Dışarı çıkmadan önce battaniyenizi katlayın
+이불이 너무 얇아=Battaniye çok ince
+전기장판 켜고 자=Uyumadan önce elektrikli battaniyeyi açın

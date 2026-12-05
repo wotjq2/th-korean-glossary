@@ -45629,3 +45629,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 버스에서 멀미했어=Mir wurde schlecht von der Bewegung des Busses
 소풍 가서 보물찾기 했어=Beim Schulpicknick machten wir eine Schatzsuche
 수학여행 가서 밤새 놀았어=Wir haben die ganze Nacht gespielt, ohne auf dem Schulausflug zu schlafen
+
+# --- 대화 1265: 메신저 자주 쓰는 말 1145 (이불·침구) (2026-12-06) ---
+베개가 너무 높아=Das Kissen ist zu hoch
+겨울 이불 꺼내자=Lasst uns die Winterdecken rausholen
+침대 시트 갈았어=Ich habe die Bettwäsche gewechselt
+이불 개고 나와=Falten Sie Ihre Decke zusammen, bevor Sie herauskommen
+이불이 너무 얇아=Die Decke ist zu dünn
+전기장판 켜고 자=Schalten Sie die Heizdecke ein, bevor Sie schlafen

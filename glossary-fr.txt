@@ -68966,3 +68966,11 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 버스에서 멀미했어=Je me sentais malade à cause du mouvement du bus
 소풍 가서 보물찾기 했어=Nous avons fait une chasse au trésor lors du pique-nique de l'école
 수학여행 가서 밤새 놀았어=Nous avons joué toute la nuit sans dormir pendant le voyage scolaire
+
+# --- 대화 1265: 메신저 자주 쓰는 말 1145 (이불·침구) (2026-12-06) ---
+베개가 너무 높아=L'oreiller est trop haut
+겨울 이불 꺼내자=Sortons les couvertures d'hiver
+침대 시트 갈았어=J'ai changé les draps
+이불 개고 나와=Pliez votre couverture avant de sortir
+이불이 너무 얇아=La couverture est trop fine
+전기장판 켜고 자=Allumez la couverture chauffante avant de dormir

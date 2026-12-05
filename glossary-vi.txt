@@ -62040,3 +62040,11 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 버스에서 멀미했어=Tôi cảm thấy buồn nôn vì chuyển động của xe buýt
 소풍 가서 보물찾기 했어=Chúng tôi đã có một cuộc săn tìm kho báu trong chuyến dã ngoại ở trường
 수학여행 가서 밤새 놀았어=Chúng tôi chơi suốt đêm không ngủ trong chuyến đi học
+
+# --- 대화 1265: 메신저 자주 쓰는 말 1145 (이불·침구) (2026-12-06) ---
+베개가 너무 높아=Gối quá cao
+겨울 이불 꺼내자=Hãy lấy chăn mùa đông ra
+침대 시트 갈았어=Tôi đã thay ga trải giường
+이불 개고 나와=Gấp chăn trước khi ra ngoài
+이불이 너무 얇아=Chăn quá mỏng
+전기장판 켜고 자=Bật chăn điện trước khi ngủ

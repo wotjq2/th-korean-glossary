@@ -59126,3 +59126,11 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 버스에서 멀미했어=Saya merasa mual karena gerakan bus
 소풍 가서 보물찾기 했어=Kami berburu harta karun di piknik sekolah
 수학여행 가서 밤새 놀았어=Kami bermain sepanjang malam tanpa tidur di piknik sekolah
+
+# --- 대화 1265: 메신저 자주 쓰는 말 1145 (이불·침구) (2026-12-06) ---
+베개가 너무 높아=Bantalnya terlalu tinggi
+겨울 이불 꺼내자=Mari kita keluarkan selimut musim dingin
+침대 시트 갈았어=Saya mengganti seprai
+이불 개고 나와=Lipat selimut Anda sebelum Anda keluar
+이불이 너무 얇아=Selimutnya terlalu tipis
+전기장판 켜고 자=Nyalakan selimut listrik sebelum Anda tidur
