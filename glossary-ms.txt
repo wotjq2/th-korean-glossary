@@ -30179,3 +30179,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 열심히 했는데도 떨어졌어=Saya gagal walaupun saya bekerja keras
 일찍 나왔는데도 늦었어=Saya lambat walaupun saya pergi awal
 말했는데도 안 들어=Walaupun saya memberitahu mereka, mereka tidak mendengar
+
+# --- 대화 1027: 메신저 자주 쓰는 말 907 (~나 봐·~ㄴ가 봐) (2026-12-05) ---
+밖에 비 오나 봐=Nampaknya hujan di luar
+많이 피곤한가 봐=Anda pasti sangat penat
+아무도 없나 봐=Nampaknya tiada orang di sini
+가게 문 닫았나 봐=Nampaknya kedai dah tutup
+둘이 사귀나 봐=Nampaknya mereka berdua sedang berpacaran

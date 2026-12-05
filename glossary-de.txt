@@ -43914,3 +43914,10 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 열심히 했는데도 떨어졌어=Ich habe versagt, obwohl ich hart gearbeitet habe
 일찍 나왔는데도 늦었어=Ich kam zu spät, obwohl ich früher gegangen bin
 말했는데도 안 들어=Obwohl ich es ihnen gesagt habe, hören sie nicht zu
+
+# --- 대화 1027: 메신저 자주 쓰는 말 907 (~나 봐·~ㄴ가 봐) (2026-12-05) ---
+밖에 비 오나 봐=Es sieht aus, als würde es draußen regnen
+많이 피곤한가 봐=Du musst wirklich müde sein
+아무도 없나 봐=Es scheint, dass niemand hier ist
+가게 문 닫았나 봐=Es sieht so aus, als ob der Laden geschlossen ist
+둘이 사귀나 봐=Es sieht so aus, als wären die beiden zusammen
