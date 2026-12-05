@@ -28985,3 +28985,9 @@ TMI인데=Ini lebih daripada yang anda perlu tahu, tetapi
 운동하면서 음악 들어=Saya mendengar muzik semasa saya bersenam
 일하면서 공부하는 거 힘들어=Susah belajar sambil bekerja
 울면서 전화했더라=Mereka menelefon saya sambil menangis
+
+# --- 대화 841: 메신저 자주 쓰는 말 721 (~나 싶어) (2026-12-05) ---
+혹시 아픈가 싶어서 연락했어=Saya menghubungi awak kerana saya fikir awak mungkin sakit
+이게 맞나 싶어=Saya tidak pasti ini betul
+그냥 그만둘까 싶어=Saya fikir saya mungkin berhenti
+바쁜가 싶어서 전화 안 했어=Saya tidak menelefon kerana saya fikir awak mungkin sibuk
