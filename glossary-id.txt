@@ -59173,3 +59173,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 웬만하면 그냥 넘어가=Biarkan saja jika Anda bisa
 웬만하면 걸어가자=Mari kita berjalan ke sana jika kita bisa
 웬만하면 오늘은 쉬어=Beristirahatlah hari ini jika Anda bisa
+
+# --- 대화 1271: 메신저 자주 쓰는 말 1151 (가뜩이나) (2026-12-06) ---
+가뜩이나 바쁜데 일이 또 생겼어=Saya sudah sibuk, dan sekarang ada hal lain yang muncul
+가뜩이나 피곤한데 차까지 막혀=Saya sudah lelah, dan sekarang lalu lintasnya juga buruk
+가뜩이나 돈도 없는데 또 써야 돼=Saya sudah tidak punya uang, dan saya harus mengeluarkan lebih banyak
+가뜩이나 추운데 비까지 오네=Cuaca sudah dingin, dan sekarang hujan juga
+가뜩이나 속상한데 그런 말 하지 마=Saya sudah kesal, jadi jangan katakan hal seperti itu

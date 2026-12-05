@@ -62086,3 +62086,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 웬만하면 다음 주에 보자=Hãy gặp nhau vào tuần tới nếu có thể
 웬만하면 걸어가자=Hãy đi bộ tới đó nếu chúng ta có thể
 웬만하면 오늘은 쉬어=Hãy nghỉ ngơi ngay hôm nay nếu bạn có thể
+
+# --- 대화 1271: 메신저 자주 쓰는 말 1151 (가뜩이나) (2026-12-06) ---
+가뜩이나 바쁜데 일이 또 생겼어=Tôi đã bận rồi, và bây giờ lại có chuyện khác xảy ra
+가뜩이나 피곤한데 차까지 막혀=Tôi đã mệt rồi, và bây giờ giao thông cũng tệ nữa
+가뜩이나 돈도 없는데 또 써야 돼=Tôi đã không có tiền và tôi phải tiêu nhiều hơn
+가뜩이나 추운데 비까지 오네=Trời đã lạnh rồi và bây giờ trời cũng đang mưa
+가뜩이나 속상한데 그런 말 하지 마=Tôi đang bực mình rồi nên đừng nói những điều như thế nữa

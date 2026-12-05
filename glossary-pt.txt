@@ -43675,3 +43675,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 웬만하면 다음 주에 보자=Vamos nos encontrar na próxima semana, se possível
 웬만하면 걸어가자=Vamos caminhar até lá se pudermos
 웬만하면 오늘은 쉬어=Descanse hoje se puder
+
+# --- 대화 1271: 메신저 자주 쓰는 말 1151 (가뜩이나) (2026-12-06) ---
+가뜩이나 바쁜데 일이 또 생겼어=Já estou ocupado e agora surgiu outra coisa
+가뜩이나 피곤한데 차까지 막혀=Já estou cansado e agora o trânsito também está ruim
+가뜩이나 돈도 없는데 또 써야 돼=Já não tenho dinheiro e tenho que gastar mais
+가뜩이나 추운데 비까지 오네=Já está frio e agora está chovendo também
+가뜩이나 속상한데 그런 말 하지 마=Eu já estou chateado, então não diga coisas assim
