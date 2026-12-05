@@ -69307,3 +69307,10 @@ TV 보다가 잠들었어=Je me suis endormi en regardant la télé
 양면으로 복사해 주세요=Veuillez faire des copies recto-verso
 잉크가 다 떨어졌어=L'encre est épuisée
 스캔도 돼요=Pouvez-vous aussi scanner ?
+
+# --- 대화 1310: 메신저 자주 쓰는 말 1190 (미처) (2026-12-06) ---
+미처 몰랐어=Je n'en avais aucune idée
+미처 생각 못 했어=je n'y avais pas pensé
+미처 준비를 못 했어=je n'ai pas eu le temps de me préparer
+미처 인사도 못 했어=Je n'ai même pas eu l'occasion de dire bonjour
+미처 확인 못 했어요=Je n'ai pas eu l'occasion de vérifier

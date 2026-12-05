@@ -62381,3 +62381,9 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 양면으로 복사해 주세요=Vui lòng sao chép hai mặt
 잉크가 다 떨어졌어=Mực đã hết
 스캔도 돼요=Bạn có thể quét quá?
+
+# --- 대화 1310: 메신저 자주 쓰는 말 1190 (미처) (2026-12-06) ---
+미처 생각 못 했어=Tôi đã không nghĩ về điều đó
+미처 준비를 못 했어=Tôi không có thời gian để chuẩn bị
+미처 인사도 못 했어=Tôi thậm chí còn không có cơ hội để chào hỏi
+미처 확인 못 했어요=Tôi không có cơ hội kiểm tra

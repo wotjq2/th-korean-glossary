@@ -32228,3 +32228,8 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 양면으로 복사해 주세요=Sila buat salinan dua muka
 잉크가 다 떨어졌어=Dakwat telah habis
 스캔도 돼요=Bolehkah anda mengimbas juga?
+
+# --- 대화 1310: 메신저 자주 쓰는 말 1190 (미처) (2026-12-06) ---
+미처 생각 못 했어=Saya tidak terfikir tentang itu
+미처 인사도 못 했어=Saya tidak berkesempatan pun untuk bertanya khabar
+미처 확인 못 했어요=Saya tidak berkesempatan untuk menyemak
