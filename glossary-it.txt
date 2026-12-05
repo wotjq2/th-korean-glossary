@@ -41321,3 +41321,11 @@ TV 보다가 잠들었어=Mi sono addormentato guardando la TV
 하필 그때 전화가 왔어=Il telefono squillò nel momento peggiore possibile
 하필 휴가 때 아팠어=Sfortunatamente mi sono ammalato proprio durante le vacanze
 하필 제일 비싼 걸 골랐네=Hai scelto quello più costoso, tra tutte le cose
+
+# --- 대화 1212: 메신저 자주 쓰는 말 1092 (마침) (2026-12-06) ---
+마침 집에 있었어=Per fortuna mi trovavo a casa
+마침 세일 중이더라=Fortunatamente in quel momento c'era uno sconto
+마침 버스가 왔어=L'autobus è arrivato giusto in tempo
+마침 나도 배고팠어=Anch'io avevo fame
+마침 자리가 하나 남았어=C'era un posto rimasto
+마침 근처에 있어서 들렀어=Mi trovavo nelle vicinanze, quindi sono passato
