@@ -45598,3 +45598,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 안무 외우기 너무 어려워=Zapamiętanie choreografii jest bardzo trudne
 박자를 못 맞추겠어=Nie mogę nadążać za rytmem
 댄스 학원 다녀=Chodzę do akademii tańca
+
+# --- 대화 1426: 메신저 자주 쓰는 말 1306 (악기 배우기) (2026-12-06) ---
+피아노 학원 다녀=Biorę lekcje gry na fortepianie w akademii
+악기 하나 배우고 싶어=Chcę nauczyć się gry na instrumencie muzycznym
+이번 주에 연습을 하나도 안 했어=W tym tygodniu w ogóle nie ćwiczyłem
+악보를 못 읽어=Nie umiem czytać nut
+다음 달에 발표회가 있어=Mam recital w przyszłym miesiącu
+기타 줄이 끊어졌어=Pękła mi struna w gitarze

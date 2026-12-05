@@ -46860,3 +46860,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 안무 외우기 너무 어려워=Es ist so schwer, sich die Choreografie einzuprägen
 박자를 못 맞추겠어=Ich kann mit dem Takt nicht mithalten
 댄스 학원 다녀=Ich gehe auf eine Tanzakademie
+
+# --- 대화 1426: 메신저 자주 쓰는 말 1306 (악기 배우기) (2026-12-06) ---
+피아노 학원 다녀=Ich nehme Klavierunterricht an einer Akademie
+악기 하나 배우고 싶어=Ich möchte ein Musikinstrument lernen
+이번 주에 연습을 하나도 안 했어=Ich habe diese Woche überhaupt nicht geübt
+악보를 못 읽어=Ich kann keine Noten lesen
+다음 달에 발표회가 있어=Ich habe nächsten Monat ein Konzert
+기타 줄이 끊어졌어=Meine Gitarrensaite ist gerissen

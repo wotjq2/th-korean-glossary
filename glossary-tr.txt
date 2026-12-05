@@ -39518,3 +39518,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 안무 외우기 너무 어려워=Koreografiyi ezberlemek çok zor
 박자를 못 맞추겠어=Ritimlere ayak uyduramıyorum
 댄스 학원 다녀=Dans akademisine gidiyorum
+
+# --- 대화 1426: 메신저 자주 쓰는 말 1306 (악기 배우기) (2026-12-06) ---
+피아노 학원 다녀=Bir akademide piyano dersleri alıyorum
+악기 하나 배우고 싶어=Bir müzik aleti öğrenmek istiyorum
+이번 주에 연습을 하나도 안 했어=Bu hafta hiç pratik yapmadım
+악보를 못 읽어=notaları okuyamıyorum
+다음 달에 발표회가 있어=Gelecek ay resitalim var
+기타 줄이 끊어졌어=Gitarımın teli kırıldı
