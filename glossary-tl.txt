@@ -25580,3 +25580,10 @@ CCTV 확인해 주실 수 있어요=Maaari mo bang tingnan ang footage ng securi
 물어보나 마나 싫다고 할 거야=Hindi na kailangang magtanong, sasabihin nilang hindi
 해 보나 마나야=Walang kwenta kahit subukan
 말하나 마나 안 들을 거야=Hindi pa rin sila makikinig, sabihin ko man o hindi
+
+# --- 대화 966: 메신저 자주 쓰는 말 846 (온라인 쇼핑) (2026-12-05) ---
+벌써 품절됐어=Sold out na po
+배송비 무료야=Libre ba ang pagpapadala?
+쿠폰 쓰니까 반값이야=Sa kupon, kalahating presyo ito
+사진이랑 실물이 달라=Iba ang hitsura nito sa larawan
+주문 취소했어=Kinansela ko ang order

@@ -66942,3 +66942,10 @@ CCTV 확인해 주실 수 있어요=¿Podrías comprobar las imágenes de la cá
 물어보나 마나 싫다고 할 거야=No es necesario preguntar, dirán que no.
 해 보나 마나야=No tiene sentido ni siquiera intentarlo
 말하나 마나 안 들을 거야=No escucharán de todos modos, lo diga o no.
+
+# --- 대화 966: 메신저 자주 쓰는 말 846 (온라인 쇼핑) (2026-12-05) ---
+벌써 품절됐어=ya esta agotado
+배송비 무료야=¿El envío es gratuito?
+쿠폰 쓰니까 반값이야=Con el cupón sale a mitad de precio.
+사진이랑 실물이 달라=Se ve diferente a la foto.
+주문 취소했어=cancelé el pedido

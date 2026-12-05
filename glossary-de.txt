@@ -43558,3 +43558,9 @@ CCTV 확인해 주실 수 있어요=Könnten Sie sich die Aufnahmen der Überwac
 해 보나 마나야=Es hat keinen Sinn, es überhaupt zu versuchen
 가 보나 마나 사람 많을 거야=Offensichtlich wird es voll sein
 말하나 마나 안 들을 거야=Sie werden sowieso nicht zuhören, ob ich es sage oder nicht
+
+# --- 대화 966: 메신저 자주 쓰는 말 846 (온라인 쇼핑) (2026-12-05) ---
+벌써 품절됐어=Es ist bereits ausverkauft
+배송비 무료야=Ist der Versand kostenlos?
+사진이랑 실물이 달라=Es sieht anders aus als auf dem Foto
+주문 취소했어=Ich habe die Bestellung storniert

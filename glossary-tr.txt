@@ -36232,3 +36232,9 @@ CCTV 확인해 주실 수 있어요=Güvenlik kamerası kayıtlarını kontrol e
 물어보나 마나 싫다고 할 거야=Sormaya gerek yok, hayır diyecekler
 해 보나 마나야=Denemenin bile bir anlamı yok
 말하나 마나 안 들을 거야=Söylesem de söylemesem de dinlemeyecekler
+
+# --- 대화 966: 메신저 자주 쓰는 말 846 (온라인 쇼핑) (2026-12-05) ---
+벌써 품절됐어=Zaten tükendi
+배송비 무료야=Kargo ücretsiz mi?
+사진이랑 실물이 달라=Fotoğraftakinden farklı görünüyor
+주문 취소했어=Siparişi iptal ettim

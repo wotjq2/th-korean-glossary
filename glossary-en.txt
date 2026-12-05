@@ -72662,3 +72662,10 @@ CCTV 확인해 주실 수 있어요=Could you check the security camera footage?
 해 보나 마나야=There's no point even trying
 가 보나 마나 사람 많을 거야=Obviously it'll be crowded
 말하나 마나 안 들을 거야=They won't listen anyway, whether I say it or not
+
+# --- 대화 966: 메신저 자주 쓰는 말 846 (온라인 쇼핑) (2026-12-05) ---
+벌써 품절됐어=It's already sold out
+배송비 무료야=Is shipping free?
+쿠폰 쓰니까 반값이야=With the coupon, it's half price
+사진이랑 실물이 달라=It looks different from the photo
+주문 취소했어=I canceled the order
