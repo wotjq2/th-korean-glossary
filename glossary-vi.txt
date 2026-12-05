@@ -61140,3 +61140,10 @@ TV 보다가 잠들었어=Tôi ngủ quên khi xem TV
 가 봐야 알 것 같아=Tôi nghĩ tôi sẽ chỉ biết khi tôi đến đó
 돈이 있어야 여행을 가지=Bạn cần tiền để đi du lịch
 일찍 자야 일찍 일어나지=Bạn phải đi ngủ sớm để dậy sớm
+
+# --- 대화 1143: 메신저 자주 쓰는 말 1023 (~ㄴ다는 거야?) (2026-12-05) ---
+그래서 지금 나보고 하라는 거야=Vậy ý bạn là tôi nên làm điều đó?
+내일 못 온다는 거야=Ý bạn là bạn không thể đến vào ngày mai?
+그게 내 잘못이라는 거야=Ý bạn là đó là lỗi của tôi?
+결국 안 된다는 거네=Vì vậy, cuối cùng, bạn đang nói rằng điều đó là không thể
+다 먹었다는 거야=Ý bạn là bạn đã ăn hết à?

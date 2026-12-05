@@ -58220,3 +58220,10 @@ TV 보다가 잠들었어=Saya tertidur saat menonton TV
 가 봐야 알 것 같아=Saya pikir saya hanya akan tahu setelah saya pergi ke sana
 돈이 있어야 여행을 가지=Anda butuh uang untuk melakukan perjalanan
 일찍 자야 일찍 일어나지=Anda harus tidur lebih awal untuk bangun lebih awal
+
+# --- 대화 1143: 메신저 자주 쓰는 말 1023 (~ㄴ다는 거야?) (2026-12-05) ---
+그래서 지금 나보고 하라는 거야=Jadi maksudmu aku harus melakukannya?
+내일 못 온다는 거야=Maksudmu kamu tidak bisa datang besok?
+그게 내 잘못이라는 거야=Apakah kamu mengatakan itu salahku?
+결국 안 된다는 거네=Jadi pada akhirnya, Anda mengatakan itu tidak mungkin
+다 먹었다는 거야=Maksudmu kamu sudah makan semuanya?

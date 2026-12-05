@@ -37388,3 +37388,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 가 봐야 알 것 같아=Sanırım ancak oraya gittiğimde bileceğim
 돈이 있어야 여행을 가지=Seyahate çıkmak için paraya ihtiyacınız var
 일찍 자야 일찍 일어나지=Erken kalkmak için erken yatmalısınız
+
+# --- 대화 1143: 메신저 자주 쓰는 말 1023 (~ㄴ다는 거야?) (2026-12-05) ---
+그래서 지금 나보고 하라는 거야=Yani bunu yapmam gerektiğini mi söylüyorsun?
+내일 못 온다는 거야=Yarın gelemeyeceğini mi söylüyorsun?
+그게 내 잘못이라는 거야=Bunun benim hatam olduğunu mu söylüyorsun?
+결국 안 된다는 거네=Yani sonunda bunun mümkün olmadığını söylüyorsun
+다 먹었다는 거야=Hepsini yediğini mi söylüyorsun?

@@ -42721,3 +42721,10 @@ TV 보다가 잠들었어=Adormeci assistindo TV
 가 봐야 알 것 같아=Acho que só saberei quando for lá
 돈이 있어야 여행을 가지=Você precisa de dinheiro para viajar
 일찍 자야 일찍 일어나지=Você tem que dormir cedo para acordar cedo
+
+# --- 대화 1143: 메신저 자주 쓰는 말 1023 (~ㄴ다는 거야?) (2026-12-05) ---
+그래서 지금 나보고 하라는 거야=Então você está dizendo que eu deveria fazer isso?
+내일 못 온다는 거야=Você está dizendo que não pode vir amanhã?
+그게 내 잘못이라는 거야=Você está dizendo que a culpa é minha?
+결국 안 된다는 거네=Então, no final, você está dizendo que não é possível
+다 먹었다는 거야=Você está dizendo que comeu tudo?
