@@ -43154,3 +43154,10 @@ TV 보다가 잠들었어=Zasnąłem oglądając telewizję
 약속을 잊어버리기 일쑤야=Często zapominam o spotkaniach
 바쁘면 밥 거르기 일쑤야=Kiedy jestem zajęty, często pomijam posiłki
 이 길은 막히기 일쑤야=Ta droga jest często zakorkowana
+
+# --- 대화 1101: 메신저 자주 쓰는 말 981 (~ㄹ 지경이야) (2026-12-05) ---
+졸려서 죽을 지경이야=Jestem tak śpiący, że mógłbym umrzeć
+너무 바빠서 미칠 지경이야=Jestem tak zajęty, że wariuję
+웃겨서 눈물이 날 지경이야=To takie śmieszne, że mam ochotę płakać
+발이 아파서 못 걸을 지경이야=Stopy bolą mnie tak bardzo, że ledwo mogę chodzić
+추워서 얼어 죽을 지경이야=Jest tak zimno, że mogłabym zamarznąć na śmierć

@@ -37076,3 +37076,10 @@ TV 보다가 잠들었어=Televizyon izlerken uyuyakaldım
 약속을 잊어버리기 일쑤야=Randevuları sıklıkla unutuyorum
 바쁘면 밥 거르기 일쑤야=Meşgul olduğumda sıklıkla öğün atlarım
 이 길은 막히기 일쑤야=Bu yol çoğu zaman tıkalı
+
+# --- 대화 1101: 메신저 자주 쓰는 말 981 (~ㄹ 지경이야) (2026-12-05) ---
+졸려서 죽을 지경이야=O kadar uykum var ki ölebilirim
+너무 바빠서 미칠 지경이야=O kadar meşgulüm ki delireceğim
+웃겨서 눈물이 날 지경이야=O kadar komik ki ağlamak üzereyim
+발이 아파서 못 걸을 지경이야=Ayaklarım o kadar ağrıyor ki yürüyemiyorum
+추워서 얼어 죽을 지경이야=Hava o kadar soğuk ki donarak ölebilirim

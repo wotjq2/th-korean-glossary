@@ -30665,3 +30665,10 @@ TV 보다가 잠들었어=Saya tertidur menonton TV
 약속을 잊어버리기 일쑤야=Saya sering lupa janji temu
 바쁘면 밥 거르기 일쑤야=Apabila saya sibuk, saya sering skip makan
 이 길은 막히기 일쑤야=Jalan ini sering jem
+
+# --- 대화 1101: 메신저 자주 쓰는 말 981 (~ㄹ 지경이야) (2026-12-05) ---
+졸려서 죽을 지경이야=Saya sangat mengantuk saya boleh mati
+너무 바빠서 미칠 지경이야=Saya sangat sibuk sehingga menjadi gila
+웃겨서 눈물이 날 지경이야=Kelakar sangat sampai nak menangis
+발이 아파서 못 걸을 지경이야=Kaki saya sakit sehingga saya hampir tidak boleh berjalan
+추워서 얼어 죽을 지경이야=Ia sangat sejuk sehingga saya boleh mati beku

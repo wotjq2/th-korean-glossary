@@ -26406,3 +26406,10 @@ TV 보다가 잠들었어=Nakatulog ako sa panonood ng TV
 약속을 잊어버리기 일쑤야=Madalas kong nakakalimutan ang mga appointment
 바쁘면 밥 거르기 일쑤야=Kapag abala ako, madalas akong lumalampas sa pagkain
 이 길은 막히기 일쑤야=Madalas ma-jam ang kalsadang ito
+
+# --- 대화 1101: 메신저 자주 쓰는 말 981 (~ㄹ 지경이야) (2026-12-05) ---
+졸려서 죽을 지경이야=Inaantok na ako baka mamatay ako
+너무 바빠서 미칠 지경이야=Sa sobrang busy ko nababaliw na ako
+웃겨서 눈물이 날 지경이야=Nakakatawa na halos maiiyak na ako
+발이 아파서 못 걸을 지경이야=Sobrang sakit ng paa ko halos hindi na ako makalakad
+추워서 얼어 죽을 지경이야=Sa sobrang lamig kaya ako mamatay sa lamig

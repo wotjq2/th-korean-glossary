@@ -67796,3 +67796,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 약속을 잊어버리기 일쑤야=A menudo olvido las citas
 바쁘면 밥 거르기 일쑤야=Cuando estoy ocupado, a menudo me salto comidas
 이 길은 막히기 일쑤야=Esta carretera suele estar congestionada
+
+# --- 대화 1101: 메신저 자주 쓰는 말 981 (~ㄹ 지경이야) (2026-12-05) ---
+졸려서 죽을 지경이야=tengo tanto sueño que podría morir
+너무 바빠서 미칠 지경이야=Estoy tan ocupado que me estoy volviendo loco
+웃겨서 눈물이 날 지경이야=Es tan gracioso que estoy a punto de llorar.
+발이 아파서 못 걸을 지경이야=Me duelen tanto los pies que apenas puedo caminar
+추워서 얼어 죽을 지경이야=Hace tanto frío que podría morir congelado
