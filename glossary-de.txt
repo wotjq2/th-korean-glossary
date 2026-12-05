@@ -44962,3 +44962,11 @@ TV 보다가 잠들었어=Ich bin beim Fernsehen eingeschlafen
 어른들이 결혼 언제 하냐고 물어봐=Die Erwachsenen fragen mich ständig, wann ich heirate
 조카들이 많이 컸네=Meine Nichten und Neffen sind so gewachsen
 명절에 친척들 만나는 게 부담돼=An Feiertagen Verwandte zu treffen, stresst mich
+
+# --- 대화 1176: 메신저 자주 쓰는 말 1056 (형제자매) (2026-12-06) ---
+형제가 어떻게 돼요=Wie viele Geschwister hast du?
+저는 외동이에요=Ich bin ein Einzelkind
+언니랑 세 살 차이 나=Meine ältere Schwester und ich sind drei Jahre auseinander
+동생이랑 자주 싸워=Ich streite oft mit meinem jüngeren Geschwister
+우리 오빠는 결혼했어=Mein älterer Bruder ist verheiratet
+언니 옷 몰래 입었어=Ich trug heimlich die Kleidung meiner älteren Schwester
