@@ -47822,3 +47822,10 @@ PC방 가자=Vamos jogar no cibercafé
 하차 벨 좀 눌러 주세요=Por favor, pressione o botão parar
 교통카드 잔액이 부족합니다=O saldo do seu cartão de transporte público está muito baixo
 버스 방금 놓쳤어=Acabei de perder o ônibus
+
+# --- 대화 1867: 메신저 자주 쓰는 말 1747 (영화 대사 — 출근길 지하철) (2026-12-06) ---
+밀지 마세요=Não empurre!
+문이 닫힙니다=As portas estão fechando
+여기 앉으세요=Por favor, tome este lugar
+다음 역에서 갈아타야 해=Tenho que fazer transferência na próxima estação
+지하철 고장으로 지각했어요=Cheguei atrasado porque o metrô quebrou
