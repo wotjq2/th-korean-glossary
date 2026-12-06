@@ -74464,3 +74464,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 구레나룻은 남겨 주세요=S'il te plaît, laisse mes favoris
 이 이발소는 아버지 따라 다니던 데야=Je viens dans ce salon de coiffure depuis que mon père m'amenait
 뒷머리 거울로 보여 드릴게요=Laisse-moi te montrer l'arrière de ta tête dans le miroir
+
+# --- 대화 2066: 메신저 자주 쓰는 말 1946 (영화 대사 — 기와지붕) (2026-12-07) ---
+태풍에 기와가 몇 장 날아갔어=Le typhon a emporté quelques tuiles
+지붕에 올라갈 때 사다리 꼭 잡아 줘=Tenez l'échelle stable pendant que je monte sur le toit
+비가 새는 데가 바로 여기야=C'est exactement là que la pluie s'infiltre
+기와 한 장 한 장 손으로 다시 얹어야 해=Il faut remettre les carreaux un à un à la main
+한옥은 손이 많이 가도 정말 멋있어=Une maison coréenne traditionnelle demande beaucoup de travail, mais elle est magnifique
