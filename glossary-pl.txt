@@ -47631,3 +47631,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 포기하기엔 아직 일러=Jest za wcześnie, żeby się poddać
 부모님이 원하는 길 말고 네가 원하는 길=Nie jest to droga, której chcą twoi rodzice, ale ścieżka, której pragniesz ty
 선생님은 널 믿는다=Wierzę w ciebie
+
+# --- 대화 1727: 메신저 자주 쓰는 말 1607 (영화 대사 — 수학여행) (2026-12-06) ---
+오늘 밤새 놀자=Dziś wieczorem będziemy się bawić i bawić przez całą noc
+선생님 몰래 나가자=Powinniśmy się wymknąć bez wiedzy nauczyciela
+베개 싸움 하자=Walka na poduszki!
+불 끄고 무서운 얘기 해 줄게=Wyłącz światła, opowiem Ci straszną historię
+점호 시간이다, 다들 방으로=To apel, wszyscy do swoich pokoi!

@@ -41544,3 +41544,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 포기하기엔 아직 일러=Vazgeçmek için henüz çok erken
 부모님이 원하는 길 말고 네가 원하는 길=Ailenizin istediği yol değil, sizin istediğiniz yol
 선생님은 널 믿는다=sana inanıyorum
+
+# --- 대화 1727: 메신저 자주 쓰는 말 1607 (영화 대사 — 수학여행) (2026-12-06) ---
+오늘 밤새 놀자=Bu gece bütün gece oynayıp eğleneceğiz
+선생님 몰래 나가자=Öğretmenin haberi olmadan gizlice dışarı çıkmalıyız
+베개 싸움 하자=Yastık kavgası!
+불 끄고 무서운 얘기 해 줄게=Işıkları kapat sana korkunç bir hikaye anlatacağım
+점호 시간이다, 다들 방으로=Yoklama yapılıyor, herkes odalarına!

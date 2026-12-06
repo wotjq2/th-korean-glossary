@@ -30850,3 +30850,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 포기하기엔 아직 일러=Masyado pang maaga para sumuko
 부모님이 원하는 길 말고 네가 원하는 길=Hindi ang landas na gusto ng iyong mga magulang, ang landas na gusto mo
 선생님은 널 믿는다=naniniwala ako sayo
+
+# --- 대화 1727: 메신저 자주 쓰는 말 1607 (영화 대사 — 수학여행) (2026-12-06) ---
+오늘 밤새 놀자=Ngayong gabi ay maglalaro tayo at magsaya buong magdamag
+선생님 몰래 나가자=Dapat tayong lumabas nang hindi nalalaman ng guro
+베개 싸움 하자=Labanan ng unan!
+불 끄고 무서운 얘기 해 줄게=Patayin ang mga ilaw, magkukwento ako ng nakakatakot
+점호 시간이다, 다들 방으로=Ito ay roll call, lahat bumalik sa iyong mga silid!

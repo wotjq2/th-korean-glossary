@@ -72233,3 +72233,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 포기하기엔 아직 일러=Il est trop tôt pour abandonner
 부모님이 원하는 길 말고 네가 원하는 길=Pas le chemin que veulent tes parents, le chemin que tu veux
 선생님은 널 믿는다=je crois en toi
+
+# --- 대화 1727: 메신저 자주 쓰는 말 1607 (영화 대사 — 수학여행) (2026-12-06) ---
+오늘 밤새 놀자=Ce soir, nous allons jouer et nous amuser toute la nuit
+선생님 몰래 나가자=Nous devrions nous faufiler sans que le professeur le sache
+베개 싸움 하자=Bataille d'oreillers !
+불 끄고 무서운 얘기 해 줄게=Éteignez les lumières, je vais vous raconter une histoire effrayante
+점호 시간이다, 다들 방으로=C'est l'appel, tout le monde dans vos chambres !
