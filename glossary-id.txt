@@ -61882,3 +61882,10 @@ PC방 가자=Ayo main game di warnet
 그날 무엇을 보셨습니까=Apa yang kamu lihat hari itu?
 질문을 바꾸겠습니다=Saya akan ulangi pertanyaannya
 더 이상 질문 없습니다=Tidak ada pertanyaan lebih lanjut
+
+# --- 대화 1648: 메신저 자주 쓰는 말 1528 (영화 대사 — 협상·거래) (2026-12-06) ---
+우리 거래하자=Kita harus membuat kesepakatan
+대신 조건이 있어=Tapi ada satu syarat
+너도 손해 볼 건 없잖아=Anda juga tidak akan rugi apa-apa
+이건 거절할 수 없는 제안이야=Ini adalah tawaran yang tidak bisa Anda tolak
+반은 지금, 나머지는 일이 끝나면=Setengahnya sekarang, sisanya setelah pekerjaan selesai

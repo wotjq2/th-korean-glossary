@@ -71775,3 +71775,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 그날 무엇을 보셨습니까=¿Qué viste ese día?
 질문을 바꾸겠습니다=reformularé la pregunta
 더 이상 질문 없습니다=No hay más preguntas
+
+# --- 대화 1648: 메신저 자주 쓰는 말 1528 (영화 대사 — 협상·거래) (2026-12-06) ---
+우리 거래하자=deberíamos hacer un trato
+대신 조건이 있어=Pero hay una condición
+너도 손해 볼 건 없잖아=Tu tampoco tienes nada que perder
+이건 거절할 수 없는 제안이야=Esta es una oferta que no puedes rechazar.
+반은 지금, 나머지는 일이 끝나면=La mitad ahora, el resto cuando el trabajo esté terminado.

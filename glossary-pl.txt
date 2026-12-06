@@ -47134,3 +47134,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 그날 무엇을 보셨습니까=Co widziałeś tamtego dnia?
 질문을 바꾸겠습니다=Powtórzę pytanie
 더 이상 질문 없습니다=Żadnych dalszych pytań
+
+# --- 대화 1648: 메신저 자주 쓰는 말 1528 (영화 대사 — 협상·거래) (2026-12-06) ---
+우리 거래하자=Powinniśmy zawrzeć umowę
+대신 조건이 있어=Ale jest jeden warunek
+너도 손해 볼 건 없잖아=Ty też nie masz nic do stracenia
+이건 거절할 수 없는 제안이야=To propozycja nie do odrzucenia
+반은 지금, 나머지는 일이 끝나면=Połowa teraz, reszta po zakończeniu pracy
