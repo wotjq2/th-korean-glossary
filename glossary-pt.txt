@@ -45392,3 +45392,11 @@ PC방 가자=Vamos jogar no cibercafé
 한 번 더 도전해 볼게=vou tentar mais uma vez
 학원 다니면서 공부해=Estou estudando em um cursinho
 친구들은 다 대학생이야=Todos os meus amigos estão na faculdade
+
+# --- 대화 1497: 메신저 자주 쓰는 말 1377 (기숙사) (2026-12-06) ---
+기숙사 통금이 있어=O dormitório tem toque de recolher
+룸메이트가 코를 골아=Meu colega de quarto ronca
+기숙사 밥 맛없어=A comida do dormitório é terrível
+세탁기 쓰려면 줄 서야 돼=Você tem que esperar na fila para usar a máquina de lavar
+방 배정 나왔어=As atribuições dos dormitórios foram anunciadas
+기숙사 떨어졌어=Eu não entrei no dormitório

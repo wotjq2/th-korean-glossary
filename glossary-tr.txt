@@ -40040,3 +40040,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 학원 다니면서 공부해=Bir dershanede okuyorum
 친구들은 다 대학생이야=Bütün arkadaşlarım üniversitede
 이번엔 꼭 붙을 거야=Bu sefer kesinlikle geçeceğim
+
+# --- 대화 1497: 메신저 자주 쓰는 말 1377 (기숙사) (2026-12-06) ---
+기숙사 통금이 있어=Yurtta sokağa çıkma yasağı var
+룸메이트가 코를 골아=Oda arkadaşım horluyor
+기숙사 밥 맛없어=Yurt yemekleri berbat
+세탁기 쓰려면 줄 서야 돼=Çamaşır makinesini kullanmak için sıra beklemeniz gerekiyor
+방 배정 나왔어=Yurt oda atamaları açıklandı
+기숙사 떨어졌어=yurda girmedim

@@ -70728,3 +70728,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 한 번 더 도전해 볼게=je vais essayer encore une fois
 친구들은 다 대학생이야=Tous mes amis sont à l'université
 이번엔 꼭 붙을 거야=Je vais certainement passer cette fois
+
+# --- 대화 1497: 메신저 자주 쓰는 말 1377 (기숙사) (2026-12-06) ---
+기숙사 통금이 있어=Le dortoir a un couvre-feu
+룸메이트가 코를 골아=Mon colocataire ronfle
+기숙사 밥 맛없어=La nourriture du dortoir est horrible
+세탁기 쓰려면 줄 서야 돼=Il faut faire la queue pour utiliser la machine à laver
+방 배정 나왔어=Les attributions des dortoirs ont été annoncées
+기숙사 떨어졌어=Je ne suis pas entré dans le dortoir

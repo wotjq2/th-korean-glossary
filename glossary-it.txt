@@ -43485,3 +43485,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 학원 다니면서 공부해=Sto studiando in una scuola elementare
 친구들은 다 대학생이야=Tutti i miei amici sono al college
 이번엔 꼭 붙을 거야=Passerò sicuramente questo tempo
+
+# --- 대화 1497: 메신저 자주 쓰는 말 1377 (기숙사) (2026-12-06) ---
+기숙사 통금이 있어=Il dormitorio ha un coprifuoco
+룸메이트가 코를 골아=Il mio coinquilino russa
+기숙사 밥 맛없어=Il cibo nel dormitorio è terribile
+세탁기 쓰려면 줄 서야 돼=Devi aspettare in fila per usare la lavatrice
+방 배정 나왔어=Sono state annunciate le assegnazioni dei dormitori
+기숙사 떨어졌어=Non sono entrato nel dormitorio

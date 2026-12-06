@@ -47387,3 +47387,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 학원 다니면서 공부해=Ich studiere an einer Nachhilfeschule
 친구들은 다 대학생이야=Alle meine Freunde sind auf dem College
 이번엔 꼭 붙을 거야=Diesmal werde ich auf jeden Fall bestehen
+
+# --- 대화 1497: 메신저 자주 쓰는 말 1377 (기숙사) (2026-12-06) ---
+기숙사 통금이 있어=Im Wohnheim gilt eine Ausgangssperre
+룸메이트가 코를 골아=Mein Mitbewohner schnarcht
+기숙사 밥 맛없어=Das Essen im Wohnheim ist schrecklich
+세탁기 쓰려면 줄 서야 돼=Um die Waschmaschine benutzen zu können, muss man in der Schlange stehen
+방 배정 나왔어=Die Zimmerzuteilungen im Wohnheim wurden bekannt gegeben
+기숙사 떨어졌어=Ich kam nicht ins Wohnheim

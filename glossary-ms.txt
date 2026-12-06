@@ -33629,3 +33629,11 @@ PC방 가자=Jom main game kat internet cafe
 학원 다니면서 공부해=Saya belajar di sekolah cram
 친구들은 다 대학생이야=Semua kawan saya berada di kolej
 이번엔 꼭 붙을 거야=Saya pasti akan lulus kali ini
+
+# --- 대화 1497: 메신저 자주 쓰는 말 1377 (기숙사) (2026-12-06) ---
+기숙사 통금이 있어=Asrama mempunyai perintah berkurung
+룸메이트가 코를 골아=Rakan sebilik saya berdengkur
+기숙사 밥 맛없어=Makanan asrama sangat teruk
+세탁기 쓰려면 줄 서야 돼=Anda perlu beratur untuk menggunakan mesin basuh
+방 배정 나왔어=Tugasan bilik asrama telah diumumkan
+기숙사 떨어졌어=Saya tidak masuk asrama

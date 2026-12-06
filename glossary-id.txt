@@ -60873,3 +60873,11 @@ PC방 가자=Ayo main game di warnet
 학원 다니면서 공부해=Saya sedang belajar di sekolah menjejalkan
 친구들은 다 대학생이야=Semua temanku sudah kuliah
 이번엔 꼭 붙을 거야=Saya pasti akan lulus kali ini
+
+# --- 대화 1497: 메신저 자주 쓰는 말 1377 (기숙사) (2026-12-06) ---
+기숙사 통금이 있어=Asrama mempunyai jam malam
+룸메이트가 코를 골아=Teman sekamarku mendengkur
+기숙사 밥 맛없어=Makanan di asrama sangat buruk
+세탁기 쓰려면 줄 서야 돼=Anda harus mengantri untuk menggunakan mesin cuci
+방 배정 나왔어=Penugasan kamar asrama telah diumumkan
+기숙사 떨어졌어=Saya tidak masuk ke asrama
