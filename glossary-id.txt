@@ -61838,3 +61838,11 @@ PC방 가자=Ayo main game di warnet
 한 수 가르쳐 주십시오=Tolong ajari aku sebuah gerakan
 사부님의 원수를 갚겠습니다=Aku akan membalaskan dendam tuanku
 아직 멀었다=Jalanmu masih panjang
+
+# --- 대화 1642: 메신저 자주 쓰는 말 1522 (영화 대사 — 수술실) (2026-12-06) ---
+메스=Pisau bedah
+출혈이 심해요=Pendarahannya parah
+혈압이 떨어지고 있어요=Tekanan darah menurun
+수혈 준비해 주세요=Mempersiapkan transfusi darah
+봉합 들어갑니다=Saya akan mulai menjahit
+수술은 성공적으로 끝났습니다=Operasinya sukses

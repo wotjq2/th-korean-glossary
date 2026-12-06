@@ -44455,3 +44455,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 한 수 가르쳐 주십시오=Per favore, insegnami una mossa
 사부님의 원수를 갚겠습니다=Vendicherò il mio padrone
 아직 멀었다=Hai ancora molta strada da fare
+
+# --- 대화 1642: 메신저 자주 쓰는 말 1522 (영화 대사 — 수술실) (2026-12-06) ---
+메스=Bisturi
+출혈이 심해요=L'emorragia è grave
+혈압이 떨어지고 있어요=La pressione sanguigna sta scendendo
+수혈 준비해 주세요=Prepararsi per una trasfusione di sangue
+봉합 들어갑니다=Inizierò a suturare
+수술은 성공적으로 끝났습니다=L'intervento è stato un successo

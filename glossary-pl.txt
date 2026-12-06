@@ -47091,3 +47091,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 한 수 가르쳐 주십시오=Proszę, naucz mnie ruchu
 사부님의 원수를 갚겠습니다=Pomszczę mojego pana
 아직 멀었다=Nadal masz przed sobą długą drogę
+
+# --- 대화 1642: 메신저 자주 쓰는 말 1522 (영화 대사 — 수술실) (2026-12-06) ---
+메스=Skalpel
+출혈이 심해요=Krwawienie jest ciężkie
+혈압이 떨어지고 있어요=Ciśnienie krwi spada
+수혈 준비해 주세요=Przygotuj się na transfuzję krwi
+봉합 들어갑니다=Zacznę szyć
+수술은 성공적으로 끝났습니다=Operacja zakończyła się sukcesem

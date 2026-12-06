@@ -71731,3 +71731,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 한 수 가르쳐 주십시오=Por favor enséñame un movimiento
 사부님의 원수를 갚겠습니다=vengaré a mi maestro
 아직 멀었다=Aún te queda un largo camino por recorrer
+
+# --- 대화 1642: 메신저 자주 쓰는 말 1522 (영화 대사 — 수술실) (2026-12-06) ---
+메스=Bisturí
+출혈이 심해요=El sangrado es severo.
+혈압이 떨어지고 있어요=La presión arterial está bajando
+수혈 준비해 주세요=Prepárese para una transfusión de sangre
+봉합 들어갑니다=voy a empezar a suturar
+수술은 성공적으로 끝났습니다=La cirugía fue un éxito.

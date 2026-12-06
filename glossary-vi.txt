@@ -64744,3 +64744,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 한 수 가르쳐 주십시오=Xin hãy dạy tôi một động tác
 사부님의 원수를 갚겠습니다=Tôi sẽ trả thù cho chủ nhân của mình
 아직 멀었다=Bạn vẫn còn một chặng đường dài để đi
+
+# --- 대화 1642: 메신저 자주 쓰는 말 1522 (영화 대사 — 수술실) (2026-12-06) ---
+메스=Dao mổ
+출혈이 심해요=Chảy máu rất nghiêm trọng
+혈압이 떨어지고 있어요=Huyết áp đang giảm
+수혈 준비해 주세요=Chuẩn bị truyền máu
+봉합 들어갑니다=Tôi sẽ bắt đầu khâu
+수술은 성공적으로 끝났습니다=Cuộc phẫu thuật đã thành công

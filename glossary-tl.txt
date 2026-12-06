@@ -30313,3 +30313,11 @@ PC방 가자=Maglaro tayo sa internet cafe
 한 수 가르쳐 주십시오=Mangyaring turuan ako ng isang galaw
 사부님의 원수를 갚겠습니다=Ipaghihiganti ko ang aking panginoon
 아직 멀었다=Malayo pa ang lalakbayin mo
+
+# --- 대화 1642: 메신저 자주 쓰는 말 1522 (영화 대사 — 수술실) (2026-12-06) ---
+메스=Scalpel
+출혈이 심해요=Matindi ang pagdurugo
+혈압이 떨어지고 있어요=Bumababa ang presyon ng dugo
+수혈 준비해 주세요=Maghanda para sa pagsasalin ng dugo
+봉합 들어갑니다=Sisimulan ko na ang tahiin
+수술은 성공적으로 끝났습니다=Naging matagumpay ang operasyon

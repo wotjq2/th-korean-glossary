@@ -71698,3 +71698,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 한 수 가르쳐 주십시오=S'il te plaît, apprends-moi un mouvement
 사부님의 원수를 갚겠습니다=je vengerai mon maître
 아직 멀었다=Tu as encore un long chemin à parcourir
+
+# --- 대화 1642: 메신저 자주 쓰는 말 1522 (영화 대사 — 수술실) (2026-12-06) ---
+메스=Scalpel
+출혈이 심해요=Le saignement est grave
+혈압이 떨어지고 있어요=La tension artérielle baisse
+수혈 준비해 주세요=Préparez-vous à une transfusion sanguine
+봉합 들어갑니다=je vais commencer à suturer
+수술은 성공적으로 끝났습니다=L'opération a été un succès
