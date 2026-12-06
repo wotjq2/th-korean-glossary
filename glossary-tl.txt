@@ -33310,3 +33310,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 센서에 눈이 쌓이면 어떡해=Ano ang mangyayari kung ang snow ay nakatambak sa mga sensor?
 아직은 좀 불안해서 못 맡기겠어=Kinakabahan pa rin ako para iwan ang pagmamaneho papunta sa sasakyan
 앞차가 갑자기 서니까 알아서 멈췄어=Nang biglang huminto ang sasakyan sa unahan, nagpreno ito mag-isa
+
+# --- 대화 2101: 메신저 자주 쓰는 말 1981 (영화 대사 — 전기차 충전) (2026-12-07) ---
+근처에 전기차 충전소 있어=Mayroon bang malapit na istasyon ng pagsingil ng electric car?
+배터리가 십 퍼센트밖에 안 남았어=Sampung porsyento na lang ang natitira sa baterya
+충전 다 될 때까지 사십 분 걸린대=Sinasabi nila na tumatagal ng apatnapung minuto upang mapuno ang baterya
+충전기가 다 차 있어서 기다려야 해=Ang lahat ng mga charger ay kinuha, kaya kailangan nating maghintay
+충전 끝났으면 차 좀 빼 주세요=Kung tapos ka na sa charger, mangyaring ilipat ang iyong sasakyan

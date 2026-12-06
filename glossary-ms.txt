@@ -37574,3 +37574,10 @@ PC방 가자=Jom main game kat internet cafe
 센서에 눈이 쌓이면 어떡해=Apakah yang berlaku jika salji menimbun pada penderia?
 아직은 좀 불안해서 못 맡기겠어=Saya masih terlalu gementar untuk meninggalkan pemanduan ke kereta
 앞차가 갑자기 서니까 알아서 멈췄어=Apabila kereta di hadapan berhenti mengejut, ia membrek dengan sendirinya
+
+# --- 대화 2101: 메신저 자주 쓰는 말 1981 (영화 대사 — 전기차 충전) (2026-12-07) ---
+근처에 전기차 충전소 있어=Adakah terdapat stesen mengecas kereta elektrik berdekatan?
+배터리가 십 퍼센트밖에 안 남았어=Bateri hanya tinggal sepuluh peratus sahaja
+충전 다 될 때까지 사십 분 걸린대=Mereka mengatakan ia mengambil masa empat puluh minit untuk mengisi bateri
+충전기가 다 차 있어서 기다려야 해=Semua pengecas telah diambil, jadi kami perlu menunggu
+충전 끝났으면 차 좀 빼 주세요=Jika anda sudah selesai dengan pengecas, sila alihkan kereta anda

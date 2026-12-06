@@ -74707,3 +74707,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 센서에 눈이 쌓이면 어떡해=Que se passe-t-il si la neige s'accumule sur les capteurs ?
 아직은 좀 불안해서 못 맡기겠어=Je suis encore trop nerveux pour laisser la conduite à la voiture
 앞차가 갑자기 서니까 알아서 멈췄어=Lorsque la voiture qui nous précédait s'est arrêtée brusquement, elle a freiné toute seule
+
+# --- 대화 2101: 메신저 자주 쓰는 말 1981 (영화 대사 — 전기차 충전) (2026-12-07) ---
+근처에 전기차 충전소 있어=Y a-t-il une borne de recharge pour voitures électriques à proximité ?
+배터리가 십 퍼센트밖에 안 남았어=Il ne reste plus que dix pour cent de batterie
+충전 다 될 때까지 사십 분 걸린대=On dit qu'il faut quarante minutes pour remplir la batterie
+충전기가 다 차 있어서 기다려야 해=Tous les chargeurs sont pris, donc il faut attendre
+충전 끝났으면 차 좀 빼 주세요=Si vous en avez fini avec le chargeur, veuillez déplacer votre voiture

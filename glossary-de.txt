@@ -51352,3 +51352,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 센서에 눈이 쌓이면 어떡해=Was passiert, wenn sich Schnee auf den Sensoren ansammelt?
 아직은 좀 불안해서 못 맡기겠어=Ich bin immer noch zu nervös, um das Fahren dem Auto zu überlassen
 앞차가 갑자기 서니까 알아서 멈췄어=Als das vorausfahrende Auto plötzlich anhielt, bremste es von selbst
+
+# --- 대화 2101: 메신저 자주 쓰는 말 1981 (영화 대사 — 전기차 충전) (2026-12-07) ---
+근처에 전기차 충전소 있어=Gibt es in der Nähe eine Ladestation für Elektroautos?
+배터리가 십 퍼센트밖에 안 남았어=Der Akku hat nur noch zehn Prozent übrig
+충전 다 될 때까지 사십 분 걸린대=Es heißt, es dauert vierzig Minuten, den Akku zu füllen
+충전기가 다 차 있어서 기다려야 해=Alle Ladegeräte sind belegt, wir müssen also warten
+충전 끝났으면 차 좀 빼 주세요=Wenn Sie mit dem Ladegerät fertig sind, bewegen Sie bitte Ihr Auto

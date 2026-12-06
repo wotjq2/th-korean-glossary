@@ -74725,3 +74725,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 차가 알아서 차선을 바꾸네=El coche cambia de carril solo.
 센서에 눈이 쌓이면 어떡해=¿Qué sucede si la nieve se acumula sobre los sensores?
 앞차가 갑자기 서니까 알아서 멈췄어=Cuando el coche de delante se detuvo de repente, frenó solo.
+
+# --- 대화 2101: 메신저 자주 쓰는 말 1981 (영화 대사 — 전기차 충전) (2026-12-07) ---
+근처에 전기차 충전소 있어=¿Hay alguna estación de carga de coches eléctricos cerca?
+배터리가 십 퍼센트밖에 안 남았어=A la batería solo le queda el diez por ciento.
+충전 다 될 때까지 사십 분 걸린대=Dicen que se necesitan cuarenta minutos para llenar la batería
+충전기가 다 차 있어서 기다려야 해=Todos los cargadores están ocupados, así que tenemos que esperar.
