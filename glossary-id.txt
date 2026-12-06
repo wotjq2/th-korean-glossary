@@ -61901,3 +61901,9 @@ PC방 가자=Ayo main game di warnet
 꼭 돌아올게=Saya pasti akan kembali
 뒤돌아보지 말고 가=Pergilah, dan jangan melihat ke belakang
 비행기 시간 다 됐어=Sudah hampir waktunya untuk penerbanganku
+
+# --- 대화 1651: 메신저 자주 쓰는 말 1531 (영화 대사 — 재회) (2026-12-06) ---
+정말 보고 싶었어=Aku sangat merindukanmu
+그동안 어떻게 지냈어=Bagaimana kabarmu selama ini?
+네가 살아 있었다니=Aku tidak percaya kamu masih hidup
+다시는 놓치지 않을 거야=Aku tidak akan pernah membiarkanmu pergi lagi

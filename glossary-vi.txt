@@ -64806,3 +64806,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 꼭 돌아올게=Tôi chắc chắn sẽ quay lại
 뒤돌아보지 말고 가=Hãy đi và đừng nhìn lại
 비행기 시간 다 됐어=Gần đến giờ bay của tôi rồi
+
+# --- 대화 1651: 메신저 자주 쓰는 말 1531 (영화 대사 — 재회) (2026-12-06) ---
+정말 보고 싶었어=Tôi thực sự nhớ bạn
+그동안 어떻게 지냈어=Thời gian qua bạn thế nào?
+네가 살아 있었다니=Tôi không thể tin rằng bạn còn sống
+다시는 놓치지 않을 거야=Anh sẽ không bao giờ để em đi nữa
