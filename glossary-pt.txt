@@ -47587,13 +47587,6 @@ PC방 가자=Vamos jogar no cibercafé
 바람에 날려서 엉뚱한 데 떨어졌어=O vento me tirou do curso e caí no lugar errado
 하늘을 나는 기분이야=Parece que estou voando no céu
 
-# --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
-로프 꽉 잡고 있어=Segure a corda com força
-오른발 디딜 곳이 안 보여=Não consigo encontrar um lugar para colocar meu pé direito
-손에 힘이 빠지고 있어=Meu aperto está ficando mais fraco
-조금만 더, 정상이 바로 앞이야=Só mais um pouco, o topo está bem ali
-내가 아래에서 잡아 줄게=Eu vou segurar a corda para você por baixo
-
 # --- 대화 1834: 메신저 자주 쓰는 말 1714 (영화 대사 — 스노보드) (2026-12-06) ---
 넘어지는 법부터 배워야 해=Você tem que aprender a cair primeiro
 엉덩이가 너무 아파=Minha bunda dói muito
@@ -47634,3 +47627,10 @@ PC방 가자=Vamos jogar no cibercafé
 천 년 만에 밖으로 나왔다=Estou fora pela primeira vez em mil anos
 사랑하게 만드는 소원은 안 됩니다=Não posso conceder o desejo de fazer alguém se apaixonar
 마지막 소원으로 너를 자유롭게 해 줄게=Com meu último desejo, eu te libertarei
+
+# --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
+로프 꽉 잡고 있어=Segure a corda com força
+오른발 디딜 곳이 안 보여=Não consigo encontrar um lugar para colocar meu pé direito
+손에 힘이 빠지고 있어=Meu aperto está ficando mais fraco
+조금만 더, 정상이 바로 앞이야=Só mais um pouco, o cume está bem na nossa frente
+내가 아래에서 잡아 줄게=Eu vou segurar a corda para você por baixo

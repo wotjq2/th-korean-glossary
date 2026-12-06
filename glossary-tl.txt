@@ -31524,12 +31524,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 낙하산이 안 펴져=Hindi mabubuksan ang parachute ko!
 하늘을 나는 기분이야=Para akong lumilipad sa langit
 
-# --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
-로프 꽉 잡고 있어=Hawakan ng mahigpit ang lubid
-오른발 디딜 곳이 안 보여=Wala akong mahanap na lugar para ilagay ang kanang paa ko
-손에 힘이 빠지고 있어=Humihina na ang hawak ko
-내가 아래에서 잡아 줄게=Hahawakan ko ang lubid para sa iyo mula sa ibaba
-
 # --- 대화 1834: 메신저 자주 쓰는 말 1714 (영화 대사 — 스노보드) (2026-12-06) ---
 넘어지는 법부터 배워야 해=Kailangan mo munang matutunan kung paano mahulog
 엉덩이가 너무 아파=Sobrang sakit ng pwet ko
@@ -31570,3 +31564,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 천 년 만에 밖으로 나왔다=Ako ay lumabas sa unang pagkakataon sa isang libong taon
 사랑하게 만드는 소원은 안 됩니다=Hindi ko kayang ibigay ang isang hiling na mapaibig ang isang tao
 마지막 소원으로 너를 자유롭게 해 줄게=Sa huling hiling ko, palalayain kita
+
+# --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
+로프 꽉 잡고 있어=Hawakan ng mahigpit ang lubid
+오른발 디딜 곳이 안 보여=Wala akong mahanap na lugar para ilagay ang kanang paa ko
+손에 힘이 빠지고 있어=Humihina na ang hawak ko
+조금만 더, 정상이 바로 앞이야=Konti na lang, nasa harap na namin ang summit
+내가 아래에서 잡아 줄게=Hahawakan ko ang lubid para sa iyo mula sa ibaba

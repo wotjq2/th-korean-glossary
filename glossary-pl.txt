@@ -48305,12 +48305,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 바람에 날려서 엉뚱한 데 떨어졌어=Wiatr zepchnął mnie z kursu i wylądowałem w niewłaściwym miejscu
 하늘을 나는 기분이야=Czuję się, jakbym latał po niebie
 
-# --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
-로프 꽉 잡고 있어=Trzymaj mocno linę
-오른발 디딜 곳이 안 보여=Nie mogę znaleźć miejsca, gdzie mogłabym postawić prawą stopę
-손에 힘이 빠지고 있어=Mój uścisk jest coraz słabszy
-내가 아래에서 잡아 줄게=Przytrzymam dla ciebie linę od dołu
-
 # --- 대화 1834: 메신저 자주 쓰는 말 1714 (영화 대사 — 스노보드) (2026-12-06) ---
 넘어지는 법부터 배워야 해=Najpierw musisz nauczyć się upadać
 엉덩이가 너무 아파=Bardzo boli mnie tyłek
@@ -48357,3 +48351,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 천 년 만에 밖으로 나왔다=Wychodzę pierwszy raz od tysiąca lat
 사랑하게 만드는 소원은 안 됩니다=Nie mogę spełnić życzenia, aby ktoś się zakochał
 마지막 소원으로 너를 자유롭게 해 줄게=Moim ostatnim życzeniem cię uwolnię
+
+# --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
+로프 꽉 잡고 있어=Trzymaj mocno linę
+오른발 디딜 곳이 안 보여=Nie mogę znaleźć miejsca, gdzie mogłabym postawić prawą stopę
+손에 힘이 빠지고 있어=Mój uścisk jest coraz słabszy
+조금만 더, 정상이 바로 앞이야=Jeszcze trochę i szczyt jest tuż przed nami
+내가 아래에서 잡아 줄게=Przytrzymam dla ciebie linę od dołu

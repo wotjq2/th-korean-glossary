@@ -72946,13 +72946,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 바람에 날려서 엉뚱한 데 떨어졌어=El viento me desvió del rumbo y aterricé en el lugar equivocado
 하늘을 나는 기분이야=Se siente como si estuviera volando en el cielo
 
-# --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
-로프 꽉 잡고 있어=Sujeta la cuerda con fuerza
-오른발 디딜 곳이 안 보여=No encuentro dónde poner mi pie derecho
-손에 힘이 빠지고 있어=Mi agarre se está debilitando
-조금만 더, 정상이 바로 앞이야=Sólo un poco más, la cima está ahí
-내가 아래에서 잡아 줄게=Te sujetaré la cuerda desde abajo
-
 # --- 대화 1834: 메신저 자주 쓰는 말 1714 (영화 대사 — 스노보드) (2026-12-06) ---
 넘어지는 법부터 배워야 해=Tienes que aprender a caer primero.
 엉덩이가 너무 아파=Me duele mucho el trasero
@@ -72995,3 +72988,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 천 년 만에 밖으로 나왔다=Salgo por primera vez en mil años.
 사랑하게 만드는 소원은 안 됩니다=No puedo conceder un deseo para enamorar a alguien
 마지막 소원으로 너를 자유롭게 해 줄게=Con mi último deseo te dejaré libre.
+
+# --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
+로프 꽉 잡고 있어=Sujeta la cuerda con fuerza
+오른발 디딜 곳이 안 보여=No encuentro dónde poner mi pie derecho
+손에 힘이 빠지고 있어=Mi agarre se está debilitando
+조금만 더, 정상이 바로 앞이야=Un poquito más, la cumbre está justo frente a nosotros.
+내가 아래에서 잡아 줄게=Te sujetaré la cuerda desde abajo

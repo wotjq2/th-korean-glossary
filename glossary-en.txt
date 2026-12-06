@@ -78802,13 +78802,6 @@ PC방 가자=Let's go play games at the internet cafe
 바람에 날려서 엉뚱한 데 떨어졌어=The wind blew me off course and I landed in the wrong place
 하늘을 나는 기분이야=It feels like I am flying in the sky
 
-# --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
-로프 꽉 잡고 있어=Hold the rope tightly
-오른발 디딜 곳이 안 보여=I cannot find a place to put my right foot
-손에 힘이 빠지고 있어=My grip is getting weaker
-조금만 더, 정상이 바로 앞이야=Just a little more, the top is right there
-내가 아래에서 잡아 줄게=I will hold the rope for you from below
-
 # --- 대화 1834: 메신저 자주 쓰는 말 1714 (영화 대사 — 스노보드) (2026-12-06) ---
 넘어지는 법부터 배워야 해=You have to learn how to fall first
 엉덩이가 너무 아파=My butt hurts so much
@@ -78849,3 +78842,10 @@ PC방 가자=Let's go play games at the internet cafe
 천 년 만에 밖으로 나왔다=I am out for the first time in a thousand years
 사랑하게 만드는 소원은 안 됩니다=I cannot grant a wish to make someone fall in love
 마지막 소원으로 너를 자유롭게 해 줄게=With my last wish, I will set you free
+
+# --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
+로프 꽉 잡고 있어=Hold the rope tightly
+오른발 디딜 곳이 안 보여=I cannot find a place to put my right foot
+손에 힘이 빠지고 있어=My grip is getting weaker
+조금만 더, 정상이 바로 앞이야=Just a little more, the summit is right in front of us
+내가 아래에서 잡아 줄게=I will hold the rope for you from below
