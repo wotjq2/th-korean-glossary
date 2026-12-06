@@ -48643,3 +48643,10 @@ PC방 가자=Vamos jogar no cibercafé
 엄마가 반찬 잔뜩 싸 주셨어=Mamãe preparou muitos acompanhamentos para mim
 조카들이 몰라보게 컸네=Minhas sobrinhas e sobrinhos cresceram tanto que mal os reconheço
 올라가는 길은 더 막히겠지=O trânsito na volta será ainda pior
+
+# --- 대화 1992: 메신저 자주 쓰는 말 1872 (영화 대사 — 피부과) (2026-12-07) ---
+여드름이 자꾸 나요=Continuo tendo espinhas
+레이저 시술 받으면 아파요=O tratamento a laser dói?
+손으로 짜면 흉터 남아요=Se você apertar com os dedos, vai deixar uma cicatriz
+자외선 차단제 꼭 바르세요=Certifique-se de colocar protetor solar
+얼굴이 빨갛게 부어올랐어요=Meu rosto está vermelho e inchado
