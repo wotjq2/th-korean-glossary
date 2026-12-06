@@ -74582,3 +74582,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 다음 마을까지만 태워 주실 수 있어요=Pourriez-vous nous emmener jusqu'à la prochaine ville ?
 트럭 아저씨가 태워 주셨어=Un chauffeur de camion nous a emmenés
 모르는 사람 차는 조심해서 타=Soyez prudent lorsque vous montez dans une voiture avec quelqu'un que vous ne connaissez pas
+
+# --- 대화 2083: 메신저 자주 쓰는 말 1963 (영화 대사 — 배낭여행) (2026-12-07) ---
+배낭 하나에 다 넣어야 해=Tout doit tenir dans un seul sac à dos
+오늘 밤 잘 곳을 아직 못 정했어=Je n'ai toujours pas décidé où dormir ce soir
+여권은 항상 몸에 지니고 다녀=Gardez toujours votre passeport sur vous
+돈 아끼려고 하루에 한 끼만 먹었어=Pour économiser de l'argent, je ne mangeais qu'un seul repas par jour
+이 여행에서 평생 친구를 만났어=Lors de ce voyage, j'ai rencontré un ami pour la vie

@@ -47339,3 +47339,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 다음 마을까지만 태워 주실 수 있어요=Potresti darci un passaggio fino alla prossima città?
 트럭 아저씨가 태워 주셨어=Un camionista ci ha dato un passaggio
 모르는 사람 차는 조심해서 타=Fai attenzione a salire in macchina con qualcuno che non conosci
+
+# --- 대화 2083: 메신저 자주 쓰는 말 1963 (영화 대사 — 배낭여행) (2026-12-07) ---
+배낭 하나에 다 넣어야 해=Tutto deve stare in uno zaino
+오늘 밤 잘 곳을 아직 못 정했어=Non ho ancora deciso dove dormire stanotte
+여권은 항상 몸에 지니고 다녀=Tieni sempre con te il passaporto
+돈 아끼려고 하루에 한 끼만 먹었어=Per risparmiare mangiavo un solo pasto al giorno
+이 여행에서 평생 친구를 만났어=In questo viaggio ho incontrato un amico per la vita
