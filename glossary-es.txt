@@ -70391,3 +70391,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 대리 기사님 도착했어=El conductor designado ha llegado.
 음주 운전은 절대 안 돼=Nunca conduzcas ebrio
 차 키 줘=Dame las llaves de tu auto
+
+# --- 대화 1445: 메신저 자주 쓰는 말 1325 (블랙박스) (2026-12-06) ---
+블랙박스 영상 있어=¿Tienes imágenes de la cámara del tablero?
+블랙박스에 다 찍혔어=Todo fue captado por la cámara del tablero.
+메모리 카드 확인해 봐=Revisa la tarjeta de memoria
+블랙박스가 꺼져 있었어=La cámara del tablero estaba apagada
+영상 좀 보내 주세요=Por favor envíame el vídeo
+주차 중에도 녹화돼요=¿Graba mientras el auto está estacionado?

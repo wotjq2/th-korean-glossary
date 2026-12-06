@@ -60502,3 +60502,11 @@ PC방 가자=Ayo main game di warnet
 대리 기사님 도착했어=Pengemudi yang ditunjuk telah tiba
 음주 운전은 절대 안 돼=Jangan pernah mengemudi dalam keadaan mabuk
 차 키 줘=Berikan aku kunci mobilmu
+
+# --- 대화 1445: 메신저 자주 쓰는 말 1325 (블랙박스) (2026-12-06) ---
+블랙박스 영상 있어=Apakah Anda memiliki rekaman kamera dasbor?
+블랙박스에 다 찍혔어=Semuanya terekam di kamera dasbor
+메모리 카드 확인해 봐=Periksa kartu memori
+블랙박스가 꺼져 있었어=Kamera dasbor dimatikan
+영상 좀 보내 주세요=Tolong kirimkan saya videonya
+주차 중에도 녹화돼요=Apakah itu merekam saat mobil diparkir?

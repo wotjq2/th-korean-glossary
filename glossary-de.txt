@@ -47009,3 +47009,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 대리 기사님 도착했어=Der angegebene Fahrer ist angekommen
 음주 운전은 절대 안 돼=Fahren Sie niemals betrunken
 차 키 줘=Gib mir deine Autoschlüssel
+
+# --- 대화 1445: 메신저 자주 쓰는 말 1325 (블랙박스) (2026-12-06) ---
+블랙박스 영상 있어=Haben Sie Dashcam-Aufnahmen?
+블랙박스에 다 찍혔어=Es wurde alles auf der Dashcam festgehalten
+메모리 카드 확인해 봐=Überprüfen Sie die Speicherkarte
+블랙박스가 꺼져 있었어=Die Dashcam war ausgeschaltet
+영상 좀 보내 주세요=Bitte senden Sie mir das Video
+주차 중에도 녹화돼요=Zeichnet es auf, während das Auto geparkt ist?

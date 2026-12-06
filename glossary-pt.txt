@@ -45014,3 +45014,11 @@ PC방 가자=Vamos jogar no cibercafé
 대리 기사님 도착했어=O motorista designado chegou
 음주 운전은 절대 안 돼=Nunca dirija bêbado
 차 키 줘=Me dê as chaves do seu carro
+
+# --- 대화 1445: 메신저 자주 쓰는 말 1325 (블랙박스) (2026-12-06) ---
+블랙박스 영상 있어=Você tem imagens da câmera do painel?
+블랙박스에 다 찍혔어=Foi tudo capturado na câmera do painel
+메모리 카드 확인해 봐=Verifique o cartão de memória
+블랙박스가 꺼져 있었어=A câmera do painel foi desligada
+영상 좀 보내 주세요=Por favor me envie o vídeo
+주차 중에도 녹화돼요=Ele grava enquanto o carro está estacionado?

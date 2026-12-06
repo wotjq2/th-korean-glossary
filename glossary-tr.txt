@@ -39665,3 +39665,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 대리 기사님 도착했어=Belirlenen sürücü geldi
 음주 운전은 절대 안 돼=Asla alkollü araç kullanmayınız
 차 키 줘=Bana arabanın anahtarlarını ver
+
+# --- 대화 1445: 메신저 자주 쓰는 말 1325 (블랙박스) (2026-12-06) ---
+블랙박스 영상 있어=Araç kamerası görüntüleri var mı?
+블랙박스에 다 찍혔어=Her şey araç kamerasına yansıdı
+메모리 카드 확인해 봐=Hafıza kartını kontrol edin
+블랙박스가 꺼져 있었어=Araç kamerası kapatıldı
+영상 좀 보내 주세요=Lütfen bana videoyu gönder
+주차 중에도 녹화돼요=Araç park halindeyken kayıt yapıyor mu?

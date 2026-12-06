@@ -76191,3 +76191,11 @@ PC방 가자=Let's go play games at the internet cafe
 대리 기사님 도착했어=The designated driver has arrived
 음주 운전은 절대 안 돼=Never drive drunk
 차 키 줘=Give me your car keys
+
+# --- 대화 1445: 메신저 자주 쓰는 말 1325 (블랙박스) (2026-12-06) ---
+블랙박스 영상 있어=Do you have dashcam footage?
+블랙박스에 다 찍혔어=It was all caught on the dashcam
+메모리 카드 확인해 봐=Check the memory card
+블랙박스가 꺼져 있었어=The dashcam was turned off
+영상 좀 보내 주세요=Please send me the video
+주차 중에도 녹화돼요=Does it record while the car is parked?

@@ -70350,3 +70350,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 대리 기사님 도착했어=Le chauffeur désigné est arrivé
 음주 운전은 절대 안 돼=Ne conduisez jamais ivre
 차 키 줘=Donne-moi tes clés de voiture
+
+# --- 대화 1445: 메신저 자주 쓰는 말 1325 (블랙박스) (2026-12-06) ---
+블랙박스 영상 있어=Avez-vous des images de dashcam ?
+블랙박스에 다 찍혔어=Tout a été filmé par la dashcam
+메모리 카드 확인해 봐=Vérifiez la carte mémoire
+블랙박스가 꺼져 있었어=La dashcam a été éteinte
+영상 좀 보내 주세요=Merci de m'envoyer la vidéo
+주차 중에도 녹화돼요=Est-ce qu'il enregistre pendant que la voiture est garée ?

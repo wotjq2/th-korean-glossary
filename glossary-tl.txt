@@ -28984,3 +28984,11 @@ PC방 가자=Maglaro tayo sa internet cafe
 대리 기사님 도착했어=Dumating na ang itinalagang driver
 음주 운전은 절대 안 돼=Huwag kailanman magmaneho ng lasing
 차 키 줘=Ibigay mo sa akin ang susi ng iyong sasakyan
+
+# --- 대화 1445: 메신저 자주 쓰는 말 1325 (블랙박스) (2026-12-06) ---
+블랙박스 영상 있어=Mayroon ka bang footage ng dashcam?
+블랙박스에 다 찍혔어=Nahuli ang lahat sa dashcam
+메모리 카드 확인해 봐=Suriin ang memory card
+블랙박스가 꺼져 있었어=Naka-off ang dashcam
+영상 좀 보내 주세요=Mangyaring ipadala sa akin ang video
+주차 중에도 녹화돼요=Nagre-record ba ito habang nakaparada ang sasakyan?

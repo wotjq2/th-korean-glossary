@@ -45747,3 +45747,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 대리 기사님 도착했어=Przyjechał wyznaczony kierowca
 음주 운전은 절대 안 돼=Nigdy nie prowadź pijany
 차 키 줘=Daj mi kluczyki do samochodu
+
+# --- 대화 1445: 메신저 자주 쓰는 말 1325 (블랙박스) (2026-12-06) ---
+블랙박스 영상 있어=Czy masz nagrania z kamery samochodowej?
+블랙박스에 다 찍혔어=Wszystko zarejestrowała kamera samochodowa
+메모리 카드 확인해 봐=Sprawdź kartę pamięci
+블랙박스가 꺼져 있었어=Kamera samochodowa została wyłączona
+영상 좀 보내 주세요=Proszę o przesłanie filmu
+주차 중에도 녹화돼요=Czy nagrywa podczas postoju samochodu?
