@@ -49350,3 +49350,10 @@ PC방 가자=Vamos jogar no cibercafé
 신분증 챙겼어=Você trouxe sua carteira de identidade?
 이제 서류상으로도 진짜 부부야=Agora também somos um casal de verdade no papel
 사진 한 장 찍자, 기념일이니까=Devíamos tirar uma foto, já que é um dia especial
+
+# --- 대화 2095: 메신저 자주 쓰는 말 1975 (영화 대사 — 미행) (2026-12-07) ---
+아까부터 저 차가 계속 따라와=Esse carro está nos seguindo há um tempo
+뒤돌아보지 말고 자연스럽게 걸어=Não olhe para trás, apenas caminhe naturalmente
+골목으로 들어가서 따돌리자=Devíamos ir para o beco e sacudi-los
+누가 보낸 사람인지 알아내=Descubra quem enviou essa pessoa
+따돌린 것 같아, 이제 안 보여=Acho que nos livramos deles, não os vejo mais

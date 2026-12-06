@@ -43971,3 +43971,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 신분증 챙겼어=Kimlik kartınızı getirdiniz mi?
 이제 서류상으로도 진짜 부부야=Artık kağıt üzerinde de gerçek bir evli çiftiz
 사진 한 장 찍자, 기념일이니까=Özel bir gün olduğu için fotoğraf çekmeliyiz
+
+# --- 대화 2095: 메신저 자주 쓰는 말 1975 (영화 대사 — 미행) (2026-12-07) ---
+아까부터 저 차가 계속 따라와=O araba bir süredir bizi takip ediyor
+뒤돌아보지 말고 자연스럽게 걸어=Arkana bakma, sadece doğal bir şekilde yürü
+골목으로 들어가서 따돌리자=Ara sokağa girip onları silkelemeliyiz
+누가 보낸 사람인지 알아내=O kişiyi kimin gönderdiğini bulun
+따돌린 것 같아, 이제 안 보여=Sanırım onları atlattık, artık onları görmüyorum

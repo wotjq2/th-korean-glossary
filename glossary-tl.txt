@@ -33268,3 +33268,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 신분증 챙겼어=Dinala mo ba ang iyong ID card?
 이제 서류상으로도 진짜 부부야=Ngayon kami ay tunay na mag-asawa sa papel din
 사진 한 장 찍자, 기념일이니까=Dapat tayong kumuha ng litrato, dahil ito ay isang espesyal na araw
+
+# --- 대화 2095: 메신저 자주 쓰는 말 1975 (영화 대사 — 미행) (2026-12-07) ---
+아까부터 저 차가 계속 따라와=Kanina pa kami sinusundan ng sasakyan na iyon
+뒤돌아보지 말고 자연스럽게 걸어=Huwag lumingon, lumakad ka lang ng natural
+골목으로 들어가서 따돌리자=Dapat tayong pumunta sa eskinita at kalugin sila
+누가 보낸 사람인지 알아내=Alamin kung sino ang nagpadala sa taong iyon
+따돌린 것 같아, 이제 안 보여=I think we shook them off, hindi ko na sila nakikita
