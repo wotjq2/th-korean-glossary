@@ -39796,3 +39796,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 좀비 분장했어=Zombi gibi giyindim
 너무 무서워=Bu çok korkutucu!
 코스튬 어디서 샀어=Kostümünü nereden aldın?
+
+# --- 대화 1462: 메신저 자주 쓰는 말 1342 (어버이날) (2026-12-06) ---
+어버이날 선물 뭐 하지=Ebeveynler Günü için aileme ne almalıyım?
+카네이션 달아 드렸어=Annemle babamın göğüslerine karanfil çiçekleri iliştirdim
+엄마한테 전화 드려=Anneni ara
+낳아 주셔서 감사합니다=Beni bu dünyaya getirdiğin için teşekkür ederim
+효도해야지=Anneme ve babama daha iyi bakmalıyım

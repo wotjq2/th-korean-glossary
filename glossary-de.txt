@@ -47139,3 +47139,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 좀비 분장했어=Ich habe mich als Zombie verkleidet
 너무 무서워=Das ist so gruselig!
 코스튬 어디서 샀어=Wo hast du dein Kostüm gekauft?
+
+# --- 대화 1462: 메신저 자주 쓰는 말 1342 (어버이날) (2026-12-06) ---
+어버이날 선물 뭐 하지=Was soll ich meinen Eltern zum Elterntag schenken?
+카네이션 달아 드렸어=Ich habe meinen Eltern Nelkenblüten auf die Brust gesteckt
+엄마한테 전화 드려=Ruf deine Mutter an
+낳아 주셔서 감사합니다=Danke, dass du mich auf diese Welt gebracht hast
+효도해야지=Ich sollte besser auf meine Eltern aufpassen

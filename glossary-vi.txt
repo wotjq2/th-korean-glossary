@@ -63535,3 +63535,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 좀비 분장했어=Tôi hóa trang thành zombie
 너무 무서워=Điều đó thật đáng sợ!
 코스튬 어디서 샀어=Trang phục của bạn mua ở đâu?
+
+# --- 대화 1462: 메신저 자주 쓰는 말 1342 (어버이날) (2026-12-06) ---
+어버이날 선물 뭐 하지=Tôi nên tặng gì cho bố mẹ vào Ngày của Cha?
+카네이션 달아 드렸어=Tôi cài hoa cẩm chướng lên ngực bố mẹ
+엄마한테 전화 드려=Gọi cho mẹ bạn
+낳아 주셔서 감사합니다=Cảm ơn bạn đã đưa tôi đến thế giới này
+효도해야지=Tôi nên chăm sóc bố mẹ tôi tốt hơn
