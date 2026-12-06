@@ -35571,3 +35571,10 @@ PC방 가자=Jom main game kat internet cafe
 물건은 새벽 세 시에 넘긴다=Kami serahkan barang pada pukul tiga pagi
 배가 예정보다 일찍 들어왔어=Kapal itu tiba lebih awal daripada yang dijadualkan
 해경이다, 다 버려=Ia adalah pengawal pantai, buang segala-galanya ke laut!
+
+# --- 대화 1797: 메신저 자주 쓰는 말 1677 (영화 대사 — 위조지폐) (2026-12-06) ---
+이거 가짜 돈이야=Ini adalah wang palsu
+불빛에 비춰 보면 알 수 있어=Anda boleh tahu jika anda memegangnya pada cahaya
+일련번호가 다 똑같아=Nombor siri semuanya sama
+진짜랑 구별이 안 돼=Anda tidak boleh membezakan wang palsu selain daripada wang sebenar
+인쇄기를 어디에 숨겼어=Di manakah anda menyembunyikan mesin cetak?

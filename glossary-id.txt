@@ -62821,3 +62821,10 @@ PC방 가자=Ayo main game di warnet
 물건은 새벽 세 시에 넘긴다=Kami menyerahkan barang pada jam tiga pagi
 배가 예정보다 일찍 들어왔어=Kapal tiba lebih awal dari jadwal
 해경이다, 다 버려=Itu penjaga pantai, buang semuanya ke laut!
+
+# --- 대화 1797: 메신저 자주 쓰는 말 1677 (영화 대사 — 위조지폐) (2026-12-06) ---
+이거 가짜 돈이야=Ini adalah uang palsu
+불빛에 비춰 보면 알 수 있어=Anda dapat mengetahuinya jika Anda mendekatkannya ke cahaya
+일련번호가 다 똑같아=Nomor serinya semua sama
+진짜랑 구별이 안 돼=Anda tidak dapat membedakan uang palsu dengan uang asli
+인쇄기를 어디에 숨겼어=Di mana Anda menyembunyikan mesin cetaknya?

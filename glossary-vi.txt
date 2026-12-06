@@ -65718,3 +65718,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 물건은 새벽 세 시에 넘긴다=Chúng tôi giao hàng vào lúc ba giờ sáng
 배가 예정보다 일찍 들어왔어=Tàu đến sớm hơn dự định
 해경이다, 다 버려=Đó là lực lượng bảo vệ bờ biển, ném mọi thứ xuống biển!
+
+# --- 대화 1797: 메신저 자주 쓰는 말 1677 (영화 대사 — 위조지폐) (2026-12-06) ---
+이거 가짜 돈이야=Đây là tiền giả
+불빛에 비춰 보면 알 수 있어=Bạn có thể biết nếu bạn giơ nó ra ánh sáng
+일련번호가 다 똑같아=Số serial đều giống nhau
+진짜랑 구별이 안 돼=Bạn không thể phân biệt tiền giả với tiền thật
+인쇄기를 어디에 숨겼어=Bạn đã giấu máy in ở đâu?

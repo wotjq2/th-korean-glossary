@@ -41985,3 +41985,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 물건은 새벽 세 시에 넘긴다=Malları sabah üçte teslim ediyoruz
 배가 예정보다 일찍 들어왔어=Gemi planlanandan daha erken geldi
 해경이다, 다 버려=Sahil güvenlik geliyor, her şeyi denize atın!
+
+# --- 대화 1797: 메신저 자주 쓰는 말 1677 (영화 대사 — 위조지폐) (2026-12-06) ---
+이거 가짜 돈이야=Bu sahte para
+불빛에 비춰 보면 알 수 있어=Işığa tutarsan anlayabilirsin
+일련번호가 다 똑같아=Seri numaraları aynı
+진짜랑 구별이 안 돼=Sahte parayı gerçek paradan ayıramazsınız
+인쇄기를 어디에 숨겼어=Baskı makinesini nereye sakladınız?

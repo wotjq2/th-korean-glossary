@@ -72677,3 +72677,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 물건은 새벽 세 시에 넘긴다=Nous remettons les marchandises à trois heures du matin
 배가 예정보다 일찍 들어왔어=Le navire est arrivé plus tôt que prévu
 해경이다, 다 버려=C'est la garde côtière, jetez tout par-dessus bord !
+
+# --- 대화 1797: 메신저 자주 쓰는 말 1677 (영화 대사 — 위조지폐) (2026-12-06) ---
+이거 가짜 돈이야=C'est de la fausse monnaie
+불빛에 비춰 보면 알 수 있어=Vous pouvez le dire si vous le tenez devant la lumière
+일련번호가 다 똑같아=Les numéros de série sont tous les mêmes
+진짜랑 구별이 안 돼=Vous ne pouvez pas distinguer la fausse monnaie de la vraie monnaie
+인쇄기를 어디에 숨겼어=Où as-tu caché la machine à imprimer ?

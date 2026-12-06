@@ -48074,3 +48074,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 물건은 새벽 세 시에 넘긴다=Towar przekazujemy o trzeciej nad ranem
 배가 예정보다 일찍 들어왔어=Statek przybył wcześniej niż planowano
 해경이다, 다 버려=To straż przybrzeżna, wyrzucić wszystko za burtę!
+
+# --- 대화 1797: 메신저 자주 쓰는 말 1677 (영화 대사 — 위조지폐) (2026-12-06) ---
+이거 가짜 돈이야=To są fałszywe pieniądze
+불빛에 비춰 보면 알 수 있어=Można to rozpoznać, jeśli podniesie się go pod światło
+일련번호가 다 똑같아=Numery seryjne są takie same
+진짜랑 구별이 안 돼=Nie da się odróżnić fałszywych pieniędzy od prawdziwych
+인쇄기를 어디에 숨겼어=Gdzie ukryłeś maszynę drukarską?

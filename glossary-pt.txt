@@ -47353,3 +47353,10 @@ PC방 가자=Vamos jogar no cibercafé
 물건은 새벽 세 시에 넘긴다=Entregamos a mercadoria às três da manhã
 배가 예정보다 일찍 들어왔어=O navio chegou antes do previsto
 해경이다, 다 버려=É a guarda costeira, jogue tudo ao mar!
+
+# --- 대화 1797: 메신저 자주 쓰는 말 1677 (영화 대사 — 위조지폐) (2026-12-06) ---
+이거 가짜 돈이야=Isso é dinheiro falso
+불빛에 비춰 보면 알 수 있어=Você pode dizer se você segurá-lo contra a luz
+일련번호가 다 똑같아=Os números de série são todos iguais
+진짜랑 구별이 안 돼=Você não pode diferenciar o dinheiro falso do dinheiro real
+인쇄기를 어디에 숨겼어=Onde você escondeu a máquina de impressão?
