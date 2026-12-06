@@ -62353,3 +62353,9 @@ PC방 가자=Ayo main game di warnet
 감독관 온다, 고개 숙여=Pengawas akan datang, tundukkan kepalamu
 커닝하다 걸리면 영점이야=Jika Anda ketahuan menyontek, Anda mendapat nol
 시험 끝났다, 펜 내려놔=Waktunya habis, letakkan penamu
+
+# --- 대화 1723: 메신저 자주 쓰는 말 1603 (영화 대사 — 졸업식) (2026-12-06) ---
+벌써 졸업이라니 믿기지 않아=Aku tidak percaya kita sudah lulus
+이제 각자의 길을 가는 거야=Sekarang kita masing-masing menempuh jalan kita sendiri
+학사모 던지자=Kita harus melemparkan topi wisuda kita ke udara!
+꽃다발 받아=Ini buket untukmu
