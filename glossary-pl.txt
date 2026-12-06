@@ -47189,3 +47189,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 마법을 함부로 쓰면 안 돼=Nie wolno używać magii bezmyślnie
 금지된 마법이야=To zakazana magia
 넌 마법사야=Jesteś czarodziejem
+
+# --- 대화 1657: 메신저 자주 쓰는 말 1537 (영화 대사 — 요리 대결) (2026-12-06) ---
+드셔 보시죠=Proszę, skosztuj
+제한 시간 10분 남았습니다=Pozostało dziesięć minut
+심사 결과를 발표하겠습니다=Teraz ogłosimy wyniki
+간이 딱 맞네요=Przyprawa jest w sam raz
+이건 요리가 아니에요=To nie jest gotowanie

@@ -34690,3 +34690,10 @@ PC방 가자=Jom main game kat internet cafe
 마법을 함부로 쓰면 안 돼=Anda tidak boleh menggunakan sihir secara sembarangan
 금지된 마법이야=Itu sihir terlarang
 넌 마법사야=Anda seorang ahli sihir
+
+# --- 대화 1657: 메신저 자주 쓰는 말 1537 (영화 대사 — 요리 대결) (2026-12-06) ---
+드셔 보시죠=Sila rasa
+제한 시간 10분 남았습니다=Sepuluh minit lagi
+심사 결과를 발표하겠습니다=Kami sekarang akan mengumumkan keputusannya
+간이 딱 맞네요=Perasa betul betul
+이건 요리가 아니에요=Ini bukan memasak

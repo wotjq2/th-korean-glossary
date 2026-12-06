@@ -71797,3 +71797,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 마법을 함부로 쓰면 안 돼=Vous ne devez pas utiliser la magie avec négligence
 금지된 마법이야=C'est de la magie interdite
 넌 마법사야=Tu es un sorcier
+
+# --- 대화 1657: 메신저 자주 쓰는 말 1537 (영화 대사 — 요리 대결) (2026-12-06) ---
+드셔 보시죠=S'il vous plaît, goûtez
+제한 시간 10분 남았습니다=Il reste dix minutes
+심사 결과를 발표하겠습니다=Nous allons maintenant annoncer les résultats
+간이 딱 맞네요=L'assaisonnement est juste
+이건 요리가 아니에요=Ce n'est pas de la cuisine

@@ -30413,3 +30413,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 마법을 함부로 쓰면 안 돼=Hindi ka dapat gumamit ng magic nang walang ingat
 금지된 마법이야=Bawal magic yan
 넌 마법사야=Isa kang wizard
+
+# --- 대화 1657: 메신저 자주 쓰는 말 1537 (영화 대사 — 요리 대결) (2026-12-06) ---
+드셔 보시죠=Pakiusap, tikman mo
+제한 시간 10분 남았습니다=Sampung minuto ang natitira
+심사 결과를 발표하겠습니다=Ipapahayag namin ngayon ang mga resulta
+간이 딱 맞네요=Tamang tama ang seasoning

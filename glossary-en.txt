@@ -77664,3 +77664,10 @@ PC방 가자=Let's go play games at the internet cafe
 마법을 함부로 쓰면 안 돼=You must not use magic carelessly
 금지된 마법이야=That is forbidden magic
 넌 마법사야=You are a wizard
+
+# --- 대화 1657: 메신저 자주 쓰는 말 1537 (영화 대사 — 요리 대결) (2026-12-06) ---
+드셔 보시죠=Please, have a taste
+제한 시간 10분 남았습니다=Ten minutes remaining
+심사 결과를 발표하겠습니다=We will now announce the results
+간이 딱 맞네요=The seasoning is just right
+이건 요리가 아니에요=This is not cooking
