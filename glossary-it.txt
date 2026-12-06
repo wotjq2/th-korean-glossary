@@ -48102,13 +48102,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 저 사람 잡아요, 도둑이에요=Cattura quella persona, è un ladro!
 휴대폰은 뒷주머니에 넣지 마=Non tenere il telefono nella tasca posteriore dei pantaloni
 
-# --- 대화 2194: 메신저 자주 쓰는 말 2074 (영화 대사 — 첫걸음마) (2026-12-07) ---
-방금 혼자서 한 발짝 뗐어=Il bambino ha fatto solo un passo senza alcun aiuto!
-빨리 영상 찍어, 아빠한테 보내 주게=Presto, registra un video così possiamo mandarlo a papà
-이리 와, 엄마한테 걸어와 봐=Vieni qui, prova ad andare dalla mamma
-넘어져도 울지 않고 다시 일어나네=Il bambino cade ma si rialza senza piangere
-이제 집 안 물건 다 치워야겠다=Ora dovremo mettere via tutto in casa
-
 # --- 대화 2195: 메신저 자주 쓰는 말 2075 (영화 대사 — 몽유병) (2026-12-07) ---
 너 어젯밤에 자면서 거실을 돌아다녔어=Ieri notte hai camminato per il soggiorno nel sonno
 냉장고 문 열어 놓은 게 나라고=Stai dicendo che ho lasciato la porta del frigorifero aperta?
@@ -48143,3 +48136,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 여기까지 차로 한 시간 걸려서 왔는데=E abbiamo guidato un'ora intera per arrivare qui
 원래 가격에서 칠십 퍼센트 할인이래=Dicono che è del 70% in meno rispetto al prezzo originale
 쇼핑백이 너무 많아서 손이 모자라=Ho così tante borse della spesa che non ho abbastanza mani
+
+# --- 대화 2194: 메신저 자주 쓰는 말 2074 (영화 대사 — 첫걸음마) (2026-12-07) ---
+방금 혼자서 한 발짝 뗐어=Un attimo fa, il bambino ha fatto un passo da solo!
+빨리 영상 찍어, 아빠한테 보내 주게=Presto, registra un video così possiamo mandarlo a papà
+이리 와, 엄마한테 걸어와 봐=Vieni qui, prova ad andare dalla mamma
+넘어져도 울지 않고 다시 일어나네=Il bambino cade ma si rialza senza piangere
+이제 집 안 물건 다 치워야겠다=Ora dovremo spostare tutto in casa fuori dalla portata del bambino

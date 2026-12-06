@@ -38197,13 +38197,6 @@ PC방 가자=Jom main game kat internet cafe
 저 사람 잡아요, 도둑이에요=Tangkap orang itu, mereka adalah pencuri!
 휴대폰은 뒷주머니에 넣지 마=Jangan simpan telefon anda di dalam poket belakang anda
 
-# --- 대화 2194: 메신저 자주 쓰는 말 2074 (영화 대사 — 첫걸음마) (2026-12-07) ---
-방금 혼자서 한 발짝 뗐어=Bayi itu hanya mengambil satu langkah tanpa sebarang bantuan!
-빨리 영상 찍어, 아빠한테 보내 주게=Cepat, rakam video supaya kami boleh menghantarnya kepada ayah
-이리 와, 엄마한테 걸어와 봐=Mari sini, cuba berjalan ke arah Mommy
-넘어져도 울지 않고 다시 일어나네=Bayi itu jatuh tetapi bangun semula tanpa menangis
-이제 집 안 물건 다 치워야겠다=Sekarang kita perlu meletakkan segala-galanya di dalam rumah
-
 # --- 대화 2195: 메신저 자주 쓰는 말 2075 (영화 대사 — 몽유병) (2026-12-07) ---
 너 어젯밤에 자면서 거실을 돌아다녔어=Anda berjalan di sekitar ruang tamu dalam tidur anda malam tadi
 냉장고 문 열어 놓은 게 나라고=Awak cakap saya biarkan pintu peti ais terbuka?
@@ -38238,3 +38231,10 @@ PC방 가자=Jom main game kat internet cafe
 여기까지 차로 한 시간 걸려서 왔는데=Dan kami memandu selama sejam untuk sampai ke sini
 원래 가격에서 칠십 퍼센트 할인이래=Mereka mengatakan ia adalah tujuh puluh peratus daripada harga asal
 쇼핑백이 너무 많아서 손이 모자라=Saya mempunyai banyak beg membeli-belah sehingga saya tidak mempunyai cukup tangan
+
+# --- 대화 2194: 메신저 자주 쓰는 말 2074 (영화 대사 — 첫걸음마) (2026-12-07) ---
+방금 혼자서 한 발짝 뗐어=Sebentar tadi, bayi itu melangkah sendirian!
+빨리 영상 찍어, 아빠한테 보내 주게=Cepat, rakam video supaya kami boleh menghantarnya kepada ayah
+이리 와, 엄마한테 걸어와 봐=Mari sini, cuba berjalan ke arah Mommy
+넘어져도 울지 않고 다시 일어나네=Bayi itu jatuh tetapi bangun semula tanpa menangis
+이제 집 안 물건 다 치워야겠다=Sekarang kita perlu mengalihkan segala-galanya di dalam rumah daripada jangkauan bayi
