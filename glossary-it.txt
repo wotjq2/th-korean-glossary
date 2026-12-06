@@ -43658,3 +43658,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 
 # --- 대화 1522: 메신저 자주 쓰는 말 1402 (~어 있다) (2026-12-06) ---
 의자에 앉아 있어=Sono seduti sulla sedia
+
+# --- 대화 1523: 메신저 자주 쓰는 말 1403 (~게 되다) (2026-12-06) ---
+태국에 살게 됐어=Alla fine ho vissuto in Tailandia
+매운 걸 잘 먹게 됐어=Mi sono abituato a mangiare cibi piccanti
+우연히 알게 됐어=L'ho scoperto per caso
+회사에서 승진하게 됐어=Sono stato promosso al lavoro
+다음 달에 이사하게 됐어=Pare che mi trasferirò il mese prossimo
+태국어를 조금 할 수 있게 됐어=Adesso posso parlare un po' di tailandese

@@ -61045,3 +61045,11 @@ PC방 가자=Ayo main game di warnet
 
 # --- 대화 1522: 메신저 자주 쓰는 말 1402 (~어 있다) (2026-12-06) ---
 의자에 앉아 있어=Mereka sedang duduk di kursi
+
+# --- 대화 1523: 메신저 자주 쓰는 말 1403 (~게 되다) (2026-12-06) ---
+태국에 살게 됐어=Saya akhirnya tinggal di Thailand
+매운 걸 잘 먹게 됐어=Saya sudah terbiasa makan makanan pedas
+우연히 알게 됐어=Saya mengetahuinya secara kebetulan
+회사에서 승진하게 됐어=Saya dipromosikan di tempat kerja
+다음 달에 이사하게 됐어=Ternyata saya akan pindah bulan depan
+태국어를 조금 할 수 있게 됐어=Saya dapat berbicara sedikit bahasa Thailand sekarang

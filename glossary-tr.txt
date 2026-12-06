@@ -40214,3 +40214,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 
 # --- 대화 1522: 메신저 자주 쓰는 말 1402 (~어 있다) (2026-12-06) ---
 의자에 앉아 있어=Sandalyede oturuyorlar
+
+# --- 대화 1523: 메신저 자주 쓰는 말 1403 (~게 되다) (2026-12-06) ---
+태국에 살게 됐어=Tayland'da yaşamaya başladım
+매운 걸 잘 먹게 됐어=Baharatlı yiyecekler yemeye alıştım
+우연히 알게 됐어=tesadüfen öğrendim
+회사에서 승진하게 됐어=İş yerinde terfi aldım
+다음 달에 이사하게 됐어=Gelecek ay taşınacağım anlaşılıyor
+태국어를 조금 할 수 있게 됐어=Artık biraz Tayca konuşabiliyorum
