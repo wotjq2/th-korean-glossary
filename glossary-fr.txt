@@ -72852,3 +72852,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 적이 셋, 창문 쪽에 있어=Il y a trois ennemis près de la fenêtre
 작전 실패, 전원 철수=La mission a échoué, tout le monde bat en retraite !
 무전 끊지 마=Gardez la connexion radio activée
+
+# --- 대화 1823: 메신저 자주 쓰는 말 1703 (영화 대사 — 마녀) (2026-12-06) ---
+이 물약을 마시면 개구리가 될 거야=Si tu bois cette potion, tu te transformeras en grenouille
+마녀가 저주를 걸었어=La sorcière a jeté une malédiction
+마녀가 빗자루 타고 날아갔어=La sorcière s'est envolée sur un balai
+솥에서 연기가 피어올라=De la fumée s'élève du chaudron
+마녀사냥은 이제 그만해=Arrêtez la chasse aux sorcières maintenant

@@ -49510,3 +49510,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 적이 셋, 창문 쪽에 있어=In der Nähe des Fensters befinden sich drei Feinde
 작전 실패, 전원 철수=Die Mission ist gescheitert, alle ziehen sich zurück!
 무전 끊지 마=Lassen Sie die Funkverbindung bestehen
+
+# --- 대화 1823: 메신저 자주 쓰는 말 1703 (영화 대사 — 마녀) (2026-12-06) ---
+이 물약을 마시면 개구리가 될 거야=Wenn Sie diesen Trank trinken, verwandeln Sie sich in einen Frosch
+마녀가 저주를 걸었어=Die Hexe sprach einen Fluch
+마녀가 빗자루 타고 날아갔어=Die Hexe flog auf einem Besen davon
+솥에서 연기가 피어올라=Rauch steigt aus dem Kessel
+마녀사냥은 이제 그만해=Stoppen Sie jetzt die Hexenjagd

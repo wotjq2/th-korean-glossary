@@ -47530,3 +47530,10 @@ PC방 가자=Vamos jogar no cibercafé
 적이 셋, 창문 쪽에 있어=Existem três inimigos perto da janela
 작전 실패, 전원 철수=A missão falhou, todos recuam!
 무전 끊지 마=Mantenha a conexão de rádio ligada
+
+# --- 대화 1823: 메신저 자주 쓰는 말 1703 (영화 대사 — 마녀) (2026-12-06) ---
+이 물약을 마시면 개구리가 될 거야=Se você beber esta poção, você se transformará em um sapo
+마녀가 저주를 걸었어=A bruxa lançou uma maldição
+마녀가 빗자루 타고 날아갔어=A bruxa voou em uma vassoura
+솥에서 연기가 피어올라=A fumaça está subindo do caldeirão
+마녀사냥은 이제 그만해=Pare a caça às bruxas agora

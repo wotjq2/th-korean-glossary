@@ -72889,3 +72889,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 적이 셋, 창문 쪽에 있어=Hay tres enemigos cerca de la ventana.
 작전 실패, 전원 철수=¡La misión fracasó, todos retrocedan!
 무전 끊지 마=Mantenga la conexión de radio encendida
+
+# --- 대화 1823: 메신저 자주 쓰는 말 1703 (영화 대사 — 마녀) (2026-12-06) ---
+이 물약을 마시면 개구리가 될 거야=Si bebes esta poción te convertirás en una rana.
+마녀가 저주를 걸었어=La bruja lanzó una maldición.
+마녀가 빗자루 타고 날아갔어=La bruja se fue volando en una escoba.
+솥에서 연기가 피어올라=El humo sale del caldero
+마녀사냥은 이제 그만해=Detén la caza de brujas ahora

@@ -42161,3 +42161,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 적이 셋, 창문 쪽에 있어=Pencerenin yanında üç düşman var
 작전 실패, 전원 철수=Görev başarısız oldu, herkes geri çekilsin!
 무전 끊지 마=Radyo bağlantısını açık tutun
+
+# --- 대화 1823: 메신저 자주 쓰는 말 1703 (영화 대사 — 마녀) (2026-12-06) ---
+이 물약을 마시면 개구리가 될 거야=Bu iksiri içersen kurbağaya dönüşürsün
+마녀가 저주를 걸었어=Cadı bir lanet attı
+마녀가 빗자루 타고 날아갔어=Cadı bir süpürgenin üzerinde uçup gitti
+솥에서 연기가 피어올라=Kazandan duman yükseliyor
+마녀사냥은 이제 그만해=Cadı avına artık son verin

@@ -35745,3 +35745,9 @@ PC방 가자=Jom main game kat internet cafe
 인질 확보했다=Kami telah mengamankan tebusan
 적이 셋, 창문 쪽에 있어=Terdapat tiga musuh berhampiran tingkap
 작전 실패, 전원 철수=Misi gagal, semua berundur!
+
+# --- 대화 1823: 메신저 자주 쓰는 말 1703 (영화 대사 — 마녀) (2026-12-06) ---
+이 물약을 마시면 개구리가 될 거야=Jika anda minum ramuan ini, anda akan bertukar menjadi katak
+마녀가 저주를 걸었어=Ahli sihir itu mengutuk
+마녀가 빗자루 타고 날아갔어=Ahli sihir itu terbang dengan batang penyapu
+마녀사냥은 이제 그만해=Hentikan pemburuan ahli sihir sekarang

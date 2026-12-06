@@ -65894,3 +65894,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 적이 셋, 창문 쪽에 있어=Có ba kẻ thù ở gần cửa sổ
 작전 실패, 전원 철수=Nhiệm vụ thất bại, mọi người rút lui!
 무전 끊지 마=Giữ kết nối radio luôn bật
+
+# --- 대화 1823: 메신저 자주 쓰는 말 1703 (영화 대사 — 마녀) (2026-12-06) ---
+이 물약을 마시면 개구리가 될 거야=Uống thuốc này sẽ biến thành ếch
+마녀가 저주를 걸었어=Mụ phù thủy đã nguyền rủa
+마녀가 빗자루 타고 날아갔어=Phù thủy bay đi trên cán chổi
+솥에서 연기가 피어올라=Khói bốc lên từ vạc
+마녀사냥은 이제 그만해=Hãy dừng cuộc săn phù thủy ngay bây giờ

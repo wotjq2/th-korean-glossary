@@ -48248,3 +48248,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 인질 확보했다=Zabezpieczyliśmy zakładnika
 적이 셋, 창문 쪽에 있어=Przy oknie przebywa trzech wrogów
 무전 끊지 마=Utrzymuj połączenie radiowe włączone
+
+# --- 대화 1823: 메신저 자주 쓰는 말 1703 (영화 대사 — 마녀) (2026-12-06) ---
+이 물약을 마시면 개구리가 될 거야=Jeśli wypijesz ten eliksir, zamienisz się w żabę
+마녀가 저주를 걸었어=Czarownica rzuciła klątwę
+마녀가 빗자루 타고 날아갔어=Czarownica odleciała na miotle
+솥에서 연기가 피어올라=Z kotła unosi się dym
+마녀사냥은 이제 그만해=Zakończcie teraz polowanie na czarownice

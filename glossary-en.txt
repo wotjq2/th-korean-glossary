@@ -78745,3 +78745,10 @@ PC방 가자=Let's go play games at the internet cafe
 적이 셋, 창문 쪽에 있어=There are three enemies near the window
 작전 실패, 전원 철수=The mission failed, everyone retreat!
 무전 끊지 마=Keep the radio connection on
+
+# --- 대화 1823: 메신저 자주 쓰는 말 1703 (영화 대사 — 마녀) (2026-12-06) ---
+이 물약을 마시면 개구리가 될 거야=If you drink this potion, you will turn into a frog
+마녀가 저주를 걸었어=The witch cast a curse
+마녀가 빗자루 타고 날아갔어=The witch flew away on a broomstick
+솥에서 연기가 피어올라=Smoke is rising from the cauldron
+마녀사냥은 이제 그만해=Stop the witch hunt now

@@ -45617,3 +45617,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 적이 셋, 창문 쪽에 있어=Ci sono tre nemici vicino alla finestra
 작전 실패, 전원 철수=La missione è fallita, ritiratevi tutti!
 무전 끊지 마=Mantenere la connessione radio attiva
+
+# --- 대화 1823: 메신저 자주 쓰는 말 1703 (영화 대사 — 마녀) (2026-12-06) ---
+이 물약을 마시면 개구리가 될 거야=Se bevi questa pozione ti trasformerai in una rana
+마녀가 저주를 걸었어=La strega ha lanciato una maledizione
+마녀가 빗자루 타고 날아갔어=La strega volò via su un manico di scopa
+솥에서 연기가 피어올라=Il fumo si alza dal calderone
+마녀사냥은 이제 그만해=Ferma subito la caccia alle streghe
