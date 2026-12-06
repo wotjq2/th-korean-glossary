@@ -29786,3 +29786,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 자고 싶은 만큼 자=Matulog ka hangga't gusto mo
 사고 싶은 거 다 골라=Piliin mo lahat ng gusto mong bilhin
 말하고 싶은 대로 말해=Sabihin mo kung ano ang gusto mong sabihin
+
+# --- 대화 1563: 메신저 자주 쓰는 말 1443 (~기 위해서라면) (2026-12-06) ---
+너를 위해서라면 뭐든 할게=Gagawin ko ang lahat para sa iyo
+살 빼기 위해서라면 뭐든 하겠어=Gagawin ko ang lahat para pumayat
+가족을 위해서라면 참을 수 있어=Kaya kong tiisin para sa pamilya ko
+돈을 모으기 위해서라면 야근도 괜찮아=Hindi ko iniisip na magtrabaho nang huli kung nangangahulugan ito ng pag-iipon ng pera
+이기기 위해서라면 연습을 더 해야 돼=Kung gusto nating manalo, kailangan nating mag-ensayo pa

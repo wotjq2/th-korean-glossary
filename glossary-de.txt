@@ -47819,3 +47819,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 자고 싶은 만큼 자=Schlafen Sie so lange Sie wollen
 사고 싶은 거 다 골라=Suchen Sie sich alles aus, was Sie kaufen möchten
 말하고 싶은 대로 말해=Sagen Sie, was Sie sagen möchten
+
+# --- 대화 1563: 메신저 자주 쓰는 말 1443 (~기 위해서라면) (2026-12-06) ---
+너를 위해서라면 뭐든 할게=Ich würde alles für dich tun
+살 빼기 위해서라면 뭐든 하겠어=Ich würde alles tun, um abzunehmen
+가족을 위해서라면 참을 수 있어=Ich kann es für meine Familie ertragen
+돈을 모으기 위해서라면 야근도 괜찮아=Es macht mir nichts aus, lange zu arbeiten, wenn es bedeutet, Geld zu sparen
+이기기 위해서라면 연습을 더 해야 돼=Wenn wir gewinnen wollen, müssen wir mehr üben

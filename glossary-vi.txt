@@ -64214,3 +64214,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 자고 싶은 만큼 자=Ngủ bao lâu tùy thích
 사고 싶은 거 다 골라=Chọn ra mọi thứ bạn muốn mua
 말하고 싶은 대로 말해=Nói bất cứ điều gì bạn muốn nói
+
+# --- 대화 1563: 메신저 자주 쓰는 말 1443 (~기 위해서라면) (2026-12-06) ---
+너를 위해서라면 뭐든 할게=Tôi sẽ làm bất cứ điều gì cho bạn
+살 빼기 위해서라면 뭐든 하겠어=Tôi sẽ làm bất cứ điều gì để giảm cân
+가족을 위해서라면 참을 수 있어=Tôi có thể chịu đựng nó cho gia đình tôi
+돈을 모으기 위해서라면 야근도 괜찮아=Tôi không ngại làm việc muộn nếu điều đó có nghĩa là tiết kiệm tiền
+이기기 위해서라면 연습을 더 해야 돼=Muốn thắng thì phải luyện tập nhiều hơn

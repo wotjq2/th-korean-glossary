@@ -40472,3 +40472,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 자고 싶은 만큼 자=İstediğiniz kadar uyuyun
 사고 싶은 거 다 골라=Satın almak istediğiniz her şeyi seçin
 말하고 싶은 대로 말해=Ne söylemek istersen söyle
+
+# --- 대화 1563: 메신저 자주 쓰는 말 1443 (~기 위해서라면) (2026-12-06) ---
+너를 위해서라면 뭐든 할게=senin için her şeyi yaparım
+살 빼기 위해서라면 뭐든 하겠어=Kilo vermek için her şeyi yaparım
+가족을 위해서라면 참을 수 있어=Ailem için buna katlanabilirim
+돈을 모으기 위해서라면 야근도 괜찮아=Paradan tasarruf etmek anlamına geliyorsa geç saatlere kadar çalışmaktan çekinmem
+이기기 위해서라면 연습을 더 해야 돼=Kazanmak istiyorsak daha çok çalışmalıyız
