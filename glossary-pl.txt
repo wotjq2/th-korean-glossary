@@ -50693,12 +50693,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 울지 않으면 사탕 줄게=Jeśli nie będziesz płakać, dam ci cukierka
 대기 환자가 많아서 한 시간은 기다려야 해=Pacjentów czeka wielu, więc musimy poczekać przynajmniej godzinę
 
-# --- 대화 2192: 메신저 자주 쓰는 말 2072 (영화 대사 — 송년회) (2026-12-07) ---
-올 한 해 다들 정말 고생 많았어요=Dziękuję wszystkim za waszą ciężką pracę w tym roku
-건배사는 막내가 해 봐=Toast powinien wznieść najmłodszy członek drużyny
-내년에도 잘 부탁드립니다=Nie mogę się doczekać ponownej współpracy z Państwem w przyszłym roku
-다음 자리는 노래방으로 가자=W następnej rundzie powinniśmy pójść na karaoke
-
 # --- 대화 2186: 메신저 자주 쓰는 말 2066 (영화 대사 — 체육대회) (2026-12-07) ---
 계주 마지막 주자가 너야=Jesteś ostatnim biegaczem w sztafecie
 줄다리기는 다 같이 힘을 모아야 해=Podczas przeciągania liny wszyscy muszą się zjednoczyć
@@ -50710,3 +50704,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 과태료 고지서가 집으로 날아왔어=Mandat za przekroczenie prędkości przyszedł pocztą do mojego domu
 제한 속도가 여기서 갑자기 바뀌네=Tutaj nagle zmienia się ograniczenie prędkości
 카메라 지나자마자 다시 밟는 거 봐=Spójrzcie, jak ponownie przyspieszają zaraz po minięciu kamery
+
+# --- 대화 2192: 메신저 자주 쓰는 말 2072 (영화 대사 — 송년회) (2026-12-07) ---
+올 한 해 다들 정말 고생 많았어요=Dziękuję wszystkim za waszą ciężką pracę w tym roku
+건배사는 막내가 해 봐=Toast powinien wznieść najmłodszy członek drużyny
+내년에도 잘 부탁드립니다=Nie mogę się doczekać ponownej współpracy z Państwem w przyszłym roku
+다음 자리는 노래방으로 가자=W następnej rundzie powinniśmy pójść na karaoke
