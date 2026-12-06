@@ -71935,3 +71935,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 아무도 없을 때 만나=Rencontre-moi quand il n'y a personne
 우리 언제까지 숨어서 만나야 돼=Combien de temps devons-nous nous réunir en secret ?
 이제 다 공개하자=Nous devrions le dire à tout le monde maintenant
+
+# --- 대화 1678: 메신저 자주 쓰는 말 1558 (영화 대사 — 동창회) (2026-12-06) ---
+너 학교 다닐 때 인기 많았잖아=Tu étais vraiment populaire à l'école
+사실 그때 너 좋아했었어=En fait, je t'aimais bien à l'époque
+다들 어떻게 지내는지 궁금했어=Je me demandais comment tout le monde allait
+그 시절이 그립다=ces jours me manquent
