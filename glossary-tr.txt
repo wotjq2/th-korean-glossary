@@ -43126,3 +43126,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이 시계 방수 돼요=Bu saat su geçirmez mi?
 할아버지가 물려주신 시계예요=Bu saat dedemden bana kaldı
 시계가 자꾸 늦게 가요=Saat yavaş çalışmaya devam ediyor
+
+# --- 대화 1971: 메신저 자주 쓰는 말 1851 (영화 대사 — 첫차) (2026-12-07) ---
+첫차가 몇 시에 있어요=Günün ilk treni saat kaçta?
+첫차 타려고 새벽 네 시에 일어났어=İlk trene yetişmek için sabah dörtte kalktım
+첫차인데도 사람이 많네=İlk trende bile bir sürü insan var
+졸다가 내릴 역 지나쳤어=Uyuyakaldım ve durağımı kaçırdım
+밤새 일하고 첫차로 퇴근해=Bütün gece çalışıyorum ve eve ilk trenle dönüyorum

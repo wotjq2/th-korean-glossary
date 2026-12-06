@@ -32427,3 +32427,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 이 시계 방수 돼요=Waterproof ba ang relo na ito?
 할아버지가 물려주신 시계예요=Ang relo na ito ay ipinasa mula sa aking lolo
 시계가 자꾸 늦게 가요=Ang relo ay patuloy na tumatakbo nang mabagal
+
+# --- 대화 1971: 메신저 자주 쓰는 말 1851 (영화 대사 — 첫차) (2026-12-07) ---
+첫차가 몇 시에 있어요=Anong oras ang unang tren ng araw?
+첫차 타려고 새벽 네 시에 일어났어=Bumangon ako ng alas kuwatro ng umaga para sumakay sa unang tren
+첫차인데도 사람이 많네=Maraming tao kahit sa unang tren
+졸다가 내릴 역 지나쳤어=Nakatulog ako at namiss ko ang paghinto ko
+밤새 일하고 첫차로 퇴근해=Buong gabi akong nagtatrabaho at uuwi sa unang tren

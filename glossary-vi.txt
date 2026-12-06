@@ -66853,3 +66853,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이 시계 방수 돼요=Đồng hồ này có chống nước không?
 할아버지가 물려주신 시계예요=Chiếc đồng hồ này được truyền lại từ ông nội tôi
 시계가 자꾸 늦게 가요=Đồng hồ cứ chạy chậm
+
+# --- 대화 1971: 메신저 자주 쓰는 말 1851 (영화 대사 — 첫차) (2026-12-07) ---
+첫차가 몇 시에 있어요=Chuyến tàu đầu tiên trong ngày khởi hành lúc mấy giờ?
+첫차 타려고 새벽 네 시에 일어났어=Tôi thức dậy lúc bốn giờ sáng để bắt chuyến tàu đầu tiên
+첫차인데도 사람이 많네=Có rất nhiều người ngay cả trên chuyến tàu đầu tiên
+졸다가 내릴 역 지나쳤어=Tôi ngủ gật và lỡ mất điểm dừng
+밤새 일하고 첫차로 퇴근해=Tôi làm việc suốt đêm và về nhà trên chuyến tàu đầu tiên

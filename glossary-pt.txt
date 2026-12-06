@@ -48502,3 +48502,10 @@ PC방 가자=Vamos jogar no cibercafé
 이 시계 방수 돼요=Este relógio é à prova d'água?
 할아버지가 물려주신 시계예요=Este relógio foi herdado do meu avô
 시계가 자꾸 늦게 가요=O relógio continua lento
+
+# --- 대화 1971: 메신저 자주 쓰는 말 1851 (영화 대사 — 첫차) (2026-12-07) ---
+첫차가 몇 시에 있어요=A que horas é o primeiro trem do dia?
+첫차 타려고 새벽 네 시에 일어났어=Levantei às quatro da manhã para pegar o primeiro trem
+첫차인데도 사람이 많네=Tem muita gente até no primeiro trem
+졸다가 내릴 역 지나쳤어=Eu cochilei e perdi minha parada
+밤새 일하고 첫차로 퇴근해=Eu trabalho a noite toda e vou para casa no primeiro trem

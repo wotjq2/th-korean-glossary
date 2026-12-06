@@ -63958,3 +63958,10 @@ PC방 가자=Ayo main game di warnet
 이 시계 방수 돼요=Apakah jam tangan ini tahan air?
 할아버지가 물려주신 시계예요=Jam tangan ini diturunkan dari kakek saya
 시계가 자꾸 늦게 가요=Jam tangan terus berjalan lambat
+
+# --- 대화 1971: 메신저 자주 쓰는 말 1851 (영화 대사 — 첫차) (2026-12-07) ---
+첫차가 몇 시에 있어요=Jam berapa kereta pertama hari ini?
+첫차 타려고 새벽 네 시에 일어났어=Saya bangun jam empat pagi untuk mengejar kereta pertama
+첫차인데도 사람이 많네=Ada banyak orang bahkan di kereta pertama
+졸다가 내릴 역 지나쳤어=Saya tertidur dan ketinggalan perhentian saya
+밤새 일하고 첫차로 퇴근해=Saya bekerja sepanjang malam dan pulang dengan kereta pertama

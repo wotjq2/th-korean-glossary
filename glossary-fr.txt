@@ -73818,3 +73818,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이 시계 방수 돼요=Cette montre est-elle étanche ?
 할아버지가 물려주신 시계예요=Cette montre a été transmise par mon grand-père
 시계가 자꾸 늦게 가요=La montre continue de fonctionner lentement
+
+# --- 대화 1971: 메신저 자주 쓰는 말 1851 (영화 대사 — 첫차) (2026-12-07) ---
+첫차가 몇 시에 있어요=A quelle heure est le premier train de la journée ?
+첫차 타려고 새벽 네 시에 일어났어=Je me suis levé à quatre heures du matin pour prendre le premier train
+첫차인데도 사람이 많네=Il y a beaucoup de monde même dans le premier train
+졸다가 내릴 역 지나쳤어=Je me suis assoupi et j'ai raté mon arrêt
+밤새 일하고 첫차로 퇴근해=Je travaille toute la nuit et je rentre chez moi dans le premier train

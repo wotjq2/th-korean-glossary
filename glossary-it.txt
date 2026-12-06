@@ -46576,3 +46576,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이 시계 방수 돼요=Questo orologio è impermeabile?
 할아버지가 물려주신 시계예요=Questo orologio è stato tramandato da mio nonno
 시계가 자꾸 늦게 가요=L'orologio continua a funzionare lentamente
+
+# --- 대화 1971: 메신저 자주 쓰는 말 1851 (영화 대사 — 첫차) (2026-12-07) ---
+첫차가 몇 시에 있어요=A che ora parte il primo treno della giornata?
+첫차 타려고 새벽 네 시에 일어났어=Mi sono alzato alle quattro del mattino per prendere il primo treno
+첫차인데도 사람이 많네=C'è tantissima gente anche sul primo treno
+졸다가 내릴 역 지나쳤어=Mi sono appisolato e ho mancato la mia fermata
+밤새 일하고 첫차로 퇴근해=Lavoro tutta la notte e torno a casa con il primo treno
