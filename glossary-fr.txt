@@ -75188,3 +75188,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 창문 조금 열어 둬야 숨 막히지 않아=Laisse la fenêtre ouverte un peu pour qu'on puisse respirer
 아침에 눈 뜨니까 바로 앞이 바다야=Quand j'ai ouvert les yeux le matin, la mer était juste devant moi
 차에서 자니까 허리가 좀 아파=Dormir dans la voiture me faisait un peu mal au bas du dos
+
+# --- 대화 2171: 메신저 자주 쓰는 말 2051 (영화 대사 — 둘레길) (2026-12-07) ---
+나뭇가지에 묶인 리본 따라가면 돼=Suivez simplement les rubans noués sur les branches des arbres
+오르막이 없어서 걷기 편하다=Il n'y a pas de montée, donc il est facile de marcher
+저기 쉼터에서 물 좀 마시고 가자=On devrait boire de l'eau à cette aire de repos et continuer
+오늘 십오 킬로 걸었어=J'ai marché quinze kilomètres aujourd'hui
+다음 주에 다음 구간 이어서 걷자=La semaine prochaine, nous devrions parcourir la prochaine section du sentier
