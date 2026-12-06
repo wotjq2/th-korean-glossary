@@ -48605,3 +48605,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 처방전 가져오셨어요=Przyniosłeś receptę?
 술이랑 같이 드시면 안 돼요=Nie należy go łączyć z alkoholem
 감기약 좀 주세요=Proszę, daj mi jakiś lek na przeziębienie
+
+# --- 대화 1877: 메신저 자주 쓰는 말 1757 (영화 대사 — 치과) (2026-12-06) ---
+아 하세요, 크게=Otwórz szeroko i powiedz ah
+충치가 세 개나 있네요=Masz trzy zepsute zęby
+마취해서 아프지 않을 거예요=Jesteś odrętwiały, więc nie będzie bolało
+아프면 왼손 드세요=Podnieś lewą rękę, jeśli boli

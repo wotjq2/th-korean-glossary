@@ -66245,3 +66245,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 처방전 가져오셨어요=Bạn có mang theo đơn thuốc không?
 술이랑 같이 드시면 안 돼요=Đừng dùng nó với rượu
 감기약 좀 주세요=Làm ơn cho tôi một ít thuốc cảm
+
+# --- 대화 1877: 메신저 자주 쓰는 말 1757 (영화 대사 — 치과) (2026-12-06) ---
+아 하세요, 크게=Mở rộng ra và nói à
+충치가 세 개나 있네요=Bạn có ba chiếc răng bị sâu
+마취해서 아프지 않을 거예요=Bạn bị tê nên sẽ không đau
+아프면 왼손 드세요=Hãy giơ tay trái lên nếu đau
+사랑니 뽑아야겠어요=Răng khôn của bạn cần phải mọc ra
