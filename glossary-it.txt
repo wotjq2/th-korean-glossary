@@ -43528,3 +43528,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 바퀴벌레 잡아 줘=Uccidi lo scarafaggio per me
 음식 뚜껑 덮어 둬=Tieni il cibo coperto
 방역 업체 불러야 돼=Dobbiamo chiamare la disinfestazione
+
+# --- 대화 1503: 메신저 자주 쓰는 말 1383 (변기 막힘) (2026-12-06) ---
+뚫어뻥 어디 있어=Dov'è lo stantuffo?
+하수구 냄새 나=Puzza di liquame
+물이 안 내려가=L'acqua non verrà scaricata
+휴지 너무 많이 넣지 마=Non gettare troppa carta igienica
+배관공 불러야겠어=Penso che dovremmo chiamare un idraulico

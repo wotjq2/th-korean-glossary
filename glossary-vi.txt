@@ -63824,3 +63824,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 바퀴벌레 잡아 줘=Giết con gián cho tôi
 음식 뚜껑 덮어 둬=Giữ thức ăn được đậy kín
 방역 업체 불러야 돼=Chúng ta cần gọi kiểm soát dịch hại
+
+# --- 대화 1503: 메신저 자주 쓰는 말 1383 (변기 막힘) (2026-12-06) ---
+뚫어뻥 어디 있어=Pít tông ở đâu?
+하수구 냄새 나=Nó có mùi như nước thải
+물이 안 내려가=Nước sẽ không thoát ra
+휴지 너무 많이 넣지 마=Không xả quá nhiều giấy vệ sinh
+배관공 불러야겠어=Tôi nghĩ chúng ta cần gọi thợ sửa ống nước
