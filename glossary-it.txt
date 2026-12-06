@@ -46140,3 +46140,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 달러를 바트로 바꿔 주세요=Per favore, cambia i dollari in baht
 수수료가 있나요=C'è una tassa?
 공항보다 여기가 더 싸=Qui costa meno che all'aeroporto
+
+# --- 대화 1905: 메신저 자주 쓰는 말 1785 (영화 대사 — 게스트하우스) (2026-12-06) ---
+공용 주방은 몇 시까지 써요=Fino a che ora possiamo utilizzare la cucina in comune?
+사물함 열쇠 여기 있어요=Ecco la chiave dell'armadietto
+어디서 왔어요=Di dove sei?
+오늘 밤에 같이 맥주 한잔할래요=Vuoi bere una birra insieme stasera?

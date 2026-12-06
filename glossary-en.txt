@@ -79283,3 +79283,9 @@ PC방 가자=Let's go play games at the internet cafe
 수수료가 있나요=Is there a fee?
 공항보다 여기가 더 싸=It is cheaper here than at the airport
 잔돈도 섞어서 주세요=Please include some small bills too
+
+# --- 대화 1905: 메신저 자주 쓰는 말 1785 (영화 대사 — 게스트하우스) (2026-12-06) ---
+공용 주방은 몇 시까지 써요=Until what time can we use the shared kitchen?
+사물함 열쇠 여기 있어요=Here is the locker key
+어디서 왔어요=Where are you from?
+오늘 밤에 같이 맥주 한잔할래요=Want to grab a beer together tonight?

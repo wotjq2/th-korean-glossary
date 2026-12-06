@@ -31991,3 +31991,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 달러를 바트로 바꿔 주세요=Mangyaring baguhin ang dolyar sa baht
 공항보다 여기가 더 싸=Mas mura dito kaysa sa airport
 잔돈도 섞어서 주세요=Pakisama rin ang ilang maliliit na bayarin
+
+# --- 대화 1905: 메신저 자주 쓰는 말 1785 (영화 대사 — 게스트하우스) (2026-12-06) ---
+공용 주방은 몇 시까지 써요=Hanggang anong oras natin magagamit ang shared kitchen?
+사물함 열쇠 여기 있어요=Narito ang susi ng locker
+어디서 왔어요=taga saan ka?
+오늘 밤에 같이 맥주 한잔할래요=Gusto mo bang uminom ng beer na magkasama ngayong gabi?

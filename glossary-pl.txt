@@ -48775,3 +48775,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 달러를 바트로 바꿔 주세요=Proszę o wymianę dolarów na bahty
 수수료가 있나요=Czy jest opłata?
 공항보다 여기가 더 싸=Tu jest taniej niż na lotnisku
+
+# --- 대화 1905: 메신저 자주 쓰는 말 1785 (영화 대사 — 게스트하우스) (2026-12-06) ---
+공용 주방은 몇 시까지 써요=Do której godziny możemy korzystać ze wspólnej kuchni?
+사물함 열쇠 여기 있어요=Oto klucz do szafki
+어디서 왔어요=Skąd jesteś?
+오늘 밤에 같이 맥주 한잔할래요=Chcesz dzisiaj wieczorem napić się razem piwa?

@@ -66420,3 +66420,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 수수료가 있나요=Có phải trả phí không?
 공항보다 여기가 더 싸=Ở đây rẻ hơn ở sân bay
 잔돈도 섞어서 주세요=Vui lòng đính kèm thêm một số hóa đơn nhỏ
+
+# --- 대화 1905: 메신저 자주 쓰는 말 1785 (영화 대사 — 게스트하우스) (2026-12-06) ---
+공용 주방은 몇 시까지 써요=Chúng ta có thể sử dụng bếp chung đến mấy giờ?
+사물함 열쇠 여기 있어요=Đây là chìa khóa tủ
+어디서 왔어요=Bạn đến từ đâu?
+오늘 밤에 같이 맥주 한잔할래요=Bạn có muốn uống bia cùng nhau tối nay không?
