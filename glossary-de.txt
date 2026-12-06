@@ -49656,3 +49656,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 천 년 만에 밖으로 나왔다=Ich bin zum ersten Mal seit tausend Jahren draußen
 사랑하게 만드는 소원은 안 됩니다=Ich kann den Wunsch, jemanden zum Verlieben zu bringen, nicht erfüllen
 마지막 소원으로 너를 자유롭게 해 줄게=Mit meinem letzten Wunsch werde ich dich befreien
+
+# --- 대화 1845: 메신저 자주 쓰는 말 1725 (영화 대사 — 도서관) (2026-12-06) ---
+도서관에서는 조용히 해 주세요=Bitte verhalten Sie sich in der Bibliothek ruhig
+반납 기한이 지났어요=Das Rückgabedatum ist abgelaufen
+이 책 대출하고 싶어요=Ich möchte dieses Buch ausleihen
+그 책은 지금 다 대출 중이에요=Alle Exemplare dieses Buches sind derzeit ausgeliehen

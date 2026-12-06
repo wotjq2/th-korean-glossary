@@ -66041,3 +66041,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 천 년 만에 밖으로 나왔다=Tôi ra ngoài lần đầu tiên sau một ngàn năm
 사랑하게 만드는 소원은 안 됩니다=Tôi không thể ban điều ước để khiến ai đó phải lòng
 마지막 소원으로 너를 자유롭게 해 줄게=Với mong muốn cuối cùng của tôi, tôi sẽ giải phóng bạn
+
+# --- 대화 1845: 메신저 자주 쓰는 말 1725 (영화 대사 — 도서관) (2026-12-06) ---
+도서관에서는 조용히 해 주세요=Xin hãy im lặng trong thư viện
+이 책 대출하고 싶어요=Tôi muốn mượn cuốn sách này
+그 책은 지금 다 대출 중이에요=Tất cả các bản sao của cuốn sách đó đều đã được kiểm tra ngay bây giờ
