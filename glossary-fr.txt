@@ -70917,3 +70917,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 비밀번호 적어 뒀어=J'ai noté le mot de passe
 음식 냉장고에 넣어 둘게=je vais mettre la nourriture au réfrigérateur
 충전해 둬=Gardez-le chargé
+
+# --- 대화 1525: 메신저 자주 쓰는 말 1405 (~는 바람에) (2026-12-06) ---
+버스를 놓치는 바람에 늦었어=J'étais en retard parce que j'avais raté le bus
+늦잠 자는 바람에 아침을 못 먹었어=J'ai dormi trop longtemps, alors j'ai raté le petit-déjeuner
+길이 막히는 바람에 비행기를 놓쳤어=J'ai raté mon vol à cause du trafic

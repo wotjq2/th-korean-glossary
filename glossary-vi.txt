@@ -63970,3 +63970,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 비밀번호 적어 뒀어=Tôi đã ghi lại mật khẩu
 음식 냉장고에 넣어 둘게=Tôi sẽ để đồ ăn vào tủ lạnh
 충전해 둬=Giữ nó sạc
+
+# --- 대화 1525: 메신저 자주 쓰는 말 1405 (~는 바람에) (2026-12-06) ---
+버스를 놓치는 바람에 늦었어=Tôi đến muộn vì lỡ xe buýt
+늦잠 자는 바람에 아침을 못 먹었어=Tôi ngủ quên nên đã bỏ bữa sáng
+길이 막히는 바람에 비행기를 놓쳤어=Tôi đã lỡ chuyến bay vì giao thông

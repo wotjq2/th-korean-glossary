@@ -43674,3 +43674,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 비밀번호 적어 뒀어=Ho annotato la password
 음식 냉장고에 넣어 둘게=Metterò il cibo nel frigo
 충전해 둬=Tienilo carico
+
+# --- 대화 1525: 메신저 자주 쓰는 말 1405 (~는 바람에) (2026-12-06) ---
+버스를 놓치는 바람에 늦었어=Ho fatto tardi perché ho perso l'autobus
+늦잠 자는 바람에 아침을 못 먹었어=Ho dormito troppo, quindi ho saltato la colazione
+길이 막히는 바람에 비행기를 놓쳤어=Ho perso il volo a causa del traffico

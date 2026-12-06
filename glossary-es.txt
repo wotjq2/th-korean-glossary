@@ -70959,3 +70959,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 비밀번호 적어 뒀어=anoté la contraseña
 음식 냉장고에 넣어 둘게=Pondré la comida en el frigorífico.
 충전해 둬=Mantenlo cargado
+
+# --- 대화 1525: 메신저 자주 쓰는 말 1405 (~는 바람에) (2026-12-06) ---
+버스를 놓치는 바람에 늦었어=Llegué tarde porque perdí el autobús
+늦잠 자는 바람에 아침을 못 먹었어=Me quedé dormido y me perdí el desayuno.
+길이 막히는 바람에 비행기를 놓쳤어=Perdí mi vuelo por el tráfico.
