@@ -75349,3 +75349,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이리 와, 엄마한테 걸어와 봐=Viens ici, essaie d'aller voir maman
 넘어져도 울지 않고 다시 일어나네=Le bébé tombe mais se relève sans pleurer
 이제 집 안 물건 다 치워야겠다=Maintenant il va falloir tout ranger dans la maison
+
+# --- 대화 2195: 메신저 자주 쓰는 말 2075 (영화 대사 — 몽유병) (2026-12-07) ---
+너 어젯밤에 자면서 거실을 돌아다녔어=Tu t'es promené dans le salon pendant ton sommeil la nuit dernière
+냉장고 문 열어 놓은 게 나라고=Vous dites que j'ai laissé la porte du réfrigérateur ouverte ?
+자는 사람을 억지로 깨우면 안 된대=On dit qu’il ne faut pas réveiller brusquement une personne somnambule
+현관문은 꼭 이중으로 잠가 둬=Assurez-vous de verrouiller deux fois la porte d'entrée
+스트레스 받으면 더 심해진대=On dit que ça empire quand on est stressé
