@@ -49196,3 +49196,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 불가사리 만져 봐도 돼요=Czy mogę dotknąć rozgwiazdy?
 유리를 두드리지 마세요=Proszę nie stukać w szybę
 돌고래 쇼는 몇 시예요=O której godzinie jest pokaz delfinów?
+
+# --- 대화 1970: 메신저 자주 쓰는 말 1850 (영화 대사 — 시계방) (2026-12-07) ---
+시계 배터리 좀 갈아 주세요=Proszę o wymianę baterii w moim zegarku
+시곗줄이 끊어졌어요=Zepsuł mi się pasek od zegarka
+이 시계 방수 돼요=Czy ten zegarek jest wodoodporny?
+할아버지가 물려주신 시계예요=Zegarek ten dostałem w spadku od mojego dziadka
+시계가 자꾸 늦게 가요=Zegarek działa wolno

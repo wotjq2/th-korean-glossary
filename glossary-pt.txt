@@ -48495,3 +48495,10 @@ PC방 가자=Vamos jogar no cibercafé
 불가사리 만져 봐도 돼요=Posso tocar na estrela do mar?
 유리를 두드리지 마세요=Por favor, não bata no vidro
 돌고래 쇼는 몇 시예요=A que horas é o show dos golfinhos?
+
+# --- 대화 1970: 메신저 자주 쓰는 말 1850 (영화 대사 — 시계방) (2026-12-07) ---
+시계 배터리 좀 갈아 주세요=Por favor, substitua a bateria do meu relógio
+시곗줄이 끊어졌어요=A pulseira do meu relógio quebrou
+이 시계 방수 돼요=Este relógio é à prova d'água?
+할아버지가 물려주신 시계예요=Este relógio foi herdado do meu avô
+시계가 자꾸 늦게 가요=O relógio continua lento

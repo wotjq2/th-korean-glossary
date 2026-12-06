@@ -50465,3 +50465,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 불가사리 만져 봐도 돼요=Darf ich den Seestern anfassen?
 유리를 두드리지 마세요=Bitte klopfen Sie nicht auf das Glas
 돌고래 쇼는 몇 시예요=Wann ist die Delfinshow?
+
+# --- 대화 1970: 메신저 자주 쓰는 말 1850 (영화 대사 — 시계방) (2026-12-07) ---
+시계 배터리 좀 갈아 주세요=Bitte tauschen Sie die Batterie in meiner Uhr aus
+시곗줄이 끊어졌어요=Das Armband meiner Uhr ist gerissen
+이 시계 방수 돼요=Ist diese Uhr wasserdicht?
+할아버지가 물려주신 시계예요=Diese Uhr wurde von meinem Großvater geerbt
+시계가 자꾸 늦게 가요=Die Uhr läuft weiterhin langsam

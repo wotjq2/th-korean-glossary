@@ -73811,3 +73811,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 불가사리 만져 봐도 돼요=Puis-je toucher l'étoile de mer ?
 유리를 두드리지 마세요=S'il vous plaît, ne tapez pas sur le verre
 돌고래 쇼는 몇 시예요=A quelle heure est le spectacle des dauphins ?
+
+# --- 대화 1970: 메신저 자주 쓰는 말 1850 (영화 대사 — 시계방) (2026-12-07) ---
+시계 배터리 좀 갈아 주세요=Veuillez remplacer la pile de ma montre
+시곗줄이 끊어졌어요=Mon bracelet de montre s'est cassé
+이 시계 방수 돼요=Cette montre est-elle étanche ?
+할아버지가 물려주신 시계예요=Cette montre a été transmise par mon grand-père
+시계가 자꾸 늦게 가요=La montre continue de fonctionner lentement

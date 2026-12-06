@@ -66846,3 +66846,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 불가사리 만져 봐도 돼요=Tôi có thể chạm vào con sao biển được không?
 유리를 두드리지 마세요=Vui lòng không gõ vào kính
 돌고래 쇼는 몇 시예요=Buổi biểu diễn cá heo diễn ra lúc mấy giờ?
+
+# --- 대화 1970: 메신저 자주 쓰는 말 1850 (영화 대사 — 시계방) (2026-12-07) ---
+시계 배터리 좀 갈아 주세요=Vui lòng thay pin đồng hồ của tôi
+시곗줄이 끊어졌어요=Dây đeo đồng hồ của tôi bị đứt
+이 시계 방수 돼요=Đồng hồ này có chống nước không?
+할아버지가 물려주신 시계예요=Chiếc đồng hồ này được truyền lại từ ông nội tôi
+시계가 자꾸 늦게 가요=Đồng hồ cứ chạy chậm
