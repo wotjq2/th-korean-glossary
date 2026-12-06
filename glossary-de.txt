@@ -47925,3 +47925,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 울기 일보 직전이었어=Ich war den Tränen nahe
 회사가 망하기 일보 직전이래=Sie sagen, das Unternehmen stehe kurz vor dem Untergang
 배터리가 꺼지기 일보 직전이야=Meine Batterie ist bald leer
+
+# --- 대화 1579: 메신저 자주 쓰는 말 1459 (~고도 남아) (2026-12-06) ---
+그 사람이라면 그러고도 남지=Das ist genau das, was sie tun würden
+이 정도면 둘이 먹고도 남아=Das ist mehr als genug für zwei Personen
+시간은 하고도 남아=Es ist mehr als genug Zeit vorhanden
+너라면 하고도 남을 거야=Sie können es ganz einfach tun
+그 돈이면 사고도 남아=Das Geld reicht mehr als aus, um es zu kaufen

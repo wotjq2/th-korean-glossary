@@ -29889,3 +29889,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 울기 일보 직전이었어=Ako ay nasa bingit ng luha
 회사가 망하기 일보 직전이래=Sinasabi nila na ang kumpanya ay nasa bingit ng pagbagsak
 배터리가 꺼지기 일보 직전이야=Malapit nang mamatay ang baterya ko
+
+# --- 대화 1579: 메신저 자주 쓰는 말 1459 (~고도 남아) (2026-12-06) ---
+그 사람이라면 그러고도 남지=Iyon mismo ang uri ng bagay na gagawin nila
+이 정도면 둘이 먹고도 남아=Ito ay higit pa sa sapat para sa dalawang tao
+시간은 하고도 남아=Mayroong higit sa sapat na oras
+너라면 하고도 남을 거야=Madali mo itong magagawa
+그 돈이면 사고도 남아=Ang pera na iyon ay higit pa sa sapat na pambili nito

@@ -40577,3 +40577,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 울기 일보 직전이었어=Gözyaşlarının eşiğindeydim
 회사가 망하기 일보 직전이래=Şirketin batmanın eşiğinde olduğunu söylüyorlar
 배터리가 꺼지기 일보 직전이야=Pilim bitmek üzere
+
+# --- 대화 1579: 메신저 자주 쓰는 말 1459 (~고도 남아) (2026-12-06) ---
+그 사람이라면 그러고도 남지=Bu tam da onların yapacağı türden bir şey
+이 정도면 둘이 먹고도 남아=Bu iki kişi için fazlasıyla yeterli
+시간은 하고도 남아=Gereğinden fazla zaman var
+너라면 하고도 남을 거야=Kolayca yapabilirsin
+그 돈이면 사고도 남아=Bu para onu satın almak için fazlasıyla yeterli

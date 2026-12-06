@@ -61408,3 +61408,10 @@ PC방 가자=Ayo main game di warnet
 울기 일보 직전이었어=Saya hampir menangis
 회사가 망하기 일보 직전이래=Mereka mengatakan perusahaannya berada di ambang kebangkrutan
 배터리가 꺼지기 일보 직전이야=Baterai saya hampir habis
+
+# --- 대화 1579: 메신저 자주 쓰는 말 1459 (~고도 남아) (2026-12-06) ---
+그 사람이라면 그러고도 남지=Hal seperti itulah yang akan mereka lakukan
+이 정도면 둘이 먹고도 남아=Ini lebih dari cukup untuk dua orang
+시간은 하고도 남아=Ada lebih dari cukup waktu
+너라면 하고도 남을 거야=Anda dapat dengan mudah melakukannya
+그 돈이면 사고도 남아=Uang itu lebih dari cukup untuk membelinya

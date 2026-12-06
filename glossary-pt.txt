@@ -45936,3 +45936,10 @@ PC방 가자=Vamos jogar no cibercafé
 울기 일보 직전이었어=Eu estava à beira das lágrimas
 회사가 망하기 일보 직전이래=Dizem que a empresa está prestes a falir
 배터리가 꺼지기 일보 직전이야=Minha bateria está prestes a acabar
+
+# --- 대화 1579: 메신저 자주 쓰는 말 1459 (~고도 남아) (2026-12-06) ---
+그 사람이라면 그러고도 남지=Esse é exatamente o tipo de coisa que eles fariam
+이 정도면 둘이 먹고도 남아=Isso é mais que suficiente para duas pessoas
+시간은 하고도 남아=Há tempo mais que suficiente
+너라면 하고도 남을 거야=Você pode fazer isso facilmente
+그 돈이면 사고도 남아=Esse dinheiro é mais que suficiente para comprá-lo
