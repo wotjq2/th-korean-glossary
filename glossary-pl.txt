@@ -48180,3 +48180,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 숨소리까지 다 녹음돼요=Rejestrowany jest nawet twój oddech
 이번엔 할아버지 목소리로 해 볼게요=Tym razem spróbuję tego głosem starca
 녹음 끝났습니다, 완벽해요=Nagranie gotowe, było idealnie
+
+# --- 대화 1813: 메신저 자주 쓰는 말 1693 (영화 대사 — 대본 리딩) (2026-12-06) ---
+다음 주까지 대사 다 외워 와=Zapamiętaj wszystkie swoje kwestie do przyszłego tygodnia
+이 대사 조금 바꿔도 될까요=Czy mogę trochę zmienić tę linię?
+이 인물은 왜 이런 선택을 하죠=Dlaczego ta postać dokonuje takiego wyboru?
+대본이 너무 좋아서 울었어요=Scenariusz był tak dobry, że płakałem
+처음부터 한 번 맞춰 볼까요=Czy powinniśmy przejść przez to raz od początku?

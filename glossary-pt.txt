@@ -47460,3 +47460,10 @@ PC방 가자=Vamos jogar no cibercafé
 숨소리까지 다 녹음돼요=Até sua respiração fica gravada
 이번엔 할아버지 목소리로 해 볼게요=Dessa vez vou tentar na voz de um velho
 녹음 끝났습니다, 완벽해요=A gravação está feita, ficou perfeita
+
+# --- 대화 1813: 메신저 자주 쓰는 말 1693 (영화 대사 — 대본 리딩) (2026-12-06) ---
+다음 주까지 대사 다 외워 와=Memorize todas as suas falas até a próxima semana
+이 대사 조금 바꿔도 될까요=Posso mudar um pouco essa linha?
+이 인물은 왜 이런 선택을 하죠=Por que esse personagem faz essa escolha?
+대본이 너무 좋아서 울었어요=O roteiro era tão bom que eu chorei
+처음부터 한 번 맞춰 볼까요=Vamos repassar isso uma vez desde o início?

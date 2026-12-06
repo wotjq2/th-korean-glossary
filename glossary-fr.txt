@@ -72782,3 +72782,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 숨소리까지 다 녹음돼요=Même votre respiration est enregistrée
 이번엔 할아버지 목소리로 해 볼게요=Cette fois, je vais l'essayer avec la voix d'un vieil homme
 녹음 끝났습니다, 완벽해요=L'enregistrement est terminé, c'était parfait
+
+# --- 대화 1813: 메신저 자주 쓰는 말 1693 (영화 대사 — 대본 리딩) (2026-12-06) ---
+다음 주까지 대사 다 외워 와=Mémorisez toutes vos lignes d’ici la semaine prochaine
+이 대사 조금 바꿔도 될까요=Puis-je modifier un peu cette ligne ?
+이 인물은 왜 이런 선택을 하죠=Pourquoi ce personnage fait-il ce choix ?
+대본이 너무 좋아서 울었어요=Le scénario était tellement bon que j'en ai pleuré
+처음부터 한 번 맞춰 볼까요=Devons-nous le parcourir une fois depuis le début ?
