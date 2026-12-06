@@ -75222,3 +75222,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 긁으면 더 번지니까 참아=Si vous le grattez, il se propage davantage, alors essayez de ne pas le gratter.
 연고 바르고 차가운 수건 대=Mettez un peu de pommade et placez une serviette froide dessus
 목이 붓는 느낌이면 바로 병원 가야 해=Si votre gorge est enflée, vous devez immédiatement vous rendre à l'hôpital.
+
+# --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
+여기는 경사로가 없어서 못 들어가=Il n'y a pas de rampe ici, donc je ne peux pas entrer
+내가 뒤에서 밀어 줄게=Je vais te pousser par derrière
+엘리베이터가 고장이래=Ils disent que l'ascenseur est en panne
+문턱 하나가 나한테는 벽이야=Pour moi, même un petit pas devant une porte est comme un mur
+혼자 할 수 있으니까 괜찮아=Je peux le faire moi-même, donc ça va

@@ -81148,3 +81148,10 @@ PC방 가자=Let's go play games at the internet cafe
 긁으면 더 번지니까 참아=If you scratch it, it spreads more, so try not to scratch
 연고 바르고 차가운 수건 대=Put on some ointment and hold a cold towel against it
 목이 붓는 느낌이면 바로 병원 가야 해=If your throat feels swollen, you have to go to the hospital right away
+
+# --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
+여기는 경사로가 없어서 못 들어가=There is no ramp here, so I cannot get in
+내가 뒤에서 밀어 줄게=I will push you from behind
+엘리베이터가 고장이래=They say the elevator is broken
+문턱 하나가 나한테는 벽이야=For me, even one small step at a doorway is like a wall
+혼자 할 수 있으니까 괜찮아=I can do it by myself, so it is fine
