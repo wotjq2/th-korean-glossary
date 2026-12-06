@@ -50148,13 +50148,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 라벤더 향이라 잠이 잘 올 것 같아=Ma zapach lawendy, więc myślę, że pomoże mi zasnąć
 직접 만든 초를 선물하면 좋아하겠다=Będą zachwyceni, jeśli podaruję im świeczkę, którą sam zrobiłem
 
-# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
-비누 틀에 천천히 부어=Wlać powoli do pojemnika na mydło
-색소는 한 방울만 넣어도 진해=Już jedna kropla barwnika nadaje głęboki kolor
-한 달 숙성시켜야 쓸 수 있어=Zanim będzie można go użyć, należy pozostawić go na miesiąc
-장갑 끼고 해, 손에 닿으면 따가워=Noś rękawiczki, bo piecze, jeśli dotkniesz skóry
-쌀뜨물로 만든 비누라 피부에 좋대=Mówią, że to mydło jest zrobione z wody ryżowej, więc jest dobre dla skóry
-
 # --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
 가죽 지갑 직접 만들어 보고 싶어=Chcę sama spróbować zrobić skórzany portfel
 구멍 뚫는 망치질은 일정하게 해=Utrzymuj młotkowanie stabilnie podczas dziurkowania otworów szwów
@@ -50188,3 +50181,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 맨발로 블록 밟았어, 너무 아파=Nadepnęłam bosymi stopami na zabawkową cegłę, to strasznie boli!
 이거 다 만드는 데 사흘 걸렸어=Zbudowanie tego wszystkiego zajęło mi trzy dni
 동생이 내가 만든 성을 부숴 버렸어=Moje młodsze rodzeństwo zburzyło zamek, który zbudowałem
+
+# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
+비누 틀에 천천히 부어=Wlać powoli do pojemnika na mydło
+색소는 한 방울만 넣어도 진해=Już jedna kropla barwnika nadaje głęboki kolor
+한 달 숙성시켜야 쓸 수 있어=Zanim będzie można go użyć, należy pozostawić go na miesiąc
+장갑 끼고 해, 손에 닿으면 따가워=Noś rękawiczki, bo piecze, jeśli dotkniesz skóry
+쌀뜨물로 만든 비누라 피부에 좋대=Mówią, że to mydło jest zrobione z wody ryżowej, więc jest dobre dla skóry

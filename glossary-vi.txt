@@ -67798,13 +67798,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 라벤더 향이라 잠이 잘 올 것 같아=Nó có mùi thơm hoa oải hương nên tôi nghĩ nó sẽ giúp tôi ngủ ngon
 직접 만든 초를 선물하면 좋아하겠다=Họ sẽ thích nếu tôi tặng họ một cây nến tôi tự làm
 
-# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
-비누 틀에 천천히 부어=Đổ từ từ vào hộp đựng xà phòng
-색소는 한 방울만 넣어도 진해=Ngay cả một giọt màu cũng làm cho nó có màu đậm
-한 달 숙성시켜야 쓸 수 있어=Bạn phải để nó già đi một tháng trước khi có thể sử dụng nó
-장갑 끼고 해, 손에 닿으면 따가워=Đeo găng tay vào, nó sẽ rát nếu chạm vào da bạn
-쌀뜨물로 만든 비누라 피부에 좋대=Họ nói xà phòng này được làm bằng nước vo gạo nên rất tốt cho da
-
 # --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
 가죽 지갑 직접 만들어 보고 싶어=Tôi muốn thử tự mình làm một chiếc ví da
 구멍 뚫는 망치질은 일정하게 해=Giữ búa của bạn ổn định khi bạn đục lỗ khâu
@@ -67839,3 +67832,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 맨발로 블록 밟았어, 너무 아파=Mình chân trần giẫm phải cục gạch đồ chơi, đau quá!
 이거 다 만드는 데 사흘 걸렸어=Tôi mất ba ngày để xây dựng tất cả những thứ này
 동생이 내가 만든 성을 부숴 버렸어=Em gái tôi đã phá vỡ lâu đài tôi xây
+
+# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
+비누 틀에 천천히 부어=Đổ từ từ vào hộp đựng xà phòng
+색소는 한 방울만 넣어도 진해=Ngay cả một giọt màu cũng làm cho nó có màu đậm
+장갑 끼고 해, 손에 닿으면 따가워=Đeo găng tay vào, nó sẽ rát nếu chạm vào da bạn
+쌀뜨물로 만든 비누라 피부에 좋대=Họ nói xà phòng này được làm bằng nước vo gạo nên rất tốt cho da

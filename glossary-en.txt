@@ -80692,13 +80692,6 @@ PC방 가자=Let's go play games at the internet cafe
 라벤더 향이라 잠이 잘 올 것 같아=It is lavender scented, so I think it will help me sleep
 직접 만든 초를 선물하면 좋아하겠다=They will love it if I give them a candle I made myself
 
-# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
-비누 틀에 천천히 부어=Pour it slowly into the soap container
-색소는 한 방울만 넣어도 진해=Even one drop of coloring makes it deep in color
-한 달 숙성시켜야 쓸 수 있어=You have to let it age for a month before you can use it
-장갑 끼고 해, 손에 닿으면 따가워=Wear gloves, it stings if it touches your skin
-쌀뜨물로 만든 비누라 피부에 좋대=They say this soap is made with rice water, so it is good for the skin
-
 # --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
 가죽 지갑 직접 만들어 보고 싶어=I want to try making a leather wallet myself
 구멍 뚫는 망치질은 일정하게 해=Keep your hammering steady when you punch the stitching holes
@@ -80733,3 +80726,10 @@ PC방 가자=Let's go play games at the internet cafe
 맨발로 블록 밟았어, 너무 아파=I stepped on a toy brick in bare feet, it hurts so much!
 이거 다 만드는 데 사흘 걸렸어=It took me three days to build all of this
 동생이 내가 만든 성을 부숴 버렸어=My little sibling broke the castle I built
+
+# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
+비누 틀에 천천히 부어=Pour it slowly into the soap container
+색소는 한 방울만 넣어도 진해=Even one drop of coloring makes it deep in color
+한 달 숙성시켜야 쓸 수 있어=You have to let it age for a month before you can use it
+장갑 끼고 해, 손에 닿으면 따가워=Wear gloves, it stings if it touches your skin
+쌀뜨물로 만든 비누라 피부에 좋대=They say this soap is made with rice water, so it is good for the skin

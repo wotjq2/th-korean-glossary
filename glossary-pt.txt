@@ -49455,13 +49455,6 @@ PC방 가자=Vamos jogar no cibercafé
 라벤더 향이라 잠이 잘 올 것 같아=Tem cheiro de lavanda, então acho que vai me ajudar a dormir
 직접 만든 초를 선물하면 좋아하겠다=Eles vão adorar se eu lhes der uma vela que eu mesmo fiz
 
-# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
-비누 틀에 천천히 부어=Despeje lentamente no recipiente de sabão
-색소는 한 방울만 넣어도 진해=Mesmo uma gota de corante torna a cor profunda
-한 달 숙성시켜야 쓸 수 있어=Você tem que deixá-lo envelhecer por um mês antes de poder usá-lo
-장갑 끼고 해, 손에 닿으면 따가워=Use luvas, arde se tocar sua pele
-쌀뜨물로 만든 비누라 피부에 좋대=Dizem que esse sabonete é feito com água de arroz, então faz bem para a pele
-
 # --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
 가죽 지갑 직접 만들어 보고 싶어=Quero tentar fazer uma carteira de couro sozinho
 구멍 뚫는 망치질은 일정하게 해=Mantenha o martelo firme ao fazer os furos da costura
@@ -49496,3 +49489,10 @@ PC방 가자=Vamos jogar no cibercafé
 맨발로 블록 밟았어, 너무 아파=Pisei descalço em um tijolo de brinquedo, dói muito!
 이거 다 만드는 데 사흘 걸렸어=Levei três dias para construir tudo isso
 동생이 내가 만든 성을 부숴 버렸어=Meu irmãozinho quebrou o castelo que construí
+
+# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
+비누 틀에 천천히 부어=Despeje lentamente no recipiente de sabão
+색소는 한 방울만 넣어도 진해=Mesmo uma gota de corante torna a cor profunda
+한 달 숙성시켜야 쓸 수 있어=Você tem que deixá-lo envelhecer por um mês antes de poder usá-lo
+장갑 끼고 해, 손에 닿으면 따가워=Use luvas, arde se tocar sua pele
+쌀뜨물로 만든 비누라 피부에 좋대=Dizem que esse sabonete é feito com água de arroz, então faz bem para a pele

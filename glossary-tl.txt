@@ -33372,13 +33372,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 라벤더 향이라 잠이 잘 올 것 같아=Mabango ito ng lavender, kaya sa tingin ko ito ay makakatulong sa akin na makatulog
 직접 만든 초를 선물하면 좋아하겠다=Magugustuhan nila ito kung bibigyan ko sila ng kandila na ginawa ko mismo
 
-# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
-비누 틀에 천천히 부어=Ibuhos ito ng dahan-dahan sa lalagyan ng sabon
-색소는 한 방울만 넣어도 진해=Kahit isang patak ng pangkulay ay nagpapalalim ito ng kulay
-한 달 숙성시켜야 쓸 수 있어=Kailangan mong hayaan itong tumanda ng isang buwan bago mo ito magagamit
-장갑 끼고 해, 손에 닿으면 따가워=Magsuot ng guwantes, ito ay sumasakit kung ito ay dumampi sa iyong balat
-쌀뜨물로 만든 비누라 피부에 좋대=Ang sabon daw na ito ay gawa sa tubig ng bigas, kaya maganda ito sa balat
-
 # --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
 가죽 지갑 직접 만들어 보고 싶어=Gusto kong subukang gumawa ng leather wallet sa aking sarili
 구멍 뚫는 망치질은 일정하게 해=Panatilihing matatag ang iyong pagmamartilyo kapag sinuntok mo ang mga butas ng tahi
@@ -33413,3 +33406,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 맨발로 블록 밟았어, 너무 아파=Nakatapak ako ng laruang ladrilyo ng nakatapak, sobrang sakit!
 이거 다 만드는 데 사흘 걸렸어=Inabot ako ng tatlong araw para mabuo ang lahat ng ito
 동생이 내가 만든 성을 부숴 버렸어=Sinira ng maliit kong kapatid ang kastilyong itinayo ko
+
+# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
+비누 틀에 천천히 부어=Ibuhos ito ng dahan-dahan sa lalagyan ng sabon
+색소는 한 방울만 넣어도 진해=Kahit isang patak ng pangkulay ay nagpapalalim ito ng kulay
+장갑 끼고 해, 손에 닿으면 따가워=Magsuot ng guwantes, ito ay sumasakit kung ito ay dumampi sa iyong balat
+쌀뜨물로 만든 비누라 피부에 좋대=Ang sabon daw na ito ay gawa sa tubig ng bigas, kaya maganda ito sa balat

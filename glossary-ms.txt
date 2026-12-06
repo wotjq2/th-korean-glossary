@@ -37635,12 +37635,6 @@ PC방 가자=Jom main game kat internet cafe
 라벤더 향이라 잠이 잘 올 것 같아=Ia adalah wangi lavender, jadi saya fikir ia akan membantu saya tidur
 직접 만든 초를 선물하면 좋아하겠다=Mereka akan menyukainya jika saya memberi mereka lilin yang saya buat sendiri
 
-# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
-비누 틀에 천천히 부어=Tuangkan perlahan-lahan ke dalam bekas sabun
-한 달 숙성시켜야 쓸 수 있어=Anda perlu biarkan ia berumur selama sebulan sebelum anda boleh menggunakannya
-장갑 끼고 해, 손에 닿으면 따가워=Pakai sarung tangan, pedih kalau kena kulit
-쌀뜨물로 만든 비누라 피부에 좋대=Mereka kata sabun ini dibuat dengan air beras, jadi ia bagus untuk kulit
-
 # --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
 가죽 지갑 직접 만들어 보고 싶어=Saya ingin mencuba membuat dompet kulit sendiri
 바늘 두 개로 번갈아 꿰매=Jahit ke depan dan ke belakang dengan dua jarum
@@ -37674,3 +37668,8 @@ PC방 가자=Jom main game kat internet cafe
 맨발로 블록 밟았어, 너무 아파=Saya terpijak batu bata mainan dengan berkaki ayam, sakit sangat!
 이거 다 만드는 데 사흘 걸렸어=Saya mengambil masa tiga hari untuk membina semua ini
 동생이 내가 만든 성을 부숴 버렸어=Adik kecil saya telah memecahkan istana yang saya bina
+
+# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
+비누 틀에 천천히 부어=Tuangkan perlahan-lahan ke dalam bekas sabun
+장갑 끼고 해, 손에 닿으면 따가워=Pakai sarung tangan, pedih kalau kena kulit
+쌀뜨물로 만든 비누라 피부에 좋대=Mereka kata sabun ini dibuat dengan air beras, jadi ia bagus untuk kulit
