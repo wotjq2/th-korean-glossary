@@ -47080,3 +47080,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 타이어 펑크 났어, 잠깐 서=Ho una gomma a terra, fermati un secondo
 차 오니까 한 줄로 타=Sta arrivando un'auto, quindi viaggiate in fila indiana
 내리막에서 너무 속도 내지 마=Non andare troppo veloce in discesa
+
+# --- 대화 2045: 메신저 자주 쓰는 말 1925 (영화 대사 — 벚꽃 구경) (2026-12-07) ---
+꽃잎이 눈처럼 떨어진다=I petali cadono come neve
+사람이 너무 많아서 걷기도 힘들어=Ci sono così tante persone che è difficile persino camminare
+벚꽃 아래서 사진 찍어 줘=Fammi una foto sotto i fiori di ciliegio
+돗자리 펴고 도시락 먹자=Dovremmo stendere un tappetino e consumare il pranzo al sacco
+비 오면 다 질 텐데=Se piove, tutti i fiori cadranno

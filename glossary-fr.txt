@@ -74320,3 +74320,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 차 오니까 한 줄로 타=Une voiture arrive, alors roule en file indienne
 오늘 팔십 킬로 탔어=J'ai parcouru quatre-vingts kilomètres aujourd'hui
 내리막에서 너무 속도 내지 마=N'allez pas trop vite dans la descente
+
+# --- 대화 2045: 메신저 자주 쓰는 말 1925 (영화 대사 — 벚꽃 구경) (2026-12-07) ---
+꽃잎이 눈처럼 떨어진다=Les pétales tombent comme de la neige
+사람이 너무 많아서 걷기도 힘들어=Il y a tellement de monde qu'il est même difficile de marcher
+벚꽃 아래서 사진 찍어 줘=Prends une photo de moi sous les fleurs de cerisier
+돗자리 펴고 도시락 먹자=Nous devrions étendre une natte et manger notre panier-repas
+비 오면 다 질 텐데=S'il pleut, toutes les fleurs tomberont

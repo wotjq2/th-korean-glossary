@@ -37196,3 +37196,10 @@ PC방 가자=Jom main game kat internet cafe
 차 오니까 한 줄로 타=Sebuah kereta akan datang, jadi naik dalam satu fail
 오늘 팔십 킬로 탔어=Saya menunggang lapan puluh kilometer hari ini
 내리막에서 너무 속도 내지 마=Jangan terlalu laju di menuruni bukit
+
+# --- 대화 2045: 메신저 자주 쓰는 말 1925 (영화 대사 — 벚꽃 구경) (2026-12-07) ---
+꽃잎이 눈처럼 떨어진다=Kelopaknya jatuh seperti salji
+사람이 너무 많아서 걷기도 힘들어=Terdapat begitu ramai orang sehingga sukar untuk berjalan
+벚꽃 아래서 사진 찍어 줘=Ambil gambar saya di bawah bunga sakura
+돗자리 펴고 도시락 먹자=Kita harus menghamparkan tikar dan makan tengah hari yang dibungkus
+비 오면 다 질 텐데=Jika hujan, semua bunga akan gugur
