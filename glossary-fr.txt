@@ -74575,3 +74575,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 여기서 어떻게 접는지 모르겠어=Je ne sais pas comment le plier à partir d'ici
 누구 종이비행기가 제일 멀리 나는지 해 보자=Nous devrions voir quel avion en papier vole le plus loin
 접는 선을 손톱으로 꾹 눌러=Passez fermement votre ongle le long du pli
+
+# --- 대화 2082: 메신저 자주 쓰는 말 1962 (영화 대사 — 히치하이크) (2026-12-07) ---
+엄지손가락 들고 차 세워 보자=Nous devrions lever le pouce et essayer d'arrêter une voiture
+한 시간째 아무도 안 세워 줘=Personne ne s'est arrêté pour nous depuis une heure
+다음 마을까지만 태워 주실 수 있어요=Pourriez-vous nous emmener jusqu'à la prochaine ville ?
+트럭 아저씨가 태워 주셨어=Un chauffeur de camion nous a emmenés
+모르는 사람 차는 조심해서 타=Soyez prudent lorsque vous montez dans une voiture avec quelqu'un que vous ne connaissez pas

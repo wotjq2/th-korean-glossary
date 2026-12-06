@@ -49261,3 +49261,10 @@ PC방 가자=Vamos jogar no cibercafé
 여기서 어떻게 접는지 모르겠어=Eu não sei como dobrar daqui
 누구 종이비행기가 제일 멀리 나는지 해 보자=Deveríamos ver qual avião de papel voa mais longe
 접는 선을 손톱으로 꾹 눌러=Passe a unha firmemente ao longo da dobra
+
+# --- 대화 2082: 메신저 자주 쓰는 말 1962 (영화 대사 — 히치하이크) (2026-12-07) ---
+엄지손가락 들고 차 세워 보자=Devíamos levantar os polegares e tentar parar um carro.
+한 시간째 아무도 안 세워 줘=Ninguém parou para nós em uma hora
+다음 마을까지만 태워 주실 수 있어요=Você poderia nos dar uma carona até a próxima cidade?
+트럭 아저씨가 태워 주셨어=Um caminhoneiro nos deu carona
+모르는 사람 차는 조심해서 타=Tenha cuidado ao entrar em um carro com alguém que você não conhece

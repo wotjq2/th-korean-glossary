@@ -49957,3 +49957,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 여기서 어떻게 접는지 모르겠어=Nie wiem jak to tutaj złożyć
 누구 종이비행기가 제일 멀리 나는지 해 보자=Powinniśmy zobaczyć, czyj papierowy samolot leci najdalej
 접는 선을 손톱으로 꾹 눌러=Mocno przesuń paznokciem po fałdzie
+
+# --- 대화 2082: 메신저 자주 쓰는 말 1962 (영화 대사 — 히치하이크) (2026-12-07) ---
+엄지손가락 들고 차 세워 보자=Powinniśmy podnieść kciuki i spróbować zatrzymać samochód
+한 시간째 아무도 안 세워 줘=Od godziny nikt się dla nas nie zatrzymał
+다음 마을까지만 태워 주실 수 있어요=Czy mógłby nas pan podwieźć do następnego miasta?
+트럭 아저씨가 태워 주셨어=Podwiózł nas kierowca ciężarówki
+모르는 사람 차는 조심해서 타=Zachowaj ostrożność, wsiadając do samochodu z osobą, której nie znasz
