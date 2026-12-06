@@ -45918,3 +45918,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 # --- 대화 1467: 메신저 자주 쓰는 말 1347 (맥주·소주) (2026-12-06) ---
 시원한 맥주 한잔하자=Napijmy się zimnego piwa
 소주 한 병 더 주세요=Proszę jeszcze jedną butelkę soju
+
+# --- 대화 1468: 메신저 자주 쓰는 말 1348 (칵테일 바) (2026-12-06) ---
+칵테일 추천해 주세요=Proszę o polecenie mi koktajlu
+도수 낮은 걸로 주세요=Poproszę coś z mniejszą zawartością alkoholu
+너무 독해=To jest zbyt mocne
+달달한 거 좋아해요=Lubię słodkie napoje
+무알코올도 있어요=Czy Wy też pijecie napoje bezalkoholowe?

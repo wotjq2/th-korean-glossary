@@ -29151,3 +29151,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 # --- 대화 1467: 메신저 자주 쓰는 말 1347 (맥주·소주) (2026-12-06) ---
 시원한 맥주 한잔하자=Uminom tayo ng malamig na beer
 소주 한 병 더 주세요=Isang bote pa ng soju, pakiusap
+
+# --- 대화 1468: 메신저 자주 쓰는 말 1348 (칵테일 바) (2026-12-06) ---
+칵테일 추천해 주세요=Mangyaring magrekomenda ng cocktail para sa akin
+너무 독해=Ito ay masyadong malakas
+달달한 거 좋아해요=Gusto ko ng matatamis na inumin
+무알코올도 있어요=Mayroon ka bang non-alcoholic drinks?

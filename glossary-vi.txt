@@ -63574,3 +63574,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 # --- 대화 1467: 메신저 자주 쓰는 말 1347 (맥주·소주) (2026-12-06) ---
 시원한 맥주 한잔하자=Hãy uống bia lạnh
 소주 한 병 더 주세요=Làm ơn cho thêm một chai soju nữa
+
+# --- 대화 1468: 메신저 자주 쓰는 말 1348 (칵테일 바) (2026-12-06) ---
+칵테일 추천해 주세요=Vui lòng giới thiệu cho tôi một ly cocktail
+도수 낮은 걸로 주세요=Làm ơn gọi thứ gì đó ít cồn hơn
+너무 독해=Nó quá mạnh
+달달한 거 좋아해요=Tôi thích đồ uống ngọt
+무알코올도 있어요=Bạn cũng có đồ uống không cồn à?
