@@ -71094,3 +71094,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 한다 한다 하면서 안 해=Sigues diciendo que lo harás pero nunca lo haces.
 다이어트한다 한다 하면서 또 먹어=Sigues diciendo que estás a dieta pero sigues comiendo.
 청소한다 한다 하면서 일주일 지났어=Seguí diciendo que limpiaría y pasó una semana.
+
+# --- 대화 1547: 메신저 자주 쓰는 말 1427 (~어도 ~어도) (2026-12-06) ---
+먹어도 먹어도 배고파=Por mucho que como, sigo teniendo hambre
+자도 자도 졸려=Por mucho que duerma, sigo teniendo sueño
+일이 해도 해도 끝이 없어=Por mucho que haga el trabajo nunca termina
+봐도 봐도 귀여워=No importa cuantas veces lo mire, sigue siendo tan lindo.
+들어도 들어도 좋은 노래야=es una cancion de la que nunca me canso
+치워도 치워도 또 어질러져=Por mucho que ordeno, vuelve a ensuciarse

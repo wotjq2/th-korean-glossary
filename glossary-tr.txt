@@ -40369,3 +40369,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 한다 한다 하면서 안 해=Sürekli yapacağını söylüyorsun ama asla yapmıyorsun
 다이어트한다 한다 하면서 또 먹어=Diyette olduğunu söyleyip duruyorsun ama yemeye devam ediyorsun
 청소한다 한다 하면서 일주일 지났어=Temizleyeceğimi söyleyip duruyordum ve bir hafta geçti
+
+# --- 대화 1547: 메신저 자주 쓰는 말 1427 (~어도 ~어도) (2026-12-06) ---
+먹어도 먹어도 배고파=Ne kadar yersem yiyeyim hala açım
+자도 자도 졸려=Ne kadar uyursam uyuyayım hala uykum var
+일이 해도 해도 끝이 없어=Ne kadar yaparsam yapayım iş hiç bitmiyor
+봐도 봐도 귀여워=Ne kadar sık bakarsam bakayım yine de çok tatlı
+들어도 들어도 좋은 노래야=Hiç bıkmadığım bir şarkıdır
+치워도 치워도 또 어질러져=Ne kadar toparlasam da yine ortalık karışıyor

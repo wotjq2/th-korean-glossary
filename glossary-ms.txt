@@ -33953,3 +33953,11 @@ PC방 가자=Jom main game kat internet cafe
 한다 한다 하면서 안 해=Anda terus berkata anda akan melakukannya tetapi anda tidak pernah melakukannya
 다이어트한다 한다 하면서 또 먹어=Anda terus mengatakan anda sedang berdiet tetapi anda tetap makan
 청소한다 한다 하면서 일주일 지났어=Saya terus berkata saya akan membersihkan, dan seminggu berlalu
+
+# --- 대화 1547: 메신저 자주 쓰는 말 1427 (~어도 ~어도) (2026-12-06) ---
+먹어도 먹어도 배고파=Tidak kira berapa banyak saya makan, saya tetap lapar
+자도 자도 졸려=Tidak kira berapa lama saya tidur, saya masih mengantuk
+일이 해도 해도 끝이 없어=Tidak kira berapa banyak yang saya lakukan, kerja itu tidak pernah berakhir
+봐도 봐도 귀여워=Tidak kira berapa kerap saya melihat, ia tetap sangat comel
+들어도 들어도 좋은 노래야=Ia adalah lagu yang saya tidak pernah jemu
+치워도 치워도 또 어질러져=Tak pasal-pasal aku kemas, jadi bersepah lagi

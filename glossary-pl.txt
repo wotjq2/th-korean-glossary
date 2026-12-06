@@ -46450,3 +46450,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 한다 한다 하면서 안 해=Ciągle mówisz, że to zrobisz, ale nigdy tego nie robisz
 다이어트한다 한다 하면서 또 먹어=Powtarzasz, że jesteś na diecie, a mimo to jesz dalej
 청소한다 한다 하면서 일주일 지났어=Powtarzałam, że posprzątam i minął tydzień
+
+# --- 대화 1547: 메신저 자주 쓰는 말 1427 (~어도 ~어도) (2026-12-06) ---
+먹어도 먹어도 배고파=Nieważne ile zjem, i tak jestem głodny
+자도 자도 졸려=Nieważne, ile śpię, i tak jestem śpiący
+일이 해도 해도 끝이 없어=Nieważne, ile robię, praca nigdy się nie kończy
+봐도 봐도 귀여워=Nieważne, jak często na to patrzę, nadal jest taki słodki
+들어도 들어도 좋은 노래야=To piosenka, która nigdy mi się nie znudzi
+치워도 치워도 또 어질러져=Nieważne, jak bardzo sprzątam, znowu robi się bałagan
