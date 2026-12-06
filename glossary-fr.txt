@@ -73303,3 +73303,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 여기서 보니까 경치 끝내준다=La vue d'ici est incroyable
 정상에서 먹는 김밥이 최고야=Le gimbap mangé au sommet de la montagne est le meilleur
 내려갈 때 더 조심해야 해=Tu dois être plus prudent en descendant
+
+# --- 대화 1893: 메신저 자주 쓰는 말 1773 (영화 대사 — 소나기 우산) (2026-12-06) ---
+갑자기 소나기가 쏟아지네=Une averse soudaine tombe
+우산 같이 쓸래=Veux-tu partager mon parapluie ?
+비 그칠 때까지 여기서 기다리자=Nous devrions attendre ici jusqu'à ce que la pluie s'arrête
+다 젖었어=je suis trempé
+어깨 다 젖잖아, 이쪽으로 와=Ton épaule est mouillée, viens par ici
