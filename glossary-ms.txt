@@ -38211,13 +38211,6 @@ PC방 가자=Jom main game kat internet cafe
 무서워서 다시 못 자겠어=Saya terlalu takut untuk tidur semula
 오늘만 엄마 옆에서 자도 돼=Bolehkah saya tidur di sebelah anda hanya untuk malam ini, Ibu?
 
-# --- 대화 2197: 메신저 자주 쓰는 말 2077 (영화 대사 — 이비인후과) (2026-12-07) ---
-코가 꽉 막혀서 숨을 못 쉬겠어요=Hidung saya tersumbat sepenuhnya, dan saya tidak boleh bernafas
-입 벌리고 아 해 보세요=Buka mulut dan katakan ah
-귀에 물이 들어가서 먹먹해요=Air masuk ke dalam telinga saya, dan ia terasa tersumbat
-콧물 빼고 약 넣어 드릴게요=Saya akan hisap hidung awak dahulu dan kemudian semburkan ubat
-목이 부어서 침 삼키기도 힘들어요=Tekak saya bengkak, jadi sakit walaupun untuk ditelan
-
 # --- 대화 2198: 메신저 자주 쓰는 말 2078 (영화 대사 — 성형외과 상담) (2026-12-07) ---
 쌍꺼풀 수술 상담 받으러 왔어요=Saya datang untuk konsultasi tentang pembedahan kelopak mata berganda
 티 안 나게 자연스럽게 해 주세요=Tolong jadikan ia kelihatan semula jadi supaya tiada siapa yang tahu
@@ -38238,3 +38231,10 @@ PC방 가자=Jom main game kat internet cafe
 이리 와, 엄마한테 걸어와 봐=Mari sini, cuba berjalan ke arah Mommy
 넘어져도 울지 않고 다시 일어나네=Bayi itu jatuh tetapi bangun semula tanpa menangis
 이제 집 안 물건 다 치워야겠다=Sekarang kita perlu mengalihkan segala-galanya di dalam rumah daripada jangkauan bayi
+
+# --- 대화 2197: 메신저 자주 쓰는 말 2077 (영화 대사 — 이비인후과) (2026-12-07) ---
+코가 꽉 막혀서 숨을 못 쉬겠어요=Hidung saya tersumbat sepenuhnya, dan saya tidak boleh bernafas
+입 벌리고 아 해 보세요=Buka mulut dan katakan ah
+귀에 물이 들어가서 먹먹해요=Air masuk ke dalam telinga saya, dan ia terasa tersumbat
+콧물 빼고 약 넣어 드릴게요=Saya akan hisap hidung awak dahulu dan kemudian semburkan ubat
+목이 부어서 침 삼키기도 힘들어요=Tekak saya bengkak, jadi sakit walaupun untuk ditelan

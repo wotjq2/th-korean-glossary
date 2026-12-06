@@ -52005,13 +52005,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 무서워서 다시 못 자겠어=Ich habe zu viel Angst, um wieder einzuschlafen
 오늘만 엄마 옆에서 자도 돼=Kann ich nur heute Nacht neben dir schlafen, Mama?
 
-# --- 대화 2197: 메신저 자주 쓰는 말 2077 (영화 대사 — 이비인후과) (2026-12-07) ---
-코가 꽉 막혀서 숨을 못 쉬겠어요=Meine Nase ist völlig verstopft und ich kann nicht atmen
-입 벌리고 아 해 보세요=Öffne deinen Mund und sag „Ah.“
-귀에 물이 들어가서 먹먹해요=Wasser ist in mein Ohr gelangt und es fühlt sich verstopft an
-콧물 빼고 약 넣어 드릴게요=Ich werde zuerst Ihre Nase absaugen und dann das Medikament einsprühen
-목이 부어서 침 삼키기도 힘들어요=Mein Hals ist geschwollen, so dass es schon beim Schlucken weh tut
-
 # --- 대화 2198: 메신저 자주 쓰는 말 2078 (영화 대사 — 성형외과 상담) (2026-12-07) ---
 쌍꺼풀 수술 상담 받으러 왔어요=Ich kam zu einer Beratung zur Doppellidoperation
 티 안 나게 자연스럽게 해 주세요=Bitte sorgen Sie dafür, dass es natürlich aussieht, damit es niemand erkennen kann
@@ -52032,3 +52025,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 이리 와, 엄마한테 걸어와 봐=Komm her und versuch, zu Mami zu gehen
 넘어져도 울지 않고 다시 일어나네=Das Baby fällt, steht aber sofort wieder auf, ohne zu weinen
 이제 집 안 물건 다 치워야겠다=Jetzt müssen wir alles im Haus außer Reichweite des Babys bringen
+
+# --- 대화 2197: 메신저 자주 쓰는 말 2077 (영화 대사 — 이비인후과) (2026-12-07) ---
+코가 꽉 막혀서 숨을 못 쉬겠어요=Meine Nase ist völlig verstopft und ich kann nicht atmen
+입 벌리고 아 해 보세요=Öffne deinen Mund und sag „Ah.“
+귀에 물이 들어가서 먹먹해요=Wasser ist in mein Ohr gelangt und es fühlt sich verstopft an
+콧물 빼고 약 넣어 드릴게요=Ich werde zuerst Ihre Nase absaugen und dann das Medikament einsprühen
+목이 부어서 침 삼키기도 힘들어요=Mein Hals ist geschwollen, so dass es schon beim Schlucken weh tut

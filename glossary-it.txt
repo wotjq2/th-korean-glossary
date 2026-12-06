@@ -48116,13 +48116,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 무서워서 다시 못 자겠어=Ho troppa paura per tornare a dormire
 오늘만 엄마 옆에서 자도 돼=Posso dormire accanto a te solo per stanotte, mamma?
 
-# --- 대화 2197: 메신저 자주 쓰는 말 2077 (영화 대사 — 이비인후과) (2026-12-07) ---
-코가 꽉 막혀서 숨을 못 쉬겠어요=Il mio naso è completamente bloccato e non riesco a respirare
-입 벌리고 아 해 보세요=Apri la bocca e dì ah
-귀에 물이 들어가서 먹먹해요=Mi è entrata dell'acqua nell'orecchio e sembra ostruito
-콧물 빼고 약 넣어 드릴게요=Prima ti aspirerò il naso e poi ti spruzzerò la medicina
-목이 부어서 침 삼키기도 힘들어요=Ho la gola gonfia, quindi mi fa male anche deglutire
-
 # --- 대화 2198: 메신저 자주 쓰는 말 2078 (영화 대사 — 성형외과 상담) (2026-12-07) ---
 쌍꺼풀 수술 상담 받으러 왔어요=Sono venuta per un consulto sulla chirurgia della doppia palpebra
 티 안 나게 자연스럽게 해 주세요=Per favore, fallo sembrare naturale, così nessuno potrà dirlo
@@ -48143,3 +48136,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이리 와, 엄마한테 걸어와 봐=Vieni qui, prova ad andare dalla mamma
 넘어져도 울지 않고 다시 일어나네=Il bambino cade ma si rialza senza piangere
 이제 집 안 물건 다 치워야겠다=Ora dovremo spostare tutto in casa fuori dalla portata del bambino
+
+# --- 대화 2197: 메신저 자주 쓰는 말 2077 (영화 대사 — 이비인후과) (2026-12-07) ---
+코가 꽉 막혀서 숨을 못 쉬겠어요=Il mio naso è completamente bloccato e non riesco a respirare
+입 벌리고 아 해 보세요=Apri la bocca e dì ah
+귀에 물이 들어가서 먹먹해요=Mi è entrata dell'acqua nell'orecchio e sembra ostruito
+콧물 빼고 약 넣어 드릴게요=Prima ti aspirerò il naso e poi ti spruzzerò la medicina
+목이 부어서 침 삼키기도 힘들어요=Ho la gola gonfia, quindi mi fa male anche deglutire
