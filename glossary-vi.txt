@@ -65445,3 +65445,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 무슨 옷을 입고 있었어요=Đứa trẻ đang mặc gì?
 24시간이 지나야 실종 신고가 되나요=Chúng ta có phải đợi 24 giờ để báo cáo một người mất tích không?
 동네에 전단지를 붙이자=Chúng ta nên dán tờ rơi tìm người mất tích xung quanh khu vực lân cận
+
+# --- 대화 1756: 메신저 자주 쓰는 말 1636 (영화 대사 — 요양원) (2026-12-06) ---
+엄마, 여기 계시면 더 편하실 거예요=Mẹ ơi, mẹ sẽ thoải mái hơn khi ở đây
+주말마다 꼭 올게요=Tôi chắc chắn sẽ đến vào mỗi cuối tuần
+나 그냥 집에 가고 싶다=Tôi chỉ muốn về nhà
+여기 밥은 입에 안 맞아=Đồ ăn ở đây không hợp khẩu vị của tôi
+자식들이 날 버렸어=Các con tôi đã bỏ rơi tôi

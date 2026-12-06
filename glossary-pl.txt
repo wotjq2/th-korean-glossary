@@ -47805,3 +47805,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 무슨 옷을 입고 있었어요=Co miało na sobie dziecko?
 24시간이 지나야 실종 신고가 되나요=Czy musimy czekać dwadzieścia cztery godziny, aby zgłosić zaginięcie osoby?
 동네에 전단지를 붙이자=Powinniśmy rozwiesić w okolicy ulotki o zaginionych osobach
+
+# --- 대화 1756: 메신저 자주 쓰는 말 1636 (영화 대사 — 요양원) (2026-12-06) ---
+엄마, 여기 계시면 더 편하실 거예요=Mamo, będzie ci wygodniej zostać tutaj
+주말마다 꼭 올게요=Na pewno przyjdę w każdy weekend
+나 그냥 집에 가고 싶다=Chcę tylko wrócić do domu
+여기 밥은 입에 안 맞아=Jedzenie tutaj nie trafia w mój gust
+자식들이 날 버렸어=Moje dzieci mnie opuściły

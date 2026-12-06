@@ -62555,3 +62555,10 @@ PC방 가자=Ayo main game di warnet
 무슨 옷을 입고 있었어요=Apa yang dikenakan anak itu?
 24시간이 지나야 실종 신고가 되나요=Apakah kita harus menunggu dua puluh empat jam untuk melaporkan orang hilang?
 동네에 전단지를 붙이자=Kita harus memasang brosur orang hilang di sekitar lingkungan
+
+# --- 대화 1756: 메신저 자주 쓰는 말 1636 (영화 대사 — 요양원) (2026-12-06) ---
+엄마, 여기 계시면 더 편하실 거예요=Bu, ibu akan lebih nyaman tinggal di sini
+주말마다 꼭 올게요=Saya pasti akan datang setiap akhir pekan
+나 그냥 집에 가고 싶다=Saya hanya ingin pulang
+여기 밥은 입에 안 맞아=Makanan di sini tidak sesuai dengan selera saya
+자식들이 날 버렸어=Anak-anak saya meninggalkan saya
