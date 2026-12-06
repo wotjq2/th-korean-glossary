@@ -44683,3 +44683,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 모르는 건 언제든 물어봐=Chiedimelo in qualsiasi momento se non sai qualcosa
 첫날부터 지각이야=In ritardo il tuo primo giorno?
 환영회는 오늘 저녁이에요=La festa di benvenuto è stasera
+
+# --- 대화 1677: 메신저 자주 쓰는 말 1557 (영화 대사 — 비밀 연애) (2026-12-06) ---
+회사 사람들한테는 비밀이야=È un segreto per le persone al lavoro
+들키면 어떡해=E se qualcuno lo scoprisse?
+아무도 없을 때 만나=Incontriamoci quando non c'è nessuno in giro
+우리 언제까지 숨어서 만나야 돼=Per quanto tempo dovremo continuare a incontrarci in segreto?
+이제 다 공개하자=Dovremmo dirlo a tutti adesso

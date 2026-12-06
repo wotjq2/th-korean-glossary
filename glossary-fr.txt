@@ -71928,3 +71928,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 모르는 건 언제든 물어봐=Demandez-moi à tout moment si vous ne savez pas quelque chose
 첫날부터 지각이야=En retard le premier jour ?
 환영회는 오늘 저녁이에요=La fête de bienvenue est ce soir
+
+# --- 대화 1677: 메신저 자주 쓰는 말 1557 (영화 대사 — 비밀 연애) (2026-12-06) ---
+회사 사람들한테는 비밀이야=C'est un secret pour les gens au travail
+들키면 어떡해=Et si quelqu'un le découvre ?
+아무도 없을 때 만나=Rencontre-moi quand il n'y a personne
+우리 언제까지 숨어서 만나야 돼=Combien de temps devons-nous nous réunir en secret ?
+이제 다 공개하자=Nous devrions le dire à tout le monde maintenant

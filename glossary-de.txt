@@ -48581,3 +48581,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 모르는 건 언제든 물어봐=Fragen Sie mich jederzeit, wenn Sie etwas nicht wissen
 첫날부터 지각이야=Zu spät am ersten Tag?
 환영회는 오늘 저녁이에요=Heute Abend findet die Willkommensparty statt
+
+# --- 대화 1677: 메신저 자주 쓰는 말 1557 (영화 대사 — 비밀 연애) (2026-12-06) ---
+회사 사람들한테는 비밀이야=Es ist ein Geheimnis vor den Leuten bei der Arbeit
+들키면 어떡해=Was ist, wenn jemand es herausfindet?
+아무도 없을 때 만나=Triff mich, wenn niemand da ist
+우리 언제까지 숨어서 만나야 돼=Wie lange müssen wir uns noch heimlich treffen?
+이제 다 공개하자=Wir sollten es jetzt allen erzählen
