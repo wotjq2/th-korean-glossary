@@ -50101,3 +50101,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 오늘은 파도가 너무 높아=Die Wellen sind heute zu hoch
 처음으로 파도를 탔어=Ich habe meine erste Welle erwischt!
 팔로 더 세게 저어=Paddeln Sie kräftiger mit Ihren Armen
+
+# --- 대화 1915: 메신저 자주 쓰는 말 1795 (영화 대사 — 놀이터) (2026-12-06) ---
+그네 좀 밀어 줘=Schieb mich auf die Schaukel
+미끄럼틀은 거꾸로 올라가면 안 돼=Klettern Sie nicht in der falschen Richtung auf die Rutsche
+차례대로 타야지=Man muss sich abwechseln
