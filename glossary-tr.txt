@@ -42430,3 +42430,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 방금 눈 감으셨어요=Sadece göz kırptın
 가족사진 찍으러 왔어요=Aile fotoğrafı çekmeye geldik
 증명사진은 내일 찾으러 오세요=Yarın kimlik fotoğraflarını almaya gel
+
+# --- 대화 1864: 메신저 자주 쓰는 말 1744 (영화 대사 — 전당포) (2026-12-06) ---
+이거 얼마 쳐줘요=Bunun için bana ne kadar vereceksin?
+할머니 반지인데 꼭 다시 찾으러 올게요=Bu büyükannemin yüzüğü, kesinlikle geri döneceğim
+기한 안에 안 찾아가면 처분합니다=Son teslim tarihine kadar geri almazsanız satacağız
+이건 가짜네요=Bu sahte
+이자는 한 달에 얼마예요=Aylık faiz ne kadar?
