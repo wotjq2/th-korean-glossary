@@ -75270,13 +75270,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 의식이 있어요, 제 말 들려요=Estás despierto, ¿puedes oírme?
 가장 가까운 응급실로 가요=Vamos a la sala de emergencias más cercana.
 
-# --- 대화 2182: 메신저 자주 쓰는 말 2062 (영화 대사 — 가계부) (2026-12-07) ---
-영수증은 버리지 말고 모아 둬=No tires los recibos, guárdalos todos
-이번 달도 적자야=Gastamos más de lo que ganamos nuevamente este mes
-커피값만 한 달에 십만 원이 넘어=Sólo el café cuesta más de cien mil wones al mes.
-가계부 쓰니까 돈이 어디로 새는지 보여=Desde que empecé a llevar un libro de presupuesto familiar, puedo ver a dónde va el dinero.
-다음 달부터는 외식 줄이자=A partir del mes que viene, deberíamos comer menos fuera de casa
-
 # --- 대화 2183: 메신저 자주 쓰는 말 2063 (영화 대사 — 화상 회의) (2026-12-07) ---
 화면이 자꾸 멈춰요=El video sigue parando
 제 화면 보이세요=¿Puedes ver mi pantalla?
@@ -75302,3 +75295,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 운동장 나무 밑에 묻어 두자=Deberíamos enterrarlo debajo del árbol en el campo de la escuela.
 십 년 뒤에 꼭 다 같이 열기로 약속해=Prometo que lo abriremos todos juntos en diez años.
 편지 읽다가 눈물 났어=Lloré mientras leía la carta.
+
+# --- 대화 2182: 메신저 자주 쓰는 말 2062 (영화 대사 — 가계부) (2026-12-07) ---
+영수증은 버리지 말고 모아 둬=No tires los recibos, guárdalos todos
+이번 달도 적자야=Gastamos más de lo que ganamos nuevamente este mes
+커피값만 한 달에 십만 원이 넘어=Sólo el café cuesta más de cien mil wones al mes.
+가계부 쓰니까 돈이 어디로 새는지 보여=Desde que empecé a llevar un libro de presupuesto familiar, puedo ver a dónde va el dinero.
+다음 달부터는 외식 줄이자=A partir del mes que viene, deberíamos comer menos fuera de casa

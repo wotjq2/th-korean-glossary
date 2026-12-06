@@ -50632,13 +50632,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 의식이 있어요, 제 말 들려요=Nie śpisz, słyszysz mnie?
 가장 가까운 응급실로 가요=Jedziemy do najbliższej izby przyjęć
 
-# --- 대화 2182: 메신저 자주 쓰는 말 2062 (영화 대사 — 가계부) (2026-12-07) ---
-영수증은 버리지 말고 모아 둬=Nie wyrzucaj paragonów, zachowaj je wszystkie
-이번 달도 적자야=W tym miesiącu ponownie wydaliśmy więcej, niż zarobiliśmy
-커피값만 한 달에 십만 원이 넘어=Sama kawa kosztuje ponad sto tysięcy wonów miesięcznie
-가계부 쓰니까 돈이 어디로 새는지 보여=Odkąd zaczęłam prowadzić księgę budżetu domowego, widzę, na co idą pieniądze
-다음 달부터는 외식 줄이자=Od przyszłego miesiąca powinniśmy jeść mniej poza domem
-
 # --- 대화 2183: 메신저 자주 쓰는 말 2063 (영화 대사 — 화상 회의) (2026-12-07) ---
 음소거 풀고 말씀하세요=Wyłącz wyciszenie, zanim zaczniesz mówić
 화면이 자꾸 멈춰요=Film ciągle się zatrzymuje
@@ -50665,3 +50658,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 운동장 나무 밑에 묻어 두자=Powinniśmy go zakopać pod drzewem na boisku szkolnym
 십 년 뒤에 꼭 다 같이 열기로 약속해=Obiecaj, że otworzymy go wszyscy razem za dziesięć lat
 편지 읽다가 눈물 났어=Czytając list, rozpłakałam się
+
+# --- 대화 2182: 메신저 자주 쓰는 말 2062 (영화 대사 — 가계부) (2026-12-07) ---
+영수증은 버리지 말고 모아 둬=Nie wyrzucaj paragonów, zachowaj je wszystkie
+이번 달도 적자야=W tym miesiącu ponownie wydaliśmy więcej, niż zarobiliśmy
+커피값만 한 달에 십만 원이 넘어=Sama kawa kosztuje ponad sto tysięcy wonów miesięcznie
+가계부 쓰니까 돈이 어디로 새는지 보여=Odkąd zaczęłam prowadzić księgę budżetu domowego, widzę, na co idą pieniądze
+다음 달부터는 외식 줄이자=Od przyszłego miesiąca powinniśmy jeść mniej poza domem
