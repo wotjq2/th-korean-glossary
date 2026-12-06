@@ -49402,3 +49402,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 너무 어지러워서 토할 것 같아=Mam takie zawroty głowy, że chyba zwymiotuję
 손잡이 버튼 누르면 총이 나가=Naciśnij przycisk na kontrolerze, aby wystrzelić z pistoletu
 밖에서 보면 너 진짜 웃기다=Z zewnątrz wyglądasz naprawdę zabawnie
+
+# --- 대화 2001: 메신저 자주 쓰는 말 1881 (영화 대사 — 공룡 박물관) (2026-12-07) ---
+이게 진짜 공룡 뼈예요=Czy to prawdziwa kość dinozaura?
+티라노사우루스는 고기만 먹었대=Mówią, że Tyranozaur jadł tylko mięso
+이 화석은 몇 년 된 거예요=Ile lat ma ta skamielina?
+공룡 모형이 움직였어=Model dinozaura się poruszył!
+커서 공룡 박사가 될 거야=Kiedy dorosnę, zostanę naukowcem zajmującym się dinozaurami
