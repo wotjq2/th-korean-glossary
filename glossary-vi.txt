@@ -67490,13 +67490,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 찬물에 넣으면 쇠가 단단해져=Nhúng nó vào nước lạnh thì kim loại sẽ cứng hơn
 불똥 튀니까 가까이 오지 마=Tia lửa đang bay, vì vậy đừng đến gần
 
-# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
-옆머리는 짧게, 윗머리는 조금만 잘라 주세요=Vui lòng cắt ngắn hai bên và cắt bớt một ít ở phần trên
-면도도 해 드릴까요=Tôi cạo râu cho anh nhé?
-구레나룻은 남겨 주세요=Xin hãy để lại tóc mai của tôi
-이 이발소는 아버지 따라 다니던 데야=Tôi đã đến tiệm cắt tóc này kể từ khi cha tôi thường đưa tôi đến
-뒷머리 거울로 보여 드릴게요=Hãy để tôi cho bạn thấy phía sau đầu của bạn trong gương
-
 # --- 대화 2066: 메신저 자주 쓰는 말 1946 (영화 대사 — 기와지붕) (2026-12-07) ---
 태풍에 기와가 몇 장 날아갔어=Bão thổi bay vài mái ngói
 지붕에 올라갈 때 사다리 꼭 잡아 줘=Giữ chắc thang khi tôi leo lên mái nhà
@@ -67543,3 +67536,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 사람들이 점점 모여들고 있어=Mọi người đang dần tụ tập xung quanh
 신청곡 받아요=Chúng tôi nhận yêu cầu bài hát!
 기타 케이스에 누가 만 원 넣고 갔어=Ai đó đã bỏ mười nghìn won vào hộp đựng đàn guitar
+
+# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
+옆머리는 짧게, 윗머리는 조금만 잘라 주세요=Vui lòng cắt ngắn hai bên và cắt bớt một ít ở phần trên
+면도도 해 드릴까요=Tôi cạo râu cho anh nhé?
+구레나룻은 남겨 주세요=Xin hãy để lại tóc mai của tôi
+이 이발소는 아버지 따라 다니던 데야=Tôi đã đến tiệm cắt tóc này kể từ khi cha tôi thường đưa tôi đến
+뒷머리 거울로 보여 드릴게요=Hãy để tôi cho bạn thấy phía sau đầu của bạn trong gương

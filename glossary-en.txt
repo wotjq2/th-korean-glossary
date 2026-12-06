@@ -80379,13 +80379,6 @@ PC방 가자=Let's go play games at the internet cafe
 찬물에 넣으면 쇠가 단단해져=If you plunge it into cold water, the metal becomes stronger
 불똥 튀니까 가까이 오지 마=Sparks are flying, so do not come close
 
-# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
-옆머리는 짧게, 윗머리는 조금만 잘라 주세요=Please cut the sides short and take just a little off the top
-면도도 해 드릴까요=Shall I give you a shave as well?
-구레나룻은 남겨 주세요=Please leave my sideburns
-이 이발소는 아버지 따라 다니던 데야=I have been coming to this barbershop since my father used to bring me
-뒷머리 거울로 보여 드릴게요=Let me show you the back of your head in the mirror
-
 # --- 대화 2066: 메신저 자주 쓰는 말 1946 (영화 대사 — 기와지붕) (2026-12-07) ---
 태풍에 기와가 몇 장 날아갔어=The typhoon blew away a few roof tiles
 지붕에 올라갈 때 사다리 꼭 잡아 줘=Hold the ladder steady while I climb up onto the roof
@@ -80434,3 +80427,10 @@ PC방 가자=Let's go play games at the internet cafe
 사람들이 점점 모여들고 있어=People are slowly gathering around
 신청곡 받아요=We take song requests!
 기타 케이스에 누가 만 원 넣고 갔어=Someone put ten thousand won into the guitar case
+
+# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
+옆머리는 짧게, 윗머리는 조금만 잘라 주세요=Please cut the sides short and take just a little off the top
+면도도 해 드릴까요=Shall I give you a shave as well?
+구레나룻은 남겨 주세요=Please leave my sideburns
+이 이발소는 아버지 따라 다니던 데야=I have been coming to this barbershop since my father used to bring me
+뒷머리 거울로 보여 드릴게요=Let me show you the back of your head in the mirror

@@ -74458,13 +74458,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 찬물에 넣으면 쇠가 단단해져=Si vous le plongez dans l'eau froide, le métal devient plus résistant
 불똥 튀니까 가까이 오지 마=Les étincelles volent, alors ne t'approche pas
 
-# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
-옆머리는 짧게, 윗머리는 조금만 잘라 주세요=Veuillez couper les côtés courts et en retirer juste un peu sur le dessus.
-면도도 해 드릴까요=Dois-je te raser aussi ?
-구레나룻은 남겨 주세요=S'il te plaît, laisse mes favoris
-이 이발소는 아버지 따라 다니던 데야=Je viens dans ce salon de coiffure depuis que mon père m'amenait
-뒷머리 거울로 보여 드릴게요=Laisse-moi te montrer l'arrière de ta tête dans le miroir
-
 # --- 대화 2066: 메신저 자주 쓰는 말 1946 (영화 대사 — 기와지붕) (2026-12-07) ---
 태풍에 기와가 몇 장 날아갔어=Le typhon a emporté quelques tuiles
 지붕에 올라갈 때 사다리 꼭 잡아 줘=Tenez l'échelle stable pendant que je monte sur le toit
@@ -74513,3 +74506,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 사람들이 점점 모여들고 있어=Les gens se rassemblent lentement
 신청곡 받아요=Nous acceptons les demandes de chansons !
 기타 케이스에 누가 만 원 넣고 갔어=Quelqu'un a mis dix mille won dans l'étui de la guitare
+
+# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
+옆머리는 짧게, 윗머리는 조금만 잘라 주세요=Veuillez couper les côtés courts et en retirer juste un peu sur le dessus.
+면도도 해 드릴까요=Dois-je te raser aussi ?
+구레나룻은 남겨 주세요=S'il te plaît, laisse mes favoris
+이 이발소는 아버지 따라 다니던 데야=Je viens dans ce salon de coiffure depuis que mon père m'amenait
+뒷머리 거울로 보여 드릴게요=Laisse-moi te montrer l'arrière de ta tête dans le miroir

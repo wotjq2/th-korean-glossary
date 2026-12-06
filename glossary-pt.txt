@@ -49144,13 +49144,6 @@ PC방 가자=Vamos jogar no cibercafé
 찬물에 넣으면 쇠가 단단해져=Se você mergulhar em água fria, o metal fica mais forte
 불똥 튀니까 가까이 오지 마=Faíscas estão voando, então não chegue perto
 
-# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
-옆머리는 짧게, 윗머리는 조금만 잘라 주세요=Por favor, corte as laterais curtas e retire um pouco do topo
-면도도 해 드릴까요=Devo fazer a barba também?
-구레나룻은 남겨 주세요=Por favor, deixe minhas costeletas
-이 이발소는 아버지 따라 다니던 데야=Venho a esta barbearia desde que meu pai me trazia
-뒷머리 거울로 보여 드릴게요=Deixe-me mostrar a parte de trás da sua cabeça no espelho
-
 # --- 대화 2066: 메신저 자주 쓰는 말 1946 (영화 대사 — 기와지붕) (2026-12-07) ---
 태풍에 기와가 몇 장 날아갔어=O tufão destruiu algumas telhas
 지붕에 올라갈 때 사다리 꼭 잡아 줘=Segure a escada firme enquanto eu subo no telhado
@@ -49199,3 +49192,9 @@ PC방 가자=Vamos jogar no cibercafé
 사람들이 점점 모여들고 있어=As pessoas estão lentamente se reunindo
 신청곡 받아요=Aceitamos pedidos de músicas!
 기타 케이스에 누가 만 원 넣고 갔어=Alguém colocou dez mil won no case da guitarra
+
+# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
+옆머리는 짧게, 윗머리는 조금만 잘라 주세요=Por favor, corte as laterais curtas e retire um pouco do topo
+구레나룻은 남겨 주세요=Por favor, deixe minhas costeletas
+이 이발소는 아버지 따라 다니던 데야=Venho a esta barbearia desde que meu pai me trazia
+뒷머리 거울로 보여 드릴게요=Deixe-me mostrar a parte de trás da sua cabeça no espelho

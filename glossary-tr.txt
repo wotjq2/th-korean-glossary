@@ -43765,12 +43765,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 찬물에 넣으면 쇠가 단단해져=Soğuk suya daldırırsanız metal güçlenir
 불똥 튀니까 가까이 오지 마=Kıvılcımlar uçuyor, bu yüzden yaklaşmayın
 
-# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
-면도도 해 드릴까요=Seni de tıraş edeyim mi?
-구레나룻은 남겨 주세요=Lütfen favorilerimi bırak
-이 이발소는 아버지 따라 다니던 데야=Babam beni getirdiğinden beri bu berbere geliyorum
-뒷머리 거울로 보여 드릴게요=Sana aynada kafanın arkasını göstereyim
-
 # --- 대화 2066: 메신저 자주 쓰는 말 1946 (영화 대사 — 기와지붕) (2026-12-07) ---
 태풍에 기와가 몇 장 날아갔어=Tayfun birkaç çatı kiremitini uçurdu
 지붕에 올라갈 때 사다리 꼭 잡아 줘=Ben çatıya tırmanırken merdiveni sabit tut
@@ -43819,3 +43813,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 사람들이 점점 모여들고 있어=İnsanlar yavaş yavaş toplanıyor
 신청곡 받아요=Şarkı isteklerini alıyoruz!
 기타 케이스에 누가 만 원 넣고 갔어=Birisi gitar kutusuna on bin won koydu
+
+# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
+면도도 해 드릴까요=Seni de tıraş edeyim mi?
+구레나룻은 남겨 주세요=Lütfen favorilerimi bırak
+이 이발소는 아버지 따라 다니던 데야=Babam beni getirdiğinden beri bu berbere geliyorum
+뒷머리 거울로 보여 드릴게요=Sana aynada kafanın arkasını göstereyim
