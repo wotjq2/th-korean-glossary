@@ -47484,3 +47484,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 안전한 계좌로 돈을 옮기셔야 합니다=Musisz przelać swoje pieniądze na bezpieczne konto
 그거 보이스피싱이야, 끊어=To oszustwo telefoniczne. Rozłącz się!
 절대 송금하지 마=Nie wysyłaj żadnych pieniędzy, bez względu na wszystko
+
+# --- 대화 1703: 메신저 자주 쓰는 말 1583 (영화 대사 — 무대 뒤) (2026-12-06) ---
+무대 5분 전입니다=Pięć minut do występu
+관객이 꽉 찼어=Publiczność jest pełna
+실수해도 괜찮아, 즐겨=Jeśli popełnisz błąd, nie ma nic złego w tym, po prostu ciesz się tym
+앙코르! 앙코르=Bis! Bis!

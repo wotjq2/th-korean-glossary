@@ -44846,3 +44846,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 안전한 계좌로 돈을 옮기셔야 합니다=Devi spostare i tuoi soldi su un conto sicuro
 그거 보이스피싱이야, 끊어=E' una truffa telefonica, riaggancia!
 절대 송금하지 마=Non inviare denaro, qualunque cosa accada
+
+# --- 대화 1703: 메신저 자주 쓰는 말 1583 (영화 대사 — 무대 뒤) (2026-12-06) ---
+무대 5분 전입니다=Cinque minuti allo spettacolo
+관객이 꽉 찼어=Il pubblico è gremito
+실수해도 괜찮아, 즐겨=Va bene se commetti un errore, divertiti e basta
+앙코르! 앙코르=Bis! Bis!

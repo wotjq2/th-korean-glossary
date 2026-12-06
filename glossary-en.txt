@@ -77961,3 +77961,9 @@ PC방 가자=Let's go play games at the internet cafe
 안전한 계좌로 돈을 옮기셔야 합니다=You must move your money to a safe account
 그거 보이스피싱이야, 끊어=That is a phone scam, hang up!
 절대 송금하지 마=Do not send any money, no matter what
+
+# --- 대화 1703: 메신저 자주 쓰는 말 1583 (영화 대사 — 무대 뒤) (2026-12-06) ---
+무대 5분 전입니다=Five minutes until showtime
+관객이 꽉 찼어=The audience is packed
+실수해도 괜찮아, 즐겨=It is okay if you make a mistake, just enjoy it
+앙코르! 앙코르=Encore! Encore!

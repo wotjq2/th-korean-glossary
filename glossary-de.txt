@@ -48744,3 +48744,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 안전한 계좌로 돈을 옮기셔야 합니다=Sie müssen Ihr Geld auf ein sicheres Konto überweisen
 그거 보이스피싱이야, 끊어=Das ist ein Telefonbetrug, legen Sie auf!
 절대 송금하지 마=Senden Sie kein Geld, egal was passiert
+
+# --- 대화 1703: 메신저 자주 쓰는 말 1583 (영화 대사 — 무대 뒤) (2026-12-06) ---
+무대 5분 전입니다=Noch fünf Minuten bis zur Vorstellung
+관객이 꽉 찼어=Das Publikum ist voll
+실수해도 괜찮아, 즐겨=Es ist in Ordnung, wenn du einen Fehler machst, genieße es einfach
+앙코르! 앙코르=Zugabe! Zugabe!

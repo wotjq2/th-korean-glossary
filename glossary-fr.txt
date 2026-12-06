@@ -72091,3 +72091,7 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 안전한 계좌로 돈을 옮기셔야 합니다=Vous devez transférer votre argent vers un compte sécurisé
 그거 보이스피싱이야, 끊어=C'est une arnaque téléphonique, raccrochez !
 절대 송금하지 마=N'envoyez pas d'argent, quoi qu'il arrive
+
+# --- 대화 1703: 메신저 자주 쓰는 말 1583 (영화 대사 — 무대 뒤) (2026-12-06) ---
+실수해도 괜찮아, 즐겨=Ce n'est pas grave si vous faites une erreur, profitez-en
+앙코르! 앙코르=Bis! Bis!

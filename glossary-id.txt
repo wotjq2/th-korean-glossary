@@ -62232,3 +62232,9 @@ PC방 가자=Ayo main game di warnet
 안전한 계좌로 돈을 옮기셔야 합니다=Anda harus memindahkan uang Anda ke rekening yang aman
 그거 보이스피싱이야, 끊어=Itu penipuan telepon, tutup telepon!
 절대 송금하지 마=Jangan mengirim uang apa pun, apa pun yang terjadi
+
+# --- 대화 1703: 메신저 자주 쓰는 말 1583 (영화 대사 — 무대 뒤) (2026-12-06) ---
+무대 5분 전입니다=Lima menit menuju waktu pertunjukan
+관객이 꽉 찼어=Penonton sudah penuh
+실수해도 괜찮아, 즐겨=Tidak apa-apa jika Anda melakukan kesalahan, nikmati saja
+앙코르! 앙코르=Sekali lagi! Sekali lagi!
