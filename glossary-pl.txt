@@ -46787,3 +46787,12 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 알리바이가 있어=Mam alibi
 증거가 없잖아=Nie masz dowodów
 변호사 불러 줘=Chcę prawnika
+
+# --- 대화 1597: 메신저 자주 쓰는 말 1477 (영화 대사 — 응급실) (2026-12-06) ---
+환자 의식이 없어요=Pacjent jest nieprzytomny
+당장 수술해야 해요=Musimy natychmiast przeprowadzić operację
+맥박이 잡혀요=Mam puls
+제세동기 준비해=Przygotuj defibrylator
+보호자분 어디 계세요=Gdzie jest rodzina pacjenta?
+최선을 다했지만 살리지 못했습니다=Zrobiliśmy wszystko, co mogliśmy, ale nie udało się ich uratować
+고비는 넘겼어요=Nie zagraża im już niebezpieczeństwo

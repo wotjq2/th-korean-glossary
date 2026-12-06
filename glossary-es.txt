@@ -71426,3 +71426,12 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 알리바이가 있어=tengo una coartada
 증거가 없잖아=no tienes pruebas
 변호사 불러 줘=quiero un abogado
+
+# --- 대화 1597: 메신저 자주 쓰는 말 1477 (영화 대사 — 응급실) (2026-12-06) ---
+환자 의식이 없어요=El paciente está inconsciente.
+당장 수술해야 해요=Necesitamos realizar una cirugía de inmediato.
+맥박이 잡혀요=tengo pulso
+제세동기 준비해=Prepara el desfibrilador
+보호자분 어디 계세요=¿Dónde está la familia del paciente?
+최선을 다했지만 살리지 못했습니다=Hicimos todo lo que pudimos, pero no pudimos salvarlos.
+고비는 넘겼어요=ya estan fuera de peligro

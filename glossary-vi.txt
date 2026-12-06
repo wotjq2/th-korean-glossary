@@ -64440,3 +64440,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 알리바이가 있어=Tôi có bằng chứng ngoại phạm
 증거가 없잖아=Bạn không có bằng chứng
 변호사 불러 줘=Tôi muốn một luật sư
+
+# --- 대화 1597: 메신저 자주 쓰는 말 1477 (영화 대사 — 응급실) (2026-12-06) ---
+환자 의식이 없어요=Bệnh nhân bất tỉnh
+당장 수술해야 해요=Chúng ta cần tiến hành phẫu thuật ngay
+맥박이 잡혀요=Tôi có mạch đập
+제세동기 준비해=Chuẩn bị sẵn máy khử rung tim
+보호자분 어디 계세요=Gia đình bệnh nhân ở đâu?
+최선을 다했지만 살리지 못했습니다=Chúng tôi đã làm mọi cách nhưng không thể cứu được họ
+고비는 넘겼어요=Bây giờ họ đã thoát khỏi nguy hiểm

@@ -40699,3 +40699,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 그날 밤 어디 있었어=O gece neredeydin?
 증거가 없잖아=Kanıtın yok
 변호사 불러 줘=Bir avukat istiyorum
+
+# --- 대화 1597: 메신저 자주 쓰는 말 1477 (영화 대사 — 응급실) (2026-12-06) ---
+환자 의식이 없어요=Hastanın bilinci kapalı
+맥박이 잡혀요=nabzım var
+제세동기 준비해=Defibrilatörü hazırlayın
+보호자분 어디 계세요=Hastanın ailesi nerede?
+최선을 다했지만 살리지 못했습니다=Elimizden geleni yaptık ama kurtaramadık
+고비는 넘겼어요=Artık tehlikeyi atlattılar

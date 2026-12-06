@@ -44146,3 +44146,12 @@ PC방 가자=Andiamo a giocare all'internet cafè
 알리바이가 있어=Ho un alibi
 증거가 없잖아=Non hai prove
 변호사 불러 줘=Voglio un avvocato
+
+# --- 대화 1597: 메신저 자주 쓰는 말 1477 (영화 대사 — 응급실) (2026-12-06) ---
+환자 의식이 없어요=Il paziente è incosciente
+당장 수술해야 해요=Dobbiamo eseguire subito un intervento chirurgico
+맥박이 잡혀요=Ho il polso
+제세동기 준비해=Prepara il defibrillatore
+보호자분 어디 계세요=Dov'è la famiglia del paziente?
+최선을 다했지만 살리지 못했습니다=Abbiamo fatto tutto il possibile, ma non siamo riusciti a salvarli
+고비는 넘겼어요=Adesso sono fuori pericolo
