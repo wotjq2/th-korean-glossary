@@ -71685,3 +71685,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 모든 게 제자리로 돌아왔어=Tout est de retour à sa place
 이제야 집에 온 것 같아=J'ai enfin l'impression d'être à la maison
 우리의 이야기는 계속된다=Notre histoire continue
+
+# --- 대화 1640: 메신저 자주 쓰는 말 1520 (영화 대사 — 궁중·왕실) (2026-12-06) ---
+폐하, 부르셨습니까=Votre Majesté, vous m'avez appelé ?
+명을 받들겠습니다=Comme tu commandes
+감히 왕을 능멸하다니=Comment oses-tu insulter le roi
+저자를 당장 끌어내라=Emmenez cet homme immédiatement

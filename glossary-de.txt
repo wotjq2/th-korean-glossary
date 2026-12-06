@@ -48338,3 +48338,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 모든 게 제자리로 돌아왔어=Alles ist wieder da, wo es hingehört
 이제야 집에 온 것 같아=Endlich fühle ich mich wie zu Hause
 우리의 이야기는 계속된다=Unsere Geschichte geht weiter
+
+# --- 대화 1640: 메신저 자주 쓰는 말 1520 (영화 대사 — 궁중·왕실) (2026-12-06) ---
+폐하, 부르셨습니까=Eure Majestät, Sie haben nach mir gerufen?
+명을 받들겠습니다=Wie Sie es befehlen
+여봐라, 게 아무도 없느냐=Wachen! Ist jemand da?
+저자를 당장 끌어내라=Bringen Sie diesen Mann sofort weg
+전하, 통촉하여 주시옵소서=Eure Hoheit, bitte überdenken Sie es noch einmal
