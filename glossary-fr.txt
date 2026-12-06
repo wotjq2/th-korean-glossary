@@ -74506,3 +74506,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 밤에는 수도꼭지 조금 틀어 놔=Laisser le robinet d'eau couler un peu la nuit
 롱패딩 없으면 밖에 못 나가=Vous ne pouvez pas sortir sans un long manteau matelassé
 귀가 떨어져 나갈 것 같아=J'ai l'impression que mes oreilles vont tomber
+
+# --- 대화 2072: 메신저 자주 쓰는 말 1952 (영화 대사 — 버스킹) (2026-12-07) ---
+여기서 버스킹 해도 돼요=Est-il acceptable de jouer de la musique dans la rue ici ?
+앰프 소리 좀 줄여, 민원 들어와=Baissez le volume de l'amplificateur, ou les gens se plaindront
+사람들이 점점 모여들고 있어=Les gens se rassemblent lentement
+신청곡 받아요=Nous acceptons les demandes de chansons !
+기타 케이스에 누가 만 원 넣고 갔어=Quelqu'un a mis dix mille won dans l'étui de la guitare
