@@ -73853,3 +73853,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 방학 내내 알바해서 모았어=J'ai travaillé à temps partiel pendant toutes les vacances pour économiser
 학자금 대출 받아야 할 것 같아=Je pense que je dois contracter un prêt étudiant
 분할 납부 되나요=Puis-je payer en plusieurs fois ?
+
+# --- 대화 1976: 메신저 자주 쓰는 말 1856 (영화 대사 — 하숙집) (2026-12-07) ---
+아주머니, 다녀오겠습니다=Je pars, à plus tard
+밥 먹고 가, 굶지 말고=Mangez avant de partir, ne sautez pas de repas
+하숙비는 매달 말일에 내면 돼=Vous pouvez payer le loyer à la fin de chaque mois
+반찬이 매일 바뀌어서 좋아=J'aime que les plats d'accompagnement changent tous les jours
+친구 데려와서 자면 안 돼=Vous n'êtes pas autorisé à inviter des amis à passer la nuit ici.
