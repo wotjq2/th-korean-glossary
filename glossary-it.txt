@@ -45527,3 +45527,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 질문은 세 개만 받겠습니다=Risponderò solo a tre domande
 당분간 활동을 중단하겠습니다=Interromperò tutte le mie attività per un po'
 법적 대응을 하겠습니다=Adotteremo azioni legali
+
+# --- 대화 1810: 메신저 자주 쓰는 말 1690 (영화 대사 — 촬영장) (2026-12-06) ---
+레디, 액션=Pronti, iniziate le riprese, azione!
+컷! 다시 갈게요=Taglio! Ferma la telecamera! Gireremo di nuovo quella scena
+오케이, 이번 거 좋았어요=Ok, quella ripresa era buona
+감정 좀 더 실어 주세요=Per favore, mettici più emozione
+오늘 촬영은 여기까지입니다, 수고하셨습니다=Per oggi concludiamo, grazie per il vostro duro lavoro

@@ -65805,3 +65805,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 질문은 세 개만 받겠습니다=Tôi sẽ chỉ trả lời ba câu hỏi
 당분간 활동을 중단하겠습니다=Tôi sẽ dừng mọi hoạt động của mình một thời gian
 법적 대응을 하겠습니다=Chúng tôi sẽ có hành động pháp lý
+
+# --- 대화 1810: 메신저 자주 쓰는 말 1690 (영화 대사 — 촬영장) (2026-12-06) ---
+레디, 액션=Sẵn sàng, bắt đầu quay phim, hành động!
+컷! 다시 갈게요=Cắt! Dừng máy ảnh! Chúng ta sẽ quay lại cảnh đó
+감정 좀 더 실어 주세요=Hãy đặt nhiều cảm xúc hơn vào đó
+오늘 촬영은 여기까지입니다, 수고하셨습니다=Hôm nay thế là xong rồi, cảm ơn bạn đã làm việc chăm chỉ

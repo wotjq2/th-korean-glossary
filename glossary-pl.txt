@@ -48160,3 +48160,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 질문은 세 개만 받겠습니다=Odpowiem tylko na trzy pytania
 당분간 활동을 중단하겠습니다=Na jakiś czas wstrzymam całą moją działalność
 법적 대응을 하겠습니다=Podejmiemy kroki prawne
+
+# --- 대화 1810: 메신저 자주 쓰는 말 1690 (영화 대사 — 촬영장) (2026-12-06) ---
+레디, 액션=Gotowi, zacznij filmować, akcja!
+컷! 다시 갈게요=Cięcie! Zatrzymaj kamerę! Nakręcimy tę scenę jeszcze raz
+감정 좀 더 실어 주세요=Proszę, włóż w to więcej emocji
+오늘 촬영은 여기까지입니다, 수고하셨습니다=To koniec na dzisiaj. Dziękuję za waszą ciężką pracę

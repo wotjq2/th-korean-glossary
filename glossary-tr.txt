@@ -42072,3 +42072,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 질문은 세 개만 받겠습니다=Sadece üç soru alacağım
 당분간 활동을 중단하겠습니다=Bir süreliğine tüm faaliyetlerimi durduracağım
 법적 대응을 하겠습니다=Yasal işlem başlatacağız
+
+# --- 대화 1810: 메신저 자주 쓰는 말 1690 (영화 대사 — 촬영장) (2026-12-06) ---
+레디, 액션=Hazır olun, çekime başlayın, aksiyon!
+컷! 다시 갈게요=Kesmek! Kamerayı durdurun! O sahneyi tekrar çekeceğiz
+오케이, 이번 거 좋았어요=Tamam bu çekim iyiydi
+감정 좀 더 실어 주세요=Lütfen içine daha fazla duygu katın
+오늘 촬영은 여기까지입니다, 수고하셨습니다=Bugünün kapanışı bu kadar, sıkı çalışmanız için teşekkürler
