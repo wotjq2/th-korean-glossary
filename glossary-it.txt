@@ -48233,3 +48233,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 차가 안 와도 신호는 지켜야지=Anche se non arrivano macchine, dovresti aspettare il segnale
 무단횡단하다가 경찰한테 걸렸어=Sono stato sorpreso dalla polizia mentre attraversavo illegalmente la strada
 애들이 보고 따라 해=I bambini lo vedono e copiano quello che fai
+
+# --- 대화 2213: 메신저 자주 쓰는 말 2093 (영화 대사 — 에스컬레이터) (2026-12-07) ---
+에스컬레이터에서는 손잡이를 잡아=Tenere il corrimano della scala mobile
+에스컬레이터에서 뛰면 위험해=È pericoloso correre sulla scala mobile
+신발 끈이 끼일 뻔했어=Mi sono quasi rimasto intrappolato il laccio delle scarpe
+반대 방향으로 잘못 탔어=Sono salito su quello che andava nella direzione sbagliata
+유모차는 엘리베이터 타세요=Si prega di prendere l'ascensore se si dispone di un passeggino

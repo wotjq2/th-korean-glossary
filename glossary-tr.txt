@@ -44771,3 +44771,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 차가 안 와도 신호는 지켜야지=Hiç araba gelmese bile sinyali beklemelisiniz
 무단횡단하다가 경찰한테 걸렸어=Yasadışı yollardan geçerken polise yakalandım
 애들이 보고 따라 해=Çocuklar bunu görür ve yaptıklarınızı kopyalar
+
+# --- 대화 2213: 메신저 자주 쓰는 말 2093 (영화 대사 — 에스컬레이터) (2026-12-07) ---
+에스컬레이터에서는 손잡이를 잡아=Yürüyen merdivendeki tırabzanı tutun
+에스컬레이터에서 뛰면 위험해=Yürüyen merdivende koşmak tehlikeli
+신발 끈이 끼일 뻔했어=Ayakkabı bağcığım neredeyse ona sıkışacaktı
+반대 방향으로 잘못 탔어=Yanlış yöne gidene bindim
+유모차는 엘리베이터 타세요=Bebek arabanız varsa lütfen asansöre binin

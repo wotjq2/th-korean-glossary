@@ -52117,3 +52117,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 차가 안 와도 신호는 지켜야지=Auch wenn keine Autos kommen, sollten Sie auf das Signal warten
 무단횡단하다가 경찰한테 걸렸어=Ich wurde von der Polizei beim illegalen Überqueren der Straße erwischt
 애들이 보고 따라 해=Kinder sehen es und kopieren, was Sie tun
+
+# --- 대화 2213: 메신저 자주 쓰는 말 2093 (영화 대사 — 에스컬레이터) (2026-12-07) ---
+에스컬레이터에서는 손잡이를 잡아=Halten Sie sich am Handlauf der Rolltreppe fest
+에스컬레이터에서 뛰면 위험해=Es ist gefährlich, auf der Rolltreppe zu laufen
+신발 끈이 끼일 뻔했어=Mein Schnürsenkel wäre fast darin hängengeblieben
+반대 방향으로 잘못 탔어=Ich bin in die falsche Richtung geraten
+유모차는 엘리베이터 타세요=Wenn Sie einen Kinderwagen haben, nehmen Sie bitte den Aufzug
