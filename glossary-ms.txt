@@ -33637,3 +33637,10 @@ PC방 가자=Jom main game kat internet cafe
 세탁기 쓰려면 줄 서야 돼=Anda perlu beratur untuk menggunakan mesin basuh
 방 배정 나왔어=Tugasan bilik asrama telah diumumkan
 기숙사 떨어졌어=Saya tidak masuk asrama
+
+# --- 대화 1498: 메신저 자주 쓰는 말 1378 (자취) (2026-12-06) ---
+자취 시작했어=Saya mula hidup sendiri
+혼자 사니까 편해=Hidup sendiri memang selesa
+혼자 있으면 외로워=Saya menjadi sunyi apabila saya bersendirian
+엄마가 반찬 보내 주셨어=Emak hantar lauk
+월세 내고 나면 돈이 없어=Selepas membayar sewa saya tidak mempunyai wang lagi

@@ -46134,3 +46134,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 세탁기 쓰려면 줄 서야 돼=Aby skorzystać z pralki trzeba odczekać w kolejce
 방 배정 나왔어=Ogłoszono przydział pokoi w akademiku
 기숙사 떨어졌어=Nie dostałem się do dormitorium
+
+# --- 대화 1498: 메신저 자주 쓰는 말 1378 (자취) (2026-12-06) ---
+자취 시작했어=Zacząłem żyć na własną rękę
+혼자 사니까 편해=Życie samotnie jest wygodne
+밥 해 먹기 귀찮아=Gotowanie dla siebie to taki kłopot
+혼자 있으면 외로워=Czuję się samotny, kiedy jestem sam
+엄마가 반찬 보내 주셨어=Mama przysłała mi kilka dodatków
+월세 내고 나면 돈이 없어=Po zapłaceniu czynszu nie mam już pieniędzy
