@@ -43380,3 +43380,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 다음 곡은 신청곡입니다=Sıradaki şarkı bir dinleyici isteğidir
 광고 듣고 오겠습니다=Reklamlardan sonra geri döneceğiz
 청취자분과 전화 연결해 볼게요=Telefondaki bir dinleyiciye bağlanacağız
+
+# --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
+삼십 초 안에 옷 갈아입어야 해=Otuz saniye içinde kıyafetlerinizi değiştirmelisiniz
+굽이 너무 높아서 넘어질 것 같아=Ayakkabılarımın topukluları o kadar yüksek ki düşecekmişim gibi hissediyorum
+다음 순서 준비하세요=Sıradaki kişi lütfen hazırlanın
+지퍼 좀 올려 줄래=Sırtımdaki fermuarı çeker misin?
