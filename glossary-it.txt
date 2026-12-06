@@ -47678,13 +47678,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 손주들이 다 모여서 축하해 드렸어=Tutti i nipoti si sono riuniti per congratularsi con loro
 오십 년을 같이 살아도 아직 설레신대=Dicono che anche dopo cinquant'anni insieme, i loro cuori battono ancora
 
-# --- 대화 2135: 메신저 자주 쓰는 말 2015 (영화 대사 — 귀촌) (2026-12-07) ---
-도시 생활 정리하고 시골로 이사 왔어=Ho lasciato la vita di città alle spalle e mi sono trasferita in campagna
-이웃들이 반찬을 자꾸 갖다주셔=I vicini continuano a portarmi i contorni
-밤에 별이 쏟아질 것 같아=Di notte sembra che le stelle stiano piovendo a dirotto
-편의점까지 차로 이십 분 걸려=Ci vogliono venti minuti in macchina per raggiungere il minimarket più vicino
-마당에서 키운 상추로 쌈 싸 먹자=Dovremmo avvolgere il cibo nella lattuga che abbiamo coltivato in giardino
-
 # --- 대화 2136: 메신저 자주 쓰는 말 2016 (영화 대사 — 염소 키우기) (2026-12-07) ---
 염소가 또 울타리 넘어서 도망갔어=La capra saltò oltre il recinto e scappò di nuovo
 아무거나 다 먹으니까 빨래 조심해=Mangia qualsiasi cosa, quindi fai attenzione al bucato
@@ -47712,3 +47705,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 헌 옷 수거함이 어디 있어=Dov'è il contenitore per la raccolta dei vecchi vestiti?
 구멍 난 옷은 받지 않는대=Dicono che non accettano vestiti con buchi
 누군가 따뜻하게 입으면 좋겠다=Spero che qualcuno li indossi e stia al caldo
+
+# --- 대화 2135: 메신저 자주 쓰는 말 2015 (영화 대사 — 귀촌) (2026-12-07) ---
+도시 생활 정리하고 시골로 이사 왔어=Ho lasciato la vita di città alle spalle e mi sono trasferita in campagna
+이웃들이 반찬을 자꾸 갖다주셔=I vicini continuano a portarmi i contorni
+밤에 별이 쏟아질 것 같아=Di notte sembra che le stelle stiano piovendo a dirotto
+편의점까지 차로 이십 분 걸려=Ci vogliono venti minuti in macchina per raggiungere il minimarket più vicino
+마당에서 키운 상추로 쌈 싸 먹자=Dovremmo avvolgere il cibo nella lattuga che abbiamo coltivato in giardino

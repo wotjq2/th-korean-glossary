@@ -65048,13 +65048,6 @@ PC방 가자=Ayo main game di warnet
 손주들이 다 모여서 축하해 드렸어=Semua cucu berkumpul untuk memberi selamat kepada mereka
 오십 년을 같이 살아도 아직 설레신대=Mereka mengatakan bahkan setelah lima puluh tahun bersama, hati mereka masih berdebar
 
-# --- 대화 2135: 메신저 자주 쓰는 말 2015 (영화 대사 — 귀촌) (2026-12-07) ---
-도시 생활 정리하고 시골로 이사 왔어=Saya meninggalkan kehidupan kota dan pindah ke pedesaan
-이웃들이 반찬을 자꾸 갖다주셔=Para tetangga terus membawakanku lauk pauk
-밤에 별이 쏟아질 것 같아=Di malam hari, sepertinya bintang-bintang berjatuhan
-편의점까지 차로 이십 분 걸려=Dibutuhkan dua puluh menit dengan mobil untuk sampai ke toko terdekat
-마당에서 키운 상추로 쌈 싸 먹자=Kita harus membungkus makanan kita dengan selada yang kita tanam di halaman
-
 # --- 대화 2136: 메신저 자주 쓰는 말 2016 (영화 대사 — 염소 키우기) (2026-12-07) ---
 염소가 또 울타리 넘어서 도망갔어=Kambing itu melompati pagar dan lari lagi
 아무거나 다 먹으니까 빨래 조심해=Ia memakan apa saja, jadi jagalah cucian
@@ -65081,3 +65074,10 @@ PC방 가자=Ayo main game di warnet
 헌 옷 수거함이 어디 있어=Dimana kotak koleksi baju bekas?
 구멍 난 옷은 받지 않는대=Mereka bilang mereka tidak menerima pakaian berlubang
 누군가 따뜻하게 입으면 좋겠다=Saya harap seseorang memakainya dan tetap hangat
+
+# --- 대화 2135: 메신저 자주 쓰는 말 2015 (영화 대사 — 귀촌) (2026-12-07) ---
+도시 생활 정리하고 시골로 이사 왔어=Saya meninggalkan kehidupan kota dan pindah ke pedesaan
+이웃들이 반찬을 자꾸 갖다주셔=Para tetangga terus membawakanku lauk pauk
+밤에 별이 쏟아질 것 같아=Di malam hari, sepertinya bintang-bintang berjatuhan
+편의점까지 차로 이십 분 걸려=Dibutuhkan dua puluh menit dengan mobil untuk sampai ke toko terdekat
+마당에서 키운 상추로 쌈 싸 먹자=Kita harus membungkus makanan kita dengan selada yang kita tanam di halaman

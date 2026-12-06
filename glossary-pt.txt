@@ -49607,13 +49607,6 @@ PC방 가자=Vamos jogar no cibercafé
 손주들이 다 모여서 축하해 드렸어=Todos os netos se reuniram para parabenizá-los
 오십 년을 같이 살아도 아직 설레신대=Dizem que mesmo depois de cinquenta anos juntos, seus corações ainda vibram
 
-# --- 대화 2135: 메신저 자주 쓰는 말 2015 (영화 대사 — 귀촌) (2026-12-07) ---
-도시 생활 정리하고 시골로 이사 왔어=Deixei a vida na cidade para trás e mudei-me para o campo
-이웃들이 반찬을 자꾸 갖다주셔=Os vizinhos continuam me trazendo acompanhamentos
-밤에 별이 쏟아질 것 같아=À noite, parece que as estrelas estão caindo
-편의점까지 차로 이십 분 걸려=Demora vinte minutos de carro para chegar à loja de conveniência mais próxima
-마당에서 키운 상추로 쌈 싸 먹자=Devíamos embrulhar a nossa comida em alface que cultivamos no quintal.
-
 # --- 대화 2136: 메신저 자주 쓰는 말 2016 (영화 대사 — 염소 키우기) (2026-12-07) ---
 염소가 또 울타리 넘어서 도망갔어=A cabra pulou a cerca e fugiu novamente
 아무거나 다 먹으니까 빨래 조심해=Ele come qualquer coisa, então tome cuidado com a roupa
@@ -49641,3 +49634,10 @@ PC방 가자=Vamos jogar no cibercafé
 헌 옷 수거함이 어디 있어=Onde fica a caixa de coleta de roupas velhas?
 구멍 난 옷은 받지 않는대=Dizem que não aceitam roupas com buracos
 누군가 따뜻하게 입으면 좋겠다=Espero que alguém os use e fique aquecido
+
+# --- 대화 2135: 메신저 자주 쓰는 말 2015 (영화 대사 — 귀촌) (2026-12-07) ---
+도시 생활 정리하고 시골로 이사 왔어=Deixei a vida na cidade para trás e mudei-me para o campo
+이웃들이 반찬을 자꾸 갖다주셔=Os vizinhos continuam me trazendo acompanhamentos
+밤에 별이 쏟아질 것 같아=À noite, parece que as estrelas estão caindo
+편의점까지 차로 이십 분 걸려=Demora vinte minutos de carro para chegar à loja de conveniência mais próxima
+마당에서 키운 상추로 쌈 싸 먹자=Devíamos embrulhar a nossa comida em alface que cultivamos no quintal.
