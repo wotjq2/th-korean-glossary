@@ -71262,3 +71262,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 아무리 바빠도 밥은 챙겨 먹어=No importa lo ocupado que estés, asegúrate de comer
 아무리 힘들어도 웃자=No importa lo difícil que se pongan las cosas, sigue sonriendo.
 아무리 친해도 예의는 지켜야지=No importa lo cerca que estés, aun así debes ser educado.
+
+# --- 대화 1573: 메신저 자주 쓰는 말 1453 (~네 마네) (2026-12-06) ---
+헤어지네 마네 하더니 또 붙어 다녀=Siguieron hablando de romper y ahora vuelven a ser inseparables.
+이사 가네 마네 한 지 1년째야=Llevan un año yendo y viniendo sobre mudarse.
+결혼하네 마네 말이 많아=Se habla mucho sobre si se casarán
+그만두네 마네 하면서 계속 다녀=Siguen diciendo que renunciarán, pero aun así van a trabajar.
+오네 마네 하다가 결국 안 왔어=Iban y venían sobre venir y al final no vinieron.

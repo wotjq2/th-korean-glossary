@@ -46622,3 +46622,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 아무리 그래도 그렇지=Mimo wszystko to idzie za daleko
 아무리 힘들어도 웃자=Nieważne, jak trudne są sprawy, uśmiechaj się
 아무리 친해도 예의는 지켜야지=Bez względu na to, jak blisko jesteś, nadal powinieneś być uprzejmy
+
+# --- 대화 1573: 메신저 자주 쓰는 말 1453 (~네 마네) (2026-12-06) ---
+헤어지네 마네 하더니 또 붙어 다녀=Ciągle rozmawiali o rozstaniu, a teraz znów są nierozłączni
+이사 가네 마네 한 지 1년째야=Od roku krążą w kółko o przeprowadzce
+결혼하네 마네 말이 많아=Dużo mówi się o tym, czy się pobiorą
+그만두네 마네 하면서 계속 다녀=Ciągle mówią, że odejdą, a mimo to idą do pracy

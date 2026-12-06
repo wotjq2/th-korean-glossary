@@ -45895,3 +45895,10 @@ PC방 가자=Vamos jogar no cibercafé
 아무리 그래도 그렇지=Mesmo assim, isso está indo longe demais
 아무리 힘들어도 웃자=Não importa o quão difícil as coisas fiquem, continue sorrindo
 아무리 친해도 예의는 지켜야지=Não importa o quão próximo você esteja, você ainda deve ser educado
+
+# --- 대화 1573: 메신저 자주 쓰는 말 1453 (~네 마네) (2026-12-06) ---
+헤어지네 마네 하더니 또 붙어 다녀=Eles continuaram conversando sobre o rompimento e agora são inseparáveis novamente
+이사 가네 마네 한 지 1년째야=Eles estão indo e voltando sobre a mudança há um ano
+결혼하네 마네 말이 많아=Há muita conversa sobre se eles vão se casar
+그만두네 마네 하면서 계속 다녀=Eles continuam dizendo que vão desistir, mas ainda vão trabalhar
+오네 마네 하다가 결국 안 왔어=Eles foram e voltaram sobre a vinda e no final não vieram

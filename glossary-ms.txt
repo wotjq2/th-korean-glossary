@@ -34125,3 +34125,10 @@ PC방 가자=Jom main game kat internet cafe
 아무리 바빠도 밥은 챙겨 먹어=Tidak kira sesibuk mana pun anda, pastikan anda makan
 아무리 힘들어도 웃자=Sesusah mana pun, tetaplah tersenyum
 아무리 친해도 예의는 지켜야지=Tidak kira betapa rapatnya anda, anda harus tetap berbudi bahasa
+
+# --- 대화 1573: 메신저 자주 쓰는 말 1453 (~네 마네) (2026-12-06) ---
+헤어지네 마네 하더니 또 붙어 다녀=Mereka terus bercakap tentang putus, dan kini mereka tidak dapat dipisahkan lagi
+이사 가네 마네 한 지 1년째야=Mereka telah berulang-alik untuk berpindah selama setahun
+결혼하네 마네 말이 많아=Banyak yang diperkatakan sama ada mereka akan berkahwin
+그만두네 마네 하면서 계속 다녀=Mereka terus mengatakan bahawa mereka akan berhenti, tetapi mereka masih pergi bekerja
+오네 마네 하다가 결국 안 왔어=Mereka berulang-alik tentang datang dan akhirnya tidak datang

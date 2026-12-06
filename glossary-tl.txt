@@ -29850,3 +29850,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 아무리 바빠도 밥은 챙겨 먹어=Gaano ka man ka-busy, siguraduhing kumain ka
 아무리 힘들어도 웃자=Kahit gaano kahirap ang mga bagay, patuloy na ngumiti
 아무리 친해도 예의는 지켜야지=Kahit gaano pa kayo ka-close, dapat maging magalang ka pa rin
+
+# --- 대화 1573: 메신저 자주 쓰는 말 1453 (~네 마네) (2026-12-06) ---
+이사 가네 마네 한 지 1년째야=Isang taon na silang pabalik-balik tungkol sa paglipat
+결혼하네 마네 말이 많아=Napakaraming usapan kung magpapakasal ba sila
+그만두네 마네 하면서 계속 다녀=Paulit-ulit nilang sinasabi na hihinto sila, ngunit nagtatrabaho pa rin sila
+오네 마네 하다가 결국 안 왔어=Sila ay nagpabalik-balik tungkol sa pagdating at sa wakas ay hindi dumating

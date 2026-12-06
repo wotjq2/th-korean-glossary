@@ -64279,3 +64279,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 아무리 그래도 그렇지=Dù vậy, điều đó đã đi quá xa
 아무리 힘들어도 웃자=Dù mọi chuyện có khó khăn thế nào hãy luôn mỉm cười
 아무리 친해도 예의는 지켜야지=Dù thân thiết thế nào cũng vẫn nên lịch sự
+
+# --- 대화 1573: 메신저 자주 쓰는 말 1453 (~네 마네) (2026-12-06) ---
+헤어지네 마네 하더니 또 붙어 다녀=Họ cứ nói đến việc chia tay, và giờ họ lại không thể tách rời
+이사 가네 마네 한 지 1년째야=Họ đã qua lại về việc di chuyển trong một năm
+결혼하네 마네 말이 많아=Có rất nhiều cuộc thảo luận về việc liệu họ có kết hôn hay không
+그만두네 마네 하면서 계속 다녀=Họ cứ nói sẽ nghỉ việc nhưng họ vẫn đi làm
+오네 마네 하다가 결국 안 왔어=Họ đi tới đi lui nhưng cuối cùng lại không đến

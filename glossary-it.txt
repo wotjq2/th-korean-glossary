@@ -43981,3 +43981,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 아무리 바빠도 밥은 챙겨 먹어=Non importa quanto sei occupato, assicurati di mangiare
 아무리 힘들어도 웃자=Non importa quanto le cose diventino difficili, continua a sorridere
 아무리 친해도 예의는 지켜야지=Non importa quanto sei vicino, dovresti comunque essere educato
+
+# --- 대화 1573: 메신저 자주 쓰는 말 1453 (~네 마네) (2026-12-06) ---
+헤어지네 마네 하더니 또 붙어 다녀=Continuavano a parlare della rottura e ora sono di nuovo inseparabili
+이사 가네 마네 한 지 1년째야=È da un anno che vanno avanti e indietro riguardo al trasloco
+결혼하네 마네 말이 많아=Si parla molto se si sposeranno
+그만두네 마네 하면서 계속 다녀=Continuano a dire che se ne andranno, ma continuano a lavorare
+오네 마네 하다가 결국 안 왔어=Facevano avanti e indietro per venire e alla fine non vennero
