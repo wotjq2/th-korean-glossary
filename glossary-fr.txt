@@ -71895,3 +71895,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 즉각 사퇴하십시오=Démissionnez immédiatement
 여론이 우리 편이 아니야=L’opinion publique n’est pas de notre côté
 이번 선거는 반드시 이겨야 해=Nous devons gagner cette élection
+
+# --- 대화 1672: 메신저 자주 쓰는 말 1552 (영화 대사 — 이혼·양육권) (2026-12-06) ---
+우리 이혼해=je veux divorcer
+양육권은 내가 가질 거야=je vais obtenir la garde
+애들 앞에서 그러지 마=Pas devant les enfants
+변호사를 통해서 얘기해=Parlez-moi par l'intermédiaire de mon avocat
+우리가 왜 이렇게 됐을까=Comment en sommes-nous arrivés à ça
