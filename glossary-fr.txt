@@ -75005,3 +75005,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 선생님 몰래 교실 자리를 다 바꿨어=Nous avons échangé tous les sièges de la classe sans que le professeur ne le sache
 오늘은 무슨 말을 해도 못 믿겠어=Aujourd'hui, je ne peux pas croire ce que quelqu'un dit
 장난도 정도껏 해야지=Tu ne devrais pas pousser une blague trop loin
+
+# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
+부럼 깨물면 일 년 동안 부스럼이 안 난대=On dit que casser des noix avec les dents ce jour-là éloigne la peau des boutons toute l'année.
+올해 첫 보름달이 엄청 크다=La première pleine lune de l'année est énorme
+달집 태우면서 소원 빌자=Nous devrions faire un vœu pendant que le feu de joie brûle
+오곡밥이랑 나물 먹는 날이야=C'est le jour où nous mangeons du riz aux cinq grains et des légumes verts assaisonnés
+깡통 돌리다가 불똥 튈라 조심해=Soyez prudent, des étincelles peuvent jaillir lorsque vous balancez la canette en feu.
