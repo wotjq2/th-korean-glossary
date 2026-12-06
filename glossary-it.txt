@@ -44035,3 +44035,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 걔가 그걸 알 턱이 없지=Non c'è modo che lo sappiano
 나한테 돈이 있을 턱이 없잖아=Non c'è modo che io abbia soldi
 걔가 먼저 사과할 턱이 없어=Non è possibile che si scusino prima
+
+# --- 대화 1581: 메신저 자주 쓰는 말 1461 (~ㄹ 대로 ~었어) (2026-12-06) ---
+지칠 대로 지쳤어=Sono completamente esausto
+화날 대로 화났어=Sono assolutamente furioso
+이미 늦을 대로 늦었어=È già troppo tardi
+라면이 불을 대로 불었어=Le tagliatelle sono diventate completamente mollicce
+옷이 낡을 대로 낡았어=Questi vestiti sono completamente logori

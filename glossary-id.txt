@@ -61421,3 +61421,7 @@ PC방 가자=Ayo main game di warnet
 걔가 그걸 알 턱이 없지=Tidak mungkin mereka mengetahui hal itu
 나한테 돈이 있을 턱이 없잖아=Tidak mungkin saya punya uang
 걔가 먼저 사과할 턱이 없어=Tidak mungkin mereka meminta maaf terlebih dahulu
+
+# --- 대화 1581: 메신저 자주 쓰는 말 1461 (~ㄹ 대로 ~었어) (2026-12-06) ---
+이미 늦을 대로 늦었어=Ini sudah sangat terlambat
+옷이 낡을 대로 낡았어=Pakaian-pakaian ini sudah usang sepenuhnya

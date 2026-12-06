@@ -47937,3 +47937,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 걔가 그걸 알 턱이 없지=Auf keinen Fall würden sie das wissen
 나한테 돈이 있을 턱이 없잖아=Ich hätte auf keinen Fall Geld
 걔가 먼저 사과할 턱이 없어=Sie würden sich auf keinen Fall zuerst entschuldigen
+
+# --- 대화 1581: 메신저 자주 쓰는 말 1461 (~ㄹ 대로 ~었어) (2026-12-06) ---
+지칠 대로 지쳤어=Ich bin völlig erschöpft
+화날 대로 화났어=Ich bin absolut wütend
+이미 늦을 대로 늦었어=Es ist schon viel zu spät
+라면이 불을 대로 불었어=Die Nudeln sind völlig matschig geworden
+옷이 낡을 대로 낡았어=Diese Kleidung ist völlig abgenutzt
