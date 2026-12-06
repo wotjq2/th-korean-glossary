@@ -31891,3 +31891,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 # --- 대화 1888: 메신저 자주 쓰는 말 1768 (영화 대사 — 깜짝 생일 파티) (2026-12-06) ---
 불 꺼, 온다=Patay ang mga ilaw, narito na sila!
 너 때문에 진짜 감동받았어=Naantig mo talaga ang puso ko
+
+# --- 대화 1889: 메신저 자주 쓰는 말 1769 (영화 대사 — 휴게소) (2026-12-06) ---
+휴게소 들렀다 가자=Dapat tayong huminto sa rest area
+호두과자 사 먹을까=Dapat ba tayong kumuha ng mga walnut cake?
+졸리면 무조건 쉬어야 해=Kung inaantok ka, kailangan mong magpahinga
+화장실 다녀올게=Pupunta ako sa restroom
+운전 교대하자=Dapat tayong lumipat ng driver
