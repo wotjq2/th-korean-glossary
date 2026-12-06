@@ -45048,3 +45048,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 빨리 영상 찍어=Veloce, registra un video!
 처음으로 아빠라고 불렀어=Il bambino mi ha chiamato papà per la prima volta
 언제 이렇게 컸지=Quando sei cresciuto così tanto?
+
+# --- 대화 1736: 메신저 자주 쓰는 말 1616 (영화 대사 — 사춘기 자녀) (2026-12-06) ---
+내 방에서 나가=Esci dalla mia stanza!
+노크 좀 하고 들어와=Bussa prima di entrare
+내 인생에 간섭하지 마=Smettila di interferire nella mia vita
