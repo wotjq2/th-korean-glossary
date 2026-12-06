@@ -47492,13 +47492,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 관객들이 다 같이 웃고 박수 쳐=Tutto il pubblico ride e applaude insieme
 저 탈 표정이 너무 웃겨=La faccia su quella maschera è così divertente
 
-# --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
-꽹과리 소리가 제일 커=Il piccolo gong è il più forte
-장구 채 이렇게 잡는 거야=Ecco come tieni il bastone per battere il tamburo della clessidra
-빨라지니까 정신없이 신난다=Man mano che diventa più veloce, diventa incredibilmente eccitante
-징 한 번 칠 때마다 온몸이 울려=Ogni volta che viene colpito il grande gong, tutto il mio corpo vibra
-네 명이 숨이 딱 맞아야 해=I quattro giocatori devono essere perfettamente sincronizzati
-
 # --- 대화 2108: 메신저 자주 쓰는 말 1988 (영화 대사 — 자수) (2026-12-07) ---
 바늘에 실 좀 꿰어 줄래=Puoi infilarmi l'ago?
 손가락 찔렸어=Mi sono punto il dito
@@ -47519,3 +47512,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 중간에 얼쑤 하고 추임새 넣어=Grida applausi di incoraggiamento nel mezzo della canzone
 한 곡이 세 시간이 넘는대=Dicono che una canzone dura più di tre ore
 소리 배우려고 산에서 십 년을 연습했대=Si dice che il cantante si sia esercitato in montagna per dieci anni per imparare le canzoni
+
+# --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
+꽹과리 소리가 제일 커=Il piccolo gong è il più forte
+장구 채 이렇게 잡는 거야=Ecco come tieni il bastone per battere il tamburo della clessidra
+빨라지니까 정신없이 신난다=Man mano che diventa più veloce, diventa incredibilmente eccitante
+징 한 번 칠 때마다 온몸이 울려=Ogni volta che viene colpito il grande gong, tutto il mio corpo vibra
+네 명이 숨이 딱 맞아야 해=I quattro giocatori devono essere perfettamente sincronizzati

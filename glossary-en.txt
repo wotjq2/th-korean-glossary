@@ -80657,13 +80657,6 @@ PC방 가자=Let's go play games at the internet cafe
 관객들이 다 같이 웃고 박수 쳐=The whole audience laughs and claps together
 저 탈 표정이 너무 웃겨=The face on that mask is so funny
 
-# --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
-꽹과리 소리가 제일 커=The small gong is the loudest
-장구 채 이렇게 잡는 거야=This is how you hold the stick for beating the hourglass drum
-빨라지니까 정신없이 신난다=As it gets faster, it gets wildly exciting
-징 한 번 칠 때마다 온몸이 울려=Every time the big gong is struck, my whole body vibrates
-네 명이 숨이 딱 맞아야 해=The four players have to be perfectly in sync
-
 # --- 대화 2108: 메신저 자주 쓰는 말 1988 (영화 대사 — 자수) (2026-12-07) ---
 바늘에 실 좀 꿰어 줄래=Can you thread the needle for me?
 손가락 찔렸어=I pricked my finger
@@ -80684,3 +80677,10 @@ PC방 가자=Let's go play games at the internet cafe
 중간에 얼쑤 하고 추임새 넣어=Shout cheers of encouragement in the middle of the song
 한 곡이 세 시간이 넘는대=They say one song lasts more than three hours
 소리 배우려고 산에서 십 년을 연습했대=They say the singer practiced in the mountains for ten years to learn the songs
+
+# --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
+꽹과리 소리가 제일 커=The small gong is the loudest
+장구 채 이렇게 잡는 거야=This is how you hold the stick for beating the hourglass drum
+빨라지니까 정신없이 신난다=As it gets faster, it gets wildly exciting
+징 한 번 칠 때마다 온몸이 울려=Every time the big gong is struck, my whole body vibrates
+네 명이 숨이 딱 맞아야 해=The four players have to be perfectly in sync

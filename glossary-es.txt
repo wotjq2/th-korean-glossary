@@ -74751,13 +74751,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 관객들이 다 같이 웃고 박수 쳐=Todo el público ríe y aplaude
 저 탈 표정이 너무 웃겨=La cara de esa máscara es muy divertida.
 
-# --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
-꽹과리 소리가 제일 커=El gong pequeño es el más ruidoso.
-장구 채 이렇게 잡는 거야=Así se sostiene la baqueta para tocar el tambor del reloj de arena
-빨라지니까 정신없이 신난다=A medida que se vuelve más rápido, se vuelve tremendamente emocionante.
-징 한 번 칠 때마다 온몸이 울려=Cada vez que suena el gran gong, todo mi cuerpo vibra
-네 명이 숨이 딱 맞아야 해=Los cuatro jugadores tienen que estar perfectamente sincronizados.
-
 # --- 대화 2108: 메신저 자주 쓰는 말 1988 (영화 대사 — 자수) (2026-12-07) ---
 바늘에 실 좀 꿰어 줄래=¿Puedes enhebrar la aguja por mí?
 손가락 찔렸어=me pinché el dedo
@@ -74778,3 +74771,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 중간에 얼쑤 하고 추임새 넣어=Grita vítores de aliento en medio de la canción.
 한 곡이 세 시간이 넘는대=Dicen que una canción dura más de tres horas
 소리 배우려고 산에서 십 년을 연습했대=Dicen que el cantante practicó durante diez años en la montaña para aprender las canciones
+
+# --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
+꽹과리 소리가 제일 커=El gong pequeño es el más ruidoso.
+장구 채 이렇게 잡는 거야=Así se sostiene la baqueta para tocar el tambor del reloj de arena
+빨라지니까 정신없이 신난다=A medida que se vuelve más rápido, se vuelve tremendamente emocionante.
+징 한 번 칠 때마다 온몸이 울려=Cada vez que suena el gran gong, todo mi cuerpo vibra
+네 명이 숨이 딱 맞아야 해=Los cuatro jugadores tienen que estar perfectamente sincronizados.

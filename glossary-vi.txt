@@ -67764,13 +67764,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 관객들이 다 같이 웃고 박수 쳐=Cả khán phòng cùng cười và vỗ tay
 저 탈 표정이 너무 웃겨=Cái mặt trên mặt nạ buồn cười quá
 
-# --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
-꽹과리 소리가 제일 커=Tiếng chiêng nhỏ là to nhất
-장구 채 이렇게 잡는 거야=Đây là cách bạn cầm gậy đánh trống đồng hồ cát
-빨라지니까 정신없이 신난다=Khi nó nhanh hơn, nó trở nên cực kỳ thú vị
-징 한 번 칠 때마다 온몸이 울려=Mỗi lần đánh chiêng lớn, toàn thân tôi rung lên
-네 명이 숨이 딱 맞아야 해=Bốn người chơi phải đồng bộ một cách hoàn hảo
-
 # --- 대화 2108: 메신저 자주 쓰는 말 1988 (영화 대사 — 자수) (2026-12-07) ---
 바늘에 실 좀 꿰어 줄래=Bạn có thể xỏ kim cho tôi được không?
 손가락 찔렸어=Tôi chích ngón tay của tôi
@@ -67790,3 +67783,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 중간에 얼쑤 하고 추임새 넣어=Hét lên cổ vũ động viên giữa bài hát
 한 곡이 세 시간이 넘는대=Người ta nói một bài hát kéo dài hơn ba giờ
 소리 배우려고 산에서 십 년을 연습했대=Người ta nói ca sĩ đã luyện tập trên núi mười năm để học hát
+
+# --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
+꽹과리 소리가 제일 커=Tiếng chiêng nhỏ là to nhất
+장구 채 이렇게 잡는 거야=Đây là cách bạn cầm gậy đánh trống đồng hồ cát
+빨라지니까 정신없이 신난다=Khi nó nhanh hơn, nó trở nên cực kỳ thú vị
+징 한 번 칠 때마다 온몸이 울려=Mỗi lần đánh chiêng lớn, toàn thân tôi rung lên
+네 명이 숨이 딱 맞아야 해=Bốn người chơi phải đồng bộ một cách hoàn hảo

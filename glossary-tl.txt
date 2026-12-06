@@ -33338,13 +33338,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 관객들이 다 같이 웃고 박수 쳐=Nagtawanan at nagpalakpakan ang buong audience
 저 탈 표정이 너무 웃겨=Nakakatawa ang mukha sa maskarang iyon
 
-# --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
-꽹과리 소리가 제일 커=Ang maliit na gong ang pinakamalakas
-장구 채 이렇게 잡는 거야=Ito ay kung paano mo hawakan ang patpat para sa paghampas ng orasa na tambol
-빨라지니까 정신없이 신난다=Habang pabilis ito, nagiging kapana-panabik
-징 한 번 칠 때마다 온몸이 울려=Sa tuwing hinahampas ang malaking gong, nanginginig ang buong katawan ko
-네 명이 숨이 딱 맞아야 해=Ang apat na manlalaro ay kailangang ganap na naka-sync
-
 # --- 대화 2108: 메신저 자주 쓰는 말 1988 (영화 대사 — 자수) (2026-12-07) ---
 바늘에 실 좀 꿰어 줄래=Maaari mo bang i-thread ang karayom para sa akin?
 손가락 찔렸어=Tinusok ko ang daliri ko
@@ -33364,3 +33357,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 북 치는 고수가 장단을 맞춰 줘=Ang drummer ay tumutugtog ng drum at pinapanatili ang ritmo para sa mang-aawit
 한 곡이 세 시간이 넘는대=Ang isang kanta daw ay tumatagal ng higit sa tatlong oras
 소리 배우려고 산에서 십 년을 연습했대=Sampung taon daw na nagpraktis ang mang-aawit sa kabundukan para matutunan ang mga kanta
+
+# --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
+꽹과리 소리가 제일 커=Ang maliit na gong ang pinakamalakas
+장구 채 이렇게 잡는 거야=Ito ay kung paano mo hawakan ang patpat para sa paghampas ng orasa na tambol
+빨라지니까 정신없이 신난다=Habang pabilis ito, nagiging kapana-panabik
+징 한 번 칠 때마다 온몸이 울려=Sa tuwing hinahampas ang malaking gong, nanginginig ang buong katawan ko
+네 명이 숨이 딱 맞아야 해=Ang apat na manlalaro ay kailangang ganap na naka-sync
