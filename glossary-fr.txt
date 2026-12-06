@@ -72306,3 +72306,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 공기가 정말 좋다=L'air est vraiment frais
 올해 농사는 망쳤어=La récolte de cette année est gâchée
 이웃들이 다 친절하네=Tous les voisins sont si gentils
+
+# --- 대화 1739: 메신저 자주 쓰는 말 1619 (영화 대사 — 낚시) (2026-12-06) ---
+입질 왔다=J'ai eu une bouchée !
+이거 엄청 큰 놈이야=Celui-ci est énorme !
+오늘은 한 마리도 못 잡았네=Je n'ai pas attrapé un seul poisson aujourd'hui
+조용히 해, 고기 도망간다=Tais-toi, tu vas faire fuir les poissons

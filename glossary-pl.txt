@@ -47704,3 +47704,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 공기가 정말 좋다=Powietrze jest naprawdę świeże
 올해 농사는 망쳤어=Tegoroczne zbiory są zniszczone
 이웃들이 다 친절하네=Wszyscy sąsiedzi są tacy mili
+
+# --- 대화 1739: 메신저 자주 쓰는 말 1619 (영화 대사 — 낚시) (2026-12-06) ---
+입질 왔다=Mam ugryzienie!
+이거 엄청 큰 놈이야=Ten jest ogromny!
+오늘은 한 마리도 못 잡았네=Dziś nie złowiłem ani jednej ryby
+조용히 해, 고기 도망간다=Bądź cicho, odstraszysz ryby

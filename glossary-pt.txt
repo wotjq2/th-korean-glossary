@@ -46979,3 +46979,8 @@ PC방 가자=Vamos jogar no cibercafé
 공기가 정말 좋다=O ar está realmente fresco
 올해 농사는 망쳤어=A colheita deste ano está arruinada
 이웃들이 다 친절하네=Todos os vizinhos são tão gentis
+
+# --- 대화 1739: 메신저 자주 쓰는 말 1619 (영화 대사 — 낚시) (2026-12-06) ---
+이거 엄청 큰 놈이야=Este é enorme!
+오늘은 한 마리도 못 잡았네=Eu não peguei um único peixe hoje
+조용히 해, 고기 도망간다=Fique quieto, você vai assustar os peixes
