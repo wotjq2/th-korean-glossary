@@ -46602,3 +46602,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 맛없으면 버리면 그만이지=Jeśli nie smakuje nam, możemy go po prostu wyrzucić
 안 맞으면 바꾸면 그만이야=Jeśli nie będzie pasował, możemy go po prostu wymienić
 모르면 물어보면 그만이야=Jeśli nie wiesz, możesz po prostu zapytać
+
+# --- 대화 1570: 메신저 자주 쓰는 말 1450 (~ㄹ 거라고는) (2026-12-06) ---
+네가 올 거라고는 생각도 못 했어=Nigdy nie myślałem, że przyjdziesz
+일이 이렇게 될 거라고는 몰랐어=Nie wiedziałem, że sprawy się tak potoczą
+내가 합격할 거라고는 꿈에도 몰랐어=Nigdy nie marzyłem, że zdam
+그 사람이 그런 말을 할 거라고는 상상도 못 했어=Nigdy nie przypuszczałem, że powiedzą coś takiego
+여기서 너를 만날 거라고는 생각 못 했어=Nie spodziewałem się, że tu na ciebie trafię

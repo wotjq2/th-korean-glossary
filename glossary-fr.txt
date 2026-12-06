@@ -71210,3 +71210,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 안 맞으면 바꾸면 그만이야=S'il ne convient pas, nous pouvons simplement l'échanger
 모르면 물어보면 그만이야=Si vous ne le savez pas, vous pouvez simplement demander
 떨어지면 다시 보면 그만이야=Si j'échoue, je peux simplement le reprendre
+
+# --- 대화 1570: 메신저 자주 쓰는 말 1450 (~ㄹ 거라고는) (2026-12-06) ---
+네가 올 거라고는 생각도 못 했어=Je n'aurais jamais pensé que tu viendrais
+일이 이렇게 될 거라고는 몰랐어=Je ne savais pas que les choses se passeraient comme ça
+내가 합격할 거라고는 꿈에도 몰랐어=Je n'ai jamais rêvé que je réussirais
+그 사람이 그런 말을 할 거라고는 상상도 못 했어=Je n'aurais jamais imaginé qu'ils diraient quelque chose comme ça
+여기서 너를 만날 거라고는 생각 못 했어=Je ne m'attendais pas à te rencontrer ici

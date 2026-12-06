@@ -61350,3 +61350,10 @@ PC방 가자=Ayo main game di warnet
 안 맞으면 바꾸면 그만이야=Jika tidak cocok, kita bisa menukarkannya saja
 모르면 물어보면 그만이야=Kalau belum tahu bisa langsung bertanya
 떨어지면 다시 보면 그만이야=Jika saya gagal, saya bisa mengambilnya lagi
+
+# --- 대화 1570: 메신저 자주 쓰는 말 1450 (~ㄹ 거라고는) (2026-12-06) ---
+네가 올 거라고는 생각도 못 했어=Aku tidak pernah mengira kamu akan datang
+일이 이렇게 될 거라고는 몰랐어=Saya tidak tahu keadaan akan menjadi seperti ini
+내가 합격할 거라고는 꿈에도 몰랐어=Saya tidak pernah bermimpi akan lulus
+그 사람이 그런 말을 할 거라고는 상상도 못 했어=Saya tidak pernah membayangkan mereka akan mengatakan hal seperti itu
+여기서 너를 만날 거라고는 생각 못 했어=Aku tidak menyangka akan bertemu denganmu di sini
