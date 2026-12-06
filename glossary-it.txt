@@ -44791,3 +44791,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 적함이 접근하고 있습니다=Una nave nemica si sta avvicinando
 수압 때문에 버티기 힘들어=È difficile resistere alla pressione dell'acqua
 엔진을 끄고 조용히 해=Spegni il motore e resta in silenzio
+
+# --- 대화 1694: 메신저 자주 쓰는 말 1574 (영화 대사 — 용·전설) (2026-12-06) ---
+용이 깨어났어=Il drago si è risvegliato
+전설은 사실이었어=La leggenda era vera
+네가 바로 선택받은 자야=Tu sei il prescelto
+그 검을 뽑을 수 있는 건 너뿐이야=Solo tu puoi estrarre quella spada
+어둠이 다가오고 있어=L'oscurità sta arrivando

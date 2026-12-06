@@ -72036,3 +72036,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 적함이 접근하고 있습니다=Un navire ennemi approche
 수압 때문에 버티기 힘들어=Il est difficile de tenir sous la pression de l'eau
 엔진을 끄고 조용히 해=Coupez le moteur et restez silencieux
+
+# --- 대화 1694: 메신저 자주 쓰는 말 1574 (영화 대사 — 용·전설) (2026-12-06) ---
+용이 깨어났어=Le dragon s'est réveillé
+전설은 사실이었어=La légende était vraie
+네가 바로 선택받은 자야=Tu es l'élu
+그 검을 뽑을 수 있는 건 너뿐이야=Toi seul peux sortir cette épée
+어둠이 다가오고 있어=L'obscurité arrive
