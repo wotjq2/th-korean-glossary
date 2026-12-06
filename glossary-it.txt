@@ -45561,3 +45561,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 포토존에서 사진 찍고 들어가세요=Si prega di scattare foto nella zona fotografica prima di entrare
 드레스가 정말 잘 어울려요=Il vestito ti sta davvero bene
 관객 반응이 좋아서 다행이에요=Sono sollevato che la reazione del pubblico sia buona
+
+# --- 대화 1815: 메신저 자주 쓰는 말 1695 (영화 대사 — 회담 통역) (2026-12-06) ---
+방금 뭐라고 하셨어요=Cos'hai appena detto?
+제 말을 그대로 전해 주세요=Per favore, traduci le mie parole esattamente come le dico
+그건 통역이 잘못된 겁니다=E' stato un errore di interpretazione
+천천히 말씀해 주시면 통역하기 쉬워요=È più facile da interpretare se parli lentamente
+이 표현은 우리말로 옮기기가 어려워요=Questa espressione è difficilmente traducibile nella nostra lingua

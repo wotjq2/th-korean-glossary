@@ -65839,3 +65839,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 드레스가 정말 잘 어울려요=Chiếc váy thực sự rất hợp với bạn
 영화 보신 소감이 어떠세요=Bạn cảm thấy thế nào về bộ phim?
 관객 반응이 좋아서 다행이에요=Tôi cảm thấy nhẹ nhõm vì phản ứng của khán giả tốt
+
+# --- 대화 1815: 메신저 자주 쓰는 말 1695 (영화 대사 — 회담 통역) (2026-12-06) ---
+방금 뭐라고 하셨어요=Bạn vừa nói gì thế?
+제 말을 그대로 전해 주세요=Hãy dịch chính xác những lời tôi nói
+그건 통역이 잘못된 겁니다=Đó là một sai lầm trong cách giải thích
+이 표현은 우리말로 옮기기가 어려워요=Biểu thức này khó dịch sang ngôn ngữ của chúng tôi

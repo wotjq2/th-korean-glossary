@@ -35690,3 +35690,10 @@ PC방 가자=Jom main game kat internet cafe
 드레스가 정말 잘 어울려요=Pakaian itu sangat sesuai dengan anda
 영화 보신 소감이 어떠세요=Apakah perasaan anda tentang filem itu?
 관객 반응이 좋아서 다행이에요=Saya lega kerana reaksi penonton adalah baik
+
+# --- 대화 1815: 메신저 자주 쓰는 말 1695 (영화 대사 — 회담 통역) (2026-12-06) ---
+방금 뭐라고 하셨어요=Apa yang awak cakap tadi?
+제 말을 그대로 전해 주세요=Tolong terjemahkan kata-kata saya sama seperti yang saya katakan
+그건 통역이 잘못된 겁니다=Itu adalah kesilapan dalam tafsiran
+천천히 말씀해 주시면 통역하기 쉬워요=Lebih mudah untuk mentafsir jika anda bercakap dengan perlahan
+이 표현은 우리말로 옮기기가 어려워요=Ungkapan ini sukar untuk diterjemahkan ke dalam bahasa kita

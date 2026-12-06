@@ -49455,3 +49455,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 드레스가 정말 잘 어울려요=Das Kleid steht dir wirklich gut
 영화 보신 소감이 어떠세요=Wie empfanden Sie den Film?
 관객 반응이 좋아서 다행이에요=Ich bin erleichtert, dass die Reaktion des Publikums gut ist
+
+# --- 대화 1815: 메신저 자주 쓰는 말 1695 (영화 대사 — 회담 통역) (2026-12-06) ---
+방금 뭐라고 하셨어요=Was hast du gerade gesagt?
+제 말을 그대로 전해 주세요=Bitte übersetzen Sie meine Worte genau so, wie ich sie sage
+그건 통역이 잘못된 겁니다=Das war ein Interpretationsfehler
+천천히 말씀해 주시면 통역하기 쉬워요=Das Dolmetschen ist einfacher, wenn Sie langsam sprechen
+이 표현은 우리말로 옮기기가 어려워요=Dieser Ausdruck lässt sich nur schwer in unsere Sprache übersetzen
