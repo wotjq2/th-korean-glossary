@@ -73367,3 +73367,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 손가락 번호 지켜서 쳐=Suivez le doigté lorsque vous jouez
 하루에 한 시간씩은 연습해야 해=Vous devez pratiquer au moins une heure par jour
 연주회가 다음 주라 떨려=Je suis nerveux parce que le récital a lieu la semaine prochaine
+
+# --- 대화 1903: 메신저 자주 쓰는 말 1783 (영화 대사 — 팬 사인회) (2026-12-06) ---
+사인해 주세요=S'il vous plaît, signez ceci pour moi !
+이름 써 드릴까요=Dois-je écrire votre nom ?
+데뷔 때부터 팬이었어요=Je suis fan depuis tes débuts
+손 한 번만 잡아 봐도 돼요=Puis-je te tenir la main une seule fois ?
+오늘 와 줘서 고마워요=Merci d'être venu aujourd'hui
