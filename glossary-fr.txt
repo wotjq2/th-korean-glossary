@@ -73886,3 +73886,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 광 좀 내 주세요=S'il te plaît, cire mes chaussures
 신발이 꽉 껴서 좀 늘려 주세요=Ces chaussures sont trop serrées, veuillez les étirer un peu
 밑창이 떨어졌어요=La semelle de ma chaussure s'est détachée
+
+# --- 대화 1981: 메신저 자주 쓰는 말 1861 (영화 대사 — 문구점) (2026-12-07) ---
+내일 준비물이 색종이랑 풀이야=J'ai besoin de papier de couleur et de colle pour l'école demain
+실내화 어디 있어요=Où sont les chaussures d'intérieur ?
+이 필통 다른 색 있어요=Avez-vous cette trousse dans une autre couleur ?
+공책 다섯 권 주세요=Cinq cahiers, s'il vous plaît
+학교 앞 문방구에서 뽑기 했어=J'ai tenté le tirage au sort à la papeterie devant l'école
