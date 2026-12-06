@@ -44074,13 +44074,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 라벤더 향이라 잠이 잘 올 것 같아=Lavanta kokulu, bu yüzden uyumama yardımcı olacağını düşünüyorum
 직접 만든 초를 선물하면 좋아하겠다=Kendi yaptığım bir mumu onlara verirsem çok sevinecekler
 
-# --- 대화 2113: 메신저 자주 쓰는 말 1993 (영화 대사 — 분재) (2026-12-07) ---
-이 소나무 분재는 오십 년 된 거야=Bu küçük saksı çam ağacı elli yaşında
-가지를 철사로 감아서 모양을 잡아=Dalları şekillendirmek için tel ile sarın
-너무 많이 자르면 나무가 약해져=Çok fazla keserseniz ağaç zayıflar
-물은 흙이 마를 때만 줘=Sadece toprak kuruduğunda sulayın
-작은 화분 안에 숲이 있는 것 같아=Küçücük bir tencerenin içinde orman varmış gibi hissettiriyor
-
 # --- 대화 2114: 메신저 자주 쓰는 말 1994 (영화 대사 — 우표 수집) (2026-12-07) ---
 우표는 핀셋으로 집어야 해=Posta pullarını cımbızla almalısın
 이건 전 세계에 몇 장 안 남은 우표야=Tüm dünyada bu posta pulundan sadece birkaçı kaldı
@@ -44114,3 +44107,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 계속 돌려야 모양이 안 무너져=Şeklin çökmemesi için döndürmeye devam etmelisiniz
 식을 때 깨질 수 있으니까 조심해=Dikkatli olun soğurken kırılabilir
 내가 만든 컵이 좀 삐뚤어졌어=Yaptığım bardak biraz çarpık çıktı
+
+# --- 대화 2113: 메신저 자주 쓰는 말 1993 (영화 대사 — 분재) (2026-12-07) ---
+이 소나무 분재는 오십 년 된 거야=Bu küçük saksı çam ağacı elli yaşında
+가지를 철사로 감아서 모양을 잡아=Dalları şekillendirmek için tel ile sarın
+너무 많이 자르면 나무가 약해져=Çok fazla keserseniz ağaç zayıflar
+물은 흙이 마를 때만 줘=Sadece toprak kuruduğunda sulayın

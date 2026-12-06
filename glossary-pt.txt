@@ -49455,13 +49455,6 @@ PC방 가자=Vamos jogar no cibercafé
 라벤더 향이라 잠이 잘 올 것 같아=Tem cheiro de lavanda, então acho que vai me ajudar a dormir
 직접 만든 초를 선물하면 좋아하겠다=Eles vão adorar se eu lhes der uma vela que eu mesmo fiz
 
-# --- 대화 2113: 메신저 자주 쓰는 말 1993 (영화 대사 — 분재) (2026-12-07) ---
-이 소나무 분재는 오십 년 된 거야=Este pequeno pinheiro em vaso tem cinquenta anos
-가지를 철사로 감아서 모양을 잡아=Enrole os galhos com arame para modelá-los
-너무 많이 자르면 나무가 약해져=Se você cortar demais, a árvore fica fraca
-물은 흙이 마를 때만 줘=Regue apenas quando o solo estiver seco
-작은 화분 안에 숲이 있는 것 같아=Parece que há uma floresta dentro de um pequeno vaso
-
 # --- 대화 2114: 메신저 자주 쓰는 말 1994 (영화 대사 — 우표 수집) (2026-12-07) ---
 우표는 핀셋으로 집어야 해=Você deve pegar selos postais com uma pinça
 이건 전 세계에 몇 장 안 남은 우표야=Restam apenas alguns deste selos postais em todo o mundo
@@ -49496,3 +49489,10 @@ PC방 가자=Vamos jogar no cibercafé
 계속 돌려야 모양이 안 무너져=Você tem que continuar girando para que a forma não entre em colapso
 식을 때 깨질 수 있으니까 조심해=Tenha cuidado, ele pode quebrar enquanto esfria
 내가 만든 컵이 좀 삐뚤어졌어=O copo que fiz saiu um pouco torto
+
+# --- 대화 2113: 메신저 자주 쓰는 말 1993 (영화 대사 — 분재) (2026-12-07) ---
+이 소나무 분재는 오십 년 된 거야=Este pequeno pinheiro em vaso tem cinquenta anos
+가지를 철사로 감아서 모양을 잡아=Enrole os galhos com arame para modelá-los
+너무 많이 자르면 나무가 약해져=Se você cortar demais, a árvore fica fraca
+물은 흙이 마를 때만 줘=Regue apenas quando o solo estiver seco
+작은 화분 안에 숲이 있는 것 같아=Parece que há uma floresta dentro de um pequeno vaso

@@ -80692,13 +80692,6 @@ PC방 가자=Let's go play games at the internet cafe
 라벤더 향이라 잠이 잘 올 것 같아=It is lavender scented, so I think it will help me sleep
 직접 만든 초를 선물하면 좋아하겠다=They will love it if I give them a candle I made myself
 
-# --- 대화 2113: 메신저 자주 쓰는 말 1993 (영화 대사 — 분재) (2026-12-07) ---
-이 소나무 분재는 오십 년 된 거야=This little potted pine tree is fifty years old
-가지를 철사로 감아서 모양을 잡아=Wrap the branches with wire to shape them
-너무 많이 자르면 나무가 약해져=If you cut off too much, the tree gets weak
-물은 흙이 마를 때만 줘=Only water it when the soil is dry
-작은 화분 안에 숲이 있는 것 같아=It feels like there is a forest inside a tiny pot
-
 # --- 대화 2114: 메신저 자주 쓰는 말 1994 (영화 대사 — 우표 수집) (2026-12-07) ---
 우표는 핀셋으로 집어야 해=You should pick up postage stamps with tweezers
 이건 전 세계에 몇 장 안 남은 우표야=Only a few of this postage stamp are left in the whole world
@@ -80733,3 +80726,10 @@ PC방 가자=Let's go play games at the internet cafe
 계속 돌려야 모양이 안 무너져=You have to keep rotating it so the shape does not collapse
 식을 때 깨질 수 있으니까 조심해=Be careful, it can break while it cools down
 내가 만든 컵이 좀 삐뚤어졌어=The cup I made came out a little crooked
+
+# --- 대화 2113: 메신저 자주 쓰는 말 1993 (영화 대사 — 분재) (2026-12-07) ---
+이 소나무 분재는 오십 년 된 거야=This little potted pine tree is fifty years old
+가지를 철사로 감아서 모양을 잡아=Wrap the branches with wire to shape them
+너무 많이 자르면 나무가 약해져=If you cut off too much, the tree gets weak
+물은 흙이 마를 때만 줘=Only water it when the soil is dry
+작은 화분 안에 숲이 있는 것 같아=It feels like there is a forest inside a tiny pot
