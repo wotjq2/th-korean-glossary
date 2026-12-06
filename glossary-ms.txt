@@ -37499,3 +37499,10 @@ PC방 가자=Jom main game kat internet cafe
 셋 세면 출발합니다=Kami akan pergi apabila saya mengira hingga tiga
 소리 지르니까 하나도 안 무서웠어=Saya menjerit sepanjang perjalanan, jadi saya tidak takut sama sekali
 숲 위를 나는 기분이야=Terasa seperti terbang di atas hutan
+
+# --- 대화 2090: 메신저 자주 쓰는 말 1970 (영화 대사 — 사파리) (2026-12-07) ---
+창문 절대 열지 마세요=Jangan sekali-kali membuka tingkap
+사자가 차 바로 옆으로 지나가=Seekor singa sedang berjalan melepasi kereta!
+기린이 창문으로 고개를 내밀었어=Seekor zirafah menjenguk kepalanya melalui tingkap
+쌍안경 좀 빌려줘, 저기 코끼리 떼야=Pinjamkan saya teropong, ada sekumpulan gajah di sana
+동물들이 진짜 자유롭게 사네=Haiwan benar-benar hidup bebas di sini

@@ -49315,3 +49315,10 @@ PC방 가자=Vamos jogar no cibercafé
 출발대에 서니까 다리가 떨려=Ficar na plataforma inicial faz minhas pernas tremerem
 셋 세면 출발합니다=Iremos quando eu contar até três
 소리 지르니까 하나도 안 무서웠어=Eu gritei o caminho todo, então não tive medo nenhum
+
+# --- 대화 2090: 메신저 자주 쓰는 말 1970 (영화 대사 — 사파리) (2026-12-07) ---
+창문 절대 열지 마세요=Nunca abra as janelas
+사자가 차 바로 옆으로 지나가=Um leão está passando direto pelo carro!
+기린이 창문으로 고개를 내밀었어=Uma girafa enfiou a cabeça pela janela
+쌍안경 좀 빌려줘, 저기 코끼리 떼야=Empreste-me o binóculo, tem uma manada de elefantes ali
+동물들이 진짜 자유롭게 사네=Os animais realmente vivem livremente aqui

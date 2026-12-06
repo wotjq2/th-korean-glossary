@@ -43936,3 +43936,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 셋 세면 출발합니다=Üçe kadar saydığımda gideceğiz
 소리 지르니까 하나도 안 무서웠어=Yol boyunca çığlık attım o yüzden hiç korkmadım
 숲 위를 나는 기분이야=Ormanın üzerinde uçuyormuş gibi hissettiriyor
+
+# --- 대화 2090: 메신저 자주 쓰는 말 1970 (영화 대사 — 사파리) (2026-12-07) ---
+창문 절대 열지 마세요=Pencereleri asla açmayın
+사자가 차 바로 옆으로 지나가=Bir aslan arabanın yanından geçiyor!
+기린이 창문으로 고개를 내밀었어=Zürafa kafasını pencereden içeri soktu
+쌍안경 좀 빌려줘, 저기 코끼리 떼야=Bana dürbünü ödünç ver, orada bir fil sürüsü var
+동물들이 진짜 자유롭게 사네=Hayvanlar burada gerçekten özgürce yaşıyor

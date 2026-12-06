@@ -51275,3 +51275,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 셋 세면 출발합니다=Wir gehen, wenn ich bis drei zähle
 소리 지르니까 하나도 안 무서웠어=Ich habe die ganze Zeit geschrien, also hatte ich überhaupt keine Angst
 숲 위를 나는 기분이야=Es fühlt sich an, als würde man über den Wald fliegen
+
+# --- 대화 2090: 메신저 자주 쓰는 말 1970 (영화 대사 — 사파리) (2026-12-07) ---
+창문 절대 열지 마세요=Öffnen Sie niemals die Fenster
+사자가 차 바로 옆으로 지나가=Ein Löwe läuft direkt am Auto vorbei!
+기린이 창문으로 고개를 내밀었어=Eine Giraffe steckte ihren Kopf durch das Fenster
+쌍안경 좀 빌려줘, 저기 코끼리 떼야=Leihen Sie mir das Fernglas, da drüben ist eine Elefantenherde
+동물들이 진짜 자유롭게 사네=Die Tiere leben hier wirklich frei
