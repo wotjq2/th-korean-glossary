@@ -64521,3 +64521,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 높은 곳으로 올라가=Hãy đến vùng đất cao hơn!
 조금만 버텨, 구조대가 오고 있어=Đợi chút nữa đội cứu hộ đang tới
 가족이 아직 안에 있어요=Gia đình tôi vẫn còn ở bên trong!
+
+# --- 대화 1608: 메신저 자주 쓰는 말 1488 (영화 대사 — 좀비) (2026-12-06) ---
+물리면 끝이야=Nếu bạn bị cắn, mọi chuyện sẽ kết thúc
+머리를 노려=Nhắm vào đầu
+너 물린 거 아니지=Bạn không bị cắn phải không?
+소리 내지 마, 몰려와=Đừng gây ra tiếng động, chúng sẽ vây lấy chúng ta
+문 막아=Chặn cửa lại!
+아직 사람이야=Họ vẫn là con người
