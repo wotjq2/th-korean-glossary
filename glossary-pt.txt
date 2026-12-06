@@ -45428,3 +45428,11 @@ PC방 가자=Vamos jogar no cibercafé
 흰 옷에 물들었어=A cor correu para minhas roupas brancas
 줄어들었어=Minhas roupas encolheram na lavagem
 손빨래해야 돼=Esta roupa deve ser lavada à mão
+
+# --- 대화 1502: 메신저 자주 쓰는 말 1382 (벌레·쥐) (2026-12-06) ---
+부엌에 개미가 생겼어=Tem formigas na cozinha
+쥐가 나왔어=Existe um rato!
+약 좀 뿌려야겠다=Eu deveria borrifar um pouco de inseticida
+바퀴벌레 잡아 줘=Mate a barata para mim
+음식 뚜껑 덮어 둬=Mantenha a comida coberta
+방역 업체 불러야 돼=Precisamos chamar o controle de pragas
