@@ -48845,3 +48845,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 그네 좀 밀어 줘=Popchnij mnie na huśtawkę
 미끄럼틀은 거꾸로 올라가면 안 돼=Nie wspinaj się po zjeżdżalni w złą stronę
 차례대로 타야지=Trzeba na zmianę
+
+# --- 대화 1916: 메신저 자주 쓰는 말 1796 (영화 대사 — 산부인과 검진) (2026-12-06) ---
+아기 심장 소리 들리세요=Czy słyszysz bicie serca dziecka?
+아기가 아주 건강해요=Dziecko jest bardzo zdrowe
+지금 몇 주예요=W którym tygodniu jesteś w ciąży?
+입덧이 너무 심해요=Moje poranne mdłości są naprawdę poważne
+성별 궁금하세요=Chcesz wiedzieć, czy to chłopiec, czy dziewczynka?

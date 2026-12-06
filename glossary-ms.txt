@@ -36333,3 +36333,10 @@ PC방 가자=Jom main game kat internet cafe
 미끄럼틀은 거꾸로 올라가면 안 돼=Jangan naik gelongsor dengan cara yang salah
 차례대로 타야지=Anda perlu bergilir-gilir
 조금만 더 놀다 가자=Main sikit lagi, lepas tu kita pergi
+
+# --- 대화 1916: 메신저 자주 쓰는 말 1796 (영화 대사 — 산부인과 검진) (2026-12-06) ---
+아기 심장 소리 들리세요=Bolehkah anda mendengar degupan jantung bayi?
+아기가 아주 건강해요=Bayi itu sangat sihat
+지금 몇 주예요=Anda mengandung berapa minggu?
+입덧이 너무 심해요=Morning sickness saya sangat teruk
+성별 궁금하세요=Adakah anda ingin tahu sama ada ia lelaki atau perempuan?

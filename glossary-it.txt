@@ -46212,3 +46212,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 미끄럼틀은 거꾸로 올라가면 안 돼=Non salire sullo scivolo nel modo sbagliato
 차례대로 타야지=Devi fare a turno
 조금만 더 놀다 가자=Ancora un po' di gioco e poi andiamo
+
+# --- 대화 1916: 메신저 자주 쓰는 말 1796 (영화 대사 — 산부인과 검진) (2026-12-06) ---
+아기 심장 소리 들리세요=Riesci a sentire il battito del cuore del bambino?
+아기가 아주 건강해요=Il bambino è molto sano
+입덧이 너무 심해요=La mia nausea mattutina è davvero forte
+성별 궁금하세요=Vuoi sapere se è maschio o femmina?

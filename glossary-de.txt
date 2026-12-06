@@ -50106,3 +50106,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 그네 좀 밀어 줘=Schieb mich auf die Schaukel
 미끄럼틀은 거꾸로 올라가면 안 돼=Klettern Sie nicht in der falschen Richtung auf die Rutsche
 차례대로 타야지=Man muss sich abwechseln
+
+# --- 대화 1916: 메신저 자주 쓰는 말 1796 (영화 대사 — 산부인과 검진) (2026-12-06) ---
+아기 심장 소리 들리세요=Kannst du den Herzschlag des Babys hören?
+아기가 아주 건강해요=Das Baby ist sehr gesund
+지금 몇 주예요=Wie viele Wochen sind Sie schwanger?
+입덧이 너무 심해요=Meine morgendliche Übelkeit ist wirklich schlimm
+성별 궁금하세요=Möchten Sie wissen, ob es ein Junge oder ein Mädchen ist?

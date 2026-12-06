@@ -48135,3 +48135,10 @@ PC방 가자=Vamos jogar no cibercafé
 미끄럼틀은 거꾸로 올라가면 안 돼=Não suba o escorregador da maneira errada
 차례대로 타야지=Você tem que se revezar
 조금만 더 놀다 가자=Só mais um pouco de brincadeira, então vamos
+
+# --- 대화 1916: 메신저 자주 쓰는 말 1796 (영화 대사 — 산부인과 검진) (2026-12-06) ---
+아기 심장 소리 들리세요=Você consegue ouvir os batimentos cardíacos do bebê?
+아기가 아주 건강해요=O bebê está muito saudável
+지금 몇 주예요=Com quantas semanas você está grávida?
+입덧이 너무 심해요=Meu enjôo matinal é muito ruim
+성별 궁금하세요=Gostaria de saber se é menino ou menina?
