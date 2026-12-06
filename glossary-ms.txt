@@ -33933,3 +33933,10 @@ PC방 가자=Jom main game kat internet cafe
 물어볼 엄두가 안 나=Saya terlalu gementar untuk bertanya
 집 사는 건 엄두도 못 내=Membeli rumah tidak menjadi persoalan bagi saya
 방이 너무 지저분해서 치울 엄두가 안 나=Bilik itu kucar-kacir sehingga saya tidak dapat membersihkannya
+
+# --- 대화 1544: 메신저 자주 쓰는 말 1424 (~는 게 고작이야) (2026-12-06) ---
+내 요리 실력은 라면 끓이는 게 고작이야=Yang paling saya boleh masak ialah mee segera
+한 달에 한 번 보는 게 고작이야=Paling lama kita jumpa sebulan sekali
+운동이라고 해 봐야 산책하는 게 고작이야=Satu-satunya senaman saya ialah berjalan-jalan
+주말엔 집에서 자는 게 고작이야=Apa yang saya lakukan pada hujung minggu ialah tidur di rumah
+영어는 인사하는 게 고작이야=Dalam bahasa Inggeris, saya hanya boleh menguruskan salam

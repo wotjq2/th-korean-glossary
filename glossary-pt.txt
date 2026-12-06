@@ -45701,3 +45701,10 @@ PC방 가자=Vamos jogar no cibercafé
 물어볼 엄두가 안 나=Estou muito nervoso para perguntar
 집 사는 건 엄두도 못 내=Comprar uma casa está fora de questão para mim
 방이 너무 지저분해서 치울 엄두가 안 나=O quarto está tão bagunçado que não consigo limpá-lo
+
+# --- 대화 1544: 메신저 자주 쓰는 말 1424 (~는 게 고작이야) (2026-12-06) ---
+내 요리 실력은 라면 끓이는 게 고작이야=O máximo que posso cozinhar é macarrão instantâneo
+한 달에 한 번 보는 게 고작이야=Nos vemos uma vez por mês no máximo
+운동이라고 해 봐야 산책하는 게 고작이야=Meu único exercício é caminhar
+주말엔 집에서 자는 게 고작이야=Tudo que faço nos finais de semana é dormir em casa
+영어는 인사하는 게 고작이야=Em inglês, só consigo gerenciar saudações

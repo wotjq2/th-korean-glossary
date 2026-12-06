@@ -29658,3 +29658,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 혼자 갈 엄두가 안 나=Hindi ako maglakas-loob na pumunta mag-isa
 집 사는 건 엄두도 못 내=Ang pagbili ng bahay ay wala sa tanong para sa akin
 방이 너무 지저분해서 치울 엄두가 안 나=Napakagulo ng kwarto kaya hindi ko kayang linisin ito
+
+# --- 대화 1544: 메신저 자주 쓰는 말 1424 (~는 게 고작이야) (2026-12-06) ---
+한 달에 한 번 보는 게 고작이야=Magkikita kami minsan sa isang buwan
+운동이라고 해 봐야 산책하는 게 고작이야=Ang tanging ehersisyo ko ay ang paglalakad
+주말엔 집에서 자는 게 고작이야=Ang ginagawa ko lang tuwing weekend ay matulog sa bahay
+영어는 인사하는 게 고작이야=Sa English, greetings lang ang kaya ko

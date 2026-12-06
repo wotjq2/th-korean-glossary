@@ -47694,3 +47694,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 물어볼 엄두가 안 나=Ich bin zu nervös, um zu fragen
 집 사는 건 엄두도 못 내=Ein Hauskauf kommt für mich nicht in Frage
 방이 너무 지저분해서 치울 엄두가 안 나=Das Zimmer ist so unordentlich, dass ich es nicht ertragen kann, es zu reinigen
+
+# --- 대화 1544: 메신저 자주 쓰는 말 1424 (~는 게 고작이야) (2026-12-06) ---
+한 달에 한 번 보는 게 고작이야=Wir sehen uns höchstens einmal im Monat
+운동이라고 해 봐야 산책하는 게 고작이야=Meine einzige Übung ist Spazierengehen
+주말엔 집에서 자는 게 고작이야=Am Wochenende schlafe ich nur zu Hause
+영어는 인사하는 게 고작이야=Auf Englisch kann ich nur Begrüßungen verwalten

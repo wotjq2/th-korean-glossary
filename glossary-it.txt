@@ -43790,3 +43790,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 물어볼 엄두가 안 나=Sono troppo nervoso per chiedere
 집 사는 건 엄두도 못 내=Per me comprare una casa è fuori questione
 방이 너무 지저분해서 치울 엄두가 안 나=La stanza è così disordinata che non riesco ad affrontare la pulizia
+
+# --- 대화 1544: 메신저 자주 쓰는 말 1424 (~는 게 고작이야) (2026-12-06) ---
+내 요리 실력은 라면 끓이는 게 고작이야=Il massimo che posso cucinare sono gli spaghetti istantanei
+한 달에 한 번 보는 게 고작이야=Ci vediamo al massimo una volta al mese
+운동이라고 해 봐야 산책하는 게 고작이야=Il mio unico esercizio è fare passeggiate
+주말엔 집에서 자는 게 고작이야=Tutto quello che faccio nei fine settimana è dormire a casa
+영어는 인사하는 게 고작이야=In inglese posso gestire solo i saluti
