@@ -73932,3 +73932,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 짝꿍이랑 벌써 친해졌어=Je suis déjà devenu ami avec l'enfant qui est assis à côté de moi
 입학 축하해, 우리 딸=Félicitations pour la rentrée scolaire, ma fille
 강당에 다 모이래=Ils disent que tout le monde doit se rassembler dans l'auditorium
+
+# --- 대화 1988: 메신저 자주 쓰는 말 1868 (영화 대사 — 대학 축제 주점) (2026-12-07) ---
+메인 무대 공연 몇 시야=À quelle heure est le spectacle sur la scène principale ?
+연예인 온대=On dit qu'une célébrité arrive !
+파전이랑 막걸리 하나 주세요=Une crêpe à l'oignon vert et un makgeolli, s'il vous plaît
+줄이 너무 길어서 못 먹겠다=Il y a trop de monde qui attend, on n'aura jamais à manger
