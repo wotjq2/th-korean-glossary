@@ -48932,3 +48932,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 # --- 대화 1733: 메신저 자주 쓰는 말 1613 (영화 대사 — 신혼여행) (2026-12-06) ---
 드디어 우리 둘만 남았네=Schließlich sind wir nur noch zu zweit
 평생 이렇게 행복하게 살자=Wir sollten für immer so glücklich leben
+
+# --- 대화 1734: 메신저 자주 쓰는 말 1614 (영화 대사 — 임신 소식) (2026-12-06) ---
+테스트기에 두 줄이 나왔어=Der Schwangerschaftstest zeigte zwei Linien
+내가 아빠가 된다니=Ich kann nicht glauben, dass ich Vater werde
+몇 주래=Wie viele Wochen haben sie gesagt?
+이제 무거운 거 들지 마=Heben Sie von jetzt an nichts Schweres mehr an
