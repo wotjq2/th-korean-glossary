@@ -47794,3 +47794,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 사과할 것까지는 없어=Sie müssen sich nicht entschuldigen
 택시까지 탈 것까지는 없어=Es besteht keine Notwendigkeit, ein Taxi zu nehmen
 병원에 갈 것까지는 없을 것 같아=Ich glaube nicht, dass ich ins Krankenhaus muss
+
+# --- 대화 1559: 메신저 자주 쓰는 말 1439 (~ㄴ 거나 다름없어) (2026-12-06) ---
+이 가격이면 공짜나 다름없어=Zu diesem Preis ist es praktisch kostenlos
+우린 가족이나 다름없어=Wir sind praktisch eine Familie
+새것이나 다름없어=Es ist praktisch brandneu

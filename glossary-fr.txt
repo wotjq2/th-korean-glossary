@@ -71138,3 +71138,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 사과할 것까지는 없어=Tu n'as pas besoin de t'excuser
 택시까지 탈 것까지는 없어=Il n'est pas nécessaire de prendre un taxi
 병원에 갈 것까지는 없을 것 같아=Je ne pense pas avoir besoin d'aller à l'hôpital
+
+# --- 대화 1559: 메신저 자주 쓰는 말 1439 (~ㄴ 거나 다름없어) (2026-12-06) ---
+이 가격이면 공짜나 다름없어=A ce prix, c'est pratiquement gratuit
+우린 가족이나 다름없어=Nous sommes pratiquement une famille
+새것이나 다름없어=C'est pratiquement tout neuf

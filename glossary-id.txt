@@ -61278,3 +61278,8 @@ PC방 가자=Ayo main game di warnet
 사과할 것까지는 없어=Anda tidak perlu meminta maaf
 택시까지 탈 것까지는 없어=Tidak perlu naik taksi
 병원에 갈 것까지는 없을 것 같아=Saya rasa saya tidak perlu pergi ke rumah sakit
+
+# --- 대화 1559: 메신저 자주 쓰는 말 1439 (~ㄴ 거나 다름없어) (2026-12-06) ---
+이 가격이면 공짜나 다름없어=Dengan harga ini, praktis gratis
+우린 가족이나 다름없어=Kami praktis adalah keluarga
+이긴 거나 다름없어=Kami sama baiknya dengan kemenangan

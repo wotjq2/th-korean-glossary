@@ -71175,3 +71175,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 사과할 것까지는 없어=No necesitas disculparte
 택시까지 탈 것까지는 없어=No es necesario tomar un taxi.
 병원에 갈 것까지는 없을 것 같아=No creo que necesite ir al hospital.
+
+# --- 대화 1559: 메신저 자주 쓰는 말 1439 (~ㄴ 거나 다름없어) (2026-12-06) ---
+이 가격이면 공짜나 다름없어=A este precio, es prácticamente gratis.
+우린 가족이나 다름없어=somos practicamente familia
+새것이나 다름없어=Esta practicamente nuevo
