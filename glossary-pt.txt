@@ -48923,3 +48923,10 @@ PC방 가자=Vamos jogar no cibercafé
 부표 밖으로 나가면 위험해요=É perigoso passar pelas bóias
 모래성 다 만들었는데 파도가 쓸어 갔어=Terminei o castelo de areia, mas uma onda o levou embora
 선크림 다시 발라, 등 다 탔어=Coloque mais protetor solar, suas costas ficam queimadas de sol
+
+# --- 대화 2033: 메신저 자주 쓰는 말 1913 (영화 대사 — 연날리기) (2026-12-07) ---
+바람 불 때 연을 놓아=Solte a pipa quando o vento soprar
+연줄을 조금씩 풀어=Solte a corda da pipa aos poucos
+연이 나무에 걸렸어=A pipa ficou presa em uma árvore
+우리 연이 제일 높이 올라갔어=Nossa pipa subiu mais alto
+할아버지가 방패연 만드는 법 알려 주셨어=Vovô me ensinou a fazer uma pipa escudo coreana

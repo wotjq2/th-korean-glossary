@@ -74239,3 +74239,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 부표 밖으로 나가면 위험해요=Il est dangereux de dépasser les bouées
 모래성 다 만들었는데 파도가 쓸어 갔어=J'ai fini le château de sable, mais une vague l'a emporté
 선크림 다시 발라, 등 다 탔어=Mets plus de crème solaire, ton dos est tout brûlé par le soleil
+
+# --- 대화 2033: 메신저 자주 쓰는 말 1913 (영화 대사 — 연날리기) (2026-12-07) ---
+바람 불 때 연을 놓아=Lâchez le cerf-volant quand le vent souffle
+연줄을 조금씩 풀어=Lâchez la corde du cerf-volant petit à petit
+연이 나무에 걸렸어=Le cerf-volant est resté coincé dans un arbre
+우리 연이 제일 높이 올라갔어=Notre cerf-volant est monté le plus haut
+할아버지가 방패연 만드는 법 알려 주셨어=Grand-père m'a appris à fabriquer un cerf-volant bouclier coréen
