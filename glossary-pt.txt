@@ -45420,3 +45420,11 @@ PC방 가자=Vamos jogar no cibercafé
 기장이 길어요=Isso é muito longo para mim
 어깨가 남아요=Está solto nos ombros
 딱 맞아요=Ele se encaixa perfeitamente
+
+# --- 대화 1501: 메신저 자주 쓰는 말 1381 (얼룩·세탁) (2026-12-06) ---
+옷에 커피 쏟았어=Eu derramei café nas minhas roupas
+얼룩이 안 지워져=A mancha não vai sair
+드라이클리닝 맡겨야 돼=Preciso levá-lo para a lavanderia
+흰 옷에 물들었어=A cor correu para minhas roupas brancas
+줄어들었어=Minhas roupas encolheram na lavagem
+손빨래해야 돼=Esta roupa deve ser lavada à mão

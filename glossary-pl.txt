@@ -46154,3 +46154,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 기장이 길어요=To jest dla mnie za długie
 어깨가 남아요=Jest luźna w ramionach
 딱 맞아요=Pasuje idealnie
+
+# --- 대화 1501: 메신저 자주 쓰는 말 1381 (얼룩·세탁) (2026-12-06) ---
+옷에 커피 쏟았어=Wylałam kawę na ubranie
+얼룩이 안 지워져=Plama nie zejdzie
+드라이클리닝 맡겨야 돼=Muszę to zanieść do pralni chemicznej
+흰 옷에 물들었어=Kolor spłynął na moje białe ubrania
+줄어들었어=Moje ubrania skurczyły się w praniu
+손빨래해야 돼=Tę odzież należy prać ręcznie

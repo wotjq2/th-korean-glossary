@@ -60901,3 +60901,10 @@ PC방 가자=Ayo main game di warnet
 기장이 길어요=Ini terlalu lama bagiku
 어깨가 남아요=Ini longgar di bagian bahu
 딱 맞아요=Ini sangat cocok
+
+# --- 대화 1501: 메신저 자주 쓰는 말 1381 (얼룩·세탁) (2026-12-06) ---
+옷에 커피 쏟았어=Aku menumpahkan kopi ke pakaianku
+얼룩이 안 지워져=Nodanya tidak akan keluar
+드라이클리닝 맡겨야 돼=Saya perlu membawanya ke binatu
+흰 옷에 물들었어=Warnanya menyebar ke pakaian putihku
+손빨래해야 돼=Pakaian ini harus dicuci dengan tangan
