@@ -42280,3 +42280,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 여기 너무 뜨거워서 못 있겠어=Burası çok sıcak, kalamam
 계란은 이마에 깨는 거야=Yumurtayı alnına kırıyorsun
 여기서 자고 가도 돼=Bu gece burada uyuyabilir miyiz?
+
+# --- 대화 1840: 메신저 자주 쓰는 말 1720 (영화 대사 — 목욕탕) (2026-12-06) ---
+등 밀어 줄까=Sırtını fırçalamamı ister misin?
+물이 너무 뜨거워=Su çok sıcak
+때가 엄청 나온다=O kadar çok ölü deri çıkıyor ki
+탕에 들어가기 전에 씻고 들어가=Banyoya girmeden önce yıkayın

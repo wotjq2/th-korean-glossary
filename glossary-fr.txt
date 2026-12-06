@@ -72968,3 +72968,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 여기 너무 뜨거워서 못 있겠어=Il fait trop chaud ici, je ne peux pas rester
 계란은 이마에 깨는 거야=Tu casses l'œuf sur ton front
 여기서 자고 가도 돼=Pouvons-nous dormir ici ce soir ?
+
+# --- 대화 1840: 메신저 자주 쓰는 말 1720 (영화 대사 — 목욕탕) (2026-12-06) ---
+등 밀어 줄까=Tu veux que je te frotte le dos ?
+물이 너무 뜨거워=L'eau est trop chaude
+때가 엄청 나온다=Tant de peaux mortes se détachent
+목욕 끝나고 바나나 우유 먹자=Après le bain, on prend du lait de banane
+탕에 들어가기 전에 씻고 들어가=Lavez-vous avant d'entrer dans le bain
