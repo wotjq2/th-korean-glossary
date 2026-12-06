@@ -47502,3 +47502,10 @@ PC방 가자=Vamos jogar no cibercafé
 실험이 성공했어=A experiência funcionou!
 결과가 가설이랑 달라=Os resultados são diferentes da hipótese
 샘플이 오염됐어=A amostra foi contaminada
+
+# --- 대화 1819: 메신저 자주 쓰는 말 1699 (영화 대사 — 발명가) (2026-12-06) ---
+이걸로 세상이 바뀔 거야=Isso vai mudar o mundo
+특허부터 내야 해=Temos que solicitar uma patente primeiro
+다들 미쳤다고 했지=Todo mundo disse que eu era louco
+천 번 실패하고 얻은 결과야=Este resultado veio depois de mil falhas
+드디어 작동한다=Finalmente funciona!

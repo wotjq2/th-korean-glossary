@@ -72824,3 +72824,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 실험이 성공했어=L'expérience a fonctionné !
 결과가 가설이랑 달라=Les résultats sont différents de l'hypothèse
 샘플이 오염됐어=L'échantillon a été contaminé
+
+# --- 대화 1819: 메신저 자주 쓰는 말 1699 (영화 대사 — 발명가) (2026-12-06) ---
+이걸로 세상이 바뀔 거야=Cela va changer le monde
+특허부터 내야 해=Nous devons d'abord demander un brevet
+다들 미쳤다고 했지=Tout le monde disait que j'étais fou
+천 번 실패하고 얻은 결과야=Ce résultat est venu après mille échecs
+드디어 작동한다=Ça marche enfin !
