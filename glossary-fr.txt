@@ -72478,3 +72478,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 무슨 일이 있어도 문 열지 마=Quoi qu'il arrive, n'ouvre pas la porte
 라디오에서 아무 소리도 안 나=Il n'y a aucun son provenant de la radio
 누가 문을 두드리고 있어=Quelqu'un frappe à la porte
+
+# --- 대화 1767: 메신저 자주 쓰는 말 1647 (영화 대사 — 사막) (2026-12-06) ---
+저건 신기루야=Ce n'est qu'un mirage
+모래 폭풍이 온다, 엎드려=Une tempête de sable arrive, descendez !
+낮에는 쉬고 밤에 걷자=Nous devrions nous reposer le jour et marcher la nuit
+저기 오아시스가 있어=Il y a une oasis là-bas !
