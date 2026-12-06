@@ -46212,3 +46212,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 울 법도 하지=Nic dziwnego, że płakali
 지칠 법도 한데 대단하다=Musisz być wyczerpany, ale jesteś niesamowity
 믿을 법한 얘기야=To wiarygodna historia
+
+# --- 대화 1509: 메신저 자주 쓰는 말 1389 (~게끔) (2026-12-06) ---
+잘 보이게끔 크게 써=Napisz to dużą czcionką, żeby było łatwo zobaczyć
+늦지 않게끔 알람 맞춰=Ustaw alarm, żeby się nie spóźnić
+알아듣게끔 천천히 말해 줘=Mów powoli, żebym mógł zrozumieć
+애들이 먹기 쉽게끔 잘라 줘=Pokrój go tak, aby dzieci mogły go łatwo zjeść
+잊지 않게끔 메모해 둬=Zapisz to, żeby nie zapomnieć
+다치지 않게끔 조심해=Bądź ostrożny, aby nie zrobić sobie krzywdy

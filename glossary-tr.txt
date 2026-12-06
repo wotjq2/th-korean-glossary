@@ -40126,3 +40126,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 있을 법한 일이야=Bu kolayca gerçekleşebilir
 지칠 법도 한데 대단하다=Yorulmuş olmalısın ama muhteşemsin
 믿을 법한 얘기야=Bu inandırıcı bir hikaye
+
+# --- 대화 1509: 메신저 자주 쓰는 말 1389 (~게끔) (2026-12-06) ---
+잘 보이게끔 크게 써=Kolay görülebilmesi için büyük yazın
+늦지 않게끔 알람 맞춰=Geç kalmamak için alarm kurun
+알아듣게끔 천천히 말해 줘=Yavaş konuş ki anlayabileyim
+애들이 먹기 쉽게끔 잘라 줘=Çocukların kolayca yiyebilmesi için kesin
+잊지 않게끔 메모해 둬=Unutmamak için yazın
+다치지 않게끔 조심해=Yaralanmamak için dikkatli olun

@@ -70813,3 +70813,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 울 법도 하지=Pas étonnant qu'ils aient pleuré
 지칠 법도 한데 대단하다=Tu dois être épuisé, mais tu es incroyable
 믿을 법한 얘기야=C'est une histoire crédible
+
+# --- 대화 1509: 메신저 자주 쓰는 말 1389 (~게끔) (2026-12-06) ---
+잘 보이게끔 크게 써=Écrivez-le en gros pour qu'il soit facile à voir
+늦지 않게끔 알람 맞춰=Réglez une alarme pour ne pas être en retard
+알아듣게끔 천천히 말해 줘=Parle lentement pour que je puisse comprendre
+애들이 먹기 쉽게끔 잘라 줘=Découpez-le pour que les enfants puissent le manger facilement
+잊지 않게끔 메모해 둬=Écrivez-le pour ne pas l'oublier
+다치지 않게끔 조심해=Soyez prudent pour ne pas vous blesser
