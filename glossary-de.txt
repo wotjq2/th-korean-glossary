@@ -49613,3 +49613,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 손에 힘이 빠지고 있어=Mein Griff wird schwächer
 조금만 더, 정상이 바로 앞이야=Noch ein bisschen, der Gipfel liegt direkt vor uns
 내가 아래에서 잡아 줄게=Ich werde das Seil von unten für dich halten
+
+# --- 대화 1838: 메신저 자주 쓰는 말 1718 (영화 대사 — 포장마차) (2026-12-06) ---
+이모, 여기 소주 한 병이요=Entschuldigen Sie, eine Flasche Soju hier bitte
+안주는 뭐 시킬까=Was sollen wir zu den Getränken bestellen?
+오늘 같은 날은 한잔해야지=An einem Tag wie diesem brauchen wir etwas zu trinken
+막차 끊겼다=Der letzte Zug ist weg
+너 많이 취했어, 그만 마셔=Du bist wirklich betrunken, hör auf zu trinken

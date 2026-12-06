@@ -47634,3 +47634,10 @@ PC방 가자=Vamos jogar no cibercafé
 손에 힘이 빠지고 있어=Meu aperto está ficando mais fraco
 조금만 더, 정상이 바로 앞이야=Só mais um pouco, o cume está bem na nossa frente
 내가 아래에서 잡아 줄게=Eu vou segurar a corda para você por baixo
+
+# --- 대화 1838: 메신저 자주 쓰는 말 1718 (영화 대사 — 포장마차) (2026-12-06) ---
+이모, 여기 소주 한 병이요=Com licença, uma garrafa de soju aqui, por favor
+안주는 뭐 시킬까=O que devemos pedir para acompanhar as bebidas?
+오늘 같은 날은 한잔해야지=Num dia como este, precisamos de uma bebida
+막차 끊겼다=O último trem se foi
+너 많이 취했어, 그만 마셔=Você está muito bêbado, pare de beber
