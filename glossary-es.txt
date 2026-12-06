@@ -71349,3 +71349,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 괜히 갔어 안 가느니만 못했어=No debí haber ido, hubiera sido mejor no hacerlo.
 어설프게 고치면 안 고치느니만 못해=Una reparación descuidada es peor que ninguna reparación
 그런 사과는 안 하느니만 못해=Una disculpa como esa es peor que ninguna disculpa.
+
+# --- 대화 1586: 메신저 자주 쓰는 말 1466 (~고 보자) (2026-12-06) ---
+일단 먹고 보자=Come primero, piensa después
+일단 사고 보자=Lo compraré y me preocuparé más tarde.
+일단 자고 보자=Primero dormiré sobre eso
+일단 가 보고 생각하자=Deberíamos ir primero y luego pensar en ello.
+일단 저지르고 보는 성격이야=Soy del tipo que actúa primero y piensa después.

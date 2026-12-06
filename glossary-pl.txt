@@ -46709,3 +46709,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 괜히 갔어 안 가느니만 못했어=Nie powinnam była iść, lepiej byłoby tego nie robić
 어설프게 고치면 안 고치느니만 못해=Niedbała naprawa jest gorsza niż brak naprawy
 그런 사과는 안 하느니만 못해=Takie przeprosiny są gorsze niż brak przeprosin
+
+# --- 대화 1586: 메신저 자주 쓰는 말 1466 (~고 보자) (2026-12-06) ---
+일단 먹고 보자=Najpierw zjedz, pomyśl później
+일단 사고 보자=Kupię i będę się martwić później
+일단 자고 보자=Najpierw się z tym prześpię
+일단 가 보고 생각하자=Powinniśmy najpierw pójść, a potem o tym pomyśleć
+일단 저지르고 보는 성격이야=Jestem typem, który najpierw działa, a potem myśli

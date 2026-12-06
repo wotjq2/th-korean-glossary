@@ -71316,3 +71316,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 괜히 갔어 안 가느니만 못했어=Je n'aurais pas dû y aller, il aurait mieux valu ne pas le faire
 어설프게 고치면 안 고치느니만 못해=Une réparation bâclée est pire que pas de réparation du tout
 그런 사과는 안 하느니만 못해=Des excuses comme ça, c'est pire que pas d'excuses
+
+# --- 대화 1586: 메신저 자주 쓰는 말 1466 (~고 보자) (2026-12-06) ---
+일단 먹고 보자=Mangez d'abord, réfléchissez plus tard
+일단 사고 보자=Je vais juste l'acheter et m'inquiéter plus tard
+일단 자고 보자=Je vais juste dormir dessus d'abord
+일단 가 보고 생각하자=Nous devrions y aller d'abord et ensuite y réfléchir
+일단 저지르고 보는 성격이야=Je suis du genre à agir en premier et à réfléchir après

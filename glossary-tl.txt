@@ -29936,3 +29936,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 괜히 갔어 안 가느니만 못했어=Dapat hindi na ako pumunta, mas mabuti pang hindi na lang
 어설프게 고치면 안 고치느니만 못해=Ang isang palpak na pag-aayos ay mas masahol pa kaysa sa walang pag-aayos
 그런 사과는 안 하느니만 못해=Ang paghingi ng tawad na ganyan ay mas masahol pa sa walang paghingi ng tawad
+
+# --- 대화 1586: 메신저 자주 쓰는 말 1466 (~고 보자) (2026-12-06) ---
+일단 먹고 보자=Kumain ka muna, mamaya mag-isip
+일단 사고 보자=Bibili na lang ako at mag-aalala mamaya
+일단 자고 보자=Itutulog ko na lang muna ito
+일단 가 보고 생각하자=Dapat mauna tayo at pagkatapos ay pag-isipan ito
+일단 저지르고 보는 성격이야=Ako yung tipong nauunang kumilos at nag-iisip mamaya

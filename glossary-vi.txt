@@ -64364,3 +64364,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 괜히 갔어 안 가느니만 못했어=Đáng lẽ tôi không nên đi, thà không đi còn hơn
 어설프게 고치면 안 고치느니만 못해=Sửa chữa cẩu thả còn tệ hơn là không sửa chữa gì cả
 그런 사과는 안 하느니만 못해=Một lời xin lỗi như thế còn tệ hơn là không xin lỗi
+
+# --- 대화 1586: 메신저 자주 쓰는 말 1466 (~고 보자) (2026-12-06) ---
+일단 먹고 보자=Ăn trước rồi tính sau
+일단 사고 보자=Mua về rồi lo sau
+일단 자고 보자=Tôi sẽ ngủ trên đó trước
+일단 가 보고 생각하자=Chúng ta nên đi trước rồi hãy nghĩ về nó
+일단 저지르고 보는 성격이야=Tôi là kiểu người hành động trước và nghĩ sau

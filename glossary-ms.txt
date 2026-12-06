@@ -34206,3 +34206,10 @@ PC방 가자=Jom main game kat internet cafe
 괜히 갔어 안 가느니만 못했어=Saya tidak sepatutnya pergi, lebih baik tidak pergi
 어설프게 고치면 안 고치느니만 못해=Pembaikan yang ceroboh adalah lebih teruk daripada tiada pembaikan sama sekali
 그런 사과는 안 하느니만 못해=Permintaan maaf seperti itu lebih teruk daripada tidak meminta maaf
+
+# --- 대화 1586: 메신저 자주 쓰는 말 1466 (~고 보자) (2026-12-06) ---
+일단 먹고 보자=Makan dulu, fikir kemudian
+일단 사고 보자=Saya akan beli sahaja dan risau nanti
+일단 자고 보자=Saya akan tidur di atasnya dahulu
+일단 가 보고 생각하자=Kita harus pergi dahulu dan kemudian memikirkannya
+일단 저지르고 보는 성격이야=Saya jenis yang bertindak dahulu dan berfikir kemudian

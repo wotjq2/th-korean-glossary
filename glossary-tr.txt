@@ -40623,3 +40623,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 괜히 갔어 안 가느니만 못했어=Gitmemeliydim, gitmesem daha iyi olurdu
 어설프게 고치면 안 고치느니만 못해=Özensiz bir onarım, hiç onarım yapılmamasından daha kötüdür
 그런 사과는 안 하느니만 못해=Böyle bir özür hiç özür dilememekten daha kötüdür
+
+# --- 대화 1586: 메신저 자주 쓰는 말 1466 (~고 보자) (2026-12-06) ---
+일단 먹고 보자=Önce yiyin, sonra düşünün
+일단 사고 보자=Sadece satın alacağım ve sonra endişeleneceğim
+일단 자고 보자=İlk önce bunun üzerinde uyuyacağım
+일단 가 보고 생각하자=Önce gidip sonra düşünmeliyiz
+일단 저지르고 보는 성격이야=Ben ilk önce harekete geçen ve sonra düşünen tipim
