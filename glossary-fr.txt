@@ -73738,3 +73738,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 홈런이다! 맥주 한 잔 더=Coup de circuit ! Encore une tournée de bière !
 닭다리는 네가 먹어=Tu prends le pilon
 치킨에는 역시 맥주지=Le poulet se marie toujours mieux avec la bière
+
+# --- 대화 1959: 메신저 자주 쓰는 말 1839 (영화 대사 — 줄넘기) (2026-12-07) ---
+줄넘기 몇 개 했어=Combien de sauts as-tu fait ?
+이단 뛰기 할 줄 알아=Pouvez-vous faire un double saut ?
+또 줄에 발이 걸렸어=Mon pied s'est encore coincé dans la corde
+줄 돌려 줄게, 들어와=Je vais tourner la corde, sauter dedans
+백 개 넘게 했어=J’en ai fait plus d’une centaine !
