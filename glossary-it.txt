@@ -46232,3 +46232,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 나 쪽지 찾았어=Ho trovato una nota!
 돗자리 여기 펴자=Stenderemo il tappetino qui
 쓰레기는 다 가져가야 해=Dobbiamo portare con noi tutta la nostra spazzatura
+
+# --- 대화 1919: 메신저 자주 쓰는 말 1799 (영화 대사 — 피구) (2026-12-06) ---
+공 피해=Schiva la palla!
+맞았으니까 나가=La palla ti ha colpito, quindi sei fuori
+마지막 한 명 남았다=È rimasto solo un giocatore!
+공 잡았다, 살았다=Ho preso la palla, sono salvo!

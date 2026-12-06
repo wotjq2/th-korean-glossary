@@ -50127,3 +50127,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 나 쪽지 찾았어=Ich habe eine Notiz gefunden!
 돗자리 여기 펴자=Wir werden die Matte hier ausbreiten
 쓰레기는 다 가져가야 해=Wir müssen unseren ganzen Müll mitnehmen
+
+# --- 대화 1919: 메신저 자주 쓰는 말 1799 (영화 대사 — 피구) (2026-12-06) ---
+공 피해=Weiche dem Ball aus!
+맞았으니까 나가=Der Ball hat dich getroffen, also bist du draußen
+선 밟았어, 아웃=Du bist auf die Spielfeldlinie getreten, du bist draußen!
+마지막 한 명 남았다=Nur noch ein Spieler übrig!
+공 잡았다, 살았다=Ich habe den Ball gefangen, ich bin in Sicherheit!

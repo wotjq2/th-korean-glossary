@@ -48866,3 +48866,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 나 쪽지 찾았어=Znalazłem notatkę!
 돗자리 여기 펴자=Tutaj rozłożymy matę
 쓰레기는 다 가져가야 해=Musimy zabrać ze sobą wszystkie śmieci
+
+# --- 대화 1919: 메신저 자주 쓰는 말 1799 (영화 대사 — 피구) (2026-12-06) ---
+공 피해=Unikaj piłki!
+맞았으니까 나가=Piłka cię uderzyła, więc wypadasz z gry
+선 밟았어, 아웃=Wkroczyłeś na linię kortu, wypadasz!
+마지막 한 명 남았다=Został już tylko jeden gracz!
+공 잡았다, 살았다=Złapałem piłkę, jestem bezpieczny!
