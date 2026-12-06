@@ -70610,3 +70610,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 알로에 발라=ponle aloe
 모자 쓰고 나가=Usa sombrero cuando salgas
 선글라스 챙겼어=¿Trajiste tus gafas de sol?
+
+# --- 대화 1475: 메신저 자주 쓰는 말 1355 (바다 안전) (2026-12-06) ---
+해파리에 쏘였어=Me picó una medusa
+이안류 조심해=Cuidado con las corrientes de resaca
+수영 금지래=Dicen que no se permite nadar
+안전요원 어디 있어요=¿Dónde está el salvavidas?
+식초 있어요=¿Tienes vinagre?

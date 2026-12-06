@@ -39880,3 +39880,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 알로에 발라=Üzerine aloe koy
 모자 쓰고 나가=Dışarı çıkarken şapka takın
 선글라스 챙겼어=Güneş gözlüklerini getirdin mi?
+
+# --- 대화 1475: 메신저 자주 쓰는 말 1355 (바다 안전) (2026-12-06) ---
+해파리에 쏘였어=Bir denizanası tarafından sokuldum
+이안류 조심해=Rip akıntılarına dikkat
+수영 금지래=Yüzmeye izin verilmediğini söylüyorlar
+안전요원 어디 있어요=Cankurtaran nerede?
+식초 있어요=Sirkeniz var mı?

@@ -47227,3 +47227,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 알로에 발라=Tragen Sie Aloe darauf auf
 모자 쓰고 나가=Tragen Sie einen Hut, wenn Sie ausgehen
 선글라스 챙겼어=Hast du deine Sonnenbrille mitgebracht?
+
+# --- 대화 1475: 메신저 자주 쓰는 말 1355 (바다 안전) (2026-12-06) ---
+해파리에 쏘였어=Ich wurde von einer Qualle gestochen
+이안류 조심해=Achten Sie auf Strömungen
+수영 금지래=Sie sagen, Schwimmen sei nicht erlaubt
+안전요원 어디 있어요=Wo ist der Rettungsschwimmer?
+식초 있어요=Hast du Essig?

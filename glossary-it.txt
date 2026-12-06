@@ -43324,3 +43324,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 알로에 발라=Mettici sopra l'aloe
 모자 쓰고 나가=Indossa un cappello quando esci
 선글라스 챙겼어=Hai portato gli occhiali da sole?
+
+# --- 대화 1475: 메신저 자주 쓰는 말 1355 (바다 안전) (2026-12-06) ---
+해파리에 쏘였어=Sono stato punto da una medusa
+이안류 조심해=Attenzione alle correnti di risucchio
+수영 금지래=Dicono che non è permesso nuotare
+안전요원 어디 있어요=Dov'è il bagnino?
+식초 있어요=Hai dell'aceto?

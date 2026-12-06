@@ -63622,3 +63622,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 알로에 발라=Đặt lô hội lên nó
 모자 쓰고 나가=Đội mũ khi đi ra ngoài
 선글라스 챙겼어=Bạn có mang theo kính râm không?
+
+# --- 대화 1475: 메신저 자주 쓰는 말 1355 (바다 안전) (2026-12-06) ---
+해파리에 쏘였어=Tôi bị sứa đốt
+수영 금지래=Họ nói không được phép bơi
+안전요원 어디 있어요=Nhân viên cứu hộ ở đâu?
+식초 있어요=Bạn có giấm không?

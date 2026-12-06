@@ -45232,3 +45232,10 @@ PC방 가자=Vamos jogar no cibercafé
 알로에 발라=Coloque babosa nele
 모자 쓰고 나가=Use um chapéu quando sair
 선글라스 챙겼어=Você trouxe seus óculos de sol?
+
+# --- 대화 1475: 메신저 자주 쓰는 말 1355 (바다 안전) (2026-12-06) ---
+해파리에 쏘였어=Fui picado por uma água-viva
+이안류 조심해=Cuidado com as correntes de retorno
+수영 금지래=Dizem que não é permitido nadar
+안전요원 어디 있어요=Onde está o salva-vidas?
+식초 있어요=Você tem vinagre?
