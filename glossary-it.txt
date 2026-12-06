@@ -47677,3 +47677,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 관세를 따로 내야 한대=Dicono che devo pagare le tasse di importazione separatamente
 배송비가 물건값보다 비싸=La spedizione costa più dell'oggetto stesso
 한 달 만에 드디어 받았어=Dopo un mese intero, finalmente l'ho capito
+
+# --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
+첫 비행기라서 공항에서 밤새야 해=È il primo volo della giornata, quindi dobbiamo passare la notte in aeroporto
+팔걸이 없는 의자 찾았어, 누울 수 있어=Ho trovato posti senza braccioli, possiamo sdraiarci
+콘센트 있는 자리는 벌써 다 찼어=Tutti i posti dotati di presa di corrente sono già occupati
+가방 끌어안고 자, 도둑맞을라=Tieni stretta la borsa mentre dormi, altrimenti potrebbe essere rubata
+바닥이 너무 차가워서 한숨도 못 잤어=Il pavimento era così freddo che non riuscivo a dormire affatto

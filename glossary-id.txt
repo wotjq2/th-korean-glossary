@@ -65047,3 +65047,9 @@ PC방 가자=Ayo main game di warnet
 관세를 따로 내야 한대=Mereka bilang saya harus membayar pajak impor secara terpisah
 배송비가 물건값보다 비싸=Biaya pengiriman lebih mahal dari barang itu sendiri
 한 달 만에 드디어 받았어=Setelah sebulan penuh, saya akhirnya mendapatkannya
+
+# --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
+첫 비행기라서 공항에서 밤새야 해=Ini adalah penerbangan pertama hari ini, jadi kami harus bermalam di bandara
+팔걸이 없는 의자 찾았어, 누울 수 있어=Saya menemukan kursi tanpa sandaran tangan, kita bisa berbaring
+가방 끌어안고 자, 도둑맞을라=Pegang tas Anda erat-erat saat Anda tidur, atau tas itu bisa dicuri
+바닥이 너무 차가워서 한숨도 못 잤어=Lantainya sangat dingin sehingga saya tidak bisa tidur sama sekali

@@ -37783,3 +37783,10 @@ PC방 가자=Jom main game kat internet cafe
 관세를 따로 내야 한대=Mereka mengatakan saya perlu membayar cukai import secara berasingan
 배송비가 물건값보다 비싸=Kos penghantaran lebih mahal daripada barang itu sendiri
 한 달 만에 드디어 받았어=Selepas sebulan penuh, saya akhirnya mendapatnya
+
+# --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
+첫 비행기라서 공항에서 밤새야 해=Ia adalah penerbangan pertama hari itu, jadi kami perlu bermalam di lapangan terbang
+팔걸이 없는 의자 찾았어, 누울 수 있어=Saya jumpa tempat duduk tanpa tempat letak tangan, kita boleh baring
+콘센트 있는 자리는 벌써 다 찼어=Semua tempat dengan salur keluar kuasa sudah diambil
+가방 끌어안고 자, 도둑맞을라=Pegang erat beg anda semasa anda tidur, atau ia mungkin dicuri
+바닥이 너무 차가워서 한숨도 못 잤어=Lantai itu sangat sejuk sehingga saya tidak boleh tidur langsung

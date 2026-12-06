@@ -44224,3 +44224,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 관세를 따로 내야 한대=İthalat vergisini ayrıca ödemem gerektiğini söylüyorlar
 배송비가 물건값보다 비싸=Kargo ücreti ürünün kendisinden daha pahalı
 한 달 만에 드디어 받았어=Tam bir ay sonra nihayet elime ulaştı
+
+# --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
+첫 비행기라서 공항에서 밤새야 해=Günün ilk uçuşu olduğundan geceyi havaalanında geçirmek zorundayız.
+팔걸이 없는 의자 찾았어, 누울 수 있어=Kolçaksız koltuklar buldum, uzanabiliriz
+콘센트 있는 자리는 벌써 다 찼어=Elektrik prizi olan tüm yerler zaten dolu
+가방 끌어안고 자, 도둑맞을라=Uyurken çantanızı sıkı tutun, yoksa çalınabilir
+바닥이 너무 차가워서 한숨도 못 잤어=Zemin o kadar soğuktu ki uyuyamadım

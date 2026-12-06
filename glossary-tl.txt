@@ -33516,3 +33516,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 관세를 따로 내야 한대=Sabi nila kailangan kong magbayad ng import tax ng hiwalay
 배송비가 물건값보다 비싸=Ang pagpapadala ay nagkakahalaga ng higit sa item mismo
 한 달 만에 드디어 받았어=After a whole month, nakuha ko na rin
+
+# --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
+첫 비행기라서 공항에서 밤새야 해=Ito ang unang flight ng araw, kaya kailangan naming magpalipas ng gabi sa airport
+팔걸이 없는 의자 찾았어, 누울 수 있어=Nakahanap ako ng mga upuan na walang armrests, pwede na kaming humiga
+콘센트 있는 자리는 벌써 다 찼어=Ang lahat ng mga spot na may mga saksakan ng kuryente ay nakuha na
+가방 끌어안고 자, 도둑맞을라=Hawakan nang mahigpit ang iyong bag habang natutulog ka, o baka ito ay manakaw
+바닥이 너무 차가워서 한숨도 못 잤어=Ang lamig ng sahig kaya hindi ako makatulog
