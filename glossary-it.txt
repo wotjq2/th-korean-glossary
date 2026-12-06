@@ -46517,3 +46517,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 자료는 메일로 보내 드렸습니다=Ho inviato i materiali tramite e-mail
 다음 안건으로 넘어가죠=Passiamo al prossimo punto all'ordine del giorno
 회의가 너무 길어지네요=L'incontro si sta trascinando troppo a lungo
+
+# --- 대화 1962: 메신저 자주 쓰는 말 1842 (영화 대사 — 룸서비스) (2026-12-07) ---
+룸서비스 주문하려고요=Vorrei ordinare il servizio in camera
+수건 두 장 더 갖다 주세요=Si prega di portare altri due asciugamani
+내일 아침 여섯 시에 모닝콜 부탁해요=Per favore, dammi una chiamata per la sveglia domani mattina alle sei
+식사는 방 번호로 달아 주세요=Per favore, metti il pasto sul conto della mia camera
+방에 얼음 좀 갖다 주실 수 있어요=Potresti portare del ghiaccio nella mia stanza?

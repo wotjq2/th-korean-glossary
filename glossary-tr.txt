@@ -43068,3 +43068,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 자료는 메일로 보내 드렸습니다=Malzemeleri e-postayla gönderdim
 다음 안건으로 넘어가죠=Gündemin bir sonraki maddesine geçiyoruz
 회의가 너무 길어지네요=Toplantı çok uzun sürüyor
+
+# --- 대화 1962: 메신저 자주 쓰는 말 1842 (영화 대사 — 룸서비스) (2026-12-07) ---
+룸서비스 주문하려고요=Oda servisinden sipariş vermek istiyorum
+수건 두 장 더 갖다 주세요=Lütfen iki havlu daha getirin
+내일 아침 여섯 시에 모닝콜 부탁해요=Lütfen yarın sabah altıda beni uyandırma çağrısı yapın
+방에 얼음 좀 갖다 주실 수 있어요=Odama biraz buz getirebilir misin?

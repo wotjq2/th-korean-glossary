@@ -36638,3 +36638,10 @@ PC방 가자=Jom main game kat internet cafe
 자료는 메일로 보내 드렸습니다=Saya menghantar bahan melalui e-mel
 다음 안건으로 넘어가죠=Kami akan beralih kepada perkara seterusnya dalam agenda
 회의가 너무 길어지네요=Mesyuarat berlarutan terlalu lama
+
+# --- 대화 1962: 메신저 자주 쓰는 말 1842 (영화 대사 — 룸서비스) (2026-12-07) ---
+룸서비스 주문하려고요=Saya ingin memesan perkhidmatan bilik
+수건 두 장 더 갖다 주세요=Sila bawa dua tuala lagi
+내일 아침 여섯 시에 모닝콜 부탁해요=Tolong beri saya panggilan bangun pada pukul enam pagi esok
+식사는 방 번호로 달아 주세요=Tolong letakkan makanan pada bil bilik saya
+방에 얼음 좀 갖다 주실 수 있어요=Bolehkah anda membawa ais ke bilik saya?

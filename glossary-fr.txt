@@ -73759,3 +73759,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 자료는 메일로 보내 드렸습니다=J'ai envoyé le matériel par email
 다음 안건으로 넘어가죠=Nous allons passer au prochain point de l'ordre du jour
 회의가 너무 길어지네요=La réunion s'éternise trop
+
+# --- 대화 1962: 메신저 자주 쓰는 말 1842 (영화 대사 — 룸서비스) (2026-12-07) ---
+룸서비스 주문하려고요=Je souhaite commander le service de chambre
+수건 두 장 더 갖다 주세요=Veuillez apporter deux serviettes supplémentaires
+내일 아침 여섯 시에 모닝콜 부탁해요=S'il vous plaît, réveillez-moi à six heures demain matin
+식사는 방 번호로 달아 주세요=S'il vous plaît, mettez le repas sur ma facture de chambre
+방에 얼음 좀 갖다 주실 수 있어요=Pourrais-tu apporter de la glace dans ma chambre ?

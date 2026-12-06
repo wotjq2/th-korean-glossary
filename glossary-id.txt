@@ -63900,3 +63900,9 @@ PC방 가자=Ayo main game di warnet
 자료는 메일로 보내 드렸습니다=Saya mengirim materi melalui email
 다음 안건으로 넘어가죠=Kami akan melanjutkan ke agenda berikutnya
 회의가 너무 길어지네요=Pertemuan ini berlarut-larut terlalu lama
+
+# --- 대화 1962: 메신저 자주 쓰는 말 1842 (영화 대사 — 룸서비스) (2026-12-07) ---
+룸서비스 주문하려고요=Saya ingin memesan layanan kamar
+수건 두 장 더 갖다 주세요=Tolong bawakan dua handuk lagi
+내일 아침 여섯 시에 모닝콜 부탁해요=Tolong beri saya panggilan bangun jam enam besok pagi
+방에 얼음 좀 갖다 주실 수 있어요=Bisakah kamu membawakan es ke kamarku?
