@@ -48935,3 +48935,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 할아버지, 저희 왔어요=Dziadku, jesteśmy tutaj
 술 한 잔 올려 드려=Zaproponuj mu szklankę alkoholu
 길 막히기 전에 일찍 출발하자=Powinniśmy wyjechać wcześniej, zanim zrobi się duży ruch
+
+# --- 대화 1930: 메신저 자주 쓰는 말 1810 (영화 대사 — 물리치료) (2026-12-06) ---
+아프면 바로 말씀하세요=Powiedz mi od razu, jeśli to boli
+무릎을 천천히 굽혀 보세요=Powoli ugnij kolano
+뜨거운 찜질 먼저 할게요=Zaczniemy od gorącego okładu
+일주일에 두 번 오셔야 해요=Musisz przychodzić dwa razy w tygodniu
+집에서도 이 운동을 매일 하세요=Wykonuj to ćwiczenie także codziennie w domu
