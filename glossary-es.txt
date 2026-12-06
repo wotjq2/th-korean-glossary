@@ -73079,11 +73079,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 엘리베이터 말고 계단으로=Usa las escaleras, no el ascensor.
 여진이 올 수 있으니까 조심해=Tenga cuidado, podría haber réplicas
 
-# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
-휘발유요, 경유요=¿Gasolina o diésel?
-5만 원어치만 넣어 주세요=Por favor, ponga sólo cincuenta mil wones de combustible.
-세차도 해 드릴까요=¿Quieres un lavado de coche también?
-
 # --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
 여기 주차하시면 안 돼요=No puedes aparcar aquí.
 차가 견인됐어=mi auto fue remolcado
@@ -73130,3 +73125,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 이어달리기 마지막 주자야=Eres el último corredor en el relevo.
 바통 떨어뜨리지 마=¡No dejes caer el bastón!
 엄마가 도시락 싸 왔어=Mamá nos preparó una lonchera
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=¿Gasolina o diésel?
+5만 원어치만 넣어 주세요=Por favor, ponga sólo cincuenta mil wones de combustible.
+기름이 바닥났어=El tanque de combustible está vacío
+세차도 해 드릴까요=¿Quieres un lavado de coche también?

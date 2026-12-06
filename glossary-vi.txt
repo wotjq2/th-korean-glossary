@@ -66082,11 +66082,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 엘리베이터 말고 계단으로=Đi cầu thang bộ chứ không phải thang máy
 여진이 올 수 있으니까 조심해=Hãy cẩn thận, có thể có dư chấn
 
-# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
-휘발유요, 경유요=Xăng hay dầu diesel?
-5만 원어치만 넣어 주세요=Vui lòng đổ vào chỉ 50.000 won nhiên liệu
-세차도 해 드릴까요=Bạn cũng muốn rửa xe à?
-
 # --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
 여기 주차하시면 안 돼요=Bạn không thể đỗ xe ở đây
 차가 견인됐어=Xe của tôi bị kéo đi
@@ -66132,3 +66127,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이어달리기 마지막 주자야=Bạn là người chạy cuối cùng trong cuộc chạy tiếp sức
 바통 떨어뜨리지 마=Đừng đánh rơi dùi cui!
 엄마가 도시락 싸 왔어=Mẹ gói cho chúng tôi hộp cơm trưa
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Xăng hay dầu diesel?
+5만 원어치만 넣어 주세요=Vui lòng đổ vào chỉ 50.000 won nhiên liệu
+기름이 바닥났어=Bình xăng đã hết
+세차도 해 드릴까요=Bạn cũng muốn rửa xe à?

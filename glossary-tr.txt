@@ -42351,11 +42351,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 엘리베이터 말고 계단으로=Asansörü değil merdivenleri kullanın
 여진이 올 수 있으니까 조심해=Dikkatli olun artçı sarsıntılar olabilir
 
-# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
-휘발유요, 경유요=Benzin mi dizel mi?
-5만 원어치만 넣어 주세요=Lütfen sadece elli bin won yakıt koyun
-세차도 해 드릴까요=Siz de araba yıkamak ister misiniz?
-
 # --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
 여기 주차하시면 안 돼요=Buraya park edemezsin
 차가 견인됐어=Arabam çekildi
@@ -42403,3 +42398,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 바통 떨어뜨리지 마=Çubuğu düşürmeyin!
 줄다리기 영차 영차=Halat çekme, çek, çek!
 엄마가 도시락 싸 왔어=Annem bize bir öğle yemeği kutusu hazırladı
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Benzin mi dizel mi?
+5만 원어치만 넣어 주세요=Lütfen sadece elli bin won yakıt koyun
+기름이 바닥났어=Yakıt deposu boş
+세차도 해 드릴까요=Siz de araba yıkamak ister misiniz?

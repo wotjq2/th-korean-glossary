@@ -78937,11 +78937,6 @@ PC방 가자=Let's go play games at the internet cafe
 엘리베이터 말고 계단으로=Take the stairs, not the elevator
 여진이 올 수 있으니까 조심해=Be careful, there could be aftershocks
 
-# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
-휘발유요, 경유요=Gasoline or diesel?
-5만 원어치만 넣어 주세요=Please put in just fifty thousand won of fuel
-세차도 해 드릴까요=Would you like a car wash too?
-
 # --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
 여기 주차하시면 안 돼요=You cannot park here
 차가 견인됐어=My car got towed
@@ -78990,3 +78985,9 @@ PC방 가자=Let's go play games at the internet cafe
 바통 떨어뜨리지 마=Do not drop the baton!
 줄다리기 영차 영차=Tug of war, pull, pull!
 엄마가 도시락 싸 왔어=Mom packed us a lunch box
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Gasoline or diesel?
+5만 원어치만 넣어 주세요=Please put in just fifty thousand won of fuel
+기름이 바닥났어=The fuel tank is empty
+세차도 해 드릴까요=Would you like a car wash too?

@@ -48440,11 +48440,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 엘리베이터 말고 계단으로=Wybierz schody, a nie windę
 여진이 올 수 있으니까 조심해=Uważaj, mogą wystąpić wstrząsy wtórne
 
-# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
-휘발유요, 경유요=Benzyna czy olej napędowy?
-5만 원어치만 넣어 주세요=Proszę dorzucić tylko pięćdziesiąt tysięcy wonów paliwa
-세차도 해 드릴까요=Czy Ty też chcesz myć samochód?
-
 # --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
 여기 주차하시면 안 돼요=Nie możesz tu parkować
 차가 견인됐어=Mój samochód został odholowany
@@ -48492,3 +48487,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 바통 떨어뜨리지 마=Nie upuszczaj pałeczki!
 줄다리기 영차 영차=Przeciąganie liny, ciągnij, ciągnij!
 엄마가 도시락 싸 왔어=Mama spakowała nam pudełko na drugie śniadanie
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Benzyna czy olej napędowy?
+5만 원어치만 넣어 주세요=Proszę dorzucić tylko pięćdziesiąt tysięcy wonów paliwa
+기름이 바닥났어=Zbiornik paliwa jest pusty
+세차도 해 드릴까요=Czy Ty też chcesz myć samochód?

@@ -31656,11 +31656,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 엘리베이터 말고 계단으로=Sumakay sa hagdan, hindi sa elevator
 여진이 올 수 있으니까 조심해=Mag-ingat, maaaring magkaroon ng aftershocks
 
-# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
-휘발유요, 경유요=Gasolina o diesel?
-5만 원어치만 넣어 주세요=Mangyaring maglagay lamang ng limampung libong won ng gasolina
-세차도 해 드릴까요=Gusto mo rin bang maghugas ng kotse?
-
 # --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
 여기 주차하시면 안 돼요=Hindi ka makakaparada dito
 차가 견인됐어=Hinatak ang sasakyan ko
@@ -31708,3 +31703,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 바통 떨어뜨리지 마=Huwag ihulog ang baton!
 줄다리기 영차 영차=Hatak ng digmaan, hilahin, hilahin!
 엄마가 도시락 싸 왔어=Inimpake kami ni mama ng lunch box
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Gasolina o diesel?
+5만 원어치만 넣어 주세요=Mangyaring maglagay lamang ng limampung libong won ng gasolina
+기름이 바닥났어=Walang laman ang tangke ng gasolina
+세차도 해 드릴까요=Gusto mo rin bang maghugas ng kotse?

@@ -35932,11 +35932,6 @@ PC방 가자=Jom main game kat internet cafe
 엘리베이터 말고 계단으로=Naik tangga, bukan lif
 여진이 올 수 있으니까 조심해=Berhati-hati, mungkin ada gegaran susulan
 
-# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
-휘발유요, 경유요=Petrol atau diesel?
-5만 원어치만 넣어 주세요=Sila masukkan hanya lima puluh ribu won minyak
-세차도 해 드릴까요=Adakah anda mahu mencuci kereta juga?
-
 # --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
 여기 주차하시면 안 돼요=Anda tidak boleh meletak kereta di sini
 차가 견인됐어=Kereta saya ditarik
@@ -35981,3 +35976,9 @@ PC방 가자=Jom main game kat internet cafe
 이어달리기 마지막 주자야=Anda adalah pelari terakhir dalam lari berganti-ganti
 바통 떨어뜨리지 마=Jangan jatuhkan baton!
 엄마가 도시락 싸 왔어=Ibu membungkus kami kotak makan tengah hari
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Petrol atau diesel?
+5만 원어치만 넣어 주세요=Sila masukkan hanya lima puluh ribu won minyak
+기름이 바닥났어=Tangki minyak kosong
+세차도 해 드릴까요=Adakah anda mahu mencuci kereta juga?
