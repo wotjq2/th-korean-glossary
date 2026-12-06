@@ -70842,3 +70842,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 기다렸건만 안 왔어=J'ai attendu et attendu, mais ils ne sont jamais venus
 믿었건만 배신당했어=Je leur ai fait confiance, mais ils m'ont trahi
 아꼈건만 결국 깨졌어=J'en ai tellement pris soin, mais il s'est cassé quand même
+
+# --- 대화 1513: 메신저 자주 쓰는 말 1393 (~어 오다) (2026-12-06) ---
+지금까지 잘 버텨 왔어=Tu as bien tenu jusqu'à maintenant
+꾸준히 돈을 모아 왔어=J'ai régulièrement économisé de l'argent
+계속 연락해 왔어=Nous sommes restés en contact tout au long
+어릴 때부터 그림을 그려 왔어=Je dessine depuis que je suis petite
+이 가게를 삼십 년 동안 운영해 왔어요=Nous exploitons cette boutique depuis trente ans
+같은 회사에서 쭉 일해 왔어=J'ai travaillé dans la même entreprise tout le temps
