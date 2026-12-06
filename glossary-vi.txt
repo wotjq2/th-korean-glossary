@@ -64960,3 +64960,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 왜 맨날 나한테만 그래=Tại sao bạn luôn chọn tôi?
 돈 가져와=Mang tiền cho tôi
 이제 참지 않을 거야=Tôi sẽ không chịu đựng nó nữa
+
+# --- 대화 1675: 메신저 자주 쓰는 말 1555 (영화 대사 — 군대 신병) (2026-12-06) ---
+관등성명 대=Nêu rõ cấp bậc và tên của bạn!
+목소리가 작다=Nói to hơn!
+휴가 나가면 뭐 할 거야=Bạn định làm gì trong thời gian nghỉ phép?
+제대까지 얼마 남았어=Bao lâu nữa bạn sẽ hoàn thành nghĩa vụ quân sự?
