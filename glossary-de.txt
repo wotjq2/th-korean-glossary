@@ -50644,3 +50644,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 가만히 있으면 벌이 안 쏴=Wenn Sie still bleiben, werden die Bienen Sie nicht stechen
 올해는 꿀이 많이 나왔어=Wir haben dieses Jahr viel Honig bekommen
 연기를 피우면 벌들이 얌전해져=Die Bienen beruhigen sich, wenn Sie Rauch verwenden
+
+# --- 대화 1997: 메신저 자주 쓰는 말 1877 (영화 대사 — 과수원) (2026-12-07) ---
+사과는 이렇게 비틀어서 따면 돼=Drehen Sie den Apfel einfach so, um ihn vom Baum zu nehmen
+이건 벌레 먹었네=Ein Käfer hat dieses gefressen
+따면서 먹어도 돼요=Können wir sie während der Ernte essen?

@@ -73993,3 +73993,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 가만히 있으면 벌이 안 쏴=Si tu restes immobile, les abeilles ne te piqueront pas
 올해는 꿀이 많이 나왔어=Nous avons eu beaucoup de miel cette année
 연기를 피우면 벌들이 얌전해져=Les abeilles se calment quand on fume
+
+# --- 대화 1997: 메신저 자주 쓰는 말 1877 (영화 대사 — 과수원) (2026-12-07) ---
+사과는 이렇게 비틀어서 따면 돼=Il suffit de tourner la pomme comme ça pour la retirer de l'arbre
+이건 벌레 먹었네=Un bug a mangé celui-ci
+따면서 먹어도 돼요=Pouvons-nous les manger pendant la récolte ?
+올해는 태풍 때문에 많이 떨어졌어=Beaucoup de fruits sont tombés des arbres cette année à cause du typhon
