@@ -63475,3 +63475,10 @@ PC방 가자=Ayo main game di warnet
 직거래 가능하세요=Bisakah kita bertemu langsung untuk berdagang?
 사진이랑 실물이 너무 다르잖아요=Kelihatannya sangat berbeda dari foto
 입금 확인했습니다=Saya sudah mengkonfirmasi pembayarannya
+
+# --- 대화 1898: 메신저 자주 쓰는 말 1778 (영화 대사 — 반찬 나눔) (2026-12-06) ---
+반찬 좀 만들어서 가져왔어요=Saya membuat beberapa lauk pauk dan membawakannya
+그릇은 천천히 돌려주세요=Luangkan waktu Anda untuk mengembalikan mangkuk
+이렇게 맛있는 김치는 처음이에요=Ini adalah kimchi terlezat yang pernah saya rasakan
+혼자 사는데 챙겨 주셔서 감사해요=Terima kasih telah menjagaku karena aku tinggal sendirian
+다음엔 제가 뭐라도 해 드릴게요=Lain kali aku akan membuatkan sesuatu untukmu

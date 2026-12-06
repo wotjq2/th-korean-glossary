@@ -79235,3 +79235,10 @@ PC방 가자=Let's go play games at the internet cafe
 직거래 가능하세요=Can we meet in person to trade?
 사진이랑 실물이 너무 다르잖아요=It looks totally different from the photos
 입금 확인했습니다=I confirmed the payment
+
+# --- 대화 1898: 메신저 자주 쓰는 말 1778 (영화 대사 — 반찬 나눔) (2026-12-06) ---
+반찬 좀 만들어서 가져왔어요=I made some side dishes and brought them over
+그릇은 천천히 돌려주세요=Take your time returning the bowls
+이렇게 맛있는 김치는 처음이에요=This is the most delicious kimchi I have ever had
+혼자 사는데 챙겨 주셔서 감사해요=Thank you for looking out for me since I live alone
+다음엔 제가 뭐라도 해 드릴게요=Next time I will make something for you

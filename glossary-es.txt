@@ -73367,3 +73367,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 # --- 대화 1897: 메신저 자주 쓰는 말 1777 (영화 대사 — 중고거래) (2026-12-06) ---
 직거래 가능하세요=¿Podemos reunirnos en persona para negociar?
 입금 확인했습니다=Confirmé el pago
+
+# --- 대화 1898: 메신저 자주 쓰는 말 1778 (영화 대사 — 반찬 나눔) (2026-12-06) ---
+반찬 좀 만들어서 가져왔어요=Hice algunas guarniciones y las traje.
+그릇은 천천히 돌려주세요=Tómate tu tiempo para devolver los cuencos.
+이렇게 맛있는 김치는 처음이에요=Este es el kimchi más delicioso que he probado jamás.
+혼자 사는데 챙겨 주셔서 감사해요=Gracias por cuidarme ya que vivo solo.
+다음엔 제가 뭐라도 해 드릴게요=La próxima vez haré algo para ti.
