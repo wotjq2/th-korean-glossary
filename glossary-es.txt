@@ -71544,3 +71544,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 이 세계를 구해야 해=Tenemos que salvar este mundo.
 마법이 통하지 않아=La magia no funciona en eso.
 예언이 이루어졌어=La profecía se ha hecho realidad.
+
+# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
+산소가 떨어져 가=Nos estamos quedando sin oxígeno
+교신이 끊겼어=hemos perdido contacto
+지구로 돌아가야 해=Tenemos que regresar a la Tierra.
+엔진에 문제가 생겼어=Hay un problema con el motor.
