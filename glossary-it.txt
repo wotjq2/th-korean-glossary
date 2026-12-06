@@ -47588,3 +47588,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 소리 지르려는데 목소리가 안 나와=Ho provato a urlare, ma non è uscito alcun suono
 오늘은 불 켜고 잘래=Stasera dormirò con la luce accesa
 피곤하면 가위눌린대=Dicono che ti viene la paralisi del sonno quando sei stanco
+
+# --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
+네 코 고는 소리 때문에 한숨도 못 잤어=Non riuscivo a dormire affatto a causa del tuo russare
+나 코 안 골아, 거짓말하지 마=Non russo, smetto di mentire
+녹음해 놨으니까 들어 봐=L'ho registrato, quindi ascolta
+옆으로 누워서 자면 덜 곤대=Dicono che si russa meno se si dorme su un fianco
+숨이 멈추는 것 같으니까 병원 가 봐=Sembra che il tuo respiro si fermi, quindi vai da un medico

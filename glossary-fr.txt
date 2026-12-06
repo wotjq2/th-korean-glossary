@@ -74831,3 +74831,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 소리 지르려는데 목소리가 안 나와=J'ai essayé de crier, mais aucun son n'est sorti
 오늘은 불 켜고 잘래=Je vais dormir avec la lumière allumée ce soir
 피곤하면 가위눌린대=On dit que l'on souffre de paralysie du sommeil lorsque l'on est épuisé.
+
+# --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
+네 코 고는 소리 때문에 한숨도 못 잤어=Je ne pouvais pas dormir du tout à cause de tes ronflements
+나 코 안 골아, 거짓말하지 마=Je ne ronfle pas, arrête de mentir
+녹음해 놨으니까 들어 봐=Je l'ai enregistré, alors écoute
+옆으로 누워서 자면 덜 곤대=On dit qu'on ronfle moins si on dort sur le côté
+숨이 멈추는 것 같으니까 병원 가 봐=On dirait que ta respiration s'arrête, alors va voir un médecin

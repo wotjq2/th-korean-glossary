@@ -49516,3 +49516,10 @@ PC방 가자=Vamos jogar no cibercafé
 소리 지르려는데 목소리가 안 나와=Eu tentei gritar, mas nenhum som saiu
 오늘은 불 켜고 잘래=Vou dormir com a luz acesa esta noite
 피곤하면 가위눌린대=Dizem que você fica com paralisia do sono quando está exausto
+
+# --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
+네 코 고는 소리 때문에 한숨도 못 잤어=Eu não consegui dormir por causa do seu ronco
+나 코 안 골아, 거짓말하지 마=Eu não ronco, pare de mentir
+녹음해 놨으니까 들어 봐=Eu gravei, então ouça
+옆으로 누워서 자면 덜 곤대=Dizem que você ronca menos se dormir de lado
+숨이 멈추는 것 같으니까 병원 가 봐=Parece que sua respiração para, então vá ao médico
