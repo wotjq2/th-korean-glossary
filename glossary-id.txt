@@ -61505,3 +61505,10 @@ PC방 가자=Ayo main game di warnet
 놀 줄만 알았지 공부는 안 해=Mereka hanya tahu cara bermain dan tidak pernah belajar
 어지를 줄만 알았지 치울 줄은 몰라=Mereka hanya tahu cara membuat kekacauan, bukan cara membersihkannya
 받을 줄만 알았지 줄 줄은 몰라=Mereka hanya tahu cara menerima, bukan cara memberi
+
+# --- 대화 1594: 메신저 자주 쓰는 말 1474 (~다 뿐이지) (2026-12-06) ---
+말을 안 했다 뿐이지 다 알아=Aku hanya tidak mengatakan apa-apa, tapi aku tahu segalanya
+좀 늦었다 뿐이지 다 했어=Memang sedikit terlambat, tapi semuanya sudah selesai
+가격이 좀 비싸다 뿐이지 품질은 좋아=Hanya saja harganya agak mahal, tapi kualitasnya bagus
+표현을 안 한다 뿐이지 많이 좋아해=Mereka hanya tidak menunjukkannya, tapi mereka sangat menyukaimu
+얼굴만 못 봤다 뿐이지 매일 연락해=Kami hanya belum bertemu secara langsung, tetapi kami berbicara setiap hari

@@ -40677,3 +40677,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 놀 줄만 알았지 공부는 안 해=Sadece oynamayı biliyorlar ve asla ders çalışmıyorlar
 어지를 줄만 알았지 치울 줄은 몰라=Onlar sadece ortalığı karıştırmayı biliyorlar, temizlemeyi değil
 받을 줄만 알았지 줄 줄은 몰라=Sadece almayı biliyorlar, vermeyi değil
+
+# --- 대화 1594: 메신저 자주 쓰는 말 1474 (~다 뿐이지) (2026-12-06) ---
+말을 안 했다 뿐이지 다 알아=Hiçbir şey söylemedim ama her şeyi biliyorum
+좀 늦었다 뿐이지 다 했어=Biraz geç oldu ama hepsi bitti
+가격이 좀 비싸다 뿐이지 품질은 좋아=Sadece biraz pahalı ama kalitesi iyi
+표현을 안 한다 뿐이지 많이 좋아해=Sadece göstermiyorlar ama senden gerçekten hoşlanıyorlar
+얼굴만 못 봤다 뿐이지 매일 연락해=Birbirimizi şahsen görmedik ama her gün konuşuyoruz

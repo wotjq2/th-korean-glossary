@@ -48023,3 +48023,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 놀 줄만 알았지 공부는 안 해=Sie können nur spielen und nie lernen
 어지를 줄만 알았지 치울 줄은 몰라=Sie wissen nur, wie man Chaos anrichtet, nicht, wie man aufräumt
 받을 줄만 알았지 줄 줄은 몰라=Sie wissen nur, wie man nimmt, nicht wie man gibt
+
+# --- 대화 1594: 메신저 자주 쓰는 말 1474 (~다 뿐이지) (2026-12-06) ---
+말을 안 했다 뿐이지 다 알아=Ich habe einfach nichts gesagt, aber ich weiß alles
+좀 늦었다 뿐이지 다 했어=Es war nur etwas spät, aber es ist alles erledigt
+가격이 좀 비싸다 뿐이지 품질은 좋아=Es ist nur etwas teuer, aber die Qualität ist gut
+표현을 안 한다 뿐이지 많이 좋아해=Sie zeigen es einfach nicht, aber sie mögen dich wirklich
+얼굴만 못 봤다 뿐이지 매일 연락해=Wir haben uns nur noch nicht persönlich gesehen, aber wir reden jeden Tag

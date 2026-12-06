@@ -71371,3 +71371,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 놀 줄만 알았지 공부는 안 해=Ils savent seulement jouer et n'étudient jamais
 어지를 줄만 알았지 치울 줄은 몰라=Ils savent seulement comment faire des dégâts, pas comment nettoyer
 받을 줄만 알았지 줄 줄은 몰라=Ils savent seulement comment prendre, pas comment donner
+
+# --- 대화 1594: 메신저 자주 쓰는 말 1474 (~다 뿐이지) (2026-12-06) ---
+말을 안 했다 뿐이지 다 알아=Je n'ai rien dit, mais je sais tout
+좀 늦었다 뿐이지 다 했어=C'était juste un peu tard, mais tout est fait
+가격이 좀 비싸다 뿐이지 품질은 좋아=C'est juste un peu cher, mais la qualité est bonne
+표현을 안 한다 뿐이지 많이 좋아해=Ils ne le montrent tout simplement pas, mais ils t'aiment vraiment
+얼굴만 못 봤다 뿐이지 매일 연락해=Nous ne nous sommes tout simplement pas vus en personne, mais nous parlons tous les jours
