@@ -46746,13 +46746,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 올해는 꿀이 많이 나왔어=Abbiamo avuto molto miele quest'anno
 연기를 피우면 벌들이 얌전해져=Le api si calmano quando usi il fumo
 
-# --- 대화 1998: 메신저 자주 쓰는 말 1878 (영화 대사 — 목장) (2026-12-07) ---
-소젖 짜는 거 처음 해 봐=Questa è la prima volta che mungo una mucca
-송아지가 우유를 쭉쭉 잘 먹네=Il vitello beve così bene il suo latte
-뒤에 서면 차일 수 있어=Se stai dietro la mucca, potrebbe prenderti a calci
-갓 짠 우유로 치즈를 만들어 봐요=Faremo il formaggio con il latte appena munto
-양들한테 먹이 줘도 돼요=Posso dare da mangiare alle pecore?
-
 # --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
 배 멀미가 너무 심해=Mi viene davvero una brutta chinetosi su questa barca
 갑판에 나가서 바람 좀 쐬자=Dovremmo uscire sul ponte a prendere una boccata d'aria fresca
@@ -46765,3 +46758,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이건 벌레 먹었네=Questo è stato mangiato da un insetto
 따면서 먹어도 돼요=Possiamo mangiarli mentre raccogliamo?
 올해는 태풍 때문에 많이 떨어졌어=Quest'anno a causa del tifone sono caduti molti frutti dagli alberi
+
+# --- 대화 1998: 메신저 자주 쓰는 말 1878 (영화 대사 — 목장) (2026-12-07) ---
+소젖 짜는 거 처음 해 봐=Questa è la prima volta che mungo una mucca
+송아지가 우유를 쭉쭉 잘 먹네=Il vitello beve così bene il suo latte
+뒤에 서면 차일 수 있어=Se stai dietro la mucca, potrebbe prenderti a calci
+갓 짠 우유로 치즈를 만들어 봐요=Faremo il formaggio con il latte appena munto
+양들한테 먹이 줘도 돼요=Posso dare da mangiare alle pecore?

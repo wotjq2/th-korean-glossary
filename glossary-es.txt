@@ -74017,13 +74017,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 올해는 꿀이 많이 나왔어=Tenemos mucha miel este año.
 연기를 피우면 벌들이 얌전해져=Las abejas se calman cuando usas humo.
 
-# --- 대화 1998: 메신저 자주 쓰는 말 1878 (영화 대사 — 목장) (2026-12-07) ---
-소젖 짜는 거 처음 해 봐=Esta es la primera vez que ordeño una vaca.
-송아지가 우유를 쭉쭉 잘 먹네=El ternero bebe muy bien su leche.
-뒤에 서면 차일 수 있어=Si te paras detrás de la vaca, podría patearte.
-갓 짠 우유로 치즈를 만들어 봐요=Haremos queso con leche recién ordeñada
-양들한테 먹이 줘도 돼요=¿Puedo darle comida a las ovejas?
-
 # --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
 배 멀미가 너무 심해=Me estoy mareando mucho en este barco.
 갑판에 나가서 바람 좀 쐬자=Deberíamos salir a cubierta a tomar un poco de aire fresco.
@@ -74036,3 +74029,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 이건 벌레 먹었네=Un bicho se ha estado comiendo este.
 따면서 먹어도 돼요=¿Podemos comerlos mientras cosechamos?
 올해는 태풍 때문에 많이 떨어졌어=Este año se ha caído mucha fruta de los árboles a causa del tifón
+
+# --- 대화 1998: 메신저 자주 쓰는 말 1878 (영화 대사 — 목장) (2026-12-07) ---
+소젖 짜는 거 처음 해 봐=Esta es la primera vez que ordeño una vaca.
+송아지가 우유를 쭉쭉 잘 먹네=El ternero bebe muy bien su leche.
+뒤에 서면 차일 수 있어=Si te paras detrás de la vaca, podría patearte.
+갓 짠 우유로 치즈를 만들어 봐요=Haremos queso con leche recién ordeñada
+양들한테 먹이 줘도 돼요=¿Puedo darle comida a las ovejas?

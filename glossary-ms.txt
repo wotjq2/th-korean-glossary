@@ -36863,13 +36863,6 @@ PC방 가자=Jom main game kat internet cafe
 올해는 꿀이 많이 나왔어=Kami mendapat banyak madu tahun ini
 연기를 피우면 벌들이 얌전해져=Lebah menjadi tenang apabila anda menggunakan asap
 
-# --- 대화 1998: 메신저 자주 쓰는 말 1878 (영화 대사 — 목장) (2026-12-07) ---
-소젖 짜는 거 처음 해 봐=Ini kali pertama saya memerah susu lembu
-송아지가 우유를 쭉쭉 잘 먹네=Anak lembu itu minum susunya dengan baik
-뒤에 서면 차일 수 있어=Jika anda berdiri di belakang lembu, ia mungkin menendang anda
-갓 짠 우유로 치즈를 만들어 봐요=Kami akan membuat keju dengan susu yang baru diperah
-양들한테 먹이 줘도 돼요=Bolehkah saya memberi makanan kepada biri-biri?
-
 # --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
 갑판에 나가서 바람 좀 쐬자=Kita patut keluar di geladak untuk menghirup udara segar
 파도가 높아서 배가 결항됐대요=Mereka kata feri dibatalkan kerana ombak tinggi
@@ -36881,3 +36874,10 @@ PC방 가자=Jom main game kat internet cafe
 이건 벌레 먹었네=Pepijat telah memakan yang ini
 따면서 먹어도 돼요=Bolehkah kita memakannya semasa kita menuai?
 올해는 태풍 때문에 많이 떨어졌어=Banyak buah jatuh dari pokok tahun ini kerana taufan
+
+# --- 대화 1998: 메신저 자주 쓰는 말 1878 (영화 대사 — 목장) (2026-12-07) ---
+소젖 짜는 거 처음 해 봐=Ini kali pertama saya memerah susu lembu
+송아지가 우유를 쭉쭉 잘 먹네=Anak lembu itu minum susunya dengan baik
+뒤에 서면 차일 수 있어=Jika anda berdiri di belakang lembu, ia mungkin menendang anda
+갓 짠 우유로 치즈를 만들어 봐요=Kami akan membuat keju dengan susu yang baru diperah
+양들한테 먹이 줘도 돼요=Bolehkah saya memberi makanan kepada biri-biri?
