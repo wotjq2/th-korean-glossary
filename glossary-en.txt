@@ -80838,13 +80838,6 @@ PC방 가자=Let's go play games at the internet cafe
 사진이랑 색깔이 좀 다르네=The color is a little different from the picture
 상자는 버리지 말고 일단 둬=Do not throw out the box yet, just keep it for now
 
-# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
-해외에서 주문한 게 아직도 안 왔어=The thing I ordered from overseas still has not arrived
-배송 조회해 보니까 세관에 걸려 있대=I tracked the delivery and it says it is held at customs
-관세를 따로 내야 한대=They say I have to pay import tax separately
-배송비가 물건값보다 비싸=The shipping costs more than the item itself
-한 달 만에 드디어 받았어=After a whole month, I finally got it
-
 # --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
 첫 비행기라서 공항에서 밤새야 해=It is the first flight of the day, so we have to spend the night at the airport
 팔걸이 없는 의자 찾았어, 누울 수 있어=I found seats without armrests, we can lie down
@@ -80879,3 +80872,10 @@ PC방 가자=Let's go play games at the internet cafe
 염소젖 짜는 법 알려 줄게=I will show you how to milk a goat
 아기 염소가 나한테 계속 따라와=The baby goat keeps following me around
 뿔로 들이받으니까 앞에 서지 마=Do not stand in front of it, it rams people with its horns
+
+# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
+해외에서 주문한 게 아직도 안 왔어=The thing I ordered from overseas still has not arrived
+배송 조회해 보니까 세관에 걸려 있대=I tracked the delivery and it says it is held at customs
+관세를 따로 내야 한대=They say I have to pay import tax separately
+배송비가 물건값보다 비싸=The shipping costs more than the item itself
+한 달 만에 드디어 받았어=After a whole month, I finally got it

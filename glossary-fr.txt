@@ -74915,13 +74915,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 사진이랑 색깔이 좀 다르네=La couleur est un peu différente de la photo
 상자는 버리지 말고 일단 둬=Ne jetez pas la boîte pour l’instant, gardez-la pour le moment
 
-# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
-해외에서 주문한 게 아직도 안 왔어=Ce que j'ai commandé à l'étranger n'est toujours pas arrivé
-배송 조회해 보니까 세관에 걸려 있대=J'ai suivi la livraison et il est dit qu'elle est retenue à la douane
-관세를 따로 내야 한대=Ils disent que je dois payer la taxe d'importation séparément
-배송비가 물건값보다 비싸=Les frais de port sont plus élevés que l'article lui-même
-한 달 만에 드디어 받았어=Après un mois entier, je l'ai enfin eu
-
 # --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
 첫 비행기라서 공항에서 밤새야 해=C'est le premier vol de la journée, nous devons donc passer la nuit à l'aéroport
 팔걸이 없는 의자 찾았어, 누울 수 있어=J'ai trouvé des sièges sans accoudoirs, on peut s'allonger
@@ -74956,3 +74949,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 염소젖 짜는 법 알려 줄게=Je vais te montrer comment traire une chèvre
 아기 염소가 나한테 계속 따라와=Le chevreau continue de me suivre partout
 뿔로 들이받으니까 앞에 서지 마=Ne restez pas devant lui, il enfonce les gens avec ses cornes
+
+# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
+해외에서 주문한 게 아직도 안 왔어=Ce que j'ai commandé à l'étranger n'est toujours pas arrivé
+배송 조회해 보니까 세관에 걸려 있대=J'ai suivi la livraison et il est dit qu'elle est retenue à la douane
+관세를 따로 내야 한대=Ils disent que je dois payer la taxe d'importation séparément
+배송비가 물건값보다 비싸=Les frais de port sont plus élevés que l'article lui-même
+한 달 만에 드디어 받았어=Après un mois entier, je l'ai enfin eu

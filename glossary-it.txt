@@ -47671,13 +47671,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 사진이랑 색깔이 좀 다르네=Il colore è leggermente diverso dall'immagine
 상자는 버리지 말고 일단 둬=Non buttare ancora la scatola, conservala per ora
 
-# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
-해외에서 주문한 게 아직도 안 왔어=La cosa che ho ordinato dall'estero non è ancora arrivata
-배송 조회해 보니까 세관에 걸려 있대=Ho monitorato la consegna e dice che è trattenuta in dogana
-관세를 따로 내야 한대=Dicono che devo pagare le tasse di importazione separatamente
-배송비가 물건값보다 비싸=La spedizione costa più dell'oggetto stesso
-한 달 만에 드디어 받았어=Dopo un mese intero, finalmente l'ho capito
-
 # --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
 첫 비행기라서 공항에서 밤새야 해=È il primo volo della giornata, quindi dobbiamo passare la notte in aeroporto
 팔걸이 없는 의자 찾았어, 누울 수 있어=Ho trovato posti senza braccioli, possiamo sdraiarci
@@ -47712,3 +47705,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 염소젖 짜는 법 알려 줄게=Ti mostrerò come mungere una capra
 아기 염소가 나한테 계속 따라와=Il capretto continua a seguirmi ovunque
 뿔로 들이받으니까 앞에 서지 마=Non stargli davanti, sperona le persone con le sue corna
+
+# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
+해외에서 주문한 게 아직도 안 왔어=La cosa che ho ordinato dall'estero non è ancora arrivata
+배송 조회해 보니까 세관에 걸려 있대=Ho monitorato la consegna e dice che è trattenuta in dogana
+관세를 따로 내야 한대=Dicono che devo pagare le tasse di importazione separatamente
+배송비가 물건값보다 비싸=La spedizione costa più dell'oggetto stesso
+한 달 만에 드디어 받았어=Dopo un mese intero, finalmente l'ho capito

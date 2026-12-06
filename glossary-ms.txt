@@ -37777,13 +37777,6 @@ PC방 가자=Jom main game kat internet cafe
 사진이랑 색깔이 좀 다르네=Warna sedikit berbeza dari gambar
 상자는 버리지 말고 일단 둬=Jangan buang kotak lagi, simpan sahaja buat masa ini
 
-# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
-해외에서 주문한 게 아직도 안 왔어=Benda yang saya tempah dari oversea masih belum sampai
-배송 조회해 보니까 세관에 걸려 있대=Saya menjejaki penghantaran dan mengatakan ia diadakan di kastam
-관세를 따로 내야 한대=Mereka mengatakan saya perlu membayar cukai import secara berasingan
-배송비가 물건값보다 비싸=Kos penghantaran lebih mahal daripada barang itu sendiri
-한 달 만에 드디어 받았어=Selepas sebulan penuh, saya akhirnya mendapatnya
-
 # --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
 첫 비행기라서 공항에서 밤새야 해=Ia adalah penerbangan pertama hari itu, jadi kami perlu bermalam di lapangan terbang
 팔걸이 없는 의자 찾았어, 누울 수 있어=Saya jumpa tempat duduk tanpa tempat letak tangan, kita boleh baring
@@ -37818,3 +37811,9 @@ PC방 가자=Jom main game kat internet cafe
 염소젖 짜는 법 알려 줄게=Saya akan tunjukkan cara memerah susu kambing
 아기 염소가 나한테 계속 따라와=Anak kambing itu terus mengekori saya
 뿔로 들이받으니까 앞에 서지 마=Jangan berdiri di hadapannya, ia menundukkan manusia dengan tanduknya
+
+# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
+해외에서 주문한 게 아직도 안 왔어=Benda yang saya tempah dari oversea masih belum sampai
+관세를 따로 내야 한대=Mereka mengatakan saya perlu membayar cukai import secara berasingan
+배송비가 물건값보다 비싸=Kos penghantaran lebih mahal daripada barang itu sendiri
+한 달 만에 드디어 받았어=Selepas sebulan penuh, saya akhirnya mendapatnya

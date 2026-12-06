@@ -74932,13 +74932,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 사진이랑 색깔이 좀 다르네=El color es un poco diferente al de la imagen.
 상자는 버리지 말고 일단 둬=No tires la caja todavía, guárdala por ahora.
 
-# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
-해외에서 주문한 게 아직도 안 왔어=Lo que pedí desde el extranjero todavía no ha llegado.
-배송 조회해 보니까 세관에 걸려 있대=Rastreé la entrega y dice que está retenida en la aduana.
-관세를 따로 내야 한대=Dicen que tengo que pagar el impuesto de importación aparte
-배송비가 물건값보다 비싸=El envío cuesta más que el artículo en sí.
-한 달 만에 드디어 받았어=Después de un mes entero, finalmente lo conseguí.
-
 # --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
 첫 비행기라서 공항에서 밤새야 해=Es el primer vuelo del día, por lo que tenemos que pasar la noche en el aeropuerto.
 팔걸이 없는 의자 찾았어, 누울 수 있어=Encontré asientos sin reposabrazos, podemos acostarnos.
@@ -74973,3 +74966,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 염소젖 짜는 법 알려 줄게=Te mostraré cómo ordeñar una cabra.
 아기 염소가 나한테 계속 따라와=El cabrito sigue siguiéndome
 뿔로 들이받으니까 앞에 서지 마=No te pares delante de él, embiste a la gente con sus cuernos.
+
+# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
+해외에서 주문한 게 아직도 안 왔어=Lo que pedí desde el extranjero todavía no ha llegado.
+배송 조회해 보니까 세관에 걸려 있대=Rastreé la entrega y dice que está retenida en la aduana.
+관세를 따로 내야 한대=Dicen que tengo que pagar el impuesto de importación aparte
+배송비가 물건값보다 비싸=El envío cuesta más que el artículo en sí.
+한 달 만에 드디어 받았어=Después de un mes entero, finalmente lo conseguí.
