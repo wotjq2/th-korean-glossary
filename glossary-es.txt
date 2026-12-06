@@ -71674,3 +71674,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 가족들한테는 비밀로 해 주세요=Por favor, mantenlo en secreto para mi familia.
 남은 시간 동안 하고 싶은 거 다 할래=Quiero hacer todo lo que quiero con el tiempo que me queda.
 기적은 일어날 거야=un milagro sucederá
+
+# --- 대화 1633: 메신저 자주 쓰는 말 1513 (영화 대사 — 아이 장면) (2026-12-06) ---
+엄마 어디 가=Mamá, ¿adónde vas?
+무서운 꿈 꿨어=Tuve un sueño aterrador
+아빠 언제 와=¿Cuándo volverá papá a casa?

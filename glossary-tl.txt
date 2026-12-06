@@ -30255,3 +30255,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 가족들한테는 비밀로 해 주세요=Mangyaring ilihim ito sa aking pamilya
 남은 시간 동안 하고 싶은 거 다 할래=Gusto kong gawin lahat ng gusto ko sa natitirang oras
 기적은 일어날 거야=Isang himala ang mangyayari
+
+# --- 대화 1633: 메신저 자주 쓰는 말 1513 (영화 대사 — 아이 장면) (2026-12-06) ---
+엄마 어디 가=Nanay, saan ka pupunta?
+무서운 꿈 꿨어=Nanaginip ako ng nakakatakot
+아빠 언제 와=Kailan uuwi si Dad?

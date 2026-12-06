@@ -71641,3 +71641,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 가족들한테는 비밀로 해 주세요=S'il te plaît, garde cela secret pour ma famille
 남은 시간 동안 하고 싶은 거 다 할래=Je veux faire tout ce que je veux avec le temps qu'il me reste
 기적은 일어날 거야=Un miracle va se produire
+
+# --- 대화 1633: 메신저 자주 쓰는 말 1513 (영화 대사 — 아이 장면) (2026-12-06) ---
+엄마 어디 가=Maman, où vas-tu ?
+무서운 꿈 꿨어=J'ai fait un rêve effrayant
+아빠 언제 와=Quand est-ce que papa rentre à la maison ?

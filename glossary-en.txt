@@ -77505,3 +77505,8 @@ PC방 가자=Let's go play games at the internet cafe
 가족들한테는 비밀로 해 주세요=Please keep it a secret from my family
 남은 시간 동안 하고 싶은 거 다 할래=I want to do everything I want with the time I have left
 기적은 일어날 거야=A miracle will happen
+
+# --- 대화 1633: 메신저 자주 쓰는 말 1513 (영화 대사 — 아이 장면) (2026-12-06) ---
+엄마 어디 가=Mom, where are you going?
+무서운 꿈 꿨어=I had a scary dream
+아빠 언제 와=When is Dad coming home?

@@ -47032,3 +47032,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 가족들한테는 비밀로 해 주세요=Proszę zachować to w tajemnicy przed moją rodziną
 남은 시간 동안 하고 싶은 거 다 할래=Chcę zrobić wszystko, co chcę, z czasem, który mi pozostał
 기적은 일어날 거야=Stanie się cud
+
+# --- 대화 1633: 메신저 자주 쓰는 말 1513 (영화 대사 — 아이 장면) (2026-12-06) ---
+엄마 어디 가=Mamo, dokąd idziesz?
+무서운 꿈 꿨어=Miałem straszny sen
+아빠 언제 와=Kiedy tata wróci do domu?

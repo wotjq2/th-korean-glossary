@@ -40947,3 +40947,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 가족들한테는 비밀로 해 주세요=Lütfen bunu ailemden bir sır olarak sakla
 남은 시간 동안 하고 싶은 거 다 할래=Kalan zamanla istediğim her şeyi yapmak istiyorum
 기적은 일어날 거야=Bir mucize gerçekleşecek
+
+# --- 대화 1633: 메신저 자주 쓰는 말 1513 (영화 대사 — 아이 장면) (2026-12-06) ---
+엄마 어디 가=Anne, nereye gidiyorsun?
+무서운 꿈 꿨어=Korkunç bir rüya gördüm
+아빠 언제 와=Babam ne zaman eve gelecek?
