@@ -74776,3 +74776,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 한 달 숙성시켜야 쓸 수 있어=Il faut le laisser vieillir un mois avant de pouvoir l'utiliser
 장갑 끼고 해, 손에 닿으면 따가워=Portez des gants, ça pique si ça touche votre peau
 쌀뜨물로 만든 비누라 피부에 좋대=On dit que ce savon est fait avec de l'eau de riz, donc il est bon pour la peau
+
+# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
+가죽 지갑 직접 만들어 보고 싶어=Je veux essayer de fabriquer moi-même un portefeuille en cuir
+구멍 뚫는 망치질은 일정하게 해=Gardez votre martelage stable lorsque vous percez les trous de couture
+바늘 두 개로 번갈아 꿰매=Coudre en allers et retours avec deux aiguilles
+이니셜 새겨 드릴까요=Souhaitez-vous y graver vos initiales ?
+쓸수록 색이 예쁘게 변해=Plus vous l'utilisez, plus la couleur est belle
