@@ -46314,3 +46314,8 @@ PC방 가자=Vamos jogar no cibercafé
 엄마 어디 가=Mãe, onde você está indo?
 무서운 꿈 꿨어=Eu tive um sonho assustador
 아빠 언제 와=Quando o papai volta para casa?
+
+# --- 대화 1634: 메신저 자주 쓰는 말 1514 (영화 대사 — 축하·파티) (2026-12-06) ---
+서프라이즈=Surpresa!
+우리의 우정을 위하여=À nossa amizade!
+소원 빌고 촛불 꺼=Faça um desejo e apague as velas

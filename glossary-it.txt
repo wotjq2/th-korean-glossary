@@ -44404,3 +44404,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 엄마 어디 가=Mamma, dove stai andando?
 무서운 꿈 꿨어=Ho fatto un sogno spaventoso
 아빠 언제 와=Quando torna papà a casa?
+
+# --- 대화 1634: 메신저 자주 쓰는 말 1514 (영화 대사 — 축하·파티) (2026-12-06) ---
+서프라이즈=Sorpresa!
+오늘은 마음껏 즐기자=Dovremmo divertirci al massimo oggi
+우리의 우정을 위하여=Alla nostra amicizia!
+소원 빌고 촛불 꺼=Esprimi un desiderio e spegni le candeline
