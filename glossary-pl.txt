@@ -50196,13 +50196,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 날개 부품이 부러졌어=Odłamała się część skrzydła
 완성하면 진열장에 넣어 둘 거야=Gdy skończę, odłożę go do gabloty
 
-# --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
-네 코 고는 소리 때문에 한숨도 못 잤어=Przez twoje chrapanie w ogóle nie mogłem spać
-나 코 안 골아, 거짓말하지 마=Nie chrapię, przestań kłamać
-녹음해 놨으니까 들어 봐=Nagrałem to, więc posłuchajcie
-옆으로 누워서 자면 덜 곤대=Mówią, że chrapiesz mniej, jeśli śpisz na boku
-숨이 멈추는 것 같으니까 병원 가 봐=Wygląda na to, że przestajesz oddychać, więc idź do lekarza
-
 # --- 대화 2120: 메신저 자주 쓰는 말 2000 (영화 대사 — 운석) (2026-12-07) ---
 하늘에서 불덩이가 떨어졌어=Kula ognia spadła z nieba!
 뒷산에 운석이 떨어졌대=Mówią, że meteoryt spadł na wzgórze za wioską
@@ -50236,3 +50229,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 소리 지르려는데 목소리가 안 나와=Próbowałam krzyczeć, ale nie wydobywał się żaden dźwięk
 오늘은 불 켜고 잘래=Dziś wieczorem będę spać przy zapalonym świetle
 피곤하면 가위눌린대=Mówią, że kiedy jesteś wyczerpany, pojawia się paraliż senny
+
+# --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
+네 코 고는 소리 때문에 한숨도 못 잤어=Przez twoje chrapanie w ogóle nie mogłem spać
+나 코 안 골아, 거짓말하지 마=Nie chrapię, przestań kłamać
+녹음해 놨으니까 들어 봐=Nagrałem to, więc posłuchajcie
+옆으로 누워서 자면 덜 곤대=Mówią, że chrapiesz mniej, jeśli śpisz na boku
+숨이 멈추는 것 같으니까 병원 가 봐=Wygląda na to, że przestajesz oddychać, więc idź do lekarza

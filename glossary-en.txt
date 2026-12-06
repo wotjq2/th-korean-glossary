@@ -80741,13 +80741,6 @@ PC방 가자=Let's go play games at the internet cafe
 날개 부품이 부러졌어=The wing part snapped off
 완성하면 진열장에 넣어 둘 거야=When it is finished, I will put it in the display cabinet
 
-# --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
-네 코 고는 소리 때문에 한숨도 못 잤어=I could not sleep at all because of your snoring
-나 코 안 골아, 거짓말하지 마=I do not snore, stop lying
-녹음해 놨으니까 들어 봐=I recorded it, so listen
-옆으로 누워서 자면 덜 곤대=They say you snore less if you sleep on your side
-숨이 멈추는 것 같으니까 병원 가 봐=It seems like your breathing stops, so go see a doctor
-
 # --- 대화 2120: 메신저 자주 쓰는 말 2000 (영화 대사 — 운석) (2026-12-07) ---
 하늘에서 불덩이가 떨어졌어=A ball of fire fell from the sky!
 뒷산에 운석이 떨어졌대=They say a meteorite fell on the hill behind the village
@@ -80781,3 +80774,10 @@ PC방 가자=Let's go play games at the internet cafe
 소리 지르려는데 목소리가 안 나와=I tried to scream, but no sound came out
 오늘은 불 켜고 잘래=I am going to sleep with the light on tonight
 피곤하면 가위눌린대=They say you get sleep paralysis when you are exhausted
+
+# --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
+네 코 고는 소리 때문에 한숨도 못 잤어=I could not sleep at all because of your snoring
+나 코 안 골아, 거짓말하지 마=I do not snore, stop lying
+녹음해 놨으니까 들어 봐=I recorded it, so listen
+옆으로 누워서 자면 덜 곤대=They say you snore less if you sleep on your side
+숨이 멈추는 것 같으니까 병원 가 봐=It seems like your breathing stops, so go see a doctor

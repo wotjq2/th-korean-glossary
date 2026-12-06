@@ -33418,13 +33418,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 날개 부품이 부러졌어=Naputol ang bahagi ng pakpak
 완성하면 진열장에 넣어 둘 거야=Kapag natapos na, ilalagay ko sa display cabinet
 
-# --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
-네 코 고는 소리 때문에 한숨도 못 잤어=Hindi talaga ako makatulog dahil sa hilik mo
-나 코 안 골아, 거짓말하지 마=Hindi ako humihilik, itigil ang pagsisinungaling
-녹음해 놨으니까 들어 봐=Ni-record ko ito, kaya makinig ka
-옆으로 누워서 자면 덜 곤대=Sinasabi nila na mas mababa ang hilik mo kung matulog ka sa iyong tabi
-숨이 멈추는 것 같으니까 병원 가 봐=Tila huminto ang iyong paghinga, kaya pumunta ka sa doktor
-
 # --- 대화 2120: 메신저 자주 쓰는 말 2000 (영화 대사 — 운석) (2026-12-07) ---
 하늘에서 불덩이가 떨어졌어=Isang bola ng apoy ang nahulog mula sa langit!
 뒷산에 운석이 떨어졌대=Sabi nila, nahulog ang meteorite sa burol sa likod ng nayon
@@ -33457,3 +33450,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 방 구석에 누가 서 있는 것 같았어=Parang may nakatayo sa sulok ng kwarto
 소리 지르려는데 목소리가 안 나와=Sinubukan kong sumigaw, ngunit walang lumalabas na boses
 오늘은 불 켜고 잘래=Matutulog akong bukas ang ilaw ngayong gabi
+
+# --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
+네 코 고는 소리 때문에 한숨도 못 잤어=Hindi talaga ako makatulog dahil sa hilik mo
+나 코 안 골아, 거짓말하지 마=Hindi ako humihilik, itigil ang pagsisinungaling
+녹음해 놨으니까 들어 봐=Ni-record ko ito, kaya makinig ka
+숨이 멈추는 것 같으니까 병원 가 봐=Tila huminto ang iyong paghinga, kaya pumunta ka sa doktor
