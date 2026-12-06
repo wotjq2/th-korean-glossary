@@ -48682,3 +48682,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 해 지기 전에 내려가야 해=Wir müssen runter, bevor die Sonne untergeht
 여기서 체온을 유지해야 돼=Wir müssen hier warm bleiben
 구조 헬기다=Es ist der Rettungshubschrauber!
+
+# --- 대화 1693: 메신저 자주 쓰는 말 1573 (영화 대사 — 잠수함) (2026-12-06) ---
+잠수 준비=Bereiten Sie sich auf den Tauchgang vor!
+어뢰 발사=Feuern Sie den Torpedo ab!
+적함이 접근하고 있습니다=Ein feindliches Schiff nähert sich
+수압 때문에 버티기 힘들어=Es ist schwer, dem Wasserdruck standzuhalten
+엔진을 끄고 조용히 해=Schalten Sie den Motor aus und bleiben Sie ruhig

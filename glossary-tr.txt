@@ -41334,3 +41334,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 해 지기 전에 내려가야 해=Güneş batmadan aşağıya inmeliyiz
 여기서 체온을 유지해야 돼=Burada sıcak kalmamız lazım
 구조 헬기다=Bu kurtarma helikopteri!
+
+# --- 대화 1693: 메신저 자주 쓰는 말 1573 (영화 대사 — 잠수함) (2026-12-06) ---
+잠수 준비=Dalışa hazırlanın!
+어뢰 발사=Torpidoyu ateşle!
+적함이 접근하고 있습니다=Düşman gemisi yaklaşıyor
+수압 때문에 버티기 힘들어=Su basıncı altında dayanmak zordur
+엔진을 끄고 조용히 해=Motoru kapatın ve sessiz kalın

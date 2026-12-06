@@ -44784,3 +44784,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 해 지기 전에 내려가야 해=Dobbiamo scendere prima che tramonti il sole
 여기서 체온을 유지해야 돼=Dobbiamo stare al caldo qui
 구조 헬기다=È l'elicottero di salvataggio!
+
+# --- 대화 1693: 메신저 자주 쓰는 말 1573 (영화 대사 — 잠수함) (2026-12-06) ---
+잠수 준비=Preparati a immergerti!
+어뢰 발사=Spara il siluro!
+적함이 접근하고 있습니다=Una nave nemica si sta avvicinando
+수압 때문에 버티기 힘들어=È difficile resistere alla pressione dell'acqua
+엔진을 끄고 조용히 해=Spegni il motore e resta in silenzio

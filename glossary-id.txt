@@ -62171,3 +62171,9 @@ PC방 가자=Ayo main game di warnet
 해 지기 전에 내려가야 해=Kita harus turun sebelum matahari terbenam
 여기서 체온을 유지해야 돼=Kita harus tetap hangat di sini
 구조 헬기다=Itu adalah helikopter penyelamat!
+
+# --- 대화 1693: 메신저 자주 쓰는 말 1573 (영화 대사 — 잠수함) (2026-12-06) ---
+잠수 준비=Bersiaplah untuk menyelam!
+어뢰 발사=Tembak torpedonya!
+적함이 접근하고 있습니다=Sebuah kapal musuh mendekat
+엔진을 끄고 조용히 해=Matikan mesin dan diam

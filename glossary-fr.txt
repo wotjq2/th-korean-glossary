@@ -72029,3 +72029,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 해 지기 전에 내려가야 해=Nous devons nous coucher avant le coucher du soleil
 여기서 체온을 유지해야 돼=Nous devons rester au chaud ici
 구조 헬기다=C'est l'hélicoptère de sauvetage !
+
+# --- 대화 1693: 메신저 자주 쓰는 말 1573 (영화 대사 — 잠수함) (2026-12-06) ---
+잠수 준비=Préparez-vous à plonger !
+어뢰 발사=Tirez la torpille !
+적함이 접근하고 있습니다=Un navire ennemi approche
+수압 때문에 버티기 힘들어=Il est difficile de tenir sous la pression de l'eau
+엔진을 끄고 조용히 해=Coupez le moteur et restez silencieux

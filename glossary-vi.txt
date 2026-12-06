@@ -65072,3 +65072,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 해 지기 전에 내려가야 해=Chúng ta phải xuống trước khi mặt trời lặn
 여기서 체온을 유지해야 돼=Chúng ta cần giữ ấm ở đây
 구조 헬기다=Đó là trực thăng cứu hộ!
+
+# --- 대화 1693: 메신저 자주 쓰는 말 1573 (영화 대사 — 잠수함) (2026-12-06) ---
+잠수 준비=Chuẩn bị lặn!
+어뢰 발사=Bắn ngư lôi!
+적함이 접근하고 있습니다=Tàu địch đang đến gần
+수압 때문에 버티기 힘들어=Thật khó để cầm cự dưới áp lực nước
+엔진을 끄고 조용히 해=Tắt động cơ và giữ im lặng

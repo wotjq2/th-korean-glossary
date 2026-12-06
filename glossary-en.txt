@@ -77899,3 +77899,10 @@ PC방 가자=Let's go play games at the internet cafe
 해 지기 전에 내려가야 해=We have to get down before the sun sets
 여기서 체온을 유지해야 돼=We need to stay warm here
 구조 헬기다=It is the rescue helicopter!
+
+# --- 대화 1693: 메신저 자주 쓰는 말 1573 (영화 대사 — 잠수함) (2026-12-06) ---
+잠수 준비=Prepare to dive!
+어뢰 발사=Fire the torpedo!
+적함이 접근하고 있습니다=An enemy ship is approaching
+수압 때문에 버티기 힘들어=It is hard to hold out under the water pressure
+엔진을 끄고 조용히 해=Turn off the engine and stay silent
