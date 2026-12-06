@@ -52131,3 +52131,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 거스름돈 나오는 데가 어디야=Woher kommt das Geld, das ich zurückbekomme?
 버튼 눌렀는데 불이 안 들어와=Ich habe den Knopf gedrückt, aber er hat nicht geleuchtet
 흔들면 나올지도 몰라=Wenn Sie die Maschine schütteln, könnte sie herausfallen
+
+# --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
+열 명 예약해 놓고 아무도 안 왔어=Ein Tisch für zehn Personen war reserviert, aber niemand kam
+예약한 번호로 전화해도 안 받아=Sie antworten nicht, selbst wenn ich die Nummer anrufe, mit der sie gebucht haben
+준비한 재료를 다 버려야 해=Ich muss alle Zutaten, die ich zubereitet habe, wegwerfen
+이제부터 예약금을 받아야겠어=Ab sofort muss ich für Reservierungen eine Anzahlung leisten
+그 시간에 다른 손님 받을 수 있었는데=Ich hätte damals auch andere Kunden bedienen können

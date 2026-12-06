@@ -75500,3 +75500,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 거스름돈 나오는 데가 어디야=¿De dónde sale el dinero que me devuelven?
 버튼 눌렀는데 불이 안 들어와=Presioné el botón, pero no se iluminó.
 흔들면 나올지도 몰라=Si sacudes la máquina, podría salirse
+
+# --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
+열 명 예약해 놓고 아무도 안 왔어=Se reservó una mesa para diez y no vino nadie.
+예약한 번호로 전화해도 안 받아=No contestan ni siquiera cuando llamo al número que reservaron
+준비한 재료를 다 버려야 해=Tengo que tirar todos los ingredientes que preparé.
+이제부터 예약금을 받아야겠어=A partir de ahora tendré que realizar un depósito para las reservas.
+그 시간에 다른 손님 받을 수 있었는데=Podría haber atendido a otros clientes en ese momento.

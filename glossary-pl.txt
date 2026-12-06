@@ -50859,3 +50859,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 거스름돈 나오는 데가 어디야=Gdzie pojawią się pieniądze, które otrzymam?
 버튼 눌렀는데 불이 안 들어와=Nacisnąłem przycisk, ale się nie zaświecił
 흔들면 나올지도 몰라=Jeśli potrząśniesz maszyną, może ona wypaść
+
+# --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
+열 명 예약해 놓고 아무도 안 왔어=Zarezerwowano stolik dla dziesięciu osób i nikt nie przyszedł
+예약한 번호로 전화해도 안 받아=Nie odbierają nawet gdy dzwonię pod numer, na który zarezerwowali
+준비한 재료를 다 버려야 해=Muszę wyrzucić wszystkie składniki, które przygotowałam
+이제부터 예약금을 받아야겠어=Od teraz za rezerwacje będę musiał pobierać zadatek
+그 시간에 다른 손님 받을 수 있었는데=Mógłbym w tym czasie obsługiwać innych klientów

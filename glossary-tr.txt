@@ -44785,3 +44785,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 거스름돈 나오는 데가 어디야=Geri aldığım para nereden çıkıyor?
 버튼 눌렀는데 불이 안 들어와=Düğmeye bastım ama yanmadı
 흔들면 나올지도 몰라=Makineyi sallarsan çıkabilir
+
+# --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
+열 명 예약해 놓고 아무도 안 왔어=On kişilik masa ayırtılmıştı ama kimse gelmedi
+예약한 번호로 전화해도 안 받아=Rezervasyon yaptıkları numarayı aradığımda bile cevap vermiyorlar
+준비한 재료를 다 버려야 해=Hazırladığım tüm malzemeleri atmak zorunda kalıyorum
+이제부터 예약금을 받아야겠어=Şu andan itibaren rezervasyonlar için depozito almam gerekecek
+그 시간에 다른 손님 받을 수 있었는데=O zamanlar diğer müşterilere de hizmet verebilirdim

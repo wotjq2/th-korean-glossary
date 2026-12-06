@@ -81419,3 +81419,10 @@ PC방 가자=Let's go play games at the internet cafe
 거스름돈 나오는 데가 어디야=Where does the money I get back come out?
 버튼 눌렀는데 불이 안 들어와=I pushed the button, but it did not light up
 흔들면 나올지도 몰라=If you shake the machine, it might come out
+
+# --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
+열 명 예약해 놓고 아무도 안 왔어=A table for ten was booked, and nobody came
+예약한 번호로 전화해도 안 받아=They do not answer even when I call the number they booked with
+준비한 재료를 다 버려야 해=I have to throw away all the ingredients I prepared
+이제부터 예약금을 받아야겠어=From now on, I will have to take a deposit for reservations
+그 시간에 다른 손님 받을 수 있었는데=I could have served other customers at that time

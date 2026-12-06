@@ -48246,3 +48246,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 거스름돈 나오는 데가 어디야=Da dove escono i soldi che mi restituiscono?
 버튼 눌렀는데 불이 안 들어와=Ho premuto il pulsante, ma non si è acceso
 흔들면 나올지도 몰라=Se si scuote la macchina, potrebbe fuoriuscire
+
+# --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
+열 명 예약해 놓고 아무도 안 왔어=Era stato prenotato un tavolo per dieci e non è venuto nessuno
+예약한 번호로 전화해도 안 받아=Non rispondono nemmeno quando chiamo il numero con cui hanno prenotato
+준비한 재료를 다 버려야 해=Devo buttare via tutti gli ingredienti che ho preparato
+이제부터 예약금을 받아야겠어=D'ora in poi dovrò richiedere un acconto per la prenotazione
+그 시간에 다른 손님 받을 수 있었는데=Avrei potuto servire altri clienti in quel momento

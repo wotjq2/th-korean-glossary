@@ -75487,3 +75487,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 거스름돈 나오는 데가 어디야=Où sort l’argent que je récupère ?
 버튼 눌렀는데 불이 안 들어와=J'ai appuyé sur le bouton mais il ne s'allume pas
 흔들면 나올지도 몰라=Si vous secouez la machine, elle pourrait sortir
+
+# --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
+열 명 예약해 놓고 아무도 안 왔어=Une table pour dix personnes était réservée et personne n'est venu
+예약한 번호로 전화해도 안 받아=Ils ne répondent pas même lorsque j'appelle le numéro avec lequel ils ont réservé
+준비한 재료를 다 버려야 해=Je dois jeter tous les ingrédients que j'ai préparés
+이제부터 예약금을 받아야겠어=Désormais, je devrai prendre un acompte pour les réservations
+그 시간에 다른 손님 받을 수 있었는데=J'aurais pu servir d'autres clients à ce moment-là
