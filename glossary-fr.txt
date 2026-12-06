@@ -75073,3 +75073,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 자식들이 차례로 큰절을 올렸어=Les enfants se sont agenouillés et se sont profondément inclinés un à un
 케이크에 초를 육십 개나 꽂았어=On met soixante bougies sur le gâteau
 앞으로 건강하게 오래 사세요=S'il vous plaît, restez en bonne santé et vivez longtemps
+
+# --- 대화 2154: 메신저 자주 쓰는 말 2034 (영화 대사 — 문상) (2026-12-07) ---
+장례식장에 갈 때는 검은 옷 입어=Portez des vêtements noirs lorsque vous allez à un enterrement
+영정 사진 앞에서 두 번 절해=Inclinez-vous deux fois devant la photo de la personne décédée
+조의금 봉투에 이름 쓰는 거 잊지 마=N'oubliez pas d'écrire votre nom sur l'enveloppe d'argent des condoléances
