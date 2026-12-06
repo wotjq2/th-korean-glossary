@@ -50360,3 +50360,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 고글 없으면 눈 못 떠=Bez okularów nie można otworzyć oczu
 차 안에 있어, 절대 나가지 마=Pozostań w samochodzie, nie wychodź bez względu na wszystko
 입안이 모래투성이야=Moje usta są pełne piasku
+
+# --- 대화 2141: 메신저 자주 쓰는 말 2021 (영화 대사 — 세탁기 고장) (2026-12-07) ---
+세탁기에서 물이 새서 바닥이 물바다야=Z pralki wycieka woda i zalana jest podłoga
+탈수할 때 비행기 소리가 나=Podczas wirowania wydaje głośny dźwięk niczym samolot
+빨래가 안에 그대로 갇혀 있어=Pranie utknęło w środku
+수리 기사님이 내일이나 오신대=Mówią, że technik naprawy może przyjechać dopiero jutro
+오늘은 빨래방 가야겠다=Chyba będę musiała dzisiaj iść do pralni

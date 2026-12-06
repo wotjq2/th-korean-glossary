@@ -37844,3 +37844,10 @@ PC방 가자=Jom main game kat internet cafe
 고글 없으면 눈 못 떠=Tanpa cermin mata, anda tidak boleh membuka mata anda
 차 안에 있어, 절대 나가지 마=Tinggal di dalam kereta, jangan keluar walau apa pun
 입안이 모래투성이야=Mulut saya penuh dengan pasir
+
+# --- 대화 2141: 메신저 자주 쓰는 말 2021 (영화 대사 — 세탁기 고장) (2026-12-07) ---
+세탁기에서 물이 새서 바닥이 물바다야=Air bocor dari mesin basuh dan lantai dibanjiri
+탈수할 때 비행기 소리가 나=Semasa kitaran putaran, ia mengeluarkan bunyi yang kuat seperti kapal terbang
+빨래가 안에 그대로 갇혀 있어=Dobi tersangkut di dalam
+수리 기사님이 내일이나 오신대=Mereka mengatakan juruteknik pembaikan tidak boleh datang sehingga esok
+오늘은 빨래방 가야겠다=Saya rasa saya perlu pergi ke kedai dobi hari ini

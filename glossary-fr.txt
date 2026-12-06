@@ -74984,3 +74984,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 고글 없으면 눈 못 떠=Sans lunettes, vous ne pouvez pas ouvrir les yeux
 차 안에 있어, 절대 나가지 마=Restez à l’intérieur de la voiture, ne sortez pas quoi qu’il arrive
 입안이 모래투성이야=Ma bouche est pleine de sable
+
+# --- 대화 2141: 메신저 자주 쓰는 말 2021 (영화 대사 — 세탁기 고장) (2026-12-07) ---
+세탁기에서 물이 새서 바닥이 물바다야=De l'eau s'échappe de la machine à laver et le sol est inondé
+탈수할 때 비행기 소리가 나=Pendant le cycle d'essorage, il fait un bruit fort comme celui d'un avion
+빨래가 안에 그대로 갇혀 있어=Le linge est coincé à l’intérieur
+수리 기사님이 내일이나 오신대=Ils disent que le réparateur ne peut pas venir avant demain
+오늘은 빨래방 가야겠다=Je suppose que je vais devoir aller à la laverie aujourd'hui
