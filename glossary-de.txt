@@ -47944,3 +47944,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 이미 늦을 대로 늦었어=Es ist schon viel zu spät
 라면이 불을 대로 불었어=Die Nudeln sind völlig matschig geworden
 옷이 낡을 대로 낡았어=Diese Kleidung ist völlig abgenutzt
+
+# --- 대화 1582: 메신저 자주 쓰는 말 1462 (~나 싶더니) (2026-12-06) ---
+좀 나아지나 싶더니 또 아파=Gerade als ich dachte, es würde mir besser gehen, wurde ich wieder krank
+비가 그치나 싶더니 또 와=Gerade als ich dachte, der Regen hätte aufgehört, fing es wieder an
+조용하나 싶더니 또 싸워=Gerade als es ruhig wurde, fingen sie wieder an zu kämpfen
+끝났나 싶더니 하나가 더 남았어=Gerade als ich dachte, es sei vorbei, war noch einer übrig
+잠들었나 싶더니 금방 깼어=Ich dachte, sie wären eingeschlafen, aber sie wachten sofort auf

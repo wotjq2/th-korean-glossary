@@ -71323,3 +71323,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 이미 늦을 대로 늦었어=Ya es demasiado tarde
 라면이 불을 대로 불었어=Los fideos se han quedado completamente empapados.
 옷이 낡을 대로 낡았어=Esta ropa está completamente gastada.
+
+# --- 대화 1582: 메신저 자주 쓰는 말 1462 (~나 싶더니) (2026-12-06) ---
+좀 나아지나 싶더니 또 아파=Justo cuando pensé que estaba mejorando, me enfermé otra vez.
+비가 그치나 싶더니 또 와=Justo cuando pensé que la lluvia había parado, empezó de nuevo.
+조용하나 싶더니 또 싸워=Justo cuando se hizo el silencio, comenzaron a pelear de nuevo.
+끝났나 싶더니 하나가 더 남았어=Justo cuando pensaba que todo había terminado, quedaba uno más.
+잠들었나 싶더니 금방 깼어=Pensé que se habían quedado dormidos, pero se despertaron enseguida.

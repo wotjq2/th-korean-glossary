@@ -64338,3 +64338,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이미 늦을 대로 늦었어=Đã quá muộn rồi
 라면이 불을 대로 불었어=Sợi mì đã hoàn toàn sũng nước
 옷이 낡을 대로 낡았어=Những bộ quần áo này đã sờn hết rồi
+
+# --- 대화 1582: 메신저 자주 쓰는 말 1462 (~나 싶더니) (2026-12-06) ---
+좀 나아지나 싶더니 또 아파=Vừa lúc tôi tưởng mình đã khỏi bệnh thì tôi lại bị bệnh
+비가 그치나 싶더니 또 와=Khi tôi tưởng mưa đã tạnh thì trời lại bắt đầu
+조용하나 싶더니 또 싸워=Ngay khi nó im lặng, họ lại bắt đầu đánh nhau
+끝났나 싶더니 하나가 더 남았어=Vừa lúc tôi tưởng thế là xong thì lại còn một cái nữa
+잠들었나 싶더니 금방 깼어=Tôi tưởng họ đã ngủ rồi nhưng họ lại thức dậy ngay lập tức

@@ -34179,3 +34179,10 @@ PC방 가자=Jom main game kat internet cafe
 이미 늦을 대로 늦었어=Ia sudah terlalu lewat
 라면이 불을 대로 불었어=Mi telah menjadi basah sepenuhnya
 옷이 낡을 대로 낡았어=Pakaian ini sudah lusuh sepenuhnya
+
+# --- 대화 1582: 메신저 자주 쓰는 말 1462 (~나 싶더니) (2026-12-06) ---
+좀 나아지나 싶더니 또 아파=Hanya apabila saya fikir saya semakin sihat, saya jatuh sakit lagi
+비가 그치나 싶더니 또 와=Hanya apabila saya fikir hujan telah berhenti, ia bermula semula
+조용하나 싶더니 또 싸워=Baru senyap, mereka mula bergaduh lagi
+끝났나 싶더니 하나가 더 남았어=Hanya apabila saya fikir ia sudah berakhir, ada satu lagi yang tinggal
+잠들었나 싶더니 금방 깼어=Saya fikir mereka telah tertidur, tetapi mereka segera bangun
