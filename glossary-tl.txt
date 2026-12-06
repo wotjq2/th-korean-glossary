@@ -32004,3 +32004,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 차에 긁힌 자국 있는지 같이 확인해요=Dapat nating suriin nang magkasama kung may mga gasgas sa kotse
 국제 운전면허증 보여 주세요=Pakipakita sa akin ang iyong international driving permit
 반납은 몇 시까지예요=Sa anong oras ko kailangan ibalik ito?
+
+# --- 대화 1907: 메신저 자주 쓰는 말 1787 (영화 대사 — 수하물 분실) (2026-12-06) ---
+수하물 표 가지고 계세요=Mayroon ka bang tag ng iyong baggage claim?
+가방이 무슨 색이에요=Anong kulay ng bag mo?
+찾으면 호텔로 보내 드릴게요=Kung mahanap namin ito, ipapadala namin ito sa iyong hotel
+갈아입을 옷도 없는데 어떡해=Wala man lang akong damit na mapapalitan, anong gagawin ko

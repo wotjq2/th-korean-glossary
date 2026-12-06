@@ -79296,3 +79296,9 @@ PC방 가자=Let's go play games at the internet cafe
 차에 긁힌 자국 있는지 같이 확인해요=We should check together for scratches on the car
 국제 운전면허증 보여 주세요=Please show me your international driving permit
 반납은 몇 시까지예요=By what time do I have to return it?
+
+# --- 대화 1907: 메신저 자주 쓰는 말 1787 (영화 대사 — 수하물 분실) (2026-12-06) ---
+수하물 표 가지고 계세요=Do you have your baggage claim tag?
+가방이 무슨 색이에요=What color is your bag?
+찾으면 호텔로 보내 드릴게요=If we find it, we will send it to your hotel
+갈아입을 옷도 없는데 어떡해=I do not even have clothes to change into, what do I do

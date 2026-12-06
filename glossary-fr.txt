@@ -73393,3 +73393,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 차에 긁힌 자국 있는지 같이 확인해요=Nous devrions vérifier ensemble les rayures sur la voiture
 국제 운전면허증 보여 주세요=Veuillez me montrer votre permis de conduire international
 반납은 몇 시까지예요=A quelle heure dois-je le rendre ?
+
+# --- 대화 1907: 메신저 자주 쓰는 말 1787 (영화 대사 — 수하물 분실) (2026-12-06) ---
+수하물 표 가지고 계세요=Avez-vous votre étiquette de retrait de bagages ?
+가방이 무슨 색이에요=De quelle couleur est ton sac ?
+찾으면 호텔로 보내 드릴게요=Si nous le trouvons, nous l'enverrons à votre hôtel
+갈아입을 옷도 없는데 어떡해=Je n'ai même pas de vêtements pour me changer, que dois-je faire

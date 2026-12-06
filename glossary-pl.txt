@@ -48788,3 +48788,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 차에 긁힌 자국 있는지 같이 확인해요=Powinniśmy wspólnie sprawdzić, czy na samochodzie nie ma zadrapań
 국제 운전면허증 보여 주세요=Proszę pokazać mi swoje międzynarodowe prawo jazdy
 반납은 몇 시까지예요=Do jakiego czasu muszę go zwrócić?
+
+# --- 대화 1907: 메신저 자주 쓰는 말 1787 (영화 대사 — 수하물 분실) (2026-12-06) ---
+수하물 표 가지고 계세요=Czy masz przywieszkę do odbioru bagażu?
+가방이 무슨 색이에요=Jakiego koloru jest Twoja torba?
+찾으면 호텔로 보내 드릴게요=Jeśli go znajdziemy, wyślemy go do Twojego hotelu
