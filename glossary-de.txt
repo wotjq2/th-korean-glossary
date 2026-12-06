@@ -48360,3 +48360,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 수혈 준비해 주세요=Bereiten Sie sich auf eine Bluttransfusion vor
 봉합 들어갑니다=Ich werde mit dem Nähen beginnen
 수술은 성공적으로 끝났습니다=Die Operation war ein Erfolg
+
+# --- 대화 1643: 메신저 자주 쓰는 말 1523 (영화 대사 — 잠복·체포) (2026-12-06) ---
+용의자 발견, 추격 중=Verdächtiger gesichtet, wir verfolgen ihn
+지원 요청한다=Bitte um Verstärkung
+현장 확보해=Sichern Sie den Tatort
+수갑 채워=Legen Sie ihm Handschellen an
+놓쳤어, 젠장=Wir haben ihn verloren, verdammt!

@@ -30321,3 +30321,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 수혈 준비해 주세요=Maghanda para sa pagsasalin ng dugo
 봉합 들어갑니다=Sisimulan ko na ang tahiin
 수술은 성공적으로 끝났습니다=Naging matagumpay ang operasyon
+
+# --- 대화 1643: 메신저 자주 쓰는 말 1523 (영화 대사 — 잠복·체포) (2026-12-06) ---
+용의자 발견, 추격 중=Namataan ang suspek, hinahabol namin siya
+지원 요청한다=Humihingi ng mga reinforcement
+현장 확보해=I-secure ang pinangyarihan ng krimen
+수갑 채워=Ilagay ang posas sa kanya
+놓쳤어, 젠장=Nawala siya sa amin, damn it!

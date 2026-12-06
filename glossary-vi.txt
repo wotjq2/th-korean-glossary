@@ -64752,3 +64752,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 수혈 준비해 주세요=Chuẩn bị truyền máu
 봉합 들어갑니다=Tôi sẽ bắt đầu khâu
 수술은 성공적으로 끝났습니다=Cuộc phẫu thuật đã thành công
+
+# --- 대화 1643: 메신저 자주 쓰는 말 1523 (영화 대사 — 잠복·체포) (2026-12-06) ---
+지원 요청한다=Yêu cầu tiếp viện
+현장 확보해=Bảo vệ hiện trường vụ án
+수갑 채워=Hãy còng tay anh ta lại
+놓쳤어, 젠장=Chúng ta đã mất anh ấy, chết tiệt!

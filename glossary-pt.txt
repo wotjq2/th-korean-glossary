@@ -46374,3 +46374,10 @@ PC방 가자=Vamos jogar no cibercafé
 수혈 준비해 주세요=Prepare-se para uma transfusão de sangue
 봉합 들어갑니다=vou começar a suturar
 수술은 성공적으로 끝났습니다=A cirurgia foi um sucesso
+
+# --- 대화 1643: 메신저 자주 쓰는 말 1523 (영화 대사 — 잠복·체포) (2026-12-06) ---
+용의자 발견, 추격 중=Suspeito avistado, estamos perseguindo-o
+지원 요청한다=Solicitando reforços
+현장 확보해=Proteja a cena do crime
+수갑 채워=Coloque as algemas nele
+놓쳤어, 젠장=Nós o perdemos, droga!

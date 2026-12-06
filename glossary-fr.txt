@@ -71706,3 +71706,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 수혈 준비해 주세요=Préparez-vous à une transfusion sanguine
 봉합 들어갑니다=je vais commencer à suturer
 수술은 성공적으로 끝났습니다=L'opération a été un succès
+
+# --- 대화 1643: 메신저 자주 쓰는 말 1523 (영화 대사 — 잠복·체포) (2026-12-06) ---
+용의자 발견, 추격 중=Suspect repéré, nous le poursuivons
+지원 요청한다=Demander des renforts
+현장 확보해=Sécuriser la scène du crime
+수갑 채워=Mettez-lui les menottes
+놓쳤어, 젠장=Nous l'avons perdu, bon sang !

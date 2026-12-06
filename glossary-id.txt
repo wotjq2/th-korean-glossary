@@ -61846,3 +61846,10 @@ PC방 가자=Ayo main game di warnet
 수혈 준비해 주세요=Mempersiapkan transfusi darah
 봉합 들어갑니다=Saya akan mulai menjahit
 수술은 성공적으로 끝났습니다=Operasinya sukses
+
+# --- 대화 1643: 메신저 자주 쓰는 말 1523 (영화 대사 — 잠복·체포) (2026-12-06) ---
+용의자 발견, 추격 중=Tersangka terlihat, kami mengejarnya
+지원 요청한다=Meminta bala bantuan
+현장 확보해=Amankan TKP
+수갑 채워=Pasang borgol padanya
+놓쳤어, 젠장=Kami kehilangan dia, sialan!
