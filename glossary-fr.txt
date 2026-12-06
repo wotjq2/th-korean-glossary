@@ -74205,3 +74205,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 볼풀에서 놀다가 신발 잃어버렸대=On dit que l'enfant a perdu une chaussure en jouant dans la piscine à balles.
 두 시간 이용권으로 주세요=Un laissez-passer de deux heures, s'il vous plaît
 엄마는 저기 앉아서 커피 마시고 있을게=Maman sera assise là-bas en train de boire du café
+
+# --- 대화 2028: 메신저 자주 쓰는 말 1908 (영화 대사 — 캠핑카) (2026-12-07) ---
+캠핑카는 생각보다 운전하기 어렵네=Un camping-car est plus difficile à conduire que je ne le pensais
+물탱크 채워 놨어=Avez-vous rempli le réservoir d'eau ?
+오늘 밤은 바닷가에 차 세우고 자자=On devrait se garer au bord de la mer et y dormir ce soir
+높이 제한 있으니까 저 터널 못 지나가=Il y a une limite de hauteur, donc nous ne pouvons pas passer par ce tunnel
+차 안에서 라면 끓여 먹으니까 꿀맛이다=Les ramen cuits dans la camionnette ont un goût incroyable
