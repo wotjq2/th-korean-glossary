@@ -79884,3 +79884,10 @@ PC방 가자=Let's go play games at the internet cafe
 출발 십 분 전에 타세요=Please get on the bus ten minutes before departure
 휴게소에서 십오 분 쉬었다 갑니다=We will take a fifteen minute break at the rest stop
 짐은 아래 짐칸에 넣으세요=Put your bags in the luggage compartment underneath
+
+# --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
+배 멀미가 너무 심해=I am getting really bad motion sickness on this boat
+갑판에 나가서 바람 좀 쐬자=We should go out on the deck for some fresh air
+파도가 높아서 배가 결항됐대요=They say the ferry is cancelled because the waves are high
+구명조끼는 의자 밑에 있습니다=Life jackets are under your seat
+차도 같이 실을 수 있어요=Can I bring my car onto the ferry too?

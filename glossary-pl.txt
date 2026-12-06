@@ -49355,3 +49355,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 우등 버스로 한 장 주세요=Poproszę jeden bilet na autobus premium
 출발 십 분 전에 타세요=Proszę wsiąść do autobusu dziesięć minut przed odjazdem
 짐은 아래 짐칸에 넣으세요=Umieść swoje torby w bagażniku pod spodem
+
+# --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
+배 멀미가 너무 심해=Na tej łodzi mam naprawdę poważną chorobę lokomocyjną
+갑판에 나가서 바람 좀 쐬자=Powinniśmy wyjść na pokład zaczerpnąć świeżego powietrza
+파도가 높아서 배가 결항됐대요=Mówią, że prom jest odwołany ze względu na duże fale
+구명조끼는 의자 밑에 있습니다=Kamizelki ratunkowe są pod twoim siedzeniem

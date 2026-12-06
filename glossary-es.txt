@@ -74002,3 +74002,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 출발 십 분 전에 타세요=Sube al autobús diez minutos antes de la salida.
 휴게소에서 십오 분 쉬었다 갑니다=Haremos una pausa de quince minutos en la parada de descanso.
 짐은 아래 짐칸에 넣으세요=Coloque sus maletas en el maletero situado debajo.
+
+# --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
+배 멀미가 너무 심해=Me estoy mareando mucho en este barco.
+갑판에 나가서 바람 좀 쐬자=Deberíamos salir a cubierta a tomar un poco de aire fresco.
+파도가 높아서 배가 결항됐대요=Dicen que el ferry está cancelado porque el oleaje es alto
+구명조끼는 의자 밑에 있습니다=Los chalecos salvavidas están debajo de tu asiento.
+차도 같이 실을 수 있어요=¿Puedo subir mi coche al ferry también?

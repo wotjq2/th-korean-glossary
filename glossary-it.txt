@@ -46731,3 +46731,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 출발 십 분 전에 타세요=Si prega di salire sull'autobus dieci minuti prima della partenza
 휴게소에서 십오 분 쉬었다 갑니다=Faremo una pausa di quindici minuti al punto di ristoro
 짐은 아래 짐칸에 넣으세요=Metti le valigie nel vano bagagli sottostante
+
+# --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
+배 멀미가 너무 심해=Mi viene davvero una brutta chinetosi su questa barca
+갑판에 나가서 바람 좀 쐬자=Dovremmo uscire sul ponte a prendere una boccata d'aria fresca
+파도가 높아서 배가 결항됐대요=Dicono che il traghetto è stato cancellato perché le onde sono alte
+구명조끼는 의자 밑에 있습니다=I giubbotti di salvataggio sono sotto il tuo sedile
+차도 같이 실을 수 있어요=Posso portare anche la mia auto sul traghetto?
