@@ -48750,3 +48750,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 할머니, 이거 한 바구니에 얼마예요=Babciu, ile za taki kosz?
 많이 파세요=Mam nadzieję, że dużo sprzedasz
 국밥 한 그릇 먹고 가자=Powinniśmy zjeść miskę zupy ryżowej przed wyjściem
+
+# --- 대화 1901: 메신저 자주 쓰는 말 1781 (영화 대사 — 도자기 공방) (2026-12-06) ---
+물레를 천천히 돌려요=Powoli obracaj kołem
+손에 힘을 빼세요=Nie naciskaj tak mocno rękami
+또 찌그러졌어=Znowu się skrzywiło
+가마에서 구우면 색이 달라져요=Kolor zmienia się po wypaleniu w piecu
+내가 만든 컵으로 커피 마시니까 좋다=Miło jest pić kawę z przygotowanej przeze mnie filiżanki

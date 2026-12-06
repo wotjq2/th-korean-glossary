@@ -46115,3 +46115,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 할머니, 이거 한 바구니에 얼마예요=Nonna, quanto costa un cesto di questi?
 많이 파세요=Spero che venderai molto
 국밥 한 그릇 먹고 가자=Dovremmo prendere una ciotola di zuppa di riso prima di andare
+
+# --- 대화 1901: 메신저 자주 쓰는 말 1781 (영화 대사 — 도자기 공방) (2026-12-06) ---
+물레를 천천히 돌려요=Girare lentamente la ruota
+손에 힘을 빼세요=Non premere così forte con le mani
+또 찌그러졌어=Si è storto di nuovo
+가마에서 구우면 색이 달라져요=Il colore cambia quando viene cotto nel forno
+내가 만든 컵으로 커피 마시니까 좋다=È bello bere il caffè da una tazza che ho preparato

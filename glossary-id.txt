@@ -63496,3 +63496,10 @@ PC방 가자=Ayo main game di warnet
 할머니, 이거 한 바구니에 얼마예요=Nenek, berapa harga sekeranjang ini?
 많이 파세요=Saya harap Anda menjual banyak
 국밥 한 그릇 먹고 가자=Kita harus mengambil semangkuk sup nasi sebelum kita pergi
+
+# --- 대화 1901: 메신저 자주 쓰는 말 1781 (영화 대사 — 도자기 공방) (2026-12-06) ---
+물레를 천천히 돌려요=Putar roda secara perlahan
+손에 힘을 빼세요=Jangan menekan terlalu keras dengan tangan Anda
+또 찌그러졌어=Itu menjadi bengkok lagi
+가마에서 구우면 색이 달라져요=Warnanya berubah ketika dibakar di tempat pembakaran
+내가 만든 컵으로 커피 마시니까 좋다=Senang rasanya meminum kopi dari cangkir yang saya buat
