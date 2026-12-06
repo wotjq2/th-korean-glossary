@@ -45929,3 +45929,10 @@ PC방 가자=Vamos jogar no cibercafé
 낡아 빠진 가방 좀 버려=Jogue fora aquela bolsa velha e desgastada
 마음이 물러 빠져서 거절을 못 해=Eu sou tão ingênuo que não posso dizer não
 썩어 빠진 정신부터 고쳐=Corrija essa atitude podre primeiro
+
+# --- 대화 1578: 메신저 자주 쓰는 말 1458 (~기 일보 직전) (2026-12-06) ---
+화가 터지기 일보 직전이야=Estou prestes a explodir de raiva
+너무 피곤해서 쓰러지기 일보 직전이야=Estou tão cansado que estou prestes a desmaiar
+울기 일보 직전이었어=Eu estava à beira das lágrimas
+회사가 망하기 일보 직전이래=Dizem que a empresa está prestes a falir
+배터리가 꺼지기 일보 직전이야=Minha bateria está prestes a acabar

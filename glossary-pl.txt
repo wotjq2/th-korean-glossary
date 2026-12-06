@@ -46655,3 +46655,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 낡아 빠진 가방 좀 버려=Wyrzuć tę zużytą, starą torbę
 마음이 물러 빠져서 거절을 못 해=Jestem takim popychadłem, że nie potrafię odmówić
 썩어 빠진 정신부터 고쳐=Najpierw napraw to zgniłe podejście
+
+# --- 대화 1578: 메신저 자주 쓰는 말 1458 (~기 일보 직전) (2026-12-06) ---
+화가 터지기 일보 직전이야=Zaraz eksploduję ze złości
+너무 피곤해서 쓰러지기 일보 직전이야=Jestem tak zmęczony, że zaraz zemdleję
+울기 일보 직전이었어=Byłam na granicy łez
+회사가 망하기 일보 직전이래=Mówią, że firma jest na skraju upadku
+배터리가 꺼지기 일보 직전이야=Moja bateria jest bliska wyczerpania

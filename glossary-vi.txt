@@ -64312,3 +64312,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 낡아 빠진 가방 좀 버려=Hãy vứt chiếc túi cũ đã cũ đi
 마음이 물러 빠져서 거절을 못 해=Tôi là một người dễ bị thuyết phục đến nỗi tôi không thể nói không
 썩어 빠진 정신부터 고쳐=Hãy khắc phục thái độ thối nát đó trước
+
+# --- 대화 1578: 메신저 자주 쓰는 말 1458 (~기 일보 직전) (2026-12-06) ---
+화가 터지기 일보 직전이야=Tôi sắp bùng nổ vì giận dữ
+너무 피곤해서 쓰러지기 일보 직전이야=Tôi mệt đến mức sắp gục ngã
+울기 일보 직전이었어=Tôi đã sắp rơi nước mắt
+회사가 망하기 일보 직전이래=Họ nói rằng công ty đang trên bờ vực phá sản
+배터리가 꺼지기 일보 직전이야=Pin của tôi sắp hết

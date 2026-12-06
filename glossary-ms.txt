@@ -34155,3 +34155,9 @@ PC방 가자=Jom main game kat internet cafe
 낡아 빠진 가방 좀 버려=Buang beg lama yang usang itu
 마음이 물러 빠져서 거절을 못 해=Saya terlalu menolak sehingga saya tidak boleh mengatakan tidak
 썩어 빠진 정신부터 고쳐=Betulkan dulu sikap busuk tu
+
+# --- 대화 1578: 메신저 자주 쓰는 말 1458 (~기 일보 직전) (2026-12-06) ---
+너무 피곤해서 쓰러지기 일보 직전이야=Saya sangat letih sehingga saya akan rebah
+울기 일보 직전이었어=Saya berada di ambang air mata
+회사가 망하기 일보 직전이래=Mereka berkata syarikat itu berada di ambang kehancuran
+배터리가 꺼지기 일보 직전이야=Bateri saya hampir mati

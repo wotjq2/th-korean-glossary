@@ -29883,3 +29883,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 낡아 빠진 가방 좀 버려=Itapon ang sira-sirang lumang bag
 마음이 물러 빠져서 거절을 못 해=Ako ay tulad ng isang pushover na hindi ko maaaring sabihin hindi
 썩어 빠진 정신부터 고쳐=Ayusin mo muna yang bulok na ugali
+
+# --- 대화 1578: 메신저 자주 쓰는 말 1458 (~기 일보 직전) (2026-12-06) ---
+너무 피곤해서 쓰러지기 일보 직전이야=Sa sobrang pagod ko muntik na akong bumagsak
+울기 일보 직전이었어=Ako ay nasa bingit ng luha
+회사가 망하기 일보 직전이래=Sinasabi nila na ang kumpanya ay nasa bingit ng pagbagsak
+배터리가 꺼지기 일보 직전이야=Malapit nang mamatay ang baterya ko

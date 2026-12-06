@@ -44015,3 +44015,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 낡아 빠진 가방 좀 버려=Butta via quella vecchia borsa logora
 마음이 물러 빠져서 거절을 못 해=Sono così invadente che non riesco a dire di no
 썩어 빠진 정신부터 고쳐=Risolvi prima quell'atteggiamento marcio
+
+# --- 대화 1578: 메신저 자주 쓰는 말 1458 (~기 일보 직전) (2026-12-06) ---
+화가 터지기 일보 직전이야=Sto per esplodere di rabbia
+너무 피곤해서 쓰러지기 일보 직전이야=Sono così stanco che sto per crollare
+울기 일보 직전이었어=Ero sull'orlo delle lacrime
+회사가 망하기 일보 직전이래=Dicono che l'azienda è sul punto di fallire
+배터리가 꺼지기 일보 직전이야=La mia batteria sta per scaricarsi

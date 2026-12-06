@@ -71263,3 +71263,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 낡아 빠진 가방 좀 버려=Jetez ce vieux sac usé
 마음이 물러 빠져서 거절을 못 해=Je suis tellement un jeu d'enfant que je ne peux pas dire non
 썩어 빠진 정신부터 고쳐=Corrigez d'abord cette attitude pourrie
+
+# --- 대화 1578: 메신저 자주 쓰는 말 1458 (~기 일보 직전) (2026-12-06) ---
+화가 터지기 일보 직전이야=Je suis sur le point d'exploser de colère
+너무 피곤해서 쓰러지기 일보 직전이야=Je suis tellement fatigué que je suis sur le point de m'effondrer
+울기 일보 직전이었어=J'étais au bord des larmes
+회사가 망하기 일보 직전이래=On dit que l'entreprise est sur le point de faire faillite
+배터리가 꺼지기 일보 직전이야=Ma batterie est sur le point de mourir

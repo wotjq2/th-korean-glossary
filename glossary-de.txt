@@ -47918,3 +47918,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 낡아 빠진 가방 좀 버려=Werfen Sie die abgenutzte alte Tasche weg
 마음이 물러 빠져서 거절을 못 해=Ich bin so ein Schwächling, dass ich nicht nein sagen kann
 썩어 빠진 정신부터 고쳐=Beheben Sie zuerst diese schlechte Einstellung
+
+# --- 대화 1578: 메신저 자주 쓰는 말 1458 (~기 일보 직전) (2026-12-06) ---
+화가 터지기 일보 직전이야=Ich bin kurz davor, vor Wut zu explodieren
+너무 피곤해서 쓰러지기 일보 직전이야=Ich bin so müde, dass ich kurz davor bin, zusammenzubrechen
+울기 일보 직전이었어=Ich war den Tränen nahe
+회사가 망하기 일보 직전이래=Sie sagen, das Unternehmen stehe kurz vor dem Untergang
+배터리가 꺼지기 일보 직전이야=Meine Batterie ist bald leer

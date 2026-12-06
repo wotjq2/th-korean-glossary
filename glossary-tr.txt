@@ -40570,3 +40570,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 낡아 빠진 가방 좀 버려=O yıpranmış eski çantayı atın
 마음이 물러 빠져서 거절을 못 해=O kadar itici biriyim ki hayır diyemiyorum
 썩어 빠진 정신부터 고쳐=Önce şu çürümüş tavrı düzeltin
+
+# --- 대화 1578: 메신저 자주 쓰는 말 1458 (~기 일보 직전) (2026-12-06) ---
+화가 터지기 일보 직전이야=Öfkeden patlamak üzereyim
+너무 피곤해서 쓰러지기 일보 직전이야=O kadar yoruldum ki yıkılmak üzereyim
+울기 일보 직전이었어=Gözyaşlarının eşiğindeydim
+회사가 망하기 일보 직전이래=Şirketin batmanın eşiğinde olduğunu söylüyorlar
+배터리가 꺼지기 일보 직전이야=Pilim bitmek üzere
