@@ -47645,3 +47645,7 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 한 방에 다 날렸어=Straciłem wszystko jednym strzałem
 빚내서 투자하는 게 아니었어=Nie powinienem był pożyczać pieniędzy na inwestycje
 존버하면 오를 거야=Jeśli się utrzymamy, to pójdzie w górę
+
+# --- 대화 1729: 메신저 자주 쓰는 말 1609 (영화 대사 — 회식) (2026-12-06) ---
+부장님, 건배사 한 말씀 해 주세요=Panie, proszę wznieść toast
+저는 술을 못 마셔요=Nie mogę pić alkoholu
