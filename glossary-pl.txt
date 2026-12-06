@@ -47787,3 +47787,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 밑을 보지 마=Nie patrz w dół
 코끼리가 우리를 탈출했어=Słoń uciekł z klatki!
 큰 박수 부탁드립니다=Proszę, nagrodzijcie ich gromkimi brawami!
+
+# --- 대화 1753: 메신저 자주 쓰는 말 1633 (영화 대사 — 자동차 경주) (2026-12-06) ---
+마지막 한 바퀴 남았어=Zostało tylko jedno okrążenie!
+지금 앞차를 추월해=Wyprzedź samochód z przodu, teraz!
+타이어 갈러 들어와=Zjedź do pit stopu, żeby zmienić opony
+1등으로 들어왔어=Dobiegliśmy do mety na pierwszym miejscu!
