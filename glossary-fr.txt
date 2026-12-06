@@ -71881,3 +71881,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 그건 제 사생활이에요=C'est ma vie privée
 열애설은 사실이 아닙니다=Les rumeurs de rencontres ne sont pas vraies
 팬 여러분께 죄송합니다=Je m'excuse auprès de tous mes fans
+
+# --- 대화 1670: 메신저 자주 쓰는 말 1550 (영화 대사 — 기자·특종) (2026-12-06) ---
+이건 특종이야=Ceci est une histoire exclusive
+소식통에 따르면=Selon une source
+이건 세상에 알려야 해=Le monde a besoin de savoir ça
+취재원은 밝힐 수 없습니다=Je ne peux pas révéler ma source
+마감이 30분 남았어=Le délai est dans trente minutes

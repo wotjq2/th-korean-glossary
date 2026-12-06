@@ -30497,3 +30497,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 그건 제 사생활이에요=Iyan ang aking pribadong buhay
 열애설은 사실이 아닙니다=Ang mga tsismis sa pakikipag-date ay hindi totoo
 팬 여러분께 죄송합니다=Humihingi ako ng paumanhin sa lahat ng aking mga tagahanga
+
+# --- 대화 1670: 메신저 자주 쓰는 말 1550 (영화 대사 — 기자·특종) (2026-12-06) ---
+이건 특종이야=Ito ay isang eksklusibong kwento
+소식통에 따르면=Ayon sa isang source
+이건 세상에 알려야 해=Kailangang malaman ito ng mundo
+취재원은 밝힐 수 없습니다=Hindi ko ma-reveal ang source ko
+마감이 30분 남았어=Tatlumpung minuto ang deadline
