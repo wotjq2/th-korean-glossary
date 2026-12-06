@@ -33733,3 +33733,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 다음 졸음쉼터에서 좀 쉬었다 가자=Dapat tayong magpahinga sa susunod na rest area
 창문 열고 찬 바람 좀 쐬어=Buksan ang bintana at kumuha ng malamig na hangin
 졸음운전은 음주운전만큼 위험해=Ang pagmamaneho habang inaantok ay kasing delikado sa pagmamaneho ng lasing
+
+# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
+내비가 이상한 길로 안내해=Inaakay tayo ng GPS sa isang kakaibang kalsada
+경로를 다시 찾는 중이래=Sinasabi nito na naghahanap ito ng bagong ruta
+여기서 우회전하라는데 길이 없어=Ang sabi ay lumiko dito, ngunit walang kalsada
+톨게이트에서 통행료 내야 해=Kailangan nating magbayad ng toll sa toll gate
+내비 없을 때는 지도 보고 어떻게 다녔지=Paano tayo nakalibot gamit ang mga mapa ng papel bago ang GPS?

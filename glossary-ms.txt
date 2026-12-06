@@ -38001,3 +38001,10 @@ PC방 가자=Jom main game kat internet cafe
 창문 열고 찬 바람 좀 쐬어=Buka tingkap dan dapatkan udara sejuk
 졸음운전은 음주운전만큼 위험해=Memandu dalam keadaan mengantuk sama bahayanya dengan memandu dalam keadaan mabuk
 깜빡 졸았는데 차선을 넘었어=Saya mengantuk seketika dan menyeberang ke lorong seterusnya
+
+# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
+내비가 이상한 길로 안내해=GPS membawa kami ke jalan yang pelik
+경로를 다시 찾는 중이래=Ia mengatakan ia sedang mencari laluan baharu
+여기서 우회전하라는데 길이 없어=Ia berkata untuk membelok ke kanan di sini, tetapi tidak ada jalan
+톨게이트에서 통행료 내야 해=Kita kena bayar tol di pintu tol
+내비 없을 때는 지도 보고 어떻게 다녔지=Bagaimanakah kita pernah menggunakan peta kertas sebelum GPS?

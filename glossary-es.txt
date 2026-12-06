@@ -75160,3 +75160,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 창문 열고 찬 바람 좀 쐬어=Abre la ventana y toma un poco de aire frío.
 졸음운전은 음주운전만큼 위험해=Conducir con sueño es tan peligroso como conducir ebrio
 깜빡 졸았는데 차선을 넘었어=Me quedé dormido un segundo y pasé al siguiente carril.
+
+# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
+내비가 이상한 길로 안내해=El GPS nos lleva por un camino extraño
+경로를 다시 찾는 중이래=Dice que está buscando una nueva ruta.
+여기서 우회전하라는데 길이 없어=Dice girar a la derecha aquí, pero no hay camino.
+톨게이트에서 통행료 내야 해=Tenemos que pagar el peaje en el peaje.
+내비 없을 때는 지도 보고 어떻게 다녔지=¿Cómo conseguimos utilizar mapas en papel antes del GPS?

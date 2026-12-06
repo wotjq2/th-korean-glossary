@@ -47904,3 +47904,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 창문 열고 찬 바람 좀 쐬어=Apri la finestra e prendi un po' d'aria fresca
 졸음운전은 음주운전만큼 위험해=Guidare in sonnolenza è pericoloso quanto guidare in stato di ebbrezza
 깜빡 졸았는데 차선을 넘었어=Mi sono appisolato per un secondo e ho attraversato la corsia successiva
+
+# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
+내비가 이상한 길로 안내해=Il GPS ci sta conducendo lungo una strada strana
+경로를 다시 찾는 중이래=Dice che sta cercando una nuova rotta
+여기서 우회전하라는데 길이 없어=Dice di girare a destra qui, ma non c'è strada
+톨게이트에서 통행료 내야 해=Dobbiamo pagare il pedaggio al casello
+내비 없을 때는 지도 보고 어떻게 다녔지=Come facevamo a muoverci con le mappe cartacee prima del GPS?

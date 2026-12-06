@@ -81072,3 +81072,10 @@ PC방 가자=Let's go play games at the internet cafe
 창문 열고 찬 바람 좀 쐬어=Open the window and get some cold air
 졸음운전은 음주운전만큼 위험해=Driving while drowsy is as dangerous as driving drunk
 깜빡 졸았는데 차선을 넘었어=I dozed off for a second and crossed into the next lane
+
+# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
+내비가 이상한 길로 안내해=The GPS is leading us down a strange road
+경로를 다시 찾는 중이래=It says it is searching for a new route
+여기서 우회전하라는데 길이 없어=It says to turn right here, but there is no road
+톨게이트에서 통행료 내야 해=We have to pay the toll at the toll gate
+내비 없을 때는 지도 보고 어떻게 다녔지=How did we ever get around with paper maps before GPS?
