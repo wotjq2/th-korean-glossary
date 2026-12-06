@@ -50309,3 +50309,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 시운전 한번 해 봐도 돼요=Kann ich damit eine Probefahrt machen?
 이 가격이면 거의 새 차예요=Zu diesem Preis ist es fast ein Neuwagen
 조금만 더 깎아 주시면 바로 계약할게요=Wenn Sie es noch etwas senken, unterschreibe ich sofort
+
+# --- 대화 1946: 메신저 자주 쓰는 말 1826 (영화 대사 — 과외 선생님) (2026-12-07) ---
+숙제 해 놨어=Hast du deine Hausaufgaben erledigt?
+이 문제 다시 풀어 봐=Versuchen Sie erneut, dieses Problem zu lösen
+공식만 외우면 안 돼, 이해를 해야지=Formeln auswendig zu lernen reicht nicht aus, man muss sie verstehen
+다음 시간까지 여기까지 풀어 와=Lösen Sie bis hierher bis zur nächsten Lektion
+어머님께 성적 많이 올랐다고 말씀드릴게=Ich werde deiner Mutter erzählen, dass deine Noten sich sehr verbessert haben

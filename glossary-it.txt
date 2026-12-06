@@ -46413,3 +46413,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 시운전 한번 해 봐도 돼요=Posso portarlo a fare un giro di prova?
 이 가격이면 거의 새 차예요=A questo prezzo è quasi un'auto nuova
 조금만 더 깎아 주시면 바로 계약할게요=Se lo abbassi ancora un po', firmo subito
+
+# --- 대화 1946: 메신저 자주 쓰는 말 1826 (영화 대사 — 과외 선생님) (2026-12-07) ---
+숙제 해 놨어=Hai finito i compiti?
+이 문제 다시 풀어 봐=Prova a risolvere di nuovo questo problema
+공식만 외우면 안 돼, 이해를 해야지=Non basta memorizzare le formule, bisogna capirle
+다음 시간까지 여기까지 풀어 와=Risolvi fino a qui nella prossima lezione
+어머님께 성적 많이 올랐다고 말씀드릴게=Dirò a tua madre che i tuoi voti sono migliorati molto
