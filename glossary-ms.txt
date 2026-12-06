@@ -36155,3 +36155,8 @@ PC방 가자=Jom main game kat internet cafe
 다른 것도 입어 볼게요=Saya akan mencuba pakaian lain juga
 신랑이 보면 울겠다=Pengantin lelaki akan menangis apabila dia melihat anda
 베일은 어떤 걸로 할까요=Anda mahu tudung yang mana?
+
+# --- 대화 1887: 메신저 자주 쓰는 말 1767 (영화 대사 — 결혼기념일) (2026-12-06) ---
+벌써 결혼 10주년이야=Ia sudah pun ulang tahun perkahwinan kami yang kesepuluh
+그동안 고마웠어, 앞으로도 잘 부탁해=Terima kasih untuk segala-galanya, dan saya bergantung kepada anda mulai sekarang juga
+결혼식 날 기억나=Awak ingat hari perkahwinan kita?

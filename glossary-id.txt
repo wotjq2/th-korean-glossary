@@ -63413,3 +63413,8 @@ PC방 가자=Ayo main game di warnet
 다른 것도 입어 볼게요=Saya akan mencoba gaun lain juga
 신랑이 보면 울겠다=Pengantin pria akan menangis ketika dia melihatmu
 베일은 어떤 걸로 할까요=Kerudung mana yang kamu inginkan?
+
+# --- 대화 1887: 메신저 자주 쓰는 말 1767 (영화 대사 — 결혼기념일) (2026-12-06) ---
+벌써 결혼 10주년이야=Ini sudah ulang tahun pernikahan kami yang kesepuluh
+그동안 고마웠어, 앞으로도 잘 부탁해=Terima kasih atas segalanya, dan aku juga mengandalkanmu mulai sekarang
+결혼식 날 기억나=Apakah kamu ingat hari pernikahan kita?

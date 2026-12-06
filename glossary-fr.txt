@@ -73268,3 +73268,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 다른 것도 입어 볼게요=Je vais aussi essayer une autre robe
 신랑이 보면 울겠다=Le marié va pleurer quand il te verra
 베일은 어떤 걸로 할까요=Quel voile souhaiteriez-vous ?
+
+# --- 대화 1887: 메신저 자주 쓰는 말 1767 (영화 대사 — 결혼기념일) (2026-12-06) ---
+벌써 결혼 10주년이야=C'est déjà notre dixième anniversaire de mariage
+그동안 고마웠어, 앞으로도 잘 부탁해=Merci pour tout, et je compte sur vous désormais aussi
+결혼식 날 기억나=Vous souvenez-vous du jour de notre mariage ?

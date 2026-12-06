@@ -66308,3 +66308,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 다른 것도 입어 볼게요=Tôi cũng sẽ thử một chiếc váy khác
 신랑이 보면 울겠다=Chú rể sẽ khóc khi nhìn thấy bạn
 베일은 어떤 걸로 할까요=Bạn muốn tấm màn che nào?
+
+# --- 대화 1887: 메신저 자주 쓰는 말 1767 (영화 대사 — 결혼기념일) (2026-12-06) ---
+벌써 결혼 10주년이야=Đã là kỷ niệm 10 năm ngày cưới của chúng tôi rồi
+그동안 고마웠어, 앞으로도 잘 부탁해=Cảm ơn bạn vì tất cả mọi thứ và tôi cũng trông cậy vào bạn kể từ bây giờ
+결혼식 날 기억나=Bạn có nhớ ngày cưới của chúng tôi?

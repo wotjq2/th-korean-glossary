@@ -42578,3 +42578,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 다른 것도 입어 볼게요=Başka bir elbise de deneyeceğim
 신랑이 보면 울겠다=Damat seni görünce ağlayacak
 베일은 어떤 걸로 할까요=Hangi perdeyi istersiniz?
+
+# --- 대화 1887: 메신저 자주 쓰는 말 1767 (영화 대사 — 결혼기념일) (2026-12-06) ---
+벌써 결혼 10주년이야=Zaten onuncu evlilik yıldönümümüz
+그동안 고마웠어, 앞으로도 잘 부탁해=Her şey için teşekkür ederim, bundan sonra da sana güveniyorum
+결혼식 날 기억나=Düğün günümüzü hatırlıyor musun?
