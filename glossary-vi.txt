@@ -63392,3 +63392,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 온수가 안 나와=Ở đây không có nước nóng
 집이 너무 추워=Ngôi nhà lạnh cóng
 바닥이 하나도 안 따뜻해=Sàn nhà không ấm chút nào
+
+# --- 대화 1443: 메신저 자주 쓰는 말 1323 (타이어 펑크) (2026-12-06) ---
+보험 회사에 전화해=Gọi cho công ty bảo hiểm
+스페어타이어 있어=Bạn có lốp dự phòng không?
+갓길에 차 세웠어=Tôi tấp xe vào bên đường
+견인차 불러야 돼=Chúng ta cần gọi xe kéo
+바람이 다 빠졌어=Tất cả không khí đã thoát ra ngoài

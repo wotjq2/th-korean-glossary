@@ -43091,3 +43091,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 온수가 안 나와=Non c'è acqua calda
 집이 너무 추워=La casa è gelida
 바닥이 하나도 안 따뜻해=Il pavimento non è affatto caldo
+
+# --- 대화 1443: 메신저 자주 쓰는 말 1323 (타이어 펑크) (2026-12-06) ---
+보험 회사에 전화해=Chiama la compagnia assicurativa
+스페어타이어 있어=Hai una ruota di scorta?
+갓길에 차 세웠어=Mi sono accostato al lato della strada
+견인차 불러야 돼=Dobbiamo chiamare un carro attrezzi
+바람이 다 빠졌어=Tutta l'aria è fuoriuscita

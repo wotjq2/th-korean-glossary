@@ -46995,3 +46995,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 온수가 안 나와=Es gibt kein warmes Wasser
 집이 너무 추워=Das Haus ist eiskalt
 바닥이 하나도 안 따뜻해=Der Boden ist überhaupt nicht warm
+
+# --- 대화 1443: 메신저 자주 쓰는 말 1323 (타이어 펑크) (2026-12-06) ---
+보험 회사에 전화해=Rufen Sie die Versicherungsgesellschaft an
+스페어타이어 있어=Hast du einen Ersatzreifen?
+갓길에 차 세웠어=Ich fuhr an den Straßenrand
+견인차 불러야 돼=Wir müssen einen Abschleppwagen rufen
+바람이 다 빠졌어=Die ganze Luft ist entwichen
