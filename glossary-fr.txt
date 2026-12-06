@@ -74907,3 +74907,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 몸이 마르지 않게 계속 물 뿌려=Continuez à verser de l’eau sur son corps pour qu’il ne se dessèche pas
 다 같이 들어서 바다로 옮기자=Nous devrions tous le soulever ensemble et le porter à la mer
 숨구멍은 막지 않게 조심해=Faites attention à ne pas couvrir l'évent par lequel il respire
+
+# --- 대화 2130: 메신저 자주 쓰는 말 2010 (영화 대사 — 언박싱) (2026-12-07) ---
+드디어 택배 왔다, 같이 뜯어 보자=Le colis est enfin arrivé, on devrait l'ouvrir ensemble
+뽁뽁이가 몇 겹이나 싸여 있어=Il est enveloppé dans plusieurs couches de papier bulle
+구성품 다 들어 있는지 확인해=Vérifiez que tous les éléments inclus sont à l'intérieur
+사진이랑 색깔이 좀 다르네=La couleur est un peu différente de la photo
+상자는 버리지 말고 일단 둬=Ne jetez pas la boîte pour l’instant, gardez-la pour le moment
