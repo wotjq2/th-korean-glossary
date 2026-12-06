@@ -35020,3 +35020,8 @@ PC방 가자=Jom main game kat internet cafe
 방에 누가 들어왔었어=Seseorang berada di dalam bilik saya
 방해하지 마세요 팻말 걸어 둬=Gantung tanda jangan ganggu
 체크아웃은 몇 시까지예요=Pukul berapa saya perlu daftar keluar dari hotel?
+
+# --- 대화 1709: 메신저 자주 쓰는 말 1589 (영화 대사 — 셰프 주방) (2026-12-06) ---
+이걸 요리라고 한 거야=Anda panggil ini masakan?
+처음부터 다시 만들어=Buat semula dari awal
+불 조절 잘해=Perhatikan haba dengan teliti
