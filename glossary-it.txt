@@ -44380,3 +44380,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 지금 몇 년도야=Che anno è?
 나는 미래에서 왔어=Vengo dal futuro
 역사를 바꾸면 안 돼=Non devi cambiare la storia
+
+# --- 대화 1630: 메신저 자주 쓰는 말 1510 (영화 대사 — 히어로) (2026-12-06) ---
+이 힘을 숨겨야 해=Devo nascondere questo potere
+큰 힘에는 큰 책임이 따른다=Da un grande potere derivano grandi responsabilità
+우리가 함께라면 이길 수 있어=Insieme possiamo vincere
