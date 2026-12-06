@@ -44792,3 +44792,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 준비한 재료를 다 버려야 해=Hazırladığım tüm malzemeleri atmak zorunda kalıyorum
 이제부터 예약금을 받아야겠어=Şu andan itibaren rezervasyonlar için depozito almam gerekecek
 그 시간에 다른 손님 받을 수 있었는데=O zamanlar diğer müşterilere de hizmet verebilirdim
+
+# --- 대화 2216: 메신저 자주 쓰는 말 2096 (영화 대사 — 가출) (2026-12-07) ---
+찾지 말라는 쪽지만 남기고 나갔어=Kendilerini aramamalarını söyleyen yazılı bir mesaj bırakıp dışarı çıktılar
+친구 집에 있는지 다 전화해 봐=Tüm arkadaşlarını arayın ve evlerinde olup olmadıklarını sorun.
+밤새 동네를 찾아다녔어=Bütün gece bütün mahalleyi aradım
+화 안 낼 테니까 집에 가자=Kızmayacağım o yüzden benimle eve gel
+집이 답답해서 그냥 나오고 싶었어=Evde boğulduğumu hissettim bu yüzden dışarı çıkmak istedim
