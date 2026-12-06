@@ -75363,3 +75363,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 누가 계속 쫓아오는 꿈을 꿨어=J'ai rêvé que quelqu'un me poursuivait
 무서워서 다시 못 자겠어=J'ai trop peur pour me rendormir
 오늘만 엄마 옆에서 자도 돼=Puis-je dormir à côté de toi juste pour ce soir, maman ?
+
+# --- 대화 2197: 메신저 자주 쓰는 말 2077 (영화 대사 — 이비인후과) (2026-12-07) ---
+코가 꽉 막혀서 숨을 못 쉬겠어요=Mon nez est complètement bouché et je ne peux pas respirer
+입 벌리고 아 해 보세요=Ouvre la bouche et dis ah
+귀에 물이 들어가서 먹먹해요=De l'eau est entrée dans mon oreille et elle semble bouchée
+콧물 빼고 약 넣어 드릴게요=Je vais d'abord vous aspirer le nez, puis vaporiser le médicament.
+목이 부어서 침 삼키기도 힘들어요=Ma gorge est enflée, donc ça fait mal même d'avaler

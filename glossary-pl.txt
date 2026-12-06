@@ -50737,3 +50737,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 누가 계속 쫓아오는 꿈을 꿨어=Śniło mi się, że ktoś mnie gonił
 무서워서 다시 못 자겠어=Za bardzo się boję, żeby znowu zasnąć
 오늘만 엄마 옆에서 자도 돼=Czy mogę spać obok ciebie tylko dziś wieczorem, mamo?
+
+# --- 대화 2197: 메신저 자주 쓰는 말 2077 (영화 대사 — 이비인후과) (2026-12-07) ---
+코가 꽉 막혀서 숨을 못 쉬겠어요=Nos mam całkowicie zatkany i nie mogę oddychać
+입 벌리고 아 해 보세요=Otwórz usta i powiedz „a”.
+귀에 물이 들어가서 먹먹해요=Woda dostała się do ucha i mam wrażenie, że jest zatkane
+목이 부어서 침 삼키기도 힘들어요=Gardło mam spuchnięte i boli mnie nawet przy przełykaniu
