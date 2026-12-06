@@ -70622,3 +70622,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 물이 엄청 맑다=L'eau est si claire
 박쥐가 있어=Il y a des chauves-souris
 코끼리 타는 건 안 할래=Je ne veux pas monter sur un éléphant
+
+# --- 대화 1482: 메신저 자주 쓰는 말 1362 (놀이공원) (2026-12-06) ---
+귀신의 집 무서워=La maison hantée fait peur
+줄이 너무 길어=La file est trop longue
+자유이용권 샀어=J'ai acheté un pass toute la journée
+키 제한 있어요=Y a-t-il une limite de hauteur ?
+퍼레이드 몇 시예요=A quelle heure est le défilé ?
