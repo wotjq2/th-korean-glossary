@@ -72339,3 +72339,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 고향 음식이 그리워=La nourriture de chez moi me manque
 여기서 꼭 성공할 거야=Je vais y arriver quoi qu'il arrive
 비자가 거절됐어=Mon visa a été refusé
+
+# --- 대화 1745: 메신저 자주 쓰는 말 1625 (영화 대사 — 교통사고) (2026-12-06) ---
+괜찮으세요? 다친 데 없어요=Êtes-vous d'accord? Êtes-vous blessé ?
+움직이지 마세요, 구급차 불렀어요=Ne bouge pas, j'ai appelé une ambulance
+보험사 부를게요=je vais appeler la compagnie d'assurance

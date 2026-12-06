@@ -65378,3 +65378,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 고향 음식이 그리워=Tôi nhớ đồ ăn ở nhà
 여기서 꼭 성공할 거야=Tôi sẽ đến được đây dù thế nào đi chăng nữa
 비자가 거절됐어=Thị thực của tôi đã bị từ chối
+
+# --- 대화 1745: 메신저 자주 쓰는 말 1625 (영화 대사 — 교통사고) (2026-12-06) ---
+괜찮으세요? 다친 데 없어요=Bạn có ổn không? Bạn có bị thương không?
+움직이지 마세요, 구급차 불렀어요=Đừng di chuyển, tôi đã gọi xe cứu thương
+신호 위반은 그쪽이잖아요=Bạn là người vượt đèn đỏ
+보험사 부를게요=Tôi sẽ gọi cho công ty bảo hiểm

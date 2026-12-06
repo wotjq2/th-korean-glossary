@@ -78222,3 +78222,9 @@ PC방 가자=Let's go play games at the internet cafe
 고향 음식이 그리워=I miss the food from home
 여기서 꼭 성공할 거야=I am going to make it here no matter what
 비자가 거절됐어=My visa was rejected
+
+# --- 대화 1745: 메신저 자주 쓰는 말 1625 (영화 대사 — 교통사고) (2026-12-06) ---
+괜찮으세요? 다친 데 없어요=Are you okay? Are you hurt?
+움직이지 마세요, 구급차 불렀어요=Do not move, I called an ambulance
+신호 위반은 그쪽이잖아요=You were the one who ran the red light
+보험사 부를게요=I will call the insurance company

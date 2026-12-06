@@ -30954,3 +30954,7 @@ PC방 가자=Maglaro tayo sa internet cafe
 고향 음식이 그리워=Namimiss ko na ang pagkain sa bahay
 여기서 꼭 성공할 거야=Pupunta ako dito kahit anong mangyari
 비자가 거절됐어=Tinanggihan ang aking visa
+
+# --- 대화 1745: 메신저 자주 쓰는 말 1625 (영화 대사 — 교통사고) (2026-12-06) ---
+움직이지 마세요, 구급차 불렀어요=Huwag kang gumalaw, tumawag ako ng ambulansya
+보험사 부를게요=Tatawagan ko ang insurance company

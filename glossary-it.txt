@@ -45100,3 +45100,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 고향 음식이 그리워=Mi manca il cibo di casa
 여기서 꼭 성공할 거야=Ce la farò qui, qualunque cosa accada
 비자가 거절됐어=Il mio visto è stato rifiutato
+
+# --- 대화 1745: 메신저 자주 쓰는 말 1625 (영화 대사 — 교통사고) (2026-12-06) ---
+괜찮으세요? 다친 데 없어요=Stai bene? Sei ferito?
+움직이지 마세요, 구급차 불렀어요=Non muoverti, ho chiamato un'ambulanza
+신호 위반은 그쪽이잖아요=Eri tu quello che passava con il semaforo rosso
+보험사 부를게요=Chiamerò la compagnia assicurativa

@@ -62487,3 +62487,8 @@ PC방 가자=Ayo main game di warnet
 고향 음식이 그리워=Aku rindu makanan dari rumah
 여기서 꼭 성공할 거야=Aku akan berhasil sampai di sini, apa pun yang terjadi
 비자가 거절됐어=Visa saya ditolak
+
+# --- 대화 1745: 메신저 자주 쓰는 말 1625 (영화 대사 — 교통사고) (2026-12-06) ---
+괜찮으세요? 다친 데 없어요=Apakah kamu baik-baik saja? Apakah kamu terluka?
+움직이지 마세요, 구급차 불렀어요=Jangan bergerak, aku memanggil ambulans
+보험사 부를게요=Saya akan menghubungi perusahaan asuransi
