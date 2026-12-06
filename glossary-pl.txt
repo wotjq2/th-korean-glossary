@@ -46959,3 +46959,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 네, 맹세합니다=Ja robię
 이제 두 사람은 부부가 되었음을 선언합니다=Ogłaszam was teraz mężem i żoną
 신부에게 키스해도 좋습니다=Możesz pocałować pannę młodą
+
+# --- 대화 1622: 메신저 자주 쓰는 말 1502 (영화 대사 — 임종·장례) (2026-12-06) ---
+제발 눈 좀 떠 봐=Proszę, otwórz oczy
+나 두고 가지 마=Nie zostawiaj mnie
+고인의 명복을 빕니다=Moje kondolencje
+아직 할 말이 많은데=Mam ci jeszcze tyle do powiedzenia
+사랑한다고 전해 줘=Powiedz im, że ich kocham
