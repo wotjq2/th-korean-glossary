@@ -79405,3 +79405,10 @@ PC방 가자=Let's go play games at the internet cafe
 수학이 많이 올랐네=Your math grade went up a lot!
 반에서 몇 등 했어=What rank did you get in your class?
 다음엔 더 열심히 할게요=I will try harder next time
+
+# --- 대화 1923: 메신저 자주 쓰는 말 1803 (영화 대사 — 반장 선거) (2026-12-06) ---
+저를 반장으로 뽑아 주세요=Please vote for me as class president!
+공약은 꼭 지키겠습니다=I will definitely keep my campaign promises
+한 표 차이로 졌어=I lost by one vote
+개표 결과를 발표하겠습니다=We will now announce the results of the vote count
+반장 된 거 축하해=Congratulations on becoming class president!

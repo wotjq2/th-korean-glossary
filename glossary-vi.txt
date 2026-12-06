@@ -66538,3 +66538,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 수학이 많이 올랐네=Điểm toán của bạn đã tăng lên rất nhiều!
 반에서 몇 등 했어=Bạn đã đạt được thứ hạng nào trong lớp?
 다음엔 더 열심히 할게요=Lần sau tôi sẽ cố gắng hơn
+
+# --- 대화 1923: 메신저 자주 쓰는 말 1803 (영화 대사 — 반장 선거) (2026-12-06) ---
+저를 반장으로 뽑아 주세요=Hãy bầu cho tôi làm lớp trưởng nhé!
+공약은 꼭 지키겠습니다=Tôi chắc chắn sẽ giữ lời hứa trong chiến dịch tranh cử của mình
+한 표 차이로 졌어=Tôi thua chỉ một phiếu
+개표 결과를 발표하겠습니다=Bây giờ chúng tôi sẽ công bố kết quả kiểm phiếu
+반장 된 거 축하해=Chúc mừng bạn đã trở thành lớp trưởng!

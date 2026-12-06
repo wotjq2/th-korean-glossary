@@ -63643,3 +63643,10 @@ PC방 가자=Ayo main game di warnet
 수학이 많이 올랐네=Nilai matematikamu naik banyak!
 반에서 몇 등 했어=Peringkat berapa yang kamu dapatkan di kelasmu?
 다음엔 더 열심히 할게요=Saya akan berusaha lebih keras lain kali
+
+# --- 대화 1923: 메신저 자주 쓰는 말 1803 (영화 대사 — 반장 선거) (2026-12-06) ---
+저를 반장으로 뽑아 주세요=Tolong pilih saya sebagai ketua kelas!
+공약은 꼭 지키겠습니다=Saya pasti akan menepati janji kampanye saya
+한 표 차이로 졌어=Saya kalah satu suara
+개표 결과를 발표하겠습니다=Kami sekarang akan mengumumkan hasil penghitungan suara
+반장 된 거 축하해=Selamat menjadi ketua kelas!

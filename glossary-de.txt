@@ -50154,3 +50154,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 수학이 많이 올랐네=Deine Mathenote hat sich deutlich verbessert!
 반에서 몇 등 했어=Welchen Rang hast du in deiner Klasse erreicht?
 다음엔 더 열심히 할게요=Ich werde mich beim nächsten Mal mehr anstrengen
+
+# --- 대화 1923: 메신저 자주 쓰는 말 1803 (영화 대사 — 반장 선거) (2026-12-06) ---
+저를 반장으로 뽑아 주세요=Bitte wählen Sie mich als Klassensprecher!
+공약은 꼭 지키겠습니다=Ich werde meine Wahlversprechen auf jeden Fall halten
+한 표 차이로 졌어=Ich habe mit einer Stimme verloren
+개표 결과를 발표하겠습니다=Wir werden nun die Ergebnisse der Stimmenauszählung bekannt geben
+반장 된 거 축하해=Herzlichen Glückwunsch zum Klassensprecher!
