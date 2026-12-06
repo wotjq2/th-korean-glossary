@@ -75147,16 +75147,16 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 보험 회사 부를게요=Llamaré a mi compañía de seguros.
 범퍼만 살짝 긁혔어=Sólo el parachoques se rayó un poco.
 
-# --- 대화 2164: 메신저 자주 쓰는 말 2044 (영화 대사 — 졸음운전) (2026-12-07) ---
-눈이 자꾸 감겨, 졸려 죽겠어=Apenas puedo mantener los ojos abiertos, tengo mucho sueño.
-다음 졸음쉼터에서 좀 쉬었다 가자=Deberíamos hacer una pequeña pausa en la siguiente zona de descanso.
-창문 열고 찬 바람 좀 쐬어=Abre la ventana y toma un poco de aire frío.
-졸음운전은 음주운전만큼 위험해=Conducir con sueño es tan peligroso como conducir ebrio
-깜빡 졸았는데 차선을 넘었어=Me quedé dormido un segundo y pasé al siguiente carril.
-
 # --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
 드디어 우리 영화 개봉이다=Nuestra película finalmente se estrena en los cines.
 첫날 관객이 십만 명 넘었대=Dicen que el número de espectadores el primer día superó los cien mil
 평론가들 평이 별로야=Las críticas de los críticos no son muy buenas.
 소문 나면 관객이 늘 거야=Si más personas se enteran, la audiencia crecerá.
 극장에 몰래 가서 관객 반응 보자=Deberíamos colarnos en un teatro y ver cómo reacciona el público.
+
+# --- 대화 2164: 메신저 자주 쓰는 말 2044 (영화 대사 — 졸음운전) (2026-12-07) ---
+눈이 자꾸 감겨, 졸려 죽겠어=Apenas puedo mantener los ojos abiertos, tengo mucho sueño.
+다음 졸음쉼터에서 좀 쉬었다 가자=Deberíamos hacer una pequeña pausa en la siguiente zona de descanso.
+창문 열고 찬 바람 좀 쐬어=Abre la ventana y toma un poco de aire frío.
+졸음운전은 음주운전만큼 위험해=Conducir con sueño es tan peligroso como conducir ebrio
+깜빡 졸았는데 차선을 넘었어=Me quedé dormido un segundo y pasé al siguiente carril.

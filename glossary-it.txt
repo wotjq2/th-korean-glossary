@@ -47891,16 +47891,16 @@ PC방 가자=Andiamo a giocare all'internet cafè
 보험 회사 부를게요=Chiamerò la mia compagnia assicurativa
 범퍼만 살짝 긁혔어=Solo il paraurti si è leggermente graffiato
 
-# --- 대화 2164: 메신저 자주 쓰는 말 2044 (영화 대사 — 졸음운전) (2026-12-07) ---
-눈이 자꾸 감겨, 졸려 죽겠어=Riesco a malapena a tenere gli occhi aperti, ho tanto sonno
-다음 졸음쉼터에서 좀 쉬었다 가자=Dovremmo fare una breve pausa alla prossima area di sosta
-창문 열고 찬 바람 좀 쐬어=Apri la finestra e prendi un po' d'aria fresca
-졸음운전은 음주운전만큼 위험해=Guidare in sonnolenza è pericoloso quanto guidare in stato di ebbrezza
-깜빡 졸았는데 차선을 넘었어=Mi sono appisolato per un secondo e ho attraversato la corsia successiva
-
 # --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
 드디어 우리 영화 개봉이다=Il nostro film finalmente esce nei cinema
 첫날 관객이 십만 명 넘었대=Dicono che il numero di spettatori il primo giorno sia stato di oltre centomila
 평론가들 평이 별로야=Le recensioni della critica non sono molto buone
 소문 나면 관객이 늘 거야=Se più persone ne sentiranno parlare, il pubblico aumenterà
 극장에 몰래 가서 관객 반응 보자=Dovremmo intrufolarci in un teatro e osservare come reagisce il pubblico
+
+# --- 대화 2164: 메신저 자주 쓰는 말 2044 (영화 대사 — 졸음운전) (2026-12-07) ---
+눈이 자꾸 감겨, 졸려 죽겠어=Riesco a malapena a tenere gli occhi aperti, ho tanto sonno
+다음 졸음쉼터에서 좀 쉬었다 가자=Dovremmo fare una breve pausa alla prossima area di sosta
+창문 열고 찬 바람 좀 쐬어=Apri la finestra e prendi un po' d'aria fresca
+졸음운전은 음주운전만큼 위험해=Guidare in sonnolenza è pericoloso quanto guidare in stato di ebbrezza
+깜빡 졸았는데 차선을 넘었어=Mi sono appisolato per un secondo e ho attraversato la corsia successiva
