@@ -46051,15 +46051,6 @@ PC방 가자=Vamos jogar no cibercafé
 울 거면서 그 영화를 또 봐=Você sabe que vai chorar, então por que assistir aquele filme de novo?
 도와줄 거면서 괜히 튕겨=Você vai ajudar de qualquer maneira, então pare de se fazer de difícil para conseguir
 
-# --- 대화 1596: 메신저 자주 쓰는 말 1476 (영화 대사 — 경찰·수사) (2026-12-06) ---
-꼼짝 마, 경찰이다=Pare, polícia!
-손 머리 위로 올려=Coloque as mãos na cabeça
-당신은 묵비권을 행사할 수 있습니다=Você tem o direito de permanecer em silêncio
-그날 밤 어디 있었어=Onde você estava naquela noite?
-알리바이가 있어=Eu tenho um álibi
-증거가 없잖아=Você não tem nenhuma evidência
-변호사 불러 줘=Eu quero um advogado
-
 # --- 대화 1597: 메신저 자주 쓰는 말 1477 (영화 대사 — 응급실) (2026-12-06) ---
 환자 의식이 없어요=O paciente está inconsciente
 당장 수술해야 해요=Precisamos realizar uma cirurgia imediatamente
@@ -47679,3 +47670,12 @@ PC방 가자=Vamos jogar no cibercafé
 안에 깨지기 쉬운 물건이 있어요=Há algo frágil por dentro
 택배가 아직 안 왔어요=Meu pacote ainda não chegou
 해외로 보내면 얼마나 걸려요=Quanto tempo leva para enviar para o exterior?
+
+# --- 대화 1596: 메신저 자주 쓰는 말 1476 (영화 대사 — 경찰·수사) (2026-12-06) ---
+꼼짝 마, 경찰이다=Polícia! Não se mexa!
+손 머리 위로 올려=Coloque as mãos na cabeça
+당신은 묵비권을 행사할 수 있습니다=Você tem o direito de permanecer em silêncio
+그날 밤 어디 있었어=Onde você estava naquela noite?
+알리바이가 있어=Eu tenho um álibi
+증거가 없잖아=Você não tem nenhuma evidência
+변호사 불러 줘=Eu quero um advogado

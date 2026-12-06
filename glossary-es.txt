@@ -71418,15 +71418,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 울 거면서 그 영화를 또 봐=Sabes que llorarás, entonces ¿por qué volver a ver esa película?
 도와줄 거면서 괜히 튕겨=Vas a ayudar de todos modos, así que deja de hacerte la difícil para conseguirlo.
 
-# --- 대화 1596: 메신저 자주 쓰는 말 1476 (영화 대사 — 경찰·수사) (2026-12-06) ---
-꼼짝 마, 경찰이다=¡Deténgase, policía!
-손 머리 위로 올려=Pon tus manos en tu cabeza
-당신은 묵비권을 행사할 수 있습니다=Tienes derecho a permanecer en silencio.
-그날 밤 어디 있었어=¿Dónde estuviste esa noche?
-알리바이가 있어=tengo una coartada
-증거가 없잖아=no tienes pruebas
-변호사 불러 줘=quiero un abogado
-
 # --- 대화 1597: 메신저 자주 쓰는 말 1477 (영화 대사 — 응급실) (2026-12-06) ---
 환자 의식이 없어요=El paciente está inconsciente.
 당장 수술해야 해요=Necesitamos realizar una cirugía de inmediato.
@@ -73038,3 +73029,12 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 안에 깨지기 쉬운 물건이 있어요=Hay algo frágil dentro
 택배가 아직 안 왔어요=Mi paquete aún no ha llegado
 해외로 보내면 얼마나 걸려요=¿Cuánto tiempo se tarda en enviarlo al extranjero?
+
+# --- 대화 1596: 메신저 자주 쓰는 말 1476 (영화 대사 — 경찰·수사) (2026-12-06) ---
+꼼짝 마, 경찰이다=¡Policía! ¡No se mueva!
+손 머리 위로 올려=Pon tus manos en tu cabeza
+당신은 묵비권을 행사할 수 있습니다=Tienes derecho a permanecer en silencio.
+그날 밤 어디 있었어=¿Dónde estuviste esa noche?
+알리바이가 있어=tengo una coartada
+증거가 없잖아=no tienes pruebas
+변호사 불러 줘=quiero un abogado

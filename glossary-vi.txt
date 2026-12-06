@@ -64433,14 +64433,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 울 거면서 그 영화를 또 봐=Bạn biết bạn sẽ khóc, vậy tại sao lại xem lại bộ phim đó?
 도와줄 거면서 괜히 튕겨=Dù sao thì bạn cũng sẽ giúp đỡ, vì vậy hãy ngừng cố gắng để có được
 
-# --- 대화 1596: 메신저 자주 쓰는 말 1476 (영화 대사 — 경찰·수사) (2026-12-06) ---
-손 머리 위로 올려=Đặt tay lên đầu
-당신은 묵비권을 행사할 수 있습니다=Bạn có quyền giữ im lặng
-그날 밤 어디 있었어=Đêm đó anh ở đâu?
-알리바이가 있어=Tôi có bằng chứng ngoại phạm
-증거가 없잖아=Bạn không có bằng chứng
-변호사 불러 줘=Tôi muốn một luật sư
-
 # --- 대화 1597: 메신저 자주 쓰는 말 1477 (영화 대사 — 응급실) (2026-12-06) ---
 환자 의식이 없어요=Bệnh nhân bất tỉnh
 당장 수술해야 해요=Chúng ta cần tiến hành phẫu thuật ngay
@@ -65977,9 +65969,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 드디어 검은 띠를 땄어=Cuối cùng tôi đã kiếm được đai đen
 송판 격파 성공=Tôi đã làm gãy tấm gỗ!
 
-# --- 대화 1596: 메신저 자주 쓰는 말 1476 (영화 대사 — 경찰·수사) (2026-12-06) ---
-꼼짝 마, 경찰이다=Cảnh sát! Đừng di chuyển!
-
 # --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
 여기는 관제센터, 응답하라=Đây là điều khiển nhiệm vụ, vui lòng trả lời
 
@@ -66047,3 +66036,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 안에 깨지기 쉬운 물건이 있어요=Có gì đó mong manh bên trong
 택배가 아직 안 왔어요=Gói hàng của tôi vẫn chưa đến
 해외로 보내면 얼마나 걸려요=Gửi ra nước ngoài mất bao lâu?
+
+# --- 대화 1596: 메신저 자주 쓰는 말 1476 (영화 대사 — 경찰·수사) (2026-12-06) ---
+꼼짝 마, 경찰이다=Cảnh sát! Đừng di chuyển!
+손 머리 위로 올려=Đặt tay lên đầu
+당신은 묵비권을 행사할 수 있습니다=Bạn có quyền giữ im lặng
+그날 밤 어디 있었어=Đêm đó anh ở đâu?
+알리바이가 있어=Tôi có bằng chứng ngoại phạm
+증거가 없잖아=Bạn không có bằng chứng
+변호사 불러 줘=Tôi muốn một luật sư
