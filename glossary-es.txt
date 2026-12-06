@@ -74037,12 +74037,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 갓 짠 우유로 치즈를 만들어 봐요=Haremos queso con leche recién ordeñada
 양들한테 먹이 줘도 돼요=¿Puedo darle comida a las ovejas?
 
-# --- 대화 1999: 메신저 자주 쓰는 말 1879 (영화 대사 — 서예) (2026-12-07) ---
-먹을 너무 많이 묻혔어=Pusiste demasiada tinta en el pincel.
-획순이 틀렸어요=El orden de las pinceladas es incorrecto.
-한 획에 쭉 그어야 해=Tienes que dibujar la línea con un movimiento suave.
-이 글씨 액자에 넣어서 걸자=Deberíamos enmarcar esta caligrafía y colgarla.
-
 # --- 대화 2000: 메신저 자주 쓰는 말 1880 (영화 대사 — 가상현실 게임) (2026-12-07) ---
 헤드셋 쓰니까 진짜 그 안에 있는 것 같아=Con los auriculares puestos, siento que estoy realmente dentro del juego.
 앞에 벽 있어, 조심해=Hay una pared frente a ti, ¡cuidado!
@@ -74082,3 +74076,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 바이올린 파트가 너무 빨라=La sección de violín va demasiado rápido.
 처음부터 다시 갑시다=Lo volveremos a jugar desde el principio.
 마지막 음은 길게 끌어 줘=Mantenga la última nota musical por más tiempo.
+
+# --- 대화 1999: 메신저 자주 쓰는 말 1879 (영화 대사 — 서예) (2026-12-07) ---
+먹을 너무 많이 묻혔어=Pusiste demasiada tinta en el pincel.
+획순이 틀렸어요=El orden de las pinceladas es incorrecto.
+한 획에 쭉 그어야 해=Tienes que dibujar la línea con un movimiento suave.
+이 글씨 액자에 넣어서 걸자=Deberíamos enmarcar esta caligrafía y colgarla.

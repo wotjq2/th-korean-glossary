@@ -50658,13 +50658,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 갓 짠 우유로 치즈를 만들어 봐요=Wir machen Käse mit frisch gemolkener Milch
 양들한테 먹이 줘도 돼요=Darf ich den Schafen Futter geben?
 
-# --- 대화 1999: 메신저 자주 쓰는 말 1879 (영화 대사 — 서예) (2026-12-07) ---
-붓을 똑바로 세워서 잡아=Halten Sie die Bürste gerade nach oben
-먹을 너무 많이 묻혔어=Sie haben zu viel Tinte auf den Pinsel aufgetragen
-획순이 틀렸어요=Die Reihenfolge der Pinselstriche ist falsch
-한 획에 쭉 그어야 해=Sie müssen die Linie in einer gleichmäßigen Bewegung zeichnen
-이 글씨 액자에 넣어서 걸자=Wir sollten diese Kalligraphie einrahmen und aufhängen
-
 # --- 대화 2000: 메신저 자주 쓰는 말 1880 (영화 대사 — 가상현실 게임) (2026-12-07) ---
 헤드셋 쓰니까 진짜 그 안에 있는 것 같아=Mit dem Headset habe ich das Gefühl, wirklich mitten im Spiel zu sein
 앞에 벽 있어, 조심해=Vor dir steht eine Wand, pass auf!
@@ -50705,3 +50698,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 바이올린 파트가 너무 빨라=Die Violinsektion geht zu schnell
 처음부터 다시 갑시다=Wir werden es noch einmal von Anfang an spielen
 마지막 음은 길게 끌어 줘=Halten Sie die letzte Musiknote länger
+
+# --- 대화 1999: 메신저 자주 쓰는 말 1879 (영화 대사 — 서예) (2026-12-07) ---
+붓을 똑바로 세워서 잡아=Halten Sie die Bürste gerade nach oben
+먹을 너무 많이 묻혔어=Sie haben zu viel Tinte auf den Pinsel aufgetragen
+획순이 틀렸어요=Die Reihenfolge der Pinselstriche ist falsch
+한 획에 쭉 그어야 해=Sie müssen die Linie in einer gleichmäßigen Bewegung zeichnen
+이 글씨 액자에 넣어서 걸자=Wir sollten diese Kalligraphie einrahmen und aufhängen

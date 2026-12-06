@@ -49389,13 +49389,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 갓 짠 우유로 치즈를 만들어 봐요=Ser zrobimy ze świeżo udojonego mleka
 양들한테 먹이 줘도 돼요=Czy mogę dawać jedzenie owcom?
 
-# --- 대화 1999: 메신저 자주 쓰는 말 1879 (영화 대사 — 서예) (2026-12-07) ---
-붓을 똑바로 세워서 잡아=Trzymaj pędzel prosto do góry
-먹을 너무 많이 묻혔어=Nałożyłeś za dużo tuszu na pędzel
-획순이 틀렸어요=Kolejność pociągnięć pędzla jest nieprawidłowa
-한 획에 쭉 그어야 해=Musisz narysować linię jednym płynnym ruchem
-이 글씨 액자에 넣어서 걸자=Powinniśmy oprawić tę kaligrafię i powiesić
-
 # --- 대화 2000: 메신저 자주 쓰는 말 1880 (영화 대사 — 가상현실 게임) (2026-12-07) ---
 헤드셋 쓰니까 진짜 그 안에 있는 것 같아=Po założeniu zestawu słuchawkowego mam wrażenie, że naprawdę jestem w grze
 앞에 벽 있어, 조심해=Przed tobą ściana, uważaj!
@@ -49436,3 +49429,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 바이올린 파트가 너무 빨라=Sekcja skrzypiec rozwija się zbyt szybko
 처음부터 다시 갑시다=Zagramy to jeszcze raz od początku
 마지막 음은 길게 끌어 줘=Przytrzymaj dłużej ostatnią nutę
+
+# --- 대화 1999: 메신저 자주 쓰는 말 1879 (영화 대사 — 서예) (2026-12-07) ---
+붓을 똑바로 세워서 잡아=Trzymaj pędzel prosto do góry
+먹을 너무 많이 묻혔어=Nałożyłeś za dużo tuszu na pędzel
+획순이 틀렸어요=Kolejność pociągnięć pędzla jest nieprawidłowa
+한 획에 쭉 그어야 해=Musisz narysować linię jednym płynnym ruchem
+이 글씨 액자에 넣어서 걸자=Powinniśmy oprawić tę kaligrafię i powiesić

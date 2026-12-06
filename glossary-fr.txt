@@ -74007,12 +74007,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 갓 짠 우유로 치즈를 만들어 봐요=Nous ferons du fromage avec du lait fraîchement traite
 양들한테 먹이 줘도 돼요=Puis-je donner à manger aux moutons ?
 
-# --- 대화 1999: 메신저 자주 쓰는 말 1879 (영화 대사 — 서예) (2026-12-07) ---
-먹을 너무 많이 묻혔어=Tu mets trop d'encre sur le pinceau
-획순이 틀렸어요=L'ordre des coups de pinceau est erroné
-한 획에 쭉 그어야 해=Vous devez tracer la ligne d'un seul mouvement fluide
-이 글씨 액자에 넣어서 걸자=Nous devrions encadrer cette calligraphie et l'accrocher
-
 # --- 대화 2000: 메신저 자주 쓰는 말 1880 (영화 대사 — 가상현실 게임) (2026-12-07) ---
 헤드셋 쓰니까 진짜 그 안에 있는 것 같아=Avec le casque allumé, j'ai l'impression d'être vraiment dans le jeu
 앞에 벽 있어, 조심해=Il y a un mur devant vous, faites attention !
@@ -74053,3 +74047,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 바이올린 파트가 너무 빨라=La section violon va trop vite
 처음부터 다시 갑시다=Nous allons rejouer depuis le début
 마지막 음은 길게 끌어 줘=Tenez la dernière note de musique plus longtemps
+
+# --- 대화 1999: 메신저 자주 쓰는 말 1879 (영화 대사 — 서예) (2026-12-07) ---
+먹을 너무 많이 묻혔어=Tu mets trop d'encre sur le pinceau
+획순이 틀렸어요=L'ordre des coups de pinceau est erroné
+한 획에 쭉 그어야 해=Vous devez tracer la ligne d'un seul mouvement fluide
+이 글씨 액자에 넣어서 걸자=Nous devrions encadrer cette calligraphie et l'accrocher

@@ -43314,13 +43314,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 갓 짠 우유로 치즈를 만들어 봐요=Taze sağılmış sütle peynir yapacağız
 양들한테 먹이 줘도 돼요=Koyunlara yiyecek verebilir miyim?
 
-# --- 대화 1999: 메신저 자주 쓰는 말 1879 (영화 대사 — 서예) (2026-12-07) ---
-붓을 똑바로 세워서 잡아=Fırçayı dik tutun
-먹을 너무 많이 묻혔어=Fırçaya çok fazla mürekkep sürdün
-획순이 틀렸어요=Fırça darbelerinin sırası yanlış
-한 획에 쭉 그어야 해=Çizgiyi tek bir yumuşak hareketle çizmeniz gerekiyor
-이 글씨 액자에 넣어서 걸자=Bu yazıyı çerçeveleyip asmalıyız
-
 # --- 대화 2000: 메신저 자주 쓰는 말 1880 (영화 대사 — 가상현실 게임) (2026-12-07) ---
 헤드셋 쓰니까 진짜 그 안에 있는 것 같아=Kulaklık takılıyken gerçekten oyunun içindeymişim gibi geliyor
 앞에 벽 있어, 조심해=Önünüzde bir duvar var, dikkat edin!
@@ -43360,3 +43353,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 바이올린 파트가 너무 빨라=Keman bölümü çok hızlı gidiyor
 처음부터 다시 갑시다=En baştan tekrar oynayacağız
 마지막 음은 길게 끌어 줘=Son müzik notasını daha uzun süre tutun
+
+# --- 대화 1999: 메신저 자주 쓰는 말 1879 (영화 대사 — 서예) (2026-12-07) ---
+붓을 똑바로 세워서 잡아=Fırçayı dik tutun
+먹을 너무 많이 묻혔어=Fırçaya çok fazla mürekkep sürdün
+획순이 틀렸어요=Fırça darbelerinin sırası yanlış
+한 획에 쭉 그어야 해=Çizgiyi tek bir yumuşak hareketle çizmeniz gerekiyor
+이 글씨 액자에 넣어서 걸자=Bu yazıyı çerçeveleyip asmalıyız
