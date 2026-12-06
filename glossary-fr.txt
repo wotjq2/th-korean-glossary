@@ -70668,3 +70668,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 처음 만났을 때 기억나=Vous souvenez-vous de notre première rencontre ?
 서로 노력하자=Faisons tous les deux un effort
 잠깐 시간을 갖자=Prenons du temps séparément
+
+# --- 대화 1488: 메신저 자주 쓰는 말 1368 (재회) (2026-12-06) ---
+다시 만나 볼까=Devons-nous nous remettre ensemble ?
+이번엔 잘할게=Je ferai mieux cette fois
+같은 이유로 또 헤어질 거야=Tu vas rompre à nouveau pour la même raison
+아직 미련이 남았어=J'ai encore des sentiments pour eux
