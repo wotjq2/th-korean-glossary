@@ -73064,3 +73064,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 애들이 뛰어서 죄송해요=Je suis désolé que les enfants couraient partout
 새벽 두 시에 세탁기를 돌리면 어떡해요=Comment faire fonctionner la machine à laver à deux heures du matin ?
 관리실에 얘기해 볼게=Je parlerai au bureau du bâtiment
+
+# --- 대화 1856: 메신저 자주 쓰는 말 1736 (영화 대사 — 돌잔치) (2026-12-06) ---
+돌잡이 시작합니다=Passons maintenant au premier choix d’articles d’anniversaire !
+실을 잡으면 오래 산대=On dit que saisir le fil signifie une longue vie
+돈을 잡았네, 부자 되겠다=Le bébé a ramassé l'argent, une vie riche à venir !
+벌써 한 살이라니=Je ne peux pas croire que le bébé en soit déjà un
+한복 입으니까 너무 귀엽다=Le bébé a l'air si mignon dans le hanbok
