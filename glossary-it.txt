@@ -45001,3 +45001,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 베개 싸움 하자=Lotta con i cuscini!
 불 끄고 무서운 얘기 해 줄게=Spegni le luci, ti racconterò una storia spaventosa
 점호 시간이다, 다들 방으로=È l'appello, tutti nelle vostre stanze!
+
+# --- 대화 1728: 메신저 자주 쓰는 말 1608 (영화 대사 — 주식 폭락) (2026-12-06) ---
+전 재산을 다 잃었어=Ho perso tutto quello che avevo
+주식이 반토막 났어=Le mie azioni hanno perso metà del loro valore
+한 방에 다 날렸어=Ho perso tutto in un colpo solo
+빚내서 투자하는 게 아니었어=Non avrei dovuto prendere in prestito soldi per investire
+존버하면 오를 거야=Se resistiamo, salirà

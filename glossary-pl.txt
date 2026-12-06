@@ -47638,3 +47638,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 베개 싸움 하자=Walka na poduszki!
 불 끄고 무서운 얘기 해 줄게=Wyłącz światła, opowiem Ci straszną historię
 점호 시간이다, 다들 방으로=To apel, wszyscy do swoich pokoi!
+
+# --- 대화 1728: 메신저 자주 쓰는 말 1608 (영화 대사 — 주식 폭락) (2026-12-06) ---
+전 재산을 다 잃었어=Straciłem wszystko, co miałem
+주식이 반토막 났어=Moje akcje straciły połowę wartości
+한 방에 다 날렸어=Straciłem wszystko jednym strzałem
+빚내서 투자하는 게 아니었어=Nie powinienem był pożyczać pieniędzy na inwestycje
+존버하면 오를 거야=Jeśli się utrzymamy, to pójdzie w górę

@@ -72240,3 +72240,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 베개 싸움 하자=Bataille d'oreillers !
 불 끄고 무서운 얘기 해 줄게=Éteignez les lumières, je vais vous raconter une histoire effrayante
 점호 시간이다, 다들 방으로=C'est l'appel, tout le monde dans vos chambres !
+
+# --- 대화 1728: 메신저 자주 쓰는 말 1608 (영화 대사 — 주식 폭락) (2026-12-06) ---
+전 재산을 다 잃었어=J'ai perdu tout ce que j'avais
+주식이 반토막 났어=Mes actions ont perdu la moitié de leur valeur
+한 방에 다 날렸어=J'ai tout perdu d'un seul coup
+빚내서 투자하는 게 아니었어=Je n'aurais pas dû emprunter de l'argent pour investir

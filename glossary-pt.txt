@@ -46913,3 +46913,9 @@ PC방 가자=Vamos jogar no cibercafé
 베개 싸움 하자=Luta de travesseiros!
 불 끄고 무서운 얘기 해 줄게=Apague as luzes, vou te contar uma história assustadora
 점호 시간이다, 다들 방으로=É chamada, todos de volta aos seus quartos!
+
+# --- 대화 1728: 메신저 자주 쓰는 말 1608 (영화 대사 — 주식 폭락) (2026-12-06) ---
+전 재산을 다 잃었어=Eu perdi tudo que eu tinha
+주식이 반토막 났어=Minhas ações perderam metade do valor
+한 방에 다 날렸어=Eu perdi tudo de uma só vez
+빚내서 투자하는 게 아니었어=Eu não deveria ter pedido dinheiro emprestado para investir

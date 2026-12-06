@@ -41551,3 +41551,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 베개 싸움 하자=Yastık kavgası!
 불 끄고 무서운 얘기 해 줄게=Işıkları kapat sana korkunç bir hikaye anlatacağım
 점호 시간이다, 다들 방으로=Yoklama yapılıyor, herkes odalarına!
+
+# --- 대화 1728: 메신저 자주 쓰는 말 1608 (영화 대사 — 주식 폭락) (2026-12-06) ---
+전 재산을 다 잃었어=Sahip olduğum her şeyi kaybettim
+주식이 반토막 났어=Hisse senetlerim değerinin yarısını kaybetti
+한 방에 다 날렸어=Hepsini bir vuruşta kaybettim
+빚내서 투자하는 게 아니었어=Yatırım yapmak için borç almamalıydım

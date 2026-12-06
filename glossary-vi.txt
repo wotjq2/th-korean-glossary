@@ -65287,3 +65287,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 베개 싸움 하자=Cuộc chiến gối!
 불 끄고 무서운 얘기 해 줄게=Tắt đèn đi tôi sẽ kể cho bạn nghe một câu chuyện đáng sợ
 점호 시간이다, 다들 방으로=Đến điểm danh rồi, mọi người về phòng đi!
+
+# --- 대화 1728: 메신저 자주 쓰는 말 1608 (영화 대사 — 주식 폭락) (2026-12-06) ---
+전 재산을 다 잃었어=Tôi đã mất tất cả những gì tôi có
+주식이 반토막 났어=Cổ phiếu của tôi mất đi một nửa giá trị
+한 방에 다 날렸어=Tôi đã mất tất cả chỉ trong một lần
+빚내서 투자하는 게 아니었어=Đáng lẽ tôi không nên vay tiền để đầu tư
