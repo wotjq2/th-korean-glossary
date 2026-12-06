@@ -72755,3 +72755,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 페달을 계속 밟아=Continuez à pédaler
 앞을 봐, 앞을=Regardez devant, regardez devant !
 나 혼자 탔어=Je l'ai monté toute seule !
+
+# --- 대화 1809: 메신저 자주 쓰는 말 1689 (영화 대사 — 연예인 기자회견) (2026-12-06) ---
+먼저 팬 여러분께 사과드립니다=Tout d'abord, je m'excuse auprès de tous mes fans
+보도된 내용은 사실이 아닙니다=Ce qui a été rapporté n'est pas vrai
+질문은 세 개만 받겠습니다=Je ne répondrai qu'à trois questions
+당분간 활동을 중단하겠습니다=Je vais arrêter toutes mes activités pendant un moment
+법적 대응을 하겠습니다=Nous intenterons une action en justice
