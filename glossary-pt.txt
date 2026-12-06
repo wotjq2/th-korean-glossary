@@ -46388,3 +46388,11 @@ PC방 가자=Vamos jogar no cibercafé
 피해가 점점 커지고 있습니다=O dano está crescendo
 경찰은 수사에 착수했습니다=A polícia iniciou uma investigação
 지금까지 사망자는 없는 것으로 알려졌습니다=Até o momento, nenhuma morte foi relatada
+
+# --- 대화 1645: 메신저 자주 쓰는 말 1525 (영화 대사 — 해킹) (2026-12-06) ---
+시스템에 침투했어=Eu estou no sistema
+방화벽을 뚫었어=Eu passei pelo firewall
+우리 위치가 추적당하고 있어=Eles estão rastreando nossa localização
+접속 끊어, 빨리=Desconecte-se agora!
+파일을 다 지워=Exclua todos os arquivos
+누군가 우리를 감시하고 있어=Alguém está nos observando

@@ -48374,3 +48374,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 피해가 점점 커지고 있습니다=Der Schaden wächst
 경찰은 수사에 착수했습니다=Die Polizei hat eine Untersuchung eingeleitet
 지금까지 사망자는 없는 것으로 알려졌습니다=Bisher wurden keine Todesfälle gemeldet
+
+# --- 대화 1645: 메신저 자주 쓰는 말 1525 (영화 대사 — 해킹) (2026-12-06) ---
+시스템에 침투했어=Ich bin im System
+방화벽을 뚫었어=Ich bin durch die Firewall gekommen
+우리 위치가 추적당하고 있어=Sie verfolgen unseren Standort
+접속 끊어, 빨리=Trennen Sie jetzt die Verbindung!
+파일을 다 지워=Löschen Sie alle Dateien
+누군가 우리를 감시하고 있어=Jemand beobachtet uns
