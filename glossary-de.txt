@@ -49144,3 +49144,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 모래 폭풍이 온다, 엎드려=Ein Sandsturm zieht auf, runter!
 낮에는 쉬고 밤에 걷자=Wir sollten uns tagsüber ausruhen und nachts spazieren gehen
 저기 오아시스가 있어=Da drüben ist eine Oase!
+
+# --- 대화 1768: 메신저 자주 쓰는 말 1648 (영화 대사 — 정글) (2026-12-06) ---
+발밑에 뱀 조심해=Achten Sie auf Schlangen unter Ihren Füßen
+우리 길을 잃은 것 같아=Ich glaube, wir sind verloren
+이 열매 먹어도 되는 거야=Ist es sicher, diese Frucht zu essen?
+강을 건너야 해=Wir müssen den Fluss überqueren
+밤에는 불을 꺼뜨리면 안 돼=Wir dürfen das Feuer nachts nicht erlöschen lassen

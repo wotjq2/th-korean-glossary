@@ -72484,3 +72484,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 모래 폭풍이 온다, 엎드려=Une tempête de sable arrive, descendez !
 낮에는 쉬고 밤에 걷자=Nous devrions nous reposer le jour et marcher la nuit
 저기 오아시스가 있어=Il y a une oasis là-bas !
+
+# --- 대화 1768: 메신저 자주 쓰는 말 1648 (영화 대사 — 정글) (2026-12-06) ---
+발밑에 뱀 조심해=Attention aux serpents sous vos pieds
+우리 길을 잃은 것 같아=je pense que nous sommes perdus
+이 열매 먹어도 되는 거야=Est-il sécuritaire de manger ce fruit ?
+강을 건너야 해=Nous devons traverser la rivière
+밤에는 불을 꺼뜨리면 안 돼=Nous ne devons pas laisser le feu s'éteindre la nuit

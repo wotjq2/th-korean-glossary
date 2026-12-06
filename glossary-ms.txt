@@ -35380,3 +35380,10 @@ PC방 가자=Jom main game kat internet cafe
 모래 폭풍이 온다, 엎드려=Ribut pasir akan datang, turun!
 낮에는 쉬고 밤에 걷자=Kita harus berehat pada waktu siang dan berjalan pada waktu malam
 저기 오아시스가 있어=Terdapat sebuah oasis di sana!
+
+# --- 대화 1768: 메신저 자주 쓰는 말 1648 (영화 대사 — 정글) (2026-12-06) ---
+발밑에 뱀 조심해=Berhati-hati dengan ular di bawah kaki anda
+우리 길을 잃은 것 같아=Saya rasa kita sesat
+이 열매 먹어도 되는 거야=Adakah selamat untuk memakan buah ini?
+강을 건너야 해=Kita perlu menyeberangi sungai
+밤에는 불을 꺼뜨리면 안 돼=Kita tidak boleh membiarkan api padam pada waktu malam
