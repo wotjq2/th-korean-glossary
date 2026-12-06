@@ -50556,3 +50556,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 광 좀 내 주세요=Bitte polieren Sie meine Schuhe
 신발이 꽉 껴서 좀 늘려 주세요=Diese Schuhe sind zu eng, bitte etwas dehnen
 밑창이 떨어졌어요=Die Sohle meines Schuhs hat sich gelöst
+
+# --- 대화 1984: 메신저 자주 쓰는 말 1864 (영화 대사 — 분실물 센터) (2026-12-07) ---
+지갑을 잃어버렸는데 혹시 들어온 거 있어요=Ich habe mein Portemonnaie verloren. Hat jemand eines abgegeben?
+지갑이 어떻게 생겼어요=Wie sieht das Portemonnaie aus?
+검은색 가죽이고 안에 사진이 있어요=Es handelt sich um schwarzes Leder mit einem Foto innen
+본인 확인하고 돌려드릴게요=Wir bestätigen Ihre Identität und senden sie Ihnen zurück
+누가 주워서 맡겨 줬대요=Es heißt, jemand habe es gefunden und abgegeben

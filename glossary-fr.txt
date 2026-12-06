@@ -73904,3 +73904,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 광 좀 내 주세요=S'il te plaît, cire mes chaussures
 신발이 꽉 껴서 좀 늘려 주세요=Ces chaussures sont trop serrées, veuillez les étirer un peu
 밑창이 떨어졌어요=La semelle de ma chaussure s'est détachée
+
+# --- 대화 1984: 메신저 자주 쓰는 말 1864 (영화 대사 — 분실물 센터) (2026-12-07) ---
+지갑을 잃어버렸는데 혹시 들어온 거 있어요=J'ai perdu mon portefeuille, quelqu'un m'en a rendu un ?
+지갑이 어떻게 생겼어요=A quoi ressemble le portefeuille ?
+검은색 가죽이고 안에 사진이 있어요=C'est du cuir noir avec une photo à l'intérieur
+본인 확인하고 돌려드릴게요=Nous confirmerons votre identité et vous la retournerons
+누가 주워서 맡겨 줬대요=Ils disent que quelqu'un l'a trouvé et l'a rendu

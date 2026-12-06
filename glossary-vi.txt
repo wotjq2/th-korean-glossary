@@ -66937,3 +66937,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 광 좀 내 주세요=Hãy đánh giày cho tôi
 신발이 꽉 껴서 좀 늘려 주세요=Đôi giày này chật quá, hãy giãn ra một chút nhé
 밑창이 떨어졌어요=Đế giày của tôi đã tuột ra
+
+# --- 대화 1984: 메신저 자주 쓰는 말 1864 (영화 대사 — 분실물 센터) (2026-12-07) ---
+지갑을 잃어버렸는데 혹시 들어온 거 있어요=Tôi bị mất ví, có ai lấy lại được không?
+지갑이 어떻게 생겼어요=Chiếc ví trông như thế nào?
+검은색 가죽이고 안에 사진이 있어요=Nó bằng da màu đen có ảnh bên trong
+본인 확인하고 돌려드릴게요=Chúng tôi sẽ xác nhận danh tính của bạn và gửi lại cho bạn
+누가 주워서 맡겨 줬대요=Họ nói có người đã tìm thấy nó và giao nó lại
