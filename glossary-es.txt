@@ -72733,3 +72733,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 용암이 마을 쪽으로 흘러와=La lava fluye hacia el pueblo.
 화산재 때문에 숨을 못 쉬겠어=No puedo respirar por la ceniza volcánica.
 전 주민 대피 명령이 내려졌습니다=Se ha emitido una orden de evacuación para todos los residentes.
+
+# --- 대화 1800: 메신저 자주 쓰는 말 1680 (영화 대사 — 쓰나미) (2026-12-06) ---
+바닷물이 갑자기 다 빠졌어=El agua del mar de repente retrocedió por completo.
+쓰나미가 온다, 높은 곳으로 뛰어=¡Se acerca un tsunami, corre a un terreno más alto!
+뒤돌아보지 말고 뛰어=No mires atrás, solo corre.
+아이 손을 놓쳤어=¡Perdí a mi hijo!
+물이 빠질 때까지 여기서 기다려=Espera aquí hasta que baje el agua.

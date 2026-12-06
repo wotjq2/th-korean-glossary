@@ -72698,3 +72698,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 용암이 마을 쪽으로 흘러와=La lave coule vers le village
 화산재 때문에 숨을 못 쉬겠어=Je ne peux pas respirer à cause des cendres volcaniques
 전 주민 대피 명령이 내려졌습니다=Un ordre d'évacuation a été émis pour tous les résidents
+
+# --- 대화 1800: 메신저 자주 쓰는 말 1680 (영화 대사 — 쓰나미) (2026-12-06) ---
+바닷물이 갑자기 다 빠졌어=L'eau de mer a soudainement reculé complètement
+쓰나미가 온다, 높은 곳으로 뛰어=Un tsunami arrive, courez vers les hauteurs !
+뒤돌아보지 말고 뛰어=Ne regarde pas en arrière, cours simplement
+아이 손을 놓쳤어=J'ai perdu mon enfant !
+물이 빠질 때까지 여기서 기다려=Attends ici jusqu'à ce que l'eau baisse

@@ -45461,3 +45461,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 용암이 마을 쪽으로 흘러와=La lava scorre verso il villaggio
 화산재 때문에 숨을 못 쉬겠어=Non riesco a respirare a causa della cenere vulcanica
 전 주민 대피 명령이 내려졌습니다=Per tutti i residenti è stato emesso un ordine di evacuazione
+
+# --- 대화 1800: 메신저 자주 쓰는 말 1680 (영화 대사 — 쓰나미) (2026-12-06) ---
+바닷물이 갑자기 다 빠졌어=All'improvviso l'acqua del mare si ritirò completamente
+쓰나미가 온다, 높은 곳으로 뛰어=Uno tsunami sta arrivando, corri su un terreno più alto!
+뒤돌아보지 말고 뛰어=Non guardare indietro, corri e basta
+아이 손을 놓쳤어=Ho perso la presa di mio figlio!
+물이 빠질 때까지 여기서 기다려=Aspetta qui finché l'acqua non si sarà abbassata

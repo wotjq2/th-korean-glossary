@@ -65739,3 +65739,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 용암이 마을 쪽으로 흘러와=Dung nham đang chảy về phía làng
 화산재 때문에 숨을 못 쉬겠어=Tôi không thở được vì tro núi lửa
 전 주민 대피 명령이 내려졌습니다=Lệnh sơ tán đã được ban hành cho toàn bộ người dân
+
+# --- 대화 1800: 메신저 자주 쓰는 말 1680 (영화 대사 — 쓰나미) (2026-12-06) ---
+바닷물이 갑자기 다 빠졌어=Nước biển bỗng nhiên rút lui
+쓰나미가 온다, 높은 곳으로 뛰어=Một cơn sóng thần đang đến, hãy chạy lên vùng đất cao hơn!
+뒤돌아보지 말고 뛰어=Đừng nhìn lại, cứ chạy đi
+아이 손을 놓쳤어=Tôi đã mất đi đứa con của mình!
+물이 빠질 때까지 여기서 기다려=Đợi ở đây cho đến khi nước rút

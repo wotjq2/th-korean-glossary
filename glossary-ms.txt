@@ -35592,3 +35592,10 @@ PC방 가자=Jom main game kat internet cafe
 용암이 마을 쪽으로 흘러와=Lahar mengalir ke arah kampung
 화산재 때문에 숨을 못 쉬겠어=Saya tidak boleh bernafas kerana abu gunung berapi
 전 주민 대피 명령이 내려졌습니다=Perintah pemindahan telah dikeluarkan untuk semua penduduk
+
+# --- 대화 1800: 메신저 자주 쓰는 말 1680 (영화 대사 — 쓰나미) (2026-12-06) ---
+바닷물이 갑자기 다 빠졌어=Air laut tiba-tiba ditarik balik
+쓰나미가 온다, 높은 곳으로 뛰어=Tsunami akan datang, lari ke tempat yang lebih tinggi!
+뒤돌아보지 말고 뛰어=Jangan menoleh ke belakang, lari sahaja
+아이 손을 놓쳤어=Saya kehilangan anak saya!
+물이 빠질 때까지 여기서 기다려=Tunggu sini sampai air surut

@@ -49357,3 +49357,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 용암이 마을 쪽으로 흘러와=Die Lava fließt in Richtung Dorf
 화산재 때문에 숨을 못 쉬겠어=Wegen der Vulkanasche kann ich nicht atmen
 전 주민 대피 명령이 내려졌습니다=Für alle Bewohner wurde eine Evakuierungsanordnung erlassen
+
+# --- 대화 1800: 메신저 자주 쓰는 말 1680 (영화 대사 — 쓰나미) (2026-12-06) ---
+바닷물이 갑자기 다 빠졌어=Das Meerwasser zog sich plötzlich ganz zurück
+쓰나미가 온다, 높은 곳으로 뛰어=Ein Tsunami kommt, lauf auf eine höhere Ebene!
+뒤돌아보지 말고 뛰어=Schauen Sie nicht zurück, sondern rennen Sie einfach
+아이 손을 놓쳤어=Ich habe mein Kind verloren!
+물이 빠질 때까지 여기서 기다려=Warten Sie hier, bis das Wasser sinkt

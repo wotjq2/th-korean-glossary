@@ -31314,3 +31314,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 용암이 마을 쪽으로 흘러와=Ang lava ay umaagos patungo sa nayon
 화산재 때문에 숨을 못 쉬겠어=Hindi ako makahinga dahil sa abo ng bulkan
 전 주민 대피 명령이 내려졌습니다=Isang evacuation order ang inilabas para sa lahat ng residente
+
+# --- 대화 1800: 메신저 자주 쓰는 말 1680 (영화 대사 — 쓰나미) (2026-12-06) ---
+바닷물이 갑자기 다 빠졌어=Ang tubig dagat ay biglang humila pabalik
+쓰나미가 온다, 높은 곳으로 뛰어=Isang tsunami ang paparating, tumakbo sa mas mataas na lugar!
+뒤돌아보지 말고 뛰어=Huwag lumingon, tumakbo ka lang
+아이 손을 놓쳤어=Nawala ang hawak ko sa anak ko!
+물이 빠질 때까지 여기서 기다려=Maghintay dito hanggang sa bumaba ang tubig

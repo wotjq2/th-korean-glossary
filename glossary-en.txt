@@ -78588,3 +78588,10 @@ PC방 가자=Let's go play games at the internet cafe
 용암이 마을 쪽으로 흘러와=The lava is flowing toward the village
 화산재 때문에 숨을 못 쉬겠어=I cannot breathe because of the volcanic ash
 전 주민 대피 명령이 내려졌습니다=An evacuation order has been issued for all residents
+
+# --- 대화 1800: 메신저 자주 쓰는 말 1680 (영화 대사 — 쓰나미) (2026-12-06) ---
+바닷물이 갑자기 다 빠졌어=The sea water suddenly pulled all the way back
+쓰나미가 온다, 높은 곳으로 뛰어=A tsunami is coming, run to higher ground!
+뒤돌아보지 말고 뛰어=Do not look back, just run
+아이 손을 놓쳤어=I lost hold of my child!
+물이 빠질 때까지 여기서 기다려=Wait here until the water goes down
