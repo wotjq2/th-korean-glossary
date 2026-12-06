@@ -46828,13 +46828,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 토슈즈 신으면 발가락 아파=Mi fanno male le dita dei piedi quando indosso le scarpe da punta
 연말 공연에서 백조 역 맡았어=Ho ottenuto il ruolo del cigno nello spettacolo di fine anno
 
-# --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
-삼십 초 안에 옷 갈아입어야 해=Devi cambiarti i vestiti entro trenta secondi
-런웨이 끝에서 멈추고 포즈=Al termine della fase della sfilata, fermati e posa per le foto
-굽이 너무 높아서 넘어질 것 같아=Le mie scarpe hanno dei tacchi così alti che mi sento come se stessi per cadere
-다음 순서 준비하세요=La prossima persona in fila, per favore, si prepari
-지퍼 좀 올려 줄래=Puoi alzare la cerniera sulla mia schiena?
-
 # --- 대화 2010: 메신저 자주 쓰는 말 1890 (영화 대사 — 타투숍) (2026-12-07) ---
 이 도안으로 팔에 해 주세요=Per favore, tatuami questo disegno sul braccio
 생각보다 많이 아파요=Fa più male di quanto pensassi
@@ -46868,3 +46861,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 다음 곡은 신청곡입니다=La canzone successiva è una richiesta dell'ascoltatore
 광고 듣고 오겠습니다=Torneremo dopo la pubblicità
 청취자분과 전화 연결해 볼게요=Ci collegheremo a un ascoltatore al telefono
+
+# --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
+삼십 초 안에 옷 갈아입어야 해=Devi cambiarti i vestiti entro trenta secondi
+런웨이 끝에서 멈추고 포즈=Al termine della fase della sfilata, fermati e posa per le foto
+굽이 너무 높아서 넘어질 것 같아=Le mie scarpe hanno dei tacchi così alti che mi sento come se stessi per cadere
+다음 순서 준비하세요=La prossima persona in fila, per favore, si prepari
+지퍼 좀 올려 줄래=Puoi alzare la cerniera sulla mia schiena?

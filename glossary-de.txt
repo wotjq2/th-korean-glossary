@@ -50720,13 +50720,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 토슈즈 신으면 발가락 아파=Meine Zehen tun weh, wenn ich Spitzenschuhe trage
 연말 공연에서 백조 역 맡았어=Ich bekam die Rolle des Schwans in der Jahresendaufführung
 
-# --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
-삼십 초 안에 옷 갈아입어야 해=Sie müssen sich innerhalb von dreißig Sekunden umziehen
-런웨이 끝에서 멈추고 포즈=Halten Sie am Ende der Modenschau an und posieren Sie für die Fotos
-굽이 너무 높아서 넘어질 것 같아=Meine Schuhe haben so hohe Absätze, dass ich das Gefühl habe, ich würde fallen
-다음 순서 준비하세요=Die nächste Person in der Schlange macht sich bitte bereit
-지퍼 좀 올려 줄래=Kannst du den Reißverschluss an meinem Rücken hochziehen?
-
 # --- 대화 2010: 메신저 자주 쓰는 말 1890 (영화 대사 — 타투숍) (2026-12-07) ---
 이 도안으로 팔에 해 주세요=Bitte tätowiere dieses Design auf meinen Arm
 생각보다 많이 아파요=Es tut mehr weh, als ich dachte
@@ -50760,3 +50753,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 다음 곡은 신청곡입니다=Das nächste Lied ist ein Hörerwunsch
 광고 듣고 오겠습니다=Wir sind nach den Werbespots zurück
 청취자분과 전화 연결해 볼게요=Wir werden uns am Telefon mit einem Zuhörer verbinden
+
+# --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
+삼십 초 안에 옷 갈아입어야 해=Sie müssen sich innerhalb von dreißig Sekunden umziehen
+런웨이 끝에서 멈추고 포즈=Halten Sie am Ende der Modenschau an und posieren Sie für die Fotos
+굽이 너무 높아서 넘어질 것 같아=Meine Schuhe haben so hohe Absätze, dass ich das Gefühl habe, ich würde fallen
+다음 순서 준비하세요=Die nächste Person in der Schlange macht sich bitte bereit
+지퍼 좀 올려 줄래=Kannst du den Reißverschluss an meinem Rücken hochziehen?

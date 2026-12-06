@@ -79981,13 +79981,6 @@ PC방 가자=Let's go play games at the internet cafe
 토슈즈 신으면 발가락 아파=My toes hurt when I wear pointe shoes
 연말 공연에서 백조 역 맡았어=I got the role of the swan in the year-end performance
 
-# --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
-삼십 초 안에 옷 갈아입어야 해=You have to change clothes within thirty seconds
-런웨이 끝에서 멈추고 포즈=At the end of the fashion show stage, stop and pose for the photos
-굽이 너무 높아서 넘어질 것 같아=My shoes have such high heels that I feel like I will fall
-다음 순서 준비하세요=The next person in line, please get ready
-지퍼 좀 올려 줄래=Can you pull up the zipper on my back?
-
 # --- 대화 2010: 메신저 자주 쓰는 말 1890 (영화 대사 — 타투숍) (2026-12-07) ---
 이 도안으로 팔에 해 주세요=Please tattoo this design on my arm
 생각보다 많이 아파요=It hurts more than I thought
@@ -80022,3 +80015,10 @@ PC방 가자=Let's go play games at the internet cafe
 다음 곡은 신청곡입니다=The next song is a listener request
 광고 듣고 오겠습니다=We will be back after the commercials
 청취자분과 전화 연결해 볼게요=We will connect to a listener on the phone
+
+# --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
+삼십 초 안에 옷 갈아입어야 해=You have to change clothes within thirty seconds
+런웨이 끝에서 멈추고 포즈=At the end of the fashion show stage, stop and pose for the photos
+굽이 너무 높아서 넘어질 것 같아=My shoes have such high heels that I feel like I will fall
+다음 순서 준비하세요=The next person in line, please get ready
+지퍼 좀 올려 줄래=Can you pull up the zipper on my back?
