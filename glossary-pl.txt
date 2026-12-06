@@ -50743,3 +50743,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 입 벌리고 아 해 보세요=Otwórz usta i powiedz „a”.
 귀에 물이 들어가서 먹먹해요=Woda dostała się do ucha i mam wrażenie, że jest zatkane
 목이 부어서 침 삼키기도 힘들어요=Gardło mam spuchnięte i boli mnie nawet przy przełykaniu
+
+# --- 대화 2198: 메신저 자주 쓰는 말 2078 (영화 대사 — 성형외과 상담) (2026-12-07) ---
+쌍꺼풀 수술 상담 받으러 왔어요=Przyszłam na konsultację dotyczącą operacji powiek podwójnych
+티 안 나게 자연스럽게 해 주세요=Proszę, żeby wyglądało to naturalnie, żeby nikt nie zauważył
+붓기는 한 달쯤 지나면 빠져요=Opuchlizna zejdzie po około miesiącu
+사진 보니까 확 달라졌네=Patrząc na zdjęcia wyglądasz zupełnie inaczej
+수술 안 해도 지금이 제일 예뻐=Nie potrzebujesz operacji, jesteś najpiękniejsza taka, jaka jesteś teraz
