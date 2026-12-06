@@ -41413,3 +41413,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 오늘 진짜 예쁘다=Bugün gerçekten çok güzel görünüyorsun
 다음에 또 볼까=Birbirimizi tekrar görmeli miyiz?
 시간이 너무 빨리 갔다=Zaman çok hızlı geçti
+
+# --- 대화 1706: 메신저 자주 쓰는 말 1586 (영화 대사 — 분실·도난 신고) (2026-12-06) ---
+마지막으로 본 게 언제예요=En son ne zaman gördün?
+인상착의를 말씀해 주세요=Lütfen neye benzediklerini açıklayın
+찾으면 바로 연락드릴게요=Bulduğumuzda sizinle iletişime geçeceğiz
+신고서 작성해 주세요=Lütfen raporu doldurun

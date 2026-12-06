@@ -48761,3 +48761,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 오늘 진짜 예쁘다=Du siehst heute wirklich hübsch aus
 다음에 또 볼까=Sollten wir uns wiedersehen?
 시간이 너무 빨리 갔다=Die Zeit verging so schnell
+
+# --- 대화 1706: 메신저 자주 쓰는 말 1586 (영화 대사 — 분실·도난 신고) (2026-12-06) ---
+마지막으로 본 게 언제예요=Wann hast du es das letzte Mal gesehen?
+인상착의를 말씀해 주세요=Bitte beschreiben Sie, wie sie aussahen
+찾으면 바로 연락드릴게요=Wir werden Sie kontaktieren, sobald wir es finden
+신고서 작성해 주세요=Bitte füllen Sie den Bericht aus
