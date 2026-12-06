@@ -65711,3 +65711,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 난 아무 말도 안 할 거야=Tôi sẽ không nói bất cứ điều gì
 네 공범이 벌써 다 불었어=Đồng phạm của anh đã kể cho chúng tôi mọi chuyện rồi
 알리바이가 없잖아=Bạn không có bằng chứng ngoại phạm
+
+# --- 대화 1796: 메신저 자주 쓰는 말 1676 (영화 대사 — 밀수) (2026-12-06) ---
+컨테이너 안에 뭐가 들었어=Bên trong thùng chứa có gì?
+세관에 걸리면 끝이야=Nếu hải quan bắt được chúng ta thì mọi chuyện sẽ kết thúc
+물건은 새벽 세 시에 넘긴다=Chúng tôi giao hàng vào lúc ba giờ sáng
+배가 예정보다 일찍 들어왔어=Tàu đến sớm hơn dự định
+해경이다, 다 버려=Đó là lực lượng bảo vệ bờ biển, ném mọi thứ xuống biển!

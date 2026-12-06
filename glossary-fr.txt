@@ -72670,3 +72670,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 난 아무 말도 안 할 거야=je ne dirai rien
 네 공범이 벌써 다 불었어=Votre complice nous a déjà tout dit
 알리바이가 없잖아=Tu n'as pas d'alibi
+
+# --- 대화 1796: 메신저 자주 쓰는 말 1676 (영화 대사 — 밀수) (2026-12-06) ---
+컨테이너 안에 뭐가 들었어=Qu'y a-t-il à l'intérieur du conteneur ?
+세관에 걸리면 끝이야=Si la douane nous attrape, c'est fini
+물건은 새벽 세 시에 넘긴다=Nous remettons les marchandises à trois heures du matin
+배가 예정보다 일찍 들어왔어=Le navire est arrivé plus tôt que prévu
+해경이다, 다 버려=C'est la garde côtière, jetez tout par-dessus bord !
