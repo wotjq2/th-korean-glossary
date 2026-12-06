@@ -70792,3 +70792,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 불 켜지 마=N'allumez aucune lumière
 가스 회사에 연락해=Contacter la compagnie gazière
 가스레인지 불이 안 켜져=La cuisinière à gaz ne s'allume pas
+
+# --- 대화 1506: 메신저 자주 쓰는 말 1386 (컴퓨터 고장) (2026-12-06) ---
+노트북이 안 켜져=Mon ordinateur portable ne s'allume pas
+마우스가 안 움직여=Le curseur de la souris ne bouge pas
+바이러스 걸린 것 같아=je pense qu'il y a un virus

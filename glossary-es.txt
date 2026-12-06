@@ -70834,3 +70834,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 불 켜지 마=No enciendas ninguna luz
 가스 회사에 연락해=Contacta con la compañía de gas
 가스레인지 불이 안 켜져=La estufa de gas no enciende
+
+# --- 대화 1506: 메신저 자주 쓰는 말 1386 (컴퓨터 고장) (2026-12-06) ---
+노트북이 안 켜져=Mi laptop no enciende
+마우스가 안 움직여=El cursor del mouse no se moverá.
+바이러스 걸린 것 같아=creo que tiene un virus

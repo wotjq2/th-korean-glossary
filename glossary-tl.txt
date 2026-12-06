@@ -29416,3 +29416,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 불 켜지 마=Huwag buksan ang anumang ilaw
 가스 회사에 연락해=Makipag-ugnayan sa kumpanya ng gas
 가스레인지 불이 안 켜져=Hindi sisindi ang gas stove
+
+# --- 대화 1506: 메신저 자주 쓰는 말 1386 (컴퓨터 고장) (2026-12-06) ---
+노트북이 안 켜져=Hindi mag-on ang laptop ko
+마우스가 안 움직여=Hindi gagalaw ang cursor ng mouse
+바이러스 걸린 것 같아=Sa tingin ko may virus ito

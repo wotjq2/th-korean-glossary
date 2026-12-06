@@ -76638,3 +76638,8 @@ PC방 가자=Let's go play games at the internet cafe
 불 켜지 마=Do not turn on any lights
 가스 회사에 연락해=Contact the gas company
 가스레인지 불이 안 켜져=The gas stove will not light
+
+# --- 대화 1506: 메신저 자주 쓰는 말 1386 (컴퓨터 고장) (2026-12-06) ---
+노트북이 안 켜져=My laptop will not turn on
+마우스가 안 움직여=The mouse cursor will not move
+바이러스 걸린 것 같아=I think it has a virus

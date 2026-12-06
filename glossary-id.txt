@@ -60937,3 +60937,8 @@ PC방 가자=Ayo main game di warnet
 불 켜지 마=Jangan nyalakan lampu apa pun
 가스 회사에 연락해=Hubungi perusahaan gas
 가스레인지 불이 안 켜져=Kompor gas tidak mau menyala
+
+# --- 대화 1506: 메신저 자주 쓰는 말 1386 (컴퓨터 고장) (2026-12-06) ---
+노트북이 안 켜져=Laptop saya tidak mau hidup
+마우스가 안 움직여=Kursor mouse tidak akan bergerak
+바이러스 걸린 것 같아=Menurutku itu ada virusnya

@@ -47451,3 +47451,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 불 켜지 마=Schalten Sie kein Licht ein
 가스 회사에 연락해=Kontaktieren Sie das Gasunternehmen
 가스레인지 불이 안 켜져=Der Gasherd zündet nicht
+
+# --- 대화 1506: 메신저 자주 쓰는 말 1386 (컴퓨터 고장) (2026-12-06) ---
+노트북이 안 켜져=Mein Laptop lässt sich nicht einschalten
+마우스가 안 움직여=Der Mauszeiger bewegt sich nicht
+바이러스 걸린 것 같아=Ich denke, es hat einen Virus

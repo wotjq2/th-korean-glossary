@@ -33693,3 +33693,8 @@ PC방 가자=Jom main game kat internet cafe
 불 켜지 마=Jangan hidupkan sebarang lampu
 가스 회사에 연락해=Hubungi syarikat gas
 가스레인지 불이 안 켜져=Dapur gas tidak akan menyala
+
+# --- 대화 1506: 메신저 자주 쓰는 말 1386 (컴퓨터 고장) (2026-12-06) ---
+노트북이 안 켜져=Komputer riba saya tidak akan dihidupkan
+마우스가 안 움직여=Kursor tetikus tidak akan bergerak
+바이러스 걸린 것 같아=Saya fikir ia mempunyai virus
