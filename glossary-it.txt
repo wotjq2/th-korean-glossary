@@ -45836,3 +45836,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 실을 잡으면 오래 산대=Dicono che afferrare il filo significhi lunga vita
 돈을 잡았네, 부자 되겠다=Il bambino ha raccolto i soldi, una vita ricca davanti a sé!
 한복 입으니까 너무 귀엽다=Il bambino sembra così carino nell'hanbok
+
+# --- 대화 1857: 메신저 자주 쓰는 말 1737 (영화 대사 — 수능) (2026-12-06) ---
+수험표 챙겼어=Hai messo in valigia il biglietto di ammissione all'esame?
+시험 잘 보라고 찹쌀떡 샀어=Ho comprato delle tortine di riso appiccicoso per augurarti buona fortuna per l'esame
+시험 시작 10분 전입니다=Dieci minuti all'inizio dell'esame
+수능 끝났다=L'esame di ammissione all'università è finito!
+재수는 절대 안 할 거야=Non ripeterò mai l'esame per un altro anno

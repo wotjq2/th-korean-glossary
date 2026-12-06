@@ -49730,3 +49730,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 돈을 잡았네, 부자 되겠다=Das Baby hat das Geld ausgewählt, ein reiches Leben steht bevor!
 벌써 한 살이라니=Ich kann nicht glauben, dass das Baby bereits eins ist
 한복 입으니까 너무 귀엽다=Das Baby sieht im Hanbok so süß aus
+
+# --- 대화 1857: 메신저 자주 쓰는 말 1737 (영화 대사 — 수능) (2026-12-06) ---
+수험표 챙겼어=Haben Sie Ihre Prüfungseintrittskarte eingepackt?
+시험 잘 보라고 찹쌀떡 샀어=Ich habe Klebreiskuchen gekauft, um dir viel Glück bei der Prüfung zu wünschen
+시험 시작 10분 전입니다=Noch zehn Minuten bis die Prüfung beginnt
+수능 끝났다=Die Hochschulaufnahmeprüfung ist vorbei!
+재수는 절대 안 할 거야=Ich werde die Prüfung kein weiteres Jahr wiederholen

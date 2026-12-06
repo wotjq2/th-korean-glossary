@@ -47752,3 +47752,10 @@ PC방 가자=Vamos jogar no cibercafé
 돈을 잡았네, 부자 되겠다=O bebê pegou o dinheiro, uma vida rica pela frente!
 벌써 한 살이라니=Não acredito que o bebê já é um
 한복 입으니까 너무 귀엽다=O bebê fica tão fofo no hanbok
+
+# --- 대화 1857: 메신저 자주 쓰는 말 1737 (영화 대사 — 수능) (2026-12-06) ---
+수험표 챙겼어=Você empacotou seu ingresso para o exame?
+시험 잘 보라고 찹쌀떡 샀어=Comprei bolinhos de arroz para desejar sorte no exame
+시험 시작 10분 전입니다=Dez minutos para o início do exame
+수능 끝났다=O vestibular acabou!
+재수는 절대 안 할 거야=Nunca mais vou refazer o exame mais um ano

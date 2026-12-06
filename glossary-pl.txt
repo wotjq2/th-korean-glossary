@@ -48471,3 +48471,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 실을 잡으면 오래 산대=Mówią, że chwycić za nić oznacza długie życie
 돈을 잡았네, 부자 되겠다=Dziecko wybrało pieniądze, przed nim bogate życie!
 한복 입으니까 너무 귀엽다=Dziecko wygląda tak uroczo w hanboku
+
+# --- 대화 1857: 메신저 자주 쓰는 말 1737 (영화 대사 — 수능) (2026-12-06) ---
+수험표 챙겼어=Czy spakowałeś bilet wstępu na egzamin?
+시험 잘 보라고 찹쌀떡 샀어=Kupiłem lepkie wafle ryżowe, żeby życzyć ci powodzenia na egzaminie
+시험 시작 10분 전입니다=Dziesięć minut do rozpoczęcia egzaminu
+수능 끝났다=Egzamin wstępny na studia dobiegł końca!
+재수는 절대 안 할 거야=Nigdy nie będę powtarzał egzaminu przez kolejny rok
