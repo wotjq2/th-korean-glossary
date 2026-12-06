@@ -46781,3 +46781,10 @@ PC방 가자=Vamos jogar no cibercafé
 인상착의를 말씀해 주세요=Por favor, descreva como eles eram
 찾으면 바로 연락드릴게요=Entraremos em contato com você assim que encontrarmos
 신고서 작성해 주세요=Por favor preencha o relatório
+
+# --- 대화 1707: 메신저 자주 쓰는 말 1587 (영화 대사 — 출입국 심사) (2026-12-06) ---
+방문 목적이 무엇입니까=Qual é o propósito da sua visita?
+며칠 머무르실 거예요=Quantos dias você vai ficar?
+가방 좀 열어 주세요=Por favor, abra sua bolsa
+여권에 문제가 있습니다=Há um problema com seu passaporte
+저쪽으로 따라오세요=Por favor me siga até lá

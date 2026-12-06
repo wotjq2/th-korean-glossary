@@ -41419,3 +41419,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 인상착의를 말씀해 주세요=Lütfen neye benzediklerini açıklayın
 찾으면 바로 연락드릴게요=Bulduğumuzda sizinle iletişime geçeceğiz
 신고서 작성해 주세요=Lütfen raporu doldurun
+
+# --- 대화 1707: 메신저 자주 쓰는 말 1587 (영화 대사 — 출입국 심사) (2026-12-06) ---
+방문 목적이 무엇입니까=Ziyaretinizin amacı nedir?
+며칠 머무르실 거예요=Kaç gün kalacaksınız?
+가방 좀 열어 주세요=Lütfen çantanızı açın
+여권에 문제가 있습니다=Pasaportunuzla ilgili bir sorun var
+저쪽으로 따라오세요=Lütfen beni orada takip edin

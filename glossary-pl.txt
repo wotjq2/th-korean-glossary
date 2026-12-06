@@ -47507,3 +47507,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 인상착의를 말씀해 주세요=Proszę opisać jak wyglądały
 찾으면 바로 연락드릴게요=Skontaktujemy się z Tobą, gdy tylko go znajdziemy
 신고서 작성해 주세요=Proszę wypełnić raport
+
+# --- 대화 1707: 메신저 자주 쓰는 말 1587 (영화 대사 — 출입국 심사) (2026-12-06) ---
+방문 목적이 무엇입니까=Jaki jest cel Pana wizyty?
+며칠 머무르실 거예요=Ile dni zostaniesz?
+가방 좀 열어 주세요=Proszę otworzyć torbę
+여권에 문제가 있습니다=Wystąpił problem z Twoim paszportem
+저쪽으로 따라오세요=Proszę, podążaj za mną tam

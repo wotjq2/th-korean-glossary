@@ -35006,3 +35006,10 @@ PC방 가자=Jom main game kat internet cafe
 인상착의를 말씀해 주세요=Sila terangkan rupa mereka
 찾으면 바로 연락드릴게요=Kami akan menghubungi anda sebaik sahaja kami menemuinya
 신고서 작성해 주세요=Sila isi laporan
+
+# --- 대화 1707: 메신저 자주 쓰는 말 1587 (영화 대사 — 출입국 심사) (2026-12-06) ---
+방문 목적이 무엇입니까=Apakah tujuan lawatan anda?
+며칠 머무르실 거예요=Berapa hari anda akan tinggal?
+가방 좀 열어 주세요=Sila buka beg anda
+여권에 문제가 있습니다=Terdapat masalah dengan pasport anda
+저쪽으로 따라오세요=Tolong ikut saya ke sana
