@@ -35098,13 +35098,6 @@ PC방 가자=Jom main game kat internet cafe
 목숨 걸고 지키겠습니다=Saya akan melindungi awak dengan nyawa saya
 차 대기시켜=Sediakan kereta
 
-# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
-답 좀 보여 줘=Biar saya lihat jawapan anda
-시험 문제가 유출됐대=Mereka mengatakan soalan peperiksaan telah bocor
-감독관 온다, 고개 숙여=Pengawal akan datang, tundukkan kepala anda
-커닝하다 걸리면 영점이야=Jika anda ditangkap menipu, anda mendapat sifar
-시험 끝났다, 펜 내려놔=Masa sudah tamat, letakkan pen anda
-
 # --- 대화 1723: 메신저 자주 쓰는 말 1603 (영화 대사 — 졸업식) (2026-12-06) ---
 벌써 졸업이라니 믿기지 않아=Saya tidak percaya kami sudah pun tamat pengajian
 이제 각자의 길을 가는 거야=Sekarang kami masing-masing pergi dengan cara kami sendiri
@@ -35845,3 +35838,10 @@ PC방 가자=Jom main game kat internet cafe
 기합 소리가 작아=Menjerit lebih kuat apabila anda menyerang!
 드디어 검은 띠를 땄어=Saya akhirnya memperoleh tali pinggang hitam saya
 송판 격파 성공=Saya memecahkan papan kayu itu!
+
+# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
+답 좀 보여 줘=Biar saya lihat jawapan anda
+시험 문제가 유출됐대=Mereka mengatakan soalan peperiksaan telah bocor
+감독관 온다, 고개 숙여=Penyelia peperiksaan akan datang, teruskan kepala anda
+커닝하다 걸리면 영점이야=Jika anda ditangkap menipu, anda mendapat sifar
+시험 끝났다, 펜 내려놔=Masa sudah tamat, letakkan pen anda

@@ -78079,13 +78079,6 @@ PC방 가자=Let's go play games at the internet cafe
 목숨 걸고 지키겠습니다=I will protect you with my life
 차 대기시켜=Have the car ready
 
-# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
-답 좀 보여 줘=Let me see your answers
-시험 문제가 유출됐대=They say the exam questions were leaked
-감독관 온다, 고개 숙여=The proctor is coming, keep your head down
-커닝하다 걸리면 영점이야=If you get caught cheating, you get a zero
-시험 끝났다, 펜 내려놔=Time is up, put your pens down
-
 # --- 대화 1723: 메신저 자주 쓰는 말 1603 (영화 대사 — 졸업식) (2026-12-06) ---
 벌써 졸업이라니 믿기지 않아=I cannot believe we are already graduating
 이제 각자의 길을 가는 거야=Now we each go our own way
@@ -78849,3 +78842,10 @@ PC방 가자=Let's go play games at the internet cafe
 기합 소리가 작아=Shout louder when you strike!
 드디어 검은 띠를 땄어=I finally earned my black belt
 송판 격파 성공=I broke the wooden board!
+
+# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
+답 좀 보여 줘=Let me see your answers
+시험 문제가 유출됐대=They say the exam questions were leaked
+감독관 온다, 고개 숙여=The exam supervisor is coming, keep your head down
+커닝하다 걸리면 영점이야=If you get caught cheating, you get a zero
+시험 끝났다, 펜 내려놔=Time is up, put your pens down

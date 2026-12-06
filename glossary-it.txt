@@ -44961,13 +44961,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 목숨 걸고 지키겠습니다=Ti proteggerò con la mia vita
 차 대기시켜=Tieni la macchina pronta
 
-# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
-답 좀 보여 줘=Fammi vedere le tue risposte
-시험 문제가 유출됐대=Dicono che le domande dell'esame sono trapelate
-감독관 온다, 고개 숙여=Il procuratore sta arrivando, tieni la testa bassa
-커닝하다 걸리면 영점이야=Se vieni sorpreso a imbrogliare, ottieni uno zero
-시험 끝났다, 펜 내려놔=Il tempo è scaduto, metti giù le penne
-
 # --- 대화 1723: 메신저 자주 쓰는 말 1603 (영화 대사 — 졸업식) (2026-12-06) ---
 벌써 졸업이라니 믿기지 않아=Non posso credere che ci stiamo già diplomando
 이제 각자의 길을 가는 거야=Adesso ognuno di noi va per la sua strada
@@ -45720,3 +45713,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 기합 소리가 작아=Grida più forte quando colpisci!
 드디어 검은 띠를 땄어=Finalmente mi sono guadagnato la cintura nera
 송판 격파 성공=Ho rotto la tavola di legno!
+
+# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
+답 좀 보여 줘=Fammi vedere le tue risposte
+시험 문제가 유출됐대=Dicono che le domande dell'esame sono trapelate
+감독관 온다, 고개 숙여=Il supervisore dell'esame sta arrivando, tieni la testa bassa
+커닝하다 걸리면 영점이야=Se vieni sorpreso a imbrogliare, ottieni uno zero
+시험 끝났다, 펜 내려놔=Il tempo è scaduto, metti giù le penne

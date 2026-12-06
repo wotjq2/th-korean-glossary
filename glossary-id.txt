@@ -62347,13 +62347,6 @@ PC방 가자=Ayo main game di warnet
 목숨 걸고 지키겠습니다=Aku akan melindungimu dengan hidupku
 차 대기시켜=Siapkan mobilnya
 
-# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
-답 좀 보여 줘=Biarkan saya melihat jawaban Anda
-시험 문제가 유출됐대=Mereka bilang soal ujiannya bocor
-감독관 온다, 고개 숙여=Pengawas akan datang, tundukkan kepalamu
-커닝하다 걸리면 영점이야=Jika Anda ketahuan menyontek, Anda mendapat nol
-시험 끝났다, 펜 내려놔=Waktunya habis, letakkan penamu
-
 # --- 대화 1723: 메신저 자주 쓰는 말 1603 (영화 대사 — 졸업식) (2026-12-06) ---
 벌써 졸업이라니 믿기지 않아=Aku tidak percaya kita sudah lulus
 이제 각자의 길을 가는 거야=Sekarang kita masing-masing menempuh jalan kita sendiri
@@ -63105,3 +63098,10 @@ PC방 가자=Ayo main game di warnet
 
 # --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
 들켰어, 철수해=Kami telah ketahuan, keluar sekarang!
+
+# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
+답 좀 보여 줘=Biarkan saya melihat jawaban Anda
+시험 문제가 유출됐대=Mereka bilang soal ujiannya bocor
+감독관 온다, 고개 숙여=Pengawas ujian akan datang, tundukkan kepalamu
+커닝하다 걸리면 영점이야=Jika Anda ketahuan menyontek, Anda mendapat nol
+시험 끝났다, 펜 내려놔=Waktunya habis, letakkan penamu

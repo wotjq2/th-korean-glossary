@@ -72238,13 +72238,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 목숨 걸고 지키겠습니다=te protegeré con mi vida
 차 대기시켜=tener el auto listo
 
-# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
-답 좀 보여 줘=Déjame ver tus respuestas
-시험 문제가 유출됐대=Dicen que se filtraron las preguntas del examen
-감독관 온다, 고개 숙여=El supervisor viene, mantén la cabeza gacha.
-커닝하다 걸리면 영점이야=Si te pillan haciendo trampa, obtienes un cero.
-시험 끝났다, 펜 내려놔=Se acabó el tiempo, deja tus bolígrafos.
-
 # --- 대화 1723: 메신저 자주 쓰는 말 1603 (영화 대사 — 졸업식) (2026-12-06) ---
 벌써 졸업이라니 믿기지 않아=No puedo creer que ya nos estemos graduando
 이제 각자의 길을 가는 거야=Ahora cada uno sigue su propio camino.
@@ -72995,3 +72988,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 
 # --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
 여기는 관제센터, 응답하라=Este es el control de la misión, por favor responda.
+
+# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
+답 좀 보여 줘=Déjame ver tus respuestas
+시험 문제가 유출됐대=Dicen que se filtraron las preguntas del examen
+감독관 온다, 고개 숙여=El supervisor del examen viene, mantén la cabeza gacha.
+커닝하다 걸리면 영점이야=Si te pillan haciendo trampa, obtienes un cero.
+시험 끝났다, 펜 내려놔=Se acabó el tiempo, deja tus bolígrafos.

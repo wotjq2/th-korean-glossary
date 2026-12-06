@@ -65247,13 +65247,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 목숨 걸고 지키겠습니다=Anh sẽ bảo vệ em bằng mạng sống của mình
 차 대기시켜=Chuẩn bị sẵn xe
 
-# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
-답 좀 보여 줘=Hãy cho tôi xem câu trả lời của bạn
-시험 문제가 유출됐대=Họ nói đề thi đã bị rò rỉ
-감독관 온다, 고개 숙여=Giám thị đang đến, hãy cúi đầu xuống
-커닝하다 걸리면 영점이야=Nếu bạn bị phát hiện gian lận, bạn sẽ nhận được điểm 0
-시험 끝났다, 펜 내려놔=Hết giờ rồi, hãy đặt bút xuống
-
 # --- 대화 1723: 메신저 자주 쓰는 말 1603 (영화 대사 — 졸업식) (2026-12-06) ---
 벌써 졸업이라니 믿기지 않아=Tôi không thể tin được là chúng ta đã tốt nghiệp rồi
 이제 각자의 길을 가는 거야=Bây giờ mỗi chúng ta đi con đường riêng của mình
@@ -66003,3 +65996,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 
 # --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
 여기는 관제센터, 응답하라=Đây là điều khiển nhiệm vụ, vui lòng trả lời
+
+# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
+답 좀 보여 줘=Hãy cho tôi xem câu trả lời của bạn
+시험 문제가 유출됐대=Họ nói đề thi đã bị rò rỉ
+감독관 온다, 고개 숙여=Giám thị sắp tới, hãy cúi đầu xuống
+커닝하다 걸리면 영점이야=Nếu bạn bị phát hiện gian lận, bạn sẽ nhận được điểm 0
+시험 끝났다, 펜 내려놔=Hết giờ rồi, hãy đặt bút xuống
