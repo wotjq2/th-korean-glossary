@@ -71560,3 +71560,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 평생 행복하게 해 줄게=Je te rendrai heureux pour le reste de ta vie
 반지가 너무 예뻐=La bague est si belle
 죽을 때까지 네 옆에 있을게=Je resterai à tes côtés jusqu'au jour de ma mort
+
+# --- 대화 1621: 메신저 자주 쓰는 말 1501 (영화 대사 — 결혼식) (2026-12-06) ---
+신랑 입장=Voici le marié !
+기쁠 때나 슬플 때나 사랑할 것을 맹세합니까=Promettez-vous de vous aimer dans la joie et dans le chagrin ?
+네, 맹세합니다=Je fais
+이제 두 사람은 부부가 되었음을 선언합니다=Je vous déclare maintenant mari et femme
+신부에게 키스해도 좋습니다=Tu peux embrasser la mariée
