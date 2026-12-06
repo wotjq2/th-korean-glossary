@@ -75060,13 +75060,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 떨어진 게 네 탓이 아니야=L'échec n'est pas de ta faute
 이번엔 운이 없었을 뿐이야=Tu n'as juste pas eu de chance cette fois
 
-# --- 대화 2156: 메신저 자주 쓰는 말 2036 (영화 대사 — 교도소 면회) (2026-12-07) ---
-면회 시간은 십 분밖에 안 돼=Une visite en prison ne dure que dix minutes
-유리창 너머로 손을 맞댔어=Nous avons appuyé nos mains contre la vitre des deux côtés
-수화기로 얘기해=Parlez via le combiné téléphonique
-영치금 넣어 놨으니까 필요한 거 사=Je mets de l'argent sur ton compte ici, alors achète ce dont tu as besoin
-면회 끝나고 돌아설 때가 제일 힘들어=S'éloigner à la fin de la visite est la partie la plus difficile
-
 # --- 대화 2157: 메신저 자주 쓰는 말 2037 (영화 대사 — 배심원) (2026-12-07) ---
 배심원 여러분, 평결을 내려 주십시오=Membres du jury, veuillez donner votre verdict
 증거가 부족해서 유죄라고 못 하겠어=Il n'y a pas assez de preuves, donc je ne peux pas dire coupable
@@ -75099,3 +75092,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 오 년 만에 바깥 공기를 마셔 보네=C'est ma première bouffée d'air extérieur depuis cinq ans
 이제 다시는 들어오지 마=Ne reviens plus jamais ici
 그새 세상이 너무 많이 변했어=Le monde a tellement changé entre-temps
+
+# --- 대화 2156: 메신저 자주 쓰는 말 2036 (영화 대사 — 교도소 면회) (2026-12-07) ---
+면회 시간은 십 분밖에 안 돼=Une visite en prison ne dure que dix minutes
+유리창 너머로 손을 맞댔어=Nous avons appuyé nos mains contre la vitre des deux côtés
+수화기로 얘기해=Parlez via le combiné téléphonique
+영치금 넣어 놨으니까 필요한 거 사=Je mets de l'argent sur ton compte ici, alors achète ce dont tu as besoin
+면회 끝나고 돌아설 때가 제일 힘들어=S'éloigner à la fin de la visite est la partie la plus difficile

@@ -33648,13 +33648,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 떨어진 게 네 탓이 아니야=Ang pagkabigo ay hindi mo kasalanan
 이번엔 운이 없었을 뿐이야=Malas ka lang sa pagkakataong ito
 
-# --- 대화 2156: 메신저 자주 쓰는 말 2036 (영화 대사 — 교도소 면회) (2026-12-07) ---
-면회 시간은 십 분밖에 안 돼=Ang pagbisita sa bilangguan ay tumatagal lamang ng sampung minuto
-유리창 너머로 손을 맞댔어=Idiniin namin ang aming mga kamay sa salamin mula sa magkabilang gilid
-수화기로 얘기해=Makipag-usap sa pamamagitan ng receiver ng telepono
-영치금 넣어 놨으니까 필요한 거 사=Naglagay ako ng pera sa iyong account dito, kaya bumili ng kung ano ang kailangan mo
-면회 끝나고 돌아설 때가 제일 힘들어=Ang paglalakad palayo kapag natapos ang pagbisita ay ang pinakamahirap na bahagi
-
 # --- 대화 2157: 메신저 자주 쓰는 말 2037 (영화 대사 — 배심원) (2026-12-07) ---
 배심원 여러분, 평결을 내려 주십시오=Mga miyembro ng hurado, mangyaring ibigay ang iyong hatol
 증거가 부족해서 유죄라고 못 하겠어=Walang sapat na ebidensya, kaya hindi ko masasabing nagkasala
@@ -33687,3 +33680,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 오 년 만에 바깥 공기를 마셔 보네=Ito ang aking unang hininga ng hangin sa labas sa loob ng limang taon
 이제 다시는 들어오지 마=Huwag ka nang babalik dito
 그새 세상이 너무 많이 변했어=Ang mundo ay nagbago nang malaki sa ngayon
+
+# --- 대화 2156: 메신저 자주 쓰는 말 2036 (영화 대사 — 교도소 면회) (2026-12-07) ---
+면회 시간은 십 분밖에 안 돼=Ang pagbisita sa bilangguan ay tumatagal lamang ng sampung minuto
+유리창 너머로 손을 맞댔어=Idiniin namin ang aming mga kamay sa salamin mula sa magkabilang gilid
+수화기로 얘기해=Makipag-usap sa pamamagitan ng receiver ng telepono
+영치금 넣어 놨으니까 필요한 거 사=Naglagay ako ng pera sa iyong account dito, kaya bumili ng kung ano ang kailangan mo
+면회 끝나고 돌아설 때가 제일 힘들어=Ang paglalakad palayo kapag natapos ang pagbisita ay ang pinakamahirap na bahagi
