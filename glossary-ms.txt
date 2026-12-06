@@ -38265,13 +38265,6 @@ PC방 가자=Jom main game kat internet cafe
 인턴 월급으로는 월세 내기도 빠듯해=Dengan gaji intern, nak bayar sewa pun susah
 이 보고서 내일 아침까지 정리해 줄 수 있어=Bolehkah anda mengatur laporan ini selewat-lewatnya pagi esok?
 
-# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
-내가 술래 할게, 열까지 센다=Saya akan menjadi orang yang mencari semua orang, saya akan mengira hingga sepuluh
-꼭꼭 숨어라 머리카락 보일라=Sembunyi baik-baik, atau saya akan nampak rambut awak terkeluar
-못 찾겠다, 이제 나와도 돼=Saya menyerah, awak boleh keluar sekarang
-옷장 안에 숨어 있다가 잠들었어=Saya menyorok di dalam almari dan tertidur
-커튼 밑으로 발이 다 보여=Saya dapat melihat kaki anda di bawah tirai
-
 # --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
 오늘은 각자 계산하자=Hari ini, setiap orang membayar untuk bahagian mereka sendiri
 내가 일단 카드로 낼 테니까 나중에 보내 줘=Saya akan membayar dengan kad saya dahulu, jadi hantarkan bahagian anda kepada saya kemudian
@@ -38285,3 +38278,10 @@ PC방 가자=Jom main game kat internet cafe
 감독관이 계속 이쪽을 보고 있어=Penyelia peperiksaan terus melihat ke sini
 걸리면 그 과목은 영점 처리래=Mereka berkata jika anda ditangkap, anda mendapat markah sifar dalam kelas itu
 커닝해서 받은 점수는 의미 없어=Skor yang anda dapat dengan menipu tidak bermakna apa-apa
+
+# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
+내가 술래 할게, 열까지 센다=Saya akan menjadi orang yang mencari semua orang, saya akan mengira hingga sepuluh
+꼭꼭 숨어라 머리카락 보일라=Sembunyi baik-baik, atau saya akan nampak rambut awak terkeluar
+못 찾겠다, 이제 나와도 돼=Saya menyerah, awak boleh keluar sekarang
+옷장 안에 숨어 있다가 잠들었어=Saya menyorok di dalam almari dan tertidur
+커튼 밑으로 발이 다 보여=Saya dapat melihat kaki anda di bawah tirai

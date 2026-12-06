@@ -52061,13 +52061,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 인턴 월급으로는 월세 내기도 빠듯해=Mit einem Praktikantengehalt ist es schwierig, überhaupt die Miete zu bezahlen
 이 보고서 내일 아침까지 정리해 줄 수 있어=Können Sie diesen Bericht bis morgen früh organisieren?
 
-# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
-내가 술래 할게, 열까지 센다=Ich werde derjenige sein, der nach allen sucht, ich werde bis zehn zählen
-꼭꼭 숨어라 머리카락 보일라=Versteck dich gut, sonst sehe ich, wie dir die Haare abstehen
-못 찾겠다, 이제 나와도 돼=Ich gebe auf, du kannst jetzt rauskommen
-옷장 안에 숨어 있다가 잠들었어=Ich versteckte mich im Schrank und schlief ein
-커튼 밑으로 발이 다 보여=Ich kann deine Füße unter dem Vorhang sehen
-
 # --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
 오늘은 각자 계산하자=Heute zahlt jeder seinen eigenen Anteil
 내가 일단 카드로 낼 테니까 나중에 보내 줘=Ich werde zuerst mit meiner Karte bezahlen, also schick mir deinen Anteil später
@@ -52079,3 +52072,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 시험 중에 옆 사람 답안지 보면 안 돼=Während des Tests dürfen Sie nicht auf den Antwortbogen Ihres Sitznachbarn schauen
 손바닥에 공식을 적어 왔어=Ich habe die Formeln auf meine Handfläche geschrieben
 커닝해서 받은 점수는 의미 없어=Eine durch Schummeln erzielte Punktzahl bedeutet nichts
+
+# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
+내가 술래 할게, 열까지 센다=Ich werde derjenige sein, der nach allen sucht, ich werde bis zehn zählen
+못 찾겠다, 이제 나와도 돼=Ich gebe auf, du kannst jetzt rauskommen
+옷장 안에 숨어 있다가 잠들었어=Ich versteckte mich im Schrank und schlief ein
+커튼 밑으로 발이 다 보여=Ich kann deine Füße unter dem Vorhang sehen

@@ -48172,13 +48172,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 인턴 월급으로는 월세 내기도 빠듯해=Con lo stipendio da stagista è difficile anche pagare l’affitto
 이 보고서 내일 아침까지 정리해 줄 수 있어=Puoi organizzare questo rapporto entro domani mattina?
 
-# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
-내가 술래 할게, 열까지 센다=Sarò io a cercare tutti, conterò fino a dieci
-꼭꼭 숨어라 머리카락 보일라=Nasconditi bene, altrimenti ti vedrò spuntare i capelli
-못 찾겠다, 이제 나와도 돼=Mi arrendo, puoi uscire adesso
-옷장 안에 숨어 있다가 잠들었어=Mi sono nascosto nell'armadio e mi sono addormentato
-커튼 밑으로 발이 다 보여=Vedo i tuoi piedi sotto la tenda
-
 # --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
 오늘은 각자 계산하자=Oggi ognuno paga la propria parte
 내가 일단 카드로 낼 테니까 나중에 보내 줘=Pagherò prima con la mia carta, quindi inviami la tua quota più tardi
@@ -48192,3 +48185,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 감독관이 계속 이쪽을 보고 있어=Il supervisore dell'esame continua a guardare qui
 걸리면 그 과목은 영점 처리래=Dicono che se vieni scoperto, prendi zero in quella classe
 커닝해서 받은 점수는 의미 없어=Un punteggio ottenuto barando non significa nulla
+
+# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
+내가 술래 할게, 열까지 센다=Sarò io a cercare tutti, conterò fino a dieci
+꼭꼭 숨어라 머리카락 보일라=Nasconditi bene, altrimenti ti vedrò spuntare i capelli
+못 찾겠다, 이제 나와도 돼=Mi arrendo, puoi uscire adesso
+옷장 안에 숨어 있다가 잠들었어=Mi sono nascosto nell'armadio e mi sono addormentato
+커튼 밑으로 발이 다 보여=Vedo i tuoi piedi sotto la tenda

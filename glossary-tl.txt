@@ -33994,13 +33994,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 인턴 월급으로는 월세 내기도 빠듯해=Sa suweldo ng intern, mahirap kahit magbayad ng renta
 이 보고서 내일 아침까지 정리해 줄 수 있어=Maaari mo bang ayusin ang ulat na ito bukas ng umaga?
 
-# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
-내가 술래 할게, 열까지 센다=Ako ang maghahanap ng lahat, magbibilang ako hanggang sampu
-꼭꼭 숨어라 머리카락 보일라=Magtago ka ng mabuti, o makikita ko ang iyong buhok na nakalabas
-못 찾겠다, 이제 나와도 돼=I give up, pwede ka nang lumabas
-옷장 안에 숨어 있다가 잠들었어=Nagtago ako sa loob ng aparador at nakatulog
-커튼 밑으로 발이 다 보여=Nakikita ko ang iyong mga paa sa ilalim ng kurtina
-
 # --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
 오늘은 각자 계산하자=Ngayon, lahat ay nagbabayad para sa kanilang sariling bahagi
 내가 일단 카드로 낼 테니까 나중에 보내 줘=Magbabayad muna ako gamit ang card ko, so send me your share later
@@ -34014,3 +34007,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 감독관이 계속 이쪽을 보고 있어=Ang supervisor ng pagsusulit ay patuloy na tumitingin dito
 걸리면 그 과목은 영점 처리래=Sabi nila kapag nahuli ka, makakakuha ka ng score na zero sa klase na iyon
 커닝해서 받은 점수는 의미 없어=Walang ibig sabihin ang score na nakuha mo sa pagdaraya
+
+# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
+내가 술래 할게, 열까지 센다=Ako ang maghahanap ng lahat, magbibilang ako hanggang sampu
+꼭꼭 숨어라 머리카락 보일라=Magtago ka ng mabuti, o makikita ko ang iyong buhok na nakalabas
+못 찾겠다, 이제 나와도 돼=I give up, pwede ka nang lumabas
+옷장 안에 숨어 있다가 잠들었어=Nagtago ako sa loob ng aparador at nakatulog
+커튼 밑으로 발이 다 보여=Nakikita ko ang iyong mga paa sa ilalim ng kurtina

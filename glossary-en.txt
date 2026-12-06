@@ -81343,13 +81343,6 @@ PC방 가자=Let's go play games at the internet cafe
 인턴 월급으로는 월세 내기도 빠듯해=With an intern salary, it is hard to even pay the rent
 이 보고서 내일 아침까지 정리해 줄 수 있어=Can you organize this report by tomorrow morning?
 
-# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
-내가 술래 할게, 열까지 센다=I will be the one who looks for everyone, I will count to ten
-꼭꼭 숨어라 머리카락 보일라=Hide well, or I will see your hair sticking out
-못 찾겠다, 이제 나와도 돼=I give up, you can come out now
-옷장 안에 숨어 있다가 잠들었어=I hid inside the closet and fell asleep
-커튼 밑으로 발이 다 보여=I can see your feet under the curtain
-
 # --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
 오늘은 각자 계산하자=Today, everyone pays for their own share
 내가 일단 카드로 낼 테니까 나중에 보내 줘=I will pay with my card first, so send me your share later
@@ -81363,3 +81356,10 @@ PC방 가자=Let's go play games at the internet cafe
 감독관이 계속 이쪽을 보고 있어=The exam supervisor keeps looking over here
 걸리면 그 과목은 영점 처리래=They say if you get caught, you get a score of zero in that class
 커닝해서 받은 점수는 의미 없어=A score you got by cheating means nothing
+
+# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
+내가 술래 할게, 열까지 센다=I will be the one who looks for everyone, I will count to ten
+꼭꼭 숨어라 머리카락 보일라=Hide well, or I will see your hair sticking out
+못 찾겠다, 이제 나와도 돼=I give up, you can come out now
+옷장 안에 숨어 있다가 잠들었어=I hid inside the closet and fell asleep
+커튼 밑으로 발이 다 보여=I can see your feet under the curtain

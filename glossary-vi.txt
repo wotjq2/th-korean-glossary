@@ -68436,13 +68436,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 인턴 월급으로는 월세 내기도 빠듯해=Với mức lương thực tập sinh, thậm chí trả tiền thuê nhà cũng khó khăn
 이 보고서 내일 아침까지 정리해 줄 수 있어=Bạn có thể sắp xếp báo cáo này trước sáng mai được không?
 
-# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
-내가 술래 할게, 열까지 센다=Tôi sẽ là người đi tìm mọi người, tôi sẽ đếm đến mười
-꼭꼭 숨어라 머리카락 보일라=Hãy trốn thật kỹ nếu không tôi sẽ thấy tóc bạn lòi ra ngoài
-못 찾겠다, 이제 나와도 돼=Tôi bỏ cuộc, bây giờ bạn có thể ra ngoài
-옷장 안에 숨어 있다가 잠들었어=Tôi trốn trong tủ và ngủ quên
-커튼 밑으로 발이 다 보여=Tôi có thể nhìn thấy bàn chân của bạn dưới tấm màn
-
 # --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
 내가 일단 카드로 낼 테니까 나중에 보내 줘=Tôi sẽ thanh toán bằng thẻ trước, vì vậy hãy gửi cho tôi phần chia sẻ của bạn sau
 한 사람당 만 이천 원씩이야=Đó là mười hai nghìn won mỗi người
@@ -68453,3 +68446,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 손바닥에 공식을 적어 왔어=Tôi viết công thức vào lòng bàn tay
 걸리면 그 과목은 영점 처리래=Người ta nói nếu bạn bị bắt, bạn sẽ bị điểm 0 trong lớp đó
 커닝해서 받은 점수는 의미 없어=Điểm bạn đạt được nhờ gian lận chẳng có ý nghĩa gì cả
+
+# --- 대화 2206: 메신저 자주 쓰는 말 2086 (영화 대사 — 숨바꼭질) (2026-12-07) ---
+내가 술래 할게, 열까지 센다=Tôi sẽ là người đi tìm mọi người, tôi sẽ đếm đến mười
+꼭꼭 숨어라 머리카락 보일라=Hãy trốn thật kỹ nếu không tôi sẽ thấy tóc bạn lòi ra ngoài
+못 찾겠다, 이제 나와도 돼=Tôi bỏ cuộc, bây giờ bạn có thể ra ngoài
+옷장 안에 숨어 있다가 잠들었어=Tôi trốn trong tủ và ngủ quên
+커튼 밑으로 발이 다 보여=Tôi có thể nhìn thấy bàn chân của bạn dưới tấm màn
