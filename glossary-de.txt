@@ -47174,3 +47174,7 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 고백할 거야=Ich werde meine Gefühle gestehen
 솔로라서 슬퍼=Ich bin traurig, weil ich Single bin
 꽃다발 받았어=Ich habe einen Blumenstrauß erhalten
+
+# --- 대화 1467: 메신저 자주 쓰는 말 1347 (맥주·소주) (2026-12-06) ---
+시원한 맥주 한잔하자=Lass uns ein kühles Bier trinken
+소주 한 병 더 주세요=Bitte noch eine Flasche Soju

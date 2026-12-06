@@ -33421,3 +33421,7 @@ PC방 가자=Jom main game kat internet cafe
 고백할 거야=Saya akan mengaku perasaan saya
 솔로라서 슬퍼=Saya sedih kerana saya bujang
 꽃다발 받았어=Saya menerima sejambak bunga
+
+# --- 대화 1467: 메신저 자주 쓰는 말 1347 (맥주·소주) (2026-12-06) ---
+시원한 맥주 한잔하자=Jom minum bir sejuk
+소주 한 병 더 주세요=Tolong lagi satu botol soju

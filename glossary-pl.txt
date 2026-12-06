@@ -45914,3 +45914,7 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 고백할 거야=Mam zamiar wyznać swoje uczucia
 솔로라서 슬퍼=Jest mi smutno, bo jestem singlem
 꽃다발 받았어=Otrzymałem bukiet kwiatów
+
+# --- 대화 1467: 메신저 자주 쓰는 말 1347 (맥주·소주) (2026-12-06) ---
+시원한 맥주 한잔하자=Napijmy się zimnego piwa
+소주 한 병 더 주세요=Proszę jeszcze jedną butelkę soju

@@ -76358,3 +76358,7 @@ PC방 가자=Let's go play games at the internet cafe
 고백할 거야=I am going to confess my feelings
 솔로라서 슬퍼=I am sad because I am single
 꽃다발 받았어=I received a bouquet of flowers
+
+# --- 대화 1467: 메신저 자주 쓰는 말 1347 (맥주·소주) (2026-12-06) ---
+시원한 맥주 한잔하자=Let's have a cold beer
+소주 한 병 더 주세요=One more bottle of soju, please

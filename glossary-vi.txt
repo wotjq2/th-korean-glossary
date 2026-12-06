@@ -63570,3 +63570,7 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 고백할 거야=Tôi sẽ thú nhận tình cảm của mình
 솔로라서 슬퍼=Tôi buồn vì tôi độc thân
 꽃다발 받았어=Tôi nhận được một bó hoa
+
+# --- 대화 1467: 메신저 자주 쓰는 말 1347 (맥주·소주) (2026-12-06) ---
+시원한 맥주 한잔하자=Hãy uống bia lạnh
+소주 한 병 더 주세요=Làm ơn cho thêm một chai soju nữa

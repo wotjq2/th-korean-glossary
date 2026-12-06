@@ -45180,3 +45180,7 @@ PC방 가자=Vamos jogar no cibercafé
 고백할 거야=Vou confessar meus sentimentos
 솔로라서 슬퍼=Estou triste porque sou solteiro
 꽃다발 받았어=Recebi um buquê de flores
+
+# --- 대화 1467: 메신저 자주 쓰는 말 1347 (맥주·소주) (2026-12-06) ---
+시원한 맥주 한잔하자=Vamos tomar uma cerveja gelada
+소주 한 병 더 주세요=Mais uma garrafa de soju, por favor
