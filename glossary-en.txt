@@ -79785,3 +79785,9 @@ PC방 가자=Let's go play games at the internet cafe
 어떤 서류를 준비해야 해요=What documents do I need to prepare?
 환급금이 생각보다 많이 나왔어=The tax refund was bigger than I expected
 세금 계산이 너무 복잡해=Calculating taxes is so complicated
+
+# --- 대화 1979: 메신저 자주 쓰는 말 1859 (영화 대사 — 열쇠 수리) (2026-12-07) ---
+문이 잠겨서 못 들어가요=The door is locked and I cannot get in
+도어락 비밀번호를 까먹었어=I forgot the door lock password
+출장비는 따로 있어요=Is there a separate fee for the home visit?
+집주인인 거 확인할 수 있는 거 있어요=Do you have anything that proves you live here?

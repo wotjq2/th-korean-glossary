@@ -66909,3 +66909,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 어떤 서류를 준비해야 해요=Tôi cần chuẩn bị những giấy tờ gì?
 환급금이 생각보다 많이 나왔어=Số tiền hoàn thuế lớn hơn tôi mong đợi
 세금 계산이 너무 복잡해=Tính thuế phức tạp quá
+
+# --- 대화 1979: 메신저 자주 쓰는 말 1859 (영화 대사 — 열쇠 수리) (2026-12-07) ---
+문이 잠겨서 못 들어가요=Cửa bị khóa và tôi không thể vào được
+도어락 비밀번호를 까먹었어=Tôi quên mật khẩu khóa cửa
+집주인인 거 확인할 수 있는 거 있어요=Bạn có bất cứ điều gì chứng minh bạn sống ở đây không?

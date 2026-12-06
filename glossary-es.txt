@@ -73904,3 +73904,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 어떤 서류를 준비해야 해요=¿Qué documentos necesito preparar?
 환급금이 생각보다 많이 나왔어=El reembolso de impuestos fue mayor de lo que esperaba.
 세금 계산이 너무 복잡해=Calcular impuestos es muy complicado
+
+# --- 대화 1979: 메신저 자주 쓰는 말 1859 (영화 대사 — 열쇠 수리) (2026-12-07) ---
+문이 잠겨서 못 들어가요=La puerta está cerrada y no puedo entrar.
+도어락 비밀번호를 까먹었어=Olvidé la contraseña de la cerradura de la puerta
+출장비는 따로 있어요=¿Hay una tarifa aparte por la visita domiciliaria?
+집주인인 거 확인할 수 있는 거 있어요=¿Tiene algo que demuestre que vive aquí?

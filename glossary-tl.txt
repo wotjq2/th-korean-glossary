@@ -32483,3 +32483,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 어떤 서류를 준비해야 해요=Anong mga dokumento ang kailangan kong ihanda?
 환급금이 생각보다 많이 나왔어=Ang refund ng buwis ay mas malaki kaysa sa inaasahan ko
 세금 계산이 너무 복잡해=Napakakomplikado ng pagkalkula ng mga buwis
+
+# --- 대화 1979: 메신저 자주 쓰는 말 1859 (영화 대사 — 열쇠 수리) (2026-12-07) ---
+문이 잠겨서 못 들어가요=Naka-lock ang pinto at hindi ako makapasok
+도어락 비밀번호를 까먹었어=Nakalimutan ko ang password ng lock ng pinto
+출장비는 따로 있어요=Mayroon bang hiwalay na bayad para sa pagbisita sa bahay?
+집주인인 거 확인할 수 있는 거 있어요=Mayroon ka bang anumang bagay na nagpapatunay na nakatira ka dito?
