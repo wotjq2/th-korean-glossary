@@ -65415,3 +65415,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 다들 건물 밖으로 대피해=Mọi người hãy ra khỏi tòa nhà ngay!
 손이 떨려서 못 하겠어=Tay run quá, không làm được
 멈췄다… 살았다=Nó dừng lại... chúng tôi đã sống sót
+
+# --- 대화 1751: 메신저 자주 쓰는 말 1631 (영화 대사 — 마술쇼) (2026-12-06) ---
+아무 카드나 한 장 고르세요=Chọn bất kỳ thẻ nào bạn thích
+저한테 보여 주지 말고 잘 기억해 두세요=Hãy nhớ kỹ và đừng cho tôi xem
+짠! 이 카드 맞죠=Ta-da! Đây là thẻ của bạn phải không?
+도대체 어떻게 한 거야=Làm thế quái nào mà bạn làm được điều đó?
+마술사는 비밀을 말하지 않아=Một pháp sư không bao giờ tiết lộ bí mật

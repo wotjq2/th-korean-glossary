@@ -49034,3 +49034,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 다들 건물 밖으로 대피해=Verlassen Sie jetzt alle das Gebäude!
 손이 떨려서 못 하겠어=Meine Hände zittern zu sehr, ich kann es nicht tun
 멈췄다… 살았다=Es hat aufgehört... wir haben überlebt
+
+# --- 대화 1751: 메신저 자주 쓰는 말 1631 (영화 대사 — 마술쇼) (2026-12-06) ---
+아무 카드나 한 장 고르세요=Wählen Sie eine beliebige Karte aus
+저한테 보여 주지 말고 잘 기억해 두세요=Merken Sie es sich gut und zeigen Sie es mir nicht
+짠! 이 카드 맞죠=Ta-da! Das ist deine Karte, oder?
+도대체 어떻게 한 거야=Wie um alles in der Welt hast du das gemacht?
+마술사는 비밀을 말하지 않아=Ein Zauberer verrät niemals das Geheimnis

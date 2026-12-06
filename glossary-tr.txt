@@ -41684,3 +41684,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 다들 건물 밖으로 대피해=Herkes binadan çıksın artık!
 손이 떨려서 못 하겠어=Ellerim çok titriyor, yapamıyorum
 멈췄다… 살았다=Durdu... hayatta kaldık
+
+# --- 대화 1751: 메신저 자주 쓰는 말 1631 (영화 대사 — 마술쇼) (2026-12-06) ---
+아무 카드나 한 장 고르세요=Beğendiğiniz herhangi bir kartı seçin
+저한테 보여 주지 말고 잘 기억해 두세요=Bunu iyi hatırla ve bana gösterme.
+짠! 이 카드 맞죠=Ta-da! Bu senin kartın, değil mi?
+도대체 어떻게 한 거야=Bunu nasıl yaptın?
+마술사는 비밀을 말하지 않아=Bir sihirbaz asla sırrı açıklamaz

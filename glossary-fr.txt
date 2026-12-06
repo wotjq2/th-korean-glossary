@@ -72375,3 +72375,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 다들 건물 밖으로 대피해=Tout le monde, sortez du bâtiment maintenant !
 손이 떨려서 못 하겠어=Mes mains tremblent trop, je n'y arrive pas
 멈췄다… 살았다=Ça s'est arrêté... nous avons survécu
+
+# --- 대화 1751: 메신저 자주 쓰는 말 1631 (영화 대사 — 마술쇼) (2026-12-06) ---
+아무 카드나 한 장 고르세요=Choisissez n'importe quelle carte que vous aimez
+저한테 보여 주지 말고 잘 기억해 두세요=Souviens-toi bien de ça et ne me le montre pas
+짠! 이 카드 맞죠=Ta-da ! C'est ta carte, non ?
+도대체 어떻게 한 거야=Comment diable as-tu fait ça ?
+마술사는 비밀을 말하지 않아=Un magicien ne révèle jamais le secret
