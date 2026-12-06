@@ -49545,3 +49545,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 작은 인간들아, 어디 숨었느냐=Kleine Menschen, wo versteckst du dich?
 거인이 잠든 사이에 빠져나가자=Wir sollten rausschlüpfen, während der Riese schläft
 거인도 마음은 따뜻했어=Sogar der Riese hatte ein warmes Herz
+
+# --- 대화 1828: 메신저 자주 쓰는 말 1708 (영화 대사 — 타임루프) (2026-12-06) ---
+또 같은 날이야=Es ist wieder derselbe Tag
+이게 몇 번째 반복인지 모르겠어=Ich weiß nicht, wie oft sich dieser Tag wiederholt hat
+이번엔 다르게 해 볼 거야=Dieses Mal werde ich es anders machen
+네가 무슨 말 할지 다 알아=Ich weiß alles, was du sagen wirst
