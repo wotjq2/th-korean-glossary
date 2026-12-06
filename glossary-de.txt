@@ -47219,3 +47219,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 뱃멀미가 심해=Ich werde richtig seekrank
 휴게소에서 좀 쉬었다 가자=Machen wir eine Pause an der Raststätte
 먼 곳을 봐=Schauen Sie sich etwas in der Ferne an
+
+# --- 대화 1474: 메신저 자주 쓰는 말 1354 (선크림) (2026-12-06) ---
+등에 좀 발라 줘=Reibe etwas Sonnencreme auf meinen Rücken
+피부가 다 탔어=Ich habe einen schweren Sonnenbrand bekommen
+따가워서 못 만지겠어=Es brennt zu stark zum Anfassen
+알로에 발라=Tragen Sie Aloe darauf auf
+모자 쓰고 나가=Tragen Sie einen Hut, wenn Sie ausgehen
+선글라스 챙겼어=Hast du deine Sonnenbrille mitgebracht?

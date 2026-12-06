@@ -45959,3 +45959,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 뱃멀미가 심해=Dostaję naprawdę choroby morskiej
 휴게소에서 좀 쉬었다 가자=Zróbmy sobie przerwę na przystanku
 먼 곳을 봐=Spójrz na coś odległego
+
+# --- 대화 1474: 메신저 자주 쓰는 말 1354 (선크림) (2026-12-06) ---
+등에 좀 발라 줘=Nasmaruj moje plecy kremem z filtrem przeciwsłonecznym
+피부가 다 탔어=Dostałem poważnego poparzenia słonecznego
+따가워서 못 만지겠어=Za bardzo piecze, żeby go dotknąć
+알로에 발라=Połóż na nim aloes
+모자 쓰고 나가=Noś kapelusz, kiedy wychodzisz
+선글라스 챙겼어=Przyniosłeś okulary przeciwsłoneczne?
