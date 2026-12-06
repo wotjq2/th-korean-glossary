@@ -45744,3 +45744,10 @@ PC방 가자=Vamos jogar no cibercafé
 잠을 못 잔 탓인지 머리가 아파=Talvez porque não dormi bem, estou com dor de cabeça
 나이 탓인지 금방 피곤해=Talvez seja a minha idade, mas me canso rapidamente
 날씨 탓만 하지 마=Pare de culpar tudo pelo clima
+
+# --- 대화 1550: 메신저 자주 쓰는 말 1430 (~에 달렸어) (2026-12-06) ---
+이제 너한테 달렸어=Agora depende de você
+갈지 말지는 날씨에 달렸어=Se vamos depende do tempo
+성공은 노력하기에 달렸어=O sucesso depende de quanto você tenta
+결과는 네 선택에 달렸어=O resultado depende da sua escolha
+그건 가격에 달렸어=Isso depende do preço

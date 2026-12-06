@@ -29700,3 +29700,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 잠을 못 잔 탓인지 머리가 아파=Siguro dahil hindi ako nakatulog ng maayos, sumakit ang ulo ko
 나이 탓인지 금방 피곤해=Siguro kasing edad ko ito, pero mabilis akong mapagod
 날씨 탓만 하지 마=Huwag sisihin ang lahat sa lagay ng panahon
+
+# --- 대화 1550: 메신저 자주 쓰는 말 1430 (~에 달렸어) (2026-12-06) ---
+이제 너한테 달렸어=Ngayon ay nasa iyo na
+갈지 말지는 날씨에 달렸어=Kung pupunta tayo ay depende sa panahon
+성공은 노력하기에 달렸어=Ang tagumpay ay nakasalalay sa kung gaano ka nagsisikap
+결과는 네 선택에 달렸어=Ang resulta ay depende sa iyong pinili
+그건 가격에 달렸어=Depende yan sa presyo
