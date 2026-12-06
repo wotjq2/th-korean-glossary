@@ -34961,3 +34961,8 @@ PC방 가자=Jom main game kat internet cafe
 아이디어는 좋은데 시장성이 없어요=Idea ini bagus, tetapi tiada pasaran untuknya
 지분 20퍼센트에 10억 드리겠습니다=Saya akan memberi anda satu bilion won untuk dua puluh peratus syarikat
 투자가 확정됐어=Pelaburan itu disahkan!
+
+# --- 대화 1699: 메신저 자주 쓰는 말 1579 (영화 대사 — 택시) (2026-12-06) ---
+어디로 모실까요=Mana boleh saya bawa awak?
+앞차 좀 따라가 주세요=Sila ikut kereta itu
+제일 빠른 길로 가 주세요=Sila ambil laluan terpantas

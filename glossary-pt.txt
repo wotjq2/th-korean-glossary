@@ -46736,3 +46736,8 @@ PC방 가자=Vamos jogar no cibercafé
 아이디어는 좋은데 시장성이 없어요=A ideia é boa, mas não há mercado para ela
 지분 20퍼센트에 10억 드리겠습니다=Vou te dar um bilhão de won por vinte por cento da empresa
 투자가 확정됐어=O investimento está confirmado!
+
+# --- 대화 1699: 메신저 자주 쓰는 말 1579 (영화 대사 — 택시) (2026-12-06) ---
+어디로 모실까요=Para onde posso levar você?
+앞차 좀 따라가 주세요=Por favor siga aquele carro
+제일 빠른 길로 가 주세요=Por favor, siga o caminho mais rápido

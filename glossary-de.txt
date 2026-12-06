@@ -48722,3 +48722,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 아이디어는 좋은데 시장성이 없어요=Die Idee ist gut, aber es gibt keinen Markt dafür
 지분 20퍼센트에 10억 드리겠습니다=Ich gebe Ihnen eine Milliarde Won für zwanzig Prozent des Unternehmens
 투자가 확정됐어=Die Investition ist bestätigt!
+
+# --- 대화 1699: 메신저 자주 쓰는 말 1579 (영화 대사 — 택시) (2026-12-06) ---
+어디로 모실까요=Wohin kann ich dich bringen?
+앞차 좀 따라가 주세요=Bitte folgen Sie diesem Auto
+제일 빠른 길로 가 주세요=Bitte nehmen Sie den schnellsten Weg

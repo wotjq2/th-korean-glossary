@@ -62210,3 +62210,8 @@ PC방 가자=Ayo main game di warnet
 아이디어는 좋은데 시장성이 없어요=Idenya bagus, tapi tidak ada pasar untuk itu
 지분 20퍼센트에 10억 드리겠습니다=Saya akan memberi Anda satu miliar won untuk dua puluh persen saham perusahaan
 투자가 확정됐어=Investasinya dikonfirmasi!
+
+# --- 대화 1699: 메신저 자주 쓰는 말 1579 (영화 대사 — 택시) (2026-12-06) ---
+어디로 모실까요=Kemana aku bisa membawamu?
+앞차 좀 따라가 주세요=Silakan ikuti mobil itu
+제일 빠른 길로 가 주세요=Silakan ambil rute tercepat
