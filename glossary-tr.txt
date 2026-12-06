@@ -43393,3 +43393,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 한번 하면 지우기 힘들어=Bir kez dövme yaptırdıktan sonra silmek zordur
 이틀 동안 물 닿지 않게 하세요=İki gün boyunca sudan uzak tutun
 엄마한테는 비밀이야=Bu annemden bir sır
+
+# --- 대화 2011: 메신저 자주 쓰는 말 1891 (영화 대사 — 글램핑) (2026-12-07) ---
+텐트 안에 침대랑 에어컨까지 있어=Çadırın içinde yatak ve klima bile var
+고기는 숯불에 구워야 맛있지=Kömürde kızartılan etin tadı en güzeli
+불멍 하자=Oturup kamp ateşine bakmalıyız
+여기 별이 쏟아질 것 같아=Yıldızlar buraya yağacakmış gibi geliyor
+밤에 생각보다 추우니까 담요 챙겨=Geceleri düşündüğünüzden daha soğuk oluyor, bu yüzden bir battaniye getirin

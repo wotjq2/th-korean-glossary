@@ -49471,3 +49471,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 한번 하면 지우기 힘들어=Gdy już zrobisz tatuaż, trudno go usunąć
 이틀 동안 물 닿지 않게 하세요=Trzymaj go z dala od wody przez dwa dni
 엄마한테는 비밀이야=To tajemnica przed mamą
+
+# --- 대화 2011: 메신저 자주 쓰는 말 1891 (영화 대사 — 글램핑) (2026-12-07) ---
+텐트 안에 침대랑 에어컨까지 있어=W namiocie jest nawet łóżko i klimatyzacja
+고기는 숯불에 구워야 맛있지=Mięso najlepiej smakuje grillowane na węglu drzewnym
+불멍 하자=Powinniśmy usiąść i popatrzeć na ognisko
+여기 별이 쏟아질 것 같아=Mam wrażenie, że gwiazdy będą tu spadać
+밤에 생각보다 추우니까 담요 챙겨=W nocy robi się zimniej niż myślisz, więc weź ze sobą koc
