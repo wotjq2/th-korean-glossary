@@ -46220,3 +46220,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 애들이 먹기 쉽게끔 잘라 줘=Pokrój go tak, aby dzieci mogły go łatwo zjeść
 잊지 않게끔 메모해 둬=Zapisz to, żeby nie zapomnieć
 다치지 않게끔 조심해=Bądź ostrożny, aby nie zrobić sobie krzywdy
+
+# --- 대화 1510: 메신저 자주 쓰는 말 1390 (~자니) (2026-12-06) ---
+먹자니 배부르고 버리자니 아깝다=Jestem zbyt pełny, żeby to zjeść, ale szkoda byłoby to wyrzucić
+말하자니 좀 그래=Trochę niezręcznie to powiedzieć
+사자니 비싸고 안 사자니 아쉬워=Jest drogi, ale żałuję, że go nie kupiłem
+참자니 화나고 따지자니 귀찮아=Trzymanie tego w sobie doprowadza mnie do szału, ale kłótnie są kłopotliwe
+기다리자니 너무 오래 걸려=Oczekiwanie trwałoby zbyt długo

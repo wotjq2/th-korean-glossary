@@ -70864,3 +70864,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 애들이 먹기 쉽게끔 잘라 줘=Córtalo para que los niños puedan comerlo fácilmente.
 잊지 않게끔 메모해 둬=Escríbelo para que no lo olvides.
 다치지 않게끔 조심해=Ten cuidado para no lastimarte
+
+# --- 대화 1510: 메신저 자주 쓰는 말 1390 (~자니) (2026-12-06) ---
+먹자니 배부르고 버리자니 아깝다=Estoy demasiado lleno para comerlo, pero es un desperdicio tirarlo.
+말하자니 좀 그래=Es un poco incómodo decirlo.
+혼자 가자니 심심해=Ir solo seria aburrido
+사자니 비싸고 안 사자니 아쉬워=Es caro de comprar, pero me arrepentiría de no comprarlo.
+기다리자니 너무 오래 걸려=Esperar tomaría demasiado tiempo

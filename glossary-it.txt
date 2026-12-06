@@ -43578,3 +43578,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 애들이 먹기 쉽게끔 잘라 줘=Tagliatelo in modo che i bambini possano mangiarlo facilmente
 잊지 않게끔 메모해 둬=Scrivilo per non dimenticarlo
 다치지 않게끔 조심해=Stai attento a non farti male
+
+# --- 대화 1510: 메신저 자주 쓰는 말 1390 (~자니) (2026-12-06) ---
+먹자니 배부르고 버리자니 아깝다=Sono troppo sazio per mangiarlo, ma è uno spreco buttarlo via
+말하자니 좀 그래=È un po’ imbarazzante dirlo
+혼자 가자니 심심해=Andare da solo sarebbe noioso
+사자니 비싸고 안 사자니 아쉬워=È costoso da acquistare, ma mi pentirei di non averlo acquistato
+참자니 화나고 따지자니 귀찮아=Trattenerlo mi fa impazzire, ma discutere è una seccatura
+기다리자니 너무 오래 걸려=L'attesa sarebbe troppo lunga

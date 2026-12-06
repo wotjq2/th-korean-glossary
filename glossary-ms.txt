@@ -33722,3 +33722,10 @@ PC방 가자=Jom main game kat internet cafe
 애들이 먹기 쉽게끔 잘라 줘=Potong supaya anak-anak mudah memakannya
 잊지 않게끔 메모해 둬=Tuliskan supaya anda tidak lupa
 다치지 않게끔 조심해=Berhati-hati supaya anda tidak cedera
+
+# --- 대화 1510: 메신저 자주 쓰는 말 1390 (~자니) (2026-12-06) ---
+먹자니 배부르고 버리자니 아깝다=Saya terlalu kenyang untuk memakannya, tetapi ia adalah satu pembaziran untuk membuangnya
+말하자니 좀 그래=Agak janggal untuk mengatakannya
+혼자 가자니 심심해=Pergi bersendirian pasti membosankan
+사자니 비싸고 안 사자니 아쉬워=Ia mahal untuk dibeli, tetapi saya akan menyesal tidak membelinya
+기다리자니 너무 오래 걸려=Menunggu akan mengambil masa terlalu lama
