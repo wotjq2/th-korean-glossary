@@ -40249,3 +40249,7 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 나가는 김에 우유 좀 사 와=Zaten dışarı çıkacaksın, yolda biraz süt al
 청소하는 김에 정리도 했어=Temizlik yaparken ben de ortalığı topladım
 시내 간 김에 친구도 만났어=Şehir merkezindeyken ben de bir arkadaşımla tanıştım
+
+# --- 대화 1529: 메신저 자주 쓰는 말 1409 (~나 보다) (2026-12-06) ---
+둘이 싸웠나 봐=İkisi kavga etmiş gibi görünüyor
+가게가 문을 닫았나 봐=Dükkan kapalı görünüyor

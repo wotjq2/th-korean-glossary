@@ -70936,3 +70936,7 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 나가는 김에 우유 좀 사 와=Puisque tu sors quand même, achète du lait en chemin
 청소하는 김에 정리도 했어=Pendant que je faisais le ménage, j'ai rangé aussi
 시내 간 김에 친구도 만났어=Pendant que j'étais en ville, j'ai aussi rencontré un ami
+
+# --- 대화 1529: 메신저 자주 쓰는 말 1409 (~나 보다) (2026-12-06) ---
+둘이 싸웠나 봐=On dirait qu'ils se sont disputés tous les deux
+가게가 문을 닫았나 봐=Le magasin semble être fermé

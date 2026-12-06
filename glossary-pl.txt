@@ -46331,3 +46331,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 나가는 김에 우유 좀 사 와=Ponieważ i tak wychodzisz, kup po drodze trochę mleka
 청소하는 김에 정리도 했어=Sprzątając, też sprzątałam
 시내 간 김에 친구도 만났어=Kiedy byłem w centrum, spotkałem też przyjaciela
+
+# --- 대화 1529: 메신저 자주 쓰는 말 1409 (~나 보다) (2026-12-06) ---
+가게가 문을 닫았나 봐=Wygląda na to, że sklep jest zamknięty

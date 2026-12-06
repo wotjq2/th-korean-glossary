@@ -45601,3 +45601,8 @@ PC방 가자=Vamos jogar no cibercafé
 나가는 김에 우유 좀 사 와=Já que você vai sair de qualquer maneira, compre um pouco de leite no caminho
 청소하는 김에 정리도 했어=Enquanto eu estava limpando, eu também arrumei
 시내 간 김에 친구도 만났어=Enquanto eu estava no centro, conheci um amigo também
+
+# --- 대화 1529: 메신저 자주 쓰는 말 1409 (~나 보다) (2026-12-06) ---
+둘이 싸웠나 봐=Parece que os dois brigaram
+배고팠나 봐=Você devia estar com fome
+가게가 문을 닫았나 봐=A loja parece estar fechada

@@ -61079,3 +61079,7 @@ PC방 가자=Ayo main game di warnet
 나가는 김에 우유 좀 사 와=Karena Anda tetap akan keluar, belilah susu di perjalanan
 청소하는 김에 정리도 했어=Saat saya sedang membersihkan, saya juga merapikannya
 시내 간 김에 친구도 만났어=Saat saya di pusat kota, saya juga bertemu dengan seorang teman
+
+# --- 대화 1529: 메신저 자주 쓰는 말 1409 (~나 보다) (2026-12-06) ---
+배고팠나 봐=Anda pasti lapar
+가게가 문을 닫았나 봐=Toko itu sepertinya tutup

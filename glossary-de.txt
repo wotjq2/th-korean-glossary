@@ -47595,3 +47595,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 나가는 김에 우유 좀 사 와=Da Sie sowieso ausgehen, kaufen Sie unterwegs etwas Milch
 청소하는 김에 정리도 했어=Während ich putzte, habe ich auch aufgeräumt
 시내 간 김에 친구도 만났어=Während ich in der Innenstadt war, traf ich auch einen Freund
+
+# --- 대화 1529: 메신저 자주 쓰는 말 1409 (~나 보다) (2026-12-06) ---
+가게가 문을 닫았나 봐=Der Laden scheint geschlossen zu sein
