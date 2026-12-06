@@ -75074,13 +75074,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 떨어진 게 네 탓이 아니야=Fracasar no es tu culpa
 이번엔 운이 없었을 뿐이야=Tuviste mala suerte esta vez
 
-# --- 대화 2153: 메신저 자주 쓰는 말 2033 (영화 대사 — 환갑잔치) (2026-12-07) ---
-아버지 환갑이라 가족이 다 모였어=Papá cumplió sesenta años, así que toda la familia se reunió.
-요즘 육십은 청춘이야=Hoy en día, la gente de sesenta años todavía es joven
-자식들이 차례로 큰절을 올렸어=Los niños se arrodillaron y se inclinaron profundamente uno por uno.
-케이크에 초를 육십 개나 꽂았어=Ponemos sesenta velas en el pastel.
-앞으로 건강하게 오래 사세요=Por favor mantente saludable y vive una larga vida.
-
 # --- 대화 2154: 메신저 자주 쓰는 말 2034 (영화 대사 — 문상) (2026-12-07) ---
 장례식장에 갈 때는 검은 옷 입어=Usa ropa negra cuando vayas a un funeral.
 영정 사진 앞에서 두 번 절해=Inclínate dos veces frente a la foto de la persona que murió.
@@ -75113,3 +75106,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 더울 때 뜨거운 거 먹어야 힘이 난대=Dicen que comer algo caliente cuando hace calor da energía
 닭 배 속에 찹쌀이랑 대추가 들어 있어=Hay arroz pegajoso y azufaifas dentro del pollo.
 인삼은 남기지 말고 다 먹어=No dejes el ginseng, cómelo todo.
+
+# --- 대화 2153: 메신저 자주 쓰는 말 2033 (영화 대사 — 환갑잔치) (2026-12-07) ---
+아버지 환갑이라 가족이 다 모였어=Papá cumplió sesenta años, así que toda la familia se reunió.
+요즘 육십은 청춘이야=Hoy en día, la gente de sesenta años todavía es joven
+자식들이 차례로 큰절을 올렸어=Los niños se arrodillaron y se inclinaron profundamente uno por uno.
+케이크에 초를 육십 개나 꽂았어=Ponemos sesenta velas en el pastel.
+앞으로 건강하게 오래 사세요=Por favor mantente saludable y vive una larga vida.

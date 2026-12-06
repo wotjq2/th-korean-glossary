@@ -44360,13 +44360,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 떨어진 게 네 탓이 아니야=Başarısız olmak senin hatan değil
 이번엔 운이 없었을 뿐이야=Bu sefer şanssızdın
 
-# --- 대화 2153: 메신저 자주 쓰는 말 2033 (영화 대사 — 환갑잔치) (2026-12-07) ---
-아버지 환갑이라 가족이 다 모였어=Babam altmış yaşına geldiğinde bütün aile bir araya geldi
-요즘 육십은 청춘이야=Bugünlerde altmışlı yaşlarındaki insanlar hala genç
-자식들이 차례로 큰절을 올렸어=Çocuklar birer birer diz çöküp eğildiler
-케이크에 초를 육십 개나 꽂았어=Pastanın üzerine altmış mum koyduk
-앞으로 건강하게 오래 사세요=Lütfen sağlıklı kalın ve uzun bir hayat yaşayın
-
 # --- 대화 2154: 메신저 자주 쓰는 말 2034 (영화 대사 — 문상) (2026-12-07) ---
 장례식장에 갈 때는 검은 옷 입어=Cenazeye giderken siyah elbise giyin
 영정 사진 앞에서 두 번 절해=Ölen kişinin fotoğrafı önünde iki kez eğilin
@@ -44399,3 +44392,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 더울 때 뜨거운 거 먹어야 힘이 난대=Sıcakken sıcak bir şeyler yemenin enerji verdiğini söylüyorlar
 닭 배 속에 찹쌀이랑 대추가 들어 있어=Tavuğun içinde yapışkan pirinç ve hünnap var
 인삼은 남기지 말고 다 먹어=Ginseng'i bırakmayın, hepsini yiyin
+
+# --- 대화 2153: 메신저 자주 쓰는 말 2033 (영화 대사 — 환갑잔치) (2026-12-07) ---
+아버지 환갑이라 가족이 다 모였어=Babam altmış yaşına geldiğinde bütün aile bir araya geldi
+요즘 육십은 청춘이야=Bugünlerde altmışlı yaşlarındaki insanlar hala genç
+자식들이 차례로 큰절을 올렸어=Çocuklar birer birer diz çöküp eğildiler
+케이크에 초를 육십 개나 꽂았어=Pastanın üzerine altmış mum koyduk
+앞으로 건강하게 오래 사세요=Lütfen sağlıklı kalın ve uzun bir hayat yaşayın
