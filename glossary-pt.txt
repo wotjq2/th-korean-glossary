@@ -48383,3 +48383,10 @@ PC방 가자=Vamos jogar no cibercafé
 출석 확인하겠습니다, 이름 부르면 대답하세요=Vou verificar quem está aqui, respondo quando seu nome for chamado
 오늘 일찍 끝난대=Dizem que termina cedo hoje
 사격은 몇 시에 해요=A que horas é o treino de tiro?
+
+# --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
+지금은 훈련 상황입니다=Isto é apenas um exercício
+사이렌이 울리면 가까운 대피소로 가세요=Quando a sirene tocar, vá para o abrigo mais próximo
+차는 길 오른쪽에 세워 주세요=Por favor, encoste seu carro no lado direito da estrada
+지하철역이 대피소래=Dizem que a estação de metrô é o abrigo
+진짜 전쟁 난 줄 알았어=Eu pensei que uma guerra real tivesse estourado

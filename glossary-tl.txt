@@ -32309,3 +32309,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 출석 확인하겠습니다, 이름 부르면 대답하세요=Titignan ko kung sino ang nandito, sagutin mo kapag tinawag ang pangalan mo
 오늘 일찍 끝난대=Maaga daw magtatapos ngayon
 사격은 몇 시에 해요=Anong oras ang shooting practice?
+
+# --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
+지금은 훈련 상황입니다=Ito ay isang drill lamang
+사이렌이 울리면 가까운 대피소로 가세요=Kapag tumunog ang sirena, pumunta sa pinakamalapit na silungan
+차는 길 오른쪽에 세워 주세요=Mangyaring hilahin ang iyong sasakyan sa kanang bahagi ng kalsada
+지하철역이 대피소래=Sinasabi nila na ang istasyon ng subway ay ang silungan
+진짜 전쟁 난 줄 알았어=Akala ko isang totoong digmaan ang sumiklab

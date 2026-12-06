@@ -66733,3 +66733,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 출석 확인하겠습니다, 이름 부르면 대답하세요=Tôi sẽ kiểm tra xem ai ở đây, trả lời khi tên bạn được gọi
 오늘 일찍 끝난대=Họ nói hôm nay nó kết thúc sớm
 사격은 몇 시에 해요=Buổi tập bắn súng diễn ra vào lúc mấy giờ?
+
+# --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
+지금은 훈련 상황입니다=Đây chỉ là một cuộc diễn tập
+사이렌이 울리면 가까운 대피소로 가세요=Khi có tiếng còi báo động hãy đến nơi trú ẩn gần nhất
+차는 길 오른쪽에 세워 주세요=Vui lòng cho xe của bạn vào lề đường bên phải
+지하철역이 대피소래=Người ta nói ga tàu điện ngầm là nơi trú ẩn
+진짜 전쟁 난 줄 알았어=Tôi tưởng một cuộc chiến thực sự đã nổ ra

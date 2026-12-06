@@ -36577,3 +36577,10 @@ PC방 가자=Jom main game kat internet cafe
 출석 확인하겠습니다, 이름 부르면 대답하세요=Saya akan semak siapa di sini, jawab apabila nama anda dipanggil
 오늘 일찍 끝난대=Mereka berkata ia berakhir awal hari ini
 사격은 몇 시에 해요=Pukul berapa latihan menembak?
+
+# --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
+지금은 훈련 상황입니다=Ini hanya latih tubi
+사이렌이 울리면 가까운 대피소로 가세요=Apabila siren berbunyi, pergi ke tempat perlindungan terdekat
+차는 길 오른쪽에 세워 주세요=Sila tarik kereta anda ke sebelah kanan jalan
+지하철역이 대피소래=Mereka mengatakan stesen kereta api bawah tanah adalah tempat perlindungan
+진짜 전쟁 난 줄 알았어=Saya fikir perang sebenar telah meletus

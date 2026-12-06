@@ -73730,3 +73730,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 출석 확인하겠습니다, 이름 부르면 대답하세요=Comprobaré quién está aquí, responderé cuando llamen tu nombre.
 오늘 일찍 끝난대=Dicen que hoy termina temprano
 사격은 몇 시에 해요=¿A qué hora es la práctica de tiro?
+
+# --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
+지금은 훈련 상황입니다=Esto es sólo un simulacro
+사이렌이 울리면 가까운 대피소로 가세요=Cuando suene la sirena, dirígete al refugio más cercano.
+차는 길 오른쪽에 세워 주세요=Por favor, detenga su automóvil hacia el lado derecho de la carretera.
+지하철역이 대피소래=Dicen que la estación del metro es el refugio
+진짜 전쟁 난 줄 알았어=Pensé que había estallado una verdadera guerra.

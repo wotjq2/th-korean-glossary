@@ -50354,3 +50354,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 출석 확인하겠습니다, 이름 부르면 대답하세요=Ich werde nachsehen, wer hier ist, und antworten, wenn Ihr Name aufgerufen wird
 오늘 일찍 끝난대=Sie sagen, es endet heute früh
 사격은 몇 시에 해요=Um wie viel Uhr findet das Schießtraining statt?
+
+# --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
+지금은 훈련 상황입니다=Das ist nur eine Übung
+사이렌이 울리면 가까운 대피소로 가세요=Wenn die Sirene ertönt, gehen Sie zum nächsten Tierheim
+차는 길 오른쪽에 세워 주세요=Bitte stellen Sie Ihr Auto auf die rechte Straßenseite
+지하철역이 대피소래=Sie sagen, die U-Bahn-Station sei der Zufluchtsort
+진짜 전쟁 난 줄 알았어=Ich dachte, ein echter Krieg sei ausgebrochen

@@ -79608,3 +79608,10 @@ PC방 가자=Let's go play games at the internet cafe
 출석 확인하겠습니다, 이름 부르면 대답하세요=I will check who is here, answer when your name is called
 오늘 일찍 끝난대=They say it ends early today
 사격은 몇 시에 해요=What time is the shooting practice?
+
+# --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
+지금은 훈련 상황입니다=This is only a drill
+사이렌이 울리면 가까운 대피소로 가세요=When the siren sounds, go to the nearest shelter
+차는 길 오른쪽에 세워 주세요=Please pull your car over to the right side of the road
+지하철역이 대피소래=They say the subway station is the shelter
+진짜 전쟁 난 줄 알았어=I thought a real war had broken out

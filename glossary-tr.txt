@@ -43009,3 +43009,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 출석 확인하겠습니다, 이름 부르면 대답하세요=Kimin burada olduğunu kontrol edeceğim, adınız çağrıldığında cevap vereceğim
 오늘 일찍 끝난대=Bugün erken biteceğini söylüyorlar
 사격은 몇 시에 해요=Atış antrenmanı saat kaçta?
+
+# --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
+지금은 훈련 상황입니다=Bu sadece bir tatbikat
+사이렌이 울리면 가까운 대피소로 가세요=Siren çaldığında en yakın sığınağa gidin
+차는 길 오른쪽에 세워 주세요=Lütfen arabanızı yolun sağ tarafına çekin
+지하철역이 대피소래=Metro istasyonunun sığınak olduğunu söylüyorlar
+진짜 전쟁 난 줄 알았어=Gerçek bir savaşın çıktığını sanıyordum
