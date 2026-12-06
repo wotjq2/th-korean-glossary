@@ -71030,3 +71030,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 그 사람 무례하기 짝이 없어=Cette personne est incroyablement grossière
 위험하기 짝이 없는 길이야=C'est une route extrêmement dangereuse
 억울하기 짝이 없어=C'est tellement injuste, je suis vraiment contrarié
+
+# --- 대화 1543: 메신저 자주 쓰는 말 1423 (~ㄹ 엄두가 안 나) (2026-12-06) ---
+시작할 엄두가 안 나=Je n'arrive pas à me résoudre à commencer
+혼자 갈 엄두가 안 나=Je n'ose pas y aller seul
+물어볼 엄두가 안 나=Je suis trop nerveux pour demander
+집 사는 건 엄두도 못 내=Acheter une maison est hors de question pour moi
+방이 너무 지저분해서 치울 엄두가 안 나=La pièce est tellement en désordre que je ne peux pas la nettoyer.

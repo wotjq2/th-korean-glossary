@@ -33926,3 +33926,10 @@ PC방 가자=Jom main game kat internet cafe
 그 사람 무례하기 짝이 없어=Orang itu sangat biadap
 위험하기 짝이 없는 길이야=Ia adalah jalan yang sangat berbahaya
 억울하기 짝이 없어=Ia sangat tidak adil, saya benar-benar kecewa
+
+# --- 대화 1543: 메신저 자주 쓰는 말 1423 (~ㄹ 엄두가 안 나) (2026-12-06) ---
+시작할 엄두가 안 나=Saya tidak boleh membawa diri saya untuk memulakan
+혼자 갈 엄두가 안 나=Saya tidak berani pergi sendiri
+물어볼 엄두가 안 나=Saya terlalu gementar untuk bertanya
+집 사는 건 엄두도 못 내=Membeli rumah tidak menjadi persoalan bagi saya
+방이 너무 지저분해서 치울 엄두가 안 나=Bilik itu kucar-kacir sehingga saya tidak dapat membersihkannya

@@ -40342,3 +40342,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 그 사람 무례하기 짝이 없어=Bu kişi inanılmaz derecede kaba
 위험하기 짝이 없는 길이야=Son derece tehlikeli bir yoldur
 억울하기 짝이 없어=Bu çok haksızlık, gerçekten üzgünüm
+
+# --- 대화 1543: 메신저 자주 쓰는 말 1423 (~ㄹ 엄두가 안 나) (2026-12-06) ---
+시작할 엄두가 안 나=Kendimi başlamaya ikna edemiyorum
+혼자 갈 엄두가 안 나=tek başıma gitmeye cesaret edemiyorum
+물어볼 엄두가 안 나=Soramayacak kadar gerginim
+집 사는 건 엄두도 못 내=Ev almak benim için söz konusu değil
+방이 너무 지저분해서 치울 엄두가 안 나=Oda o kadar dağınık ki temizlemeye kıyamıyorum

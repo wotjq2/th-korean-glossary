@@ -71067,3 +71067,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 그 사람 무례하기 짝이 없어=Esa persona es increíblemente grosera.
 위험하기 짝이 없는 길이야=Es un camino extremadamente peligroso.
 억울하기 짝이 없어=Es tan injusto, estoy realmente molesto.
+
+# --- 대화 1543: 메신저 자주 쓰는 말 1423 (~ㄹ 엄두가 안 나) (2026-12-06) ---
+시작할 엄두가 안 나=No me atrevo a empezar
+혼자 갈 엄두가 안 나=no me atrevo a ir solo
+물어볼 엄두가 안 나=Estoy demasiado nervioso para preguntar
+방이 너무 지저분해서 치울 엄두가 안 나=La habitación está tan desordenada que no puedo afrontar la tarea de limpiarla.
