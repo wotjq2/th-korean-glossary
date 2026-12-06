@@ -64038,3 +64038,8 @@ PC방 가자=Ayo main game di warnet
 형광등이 나갔어=Lampu neon padam
 수도꼭지에서 물이 새요=Kerannya bocor
 이 공구는 어떻게 써요=Bagaimana Anda menggunakan alat ini?
+
+# --- 대화 1983: 메신저 자주 쓰는 말 1863 (영화 대사 — 주민센터) (2026-12-07) ---
+주민등록등본 한 통 떼 주세요=Saya ingin satu salinan sertifikat pendaftaran penduduk saya
+이사 와서 전입신고 하려고요=Saya pindah ke sini dan ingin mendaftarkan alamat baru saya
+무인 발급기로 하시면 더 빨라요=Lebih cepat jika Anda menggunakan kios swalayan

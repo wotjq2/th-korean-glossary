@@ -48583,3 +48583,8 @@ PC방 가자=Vamos jogar no cibercafé
 형광등이 나갔어=A luz fluorescente queimou
 수도꼭지에서 물이 새요=A torneira está vazando
 이 공구는 어떻게 써요=Como você usa essa ferramenta?
+
+# --- 대화 1983: 메신저 자주 쓰는 말 1863 (영화 대사 — 주민센터) (2026-12-07) ---
+주민등록등본 한 통 떼 주세요=Gostaria de uma cópia do meu certificado de registro de residente
+이사 와서 전입신고 하려고요=Mudei para cá e quero cadastrar meu novo endereço
+무인 발급기로 하시면 더 빨라요=É mais rápido se você usar o quiosque de autoatendimento
