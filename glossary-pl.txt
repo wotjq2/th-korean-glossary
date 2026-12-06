@@ -47576,3 +47576,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이 힘은 숨겨야 해=Muszę ukryć tę moc
 나도 이런 능력이 있는 줄 몰랐어=Nie wiedziałem, że mam taką zdolność
 힘을 조절할 수가 없어=Nie mogę kontrolować swojej mocy
+
+# --- 대화 1719: 메신저 자주 쓰는 말 1599 (영화 대사 — 감염병·격리) (2026-12-06) ---
+즉시 격리해야 합니다=Należy ich natychmiast poddać kwarantannie
+증상이 언제부터 있었어요=Kiedy zaczęły się objawy?
+아직 백신이 없어=Nie ma jeszcze szczepionki
+마스크 절대 벗지 마=Nigdy nie zdejmuj maski
+도시 전체가 봉쇄됐어=Całe miasto jest zamknięte

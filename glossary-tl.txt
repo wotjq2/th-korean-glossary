@@ -30798,3 +30798,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 이 힘은 숨겨야 해=Kailangan kong itago ang kapangyarihang ito
 나도 이런 능력이 있는 줄 몰랐어=Hindi ko alam na mayroon akong ganitong kakayahan
 힘을 조절할 수가 없어=Hindi ko makontrol ang kapangyarihan ko
+
+# --- 대화 1719: 메신저 자주 쓰는 말 1599 (영화 대사 — 감염병·격리) (2026-12-06) ---
+즉시 격리해야 합니다=Dapat silang i-quarantine kaagad
+증상이 언제부터 있었어요=Kailan nagsimula ang mga sintomas?
+아직 백신이 없어=Wala pang bakuna
+마스크 절대 벗지 마=Huwag kailanman tanggalin ang iyong maskara
+도시 전체가 봉쇄됐어=Naka-lockdown ang buong lungsod
