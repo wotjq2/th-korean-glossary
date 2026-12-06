@@ -71868,3 +71868,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 숲에서 이상한 소리가 나=Il y a un bruit étrange venant des bois
 텐트 밖에 누가 있어=Quelqu'un est à l'extérieur de la tente
 혼자 숲에 들어가지 마=N'allez pas seul dans les bois
+
+# --- 대화 1668: 메신저 자주 쓰는 말 1548 (영화 대사 — 서부극) (2026-12-06) ---
+총을 뽑아라=Sortez votre arme
+이 마을을 떠나라=Sortez de cette ville
+정오에 보자=Retrouve-moi à midi
+보안관이 온다=Le shérif arrive

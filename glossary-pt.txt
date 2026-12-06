@@ -46537,3 +46537,8 @@ PC방 가자=Vamos jogar no cibercafé
 숲에서 이상한 소리가 나=Há um som estranho vindo da floresta
 텐트 밖에 누가 있어=Alguém está fora da tenda
 혼자 숲에 들어가지 마=Não entre na floresta sozinho
+
+# --- 대화 1668: 메신저 자주 쓰는 말 1548 (영화 대사 — 서부극) (2026-12-06) ---
+이 마을을 떠나라=Saia desta cidade
+정오에 보자=Encontre-me ao meio-dia
+보안관이 온다=O xerife está chegando
