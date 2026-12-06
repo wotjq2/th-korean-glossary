@@ -52159,3 +52159,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 머리가 시원해서 좋다=Mein Kopf fühlt sich angenehm kühl an
 모자 없으면 머리가 추워=Ohne Hut wird mir der Kopf kalt
 다시 자라려면 한참 걸리겠다=Es wird lange dauern, bis es wieder nachwächst
+
+# --- 대화 2219: 메신저 자주 쓰는 말 2099 (영화 대사 — 수어) (2026-12-07) ---
+수어로 고맙다는 건 이렇게 해=So sagen Sie Danke in Gebärdensprache
+수어를 배워서 친구랑 대화하고 싶어=Ich möchte Gebärdensprache lernen, damit ich mit meinem Freund sprechen kann
+조금만 천천히 해 줄래=Kannst du es etwas langsamer machen?
+뉴스 화면 구석에 수어 통역사가 나와=In der Ecke des Nachrichtenbildschirms erscheint ein Gebärdensprachdolmetscher
+얼굴 표정도 문법의 일부래=Sie sagen, dass Gesichtsausdrücke auch Teil der Grammatik sind

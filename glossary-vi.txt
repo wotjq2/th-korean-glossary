@@ -68534,3 +68534,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 머리가 시원해서 좋다=Đầu tôi cảm thấy dễ chịu và mát mẻ
 모자 없으면 머리가 추워=Không có mũ, đầu tôi lạnh
 다시 자라려면 한참 걸리겠다=Sẽ mất rất nhiều thời gian để nó phát triển trở lại
+
+# --- 대화 2219: 메신저 자주 쓰는 말 2099 (영화 대사 — 수어) (2026-12-07) ---
+수어로 고맙다는 건 이렇게 해=Đây là cách bạn nói cảm ơn bằng ngôn ngữ ký hiệu
+수어를 배워서 친구랑 대화하고 싶어=Tôi muốn học ngôn ngữ ký hiệu để có thể nói chuyện với bạn tôi
+조금만 천천히 해 줄래=Bạn có thể làm chậm hơn một chút được không?
+뉴스 화면 구석에 수어 통역사가 나와=Một thông dịch viên ngôn ngữ ký hiệu xuất hiện ở góc màn hình tin tức
+얼굴 표정도 문법의 일부래=Họ nói nét mặt cũng là một phần của ngữ pháp

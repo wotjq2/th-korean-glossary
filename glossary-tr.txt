@@ -44813,3 +44813,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 머리가 시원해서 좋다=Kafam hoş ve havalı hissediyor
 모자 없으면 머리가 추워=Şapkasız kafam üşüyor
 다시 자라려면 한참 걸리겠다=Tekrar büyümesi uzun zaman alacak
+
+# --- 대화 2219: 메신저 자주 쓰는 말 2099 (영화 대사 — 수어) (2026-12-07) ---
+수어를 배워서 친구랑 대화하고 싶어=Arkadaşımla konuşabilmek için işaret dilini öğrenmek istiyorum
+조금만 천천히 해 줄래=Biraz daha yavaş yapabilir misin?
+뉴스 화면 구석에 수어 통역사가 나와=Haber ekranının köşesinde bir işaret dili tercümanı beliriyor
+얼굴 표정도 문법의 일부래=Yüz ifadelerinin de dilbilgisinin bir parçası olduğunu söylüyorlar

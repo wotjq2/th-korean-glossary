@@ -75514,3 +75514,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이번 시합 각오로 삭발했어=Je me suis rasé la tête pour montrer à quel point je suis déterminé pour ce match
 모자 없으면 머리가 추워=Sans chapeau, j'ai froid à la tête
 다시 자라려면 한참 걸리겠다=Il lui faudra beaucoup de temps pour repousser
+
+# --- 대화 2219: 메신저 자주 쓰는 말 2099 (영화 대사 — 수어) (2026-12-07) ---
+수어로 고맙다는 건 이렇게 해=C'est comme ça qu'on dit merci en langue des signes
+수어를 배워서 친구랑 대화하고 싶어=Je veux apprendre la langue des signes pour pouvoir parler avec mon ami
+조금만 천천히 해 줄래=Pouvez-vous le faire un peu plus lentement ?
+뉴스 화면 구석에 수어 통역사가 나와=Un interprète en langue des signes apparaît dans le coin de l'écran d'information
+얼굴 표정도 문법의 일부래=On dit que les expressions faciales font aussi partie de la grammaire

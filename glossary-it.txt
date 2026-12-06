@@ -48274,3 +48274,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 머리가 시원해서 좋다=La mia testa è bella e fresca
 모자 없으면 머리가 추워=Senza cappello mi si raffredda la testa
 다시 자라려면 한참 걸리겠다=Ci vorrà molto tempo prima che ricresca
+
+# --- 대화 2219: 메신저 자주 쓰는 말 2099 (영화 대사 — 수어) (2026-12-07) ---
+수어로 고맙다는 건 이렇게 해=Ecco come si dice grazie nella lingua dei segni
+수어를 배워서 친구랑 대화하고 싶어=Voglio imparare la lingua dei segni così posso parlare con il mio amico
+조금만 천천히 해 줄래=Puoi farlo un po' più lentamente?
+뉴스 화면 구석에 수어 통역사가 나와=Un interprete del linguaggio dei segni appare nell'angolo della schermata delle notizie
+얼굴 표정도 문법의 일부래=Dicono che anche le espressioni facciali fanno parte della grammatica
