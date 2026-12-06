@@ -75405,3 +75405,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 손바닥에 공식을 적어 왔어=J'ai écrit les formules sur la paume de ma main
 걸리면 그 과목은 영점 처리래=Ils disent que si tu te fais prendre, tu obtiens un score de zéro dans cette classe
 커닝해서 받은 점수는 의미 없어=Un score obtenu en trichant ne veut rien dire
+
+# --- 대화 2203: 메신저 자주 쓰는 말 2083 (영화 대사 — 수업 중 쪽지) (2026-12-07) ---
+이 쪽지 저기 창가에 앉은 애한테 전해 줘=Passez ce message plié à l'enfant assis près de la fenêtre là-bas
+선생님한테 걸리면 앞에서 읽어야 돼=Si le professeur nous surprend, nous devons le lire à haute voix devant la classe
+답장 써서 다시 돌려줘=Écris une réponse et renvoie-la-moi
+수업 끝나고 매점 앞에서 보자고 써 있어=Il est dit de se retrouver devant le magasin de l'école après les cours
+쪽지를 꼬깃꼬깃 접어서 필통에 숨겼어=J'ai plié le message en petit et je l'ai caché dans ma trousse

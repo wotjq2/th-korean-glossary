@@ -50777,3 +50777,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 손바닥에 공식을 적어 왔어=Zapisałem formuły na dłoni
 걸리면 그 과목은 영점 처리래=Mówią, że jeśli cię złapią, w tej klasie dostaniesz zero punktów
 커닝해서 받은 점수는 의미 없어=Wynik uzyskany dzięki oszukiwaniu nic nie znaczy
+
+# --- 대화 2203: 메신저 자주 쓰는 말 2083 (영화 대사 — 수업 중 쪽지) (2026-12-07) ---
+이 쪽지 저기 창가에 앉은 애한테 전해 줘=Przekaż tę złożoną wiadomość dzieciakowi siedzącemu przy oknie
+선생님한테 걸리면 앞에서 읽어야 돼=Jeśli nauczyciel nas przyłapie, musimy przeczytać to na głos przed klasą
+답장 써서 다시 돌려줘=Napisz odpowiedź i przekaż mi ją
+수업 끝나고 매점 앞에서 보자고 써 있어=Mówi, że mamy się spotkać przed sklepem szkolnym po zajęciach
+쪽지를 꼬깃꼬깃 접어서 필통에 숨겼어=Złożyłem wiadomość i schowałem ją do piórnika
