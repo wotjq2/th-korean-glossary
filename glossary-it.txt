@@ -47177,3 +47177,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 다리에 거머리 붙었어=Una sanguisuga mi è attaccata alla gamba!
 허리 펴고 좀 쉬었다 하자=Dovremmo raddrizzare la schiena e riposarci un po' prima di proseguire
 새참 왔다, 막걸리 한 잔 해=Sono arrivati gli spuntini per gli operatori sul campo, bevete una tazza di vino di riso
+
+# --- 대화 2059: 메신저 자주 쓰는 말 1939 (영화 대사 — 벼 베기) (2026-12-07) ---
+벼가 노랗게 잘 익었네=Il riso è maturato in un bel giallo dorato
+오늘 안에 이 논 다 베야 해=Oggi dobbiamo tagliare tutto il riso di questa risaia
+햅쌀로 지은 밥은 진짜 맛있어=Il riso cotto del nuovo raccolto è davvero delizioso
+올해 농사 잘 지었어=Il tuo raccolto è stato buono quest'anno?
