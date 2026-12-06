@@ -63915,3 +63915,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 지각하기 일쑤야=Tôi luôn trễ hẹn
 밥을 거르기 일쑤야=Tôi bỏ bữa mọi lúc
 밤새 게임하기 일쑤야=Họ thường chơi game suốt đêm
+
+# --- 대화 1516: 메신저 자주 쓰는 말 1396 (~ㄹ 따름이다) (2026-12-06) ---
+감사할 따름이에요=Tôi rất biết ơn
+최선을 다했을 따름이에요=Tôi vừa làm hết sức mình
+그저 놀라울 따름이야=Nó đơn giản là tuyệt vời
+부끄러울 따름이에요=Đơn giản là tôi đang xấu hổ

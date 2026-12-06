@@ -29486,3 +29486,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 지각하기 일쑤야=Nahuhuli ako sa lahat ng oras
 밥을 거르기 일쑤야=Nilaktawan ko ang mga pagkain sa lahat ng oras
 밤새 게임하기 일쑤야=Madalas silang naglalaro magdamag
+
+# --- 대화 1516: 메신저 자주 쓰는 말 1396 (~ㄹ 따름이다) (2026-12-06) ---
+감사할 따름이에요=Laking pasasalamat ko lang
+최선을 다했을 따름이에요=Ginawa ko lang ang best ko
+그저 놀라울 따름이야=Ito ay simpleng kamangha-manghang
+부끄러울 따름이에요=Nahihiya lang ako

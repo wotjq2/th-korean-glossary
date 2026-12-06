@@ -61007,3 +61007,9 @@ PC방 가자=Ayo main game di warnet
 지각하기 일쑤야=Saya selalu terlambat
 밥을 거르기 일쑤야=Saya melewatkan waktu makan sepanjang waktu
 밤새 게임하기 일쑤야=Mereka sering bermain game sepanjang malam
+
+# --- 대화 1516: 메신저 자주 쓰는 말 1396 (~ㄹ 따름이다) (2026-12-06) ---
+감사할 따름이에요=Saya sangat bersyukur
+최선을 다했을 따름이에요=Saya baru saja melakukan yang terbaik
+그저 놀라울 따름이야=Sungguh menakjubkan
+부끄러울 따름이에요=Saya hanya merasa malu

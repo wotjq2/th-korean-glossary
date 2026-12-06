@@ -40175,3 +40175,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 지각하기 일쑤야=her zaman geç kalıyorum
 밥을 거르기 일쑤야=Sürekli öğün atlıyorum
 밤새 게임하기 일쑤야=Genellikle bütün gece boyunca oyun oynarlar
+
+# --- 대화 1516: 메신저 자주 쓰는 말 1396 (~ㄹ 따름이다) (2026-12-06) ---
+감사할 따름이에요=O kadar minnettarım ki
+최선을 다했을 따름이에요=sadece elimden gelenin en iyisini yaptım
+그저 놀라울 따름이야=Tek kelimeyle muhteşem
+부끄러울 따름이에요=sadece utanıyorum

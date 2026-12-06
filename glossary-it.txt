@@ -43619,3 +43619,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 지각하기 일쑤야=Sono sempre in ritardo
 밥을 거르기 일쑤야=Salto continuamente i pasti
 밤새 게임하기 일쑤야=Spesso giocano tutta la notte
+
+# --- 대화 1516: 메신저 자주 쓰는 말 1396 (~ㄹ 따름이다) (2026-12-06) ---
+감사할 따름이에요=Sono così grato
+최선을 다했을 따름이에요=Ho semplicemente fatto del mio meglio
+그저 놀라울 따름이야=È semplicemente fantastico
+부끄러울 따름이에요=Sono semplicemente imbarazzato
