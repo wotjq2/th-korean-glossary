@@ -61512,3 +61512,10 @@ PC방 가자=Ayo main game di warnet
 가격이 좀 비싸다 뿐이지 품질은 좋아=Hanya saja harganya agak mahal, tapi kualitasnya bagus
 표현을 안 한다 뿐이지 많이 좋아해=Mereka hanya tidak menunjukkannya, tapi mereka sangat menyukaimu
 얼굴만 못 봤다 뿐이지 매일 연락해=Kami hanya belum bertemu secara langsung, tetapi kami berbicara setiap hari
+
+# --- 대화 1595: 메신저 자주 쓰는 말 1475 (~ㄹ 거면서) (2026-12-06) ---
+먹을 거면서 안 먹는다고 했어=Kamu bilang kamu tidak akan memakannya, tapi kamu tetap akan memakannya
+갈 거면서 왜 안 간다고 해=Lagipula kamu akan pergi, jadi kenapa bilang tidak?
+살 거면서 왜 자꾸 고민해=Anda tetap akan membelinya, jadi mengapa Anda terus ragu?
+울 거면서 그 영화를 또 봐=Anda tahu Anda akan menangis, jadi mengapa menonton film itu lagi?
+도와줄 거면서 괜히 튕겨=Bagaimanapun, Anda akan membantu, jadi berhentilah berusaha keras untuk mendapatkannya

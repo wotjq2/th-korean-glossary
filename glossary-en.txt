@@ -77233,3 +77233,10 @@ PC방 가자=Let's go play games at the internet cafe
 가격이 좀 비싸다 뿐이지 품질은 좋아=It is just a bit pricey, but the quality is good
 표현을 안 한다 뿐이지 많이 좋아해=They just do not show it, but they really like you
 얼굴만 못 봤다 뿐이지 매일 연락해=We just have not seen each other in person, but we talk every day
+
+# --- 대화 1595: 메신저 자주 쓰는 말 1475 (~ㄹ 거면서) (2026-12-06) ---
+먹을 거면서 안 먹는다고 했어=You said you would not eat it, but you were going to anyway
+갈 거면서 왜 안 간다고 해=You are going anyway, so why say you are not?
+살 거면서 왜 자꾸 고민해=You are going to buy it anyway, so why do you keep hesitating?
+울 거면서 그 영화를 또 봐=You know you will cry, so why watch that movie again?
+도와줄 거면서 괜히 튕겨=You are going to help anyway, so stop playing hard to get

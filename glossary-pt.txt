@@ -46043,3 +46043,10 @@ PC방 가자=Vamos jogar no cibercafé
 가격이 좀 비싸다 뿐이지 품질은 좋아=Só é um pouco caro, mas a qualidade é boa
 표현을 안 한다 뿐이지 많이 좋아해=Eles simplesmente não demonstram, mas gostam muito de você
 얼굴만 못 봤다 뿐이지 매일 연락해=Só não nos vemos pessoalmente, mas conversamos todos os dias
+
+# --- 대화 1595: 메신저 자주 쓰는 말 1475 (~ㄹ 거면서) (2026-12-06) ---
+먹을 거면서 안 먹는다고 했어=Você disse que não iria comer, mas iria mesmo assim
+갈 거면서 왜 안 간다고 해=Você vai de qualquer maneira, então por que dizer que não vai?
+살 거면서 왜 자꾸 고민해=Você vai comprá-lo de qualquer maneira, então por que continua hesitando?
+울 거면서 그 영화를 또 봐=Você sabe que vai chorar, então por que assistir aquele filme de novo?
+도와줄 거면서 괜히 튕겨=Você vai ajudar de qualquer maneira, então pare de se fazer de difícil para conseguir

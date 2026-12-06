@@ -40684,3 +40684,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 가격이 좀 비싸다 뿐이지 품질은 좋아=Sadece biraz pahalı ama kalitesi iyi
 표현을 안 한다 뿐이지 많이 좋아해=Sadece göstermiyorlar ama senden gerçekten hoşlanıyorlar
 얼굴만 못 봤다 뿐이지 매일 연락해=Birbirimizi şahsen görmedik ama her gün konuşuyoruz
+
+# --- 대화 1595: 메신저 자주 쓰는 말 1475 (~ㄹ 거면서) (2026-12-06) ---
+먹을 거면서 안 먹는다고 했어=Yemeyeceğini söylemiştin ama yine de yiyecektin
+갈 거면서 왜 안 간다고 해=Zaten gidiyorsun, o halde neden gitmediğini söylüyorsun?
+살 거면서 왜 자꾸 고민해=Zaten satın alacaksın, neden tereddüt ediyorsun?
+울 거면서 그 영화를 또 봐=Ağlayacağını biliyorsun, peki neden o filmi tekrar izleyesin ki?
+도와줄 거면서 괜히 튕겨=Her halükarda yardım edeceksin, o yüzden zoru oynamayı bırak

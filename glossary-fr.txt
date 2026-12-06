@@ -71378,3 +71378,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 가격이 좀 비싸다 뿐이지 품질은 좋아=C'est juste un peu cher, mais la qualité est bonne
 표현을 안 한다 뿐이지 많이 좋아해=Ils ne le montrent tout simplement pas, mais ils t'aiment vraiment
 얼굴만 못 봤다 뿐이지 매일 연락해=Nous ne nous sommes tout simplement pas vus en personne, mais nous parlons tous les jours
+
+# --- 대화 1595: 메신저 자주 쓰는 말 1475 (~ㄹ 거면서) (2026-12-06) ---
+먹을 거면서 안 먹는다고 했어=Tu as dit que tu ne le mangerais pas, mais tu allais le manger quand même
+갈 거면서 왜 안 간다고 해=Vous y allez de toute façon, alors pourquoi dire que vous n’y allez pas ?
+살 거면서 왜 자꾸 고민해=Vous allez l’acheter de toute façon, alors pourquoi continuez-vous à hésiter ?
+울 거면서 그 영화를 또 봐=Vous savez que vous allez pleurer, alors pourquoi revoir ce film ?
+도와줄 거면서 괜히 튕겨=Vous allez aider de toute façon, alors arrêtez de jouer dur pour obtenir

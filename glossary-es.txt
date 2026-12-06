@@ -71410,3 +71410,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 가격이 좀 비싸다 뿐이지 품질은 좋아=Es un poco caro, pero la calidad es buena.
 표현을 안 한다 뿐이지 많이 좋아해=Simplemente no lo demuestran, pero les gustas mucho.
 얼굴만 못 봤다 뿐이지 매일 연락해=Simplemente no nos hemos visto en persona, pero hablamos todos los días.
+
+# --- 대화 1595: 메신저 자주 쓰는 말 1475 (~ㄹ 거면서) (2026-12-06) ---
+먹을 거면서 안 먹는다고 했어=Dijiste que no lo comerías, pero lo ibas a hacer de todos modos.
+갈 거면서 왜 안 간다고 해=Vas a ir de todos modos, entonces ¿por qué decir que no?
+살 거면서 왜 자꾸 고민해=Vas a comprarlo de todos modos, así que ¿por qué sigues dudando?
+울 거면서 그 영화를 또 봐=Sabes que llorarás, entonces ¿por qué volver a ver esa película?
+도와줄 거면서 괜히 튕겨=Vas a ayudar de todos modos, así que deja de hacerte la difícil para conseguirlo.

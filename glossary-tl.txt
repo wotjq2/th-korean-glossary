@@ -29994,3 +29994,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 가격이 좀 비싸다 뿐이지 품질은 좋아=Medyo mahal lang, pero maganda ang quality
 표현을 안 한다 뿐이지 많이 좋아해=Hindi lang nila ito ipinapakita, ngunit talagang gusto ka nila
 얼굴만 못 봤다 뿐이지 매일 연락해=Hindi lang kami nagkikita ng personal, pero araw-araw kaming nag-uusap
+
+# --- 대화 1595: 메신저 자주 쓰는 말 1475 (~ㄹ 거면서) (2026-12-06) ---
+먹을 거면서 안 먹는다고 했어=Sabi mo hindi ka kakain, pero pupunta ka pa rin
+갈 거면서 왜 안 간다고 해=Pupunta ka pa rin, kaya bakit mo sasabihing hindi?
+살 거면서 왜 자꾸 고민해=Bibili ka pa rin, kaya bakit ka nag-aalangan?
+울 거면서 그 영화를 또 봐=Alam mong iiyak ka, kaya bakit mo ulit panoorin ang pelikulang iyon?
+도와줄 거면서 괜히 튕겨=Ikaw ay tutulong pa rin, kaya itigil ang paglalaro nang husto upang makuha

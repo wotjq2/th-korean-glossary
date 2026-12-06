@@ -46771,3 +46771,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 가격이 좀 비싸다 뿐이지 품질은 좋아=To jest po prostu trochę drogie, ale jakość jest dobra
 표현을 안 한다 뿐이지 많이 좋아해=Po prostu tego nie okazują, ale naprawdę cię lubią
 얼굴만 못 봤다 뿐이지 매일 연락해=Po prostu nie widzieliśmy się osobiście, ale rozmawiamy codziennie
+
+# --- 대화 1595: 메신저 자주 쓰는 말 1475 (~ㄹ 거면서) (2026-12-06) ---
+먹을 거면서 안 먹는다고 했어=Mówiłeś, że tego nie zjesz, ale i tak miałeś zamiar to zrobić
+갈 거면서 왜 안 간다고 해=I tak jedziesz, więc dlaczego mówisz, że nie?
+살 거면서 왜 자꾸 고민해=I tak to kupisz, więc dlaczego się wahasz?
+울 거면서 그 영화를 또 봐=Wiesz, że będziesz płakać, więc po co oglądać ten film jeszcze raz?
+도와줄 거면서 괜히 튕겨=I tak pomożesz, więc przestań udawać trudnego do zdobycia

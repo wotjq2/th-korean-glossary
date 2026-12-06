@@ -64425,3 +64425,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 가격이 좀 비싸다 뿐이지 품질은 좋아=Chỉ là giá hơi chát thôi nhưng chất lượng thì tốt
 표현을 안 한다 뿐이지 많이 좋아해=Họ không thể hiện ra ngoài nhưng họ thực sự thích bạn
 얼굴만 못 봤다 뿐이지 매일 연락해=Chúng tôi chưa gặp nhau trực tiếp nhưng chúng tôi nói chuyện hàng ngày
+
+# --- 대화 1595: 메신저 자주 쓰는 말 1475 (~ㄹ 거면서) (2026-12-06) ---
+먹을 거면서 안 먹는다고 했어=Bạn đã nói là bạn sẽ không ăn nó nhưng bạn vẫn sẽ ăn.
+갈 거면서 왜 안 간다고 해=Dù sao thì bạn cũng sẽ đi, vậy tại sao bạn lại nói là không?
+살 거면서 왜 자꾸 고민해=Dù sao thì bạn cũng sẽ mua nó, vậy tại sao bạn còn do dự?
+울 거면서 그 영화를 또 봐=Bạn biết bạn sẽ khóc, vậy tại sao lại xem lại bộ phim đó?
+도와줄 거면서 괜히 튕겨=Dù sao thì bạn cũng sẽ giúp đỡ, vì vậy hãy ngừng cố gắng để có được
