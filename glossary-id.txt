@@ -62406,3 +62406,8 @@ PC방 가자=Ayo main game di warnet
 이거 내일 아침까지 끝내야 해=Aku harus menyelesaikan ini besok pagi
 커피 한 잔 더 해야겠다=Aku butuh secangkir kopi lagi
 사무실에 나밖에 없네=Saya satu-satunya yang tersisa di kantor
+
+# --- 대화 1731: 메신저 자주 쓰는 말 1611 (영화 대사 — 승진) (2026-12-06) ---
+나 팀장으로 승진했어=Saya dipromosikan menjadi pemimpin tim
+승진 축하드립니다=Selamat atas promosi Anda
+열심히 한 보람이 있네=Semua kerja kerasnya membuahkan hasil

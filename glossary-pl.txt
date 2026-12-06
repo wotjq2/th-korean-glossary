@@ -47655,3 +47655,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이거 내일 아침까지 끝내야 해=Muszę to skończyć do jutra rano
 커피 한 잔 더 해야겠다=Potrzebuję jeszcze filiżanki kawy
 사무실에 나밖에 없네=Tylko ja zostałem w biurze
+
+# --- 대화 1731: 메신저 자주 쓰는 말 1611 (영화 대사 — 승진) (2026-12-06) ---
+나 팀장으로 승진했어=Awansowałem na lidera zespołu
+승진 축하드립니다=Gratuluję awansu
+열심히 한 보람이 있네=Cała ciężka praca opłaciła się

@@ -41569,3 +41569,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이거 내일 아침까지 끝내야 해=Bunu yarın sabaha kadar bitirmeliyim
 커피 한 잔 더 해야겠다=Bir fincan kahveye daha ihtiyacım var
 사무실에 나밖에 없네=Ofiste kalan tek kişi benim
+
+# --- 대화 1731: 메신저 자주 쓰는 말 1611 (영화 대사 — 승진) (2026-12-06) ---
+나 팀장으로 승진했어=Takım liderliğine terfi ettim
+승진 축하드립니다=Terfiiniz için tebrikler
+열심히 한 보람이 있네=Tüm sıkı çalışma meyvesini verdi
