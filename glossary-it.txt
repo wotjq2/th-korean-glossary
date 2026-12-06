@@ -47074,3 +47074,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 기수가 채찍을 들었어=Il fantino alzò la frusta
 돈 다 잃었으니까 이제 그만 가자=Ho perso tutti i miei soldi, quindi dovremmo andare a casa adesso
 말이 달리는 소리가 땅을 울려=Il rumore dei cavalli in corsa fa tremare la terra
+
+# --- 대화 2044: 메신저 자주 쓰는 말 1924 (영화 대사 — 사이클 동호회) (2026-12-07) ---
+오르막에서는 기어를 가볍게 해=Passare a una marcia più facile in salita
+타이어 펑크 났어, 잠깐 서=Ho una gomma a terra, fermati un secondo
+차 오니까 한 줄로 타=Sta arrivando un'auto, quindi viaggiate in fila indiana
+내리막에서 너무 속도 내지 마=Non andare troppo veloce in discesa

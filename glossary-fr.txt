@@ -74313,3 +74313,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 기수가 채찍을 들었어=Le jockey a levé le fouet
 돈 다 잃었으니까 이제 그만 가자=J'ai perdu tout mon argent, alors nous devrions rentrer à la maison maintenant
 말이 달리는 소리가 땅을 울려=Le bruit des chevaux qui courent fait trembler le sol
+
+# --- 대화 2044: 메신저 자주 쓰는 말 1924 (영화 대사 — 사이클 동호회) (2026-12-07) ---
+오르막에서는 기어를 가볍게 해=Passer à une vitesse plus facile en montée
+타이어 펑크 났어, 잠깐 서=J'ai un pneu crevé, arrête-toi une seconde
+차 오니까 한 줄로 타=Une voiture arrive, alors roule en file indienne
+오늘 팔십 킬로 탔어=J'ai parcouru quatre-vingts kilomètres aujourd'hui
+내리막에서 너무 속도 내지 마=N'allez pas trop vite dans la descente
