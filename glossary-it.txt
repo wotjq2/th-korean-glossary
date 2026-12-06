@@ -45582,3 +45582,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 국가대표로서 부끄럽지 않게 뛰겠습니다=Come membro della squadra nazionale, gareggerò in un modo che renda orgoglioso il mio Paese
 시상대에서 애국가가 울려 퍼졌어=Durante la premiazione è stato suonato l'inno nazionale
 세계 신기록입니다=È un nuovo record mondiale!
+
+# --- 대화 1818: 메신저 자주 쓰는 말 1698 (영화 대사 — 과학 실험실) (2026-12-06) ---
+보안경부터 쓰세요=Indossa prima gli occhiali protettivi
+그 두 개 섞으면 폭발해=Se mescoli questi due, esploderà!
+실험이 성공했어=L'esperimento ha funzionato!
+결과가 가설이랑 달라=I risultati sono diversi dalle ipotesi
+샘플이 오염됐어=Il campione è stato contaminato

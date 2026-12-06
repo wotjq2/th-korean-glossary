@@ -72817,3 +72817,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 국가대표로서 부끄럽지 않게 뛰겠습니다=En tant que membre de l'équipe nationale, je concourrai d'une manière qui rendra mon pays fier.
 시상대에서 애국가가 울려 퍼졌어=L'hymne national joué lors de la cérémonie de remise des médailles
 세계 신기록입니다=C'est un nouveau record du monde !
+
+# --- 대화 1818: 메신저 자주 쓰는 말 1698 (영화 대사 — 과학 실험실) (2026-12-06) ---
+보안경부터 쓰세요=Mettez d'abord vos lunettes de sécurité
+그 두 개 섞으면 폭발해=Si vous mélangez les deux, ça va exploser !
+실험이 성공했어=L'expérience a fonctionné !
+결과가 가설이랑 달라=Les résultats sont différents de l'hypothèse
+샘플이 오염됐어=L'échantillon a été contaminé

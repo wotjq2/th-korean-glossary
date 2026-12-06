@@ -78710,3 +78710,10 @@ PC방 가자=Let's go play games at the internet cafe
 국가대표로서 부끄럽지 않게 뛰겠습니다=As a member of the national team, I will compete in a way that makes my country proud
 시상대에서 애국가가 울려 퍼졌어=The national anthem played at the medal ceremony
 세계 신기록입니다=It is a new world record!
+
+# --- 대화 1818: 메신저 자주 쓰는 말 1698 (영화 대사 — 과학 실험실) (2026-12-06) ---
+보안경부터 쓰세요=Put on your safety goggles first
+그 두 개 섞으면 폭발해=If you mix those two, it will explode!
+실험이 성공했어=The experiment worked!
+결과가 가설이랑 달라=The results are different from the hypothesis
+샘플이 오염됐어=The sample has been contaminated

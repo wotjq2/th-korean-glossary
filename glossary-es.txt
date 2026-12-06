@@ -72854,3 +72854,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 국가대표로서 부끄럽지 않게 뛰겠습니다=Como miembro del equipo nacional, competiré de una manera que enorgullezca a mi país.
 시상대에서 애국가가 울려 퍼졌어=El himno nacional sonó en la ceremonia de entrega de medallas.
 세계 신기록입니다=¡Es un nuevo récord mundial!
+
+# --- 대화 1818: 메신저 자주 쓰는 말 1698 (영화 대사 — 과학 실험실) (2026-12-06) ---
+보안경부터 쓰세요=Ponte primero las gafas de seguridad.
+그 두 개 섞으면 폭발해=¡Si mezclas esos dos, explotará!
+실험이 성공했어=¡El experimento funcionó!
+결과가 가설이랑 달라=Los resultados difieren de la hipótesis.
+샘플이 오염됐어=La muestra ha sido contaminada.
