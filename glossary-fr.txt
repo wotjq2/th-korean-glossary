@@ -70629,3 +70629,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 자유이용권 샀어=J'ai acheté un pass toute la journée
 키 제한 있어요=Y a-t-il une limite de hauteur ?
 퍼레이드 몇 시예요=A quelle heure est le défilé ?
+
+# --- 대화 1483: 메신저 자주 쓰는 말 1363 (뮤지컬·공연) (2026-12-06) ---
+뮤지컬 표 예매했어=J'ai réservé des billets pour une comédie musicale
+배우가 노래 진짜 잘한다=L'acteur est un très bon chanteur
+커튼콜 너무 좋았어=Le rappel était incroyable
+오페라글라스 빌려 왔어=J'ai emprunté des jumelles d'opéra
+인터미션이 몇 분이에요=Quelle est la durée de l'entracte ?
+공연 중에는 촬영 금지예요=Pas de tournage pendant la représentation

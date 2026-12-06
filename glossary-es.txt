@@ -70671,3 +70671,11 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 자유이용권 샀어=Compré un pase para todo el día
 키 제한 있어요=¿Existe un límite de altura?
 퍼레이드 몇 시예요=¿A qué hora es el desfile?
+
+# --- 대화 1483: 메신저 자주 쓰는 말 1363 (뮤지컬·공연) (2026-12-06) ---
+뮤지컬 표 예매했어=Reservé entradas para un musical.
+배우가 노래 진짜 잘한다=El actor es un muy buen cantante.
+커튼콜 너무 좋았어=El llamado al telón fue increíble.
+오페라글라스 빌려 왔어=Tomé prestados anteojos de ópera
+인터미션이 몇 분이에요=¿Cuánto dura el intermedio?
+공연 중에는 촬영 금지예요=No se filmará durante la actuación.

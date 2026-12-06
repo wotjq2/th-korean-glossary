@@ -43385,3 +43385,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 자유이용권 샀어=Ho comprato un abbonamento giornaliero
 키 제한 있어요=C'è un limite di altezza?
 퍼레이드 몇 시예요=A che ora è la sfilata?
+
+# --- 대화 1483: 메신저 자주 쓰는 말 1363 (뮤지컬·공연) (2026-12-06) ---
+뮤지컬 표 예매했어=Ho prenotato i biglietti per un musical
+배우가 노래 진짜 잘한다=L'attore è davvero un bravo cantante
+커튼콜 너무 좋았어=La chiamata alla ribalta è stata straordinaria
+오페라글라스 빌려 왔어=Ho preso in prestito il binocolo da teatro
+인터미션이 몇 분이에요=Quanto dura l'intervallo?
+공연 중에는 촬영 금지예요=Nessuna ripresa durante lo spettacolo

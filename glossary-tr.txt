@@ -39941,3 +39941,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 자유이용권 샀어=Tüm gün geçerli bir bilet satın aldım
 키 제한 있어요=Yükseklik sınırı var mı?
 퍼레이드 몇 시예요=Geçit töreni saat kaçta?
+
+# --- 대화 1483: 메신저 자주 쓰는 말 1363 (뮤지컬·공연) (2026-12-06) ---
+뮤지컬 표 예매했어=Bir müzikal için bilet ayırttım
+배우가 노래 진짜 잘한다=Aktör gerçekten iyi bir şarkıcı
+커튼콜 너무 좋았어=Perde çağrısı muhteşemdi
+오페라글라스 빌려 왔어=Opera gözlüklerini ödünç aldım
+인터미션이 몇 분이에요=Ara ne kadar sürecek?
+공연 중에는 촬영 금지예요=Gösteri sırasında çekim yapılmaz
