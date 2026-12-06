@@ -80392,3 +80392,10 @@ PC방 가자=Let's go play games at the internet cafe
 비가 새는 데가 바로 여기야=This is exactly where the rain leaks in
 기와 한 장 한 장 손으로 다시 얹어야 해=We have to put the tiles back one by one by hand
 한옥은 손이 많이 가도 정말 멋있어=A traditional Korean house takes a lot of work, but it looks amazing
+
+# --- 대화 2067: 메신저 자주 쓰는 말 1947 (영화 대사 — 로켓 발사) (2026-12-07) ---
+발사 십 초 전, 카운트다운 시작=Ten seconds to launch, the countdown begins
+엔진 점화, 이륙했다=Engines ignited, it has lifted off!
+관제실, 응답하라=Control room, please respond
+위성이 궤도에 무사히 진입했습니다=The satellite has safely entered orbit
+다들 박수 쳐, 우리가 해냈어=Everyone, clap your hands, we did it!

@@ -47230,3 +47230,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 비가 새는 데가 바로 여기야=È proprio qui che filtra la pioggia
 기와 한 장 한 장 손으로 다시 얹어야 해=Dobbiamo rimettere a posto le tessere una per una a mano
 한옥은 손이 많이 가도 정말 멋있어=Una casa tradizionale coreana richiede molto lavoro, ma ha un aspetto fantastico
+
+# --- 대화 2067: 메신저 자주 쓰는 말 1947 (영화 대사 — 로켓 발사) (2026-12-07) ---
+발사 십 초 전, 카운트다운 시작=Dieci secondi al lancio, inizia il conto alla rovescia
+엔진 점화, 이륙했다=Motori accesi, è decollato!
+관제실, 응답하라=Sala di controllo, per favore rispondete
+위성이 궤도에 무사히 진입했습니다=Il satellite è entrato in orbita in modo sicuro
+다들 박수 쳐, 우리가 해냈어=Tutti, battete le mani, ce l'abbiamo fatta!
