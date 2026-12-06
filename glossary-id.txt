@@ -63187,3 +63187,7 @@ PC방 가자=Ayo main game di warnet
 땅이 흔들려=Tanah bergetar!
 엘리베이터 말고 계단으로=Naik tangga, bukan lift
 여진이 올 수 있으니까 조심해=Hati-hati, bisa terjadi gempa susulan
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Bensin atau solar?
+세차도 해 드릴까요=Apakah Anda ingin cuci mobil juga?

@@ -31655,3 +31655,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 땅이 흔들려=Nanginginig ang lupa!
 엘리베이터 말고 계단으로=Sumakay sa hagdan, hindi sa elevator
 여진이 올 수 있으니까 조심해=Mag-ingat, maaaring magkaroon ng aftershocks
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Gasolina o diesel?
+5만 원어치만 넣어 주세요=Mangyaring maglagay lamang ng limampung libong won ng gasolina
+세차도 해 드릴까요=Gusto mo rin bang maghugas ng kotse?

@@ -42350,3 +42350,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 땅이 흔들려=Yer titriyor!
 엘리베이터 말고 계단으로=Asansörü değil merdivenleri kullanın
 여진이 올 수 있으니까 조심해=Dikkatli olun artçı sarsıntılar olabilir
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Benzin mi dizel mi?
+5만 원어치만 넣어 주세요=Lütfen sadece elli bin won yakıt koyun
+세차도 해 드릴까요=Siz de araba yıkamak ister misiniz?

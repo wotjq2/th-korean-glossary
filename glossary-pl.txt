@@ -48439,3 +48439,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 땅이 흔들려=Ziemia się trzęsie!
 엘리베이터 말고 계단으로=Wybierz schody, a nie windę
 여진이 올 수 있으니까 조심해=Uważaj, mogą wystąpić wstrząsy wtórne
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Benzyna czy olej napędowy?
+5만 원어치만 넣어 주세요=Proszę dorzucić tylko pięćdziesiąt tysięcy wonów paliwa
+세차도 해 드릴까요=Czy Ty też chcesz myć samochód?

@@ -35931,3 +35931,8 @@ PC방 가자=Jom main game kat internet cafe
 땅이 흔들려=Tanah bergegar!
 엘리베이터 말고 계단으로=Naik tangga, bukan lif
 여진이 올 수 있으니까 조심해=Berhati-hati, mungkin ada gegaran susulan
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Petrol atau diesel?
+5만 원어치만 넣어 주세요=Sila masukkan hanya lima puluh ribu won minyak
+세차도 해 드릴까요=Adakah anda mahu mencuci kereta juga?

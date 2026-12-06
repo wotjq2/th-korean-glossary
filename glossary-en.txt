@@ -78936,3 +78936,8 @@ PC방 가자=Let's go play games at the internet cafe
 땅이 흔들려=The ground is shaking!
 엘리베이터 말고 계단으로=Take the stairs, not the elevator
 여진이 올 수 있으니까 조심해=Be careful, there could be aftershocks
+
+# --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
+휘발유요, 경유요=Gasoline or diesel?
+5만 원어치만 넣어 주세요=Please put in just fifty thousand won of fuel
+세차도 해 드릴까요=Would you like a car wash too?
