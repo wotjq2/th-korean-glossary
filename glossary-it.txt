@@ -47007,15 +47007,15 @@ PC방 가자=Andiamo a giocare all'internet cafè
 몇 시까지 반납해야 해요=Entro che ora devo restituirlo?
 한복 입으니까 사진이 다 예쁘게 나와=Ogni foto risulta carina quando indossi l'hanbok
 
+# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
+구령에 맞춰서 다 같이 노 저어=Rema insieme sul conteggio
+물에 빠지면 발을 앞으로 뻗고 누워=Se cadi in acqua, sdraiati con i piedi rivolti in avanti
+다 젖었는데 너무 재밌다=Sono fradicio, ma è così divertente
+왼쪽만 저어, 오른쪽은 멈춰=Solo le persone a sinistra continuano a remare, quelle a destra si fermano
+
 # --- 대화 2035: 메신저 자주 쓰는 말 1915 (영화 대사 — e스포츠 경기장) (2026-12-07) ---
 결승전 표 겨우 구했어=Sono riuscito a malapena a procurarmi i biglietti per la finale
 응원봉 흔들어=Agita il tuo bastoncino luminoso!
 한타에서 다 잡았어, 역전이야=Hanno spazzato via tutta la squadra nella grande battaglia, è un ritorno!
 프로게이머 손이 진짜 빠르다=I giocatori professionisti hanno mani davvero veloci
 우승 트로피 들어 올리는 거 봐=Guarda, stanno alzando il trofeo del campionato
-
-# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
-구령에 맞춰서 다 같이 노 저어=Rema insieme sul conteggio
-물에 빠지면 발을 앞으로 뻗고 누워=Se cadi in acqua, sdraiati con i piedi rivolti in avanti
-다 젖었는데 너무 재밌다=Sono fradicio, ma è così divertente
-왼쪽만 저어, 오른쪽은 멈춰=Solo le persone a sinistra continuano a remare, quelle a destra si fermano

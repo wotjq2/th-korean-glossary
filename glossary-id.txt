@@ -64383,16 +64383,16 @@ PC방 가자=Ayo main game di warnet
 몇 시까지 반납해야 해요=Jam berapa saya harus mengembalikannya?
 한복 입으니까 사진이 다 예쁘게 나와=Setiap foto terlihat cantik saat Anda mengenakan hanbok
 
-# --- 대화 2035: 메신저 자주 쓰는 말 1915 (영화 대사 — e스포츠 경기장) (2026-12-07) ---
-결승전 표 겨우 구했어=Saya hampir tidak berhasil mendapatkan tiket ke final
-응원봉 흔들어=Lambaikan tongkat cahayamu!
-한타에서 다 잡았어, 역전이야=Mereka memusnahkan seluruh tim dalam pertarungan besar, ini adalah comeback!
-프로게이머 손이 진짜 빠르다=Gamer profesional memiliki tangan yang sangat cepat
-우승 트로피 들어 올리는 거 봐=Lihat, mereka sedang mengangkat trofi juara
-
 # --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
 구령에 맞춰서 다 같이 노 저어=Mendayung bersama-sama dalam hitungan
 급류 온다, 꽉 잡아=Arus sungai yang deras akan datang, pegang erat-erat!
 물에 빠지면 발을 앞으로 뻗고 누워=Jika Anda terjatuh ke dalam air, berbaringlah dengan kaki mengarah ke depan
 다 젖었는데 너무 재밌다=Aku basah kuyup, tapi ini sangat menyenangkan
 왼쪽만 저어, 오른쪽은 멈춰=Hanya orang di sebelah kiri yang terus mendayung, orang di sebelah kanan berhenti
+
+# --- 대화 2035: 메신저 자주 쓰는 말 1915 (영화 대사 — e스포츠 경기장) (2026-12-07) ---
+결승전 표 겨우 구했어=Saya hampir tidak berhasil mendapatkan tiket ke final
+응원봉 흔들어=Lambaikan tongkat cahayamu!
+한타에서 다 잡았어, 역전이야=Mereka memusnahkan seluruh tim dalam pertarungan besar, ini adalah comeback!
+프로게이머 손이 진짜 빠르다=Gamer profesional memiliki tangan yang sangat cepat
+우승 트로피 들어 올리는 거 봐=Lihat, mereka sedang mengangkat trofi juara

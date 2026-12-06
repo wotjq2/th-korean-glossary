@@ -49632,15 +49632,15 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 몇 시까지 반납해야 해요=Do jakiego czasu muszę go zwrócić?
 한복 입으니까 사진이 다 예쁘게 나와=Każde zdjęcie wygląda ładnie, gdy nosisz hanbok
 
+# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
+급류 온다, 꽉 잡아=Nadchodzą wzburzone bystrza rzeczne, trzymajcie się mocno!
+물에 빠지면 발을 앞으로 뻗고 누워=Jeśli wpadniesz do wody, połóż się ze stopami skierowanymi do przodu
+다 젖었는데 너무 재밌다=Jestem cały mokry, ale to świetna zabawa
+왼쪽만 저어, 오른쪽은 멈춰=Tylko ludzie po lewej stronie wiosłują dalej, ludzie po prawej zatrzymują się
+
 # --- 대화 2035: 메신저 자주 쓰는 말 1915 (영화 대사 — e스포츠 경기장) (2026-12-07) ---
 결승전 표 겨우 구했어=Ledwo udało mi się zdobyć bilety na finał
 응원봉 흔들어=Pomachaj swoją świecącą pałką!
 한타에서 다 잡았어, 역전이야=Zmiażdżyli całą drużynę w wielkiej walce, to jest powrót!
 프로게이머 손이 진짜 빠르다=Profesjonalni gracze mają naprawdę szybkie ręce
 우승 트로피 들어 올리는 거 봐=Spójrz, oni podnoszą trofeum mistrzowskie
-
-# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
-급류 온다, 꽉 잡아=Nadchodzą wzburzone bystrza rzeczne, trzymajcie się mocno!
-물에 빠지면 발을 앞으로 뻗고 누워=Jeśli wpadniesz do wody, połóż się ze stopami skierowanymi do przodu
-다 젖었는데 너무 재밌다=Jestem cały mokry, ale to świetna zabawa
-왼쪽만 저어, 오른쪽은 멈춰=Tylko ludzie po lewej stronie wiosłują dalej, ludzie po prawej zatrzymują się
