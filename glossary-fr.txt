@@ -73426,3 +73426,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 스님께 공손하게 인사해=Inclinez-vous poliment devant le moine
 불상을 가리키면 안 돼=Vous ne devez pas pointer du doigt la statue de Bouddha
 향 하나 피우고 소원 빌자=Nous allumerons de l'encens et ferons un vœu
+
+# --- 대화 1912: 메신저 자주 쓰는 말 1792 (영화 대사 — 마사지샵) (2026-12-06) ---
+세게 해 드릴까요, 약하게 해 드릴까요=Le préférez-vous fort ou doux ?
+거기 좀 아파요=Cet endroit fait un peu mal
+어깨가 많이 뭉치셨네요=Tes épaules sont vraiment tendues
+발 마사지 한 시간이요=Un massage des pieds d'une heure, s'il vous plaît
+너무 시원해서 잠들 뻔했어=C'était si bon que je me suis presque endormi
