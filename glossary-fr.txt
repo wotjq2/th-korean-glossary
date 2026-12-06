@@ -71120,3 +71120,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 갔다가 금방 올게=J'irai et je reviens tout de suite
 문을 열었다가 다시 닫았어=J'ai ouvert la porte puis je l'ai refermée
 말했다가 혼날까 봐 가만히 있었어=Je suis resté silencieux parce que j'avais peur d'être grondé si je disais quelque chose
+
+# --- 대화 1556: 메신저 자주 쓰는 말 1436 (~어서야 되겠어?) (2026-12-06) ---
+벌써 포기해서야 되겠어=Vous n’allez pas déjà abandonner, n’est-ce pas ?
+이렇게 매일 늦어서야 되겠어=Comment peux-tu être en retard tous les jours comme ça ?
+어른이 돼서 그런 말을 해서야 되겠어=Un adulte devrait-il vraiment dire des choses pareilles ?
+밥도 안 먹고 일만 해서야 되겠어=Comment peut-on continuer à travailler sans manger ?

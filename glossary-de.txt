@@ -47776,3 +47776,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 갔다가 금방 올게=Ich werde gehen und gleich wiederkommen
 문을 열었다가 다시 닫았어=Ich öffnete die Tür und schloss sie dann wieder
 말했다가 혼날까 봐 가만히 있었어=Ich habe geschwiegen, weil ich Angst hatte, beschimpft zu werden, wenn ich etwas sagte
+
+# --- 대화 1556: 메신저 자주 쓰는 말 1436 (~어서야 되겠어?) (2026-12-06) ---
+벌써 포기해서야 되겠어=Du wirst doch nicht schon aufgeben, oder?
+이렇게 매일 늦어서야 되겠어=Wie kann man so jeden Tag zu spät kommen?
+어른이 돼서 그런 말을 해서야 되겠어=Sollte ein Erwachsener so etwas wirklich sagen?
+밥도 안 먹고 일만 해서야 되겠어=Wie kann man einfach weiterarbeiten, ohne zu essen?
