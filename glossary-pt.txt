@@ -46660,3 +46660,9 @@ PC방 가자=Vamos jogar no cibercafé
 드디어 잠들었어=O bebê finalmente adormeceu
 분유 탈 시간이야=É hora de fazer o leite do bebê
 나도 좀 자고 싶다=Eu quero dormir um pouco também
+
+# --- 대화 1687: 메신저 자주 쓰는 말 1567 (영화 대사 — 병문안) (2026-12-06) ---
+과일 좀 사 왔어=Eu trouxe algumas frutas para você
+빨리 나아서 퇴원해야지=Fique bem logo para poder sair do hospital
+푹 쉬어, 아무 걱정 말고=Descanse bastante e não se preocupe com nada
+면회 시간 끝났습니다=O horário de visita acabou

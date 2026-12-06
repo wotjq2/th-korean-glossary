@@ -77863,3 +77863,9 @@ PC방 가자=Let's go play games at the internet cafe
 드디어 잠들었어=The baby finally fell asleep
 분유 탈 시간이야=It is time to make the baby's milk
 나도 좀 자고 싶다=I want to get some sleep too
+
+# --- 대화 1687: 메신저 자주 쓰는 말 1567 (영화 대사 — 병문안) (2026-12-06) ---
+과일 좀 사 왔어=I brought you some fruit
+빨리 나아서 퇴원해야지=Get well soon so you can leave the hospital
+푹 쉬어, 아무 걱정 말고=Get plenty of rest and do not worry about anything
+면회 시간 끝났습니다=Visiting hours are over
