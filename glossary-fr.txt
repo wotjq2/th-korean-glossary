@@ -72664,3 +72664,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 액체류는 반입이 안 됩니다=Les liquides ne sont pas autorisés à bord
 신발도 벗어야 해요=Dois-je aussi enlever mes chaussures ?
 가방 좀 열어 봐도 될까요=Puis-je ouvrir votre sac ?
+
+# --- 대화 1795: 메신저 자주 쓰는 말 1675 (영화 대사 — 취조실) (2026-12-06) ---
+변호사 불러 줘요=Appelez mon avocat, s'il vous plaît
+난 아무 말도 안 할 거야=je ne dirai rien
+네 공범이 벌써 다 불었어=Votre complice nous a déjà tout dit
+알리바이가 없잖아=Tu n'as pas d'alibi

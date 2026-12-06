@@ -47340,3 +47340,9 @@ PC방 가자=Vamos jogar no cibercafé
 액체류는 반입이 안 됩니다=Não são permitidos líquidos a bordo
 신발도 벗어야 해요=Tenho que tirar os sapatos também?
 가방 좀 열어 봐도 될까요=Posso abrir sua bolsa?
+
+# --- 대화 1795: 메신저 자주 쓰는 말 1675 (영화 대사 — 취조실) (2026-12-06) ---
+변호사 불러 줘요=Ligue para meu advogado, por favor
+난 아무 말도 안 할 거야=eu não vou dizer nada
+네 공범이 벌써 다 불었어=Seu parceiro no crime já nos contou tudo
+알리바이가 없잖아=Você não tem um álibi

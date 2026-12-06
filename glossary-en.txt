@@ -78554,3 +78554,9 @@ PC방 가자=Let's go play games at the internet cafe
 액체류는 반입이 안 됩니다=Liquids are not allowed on board
 신발도 벗어야 해요=Do I have to take off my shoes too?
 가방 좀 열어 봐도 될까요=May I open your bag?
+
+# --- 대화 1795: 메신저 자주 쓰는 말 1675 (영화 대사 — 취조실) (2026-12-06) ---
+변호사 불러 줘요=Call my lawyer, please
+난 아무 말도 안 할 거야=I am not going to say anything
+네 공범이 벌써 다 불었어=Your partner in crime already told us everything
+알리바이가 없잖아=You do not have an alibi

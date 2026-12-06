@@ -41972,3 +41972,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 액체류는 반입이 안 됩니다=Gemide sıvılara izin verilmez
 신발도 벗어야 해요=Ayakkabılarımı da çıkarmam gerekiyor mu?
 가방 좀 열어 봐도 될까요=Çantanı açabilir miyim?
+
+# --- 대화 1795: 메신저 자주 쓰는 말 1675 (영화 대사 — 취조실) (2026-12-06) ---
+변호사 불러 줘요=Avukatımı arayın lütfen
+난 아무 말도 안 할 거야=Hiçbir şey söylemeyeceğim
+네 공범이 벌써 다 불었어=Suç ortağınız zaten bize her şeyi anlattı.
+알리바이가 없잖아=Bir tanığınız yok

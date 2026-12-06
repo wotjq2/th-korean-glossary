@@ -65705,3 +65705,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 액체류는 반입이 안 됩니다=Chất lỏng không được phép mang lên máy bay
 신발도 벗어야 해요=Tôi cũng phải cởi giày à?
 가방 좀 열어 봐도 될까요=Tôi có thể mở túi của bạn được không?
+
+# --- 대화 1795: 메신저 자주 쓰는 말 1675 (영화 대사 — 취조실) (2026-12-06) ---
+변호사 불러 줘요=Hãy gọi cho luật sư của tôi, làm ơn
+난 아무 말도 안 할 거야=Tôi sẽ không nói bất cứ điều gì
+네 공범이 벌써 다 불었어=Đồng phạm của anh đã kể cho chúng tôi mọi chuyện rồi
+알리바이가 없잖아=Bạn không có bằng chứng ngoại phạm
