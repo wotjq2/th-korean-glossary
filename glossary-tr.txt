@@ -44516,13 +44516,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 아파도 오늘 운동은 다 해야 해요=Acıtsa bile tüm egzersizleri bugün bitirmelisin
 혼자 일어섰어, 봤어=Kendi başıma ayağa kalktım, gördün mü?
 
-# --- 대화 2175: 메신저 자주 쓰는 말 2055 (영화 대사 — 두드러기) (2026-12-07) ---
-온몸에 빨간 게 올라왔어=Vücudumun her yerinde kırmızı şişlikler oluştu
-땅콩 들어간 거 먹었어=İçinde fıstık olan bir şey mi yedin?
-긁으면 더 번지니까 참아=Kaşarsanız daha çok yayılır, bu yüzden çizmemeye çalışın
-연고 바르고 차가운 수건 대=Biraz merhem sürün ve üzerine soğuk bir havlu tutun
-목이 붓는 느낌이면 바로 병원 가야 해=Boğazınız şişmişse hemen hastaneye gitmelisiniz
-
 # --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
 여기는 경사로가 없어서 못 들어가=Burada rampa yok o yüzden içeri giremiyorum
 내가 뒤에서 밀어 줄게=seni arkandan iteceğim
@@ -44542,3 +44535,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이제 신분증 당당하게 보여 줄 수 있어=Artık kimlik kartımı güvenle gösterebiliyorum
 어른이 된다는 게 아직 실감이 안 나=Yetişkin olduğum hala gerçekmiş gibi gelmiyor
 이제 네 인생은 네가 책임져야 해=Şu andan itibaren kendi hayatınızın sorumluluğunu almalısınız.
+
+# --- 대화 2175: 메신저 자주 쓰는 말 2055 (영화 대사 — 두드러기) (2026-12-07) ---
+온몸에 빨간 게 올라왔어=Vücudumun her yerinde kırmızı şişlikler oluştu
+땅콩 들어간 거 먹었어=İçinde fıstık olan bir şey mi yedin?
+연고 바르고 차가운 수건 대=Biraz merhem sürün ve üzerine soğuk bir havlu tutun
+목이 붓는 느낌이면 바로 병원 가야 해=Boğazınız şişmişse hemen hastaneye gitmelisiniz

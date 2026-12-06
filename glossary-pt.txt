@@ -49902,13 +49902,6 @@ PC방 가자=Vamos jogar no cibercafé
 아파도 오늘 운동은 다 해야 해요=Mesmo que doa, você tem que terminar todos os exercícios hoje
 혼자 일어섰어, 봤어=Eu me levantei sozinho, você viu?
 
-# --- 대화 2175: 메신저 자주 쓰는 말 2055 (영화 대사 — 두드러기) (2026-12-07) ---
-온몸에 빨간 게 올라왔어=Inchaços vermelhos surgiram por todo o meu corpo
-땅콩 들어간 거 먹었어=Você comeu algo com amendoim?
-긁으면 더 번지니까 참아=Se você coçar, ele se espalha mais, então tente não coçar
-연고 바르고 차가운 수건 대=Passe um pouco de pomada e segure uma toalha fria contra ela
-목이 붓는 느낌이면 바로 병원 가야 해=Se sua garganta estiver inchada, você deve ir ao hospital imediatamente
-
 # --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
 여기는 경사로가 없어서 못 들어가=Não há rampa aqui, então não posso entrar
 내가 뒤에서 밀어 줄게=Eu vou te empurrar por trás
@@ -49929,3 +49922,10 @@ PC방 가자=Vamos jogar no cibercafé
 이제 신분증 당당하게 보여 줄 수 있어=Agora posso mostrar meu cartão de identificação com confiança
 어른이 된다는 게 아직 실감이 안 나=Ainda não parece real que eu sou um adulto
 이제 네 인생은 네가 책임져야 해=De agora em diante, você terá que assumir a responsabilidade por sua própria vida
+
+# --- 대화 2175: 메신저 자주 쓰는 말 2055 (영화 대사 — 두드러기) (2026-12-07) ---
+온몸에 빨간 게 올라왔어=Inchaços vermelhos surgiram por todo o meu corpo
+땅콩 들어간 거 먹었어=Você comeu algo com amendoim?
+긁으면 더 번지니까 참아=Se você coçar, ele se espalha mais, então tente não coçar
+연고 바르고 차가운 수건 대=Passe um pouco de pomada e segure uma toalha fria contra ela
+목이 붓는 느낌이면 바로 병원 가야 해=Se sua garganta estiver inchada, você deve ir ao hospital imediatamente
