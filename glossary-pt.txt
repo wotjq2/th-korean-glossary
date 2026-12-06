@@ -45552,3 +45552,9 @@ PC방 가자=Vamos jogar no cibercafé
 그때 샀더라면 좋았을 텐데=Eu gostaria de ter comprado naquela época
 미리 말해 줬더라면 좋았을걸=Teria sido melhor se você tivesse me avisado com antecedência
 조금만 더 공부했더라면 붙었을 거야=Se eu tivesse estudado um pouco mais, teria passado
+
+# --- 대화 1520: 메신저 자주 쓰는 말 1400 (~기 십상이다) (2026-12-06) ---
+그렇게 하면 다치기 십상이야=É provável que você se machuque fazendo isso
+밤에 먹으면 살찌기 십상이야=Comer à noite facilita o ganho de peso
+그 길로 가면 길 잃기 십상이야=Você provavelmente se perderá se seguir esse caminho
+그렇게 말하면 오해받기 십상이야=Se você disser assim, provavelmente será mal interpretado

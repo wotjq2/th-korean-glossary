@@ -29510,3 +29510,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 그때 샀더라면 좋았을 텐데=Sana noon pa ako nakabili
 미리 말해 줬더라면 좋았을걸=Mas maganda sana kung sinabi mo sa akin ng maaga
 조금만 더 공부했더라면 붙었을 거야=Kung nag-aral pa ako ng kaunti, nakapasa na ako
+
+# --- 대화 1520: 메신저 자주 쓰는 말 1400 (~기 십상이다) (2026-12-06) ---
+그렇게 하면 다치기 십상이야=Malamang na masaktan ka sa paggawa niyan
+밤에 먹으면 살찌기 십상이야=Ang pagkain sa gabi ay nagpapadali sa pagtaas ng timbang
+그렇게 말하면 오해받기 십상이야=Kung sasabihin mo ito ng ganyan, malamang na mali ka ng pagkakaintindi
