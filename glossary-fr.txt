@@ -71790,3 +71790,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 우리는 평화롭게 왔다=Nous venons en paix
 총알이 안 먹혀=Les balles ne fonctionnent pas dessus
 놈이 다시 깨어났어=La créature s'est réveillée à nouveau
+
+# --- 대화 1656: 메신저 자주 쓰는 말 1536 (영화 대사 — 마법 학교) (2026-12-06) ---
+주문을 외워=Chantez le sortilège magique
+지팡이를 들어=Lève ta baguette
+마법을 함부로 쓰면 안 돼=Vous ne devez pas utiliser la magie avec négligence
+금지된 마법이야=C'est de la magie interdite
+넌 마법사야=Tu es un sorcier

@@ -61931,3 +61931,10 @@ PC방 가자=Ayo main game di warnet
 우리는 평화롭게 왔다=Kami datang dengan damai
 총알이 안 먹혀=Peluru tidak bekerja padanya
 놈이 다시 깨어났어=Makhluk itu telah bangun lagi
+
+# --- 대화 1656: 메신저 자주 쓰는 말 1536 (영화 대사 — 마법 학교) (2026-12-06) ---
+주문을 외워=Ucapkan mantra ajaib
+지팡이를 들어=Angkat tongkatmu
+마법을 함부로 쓰면 안 돼=Anda tidak boleh menggunakan sihir secara sembarangan
+금지된 마법이야=Itu adalah sihir terlarang
+넌 마법사야=Anda adalah seorang penyihir

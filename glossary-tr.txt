@@ -41097,3 +41097,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 우리는 평화롭게 왔다=Huzur içinde geldik
 총알이 안 먹혀=Kurşunlar bunda işe yaramıyor
 놈이 다시 깨어났어=Yaratık yeniden uyandı
+
+# --- 대화 1656: 메신저 자주 쓰는 말 1536 (영화 대사 — 마법 학교) (2026-12-06) ---
+주문을 외워=Büyü büyüsünü söyle
+지팡이를 들어=Asanı kaldır
+마법을 함부로 쓰면 안 돼=Büyüyü dikkatsizce kullanmamalısın
+금지된 마법이야=Bu yasak büyü
+넌 마법사야=Sen bir büyücüsün

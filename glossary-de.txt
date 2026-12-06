@@ -48443,3 +48443,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 우리는 평화롭게 왔다=Wir kommen in Frieden
 총알이 안 먹혀=Kugeln funktionieren darauf nicht
 놈이 다시 깨어났어=Die Kreatur ist wieder aufgewacht
+
+# --- 대화 1656: 메신저 자주 쓰는 말 1536 (영화 대사 — 마법 학교) (2026-12-06) ---
+주문을 외워=Singe den Zauberspruch
+지팡이를 들어=Hebe deinen Zauberstab
+마법을 함부로 쓰면 안 돼=Du darfst Magie nicht leichtfertig einsetzen
+금지된 마법이야=Das ist verbotene Magie
+넌 마법사야=Du bist ein Zauberer
