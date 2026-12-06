@@ -45862,3 +45862,10 @@ PC방 가자=Vamos jogar no cibercafé
 저축은 고사하고 생활비도 모자라=Não consigo nem cobrir o custo de vida, muito menos poupar
 여행은 고사하고 쉴 시간도 없어=Não tenho tempo nem para descansar, muito menos viajar
 영어는 고사하고 한국어도 어려워=Coreano já é difícil, muito menos inglês
+
+# --- 대화 1568: 메신저 자주 쓰는 말 1448 (~ㄹ 수 있었는데) (2026-12-06) ---
+이길 수 있었는데 아깝다=Poderíamos ter vencido, é uma pena
+조금만 일찍 왔으면 탈 수 있었는데=Se tivéssemos chegado um pouco mais cedo, poderíamos ter pego
+충분히 막을 수 있었는데=Poderia facilmente ter sido evitado
+더 잘할 수 있었는데 아쉬워=Eu poderia ter feito melhor, estou decepcionado
+같이 갈 수 있었는데 말하지 그랬어=Você deveria ter me contado, poderíamos ter ido juntos

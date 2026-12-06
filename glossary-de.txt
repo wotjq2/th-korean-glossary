@@ -47852,3 +47852,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 저축은 고사하고 생활비도 모자라=Ich kann nicht einmal die Lebenshaltungskosten decken, geschweige denn sparen
 여행은 고사하고 쉴 시간도 없어=Ich habe nicht einmal Zeit zum Ausruhen, geschweige denn zum Reisen
 영어는 고사하고 한국어도 어려워=Koreanisch ist schwer genug, ganz zu schweigen von Englisch
+
+# --- 대화 1568: 메신저 자주 쓰는 말 1448 (~ㄹ 수 있었는데) (2026-12-06) ---
+이길 수 있었는데 아깝다=Wir hätten gewinnen können, es ist so schade
+조금만 일찍 왔으면 탈 수 있었는데=Wenn wir etwas früher gekommen wären, hätten wir es erwischen können
+충분히 막을 수 있었는데=Es hätte leicht verhindert werden können
+더 잘할 수 있었는데 아쉬워=Ich hätte es besser machen können, ich bin enttäuscht
+같이 갈 수 있었는데 말하지 그랬어=Du hättest es mir sagen sollen, wir hätten zusammen gehen können

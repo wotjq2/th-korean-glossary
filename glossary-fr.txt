@@ -71196,3 +71196,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 저축은 고사하고 생활비도 모자라=Je ne peux même pas couvrir mes frais de subsistance, encore moins économiser
 여행은 고사하고 쉴 시간도 없어=Je n'ai même pas le temps de me reposer, encore moins de voyager
 영어는 고사하고 한국어도 어려워=Le coréen est déjà assez difficile, encore moins l'anglais
+
+# --- 대화 1568: 메신저 자주 쓰는 말 1448 (~ㄹ 수 있었는데) (2026-12-06) ---
+이길 수 있었는데 아깝다=Nous aurions pu gagner, c'est vraiment dommage
+조금만 일찍 왔으면 탈 수 있었는데=Si nous étions venus un peu plus tôt, nous aurions pu l'attraper
+충분히 막을 수 있었는데=Cela aurait facilement pu être évité
+더 잘할 수 있었는데 아쉬워=J'aurais pu faire mieux, je suis déçu
+같이 갈 수 있었는데 말하지 그랬어=Tu aurais dû me le dire, nous aurions pu y aller ensemble

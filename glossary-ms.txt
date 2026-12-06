@@ -34093,3 +34093,9 @@ PC방 가자=Jom main game kat internet cafe
 저축은 고사하고 생활비도 모자라=Saya tidak dapat menampung kos sara hidup, apatah lagi berjimat
 여행은 고사하고 쉴 시간도 없어=Nak rehat pun tak sempat, apatah lagi travel
 영어는 고사하고 한국어도 어려워=Bahasa Korea sudah cukup sukar, apatah lagi bahasa Inggeris
+
+# --- 대화 1568: 메신저 자주 쓰는 말 1448 (~ㄹ 수 있었는데) (2026-12-06) ---
+조금만 일찍 왔으면 탈 수 있었는데=Jika kami datang lebih awal sedikit, kami boleh menangkapnya
+충분히 막을 수 있었는데=Ia boleh dicegah dengan mudah
+더 잘할 수 있었는데 아쉬워=Saya boleh melakukan yang lebih baik, saya kecewa
+같이 갈 수 있었는데 말하지 그랬어=Awak sepatutnya beritahu saya, kita boleh pergi bersama
