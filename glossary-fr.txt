@@ -73731,3 +73731,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 일 분 만에 전석 매진됐어=Tous les sièges sont vendus en une minute
 암표는 절대 사지 마=N'achetez jamais de billets revendus illégalement
 취소표 나오면 바로 잡아=Prenez un billet annulé dès son ouverture
+
+# --- 대화 1958: 메신저 자주 쓰는 말 1838 (영화 대사 — 치맥) (2026-12-07) ---
+치킨은 양념 반 후라이드 반으로 시키자=Nous commanderons du poulet moitié assaisonné et moitié frit
+야구 중계 틀어 봐=Allumez la diffusion de baseball à la télévision
+홈런이다! 맥주 한 잔 더=Coup de circuit ! Encore une tournée de bière !
+닭다리는 네가 먹어=Tu prends le pilon
+치킨에는 역시 맥주지=Le poulet se marie toujours mieux avec la bière

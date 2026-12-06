@@ -49121,3 +49121,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 일 분 만에 전석 매진됐어=Wszystkie miejsca zostały wyprzedane w ciągu minuty
 암표는 절대 사지 마=Nigdy nie kupuj nielegalnie odsprzedawanych biletów
 취소표 나오면 바로 잡아=Zdobądź anulowany bilet w momencie, gdy się otworzy
+
+# --- 대화 1958: 메신저 자주 쓰는 말 1838 (영화 대사 — 치맥) (2026-12-07) ---
+치킨은 양념 반 후라이드 반으로 시키자=Zamówimy kurczaka na wpół sezonowanego i na wpół smażonego
+야구 중계 틀어 봐=Włącz transmisję baseballu w telewizji
+홈런이다! 맥주 한 잔 더=Bieg do domu! Kolejna kolejka piwa!
+닭다리는 네가 먹어=Bierzesz podudzie
+치킨에는 역시 맥주지=Kurczak zawsze najlepiej komponuje się z piwem
