@@ -68191,13 +68191,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 오늘 밤은 여기서 자 보자=Chúng ta nên thử ngủ ở đây tối nay
 천장 무너질까 봐 무서워=Tôi sợ trần nhà có thể sập xuống
 
-# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
-위에 뜨는 자막 보면서 들어=Đọc phụ đề hiển thị phía trên người biểu diễn trong khi bạn nghe
-저 가수 고음이 정말 소름 돋아=Cô ca sĩ đó hát phần cao hay quá, nổi da gà luôn
-이탈리아어라서 하나도 못 알아듣겠어=Nó bằng tiếng Ý nên tôi không hiểu được một từ nào
-세 시간짜리라서 중간에 졸았어=Nó dài ba tiếng nên tôi ngủ quên một lúc giữa chừng.
-끝나니까 다들 일어나서 박수 쳤어=Khi kết thúc mọi người đều đứng dậy vỗ tay
-
 # --- 대화 2170: 메신저 자주 쓰는 말 2050 (영화 대사 — 차박) (2026-12-07) ---
 뒷좌석 접으면 둘이 누울 수 있어=Nếu gập hàng ghế sau xuống thì hai người có thể nằm được
 차 뒤쪽에 매트 깔자=Chúng ta nên lót đệm ở phía sau xe
@@ -68218,3 +68211,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 여기서 우회전하라는데 길이 없어=Ở đây bảo rẽ phải nhưng không có đường
 톨게이트에서 통행료 내야 해=Chúng tôi phải trả phí tại cổng thu phí
 내비 없을 때는 지도 보고 어떻게 다녔지=Làm thế nào chúng ta có thể sử dụng bản đồ giấy trước GPS?
+
+# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
+위에 뜨는 자막 보면서 들어=Đọc phụ đề hiển thị phía trên người biểu diễn trong khi bạn nghe
+저 가수 고음이 정말 소름 돋아=Cô ca sĩ đó hát phần cao hay quá, nổi da gà luôn
+이탈리아어라서 하나도 못 알아듣겠어=Nó bằng tiếng Ý nên tôi không hiểu được một từ nào
+세 시간짜리라서 중간에 졸았어=Nó dài ba tiếng nên tôi ngủ quên một lúc giữa chừng.
+끝나니까 다들 일어나서 박수 쳤어=Khi kết thúc mọi người đều đứng dậy vỗ tay

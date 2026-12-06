@@ -81094,13 +81094,6 @@ PC방 가자=Let's go play games at the internet cafe
 오늘 밤은 여기서 자 보자=We should try sleeping in here tonight
 천장 무너질까 봐 무서워=I am scared the ceiling might cave in
 
-# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
-위에 뜨는 자막 보면서 들어=Read the subtitles displayed above the performers while you listen
-저 가수 고음이 정말 소름 돋아=That singer sings the high parts so well it gives me goosebumps
-이탈리아어라서 하나도 못 알아듣겠어=It is in Italian, so I cannot understand a word
-세 시간짜리라서 중간에 졸았어=It was three hours long, so I fell asleep for a little while partway through
-끝나니까 다들 일어나서 박수 쳤어=When it ended, everyone stood up and clapped
-
 # --- 대화 2170: 메신저 자주 쓰는 말 2050 (영화 대사 — 차박) (2026-12-07) ---
 뒷좌석 접으면 둘이 누울 수 있어=If you fold down the back seats, two people can lie down
 차 뒤쪽에 매트 깔자=We should lay a mattress pad in the back of the car
@@ -81121,3 +81114,10 @@ PC방 가자=Let's go play games at the internet cafe
 여기서 우회전하라는데 길이 없어=It says to turn right here, but there is no road
 톨게이트에서 통행료 내야 해=We have to pay the toll at the toll gate
 내비 없을 때는 지도 보고 어떻게 다녔지=How did we ever get around with paper maps before GPS?
+
+# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
+위에 뜨는 자막 보면서 들어=Read the subtitles displayed above the performers while you listen
+저 가수 고음이 정말 소름 돋아=That singer sings the high parts so well it gives me goosebumps
+이탈리아어라서 하나도 못 알아듣겠어=It is in Italian, so I cannot understand a word
+세 시간짜리라서 중간에 졸았어=It was three hours long, so I fell asleep for a little while partway through
+끝나니까 다들 일어나서 박수 쳤어=When it ended, everyone stood up and clapped

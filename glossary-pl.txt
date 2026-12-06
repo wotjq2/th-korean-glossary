@@ -50545,12 +50545,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 오늘 밤은 여기서 자 보자=Powinniśmy spróbować tu dzisiaj przenocować
 천장 무너질까 봐 무서워=Boję się, że sufit się zawali
 
-# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
-위에 뜨는 자막 보면서 들어=Podczas słuchania czytaj napisy wyświetlane nad wykonawcami
-저 가수 고음이 정말 소름 돋아=Ta piosenkarka śpiewa wysokie partie tak dobrze, że przyprawia mnie o gęsią skórkę
-이탈리아어라서 하나도 못 알아듣겠어=Jest po włosku, więc nie rozumiem ani słowa
-끝나니까 다들 일어나서 박수 쳤어=Kiedy się skończyło, wszyscy wstali i zaczęli klaskać
-
 # --- 대화 2170: 메신저 자주 쓰는 말 2050 (영화 대사 — 차박) (2026-12-07) ---
 뒷좌석 접으면 둘이 누울 수 있어=Po złożeniu tylnych siedzeń mogą położyć się dwie osoby
 차 뒤쪽에 매트 깔자=Z tyłu samochodu powinniśmy położyć podkładkę pod materac
@@ -50571,3 +50565,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 여기서 우회전하라는데 길이 없어=Tu jest napisane, żeby skręcić w prawo, ale nie ma drogi
 톨게이트에서 통행료 내야 해=Musimy uiścić opłatę przy bramce poboru opłat
 내비 없을 때는 지도 보고 어떻게 다녔지=Jak w ogóle poruszaliśmy się z mapami papierowymi przed pojawieniem się GPS?
+
+# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
+위에 뜨는 자막 보면서 들어=Podczas słuchania czytaj napisy wyświetlane nad wykonawcami
+저 가수 고음이 정말 소름 돋아=Ta piosenkarka śpiewa wysokie partie tak dobrze, że przyprawia mnie o gęsią skórkę
+이탈리아어라서 하나도 못 알아듣겠어=Jest po włosku, więc nie rozumiem ani słowa
+끝나니까 다들 일어나서 박수 쳤어=Kiedy się skończyło, wszyscy wstali i zaczęli klaskać

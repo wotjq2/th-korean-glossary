@@ -44468,13 +44468,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 오늘 밤은 여기서 자 보자=Bu gece burada uyumayı denemeliyiz
 천장 무너질까 봐 무서워=Tavanın çökmesinden korkuyorum
 
-# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
-위에 뜨는 자막 보면서 들어=Dinlerken sanatçıların üzerinde gösterilen altyazıları okuyun
-저 가수 고음이 정말 소름 돋아=Bu şarkıcı yüksek kısımları o kadar iyi söylüyor ki tüylerim diken diken oluyor
-이탈리아어라서 하나도 못 알아듣겠어=İtalyanca olduğu için tek kelime anlayamıyorum
-세 시간짜리라서 중간에 졸았어=Üç saat sürdü, bu yüzden yarı yolda bir süre uyuyakaldım.
-끝나니까 다들 일어나서 박수 쳤어=Bittiğinde herkes ayağa kalktı ve alkışladı
-
 # --- 대화 2170: 메신저 자주 쓰는 말 2050 (영화 대사 — 차박) (2026-12-07) ---
 뒷좌석 접으면 둘이 누울 수 있어=Arka koltukları katlarsanız iki kişi uzanabilir
 차 뒤쪽에 매트 깔자=Arabanın arkasına bir yatak pedi koymalıyız
@@ -44495,3 +44488,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 여기서 우회전하라는데 길이 없어=Buradan sağa dön diyor ama yol yok
 톨게이트에서 통행료 내야 해=Ücreti kapıda ödemek zorundayız
 내비 없을 때는 지도 보고 어떻게 다녔지=GPS'den önce kağıt haritalarla nasıl başa çıkıyorduk?
+
+# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
+위에 뜨는 자막 보면서 들어=Dinlerken sanatçıların üzerinde gösterilen altyazıları okuyun
+저 가수 고음이 정말 소름 돋아=Bu şarkıcı yüksek kısımları o kadar iyi söylüyor ki tüylerim diken diken oluyor
+이탈리아어라서 하나도 못 알아듣겠어=İtalyanca olduğu için tek kelime anlayamıyorum
+세 시간짜리라서 중간에 졸았어=Üç saat sürdü, bu yüzden yarı yolda bir süre uyuyakaldım.
+끝나니까 다들 일어나서 박수 쳤어=Bittiğinde herkes ayağa kalktı ve alkışladı

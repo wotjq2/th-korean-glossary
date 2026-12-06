@@ -33755,12 +33755,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 오늘 밤은 여기서 자 보자=Subukan nating matulog dito ngayong gabi
 천장 무너질까 봐 무서워=Natatakot ako na baka bumagsak ang kisame
 
-# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
-위에 뜨는 자막 보면서 들어=Basahin ang mga subtitle na ipinapakita sa itaas ng mga gumaganap habang nakikinig ka
-이탈리아어라서 하나도 못 알아듣겠어=Ito ay nasa Italyano, kaya hindi ko maintindihan ang isang salita
-세 시간짜리라서 중간에 졸았어=Tatlong oras ang tagal noon, kaya nakatulog ako ng ilang sandali sa kalagitnaan
-끝나니까 다들 일어나서 박수 쳤어=Nang matapos ito, tumayo ang lahat at nagpalakpakan
-
 # --- 대화 2170: 메신저 자주 쓰는 말 2050 (영화 대사 — 차박) (2026-12-07) ---
 뒷좌석 접으면 둘이 누울 수 있어=Kung tiklupin mo ang mga upuan sa likod, maaaring humiga ang dalawang tao
 차 뒤쪽에 매트 깔자=Dapat tayong maglagay ng mattress pad sa likod ng sasakyan
@@ -33781,3 +33775,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 여기서 우회전하라는데 길이 없어=Ang sabi ay lumiko dito, ngunit walang kalsada
 톨게이트에서 통행료 내야 해=Kailangan nating magbayad ng toll sa toll gate
 내비 없을 때는 지도 보고 어떻게 다녔지=Paano tayo nakalibot gamit ang mga mapa ng papel bago ang GPS?
+
+# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
+위에 뜨는 자막 보면서 들어=Basahin ang mga subtitle na ipinapakita sa itaas ng mga gumaganap habang nakikinig ka
+이탈리아어라서 하나도 못 알아듣겠어=Ito ay nasa Italyano, kaya hindi ko maintindihan ang isang salita
+세 시간짜리라서 중간에 졸았어=Tatlong oras ang tagal noon, kaya nakatulog ako ng ilang sandali sa kalagitnaan
+끝나니까 다들 일어나서 박수 쳤어=Nang matapos ito, tumayo ang lahat at nagpalakpakan

@@ -47926,12 +47926,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 오늘 밤은 여기서 자 보자=Dovremmo provare a dormire qui stanotte
 천장 무너질까 봐 무서워=Ho paura che il soffitto possa crollare
 
-# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
-위에 뜨는 자막 보면서 들어=Leggi i sottotitoli visualizzati sopra gli artisti mentre ascolti
-저 가수 고음이 정말 소름 돋아=Quel cantante canta le parti alte così bene che mi fa venire la pelle d'oca
-이탈리아어라서 하나도 못 알아듣겠어=E' in italiano quindi non riesco a capire una parola
-끝나니까 다들 일어나서 박수 쳤어=Quando finì, tutti si alzarono e applaudirono
-
 # --- 대화 2170: 메신저 자주 쓰는 말 2050 (영화 대사 — 차박) (2026-12-07) ---
 뒷좌석 접으면 둘이 누울 수 있어=Se abbatti i sedili posteriori, possono sdraiarsi due persone
 차 뒤쪽에 매트 깔자=Dovremmo mettere un coprimaterasso nel retro dell'auto
@@ -47951,3 +47945,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 여기서 우회전하라는데 길이 없어=Dice di girare a destra qui, ma non c'è strada
 톨게이트에서 통행료 내야 해=Dobbiamo pagare il pedaggio al casello
 내비 없을 때는 지도 보고 어떻게 다녔지=Come facevamo a muoverci con le mappe cartacee prima del GPS?
+
+# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
+위에 뜨는 자막 보면서 들어=Leggi i sottotitoli visualizzati sopra gli artisti mentre ascolti
+저 가수 고음이 정말 소름 돋아=Quel cantante canta le parti alte così bene che mi fa venire la pelle d'oca
+이탈리아어라서 하나도 못 알아듣겠어=E' in italiano quindi non riesco a capire una parola
+끝나니까 다들 일어나서 박수 쳤어=Quando finì, tutti si alzarono e applaudirono

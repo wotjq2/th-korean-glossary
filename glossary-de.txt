@@ -51813,13 +51813,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 오늘 밤은 여기서 자 보자=Wir sollten versuchen, heute Nacht hier zu schlafen
 천장 무너질까 봐 무서워=Ich habe Angst, dass die Decke einstürzen könnte
 
-# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
-위에 뜨는 자막 보면서 들어=Lesen Sie beim Zuhören die über den Darstellern angezeigten Untertitel
-저 가수 고음이 정말 소름 돋아=Dieser Sänger singt die hohen Parts so gut, dass ich Gänsehaut bekomme
-이탈리아어라서 하나도 못 알아듣겠어=Es ist auf Italienisch, daher verstehe ich kein Wort
-세 시간짜리라서 중간에 졸았어=Es dauerte drei Stunden, sodass ich zwischendurch eine Weile einschlief
-끝나니까 다들 일어나서 박수 쳤어=Als es zu Ende war, standen alle auf und klatschten
-
 # --- 대화 2170: 메신저 자주 쓰는 말 2050 (영화 대사 — 차박) (2026-12-07) ---
 뒷좌석 접으면 둘이 누울 수 있어=Klappt man die Rücksitze um, können sich zwei Personen hinlegen
 차 뒤쪽에 매트 깔자=Wir sollten eine Matratzenauflage hinten im Auto auslegen
@@ -51840,3 +51833,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 여기서 우회전하라는데 길이 없어=Hier heißt es rechts abbiegen, aber es gibt keine Straße
 톨게이트에서 통행료 내야 해=Die Maut müssen wir an der Mautstelle bezahlen
 내비 없을 때는 지도 보고 어떻게 다녔지=Wie kamen wir vor GPS jemals mit Papierkarten zurecht?
+
+# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
+위에 뜨는 자막 보면서 들어=Lesen Sie beim Zuhören die über den Darstellern angezeigten Untertitel
+저 가수 고음이 정말 소름 돋아=Dieser Sänger singt die hohen Parts so gut, dass ich Gänsehaut bekomme
+이탈리아어라서 하나도 못 알아듣겠어=Es ist auf Italienisch, daher verstehe ich kein Wort
+세 시간짜리라서 중간에 졸았어=Es dauerte drei Stunden, sodass ich zwischendurch eine Weile einschlief
+끝나니까 다들 일어나서 박수 쳤어=Als es zu Ende war, standen alle auf und klatschten

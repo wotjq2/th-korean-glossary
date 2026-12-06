@@ -65290,13 +65290,6 @@ PC방 가자=Ayo main game di warnet
 오늘 밤은 여기서 자 보자=Kita harus mencoba tidur di sini malam ini
 천장 무너질까 봐 무서워=Saya takut langit-langitnya akan runtuh
 
-# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
-위에 뜨는 자막 보면서 들어=Bacalah subtitle yang ditampilkan di atas pemain sambil mendengarkan
-저 가수 고음이 정말 소름 돋아=Penyanyi itu menyanyikan bagian tinggi dengan sangat baik hingga membuatku merinding
-이탈리아어라서 하나도 못 알아듣겠어=Itu dalam bahasa Italia, jadi saya tidak mengerti sepatah kata pun
-세 시간짜리라서 중간에 졸았어=Durasinya tiga jam, jadi saya tertidur sebentar di tengah-tengah
-끝나니까 다들 일어나서 박수 쳤어=Ketika itu berakhir, semua orang berdiri dan bertepuk tangan
-
 # --- 대화 2170: 메신저 자주 쓰는 말 2050 (영화 대사 — 차박) (2026-12-07) ---
 뒷좌석 접으면 둘이 누울 수 있어=Jika kursi belakang dilipat, dua orang bisa berbaring
 차 뒤쪽에 매트 깔자=Sebaiknya kita meletakkan alas kasur di bagian belakang mobil
@@ -65317,3 +65310,10 @@ PC방 가자=Ayo main game di warnet
 여기서 우회전하라는데 길이 없어=Di sini tertulis belok kanan, tapi tidak ada jalan
 톨게이트에서 통행료 내야 해=Kita harus membayar tol di gerbang tol
 내비 없을 때는 지도 보고 어떻게 다녔지=Bagaimana kita bisa menggunakan peta kertas sebelum GPS?
+
+# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
+위에 뜨는 자막 보면서 들어=Bacalah subtitle yang ditampilkan di atas pemain sambil mendengarkan
+저 가수 고음이 정말 소름 돋아=Penyanyi itu menyanyikan bagian tinggi dengan sangat baik hingga membuatku merinding
+이탈리아어라서 하나도 못 알아듣겠어=Itu dalam bahasa Italia, jadi saya tidak mengerti sepatah kata pun
+세 시간짜리라서 중간에 졸았어=Durasinya tiga jam, jadi saya tertidur sebentar di tengah-tengah
+끝나니까 다들 일어나서 박수 쳤어=Ketika itu berakhir, semua orang berdiri dan bertepuk tangan

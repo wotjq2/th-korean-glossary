@@ -49854,13 +49854,6 @@ PC방 가자=Vamos jogar no cibercafé
 오늘 밤은 여기서 자 보자=Devíamos tentar dormir aqui esta noite
 천장 무너질까 봐 무서워=Estou com medo que o teto possa desabar
 
-# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
-위에 뜨는 자막 보면서 들어=Leia as legendas exibidas acima dos artistas enquanto ouve
-저 가수 고음이 정말 소름 돋아=Esse cantor canta tão bem as partes altas que me dá arrepios
-이탈리아어라서 하나도 못 알아듣겠어=Está em italiano, então não consigo entender uma palavra
-세 시간짜리라서 중간에 졸았어=Tinha três horas de duração, então adormeci um pouco no meio
-끝나니까 다들 일어나서 박수 쳤어=Quando terminou, todos se levantaram e bateram palmas
-
 # --- 대화 2170: 메신저 자주 쓰는 말 2050 (영화 대사 — 차박) (2026-12-07) ---
 뒷좌석 접으면 둘이 누울 수 있어=Se você rebater os bancos traseiros, duas pessoas podem se deitar
 차 뒤쪽에 매트 깔자=Devíamos colocar um colchão na parte de trás do carro
@@ -49881,3 +49874,10 @@ PC방 가자=Vamos jogar no cibercafé
 여기서 우회전하라는데 길이 없어=Diz para virar à direita aqui, mas não há estrada
 톨게이트에서 통행료 내야 해=Temos que pagar o pedágio no pedágio
 내비 없을 때는 지도 보고 어떻게 다녔지=Como é que convivíamos com mapas em papel antes do GPS?
+
+# --- 대화 2169: 메신저 자주 쓰는 말 2049 (영화 대사 — 오페라) (2026-12-07) ---
+위에 뜨는 자막 보면서 들어=Leia as legendas exibidas acima dos artistas enquanto ouve
+저 가수 고음이 정말 소름 돋아=Esse cantor canta tão bem as partes altas que me dá arrepios
+이탈리아어라서 하나도 못 알아듣겠어=Está em italiano, então não consigo entender uma palavra
+세 시간짜리라서 중간에 졸았어=Tinha três horas de duração, então adormeci um pouco no meio
+끝나니까 다들 일어나서 박수 쳤어=Quando terminou, todos se levantaram e bateram palmas
