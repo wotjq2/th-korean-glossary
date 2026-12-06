@@ -64812,3 +64812,7 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 그동안 어떻게 지냈어=Thời gian qua bạn thế nào?
 네가 살아 있었다니=Tôi không thể tin rằng bạn còn sống
 다시는 놓치지 않을 거야=Anh sẽ không bao giờ để em đi nữa
+
+# --- 대화 1652: 메신저 자주 쓰는 말 1532 (영화 대사 — 용서 구하기) (2026-12-06) ---
+어떻게 하면 용서해 줄 거야=Tôi có thể làm gì để khiến bạn tha thứ cho tôi?
+용서는 바라지도 않아=Tôi thậm chí không mong đợi sự tha thứ

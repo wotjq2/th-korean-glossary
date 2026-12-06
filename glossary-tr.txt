@@ -41074,3 +41074,7 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 그동안 어떻게 지냈어=Bunca zamandır nasılsın?
 네가 살아 있었다니=Hayatta olduğuna inanamıyorum
 다시는 놓치지 않을 거야=Bir daha asla gitmene izin vermeyeceğim
+
+# --- 대화 1652: 메신저 자주 쓰는 말 1532 (영화 대사 — 용서 구하기) (2026-12-06) ---
+어떻게 하면 용서해 줄 거야=Beni affetmen için ne yapabilirim?
+용서는 바라지도 않아=Af bile beklemiyorum

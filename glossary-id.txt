@@ -61907,3 +61907,7 @@ PC방 가자=Ayo main game di warnet
 그동안 어떻게 지냈어=Bagaimana kabarmu selama ini?
 네가 살아 있었다니=Aku tidak percaya kamu masih hidup
 다시는 놓치지 않을 거야=Aku tidak akan pernah membiarkanmu pergi lagi
+
+# --- 대화 1652: 메신저 자주 쓰는 말 1532 (영화 대사 — 용서 구하기) (2026-12-06) ---
+어떻게 하면 용서해 줄 거야=Apa yang dapat saya lakukan untuk membuat Anda memaafkan saya?
+용서는 바라지도 않아=Saya bahkan tidak mengharapkan pengampunan
