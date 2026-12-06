@@ -49482,3 +49482,10 @@ PC방 가자=Vamos jogar no cibercafé
 너무 많이 자르면 나무가 약해져=Se você cortar demais, a árvore fica fraca
 물은 흙이 마를 때만 줘=Regue apenas quando o solo estiver seco
 작은 화분 안에 숲이 있는 것 같아=Parece que há uma floresta dentro de um pequeno vaso
+
+# --- 대화 2114: 메신저 자주 쓰는 말 1994 (영화 대사 — 우표 수집) (2026-12-07) ---
+우표는 핀셋으로 집어야 해=Você deve pegar selos postais com uma pinça
+이건 전 세계에 몇 장 안 남은 우표야=Restam apenas alguns deste selos postais em todo o mundo
+어릴 때부터 모은 우표 앨범이야=Este é o álbum de selos que guardo desde criança
+편지 봉투에서 우표만 조심히 떼어 내=Retire com cuidado apenas o selo do envelope
+나라마다 우표 그림이 달라서 재밌어=É divertido porque cada país tem imagens diferentes nos seus selos
