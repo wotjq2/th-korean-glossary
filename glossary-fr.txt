@@ -74811,3 +74811,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 너무 많이 자르면 나무가 약해져=Si on coupe trop, l'arbre s'affaiblit
 물은 흙이 마를 때만 줘=Arrosez-le uniquement lorsque le sol est sec
 작은 화분 안에 숲이 있는 것 같아=On a l'impression qu'il y a une forêt dans un petit pot
+
+# --- 대화 2116: 메신저 자주 쓰는 말 1996 (영화 대사 — 프라모델) (2026-12-07) ---
+부품을 니퍼로 깔끔하게 잘라=Découpez proprement les pièces avec les pinces coupantes
+접착제 너무 많이 바르지 마=Ne mettez pas trop de colle
+붓으로 작은 부분까지 색칠했어=J'ai peint même les petites pièces avec un pinceau
+날개 부품이 부러졌어=La partie de l'aile s'est cassée
+완성하면 진열장에 넣어 둘 거야=Quand ce sera fini, je le mettrai dans la vitrine

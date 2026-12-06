@@ -49496,3 +49496,10 @@ PC방 가자=Vamos jogar no cibercafé
 너무 많이 자르면 나무가 약해져=Se você cortar demais, a árvore fica fraca
 물은 흙이 마를 때만 줘=Regue apenas quando o solo estiver seco
 작은 화분 안에 숲이 있는 것 같아=Parece que há uma floresta dentro de um pequeno vaso
+
+# --- 대화 2116: 메신저 자주 쓰는 말 1996 (영화 대사 — 프라모델) (2026-12-07) ---
+부품을 니퍼로 깔끔하게 잘라=Corte as peças de forma limpa com os cortadores laterais
+접착제 너무 많이 바르지 마=Não coloque muita cola
+붓으로 작은 부분까지 색칠했어=Pintei até as partes pequenas com pincel
+날개 부품이 부러졌어=A parte da asa quebrou
+완성하면 진열장에 넣어 둘 거야=Quando terminar, vou colocá-lo na vitrine

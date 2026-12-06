@@ -64938,3 +64938,10 @@ PC방 가자=Ayo main game di warnet
 너무 많이 자르면 나무가 약해져=Jika Anda memotong terlalu banyak, pohonnya akan lemah
 물은 흙이 마를 때만 줘=Sirami hanya saat tanah kering
 작은 화분 안에 숲이 있는 것 같아=Rasanya seperti ada hutan di dalam pot kecil
+
+# --- 대화 2116: 메신저 자주 쓰는 말 1996 (영화 대사 — 프라모델) (2026-12-07) ---
+부품을 니퍼로 깔끔하게 잘라=Potong bagian-bagiannya dengan rapi menggunakan pemotong samping
+접착제 너무 많이 바르지 마=Jangan mengoleskan terlalu banyak lem
+붓으로 작은 부분까지 색칠했어=Saya melukis bahkan bagian-bagian kecil dengan kuas
+날개 부품이 부러졌어=Bagian sayapnya patah
+완성하면 진열장에 넣어 둘 거야=Jika sudah selesai, saya akan menaruhnya di lemari pajangan
