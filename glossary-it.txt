@@ -48115,3 +48115,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 자는 사람을 억지로 깨우면 안 된대=Dicono che non dovresti svegliare all'improvviso una persona che sta camminando nel sonno
 현관문은 꼭 이중으로 잠가 둬=Assicurati di chiudere a doppia chiave la porta d'ingresso
 스트레스 받으면 더 심해진대=Dicono che peggiora quando sei stressato
+
+# --- 대화 2196: 메신저 자주 쓰는 말 2076 (영화 대사 — 악몽) (2026-12-07) ---
+악몽 꿨어? 식은땀을 흘리네=Hai avuto un incubo? Stai sudando freddo
+괜찮아, 다 꿈이었어, 여기 아무도 없어=Va tutto bene, era tutto un sogno, non c'è nessuno qui
+누가 계속 쫓아오는 꿈을 꿨어=Ho sognato che qualcuno continuava a inseguirmi
+무서워서 다시 못 자겠어=Ho troppa paura per tornare a dormire
+오늘만 엄마 옆에서 자도 돼=Posso dormire accanto a te solo per stanotte, mamma?

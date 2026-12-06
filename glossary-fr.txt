@@ -75356,3 +75356,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 자는 사람을 억지로 깨우면 안 된대=On dit qu’il ne faut pas réveiller brusquement une personne somnambule
 현관문은 꼭 이중으로 잠가 둬=Assurez-vous de verrouiller deux fois la porte d'entrée
 스트레스 받으면 더 심해진대=On dit que ça empire quand on est stressé
+
+# --- 대화 2196: 메신저 자주 쓰는 말 2076 (영화 대사 — 악몽) (2026-12-07) ---
+악몽 꿨어? 식은땀을 흘리네=As-tu fait un cauchemar ? Tu as des sueurs froides
+괜찮아, 다 꿈이었어, 여기 아무도 없어=C'est bon, c'était un rêve, personne n'est là
+누가 계속 쫓아오는 꿈을 꿨어=J'ai rêvé que quelqu'un me poursuivait
+무서워서 다시 못 자겠어=J'ai trop peur pour me rendormir
+오늘만 엄마 옆에서 자도 돼=Puis-je dormir à côté de toi juste pour ce soir, maman ?
