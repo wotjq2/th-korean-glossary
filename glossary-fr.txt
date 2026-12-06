@@ -72426,3 +72426,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 원고 방금 넘겼어=Je viens d'envoyer le manuscrit
 이번 화 반응 어때=Comment les lecteurs réagissent-ils à cet épisode ?
 악플은 보지 마=Ne lisez pas les commentaires haineux
+
+# --- 대화 1759: 메신저 자주 쓰는 말 1639 (영화 대사 — 유튜버 생방송) (2026-12-06) ---
+여러분, 라이브 켰어요=Tout le monde, j'ai commencé la diffusion en direct !
+구독과 좋아요 부탁드려요=Merci de vous abonner et d'appuyer sur le bouton J'aime
+후원 감사합니다=Merci pour le don !
+방송 사고 났다=Quelque chose s'est mal passé lors de la diffusion en direct

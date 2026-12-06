@@ -62573,3 +62573,9 @@ PC방 가자=Ayo main game di warnet
 # --- 대화 1758: 메신저 자주 쓰는 말 1638 (영화 대사 — 웹툰 작가 마감) (2026-12-06) ---
 원고 방금 넘겼어=Saya baru saja mengirimkan naskahnya
 악플은 보지 마=Jangan membaca komentar kebencian
+
+# --- 대화 1759: 메신저 자주 쓰는 말 1639 (영화 대사 — 유튜버 생방송) (2026-12-06) ---
+여러분, 라이브 켰어요=Semuanya, saya memulai streaming langsung!
+구독과 좋아요 부탁드려요=Silakan berlangganan dan tekan tombol suka
+후원 감사합니다=Terima kasih atas donasinya!
+방송 사고 났다=Ada yang tidak beres pada siaran langsung
