@@ -78423,3 +78423,9 @@ PC방 가자=Let's go play games at the internet cafe
 마이크 테스트, 원, 투=Mic test, one, two
 다음이 마지막 곡입니다=This next one is our last song
 공연장이 꽉 찼어=The venue is completely full of people
+
+# --- 대화 1776: 메신저 자주 쓰는 말 1656 (영화 대사 — 요리 대회) (2026-12-06) ---
+제한 시간은 30분입니다=The time limit is thirty minutes
+시간 다 됐습니다, 손 떼세요=Time is up, step away from your dish!
+고기가 덜 익었어요=The meat is undercooked
+우승자는… 2번 참가자입니다=The winner is... contestant number two!

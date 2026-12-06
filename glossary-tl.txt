@@ -31150,3 +31150,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 # --- 대화 1775: 메신저 자주 쓰는 말 1655 (영화 대사 — 밴드 공연) (2026-12-06) ---
 마이크 테스트, 원, 투=Mic test, isa, dalawa
 다음이 마지막 곡입니다=Ang susunod na ito ay ang aming huling kanta
+
+# --- 대화 1776: 메신저 자주 쓰는 말 1656 (영화 대사 — 요리 대회) (2026-12-06) ---
+제한 시간은 30분입니다=Ang takdang oras ay tatlumpung minuto
+시간 다 됐습니다, 손 떼세요=Oras na, lumayo sa iyong ulam!
+고기가 덜 익었어요=Ang karne ay kulang sa luto
+우승자는… 2번 참가자입니다=Ang nanalo ay... contestant number two!

@@ -47210,3 +47210,9 @@ PC방 가자=Vamos jogar no cibercafé
 마이크 테스트, 원, 투=Teste de microfone, um, dois
 다음이 마지막 곡입니다=Essa próxima é nossa última música
 공연장이 꽉 찼어=O local está completamente cheio de gente
+
+# --- 대화 1776: 메신저 자주 쓰는 말 1656 (영화 대사 — 요리 대회) (2026-12-06) ---
+제한 시간은 30분입니다=O limite de tempo é de trinta minutos
+시간 다 됐습니다, 손 떼세요=O tempo acabou, afaste-se do seu prato!
+고기가 덜 익었어요=A carne está mal passada
+우승자는… 2번 참가자입니다=O vencedor é... o concorrente número dois!
