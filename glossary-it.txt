@@ -46317,3 +46317,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 목욕하고 나니까 완전 다른 개 같아=Dopo il bagno sembra un cane completamente diverso
 미용 끝나면 전화 드릴게요=Ti chiameremo quando la toelettatura sarà terminata
 겁이 많아서 물 수도 있어요=È timido e potrebbe mordere
+
+# --- 대화 1932: 메신저 자주 쓰는 말 1812 (영화 대사 — 아파트 경비실) (2026-12-06) ---
+경비실에 택배 맡겨 놨어요=Ho lasciato il tuo pacco all'ufficio sicurezza
+방문 차량은 여기 적어 주세요=Si prega di registrare le auto in visita qui
+주차 스티커가 없으면 못 들어가요=Non è possibile entrare senza contrassegno di parcheggio
+몇 동 몇 호 가세요=Quale edificio e unità stai visitando?
+밤새 순찰 도느라 고생하셨어요=Grazie per il tuo duro lavoro di pattugliamento tutta la notte
