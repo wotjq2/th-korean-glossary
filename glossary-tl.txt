@@ -28965,3 +28965,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 두 개 사면 깎아 줄게요=Bibigyan kita ng discount kung bibili ka ng dalawa
 이거 직접 만드신 거예요=Ikaw ba mismo ang gumawa nito?
 내일도 여기서 장사하세요=Magbebenta ka rin ba dito bukas?
+
+# --- 대화 1442: 메신저 자주 쓰는 말 1322 (보일러 고장) (2026-12-06) ---
+온수가 안 나와=Walang mainit na tubig
+집이 너무 추워=Napakalamig ng bahay
+바닥이 하나도 안 따뜻해=Hindi naman mainit ang sahig

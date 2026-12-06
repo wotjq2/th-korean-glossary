@@ -46990,3 +46990,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 두 개 사면 깎아 줄게요=Ich gebe Ihnen einen Rabatt, wenn Sie zwei kaufen
 이거 직접 만드신 거예요=Hast du das selbst gemacht?
 내일도 여기서 장사하세요=Werden Sie morgen auch hier verkaufen?
+
+# --- 대화 1442: 메신저 자주 쓰는 말 1322 (보일러 고장) (2026-12-06) ---
+온수가 안 나와=Es gibt kein warmes Wasser
+집이 너무 추워=Das Haus ist eiskalt
+바닥이 하나도 안 따뜻해=Der Boden ist überhaupt nicht warm
