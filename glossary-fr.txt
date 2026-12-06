@@ -70694,3 +70694,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 왜 맨날 나만 해=Pourquoi suis-je le seul à le faire toujours ?
 같이 하면 금방 끝나=Ça va vite si on le fait ensemble
 화장실 청소는 누가 할래=Qui va nettoyer la salle de bain ?
+
+# --- 대화 1492: 메신저 자주 쓰는 말 1372 (맞벌이·육아휴직) (2026-12-06) ---
+육아휴직 냈어=J'ai pris un congé parental
+애 맡길 데가 없어=Il n'y a personne pour s'occuper des enfants
+둘 다 일해서 바빠=Nous sommes occupés parce que nous travaillons tous les deux
+퇴근하고 애 데리러 가야 돼=Je dois récupérer les enfants après le travail
+할머니가 애 봐 주셔=Grand-mère s'occupe des enfants
+복직이 걱정돼=J'ai peur de retourner au travail
