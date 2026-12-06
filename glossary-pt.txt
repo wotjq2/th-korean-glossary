@@ -45883,3 +45883,9 @@ PC방 가자=Vamos jogar no cibercafé
 내가 합격할 거라고는 꿈에도 몰랐어=Eu nunca sonhei que iria passar
 그 사람이 그런 말을 할 거라고는 상상도 못 했어=Eu nunca imaginei que eles diriam algo assim
 여기서 너를 만날 거라고는 생각 못 했어=Eu não esperava encontrar você aqui
+
+# --- 대화 1571: 메신저 자주 쓰는 말 1451 (~었다 하면) (2026-12-06) ---
+걔는 했다 하면 1등이야=Sempre que competem, eles chegam em primeiro
+뭘 입었다 하면 다 어울려=O que quer que eles usem, fica bem neles
+술 마셨다 하면 새벽까지야=Assim que começam a beber, eles continuam até o amanhecer
+노래했다 하면 다들 박수 쳐=Sempre que cantam, todos aplaudem
