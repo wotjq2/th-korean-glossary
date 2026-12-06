@@ -50037,3 +50037,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 빨리 먹어, 다 녹아서 흘러=Zjedz to szybko, topi się i kapie na wszystkie strony
 이 맛 조금 맛봐도 돼요=Czy mogę spróbować trochę tego smaku?
 겨울에 먹는 아이스크림이 더 맛있어=Zimą lody smakują jeszcze lepiej
+
+# --- 대화 2094: 메신저 자주 쓰는 말 1974 (영화 대사 — 혼인신고) (2026-12-07) ---
+오늘 구청 가서 혼인신고 하자=Powinniśmy dzisiaj udać się do urzędu rejonowego i zarejestrować nasz związek małżeński
+증인 두 명 서명이 필요하대=Mówią, że potrzebujemy podpisów dwóch świadków
+신분증 챙겼어=Przyniosłeś dowód osobisty?
+이제 서류상으로도 진짜 부부야=Teraz jesteśmy prawdziwym małżeństwem także na papierze
+사진 한 장 찍자, 기념일이니까=Powinniśmy zrobić sobie zdjęcie, bo to wyjątkowy dzień
