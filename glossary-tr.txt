@@ -41749,3 +41749,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 조명 좀 더 밝게=Aydınlatmayı biraz daha parlak hale getirin
 좋아요, 마지막으로 한 장만 더=Güzel, sadece son bir fotoğraf!
 사진이 실물보다 잘 나왔다=Fotoğrafta gerçek hayatta olduğundan daha iyi görünüyorsun
+
+# --- 대화 1761: 메신저 자주 쓰는 말 1641 (영화 대사 — 첫눈) (2026-12-06) ---
+첫눈 오는 날 여기서 만나자=İlk kar yağdığı gün benimle burada buluş
+첫눈이다=Bu ilk kar!
+첫눈 오면 소원 빌어=İlk kar düştüğünde bir dilek tut
+손 차갑네, 내 장갑 껴=Ellerin soğuk, eldivenlerimi giy
