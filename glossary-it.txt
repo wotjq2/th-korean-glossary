@@ -46084,3 +46084,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 # --- 대화 1895: 메신저 자주 쓰는 말 1775 (영화 대사 — 휴대폰 고장) (2026-12-06) ---
 물에 빠뜨렸어=L'ho accidentalmente fatto cadere in acqua
 수리비가 새로 사는 거랑 비슷하네요=La riparazione costa quanto comprarne uno nuovo
+
+# --- 대화 1896: 메신저 자주 쓰는 말 1776 (영화 대사 — 컴퓨터 고장) (2026-12-06) ---
+껐다 켜 보셨어요=Hai provato a spegnerlo e riaccenderlo?
+화면이 파랗게 변했어=Lo schermo divenne blu
+저장 안 했는데 꺼졌어=Si è spento prima che salvassi

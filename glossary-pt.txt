@@ -48003,3 +48003,8 @@ PC방 가자=Vamos jogar no cibercafé
 # --- 대화 1895: 메신저 자주 쓰는 말 1775 (영화 대사 — 휴대폰 고장) (2026-12-06) ---
 물에 빠뜨렸어=Eu acidentalmente deixei cair na água
 수리비가 새로 사는 거랑 비슷하네요=O reparo custa quase tanto quanto comprar um novo
+
+# --- 대화 1896: 메신저 자주 쓰는 말 1776 (영화 대사 — 컴퓨터 고장) (2026-12-06) ---
+껐다 켜 보셨어요=Você já tentou desligar e ligar novamente?
+화면이 파랗게 변했어=A tela ficou azul
+저장 안 했는데 꺼졌어=Ele desligou antes de eu salvar

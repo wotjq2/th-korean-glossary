@@ -73358,3 +73358,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 # --- 대화 1895: 메신저 자주 쓰는 말 1775 (영화 대사 — 휴대폰 고장) (2026-12-06) ---
 물에 빠뜨렸어=Accidentalmente lo dejé caer al agua.
 수리비가 새로 사는 거랑 비슷하네요=La reparación cuesta aproximadamente lo mismo que comprar uno nuevo.
+
+# --- 대화 1896: 메신저 자주 쓰는 말 1776 (영화 대사 — 컴퓨터 고장) (2026-12-06) ---
+껐다 켜 보셨어요=¿Has probado a apagarlo y encenderlo de nuevo?
+화면이 파랗게 변했어=La pantalla se puso azul
+저장 안 했는데 꺼졌어=Se apagó antes de guardar
