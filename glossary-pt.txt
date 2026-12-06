@@ -45996,3 +45996,10 @@ PC방 가자=Vamos jogar no cibercafé
 밤을 새우면서까지 할 일은 아니야=Não vale a pena ficar acordado a noite toda
 거짓말하면서까지 이기고 싶어=Você quer tanto vencer que mentiria?
 휴가를 쓰면서까지 갈 만한 곳이야=Vale a pena tirar um dia para visitar
+
+# --- 대화 1588: 메신저 자주 쓰는 말 1468 (~지 싶어) (2026-12-06) ---
+이따 비 오지 싶어=Acho que vai chover mais tarde
+이러다 늦지 싶다=Nesse ritmo acho que chegaremos atrasados
+그게 낫지 싶어=Eu acho que seria melhor
+지금쯤 도착했지 싶어=Eu acho que eles provavelmente já chegaram
+그 정도면 되지 싶어=Eu acho que isso deveria ser suficiente

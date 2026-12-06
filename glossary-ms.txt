@@ -34220,3 +34220,10 @@ PC방 가자=Jom main game kat internet cafe
 거짓말하면서까지 이기고 싶어=Adakah anda mahu menang begitu teruk sehingga anda akan berbohong?
 줄을 서면서까지 먹을 맛은 아니야=Ia tidak cukup baik untuk menunggu dalam barisan
 휴가를 쓰면서까지 갈 만한 곳이야=Ia bernilai mengambil cuti sehari untuk melawat
+
+# --- 대화 1588: 메신저 자주 쓰는 말 1468 (~지 싶어) (2026-12-06) ---
+이따 비 오지 싶어=Saya rasa hujan akan turun nanti
+이러다 늦지 싶다=Pada kadar ini saya fikir kita akan lewat
+그게 낫지 싶어=Saya rasa itu lebih baik
+지금쯤 도착했지 싶어=Saya fikir mereka mungkin sudah tiba sekarang
+그 정도면 되지 싶어=Saya rasa itu sudah cukup

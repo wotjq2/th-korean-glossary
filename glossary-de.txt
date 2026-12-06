@@ -47984,3 +47984,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 거짓말하면서까지 이기고 싶어=Willst du so sehr gewinnen, dass du lügen würdest?
 줄을 서면서까지 먹을 맛은 아니야=Es reicht nicht, in der Schlange zu stehen
 휴가를 쓰면서까지 갈 만한 곳이야=Es lohnt sich, sich für einen Besuch einen Tag frei zu nehmen
+
+# --- 대화 1588: 메신저 자주 쓰는 말 1468 (~지 싶어) (2026-12-06) ---
+이따 비 오지 싶어=Ich glaube, dass es später regnen wird
+이러다 늦지 싶다=Bei diesem Tempo denke ich, dass wir zu spät kommen werden
+그게 낫지 싶어=Ich denke, das wäre besser
+지금쯤 도착했지 싶어=Ich denke, sie sind wahrscheinlich inzwischen angekommen
+그 정도면 되지 싶어=Ich denke, das sollte reichen
