@@ -50099,3 +50099,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 나 높은 데 무서워, 밑에 보지 마=Mam lęk wysokości, nie patrz w dół
 바닥이 유리라서 발밑이 다 보여=Podłoga jest wykonana ze szkła, dzięki czemu możesz widzieć tuż pod stopami
 내려갈 때는 걸어서 가자=Schodząc na dół powinniśmy iść pieszo
+
+# --- 대화 2103: 메신저 자주 쓰는 말 1983 (영화 대사 — 빙어 낚시) (2026-12-07) ---
+얼음 두께 충분한지 먼저 확인해=Najpierw sprawdź, czy lód jest wystarczająco gruby
+얼음에 구멍 뚫고 낚싯줄 내려=Wywierć dziurę w lodzie i zarzuć żyłkę w dół
+빙어 잡았다, 반짝반짝 빛나=Złapałem małą rybę podlodową, jest taka błyszcząca!
+잡은 빙어로 튀김 해 먹자=Złowione ryby powinniśmy usmażyć i zjeść

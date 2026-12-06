@@ -47478,3 +47478,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 나 높은 데 무서워, 밑에 보지 마=Ho paura dell'altezza, non guardare in basso
 바닥이 유리라서 발밑이 다 보여=Il pavimento è di vetro, quindi puoi vedere proprio sotto i tuoi piedi
 내려갈 때는 걸어서 가자=Durante la discesa dovremmo camminare
+
+# --- 대화 2103: 메신저 자주 쓰는 말 1983 (영화 대사 — 빙어 낚시) (2026-12-07) ---
+얼음 두께 충분한지 먼저 확인해=Per prima cosa controlla che il ghiaccio sia abbastanza spesso
+얼음에 구멍 뚫고 낚싯줄 내려=Praticare un foro nel ghiaccio e far cadere la lenza
+빙어 잡았다, 반짝반짝 빛나=Ho preso un pesciolino ghiacciato, è così luccicante!
+잡은 빙어로 튀김 해 먹자=Dovremmo friggere il pesce che abbiamo pescato e mangiarlo
