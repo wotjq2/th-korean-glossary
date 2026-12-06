@@ -49468,3 +49468,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 사람이 물에 빠졌어요=Jemand ist ins Wasser gefallen und ertrinkt!
 제 목소리 들려요? 숨 쉬어요=Kannst du meine Stimme hören? Atmen!
 수영모 꼭 쓰세요=Bitte tragen Sie unbedingt eine Badekappe
+
+# --- 대화 1817: 메신저 자주 쓰는 말 1697 (영화 대사 — 올림픽 결승) (2026-12-06) ---
+4년을 이 순간만 기다렸어=Ich habe vier Jahre auf diesen Moment gewartet
+금메달이에요=Es ist eine Goldmedaille!
+국가대표로서 부끄럽지 않게 뛰겠습니다=Als Mitglied der Nationalmannschaft werde ich auf eine Weise antreten, die mein Land stolz macht
+시상대에서 애국가가 울려 퍼졌어=Bei der Siegerehrung ertönte die Nationalhymne
+세계 신기록입니다=Es ist ein neuer Weltrekord!

@@ -48207,3 +48207,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 제 목소리 들려요? 숨 쉬어요=Czy słyszysz mój głos? Oddychać!
 깊은 곳은 어른만 들어갈 수 있어요=Na głęboką wodę mogą wejść tylko dorośli
 수영모 꼭 쓰세요=Pamiętaj o założeniu czepka kąpielowego
+
+# --- 대화 1817: 메신저 자주 쓰는 말 1697 (영화 대사 — 올림픽 결승) (2026-12-06) ---
+4년을 이 순간만 기다렸어=Czekałem na tę chwilę cztery lata
+금메달이에요=To złoty medal!
+국가대표로서 부끄럽지 않게 뛰겠습니다=Jako członek kadry narodowej będę rywalizować w sposób, który sprawi, że mój kraj będzie dumny
+시상대에서 애국가가 울려 퍼졌어=Hymn narodowy odegrany podczas ceremonii wręczenia medali
+세계 신기록입니다=To nowy rekord świata!
