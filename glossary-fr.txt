@@ -70434,3 +70434,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 조식 포함이에요=Le petit-déjeuner est-il inclus ?
 짐 좀 맡아 주실 수 있어요=Pourriez-vous garder mes bagages pendant un moment ?
 방 업그레이드 돼요=Puis-je surclasser ma chambre ?
+
+# --- 대화 1456: 메신저 자주 쓰는 말 1336 (장마) (2026-12-06) ---
+장마가 시작됐어=La saison des pluies a commencé
+빨래가 안 말라=Le linge ne sèche pas
+일주일 내내 비 온대=Ils disent qu'il va pleuvoir toute la semaine
+제습기 틀어=Allumez le déshumidificateur
+곰팡이 생기겠다=La moisissure va se développer
+신발이 다 젖었어=Mes chaussures sont trempées

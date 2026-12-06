@@ -33341,3 +33341,11 @@ PC방 가자=Jom main game kat internet cafe
 조식 포함이에요=Adakah sarapan termasuk?
 짐 좀 맡아 주실 수 있어요=Boleh awak simpan bagasi saya buat sementara waktu?
 방 업그레이드 돼요=Bolehkah saya menaik taraf bilik saya?
+
+# --- 대화 1456: 메신저 자주 쓰는 말 1336 (장마) (2026-12-06) ---
+장마가 시작됐어=Musim hujan telah bermula
+빨래가 안 말라=Cucian tidak akan kering
+일주일 내내 비 온대=Mereka mengatakan hujan akan turun sepanjang minggu
+제습기 틀어=Hidupkan dehumidifier
+곰팡이 생기겠다=Acuan akan berkembang
+신발이 다 젖었어=Kasut saya basah

@@ -76276,3 +76276,11 @@ PC방 가자=Let's go play games at the internet cafe
 조식 포함이에요=Is breakfast included?
 짐 좀 맡아 주실 수 있어요=Could you keep my luggage for a while?
 방 업그레이드 돼요=Can I upgrade my room?
+
+# --- 대화 1456: 메신저 자주 쓰는 말 1336 (장마) (2026-12-06) ---
+장마가 시작됐어=The rainy season has started
+빨래가 안 말라=The laundry will not dry
+일주일 내내 비 온대=They say it will rain all week
+제습기 틀어=Turn on the dehumidifier
+곰팡이 생기겠다=Mold is going to grow
+신발이 다 젖었어=My shoes are soaked
