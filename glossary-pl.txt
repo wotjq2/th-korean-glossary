@@ -50852,3 +50852,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 차가 안 와도 신호는 지켜야지=Nawet jeśli nie nadjeżdża żaden samochód, należy poczekać na sygnał
 무단횡단하다가 경찰한테 걸렸어=Zostałem złapany przez policję podczas nielegalnego przechodzenia przez jezdnię
 애들이 보고 따라 해=Dzieci obserwują i naśladują to, co robisz
+
+# --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
+자판기가 돈만 먹고 음료가 안 나와=Automat wziął moje pieniądze, ale nie wyszedł żaden napój
+천 원짜리 지폐는 안 받네=Nie przyjmuje banknotów tysiąca wygranych
+거스름돈 나오는 데가 어디야=Gdzie pojawią się pieniądze, które otrzymam?
+버튼 눌렀는데 불이 안 들어와=Nacisnąłem przycisk, ale się nie zaświecił
+흔들면 나올지도 몰라=Jeśli potrząśniesz maszyną, może ona wypaść

@@ -38332,3 +38332,10 @@ PC방 가자=Jom main game kat internet cafe
 차가 안 와도 신호는 지켜야지=Walaupun tiada kereta datang, anda harus menunggu isyarat
 무단횡단하다가 경찰한테 걸렸어=Saya ditangkap polis semasa melintas jalan secara haram
 애들이 보고 따라 해=Kanak-kanak menonton dan meniru apa yang anda lakukan
+
+# --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
+자판기가 돈만 먹고 음료가 안 나와=Mesin layan diri mengambil wang saya, tetapi tidak ada minuman yang keluar
+천 원짜리 지폐는 안 받네=Ia tidak menerima wang kertas seribu won
+거스름돈 나오는 데가 어디야=Mana keluar duit yang saya dapat balik?
+버튼 눌렀는데 불이 안 들어와=Saya menekan butang, tetapi ia tidak menyala
+흔들면 나올지도 몰라=Jika anda menggoncang mesin, ia mungkin terkeluar
