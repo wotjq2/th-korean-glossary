@@ -63238,3 +63238,9 @@ PC방 가자=Ayo main game di warnet
 # --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
 휘발유요, 경유요=Bensin atau solar?
 세차도 해 드릴까요=Apakah Anda ingin cuci mobil juga?
+
+# --- 대화 1860: 메신저 자주 쓰는 말 1740 (영화 대사 — 카페) (2026-12-06) ---
+아이스 아메리카노 한 잔이요=Tolong, satu es Americano
+드시고 가세요, 가져가세요=Untuk di sini atau untuk pergi?
+진동벨 울리면 가지러 오세요=Ayo ambil saat bel berbunyi
+우유는 두유로 바꿔 주세요=Silakan ganti susunya dengan susu kedelai
