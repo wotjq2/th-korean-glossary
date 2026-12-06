@@ -74520,3 +74520,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 매운맛 하나, 순한맛 하나요=Un épicé et un doux, s'il vous plaît
 다음 주엔 어디서 장사해요=Où allez-vous vendre la semaine prochaine ?
 트럭 하나로 시작해서 가게까지 냈어=J'ai commencé avec un seul camion et j'ai fini par ouvrir un restaurant
+
+# --- 대화 2074: 메신저 자주 쓰는 말 1954 (영화 대사 — 벼룩시장) (2026-12-07) ---
+이거 얼마예요? 좀 깎아 줄 수 있어요=Combien ça coûte? Pourriez-vous baisser un peu le prix ?
+돗자리 펴고 안 입는 옷 팔자=Nous devrions étendre une natte et vendre les vêtements que nous ne portons pas
+진짜 오래된 카메라 득템했어=J'ai trouvé un très vieil appareil photo à un prix avantageux
+이건 천 원, 세 개 사면 이천 원=C'est mille won, ou deux mille won pour trois

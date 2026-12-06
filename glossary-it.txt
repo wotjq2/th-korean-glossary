@@ -47278,3 +47278,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 매운맛 하나, 순한맛 하나요=Uno piccante e uno dolce, per favore
 다음 주엔 어디서 장사해요=Dove venderai la prossima settimana?
 트럭 하나로 시작해서 가게까지 냈어=Ho iniziato con un solo camion e ho finito per aprire un ristorante
+
+# --- 대화 2074: 메신저 자주 쓰는 말 1954 (영화 대사 — 벼룩시장) (2026-12-07) ---
+이거 얼마예요? 좀 깎아 줄 수 있어요=Quanto costa? Potresti abbassare un po' il prezzo?
+돗자리 펴고 안 입는 옷 팔자=Dovremmo stendere una stuoia e vendere i vestiti che non indossiamo
+진짜 오래된 카메라 득템했어=Ho trovato una macchina fotografica davvero vecchia ad un ottimo prezzo
