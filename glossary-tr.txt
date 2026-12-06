@@ -43600,3 +43600,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 미끄럼 방지 양말 신어야 해요=Kaymaz çorap giymeniz gerekiyor
 공중에서 한 바퀴 돌았어=Havada takla attım
 너무 뛰었더니 다리가 후들거려=O kadar atladım ki bacaklarım titriyor
+
+# --- 대화 2041: 메신저 자주 쓰는 말 1921 (영화 대사 — 피겨 스케이팅) (2026-12-07) ---
+트리플 점프 성공했어=Üç tam dönüşlü atlama başarılı oldu!
+회전이 너무 빨라서 어지러워 보여=Dönüş o kadar hızlı ki baş döndürücü görünüyor
+의상이 반짝반짝 예쁘다=Kostüm parlak ve güzel
+넘어져도 끝까지 연기했어=Patenci düştükten sonra bile sonuna kadar performansını sürdürdü
+음악이랑 동작이 딱 맞아=Hareketler müzikle mükemmel uyum sağlıyor
