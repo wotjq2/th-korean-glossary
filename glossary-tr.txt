@@ -41660,3 +41660,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 고양이가 날 무시해=Kedi beni görmezden geliyor
 꾹꾹이 하는 거 봐=Bak kedi yoğuruyor
 화분 또 깼어=Yine saksıyı mı kırdın?
+
+# --- 대화 1747: 메신저 자주 쓰는 말 1627 (영화 대사 — 편의점 진상) (2026-12-06) ---
+이게 왜 이렇게 비싸=Bu neden bu kadar pahalı?
+반말하지 마세요=Lütfen beni aşağılama
+유통기한 지난 거잖아요=Bunun son kullanma tarihi geçmiş
