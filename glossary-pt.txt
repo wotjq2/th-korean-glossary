@@ -47715,3 +47715,8 @@ PC방 가자=Vamos jogar no cibercafé
 지붕 위로 올라가=Suba no telhado!
 구조 보트가 오고 있어=Um barco de resgate está chegando
 전기 차단기부터 내려=Desligue o disjuntor primeiro
+
+# --- 대화 1851: 메신저 자주 쓰는 말 1731 (영화 대사 — 지진) (2026-12-06) ---
+땅이 흔들려=O chão está tremendo!
+엘리베이터 말고 계단으로=Suba as escadas, não o elevador
+여진이 올 수 있으니까 조심해=Tenha cuidado, pode haver tremores secundários

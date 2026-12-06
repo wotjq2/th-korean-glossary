@@ -48434,3 +48434,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 다리가 물에 잠겼어=Most jest pod wodą
 구조 보트가 오고 있어=Przypływa łódź ratunkowa
 전기 차단기부터 내려=Najpierw wyłącz wyłącznik
+
+# --- 대화 1851: 메신저 자주 쓰는 말 1731 (영화 대사 — 지진) (2026-12-06) ---
+땅이 흔들려=Ziemia się trzęsie!
+엘리베이터 말고 계단으로=Wybierz schody, a nie windę
+여진이 올 수 있으니까 조심해=Uważaj, mogą wystąpić wstrząsy wtórne

@@ -42345,3 +42345,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 다리가 물에 잠겼어=Köprü su altında
 구조 보트가 오고 있어=Kurtarma botu geliyor
 전기 차단기부터 내려=Önce kesiciyi kapatın
+
+# --- 대화 1851: 메신저 자주 쓰는 말 1731 (영화 대사 — 지진) (2026-12-06) ---
+땅이 흔들려=Yer titriyor!
+엘리베이터 말고 계단으로=Asansörü değil merdivenleri kullanın
+여진이 올 수 있으니까 조심해=Dikkatli olun artçı sarsıntılar olabilir

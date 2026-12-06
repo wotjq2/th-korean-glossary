@@ -63182,3 +63182,8 @@ PC방 가자=Ayo main game di warnet
 다리가 물에 잠겼어=Jembatan itu berada di bawah air
 구조 보트가 오고 있어=Sebuah perahu penyelamat akan datang
 전기 차단기부터 내려=Matikan dulu pemutusnya
+
+# --- 대화 1851: 메신저 자주 쓰는 말 1731 (영화 대사 — 지진) (2026-12-06) ---
+땅이 흔들려=Tanah bergetar!
+엘리베이터 말고 계단으로=Naik tangga, bukan lift
+여진이 올 수 있으니까 조심해=Hati-hati, bisa terjadi gempa susulan
