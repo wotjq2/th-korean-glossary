@@ -42551,3 +42551,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 손세차로 해 주세요=Lütfen arabayı elle yıkayın
 창문 꼭 닫으세요=Pencerelerin kapalı olduğundan emin olun
 세차했더니 비가 오네=Arabayı yıkadım ve şimdi yağmur yağıyor
+
+# --- 대화 1883: 메신저 자주 쓰는 말 1763 (영화 대사 — 캠핑장) (2026-12-06) ---
+불멍 하니까 마음이 편해=Kamp ateşine bakmak zihnimi sakinleştiriyor
+모기 기피제 뿌렸어=Sivrisinek kovucu sıktınız mı?
+장작 더 넣어=Daha fazla yakacak odun koyun
+별이 쏟아질 것 같아=Sanki yıldızlar yağıyor
