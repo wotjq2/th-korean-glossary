@@ -47034,3 +47034,9 @@ PC방 가자=Vamos jogar no cibercafé
 문 앞에 두고 갈게요=vou deixar na porta
 비 오는 날은 배달이 밀려=Em dias de chuva, as entregas atrasam porque há muitos pedidos
 주소가 잘못됐어요=O endereço está errado
+
+# --- 대화 1749: 메신저 자주 쓰는 말 1629 (영화 대사 — 집주인·월세) (2026-12-06) ---
+월세가 두 달 밀렸어요=O aluguel está atrasado há dois meses
+이번 달 말까지 방 빼요=Mude-se até o final deste mês
+월세를 또 올린다고요=Você está aumentando o aluguel de novo?
+수도가 또 고장 났어요=O cano de água está quebrado novamente

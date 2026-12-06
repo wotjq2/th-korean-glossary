@@ -45124,3 +45124,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 문 앞에 두고 갈게요=Lo lascerò alla porta
 비 오는 날은 배달이 밀려=Nei giorni di pioggia le consegne subiscono ritardi perché ci sono troppi ordini
 주소가 잘못됐어요=L'indirizzo è sbagliato
+
+# --- 대화 1749: 메신저 자주 쓰는 말 1629 (영화 대사 — 집주인·월세) (2026-12-06) ---
+월세가 두 달 밀렸어요=L'affitto è scaduto da due mesi
+이번 달 말까지 방 빼요=Andiamo via entro la fine di questo mese
+월세를 또 올린다고요=Stai aumentando di nuovo l'affitto?
+수도가 또 고장 났어요=Il tubo dell'acqua è nuovamente rotto

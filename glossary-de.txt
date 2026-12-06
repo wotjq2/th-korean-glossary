@@ -49021,3 +49021,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 문 앞에 두고 갈게요=Ich werde es an der Tür lassen
 비 오는 날은 배달이 밀려=An regnerischen Tagen verzögern sich die Lieferungen, weil zu viele Bestellungen vorliegen
 주소가 잘못됐어요=Die Adresse ist falsch
+
+# --- 대화 1749: 메신저 자주 쓰는 말 1629 (영화 대사 — 집주인·월세) (2026-12-06) ---
+월세가 두 달 밀렸어요=Die Miete ist zwei Monate überfällig
+이번 달 말까지 방 빼요=Ziehen Sie bis Ende dieses Monats aus
+월세를 또 올린다고요=Sie erhöhen die Miete erneut?
+수도가 또 고장 났어요=Die Wasserleitung ist wieder kaputt

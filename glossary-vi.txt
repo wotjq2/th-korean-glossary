@@ -65402,3 +65402,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 문 앞에 두고 갈게요=Tôi sẽ để nó ở cửa
 비 오는 날은 배달이 밀려=Vào những ngày mưa, việc giao hàng bị chậm trễ vì có quá nhiều đơn hàng
 주소가 잘못됐어요=Địa chỉ sai
+
+# --- 대화 1749: 메신저 자주 쓰는 말 1629 (영화 대사 — 집주인·월세) (2026-12-06) ---
+월세가 두 달 밀렸어요=Tiền thuê nhà đã quá hạn hai tháng
+이번 달 말까지 방 빼요=Cuối tháng này dọn đi
+월세를 또 올린다고요=Bạn lại tăng tiền thuê nhà nữa à?
+수도가 또 고장 났어요=Ống nước lại bị hỏng

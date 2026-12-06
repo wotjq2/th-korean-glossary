@@ -78247,3 +78247,9 @@ PC방 가자=Let's go play games at the internet cafe
 문 앞에 두고 갈게요=I will leave it at the door
 비 오는 날은 배달이 밀려=On rainy days, deliveries get delayed because there are too many orders
 주소가 잘못됐어요=The address is wrong
+
+# --- 대화 1749: 메신저 자주 쓰는 말 1629 (영화 대사 — 집주인·월세) (2026-12-06) ---
+월세가 두 달 밀렸어요=The rent is two months overdue
+이번 달 말까지 방 빼요=Move out by the end of this month
+월세를 또 올린다고요=You are raising the rent again?
+수도가 또 고장 났어요=The water pipe is broken again

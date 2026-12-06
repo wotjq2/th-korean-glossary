@@ -47760,3 +47760,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 문 앞에 두고 갈게요=Zostawię to pod drzwiami
 비 오는 날은 배달이 밀려=W deszczowe dni dostawy ulegają opóźnieniu ze względu na zbyt dużą liczbę zamówień
 주소가 잘못됐어요=Adres jest błędny
+
+# --- 대화 1749: 메신저 자주 쓰는 말 1629 (영화 대사 — 집주인·월세) (2026-12-06) ---
+월세가 두 달 밀렸어요=Opłata za czynsz jest opóźniona o dwa miesiące
+이번 달 말까지 방 빼요=Wyprowadź się do końca tego miesiąca
+월세를 또 올린다고요=Znowu podnosisz czynsz?
+수도가 또 고장 났어요=Znów pękła rura wodociągowa

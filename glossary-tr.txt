@@ -41671,3 +41671,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 문 앞에 두고 갈게요=kapıya bırakacağım
 비 오는 날은 배달이 밀려=Yağmurlu günlerde çok fazla sipariş olduğundan teslimatlar gecikiyor
 주소가 잘못됐어요=Adres yanlış
+
+# --- 대화 1749: 메신저 자주 쓰는 말 1629 (영화 대사 — 집주인·월세) (2026-12-06) ---
+월세가 두 달 밀렸어요=Kiranın vadesi iki ay gecikti
+이번 달 말까지 방 빼요=Bu ay sonuna kadar taşın
+월세를 또 올린다고요=Kirayı yine mi artırıyorsun?
+수도가 또 고장 났어요=Su borusu yine bozuldu
