@@ -68461,13 +68461,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 내 팽이가 부딪쳐서 튕겨 나갔어=Con quay của tôi bị va đập và bay ra ngoài
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Ngoài ra còn có con quay mà bạn tiếp tục quay trên băng bằng cách quất chúng
 
-# --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
-추석 전에 할아버지 산소 벌초하러 가야 해=Trước lễ Chuseok, chúng ta phải đi cắt cỏ bên mộ ông nội
-예초기 소리 때문에 아무것도 안 들려=Tôi không thể nghe thấy gì vì tiếng ồn của máy xén cỏ
-풀숲에 뱀 있을 수 있으니까 장화 신어=Có thể có rắn trên cỏ, vì vậy hãy mang ủng cao su
-길이 풀로 덮여서 산소를 못 찾겠어=Đường đi phủ đầy cỏ nên tìm không thấy mộ
-다 깎고 나니까 훤해졌네=Bây giờ chúng ta cắt hết ra nhìn gọn gàng, rõ ràng
-
 # --- 대화 2211: 메신저 자주 쓰는 말 2091 (영화 대사 — 천둥번개) (2026-12-07) ---
 천둥소리에 강아지가 침대 밑으로 숨었어=Chú chó con trốn dưới gầm giường vì sấm sét
 번개 칠 때는 큰 나무 밑에 있으면 안 돼=Khi có sét không được đứng dưới gốc cây lớn
@@ -68499,3 +68492,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 코를 계속 씰룩거리네=Mũi nó cứ giật giật
 전선을 다 갉아 놨어=Nó nhai nát hết dây cáp điện
 기분 좋으면 깡충깡충 뛰어올라=Khi vui, nó nhảy cẫng lên không trung
+
+# --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
+추석 전에 할아버지 산소 벌초하러 가야 해=Trước lễ Chuseok, chúng ta phải đi cắt cỏ bên mộ ông nội
+예초기 소리 때문에 아무것도 안 들려=Tôi không thể nghe thấy gì vì tiếng ồn của máy xén cỏ
+풀숲에 뱀 있을 수 있으니까 장화 신어=Có thể có rắn trên cỏ, vì vậy hãy mang ủng cao su
+길이 풀로 덮여서 산소를 못 찾겠어=Đường đi phủ đầy cỏ nên tìm không thấy mộ
+다 깎고 나니까 훤해졌네=Bây giờ đã được cắt tỉa gọn gàng trông rất gọn gàng

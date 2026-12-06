@@ -52086,13 +52086,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 내 팽이가 부딪쳐서 튕겨 나갔어=Mein Kreisel wurde getroffen und flog heraus
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Es gibt auch Kreisel, die man auf dem Eis weiterdreht, indem man sie aufschlägt
 
-# --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
-추석 전에 할아버지 산소 벌초하러 가야 해=Vor Chuseok müssen wir am Grab unseres Großvaters das Gras schneiden
-예초기 소리 때문에 아무것도 안 들려=Aufgrund des Geräusches des Rasentrimmers kann ich nichts hören
-풀숲에 뱀 있을 수 있으니까 장화 신어=Im Gras kann es Schlangen geben, deshalb Gummistiefel tragen
-길이 풀로 덮여서 산소를 못 찾겠어=Der Weg ist mit Gras bedeckt, sodass ich das Grab nicht finden kann
-다 깎고 나니까 훤해졌네=Jetzt, wo wir alles ausgeschnitten haben, sieht es ordentlich und klar aus
-
 # --- 대화 2211: 메신저 자주 쓰는 말 2091 (영화 대사 — 천둥번개) (2026-12-07) ---
 번쩍하고 나서 숫자를 세 봐=Zählen Sie die Sekunden, nachdem der Blitz zuckt
 천둥소리에 강아지가 침대 밑으로 숨었어=Wegen des Donners versteckte sich der Welpe unter dem Bett
@@ -52124,3 +52117,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 토끼는 당근만 먹는 게 아니래=Man sagt, Kaninchen fressen nicht nur Karotten
 코를 계속 씰룩거리네=Seine Nase zuckt ständig
 기분 좋으면 깡충깡충 뛰어올라=Wenn es glücklich ist, hüpft und springt es in die Luft
+
+# --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
+추석 전에 할아버지 산소 벌초하러 가야 해=Vor Chuseok müssen wir am Grab unseres Großvaters das Gras schneiden
+예초기 소리 때문에 아무것도 안 들려=Aufgrund des Geräusches des Rasentrimmers kann ich nichts hören
+풀숲에 뱀 있을 수 있으니까 장화 신어=Im Gras kann es Schlangen geben, deshalb Gummistiefel tragen
+길이 풀로 덮여서 산소를 못 찾겠어=Der Weg ist mit Gras bedeckt, sodass ich das Grab nicht finden kann
+다 깎고 나니까 훤해졌네=Jetzt, wo alles zugeschnitten ist, sieht es so ordentlich aus

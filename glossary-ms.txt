@@ -38293,13 +38293,6 @@ PC방 가자=Jom main game kat internet cafe
 내 팽이가 부딪쳐서 튕겨 나갔어=Gasing berputar saya terkena dan terbang keluar
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Terdapat juga gasing berputar yang anda terus berputar di atas ais dengan menyebatnya
 
-# --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
-추석 전에 할아버지 산소 벌초하러 가야 해=Sebelum Chuseok, kita kena pergi potong rumput kat kubur datuk
-예초기 소리 때문에 아무것도 안 들려=Saya tidak dapat mendengar apa-apa kerana bunyi pemangkas rumput
-풀숲에 뱀 있을 수 있으니까 장화 신어=Mungkin ada ular di rumput, jadi pakai kasut getah
-길이 풀로 덮여서 산소를 못 찾겠어=Laluan itu ditutup dengan rumput, jadi saya tidak dapat mencari kubur
-다 깎고 나니까 훤해졌네=Sekarang kita memotong semuanya, ia kelihatan kemas dan jelas
-
 # --- 대화 2211: 메신저 자주 쓰는 말 2091 (영화 대사 — 천둥번개) (2026-12-07) ---
 번쩍하고 나서 숫자를 세 봐=Kira detik selepas kilat memancar
 천둥소리에 강아지가 침대 밑으로 숨었어=Anak anjing itu bersembunyi di bawah katil kerana guruh
@@ -38332,3 +38325,10 @@ PC방 가자=Jom main game kat internet cafe
 토끼는 당근만 먹는 게 아니래=Mereka mengatakan arnab tidak makan lobak merah sahaja
 코를 계속 씰룩거리네=Hidungnya terus berkedut
 기분 좋으면 깡충깡충 뛰어올라=Apabila ia gembira, ia melompat dan melompat ke udara
+
+# --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
+추석 전에 할아버지 산소 벌초하러 가야 해=Sebelum Chuseok, kita kena pergi potong rumput kat kubur datuk
+예초기 소리 때문에 아무것도 안 들려=Saya tidak dapat mendengar apa-apa kerana bunyi pemangkas rumput
+풀숲에 뱀 있을 수 있으니까 장화 신어=Mungkin ada ular di rumput, jadi pakai kasut getah
+길이 풀로 덮여서 산소를 못 찾겠어=Laluan itu ditutup dengan rumput, jadi saya tidak dapat mencari kubur
+다 깎고 나니까 훤해졌네=Kini setelah semuanya dipangkas, ia kelihatan begitu kemas

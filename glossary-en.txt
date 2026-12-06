@@ -81371,13 +81371,6 @@ PC방 가자=Let's go play games at the internet cafe
 내 팽이가 부딪쳐서 튕겨 나갔어=My spinning top got hit and flew out
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=There are also spinning tops that you keep spinning on ice by whipping them
 
-# --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
-추석 전에 할아버지 산소 벌초하러 가야 해=Before Chuseok, we have to go cut the grass at the grave of our grandfather
-예초기 소리 때문에 아무것도 안 들려=I cannot hear anything because of the noise of the grass trimmer
-풀숲에 뱀 있을 수 있으니까 장화 신어=There may be snakes in the grass, so wear rubber boots
-길이 풀로 덮여서 산소를 못 찾겠어=The path is covered with grass, so I cannot find the grave
-다 깎고 나니까 훤해졌네=Now that we cut it all, it looks neat and clear
-
 # --- 대화 2211: 메신저 자주 쓰는 말 2091 (영화 대사 — 천둥번개) (2026-12-07) ---
 번쩍하고 나서 숫자를 세 봐=Count the seconds after the lightning flashes
 천둥소리에 강아지가 침대 밑으로 숨었어=The puppy hid under the bed because of the thunder
@@ -81412,3 +81405,10 @@ PC방 가자=Let's go play games at the internet cafe
 코를 계속 씰룩거리네=Its nose keeps twitching
 전선을 다 갉아 놨어=It chewed through all the electric cables
 기분 좋으면 깡충깡충 뛰어올라=When it is happy, it hops and jumps up in the air
+
+# --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
+추석 전에 할아버지 산소 벌초하러 가야 해=Before Chuseok, we have to go cut the grass at the grave of our grandfather
+예초기 소리 때문에 아무것도 안 들려=I cannot hear anything because of the noise of the grass trimmer
+풀숲에 뱀 있을 수 있으니까 장화 신어=There may be snakes in the grass, so wear rubber boots
+길이 풀로 덮여서 산소를 못 찾겠어=The path is covered with grass, so I cannot find the grave
+다 깎고 나니까 훤해졌네=Now that it is all trimmed, it looks so neat
