@@ -51463,13 +51463,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 날개 부품이 부러졌어=Der Flügelteil ist abgebrochen
 완성하면 진열장에 넣어 둘 거야=Wenn es fertig ist, stelle ich es in die Vitrine
 
-# --- 대화 2118: 메신저 자주 쓰는 말 1998 (영화 대사 — 가위눌림) (2026-12-07) ---
-몸이 안 움직이는데 눈은 떠져 있었어=Mein Körper wollte sich nicht bewegen, aber meine Augen waren offen
-방 구석에 누가 서 있는 것 같았어=Es fühlte sich an, als stünde jemand in der Ecke des Raumes
-소리 지르려는데 목소리가 안 나와=Ich versuchte zu schreien, aber es kam kein Ton heraus
-오늘은 불 켜고 잘래=Ich werde heute Nacht bei eingeschaltetem Licht schlafen
-피곤하면 가위눌린대=Man sagt, dass man eine Schlaflähmung bekommt, wenn man erschöpft ist
-
 # --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
 네 코 고는 소리 때문에 한숨도 못 잤어=Wegen Deinem Schnarchen konnte ich überhaupt nicht schlafen
 나 코 안 골아, 거짓말하지 마=Ich schnarche nicht, höre auf zu lügen
@@ -51503,3 +51496,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 셋 셀 때마다 포즈 바꿔=Ändern Sie Ihre Pose jedes Mal, wenn es bis drei zählt
 사진 반씩 잘라서 나눠 가지자=Wir sollten die Fotos halbieren und jeder etwas behalten
 이 사진 핸드폰 케이스에 끼워 둘래=Ich werde dieses Foto in meiner Handyhülle behalten
+
+# --- 대화 2118: 메신저 자주 쓰는 말 1998 (영화 대사 — 가위눌림) (2026-12-07) ---
+몸이 안 움직이는데 눈은 떠져 있었어=Mein Körper wollte sich nicht bewegen, aber meine Augen waren offen
+방 구석에 누가 서 있는 것 같았어=Es fühlte sich an, als stünde jemand in der Ecke des Raumes
+소리 지르려는데 목소리가 안 나와=Ich versuchte zu schreien, aber es kam kein Ton heraus
+오늘은 불 켜고 잘래=Ich werde heute Nacht bei eingeschaltetem Licht schlafen
+피곤하면 가위눌린대=Man sagt, dass man eine Schlaflähmung bekommt, wenn man erschöpft ist

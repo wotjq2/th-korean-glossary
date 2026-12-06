@@ -37680,13 +37680,6 @@ PC방 가자=Jom main game kat internet cafe
 붓으로 작은 부분까지 색칠했어=Saya melukis walaupun bahagian kecil dengan berus
 완성하면 진열장에 넣어 둘 거야=Apabila sudah siap, saya akan meletakkannya di dalam kabinet paparan
 
-# --- 대화 2118: 메신저 자주 쓰는 말 1998 (영화 대사 — 가위눌림) (2026-12-07) ---
-몸이 안 움직이는데 눈은 떠져 있었어=Badan saya tidak bergerak, tetapi mata saya terbuka
-방 구석에 누가 서 있는 것 같았어=Terasa seperti seseorang sedang berdiri di sudut bilik
-소리 지르려는데 목소리가 안 나와=Saya cuba menjerit, tetapi tiada bunyi yang keluar
-오늘은 불 켜고 잘래=Saya akan tidur dengan lampu menyala malam ini
-피곤하면 가위눌린대=Mereka mengatakan anda mendapat lumpuh tidur apabila anda keletihan
-
 # --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
 네 코 고는 소리 때문에 한숨도 못 잤어=Saya tidak dapat tidur langsung kerana dengkuran awak
 나 코 안 골아, 거짓말하지 마=Saya tidak berdengkur, berhenti berbohong
@@ -37720,3 +37713,10 @@ PC방 가자=Jom main game kat internet cafe
 셋 셀 때마다 포즈 바꿔=Tukar pose anda setiap kali ia dikira kepada tiga
 사진 반씩 잘라서 나눠 가지자=Kita harus memotong gambar kepada separuh dan setiap satu menyimpan beberapa
 이 사진 핸드폰 케이스에 끼워 둘래=Saya akan menyimpan foto ini dalam sarung telefon saya
+
+# --- 대화 2118: 메신저 자주 쓰는 말 1998 (영화 대사 — 가위눌림) (2026-12-07) ---
+몸이 안 움직이는데 눈은 떠져 있었어=Badan saya tidak bergerak, tetapi mata saya terbuka
+방 구석에 누가 서 있는 것 같았어=Terasa seperti seseorang sedang berdiri di sudut bilik
+소리 지르려는데 목소리가 안 나와=Saya cuba menjerit, tetapi tiada bunyi yang keluar
+오늘은 불 켜고 잘래=Saya akan tidur dengan lampu menyala malam ini
+피곤하면 가위눌린대=Mereka mengatakan anda mendapat lumpuh tidur apabila anda keletihan

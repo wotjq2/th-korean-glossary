@@ -49504,13 +49504,6 @@ PC방 가자=Vamos jogar no cibercafé
 날개 부품이 부러졌어=A parte da asa quebrou
 완성하면 진열장에 넣어 둘 거야=Quando terminar, vou colocá-lo na vitrine
 
-# --- 대화 2118: 메신저 자주 쓰는 말 1998 (영화 대사 — 가위눌림) (2026-12-07) ---
-몸이 안 움직이는데 눈은 떠져 있었어=Meu corpo não se movia, mas meus olhos estavam abertos
-방 구석에 누가 서 있는 것 같았어=Parecia que alguém estava parado no canto da sala
-소리 지르려는데 목소리가 안 나와=Eu tentei gritar, mas nenhum som saiu
-오늘은 불 켜고 잘래=Vou dormir com a luz acesa esta noite
-피곤하면 가위눌린대=Dizem que você fica com paralisia do sono quando está exausto
-
 # --- 대화 2119: 메신저 자주 쓰는 말 1999 (영화 대사 — 코골이) (2026-12-07) ---
 네 코 고는 소리 때문에 한숨도 못 잤어=Eu não consegui dormir por causa do seu ronco
 나 코 안 골아, 거짓말하지 마=Eu não ronco, pare de mentir
@@ -49544,3 +49537,10 @@ PC방 가자=Vamos jogar no cibercafé
 셋 셀 때마다 포즈 바꿔=Mude sua pose toda vez que contar até três
 사진 반씩 잘라서 나눠 가지자=Devíamos cortar as fotos ao meio e cada um guardar um pouco
 이 사진 핸드폰 케이스에 끼워 둘래=Vou guardar essa foto na capa do meu celular
+
+# --- 대화 2118: 메신저 자주 쓰는 말 1998 (영화 대사 — 가위눌림) (2026-12-07) ---
+몸이 안 움직이는데 눈은 떠져 있었어=Meu corpo não se movia, mas meus olhos estavam abertos
+방 구석에 누가 서 있는 것 같았어=Parecia que alguém estava parado no canto da sala
+소리 지르려는데 목소리가 안 나와=Eu tentei gritar, mas nenhum som saiu
+오늘은 불 켜고 잘래=Vou dormir com a luz acesa esta noite
+피곤하면 가위눌린대=Dizem que você fica com paralisia do sono quando está exausto
