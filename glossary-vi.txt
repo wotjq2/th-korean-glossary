@@ -68343,13 +68343,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 울지 않으면 사탕 줄게=Nếu em không khóc anh sẽ cho em kẹo
 대기 환자가 많아서 한 시간은 기다려야 해=Có rất nhiều bệnh nhân đang đợi nên chúng tôi phải đợi ít nhất một tiếng
 
-# --- 대화 2191: 메신저 자주 쓰는 말 2071 (영화 대사 — 과속 단속) (2026-12-07) ---
-앞에 단속 카메라 있어, 속도 줄여=Phía trước có camera bắn tốc độ, chạy chậm lại
-방금 번쩍한 거 찍힌 거야=Có phải đèn flash vừa rồi có nghĩa là tôi đã bị máy ảnh ghi lại không?
-과태료 고지서가 집으로 날아왔어=Một giấy phạt chạy quá tốc độ được gửi đến nhà tôi
-제한 속도가 여기서 갑자기 바뀌네=Giới hạn tốc độ đột ngột thay đổi ở đây
-카메라 지나자마자 다시 밟는 거 봐=Hãy nhìn cách họ tăng tốc trở lại ngay sau khi vượt qua máy ảnh
-
 # --- 대화 2192: 메신저 자주 쓰는 말 2072 (영화 대사 — 송년회) (2026-12-07) ---
 올 한 해 다들 정말 고생 많았어요=Cảm ơn tất cả các bạn đã làm việc chăm chỉ trong năm nay
 건배사는 막내가 해 봐=Thành viên nhỏ tuổi nhất trong nhóm nên nâng ly chúc mừng
@@ -68360,3 +68353,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 청군 이겨라=Tiến lên, đội xanh!
 계주 마지막 주자가 너야=Bạn là người chạy cuối cùng trong cuộc chạy tiếp sức
 우리 반이 일등 했어=Lớp chúng tôi đã về nhất!
+
+# --- 대화 2191: 메신저 자주 쓰는 말 2071 (영화 대사 — 과속 단속) (2026-12-07) ---
+앞에 단속 카메라 있어, 속도 줄여=Phía trước có camera bắn tốc độ, chạy chậm lại
+방금 번쩍한 거 찍힌 거야=Có phải đèn flash vừa rồi có nghĩa là tôi đã bị máy ảnh ghi lại không?
+과태료 고지서가 집으로 날아왔어=Một giấy phạt chạy quá tốc độ được gửi đến nhà tôi
+제한 속도가 여기서 갑자기 바뀌네=Giới hạn tốc độ đột ngột thay đổi ở đây
+카메라 지나자마자 다시 밟는 거 봐=Hãy nhìn cách họ tăng tốc trở lại ngay sau khi vượt qua máy ảnh

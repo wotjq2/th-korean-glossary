@@ -38174,13 +38174,6 @@ PC방 가자=Jom main game kat internet cafe
 울지 않으면 사탕 줄게=Jika anda tidak menangis, saya akan memberi anda gula-gula
 대기 환자가 많아서 한 시간은 기다려야 해=Terdapat ramai pesakit yang menunggu, jadi kami perlu menunggu sekurang-kurangnya satu jam
 
-# --- 대화 2191: 메신저 자주 쓰는 말 2071 (영화 대사 — 과속 단속) (2026-12-07) ---
-앞에 단속 카메라 있어, 속도 줄여=Terdapat kamera kelajuan di hadapan, perlahan
-방금 번쩍한 거 찍힌 거야=Adakah kilat tadi bermakna saya tertangkap kamera?
-과태료 고지서가 집으로 날아왔어=Tiket laju datang melalui pos ke rumah saya
-제한 속도가 여기서 갑자기 바뀌네=Had laju tiba-tiba berubah di sini
-카메라 지나자마자 다시 밟는 거 봐=Lihatlah bagaimana mereka memecut semula sejurus selepas melepasi kamera
-
 # --- 대화 2192: 메신저 자주 쓰는 말 2072 (영화 대사 — 송년회) (2026-12-07) ---
 올 한 해 다들 정말 고생 많았어요=Terima kasih semua atas kerja keras anda tahun ini
 건배사는 막내가 해 봐=Ahli paling muda dalam pasukan harus membuat roti bakar
@@ -38191,3 +38184,9 @@ PC방 가자=Jom main game kat internet cafe
 계주 마지막 주자가 너야=Anda adalah pelari terakhir dalam perlumbaan lari berganti-ganti
 줄다리기는 다 같이 힘을 모아야 해=Dalam tarik tali, semua orang perlu bersatu
 우리 반이 일등 했어=Kelas kami masuk dulu!
+
+# --- 대화 2191: 메신저 자주 쓰는 말 2071 (영화 대사 — 과속 단속) (2026-12-07) ---
+앞에 단속 카메라 있어, 속도 줄여=Terdapat kamera kelajuan di hadapan, perlahan
+방금 번쩍한 거 찍힌 거야=Adakah kilat tadi bermakna saya tertangkap kamera?
+제한 속도가 여기서 갑자기 바뀌네=Had laju tiba-tiba berubah di sini
+카메라 지나자마자 다시 밟는 거 봐=Lihatlah bagaimana mereka memecut semula sejurus selepas melepasi kamera
