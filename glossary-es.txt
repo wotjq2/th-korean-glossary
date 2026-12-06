@@ -74876,13 +74876,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 옆으로 누워서 자면 덜 곤대=Dicen que roncas menos si duermes de lado
 숨이 멈추는 것 같으니까 병원 가 봐=Parece que tu respiración se detiene, así que ve al médico.
 
-# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
-마을버스 이십 분에 한 대 와=El autobús del pueblo sólo pasa una vez cada veinte minutos.
-기사님, 시장 앞에서 내려 주세요=Conductor, por favor déjeme bajar frente al mercado.
-이 버스 종점까지 가요=¿Este autobús llega hasta la última parada?
-언덕 올라갈 때 버스가 덜덜 떨려=El autobús traquetea cuando sube la colina.
-기사님이 동네 사람들 얼굴을 다 알아=El conductor conoce las caras de todos los vecinos del barrio.
-
 # --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
 돌고래가 모래사장에 올라와 있어=¡Un delfín ha quedado varado en la playa de arena!
 몸이 마르지 않게 계속 물 뿌려=Sigue echando agua sobre su cuerpo para que no se seque.
@@ -74924,3 +74917,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 라면 다섯 개를 혼자 다 먹었어=Me comí cinco paquetes de ramen yo solo
 소리가 잘 들리게 마이크 가까이 대=Mantenga el micrófono cerca para que el sonido se escuche con claridad.
 구독이랑 좋아요 눌러 주세요=¡Suscríbete y presiona el botón Me gusta!
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=El autobús del pueblo sólo pasa una vez cada veinte minutos.
+기사님, 시장 앞에서 내려 주세요=Conductor, por favor déjeme bajar frente al mercado.
+이 버스 종점까지 가요=¿Este autobús llega hasta la última parada?
+언덕 올라갈 때 버스가 덜덜 떨려=El autobús traquetea cuando sube la colina.
+기사님이 동네 사람들 얼굴을 다 알아=El conductor conoce las caras de todos los vecinos del barrio.

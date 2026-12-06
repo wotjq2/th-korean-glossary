@@ -80782,13 +80782,6 @@ PC방 가자=Let's go play games at the internet cafe
 옆으로 누워서 자면 덜 곤대=They say you snore less if you sleep on your side
 숨이 멈추는 것 같으니까 병원 가 봐=It seems like your breathing stops, so go see a doctor
 
-# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
-마을버스 이십 분에 한 대 와=The village bus only comes once every twenty minutes
-기사님, 시장 앞에서 내려 주세요=Driver, please let me off in front of the market
-이 버스 종점까지 가요=Does this bus go all the way to the last stop?
-언덕 올라갈 때 버스가 덜덜 떨려=The bus rattles when it goes up the hill
-기사님이 동네 사람들 얼굴을 다 알아=The driver knows the faces of everyone in the neighborhood
-
 # --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
 돌고래가 모래사장에 올라와 있어=A dolphin is stranded on the sandy beach!
 몸이 마르지 않게 계속 물 뿌려=Keep pouring water on its body so it does not dry out
@@ -80830,3 +80823,10 @@ PC방 가자=Let's go play games at the internet cafe
 라면 다섯 개를 혼자 다 먹었어=I ate five packs of ramen all by myself
 소리가 잘 들리게 마이크 가까이 대=Hold the microphone close so the sound comes through clearly
 구독이랑 좋아요 눌러 주세요=Please subscribe and hit the like button!
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=The village bus only comes once every twenty minutes
+기사님, 시장 앞에서 내려 주세요=Driver, please let me off in front of the market
+이 버스 종점까지 가요=Does this bus go all the way to the last stop?
+언덕 올라갈 때 버스가 덜덜 떨려=The bus rattles when it goes up the hill
+기사님이 동네 사람들 얼굴을 다 알아=The driver knows the faces of everyone in the neighborhood

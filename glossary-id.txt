@@ -64987,12 +64987,6 @@ PC방 가자=Ayo main game di warnet
 옆으로 누워서 자면 덜 곤대=Mereka mengatakan Anda akan lebih sedikit mendengkur jika Anda tidur miring
 숨이 멈추는 것 같으니까 병원 가 봐=Sepertinya napas Anda berhenti, jadi temui dokter
 
-# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
-마을버스 이십 분에 한 대 와=Bus desa hanya datang setiap dua puluh menit sekali
-기사님, 시장 앞에서 내려 주세요=Sopir, tolong turunkan saya di depan pasar
-언덕 올라갈 때 버스가 덜덜 떨려=Bus bergetar ketika naik ke atas bukit
-기사님이 동네 사람들 얼굴을 다 알아=Sopirnya mengenal wajah semua orang di lingkungan sekitar
-
 # --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
 돌고래가 모래사장에 올라와 있어=Seekor lumba-lumba terdampar di pantai berpasir!
 몸이 마르지 않게 계속 물 뿌려=Siram terus badannya dengan air agar tidak mengering
@@ -65033,3 +65027,9 @@ PC방 가자=Ayo main game di warnet
 라면 다섯 개를 혼자 다 먹었어=Saya makan lima bungkus ramen sendirian
 소리가 잘 들리게 마이크 가까이 대=Pegang mikrofon erat-erat agar suaranya terdengar jelas
 구독이랑 좋아요 눌러 주세요=Silakan berlangganan dan tekan tombol suka!
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=Bus desa hanya datang setiap dua puluh menit sekali
+기사님, 시장 앞에서 내려 주세요=Sopir, tolong turunkan saya di depan pasar
+언덕 올라갈 때 버스가 덜덜 떨려=Bus bergetar ketika naik ke atas bukit
+기사님이 동네 사람들 얼굴을 다 알아=Sopirnya mengenal wajah semua orang di lingkungan sekitar

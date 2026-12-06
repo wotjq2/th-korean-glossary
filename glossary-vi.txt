@@ -67887,13 +67887,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 옆으로 누워서 자면 덜 곤대=Người ta nói bạn sẽ bớt ngáy nếu ngủ nghiêng
 숨이 멈추는 것 같으니까 병원 가 봐=Có vẻ như bạn đã ngừng thở, vậy nên hãy đi khám bác sĩ
 
-# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
-마을버스 이십 분에 한 대 와=Xe buýt làng chỉ đến hai mươi phút một lần
-기사님, 시장 앞에서 내려 주세요=Tài xế ơi cho tôi xuống trước chợ nhé
-이 버스 종점까지 가요=Xe buýt này có đi đến điểm dừng cuối cùng không?
-언덕 올라갈 때 버스가 덜덜 떨려=Xe buýt kêu lạch cạch khi lên dốc
-기사님이 동네 사람들 얼굴을 다 알아=Người lái xe biết mặt mọi người trong khu vực
-
 # --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
 돌고래가 모래사장에 올라와 있어=Một con cá heo bị mắc kẹt trên bãi cát!
 몸이 마르지 않게 계속 물 뿌려=Liên tục đổ nước lên người nó để nó không bị khô
@@ -67934,3 +67927,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 라면 다섯 개를 혼자 다 먹었어=Tôi đã ăn hết năm gói ramen một mình
 소리가 잘 들리게 마이크 가까이 대=Giữ micro gần để âm thanh phát ra rõ ràng
 구독이랑 좋아요 눌러 주세요=Hãy đăng ký và nhấn nút thích!
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=Xe buýt làng chỉ đến hai mươi phút một lần
+기사님, 시장 앞에서 내려 주세요=Tài xế ơi cho tôi xuống trước chợ nhé
+이 버스 종점까지 가요=Xe buýt này có đi đến điểm dừng cuối cùng không?
+언덕 올라갈 때 버스가 덜덜 떨려=Xe buýt kêu lạch cạch khi lên dốc
+기사님이 동네 사람들 얼굴을 다 알아=Người lái xe biết mặt mọi người trong khu vực

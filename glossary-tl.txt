@@ -33457,13 +33457,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 녹음해 놨으니까 들어 봐=Ni-record ko ito, kaya makinig ka
 숨이 멈추는 것 같으니까 병원 가 봐=Tila huminto ang iyong paghinga, kaya pumunta ka sa doktor
 
-# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
-마을버스 이십 분에 한 대 와=Isang beses lang dumarating ang village bus tuwing dalawampung minuto
-기사님, 시장 앞에서 내려 주세요=Driver, paalisin mo ako sa harap ng palengke
-이 버스 종점까지 가요=Pupunta ba ang bus na ito hanggang sa huling hintuan?
-언덕 올라갈 때 버스가 덜덜 떨려=Kalampag ang bus kapag umaakyat ito sa burol
-기사님이 동네 사람들 얼굴을 다 알아=Alam ng driver ang mga mukha ng lahat sa kapitbahayan
-
 # --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
 돌고래가 모래사장에 올라와 있어=Isang dolphin ang napadpad sa mabuhanging dalampasigan!
 몸이 마르지 않게 계속 물 뿌려=Patuloy na buhusan ng tubig ang katawan nito upang hindi ito matuyo
@@ -33503,3 +33496,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 라면 다섯 개를 혼자 다 먹었어=Kumain ako ng limang pakete ng ramen nang mag-isa
 소리가 잘 들리게 마이크 가까이 대=Hawakan nang malapit ang mikropono upang malinaw na lumabas ang tunog
 구독이랑 좋아요 눌러 주세요=Mangyaring mag-subscribe at pindutin ang like button!
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=Isang beses lang dumarating ang village bus tuwing dalawampung minuto
+기사님, 시장 앞에서 내려 주세요=Driver, paalisin mo ako sa harap ng palengke
+이 버스 종점까지 가요=Pupunta ba ang bus na ito hanggang sa huling hintuan?
+언덕 올라갈 때 버스가 덜덜 떨려=Kalampag ang bus kapag umaakyat ito sa burol
+기사님이 동네 사람들 얼굴을 다 알아=Alam ng driver ang mga mukha ng lahat sa kapitbahayan

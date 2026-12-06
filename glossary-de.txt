@@ -51504,13 +51504,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 옆으로 누워서 자면 덜 곤대=Man sagt, dass man weniger schnarcht, wenn man auf der Seite schläft
 숨이 멈추는 것 같으니까 병원 가 봐=Es scheint, als ob Ihre Atmung aussetzt, also gehen Sie zum Arzt
 
-# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
-마을버스 이십 분에 한 대 와=Der Dorfbus fährt nur alle zwanzig Minuten
-기사님, 시장 앞에서 내려 주세요=Fahrer, bitte lassen Sie mich vor dem Markt aussteigen
-이 버스 종점까지 가요=Fährt dieser Bus bis zur Endhaltestelle?
-언덕 올라갈 때 버스가 덜덜 떨려=Der Bus klappert, wenn er den Berg hinauffährt
-기사님이 동네 사람들 얼굴을 다 알아=Der Fahrer kennt die Gesichter aller Menschen in der Nachbarschaft
-
 # --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
 돌고래가 모래사장에 올라와 있어=Ein Delfin ist am Sandstrand gestrandet!
 몸이 마르지 않게 계속 물 뿌려=Gießen Sie weiterhin Wasser auf seinen Körper, damit er nicht austrocknet
@@ -51552,3 +51545,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 라면 다섯 개를 혼자 다 먹었어=Ich habe ganz alleine fünf Packungen Ramen gegessen
 소리가 잘 들리게 마이크 가까이 대=Halten Sie das Mikrofon nahe, damit der Ton deutlich zu hören ist
 구독이랑 좋아요 눌러 주세요=Bitte abonnieren Sie und klicken Sie auf den Like-Button!
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=Der Dorfbus fährt nur alle zwanzig Minuten
+기사님, 시장 앞에서 내려 주세요=Fahrer, bitte lassen Sie mich vor dem Markt aussteigen
+이 버스 종점까지 가요=Fährt dieser Bus bis zur Endhaltestelle?
+언덕 올라갈 때 버스가 덜덜 떨려=Der Bus klappert, wenn er den Berg hinauffährt
+기사님이 동네 사람들 얼굴을 다 알아=Der Fahrer kennt die Gesichter aller Menschen in der Nachbarschaft

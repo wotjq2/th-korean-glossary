@@ -37721,13 +37721,6 @@ PC방 가자=Jom main game kat internet cafe
 옆으로 누워서 자면 덜 곤대=Mereka mengatakan anda kurang berdengkur jika anda tidur mengiring
 숨이 멈추는 것 같으니까 병원 가 봐=Nampaknya pernafasan anda berhenti, jadi pergi berjumpa doktor
 
-# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
-마을버스 이십 분에 한 대 와=Bas kampung hanya datang dua puluh minit sekali
-기사님, 시장 앞에서 내려 주세요=Pemandu, tolong lepaskan saya di hadapan pasar
-이 버스 종점까지 가요=Adakah bas ini pergi ke perhentian terakhir?
-언덕 올라갈 때 버스가 덜덜 떨려=Bas berkocak bila naik bukit
-기사님이 동네 사람들 얼굴을 다 알아=Pemandu itu mengenali wajah semua orang di kawasan kejiranan
-
 # --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
 돌고래가 모래사장에 올라와 있어=Seekor ikan lumba-lumba terdampar di pantai berpasir!
 몸이 마르지 않게 계속 물 뿌려=Teruskan mencurahkan air ke badannya supaya ia tidak kering
@@ -37769,3 +37762,10 @@ PC방 가자=Jom main game kat internet cafe
 라면 다섯 개를 혼자 다 먹었어=Saya makan lima pek ramen sendirian
 소리가 잘 들리게 마이크 가까이 대=Pegang mikrofon rapat supaya bunyi keluar dengan jelas
 구독이랑 좋아요 눌러 주세요=Sila subscribe dan tekan butang like!
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=Bas kampung hanya datang dua puluh minit sekali
+기사님, 시장 앞에서 내려 주세요=Pemandu, tolong lepaskan saya di hadapan pasar
+이 버스 종점까지 가요=Adakah bas ini pergi ke perhentian terakhir?
+언덕 올라갈 때 버스가 덜덜 떨려=Bas berkocak bila naik bukit
+기사님이 동네 사람들 얼굴을 다 알아=Pemandu itu mengenali wajah semua orang di kawasan kejiranan

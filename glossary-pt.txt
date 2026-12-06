@@ -49545,13 +49545,6 @@ PC방 가자=Vamos jogar no cibercafé
 옆으로 누워서 자면 덜 곤대=Dizem que você ronca menos se dormir de lado
 숨이 멈추는 것 같으니까 병원 가 봐=Parece que sua respiração para, então vá ao médico
 
-# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
-마을버스 이십 분에 한 대 와=O ônibus da vila só passa uma vez a cada vinte minutos
-기사님, 시장 앞에서 내려 주세요=Motorista, por favor, deixe-me sair na frente do mercado
-이 버스 종점까지 가요=Esse ônibus vai até a última parada?
-언덕 올라갈 때 버스가 덜덜 떨려=O ônibus chacoalha quando sobe a colina
-기사님이 동네 사람들 얼굴을 다 알아=O motorista conhece os rostos de todos na vizinhança
-
 # --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
 돌고래가 모래사장에 올라와 있어=Um golfinho está encalhado na praia!
 몸이 마르지 않게 계속 물 뿌려=Continue jogando água em seu corpo para que não seque
@@ -49592,3 +49585,10 @@ PC방 가자=Vamos jogar no cibercafé
 라면 다섯 개를 혼자 다 먹었어=Eu comi cinco pacotes de ramen sozinho
 소리가 잘 들리게 마이크 가까이 대=Segure o microfone próximo para que o som saia claramente
 구독이랑 좋아요 눌러 주세요=Por favor, inscreva-se e clique no botão curtir!
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=O ônibus da vila só passa uma vez a cada vinte minutos
+기사님, 시장 앞에서 내려 주세요=Motorista, por favor, deixe-me sair na frente do mercado
+이 버스 종점까지 가요=Esse ônibus vai até a última parada?
+언덕 올라갈 때 버스가 덜덜 떨려=O ônibus chacoalha quando sobe a colina
+기사님이 동네 사람들 얼굴을 다 알아=O motorista conhece os rostos de todos na vizinhança

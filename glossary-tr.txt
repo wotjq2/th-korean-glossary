@@ -44162,13 +44162,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 옆으로 누워서 자면 덜 곤대=Yan yatarsanız daha az horladığınızı söylüyorlar
 숨이 멈추는 것 같으니까 병원 가 봐=Nefesin duruyor gibi görünüyor, o yüzden bir doktora görün
 
-# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
-마을버스 이십 분에 한 대 와=Köy otobüsü yalnızca yirmi dakikada bir gelir
-기사님, 시장 앞에서 내려 주세요=Şoför lütfen beni marketin önünde bırak
-이 버스 종점까지 가요=Bu otobüs son durağa kadar gidiyor mu?
-언덕 올라갈 때 버스가 덜덜 떨려=Otobüs yokuş yukarı çıktığında tıkırdıyor
-기사님이 동네 사람들 얼굴을 다 알아=Şoför mahalledeki herkesin yüzünü tanıyor
-
 # --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
 돌고래가 모래사장에 올라와 있어=Bir yunus kumsalda mahsur kaldı!
 몸이 마르지 않게 계속 물 뿌려=Vücudunun kurumaması için üzerine su dökmeye devam edin.
@@ -44210,3 +44203,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 라면 다섯 개를 혼자 다 먹었어=Tek başıma beş paket ramen yedim
 소리가 잘 들리게 마이크 가까이 대=Sesin net bir şekilde iletilmesi için mikrofonu yakın tutun
 구독이랑 좋아요 눌러 주세요=Lütfen abone olun ve beğen tuşuna basın!
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=Köy otobüsü yalnızca yirmi dakikada bir gelir
+기사님, 시장 앞에서 내려 주세요=Şoför lütfen beni marketin önünde bırak
+이 버스 종점까지 가요=Bu otobüs son durağa kadar gidiyor mu?
+언덕 올라갈 때 버스가 덜덜 떨려=Otobüs yokuş yukarı çıktığında tıkırdıyor
+기사님이 동네 사람들 얼굴을 다 알아=Şoför mahalledeki herkesin yüzünü tanıyor
