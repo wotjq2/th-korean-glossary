@@ -49233,3 +49233,10 @@ PC방 가자=Vamos jogar no cibercafé
 분리수거 날짜 좀 지켜 주세요=Por favor, coloque sua reciclagem nos dias certos
 주차 문제로 또 싸움 났어=Outra briga começou por causa do estacionamento
 다수결로 정합시다=Deveríamos decidir por maioria de votos
+
+# --- 대화 2078: 메신저 자주 쓰는 말 1958 (영화 대사 — 노인정) (2026-12-07) ---
+할머니들 화투 치시느라 바쁘셔=As avós estão ocupadas jogando cartas
+오늘 점심은 다 같이 국수 먹어요=Hoje vamos todos comer macarrão juntos no almoço
+어르신, 혈압 재 드릴게요=Vou verificar sua pressão arterial para você agora
+젊은 사람이 와서 말동무해 주니까 좋네=É bom ter um jovem vindo conversar conosco
+다음 주에 다 같이 꽃구경 가요=Na próxima semana vamos todos sair juntos para ver as flores
