@@ -63099,3 +63099,6 @@ PC방 가자=Ayo main game di warnet
 기합 소리가 작아=Berteriak lebih keras saat Anda menyerang!
 드디어 검은 띠를 땄어=Saya akhirnya mendapatkan sabuk hitam saya
 송판 격파 성공=Saya memecahkan papan kayu!
+
+# --- 대화 1596: 메신저 자주 쓰는 말 1476 (영화 대사 — 경찰·수사) (2026-12-06) ---
+꼼짝 마, 경찰이다=POLISI! Jangan bergerak!
