@@ -48324,3 +48324,10 @@ PC방 가자=Vamos jogar no cibercafé
 한약은 하루에 세 번 드세요=Tome o fitoterápico três vezes ao dia
 몸이 차가운 체질이시네요=Você tem uma constituição de corpo frio
 침 꽂은 채로 20분 누워 계세요=Fique imóvel por vinte minutos com as agulhas inseridas
+
+# --- 대화 1944: 메신저 자주 쓰는 말 1824 (영화 대사 — 분리수거) (2026-12-07) ---
+분리수거는 목요일에만 돼요=A reciclagem é apenas às quintas-feiras
+페트병 라벨은 떼고 버려=Retire o rótulo da garrafa de plástico antes de jogá-la fora
+음식물 쓰레기는 따로 버려야 해=Os resíduos alimentares devem ser eliminados separadamente
+이건 일반 쓰레기야=Isso vai para o lixo geral
+박스는 납작하게 접어서 내놔=Achate as caixas antes de colocá-las fora

@@ -42951,3 +42951,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 한약은 하루에 세 번 드세요=Bitkisel ilacı günde üç kez alın
 몸이 차가운 체질이시네요=Soğuk bir vücut yapınız var
 침 꽂은 채로 20분 누워 계세요=İğneler içerideyken yirmi dakika hareketsiz yatın
+
+# --- 대화 1944: 메신저 자주 쓰는 말 1824 (영화 대사 — 분리수거) (2026-12-07) ---
+분리수거는 목요일에만 돼요=Geri dönüşüm yalnızca perşembe günleri yapılır
+페트병 라벨은 떼고 버려=Plastik şişeyi atmadan önce etiketini soyun
+음식물 쓰레기는 따로 버려야 해=Yiyecek atıklarının ayrı olarak atılması gerekiyor
+이건 일반 쓰레기야=Bu genel çöp kutusuna gider
+박스는 납작하게 접어서 내놔=Kutuları dışarı çıkarmadan önce düzleştirin

@@ -36519,3 +36519,10 @@ PC방 가자=Jom main game kat internet cafe
 한약은 하루에 세 번 드세요=Ambil ubat herba tiga kali sehari
 몸이 차가운 체질이시네요=Anda mempunyai perlembagaan badan yang sejuk
 침 꽂은 채로 20분 누워 계세요=Berbaring selama dua puluh minit dengan jarum masuk
+
+# --- 대화 1944: 메신저 자주 쓰는 말 1824 (영화 대사 — 분리수거) (2026-12-07) ---
+분리수거는 목요일에만 돼요=Kitar semula hanya pada hari Khamis
+페트병 라벨은 떼고 버려=Tanggalkan label dari botol plastik sebelum membuangnya
+음식물 쓰레기는 따로 버려야 해=Sisa makanan perlu dibuang secara berasingan
+이건 일반 쓰레기야=Ini masuk ke dalam tong sampah umum
+박스는 납작하게 접어서 내놔=Ratakan kotak sebelum anda meletakkannya

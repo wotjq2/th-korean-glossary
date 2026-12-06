@@ -49030,3 +49030,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 손목 좀 줘 보세요, 맥 짚어 볼게요=Daj mi nadgarstek, sprawdzę ci tętno
 한약은 하루에 세 번 드세요=Zażywaj lek ziołowy trzy razy dziennie
 침 꽂은 채로 20분 누워 계세요=Leż nieruchomo przez dwadzieścia minut z wbitymi igłami
+
+# --- 대화 1944: 메신저 자주 쓰는 말 1824 (영화 대사 — 분리수거) (2026-12-07) ---
+분리수거는 목요일에만 돼요=Recykling odbywa się tylko w czwartki
+페트병 라벨은 떼고 버려=Przed wyrzuceniem odklej etykietę z plastikowej butelki
+음식물 쓰레기는 따로 버려야 해=Odpady spożywcze należy wyrzucać oddzielnie
+이건 일반 쓰레기야=To ląduje w ogólnym koszu
+박스는 납작하게 접어서 내놔=Przed wystawieniem pudełek spłaszcz je

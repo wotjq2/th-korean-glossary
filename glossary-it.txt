@@ -46399,3 +46399,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 한약은 하루에 세 번 드세요=Prendi la medicina erboristica tre volte al giorno
 몸이 차가운 체질이시네요=Hai una costituzione corporea fredda
 침 꽂은 채로 20분 누워 계세요=Resta immobile per venti minuti con gli aghi inseriti
+
+# --- 대화 1944: 메신저 자주 쓰는 말 1824 (영화 대사 — 분리수거) (2026-12-07) ---
+분리수거는 목요일에만 돼요=Il riciclaggio è solo il giovedì
+페트병 라벨은 떼고 버려=Staccare l'etichetta dalla bottiglia di plastica prima di buttarla
+음식물 쓰레기는 따로 버려야 해=I rifiuti alimentari devono essere smaltiti separatamente
+이건 일반 쓰레기야=Questo finisce nella spazzatura generale
+박스는 납작하게 접어서 내놔=Appiattisci le scatole prima di metterle fuori

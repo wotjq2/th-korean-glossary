@@ -32251,3 +32251,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 한약은 하루에 세 번 드세요=Uminom ng halamang gamot tatlong beses sa isang araw
 몸이 차가운 체질이시네요=Mayroon kang isang malamig na konstitusyon ng katawan
 침 꽂은 채로 20분 누워 계세요=Humiga pa rin sa loob ng dalawampung minuto gamit ang mga karayom
+
+# --- 대화 1944: 메신저 자주 쓰는 말 1824 (영화 대사 — 분리수거) (2026-12-07) ---
+분리수거는 목요일에만 돼요=Ang pag-recycle ay tuwing Huwebes lamang
+페트병 라벨은 떼고 버려=Balatan ang label sa plastic bottle bago ito itapon
+음식물 쓰레기는 따로 버려야 해=Ang basura ng pagkain ay kailangang itapon nang hiwalay
+이건 일반 쓰레기야=Napupunta ito sa pangkalahatang basura
+박스는 납작하게 접어서 내놔=Patag ang mga kahon bago mo ilabas ang mga ito

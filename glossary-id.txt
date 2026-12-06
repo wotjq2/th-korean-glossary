@@ -63780,3 +63780,10 @@ PC방 가자=Ayo main game di warnet
 한약은 하루에 세 번 드세요=Minumlah obat herbal tersebut tiga kali sehari
 몸이 차가운 체질이시네요=Anda memiliki konstitusi tubuh yang dingin
 침 꽂은 채로 20분 누워 계세요=Berbaring diam selama dua puluh menit dengan jarum masuk
+
+# --- 대화 1944: 메신저 자주 쓰는 말 1824 (영화 대사 — 분리수거) (2026-12-07) ---
+분리수거는 목요일에만 돼요=Daur ulang hanya dilakukan pada hari Kamis
+페트병 라벨은 떼고 버려=Lepaskan label botol plastik sebelum membuangnya
+음식물 쓰레기는 따로 버려야 해=Sisa makanan harus dibuang secara terpisah
+이건 일반 쓰레기야=Ini masuk ke tempat sampah umum
+박스는 납작하게 접어서 내놔=Ratakan kotaknya sebelum Anda mengeluarkannya
