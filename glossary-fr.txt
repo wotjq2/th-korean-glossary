@@ -75393,13 +75393,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 야식 먹고 바로 누우면 속이 더부룩해=Si vous vous allongez juste après une collation de fin de soirée, votre estomac est gonflé
 다이어트는 내일부터라고 매일 말하잖아=Tu dis tous les jours que ton régime commence demain
 
-# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
-오늘은 각자 계산하자=Aujourd'hui, chacun paie sa part
-내가 일단 카드로 낼 테니까 나중에 보내 줘=Je paierai d'abord avec ma carte, alors envoyez-moi votre part plus tard
-한 사람당 만 이천 원씩이야=C'est douze mille won par personne
-계좌 번호 단톡방에 올려 줘=Postez votre numéro de compte bancaire dans le chat de groupe
-술 안 마신 사람은 좀 빼 주자=Les gens qui ne boivent pas devraient payer un peu moins
-
 # --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
 시험 중에 옆 사람 답안지 보면 안 돼=Pendant l'examen, vous ne devez pas regarder la feuille de réponses de la personne à côté de vous
 손바닥에 공식을 적어 왔어=J'ai écrit les formules sur la paume de ma main
@@ -75433,3 +75426,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 못 찾겠다, 이제 나와도 돼=J'abandonne, tu peux sortir maintenant
 옷장 안에 숨어 있다가 잠들었어=Je me suis caché dans le placard et je me suis endormi
 커튼 밑으로 발이 다 보여=Je peux voir tes pieds sous le rideau
+
+# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
+오늘은 각자 계산하자=Aujourd'hui, chacun paie sa part
+내가 일단 카드로 낼 테니까 나중에 보내 줘=Je paierai d'abord avec ma carte, alors envoyez-moi votre part plus tard
+한 사람당 만 이천 원씩이야=C'est douze mille won par personne
+계좌 번호 단톡방에 올려 줘=Postez votre numéro de compte bancaire dans le chat de groupe
+술 안 마신 사람은 좀 빼 주자=Les gens qui ne boivent pas devraient payer un peu moins

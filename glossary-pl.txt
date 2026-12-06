@@ -50766,12 +50766,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 야식 먹고 바로 누우면 속이 더부룩해=Jeśli położysz się zaraz po wieczornej przekąsce, Twój żołądek będzie wzdęty
 다이어트는 내일부터라고 매일 말하잖아=Codziennie mówisz, że od jutra zaczynasz dietę
 
-# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
-오늘은 각자 계산하자=Dziś każdy płaci za swój udział
-내가 일단 카드로 낼 테니까 나중에 보내 줘=Najpierw zapłacę moją kartą, więc wyślij mi swoją część później
-한 사람당 만 이천 원씩이야=To dwanaście tysięcy wonów na osobę
-계좌 번호 단톡방에 올려 줘=Opublikuj numer swojego konta bankowego na czacie grupowym
-
 # --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
 시험 중에 옆 사람 답안지 보면 안 돼=Podczas egzaminu nie wolno Ci patrzeć na kartę odpowiedzi osoby siedzącej obok Ciebie
 손바닥에 공식을 적어 왔어=Zapisałem formuły na dłoni
@@ -50805,3 +50799,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 못 찾겠다, 이제 나와도 돼=Poddaję się, możesz już wyjść
 옷장 안에 숨어 있다가 잠들었어=Schowałam się do szafy i zasnęłam
 커튼 밑으로 발이 다 보여=Widzę twoje stopy pod zasłoną
+
+# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
+오늘은 각자 계산하자=Dziś każdy płaci za swój udział
+내가 일단 카드로 낼 테니까 나중에 보내 줘=Najpierw zapłacę moją kartą, więc wyślij mi swoją część później
+한 사람당 만 이천 원씩이야=To dwanaście tysięcy wonów na osobę
+계좌 번호 단톡방에 올려 줘=Opublikuj numer swojego konta bankowego na czacie grupowym

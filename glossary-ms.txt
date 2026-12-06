@@ -38244,13 +38244,6 @@ PC방 가자=Jom main game kat internet cafe
 야식 먹고 바로 누우면 속이 더부룩해=Jika anda berbaring sejurus selepas snek lewat malam, perut anda terasa kembung
 다이어트는 내일부터라고 매일 말하잖아=Anda mengatakan setiap hari bahawa diet anda bermula esok
 
-# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
-오늘은 각자 계산하자=Hari ini, setiap orang membayar untuk bahagian mereka sendiri
-내가 일단 카드로 낼 테니까 나중에 보내 줘=Saya akan membayar dengan kad saya dahulu, jadi hantarkan bahagian anda kepada saya kemudian
-한 사람당 만 이천 원씩이야=Ia adalah dua belas ribu won setiap orang
-계좌 번호 단톡방에 올려 줘=Siarkan nombor akaun bank anda dalam sembang kumpulan
-술 안 마신 사람은 좀 빼 주자=Orang yang tidak minum harus membayar sedikit lebih sedikit
-
 # --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
 시험 중에 옆 사람 답안지 보면 안 돼=Semasa ujian, anda tidak boleh melihat pada kertas jawapan orang di sebelah anda
 손바닥에 공식을 적어 왔어=Saya menulis formula di tapak tangan saya
@@ -38285,3 +38278,10 @@ PC방 가자=Jom main game kat internet cafe
 못 찾겠다, 이제 나와도 돼=Saya menyerah, awak boleh keluar sekarang
 옷장 안에 숨어 있다가 잠들었어=Saya menyorok di dalam almari dan tertidur
 커튼 밑으로 발이 다 보여=Saya dapat melihat kaki anda di bawah tirai
+
+# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
+오늘은 각자 계산하자=Hari ini, setiap orang membayar untuk bahagian mereka sendiri
+내가 일단 카드로 낼 테니까 나중에 보내 줘=Saya akan membayar dengan kad saya dahulu, jadi hantarkan bahagian anda kepada saya kemudian
+한 사람당 만 이천 원씩이야=Ia adalah dua belas ribu won setiap orang
+계좌 번호 단톡방에 올려 줘=Siarkan nombor akaun bank anda dalam sembang kumpulan
+술 안 마신 사람은 좀 빼 주자=Orang yang tidak minum harus membayar sedikit lebih sedikit

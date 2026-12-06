@@ -81322,13 +81322,6 @@ PC방 가자=Let's go play games at the internet cafe
 야식 먹고 바로 누우면 속이 더부룩해=If you lie down right after a late-night snack, your stomach feels bloated
 다이어트는 내일부터라고 매일 말하잖아=You say every day that your diet starts tomorrow
 
-# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
-오늘은 각자 계산하자=Today, everyone pays for their own share
-내가 일단 카드로 낼 테니까 나중에 보내 줘=I will pay with my card first, so send me your share later
-한 사람당 만 이천 원씩이야=It is twelve thousand won per person
-계좌 번호 단톡방에 올려 줘=Post your bank account number in the group chat
-술 안 마신 사람은 좀 빼 주자=People who did not drink should pay a little less
-
 # --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
 시험 중에 옆 사람 답안지 보면 안 돼=During the test, you must not look at the answer sheet of the person next to you
 손바닥에 공식을 적어 왔어=I wrote the formulas on the palm of my hand
@@ -81363,3 +81356,10 @@ PC방 가자=Let's go play games at the internet cafe
 못 찾겠다, 이제 나와도 돼=I give up, you can come out now
 옷장 안에 숨어 있다가 잠들었어=I hid inside the closet and fell asleep
 커튼 밑으로 발이 다 보여=I can see your feet under the curtain
+
+# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
+오늘은 각자 계산하자=Today, everyone pays for their own share
+내가 일단 카드로 낼 테니까 나중에 보내 줘=I will pay with my card first, so send me your share later
+한 사람당 만 이천 원씩이야=It is twelve thousand won per person
+계좌 번호 단톡방에 올려 줘=Post your bank account number in the group chat
+술 안 마신 사람은 좀 빼 주자=People who did not drink should pay a little less

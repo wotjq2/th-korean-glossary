@@ -75406,13 +75406,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 야식 먹고 바로 누우면 속이 더부룩해=Si te acuestas inmediatamente después de un refrigerio nocturno, sientes el estómago hinchado.
 다이어트는 내일부터라고 매일 말하잖아=Dices todos los días que tu dieta empieza mañana.
 
-# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
-오늘은 각자 계산하자=Hoy cada uno paga su parte
-내가 일단 카드로 낼 테니까 나중에 보내 줘=Primero pagaré con mi tarjeta, así que envíame tu parte más tarde.
-한 사람당 만 이천 원씩이야=Son doce mil wones por persona.
-계좌 번호 단톡방에 올려 줘=Publique su número de cuenta bancaria en el chat grupal.
-술 안 마신 사람은 좀 빼 주자=Las personas que no bebieron deberían pagar un poco menos
-
 # --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
 시험 중에 옆 사람 답안지 보면 안 돼=Durante la prueba, no debes mirar la hoja de respuestas de la persona que tienes al lado.
 손바닥에 공식을 적어 왔어=Escribí las fórmulas en la palma de mi mano.
@@ -75446,3 +75439,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 못 찾겠다, 이제 나와도 돼=Me rindo, puedes salir ahora
 옷장 안에 숨어 있다가 잠들었어=Me escondí dentro del armario y me quedé dormido.
 커튼 밑으로 발이 다 보여=Puedo ver tus pies debajo de la cortina
+
+# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
+오늘은 각자 계산하자=Hoy cada uno paga su parte
+내가 일단 카드로 낼 테니까 나중에 보내 줘=Primero pagaré con mi tarjeta, así que envíame tu parte más tarde.
+한 사람당 만 이천 원씩이야=Son doce mil wones por persona.
+계좌 번호 단톡방에 올려 줘=Publique su número de cuenta bancaria en el chat grupal.
+술 안 마신 사람은 좀 빼 주자=Las personas que no bebieron deberían pagar un poco menos

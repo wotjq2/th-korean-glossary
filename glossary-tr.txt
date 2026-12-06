@@ -44690,12 +44690,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 야식 먹고 바로 누우면 속이 더부룩해=Gece geç saatlerde atıştırdığınız bir atıştırmalıktan hemen sonra uzanırsanız mideniz şişmiş gibi hissedilir
 다이어트는 내일부터라고 매일 말하잖아=Her gün diyetinizin yarın başlayacağını söylüyorsunuz
 
-# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
-오늘은 각자 계산하자=Bugün herkes kendi payına düşeni ödüyor
-내가 일단 카드로 낼 테니까 나중에 보내 줘=Önce kartımla ödeyeceğim, o yüzden payınızı sonra bana gönderin
-한 사람당 만 이천 원씩이야=Kişi başı on iki bin won
-계좌 번호 단톡방에 올려 줘=Banka hesap numaranızı grup sohbetine gönderin
-
 # --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
 시험 중에 옆 사람 답안지 보면 안 돼=Sınav sırasında yanınızdaki kişinin cevap kağıdına bakmamalısınız.
 손바닥에 공식을 적어 왔어=Formülleri avucumun içine yazdım
@@ -44730,3 +44724,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 못 찾겠다, 이제 나와도 돼=Pes ediyorum, şimdi çıkabilirsin
 옷장 안에 숨어 있다가 잠들었어=Dolabın içine saklandım ve uykuya daldım
 커튼 밑으로 발이 다 보여=Perdenin altında ayaklarını görebiliyorum
+
+# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
+오늘은 각자 계산하자=Bugün herkes kendi payına düşeni ödüyor
+내가 일단 카드로 낼 테니까 나중에 보내 줘=Önce kartımla ödeyeceğim, o yüzden payınızı sonra bana gönderin
+한 사람당 만 이천 원씩이야=Kişi başı on iki bin won
+계좌 번호 단톡방에 올려 줘=Banka hesap numaranızı grup sohbetine gönderin

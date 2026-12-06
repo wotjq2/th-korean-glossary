@@ -65517,12 +65517,6 @@ PC방 가자=Ayo main game di warnet
 야식 먹고 바로 누우면 속이 더부룩해=Jika Anda langsung berbaring setelah ngemil larut malam, perut Anda akan terasa kembung
 다이어트는 내일부터라고 매일 말하잖아=Anda mengatakan setiap hari bahwa diet Anda dimulai besok
 
-# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
-오늘은 각자 계산하자=Saat ini, setiap orang membayar bagiannya sendiri
-내가 일단 카드로 낼 테니까 나중에 보내 줘=Saya akan membayar dengan kartu saya terlebih dahulu, jadi kirimkan saya bagian Anda nanti
-한 사람당 만 이천 원씩이야=Biayanya dua belas ribu won per orang
-계좌 번호 단톡방에 올려 줘=Posting nomor rekening bank Anda di obrolan grup
-
 # --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
 시험 중에 옆 사람 답안지 보면 안 돼=Selama ujian, Anda tidak boleh melihat lembar jawaban orang di sebelah Anda
 손바닥에 공식을 적어 왔어=Saya menulis rumusnya di telapak tangan saya
@@ -65557,3 +65551,9 @@ PC방 가자=Ayo main game di warnet
 못 찾겠다, 이제 나와도 돼=Aku menyerah, kamu bisa keluar sekarang
 옷장 안에 숨어 있다가 잠들었어=Aku bersembunyi di dalam lemari dan tertidur
 커튼 밑으로 발이 다 보여=Aku bisa melihat kakimu di bawah tirai
+
+# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
+오늘은 각자 계산하자=Saat ini, setiap orang membayar bagiannya sendiri
+내가 일단 카드로 낼 테니까 나중에 보내 줘=Saya akan membayar dengan kartu saya terlebih dahulu, jadi kirimkan saya bagian Anda nanti
+한 사람당 만 이천 원씩이야=Biayanya dua belas ribu won per orang
+계좌 번호 단톡방에 올려 줘=Posting nomor rekening bank Anda di obrolan grup
