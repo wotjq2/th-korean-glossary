@@ -74719,3 +74719,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 위에서 내려다보니까 완전 다른 세상이네=Mirando desde arriba, es un mundo completamente diferente.
 드론이 나무에 걸렸어=¡El dron quedó atrapado en un árbol!
 이 항공 영상 진짜 영화 같다=Este metraje aéreo realmente parece una película.
+
+# --- 대화 2100: 메신저 자주 쓰는 말 1980 (영화 대사 — 자율주행차) (2026-12-07) ---
+운전대에서 손 떼도 진짜 괜찮아=¿Está realmente bien quitar las manos del volante?
+차가 알아서 차선을 바꾸네=El coche cambia de carril solo.
+센서에 눈이 쌓이면 어떡해=¿Qué sucede si la nieve se acumula sobre los sensores?
+앞차가 갑자기 서니까 알아서 멈췄어=Cuando el coche de delante se detuvo de repente, frenó solo.

@@ -50078,3 +50078,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 위에서 내려다보니까 완전 다른 세상이네=Patrząc z góry, jest to zupełnie inny świat
 드론이 나무에 걸렸어=Dron utknął w drzewie!
 이 항공 영상 진짜 영화 같다=To ujęcie lotnicze naprawdę wygląda jak film
+
+# --- 대화 2100: 메신저 자주 쓰는 말 1980 (영화 대사 — 자율주행차) (2026-12-07) ---
+운전대에서 손 떼도 진짜 괜찮아=Czy naprawdę mogę zdjąć ręce z kierownicy?
+차가 알아서 차선을 바꾸네=Samochód sam zmienia pas ruchu
+센서에 눈이 쌓이면 어떡해=Co się stanie, jeśli na czujnikach zgromadzi się śnieg?
+아직은 좀 불안해서 못 맡기겠어=Nadal jestem zbyt zdenerwowany, aby zostawić kierowanie samochodowi
+앞차가 갑자기 서니까 알아서 멈췄어=Kiedy samochód poprzedzający nagle się zatrzymał, sam zaczął hamować
