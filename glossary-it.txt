@@ -44410,3 +44410,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 오늘은 마음껏 즐기자=Dovremmo divertirci al massimo oggi
 우리의 우정을 위하여=Alla nostra amicizia!
 소원 빌고 촛불 꺼=Esprimi un desiderio e spegni le candeline
+
+# --- 대화 1635: 메신저 자주 쓰는 말 1515 (영화 대사 — 오디션·면접) (2026-12-06) ---
+다음 분 들어오세요=La prossima persona, per favore, entri
+합격입니다=Sei passato
+한 번만 기회를 주세요=Per favore, dammi solo una possibilità
+준비한 걸 보여 주세요=Mostraci cosa hai preparato
+아쉽지만 이번엔 함께하기 어렵겠습니다=Sfortunatamente, questa volta non possiamo lavorare con te

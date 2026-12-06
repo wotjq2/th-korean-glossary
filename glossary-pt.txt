@@ -46319,3 +46319,10 @@ PC방 가자=Vamos jogar no cibercafé
 서프라이즈=Surpresa!
 우리의 우정을 위하여=À nossa amizade!
 소원 빌고 촛불 꺼=Faça um desejo e apague as velas
+
+# --- 대화 1635: 메신저 자주 쓰는 말 1515 (영화 대사 — 오디션·면접) (2026-12-06) ---
+다음 분 들어오세요=Próxima pessoa, por favor entre
+합격입니다=Você passou
+한 번만 기회를 주세요=Por favor, me dê apenas uma chance
+준비한 걸 보여 주세요=Mostre-nos o que você preparou
+아쉽지만 이번엔 함께하기 어렵겠습니다=Infelizmente, não podemos trabalhar com você desta vez
