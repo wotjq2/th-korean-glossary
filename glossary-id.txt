@@ -64658,3 +64658,10 @@ PC방 가자=Ayo main game di warnet
 진짜 오래된 카메라 득템했어=Saya menemukan kamera yang sangat tua dengan harga mahal
 이건 천 원, 세 개 사면 이천 원=Ini seribu won, atau dua ribu won untuk tiga
 다 팔고 가볍게 집에 가자=Kita harus menjual semuanya dan pulang tanpa membawa apa-apa lagi
+
+# --- 대화 2075: 메신저 자주 쓰는 말 1955 (영화 대사 — 개업 첫날) (2026-12-07) ---
+개업 축하해, 화분 하나 가져왔어=Selamat atas pembukaan toko Anda, saya membawakan Anda tanaman dalam pot
+이웃 가게에 떡 좀 돌리고 올게=Saya akan membagikan beberapa kue beras ke toko tetangga
+첫 손님이다, 어서 오세요=Pelanggan pertama kami, selamat datang!
+오픈 기념으로 전 메뉴 반값이에요=Untuk merayakan pembukaannya, semua menu dijual setengah harga
+떨려서 어젯밤에 한숨도 못 잤어=Saya sangat gugup sehingga saya tidak bisa tidur sama sekali tadi malam

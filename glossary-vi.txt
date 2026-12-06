@@ -67557,3 +67557,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 진짜 오래된 카메라 득템했어=Tôi đã tìm thấy một chiếc máy ảnh cũ với giá rất tốt
 이건 천 원, 세 개 사면 이천 원=Đây là một nghìn won, hoặc hai nghìn won cho ba
 다 팔고 가볍게 집에 가자=Chúng ta nên bán hết và về nhà mà không còn gì để mang theo
+
+# --- 대화 2075: 메신저 자주 쓰는 말 1955 (영화 대사 — 개업 첫날) (2026-12-07) ---
+개업 축하해, 화분 하나 가져왔어=Chúc mừng bạn khai trương cửa hàng, tôi mang cho bạn một chậu cây
+이웃 가게에 떡 좀 돌리고 올게=Tôi sẽ đi phát bánh gạo cho các cửa hàng lân cận
+첫 손님이다, 어서 오세요=Khách hàng đầu tiên của chúng tôi, chào mừng!
+오픈 기념으로 전 메뉴 반값이에요=Nhân dịp khai trương, mọi thứ trong thực đơn đều giảm giá một nửa
+떨려서 어젯밤에 한숨도 못 잤어=Tôi lo lắng đến nỗi đêm qua không thể ngủ được

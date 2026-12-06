@@ -74526,3 +74526,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 돗자리 펴고 안 입는 옷 팔자=Nous devrions étendre une natte et vendre les vêtements que nous ne portons pas
 진짜 오래된 카메라 득템했어=J'ai trouvé un très vieil appareil photo à un prix avantageux
 이건 천 원, 세 개 사면 이천 원=C'est mille won, ou deux mille won pour trois
+
+# --- 대화 2075: 메신저 자주 쓰는 말 1955 (영화 대사 — 개업 첫날) (2026-12-07) ---
+개업 축하해, 화분 하나 가져왔어=Félicitations pour l'ouverture de votre boutique, je vous ai apporté une plante en pot
+이웃 가게에 떡 좀 돌리고 올게=J'irai distribuer des galettes de riz aux magasins voisins
+첫 손님이다, 어서 오세요=Notre premier client, bienvenue !
+오픈 기념으로 전 메뉴 반값이에요=Pour fêter l'ouverture, tout le menu est à moitié prix
+떨려서 어젯밤에 한숨도 못 잤어=J'étais tellement nerveux que je n'ai pas pu dormir du tout la nuit dernière

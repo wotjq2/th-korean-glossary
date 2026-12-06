@@ -47283,3 +47283,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이거 얼마예요? 좀 깎아 줄 수 있어요=Quanto costa? Potresti abbassare un po' il prezzo?
 돗자리 펴고 안 입는 옷 팔자=Dovremmo stendere una stuoia e vendere i vestiti che non indossiamo
 진짜 오래된 카메라 득템했어=Ho trovato una macchina fotografica davvero vecchia ad un ottimo prezzo
+
+# --- 대화 2075: 메신저 자주 쓰는 말 1955 (영화 대사 — 개업 첫날) (2026-12-07) ---
+개업 축하해, 화분 하나 가져왔어=Congratulazioni per aver aperto il tuo negozio, ti ho portato una pianta in vaso
+이웃 가게에 떡 좀 돌리고 올게=Andrò a distribuire delle gallette di riso ai negozi vicini
+첫 손님이다, 어서 오세요=Il nostro primo cliente, benvenuto!
+오픈 기념으로 전 메뉴 반값이에요=Per festeggiare l'apertura, tutto nel menù è a metà prezzo
+떨려서 어젯밤에 한숨도 못 잤어=Ero così nervoso che non sono riuscito a dormire affatto la scorsa notte
