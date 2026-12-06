@@ -73316,3 +73316,7 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 오늘 낮 기온이 38도래=Ils disent qu'il fera 38 degrés aujourd'hui
 수박 잘라 줄까=Dois-je te couper de la pastèque ?
 선풍기 바람이 뜨거워=Même le ventilateur souffle de l'air chaud
+
+# --- 대화 1895: 메신저 자주 쓰는 말 1775 (영화 대사 — 휴대폰 고장) (2026-12-06) ---
+물에 빠뜨렸어=Je l'ai accidentellement laissé tomber dans l'eau
+수리비가 새로 사는 거랑 비슷하네요=La réparation coûte à peu près autant que l'achat d'un neuf
