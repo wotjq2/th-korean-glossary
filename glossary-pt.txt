@@ -50149,3 +50149,9 @@ PC방 가자=Vamos jogar no cibercafé
 풀숲에 뱀 있을 수 있으니까 장화 신어=Pode haver cobras na grama, então use botas de borracha
 길이 풀로 덮여서 산소를 못 찾겠어=O caminho está coberto de grama, então não consigo encontrar o túmulo
 다 깎고 나니까 훤해졌네=Agora que cortamos tudo, parece limpo e claro
+
+# --- 대화 2211: 메신저 자주 쓰는 말 2091 (영화 대사 — 천둥번개) (2026-12-07) ---
+번쩍하고 나서 숫자를 세 봐=Conte os segundos após os relâmpagos
+천둥소리에 강아지가 침대 밑으로 숨었어=O cachorrinho se escondeu debaixo da cama por causa do trovão
+번개 칠 때는 큰 나무 밑에 있으면 안 돼=Quando há relâmpagos, você não deve ficar debaixo de uma árvore grande
+방금 바로 근처에 떨어진 것 같아=Acho que o raio atingiu algum lugar muito próximo
