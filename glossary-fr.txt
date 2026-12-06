@@ -73619,3 +73619,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 천천히 안전하게 가 주세요=Veuillez conduire lentement et prudemment
 기사님, 주차까지 해 주실 수 있어요=Chauffeur, pourriez-vous garer la voiture aussi ?
 요금은 카드로 할게요=Je paierai le prix par carte
+
+# --- 대화 1941: 메신저 자주 쓰는 말 1821 (영화 대사 — 세배) (2026-12-07) ---
+세배 드리겠습니다=S'il vous plaît, acceptez mon salut du Nouvel An
+세뱃돈 얼마 받았어=Combien d'argent avez-vous reçu en cadeau du Nouvel An ?
+세뱃돈은 엄마가 맡아 둘게=Maman gardera ton argent du Nouvel An pour toi
+올해는 꼭 좋은 사람 만나라=Cette année, assurez-vous de rencontrer quelqu'un de bien
+공부 열심히 하고 건강해라=Étudiez dur et restez en bonne santé
