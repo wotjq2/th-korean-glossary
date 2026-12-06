@@ -49685,3 +49685,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 내일 찾으러 올게요=Ich werde es morgen abholen kommen
 옷이 줄어들었잖아요=Meine Kleidung ist eingelaufen!
 주머니에 뭐 없는지 확인하세요=Überprüfen Sie, ob sich in den Taschen etwas befindet
+
+# --- 대화 1850: 메신저 자주 쓰는 말 1730 (영화 대사 — 홍수) (2026-12-06) ---
+물이 무릎까지 차올랐어=Das Wasser steht mir bis zu den Knien
+지붕 위로 올라가=Rauf aufs Dach!
+다리가 물에 잠겼어=Die Brücke steht unter Wasser
+구조 보트가 오고 있어=Ein Rettungsboot kommt
+전기 차단기부터 내려=Schalten Sie zuerst den Leistungsschalter aus

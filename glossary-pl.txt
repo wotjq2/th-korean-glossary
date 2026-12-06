@@ -48427,3 +48427,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 내일 찾으러 올게요=Przyjdę odebrać jutro
 옷이 줄어들었잖아요=Moje ubrania się skurczyły!
 주머니에 뭐 없는지 확인하세요=Sprawdź, czy nie ma nic w kieszeniach
+
+# --- 대화 1850: 메신저 자주 쓰는 말 1730 (영화 대사 — 홍수) (2026-12-06) ---
+물이 무릎까지 차올랐어=Woda sięga mi do kolan
+지붕 위로 올라가=Wstawaj na dach!
+다리가 물에 잠겼어=Most jest pod wodą
+구조 보트가 오고 있어=Przypływa łódź ratunkowa
+전기 차단기부터 내려=Najpierw wyłącz wyłącznik

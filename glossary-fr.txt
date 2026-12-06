@@ -73027,3 +73027,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 내일 찾으러 올게요=je viendrai le chercher demain
 옷이 줄어들었잖아요=Mes vêtements ont rétréci !
 주머니에 뭐 없는지 확인하세요=Vérifiez qu'il n'y a rien dans les poches
+
+# --- 대화 1850: 메신저 자주 쓰는 말 1730 (영화 대사 — 홍수) (2026-12-06) ---
+물이 무릎까지 차올랐어=L'eau est jusqu'aux genoux
+지붕 위로 올라가=Montez sur le toit !
+구조 보트가 오고 있어=Un bateau de sauvetage arrive
+전기 차단기부터 내려=Éteignez d'abord le disjoncteur
