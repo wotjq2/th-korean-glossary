@@ -79229,3 +79229,9 @@ PC방 가자=Let's go play games at the internet cafe
 화면이 파랗게 변했어=The screen turned blue
 저장 안 했는데 꺼졌어=It shut down before I saved
 원격으로 봐 드릴게요=I will take a look remotely
+
+# --- 대화 1897: 메신저 자주 쓰는 말 1777 (영화 대사 — 중고거래) (2026-12-06) ---
+네고 되나요=Is the price negotiable?
+직거래 가능하세요=Can we meet in person to trade?
+사진이랑 실물이 너무 다르잖아요=It looks totally different from the photos
+입금 확인했습니다=I confirmed the payment

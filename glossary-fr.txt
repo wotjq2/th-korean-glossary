@@ -73326,3 +73326,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 화면이 파랗게 변했어=L'écran est devenu bleu
 저장 안 했는데 꺼졌어=Il s'est arrêté avant que j'aie sauvegardé
 원격으로 봐 드릴게요=je vais jeter un oeil à distance
+
+# --- 대화 1897: 메신저 자주 쓰는 말 1777 (영화 대사 — 중고거래) (2026-12-06) ---
+네고 되나요=Le prix est-il négociable ?
+직거래 가능하세요=Pouvons-nous nous rencontrer en personne pour échanger ?
+사진이랑 실물이 너무 다르잖아요=C'est totalement différent des photos
+입금 확인했습니다=J'ai confirmé le paiement

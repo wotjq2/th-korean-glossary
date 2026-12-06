@@ -46089,3 +46089,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 껐다 켜 보셨어요=Hai provato a spegnerlo e riaccenderlo?
 화면이 파랗게 변했어=Lo schermo divenne blu
 저장 안 했는데 꺼졌어=Si è spento prima che salvassi
+
+# --- 대화 1897: 메신저 자주 쓰는 말 1777 (영화 대사 — 중고거래) (2026-12-06) ---
+네고 되나요=Il prezzo è negoziabile?
+직거래 가능하세요=Possiamo incontrarci di persona per fare scambi?
+사진이랑 실물이 너무 다르잖아요=Sembra totalmente diverso dalle foto
+입금 확인했습니다=Ho confermato il pagamento

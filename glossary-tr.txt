@@ -42637,3 +42637,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 화면이 파랗게 변했어=Ekran maviye döndü
 저장 안 했는데 꺼졌어=Ben kaydetmeden kapandı
 원격으로 봐 드릴게요=uzaktan bakacağım
+
+# --- 대화 1897: 메신저 자주 쓰는 말 1777 (영화 대사 — 중고거래) (2026-12-06) ---
+네고 되나요=Fiyatta pazarlık yapılabilir mi?
+직거래 가능하세요=Ticaret yapmak için yüz yüze görüşebilir miyiz?
+사진이랑 실물이 너무 다르잖아요=Fotoğraflardan tamamen farklı görünüyor
+입금 확인했습니다=Ödemeyi onayladım
