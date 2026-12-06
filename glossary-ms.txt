@@ -33451,3 +33451,10 @@ PC방 가자=Jom main game kat internet cafe
 주방 써도 돼요=Bolehkah saya menggunakan dapur?
 리뷰 좋게 써 줄게요=Saya akan meninggalkan anda ulasan yang baik
 체크아웃은 열한 시까지예요=Daftar keluar adalah pada pukul sebelas
+
+# --- 대화 1472: 메신저 자주 쓰는 말 1352 (기내) (2026-12-06) ---
+담요 하나 주세요=Tolong beri saya selimut
+소고기랑 닭고기 중에 뭐 드릴까요=Adakah anda mahu daging lembu atau ayam?
+닭고기로 주세요=Tolong ayam
+자리 좀 바꿔 줄 수 있어요=Bolehkah anda bertukar tempat duduk dengan saya?
+착륙하려면 얼마나 남았어요=Berapa lama lagi kita akan mendarat?

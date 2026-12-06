@@ -43303,3 +43303,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 주방 써도 돼요=Posso usare la cucina?
 리뷰 좋게 써 줄게요=Ti lascerò una bella recensione
 체크아웃은 열한 시까지예요=Il check-out è entro le undici
+
+# --- 대화 1472: 메신저 자주 쓰는 말 1352 (기내) (2026-12-06) ---
+담요 하나 주세요=Per favore, dammi una coperta
+소고기랑 닭고기 중에 뭐 드릴까요=Vuoi manzo o pollo?
+닭고기로 주세요=Pollo, per favore
+자리 좀 바꿔 줄 수 있어요=Potresti scambiarti il posto con me?
+착륙하려면 얼마나 남았어요=Quanto manca all'atterraggio?

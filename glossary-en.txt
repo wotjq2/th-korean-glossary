@@ -76389,3 +76389,10 @@ PC방 가자=Let's go play games at the internet cafe
 주방 써도 돼요=Can I use the kitchen?
 리뷰 좋게 써 줄게요=I will leave you a good review
 체크아웃은 열한 시까지예요=Check-out is by eleven
+
+# --- 대화 1472: 메신저 자주 쓰는 말 1352 (기내) (2026-12-06) ---
+담요 하나 주세요=Please give me a blanket
+소고기랑 닭고기 중에 뭐 드릴까요=Would you like beef or chicken?
+닭고기로 주세요=Chicken, please
+자리 좀 바꿔 줄 수 있어요=Could you switch seats with me?
+착륙하려면 얼마나 남았어요=How long until we land?

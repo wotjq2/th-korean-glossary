@@ -45945,3 +45945,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 주방 써도 돼요=Czy mogę skorzystać z kuchni?
 리뷰 좋게 써 줄게요=Zostawię ci dobrą recenzję
 체크아웃은 열한 시까지예요=Wymeldowanie następuje o jedenastej
+
+# --- 대화 1472: 메신저 자주 쓰는 말 1352 (기내) (2026-12-06) ---
+담요 하나 주세요=Proszę, daj mi koc
+소고기랑 닭고기 중에 뭐 드릴까요=Wolisz wołowinę czy kurczaka?
+닭고기로 주세요=Kurczak, proszę
+자리 좀 바꿔 줄 수 있어요=Czy mógłbyś zamienić się ze mną miejscami?
+착륙하려면 얼마나 남았어요=Ile czasu zajmie nam lądowanie?

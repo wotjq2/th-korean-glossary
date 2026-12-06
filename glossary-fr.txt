@@ -70546,3 +70546,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 주방 써도 돼요=Puis-je utiliser la cuisine ?
 리뷰 좋게 써 줄게요=je te laisse une bonne critique
 체크아웃은 열한 시까지예요=Le départ s'effectue avant onze heures.
+
+# --- 대화 1472: 메신저 자주 쓰는 말 1352 (기내) (2026-12-06) ---
+담요 하나 주세요=S'il te plaît, donne-moi une couverture
+소고기랑 닭고기 중에 뭐 드릴까요=Voulez-vous du bœuf ou du poulet?
+닭고기로 주세요=Poulet, s'il te plaît
+자리 좀 바꿔 줄 수 있어요=Pourriez-vous changer de siège avec moi ?
+착륙하려면 얼마나 남았어요=combien de temps jusqu'à ce que nous atterrissons?

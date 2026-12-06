@@ -70588,3 +70588,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 주방 써도 돼요=¿Puedo usar la cocina?
 리뷰 좋게 써 줄게요=te dejo una buena reseña
 체크아웃은 열한 시까지예요=La salida es a las once.
+
+# --- 대화 1472: 메신저 자주 쓰는 말 1352 (기내) (2026-12-06) ---
+담요 하나 주세요=Por favor dame una manta
+소고기랑 닭고기 중에 뭐 드릴까요=¿Quieres carne o pollo?
+닭고기로 주세요=pollo por favor
+자리 좀 바꿔 줄 수 있어요=¿Podrías cambiar de asiento conmigo?
+착륙하려면 얼마나 남았어요=¿Cuánto tiempo hasta que aterricemos?

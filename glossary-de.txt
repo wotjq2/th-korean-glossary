@@ -47205,3 +47205,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 주방 써도 돼요=Kann ich die Küche benutzen?
 리뷰 좋게 써 줄게요=Ich werde Ihnen eine gute Bewertung hinterlassen
 체크아웃은 열한 시까지예요=Der Check-out ist bis elf Uhr möglich
+
+# --- 대화 1472: 메신저 자주 쓰는 말 1352 (기내) (2026-12-06) ---
+담요 하나 주세요=Bitte gib mir eine Decke
+소고기랑 닭고기 중에 뭐 드릴까요=Möchten Sie Rind oder Huhn?
+닭고기로 주세요=Hühnchen, bitte
+자리 좀 바꿔 줄 수 있어요=Könnten Sie mit mir den Platz tauschen?
+착륙하려면 얼마나 남았어요=Wie lange bis wir landen?

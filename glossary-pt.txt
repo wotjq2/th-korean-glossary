@@ -45211,3 +45211,10 @@ PC방 가자=Vamos jogar no cibercafé
 주방 써도 돼요=Posso usar a cozinha?
 리뷰 좋게 써 줄게요=Vou deixar uma boa crítica
 체크아웃은 열한 시까지예요=O check-out é às onze
+
+# --- 대화 1472: 메신저 자주 쓰는 말 1352 (기내) (2026-12-06) ---
+담요 하나 주세요=Por favor, me dê um cobertor
+소고기랑 닭고기 중에 뭐 드릴까요=Você gostaria de carne ou frango?
+닭고기로 주세요=Frango, por favor
+자리 좀 바꿔 줄 수 있어요=Você poderia trocar de lugar comigo?
+착륙하려면 얼마나 남았어요=Quanto tempo até que partamos?

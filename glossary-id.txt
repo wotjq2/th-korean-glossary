@@ -60696,3 +60696,9 @@ PC방 가자=Ayo main game di warnet
 주방 써도 돼요=Bisakah saya menggunakan dapur?
 리뷰 좋게 써 줄게요=Saya akan memberikan Anda ulasan yang bagus
 체크아웃은 열한 시까지예요=Check-out pukul sebelas
+
+# --- 대화 1472: 메신저 자주 쓰는 말 1352 (기내) (2026-12-06) ---
+담요 하나 주세요=Tolong beri saya selimut
+소고기랑 닭고기 중에 뭐 드릴까요=Apakah Anda ingin daging sapi atau ayam?
+자리 좀 바꿔 줄 수 있어요=Bisakah kamu bertukar tempat duduk denganku?
+착륙하려면 얼마나 남았어요=Berapa lama sampai kita mendarat?

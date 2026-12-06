@@ -63600,3 +63600,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 주방 써도 돼요=Tôi có thể sử dụng nhà bếp được không?
 리뷰 좋게 써 줄게요=Tôi sẽ để lại cho bạn một đánh giá tốt
 체크아웃은 열한 시까지예요=Trả phòng là lúc mười một giờ
+
+# --- 대화 1472: 메신저 자주 쓰는 말 1352 (기내) (2026-12-06) ---
+담요 하나 주세요=Làm ơn cho tôi một cái chăn
+소고기랑 닭고기 중에 뭐 드릴까요=Bạn muốn thịt bò hay thịt gà?
+닭고기로 주세요=Gà ơi xin vui lòng
+자리 좀 바꿔 줄 수 있어요=Bạn có thể đổi chỗ với tôi được không?
+착륙하려면 얼마나 남았어요=Bao lâu nữa chúng ta sẽ hạ cánh?
