@@ -42787,3 +42787,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 선 밟았어, 아웃=Saha çizgisine bastınız, dışarıdasınız!
 마지막 한 명 남았다=Sadece bir oyuncu kaldı!
 공 잡았다, 살았다=Topu yakaladım, güvendeyim!
+
+# --- 대화 1920: 메신저 자주 쓰는 말 1800 (영화 대사 — 급식실) (2026-12-06) ---
+오늘 급식 뭐야=Bugün okul öğle yemeğinde ne var?
+반찬 남기지 말고 다 먹어=Garnitür bırakmayın, hepsini yiyin
+오늘 디저트 나온대=Bugün tatlı var diyorlar!
+줄 서, 새치기하지 마=Sıraya girin, kesinti yok
+조금만 더 주세요=Biraz daha lütfen

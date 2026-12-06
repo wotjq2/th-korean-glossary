@@ -46238,3 +46238,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 맞았으니까 나가=La palla ti ha colpito, quindi sei fuori
 마지막 한 명 남았다=È rimasto solo un giocatore!
 공 잡았다, 살았다=Ho preso la palla, sono salvo!
+
+# --- 대화 1920: 메신저 자주 쓰는 말 1800 (영화 대사 — 급식실) (2026-12-06) ---
+오늘 급식 뭐야=Cosa c'è per il pranzo a scuola oggi?
+반찬 남기지 말고 다 먹어=Non lasciare nessun contorno, mangialo tutto
+오늘 디저트 나온대=Dicono che oggi c'è il dolce!
+줄 서, 새치기하지 마=Mettiti in fila, senza tagliare

@@ -79384,3 +79384,10 @@ PC방 가자=Let's go play games at the internet cafe
 선 밟았어, 아웃=You stepped on the court line, you are out!
 마지막 한 명 남았다=Only one player left!
 공 잡았다, 살았다=I caught the ball, I am safe!
+
+# --- 대화 1920: 메신저 자주 쓰는 말 1800 (영화 대사 — 급식실) (2026-12-06) ---
+오늘 급식 뭐야=What is for school lunch today?
+반찬 남기지 말고 다 먹어=Do not leave any side dishes, eat it all
+오늘 디저트 나온대=They say there is dessert today!
+줄 서, 새치기하지 마=Get in line, no cutting
+조금만 더 주세요=A little more, please

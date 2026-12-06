@@ -63623,3 +63623,9 @@ PC방 가자=Ayo main game di warnet
 선 밟았어, 아웃=Anda menginjak garis pengadilan, Anda keluar!
 마지막 한 명 남았다=Hanya satu pemain yang tersisa!
 공 잡았다, 살았다=Saya menangkap bolanya, saya aman!
+
+# --- 대화 1920: 메신저 자주 쓰는 말 1800 (영화 대사 — 급식실) (2026-12-06) ---
+오늘 급식 뭐야=Makan siang sekolah apa hari ini?
+반찬 남기지 말고 다 먹어=Jangan tinggalkan lauk apa pun, makan semuanya
+오늘 디저트 나온대=Mereka bilang ada makanan penutup hari ini!
+조금만 더 주세요=Tolong sedikit lagi
