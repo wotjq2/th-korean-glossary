@@ -64874,3 +64874,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 말로 하기엔 용기가 없었어=Tôi không đủ can đảm để nói điều đó trực tiếp
 항상 네 행복을 빌게=Tôi sẽ luôn cầu chúc cho bạn hạnh phúc
 미안하고, 고마웠어=Tôi xin lỗi và cảm ơn vì tất cả
+
+# --- 대화 1662: 메신저 자주 쓰는 말 1542 (영화 대사 — 기억상실) (2026-12-06) ---
+아무것도 기억이 안 나=Tôi không thể nhớ bất cứ điều gì
+내가 누구야=Tôi là ai?
+정말 나를 모르겠어=Bạn thực sự không biết tôi là ai?
+천천히 기억해 내면 돼=Bạn có thể dành thời gian để ghi nhớ
+의사 말로는 일시적인 기억상실이래=Bác sĩ nói là mất trí nhớ tạm thời

@@ -34722,3 +34722,9 @@ PC방 가자=Jom main game kat internet cafe
 날 찾지 마=Jangan cari saya
 항상 네 행복을 빌게=Saya akan sentiasa mendoakan kebahagiaan awak
 미안하고, 고마웠어=Saya minta maaf, dan terima kasih untuk segala-galanya
+
+# --- 대화 1662: 메신저 자주 쓰는 말 1542 (영화 대사 — 기억상실) (2026-12-06) ---
+아무것도 기억이 안 나=Saya tidak ingat apa-apa
+내가 누구야=siapa saya?
+정말 나를 모르겠어=Anda benar-benar tidak tahu siapa saya?
+의사 말로는 일시적인 기억상실이래=Doktor mengatakan ia adalah kehilangan ingatan sementara

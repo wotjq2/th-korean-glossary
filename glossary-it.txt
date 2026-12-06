@@ -44585,3 +44585,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 말로 하기엔 용기가 없었어=Non ho avuto il coraggio di dirlo di persona
 항상 네 행복을 빌게=Desidererò sempre la tua felicità
 미안하고, 고마웠어=Mi dispiace e ti ringrazio di tutto
+
+# --- 대화 1662: 메신저 자주 쓰는 말 1542 (영화 대사 — 기억상실) (2026-12-06) ---
+아무것도 기억이 안 나=Non riesco a ricordare nulla
+내가 누구야=Chi sono io?
+정말 나를 모르겠어=Davvero non sai chi sono?
+천천히 기억해 내면 돼=Puoi prenderti il tuo tempo per ricordare
+의사 말로는 일시적인 기억상실이래=Il medico dice che si tratta di una perdita temporanea di memoria

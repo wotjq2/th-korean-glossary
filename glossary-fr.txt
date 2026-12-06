@@ -71829,3 +71829,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 말로 하기엔 용기가 없었어=Je n'ai pas eu le courage de le dire en personne
 항상 네 행복을 빌게=Je souhaiterai toujours ton bonheur
 미안하고, 고마웠어=Je suis désolé et merci pour tout
+
+# --- 대화 1662: 메신저 자주 쓰는 말 1542 (영화 대사 — 기억상실) (2026-12-06) ---
+아무것도 기억이 안 나=Je ne me souviens de rien
+내가 누구야=Qui suis-je ?
+정말 나를 모르겠어=Tu ne sais vraiment pas qui je suis ?
+천천히 기억해 내면 돼=Vous pouvez prendre votre temps pour vous souvenir
+의사 말로는 일시적인 기억상실이래=Le médecin dit que c'est une perte de mémoire temporaire
