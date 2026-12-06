@@ -45500,3 +45500,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 예방 주사 맞을 때 됐어요=E' il momento della vaccinazione
 뭘 잘못 삼킨 것 같아요=Penso che abbia ingoiato qualcosa che non avrebbe dovuto
 엑스레이 한번 찍어 볼게요=Faremo una radiografia
+
+# --- 대화 1806: 메신저 자주 쓰는 말 1686 (영화 대사 — 명품 매장) (2026-12-06) ---
+이 가방 얼마예요=Quanto costa questa borsa?
+그건 한정판이라 재고가 없어요=Si tratta di un'edizione limitata, quindi è esaurito
+대기 명단에 이름 올려 드릴까요=Metto il tuo nome nella lista d'attesa?
+한 번 메 봐도 될까요=Posso provarlo sulla spalla?
+월급 세 달 치야=Questo costa tre mesi del mio stipendio

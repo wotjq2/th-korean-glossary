@@ -42045,3 +42045,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 예방 주사 맞을 때 됐어요=Aşı zamanı geldi
 뭘 잘못 삼킨 것 같아요=Bence yutmaması gereken bir şeyi yuttu
 엑스레이 한번 찍어 볼게요=Röntgen çekeceğiz
+
+# --- 대화 1806: 메신저 자주 쓰는 말 1686 (영화 대사 — 명품 매장) (2026-12-06) ---
+이 가방 얼마예요=Bu çanta ne kadar?
+그건 한정판이라 재고가 없어요=Sınırlı sayıda olduğu için stokta yok
+대기 명단에 이름 올려 드릴까요=Adını bekleme listesine yazayım mı?
+한 번 메 봐도 될까요=Omzumda deneyebilir miyim?
+월급 세 달 치야=Bu üç aylık maaşımın maliyeti

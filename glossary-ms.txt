@@ -35630,3 +35630,10 @@ PC방 가자=Jom main game kat internet cafe
 예방 주사 맞을 때 됐어요=Sudah tiba masanya untuk vaksinasi
 뭘 잘못 삼킨 것 같아요=Saya fikir ia menelan sesuatu yang tidak sepatutnya
 엑스레이 한번 찍어 볼게요=Kami akan mengambil X-ray
+
+# --- 대화 1806: 메신저 자주 쓰는 말 1686 (영화 대사 — 명품 매장) (2026-12-06) ---
+이 가방 얼마예요=Berapa harga beg ini?
+그건 한정판이라 재고가 없어요=Itu adalah edisi terhad, jadi ia kehabisan stok
+대기 명단에 이름 올려 드릴까요=Boleh saya letak nama awak dalam senarai menunggu?
+한 번 메 봐도 될까요=Bolehkah saya mencubanya di bahu saya?
+월급 세 달 치야=Itu kos tiga bulan gaji saya

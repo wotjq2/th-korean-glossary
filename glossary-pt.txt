@@ -47413,3 +47413,10 @@ PC방 가자=Vamos jogar no cibercafé
 예방 주사 맞을 때 됐어요=Chegou a hora da vacinação
 뭘 잘못 삼킨 것 같아요=Acho que engoliu algo que não deveria
 엑스레이 한번 찍어 볼게요=Faremos um raio-X
+
+# --- 대화 1806: 메신저 자주 쓰는 말 1686 (영화 대사 — 명품 매장) (2026-12-06) ---
+이 가방 얼마예요=Quanto custa esta bolsa?
+그건 한정판이라 재고가 없어요=Essa é uma edição limitada, então está esgotada
+대기 명단에 이름 올려 드릴까요=Devo colocar seu nome na lista de espera?
+한 번 메 봐도 될까요=Posso experimentar no meu ombro?
+월급 세 달 치야=Isso custa três meses do meu salário

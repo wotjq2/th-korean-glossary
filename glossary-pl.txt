@@ -48134,3 +48134,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 예방 주사 맞을 때 됐어요=Nadszedł czas na szczepienie
 뭘 잘못 삼킨 것 같아요=Myślę, że połknął coś, czego nie powinien
 엑스레이 한번 찍어 볼게요=Zrobimy zdjęcie rentgenowskie
+
+# --- 대화 1806: 메신저 자주 쓰는 말 1686 (영화 대사 — 명품 매장) (2026-12-06) ---
+이 가방 얼마예요=Ile kosztuje ta torba?
+그건 한정판이라 재고가 없어요=Jest to edycja limitowana, więc nie ma jej w magazynie
+대기 명단에 이름 올려 드릴까요=Czy mam umieścić twoje nazwisko na liście oczekujących?
+한 번 메 봐도 될까요=Czy mogę wypróbować to na ramieniu?
+월급 세 달 치야=To kosztuje trzy miesiące mojej pensji

@@ -49396,3 +49396,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 예방 주사 맞을 때 됐어요=Es ist Zeit für die Impfung
 뭘 잘못 삼킨 것 같아요=Ich denke, es hat etwas verschluckt, was es nicht haben sollte
 엑스레이 한번 찍어 볼게요=Wir machen eine Röntgenaufnahme
+
+# --- 대화 1806: 메신저 자주 쓰는 말 1686 (영화 대사 — 명품 매장) (2026-12-06) ---
+이 가방 얼마예요=Wie viel kostet diese Tasche?
+그건 한정판이라 재고가 없어요=Da es sich um eine limitierte Auflage handelt, ist sie ausverkauft
+대기 명단에 이름 올려 드릴까요=Soll ich Ihren Namen auf die Warteliste setzen?
+한 번 메 봐도 될까요=Darf ich es auf meiner Schulter versuchen?
+월급 세 달 치야=Das kostet drei Monatsgehälter
