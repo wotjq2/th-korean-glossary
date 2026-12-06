@@ -70373,3 +70373,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 우리 애가 벌써 초등학생이야=Mon enfant est déjà à l'école primaire
 교복이 좀 커=L'uniforme scolaire est un peu grand
 첫날이라 긴장돼=Je suis nerveux parce que c'est le premier jour
+
+# --- 대화 1448: 메신저 자주 쓰는 말 1328 (연봉) (2026-12-06) ---
+연봉이 올랐어=Mon salaire annuel a augmenté
+생각보다 적어=C'est moins que ce à quoi je m'attendais
+연봉 얼마 받아=Combien gagnes-tu par an ?
+이 정도면 괜찮은 편이야=C'est plutôt décent
+이직할까 고민 중이야=Je pense changer de métier
+성과급 나왔어=J'ai reçu ma prime de performance
