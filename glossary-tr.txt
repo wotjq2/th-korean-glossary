@@ -40970,3 +40970,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 브레이크가 안 들어=Frenler çalışmıyor!
 꽉 잡아=Sıkı tutunun!
 차 세워=Arabayı durdur!
+
+# --- 대화 1637: 메신저 자주 쓰는 말 1517 (영화 대사 — 비행기 비상) (2026-12-06) ---
+비상 착륙하겠습니다=Acil iniş yapacağız
+조종할 줄 아는 사람 있어요=Uçağın nasıl uçurulacağını bilen var mı?
+산소마스크를 착용하세요=Oksijen maskenizi takın
+충격에 대비하세요=Kazaya hazır olun!
+기장이 의식을 잃었어요=Kaptan bilincini kaybetti

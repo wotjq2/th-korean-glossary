@@ -77528,3 +77528,10 @@ PC방 가자=Let's go play games at the internet cafe
 브레이크가 안 들어=The brakes are not working!
 꽉 잡아=Hold on tight!
 차 세워=Stop the car!
+
+# --- 대화 1637: 메신저 자주 쓰는 말 1517 (영화 대사 — 비행기 비상) (2026-12-06) ---
+비상 착륙하겠습니다=We are going to make an emergency landing
+조종할 줄 아는 사람 있어요=Does anyone know how to fly a plane?
+산소마스크를 착용하세요=Put on your oxygen mask
+충격에 대비하세요=Get ready for the crash!
+기장이 의식을 잃었어요=The captain has lost consciousness
