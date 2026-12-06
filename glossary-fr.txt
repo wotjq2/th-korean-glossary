@@ -75033,3 +75033,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 사탕 바구니가 생각보다 비싸네=Les paniers de bonbons sont plus chers que je ne le pensais
 한 달 전에 초콜릿 준 거 기억하지=Tu te souviens que je t'ai donné du chocolat il y a un mois, n'est-ce pas ?
 사탕 대신 꽃을 준비했어=J'ai préparé des fleurs au lieu de bonbons
+
+# --- 대화 2148: 메신저 자주 쓰는 말 2028 (영화 대사 — 어린이날) (2026-12-07) ---
+어린이날 선물로 뭐 갖고 싶어=Que souhaiteriez-vous comme cadeau pour la Journée des Enfants ?
+놀이공원에 사람이 너무 많아서 줄만 섰어=Le parc d'attractions était tellement bondé que nous ne faisions que faire la queue.
+풍선 놓치면 날아가니까 꽉 잡아=Tenez-vous bien au ballon, sinon il s'envolera
+오늘만큼은 하고 싶은 거 다 해=Juste pour aujourd'hui, fais ce que tu veux
+어른도 어린이날 쉬고 싶다=Les adultes veulent aussi un jour de congé le jour de la Journée des enfants

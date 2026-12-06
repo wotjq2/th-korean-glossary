@@ -47789,3 +47789,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 사탕 바구니가 생각보다 비싸네=I cestini di caramelle sono più costosi di quanto pensassi
 한 달 전에 초콜릿 준 거 기억하지=Ti ricordi che ti ho dato la cioccolata un mese fa, vero?
 사탕 대신 꽃을 준비했어=Ho preparato dei fiori invece delle caramelle
+
+# --- 대화 2148: 메신저 자주 쓰는 말 2028 (영화 대사 — 어린이날) (2026-12-07) ---
+어린이날 선물로 뭐 갖고 싶어=Cosa vuoi come regalo per la Festa dei Bambini?
+놀이공원에 사람이 너무 많아서 줄만 섰어=Il parco divertimenti era così affollato che non abbiamo fatto altro che aspettare in fila
+풍선 놓치면 날아가니까 꽉 잡아=Tieni stretto il palloncino, altrimenti volerà via
+오늘만큼은 하고 싶은 거 다 해=Solo per oggi, fai quello che vuoi
+어른도 어린이날 쉬고 싶다=Anche gli adulti vogliono un giorno libero durante la Giornata dei bambini
