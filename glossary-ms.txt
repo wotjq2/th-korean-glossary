@@ -36472,3 +36472,9 @@ PC방 가자=Jom main game kat internet cafe
 몸이 너무 뻣뻣해서 안 돼요=Badan saya terlalu kaku, saya tidak boleh melakukannya
 무리하지 마시고 할 수 있는 만큼만 하세요=Jangan memaksa diri sendiri, hanya lakukan sebanyak yang anda boleh
 매트 가져오셨어요=Adakah anda membawa sejadah?
+
+# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
+볼링화 사이즈가 어떻게 되세요=Apakah saiz kasut boling anda?
+연속 스트라이크야=Anda telah menjatuhkan semua pin sekali lagi!
+또 도랑에 빠졌어=Bola itu bergolek dari tepi lorong sekali lagi
+진 팀이 저녁 사기=Pasukan yang kalah membeli makan malam!

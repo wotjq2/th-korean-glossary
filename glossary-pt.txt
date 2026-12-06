@@ -48278,3 +48278,8 @@ PC방 가자=Vamos jogar no cibercafé
 몸이 너무 뻣뻣해서 안 돼요=Meu corpo está muito rígido, não consigo fazer isso
 무리하지 마시고 할 수 있는 만큼만 하세요=Não se esforce, apenas faça o máximo que puder
 매트 가져오셨어요=Você trouxe um tapete?
+
+# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
+볼링화 사이즈가 어떻게 되세요=Qual é o tamanho do seu sapato de boliche?
+또 도랑에 빠졌어=A bola rolou para fora da pista novamente
+진 팀이 저녁 사기=O time perdedor paga o jantar!

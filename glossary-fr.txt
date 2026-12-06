@@ -73595,3 +73595,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 몸이 너무 뻣뻣해서 안 돼요=Mon corps est trop raide, je ne peux pas le faire
 무리하지 마시고 할 수 있는 만큼만 하세요=Ne vous forcez pas, faites seulement ce que vous pouvez
 매트 가져오셨어요=As-tu apporté un tapis ?
+
+# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
+볼링화 사이즈가 어떻게 되세요=Quelle est votre pointure de chaussures de bowling ?
+연속 스트라이크야=Vous avez encore fait tomber toutes les quilles !
+진 팀이 저녁 사기=L'équipe perdante achète le dîner !
