@@ -51560,13 +51560,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 사진이랑 색깔이 좀 다르네=Die Farbe weicht etwas vom Bild ab
 상자는 버리지 말고 일단 둬=Werfen Sie die Schachtel noch nicht weg, sondern bewahren Sie sie erst einmal auf
 
-# --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
-첫 비행기라서 공항에서 밤새야 해=Da es der erste Flug des Tages ist, müssen wir am Flughafen übernachten
-팔걸이 없는 의자 찾았어, 누울 수 있어=Ich habe Sitze ohne Armlehnen gefunden, wir können uns hinlegen
-콘센트 있는 자리는 벌써 다 찼어=Alle Plätze mit Steckdosen sind bereits vergeben
-가방 끌어안고 자, 도둑맞을라=Halten Sie Ihre Tasche gut fest, während Sie schlafen, sonst könnte sie gestohlen werden
-바닥이 너무 차가워서 한숨도 못 잤어=Der Boden war so kalt, dass ich überhaupt nicht schlafen konnte
-
 # --- 대화 2133: 메신저 자주 쓰는 말 2013 (영화 대사 — 헌 옷 기부) (2026-12-07) ---
 작아진 아이 옷은 기부하자=Die Kleidung, die den Kindern zu klein ist, sollten wir jetzt spenden
 빨아서 깨끗하게 개서 보내=Waschen Sie sie, falten Sie sie ordentlich und versenden Sie sie
@@ -51601,3 +51594,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 관세를 따로 내야 한대=Sie sagen, ich muss die Einfuhrsteuer separat bezahlen
 배송비가 물건값보다 비싸=Der Versand kostet mehr als der Artikel selbst
 한 달 만에 드디어 받았어=Nach einem ganzen Monat habe ich es endlich bekommen
+
+# --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
+첫 비행기라서 공항에서 밤새야 해=Da es der erste Flug des Tages ist, müssen wir am Flughafen übernachten
+팔걸이 없는 의자 찾았어, 누울 수 있어=Ich habe Sitze ohne Armlehnen gefunden, wir können uns hinlegen
+콘센트 있는 자리는 벌써 다 찼어=Alle Plätze mit Steckdosen sind bereits vergeben
+가방 끌어안고 자, 도둑맞을라=Halten Sie Ihre Tasche gut fest, während Sie schlafen, sonst könnte sie gestohlen werden
+바닥이 너무 차가워서 한숨도 못 잤어=Der Boden war so kalt, dass ich überhaupt nicht schlafen konnte

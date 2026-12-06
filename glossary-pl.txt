@@ -50292,13 +50292,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 사진이랑 색깔이 좀 다르네=Kolor trochę różni się od tego na zdjęciu
 상자는 버리지 말고 일단 둬=Nie wyrzucaj jeszcze pudełka, po prostu zachowaj je na razie
 
-# --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
-첫 비행기라서 공항에서 밤새야 해=To pierwszy lot tego dnia, więc noc musimy spędzić na lotnisku
-팔걸이 없는 의자 찾았어, 누울 수 있어=Znalazłem fotele bez podłokietników, możemy się położyć
-콘센트 있는 자리는 벌써 다 찼어=Wszystkie miejsca z gniazdkami elektrycznymi są już zajęte
-가방 끌어안고 자, 도둑맞을라=Trzymaj torbę mocno podczas snu, w przeciwnym razie może zostać skradziona
-바닥이 너무 차가워서 한숨도 못 잤어=Podłoga była tak zimna, że w ogóle nie mogłem spać
-
 # --- 대화 2133: 메신저 자주 쓰는 말 2013 (영화 대사 — 헌 옷 기부) (2026-12-07) ---
 작아진 아이 옷은 기부하자=Powinniśmy oddać ubrania, które są teraz za małe dla dzieci
 빨아서 깨끗하게 개서 보내=Umyj je, złóż starannie i wyślij
@@ -50333,3 +50326,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 관세를 따로 내야 한대=Mówią, że muszę zapłacić podatek importowy osobno
 배송비가 물건값보다 비싸=Wysyłka kosztuje więcej niż sam przedmiot
 한 달 만에 드디어 받았어=Po całym miesiącu w końcu mi się udało
+
+# --- 대화 2132: 메신저 자주 쓰는 말 2012 (영화 대사 — 공항 노숙) (2026-12-07) ---
+첫 비행기라서 공항에서 밤새야 해=To pierwszy lot tego dnia, więc noc musimy spędzić na lotnisku
+팔걸이 없는 의자 찾았어, 누울 수 있어=Znalazłem fotele bez podłokietników, możemy się położyć
+콘센트 있는 자리는 벌써 다 찼어=Wszystkie miejsca z gniazdkami elektrycznymi są już zajęte
+가방 끌어안고 자, 도둑맞을라=Trzymaj torbę mocno podczas snu, w przeciwnym razie może zostać skradziona
+바닥이 너무 차가워서 한숨도 못 잤어=Podłoga była tak zimna, że w ogóle nie mogłem spać
