@@ -71452,3 +71452,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 왜 이제야 말해 주는 거야=Pourquoi as-tu attendu jusqu'à maintenant pour me le dire ?
 내 진짜 부모님은 누구야=Qui sont mes vrais parents ?
 피는 안 섞였어도 넌 내 자식이야=Nous ne partageons peut-être pas le sang, mais tu es mon enfant
+
+# --- 대화 1605: 메신저 자주 쓰는 말 1485 (영화 대사 — 재벌가) (2026-12-06) ---
+이 돈 받고 우리 아들 앞에서 사라져=Prends cet argent et disparais de la vie de mon fils
+감히 누구 앞이라고=Comment oses-tu, sais-tu qui je suis
+넌 우리 집안이랑 안 어울려=Tu n'es pas assez bien pour notre famille
+회사는 네가 물려받아야 해=Vous devez hériter de l'entreprise
+돈으로 다 되는 줄 알아=Vous pensez que l'argent peut tout acheter ?
