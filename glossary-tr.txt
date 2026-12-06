@@ -40650,3 +40650,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 못 본 걸로 할게=görmemiş gibi yapacağım
 오늘 일은 모르는 걸로 해 줘=Lütfen bugünü bilmiyormuş gibi davranın
 이번엔 봐준 걸로 할게=Bu sefer kaymasına izin vereceğim
+
+# --- 대화 1590: 메신저 자주 쓰는 말 1470 (~던 대로) (2026-12-06) ---
+하던 대로 해=Her zaman yaptığın gibi yap
+배운 대로만 하면 돼=Nasıl öğrendiysen öyle yap
+평소에 하던 대로 하면 붙을 거야=Her zamanki gibi yaparsanız geçersiniz
+내가 말한 대로 해 줘=Lütfen sana söylediğim gibi yap

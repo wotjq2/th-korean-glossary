@@ -34234,3 +34234,9 @@ PC방 가자=Jom main game kat internet cafe
 그 얘기는 안 들은 걸로 할게=Saya akan bertindak seolah-olah saya tidak pernah mendengarnya
 오늘 일은 모르는 걸로 해 줘=Sila bertindak seolah-olah anda tidak tahu tentang hari ini
 이번엔 봐준 걸로 할게=Saya akan biarkan ia meluncur kali ini
+
+# --- 대화 1590: 메신저 자주 쓰는 말 1470 (~던 대로) (2026-12-06) ---
+하던 대로 해=Lakukan sahaja seperti yang anda selalu lakukan
+배운 대로만 하면 돼=Lakukan sahaja seperti yang anda pelajari
+평소에 하던 대로 하면 붙을 거야=Jika anda melakukannya seperti biasa, anda akan lulus
+내가 말한 대로 해 줘=Tolong buat seperti yang saya katakan

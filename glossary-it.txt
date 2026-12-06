@@ -44097,3 +44097,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 그 얘기는 안 들은 걸로 할게=Mi comporterò come se non l'avessi mai sentito dire
 오늘 일은 모르는 걸로 해 줘=Per favore, comportati come se non sapessi di oggi
 이번엔 봐준 걸로 할게=Lo lascerò scorrere questa volta
+
+# --- 대화 1590: 메신저 자주 쓰는 말 1470 (~던 대로) (2026-12-06) ---
+하던 대로 해=Fallo come fai sempre
+배운 대로만 하면 돼=Fallo nel modo in cui hai imparato
+평소에 하던 대로 하면 붙을 거야=Se lo fai come fai di solito, passerai
+내가 말한 대로 해 줘=Per favore, fallo come ti ho detto

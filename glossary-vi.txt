@@ -64392,3 +64392,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 그 얘기는 안 들은 걸로 할게=Tôi sẽ làm như chưa từng nghe điều đó
 오늘 일은 모르는 걸로 해 줘=Hãy hành động như thể bạn không biết về ngày hôm nay
 이번엔 봐준 걸로 할게=Tôi sẽ để nó trượt lần này
+
+# --- 대화 1590: 메신저 자주 쓰는 말 1470 (~던 대로) (2026-12-06) ---
+하던 대로 해=Cứ làm theo cách bạn vẫn thường làm
+배운 대로만 하면 돼=Hãy làm theo cách bạn đã học
+평소에 하던 대로 하면 붙을 거야=Nếu bạn làm theo cách bạn thường làm, bạn sẽ vượt qua
+내가 말한 대로 해 줘=Hãy làm theo cách tôi đã nói với bạn
