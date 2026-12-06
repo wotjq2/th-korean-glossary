@@ -75160,3 +75160,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 목발 짚고 계단 내려가는 게 제일 무서워=Descendre les escaliers avec des béquilles est la partie la plus effrayante
 깁스에 친구들이 낙서를 해 줬어=Mes amis dessinaient et écrivaient sur mon plâtre
 간지러운데 긁을 수가 없어=Ça démange, mais je ne peux pas le gratter
+
+# --- 대화 2167: 메신저 자주 쓰는 말 2047 (영화 대사 — 독감) (2026-12-07) ---
+열이 삼십구 도까지 올라갔어=Ma fièvre est montée à trente-neuf degrés
+독감이래, 일주일은 학교 못 가=Ils disent que c'est la grippe, donc je ne peux pas aller à l'école pendant une semaine
+수액 맞으니까 좀 살 것 같다=Maintenant que j'ai reçu une perfusion intraveineuse, je me sens un peu mieux
+옮을 수 있으니까 가까이 오지 마=Ne t'approche pas, tu pourrais l'attraper
+온몸이 두들겨 맞은 것처럼 아파=Tout mon corps me fait mal comme si j'avais été battu
