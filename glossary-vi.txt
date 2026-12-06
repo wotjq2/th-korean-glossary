@@ -67887,13 +67887,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 옆으로 누워서 자면 덜 곤대=Người ta nói bạn sẽ bớt ngáy nếu ngủ nghiêng
 숨이 멈추는 것 같으니까 병원 가 봐=Có vẻ như bạn đã ngừng thở, vậy nên hãy đi khám bác sĩ
 
-# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
-돌고래가 모래사장에 올라와 있어=Một con cá heo bị mắc kẹt trên bãi cát!
-몸이 마르지 않게 계속 물 뿌려=Liên tục đổ nước lên người nó để nó không bị khô
-다 같이 들어서 바다로 옮기자=Tất cả chúng ta nên cùng nhau nâng nó lên và mang nó ra biển
-숨구멍은 막지 않게 조심해=Cẩn thận không che lỗ phun nước mà nó thở qua
-헤엄쳐서 돌아간다, 살았어=Nó đang bơi trở ra biển thì được cứu rồi!
-
 # --- 대화 2125: 메신저 자주 쓰는 말 2005 (영화 대사 — 펭귄) (2026-12-07) ---
 펭귄이 뒤뚱뒤뚱 걷는 거 너무 귀여워=Cách chim cánh cụt đi lạch bạch thật dễ thương
 아빠 펭귄이 발 위에 알을 품고 있어=Chú chim cánh cụt bố đang giữ ấm quả trứng trên đôi chân của nó
@@ -67934,3 +67927,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이 버스 종점까지 가요=Xe buýt này có đi đến điểm dừng cuối cùng không?
 언덕 올라갈 때 버스가 덜덜 떨려=Xe buýt kêu lạch cạch khi lên dốc
 기사님이 동네 사람들 얼굴을 다 알아=Người lái xe biết mặt mọi người trong khu vực
+
+# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
+돌고래가 모래사장에 올라와 있어=Một con cá heo bị mắc kẹt trên bãi cát!
+몸이 마르지 않게 계속 물 뿌려=Liên tục đổ nước lên người nó để nó không bị khô
+다 같이 들어서 바다로 옮기자=Tất cả chúng ta nên cùng nhau nâng nó lên và mang nó ra biển
+숨구멍은 막지 않게 조심해=Cẩn thận không che lỗ phun nước mà nó thở qua
+헤엄쳐서 돌아간다, 살았어=Nó đang bơi trở ra biển thì được cứu rồi!

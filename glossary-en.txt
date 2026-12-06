@@ -80782,13 +80782,6 @@ PC방 가자=Let's go play games at the internet cafe
 옆으로 누워서 자면 덜 곤대=They say you snore less if you sleep on your side
 숨이 멈추는 것 같으니까 병원 가 봐=It seems like your breathing stops, so go see a doctor
 
-# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
-돌고래가 모래사장에 올라와 있어=A dolphin is stranded on the sandy beach!
-몸이 마르지 않게 계속 물 뿌려=Keep pouring water on its body so it does not dry out
-다 같이 들어서 바다로 옮기자=We should all lift it together and carry it to the sea
-숨구멍은 막지 않게 조심해=Be careful not to cover the blowhole it breathes through
-헤엄쳐서 돌아간다, 살았어=It is swimming back out to sea, it is saved!
-
 # --- 대화 2125: 메신저 자주 쓰는 말 2005 (영화 대사 — 펭귄) (2026-12-07) ---
 펭귄이 뒤뚱뒤뚱 걷는 거 너무 귀여워=The way penguins waddle is so cute
 아빠 펭귄이 발 위에 알을 품고 있어=The father penguin is keeping the egg warm on its feet
@@ -80830,3 +80823,10 @@ PC방 가자=Let's go play games at the internet cafe
 이 버스 종점까지 가요=Does this bus go all the way to the last stop?
 언덕 올라갈 때 버스가 덜덜 떨려=The bus rattles when it goes up the hill
 기사님이 동네 사람들 얼굴을 다 알아=The driver knows the faces of everyone in the neighborhood
+
+# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
+돌고래가 모래사장에 올라와 있어=A dolphin is stranded on the sandy beach!
+몸이 마르지 않게 계속 물 뿌려=Keep pouring water on its body so it does not dry out
+다 같이 들어서 바다로 옮기자=We should all lift it together and carry it to the sea
+숨구멍은 막지 않게 조심해=Be careful not to cover the blowhole it breathes through
+헤엄쳐서 돌아간다, 살았어=It is swimming back out to sea, it is saved!

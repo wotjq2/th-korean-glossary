@@ -33457,13 +33457,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 녹음해 놨으니까 들어 봐=Ni-record ko ito, kaya makinig ka
 숨이 멈추는 것 같으니까 병원 가 봐=Tila huminto ang iyong paghinga, kaya pumunta ka sa doktor
 
-# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
-돌고래가 모래사장에 올라와 있어=Isang dolphin ang napadpad sa mabuhanging dalampasigan!
-몸이 마르지 않게 계속 물 뿌려=Patuloy na buhusan ng tubig ang katawan nito upang hindi ito matuyo
-다 같이 들어서 바다로 옮기자=Dapat nating lahat na iangat ito at dalhin sa dagat
-숨구멍은 막지 않게 조심해=Mag-ingat na huwag takpan ang blowhole na hinihingahan nito
-헤엄쳐서 돌아간다, 살았어=Lumalangoy ito pabalik sa dagat, naligtas!
-
 # --- 대화 2125: 메신저 자주 쓰는 말 2005 (영화 대사 — 펭귄) (2026-12-07) ---
 아빠 펭귄이 발 위에 알을 품고 있어=Pinapanatili ng amang penguin na mainit ang itlog sa mga paa nito
 추우니까 다 같이 붙어 있네=Magkayakap sila dahil malamig
@@ -33503,3 +33496,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 이 버스 종점까지 가요=Pupunta ba ang bus na ito hanggang sa huling hintuan?
 언덕 올라갈 때 버스가 덜덜 떨려=Kalampag ang bus kapag umaakyat ito sa burol
 기사님이 동네 사람들 얼굴을 다 알아=Alam ng driver ang mga mukha ng lahat sa kapitbahayan
+
+# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
+돌고래가 모래사장에 올라와 있어=Isang dolphin ang napadpad sa mabuhanging dalampasigan!
+몸이 마르지 않게 계속 물 뿌려=Patuloy na buhusan ng tubig ang katawan nito upang hindi ito matuyo
+다 같이 들어서 바다로 옮기자=Dapat nating lahat na iangat ito at dalhin sa dagat
+헤엄쳐서 돌아간다, 살았어=Lumalangoy ito pabalik sa dagat, naligtas!

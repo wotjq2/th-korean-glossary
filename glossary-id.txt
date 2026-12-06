@@ -64987,13 +64987,6 @@ PC방 가자=Ayo main game di warnet
 옆으로 누워서 자면 덜 곤대=Mereka mengatakan Anda akan lebih sedikit mendengkur jika Anda tidur miring
 숨이 멈추는 것 같으니까 병원 가 봐=Sepertinya napas Anda berhenti, jadi temui dokter
 
-# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
-돌고래가 모래사장에 올라와 있어=Seekor lumba-lumba terdampar di pantai berpasir!
-몸이 마르지 않게 계속 물 뿌려=Siram terus badannya dengan air agar tidak mengering
-다 같이 들어서 바다로 옮기자=Kita semua harus mengangkatnya bersama-sama dan membawanya ke laut
-숨구멍은 막지 않게 조심해=Hati-hati jangan sampai menutupi lubang sembur yang dilaluinya
-헤엄쳐서 돌아간다, 살았어=Ia berenang kembali ke laut, ia terselamatkan!
-
 # --- 대화 2125: 메신저 자주 쓰는 말 2005 (영화 대사 — 펭귄) (2026-12-07) ---
 펭귄이 뒤뚱뒤뚱 걷는 거 너무 귀여워=Cara penguin berjalan-jalan sangat lucu
 아빠 펭귄이 발 위에 알을 품고 있어=Ayah penguin menjaga agar telur tetap hangat di kakinya
@@ -65033,3 +65026,10 @@ PC방 가자=Ayo main game di warnet
 기사님, 시장 앞에서 내려 주세요=Sopir, tolong turunkan saya di depan pasar
 언덕 올라갈 때 버스가 덜덜 떨려=Bus bergetar ketika naik ke atas bukit
 기사님이 동네 사람들 얼굴을 다 알아=Sopirnya mengenal wajah semua orang di lingkungan sekitar
+
+# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
+돌고래가 모래사장에 올라와 있어=Seekor lumba-lumba terdampar di pantai berpasir!
+몸이 마르지 않게 계속 물 뿌려=Siram terus badannya dengan air agar tidak mengering
+다 같이 들어서 바다로 옮기자=Kita semua harus mengangkatnya bersama-sama dan membawanya ke laut
+숨구멍은 막지 않게 조심해=Hati-hati jangan sampai menutupi lubang sembur yang dilaluinya
+헤엄쳐서 돌아간다, 살았어=Ia berenang kembali ke laut, ia terselamatkan!

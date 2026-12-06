@@ -44162,13 +44162,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 옆으로 누워서 자면 덜 곤대=Yan yatarsanız daha az horladığınızı söylüyorlar
 숨이 멈추는 것 같으니까 병원 가 봐=Nefesin duruyor gibi görünüyor, o yüzden bir doktora görün
 
-# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
-돌고래가 모래사장에 올라와 있어=Bir yunus kumsalda mahsur kaldı!
-몸이 마르지 않게 계속 물 뿌려=Vücudunun kurumaması için üzerine su dökmeye devam edin.
-다 같이 들어서 바다로 옮기자=Hep birlikte kaldırıp denize taşımalıyız
-숨구멍은 막지 않게 조심해=Nefes aldığı hava deliğini kapatmamaya dikkat edin
-헤엄쳐서 돌아간다, 살았어=Denize geri dönüyor, kurtarıldı!
-
 # --- 대화 2125: 메신저 자주 쓰는 말 2005 (영화 대사 — 펭귄) (2026-12-07) ---
 펭귄이 뒤뚱뒤뚱 걷는 거 너무 귀여워=Penguenlerin paytak paytak yürümesi çok tatlı
 아빠 펭귄이 발 위에 알을 품고 있어=Baba penguen yumurtayı ayakları üzerinde sıcak tutuyor
@@ -44210,3 +44203,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이 버스 종점까지 가요=Bu otobüs son durağa kadar gidiyor mu?
 언덕 올라갈 때 버스가 덜덜 떨려=Otobüs yokuş yukarı çıktığında tıkırdıyor
 기사님이 동네 사람들 얼굴을 다 알아=Şoför mahalledeki herkesin yüzünü tanıyor
+
+# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
+돌고래가 모래사장에 올라와 있어=Bir yunus kumsalda mahsur kaldı!
+몸이 마르지 않게 계속 물 뿌려=Vücudunun kurumaması için üzerine su dökmeye devam edin.
+다 같이 들어서 바다로 옮기자=Hep birlikte kaldırıp denize taşımalıyız
+숨구멍은 막지 않게 조심해=Nefes aldığı hava deliğini kapatmamaya dikkat edin
+헤엄쳐서 돌아간다, 살았어=Denize geri dönüyor, kurtarıldı!

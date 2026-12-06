@@ -50237,12 +50237,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 옆으로 누워서 자면 덜 곤대=Mówią, że chrapiesz mniej, jeśli śpisz na boku
 숨이 멈추는 것 같으니까 병원 가 봐=Wygląda na to, że przestajesz oddychać, więc idź do lekarza
 
-# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
-돌고래가 모래사장에 올라와 있어=Delfin utknął na piaszczystej plaży!
-몸이 마르지 않게 계속 물 뿌려=Podlewaj jego ciało wodą, aby nie wyschło
-다 같이 들어서 바다로 옮기자=Wszyscy powinniśmy go razem podnieść i zanieść do morza
-숨구멍은 막지 않게 조심해=Uważaj, aby nie zakryć otworu, przez który oddycha
-
 # --- 대화 2125: 메신저 자주 쓰는 말 2005 (영화 대사 — 펭귄) (2026-12-07) ---
 펭귄이 뒤뚱뒤뚱 걷는 거 너무 귀여워=Sposób, w jaki krążą pingwiny, jest taki uroczy
 아빠 펭귄이 발 위에 알을 품고 있어=Pingwin-ojciec utrzymuje jajko na nogach w cieple
@@ -50284,3 +50278,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이 버스 종점까지 가요=Czy ten autobus dojedzie do ostatniego przystanku?
 언덕 올라갈 때 버스가 덜덜 떨려=Autobus grzechocze, gdy jedzie pod górę
 기사님이 동네 사람들 얼굴을 다 알아=Kierowca zna twarze wszystkich mieszkańców okolicy
+
+# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
+돌고래가 모래사장에 올라와 있어=Delfin utknął na piaszczystej plaży!
+몸이 마르지 않게 계속 물 뿌려=Podlewaj jego ciało wodą, aby nie wyschło
+다 같이 들어서 바다로 옮기자=Wszyscy powinniśmy go razem podnieść i zanieść do morza
+숨구멍은 막지 않게 조심해=Uważaj, aby nie zakryć otworu, przez który oddycha
