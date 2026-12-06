@@ -49924,3 +49924,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이십 년 장사했는데 아쉽네요=Prowadziłem ten sklep przez dwadzieścia lat, więc smutno jest go rozstać
 단골손님들이 많이 서운해하시더라=Naszym stałym klientom było naprawdę przykro to słyszeć
 그동안 찾아 주셔서 감사했습니다=Dziękujemy, że przychodziliście do nas przez te wszystkie lata
+
+# --- 대화 2077: 메신저 자주 쓰는 말 1957 (영화 대사 — 반상회) (2026-12-07) ---
+이번 달 반상회 몇 시에 해요=O której godzinie spotykają się mieszkańcy w tym miesiącu?
+엘리베이터 교체 비용을 나눠 내야 한대요=Mówią, że wszyscy musimy dzielić koszty wymiany windy
+주차 문제로 또 싸움 났어=Kolejna bójka wybuchła o parkowanie
+다수결로 정합시다=Powinniśmy o tym zadecydować większością głosów
