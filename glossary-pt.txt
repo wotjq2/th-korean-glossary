@@ -49040,3 +49040,10 @@ PC방 가자=Vamos jogar no cibercafé
 빨리 건물 안으로 들어가=Entre no prédio rapidamente!
 사과가 우박 맞아서 다 상했어=As maçãs foram todas arruinadas pelas pedras de granizo
 여름에 우박이라니 말도 안 돼=Granizo no verão, isso é inacreditável
+
+# --- 대화 2050: 메신저 자주 쓰는 말 1930 (영화 대사 — 산사태 대피) (2026-12-07) ---
+비가 계속 와서 뒷산이 무너질 것 같아=Continua chovendo e a colina atrás de nós parece que vai desabar
+대피 방송 나왔어, 빨리 나가자=Houve um anúncio de evacuação, temos que sair agora
+흙더미가 길을 막아 버렸어=Uma pilha de lama bloqueou a estrada
+초등학교 강당이 대피소래=Dizem que o auditório da escola primária é o abrigo
+할머니 혼자 계신데 연락이 안 돼=Vovó está sozinha em casa e não consigo alcançá-la
