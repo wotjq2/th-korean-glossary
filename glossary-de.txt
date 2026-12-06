@@ -49812,3 +49812,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 호박 등불 같이 만들자=Wir sollten gemeinsam eine Kürbislaterne basteln
 진짜 귀신인 줄 알았잖아=Ich dachte wirklich, du wärst ein Geist
 사탕 너무 많이 먹지 마=Essen Sie nicht zu viele Süßigkeiten
+
+# --- 대화 1869: 메신저 자주 쓰는 말 1749 (영화 대사 — 새해 해돋이) (2026-12-06) ---
+새해 소원 빌었어=Haben Sie sich einen Neujahrswunsch geäußert?
+떡국 먹고 한 살 더 먹었네=Ich hatte Reiskuchensuppe, also bin ich jetzt ein Jahr älter
+새벽부터 줄 서서 기다렸어=Wir stellten uns auf und warteten seit dem Morgengrauen

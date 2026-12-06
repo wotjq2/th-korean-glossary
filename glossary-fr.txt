@@ -73153,3 +73153,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 호박 등불 같이 만들자=Nous devrions fabriquer une lanterne citrouille ensemble
 진짜 귀신인 줄 알았잖아=Je pensais vraiment que tu étais un fantôme
 사탕 너무 많이 먹지 마=Ne mange pas trop de bonbons
+
+# --- 대화 1869: 메신저 자주 쓰는 말 1749 (영화 대사 — 새해 해돋이) (2026-12-06) ---
+해 뜬다=Le soleil se lève !
+새해 소원 빌었어=Avez-vous fait un vœu pour le Nouvel An ?
+떡국 먹고 한 살 더 먹었네=J'ai mangé de la soupe aux gâteaux de riz, alors maintenant j'ai un an de plus
+새벽부터 줄 서서 기다렸어=Nous avons fait la queue et attendu depuis l'aube
