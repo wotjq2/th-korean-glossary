@@ -50243,3 +50243,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 모르는 거 있으면 언제든 물어봐요=Fragen Sie mich jederzeit, wenn Sie etwas nicht wissen
 점심은 다 같이 먹으러 가요=Wir gehen alle zusammen zum Mittagessen
 첫날이라 너무 긴장돼요=Es ist mein erster Tag und ich bin wirklich nervös
+
+# --- 대화 1936: 메신저 자주 쓰는 말 1816 (영화 대사 — 요가 수업) (2026-12-07) ---
+숨을 깊게 들이마시고 내쉬세요=Atme tief ein und dann aus
+이 자세로 10초 버티세요=Halten Sie diese Pose zehn Sekunden lang
+몸이 너무 뻣뻣해서 안 돼요=Mein Körper ist zu steif, ich kann es nicht
+무리하지 마시고 할 수 있는 만큼만 하세요=Überfordern Sie sich nicht, tun Sie nur so viel, wie Sie können
+매트 가져오셨어요=Hast du eine Matte mitgebracht?
