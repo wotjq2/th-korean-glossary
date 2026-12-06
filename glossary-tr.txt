@@ -43341,3 +43341,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 나 진짜 시민이라니까=Size söyledim, ben gerçekten masum bir vatandaşım!
 수상한 사람 한 명씩 투표하세요=Herkes şüpheli bir kişiye oy veriyor
 의사가 나를 살렸네=Doktor beni kurtardı
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Şah mat, kazandım
+폰으로 퀸을 잡았어=Veziri bir piyonla yakaladım
+말을 만졌으면 그 말을 움직여야 해=Bir satranç taşına dokunursanız onu hareket ettirmeniz gerekir
+네 차례야, 시간 가고 있어=Sıra sizde ve zamanınız doluyor

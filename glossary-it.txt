@@ -46793,3 +46793,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 나 진짜 시민이라니까=Te l'ho detto, sono davvero un cittadino innocente!
 수상한 사람 한 명씩 투표하세요=Tutti votano per una persona sospetta
 의사가 나를 살렸네=Il dottore mi ha salvato
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Scacco matto, vinco
+폰으로 퀸을 잡았어=Ho catturato la regina con un pedone
+말을 만졌으면 그 말을 움직여야 해=Se tocchi un pezzo degli scacchi, devi spostarlo
+네 차례야, 시간 가고 있어=È il tuo turno e il tuo tempo sta per scadere

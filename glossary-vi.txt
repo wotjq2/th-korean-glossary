@@ -67067,3 +67067,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 나 진짜 시민이라니까=Tôi đã nói rồi, tôi thực sự là một công dân vô tội!
 수상한 사람 한 명씩 투표하세요=Mọi người bỏ phiếu cho một người đáng ngờ
 의사가 나를 살렸네=Bác sĩ đã cứu tôi
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Chiếu hết, tôi thắng
+폰으로 퀸을 잡았어=Tôi đã bắt được quân hậu bằng một con tốt
+말을 만졌으면 그 말을 움직여야 해=Nếu bạn chạm vào một quân cờ, bạn phải di chuyển nó
+네 차례야, 시간 가고 있어=Đến lượt bạn và thời gian của bạn sắp hết

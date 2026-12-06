@@ -32640,3 +32640,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 나 진짜 시민이라니까=Sabi ko naman sa inyo, inosenteng mamamayan talaga ako!
 수상한 사람 한 명씩 투표하세요=Lahat ay bumoto para sa isang kahina-hinalang tao
 의사가 나를 살렸네=Iniligtas ako ng doktor
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Checkmate, panalo ako
+폰으로 퀸을 잡았어=Nahuli ko ang reyna gamit ang isang pawn
+말을 만졌으면 그 말을 움직여야 해=Kung hinawakan mo ang isang piraso ng chess, kailangan mong ilipat ito
+네 차례야, 시간 가고 있어=Oras mo na, at nauubos na ang iyong oras

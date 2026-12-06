@@ -74062,3 +74062,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 나 진짜 시민이라니까=¡Ya te lo dije, soy realmente un ciudadano inocente!
 수상한 사람 한 명씩 투표하세요=Todos votan por una persona sospechosa.
 의사가 나를 살렸네=El doctor me salvó
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Jaque mate, yo gano
+폰으로 퀸을 잡았어=Capturé a la reina con un peón.
+말을 만졌으면 그 말을 움직여야 해=Si tocas una pieza de ajedrez, tienes que moverla.
+네 차례야, 시간 가고 있어=Es tu turno y se te acaba el tiempo.

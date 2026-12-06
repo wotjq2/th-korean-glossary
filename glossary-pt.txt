@@ -48717,3 +48717,9 @@ PC방 가자=Vamos jogar no cibercafé
 나 진짜 시민이라니까=Eu te disse, sou realmente um cidadão inocente!
 수상한 사람 한 명씩 투표하세요=Todos votam em uma pessoa suspeita
 의사가 나를 살렸네=O médico me salvou
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Xeque-mate, eu ganho
+폰으로 퀸을 잡았어=Eu capturei a rainha com um peão
+말을 만졌으면 그 말을 움직여야 해=Se você tocar em uma peça de xadrez, terá que movê-la
+네 차례야, 시간 가고 있어=É a sua vez e seu tempo está se esgotando
