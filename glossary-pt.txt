@@ -46518,3 +46518,10 @@ PC방 가자=Vamos jogar no cibercafé
 널 해치고 싶지 않아=Eu não quero te machucar
 나한테서 멀리 떨어져=Fique longe de mim
 난 수백 년을 살았어=Eu vivi por centenas de anos
+
+# --- 대화 1665: 메신저 자주 쓰는 말 1545 (영화 대사 — 로봇·인공지능) (2026-12-06) ---
+명령을 수행하겠습니다=Eu cumprirei suas ordens
+저도 감정이 있어요=Eu também tenho sentimentos
+시스템 오류가 발생했습니다=Ocorreu um erro no sistema
+인간을 이해할 수 없어요=Eu não consigo entender os humanos
+전원을 끄지 말아 주세요=Por favor, não me desligue
