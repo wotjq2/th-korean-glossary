@@ -50051,3 +50051,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 골목으로 들어가서 따돌리자=Powinniśmy wejść do alejki i ich otrząsnąć
 누가 보낸 사람인지 알아내=Dowiedz się, kto wysłał tę osobę
 따돌린 것 같아, 이제 안 보여=Myślę, że się z nimi otrząsnęliśmy, już ich nie widzę
+
+# --- 대화 2096: 메신저 자주 쓰는 말 1976 (영화 대사 — 다단계) (2026-12-07) ---
+친구가 좋은 사업이 있다고 설명회에 오래=Mój przyjaciel mówi, że otwiera się przed nami świetna okazja biznesowa i chce, żebym przyszedł na sesję informacyjną
+물건을 먼저 잔뜩 사야 한대=Mówią, że najpierw trzeba kupić wiele produktów z góry
+환불해 달라니까 연락을 끊었어=Kiedy poprosiłem o zwrot pieniędzy, zerwali kontakt
+쉽게 돈 번다는 말은 믿지 마=Nie wierz nikomu, kto mówi, że możesz zarobić łatwe pieniądze
