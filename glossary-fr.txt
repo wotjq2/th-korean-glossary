@@ -73492,3 +73492,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 왜 불렀는지 알지=Tu sais pourquoi je t'ai envoyé chercher, n'est-ce pas ?
 다시는 안 그러겠습니다=Je ne le ferai plus jamais
 부모님 모시고 와=Faites entrer vos parents
+
+# --- 대화 1922: 메신저 자주 쓰는 말 1802 (영화 대사 — 성적표) (2026-12-06) ---
+성적표 나왔어=Les bulletins sont sortis
+엄마한테 어떻게 보여 주지=Comment vais-je montrer ça à maman
+수학이 많이 올랐네=Ta note en mathématiques a beaucoup augmenté !
+반에서 몇 등 했어=Quel rang as-tu obtenu dans ta classe ?
+다음엔 더 열심히 할게요=Je ferai plus d'efforts la prochaine fois
