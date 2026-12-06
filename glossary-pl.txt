@@ -50824,3 +50824,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 귀를 잡고 들면 안 돼=Nie wolno chwytać go za uszy
 코를 계속 씰룩거리네=Jego nos ciągle drga
 기분 좋으면 깡충깡충 뛰어올라=Kiedy jest szczęśliwy, podskakuje i podskakuje w powietrzu
+
+# --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
+추석 전에 할아버지 산소 벌초하러 가야 해=Przed Chuseokiem musimy skosić trawę przy grobie naszego dziadka
+예초기 소리 때문에 아무것도 안 들려=Nic nie słyszę z powodu hałasu podkaszarki do trawy
+풀숲에 뱀 있을 수 있으니까 장화 신어=W trawie mogą znajdować się węże, więc załóż gumowe buty
+길이 풀로 덮여서 산소를 못 찾겠어=Ścieżka jest porośnięta trawą, więc nie mogę znaleźć grobu
+다 깎고 나니까 훤해졌네=Teraz, gdy to wszystko wycięliśmy, wygląda schludnie i przejrzyście

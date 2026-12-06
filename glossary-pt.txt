@@ -50142,3 +50142,10 @@ PC방 가자=Vamos jogar no cibercafé
 코를 계속 씰룩거리네=Seu nariz continua se contorcendo
 전선을 다 갉아 놨어=Ele mastigou todos os cabos elétricos
 기분 좋으면 깡충깡충 뛰어올라=Quando está feliz, ele salta e salta no ar
+
+# --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
+추석 전에 할아버지 산소 벌초하러 가야 해=Antes de Chuseok, temos que cortar a grama no túmulo do nosso avô
+예초기 소리 때문에 아무것도 안 들려=Não consigo ouvir nada por causa do barulho do aparador de grama
+풀숲에 뱀 있을 수 있으니까 장화 신어=Pode haver cobras na grama, então use botas de borracha
+길이 풀로 덮여서 산소를 못 찾겠어=O caminho está coberto de grama, então não consigo encontrar o túmulo
+다 깎고 나니까 훤해졌네=Agora que cortamos tudo, parece limpo e claro
