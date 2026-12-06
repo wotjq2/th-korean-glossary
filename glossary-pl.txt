@@ -48560,3 +48560,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 새해 소원 빌었어=Złożyłeś życzenia noworoczne?
 떡국 먹고 한 살 더 먹었네=Miałem zupę z ciasta ryżowego, więc teraz jestem o rok starszy
 새벽부터 줄 서서 기다렸어=Ustawiliśmy się w kolejce i czekaliśmy od świtu
+
+# --- 대화 1870: 메신저 자주 쓰는 말 1750 (영화 대사 — 기숙사 룸메이트) (2026-12-06) ---
+내 라면 네가 먹었지=Zjadłeś mój ramen, prawda?
+통금 시간 넘었어=Minęła godzina policyjna
+이어폰 좀 끼고 들어=Proszę używać słuchawek
+청소 당번 오늘 너야=Dzisiaj jesteś na sprzątaniu

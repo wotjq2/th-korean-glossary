@@ -49817,3 +49817,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 새해 소원 빌었어=Haben Sie sich einen Neujahrswunsch geäußert?
 떡국 먹고 한 살 더 먹었네=Ich hatte Reiskuchensuppe, also bin ich jetzt ein Jahr älter
 새벽부터 줄 서서 기다렸어=Wir stellten uns auf und warteten seit dem Morgengrauen
+
+# --- 대화 1870: 메신저 자주 쓰는 말 1750 (영화 대사 — 기숙사 룸메이트) (2026-12-06) ---
+불 좀 꺼 줄래=Könntest du das Licht ausmachen?
+내 라면 네가 먹었지=Du hast meine Ramen gegessen, oder?
+통금 시간 넘었어=Wir haben die Ausgangssperre überschritten
+이어폰 좀 끼고 들어=Bitte verwenden Sie Ihre Kopfhörer
+청소 당번 오늘 너야=Sie haben heute Reinigungsdienst

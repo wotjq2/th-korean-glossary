@@ -66199,3 +66199,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 새해 소원 빌었어=Bạn đã thực hiện một điều ước năm mới?
 떡국 먹고 한 살 더 먹었네=Đã ăn canh bánh gạo nên giờ tôi đã thêm một tuổi
 새벽부터 줄 서서 기다렸어=Chúng tôi xếp hàng chờ đợi từ bình minh
+
+# --- 대화 1870: 메신저 자주 쓰는 말 1750 (영화 대사 — 기숙사 룸메이트) (2026-12-06) ---
+불 좀 꺼 줄래=Bạn có thể tắt đèn được không?
+내 라면 네가 먹었지=Bạn đã ăn ramen của tôi phải không?
+통금 시간 넘었어=Chúng ta đã quá giờ giới nghiêm
+이어폰 좀 끼고 들어=Vui lòng sử dụng tai nghe của bạn
+청소 당번 오늘 너야=Hôm nay bạn có nhiệm vụ dọn dẹp

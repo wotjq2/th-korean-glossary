@@ -36046,3 +36046,10 @@ PC방 가자=Jom main game kat internet cafe
 # --- 대화 1869: 메신저 자주 쓰는 말 1749 (영화 대사 — 새해 해돋이) (2026-12-06) ---
 떡국 먹고 한 살 더 먹었네=Saya mempunyai sup kek beras, jadi sekarang saya lebih tua setahun
 새벽부터 줄 서서 기다렸어=Kami beratur dan menunggu sejak subuh
+
+# --- 대화 1870: 메신저 자주 쓰는 말 1750 (영화 대사 — 기숙사 룸메이트) (2026-12-06) ---
+불 좀 꺼 줄래=Bolehkah anda menutup lampu?
+내 라면 네가 먹었지=Awak makan ramen saya, kan?
+통금 시간 넘었어=Kami telah melepasi perintah berkurung
+이어폰 좀 끼고 들어=Sila gunakan fon telinga anda
+청소 당번 오늘 너야=Anda menjalankan tugas pembersihan hari ini

@@ -42470,3 +42470,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 새해 소원 빌었어=Yeni yıl dileğinizi dile getirdiniz mi?
 떡국 먹고 한 살 더 먹었네=Pirinç keki çorbası içtim, şimdi bir yaş daha büyüğüm
 새벽부터 줄 서서 기다렸어=Sabahtan beri sıraya girdik ve bekledik
+
+# --- 대화 1870: 메신저 자주 쓰는 말 1750 (영화 대사 — 기숙사 룸메이트) (2026-12-06) ---
+불 좀 꺼 줄래=Işığı kapatabilir misin?
+내 라면 네가 먹었지=Benim ramenimi yedin, değil mi?
+통금 시간 넘었어=Sokağa çıkma yasağını geçtik
+이어폰 좀 끼고 들어=Lütfen kulaklığınızı kullanın
+청소 당번 오늘 너야=Bugün temizlik görevindesin
