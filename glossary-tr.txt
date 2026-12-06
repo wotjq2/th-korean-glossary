@@ -43764,3 +43764,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이 낫 날 좀 세워 주세요=Lütfen bu orağın bıçağını keskinleştirin
 찬물에 넣으면 쇠가 단단해져=Soğuk suya daldırırsanız metal güçlenir
 불똥 튀니까 가까이 오지 마=Kıvılcımlar uçuyor, bu yüzden yaklaşmayın
+
+# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
+면도도 해 드릴까요=Seni de tıraş edeyim mi?
+구레나룻은 남겨 주세요=Lütfen favorilerimi bırak
+이 이발소는 아버지 따라 다니던 데야=Babam beni getirdiğinden beri bu berbere geliyorum
+뒷머리 거울로 보여 드릴게요=Sana aynada kafanın arkasını göstereyim

@@ -47217,3 +47217,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이 낫 날 좀 세워 주세요=Per favore, affila la lama di questa falce
 찬물에 넣으면 쇠가 단단해져=Se lo immergi nell'acqua fredda, il metallo diventa più forte
 불똥 튀니까 가까이 오지 마=Volano scintille, quindi non avvicinarti
+
+# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
+옆머리는 짧게, 윗머리는 조금만 잘라 주세요=Per favore taglia i lati corti e togli solo un po' dalla parte superiore
+구레나룻은 남겨 주세요=Per favore, lasciami le basette
+이 이발소는 아버지 따라 다니던 데야=Vengo in questo barbiere da quando mio padre mi portava
+뒷머리 거울로 보여 드릴게요=Lascia che ti mostri la parte posteriore della tua testa allo specchio

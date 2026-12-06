@@ -49840,3 +49840,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이 낫 날 좀 세워 주세요=Proszę, naostrz ostrze tego sierpa
 찬물에 넣으면 쇠가 단단해져=Jeśli zanurzysz go w zimnej wodzie, metal stanie się mocniejszy
 불똥 튀니까 가까이 오지 마=Lecą iskry, więc nie zbliżaj się
+
+# --- 대화 2065: 메신저 자주 쓰는 말 1945 (영화 대사 — 이발소) (2026-12-07) ---
+옆머리는 짧게, 윗머리는 조금만 잘라 주세요=Przytnij boki i odetnij trochę górę
+면도도 해 드릴까요=Mam cię też ogolić?
+구레나룻은 남겨 주세요=Proszę, zostaw moje baki
+이 이발소는 아버지 따라 다니던 데야=Przychodzę do tego salonu fryzjerskiego, odkąd przyprowadzał mnie mój ojciec
+뒷머리 거울로 보여 드릴게요=Pokażę ci tył głowy w lustrze
