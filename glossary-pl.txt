@@ -50347,3 +50347,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 저 갈라진 틈에 빠지면 끝이야=Jeśli wpadniesz w tę szczelinę, wszystko się skończy
 얼음이 이렇게 파란 줄 몰랐어=Nie wiedziałem, że lód może być tak niebieski
 빙하가 해마다 녹아서 줄어들고 있대=Mówią, że lodowiec topnieje i kurczy się każdego roku
+
+# --- 대화 2139: 메신저 자주 쓰는 말 2019 (영화 대사 — 늪) (2026-12-07) ---
+발이 늪에 빠져서 안 빠져=Moja stopa utknęła w bagnie i nie chce wyjść!
+이 나뭇가지 잡아, 당길게=Chwyć tę gałąź, wyciągnę cię!
+물속에서 뭔가 움직였어=Coś poruszyło się w wodzie
+악어가 있을지도 모르니까 조용히 가=Mogą tam być krokodyle, więc poruszaj się cicho
