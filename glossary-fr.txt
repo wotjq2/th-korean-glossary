@@ -72252,3 +72252,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 부장님, 건배사 한 말씀 해 주세요=Monsieur, s'il vous plaît, portez-nous un toast
 저는 술을 못 마셔요=Je ne peux pas boire d'alcool
 오늘은 내가 쏜다=Ce soir c'est pour moi !
+
+# --- 대화 1730: 메신저 자주 쓰는 말 1610 (영화 대사 — 야근) (2026-12-06) ---
+막차 놓쳤어=J'ai raté le dernier train
+이거 내일 아침까지 끝내야 해=Je dois finir ça demain matin
+커피 한 잔 더 해야겠다=J'ai besoin d'une autre tasse de café
+사무실에 나밖에 없네=Je suis le seul qui reste au bureau
