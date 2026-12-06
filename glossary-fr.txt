@@ -72987,3 +72987,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 주먹을 쥐었다 폈다 하세요=Serre et ouvre ton poing
 오늘은 무리하지 마세요=Ne vous forcez pas aujourd'hui
 제 피가 누군가를 살릴 수 있다니=Penser que mon sang pourrait sauver quelqu'un
+
+# --- 대화 1843: 메신저 자주 쓰는 말 1723 (영화 대사 — 은행 창구) (2026-12-06) ---
+번호표 뽑고 기다리세요=Prends un numéro et attends
+통장을 새로 만들고 싶어요=Je souhaite ouvrir un nouveau compte bancaire
+이 금액을 송금해 주세요=Veuillez transférer ce montant
+비밀번호를 세 번 틀리셨어요=Vous avez saisi trois fois le mauvais code PIN

@@ -66036,3 +66036,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 어지러우면 바로 말씀하세요=Hãy cho tôi biết ngay nếu bạn cảm thấy chóng mặt
 오늘은 무리하지 마세요=Đừng thúc ép bản thân ngày hôm nay
 제 피가 누군가를 살릴 수 있다니=Nghĩ rằng máu của tôi có thể cứu được ai đó
+
+# --- 대화 1843: 메신저 자주 쓰는 말 1723 (영화 대사 — 은행 창구) (2026-12-06) ---
+번호표 뽑고 기다리세요=Lấy số và chờ đợi
+통장을 새로 만들고 싶어요=Tôi muốn mở một tài khoản ngân hàng mới
+이 금액을 송금해 주세요=Hãy chuyển số tiền này
+비밀번호를 세 번 틀리셨어요=Bạn đã nhập sai mã PIN ba lần
