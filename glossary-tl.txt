@@ -30928,3 +30928,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 # --- 대화 1739: 메신저 자주 쓰는 말 1619 (영화 대사 — 낚시) (2026-12-06) ---
 오늘은 한 마리도 못 잡았네=Wala akong nahuling isda ngayon
 조용히 해, 고기 도망간다=Manahimik ka, matatakot mo ang isda
+
+# --- 대화 1740: 메신저 자주 쓰는 말 1620 (영화 대사 — 노래방) (2026-12-06) ---
+마이크 이리 줘=Ibigay mo sa akin ang mic
+점수 봐, 100점이야=Tingnan ang iskor, ito ay isang daan!
+너 노래 진짜 잘한다=Magaling ka talagang mang-aawit
