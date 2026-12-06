@@ -73945,3 +73945,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 상대가 누군데? 어떻게 만났어=Qui est-ce? Comment vous êtes-vous rencontrés ?
 결혼식 꼭 와야 돼=Il faut absolument venir au mariage
 축가 불러 줄 수 있어=Peux-tu chanter à mon mariage ?
+
+# --- 대화 1990: 메신저 자주 쓰는 말 1870 (영화 대사 — 귀성길) (2026-12-07) ---
+고향 내려가는 데 일곱 시간 걸렸어=Il m'a fallu sept heures pour arriver dans ma ville natale
+명절이라 기차표가 다 매진이야=Tous les billets de train sont épuisés à cause des vacances
+엄마가 반찬 잔뜩 싸 주셨어=Maman m'a préparé plein de plats d'accompagnement
+조카들이 몰라보게 컸네=Mes nièces et neveux ont tellement grandi que je les reconnais à peine
+올라가는 길은 더 막히겠지=Le trafic au retour sera encore pire
