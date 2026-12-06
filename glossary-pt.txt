@@ -48794,13 +48794,6 @@ PC방 가자=Vamos jogar no cibercafé
 이틀 동안 물 닿지 않게 하세요=Mantenha-o longe da água por dois dias
 엄마한테는 비밀이야=É um segredo da mamãe
 
-# --- 대화 2014: 메신저 자주 쓰는 말 1894 (영화 대사 — 컬링) (2026-12-07) ---
-스톤 던질 때 손을 살짝 돌려=Gire levemente a pedra com a mão ao soltá-la
-더 세게 닦아! 더 세게=Varra com mais força! Mais força!
-멈춰, 이제 그만 닦아=Pare, chega de varrer
-우리 스톤이 하우스 한가운데 들어갔어=Nossa pedra parou bem no centro do círculo alvo
-얼음 위라 미끄러우니까 조심해=Tenha cuidado, o gelo é escorregadio
-
 # --- 대화 2015: 메신저 자주 쓰는 말 1895 (영화 대사 — 펜싱) (2026-12-07) ---
 마스크 꼭 쓰고 해=Certifique-se de usar sua máscara de esgrima
 찌르기가 너무 느려=Seus ataques de espada são muito lentos
@@ -48842,3 +48835,10 @@ PC방 가자=Vamos jogar no cibercafé
 손가락 조심해, 날 엄청 날카로워=Cuidado com os dedos, a lâmina é muito afiada
 내가 직접 만든 의자야=Esta é uma cadeira que eu mesmo fiz
 못 대신 나무 끼워 맞추기로 했어=Resolvi juntar as peças de madeira sem pregos
+
+# --- 대화 2014: 메신저 자주 쓰는 말 1894 (영화 대사 — 컬링) (2026-12-07) ---
+스톤 던질 때 손을 살짝 돌려=Gire levemente a pedra com a mão ao soltá-la
+더 세게 닦아! 더 세게=Varra com mais força! Mais força!
+멈춰, 이제 그만 닦아=Pare, chega de varrer
+우리 스톤이 하우스 한가운데 들어갔어=Nossa pedra parou bem no centro do círculo alvo
+얼음 위라 미끄러우니까 조심해=Tenha cuidado, o gelo é escorregadio

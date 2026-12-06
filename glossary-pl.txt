@@ -49493,13 +49493,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이틀 동안 물 닿지 않게 하세요=Trzymaj go z dala od wody przez dwa dni
 엄마한테는 비밀이야=To tajemnica przed mamą
 
-# --- 대화 2014: 메신저 자주 쓰는 말 1894 (영화 대사 — 컬링) (2026-12-07) ---
-스톤 던질 때 손을 살짝 돌려=Po zwolnieniu lekko obróć kamień dłonią
-더 세게 닦아! 더 세게=Zamiataj z większą siłą! Więcej siły!
-멈춰, 이제 그만 닦아=Przestań, koniec zamiatania
-우리 스톤이 하우스 한가운데 들어갔어=Nasz kamień zatrzymał się dokładnie w środku kręgu docelowego
-얼음 위라 미끄러우니까 조심해=Uważaj, lód jest śliski
-
 # --- 대화 2015: 메신저 자주 쓰는 말 1895 (영화 대사 — 펜싱) (2026-12-07) ---
 마스크 꼭 쓰고 해=Upewnij się, że nosisz maskę szermierczą
 찌르기가 너무 느려=Twoje ataki mieczem są zbyt wolne
@@ -49541,3 +49534,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 손가락 조심해, 날 엄청 날카로워=Uważaj na palce, ostrze jest naprawdę ostre
 내가 직접 만든 의자야=To krzesło, które sam zrobiłem
 못 대신 나무 끼워 맞추기로 했어=Postanowiłem połączyć kawałki drewna bez użycia gwoździ
+
+# --- 대화 2014: 메신저 자주 쓰는 말 1894 (영화 대사 — 컬링) (2026-12-07) ---
+스톤 던질 때 손을 살짝 돌려=Po zwolnieniu lekko obróć kamień dłonią
+더 세게 닦아! 더 세게=Zamiataj z większą siłą! Więcej siły!
+멈춰, 이제 그만 닦아=Przestań, koniec zamiatania
+우리 스톤이 하우스 한가운데 들어갔어=Nasz kamień zatrzymał się dokładnie w środku kręgu docelowego
+얼음 위라 미끄러우니까 조심해=Uważaj, lód jest śliski

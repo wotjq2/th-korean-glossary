@@ -74138,13 +74138,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 이틀 동안 물 닿지 않게 하세요=Manténgalo alejado del agua durante dos días.
 엄마한테는 비밀이야=Es un secreto para mamá.
 
-# --- 대화 2014: 메신저 자주 쓰는 말 1894 (영화 대사 — 컬링) (2026-12-07) ---
-스톤 던질 때 손을 살짝 돌려=Dale un ligero giro a la piedra con la mano cuando la sueltes.
-더 세게 닦아! 더 세게=¡Barre con más fuerza! ¡Más fuerza!
-멈춰, 이제 그만 닦아=Para, no más barrer
-우리 스톤이 하우스 한가운데 들어갔어=Nuestra piedra se detuvo justo en el centro del círculo objetivo.
-얼음 위라 미끄러우니까 조심해=Cuidado, el hielo está resbaladizo.
-
 # --- 대화 2015: 메신저 자주 쓰는 말 1895 (영화 대사 — 펜싱) (2026-12-07) ---
 마스크 꼭 쓰고 해=Asegúrate de usar tu máscara de esgrima.
 찌르기가 너무 느려=Tus ataques con espada son demasiado lentos.
@@ -74186,3 +74179,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 손가락 조심해, 날 엄청 날카로워=Cuidado con los dedos, la hoja está muy afilada.
 내가 직접 만든 의자야=Esta es una silla que hice yo mismo.
 못 대신 나무 끼워 맞추기로 했어=Decidí unir las piezas de madera sin clavos.
+
+# --- 대화 2014: 메신저 자주 쓰는 말 1894 (영화 대사 — 컬링) (2026-12-07) ---
+스톤 던질 때 손을 살짝 돌려=Dale un ligero giro a la piedra con la mano cuando la sueltes.
+더 세게 닦아! 더 세게=¡Barre con más fuerza! ¡Más fuerza!
+멈춰, 이제 그만 닦아=Para, no más barrer
+우리 스톤이 하우스 한가운데 들어갔어=Nuestra piedra se detuvo justo en el centro del círculo objetivo.
+얼음 위라 미끄러우니까 조심해=Cuidado, el hielo está resbaladizo.

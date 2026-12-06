@@ -67143,13 +67143,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이틀 동안 물 닿지 않게 하세요=Giữ nó tránh xa nước trong hai ngày
 엄마한테는 비밀이야=Đó là bí mật của mẹ
 
-# --- 대화 2014: 메신저 자주 쓰는 말 1894 (영화 대사 — 컬링) (2026-12-07) ---
-스톤 던질 때 손을 살짝 돌려=Dùng tay xoay nhẹ hòn đá khi bạn thả nó ra
-더 세게 닦아! 더 세게=Quét với lực mạnh hơn! Thêm lực lượng!
-멈춰, 이제 그만 닦아=Dừng lại, không quét nữa
-우리 스톤이 하우스 한가운데 들어갔어=Viên đá của chúng tôi dừng lại ngay giữa vòng tròn mục tiêu
-얼음 위라 미끄러우니까 조심해=Hãy cẩn thận, băng rất trơn
-
 # --- 대화 2015: 메신저 자주 쓰는 말 1895 (영화 대사 — 펜싱) (2026-12-07) ---
 마스크 꼭 쓰고 해=Hãy chắc chắn rằng bạn đeo mặt nạ đấu kiếm của bạn
 찌르기가 너무 느려=Đòn tấn công bằng kiếm của bạn quá chậm
@@ -67190,3 +67183,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 손가락 조심해, 날 엄청 날카로워=Hãy cẩn thận ngón tay của bạn, lưỡi dao thực sự sắc bén
 내가 직접 만든 의자야=Đây là chiếc ghế tôi tự làm
 못 대신 나무 끼워 맞추기로 했어=Tôi quyết định ghép các mảnh gỗ lại với nhau mà không cần dùng đinh
+
+# --- 대화 2014: 메신저 자주 쓰는 말 1894 (영화 대사 — 컬링) (2026-12-07) ---
+스톤 던질 때 손을 살짝 돌려=Dùng tay xoay nhẹ hòn đá khi bạn thả nó ra
+멈춰, 이제 그만 닦아=Dừng lại, không quét nữa
+우리 스톤이 하우스 한가운데 들어갔어=Viên đá của chúng tôi dừng lại ngay giữa vòng tròn mục tiêu
+얼음 위라 미끄러우니까 조심해=Hãy cẩn thận, băng rất trơn
