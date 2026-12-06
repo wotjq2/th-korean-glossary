@@ -75106,3 +75106,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 바늘이 크게 흔들렸어, 거짓말이야=L'aiguille a basculé sauvagement, c'est un mensonge
 긴장해서 그런 거지 거짓말 아니야=C'est parce que je suis nerveux, je ne mens pas
 그 기계 결과는 재판에서 증거가 안 돼=Les résultats de cette machine ne peuvent pas être utilisés comme preuve dans un essai
+
+# --- 대화 2159: 메신저 자주 쓰는 말 2039 (영화 대사 — 도청) (2026-12-07) ---
+이 방에 도청기가 숨겨져 있어=Il y a un appareil d'écoute caché dans cette pièce
+화분 밑에서 작은 마이크를 찾았어=J'ai trouvé un petit micro sous le pot de fleurs
+중요한 얘기는 밖에서 하자=Nous devrions parler de choses importantes à l'extérieur
+음악 크게 틀어, 못 듣게=Mets la musique fort pour qu'ils ne puissent pas nous entendre
+전화도 누가 엿듣고 있을지 몰라=Quelqu'un pourrait aussi écouter nos appels téléphoniques

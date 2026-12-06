@@ -50483,3 +50483,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 바늘이 크게 흔들렸어, 거짓말이야=Igła kołysała się dziko, to kłamstwo
 긴장해서 그런 거지 거짓말 아니야=To dlatego, że jestem zdenerwowany, nie kłamię
 그 기계 결과는 재판에서 증거가 안 돼=Wyniki uzyskane przez to urządzenie nie mogą zostać wykorzystane jako dowód w procesie
+
+# --- 대화 2159: 메신저 자주 쓰는 말 2039 (영화 대사 — 도청) (2026-12-07) ---
+이 방에 도청기가 숨겨져 있어=W tym pokoju jest ukryte urządzenie podsłuchowe
+화분 밑에서 작은 마이크를 찾았어=Pod doniczką znalazłem malutki mikrofon
+중요한 얘기는 밖에서 하자=Powinniśmy porozmawiać o ważnych sprawach na zewnątrz
+음악 크게 틀어, 못 듣게=Puśćcie głośno muzykę, żeby nas nie usłyszeli
+전화도 누가 엿듣고 있을지 몰라=Ktoś może też podsłuchiwać nasze rozmowy telefoniczne

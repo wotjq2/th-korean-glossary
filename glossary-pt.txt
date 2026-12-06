@@ -49791,3 +49791,10 @@ PC방 가자=Vamos jogar no cibercafé
 바늘이 크게 흔들렸어, 거짓말이야=A agulha balançou descontroladamente, é mentira
 긴장해서 그런 거지 거짓말 아니야=É porque estou nervoso, não estou mentindo
 그 기계 결과는 재판에서 증거가 안 돼=Os resultados dessa máquina não podem ser usados como prova num julgamento
+
+# --- 대화 2159: 메신저 자주 쓰는 말 2039 (영화 대사 — 도청) (2026-12-07) ---
+이 방에 도청기가 숨겨져 있어=Há um dispositivo de escuta escondido nesta sala
+화분 밑에서 작은 마이크를 찾았어=Encontrei um pequeno microfone embaixo do vaso
+중요한 얘기는 밖에서 하자=Deveríamos conversar sobre coisas importantes lá fora
+음악 크게 틀어, 못 듣게=Toque a música bem alto para que eles não possam nos ouvir
+전화도 누가 엿듣고 있을지 몰라=Alguém pode estar ouvindo nossas ligações também
