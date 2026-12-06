@@ -36231,13 +36231,6 @@ PC방 가자=Jom main game kat internet cafe
 마을 회관으로 모여 주시기 바랍니다=Sila berkumpul di dewan kampung
 이상 이장이었습니다=Pengumuman ini daripada ketua kampung
 
-# --- 대화 1900: 메신저 자주 쓰는 말 1780 (영화 대사 — 오일장) (2026-12-06) ---
-오늘 장날이야=Hari ini adalah hari pasaran
-뻥튀기 튀긴다, 귀 막아=Mesin nasi kembung dah nak meletop tutup telinga!
-할머니, 이거 한 바구니에 얼마예요=Nenek, berapa harga sebakul ini?
-많이 파세요=Saya harap anda menjual banyak
-국밥 한 그릇 먹고 가자=Kita harus ambil semangkuk nasi sup sebelum kita pergi
-
 # --- 대화 1901: 메신저 자주 쓰는 말 1781 (영화 대사 — 도자기 공방) (2026-12-06) ---
 물레를 천천히 돌려요=Putar roda perlahan-lahan
 손에 힘을 빼세요=Jangan tekan terlalu kuat dengan tangan anda
@@ -36255,3 +36248,10 @@ PC방 가자=Jom main game kat internet cafe
 데뷔 때부터 팬이었어요=Saya peminat sejak debut awak
 손 한 번만 잡아 봐도 돼요=Bolehkah saya memegang tangan awak sekali sahaja?
 오늘 와 줘서 고마워요=Terima kasih kerana datang hari ini
+
+# --- 대화 1900: 메신저 자주 쓰는 말 1780 (영화 대사 — 오일장) (2026-12-06) ---
+오늘 장날이야=Hari ini adalah hari pasaran
+뻥튀기 튀긴다, 귀 막아=Mesin nasi kembung dah nak meletop tutup telinga!
+할머니, 이거 한 바구니에 얼마예요=Nenek, berapa harga sebakul ini?
+많이 파세요=Saya harap anda menjual banyak
+국밥 한 그릇 먹고 가자=Kita harus ambil semangkuk nasi sup sebelum kita pergi
