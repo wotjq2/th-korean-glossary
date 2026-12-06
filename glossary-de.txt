@@ -49620,3 +49620,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 오늘 같은 날은 한잔해야지=An einem Tag wie diesem brauchen wir etwas zu trinken
 막차 끊겼다=Der letzte Zug ist weg
 너 많이 취했어, 그만 마셔=Du bist wirklich betrunken, hör auf zu trinken
+
+# --- 대화 1839: 메신저 자주 쓰는 말 1719 (영화 대사 — 찜질방) (2026-12-06) ---
+양머리 만들어 줄게=Ich werde dein Handtuch zu einem Schafskopf falten
+식혜랑 계란 사 올게=Ich werde etwas süßes Reisgetränk und Eier kaufen
+여기 너무 뜨거워서 못 있겠어=Es ist zu heiß hier drin, ich kann nicht bleiben
+계란은 이마에 깨는 거야=Du zerschmetterst das Ei auf deiner Stirn
+여기서 자고 가도 돼=Können wir heute Nacht hier schlafen?

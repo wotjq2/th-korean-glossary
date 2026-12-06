@@ -42273,3 +42273,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 오늘 같은 날은 한잔해야지=Böyle bir günde bir içkiye ihtiyacımız var
 막차 끊겼다=Son tren gitti
 너 많이 취했어, 그만 마셔=Gerçekten sarhoşsun, içmeyi bırak
+
+# --- 대화 1839: 메신저 자주 쓰는 말 1719 (영화 대사 — 찜질방) (2026-12-06) ---
+양머리 만들어 줄게=Havlunu koyun kafası şeklinde katlayacağım
+식혜랑 계란 사 올게=Gidip biraz tatlı pirinç içeceği ve yumurta alacağım
+여기 너무 뜨거워서 못 있겠어=Burası çok sıcak, kalamam
+계란은 이마에 깨는 거야=Yumurtayı alnına kırıyorsun
+여기서 자고 가도 돼=Bu gece burada uyuyabilir miyiz?

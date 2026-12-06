@@ -72961,3 +72961,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 오늘 같은 날은 한잔해야지=Un jour comme celui-ci, nous avons besoin d'un verre
 막차 끊겼다=Le dernier train est parti
 너 많이 취했어, 그만 마셔=Tu es vraiment ivre, arrête de boire
+
+# --- 대화 1839: 메신저 자주 쓰는 말 1719 (영화 대사 — 찜질방) (2026-12-06) ---
+양머리 만들어 줄게=Je plierai ta serviette en tête de mouton
+식혜랑 계란 사 올게=Je vais acheter de la boisson sucrée au riz et des œufs
+여기 너무 뜨거워서 못 있겠어=Il fait trop chaud ici, je ne peux pas rester
+계란은 이마에 깨는 거야=Tu casses l'œuf sur ton front
+여기서 자고 가도 돼=Pouvons-nous dormir ici ce soir ?
