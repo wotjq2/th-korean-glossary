@@ -77364,3 +77364,10 @@ PC방 가자=Let's go play games at the internet cafe
 명령이다=That is an order
 살아서 돌아가자=We are going home alive
 적이 온다, 위치로=The enemy is coming, take your positions!
+
+# --- 대화 1612: 메신저 자주 쓰는 말 1492 (영화 대사 — 판타지) (2026-12-06) ---
+넌 선택받은 자야=You are the chosen one
+봉인이 풀렸어=The seal has been broken
+이 세계를 구해야 해=We have to save this world
+마법이 통하지 않아=Magic does not work on it
+예언이 이루어졌어=The prophecy has come true

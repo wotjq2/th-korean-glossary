@@ -46896,3 +46896,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 명령이다=To jest rozkaz
 살아서 돌아가자=Wracamy do domu żywi
 적이 온다, 위치로=Wróg nadchodzi, zajmijcie pozycje!
+
+# --- 대화 1612: 메신저 자주 쓰는 말 1492 (영화 대사 — 판타지) (2026-12-06) ---
+넌 선택받은 자야=Jesteś wybrańcem
+봉인이 풀렸어=Pieczęć została złamana
+이 세계를 구해야 해=Musimy ocalić ten świat
+마법이 통하지 않아=Magia na to nie działa
+예언이 이루어졌어=Proroctwo się spełniło
