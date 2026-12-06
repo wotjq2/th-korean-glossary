@@ -49309,3 +49309,9 @@ PC방 가자=Vamos jogar no cibercafé
 카약이 뒤집혔어, 살려 줘=O caiaque capotou, socorro!
 동굴 안까지 카약 타고 들어갈 수 있대=Dizem que você pode remar de caiaque direto para a caverna
 물이 너무 맑아서 바닥까지 다 보여=A água é tão clara que dá para ver até o fundo
+
+# --- 대화 2089: 메신저 자주 쓰는 말 1969 (영화 대사 — 짚라인) (2026-12-07) ---
+하네스 제대로 채웠는지 다시 확인할게요=Vou verificar novamente se o seu arnês está preso corretamente
+출발대에 서니까 다리가 떨려=Ficar na plataforma inicial faz minhas pernas tremerem
+셋 세면 출발합니다=Iremos quando eu contar até três
+소리 지르니까 하나도 안 무서웠어=Eu gritei o caminho todo, então não tive medo nenhum
