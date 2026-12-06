@@ -49551,3 +49551,10 @@ PC방 가자=Vamos jogar no cibercafé
 이 버스 종점까지 가요=Esse ônibus vai até a última parada?
 언덕 올라갈 때 버스가 덜덜 떨려=O ônibus chacoalha quando sobe a colina
 기사님이 동네 사람들 얼굴을 다 알아=O motorista conhece os rostos de todos na vizinhança
+
+# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
+돌고래가 모래사장에 올라와 있어=Um golfinho está encalhado na praia!
+몸이 마르지 않게 계속 물 뿌려=Continue jogando água em seu corpo para que não seque
+다 같이 들어서 바다로 옮기자=Devíamos todos levantá-lo juntos e levá-lo para o mar
+숨구멍은 막지 않게 조심해=Tenha cuidado para não cobrir o respiradouro através do qual respira
+헤엄쳐서 돌아간다, 살았어=Ele está nadando de volta ao mar, está salvo!

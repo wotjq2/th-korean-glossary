@@ -67893,3 +67893,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이 버스 종점까지 가요=Xe buýt này có đi đến điểm dừng cuối cùng không?
 언덕 올라갈 때 버스가 덜덜 떨려=Xe buýt kêu lạch cạch khi lên dốc
 기사님이 동네 사람들 얼굴을 다 알아=Người lái xe biết mặt mọi người trong khu vực
+
+# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
+돌고래가 모래사장에 올라와 있어=Một con cá heo bị mắc kẹt trên bãi cát!
+몸이 마르지 않게 계속 물 뿌려=Liên tục đổ nước lên người nó để nó không bị khô
+다 같이 들어서 바다로 옮기자=Tất cả chúng ta nên cùng nhau nâng nó lên và mang nó ra biển
+숨구멍은 막지 않게 조심해=Cẩn thận không che lỗ phun nước mà nó thở qua
+헤엄쳐서 돌아간다, 살았어=Nó đang bơi trở ra biển thì được cứu rồi!

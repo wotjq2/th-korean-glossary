@@ -51510,3 +51510,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 이 버스 종점까지 가요=Fährt dieser Bus bis zur Endhaltestelle?
 언덕 올라갈 때 버스가 덜덜 떨려=Der Bus klappert, wenn er den Berg hinauffährt
 기사님이 동네 사람들 얼굴을 다 알아=Der Fahrer kennt die Gesichter aller Menschen in der Nachbarschaft
+
+# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
+돌고래가 모래사장에 올라와 있어=Ein Delfin ist am Sandstrand gestrandet!
+몸이 마르지 않게 계속 물 뿌려=Gießen Sie weiterhin Wasser auf seinen Körper, damit er nicht austrocknet
+다 같이 들어서 바다로 옮기자=Wir sollten es alle gemeinsam heben und zum Meer tragen
+숨구멍은 막지 않게 조심해=Achten Sie darauf, das Blasloch, durch das es atmet, nicht zu verdecken
+헤엄쳐서 돌아간다, 살았어=Es schwimmt zurück ins Meer, es ist gerettet!

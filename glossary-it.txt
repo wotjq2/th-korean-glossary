@@ -47623,3 +47623,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이 버스 종점까지 가요=Questo autobus arriva fino all'ultima fermata?
 언덕 올라갈 때 버스가 덜덜 떨려=L'autobus sferraglia quando sale sulla collina
 기사님이 동네 사람들 얼굴을 다 알아=L'autista conosce i volti di tutti nel quartiere
+
+# --- 대화 2124: 메신저 자주 쓰는 말 2004 (영화 대사 — 돌고래 구조) (2026-12-07) ---
+돌고래가 모래사장에 올라와 있어=Un delfino è arenato sulla spiaggia sabbiosa!
+몸이 마르지 않게 계속 물 뿌려=Continua a versare acqua sul suo corpo in modo che non si secchi
+다 같이 들어서 바다로 옮기자=Dovremmo sollevarlo tutti insieme e portarlo al mare
