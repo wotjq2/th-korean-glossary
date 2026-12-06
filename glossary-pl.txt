@@ -48964,3 +48964,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 수치가 나왔습니다, 내리세요=Twój poziom przekroczył limit, wyjdź z samochodu
 대리 불렀어야지=Powinieneś zadzwonić do kogoś, żeby odwiózł twój samochód do domu
 면허 취소될 수도 있어요=Twoja licencja może zostać cofnięta
+
+# --- 대화 1934: 메신저 자주 쓰는 말 1814 (영화 대사 — 맞선) (2026-12-07) ---
+어머님 소개로 나왔어요=Przyszedłem, bo mama nas przedstawiła
+사진보다 실물이 더 나으시네요=Na żywo wyglądasz lepiej niż na zdjęciu
+다음에 또 볼 수 있을까요=Czy możemy spotkać się następnym razem?
+솔직히 결혼 생각은 아직 없어요=Szczerze mówiąc, nie myślę jeszcze o małżeństwie
+집안끼리 다 아는 사이래=Mówią, że nasze rodziny się znają

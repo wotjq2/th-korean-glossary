@@ -73574,3 +73574,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 수치가 나왔습니다, 내리세요=Votre niveau dépasse la limite, sortez de la voiture
 대리 불렀어야지=Tu aurais dû appeler quelqu'un pour ramener ta voiture à la maison
 면허 취소될 수도 있어요=Votre permis pourrait être révoqué
+
+# --- 대화 1934: 메신저 자주 쓰는 말 1814 (영화 대사 — 맞선) (2026-12-07) ---
+어머님 소개로 나왔어요=Je suis venu parce que ma mère nous a présenté
+사진보다 실물이 더 나으시네요=Tu es plus belle en personne que sur la photo
+다음에 또 볼 수 있을까요=Pouvons-nous nous revoir la prochaine fois ?
+솔직히 결혼 생각은 아직 없어요=Honnêtement, je ne pense pas encore au mariage
+집안끼리 다 아는 사이래=Ils disent que nos familles se connaissent toutes

@@ -42883,3 +42883,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 수치가 나왔습니다, 내리세요=Seviyeniz sınırı aştı, arabadan çıkın
 대리 불렀어야지=Arabanı eve götürmesi için birini aramalıydın
 면허 취소될 수도 있어요=Lisansınız iptal edilebilir
+
+# --- 대화 1934: 메신저 자주 쓰는 말 1814 (영화 대사 — 맞선) (2026-12-07) ---
+어머님 소개로 나왔어요=Annem bizi tanıştırdığı için geldim
+사진보다 실물이 더 나으시네요=Şahsen fotoğrafta olduğundan daha iyi görünüyorsun
+다음에 또 볼 수 있을까요=Bir dahaki sefere tekrar buluşabilir miyiz?
+솔직히 결혼 생각은 아직 없어요=Açıkçası evliliği henüz düşünmüyorum
+집안끼리 다 아는 사이래=Ailelerimizin birbirini tanıdığını söylüyorlar

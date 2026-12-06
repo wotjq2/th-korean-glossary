@@ -66609,3 +66609,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 한 잔도 안 마셨어요=Tôi chưa uống một ly nào
 수치가 나왔습니다, 내리세요=Trình độ của bạn đã vượt quá giới hạn, hãy bước ra khỏi xe
 면허 취소될 수도 있어요=Giấy phép của bạn có thể bị thu hồi
+
+# --- 대화 1934: 메신저 자주 쓰는 말 1814 (영화 대사 — 맞선) (2026-12-07) ---
+어머님 소개로 나왔어요=Tôi đến vì mẹ tôi đã giới thiệu chúng tôi
+사진보다 실물이 더 나으시네요=Bạn nhìn ngoài đời đẹp hơn trong ảnh
+다음에 또 볼 수 있을까요=Lần sau chúng ta có thể gặp lại nhau được không?
+솔직히 결혼 생각은 아직 없어요=Thực lòng mà nói, tôi vẫn chưa nghĩ đến chuyện kết hôn.
+집안끼리 다 아는 사이래=Họ nói gia đình chúng ta đều biết nhau

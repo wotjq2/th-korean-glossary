@@ -48257,3 +48257,10 @@ PC방 가자=Vamos jogar no cibercafé
 수치가 나왔습니다, 내리세요=Seu nível ultrapassou o limite, saia do carro
 대리 불렀어야지=Você deveria ter chamado alguém para levar seu carro para casa
 면허 취소될 수도 있어요=Sua licença pode ser revogada
+
+# --- 대화 1934: 메신저 자주 쓰는 말 1814 (영화 대사 — 맞선) (2026-12-07) ---
+어머님 소개로 나왔어요=Eu vim porque minha mãe nos apresentou
+사진보다 실물이 더 나으시네요=Você fica melhor pessoalmente do que na foto
+다음에 또 볼 수 있을까요=Podemos nos encontrar novamente na próxima vez?
+솔직히 결혼 생각은 아직 없어요=Sinceramente, ainda não estou pensando em casamento
+집안끼리 다 아는 사이래=Dizem que todas as nossas famílias se conhecem
