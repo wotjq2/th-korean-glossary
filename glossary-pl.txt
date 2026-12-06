@@ -49265,12 +49265,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 출장비는 따로 있어요=Czy za wizytę domową pobierana jest osobna opłata?
 집주인인 거 확인할 수 있는 거 있어요=Masz coś, co potwierdza, że tu mieszkasz?
 
-# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
-굽 좀 갈아 주세요=Proszę, załóż mi nowe obcasy na buty
-광 좀 내 주세요=Proszę wypolerować moje buty
-신발이 꽉 껴서 좀 늘려 주세요=Te buty są za ciasne, proszę je trochę rozciągnąć
-밑창이 떨어졌어요=Odpadła mi podeszwa buta
-
 # --- 대화 1981: 메신저 자주 쓰는 말 1861 (영화 대사 — 문구점) (2026-12-07) ---
 내일 준비물이 색종이랑 풀이야=Potrzebuję na jutro do szkoły kolorowego papieru i kleju
 실내화 어디 있어요=Gdzie są buty halowe?
@@ -49288,3 +49282,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 주민등록등본 한 통 떼 주세요=Chciałbym otrzymać kopię mojego zaświadczenia o rejestracji rezydenta
 이사 와서 전입신고 하려고요=Przeprowadziłem się tutaj i chcę zarejestrować swój nowy adres
 무인 발급기로 하시면 더 빨라요=Szybciej będzie, jeśli skorzystasz z kiosku samoobsługowego
+
+# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
+굽 좀 갈아 주세요=Proszę, załóż mi nowe obcasy na buty
+광 좀 내 주세요=Proszę wypolerować moje buty
+신발이 꽉 껴서 좀 늘려 주세요=Te buty są za ciasne, proszę je trochę rozciągnąć
+밑창이 떨어졌어요=Odpadła mi podeszwa buta

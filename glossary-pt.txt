@@ -48565,12 +48565,6 @@ PC방 가자=Vamos jogar no cibercafé
 출장비는 따로 있어요=Existe uma taxa separada para a visita domiciliar?
 집주인인 거 확인할 수 있는 거 있어요=Você tem alguma coisa que prove que você mora aqui?
 
-# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
-굽 좀 갈아 주세요=Por favor, coloque saltos novos nos meus sapatos
-광 좀 내 주세요=Por favor, lustre meus sapatos
-신발이 꽉 껴서 좀 늘려 주세요=Esses sapatos são muito apertados, por favor estique-os um pouco
-밑창이 떨어졌어요=A sola do meu sapato saiu
-
 # --- 대화 1981: 메신저 자주 쓰는 말 1861 (영화 대사 — 문구점) (2026-12-07) ---
 내일 준비물이 색종이랑 풀이야=Preciso de papel colorido e cola para a escola amanhã
 실내화 어디 있어요=Onde estão os sapatos internos?
@@ -48588,3 +48582,9 @@ PC방 가자=Vamos jogar no cibercafé
 주민등록등본 한 통 떼 주세요=Gostaria de uma cópia do meu certificado de registro de residente
 이사 와서 전입신고 하려고요=Mudei para cá e quero cadastrar meu novo endereço
 무인 발급기로 하시면 더 빨라요=É mais rápido se você usar o quiosque de autoatendimento
+
+# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
+굽 좀 갈아 주세요=Por favor, coloque saltos novos nos meus sapatos
+광 좀 내 주세요=Por favor, lustre meus sapatos
+신발이 꽉 껴서 좀 늘려 주세요=Esses sapatos são muito apertados, por favor estique-os um pouco
+밑창이 떨어졌어요=A sola do meu sapato saiu

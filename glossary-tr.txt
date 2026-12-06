@@ -43189,12 +43189,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 출장비는 따로 있어요=Ev ziyareti için ayrı bir ücret ödeniyor mu?
 집주인인 거 확인할 수 있는 거 있어요=Burada yaşadığını kanıtlayacak bir şeyin var mı?
 
-# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
-굽 좀 갈아 주세요=Lütfen ayakkabılarıma yeni topuklu ayakkabılar giy
-광 좀 내 주세요=Lütfen ayakkabılarımı cilala
-신발이 꽉 껴서 좀 늘려 주세요=Bu ayakkabılar çok dar, lütfen biraz uzatın
-밑창이 떨어졌어요=Ayakkabımın tabanı çıktı
-
 # --- 대화 1981: 메신저 자주 쓰는 말 1861 (영화 대사 — 문구점) (2026-12-07) ---
 내일 준비물이 색종이랑 풀이야=Yarın okul için renkli kağıt ve yapıştırıcıya ihtiyacım var
 실내화 어디 있어요=İç mekan ayakkabıları nerede?
@@ -43212,3 +43206,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 주민등록등본 한 통 떼 주세요=İkamet kayıt belgemin bir kopyasını istiyorum
 이사 와서 전입신고 하려고요=Buraya taşındım ve yeni adresimi kaydettirmek istiyorum
 무인 발급기로 하시면 더 빨라요=Self servis kiosku kullanırsanız daha hızlı olur
+
+# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
+광 좀 내 주세요=Lütfen ayakkabılarımı cilala
+신발이 꽉 껴서 좀 늘려 주세요=Bu ayakkabılar çok dar, lütfen biraz uzatın
+밑창이 떨어졌어요=Ayakkabımın tabanı çıktı

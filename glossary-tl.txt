@@ -32490,12 +32490,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 출장비는 따로 있어요=Mayroon bang hiwalay na bayad para sa pagbisita sa bahay?
 집주인인 거 확인할 수 있는 거 있어요=Mayroon ka bang anumang bagay na nagpapatunay na nakatira ka dito?
 
-# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
-굽 좀 갈아 주세요=Pakilagyan ng bagong takong ang aking sapatos
-광 좀 내 주세요=Paki-polish ang sapatos ko
-신발이 꽉 껴서 좀 늘려 주세요=Masyadong masikip ang sapatos na ito, paki-stretch ng kaunti
-밑창이 떨어졌어요=Natanggal ang talampakan ng aking sapatos
-
 # --- 대화 1981: 메신저 자주 쓰는 말 1861 (영화 대사 — 문구점) (2026-12-07) ---
 내일 준비물이 색종이랑 풀이야=Kailangan ko ng colored paper at glue para sa school bukas
 실내화 어디 있어요=Nasaan ang panloob na sapatos?
@@ -32513,3 +32507,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 주민등록등본 한 통 떼 주세요=Gusto ko ng isang kopya ng aking sertipiko ng pagpaparehistro ng residente
 이사 와서 전입신고 하려고요=Lumipat ako dito at gusto kong irehistro ang aking bagong address
 무인 발급기로 하시면 더 빨라요=Mas mabilis kung gagamitin mo ang self-service kiosk
+
+# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
+굽 좀 갈아 주세요=Pakilagyan ng bagong takong ang aking sapatos
+광 좀 내 주세요=Paki-polish ang sapatos ko
+신발이 꽉 껴서 좀 늘려 주세요=Masyadong masikip ang sapatos na ito, paki-stretch ng kaunti
+밑창이 떨어졌어요=Natanggal ang talampakan ng aking sapatos
