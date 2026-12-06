@@ -45708,3 +45708,10 @@ PC방 가자=Vamos jogar no cibercafé
 운동이라고 해 봐야 산책하는 게 고작이야=Meu único exercício é caminhar
 주말엔 집에서 자는 게 고작이야=Tudo que faço nos finais de semana é dormir em casa
 영어는 인사하는 게 고작이야=Em inglês, só consigo gerenciar saudações
+
+# --- 대화 1545: 메신저 자주 쓰는 말 1425 (~고 뭐고) (2026-12-06) ---
+밥이고 뭐고 다 귀찮아=Eu não posso ser incomodado com comida ou qualquer coisa
+돈이고 뭐고 건강이 최고야=Esqueça o dinheiro, a saúde está em primeiro lugar
+사과고 뭐고 필요 없어=Eu não preciso de desculpas nem nada
+씻고 뭐고 그냥 잤어=Eu nem lavei, só fui dormir
+너무 피곤해서 화장이고 뭐고 다 귀찮아=Estou tão cansada que não posso me incomodar com maquiagem nem nada

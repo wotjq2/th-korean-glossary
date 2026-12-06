@@ -61185,3 +61185,9 @@ PC방 가자=Ayo main game di warnet
 운동이라고 해 봐야 산책하는 게 고작이야=Satu-satunya olahraga yang saya lakukan adalah jalan-jalan
 주말엔 집에서 자는 게 고작이야=Yang saya lakukan di akhir pekan hanyalah tidur di rumah
 영어는 인사하는 게 고작이야=Dalam bahasa Inggris, saya hanya bisa mengatur salam
+
+# --- 대화 1545: 메신저 자주 쓰는 말 1425 (~고 뭐고) (2026-12-06) ---
+돈이고 뭐고 건강이 최고야=Lupakan uang, kesehatan adalah yang utama
+사과고 뭐고 필요 없어=Saya tidak butuh permintaan maaf atau apa pun
+씻고 뭐고 그냥 잤어=Aku bahkan tidak mandi, aku hanya pergi tidur
+너무 피곤해서 화장이고 뭐고 다 귀찮아=Saya sangat lelah sehingga saya tidak bisa diganggu dengan riasan atau apa pun

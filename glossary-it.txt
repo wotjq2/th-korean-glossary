@@ -43797,3 +43797,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 운동이라고 해 봐야 산책하는 게 고작이야=Il mio unico esercizio è fare passeggiate
 주말엔 집에서 자는 게 고작이야=Tutto quello che faccio nei fine settimana è dormire a casa
 영어는 인사하는 게 고작이야=In inglese posso gestire solo i saluti
+
+# --- 대화 1545: 메신저 자주 쓰는 말 1425 (~고 뭐고) (2026-12-06) ---
+밥이고 뭐고 다 귀찮아=Non posso preoccuparmi del cibo o altro
+돈이고 뭐고 건강이 최고야=Dimentica i soldi, la salute viene prima di tutto
+사과고 뭐고 필요 없어=Non ho bisogno di scuse o altro
+씻고 뭐고 그냥 잤어=Non mi sono nemmeno lavato, sono andato e basta a dormire
+너무 피곤해서 화장이고 뭐고 다 귀찮아=Sono così stanco che non posso preoccuparmi del trucco o altro

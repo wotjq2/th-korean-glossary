@@ -47700,3 +47700,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 운동이라고 해 봐야 산책하는 게 고작이야=Meine einzige Übung ist Spazierengehen
 주말엔 집에서 자는 게 고작이야=Am Wochenende schlafe ich nur zu Hause
 영어는 인사하는 게 고작이야=Auf Englisch kann ich nur Begrüßungen verwalten
+
+# --- 대화 1545: 메신저 자주 쓰는 말 1425 (~고 뭐고) (2026-12-06) ---
+돈이고 뭐고 건강이 최고야=Vergessen Sie Geld, die Gesundheit geht vor
+사과고 뭐고 필요 없어=Ich brauche keine Entschuldigung oder so
+씻고 뭐고 그냥 잤어=Ich habe mich nicht einmal gewaschen, sondern bin einfach schlafen gegangen
+너무 피곤해서 화장이고 뭐고 다 귀찮아=Ich bin so müde, dass ich mich nicht um Make-up oder ähnliches kümmern kann

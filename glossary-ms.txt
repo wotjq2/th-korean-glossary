@@ -33940,3 +33940,9 @@ PC방 가자=Jom main game kat internet cafe
 운동이라고 해 봐야 산책하는 게 고작이야=Satu-satunya senaman saya ialah berjalan-jalan
 주말엔 집에서 자는 게 고작이야=Apa yang saya lakukan pada hujung minggu ialah tidur di rumah
 영어는 인사하는 게 고작이야=Dalam bahasa Inggeris, saya hanya boleh menguruskan salam
+
+# --- 대화 1545: 메신저 자주 쓰는 말 1425 (~고 뭐고) (2026-12-06) ---
+밥이고 뭐고 다 귀찮아=Saya tidak boleh diganggu dengan makanan atau apa-apa
+돈이고 뭐고 건강이 최고야=Lupakan duit, kesihatan diutamakan
+씻고 뭐고 그냥 잤어=Saya tidak membasuh pun, saya terus tidur
+너무 피곤해서 화장이고 뭐고 다 귀찮아=Saya sangat letih saya tidak boleh diganggu dengan solek atau apa-apa
