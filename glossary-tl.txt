@@ -29521,3 +29521,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 수업 끝난 후에 만나자=Magkita tayo pagkatapos ng klase
 샤워한 후에 바로 잤어=Dumiretso ako sa kama pagkatapos kong maligo
 결혼한 후에 많이 변했어=Malaki ang pinagbago nila pagkatapos magpakasal
+
+# --- 대화 1522: 메신저 자주 쓰는 말 1402 (~어 있다) (2026-12-06) ---
+의자에 앉아 있어=Nakaupo sila sa upuan

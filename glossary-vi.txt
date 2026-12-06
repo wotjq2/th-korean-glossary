@@ -63951,3 +63951,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 수업 끝난 후에 만나자=Hãy gặp nhau sau giờ học
 샤워한 후에 바로 잤어=Tôi đi ngủ ngay sau khi tắm xong
 결혼한 후에 많이 변했어=Họ thay đổi rất nhiều sau khi kết hôn
+
+# --- 대화 1522: 메신저 자주 쓰는 말 1402 (~어 있다) (2026-12-06) ---
+의자에 앉아 있어=Họ đang ngồi trên ghế

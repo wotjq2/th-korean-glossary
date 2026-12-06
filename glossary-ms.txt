@@ -33798,3 +33798,6 @@ PC방 가자=Jom main game kat internet cafe
 수업 끝난 후에 만나자=Jom jumpa lepas kelas
 샤워한 후에 바로 잤어=Saya terus tidur selepas mandi
 결혼한 후에 많이 변했어=Mereka banyak berubah selepas berkahwin
+
+# --- 대화 1522: 메신저 자주 쓰는 말 1402 (~어 있다) (2026-12-06) ---
+의자에 앉아 있어=Mereka duduk di kerusi
