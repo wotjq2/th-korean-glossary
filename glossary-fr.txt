@@ -73467,3 +73467,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 집에서는 말을 잘 안 해요=Mon enfant parle à peine à la maison
 수학을 특히 잘해요=Votre enfant est particulièrement bon en mathématiques
 칭찬을 많이 해 주세요=S'il vous plaît, félicitez beaucoup votre enfant
+
+# --- 대화 1918: 메신저 자주 쓰는 말 1798 (영화 대사 — 소풍) (2026-12-06) ---
+김밥 싸 왔어=Avez-vous emporté du gimbap ?
+보물찾기 시작=La chasse au trésor commence !
+나 쪽지 찾았어=J'ai trouvé une note !
+돗자리 여기 펴자=Nous allons étendre le tapis ici
+쓰레기는 다 가져가야 해=Nous devons emporter toutes nos poubelles avec nous

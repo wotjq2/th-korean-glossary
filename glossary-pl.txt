@@ -48859,3 +48859,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 집에서는 말을 잘 안 해요=Moje dziecko prawie nie mówi w domu
 수학을 특히 잘해요=Twoje dziecko jest szczególnie dobre w matematyce
 칭찬을 많이 해 주세요=Proszę dużo chwalić swoje dziecko
+
+# --- 대화 1918: 메신저 자주 쓰는 말 1798 (영화 대사 — 소풍) (2026-12-06) ---
+김밥 싸 왔어=Spakowałeś gimbapa?
+보물찾기 시작=Rozpoczyna się poszukiwanie skarbów!
+나 쪽지 찾았어=Znalazłem notatkę!
+돗자리 여기 펴자=Tutaj rozłożymy matę
+쓰레기는 다 가져가야 해=Musimy zabrać ze sobą wszystkie śmieci
