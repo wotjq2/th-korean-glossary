@@ -65378,3 +65378,10 @@ PC방 가자=Ayo main game di warnet
 보호자 한 명만 같이 타세요=Hanya satu orang yang mendampingi pasien yang dapat menaiki ambulans
 의식이 있어요, 제 말 들려요=Kamu sudah bangun, bisakah kamu mendengarku?
 가장 가까운 응급실로 가요=Kami akan pergi ke ruang gawat darurat terdekat
+
+# --- 대화 2181: 메신저 자주 쓰는 말 2061 (영화 대사 — 타임캡슐) (2026-12-07) ---
+십 년 뒤의 나한테 편지 쓰자=Kita harus menulis surat kepada diri kita sendiri sepuluh tahun dari sekarang
+운동장 나무 밑에 묻어 두자=Kita harus menguburnya di bawah pohon di lapangan sekolah
+십 년 뒤에 꼭 다 같이 열기로 약속해=Berjanjilah kita semua akan membukanya bersama dalam sepuluh tahun
+내가 이런 꿈을 꿨었구나=Jadi inilah yang saya harapkan saat itu
+편지 읽다가 눈물 났어=Aku menangis saat membaca surat itu

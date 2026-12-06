@@ -44555,3 +44555,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 보호자 한 명만 같이 타세요=Ambulansa yalnızca hastaya refakat eden bir kişi binebilir
 의식이 있어요, 제 말 들려요=Uyanıksın, beni duyabiliyor musun?
 가장 가까운 응급실로 가요=En yakın acil servise gidiyoruz
+
+# --- 대화 2181: 메신저 자주 쓰는 말 2061 (영화 대사 — 타임캡슐) (2026-12-07) ---
+십 년 뒤의 나한테 편지 쓰자=On yıl sonra kendimize mektuplar yazmalıyız
+운동장 나무 밑에 묻어 두자=Onu okul sahasındaki ağacın altına gömmeliyiz
+십 년 뒤에 꼭 다 같이 열기로 약속해=On yıl sonra hep birlikte açacağımıza söz veriyoruz
+편지 읽다가 눈물 났어=Mektubu okurken gözlerim doldu

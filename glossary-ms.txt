@@ -38111,3 +38111,9 @@ PC방 가자=Jom main game kat internet cafe
 보호자 한 명만 같이 타세요=Hanya seorang yang mengiringi pesakit boleh menaiki ambulans
 의식이 있어요, 제 말 들려요=Awak dah bangun, awak dengar saya tak?
 가장 가까운 응급실로 가요=Kami akan ke bilik kecemasan terdekat
+
+# --- 대화 2181: 메신저 자주 쓰는 말 2061 (영화 대사 — 타임캡슐) (2026-12-07) ---
+십 년 뒤의 나한테 편지 쓰자=Kita harus menulis surat kepada diri kita sendiri sepuluh tahun dari sekarang
+운동장 나무 밑에 묻어 두자=Sepatutnya kita tanam di bawah pokok di padang sekolah
+십 년 뒤에 꼭 다 같이 열기로 약속해=Janji kita semua akan membukanya bersama dalam sepuluh tahun
+편지 읽다가 눈물 났어=Saya sebak semasa membaca surat itu
