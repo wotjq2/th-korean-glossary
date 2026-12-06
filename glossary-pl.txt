@@ -49684,3 +49684,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 의상이 반짝반짝 예쁘다=Kostium jest błyszczący i ładny
 넘어져도 끝까지 연기했어=Nawet po upadku łyżwiarz kontynuował występy do końca
 음악이랑 동작이 딱 맞아=Ruchy idealnie komponują się z muzyką
+
+# --- 대화 2042: 메신저 자주 쓰는 말 1922 (영화 대사 — 쇼트트랙) (2026-12-07) ---
+마지막 바퀴에서 역전했어=Objęli prowadzenie na ostatnim okrążeniu
+날 들이밀기로 결승선 먼저 통과했어=Łyżwiarz jako pierwszy przekroczył linię mety, popychając ostrze łyżwy do przodu
+넘어지면서 다른 선수까지 쓰러졌어=Kiedy łyżwiarz upadł, inny łyżwiarz również upadł
+실격이래, 말도 안 돼=Mówią, że to dyskwalifikacja, to nie ma sensu

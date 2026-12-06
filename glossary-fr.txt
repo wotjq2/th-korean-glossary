@@ -74299,3 +74299,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 의상이 반짝반짝 예쁘다=Le costume est scintillant et joli
 넘어져도 끝까지 연기했어=Même après une chute, le patineur a continué à performer jusqu'au bout
 음악이랑 동작이 딱 맞아=Les mouvements correspondent parfaitement à la musique
+
+# --- 대화 2042: 메신저 자주 쓰는 말 1922 (영화 대사 — 쇼트트랙) (2026-12-07) ---
+코너에서 안쪽으로 파고들어=Allez à l'intérieur de la courbe et dépassez !
+마지막 바퀴에서 역전했어=Ils ont pris la tête dans le dernier tour
+날 들이밀기로 결승선 먼저 통과했어=Le patineur a franchi la ligne d'arrivée en premier en poussant la lame du patin vers l'avant.
+넘어지면서 다른 선수까지 쓰러졌어=Quand le patineur est tombé, un autre patineur est tombé aussi
+실격이래, 말도 안 돼=Ils disent que c'est une disqualification, ça n'a aucun sens
