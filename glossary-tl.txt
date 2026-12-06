@@ -30734,3 +30734,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 가방 좀 열어 주세요=Mangyaring buksan ang iyong bag
 여권에 문제가 있습니다=May problema sa iyong pasaporte
 저쪽으로 따라오세요=Please follow me there
+
+# --- 대화 1708: 메신저 자주 쓰는 말 1588 (영화 대사 — 호텔) (2026-12-06) ---
+예약하신 분 성함이 어떻게 되세요=Anong pangalan ang nasa ilalim ng reserbasyon?
+스위트룸으로 업그레이드해 드렸습니다=Na-upgrade ka namin sa isang suite
+방에 누가 들어왔었어=May tao sa kwarto ko
+방해하지 마세요 팻말 걸어 둬=Isabit ang sign na huwag istorbohin
+체크아웃은 몇 시까지예요=Anong oras ako dapat mag-check out sa hotel?

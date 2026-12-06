@@ -46788,3 +46788,10 @@ PC방 가자=Vamos jogar no cibercafé
 가방 좀 열어 주세요=Por favor, abra sua bolsa
 여권에 문제가 있습니다=Há um problema com seu passaporte
 저쪽으로 따라오세요=Por favor me siga até lá
+
+# --- 대화 1708: 메신저 자주 쓰는 말 1588 (영화 대사 — 호텔) (2026-12-06) ---
+예약하신 분 성함이 어떻게 되세요=Qual é o nome da reserva?
+스위트룸으로 업그레이드해 드렸습니다=Nós atualizamos você para uma suíte
+방에 누가 들어왔었어=Alguém estava no meu quarto
+방해하지 마세요 팻말 걸어 둬=Pendure a placa de não perturbe
+체크아웃은 몇 시까지예요=A que horas tenho que fazer o check out do hotel?

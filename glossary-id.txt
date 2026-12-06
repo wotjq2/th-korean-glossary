@@ -62262,3 +62262,10 @@ PC방 가자=Ayo main game di warnet
 가방 좀 열어 주세요=Silakan buka tas Anda
 여권에 문제가 있습니다=Ada masalah dengan paspor Anda
 저쪽으로 따라오세요=Silakan ikuti saya ke sana
+
+# --- 대화 1708: 메신저 자주 쓰는 말 1588 (영화 대사 — 호텔) (2026-12-06) ---
+예약하신 분 성함이 어떻게 되세요=Reservasinya atas nama apa?
+스위트룸으로 업그레이드해 드렸습니다=Kami telah meningkatkan Anda ke suite
+방에 누가 들어왔었어=Seseorang ada di kamarku
+방해하지 마세요 팻말 걸어 둬=Gantungkan tanda jangan ganggu
+체크아웃은 몇 시까지예요=Jam berapa saya harus check out dari hotel?

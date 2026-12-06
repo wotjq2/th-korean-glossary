@@ -41426,3 +41426,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 가방 좀 열어 주세요=Lütfen çantanızı açın
 여권에 문제가 있습니다=Pasaportunuzla ilgili bir sorun var
 저쪽으로 따라오세요=Lütfen beni orada takip edin
+
+# --- 대화 1708: 메신저 자주 쓰는 말 1588 (영화 대사 — 호텔) (2026-12-06) ---
+예약하신 분 성함이 어떻게 되세요=Rezervasyon hangi isim altında?
+스위트룸으로 업그레이드해 드렸습니다=Sizi bir süite yükselttik
+방에 누가 들어왔었어=Birisi odamdaydı
+방해하지 마세요 팻말 걸어 둬=Rahatsız etmeyin tabelasını asın
+체크아웃은 몇 시까지예요=Otelden saat kaçta çıkış yapmam gerekiyor?

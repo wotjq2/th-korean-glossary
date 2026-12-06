@@ -77992,3 +77992,10 @@ PC방 가자=Let's go play games at the internet cafe
 가방 좀 열어 주세요=Please open your bag
 여권에 문제가 있습니다=There is a problem with your passport
 저쪽으로 따라오세요=Please follow me over there
+
+# --- 대화 1708: 메신저 자주 쓰는 말 1588 (영화 대사 — 호텔) (2026-12-06) ---
+예약하신 분 성함이 어떻게 되세요=What name is the reservation under?
+스위트룸으로 업그레이드해 드렸습니다=We have upgraded you to a suite
+방에 누가 들어왔었어=Someone was in my room
+방해하지 마세요 팻말 걸어 둬=Hang the do not disturb sign
+체크아웃은 몇 시까지예요=What time do I have to check out of the hotel?

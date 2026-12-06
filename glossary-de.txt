@@ -48774,3 +48774,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 가방 좀 열어 주세요=Bitte öffnen Sie Ihre Tasche
 여권에 문제가 있습니다=Es gibt ein Problem mit Ihrem Reisepass
 저쪽으로 따라오세요=Bitte folgen Sie mir dorthin
+
+# --- 대화 1708: 메신저 자주 쓰는 말 1588 (영화 대사 — 호텔) (2026-12-06) ---
+예약하신 분 성함이 어떻게 되세요=Unter welchem Namen steht die Reservierung?
+스위트룸으로 업그레이드해 드렸습니다=Wir haben Sie zu einer Suite aufgewertet
+방에 누가 들어왔었어=Jemand war in meinem Zimmer
+방해하지 마세요 팻말 걸어 둬=Hängen Sie das „Bitte nicht stören“-Schild auf
+체크아웃은 몇 시까지예요=Um wie viel Uhr muss ich aus dem Hotel auschecken?

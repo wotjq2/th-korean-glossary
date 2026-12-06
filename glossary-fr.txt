@@ -72119,3 +72119,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 가방 좀 열어 주세요=Veuillez ouvrir votre sac
 여권에 문제가 있습니다=Il y a un problème avec votre passeport
 저쪽으로 따라오세요=S'il te plaît, suis-moi là-bas
+
+# --- 대화 1708: 메신저 자주 쓰는 말 1588 (영화 대사 — 호텔) (2026-12-06) ---
+예약하신 분 성함이 어떻게 되세요=Sous quel nom est la réservation ?
+스위트룸으로 업그레이드해 드렸습니다=Nous vous avons surclassé en suite
+방에 누가 들어왔었어=Quelqu'un était dans ma chambre
+방해하지 마세요 팻말 걸어 둬=Accrochez le panneau Ne pas déranger
+체크아웃은 몇 시까지예요=À quelle heure dois-je quitter l’hôtel ?
