@@ -72420,3 +72420,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 안무 처음부터 다시=Refaites la chorégraphie depuis le début !
 연습생만 7년째야=Je suis stagiaire idole depuis sept ans
 무대 위에서는 웃어야 해=Il faut sourire sur scène
+
+# --- 대화 1758: 메신저 자주 쓰는 말 1638 (영화 대사 — 웹툰 작가 마감) (2026-12-06) ---
+마감이 내일인데 하나도 못 그렸어=La date limite est demain et je n'ai rien dessiné
+원고 방금 넘겼어=Je viens d'envoyer le manuscrit
+이번 화 반응 어때=Comment les lecteurs réagissent-ils à cet épisode ?
+악플은 보지 마=Ne lisez pas les commentaires haineux

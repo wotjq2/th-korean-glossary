@@ -62569,3 +62569,7 @@ PC방 가자=Ayo main game di warnet
 안무 처음부터 다시=Lakukan koreografinya lagi dari awal!
 연습생만 7년째야=Saya telah menjadi trainee idola selama tujuh tahun
 무대 위에서는 웃어야 해=Anda harus tersenyum di atas panggung
+
+# --- 대화 1758: 메신저 자주 쓰는 말 1638 (영화 대사 — 웹툰 작가 마감) (2026-12-06) ---
+원고 방금 넘겼어=Saya baru saja mengirimkan naskahnya
+악플은 보지 마=Jangan membaca komentar kebencian
