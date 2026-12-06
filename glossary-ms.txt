@@ -33707,3 +33707,10 @@ PC방 가자=Jom main game kat internet cafe
 절대 돈 보내지 마=Jangan sekali-kali menghantar wang kepada mereka
 인증번호 알려 주면 안 돼=Jangan sekali-kali memberikan kod pengesahan anda
 가족인 척하는 문자야=Ia adalah teks yang berpura-pura daripada keluarga
+
+# --- 대화 1508: 메신저 자주 쓰는 말 1388 (~ㄹ 법하다) (2026-12-06) ---
+그럴 법하네=Itu masuk akal
+화날 법도 해=Adalah difahami bahawa anda marah
+있을 법한 일이야=Itu boleh berlaku dengan mudah
+지칠 법도 한데 대단하다=Anda pasti letih, tetapi anda luar biasa
+믿을 법한 얘기야=Ia adalah cerita yang boleh dipercayai

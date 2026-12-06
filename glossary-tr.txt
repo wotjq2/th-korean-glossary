@@ -40119,3 +40119,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 절대 돈 보내지 마=Onlara asla para göndermeyin
 인증번호 알려 주면 안 돼=Doğrulama kodunuzu asla vermeyin
 가족인 척하는 문자야=Aileden geliyormuş gibi görünen bir mesaj
+
+# --- 대화 1508: 메신저 자주 쓰는 말 1388 (~ㄹ 법하다) (2026-12-06) ---
+그럴 법하네=Bu mantıklı
+화날 법도 해=kızgın olman anlaşılır
+있을 법한 일이야=Bu kolayca gerçekleşebilir
+지칠 법도 한데 대단하다=Yorulmuş olmalısın ama muhteşemsin
+믿을 법한 얘기야=Bu inandırıcı bir hikaye

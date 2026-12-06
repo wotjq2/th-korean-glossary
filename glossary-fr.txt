@@ -70806,3 +70806,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 절대 돈 보내지 마=Ne leur envoie jamais d'argent
 인증번호 알려 주면 안 돼=Ne donnez jamais votre code de vérification
 가족인 척하는 문자야=C'est un texte prétendant provenir de la famille
+
+# --- 대화 1508: 메신저 자주 쓰는 말 1388 (~ㄹ 법하다) (2026-12-06) ---
+화날 법도 해=Il est compréhensible que tu sois en colère
+있을 법한 일이야=Cela pourrait facilement arriver
+울 법도 하지=Pas étonnant qu'ils aient pleuré
+지칠 법도 한데 대단하다=Tu dois être épuisé, mais tu es incroyable
+믿을 법한 얘기야=C'est une histoire crédible

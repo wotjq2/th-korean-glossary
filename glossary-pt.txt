@@ -45472,3 +45472,10 @@ PC방 가자=Vamos jogar no cibercafé
 절대 돈 보내지 마=Nunca envie dinheiro para eles
 인증번호 알려 주면 안 돼=Nunca forneça seu código de verificação
 가족인 척하는 문자야=É um texto fingindo ser de família
+
+# --- 대화 1508: 메신저 자주 쓰는 말 1388 (~ㄹ 법하다) (2026-12-06) ---
+화날 법도 해=É compreensível que você esteja com raiva
+있을 법한 일이야=Isso poderia acontecer facilmente
+울 법도 하지=Não é à toa que eles choraram
+지칠 법도 한데 대단하다=Você deve estar exausto, mas você é incrível
+믿을 법한 얘기야=É uma história crível

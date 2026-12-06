@@ -29430,3 +29430,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 절대 돈 보내지 마=Huwag kailanman magpadala sa kanila ng pera
 인증번호 알려 주면 안 돼=Huwag kailanman ibigay ang iyong verification code
 가족인 척하는 문자야=Ito ay isang text na nagpapanggap na mula sa pamilya
+
+# --- 대화 1508: 메신저 자주 쓰는 말 1388 (~ㄹ 법하다) (2026-12-06) ---
+그럴 법하네=Na may katuturan
+있을 법한 일이야=Madaling mangyari iyon
+울 법도 하지=No wonder umiyak sila
+지칠 법도 한데 대단하다=Ikaw ay dapat na pagod, ngunit ikaw ay kamangha-manghang
+믿을 법한 얘기야=Ito ay isang mapagkakatiwalaang kuwento
