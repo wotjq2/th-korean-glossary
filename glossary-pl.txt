@@ -50771,3 +50771,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 내가 일단 카드로 낼 테니까 나중에 보내 줘=Najpierw zapłacę moją kartą, więc wyślij mi swoją część później
 한 사람당 만 이천 원씩이야=To dwanaście tysięcy wonów na osobę
 계좌 번호 단톡방에 올려 줘=Opublikuj numer swojego konta bankowego na czacie grupowym
+
+# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
+시험 중에 옆 사람 답안지 보면 안 돼=Podczas egzaminu nie wolno Ci patrzeć na kartę odpowiedzi osoby siedzącej obok Ciebie
+손바닥에 공식을 적어 왔어=Zapisałem formuły na dłoni
+걸리면 그 과목은 영점 처리래=Mówią, że jeśli cię złapią, w tej klasie dostaniesz zero punktów
+커닝해서 받은 점수는 의미 없어=Wynik uzyskany dzięki oszukiwaniu nic nie znaczy

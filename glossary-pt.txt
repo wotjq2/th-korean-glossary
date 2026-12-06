@@ -50087,3 +50087,10 @@ PC방 가자=Vamos jogar no cibercafé
 한 사람당 만 이천 원씩이야=São doze mil won por pessoa
 계좌 번호 단톡방에 올려 줘=Publique o número da sua conta bancária no chat em grupo
 술 안 마신 사람은 좀 빼 주자=Quem não bebeu deveria pagar um pouco menos
+
+# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
+시험 중에 옆 사람 답안지 보면 안 돼=Durante a prova, você não deve olhar a folha de respostas da pessoa que está ao seu lado
+손바닥에 공식을 적어 왔어=Escrevi as fórmulas na palma da minha mão
+감독관이 계속 이쪽을 보고 있어=O supervisor do exame continua olhando aqui
+걸리면 그 과목은 영점 처리래=Dizem que se você for pego, você tira nota zero naquela aula
+커닝해서 받은 점수는 의미 없어=Uma pontuação que você obteve trapaceando não significa nada

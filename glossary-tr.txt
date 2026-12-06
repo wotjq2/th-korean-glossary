@@ -44695,3 +44695,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 내가 일단 카드로 낼 테니까 나중에 보내 줘=Önce kartımla ödeyeceğim, o yüzden payınızı sonra bana gönderin
 한 사람당 만 이천 원씩이야=Kişi başı on iki bin won
 계좌 번호 단톡방에 올려 줘=Banka hesap numaranızı grup sohbetine gönderin
+
+# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
+시험 중에 옆 사람 답안지 보면 안 돼=Sınav sırasında yanınızdaki kişinin cevap kağıdına bakmamalısınız.
+손바닥에 공식을 적어 왔어=Formülleri avucumun içine yazdım
+감독관이 계속 이쪽을 보고 있어=Sınav gözetmeni buraya bakıyor
+걸리면 그 과목은 영점 처리래=Yakalanırsan o dersten sıfır puan alırsın derler
+커닝해서 받은 점수는 의미 없어=Hile yaparak aldığınız puanın hiçbir anlamı yok
