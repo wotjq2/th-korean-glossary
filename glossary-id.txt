@@ -61964,3 +61964,10 @@ PC방 가자=Ayo main game di warnet
 게임을 시작하지=Biarkan permainan dimulai
 창밖을 봐=Lihatlah ke luar jendela
 전화 끊지 마=Jangan menutup telepon
+
+# --- 대화 1661: 메신저 자주 쓰는 말 1541 (영화 대사 — 남겨진 편지) (2026-12-06) ---
+네가 이 편지를 읽을 때쯤이면 난 이미 떠났을 거야=Saat kamu membaca surat ini, aku sudah pergi
+날 찾지 마=Jangan mencariku
+말로 하기엔 용기가 없었어=Saya tidak mempunyai keberanian untuk mengatakannya secara langsung
+항상 네 행복을 빌게=Aku akan selalu mendoakan kebahagiaanmu
+미안하고, 고마웠어=Aku minta maaf, dan terima kasih atas segalanya
