@@ -45257,3 +45257,8 @@ PC방 가자=Vamos jogar no cibercafé
 돗자리 가져왔어=Eu trouxe uma esteira de piquenique
 끝나면 사람 몰리니까 먼저 가자=Vamos sair mais cedo antes que a multidão saia correndo
 마지막이 제일 멋있었어=O final foi o melhor
+
+# --- 대화 1478: 메신저 자주 쓰는 말 1358 (툭툭·오토바이 택시) (2026-12-06) ---
+너무 비싸요, 깎아 주세요=Isso é muito caro, por favor me dê um desconto
+헬멧 주세요=Por favor me dê um capacete
+오토바이 택시가 더 빨라=Um moto-táxi é mais rápido

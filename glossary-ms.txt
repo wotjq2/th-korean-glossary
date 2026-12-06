@@ -33497,3 +33497,8 @@ PC방 가자=Jom main game kat internet cafe
 돗자리 가져왔어=Saya membawa sejadah berkelah
 끝나면 사람 몰리니까 먼저 가자=Mari bertolak awal sebelum orang ramai berpusu-pusu keluar
 마지막이 제일 멋있었어=Perlawanan akhir adalah yang terbaik
+
+# --- 대화 1478: 메신저 자주 쓰는 말 1358 (툭툭·오토바이 택시) (2026-12-06) ---
+너무 비싸요, 깎아 주세요=Itu terlalu mahal, sila berikan saya diskaun
+헬멧 주세요=Tolong berikan saya topi keledar
+오토바이 택시가 더 빨라=Teksi motosikal lebih laju

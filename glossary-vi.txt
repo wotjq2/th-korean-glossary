@@ -63646,3 +63646,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 돗자리 가져왔어=Tôi mang theo một tấm thảm dã ngoại
 끝나면 사람 몰리니까 먼저 가자=Hãy về sớm trước khi đám đông đổ xô ra ngoài
 마지막이 제일 멋있었어=Trận chung kết là hay nhất
+
+# --- 대화 1478: 메신저 자주 쓰는 말 1358 (툭툭·오토바이 택시) (2026-12-06) ---
+너무 비싸요, 깎아 주세요=Đắt quá, giảm giá cho tôi nhé
+헬멧 주세요=Làm ơn đưa cho tôi một chiếc mũ bảo hiểm
+오토바이 택시가 더 빨라=Xe ôm thì nhanh hơn
