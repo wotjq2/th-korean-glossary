@@ -75161,13 +75161,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 졸음운전은 음주운전만큼 위험해=Conducir con sueño es tan peligroso como conducir ebrio
 깜빡 졸았는데 차선을 넘었어=Me quedé dormido un segundo y pasé al siguiente carril.
 
-# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
-내비가 이상한 길로 안내해=El GPS nos lleva por un camino extraño
-경로를 다시 찾는 중이래=Dice que está buscando una nueva ruta.
-여기서 우회전하라는데 길이 없어=Dice girar a la derecha aquí, pero no hay camino.
-톨게이트에서 통행료 내야 해=Tenemos que pagar el peaje en el peaje.
-내비 없을 때는 지도 보고 어떻게 다녔지=¿Cómo conseguimos utilizar mapas en papel antes del GPS?
-
 # --- 대화 2166: 메신저 자주 쓰는 말 2046 (영화 대사 — 골절) (2026-12-07) ---
 뼈에 금이 갔대=Dicen que hay una grieta en el hueso.
 깁스를 육 주나 해야 된대=Dicen que tengo que llevar yeso durante seis semanas
@@ -75209,3 +75202,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 저기 쉼터에서 물 좀 마시고 가자=Deberíamos beber un poco de agua en esa área de descanso y continuar.
 오늘 십오 킬로 걸었어=Caminé quince kilómetros hoy
 다음 주에 다음 구간 이어서 걷자=La semana que viene, deberíamos caminar la siguiente sección del sendero.
+
+# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
+내비가 이상한 길로 안내해=El GPS nos lleva por un camino extraño
+경로를 다시 찾는 중이래=Dice que está buscando una nueva ruta.
+여기서 우회전하라는데 길이 없어=Dice girar a la derecha aquí, pero no hay camino.
+톨게이트에서 통행료 내야 해=Tenemos que pagar el peaje en el peaje.
+내비 없을 때는 지도 보고 어떻게 다녔지=¿Cómo conseguimos utilizar mapas en papel antes del GPS?

@@ -81073,13 +81073,6 @@ PC방 가자=Let's go play games at the internet cafe
 졸음운전은 음주운전만큼 위험해=Driving while drowsy is as dangerous as driving drunk
 깜빡 졸았는데 차선을 넘었어=I dozed off for a second and crossed into the next lane
 
-# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
-내비가 이상한 길로 안내해=The GPS is leading us down a strange road
-경로를 다시 찾는 중이래=It says it is searching for a new route
-여기서 우회전하라는데 길이 없어=It says to turn right here, but there is no road
-톨게이트에서 통행료 내야 해=We have to pay the toll at the toll gate
-내비 없을 때는 지도 보고 어떻게 다녔지=How did we ever get around with paper maps before GPS?
-
 # --- 대화 2166: 메신저 자주 쓰는 말 2046 (영화 대사 — 골절) (2026-12-07) ---
 뼈에 금이 갔대=They say there is a crack in the bone
 깁스를 육 주나 해야 된대=They say I have to wear a plaster cast for six weeks
@@ -81121,3 +81114,10 @@ PC방 가자=Let's go play games at the internet cafe
 저기 쉼터에서 물 좀 마시고 가자=We should drink some water at that rest area and go on
 오늘 십오 킬로 걸었어=I walked fifteen kilometers today
 다음 주에 다음 구간 이어서 걷자=Next week, we should walk the next section of the trail
+
+# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
+내비가 이상한 길로 안내해=The GPS is leading us down a strange road
+경로를 다시 찾는 중이래=It says it is searching for a new route
+여기서 우회전하라는데 길이 없어=It says to turn right here, but there is no road
+톨게이트에서 통행료 내야 해=We have to pay the toll at the toll gate
+내비 없을 때는 지도 보고 어떻게 다녔지=How did we ever get around with paper maps before GPS?

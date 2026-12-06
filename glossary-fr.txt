@@ -75147,13 +75147,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 졸음운전은 음주운전만큼 위험해=Conduire en état de somnolence est aussi dangereux que conduire en état d'ébriété
 깜빡 졸았는데 차선을 넘었어=Je me suis assoupi une seconde et j'ai traversé la voie suivante
 
-# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
-내비가 이상한 길로 안내해=Le GPS nous mène sur une route étrange
-경로를 다시 찾는 중이래=Il dit qu'il cherche un nouvel itinéraire
-여기서 우회전하라는데 길이 없어=Il est dit de tourner à droite ici, mais il n'y a pas de route
-톨게이트에서 통행료 내야 해=Nous devons payer le péage au péage
-내비 없을 때는 지도 보고 어떻게 다녔지=Comment avons-nous pu utiliser des cartes papier avant le GPS ?
-
 # --- 대화 2166: 메신저 자주 쓰는 말 2046 (영화 대사 — 골절) (2026-12-07) ---
 뼈에 금이 갔대=On dit qu'il y a une fissure dans l'os
 깁스를 육 주나 해야 된대=Ils disent que je dois porter un plâtre pendant six semaines
@@ -75195,3 +75188,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 저기 쉼터에서 물 좀 마시고 가자=On devrait boire de l'eau à cette aire de repos et continuer
 오늘 십오 킬로 걸었어=J'ai marché quinze kilomètres aujourd'hui
 다음 주에 다음 구간 이어서 걷자=La semaine prochaine, nous devrions parcourir la prochaine section du sentier
+
+# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
+내비가 이상한 길로 안내해=Le GPS nous mène sur une route étrange
+경로를 다시 찾는 중이래=Il dit qu'il cherche un nouvel itinéraire
+여기서 우회전하라는데 길이 없어=Il est dit de tourner à droite ici, mais il n'y a pas de route
+톨게이트에서 통행료 내야 해=Nous devons payer le péage au péage
+내비 없을 때는 지도 보고 어떻게 다녔지=Comment avons-nous pu utiliser des cartes papier avant le GPS ?

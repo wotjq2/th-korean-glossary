@@ -65269,13 +65269,6 @@ PC방 가자=Ayo main game di warnet
 졸음운전은 음주운전만큼 위험해=Mengemudi dalam keadaan mengantuk sama berbahayanya dengan mengemudi dalam keadaan mabuk
 깜빡 졸았는데 차선을 넘었어=Saya tertidur sejenak dan menyeberang ke jalur berikutnya
 
-# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
-내비가 이상한 길로 안내해=GPS membawa kita ke jalan yang aneh
-경로를 다시 찾는 중이래=Dikatakan sedang mencari rute baru
-여기서 우회전하라는데 길이 없어=Di sini tertulis belok kanan, tapi tidak ada jalan
-톨게이트에서 통행료 내야 해=Kita harus membayar tol di gerbang tol
-내비 없을 때는 지도 보고 어떻게 다녔지=Bagaimana kita bisa menggunakan peta kertas sebelum GPS?
-
 # --- 대화 2166: 메신저 자주 쓰는 말 2046 (영화 대사 — 골절) (2026-12-07) ---
 뼈에 금이 갔대=Katanya ada retakan di tulangnya
 깁스를 육 주나 해야 된대=Mereka bilang saya harus memakai gips selama enam minggu
@@ -65317,3 +65310,10 @@ PC방 가자=Ayo main game di warnet
 저기 쉼터에서 물 좀 마시고 가자=Kita harus minum air di tempat istirahat itu dan melanjutkan
 오늘 십오 킬로 걸었어=Saya berjalan lima belas kilometer hari ini
 다음 주에 다음 구간 이어서 걷자=Minggu depan, kita harus berjalan di bagian jalan berikutnya
+
+# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
+내비가 이상한 길로 안내해=GPS membawa kita ke jalan yang aneh
+경로를 다시 찾는 중이래=Dikatakan sedang mencari rute baru
+여기서 우회전하라는데 길이 없어=Di sini tertulis belok kanan, tapi tidak ada jalan
+톨게이트에서 통행료 내야 해=Kita harus membayar tol di gerbang tol
+내비 없을 때는 지도 보고 어떻게 다녔지=Bagaimana kita bisa menggunakan peta kertas sebelum GPS?

@@ -68170,13 +68170,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 졸음운전은 음주운전만큼 위험해=Lái xe khi buồn ngủ cũng nguy hiểm như say rượu
 깜빡 졸았는데 차선을 넘었어=Tôi ngủ gật trong giây lát và băng sang làn đường tiếp theo
 
-# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
-내비가 이상한 길로 안내해=GPS đang dẫn chúng ta vào một con đường xa lạ
-경로를 다시 찾는 중이래=Nó bảo đang tìm đường mới
-여기서 우회전하라는데 길이 없어=Ở đây bảo rẽ phải nhưng không có đường
-톨게이트에서 통행료 내야 해=Chúng tôi phải trả phí tại cổng thu phí
-내비 없을 때는 지도 보고 어떻게 다녔지=Làm thế nào chúng ta có thể sử dụng bản đồ giấy trước GPS?
-
 # --- 대화 2166: 메신저 자주 쓰는 말 2046 (영화 대사 — 골절) (2026-12-07) ---
 뼈에 금이 갔대=Người ta nói có một vết nứt ở xương
 깁스를 육 주나 해야 된대=Họ nói tôi phải bó bột trong sáu tuần
@@ -68218,3 +68211,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 저기 쉼터에서 물 좀 마시고 가자=Chúng ta nên uống chút nước ở khu vực nghỉ ngơi đó và đi tiếp
 오늘 십오 킬로 걸었어=Hôm nay tôi đã đi bộ mười lăm cây số
 다음 주에 다음 구간 이어서 걷자=Tuần tới chúng ta nên đi bộ đoạn tiếp theo của con đường
+
+# --- 대화 2165: 메신저 자주 쓰는 말 2045 (영화 대사 — 내비게이션) (2026-12-07) ---
+내비가 이상한 길로 안내해=GPS đang dẫn chúng ta vào một con đường xa lạ
+경로를 다시 찾는 중이래=Nó bảo đang tìm đường mới
+여기서 우회전하라는데 길이 없어=Ở đây bảo rẽ phải nhưng không có đường
+톨게이트에서 통행료 내야 해=Chúng tôi phải trả phí tại cổng thu phí
+내비 없을 때는 지도 보고 어떻게 다녔지=Làm thế nào chúng ta có thể sử dụng bản đồ giấy trước GPS?
