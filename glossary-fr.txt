@@ -71498,3 +71498,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이게 보고서라고 가져온 거야=Vous appelez ça un rapport ?
 제가 책임지겠습니다=j'assumerai la responsabilité
 내일까지 다시 해 와=A refaire d'ici demain
+
+# --- 대화 1611: 메신저 자주 쓰는 말 1491 (영화 대사 — 전쟁) (2026-12-06) ---
+엄호해=Couvre-moi !
+명령이다=C'est un ordre
+살아서 돌아가자=Nous rentrons vivants à la maison
+적이 온다, 위치로=L'ennemi arrive, prenez position !
