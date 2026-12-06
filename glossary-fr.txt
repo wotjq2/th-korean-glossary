@@ -73517,3 +73517,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 왜 불렀는지 알지=Tu sais pourquoi je t'ai envoyé chercher, n'est-ce pas ?
 다시는 안 그러겠습니다=Je ne le ferai plus jamais
 부모님 모시고 와=Faites entrer vos parents
+
+# --- 대화 1926: 메신저 자주 쓰는 말 1806 (영화 대사 — 오락실) (2026-12-06) ---
+인형 뽑기 한 번만 더 해 보자=Encore un essai avec la machine à griffes
+거의 잡았는데 떨어졌어=J'ai failli l'avoir, mais c'est tombé !
+최고 기록 깼다=J'ai battu le meilleur score !

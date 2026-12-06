@@ -46275,3 +46275,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 반성문 써 와=Scrivi una lettera di scuse e portala
 다시는 안 그러겠습니다=Non lo farò mai più
 부모님 모시고 와=Porta dentro i tuoi genitori
+
+# --- 대화 1926: 메신저 자주 쓰는 말 1806 (영화 대사 — 오락실) (2026-12-06) ---
+동전 바꿔 올게=Vado a prendere delle monete
+거의 잡았는데 떨어졌어=Ce l'avevo quasi fatta, ma è caduta!
+최고 기록 깼다=Ho rotto il punteggio più alto!
