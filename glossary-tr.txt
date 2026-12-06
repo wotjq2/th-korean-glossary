@@ -39774,3 +39774,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 빙수 나눠 먹자=Haydi bir kase traşlanmış buz paylaşalım
 다이어트는 내일부터=Diyetim yarın başlıyor
 사진부터 찍고 먹자=Yemekten önce fotoğraf çekelim
+
+# --- 대화 1459: 메신저 자주 쓰는 말 1339 (와인) (2026-12-06) ---
+와인 한잔할래=Bir kadeh şarap ister misin?
+레드 와인 좋아해=Kırmızı şarabı severim
+이거 무슨 와인이야=Bu ne tür bir şarap?
+고기랑 잘 어울려=Etin yanında iyi gidiyor
+한 잔만 마실게=sadece bir bardak içeceğim

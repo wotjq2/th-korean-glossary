@@ -45122,3 +45122,10 @@ PC방 가자=Vamos jogar no cibercafé
 빙수 나눠 먹자=Vamos compartilhar uma tigela de gelo picado
 다이어트는 내일부터=Minha dieta começa amanhã
 사진부터 찍고 먹자=Vamos tirar uma foto antes de comer
+
+# --- 대화 1459: 메신저 자주 쓰는 말 1339 (와인) (2026-12-06) ---
+와인 한잔할래=Você quer uma taça de vinho?
+레드 와인 좋아해=Eu gosto de vinho tinto
+이거 무슨 와인이야=Que tipo de vinho é esse?
+고기랑 잘 어울려=Vai bem com carne
+한 잔만 마실게=vou tomar só um copo

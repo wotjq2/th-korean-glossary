@@ -43214,3 +43214,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 빙수 나눠 먹자=Condividiamo una ciotola di ghiaccio tritato
 다이어트는 내일부터=La mia dieta inizia domani
 사진부터 찍고 먹자=Facciamo una foto prima di mangiare
+
+# --- 대화 1459: 메신저 자주 쓰는 말 1339 (와인) (2026-12-06) ---
+와인 한잔할래=Vuoi un bicchiere di vino?
+레드 와인 좋아해=Mi piace il vino rosso
+이거 무슨 와인이야=Che tipo di vino è questo?
+고기랑 잘 어울려=Si sposa bene con la carne
+한 잔만 마실게=Ne prenderò solo un bicchiere

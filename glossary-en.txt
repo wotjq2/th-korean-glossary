@@ -76300,3 +76300,10 @@ PC방 가자=Let's go play games at the internet cafe
 빙수 나눠 먹자=Let's share a bowl of shaved ice
 다이어트는 내일부터=My diet starts tomorrow
 사진부터 찍고 먹자=Let's take a picture before we eat
+
+# --- 대화 1459: 메신저 자주 쓰는 말 1339 (와인) (2026-12-06) ---
+와인 한잔할래=Do you want a glass of wine?
+레드 와인 좋아해=I like red wine
+이거 무슨 와인이야=What kind of wine is this?
+고기랑 잘 어울려=It goes well with meat
+한 잔만 마실게=I will just have one glass

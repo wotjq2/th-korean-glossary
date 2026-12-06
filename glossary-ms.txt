@@ -33365,3 +33365,10 @@ PC방 가자=Jom main game kat internet cafe
 빙수 나눠 먹자=Jom kongsi semangkuk ais cukur
 다이어트는 내일부터=Diet saya bermula esok
 사진부터 찍고 먹자=Jom bergambar sebelum makan
+
+# --- 대화 1459: 메신저 자주 쓰는 말 1339 (와인) (2026-12-06) ---
+와인 한잔할래=Adakah anda mahu segelas wain?
+레드 와인 좋아해=Saya suka wain merah
+이거 무슨 와인이야=Apakah jenis wain ini?
+고기랑 잘 어울려=Ia sesuai dengan daging
+한 잔만 마실게=Saya hanya akan mempunyai satu gelas
