@@ -41367,3 +41367,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 조별 과제 같이 하자=Grup projesini birlikte yapmalıyız
 학점이 걱정이야=Notlarım hakkında endişeleniyorum
 오늘 수업 휴강이래=Bugünkü dersin iptal edildiğini söylüyorlar
+
+# --- 대화 1698: 메신저 자주 쓰는 말 1578 (영화 대사 — 스타트업 투자) (2026-12-06) ---
+저희 회사에 투자해 주십시오=Lütfen şirketimize yatırım yapın
+수익 모델이 뭡니까=İş modeliniz nedir?
+아이디어는 좋은데 시장성이 없어요=Fikir güzel ama pazar yok
+지분 20퍼센트에 10억 드리겠습니다=Sana şirketin yüzde yirmisi için bir milyar won vereceğim
+투자가 확정됐어=Yatırım onaylandı!

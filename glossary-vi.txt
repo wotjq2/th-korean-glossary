@@ -65105,3 +65105,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 조별 과제 같이 하자=Chúng ta nên làm dự án nhóm cùng nhau
 학점이 걱정이야=Tôi lo lắng về điểm số của mình
 오늘 수업 휴강이래=Họ nói lớp học hôm nay bị hủy
+
+# --- 대화 1698: 메신저 자주 쓰는 말 1578 (영화 대사 — 스타트업 투자) (2026-12-06) ---
+저희 회사에 투자해 주십시오=Hãy đầu tư vào công ty chúng tôi
+수익 모델이 뭡니까=Mô hình kinh doanh của bạn là gì?
+아이디어는 좋은데 시장성이 없어요=Ý tưởng hay nhưng chưa có thị trường
+지분 20퍼센트에 10억 드리겠습니다=Tôi sẽ đưa cho bạn một tỷ won cho 20% cổ phần của công ty
+투자가 확정됐어=Khoản đầu tư đã được xác nhận!

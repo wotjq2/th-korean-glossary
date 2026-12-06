@@ -62203,3 +62203,10 @@ PC방 가자=Ayo main game di warnet
 조별 과제 같이 하자=Kita harus mengerjakan proyek kelompok bersama-sama
 학점이 걱정이야=Saya khawatir dengan nilai saya
 오늘 수업 휴강이래=Mereka bilang kelas hari ini dibatalkan
+
+# --- 대화 1698: 메신저 자주 쓰는 말 1578 (영화 대사 — 스타트업 투자) (2026-12-06) ---
+저희 회사에 투자해 주십시오=Silakan berinvestasi di perusahaan kami
+수익 모델이 뭡니까=Apa model bisnis Anda?
+아이디어는 좋은데 시장성이 없어요=Idenya bagus, tapi tidak ada pasar untuk itu
+지분 20퍼센트에 10억 드리겠습니다=Saya akan memberi Anda satu miliar won untuk dua puluh persen saham perusahaan
+투자가 확정됐어=Investasinya dikonfirmasi!

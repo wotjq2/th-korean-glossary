@@ -48715,3 +48715,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 조별 과제 같이 하자=Wir sollten das Gruppenprojekt gemeinsam machen
 학점이 걱정이야=Ich mache mir Sorgen um meine Noten
 오늘 수업 휴강이래=Sie sagen, der heutige Kurs sei abgesagt
+
+# --- 대화 1698: 메신저 자주 쓰는 말 1578 (영화 대사 — 스타트업 투자) (2026-12-06) ---
+저희 회사에 투자해 주십시오=Bitte investieren Sie in unser Unternehmen
+수익 모델이 뭡니까=Was ist Ihr Geschäftsmodell?
+아이디어는 좋은데 시장성이 없어요=Die Idee ist gut, aber es gibt keinen Markt dafür
+지분 20퍼센트에 10억 드리겠습니다=Ich gebe Ihnen eine Milliarde Won für zwanzig Prozent des Unternehmens
+투자가 확정됐어=Die Investition ist bestätigt!
