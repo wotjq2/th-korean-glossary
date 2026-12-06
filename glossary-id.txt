@@ -61389,3 +61389,10 @@ PC방 가자=Ayo main game di warnet
 화분을 심는 족족 죽어=Setiap tanaman yang saya pot akhirnya mati
 만드는 족족 팔려=Semua yang kami buat langsung terjual habis
 간식을 사 오는 족족 애들이 먹어 치워=Tiap jajanan yang saya bawa pulang, anak-anak langsung makan
+
+# --- 대화 1576: 메신저 자주 쓰는 말 1456 (~다시피 하다) (2026-12-06) ---
+시험 기간엔 굶다시피 했어=Selama masa ujian saya praktis kelaparan
+요즘 회사에서 살다시피 해=Saat ini saya praktis tinggal di kantor
+늦어서 뛰다시피 왔어=Saya terlambat, jadi saya praktis berlari ke sini
+그 노래는 매일 듣다시피 해=Saya mendengarkan lagu itu hampir setiap hari
+밤을 새우다시피 했어=Praktis saya terjaga sepanjang malam

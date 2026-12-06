@@ -71283,3 +71283,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 화분을 심는 족족 죽어=Cada planta que planto termina muriendo
 만드는 족족 팔려=Todo lo que hacemos se agota de inmediato.
 간식을 사 오는 족족 애들이 먹어 치워=Cada bocadillo que llevo a casa, los niños lo comen de inmediato.
+
+# --- 대화 1576: 메신저 자주 쓰는 말 1456 (~다시피 하다) (2026-12-06) ---
+시험 기간엔 굶다시피 했어=Durante el período de exámenes prácticamente me morí de hambre.
+요즘 회사에서 살다시피 해=Estos días prácticamente vivo en la oficina.
+늦어서 뛰다시피 왔어=Llegué tarde, así que prácticamente corrí hasta aquí.
+그 노래는 매일 듣다시피 해=Escucho esa canción prácticamente todos los días.
+밤을 새우다시피 했어=Estuve despierto prácticamente toda la noche.

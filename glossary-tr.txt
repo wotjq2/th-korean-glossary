@@ -40557,3 +40557,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 화분을 심는 족족 죽어=Sakladığım her bitki ölüyor
 만드는 족족 팔려=Yaptığımız her şey hemen satılıyor
 간식을 사 오는 족족 애들이 먹어 치워=Eve getirdiğim her atıştırmalık, çocuklar hemen yiyor
+
+# --- 대화 1576: 메신저 자주 쓰는 말 1456 (~다시피 하다) (2026-12-06) ---
+시험 기간엔 굶다시피 했어=Sınav döneminde neredeyse açlıktan ölüyordum
+요즘 회사에서 살다시피 해=Bu günlerde neredeyse ofiste yaşıyorum
+늦어서 뛰다시피 왔어=Geç kaldım, bu yüzden neredeyse buraya koştum
+그 노래는 매일 듣다시피 해=Bu şarkıyı neredeyse her gün dinliyorum
+밤을 새우다시피 했어=Neredeyse bütün gece ayaktaydım
