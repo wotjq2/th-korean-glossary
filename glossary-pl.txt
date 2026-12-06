@@ -46921,3 +46921,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 당장 이 집에서 나가=Wyjdź natychmiast z tego domu
 내가 그렇게 키웠어=Czy tak cię wychowałem?
 아빠는 나를 한 번도 이해해 준 적 없어=Tato, nigdy mnie nie zrozumiałeś
+
+# --- 대화 1616: 메신저 자주 쓰는 말 1496 (영화 대사 — 화해·위로) (2026-12-06) ---
+네 잘못이 아니야=To nie twoja wina
+내가 다 미안해=Przepraszam za wszystko
+이제 괜찮아, 내가 여기 있잖아=Już jest w porządku, jestem tutaj
+울고 싶으면 울어=Jeśli chcesz płakać, śmiało, płacz
