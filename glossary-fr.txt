@@ -75059,3 +75059,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 더울 때 뜨거운 거 먹어야 힘이 난대=On dit que manger quelque chose de chaud quand il fait chaud donne de l'énergie
 닭 배 속에 찹쌀이랑 대추가 들어 있어=Il y a du riz gluant et des jujubes à l'intérieur du poulet
 인삼은 남기지 말고 다 먹어=Ne quittez pas le ginseng, mangez-le en entier
+
+# --- 대화 2152: 메신저 자주 쓰는 말 2032 (영화 대사 — 불합격) (2026-12-07) ---
+떨어졌어, 명단에 내 이름이 없어=J'ai échoué, mon nom n'est pas sur la liste
+일 년 더 준비해야 하나 봐=Je suppose que je dois me préparer pour une autre année
+너무 미안해서 엄마 얼굴을 못 보겠어=Je me sens tellement désolé de ne pas pouvoir faire face à ma mère
+떨어진 게 네 탓이 아니야=L'échec n'est pas de ta faute
+이번엔 운이 없었을 뿐이야=Tu n'as juste pas eu de chance cette fois
