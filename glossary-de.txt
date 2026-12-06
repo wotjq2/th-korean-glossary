@@ -52040,12 +52040,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 야식 먹고 바로 누우면 속이 더부룩해=Wenn Sie sich direkt nach einem nächtlichen Snack hinlegen, fühlt sich Ihr Magen aufgebläht an
 다이어트는 내일부터라고 매일 말하잖아=Sie sagen jeden Tag, dass Ihre Diät morgen beginnt
 
-# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
-시험 중에 옆 사람 답안지 보면 안 돼=Während des Tests dürfen Sie nicht auf den Antwortbogen Ihres Sitznachbarn schauen
-손바닥에 공식을 적어 왔어=Ich habe die Formeln auf meine Handfläche geschrieben
-걸리면 그 과목은 영점 처리래=Es heißt, wenn man erwischt wird, erhält man in dieser Klasse eine Nullpunktzahl
-커닝해서 받은 점수는 의미 없어=Eine durch Schummeln erzielte Punktzahl bedeutet nichts
-
 # --- 대화 2203: 메신저 자주 쓰는 말 2083 (영화 대사 — 수업 중 쪽지) (2026-12-07) ---
 이 쪽지 저기 창가에 앉은 애한테 전해 줘=Geben Sie diese gefaltete Nachricht an das Kind weiter, das dort drüben am Fenster sitzt
 선생님한테 걸리면 앞에서 읽어야 돼=Wenn der Lehrer uns erwischt, müssen wir es vor der Klasse laut vorlesen
@@ -52080,3 +52074,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 한 사람당 만 이천 원씩이야=Pro Person sind es zwölftausend Won
 계좌 번호 단톡방에 올려 줘=Veröffentlichen Sie Ihre Bankkontonummer im Gruppenchat
 술 안 마신 사람은 좀 빼 주자=Wer nicht trinkt, sollte etwas weniger bezahlen
+
+# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
+시험 중에 옆 사람 답안지 보면 안 돼=Während des Tests dürfen Sie nicht auf den Antwortbogen Ihres Sitznachbarn schauen
+손바닥에 공식을 적어 왔어=Ich habe die Formeln auf meine Handfläche geschrieben
+커닝해서 받은 점수는 의미 없어=Eine durch Schummeln erzielte Punktzahl bedeutet nichts

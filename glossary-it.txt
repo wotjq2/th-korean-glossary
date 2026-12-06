@@ -48151,13 +48151,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 야식 먹고 바로 누우면 속이 더부룩해=Se ti corichi subito dopo uno spuntino notturno, ti senti lo stomaco gonfio
 다이어트는 내일부터라고 매일 말하잖아=Dici ogni giorno che la tua dieta inizia domani
 
-# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
-시험 중에 옆 사람 답안지 보면 안 돼=Durante il test non devi guardare il foglio delle risposte della persona accanto a te
-손바닥에 공식을 적어 왔어=Ho scritto le formule sul palmo della mano
-감독관이 계속 이쪽을 보고 있어=Il supervisore dell'esame continua a guardare qui
-걸리면 그 과목은 영점 처리래=Dicono che se vieni scoperto, prendi zero in quella classe
-커닝해서 받은 점수는 의미 없어=Un punteggio ottenuto barando non significa nulla
-
 # --- 대화 2203: 메신저 자주 쓰는 말 2083 (영화 대사 — 수업 중 쪽지) (2026-12-07) ---
 이 쪽지 저기 창가에 앉은 애한테 전해 줘=Passa questo messaggio piegato al ragazzo seduto lì vicino alla finestra
 선생님한테 걸리면 앞에서 읽어야 돼=Se l'insegnante ci sorprende, dobbiamo leggerlo ad alta voce davanti alla classe
@@ -48192,3 +48185,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 한 사람당 만 이천 원씩이야=Sono dodicimila won a persona
 계좌 번호 단톡방에 올려 줘=Pubblica il tuo numero di conto bancario nella chat di gruppo
 술 안 마신 사람은 좀 빼 주자=Chi non beve dovrebbe pagare un po’ meno
+
+# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
+시험 중에 옆 사람 답안지 보면 안 돼=Durante il test non devi guardare il foglio delle risposte della persona accanto a te
+손바닥에 공식을 적어 왔어=Ho scritto le formule sul palmo della mano
+감독관이 계속 이쪽을 보고 있어=Il supervisore dell'esame continua a guardare qui
+걸리면 그 과목은 영점 처리래=Dicono che se vieni scoperto, prendi zero in quella classe
+커닝해서 받은 점수는 의미 없어=Un punteggio ottenuto barando non significa nulla

@@ -65517,13 +65517,6 @@ PC방 가자=Ayo main game di warnet
 야식 먹고 바로 누우면 속이 더부룩해=Jika Anda langsung berbaring setelah ngemil larut malam, perut Anda akan terasa kembung
 다이어트는 내일부터라고 매일 말하잖아=Anda mengatakan setiap hari bahwa diet Anda dimulai besok
 
-# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
-시험 중에 옆 사람 답안지 보면 안 돼=Selama ujian, Anda tidak boleh melihat lembar jawaban orang di sebelah Anda
-손바닥에 공식을 적어 왔어=Saya menulis rumusnya di telapak tangan saya
-감독관이 계속 이쪽을 보고 있어=Pengawas ujian terus mencari ke sini
-걸리면 그 과목은 영점 처리래=Katanya kalau ketahuan, kamu mendapat nilai nol di kelas itu
-커닝해서 받은 점수는 의미 없어=Skor yang Anda peroleh dengan menyontek tidak berarti apa-apa
-
 # --- 대화 2203: 메신저 자주 쓰는 말 2083 (영화 대사 — 수업 중 쪽지) (2026-12-07) ---
 이 쪽지 저기 창가에 앉은 애한테 전해 줘=Sampaikan pesan terlipat ini kepada anak yang duduk di dekat jendela di sana
 선생님한테 걸리면 앞에서 읽어야 돼=Jika guru memergoki kita, kita harus membacanya dengan lantang di depan kelas
@@ -65557,3 +65550,9 @@ PC방 가자=Ayo main game di warnet
 내가 일단 카드로 낼 테니까 나중에 보내 줘=Saya akan membayar dengan kartu saya terlebih dahulu, jadi kirimkan saya bagian Anda nanti
 한 사람당 만 이천 원씩이야=Biayanya dua belas ribu won per orang
 계좌 번호 단톡방에 올려 줘=Posting nomor rekening bank Anda di obrolan grup
+
+# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
+시험 중에 옆 사람 답안지 보면 안 돼=Selama ujian, Anda tidak boleh melihat lembar jawaban orang di sebelah Anda
+손바닥에 공식을 적어 왔어=Saya menulis rumusnya di telapak tangan saya
+걸리면 그 과목은 영점 처리래=Katanya kalau ketahuan, kamu mendapat nilai nol di kelas itu
+커닝해서 받은 점수는 의미 없어=Skor yang Anda peroleh dengan menyontek tidak berarti apa-apa

@@ -81322,13 +81322,6 @@ PC방 가자=Let's go play games at the internet cafe
 야식 먹고 바로 누우면 속이 더부룩해=If you lie down right after a late-night snack, your stomach feels bloated
 다이어트는 내일부터라고 매일 말하잖아=You say every day that your diet starts tomorrow
 
-# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
-시험 중에 옆 사람 답안지 보면 안 돼=During the test, you must not look at the answer sheet of the person next to you
-손바닥에 공식을 적어 왔어=I wrote the formulas on the palm of my hand
-감독관이 계속 이쪽을 보고 있어=The exam supervisor keeps looking over here
-걸리면 그 과목은 영점 처리래=They say if you get caught, you get a score of zero in that class
-커닝해서 받은 점수는 의미 없어=A score you got by cheating means nothing
-
 # --- 대화 2203: 메신저 자주 쓰는 말 2083 (영화 대사 — 수업 중 쪽지) (2026-12-07) ---
 이 쪽지 저기 창가에 앉은 애한테 전해 줘=Pass this folded message to the kid sitting by the window over there
 선생님한테 걸리면 앞에서 읽어야 돼=If the teacher catches us, we have to read it out loud in front of the class
@@ -81363,3 +81356,10 @@ PC방 가자=Let's go play games at the internet cafe
 한 사람당 만 이천 원씩이야=It is twelve thousand won per person
 계좌 번호 단톡방에 올려 줘=Post your bank account number in the group chat
 술 안 마신 사람은 좀 빼 주자=People who did not drink should pay a little less
+
+# --- 대화 2202: 메신저 자주 쓰는 말 2082 (영화 대사 — 커닝) (2026-12-07) ---
+시험 중에 옆 사람 답안지 보면 안 돼=During the test, you must not look at the answer sheet of the person next to you
+손바닥에 공식을 적어 왔어=I wrote the formulas on the palm of my hand
+감독관이 계속 이쪽을 보고 있어=The exam supervisor keeps looking over here
+걸리면 그 과목은 영점 처리래=They say if you get caught, you get a score of zero in that class
+커닝해서 받은 점수는 의미 없어=A score you got by cheating means nothing
