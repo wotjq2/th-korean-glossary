@@ -49837,3 +49837,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 전복 많이 땄어=Hast du viel Abalone gesammelt?
 욕심내면 바다가 데려가=Wenn du gierig wirst, wird dich das Meer mitnehmen
 오십 년째 물질하고 있어=Ich tauche seit fünfzig Jahren nach Meeresfrüchten
+
+# --- 대화 1873: 메신저 자주 쓰는 말 1753 (영화 대사 — 고깃배) (2026-12-06) ---
+풍랑주의보 떴어, 출항 못 해=Es besteht eine Warnung vor hoher See, wir können nicht segeln
+오늘은 만선이다=Heute ist das Boot voller Fische!
+배가 기울어=Das Boot kippt!
+새벽 세 시에 배 나가=Das Boot fährt um drei Uhr morgens aus

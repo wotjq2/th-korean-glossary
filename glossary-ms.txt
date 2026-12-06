@@ -36067,3 +36067,9 @@ PC방 가자=Jom main game kat internet cafe
 전복 많이 땄어=Adakah anda mengumpul banyak abalon?
 욕심내면 바다가 데려가=Jika anda tamak, laut akan membawa anda
 오십 년째 물질하고 있어=Saya telah menyelam untuk makanan laut selama lima puluh tahun
+
+# --- 대화 1873: 메신저 자주 쓰는 말 1753 (영화 대사 — 고깃배) (2026-12-06) ---
+풍랑주의보 떴어, 출항 못 해=Ada amaran laut lepas, kita tidak boleh belayar
+오늘은 만선이다=Hari ini bot penuh dengan ikan!
+배가 기울어=Bot itu senget!
+새벽 세 시에 배 나가=Bot itu keluar pada pukul tiga pagi
