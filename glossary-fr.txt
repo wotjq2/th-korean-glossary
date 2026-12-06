@@ -70687,3 +70687,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 침대는 큰 걸로 사자=Allons acheter un grand lit
 커튼 색깔 뭐가 좋을까=De quelle couleur doivent être les rideaux ?
 집이 좁아도 행복해=Même si le lieu est petit, nous sommes heureux
+
+# --- 대화 1491: 메신저 자주 쓰는 말 1371 (집안일 분담) (2026-12-06) ---
+빨래는 네가 개=Vous êtes en charge de plier le linge
+청소 당번 정하자=Faisons un programme de nettoyage
+왜 맨날 나만 해=Pourquoi suis-je le seul à le faire toujours ?
+같이 하면 금방 끝나=Ça va vite si on le fait ensemble
+화장실 청소는 누가 할래=Qui va nettoyer la salle de bain ?

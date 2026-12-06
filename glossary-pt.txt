@@ -45351,3 +45351,10 @@ PC방 가자=Vamos jogar no cibercafé
 침대는 큰 걸로 사자=Vamos comprar uma cama grande
 커튼 색깔 뭐가 좋을까=Qual deve ser a cor das cortinas?
 집이 좁아도 행복해=Mesmo que o lugar seja pequeno, estamos felizes
+
+# --- 대화 1491: 메신저 자주 쓰는 말 1371 (집안일 분담) (2026-12-06) ---
+빨래는 네가 개=Você é responsável por dobrar a roupa
+청소 당번 정하자=Vamos fazer um cronograma de limpeza
+왜 맨날 나만 해=Por que sou o único que sempre faz isso?
+같이 하면 금방 끝나=Vai rápido se fizermos isso juntos
+화장실 청소는 누가 할래=Quem vai limpar o banheiro?

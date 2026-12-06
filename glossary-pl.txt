@@ -46084,3 +46084,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 침대는 큰 걸로 사자=Kupmy duże łóżko
 커튼 색깔 뭐가 좋을까=Jakiego koloru powinny być zasłony?
 집이 좁아도 행복해=Nawet jeśli miejsce jest małe, jesteśmy szczęśliwi
+
+# --- 대화 1491: 메신저 자주 쓰는 말 1371 (집안일 분담) (2026-12-06) ---
+빨래는 네가 개=Jesteś odpowiedzialny za składanie prania
+청소 당번 정하자=Ustalmy harmonogram sprzątania
+왜 맨날 나만 해=Dlaczego tylko ja zawsze to robię?
+같이 하면 금방 끝나=To pójdzie szybko, jeśli zrobimy to razem
+화장실 청소는 누가 할래=Kto będzie sprzątał łazienkę?

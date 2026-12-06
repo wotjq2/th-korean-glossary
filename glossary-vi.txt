@@ -63739,3 +63739,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 침대는 큰 걸로 사자=Hãy mua một chiếc giường lớn
 커튼 색깔 뭐가 좋을까=Rèm cửa nên có màu gì?
 집이 좁아도 행복해=Dù nơi này nhỏ, chúng tôi vẫn hạnh phúc
+
+# --- 대화 1491: 메신저 자주 쓰는 말 1371 (집안일 분담) (2026-12-06) ---
+빨래는 네가 개=Bạn chịu trách nhiệm gấp đồ giặt
+청소 당번 정하자=Hãy lập lịch dọn dẹp
+왜 맨날 나만 해=Tại sao tôi là người duy nhất luôn làm điều đó?
+같이 하면 금방 끝나=Sẽ nhanh thôi nếu chúng ta làm cùng nhau
+화장실 청소는 누가 할래=Ai sẽ dọn dẹp phòng tắm?

@@ -47345,3 +47345,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 침대는 큰 걸로 사자=Kaufen wir ein großes Bett
 커튼 색깔 뭐가 좋을까=Welche Farbe sollen die Vorhänge haben?
 집이 좁아도 행복해=Auch wenn der Ort klein ist, sind wir zufrieden
+
+# --- 대화 1491: 메신저 자주 쓰는 말 1371 (집안일 분담) (2026-12-06) ---
+빨래는 네가 개=Sie sind für das Falten der Wäsche zuständig
+청소 당번 정하자=Lassen Sie uns einen Reinigungsplan erstellen
+왜 맨날 나만 해=Warum bin ich der Einzige, der das immer tut?
+같이 하면 금방 끝나=Wenn wir es gemeinsam machen, geht es schnell
+화장실 청소는 누가 할래=Wer putzt das Badezimmer?

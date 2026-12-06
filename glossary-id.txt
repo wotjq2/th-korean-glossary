@@ -60834,3 +60834,10 @@ PC방 가자=Ayo main game di warnet
 침대는 큰 걸로 사자=Ayo beli tempat tidur besar
 커튼 색깔 뭐가 좋을까=Apa warna gordennya?
 집이 좁아도 행복해=Meski tempatnya kecil, kami senang
+
+# --- 대화 1491: 메신저 자주 쓰는 말 1371 (집안일 분담) (2026-12-06) ---
+빨래는 네가 개=Anda bertugas melipat cucian
+청소 당번 정하자=Mari kita buat jadwal pembersihan
+왜 맨날 나만 해=Kenapa hanya aku yang selalu melakukannya?
+같이 하면 금방 끝나=Ini akan berjalan cepat jika kita melakukannya bersama-sama
+화장실 청소는 누가 할래=Siapa yang akan membersihkan kamar mandi?

@@ -33590,3 +33590,9 @@ PC방 가자=Jom main game kat internet cafe
 침대는 큰 걸로 사자=Jom beli katil besar
 커튼 색깔 뭐가 좋을까=Apakah warna tirai yang sepatutnya?
 집이 좁아도 행복해=Walaupun tempat itu kecil, kami gembira
+
+# --- 대화 1491: 메신저 자주 쓰는 말 1371 (집안일 분담) (2026-12-06) ---
+청소 당번 정하자=Jom buat jadual pembersihan
+왜 맨날 나만 해=Kenapa saya seorang sahaja yang selalu melakukannya?
+같이 하면 금방 끝나=Ia cepat jika kita melakukannya bersama-sama
+화장실 청소는 누가 할래=Siapa yang akan membersihkan bilik air?
