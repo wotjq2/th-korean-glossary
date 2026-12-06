@@ -75412,3 +75412,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 답장 써서 다시 돌려줘=Écris une réponse et renvoie-la-moi
 수업 끝나고 매점 앞에서 보자고 써 있어=Il est dit de se retrouver devant le magasin de l'école après les cours
 쪽지를 꼬깃꼬깃 접어서 필통에 숨겼어=J'ai plié le message en petit et je l'ai caché dans ma trousse
+
+# --- 대화 2204: 메신저 자주 쓰는 말 2084 (영화 대사 — 매점) (2026-12-07) ---
+종 치자마자 매점으로 뛰어가자=Dès que la cloche sonne, on devrait courir au magasin de l'école
+소시지빵은 벌써 다 팔렸대=On dit que le pain aux saucisses est déjà épuisé
+가는 김에 내 우유도 하나 사다 줘=Pendant que tu y es, achète-moi aussi un carton de lait
+줄이 복도 끝까지 서 있어=La file d'attente s'étend jusqu'au bout du couloir
+아줌마, 이거 얼마예요=Excusez-moi, c'est combien ?

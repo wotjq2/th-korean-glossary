@@ -50784,3 +50784,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 답장 써서 다시 돌려줘=Napisz odpowiedź i przekaż mi ją
 수업 끝나고 매점 앞에서 보자고 써 있어=Mówi, że mamy się spotkać przed sklepem szkolnym po zajęciach
 쪽지를 꼬깃꼬깃 접어서 필통에 숨겼어=Złożyłem wiadomość i schowałem ją do piórnika
+
+# --- 대화 2204: 메신저 자주 쓰는 말 2084 (영화 대사 — 매점) (2026-12-07) ---
+종 치자마자 매점으로 뛰어가자=Gdy tylko zadzwoni dzwonek, powinniśmy pobiec do szkolnego sklepiku
+소시지빵은 벌써 다 팔렸대=Mówią, że chleb z kiełbasą jest już wyprzedany
+가는 김에 내 우유도 하나 사다 줘=Jak już tam będziesz, kup mi też karton mleka
+줄이 복도 끝까지 서 있어=Kolejka ciągnie się aż do końca korytarza
+아줌마, 이거 얼마예요=Przepraszam, ile to jest?
