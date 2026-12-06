@@ -41537,3 +41537,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 스트레스 때문이에요=Bunun nedeni stres
 처방전 드릴게요=sana bir reçete vereceğim
 푹 쉬셔야 합니다=Bol bol dinlenmeye ihtiyacın var
+
+# --- 대화 1726: 메신저 자주 쓰는 말 1606 (영화 대사 — 진로 상담) (2026-12-06) ---
+네 꿈이 뭐니=Hayalin nedir?
+네 인생은 네 거야=Hayatın sana ait
+포기하기엔 아직 일러=Vazgeçmek için henüz çok erken
+부모님이 원하는 길 말고 네가 원하는 길=Ailenizin istediği yol değil, sizin istediğiniz yol
+선생님은 널 믿는다=sana inanıyorum

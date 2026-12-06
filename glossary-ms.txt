@@ -35122,3 +35122,10 @@ PC방 가자=Jom main game kat internet cafe
 스트레스 때문이에요=Ia adalah kerana tekanan
 처방전 드릴게요=Saya akan memberi anda preskripsi
 푹 쉬셔야 합니다=Anda memerlukan banyak rehat
+
+# --- 대화 1726: 메신저 자주 쓰는 말 1606 (영화 대사 — 진로 상담) (2026-12-06) ---
+네 꿈이 뭐니=Apakah impian anda?
+네 인생은 네 거야=Nyawa awak adalah milik awak
+포기하기엔 아직 일러=Masih terlalu awal untuk berputus asa
+부모님이 원하는 길 말고 네가 원하는 길=Bukan jalan yang ibu bapa anda mahu, jalan yang anda mahu
+선생님은 널 믿는다=Saya percaya pada awak

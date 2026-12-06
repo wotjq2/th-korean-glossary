@@ -47624,3 +47624,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 스트레스 때문이에요=Dzieje się tak ze względu na stres
 처방전 드릴게요=Dam ci receptę
 푹 쉬셔야 합니다=Potrzebujesz dużo odpoczynku
+
+# --- 대화 1726: 메신저 자주 쓰는 말 1606 (영화 대사 — 진로 상담) (2026-12-06) ---
+네 꿈이 뭐니=Jakie jest Twoje marzenie?
+네 인생은 네 거야=Twoje życie należy do Ciebie
+포기하기엔 아직 일러=Jest za wcześnie, żeby się poddać
+부모님이 원하는 길 말고 네가 원하는 길=Nie jest to droga, której chcą twoi rodzice, ale ścieżka, której pragniesz ty
+선생님은 널 믿는다=Wierzę w ciebie
