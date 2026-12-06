@@ -40977,3 +40977,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 산소마스크를 착용하세요=Oksijen maskenizi takın
 충격에 대비하세요=Kazaya hazır olun!
 기장이 의식을 잃었어요=Kaptan bilincini kaybetti
+
+# --- 대화 1638: 메신저 자주 쓰는 말 1518 (영화 대사 — 반전) (2026-12-06) ---
+네가 범인이었어=Suçlu sen miydin?
+지금까지 다 거짓말이었어=Bunca zamandır her şey yalan mıydı?
+처음부터 날 속였구나=Beni en başından beri aldattın
+이럴 줄은 상상도 못 했어=Böyle sonuçlanacağını hiç düşünmemiştim
+그 사람은 처음부터 존재하지 않았어=O kişi ilk etapta hiçbir zaman var olmadı

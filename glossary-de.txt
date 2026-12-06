@@ -48324,3 +48324,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 산소마스크를 착용하세요=Setzen Sie Ihre Sauerstoffmaske auf
 충격에 대비하세요=Machen Sie sich bereit für den Absturz!
 기장이 의식을 잃었어요=Der Kapitän hat das Bewusstsein verloren
+
+# --- 대화 1638: 메신저 자주 쓰는 말 1518 (영화 대사 — 반전) (2026-12-06) ---
+네가 범인이었어=Du warst der Täter?
+지금까지 다 거짓말이었어=War die ganze Zeit alles eine Lüge?
+처음부터 날 속였구나=Du hast mich von Anfang an getäuscht
+이럴 줄은 상상도 못 했어=Ich hätte nie gedacht, dass es so kommen würde
+그 사람은 처음부터 존재하지 않았어=Diese Person hat überhaupt nicht existiert

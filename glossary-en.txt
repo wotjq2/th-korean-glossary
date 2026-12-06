@@ -77535,3 +77535,10 @@ PC방 가자=Let's go play games at the internet cafe
 산소마스크를 착용하세요=Put on your oxygen mask
 충격에 대비하세요=Get ready for the crash!
 기장이 의식을 잃었어요=The captain has lost consciousness
+
+# --- 대화 1638: 메신저 자주 쓰는 말 1518 (영화 대사 — 반전) (2026-12-06) ---
+네가 범인이었어=You were the culprit?
+지금까지 다 거짓말이었어=Was everything a lie all this time?
+처음부터 날 속였구나=You deceived me from the very beginning
+이럴 줄은 상상도 못 했어=I never imagined it would turn out like this
+그 사람은 처음부터 존재하지 않았어=That person never existed in the first place

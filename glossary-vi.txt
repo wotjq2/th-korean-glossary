@@ -64717,3 +64717,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 산소마스크를 착용하세요=Đeo mặt nạ oxy vào
 충격에 대비하세요=Hãy sẵn sàng cho vụ tai nạn!
 기장이 의식을 잃었어요=Thuyền trưởng đã bất tỉnh
+
+# --- 대화 1638: 메신저 자주 쓰는 말 1518 (영화 대사 — 반전) (2026-12-06) ---
+네가 범인이었어=Bạn có phải là thủ phạm?
+지금까지 다 거짓말이었어=Có phải mọi thứ đều là dối trá suốt thời gian qua?
+처음부터 날 속였구나=Anh đã lừa dối tôi ngay từ đầu
+이럴 줄은 상상도 못 했어=Tôi chưa bao giờ tưởng tượng nó sẽ diễn ra như thế này
+그 사람은 처음부터 존재하지 않았어=Người đó ngay từ đầu đã chưa bao giờ tồn tại
