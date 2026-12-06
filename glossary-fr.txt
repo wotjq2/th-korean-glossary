@@ -70926,3 +70926,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 # --- 대화 1526: 메신저 자주 쓰는 말 1406 (~ㄹ 뻔했다) (2026-12-06) ---
 깜빡 잊을 뻔했어=J'ai presque oublié
 큰일 날 뻔했다=C'était un appel serré
+
+# --- 대화 1527: 메신저 자주 쓰는 말 1407 (~ㄹ 테니까) (2026-12-06) ---
+내가 살 테니까 먹고 싶은 거 시켜=Je paie, alors commande ce que tu veux
+도와줄 테니까 걱정 마=Je vais t'aider, alors ne t'inquiète pas
+연락할 테니까 기다리고 있어=Je vais vous contacter, alors attendez

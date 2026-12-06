@@ -61069,3 +61069,8 @@ PC방 가자=Ayo main game di warnet
 
 # --- 대화 1526: 메신저 자주 쓰는 말 1406 (~ㄹ 뻔했다) (2026-12-06) ---
 깜빡 잊을 뻔했어=Saya hampir lupa
+
+# --- 대화 1527: 메신저 자주 쓰는 말 1407 (~ㄹ 테니까) (2026-12-06) ---
+내가 살 테니까 먹고 싶은 거 시켜=Saya membayar, jadi pesan apa pun yang Anda inginkan
+도와줄 테니까 걱정 마=Aku akan membantumu, jadi jangan khawatir
+연락할 테니까 기다리고 있어=Saya akan menghubungi Anda, jadi tunggu saja

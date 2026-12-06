@@ -70967,3 +70967,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 
 # --- 대화 1526: 메신저 자주 쓰는 말 1406 (~ㄹ 뻔했다) (2026-12-06) ---
 깜빡 잊을 뻔했어=casi lo olvido
+
+# --- 대화 1527: 메신저 자주 쓰는 말 1407 (~ㄹ 테니까) (2026-12-06) ---
+내가 살 테니까 먹고 싶은 거 시켜=Estoy pagando, así que pide lo que quieras.
+도와줄 테니까 걱정 마=Yo te ayudaré, así que no te preocupes.
+연락할 테니까 기다리고 있어=Me pondré en contacto contigo, así que espera.

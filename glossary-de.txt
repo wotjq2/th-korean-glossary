@@ -47585,3 +47585,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 
 # --- 대화 1526: 메신저 자주 쓰는 말 1406 (~ㄹ 뻔했다) (2026-12-06) ---
 깜빡 잊을 뻔했어=Ich hätte es fast vergessen
+
+# --- 대화 1527: 메신저 자주 쓰는 말 1407 (~ㄹ 테니까) (2026-12-06) ---
+내가 살 테니까 먹고 싶은 거 시켜=Ich bezahle, also bestellen Sie, was Sie wollen
+도와줄 테니까 걱정 마=Ich werde Ihnen helfen, also machen Sie sich keine Sorgen
+연락할 테니까 기다리고 있어=Ich werde mich mit Ihnen in Verbindung setzen, also warten Sie einfach

@@ -76773,3 +76773,8 @@ PC방 가자=Let's go play games at the internet cafe
 # --- 대화 1526: 메신저 자주 쓰는 말 1406 (~ㄹ 뻔했다) (2026-12-06) ---
 깜빡 잊을 뻔했어=I almost forgot
 큰일 날 뻔했다=That was a close call
+
+# --- 대화 1527: 메신저 자주 쓰는 말 1407 (~ㄹ 테니까) (2026-12-06) ---
+내가 살 테니까 먹고 싶은 거 시켜=I am paying, so order whatever you want
+도와줄 테니까 걱정 마=I will help you, so do not worry
+연락할 테니까 기다리고 있어=I will contact you, so just wait

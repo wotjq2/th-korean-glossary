@@ -29549,3 +29549,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 # --- 대화 1526: 메신저 자주 쓰는 말 1406 (~ㄹ 뻔했다) (2026-12-06) ---
 깜빡 잊을 뻔했어=Muntik ko nang makalimutan
 큰일 날 뻔했다=Iyon ay isang malapit na tawag
+
+# --- 대화 1527: 메신저 자주 쓰는 말 1407 (~ㄹ 테니까) (2026-12-06) ---
+내가 살 테니까 먹고 싶은 거 시켜=Ako ang nagbabayad, kaya umorder ka ng kahit anong gusto mo
+도와줄 테니까 걱정 마=Tutulungan kita, kaya huwag kang mag-alala
+연락할 테니까 기다리고 있어=Kokontakin kita, kaya maghintay ka lang
