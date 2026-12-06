@@ -71863,3 +71863,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 불부터 피워야 해=Nous devons d'abord faire un feu
 저기 배가 보여=Je vois un bateau là-bas !
 여기서 나갈 수 있을까=Sortirons-nous un jour d'ici ?
+
+# --- 대화 1667: 메신저 자주 쓰는 말 1547 (영화 대사 — 캠핑 공포) (2026-12-06) ---
+숲에서 이상한 소리가 나=Il y a un bruit étrange venant des bois
+텐트 밖에 누가 있어=Quelqu'un est à l'extérieur de la tente
+혼자 숲에 들어가지 마=N'allez pas seul dans les bois

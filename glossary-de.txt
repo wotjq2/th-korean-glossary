@@ -48516,3 +48516,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 불부터 피워야 해=Wir müssen zuerst ein Feuer machen
 저기 배가 보여=Da drüben sehe ich ein Schiff!
 여기서 나갈 수 있을까=Werden wir jemals hier rauskommen?
+
+# --- 대화 1667: 메신저 자주 쓰는 말 1547 (영화 대사 — 캠핑 공포) (2026-12-06) ---
+숲에서 이상한 소리가 나=Aus dem Wald ertönt ein seltsames Geräusch
+텐트 밖에 누가 있어=Jemand ist außerhalb des Zeltes
+혼자 숲에 들어가지 마=Gehen Sie nicht alleine in den Wald

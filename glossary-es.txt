@@ -71897,3 +71897,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 불부터 피워야 해=Primero tenemos que hacer un fuego.
 저기 배가 보여=¡Veo un barco por allí!
 여기서 나갈 수 있을까=¿Saldremos algún día de aquí?
+
+# --- 대화 1667: 메신저 자주 쓰는 말 1547 (영화 대사 — 캠핑 공포) (2026-12-06) ---
+숲에서 이상한 소리가 나=Hay un sonido extraño proveniente del bosque.
+텐트 밖에 누가 있어=Alguien está fuera de la tienda.
+혼자 숲에 들어가지 마=No vayas solo al bosque

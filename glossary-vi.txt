@@ -64908,3 +64908,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 불부터 피워야 해=Đầu tiên chúng ta cần đốt lửa
 저기 배가 보여=Tôi thấy một con tàu đằng kia!
 여기서 나갈 수 있을까=Liệu chúng ta có bao giờ thoát khỏi đây được không?
+
+# --- 대화 1667: 메신저 자주 쓰는 말 1547 (영화 대사 — 캠핑 공포) (2026-12-06) ---
+숲에서 이상한 소리가 나=Có một âm thanh lạ phát ra từ trong rừng
+텐트 밖에 누가 있어=Có người ở ngoài lều
+휴대폰이 안 터져=Không có tín hiệu di động
+혼자 숲에 들어가지 마=Đừng vào rừng một mình

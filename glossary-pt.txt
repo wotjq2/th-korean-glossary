@@ -46532,3 +46532,8 @@ PC방 가자=Vamos jogar no cibercafé
 불부터 피워야 해=Precisamos fazer uma fogueira primeiro
 저기 배가 보여=Vejo um navio ali!
 여기서 나갈 수 있을까=Será que algum dia sairemos daqui?
+
+# --- 대화 1667: 메신저 자주 쓰는 말 1547 (영화 대사 — 캠핑 공포) (2026-12-06) ---
+숲에서 이상한 소리가 나=Há um som estranho vindo da floresta
+텐트 밖에 누가 있어=Alguém está fora da tenda
+혼자 숲에 들어가지 마=Não entre na floresta sozinho

@@ -77731,3 +77731,9 @@ PC방 가자=Let's go play games at the internet cafe
 불부터 피워야 해=We need to make a fire first
 저기 배가 보여=I see a ship over there!
 여기서 나갈 수 있을까=Will we ever get out of here?
+
+# --- 대화 1667: 메신저 자주 쓰는 말 1547 (영화 대사 — 캠핑 공포) (2026-12-06) ---
+숲에서 이상한 소리가 나=There is a strange sound coming from the woods
+텐트 밖에 누가 있어=Someone is outside the tent
+휴대폰이 안 터져=There is no cell signal
+혼자 숲에 들어가지 마=Do not go into the woods alone
