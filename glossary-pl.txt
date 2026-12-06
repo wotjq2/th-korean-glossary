@@ -49451,13 +49451,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 토슈즈 신으면 발가락 아파=Bolą mnie palce u nóg, kiedy noszę pointy
 연말 공연에서 백조 역 맡았어=Dostałam rolę łabędzia w przedstawieniu na zakończenie roku
 
-# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
-온에어 불 들어왔어, 조용히=Jesteśmy teraz na żywo w radiu, więc bądźcie cicho
-오늘도 사연 많이 보내 주세요=Prosimy o dalsze przesyłanie nam swoich historii już dziś
-다음 곡은 신청곡입니다=Następna piosenka jest prośbą słuchacza
-광고 듣고 오겠습니다=Wrócimy po reklamach
-청취자분과 전화 연결해 볼게요=Ze słuchaczem połączymy się przez telefon
-
 # --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
 삼십 초 안에 옷 갈아입어야 해=Musisz zmienić ubranie w ciągu trzydziestu sekund
 런웨이 끝에서 멈추고 포즈=Na koniec pokazu mody zatrzymaj się i pozuj do zdjęć
@@ -49492,3 +49485,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 스케이트 끈 꽉 묶어=Zawiąż mocno sznurowadła do jazdy na łyżwach
 손잡고 같이 한 바퀴 돌자=Powinniśmy trzymać się za ręce i przejechać razem jedno okrążenie
 빙판 정리 시간이라 잠깐 나가 주세요=Trwa wymiana nawierzchni lodowiska, dlatego prosimy o opuszczenie lodowiska na chwilę
+
+# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
+온에어 불 들어왔어, 조용히=Jesteśmy teraz na żywo w radiu, więc bądźcie cicho
+오늘도 사연 많이 보내 주세요=Prosimy o dalsze przesyłanie nam swoich historii już dziś
+다음 곡은 신청곡입니다=Następna piosenka jest prośbą słuchacza
+광고 듣고 오겠습니다=Wrócimy po reklamach
+청취자분과 전화 연결해 볼게요=Ze słuchaczem połączymy się przez telefon

@@ -46828,13 +46828,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 토슈즈 신으면 발가락 아파=Mi fanno male le dita dei piedi quando indosso le scarpe da punta
 연말 공연에서 백조 역 맡았어=Ho ottenuto il ruolo del cigno nello spettacolo di fine anno
 
-# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
-온에어 불 들어왔어, 조용히=Adesso siamo in diretta radiofonica, quindi fai silenzio
-오늘도 사연 많이 보내 주세요=Per favore continuate a inviarci le vostre storie oggi
-다음 곡은 신청곡입니다=La canzone successiva è una richiesta dell'ascoltatore
-광고 듣고 오겠습니다=Torneremo dopo la pubblicità
-청취자분과 전화 연결해 볼게요=Ci collegheremo a un ascoltatore al telefono
-
 # --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
 삼십 초 안에 옷 갈아입어야 해=Devi cambiarti i vestiti entro trenta secondi
 런웨이 끝에서 멈추고 포즈=Al termine della fase della sfilata, fermati e posa per le foto
@@ -46868,3 +46861,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 넘어질 때는 앞으로 넘어져=Quando cadi, cadi in avanti
 스케이트 끈 꽉 묶어=Lega bene i lacci dei tuoi skate
 손잡고 같이 한 바퀴 돌자=Dovremmo tenerci per mano e pattinare insieme per un giro
+
+# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
+온에어 불 들어왔어, 조용히=Adesso siamo in diretta radiofonica, quindi fai silenzio
+오늘도 사연 많이 보내 주세요=Per favore continuate a inviarci le vostre storie oggi
+다음 곡은 신청곡입니다=La canzone successiva è una richiesta dell'ascoltatore
+광고 듣고 오겠습니다=Torneremo dopo la pubblicità
+청취자분과 전화 연결해 볼게요=Ci collegheremo a un ascoltatore al telefono

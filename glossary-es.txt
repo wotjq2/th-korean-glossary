@@ -74096,13 +74096,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 토슈즈 신으면 발가락 아파=Me duelen los dedos de los pies cuando uso zapatillas de punta
 연말 공연에서 백조 역 맡았어=Conseguí el papel del cisne en la actuación de fin de año.
 
-# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
-온에어 불 들어왔어, 조용히=Estamos en vivo por la radio ahora, así que cállate.
-오늘도 사연 많이 보내 주세요=Continúe enviándonos sus historias hoy.
-다음 곡은 신청곡입니다=La siguiente canción es una petición del oyente.
-광고 듣고 오겠습니다=Volveremos después de los comerciales.
-청취자분과 전화 연결해 볼게요=Nos conectaremos con un oyente por teléfono.
-
 # --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
 삼십 초 안에 옷 갈아입어야 해=Tienes que cambiarte de ropa en treinta segundos.
 런웨이 끝에서 멈추고 포즈=Al final del escenario del desfile de moda, detente y posa para las fotos.
@@ -74137,3 +74130,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 스케이트 끈 꽉 묶어=Ata bien los cordones de tus patines
 손잡고 같이 한 바퀴 돌자=Deberíamos tomarnos de la mano y patinar una vuelta juntos.
 빙판 정리 시간이라 잠깐 나가 주세요=El hielo está siendo repavimentado, así que por favor abandone la pista por un momento.
+
+# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
+온에어 불 들어왔어, 조용히=Estamos en vivo por la radio ahora, así que cállate.
+오늘도 사연 많이 보내 주세요=Continúe enviándonos sus historias hoy.
+다음 곡은 신청곡입니다=La siguiente canción es una petición del oyente.
+광고 듣고 오겠습니다=Volveremos después de los comerciales.
+청취자분과 전화 연결해 볼게요=Nos conectaremos con un oyente por teléfono.

@@ -67102,13 +67102,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 토슈즈 신으면 발가락 아파=Ngón chân của tôi bị đau khi đi giày mũi nhọn
 연말 공연에서 백조 역 맡았어=Tôi được nhận vai thiên nga trong vở diễn cuối năm
 
-# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
-온에어 불 들어왔어, 조용히=Bây giờ chúng tôi đang phát trực tiếp trên đài phát thanh, vì vậy hãy im lặng
-오늘도 사연 많이 보내 주세요=Hãy tiếp tục gửi cho chúng tôi câu chuyện của bạn ngày hôm nay
-다음 곡은 신청곡입니다=Bài hát tiếp theo là một yêu cầu của người nghe
-광고 듣고 오겠습니다=Chúng tôi sẽ trở lại sau quảng cáo
-청취자분과 전화 연결해 볼게요=Chúng tôi sẽ kết nối với người nghe trên điện thoại
-
 # --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
 삼십 초 안에 옷 갈아입어야 해=Bạn phải thay quần áo trong vòng ba mươi giây
 런웨이 끝에서 멈추고 포즈=Kết thúc sân khấu trình diễn thời trang, dừng lại tạo dáng chụp ảnh
@@ -67142,3 +67135,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 스케이트 끈 꽉 묶어=Buộc chặt dây giày trượt của bạn
 손잡고 같이 한 바퀴 돌자=Chúng ta nên nắm tay nhau và trượt một vòng cùng nhau
 빙판 정리 시간이라 잠깐 나가 주세요=Mặt băng đang được làm lại, vì vậy vui lòng rời khỏi sân một lát
+
+# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
+온에어 불 들어왔어, 조용히=Bây giờ chúng tôi đang phát trực tiếp trên đài phát thanh, vì vậy hãy im lặng
+오늘도 사연 많이 보내 주세요=Hãy tiếp tục gửi cho chúng tôi câu chuyện của bạn ngày hôm nay
+다음 곡은 신청곡입니다=Bài hát tiếp theo là một yêu cầu của người nghe
+광고 듣고 오겠습니다=Chúng tôi sẽ trở lại sau quảng cáo
+청취자분과 전화 연결해 볼게요=Chúng tôi sẽ kết nối với người nghe trên điện thoại

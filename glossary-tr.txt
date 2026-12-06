@@ -43374,13 +43374,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 토슈즈 신으면 발가락 아파=Sivri ayakkabı giydiğimde ayak parmaklarım ağrıyor
 연말 공연에서 백조 역 맡았어=Yılsonu performansında kuğu rolünü üstlendim
 
-# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
-온에어 불 들어왔어, 조용히=Şu anda radyoda canlı yayındayız, o yüzden sessiz olun
-오늘도 사연 많이 보내 주세요=Lütfen bugün bize hikayelerinizi göndermeye devam edin
-다음 곡은 신청곡입니다=Sıradaki şarkı bir dinleyici isteğidir
-광고 듣고 오겠습니다=Reklamlardan sonra geri döneceğiz
-청취자분과 전화 연결해 볼게요=Telefondaki bir dinleyiciye bağlanacağız
-
 # --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
 삼십 초 안에 옷 갈아입어야 해=Otuz saniye içinde kıyafetlerinizi değiştirmelisiniz
 굽이 너무 높아서 넘어질 것 같아=Ayakkabılarımın topukluları o kadar yüksek ki düşecekmişim gibi hissediyorum
@@ -43414,3 +43407,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 스케이트 끈 꽉 묶어=Kaykay bağlarınızı sıkı bağlayın
 손잡고 같이 한 바퀴 돌자=El ele tutuşmalı ve birlikte bir tur kaymalıyız
 빙판 정리 시간이라 잠깐 나가 주세요=Buz yeniden yüzeye çıkıyor, lütfen bir süreliğine pisti terk edin
+
+# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
+온에어 불 들어왔어, 조용히=Şu anda radyoda canlı yayındayız, o yüzden sessiz olun
+오늘도 사연 많이 보내 주세요=Lütfen bugün bize hikayelerinizi göndermeye devam edin
+다음 곡은 신청곡입니다=Sıradaki şarkı bir dinleyici isteğidir
+광고 듣고 오겠습니다=Reklamlardan sonra geri döneceğiz
+청취자분과 전화 연결해 볼게요=Telefondaki bir dinleyiciye bağlanacağız

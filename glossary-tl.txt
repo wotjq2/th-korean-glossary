@@ -32675,12 +32675,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 토슈즈 신으면 발가락 아파=Sumasakit ang mga daliri ko kapag nagsuot ako ng pointe shoes
 연말 공연에서 백조 역 맡았어=Nakuha ko ang papel ng sisne sa pagtatanghal sa pagtatapos ng taon
 
-# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
-오늘도 사연 많이 보내 주세요=Mangyaring patuloy na ipadala sa amin ang iyong mga kuwento ngayon
-다음 곡은 신청곡입니다=Ang susunod na kanta ay isang kahilingan ng tagapakinig
-광고 듣고 오겠습니다=Babalik kami pagkatapos ng mga patalastas
-청취자분과 전화 연결해 볼게요=Makikipag-ugnay kami sa isang tagapakinig sa telepono
-
 # --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
 삼십 초 안에 옷 갈아입어야 해=Kailangan mong magpalit ng damit sa loob ng tatlumpung segundo
 런웨이 끝에서 멈추고 포즈=Sa pagtatapos ng yugto ng fashion show, huminto at mag-pose para sa mga larawan
@@ -32714,3 +32708,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 스케이트 끈 꽉 묶어=Itali ang iyong skate laces nang mahigpit
 손잡고 같이 한 바퀴 돌자=Dapat tayong magkahawak ng kamay at mag-skate ng isang lap na magkasama
 빙판 정리 시간이라 잠깐 나가 주세요=Ang yelo ay muling lumalabas, kaya mangyaring umalis sa rink sandali
+
+# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
+오늘도 사연 많이 보내 주세요=Mangyaring patuloy na ipadala sa amin ang iyong mga kuwento ngayon
+다음 곡은 신청곡입니다=Ang susunod na kanta ay isang kahilingan ng tagapakinig
+광고 듣고 오겠습니다=Babalik kami pagkatapos ng mga patalastas
+청취자분과 전화 연결해 볼게요=Makikipag-ugnay kami sa isang tagapakinig sa telepono

@@ -64203,13 +64203,6 @@ PC방 가자=Ayo main game di warnet
 토슈즈 신으면 발가락 아파=Jari kaki saya sakit saat memakai sepatu pointe
 연말 공연에서 백조 역 맡았어=Saya mendapat peran angsa dalam pertunjukan akhir tahun
 
-# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
-온에어 불 들어왔어, 조용히=Kami sedang siaran langsung di radio sekarang, jadi diamlah
-오늘도 사연 많이 보내 주세요=Silakan terus kirimkan cerita Anda kepada kami hari ini
-다음 곡은 신청곡입니다=Lagu berikutnya adalah permintaan pendengar
-광고 듣고 오겠습니다=Kami akan kembali setelah iklan
-청취자분과 전화 연결해 볼게요=Kami akan terhubung ke pendengar di telepon
-
 # --- 대화 2009: 메신저 자주 쓰는 말 1889 (영화 대사 — 패션쇼 백스테이지) (2026-12-07) ---
 삼십 초 안에 옷 갈아입어야 해=Anda harus berganti pakaian dalam waktu tiga puluh detik
 런웨이 끝에서 멈추고 포즈=Di akhir panggung peragaan busana, berhenti dan berpose untuk foto
@@ -64243,3 +64236,10 @@ PC방 가자=Ayo main game di warnet
 스케이트 끈 꽉 묶어=Ikat tali skate Anda dengan erat
 손잡고 같이 한 바퀴 돌자=Kita harus berpegangan tangan dan meluncur satu putaran bersama
 빙판 정리 시간이라 잠깐 나가 주세요=Es sedang muncul kembali, jadi harap tinggalkan arena sejenak
+
+# --- 대화 2008: 메신저 자주 쓰는 말 1888 (영화 대사 — 라디오 DJ) (2026-12-07) ---
+온에어 불 들어왔어, 조용히=Kami sedang siaran langsung di radio sekarang, jadi diamlah
+오늘도 사연 많이 보내 주세요=Silakan terus kirimkan cerita Anda kepada kami hari ini
+다음 곡은 신청곡입니다=Lagu berikutnya adalah permintaan pendengar
+광고 듣고 오겠습니다=Kami akan kembali setelah iklan
+청취자분과 전화 연결해 볼게요=Kami akan terhubung ke pendengar di telepon
