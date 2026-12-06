@@ -41760,3 +41760,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 외통수야=Şah mat, çıkış yolu yok
 다음 수가 안 보여=Bir sonraki hamlemin ne olması gerektiğini göremiyorum
 옆에서 훈수 두지 마세요=Lütfen bana hangi hareketi yapacağımı söylemeyi bırak
+
+# --- 대화 1763: 메신저 자주 쓰는 말 1643 (영화 대사 — 전쟁 피난) (2026-12-06) ---
+필요한 것만 챙겨, 지금 떠나야 해=Sadece ihtiyacın olanı topla, hemen yola çıkmalıyız
+마지막 배가 곧 떠난대=Son geminin yakında ayrılacağını söylüyorlar
+엄마 손 꼭 잡아, 놓치면 안 돼=Ellerimi sıkı tut, bırakma
+전쟁이 끝나면 꼭 다시 만나자=Savaş bittiğinde tekrar buluşacağız, söz veriyorum
+집이 다 불타 버렸어=Evimiz tamamen yandı

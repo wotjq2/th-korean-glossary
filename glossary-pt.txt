@@ -47124,3 +47124,10 @@ PC방 가자=Vamos jogar no cibercafé
 제가 졌습니다=Eu admito a derrota
 다음 수가 안 보여=Não consigo ver qual deveria ser meu próximo passo
 옆에서 훈수 두지 마세요=Por favor, pare de me dizer qual movimento fazer
+
+# --- 대화 1763: 메신저 자주 쓰는 말 1643 (영화 대사 — 전쟁 피난) (2026-12-06) ---
+필요한 것만 챙겨, 지금 떠나야 해=Leve apenas o que você precisa, temos que sair agora
+마지막 배가 곧 떠난대=Dizem que o último navio partirá em breve
+엄마 손 꼭 잡아, 놓치면 안 돼=Segure minha mão com força, não solte
+전쟁이 끝나면 꼭 다시 만나자=Nos encontraremos novamente quando a guerra acabar, eu prometo
+집이 다 불타 버렸어=Nossa casa pegou fogo completamente

@@ -47849,3 +47849,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 제가 졌습니다=Przyznaję się do porażki
 다음 수가 안 보여=Nie widzę, jaki powinien być mój następny ruch
 옆에서 훈수 두지 마세요=Proszę, przestań mi mówić, jaki ruch mam wykonać
+
+# --- 대화 1763: 메신저 자주 쓰는 말 1643 (영화 대사 — 전쟁 피난) (2026-12-06) ---
+필요한 것만 챙겨, 지금 떠나야 해=Spakuj tylko to, czego potrzebujesz, musimy już wychodzić
+마지막 배가 곧 떠난대=Mówią, że ostatni statek wkrótce odpłynie
+엄마 손 꼭 잡아, 놓치면 안 돼=Trzymaj mocno moją dłoń, nie puszczaj
+전쟁이 끝나면 꼭 다시 만나자=Obiecuję, że spotkamy się ponownie, gdy wojna się skończy
+집이 다 불타 버렸어=Nasz dom doszczętnie spłonął
