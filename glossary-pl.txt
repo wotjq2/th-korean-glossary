@@ -46524,3 +46524,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 비싼 줄 알았으면 안 샀어=Gdybym wiedział, że jest drogi, to bym go nie kupił
 비 올 줄 알았으면 우산 가져올걸=Gdybym wiedział, że będzie padać, wziąłbym parasol
 이렇게 맛있는 줄 알았으면 더 시킬걸=Gdybym wiedział, że jest tak dobry, zamówiłbym więcej
+
+# --- 대화 1558: 메신저 자주 쓰는 말 1438 (~ㄹ 것까지는 없어) (2026-12-06) ---
+그렇게 화낼 것까지는 없잖아=Nie ma powodu się tak złościć
+울 것까지는 없어=Nie ma potrzeby płakać
+사과할 것까지는 없어=Nie musisz przepraszać
+택시까지 탈 것까지는 없어=Nie ma potrzeby korzystania z taksówki
+병원에 갈 것까지는 없을 것 같아=Myślę, że nie muszę jechać do szpitala

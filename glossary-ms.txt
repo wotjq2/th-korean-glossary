@@ -34026,3 +34026,10 @@ PC방 가자=Jom main game kat internet cafe
 비싼 줄 알았으면 안 샀어=Jika saya tahu ia mahal, saya tidak akan membelinya
 비 올 줄 알았으면 우산 가져올걸=Jika saya tahu hujan akan turun, saya akan membawa payung
 이렇게 맛있는 줄 알았으면 더 시킬걸=Jika saya tahu ia sebagus ini, saya akan memesan lebih banyak
+
+# --- 대화 1558: 메신저 자주 쓰는 말 1438 (~ㄹ 것까지는 없어) (2026-12-06) ---
+그렇게 화낼 것까지는 없잖아=Tidak perlu marah seperti itu
+울 것까지는 없어=Tidak perlu menangis
+사과할 것까지는 없어=Anda tidak perlu meminta maaf
+택시까지 탈 것까지는 없어=Tak perlu naik teksi
+병원에 갈 것까지는 없을 것 같아=Saya rasa saya tidak perlu pergi ke hospital

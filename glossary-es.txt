@@ -71168,3 +71168,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 비싼 줄 알았으면 안 샀어=Si hubiera sabido que era caro no lo habría comprado.
 비 올 줄 알았으면 우산 가져올걸=Si hubiera sabido que iba a llover, habría traído un paraguas.
 이렇게 맛있는 줄 알았으면 더 시킬걸=Si hubiera sabido que era tan bueno, habría pedido más.
+
+# --- 대화 1558: 메신저 자주 쓰는 말 1438 (~ㄹ 것까지는 없어) (2026-12-06) ---
+그렇게 화낼 것까지는 없잖아=No hay necesidad de enojarse tanto
+울 것까지는 없어=No hay necesidad de llorar
+사과할 것까지는 없어=No necesitas disculparte
+택시까지 탈 것까지는 없어=No es necesario tomar un taxi.
+병원에 갈 것까지는 없을 것 같아=No creo que necesite ir al hospital.

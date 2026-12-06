@@ -76981,3 +76981,10 @@ PC방 가자=Let's go play games at the internet cafe
 비싼 줄 알았으면 안 샀어=If I had known it was expensive, I would not have bought it
 비 올 줄 알았으면 우산 가져올걸=If I had known it would rain, I would have brought an umbrella
 이렇게 맛있는 줄 알았으면 더 시킬걸=If I had known it was this good, I would have ordered more
+
+# --- 대화 1558: 메신저 자주 쓰는 말 1438 (~ㄹ 것까지는 없어) (2026-12-06) ---
+그렇게 화낼 것까지는 없잖아=There is no need to get that angry
+울 것까지는 없어=There is no need to cry
+사과할 것까지는 없어=You do not need to apologize
+택시까지 탈 것까지는 없어=There is no need to take a taxi
+병원에 갈 것까지는 없을 것 같아=I do not think I need to go to the hospital

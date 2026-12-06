@@ -71131,3 +71131,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 비싼 줄 알았으면 안 샀어=Si j'avais su que c'était cher, je ne l'aurais pas acheté
 비 올 줄 알았으면 우산 가져올걸=Si j'avais su qu'il pleuvrait, j'aurais apporté un parapluie
 이렇게 맛있는 줄 알았으면 더 시킬걸=Si j'avais su que c'était aussi bon, j'en aurais commandé plus
+
+# --- 대화 1558: 메신저 자주 쓰는 말 1438 (~ㄹ 것까지는 없어) (2026-12-06) ---
+그렇게 화낼 것까지는 없잖아=Il n'y a pas besoin de se mettre en colère à ce point
+울 것까지는 없어=Il n'y a pas besoin de pleurer
+사과할 것까지는 없어=Tu n'as pas besoin de t'excuser
+택시까지 탈 것까지는 없어=Il n'est pas nécessaire de prendre un taxi
+병원에 갈 것까지는 없을 것 같아=Je ne pense pas avoir besoin d'aller à l'hôpital
