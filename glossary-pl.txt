@@ -48826,3 +48826,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 어깨가 많이 뭉치셨네요=Twoje ramiona są naprawdę napięte
 발 마사지 한 시간이요=Proszę o godzinny masaż stóp
 너무 시원해서 잠들 뻔했어=Było mi tak dobrze, że prawie zasnąłem
+
+# --- 대화 1913: 메신저 자주 쓰는 말 1793 (영화 대사 — 스쿠버 다이빙) (2026-12-06) ---
+공기 잔량 확인하세요=Sprawdź, ile zostało Ci powietrza
+괜찮으면 오케이 신호를 보내=Jeśli wszystko jest w porządku, daj sygnał OK
+귀가 아프면 천천히 내려가=Jeśli bolą Cię uszy, zejdź powoli
+짝이랑 절대 떨어지지 마=Nigdy nie oddzielaj się od swojego przyjaciela
+거북이다, 저기 봐=Żółw, spójrz tam!

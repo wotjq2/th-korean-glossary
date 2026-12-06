@@ -73433,3 +73433,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 어깨가 많이 뭉치셨네요=Tes épaules sont vraiment tendues
 발 마사지 한 시간이요=Un massage des pieds d'une heure, s'il vous plaît
 너무 시원해서 잠들 뻔했어=C'était si bon que je me suis presque endormi
+
+# --- 대화 1913: 메신저 자주 쓰는 말 1793 (영화 대사 — 스쿠버 다이빙) (2026-12-06) ---
+공기 잔량 확인하세요=Vérifiez la quantité d'air qu'il vous reste
+괜찮으면 오케이 신호를 보내=Si tout va bien, donnez le signal d'accord
+귀가 아프면 천천히 내려가=Si vous avez mal aux oreilles, descendez lentement
+짝이랑 절대 떨어지지 마=Ne vous séparez jamais de votre copain
+거북이다, 저기 봐=Une tortue, regarde là-bas !
