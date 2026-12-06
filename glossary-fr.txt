@@ -71236,3 +71236,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 결혼하네 마네 말이 많아=On parle beaucoup de leur mariage
 그만두네 마네 하면서 계속 다녀=Ils n'arrêtent pas de dire qu'ils vont arrêter, mais ils continuent à travailler
 오네 마네 하다가 결국 안 왔어=Ils ont fait des allers-retours pour venir et à la fin ne sont pas venus
+
+# --- 대화 1574: 메신저 자주 쓰는 말 1454 (~ㄹ 만하면) (2026-12-06) ---
+좀 살 만하면 아프더라=Juste au moment où la vie devient un peu plus facile, je tombe malade
+익숙해질 만하면 또 바뀌어=Juste quand je m'y habitue, ça change encore
+잠들 만하면 애가 깨=Juste au moment où je suis sur le point de m'endormir, le bébé se réveille
+일 좀 할 만하면 회의가 잡혀=Juste au moment où je peux enfin faire du travail, une réunion est programmée
+친해질 만하면 이사를 가=Juste au moment où nous nous rapprochons, ils s'éloignent

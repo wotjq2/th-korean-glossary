@@ -40544,3 +40544,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 결혼하네 마네 말이 많아=Evlenip evlenmeyecekleri çok konuşuluyor
 그만두네 마네 하면서 계속 다녀=Bırakacaklarını söyleyip duruyorlar ama yine de işe gidiyorlar
 오네 마네 하다가 결국 안 왔어=Gelmek için ileri geri gittiler ama sonunda gelmediler
+
+# --- 대화 1574: 메신저 자주 쓰는 말 1454 (~ㄹ 만하면) (2026-12-06) ---
+좀 살 만하면 아프더라=Hayat biraz daha kolaylaştığında hastalanıyorum
+익숙해질 만하면 또 바뀌어=Tam alıştığım anda yine değişiyor
+잠들 만하면 애가 깨=Tam uykuya dalacağım sırada bebek uyanıyor
+일 좀 할 만하면 회의가 잡혀=Tam nihayet bazı işleri halledebileceğim sırada bir toplantı planlanıyor
+친해질 만하면 이사를 가=Biz yaklaştığımızda onlar uzaklaşıyor

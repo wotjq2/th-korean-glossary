@@ -61377,3 +61377,9 @@ PC방 가자=Ayo main game di warnet
 결혼하네 마네 말이 많아=Ada banyak pembicaraan tentang apakah mereka akan menikah
 그만두네 마네 하면서 계속 다녀=Mereka terus mengatakan akan berhenti, tapi mereka tetap bekerja
 오네 마네 하다가 결국 안 왔어=Mereka bolak-balik datang dan pada akhirnya tidak kunjung datang
+
+# --- 대화 1574: 메신저 자주 쓰는 말 1454 (~ㄹ 만하면) (2026-12-06) ---
+익숙해질 만하면 또 바뀌어=Ketika saya sudah terbiasa, itu berubah lagi
+잠들 만하면 애가 깨=Tepat ketika saya hendak tertidur, bayi itu terbangun
+일 좀 할 만하면 회의가 잡혀=Saat saya akhirnya bisa menyelesaikan beberapa pekerjaan, sebuah rapat dijadwalkan
+친해질 만하면 이사를 가=Saat kita mendekat, mereka menjauh
