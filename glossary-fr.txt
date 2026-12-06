@@ -72344,3 +72344,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 괜찮으세요? 다친 데 없어요=Êtes-vous d'accord? Êtes-vous blessé ?
 움직이지 마세요, 구급차 불렀어요=Ne bouge pas, j'ai appelé une ambulance
 보험사 부를게요=je vais appeler la compagnie d'assurance
+
+# --- 대화 1746: 메신저 자주 쓰는 말 1626 (영화 대사 — 고양이 집사) (2026-12-06) ---
+또 키보드 위에 올라갔어=Le chat a grimpé à nouveau sur le clavier
+간식 달라고 우는 거야=Le chat pleure pour une friandise
+고양이가 날 무시해=Le chat m'ignore
+꾹꾹이 하는 거 봐=Regarde, le chat pétrit
+화분 또 깼어=As-tu encore cassé le pot de fleur ?

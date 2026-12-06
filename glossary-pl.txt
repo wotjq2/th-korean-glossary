@@ -47743,3 +47743,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 움직이지 마세요, 구급차 불렀어요=Nie ruszaj się, wezwałem pogotowie
 신호 위반은 그쪽이잖아요=To ty przejechałeś na czerwonym świetle
 보험사 부를게요=Zadzwonię do firmy ubezpieczeniowej
+
+# --- 대화 1746: 메신저 자주 쓰는 말 1626 (영화 대사 — 고양이 집사) (2026-12-06) ---
+또 키보드 위에 올라갔어=Kot ponownie wspiął się na klawiaturę
+고양이가 날 무시해=Kot mnie ignoruje
+꾹꾹이 하는 거 봐=Spójrz, kot ugniata
+화분 또 깼어=Znowu rozbiłeś doniczkę?

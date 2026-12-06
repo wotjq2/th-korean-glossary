@@ -41653,3 +41653,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 괜찮으세요? 다친 데 없어요=İyi misin? Yaralı mısın?
 움직이지 마세요, 구급차 불렀어요=Kımıldama, ambulans çağırdım
 보험사 부를게요=Sigorta şirketini arayacağım
+
+# --- 대화 1746: 메신저 자주 쓰는 말 1626 (영화 대사 — 고양이 집사) (2026-12-06) ---
+또 키보드 위에 올라갔어=Kedi yine klavyenin üzerine tırmandı
+간식 달라고 우는 거야=Kedi bir tedavi için ağlıyor
+고양이가 날 무시해=Kedi beni görmezden geliyor
+꾹꾹이 하는 거 봐=Bak kedi yoğuruyor
+화분 또 깼어=Yine saksıyı mı kırdın?

@@ -62492,3 +62492,10 @@ PC방 가자=Ayo main game di warnet
 괜찮으세요? 다친 데 없어요=Apakah kamu baik-baik saja? Apakah kamu terluka?
 움직이지 마세요, 구급차 불렀어요=Jangan bergerak, aku memanggil ambulans
 보험사 부를게요=Saya akan menghubungi perusahaan asuransi
+
+# --- 대화 1746: 메신저 자주 쓰는 말 1626 (영화 대사 — 고양이 집사) (2026-12-06) ---
+또 키보드 위에 올라갔어=Kucing itu naik ke keyboard lagi
+간식 달라고 우는 거야=Kucing itu menangis meminta hadiah
+고양이가 날 무시해=Kucing itu mengabaikanku
+꾹꾹이 하는 거 봐=Lihat, kucing itu sedang menguleni
+화분 또 깼어=Apakah kamu memecahkan pot bunga lagi?

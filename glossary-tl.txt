@@ -30958,3 +30958,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 # --- 대화 1745: 메신저 자주 쓰는 말 1625 (영화 대사 — 교통사고) (2026-12-06) ---
 움직이지 마세요, 구급차 불렀어요=Huwag kang gumalaw, tumawag ako ng ambulansya
 보험사 부를게요=Tatawagan ko ang insurance company
+
+# --- 대화 1746: 메신저 자주 쓰는 말 1626 (영화 대사 — 고양이 집사) (2026-12-06) ---
+또 키보드 위에 올라갔어=Umakyat muli ang pusa sa keyboard
+간식 달라고 우는 거야=Ang pusa ay umiiyak para sa isang gamutin
+고양이가 날 무시해=Hindi ako pinapansin ng pusa
+꾹꾹이 하는 거 봐=Tingnan mo, nagmamasa ang pusa
+화분 또 깼어=Nabasag mo na naman ba ang palayok ng bulaklak?

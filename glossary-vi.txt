@@ -65384,3 +65384,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 움직이지 마세요, 구급차 불렀어요=Đừng di chuyển, tôi đã gọi xe cứu thương
 신호 위반은 그쪽이잖아요=Bạn là người vượt đèn đỏ
 보험사 부를게요=Tôi sẽ gọi cho công ty bảo hiểm
+
+# --- 대화 1746: 메신저 자주 쓰는 말 1626 (영화 대사 — 고양이 집사) (2026-12-06) ---
+또 키보드 위에 올라갔어=Con mèo lại trèo lên bàn phím
+간식 달라고 우는 거야=Con mèo đang khóc đòi được đãi ngộ
+고양이가 날 무시해=Con mèo đang phớt lờ tôi
+꾹꾹이 하는 거 봐=Nhìn kìa, con mèo đang nhào lộn
+화분 또 깼어=Cậu lại làm vỡ chậu hoa nữa à?

@@ -49002,3 +49002,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 움직이지 마세요, 구급차 불렀어요=Nicht bewegen, ich habe einen Krankenwagen gerufen
 신호 위반은 그쪽이잖아요=Du warst derjenige, der über die rote Ampel gefahren ist
 보험사 부를게요=Ich werde die Versicherungsgesellschaft anrufen
+
+# --- 대화 1746: 메신저 자주 쓰는 말 1626 (영화 대사 — 고양이 집사) (2026-12-06) ---
+또 키보드 위에 올라갔어=Die Katze kletterte wieder auf die Tastatur
+간식 달라고 우는 거야=Die Katze schreit nach einem Leckerli
+고양이가 날 무시해=Die Katze ignoriert mich
+꾹꾹이 하는 거 봐=Schau, die Katze knetet
+화분 또 깼어=Hast du den Blumentopf schon wieder zerbrochen?
