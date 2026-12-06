@@ -50590,3 +50590,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 연예인 온대=Man sagt, eine Berühmtheit kommt!
 파전이랑 막걸리 하나 주세요=Ein Frühlingszwiebelpfannkuchen und ein Makgeolli, bitte
 줄이 너무 길어서 못 먹겠다=Es warten zu viele Leute, wir bekommen nie Essen
+
+# --- 대화 1989: 메신저 자주 쓰는 말 1869 (영화 대사 — 청첩장 모임) (2026-12-07) ---
+나 결혼해, 청첩장 받아=Ich werde heiraten, hier ist Ihre Einladung
+오늘 밥은 내가 살게=Das Abendessen geht heute auf mich
+상대가 누군데? 어떻게 만났어=Wer ist es? Wie haben Sie sich kennengelernt?
+결혼식 꼭 와야 돼=Ihr müsst unbedingt zur Hochzeit kommen
+축가 불러 줄 수 있어=Kannst du bei meiner Hochzeit singen?

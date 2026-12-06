@@ -64077,3 +64077,10 @@ PC방 가자=Ayo main game di warnet
 연예인 온대=Mereka bilang seorang selebriti akan datang!
 파전이랑 막걸리 하나 주세요=Tolong, satu panekuk daun bawang dan satu makgeolli
 줄이 너무 길어서 못 먹겠다=Terlalu banyak orang yang menunggu, kita tidak akan pernah mendapatkan makanan
+
+# --- 대화 1989: 메신저 자주 쓰는 말 1869 (영화 대사 — 청첩장 모임) (2026-12-07) ---
+나 결혼해, 청첩장 받아=Saya akan menikah, ini undangan Anda
+오늘 밥은 내가 살게=Makan malam ada pada saya hari ini
+상대가 누군데? 어떻게 만났어=Siapa itu? Bagaimana kalian berdua bertemu?
+결혼식 꼭 와야 돼=Anda benar-benar harus datang ke pesta pernikahan
+축가 불러 줄 수 있어=Bisakah kamu bernyanyi di pernikahanku?

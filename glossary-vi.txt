@@ -66972,3 +66972,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 연예인 온대=Họ nói một người nổi tiếng đang đến!
 파전이랑 막걸리 하나 주세요=Cho xin một bánh pancake hành lá và một makgeolli
 줄이 너무 길어서 못 먹겠다=Có quá nhiều người chờ đợi, chúng tôi sẽ không bao giờ có được thức ăn
+
+# --- 대화 1989: 메신저 자주 쓰는 말 1869 (영화 대사 — 청첩장 모임) (2026-12-07) ---
+나 결혼해, 청첩장 받아=Tôi sắp kết hôn, đây là lời mời của bạn
+오늘 밥은 내가 살게=Bữa tối hôm nay dành cho tôi
+상대가 누군데? 어떻게 만났어=Đó là ai? Hai bạn đã gặp nhau như thế nào?
+결혼식 꼭 와야 돼=Bạn nhất định phải đến dự đám cưới
+축가 불러 줄 수 있어=Bạn có thể hát trong đám cưới của tôi không?
