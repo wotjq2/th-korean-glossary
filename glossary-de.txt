@@ -49496,3 +49496,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 이 층에 화장실 있어요=Gibt es auf dieser Etage eine Toilette?
 백화점 문 닫을 시간이에요=Das Kaufhaus steht kurz vor der Schließung
 선물용으로 예쁘게 포장해 주세요=Bitte verpacken Sie es als Geschenk gut
+
+# --- 대화 1821: 메신저 자주 쓰는 말 1701 (영화 대사 — 자동차 정비소) (2026-12-06) ---
+엔진에서 이상한 소리가 나요=Vom Motor kommt ein seltsames Geräusch
+견적이 얼마나 나와요=Wie viel wird die Reparatur kosten?
+부품을 주문해야 해서 사흘 걸려요=Wir müssen Teile bestellen, daher wird es drei Tage dauern
+브레이크 패드를 갈아야겠네요=Sie müssen die Bremsbeläge ersetzen
+엔진오일 교환할 때 됐어요=Es ist Zeit, das Motoröl zu wechseln

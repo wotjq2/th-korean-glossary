@@ -35732,3 +35732,10 @@ PC방 가자=Jom main game kat internet cafe
 이 층에 화장실 있어요=Adakah terdapat tandas di tingkat ini?
 백화점 문 닫을 시간이에요=Kedai serbaneka dah nak tutup
 선물용으로 예쁘게 포장해 주세요=Tolong balut elok-elok sebagai hadiah
+
+# --- 대화 1821: 메신저 자주 쓰는 말 1701 (영화 대사 — 자동차 정비소) (2026-12-06) ---
+엔진에서 이상한 소리가 나요=Kedengaran bunyi aneh dari enjin
+견적이 얼마나 나와요=Berapakah kos pembaikan?
+부품을 주문해야 해서 사흘 걸려요=Kami perlu memesan bahagian, jadi ia akan mengambil masa tiga hari
+브레이크 패드를 갈아야겠네요=Anda perlu menukar pad brek
+엔진오일 교환할 때 됐어요=Sudah tiba masanya untuk menukar minyak enjin

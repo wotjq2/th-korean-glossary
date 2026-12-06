@@ -47516,3 +47516,10 @@ PC방 가자=Vamos jogar no cibercafé
 이 층에 화장실 있어요=Há um banheiro neste andar?
 백화점 문 닫을 시간이에요=A loja de departamentos está prestes a fechar
 선물용으로 예쁘게 포장해 주세요=Por favor, embrulhe-o bem como um presente
+
+# --- 대화 1821: 메신저 자주 쓰는 말 1701 (영화 대사 — 자동차 정비소) (2026-12-06) ---
+엔진에서 이상한 소리가 나요=Há um barulho estranho vindo do motor
+견적이 얼마나 나와요=Quanto custará o reparo?
+부품을 주문해야 해서 사흘 걸려요=Precisamos encomendar peças, então levará três dias
+브레이크 패드를 갈아야겠네요=Você precisa substituir as pastilhas de freio
+엔진오일 교환할 때 됐어요=É hora de trocar o óleo do motor

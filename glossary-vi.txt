@@ -65880,3 +65880,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이 층에 화장실 있어요=Có nhà vệ sinh ở tầng này không?
 백화점 문 닫을 시간이에요=Cửa hàng bách hóa sắp đóng cửa
 선물용으로 예쁘게 포장해 주세요=Hãy gói nó thật đẹp để làm quà nhé
+
+# --- 대화 1821: 메신저 자주 쓰는 말 1701 (영화 대사 — 자동차 정비소) (2026-12-06) ---
+엔진에서 이상한 소리가 나요=Có tiếng động lạ phát ra từ động cơ
+견적이 얼마나 나와요=Chi phí sửa chữa sẽ là bao nhiêu?
+부품을 주문해야 해서 사흘 걸려요=Chúng tôi cần đặt hàng các bộ phận nên sẽ mất ba ngày
+브레이크 패드를 갈아야겠네요=Bạn cần thay má phanh
+엔진오일 교환할 때 됐어요=Đã đến lúc thay dầu động cơ

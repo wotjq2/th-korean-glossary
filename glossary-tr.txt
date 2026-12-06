@@ -42147,3 +42147,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이 층에 화장실 있어요=Bu katta tuvalet var mı?
 백화점 문 닫을 시간이에요=Büyük mağaza kapanmak üzere
 선물용으로 예쁘게 포장해 주세요=Lütfen hediye olarak güzelce sarın
+
+# --- 대화 1821: 메신저 자주 쓰는 말 1701 (영화 대사 — 자동차 정비소) (2026-12-06) ---
+엔진에서 이상한 소리가 나요=Motordan garip bir ses geliyor
+견적이 얼마나 나와요=Onarımın maliyeti ne kadar olacak?
+부품을 주문해야 해서 사흘 걸려요=Parça sipariş etmemiz gerekiyor, bu yüzden üç gün sürecek
+브레이크 패드를 갈아야겠네요=Fren balatalarını değiştirmeniz gerekiyor
+엔진오일 교환할 때 됐어요=Motor yağını değiştirme zamanı geldi

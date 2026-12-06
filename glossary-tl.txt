@@ -31455,3 +31455,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 이 층에 화장실 있어요=Mayroon bang banyo sa sahig na ito?
 백화점 문 닫을 시간이에요=Magsasara na ang department store
 선물용으로 예쁘게 포장해 주세요=Pakibalot ito ng maganda bilang regalo
+
+# --- 대화 1821: 메신저 자주 쓰는 말 1701 (영화 대사 — 자동차 정비소) (2026-12-06) ---
+엔진에서 이상한 소리가 나요=May kakaibang ingay na nagmumula sa makina
+견적이 얼마나 나와요=Magkano ang gastos sa pag-aayos?
+부품을 주문해야 해서 사흘 걸려요=Kailangan nating mag-order ng mga piyesa, kaya tatagal ito ng tatlong araw
+브레이크 패드를 갈아야겠네요=Kailangan mong palitan ang mga brake pad
+엔진오일 교환할 때 됐어요=Oras na para palitan ang langis ng makina
