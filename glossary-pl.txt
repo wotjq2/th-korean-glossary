@@ -50312,3 +50312,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 헌 옷 수거함이 어디 있어=Gdzie jest pojemnik na stare ubrania?
 구멍 난 옷은 받지 않는대=Mówią, że nie przyjmują ubrań z dziurami
 누군가 따뜻하게 입으면 좋겠다=Mam nadzieję, że ktoś je nosi i będzie mu ciepło
+
+# --- 대화 2134: 메신저 자주 쓰는 말 2014 (영화 대사 — 금혼식) (2026-12-07) ---
+결혼한 지 오십 년 됐어=Minęło pięćdziesiąt lat od naszego ślubu
+할머니가 다시 웨딩드레스를 입으셨어=Babcia znów założyła suknię ślubną
+할아버지가 오십 년 만에 처음으로 편지를 쓰셨대=Mówią, że dziadek napisał list po raz pierwszy od pięćdziesięciu lat
+손주들이 다 모여서 축하해 드렸어=Wszystkie wnuki zebrały się, aby im pogratulować
+오십 년을 같이 살아도 아직 설레신대=Mówią, że nawet po pięćdziesięciu latach spędzonych razem ich serca wciąż trzepoczą

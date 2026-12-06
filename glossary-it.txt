@@ -47691,3 +47691,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 헌 옷 수거함이 어디 있어=Dov'è il contenitore per la raccolta dei vecchi vestiti?
 구멍 난 옷은 받지 않는대=Dicono che non accettano vestiti con buchi
 누군가 따뜻하게 입으면 좋겠다=Spero che qualcuno li indossi e stia al caldo
+
+# --- 대화 2134: 메신저 자주 쓰는 말 2014 (영화 대사 — 금혼식) (2026-12-07) ---
+결혼한 지 오십 년 됐어=Sono passati cinquant'anni da quando ci siamo sposati
+할머니가 다시 웨딩드레스를 입으셨어=La nonna ha indossato di nuovo un abito da sposa
+할아버지가 오십 년 만에 처음으로 편지를 쓰셨대=Dicono che il nonno abbia scritto una lettera per la prima volta in cinquant'anni
+손주들이 다 모여서 축하해 드렸어=Tutti i nipoti si sono riuniti per congratularsi con loro
+오십 년을 같이 살아도 아직 설레신대=Dicono che anche dopo cinquant'anni insieme, i loro cuori battono ancora

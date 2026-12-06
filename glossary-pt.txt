@@ -49620,3 +49620,10 @@ PC방 가자=Vamos jogar no cibercafé
 헌 옷 수거함이 어디 있어=Onde fica a caixa de coleta de roupas velhas?
 구멍 난 옷은 받지 않는대=Dizem que não aceitam roupas com buracos
 누군가 따뜻하게 입으면 좋겠다=Espero que alguém os use e fique aquecido
+
+# --- 대화 2134: 메신저 자주 쓰는 말 2014 (영화 대사 — 금혼식) (2026-12-07) ---
+결혼한 지 오십 년 됐어=Já se passaram cinquenta anos desde que nos casamos
+할머니가 다시 웨딩드레스를 입으셨어=Vovó colocou um vestido de noiva novamente
+할아버지가 오십 년 만에 처음으로 편지를 쓰셨대=Dizem que o vovô escreveu uma carta pela primeira vez em cinquenta anos
+손주들이 다 모여서 축하해 드렸어=Todos os netos se reuniram para parabenizá-los
+오십 년을 같이 살아도 아직 설레신대=Dizem que mesmo depois de cinquenta anos juntos, seus corações ainda vibram
