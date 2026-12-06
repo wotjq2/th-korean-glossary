@@ -48870,3 +48870,10 @@ PC방 가자=Vamos jogar no cibercafé
 뜨거운 솥에서 찻잎을 덖어요=Assamos as folhas de chá em uma frigideira quente
 향이 정말 은은하다=O aroma é realmente sutil
 녹차 아이스크림 먹고 가자=Devíamos tomar sorvete de chá verde antes de irmos
+
+# --- 대화 2025: 메신저 자주 쓰는 말 1905 (영화 대사 — 염전) (2026-12-07) ---
+햇볕에 바닷물을 말려서 소금을 만들어=O sal é produzido secando a água do mar ao sol
+고무래로 소금을 한쪽으로 모아=Junte o sal de lado com o ancinho de madeira
+맨발로 들어가면 발 따가워=Seus pés vão doer se você andar descalço
+비 오면 소금 다 녹으니까 빨리 덮어=Cubra rapidamente, o sal derreterá se chover!
+갓 만든 천일염 맛 좀 봐=Prove este sal marinho feito na hora

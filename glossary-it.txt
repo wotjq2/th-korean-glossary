@@ -46944,3 +46944,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 뜨거운 솥에서 찻잎을 덖어요=Facciamo arrostire le foglie di tè in una padella calda
 향이 정말 은은하다=L'aroma è davvero delicato
 녹차 아이스크림 먹고 가자=Dovremmo prendere un gelato al tè verde prima di andare
+
+# --- 대화 2025: 메신저 자주 쓰는 말 1905 (영화 대사 — 염전) (2026-12-07) ---
+햇볕에 바닷물을 말려서 소금을 만들어=Il sale viene prodotto essiccando l'acqua di mare al sole
+고무래로 소금을 한쪽으로 모아=Raccogliete il sale da parte con il rastrello di legno
+맨발로 들어가면 발 따가워=Se entri a piedi nudi ti pungono i piedi
+비 오면 소금 다 녹으니까 빨리 덮어=Copritela velocemente, se piove il sale si scioglierà!
+갓 만든 천일염 맛 좀 봐=Assaggia questo sale marino appena fatto

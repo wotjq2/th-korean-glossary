@@ -74185,3 +74185,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 뜨거운 솥에서 찻잎을 덖어요=On rôtit les feuilles de thé dans une poêle chaude
 향이 정말 은은하다=L'arôme est vraiment subtil
 녹차 아이스크림 먹고 가자=Nous devrions manger une glace au thé vert avant de partir
+
+# --- 대화 2025: 메신저 자주 쓰는 말 1905 (영화 대사 — 염전) (2026-12-07) ---
+햇볕에 바닷물을 말려서 소금을 만들어=Le sel est obtenu en séchant l'eau de mer au soleil
+고무래로 소금을 한쪽으로 모아=Récupérez le sel d'un côté avec le râteau en bois
+맨발로 들어가면 발 따가워=Vos pieds vous piqueront si vous y allez pieds nus
+비 오면 소금 다 녹으니까 빨리 덮어=Couvrez-le vite, le sel fondra s'il pleut !
+갓 만든 천일염 맛 좀 봐=Goûtez ce sel de mer fraîchement préparé
