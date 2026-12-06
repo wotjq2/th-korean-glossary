@@ -48034,3 +48034,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 옳지, 잘했어=To wszystko, dobra robota!
 산책 얘기만 하면 꼬리를 흔들어=Ilekroć wspominam o spacerze, pies macha ogonem
 소파에 올라가지 마=Nie wchodź na sofę!
+
+# --- 대화 1791: 메신저 자주 쓰는 말 1671 (영화 대사 — 섬마을) (2026-12-06) ---
+태풍 때문에 섬에 갇혔어=Utknęliśmy na wyspie z powodu tajfunu
+등대 불이 꺼져 있어=Światło latarni morskiej jest wyłączone
+육지로 나가고 싶어=Chcę pojechać na kontynent
+이 섬에서는 다들 가족 같아=Na tej wyspie wszyscy są jak rodzina

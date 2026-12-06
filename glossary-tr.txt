@@ -41945,3 +41945,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 옳지, 잘했어=İşte bu, aferin!
 산책 얘기만 하면 꼬리를 흔들어=Ne zaman yürüyüşten bahsetsem köpek kuyruğunu sallıyor
 소파에 올라가지 마=Kanepeye çıkmayın!
+
+# --- 대화 1791: 메신저 자주 쓰는 말 1671 (영화 대사 — 섬마을) (2026-12-06) ---
+태풍 때문에 섬에 갇혔어=Tayfun yüzünden adada mahsur kaldık
+등대 불이 꺼져 있어=Deniz fenerinin ışığı kapalı
+육지로 나가고 싶어=Ana karaya gitmek istiyorum
+이 섬에서는 다들 가족 같아=Bu adada herkes aile gibidir
