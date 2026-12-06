@@ -43198,3 +43198,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 제습기 틀어=Accendi il deumidificatore
 곰팡이 생기겠다=La muffa crescerà
 신발이 다 젖었어=Le mie scarpe sono bagnate
+
+# --- 대화 1457: 메신저 자주 쓰는 말 1337 (지진) (2026-12-06) ---
+지진 났어=È stato un terremoto?
+방금 흔들렸어=La terra ha tremato un attimo fa
+책상 밑으로 들어가=Mettiti sotto la scrivania
+여진이 올 수도 있어=Potrebbero esserci scosse di assestamento
+엘리베이터 타지 마=Non prendere l'ascensore

@@ -45840,3 +45840,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 제습기 틀어=Włącz osuszacz
 곰팡이 생기겠다=Pleśń będzie rosła
 신발이 다 젖었어=Moje buty są przemoczone
+
+# --- 대화 1457: 메신저 자주 쓰는 말 1337 (지진) (2026-12-06) ---
+지진 났어=Czy to było trzęsienie ziemi?
+방금 흔들렸어=Przed chwilą zatrzęsła się ziemia
+책상 밑으로 들어가=Wejdź pod biurko
+여진이 올 수도 있어=Mogą wystąpić wstrząsy wtórne
+엘리베이터 타지 마=Nie jedź windą

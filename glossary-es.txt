@@ -70484,3 +70484,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 제습기 틀어=Enciende el deshumidificador
 곰팡이 생기겠다=El moho va a crecer
 신발이 다 젖었어=mis zapatos estan empapados
+
+# --- 대화 1457: 메신저 자주 쓰는 말 1337 (지진) (2026-12-06) ---
+지진 났어=¿Fue eso un terremoto?
+방금 흔들렸어=El suelo tembló hace un momento.
+책상 밑으로 들어가=Métete debajo del escritorio
+여진이 올 수도 있어=Podría haber réplicas
+엘리베이터 타지 마=No tomes el ascensor
