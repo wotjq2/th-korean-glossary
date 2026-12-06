@@ -72981,3 +72981,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 매운탕거리도 싸 주세요=Veuillez également emballer les arêtes pour un ragoût de poisson épicé.
 오늘 들어온 거 맞아요=Est-ce vraiment arrivé aujourd'hui ?
 많이 사셨으니까 하나 더 드릴게=Vous en avez acheté beaucoup, alors je vais en ajouter un de plus
+
+# --- 대화 1842: 메신저 자주 쓰는 말 1722 (영화 대사 — 헌혈) (2026-12-06) ---
+헌혈해 본 적 있어요=Avez-vous déjà donné du sang ?
+주먹을 쥐었다 폈다 하세요=Serre et ouvre ton poing
+오늘은 무리하지 마세요=Ne vous forcez pas aujourd'hui
+제 피가 누군가를 살릴 수 있다니=Penser que mon sang pourrait sauver quelqu'un

@@ -35871,3 +35871,10 @@ PC방 가자=Jom main game kat internet cafe
 이 광어 얼마예요=Berapa harga ikan kembung ini?
 매운탕거리도 싸 주세요=Tolong bungkus tulang juga, untuk rebusan ikan berempah
 많이 사셨으니까 하나 더 드릴게=Anda membeli banyak, jadi saya akan masukkan satu lagi
+
+# --- 대화 1842: 메신저 자주 쓰는 말 1722 (영화 대사 — 헌혈) (2026-12-06) ---
+헌혈해 본 적 있어요=Adakah anda pernah menderma darah?
+주먹을 쥐었다 폈다 하세요=Kepal dan buka penumbuk anda
+어지러우면 바로 말씀하세요=Beritahu saya segera jika anda berasa pening
+오늘은 무리하지 마세요=Jangan memaksa diri anda hari ini
+제 피가 누군가를 살릴 수 있다니=Untuk berfikir darah saya boleh menyelamatkan seseorang

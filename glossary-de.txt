@@ -49638,3 +49638,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 이 광어 얼마예요=Wie viel kostet dieser Plattfisch?
 매운탕거리도 싸 주세요=Für einen würzigen Fischeintopf bitte auch die Knochen einpacken
 많이 사셨으니까 하나 더 드릴게=Du hast viel gekauft, also werde ich noch eines hinzufügen
+
+# --- 대화 1842: 메신저 자주 쓰는 말 1722 (영화 대사 — 헌혈) (2026-12-06) ---
+헌혈해 본 적 있어요=Haben Sie schon einmal Blut gespendet?
+주먹을 쥐었다 폈다 하세요=Ballen und öffnen Sie Ihre Faust
+어지러우면 바로 말씀하세요=Sagen Sie es mir sofort, wenn Ihnen schwindelig wird
+오늘은 무리하지 마세요=Überfordern Sie sich heute nicht
+제 피가 누군가를 살릴 수 있다니=Zu glauben, dass mein Blut jemanden retten könnte

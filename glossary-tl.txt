@@ -31597,3 +31597,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 매운탕거리도 싸 주세요=Paki-pack din ang mga buto, para sa nilagang isda
 오늘 들어온 거 맞아요=Pumasok ba talaga ito ngayon?
 많이 사셨으니까 하나 더 드릴게=Marami kang binili, kaya itatapon ko pa ang isa
+
+# --- 대화 1842: 메신저 자주 쓰는 말 1722 (영화 대사 — 헌혈) (2026-12-06) ---
+헌혈해 본 적 있어요=Nakapag-donate ka na ba ng dugo?
+주먹을 쥐었다 폈다 하세요=Kuyom at buksan ang iyong kamao
+어지러우면 바로 말씀하세요=Sabihin mo agad kung nahihilo ka
+오늘은 무리하지 마세요=Huwag ipilit ang iyong sarili ngayon
+제 피가 누군가를 살릴 수 있다니=Upang isipin na ang aking dugo ay maaaring magligtas ng isang tao

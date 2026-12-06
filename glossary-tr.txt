@@ -42292,3 +42292,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 매운탕거리도 싸 주세요=Baharatlı balık güveci için lütfen kemikleri de paketleyin
 오늘 들어온 거 맞아요=Bu gerçekten bugün mü geldi?
 많이 사셨으니까 하나 더 드릴게=Çok şey aldın, o yüzden bir tane daha vereceğim
+
+# --- 대화 1842: 메신저 자주 쓰는 말 1722 (영화 대사 — 헌혈) (2026-12-06) ---
+헌혈해 본 적 있어요=Hiç kan bağışladınız mı?
+주먹을 쥐었다 폈다 하세요=Yumruğunu sıkıp aç
+어지러우면 바로 말씀하세요=Başın dönerse hemen bana söyle
+오늘은 무리하지 마세요=Bugün kendinizi zorlamayın
+제 피가 누군가를 살릴 수 있다니=Kanımın birini kurtarabileceğini düşünmek
