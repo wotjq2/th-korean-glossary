@@ -74589,3 +74589,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 여권은 항상 몸에 지니고 다녀=Gardez toujours votre passeport sur vous
 돈 아끼려고 하루에 한 끼만 먹었어=Pour économiser de l'argent, je ne mangeais qu'un seul repas par jour
 이 여행에서 평생 친구를 만났어=Lors de ce voyage, j'ai rencontré un ami pour la vie
+
+# --- 대화 2084: 메신저 자주 쓰는 말 1964 (영화 대사 — 도시락 싸기) (2026-12-07) ---
+새벽에 일어나서 도시락 쌌어=Je me suis levé à l'aube et j'ai préparé une boîte à lunch
+소시지를 문어 모양으로 잘라 줘=Coupez les saucisses en forme de poulpe
+밥이 식지 않게 보온 도시락에 담아=Mettez-le dans une boîte à lunch isotherme pour que le riz reste chaud
+반찬 국물 새지 않게 뚜껑 꽉 닫아=Fermez bien le couvercle pour que le jus du plat d'accompagnement ne coule pas
+엄마 도시락이 세상에서 제일 맛있어=Les déjeuners que maman prépare sont les plus délicieux du monde
