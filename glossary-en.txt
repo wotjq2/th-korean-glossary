@@ -78331,3 +78331,9 @@ PC방 가자=Let's go play games at the internet cafe
 첫눈이다=It is the first snow!
 첫눈 오면 소원 빌어=Make a wish when the first snow falls
 손 차갑네, 내 장갑 껴=Your hands are cold, wear my gloves
+
+# --- 대화 1762: 메신저 자주 쓰는 말 1642 (영화 대사 — 바둑·장기) (2026-12-06) ---
+외통수야=Checkmate, there is no way out
+제가 졌습니다=I admit defeat
+다음 수가 안 보여=I cannot see what my next move should be
+옆에서 훈수 두지 마세요=Please stop telling me which move to make

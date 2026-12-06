@@ -35342,3 +35342,8 @@ PC방 가자=Jom main game kat internet cafe
 첫눈이다=Ia adalah salji pertama!
 첫눈 오면 소원 빌어=Buat hajat apabila salji pertama turun
 손 차갑네, 내 장갑 껴=Tangan awak sejuk, pakai sarung tangan saya
+
+# --- 대화 1762: 메신저 자주 쓰는 말 1642 (영화 대사 — 바둑·장기) (2026-12-06) ---
+외통수야=Checkmate, tiada jalan keluar
+제가 졌습니다=Saya mengaku kalah
+다음 수가 안 보여=Saya tidak dapat melihat apa tindakan saya seterusnya

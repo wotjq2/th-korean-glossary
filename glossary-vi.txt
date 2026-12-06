@@ -65484,3 +65484,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 첫눈이다=Đây là trận tuyết đầu tiên!
 첫눈 오면 소원 빌어=Ước một điều khi tuyết đầu mùa rơi
 손 차갑네, 내 장갑 껴=Tay bạn lạnh quá, hãy đeo găng tay của tôi vào
+
+# --- 대화 1762: 메신저 자주 쓰는 말 1642 (영화 대사 — 바둑·장기) (2026-12-06) ---
+외통수야=Chiếu hết, không có lối thoát
+제가 졌습니다=Tôi thừa nhận thất bại
+다음 수가 안 보여=Tôi không thể biết bước đi tiếp theo của mình là gì

@@ -62592,3 +62592,8 @@ PC방 가자=Ayo main game di warnet
 첫눈이다=Ini adalah salju pertama!
 첫눈 오면 소원 빌어=Buatlah permohonan saat salju pertama turun
 손 차갑네, 내 장갑 껴=Tanganmu dingin, pakailah sarung tanganku
+
+# --- 대화 1762: 메신저 자주 쓰는 말 1642 (영화 대사 — 바둑·장기) (2026-12-06) ---
+외통수야=Skakmat, tidak ada jalan keluar
+제가 졌습니다=Saya akui kekalahan
+다음 수가 안 보여=Saya tidak dapat melihat apa langkah saya selanjutnya

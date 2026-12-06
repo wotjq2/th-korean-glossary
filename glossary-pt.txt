@@ -47118,3 +47118,9 @@ PC방 가자=Vamos jogar no cibercafé
 첫눈이다=É a primeira neve!
 첫눈 오면 소원 빌어=Faça um desejo quando a primeira neve cair
 손 차갑네, 내 장갑 껴=Suas mãos estão frias, use minhas luvas
+
+# --- 대화 1762: 메신저 자주 쓰는 말 1642 (영화 대사 — 바둑·장기) (2026-12-06) ---
+외통수야=Xeque-mate, não há saída
+제가 졌습니다=Eu admito a derrota
+다음 수가 안 보여=Não consigo ver qual deveria ser meu próximo passo
+옆에서 훈수 두지 마세요=Por favor, pare de me dizer qual movimento fazer

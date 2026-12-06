@@ -41755,3 +41755,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 첫눈이다=Bu ilk kar!
 첫눈 오면 소원 빌어=İlk kar düştüğünde bir dilek tut
 손 차갑네, 내 장갑 껴=Ellerin soğuk, eldivenlerimi giy
+
+# --- 대화 1762: 메신저 자주 쓰는 말 1642 (영화 대사 — 바둑·장기) (2026-12-06) ---
+외통수야=Şah mat, çıkış yolu yok
+다음 수가 안 보여=Bir sonraki hamlemin ne olması gerektiğini göremiyorum
+옆에서 훈수 두지 마세요=Lütfen bana hangi hareketi yapacağımı söylemeyi bırak
