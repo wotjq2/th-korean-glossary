@@ -31533,12 +31533,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 커닝하다 걸리면 영점이야=Kung mahuli kang nanloloko, makakakuha ka ng zero
 시험 끝났다, 펜 내려놔=Oras na, ilagay ang iyong mga panulat
 
-# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
-램프를 문지르니까 연기가 나왔어=Nang kinuskos ko ang lampara, lumabas ang usok
-천 년 만에 밖으로 나왔다=Ako ay lumabas sa unang pagkakataon sa isang libong taon
-사랑하게 만드는 소원은 안 됩니다=Hindi ko kayang ibigay ang isang hiling na mapaibig ang isang tao
-마지막 소원으로 너를 자유롭게 해 줄게=Sa huling hiling ko, palalayain kita
-
 # --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
 로프 꽉 잡고 있어=Hawakan ng mahigpit ang lubid
 오른발 디딜 곳이 안 보여=Wala akong mahanap na lugar para ilagay ang kanang paa ko
@@ -31613,3 +31607,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 들켰어, 철수해=Nakita na tayo, lumabas ka na!
 이 대화는 없었던 거야=Ang pag-uusap na ito ay hindi kailanman nangyari
 아무도 믿지 마=Huwag magtiwala sa sinuman
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Nang kinuskos ko ang lampara, lumabas ang usok
+천 년 만에 밖으로 나왔다=Ako ay lumabas sa unang pagkakataon sa isang libong taon
+사랑하게 만드는 소원은 안 됩니다=Hindi ko kayang ibigay ang isang hiling na mapaibig ang isang tao
+마지막 소원으로 너를 자유롭게 해 줄게=Sa huling hiling ko, palalayain kita

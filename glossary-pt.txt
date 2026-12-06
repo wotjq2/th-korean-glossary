@@ -47597,13 +47597,6 @@ PC방 가자=Vamos jogar no cibercafé
 커닝하다 걸리면 영점이야=Se você for pego trapaceando, você ganha zero
 시험 끝났다, 펜 내려놔=O tempo acabou, abaixe suas canetas
 
-# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
-램프를 문지르니까 연기가 나왔어=Quando esfreguei a lâmpada, saiu fumaça
-주인님, 소원을 말씀하세요=Meu senhor, diga-me o seu desejo
-천 년 만에 밖으로 나왔다=Estou fora pela primeira vez em mil anos
-사랑하게 만드는 소원은 안 됩니다=Não posso conceder o desejo de fazer alguém se apaixonar
-마지막 소원으로 너를 자유롭게 해 줄게=Com meu último desejo, eu te libertarei
-
 # --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
 로프 꽉 잡고 있어=Segure a corda com força
 오른발 디딜 곳이 안 보여=Não consigo encontrar um lugar para colocar meu pé direito
@@ -47679,3 +47672,10 @@ PC방 가자=Vamos jogar no cibercafé
 들켰어, 철수해=Fomos avistados, saia agora!
 이 대화는 없었던 거야=Essa conversa nunca aconteceu
 아무도 믿지 마=Não confie em ninguém
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Quando esfreguei a lâmpada, saiu fumaça
+주인님, 소원을 말씀하세요=Meu senhor, diga-me o seu desejo
+천 년 만에 밖으로 나왔다=Estou fora pela primeira vez em mil anos
+사랑하게 만드는 소원은 안 됩니다=Não posso conceder o desejo de fazer alguém se apaixonar
+마지막 소원으로 너를 자유롭게 해 줄게=Com meu último desejo, eu te libertarei

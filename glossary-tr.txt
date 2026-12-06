@@ -42229,13 +42229,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 커닝하다 걸리면 영점이야=Hile yaparken yakalanırsan sıfır alırsın
 시험 끝났다, 펜 내려놔=Zaman doldu, kalemlerinizi bırakın
 
-# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
-램프를 문지르니까 연기가 나왔어=Lambayı ovaladığımda duman çıktı
-주인님, 소원을 말씀하세요=Lordum, bana dileğinizi söyleyin
-천 년 만에 밖으로 나왔다=Bin yıldır ilk kez dışarı çıkıyorum
-사랑하게 만드는 소원은 안 됩니다=Birinin aşık olması dileğini yerine getiremem
-마지막 소원으로 너를 자유롭게 해 줄게=Son dileğimle seni özgür bırakacağım
-
 # --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
 로프 꽉 잡고 있어=Halatı sıkı tut
 오른발 디딜 곳이 안 보여=Sağ ayağımı koyacak yer bulamıyorum
@@ -42308,3 +42301,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 들켰어, 철수해=Görüldük, hemen dışarı çıkın!
 이 대화는 없었던 거야=Bu konuşma hiç yaşanmadı
 아무도 믿지 마=Kimseye güvenme
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Lambayı ovaladığımda duman çıktı
+주인님, 소원을 말씀하세요=Lordum, bana dileğinizi söyleyin
+천 년 만에 밖으로 나왔다=Bin yıldır ilk kez dışarı çıkıyorum
+사랑하게 만드는 소원은 안 됩니다=Birinin aşık olması dileğini yerine getiremem
+마지막 소원으로 너를 자유롭게 해 줄게=Son dileğimle seni özgür bırakacağım

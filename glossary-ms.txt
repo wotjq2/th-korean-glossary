@@ -35808,13 +35808,6 @@ PC방 가자=Jom main game kat internet cafe
 커닝하다 걸리면 영점이야=Jika anda ditangkap menipu, anda mendapat sifar
 시험 끝났다, 펜 내려놔=Masa sudah tamat, letakkan pen anda
 
-# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
-램프를 문지르니까 연기가 나왔어=Apabila saya menggosok lampu, asap keluar
-주인님, 소원을 말씀하세요=Tuanku, sampaikan hasratmu
-천 년 만에 밖으로 나왔다=Saya keluar buat kali pertama dalam seribu tahun
-사랑하게 만드는 소원은 안 됩니다=Saya tidak boleh memberikan keinginan untuk membuat seseorang jatuh cinta
-마지막 소원으로 너를 자유롭게 해 줄게=Dengan hasrat terakhir saya, saya akan membebaskan awak
-
 # --- 대화 1833: 메신저 자주 쓰는 말 1713 (영화 대사 — 암벽 등반) (2026-12-06) ---
 로프 꽉 잡고 있어=Pegang tali erat-erat
 오른발 디딜 곳이 안 보여=Saya tidak dapat mencari tempat untuk meletakkan kaki kanan saya
@@ -35889,3 +35882,10 @@ PC방 가자=Jom main game kat internet cafe
 들켰어, 철수해=Kami telah dikesan, keluar sekarang!
 이 대화는 없었던 거야=Perbualan ini tidak pernah berlaku
 아무도 믿지 마=Jangan percaya sesiapa
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Apabila saya menggosok lampu, asap keluar
+주인님, 소원을 말씀하세요=Tuanku, sampaikan hasratmu
+천 년 만에 밖으로 나왔다=Saya keluar buat kali pertama dalam seribu tahun
+사랑하게 만드는 소원은 안 됩니다=Saya tidak boleh memberikan keinginan untuk membuat seseorang jatuh cinta
+마지막 소원으로 너를 자유롭게 해 줄게=Dengan hasrat terakhir saya, saya akan membebaskan awak
