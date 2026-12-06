@@ -43526,12 +43526,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 아침에 눈 뜨면 다른 나라야=Sabah uyandığımızda başka bir ülkede olacağız
 짐은 침대 밑에 넣어 두세요=Valizinizi yatağın altına koyun
 
-# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
-급류 온다, 꽉 잡아=Sert nehir akıntıları yaklaşıyor, sıkı tutunun!
-물에 빠지면 발을 앞으로 뻗고 누워=Suya düşerseniz ayaklarınız ileriyi gösterecek şekilde sırt üstü yatın
-다 젖었는데 너무 재밌다=Sırılsıklam sırılsıklamım ama çok eğlenceli
-왼쪽만 저어, 오른쪽은 멈춰=Sadece soldakiler kürek çekmeye devam ediyor, sağdakiler duruyor
-
 # --- 대화 2031: 메신저 자주 쓰는 말 1911 (영화 대사 — 패러글라이딩) (2026-12-07) ---
 앞으로 힘껏 뛰세요, 멈추지 말고=Koşabildiğin kadar ileri koş, durma
 와, 진짜 하늘을 날고 있어=Vay, gerçekten gökyüzünde uçuyorum!
@@ -43566,3 +43560,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 한타에서 다 잡았어, 역전이야=Büyük kavgada tüm takımı yok ettiler, bu bir geri dönüş!
 프로게이머 손이 진짜 빠르다=Profesyonel oyuncuların elleri gerçekten hızlıdır
 우승 트로피 들어 올리는 거 봐=Bakın şampiyonluk kupasını kaldırıyorlar
+
+# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
+급류 온다, 꽉 잡아=Sert nehir akıntıları yaklaşıyor, sıkı tutunun!
+물에 빠지면 발을 앞으로 뻗고 누워=Suya düşerseniz ayaklarınız ileriyi gösterecek şekilde sırt üstü yatın
+다 젖었는데 너무 재밌다=Sırılsıklam sırılsıklamım ama çok eğlenceli
+왼쪽만 저어, 오른쪽은 멈춰=Sadece soldakiler kürek çekmeye devam ediyor, sağdakiler duruyor

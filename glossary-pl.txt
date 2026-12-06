@@ -49604,12 +49604,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 아침에 눈 뜨면 다른 나라야=Kiedy obudzimy się rano, będziemy w innym kraju
 짐은 침대 밑에 넣어 두세요=Umieść bagaż pod łóżkiem
 
-# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
-급류 온다, 꽉 잡아=Nadchodzą wzburzone bystrza rzeczne, trzymajcie się mocno!
-물에 빠지면 발을 앞으로 뻗고 누워=Jeśli wpadniesz do wody, połóż się ze stopami skierowanymi do przodu
-다 젖었는데 너무 재밌다=Jestem cały mokry, ale to świetna zabawa
-왼쪽만 저어, 오른쪽은 멈춰=Tylko ludzie po lewej stronie wiosłują dalej, ludzie po prawej zatrzymują się
-
 # --- 대화 2031: 메신저 자주 쓰는 말 1911 (영화 대사 — 패러글라이딩) (2026-12-07) ---
 앞으로 힘껏 뛰세요, 멈추지 말고=Biegnij do przodu tak mocno, jak potrafisz, nie zatrzymuj się
 와, 진짜 하늘을 날고 있어=Wow, naprawdę latam po niebie!
@@ -49644,3 +49638,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 한타에서 다 잡았어, 역전이야=Zmiażdżyli całą drużynę w wielkiej walce, to jest powrót!
 프로게이머 손이 진짜 빠르다=Profesjonalni gracze mają naprawdę szybkie ręce
 우승 트로피 들어 올리는 거 봐=Spójrz, oni podnoszą trofeum mistrzowskie
+
+# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
+급류 온다, 꽉 잡아=Nadchodzą wzburzone bystrza rzeczne, trzymajcie się mocno!
+물에 빠지면 발을 앞으로 뻗고 누워=Jeśli wpadniesz do wody, połóż się ze stopami skierowanymi do przodu
+다 젖었는데 너무 재밌다=Jestem cały mokry, ale to świetna zabawa
+왼쪽만 저어, 오른쪽은 멈춰=Tylko ludzie po lewej stronie wiosłują dalej, ludzie po prawej zatrzymują się

@@ -50870,12 +50870,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 아침에 눈 뜨면 다른 나라야=Wenn wir morgens aufwachen, sind wir in einem anderen Land
 짐은 침대 밑에 넣어 두세요=Stellen Sie Ihr Gepäck unter das Bett
 
-# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
-구령에 맞춰서 다 같이 노 저어=Paddeln Sie gemeinsam beim Zählen
-물에 빠지면 발을 앞으로 뻗고 누워=Wenn Sie ins Wasser fallen, legen Sie sich mit den Füßen nach vorne zurück
-다 젖었는데 너무 재밌다=Ich bin klatschnass, aber es macht so viel Spaß
-왼쪽만 저어, 오른쪽은 멈춰=Nur die Leute auf der linken Seite paddeln weiter, die Leute auf der rechten Seite bleiben stehen
-
 # --- 대화 2031: 메신저 자주 쓰는 말 1911 (영화 대사 — 패러글라이딩) (2026-12-07) ---
 앞으로 힘껏 뛰세요, 멈추지 말고=Laufen Sie so schnell Sie können vorwärts, bleiben Sie nicht stehen
 와, 진짜 하늘을 날고 있어=Wow, ich fliege wirklich in den Himmel!
@@ -50910,3 +50904,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 한타에서 다 잡았어, 역전이야=Sie haben in dem großen Kampf das ganze Team ausgelöscht, es ist ein Comeback!
 프로게이머 손이 진짜 빠르다=Profispieler haben wirklich schnelle Hände
 우승 트로피 들어 올리는 거 봐=Schauen Sie, sie heben den Meisterpokal in die Höhe
+
+# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
+구령에 맞춰서 다 같이 노 저어=Paddeln Sie gemeinsam beim Zählen
+물에 빠지면 발을 앞으로 뻗고 누워=Wenn Sie ins Wasser fallen, legen Sie sich mit den Füßen nach vorne zurück
+다 젖었는데 너무 재밌다=Ich bin klatschnass, aber es macht so viel Spaß
+왼쪽만 저어, 오른쪽은 멈춰=Nur die Leute auf der linken Seite paddeln weiter, die Leute auf der rechten Seite bleiben stehen

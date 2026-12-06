@@ -37094,12 +37094,6 @@ PC방 가자=Jom main game kat internet cafe
 아침에 눈 뜨면 다른 나라야=Apabila kita bangun pada waktu pagi, kita akan berada di negara lain
 짐은 침대 밑에 넣어 두세요=Letakkan bagasi anda di bawah katil
 
-# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
-구령에 맞춰서 다 같이 노 저어=Kayuh bersama pada kiraan
-물에 빠지면 발을 앞으로 뻗고 누워=Jika anda jatuh ke dalam air, baring dengan kaki menghala ke hadapan
-다 젖었는데 너무 재밌다=Saya basah kuyup, tetapi ia sangat menyeronokkan
-왼쪽만 저어, 오른쪽은 멈춰=Hanya orang kiri yang terus kayuh, orang kanan berhenti
-
 # --- 대화 2031: 메신저 자주 쓰는 말 1911 (영화 대사 — 패러글라이딩) (2026-12-07) ---
 앞으로 힘껏 뛰세요, 멈추지 말고=Berlari ke hadapan sekuat mungkin, jangan berhenti
 와, 진짜 하늘을 날고 있어=Wah, saya benar-benar terbang di langit!
@@ -37134,3 +37128,9 @@ PC방 가자=Jom main game kat internet cafe
 한타에서 다 잡았어, 역전이야=Mereka memusnahkan seluruh pasukan dalam pertarungan besar, ia adalah kemunculan semula!
 프로게이머 손이 진짜 빠르다=Pemain pro mempunyai tangan yang sangat pantas
 우승 트로피 들어 올리는 거 봐=Lihat, mereka menjulang trofi kejuaraan
+
+# --- 대화 2030: 메신저 자주 쓰는 말 1910 (영화 대사 — 래프팅) (2026-12-07) ---
+구령에 맞춰서 다 같이 노 저어=Kayuh bersama pada kiraan
+물에 빠지면 발을 앞으로 뻗고 누워=Jika anda jatuh ke dalam air, baring dengan kaki menghala ke hadapan
+다 젖었는데 너무 재밌다=Saya basah kuyup, tetapi ia sangat menyeronokkan
+왼쪽만 저어, 오른쪽은 멈춰=Hanya orang kiri yang terus kayuh, orang kanan berhenti
