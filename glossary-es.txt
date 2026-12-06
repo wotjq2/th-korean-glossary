@@ -75270,13 +75270,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 의식이 있어요, 제 말 들려요=Estás despierto, ¿puedes oírme?
 가장 가까운 응급실로 가요=Vamos a la sala de emergencias más cercana.
 
-# --- 대화 2181: 메신저 자주 쓰는 말 2061 (영화 대사 — 타임캡슐) (2026-12-07) ---
-십 년 뒤의 나한테 편지 쓰자=Deberíamos escribirnos cartas a nosotros mismos dentro de diez años.
-운동장 나무 밑에 묻어 두자=Deberíamos enterrarlo debajo del árbol en el campo de la escuela.
-십 년 뒤에 꼭 다 같이 열기로 약속해=Prometo que lo abriremos todos juntos en diez años.
-내가 이런 꿈을 꿨었구나=Así que esto es lo que esperaba convertirme en aquel entonces.
-편지 읽다가 눈물 났어=Lloré mientras leía la carta.
-
 # --- 대화 2182: 메신저 자주 쓰는 말 2062 (영화 대사 — 가계부) (2026-12-07) ---
 영수증은 버리지 말고 모아 둬=No tires los recibos, guárdalos todos
 이번 달도 적자야=Gastamos más de lo que ganamos nuevamente este mes
@@ -75303,3 +75296,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 후배들이 꽃다발을 줬어=Mis compañeros de trabajo junior me regalaron un ramo.
 내일부터 아침에 갈 데가 없네=A partir de mañana, no tengo adónde ir por la mañana.
 그동안 정말 수고 많으셨습니다=Muchas gracias por todo su arduo trabajo todos estos años.
+
+# --- 대화 2181: 메신저 자주 쓰는 말 2061 (영화 대사 — 타임캡슐) (2026-12-07) ---
+십 년 뒤의 나한테 편지 쓰자=Deberíamos escribirnos cartas a nosotros mismos dentro de diez años.
+운동장 나무 밑에 묻어 두자=Deberíamos enterrarlo debajo del árbol en el campo de la escuela.
+십 년 뒤에 꼭 다 같이 열기로 약속해=Prometo que lo abriremos todos juntos en diez años.
+편지 읽다가 눈물 났어=Lloré mientras leía la carta.

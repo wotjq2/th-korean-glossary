@@ -49944,13 +49944,6 @@ PC방 가자=Vamos jogar no cibercafé
 의식이 있어요, 제 말 들려요=Você está acordado, você pode me ouvir?
 가장 가까운 응급실로 가요=Estamos indo para o pronto-socorro mais próximo
 
-# --- 대화 2181: 메신저 자주 쓰는 말 2061 (영화 대사 — 타임캡슐) (2026-12-07) ---
-십 년 뒤의 나한테 편지 쓰자=Deveríamos escrever cartas para nós mesmos daqui a dez anos
-운동장 나무 밑에 묻어 두자=Devíamos enterrá-lo debaixo da árvore no campo da escola
-십 년 뒤에 꼭 다 같이 열기로 약속해=Prometa que todos abriremos juntos em dez anos
-내가 이런 꿈을 꿨었구나=Então isso é o que eu esperava me tornar naquela época
-편지 읽다가 눈물 났어=Eu chorei ao ler a carta
-
 # --- 대화 2182: 메신저 자주 쓰는 말 2062 (영화 대사 — 가계부) (2026-12-07) ---
 영수증은 버리지 말고 모아 둬=Não jogue fora os recibos, guarde-os todos
 이번 달도 적자야=Gastamos mais do que ganhamos novamente este mês
@@ -49978,3 +49971,10 @@ PC방 가자=Vamos jogar no cibercafé
 후배들이 꽃다발을 줬어=Meus colegas de trabalho mais novos me deram um buquê
 내일부터 아침에 갈 데가 없네=A partir de amanhã, não tenho para onde ir pela manhã
 그동안 정말 수고 많으셨습니다=Muito obrigado por todo o seu trabalho duro todos esses anos
+
+# --- 대화 2181: 메신저 자주 쓰는 말 2061 (영화 대사 — 타임캡슐) (2026-12-07) ---
+십 년 뒤의 나한테 편지 쓰자=Deveríamos escrever cartas para nós mesmos daqui a dez anos
+운동장 나무 밑에 묻어 두자=Devíamos enterrá-lo debaixo da árvore no campo da escola
+십 년 뒤에 꼭 다 같이 열기로 약속해=Prometa que todos abriremos juntos em dez anos
+내가 이런 꿈을 꿨었구나=Então isso é o que eu esperava me tornar naquela época
+편지 읽다가 눈물 났어=Eu chorei ao ler a carta

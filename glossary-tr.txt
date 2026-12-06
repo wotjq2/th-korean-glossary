@@ -44556,12 +44556,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 의식이 있어요, 제 말 들려요=Uyanıksın, beni duyabiliyor musun?
 가장 가까운 응급실로 가요=En yakın acil servise gidiyoruz
 
-# --- 대화 2181: 메신저 자주 쓰는 말 2061 (영화 대사 — 타임캡슐) (2026-12-07) ---
-십 년 뒤의 나한테 편지 쓰자=On yıl sonra kendimize mektuplar yazmalıyız
-운동장 나무 밑에 묻어 두자=Onu okul sahasındaki ağacın altına gömmeliyiz
-십 년 뒤에 꼭 다 같이 열기로 약속해=On yıl sonra hep birlikte açacağımıza söz veriyoruz
-편지 읽다가 눈물 났어=Mektubu okurken gözlerim doldu
-
 # --- 대화 2182: 메신저 자주 쓰는 말 2062 (영화 대사 — 가계부) (2026-12-07) ---
 영수증은 버리지 말고 모아 둬=Faturaları atmayın, hepsini saklayın
 이번 달도 적자야=Bu ay yine kazandığımızdan fazlasını harcadık
@@ -44589,3 +44583,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 후배들이 꽃다발을 줬어=Kıdemsiz iş arkadaşlarım bana bir buket verdi
 내일부터 아침에 갈 데가 없네=Yarından itibaren sabah gidecek hiçbir yerim yok
 그동안 정말 수고 많으셨습니다=Bunca yıl boyunca gösterdiğiniz sıkı çalışma için çok teşekkür ederiz
+
+# --- 대화 2181: 메신저 자주 쓰는 말 2061 (영화 대사 — 타임캡슐) (2026-12-07) ---
+십 년 뒤의 나한테 편지 쓰자=On yıl sonra kendimize mektuplar yazmalıyız
+운동장 나무 밑에 묻어 두자=Onu okul sahasındaki ağacın altına gömmeliyiz
+십 년 뒤에 꼭 다 같이 열기로 약속해=On yıl sonra hep birlikte açacağımıza söz veriyoruz
+편지 읽다가 눈물 났어=Mektubu okurken gözlerim doldu
