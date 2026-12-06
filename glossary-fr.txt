@@ -72056,3 +72056,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 장날이라 붐비네=Il y a du monde car c'est jour de marché
 이 동네는 처음 보는 얼굴인데=Je n'ai jamais vu ton visage par ici
 하룻밤 묵어 갈 수 있소=Puis-je passer la nuit ici ?
+
+# --- 대화 1697: 메신저 자주 쓰는 말 1577 (영화 대사 — 대학 캠퍼스) (2026-12-06) ---
+우리 동아리 들어올래=Vous souhaitez rejoindre notre club ?
+조별 과제 같이 하자=Nous devrions faire le projet de groupe ensemble
+학점이 걱정이야=Je m'inquiète pour mes notes
+오늘 수업 휴강이래=Ils disent que le cours d'aujourd'hui est annulé
