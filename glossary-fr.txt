@@ -73867,3 +73867,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 다 같이 손잡고 노래 부르자=Tout le monde se tient la main et chante ensemble
 불티 날리니까 뒤로 물러서=Les étincelles volent, recule
 불 끄고 자자=Nous allons éteindre le feu et aller dormir
+
+# --- 대화 1978: 메신저 자주 쓰는 말 1858 (영화 대사 — 세무서) (2026-12-07) ---
+종합소득세 신고 기간이 이번 달까지야=La période de déclaration de revenus se termine ce mois-ci
+신고 늦으면 가산세 붙어요=Si vous produisez en retard, vous recevez une pénalité fiscale
+어떤 서류를 준비해야 해요=Quels documents dois-je préparer ?
+환급금이 생각보다 많이 나왔어=Le remboursement d'impôt était plus important que prévu
+세금 계산이 너무 복잡해=Calculer les impôts est si compliqué

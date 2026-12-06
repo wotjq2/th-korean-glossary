@@ -49251,3 +49251,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 다 같이 손잡고 노래 부르자=Wszyscy trzymają się za ręce i śpiewają razem
 불티 날리니까 뒤로 물러서=Lecą iskry, cofnij się
 불 끄고 자자=Ugasimy ogień i pójdziemy spać
+
+# --- 대화 1978: 메신저 자주 쓰는 말 1858 (영화 대사 — 세무서) (2026-12-07) ---
+종합소득세 신고 기간이 이번 달까지야=W tym miesiącu kończy się okres składania zeznań podatkowych
+신고 늦으면 가산세 붙어요=Jeśli złożysz wniosek po terminie, otrzymasz karę podatkową
+어떤 서류를 준비해야 해요=Jakie dokumenty muszę przygotować?
+환급금이 생각보다 많이 나왔어=Zwrot podatku był większy niż się spodziewałem
+세금 계산이 너무 복잡해=Obliczanie podatków jest bardzo skomplikowane
