@@ -45516,3 +45516,10 @@ PC방 가자=Vamos jogar no cibercafé
 어릴 때부터 그림을 그려 왔어=Eu desenho desde pequeno
 이 가게를 삼십 년 동안 운영해 왔어요=Administramos esta loja há trinta anos
 같은 회사에서 쭉 일해 왔어=Trabalhei na mesma empresa o tempo todo
+
+# --- 대화 1514: 메신저 자주 쓰는 말 1394 (~고 싶어 하다) (2026-12-06) ---
+애가 강아지를 키우고 싶어 해=Meu filho quer ter um cachorrinho
+다들 집에 가고 싶어 해=Todo mundo quer ir para casa
+동생이 태국에 가 보고 싶어 해=Meu irmão mais novo quer visitar a Tailândia
+남편이 차를 바꾸고 싶어 해=Meu marido quer comprar um carro novo
+친구가 너를 만나고 싶어 해=Meu amigo quer conhecer você
