@@ -43331,3 +43331,12 @@ PC방 가자=Andiamo a giocare all'internet cafè
 수영 금지래=Dicono che non è permesso nuotare
 안전요원 어디 있어요=Dov'è il bagnino?
 식초 있어요=Hai dell'aceto?
+
+# --- 대화 1476: 메신저 자주 쓰는 말 1356 (일출·노을) (2026-12-06) ---
+일출 보러 가자=Andiamo a guardare l'alba
+노을 진짜 예쁘다=Il tramonto è davvero bellissimo
+새벽 다섯 시에 일어나야 돼=Devo alzarmi alle cinque del mattino
+구름 때문에 해가 안 보여=Non riesco a vedere il sole a causa delle nuvole
+해 지기 전에 도착하자=Arriviamo lì prima che il sole tramonti
+하늘이 온통 주황색이야=Tutto il cielo è arancione
+사진으로 다 안 담겨=Le foto non gli rendono giustizia
