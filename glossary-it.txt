@@ -43729,3 +43729,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 자주 만나다 보면 친해질 거야=Ti avvicinerai se ti incontrerai spesso
 연습하다 보면 늘 거야=Migliorerai con la pratica
 바쁘게 지내다 보면 잊혀=Se ti tieni occupato, dimenticherai
+
+# --- 대화 1535: 메신저 자주 쓰는 말 1415 (~어 대다) (2026-12-06) ---
+애가 계속 울어 대=Il bambino continua a piangere e piangere
+하루 종일 먹어 대=Mangiano tutto il giorno
+옆집이 밤새 떠들어 대=I vicini hanno fatto rumore tutta la notte
+개가 계속 짖어 대=Il cane continua ad abbaiare senza sosta

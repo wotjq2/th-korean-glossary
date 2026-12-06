@@ -40288,3 +40288,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 자주 만나다 보면 친해질 거야=Sık sık buluşursanız daha da yakınlaşırsınız
 연습하다 보면 늘 거야=Pratik yaparak gelişeceksiniz
 바쁘게 지내다 보면 잊혀=Eğer meşgul olursan unutursun
+
+# --- 대화 1535: 메신저 자주 쓰는 말 1415 (~어 대다) (2026-12-06) ---
+애가 계속 울어 대=Bebek sürekli ağlıyor ve ağlıyor
+하루 종일 먹어 대=Bütün gün yemek yiyorlar
+옆집이 밤새 떠들어 대=Komşular bütün gece gürültü yapıyordu
+개가 계속 짖어 대=Köpek durmadan havlamaya devam ediyor

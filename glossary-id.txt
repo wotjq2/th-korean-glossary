@@ -61117,3 +61117,9 @@ PC방 가자=Ayo main game di warnet
 자주 만나다 보면 친해질 거야=Kalian akan semakin dekat jika sering bertemu
 연습하다 보면 늘 거야=Anda akan meningkat dengan latihan
 바쁘게 지내다 보면 잊혀=Jika Anda tetap sibuk, Anda akan lupa
+
+# --- 대화 1535: 메신저 자주 쓰는 말 1415 (~어 대다) (2026-12-06) ---
+애가 계속 울어 대=Bayi itu terus menangis dan menangis
+하루 종일 먹어 대=Mereka makan sepanjang hari
+옆집이 밤새 떠들어 대=Para tetangga membuat keributan sepanjang malam
+개가 계속 짖어 대=Anjing itu terus menggonggong tanpa henti

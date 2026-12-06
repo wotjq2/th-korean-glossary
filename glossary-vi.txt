@@ -64028,3 +64028,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 자주 만나다 보면 친해질 거야=Bạn sẽ thân thiết hơn nếu gặp nhau thường xuyên
 연습하다 보면 늘 거야=Bạn sẽ tiến bộ nhờ luyện tập
 바쁘게 지내다 보면 잊혀=Nếu bạn cứ bận rộn, bạn sẽ quên
+
+# --- 대화 1535: 메신저 자주 쓰는 말 1415 (~어 대다) (2026-12-06) ---
+애가 계속 울어 대=Bé cứ khóc mãi không thôi
+하루 종일 먹어 대=Họ ăn suốt ngày
+옆집이 밤새 떠들어 대=Hàng xóm ồn ào suốt đêm
+개가 계속 짖어 대=Con chó cứ sủa không ngừng
