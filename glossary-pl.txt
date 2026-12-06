@@ -50666,12 +50666,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 가계부 쓰니까 돈이 어디로 새는지 보여=Odkąd zaczęłam prowadzić księgę budżetu domowego, widzę, na co idą pieniądze
 다음 달부터는 외식 줄이자=Od przyszłego miesiąca powinniśmy jeść mniej poza domem
 
-# --- 대화 2186: 메신저 자주 쓰는 말 2066 (영화 대사 — 체육대회) (2026-12-07) ---
-청군 이겨라=Ruszaj, niebieska drużyno!
-계주 마지막 주자가 너야=Jesteś ostatnim biegaczem w sztafecie
-줄다리기는 다 같이 힘을 모아야 해=Podczas przeciągania liny wszyscy muszą się zjednoczyć
-우리 반이 일등 했어=Nasza klasa zajęła pierwsze miejsce!
-
 # --- 대화 2187: 메신저 자주 쓰는 말 2067 (영화 대사 — 따돌림) (2026-12-07) ---
 요즘 학교에서 다들 나랑 말을 안 해=Obecnie nikt w szkole ze mną nie rozmawia
 점심도 매일 혼자 먹어=Codziennie też jem lunch sama
@@ -50711,3 +50705,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 건배사는 막내가 해 봐=Toast powinien wznieść najmłodszy członek drużyny
 내년에도 잘 부탁드립니다=Nie mogę się doczekać ponownej współpracy z Państwem w przyszłym roku
 다음 자리는 노래방으로 가자=W następnej rundzie powinniśmy pójść na karaoke
+
+# --- 대화 2186: 메신저 자주 쓰는 말 2066 (영화 대사 — 체육대회) (2026-12-07) ---
+계주 마지막 주자가 너야=Jesteś ostatnim biegaczem w sztafecie
+줄다리기는 다 같이 힘을 모아야 해=Podczas przeciągania liny wszyscy muszą się zjednoczyć
+우리 반이 일등 했어=Nasza klasa zajęła pierwsze miejsce!

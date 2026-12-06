@@ -48048,12 +48048,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 가계부 쓰니까 돈이 어디로 새는지 보여=Da quando ho iniziato a tenere un registro del bilancio familiare, posso vedere dove vanno i soldi
 다음 달부터는 외식 줄이자=Dal prossimo mese dovremmo mangiare meno fuori casa
 
-# --- 대화 2186: 메신저 자주 쓰는 말 2066 (영화 대사 — 체육대회) (2026-12-07) ---
-청군 이겨라=Vai, squadra blu!
-계주 마지막 주자가 너야=Sei l'ultimo corridore nella staffetta
-줄다리기는 다 같이 힘을 모아야 해=Nel tiro alla fune tutti devono collaborare
-우리 반이 일등 했어=La nostra classe è arrivata prima!
-
 # --- 대화 2187: 메신저 자주 쓰는 말 2067 (영화 대사 — 따돌림) (2026-12-07) ---
 요즘 학교에서 다들 나랑 말을 안 해=In questi giorni nessuno a scuola mi parla
 점심도 매일 혼자 먹어=Anch'io pranzo da solo ogni giorno
@@ -48094,3 +48088,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 건배사는 막내가 해 봐=Il membro più giovane della squadra dovrebbe fare il brindisi
 내년에도 잘 부탁드립니다=Non vedo l'ora di lavorare di nuovo con te l'anno prossimo
 다음 자리는 노래방으로 가자=Per il prossimo turno dovremmo andare al karaoke
+
+# --- 대화 2186: 메신저 자주 쓰는 말 2066 (영화 대사 — 체육대회) (2026-12-07) ---
+청군 이겨라=Vai, squadra blu!
+계주 마지막 주자가 너야=Sei l'ultimo corridore nella staffetta
+줄다리기는 다 같이 힘을 모아야 해=Nel tiro alla fune tutti devono collaborare
+우리 반이 일등 했어=La nostra classe è arrivata prima!

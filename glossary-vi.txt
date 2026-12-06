@@ -68315,12 +68315,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 가계부 쓰니까 돈이 어디로 새는지 보여=Từ khi tôi bắt đầu giữ sổ ngân sách hộ gia đình, tôi có thể biết tiền đi đâu
 다음 달부터는 외식 줄이자=Bắt đầu từ tháng sau, chúng ta nên ăn ngoài ít hơn
 
-# --- 대화 2186: 메신저 자주 쓰는 말 2066 (영화 대사 — 체육대회) (2026-12-07) ---
-청군 이겨라=Tiến lên, đội xanh!
-계주 마지막 주자가 너야=Bạn là người chạy cuối cùng trong cuộc chạy tiếp sức
-줄다리기는 다 같이 힘을 모아야 해=Trong trò chơi giằng co, mọi người phải đoàn kết với nhau
-우리 반이 일등 했어=Lớp chúng tôi đã về nhất!
-
 # --- 대화 2187: 메신저 자주 쓰는 말 2067 (영화 대사 — 따돌림) (2026-12-07) ---
 요즘 학교에서 다들 나랑 말을 안 해=Những ngày này, không ai ở trường nói chuyện với tôi
 점심도 매일 혼자 먹어=Tôi cũng ăn trưa một mình mỗi ngày
@@ -68361,3 +68355,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 건배사는 막내가 해 봐=Thành viên nhỏ tuổi nhất trong nhóm nên nâng ly chúc mừng
 내년에도 잘 부탁드립니다=Tôi mong được làm việc với bạn một lần nữa vào năm tới
 다음 자리는 노래방으로 가자=Vòng tiếp theo chúng ta nên đi hát karaoke
+
+# --- 대화 2186: 메신저 자주 쓰는 말 2066 (영화 대사 — 체육대회) (2026-12-07) ---
+청군 이겨라=Tiến lên, đội xanh!
+계주 마지막 주자가 너야=Bạn là người chạy cuối cùng trong cuộc chạy tiếp sức
+우리 반이 일등 했어=Lớp chúng tôi đã về nhất!
