@@ -43310,3 +43310,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 닭고기로 주세요=Pollo, per favore
 자리 좀 바꿔 줄 수 있어요=Potresti scambiarti il posto con me?
 착륙하려면 얼마나 남았어요=Quanto manca all'atterraggio?
+
+# --- 대화 1473: 메신저 자주 쓰는 말 1353 (멀미) (2026-12-06) ---
+멀미약 먹었어=Hai preso medicine per la chinetosi?
+창문 좀 열어 줘=Apri un po' la finestra
+뱃멀미가 심해=Mi viene davvero il mal di mare
+휴게소에서 좀 쉬었다 가자=Facciamo una pausa al punto di ristoro
+먼 곳을 봐=Guarda qualcosa di lontano
