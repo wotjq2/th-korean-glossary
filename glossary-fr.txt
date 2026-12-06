@@ -72603,3 +72603,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 또 낙방이야=J'ai encore échoué à l'examen
 어머니, 급제해서 돌아오겠습니다=Mère, je reviendrai après avoir réussi l'examen
 한양까지 걸어서 열흘이야=C'est une dizaine de jours de marche jusqu'à la capitale
+
+# --- 대화 1786: 메신저 자주 쓰는 말 1666 (영화 대사 — 점집) (2026-12-06) ---
+올해는 운이 아주 좋아=Ta chance est très bonne cette année
+물을 조심해=Soyez prudent à proximité de l'eau
+귀인이 나타날 거야=Une personne utile apparaîtra dans votre vie
+복채는 얼마예요=Combien coûtent les frais de divination ?
