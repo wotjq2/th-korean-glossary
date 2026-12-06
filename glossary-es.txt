@@ -71257,3 +71257,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 걔는 했다 하면 1등이야=Siempre que compiten, quedan primero.
 술 마셨다 하면 새벽까지야=Una vez que empiezan a beber, siguen hasta el amanecer.
 노래했다 하면 다들 박수 쳐=Siempre que cantan, todos aplauden.
+
+# --- 대화 1572: 메신저 자주 쓰는 말 1452 (아무리 ~어도) (2026-12-06) ---
+아무리 바빠도 밥은 챙겨 먹어=No importa lo ocupado que estés, asegúrate de comer
+아무리 힘들어도 웃자=No importa lo difícil que se pongan las cosas, sigue sonriendo.
+아무리 친해도 예의는 지켜야지=No importa lo cerca que estés, aun así debes ser educado.

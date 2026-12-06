@@ -29845,3 +29845,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 뭘 입었다 하면 다 어울려=Kahit anong suotin nila, maganda sa kanila
 술 마셨다 하면 새벽까지야=Kapag nagsimula silang uminom, nagpatuloy sila hanggang madaling araw
 노래했다 하면 다들 박수 쳐=Tuwing kumakanta sila, lahat ay nagpapalakpakan
+
+# --- 대화 1572: 메신저 자주 쓰는 말 1452 (아무리 ~어도) (2026-12-06) ---
+아무리 바빠도 밥은 챙겨 먹어=Gaano ka man ka-busy, siguraduhing kumain ka
+아무리 힘들어도 웃자=Kahit gaano kahirap ang mga bagay, patuloy na ngumiti
+아무리 친해도 예의는 지켜야지=Kahit gaano pa kayo ka-close, dapat maging magalang ka pa rin

@@ -34120,3 +34120,8 @@ PC방 가자=Jom main game kat internet cafe
 뭘 입었다 하면 다 어울려=Apa sahaja yang mereka pakai, ia kelihatan baik pada mereka
 술 마셨다 하면 새벽까지야=Sebaik sahaja mereka mula minum, mereka meneruskan sehingga subuh
 노래했다 하면 다들 박수 쳐=Setiap kali mereka menyanyi, semua orang bertepuk tangan
+
+# --- 대화 1572: 메신저 자주 쓰는 말 1452 (아무리 ~어도) (2026-12-06) ---
+아무리 바빠도 밥은 챙겨 먹어=Tidak kira sesibuk mana pun anda, pastikan anda makan
+아무리 힘들어도 웃자=Sesusah mana pun, tetaplah tersenyum
+아무리 친해도 예의는 지켜야지=Tidak kira betapa rapatnya anda, anda harus tetap berbudi bahasa

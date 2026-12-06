@@ -64273,3 +64273,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 걔는 했다 하면 1등이야=Bất cứ khi nào họ thi đấu, họ đều về nhất
 술 마셨다 하면 새벽까지야=Một khi họ bắt đầu uống rượu, họ sẽ uống cho đến bình minh
 노래했다 하면 다들 박수 쳐=Khi họ hát mọi người đều vỗ tay
+
+# --- 대화 1572: 메신저 자주 쓰는 말 1452 (아무리 ~어도) (2026-12-06) ---
+아무리 바빠도 밥은 챙겨 먹어=Dù bận thế nào cũng phải ăn nhé
+아무리 그래도 그렇지=Dù vậy, điều đó đã đi quá xa
+아무리 힘들어도 웃자=Dù mọi chuyện có khó khăn thế nào hãy luôn mỉm cười
+아무리 친해도 예의는 지켜야지=Dù thân thiết thế nào cũng vẫn nên lịch sự

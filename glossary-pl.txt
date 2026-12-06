@@ -46616,3 +46616,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 뭘 입었다 하면 다 어울려=Cokolwiek noszą, wygląda to na nich dobrze
 술 마셨다 하면 새벽까지야=Gdy już zaczną pić, piją do białego rana
 노래했다 하면 다들 박수 쳐=Kiedy śpiewają, wszyscy bili brawa
+
+# --- 대화 1572: 메신저 자주 쓰는 말 1452 (아무리 ~어도) (2026-12-06) ---
+아무리 바빠도 밥은 챙겨 먹어=Nieważne, jak bardzo jesteś zajęty, upewnij się, że jesz
+아무리 그래도 그렇지=Mimo wszystko to idzie za daleko
+아무리 힘들어도 웃자=Nieważne, jak trudne są sprawy, uśmiechaj się
+아무리 친해도 예의는 지켜야지=Bez względu na to, jak blisko jesteś, nadal powinieneś być uprzejmy

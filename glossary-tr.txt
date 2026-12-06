@@ -40532,3 +40532,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 먹었다 하면 3인분이야=Ne zaman yemek yeseler üç kişiye yetecek kadar yerler
 술 마셨다 하면 새벽까지야=İçmeye başladıklarında şafağa kadar devam ederler
 노래했다 하면 다들 박수 쳐=Ne zaman şarkı söyleseler herkes alkışlıyor
+
+# --- 대화 1572: 메신저 자주 쓰는 말 1452 (아무리 ~어도) (2026-12-06) ---
+아무리 바빠도 밥은 챙겨 먹어=Ne kadar meşgul olursanız olun, yemek yediğinizden emin olun.
+아무리 그래도 그렇지=Öyle bile olsa bu çok ileri gidiyor
+아무리 힘들어도 웃자=İşler ne kadar zor olursa olsun gülümsemeye devam et
+아무리 친해도 예의는 지켜야지=Ne kadar yakın olursanız olun yine de kibar olmalısınız
