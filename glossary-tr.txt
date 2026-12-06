@@ -41437,3 +41437,7 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 # --- 대화 1709: 메신저 자주 쓰는 말 1589 (영화 대사 — 셰프 주방) (2026-12-06) ---
 이걸 요리라고 한 거야=Sen buna yemek pişirme mi diyorsun?
 처음부터 다시 만들어=Sıfırdan tekrar yap
+
+# --- 대화 1710: 메신저 자주 쓰는 말 1590 (영화 대사 — 미용실) (2026-12-06) ---
+끝만 조금 다듬어 주세요=Sadece uçlarını biraz kesin lütfen
+완전히 다른 사람 같아=Tamamen farklı bir insana benziyorsun

@@ -35025,3 +35025,8 @@ PC방 가자=Jom main game kat internet cafe
 이걸 요리라고 한 거야=Anda panggil ini masakan?
 처음부터 다시 만들어=Buat semula dari awal
 불 조절 잘해=Perhatikan haba dengan teliti
+
+# --- 대화 1710: 메신저 자주 쓰는 말 1590 (영화 대사 — 미용실) (2026-12-06) ---
+끝만 조금 다듬어 주세요=Sila potong sedikit hujungnya
+완전히 다른 사람 같아=Anda kelihatan seperti orang yang sama sekali berbeza
+머리 망쳤어=rambut saya rosak
