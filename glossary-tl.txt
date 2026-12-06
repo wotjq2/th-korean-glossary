@@ -32442,13 +32442,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 안에 메모가 적혀 있어=May mga note na nakasulat sa loob
 책 팔러 왔는데요=Dumating ako para magbenta ng ilang libro
 
-# --- 대화 1973: 메신저 자주 쓰는 말 1853 (영화 대사 — 수련회) (2026-12-07) ---
-장기자랑 뭐 할 거야=Ano ang gagawin mo sa talent show?
-촛불 켜 놓고 다들 울었어=Nagsindi kami ng kandila at nag-iyakan ang lahat
-조교님이 너무 무서워=Nakakatakot ang camp instructor
-밤에 몰래 과자 먹다 걸렸어=Nahuli kaming palihim na kumakain ng meryenda sa gabi
-레크리에이션 시간이 제일 재밌었어=Ang oras ng libangan ay ang pinaka-masaya
-
 # --- 대화 1974: 메신저 자주 쓰는 말 1854 (영화 대사 — 조별 과제) (2026-12-07) ---
 역할 분담부터 하자=Dapat hatiin muna natin ang mga tungkulin
 한 명이 연락이 안 돼=Isang miyembro ang hindi sumasagot
@@ -32469,3 +32462,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 하숙비는 매달 말일에 내면 돼=Maaari mong bayaran ang upa sa katapusan ng bawat buwan
 반찬이 매일 바뀌어서 좋아=Gusto ko na ang mga side dish ay nagbabago araw-araw
 친구 데려와서 자면 안 돼=Hindi ka pinapayagang magkaroon ng mga kaibigan na manatili sa gabi dito
+
+# --- 대화 1973: 메신저 자주 쓰는 말 1853 (영화 대사 — 수련회) (2026-12-07) ---
+장기자랑 뭐 할 거야=Ano ang gagawin mo sa talent show?
+촛불 켜 놓고 다들 울었어=Nagsindi kami ng kandila at nag-iyakan ang lahat
+조교님이 너무 무서워=Nakakatakot ang camp instructor
+밤에 몰래 과자 먹다 걸렸어=Nahuli kaming palihim na kumakain ng meryenda sa gabi
+레크리에이션 시간이 제일 재밌었어=Ang oras ng libangan ay ang pinaka-masaya

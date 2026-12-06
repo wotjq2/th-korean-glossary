@@ -46591,13 +46591,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 안에 메모가 적혀 있어=All'interno ci sono delle note scritte
 책 팔러 왔는데요=Sono venuto a vendere dei libri
 
-# --- 대화 1973: 메신저 자주 쓰는 말 1853 (영화 대사 — 수련회) (2026-12-07) ---
-장기자랑 뭐 할 거야=Cosa ti esibirai al talent show?
-촛불 켜 놓고 다들 울었어=Abbiamo acceso le candele e tutti hanno pianto
-조교님이 너무 무서워=L'istruttore del campo è così spaventoso
-밤에 몰래 과자 먹다 걸렸어=Siamo stati sorpresi a mangiare snack di nascosto di notte
-레크리에이션 시간이 제일 재밌었어=Il momento ricreativo è stato il più divertente
-
 # --- 대화 1974: 메신저 자주 쓰는 말 1854 (영화 대사 — 조별 과제) (2026-12-07) ---
 역할 분담부터 하자=Dovremmo prima dividere i ruoli
 한 명이 연락이 안 돼=Un membro non risponde affatto
@@ -46618,3 +46611,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 하숙비는 매달 말일에 내면 돼=Puoi pagare l'affitto alla fine di ogni mese
 반찬이 매일 바뀌어서 좋아=Mi piace che i contorni cambino ogni giorno
 친구 데려와서 자면 안 돼=Non è consentito che gli amici restino qui per la notte
+
+# --- 대화 1973: 메신저 자주 쓰는 말 1853 (영화 대사 — 수련회) (2026-12-07) ---
+장기자랑 뭐 할 거야=Cosa ti esibirai al talent show?
+촛불 켜 놓고 다들 울었어=Abbiamo acceso le candele e tutti hanno pianto
+조교님이 너무 무서워=L'istruttore del campo è così spaventoso
+밤에 몰래 과자 먹다 걸렸어=Siamo stati sorpresi a mangiare snack di nascosto di notte
+레크리에이션 시간이 제일 재밌었어=Il momento ricreativo è stato il più divertente
