@@ -49702,3 +49702,10 @@ PC방 가자=Vamos jogar no cibercafé
 새알심을 나이만큼 먹는 거래=Dizem que você come tantos bolinhos de arroz quanto sua idade
 팥죽 쑤느라 팔이 빠질 것 같아=Meu braço parece que vai cair por mexer no mingau
 귀신 쫓는다고 팥죽을 문에 뿌렸대=Dizem que as pessoas espalhavam mingau de feijão vermelho nas portas para afastar fantasmas
+
+# --- 대화 2146: 메신저 자주 쓰는 말 2026 (영화 대사 — 밸런타인데이) (2026-12-07) ---
+밸런타인데이라서 초콜릿 직접 만들었어=É Dia dos Namorados, então eu mesma fiz chocolate
+이거 받아 줘, 오래전부터 좋아했어=Por favor, pegue isso, eu gosto de você há muito tempo
+반 친구들한테 다 돌리는 의리 초콜릿이야=É o chocolate da amizade que estou dando a todos na classe
+초콜릿을 너무 많이 받아서 다 못 먹겠어=Ganhei tanto chocolate que não consigo comer tudo
+올해도 하나도 못 받았어=Não ganhei nenhum novamente esse ano
