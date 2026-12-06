@@ -44899,3 +44899,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 자세가 틀렸어요=La tua postura è sbagliata
 물 좀 마시면서 해=Bevi un po' d'acqua mentre ti alleni
 포기하지 마, 거의 다 왔어=Non mollare, ci sei quasi
+
+# --- 대화 1712: 메신저 자주 쓰는 말 1592 (영화 대사 — 콘서트 팬) (2026-12-06) ---
+눈 마주쳤어=Abbiamo stabilito un contatto visivo!
+평생 팬으로 남을게요=Sarò un tuo fan per sempre
+앞자리 표를 겨우 구했어=Sono riuscito a malapena a ottenere i biglietti in prima fila
+이 순간을 평생 못 잊을 거야=Non dimenticherò mai questo momento
