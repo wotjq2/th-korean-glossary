@@ -73680,3 +73680,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 샤워하는데 찬물만 나와=Seule de l'eau froide sort sous la douche
 방바닥이 얼음장 같아=Le sol est aussi froid que la glace
 오늘 밤은 전기장판 깔고 자자=Ce soir, nous dormirons sur la couverture chauffante
+
+# --- 대화 1950: 메신저 자주 쓰는 말 1830 (영화 대사 — 이삿짐센터) (2026-12-07) ---
+깨지는 물건은 따로 싸 주세요=Veuillez emballer les objets fragiles séparément
+사다리차 불러야 해요=Devons-nous appeler un camion-échelle ?
+이 박스는 안방으로 옮겨 주세요=Veuillez déplacer cette boîte dans la chambre principale
+냉장고는 저쪽 벽에 붙여 주세요=S'il te plaît, mets le réfrigérateur contre ce mur
+짐이 생각보다 많네요=Il y a plus de choses que je ne le pensais

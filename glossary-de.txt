@@ -50335,3 +50335,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 샤워하는데 찬물만 나와=Aus der Dusche kommt nur kaltes Wasser
 방바닥이 얼음장 같아=Der Boden ist kalt wie Eis
 오늘 밤은 전기장판 깔고 자자=Heute Nacht werden wir auf der Heizdecke schlafen
+
+# --- 대화 1950: 메신저 자주 쓰는 말 1830 (영화 대사 — 이삿짐센터) (2026-12-07) ---
+깨지는 물건은 따로 싸 주세요=Bitte verpacken Sie zerbrechliche Gegenstände separat
+사다리차 불러야 해요=Müssen wir einen Leiterwagen rufen?
+이 박스는 안방으로 옮겨 주세요=Bitte stellen Sie diese Box in das Hauptschlafzimmer
+냉장고는 저쪽 벽에 붙여 주세요=Bitte stellen Sie den Kühlschrank an diese Wand
+짐이 생각보다 많네요=Es gibt mehr Zeug, als ich dachte
