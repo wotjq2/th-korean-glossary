@@ -45905,3 +45905,12 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 차가 엄청 막혀=Ruch jest straszny
 보름달 보면서 소원 빌어=Pomyśl życzenie, patrząc na księżyc w pełni
 추석 잘 보내=Miłego Chuseoka
+
+# --- 대화 1466: 메신저 자주 쓰는 말 1346 (발렌타인데이) (2026-12-06) ---
+초콜릿 받았어=Dostałeś czekoladę?
+직접 만든 초콜릿이야=Sama zrobiłam tę czekoladę
+화이트데이엔 사탕 줘야 돼=Musisz dawać słodycze w Biały Dzień
+의리 초콜릿이야=To po prostu czekolada przyjaźni
+고백할 거야=Mam zamiar wyznać swoje uczucia
+솔로라서 슬퍼=Jest mi smutno, bo jestem singlem
+꽃다발 받았어=Otrzymałem bukiet kwiatów
