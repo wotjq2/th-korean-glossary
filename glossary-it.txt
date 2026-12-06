@@ -43136,3 +43136,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이 정도면 괜찮은 편이야=È abbastanza decente
 이직할까 고민 중이야=Sto pensando di cambiare lavoro
 성과급 나왔어=Ho avuto il mio bonus di rendimento
+
+# --- 대화 1449: 메신저 자주 쓰는 말 1329 (명함) (2026-12-06) ---
+명함 한 장 주시겠어요=Potrei avere il tuo biglietto da visita?
+명함을 안 가져왔어요=Non ho portato i miei biglietti da visita
+여기 제 명함이에요=Ecco il mio biglietto da visita
+명함에 번호 있어요=Il mio numero è sul biglietto da visita
+직함이 바뀌었어요=Il mio titolo professionale è cambiato
+명함 새로 만들어야 돼=Devo realizzare nuovi biglietti da visita

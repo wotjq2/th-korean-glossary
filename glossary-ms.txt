@@ -33287,3 +33287,11 @@ PC방 가자=Jom main game kat internet cafe
 이 정도면 괜찮은 편이야=Itu cukup baik
 이직할까 고민 중이야=Saya sedang berfikir untuk menukar pekerjaan
 성과급 나왔어=Saya mendapat bonus prestasi saya
+
+# --- 대화 1449: 메신저 자주 쓰는 말 1329 (명함) (2026-12-06) ---
+명함 한 장 주시겠어요=Bolehkah saya mendapatkan kad perniagaan anda?
+명함을 안 가져왔어요=Saya tidak membawa kad perniagaan saya
+여기 제 명함이에요=Inilah kad perniagaan saya
+명함에 번호 있어요=Nombor saya ada pada kad perniagaan
+직함이 바뀌었어요=Tajuk kerja saya berubah
+명함 새로 만들어야 돼=Saya perlu membuat kad perniagaan baharu

@@ -45778,3 +45778,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이 정도면 괜찮은 편이야=To całkiem przyzwoite
 이직할까 고민 중이야=Myślę o zmianie pracy
 성과급 나왔어=Dostałem premię za wydajność
+
+# --- 대화 1449: 메신저 자주 쓰는 말 1329 (명함) (2026-12-06) ---
+명함 한 장 주시겠어요=Czy mógłbym dostać twoją wizytówkę?
+명함을 안 가져왔어요=Nie zabrałem ze sobą wizytówek
+여기 제 명함이에요=Oto moja wizytówka
+명함에 번호 있어요=Mój numer jest na wizytówce
+직함이 바뀌었어요=Zmienił się tytuł mojego stanowiska
+명함 새로 만들어야 돼=Muszę zrobić nowe wizytówki

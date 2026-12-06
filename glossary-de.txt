@@ -47040,3 +47040,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 이 정도면 괜찮은 편이야=Das ist ziemlich anständig
 이직할까 고민 중이야=Ich denke darüber nach, den Job zu wechseln
 성과급 나왔어=Ich habe meinen Leistungsbonus bekommen
+
+# --- 대화 1449: 메신저 자주 쓰는 말 1329 (명함) (2026-12-06) ---
+명함 한 장 주시겠어요=Könnte ich Ihre Visitenkarte haben?
+명함을 안 가져왔어요=Ich habe meine Visitenkarten nicht mitgebracht
+여기 제 명함이에요=Hier ist meine Visitenkarte
+명함에 번호 있어요=Meine Nummer steht auf der Visitenkarte
+직함이 바뀌었어요=Meine Berufsbezeichnung hat sich geändert
+명함 새로 만들어야 돼=Ich muss neue Visitenkarten anfertigen lassen

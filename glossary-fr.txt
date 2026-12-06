@@ -70381,3 +70381,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이 정도면 괜찮은 편이야=C'est plutôt décent
 이직할까 고민 중이야=Je pense changer de métier
 성과급 나왔어=J'ai reçu ma prime de performance
+
+# --- 대화 1449: 메신저 자주 쓰는 말 1329 (명함) (2026-12-06) ---
+명함 한 장 주시겠어요=Puis-je avoir votre carte de visite ?
+명함을 안 가져왔어요=Je n'ai pas apporté mes cartes de visite
+여기 제 명함이에요=Voici ma carte de visite
+명함에 번호 있어요=Mon numéro est sur la carte de visite
+직함이 바뀌었어요=Mon intitulé de poste a changé
+명함 새로 만들어야 돼=J'ai besoin de créer de nouvelles cartes de visite

@@ -60532,3 +60532,11 @@ PC방 가자=Ayo main game di warnet
 이 정도면 괜찮은 편이야=Itu cukup bagus
 이직할까 고민 중이야=Saya sedang berpikir untuk berganti pekerjaan
 성과급 나왔어=Saya mendapat bonus kinerja saya
+
+# --- 대화 1449: 메신저 자주 쓰는 말 1329 (명함) (2026-12-06) ---
+명함 한 장 주시겠어요=Bolehkah saya minta kartu nama Anda?
+명함을 안 가져왔어요=Saya tidak membawa kartu nama saya
+여기 제 명함이에요=Ini kartu nama saya
+명함에 번호 있어요=Nomor saya ada di kartu nama
+직함이 바뀌었어요=Judul pekerjaan saya berubah
+명함 새로 만들어야 돼=Saya perlu membuat kartu nama baru

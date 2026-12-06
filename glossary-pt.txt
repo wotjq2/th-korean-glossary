@@ -45045,3 +45045,11 @@ PC방 가자=Vamos jogar no cibercafé
 이 정도면 괜찮은 편이야=Isso é bastante decente
 이직할까 고민 중이야=Estou pensando em mudar de emprego
 성과급 나왔어=Recebi meu bônus de desempenho
+
+# --- 대화 1449: 메신저 자주 쓰는 말 1329 (명함) (2026-12-06) ---
+명함 한 장 주시겠어요=Poderia me dar seu cartão de visita?
+명함을 안 가져왔어요=Eu não trouxe meus cartões de visita
+여기 제 명함이에요=Aqui está o meu cartão de visita
+명함에 번호 있어요=Meu número está no cartão de visita
+직함이 바뀌었어요=Meu cargo mudou
+명함 새로 만들어야 돼=Preciso fazer novos cartões de visita
