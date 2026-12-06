@@ -31742,3 +31742,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 기한 안에 안 찾아가면 처분합니다=Kung hindi mo ito bawiin sa deadline, ibebenta namin ito
 이건 가짜네요=Ito ay isang pekeng
 이자는 한 달에 얼마예요=Magkano ang interes bawat buwan?
+
+# --- 대화 1865: 메신저 자주 쓰는 말 1745 (영화 대사 — 기내 서비스) (2026-12-06) ---
+음료는 뭘로 드릴까요=Ano ang gusto mong inumin?
+담요 하나 더 주실 수 있어요=Maaari ba akong makakuha ng isa pang kumot?
+좌석 등받이를 세워 주세요=Mangyaring ibalik ang iyong upuan patayo
+소고기랑 닭고기 중에 뭐로 하시겠어요=Gusto mo ba ng baka o manok?
+곧 착륙하겠습니다=Malapit na tayong mag-landing

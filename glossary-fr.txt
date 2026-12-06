@@ -73126,3 +73126,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 기한 안에 안 찾아가면 처분합니다=Si vous ne le récupérez pas dans les délais, nous le vendrons
 이건 가짜네요=C'est un faux
 이자는 한 달에 얼마예요=À combien s’élèvent les intérêts par mois ?
+
+# --- 대화 1865: 메신저 자주 쓰는 말 1745 (영화 대사 — 기내 서비스) (2026-12-06) ---
+음료는 뭘로 드릴까요=Qu'aimeriez-vous boire ?
+담요 하나 더 주실 수 있어요=Puis-je avoir une autre couverture ?
+좌석 등받이를 세워 주세요=Veuillez remettre votre siège à la verticale
+소고기랑 닭고기 중에 뭐로 하시겠어요=Voulez-vous du bœuf ou du poulet?
+곧 착륙하겠습니다=Nous atterrirons sous peu

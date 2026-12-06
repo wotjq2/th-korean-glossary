@@ -42437,3 +42437,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 기한 안에 안 찾아가면 처분합니다=Son teslim tarihine kadar geri almazsanız satacağız
 이건 가짜네요=Bu sahte
 이자는 한 달에 얼마예요=Aylık faiz ne kadar?
+
+# --- 대화 1865: 메신저 자주 쓰는 말 1745 (영화 대사 — 기내 서비스) (2026-12-06) ---
+음료는 뭘로 드릴까요=Ne içmek istersiniz?
+담요 하나 더 주실 수 있어요=Başka bir battaniye alabilir miyim?
+좌석 등받이를 세워 주세요=Lütfen koltuğunuzu dik konuma getirin
+소고기랑 닭고기 중에 뭐로 하시겠어요=Sığır eti mi yoksa tavuk mu istersiniz?
+곧 착륙하겠습니다=Birazdan inişe geçeceğiz

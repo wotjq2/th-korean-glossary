@@ -66166,3 +66166,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 기한 안에 안 찾아가면 처분합니다=Nếu bạn không lấy lại trước thời hạn, chúng tôi sẽ bán nó
 이건 가짜네요=Đây là hàng giả
 이자는 한 달에 얼마예요=Lãi suất một tháng là bao nhiêu?
+
+# --- 대화 1865: 메신저 자주 쓰는 말 1745 (영화 대사 — 기내 서비스) (2026-12-06) ---
+음료는 뭘로 드릴까요=Bạn muốn uống gì?
+담요 하나 더 주실 수 있어요=Tôi có thể lấy một cái chăn khác được không?
+좌석 등받이를 세워 주세요=Xin vui lòng đặt ghế của bạn thẳng đứng
+소고기랑 닭고기 중에 뭐로 하시겠어요=Bạn muốn thịt bò hay thịt gà?
+곧 착륙하겠습니다=Chúng tôi sẽ hạ cánh trong thời gian ngắn

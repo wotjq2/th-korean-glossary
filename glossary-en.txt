@@ -79025,3 +79025,10 @@ PC방 가자=Let's go play games at the internet cafe
 기한 안에 안 찾아가면 처분합니다=If you do not reclaim it by the deadline, we will sell it
 이건 가짜네요=This is a fake
 이자는 한 달에 얼마예요=How much is the interest per month?
+
+# --- 대화 1865: 메신저 자주 쓰는 말 1745 (영화 대사 — 기내 서비스) (2026-12-06) ---
+음료는 뭘로 드릴까요=What would you like to drink?
+담요 하나 더 주실 수 있어요=Could I get another blanket?
+좌석 등받이를 세워 주세요=Please put your seat back upright
+소고기랑 닭고기 중에 뭐로 하시겠어요=Would you like beef or chicken?
+곧 착륙하겠습니다=We will be landing shortly
