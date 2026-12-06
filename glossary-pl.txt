@@ -48128,3 +48128,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 세금 떼니까 얼마 안 되네=Po podatkach to niewiele
 오늘 저녁은 내가 한턱낼게=Dzisiejsza kolacja jest na mój koszt
 엄마, 이 돈으로 맛있는 거 사 드세요=Mamo, przeznacz te pieniądze na coś pysznego
+
+# --- 대화 1805: 메신저 자주 쓰는 말 1685 (영화 대사 — 동물병원) (2026-12-06) ---
+얘가 이틀째 밥을 안 먹어요=Mój zwierzak nie jadł od dwóch dni
+예방 주사 맞을 때 됐어요=Nadszedł czas na szczepienie
+뭘 잘못 삼킨 것 같아요=Myślę, że połknął coś, czego nie powinien
+엑스레이 한번 찍어 볼게요=Zrobimy zdjęcie rentgenowskie

@@ -72731,3 +72731,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 세금 떼니까 얼마 안 되네=Après impôts, ce n'est pas grand chose
 오늘 저녁은 내가 한턱낼게=Le dîner de ce soir est pour moi
 엄마, 이 돈으로 맛있는 거 사 드세요=Maman, utilise cet argent pour t'acheter quelque chose de délicieux
+
+# --- 대화 1805: 메신저 자주 쓰는 말 1685 (영화 대사 — 동물병원) (2026-12-06) ---
+얘가 이틀째 밥을 안 먹어요=Mon animal n'a pas mangé depuis deux jours
+예방 주사 맞을 때 됐어요=C'est l'heure de la vaccination
+뭘 잘못 삼킨 것 같아요=Je pense qu'il a avalé quelque chose qu'il n'aurait pas dû
+엑스레이 한번 찍어 볼게요=Nous prendrons une radiographie
