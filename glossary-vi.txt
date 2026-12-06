@@ -63527,3 +63527,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 화이트 크리스마스였으면 좋겠다=Tôi hy vọng chúng ta có một Giáng sinh trắng
 크리스마스 선물 뭐 받고 싶어=Bạn muốn gì cho Giáng sinh?
 길에 사람 너무 많다=Có rất nhiều người trên đường phố
+
+# --- 대화 1461: 메신저 자주 쓰는 말 1341 (핼러윈) (2026-12-06) ---
+핼러윈 분장 뭐 할 거야=Halloween bạn hóa trang thành gì?
+사탕 안 주면 장난칠 거야=Lừa hoặc đãi
+호박 등 만들자=Hãy cùng làm một chiếc đèn bí ngô
+좀비 분장했어=Tôi hóa trang thành zombie
+너무 무서워=Điều đó thật đáng sợ!
+코스튬 어디서 샀어=Trang phục của bạn mua ở đâu?
