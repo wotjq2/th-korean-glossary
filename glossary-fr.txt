@@ -71574,3 +71574,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 고인의 명복을 빕니다=Mes condoléances
 아직 할 말이 많은데=J'ai encore tellement de choses à te dire
 사랑한다고 전해 줘=Dis-leur que je les aime
+
+# --- 대화 1623: 메신저 자주 쓰는 말 1503 (영화 대사 — 강도·인질) (2026-12-06) ---
+가방에 돈 담아=Mettez l'argent dans le sac
+움직이면 쏜다=Si tu bouges, je tirerai
+다들 바닥에 엎드려=Tout le monde à terre !
+인질을 풀어 줘=Laissez partir les otages
+원하는 게 뭐야=Que veux-tu?
+경찰에 신고하면 다 죽는다=Si quelqu'un appelle la police, tout le monde meurt
