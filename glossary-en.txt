@@ -77832,3 +77832,9 @@ PC방 가자=Let's go play games at the internet cafe
 무지개다리를 건넜어=My pet passed away
 산책 가자=Time for a walk!
 너는 내 가족이야=You are my family
+
+# --- 대화 1682: 메신저 자주 쓰는 말 1562 (영화 대사 — 크리스마스) (2026-12-06) ---
+산타 할아버지는 진짜 있어=Santa Claus is real
+눈이 와! 화이트 크리스마스야=It is snowing! It is a white Christmas
+선물은 트리 밑에 있어=The presents are under the tree
+크리스마스에는 가족이랑 보내야지=You should spend Christmas with your family

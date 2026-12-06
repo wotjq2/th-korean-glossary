@@ -62105,3 +62105,9 @@ PC방 가자=Ayo main game di warnet
 무지개다리를 건넜어=Hewan peliharaan saya meninggal
 산책 가자=Waktunya jalan-jalan!
 너는 내 가족이야=Anda adalah keluarga saya
+
+# --- 대화 1682: 메신저 자주 쓰는 말 1562 (영화 대사 — 크리스마스) (2026-12-06) ---
+산타 할아버지는 진짜 있어=Sinterklas itu nyata
+눈이 와! 화이트 크리스마스야=Saat ini sedang turun salju! Ini adalah Natal putih
+선물은 트리 밑에 있어=Hadiahnya ada di bawah pohon
+크리스마스에는 가족이랑 보내야지=Anda harus menghabiskan Natal bersama keluarga Anda
