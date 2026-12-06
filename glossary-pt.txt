@@ -49909,13 +49909,6 @@ PC방 가자=Vamos jogar no cibercafé
 통화를 최대한 길게 끌어요, 위치 추적 중이에요=Mantenha a ligação o máximo que puder, estamos rastreando a localização
 엄마! 무서웠어=Mãe! Eu estava com tanto medo!
 
-# --- 대화 2178: 메신저 자주 쓰는 말 2058 (영화 대사 — 성년의 날) (2026-12-07) ---
-드디어 스무 살이다=Finalmente tenho vinte
-성년의 날에는 장미랑 향수를 선물한대=Dizem que as pessoas dão rosas e perfume no Dia da Maioridade
-이제 신분증 당당하게 보여 줄 수 있어=Agora posso mostrar meu cartão de identificação com confiança
-어른이 된다는 게 아직 실감이 안 나=Ainda não parece real que eu sou um adulto
-이제 네 인생은 네가 책임져야 해=De agora em diante, você terá que assumir a responsabilidade por sua própria vida
-
 # --- 대화 2175: 메신저 자주 쓰는 말 2055 (영화 대사 — 두드러기) (2026-12-07) ---
 온몸에 빨간 게 올라왔어=Inchaços vermelhos surgiram por todo o meu corpo
 땅콩 들어간 거 먹었어=Você comeu algo com amendoim?
@@ -49929,3 +49922,10 @@ PC방 가자=Vamos jogar no cibercafé
 엘리베이터가 고장이래=Dizem que o elevador está quebrado
 문턱 하나가 나한테는 벽이야=Para mim, mesmo um pequeno degrau na porta é como uma parede
 혼자 할 수 있으니까 괜찮아=Eu posso fazer isso sozinho, então está tudo bem
+
+# --- 대화 2178: 메신저 자주 쓰는 말 2058 (영화 대사 — 성년의 날) (2026-12-07) ---
+드디어 스무 살이다=Finalmente tenho vinte
+성년의 날에는 장미랑 향수를 선물한대=Dizem que as pessoas dão rosas e perfume no Dia da Maioridade
+이제 신분증 당당하게 보여 줄 수 있어=Agora posso mostrar meu cartão de identificação com confiança
+어른이 된다는 게 아직 실감이 안 나=Ainda não parece real que eu sou um adulto
+이제 네 인생은 네가 책임져야 해=De agora em diante, você terá que assumir a responsabilidade por sua própria vida

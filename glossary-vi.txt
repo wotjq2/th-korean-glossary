@@ -68246,13 +68246,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 통화를 최대한 길게 끌어요, 위치 추적 중이에요=Hãy tiếp tục cuộc gọi lâu nhất có thể, chúng tôi đang truy tìm vị trí
 엄마! 무서웠어=Mẹ! Tôi đã rất sợ hãi!
 
-# --- 대화 2178: 메신저 자주 쓰는 말 2058 (영화 대사 — 성년의 날) (2026-12-07) ---
-드디어 스무 살이다=Cuối cùng tôi cũng đã hai mươi
-성년의 날에는 장미랑 향수를 선물한대=Người ta nói người ta tặng hoa hồng và nước hoa vào Ngày trưởng thành
-이제 신분증 당당하게 보여 줄 수 있어=Bây giờ tôi có thể tự tin xuất trình chứng minh nhân dân của mình
-어른이 된다는 게 아직 실감이 안 나=Tôi vẫn chưa có cảm giác thực sự rằng mình đã trưởng thành
-이제 네 인생은 네가 책임져야 해=Từ giờ trở đi, bạn phải chịu trách nhiệm về cuộc đời của chính mình
-
 # --- 대화 2175: 메신저 자주 쓰는 말 2055 (영화 대사 — 두드러기) (2026-12-07) ---
 온몸에 빨간 게 올라왔어=Những vết sưng đỏ nổi lên khắp cơ thể tôi
 땅콩 들어간 거 먹었어=Bạn đã ăn thứ gì có đậu phộng trong đó à?
@@ -68265,3 +68258,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 내가 뒤에서 밀어 줄게=Tôi sẽ đẩy bạn từ phía sau
 엘리베이터가 고장이래=Họ nói thang máy bị hỏng
 혼자 할 수 있으니까 괜찮아=Mình có thể tự làm được nên không sao đâu
+
+# --- 대화 2178: 메신저 자주 쓰는 말 2058 (영화 대사 — 성년의 날) (2026-12-07) ---
+드디어 스무 살이다=Cuối cùng tôi cũng đã hai mươi
+성년의 날에는 장미랑 향수를 선물한대=Người ta nói người ta tặng hoa hồng và nước hoa vào Ngày trưởng thành
+이제 신분증 당당하게 보여 줄 수 있어=Bây giờ tôi có thể tự tin xuất trình chứng minh nhân dân của mình
+어른이 된다는 게 아직 실감이 안 나=Tôi vẫn chưa có cảm giác thực sự rằng mình đã trưởng thành
+이제 네 인생은 네가 책임져야 해=Từ giờ trở đi, bạn phải chịu trách nhiệm về cuộc đời của chính mình

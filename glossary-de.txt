@@ -51867,13 +51867,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 통화를 최대한 길게 끌어요, 위치 추적 중이에요=Halten Sie den Anruf so lange wie möglich aufrecht, wir ermitteln den Standort
 엄마! 무서웠어=Mama! Ich hatte solche Angst!
 
-# --- 대화 2178: 메신저 자주 쓰는 말 2058 (영화 대사 — 성년의 날) (2026-12-07) ---
-드디어 스무 살이다=Ich bin endlich zwanzig
-성년의 날에는 장미랑 향수를 선물한대=Man sagt, am Coming of Age-Tag verschenken die Leute Rosen und Parfüm
-이제 신분증 당당하게 보여 줄 수 있어=Jetzt kann ich meinen Personalausweis beruhigt vorzeigen
-어른이 된다는 게 아직 실감이 안 나=Es fühlt sich immer noch nicht real an, dass ich erwachsen bin
-이제 네 인생은 네가 책임져야 해=Von nun an müssen Sie die Verantwortung für Ihr eigenes Leben übernehmen
-
 # --- 대화 2175: 메신저 자주 쓰는 말 2055 (영화 대사 — 두드러기) (2026-12-07) ---
 온몸에 빨간 게 올라왔어=Am ganzen Körper sind rote Beulen ausgebrochen
 땅콩 들어간 거 먹었어=Hast du etwas mit Erdnüssen gegessen?
@@ -51887,3 +51880,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 엘리베이터가 고장이래=Sie sagen, der Aufzug sei kaputt
 문턱 하나가 나한테는 벽이야=Für mich ist schon eine kleine Stufe an einer Tür wie eine Mauer
 혼자 할 수 있으니까 괜찮아=Ich kann es alleine machen, also ist es in Ordnung
+
+# --- 대화 2178: 메신저 자주 쓰는 말 2058 (영화 대사 — 성년의 날) (2026-12-07) ---
+드디어 스무 살이다=Ich bin endlich zwanzig
+성년의 날에는 장미랑 향수를 선물한대=Man sagt, am Coming of Age-Tag verschenken die Leute Rosen und Parfüm
+이제 신분증 당당하게 보여 줄 수 있어=Jetzt kann ich meinen Personalausweis beruhigt vorzeigen
+어른이 된다는 게 아직 실감이 안 나=Es fühlt sich immer noch nicht real an, dass ich erwachsen bin
+이제 네 인생은 네가 책임져야 해=Von nun an müssen Sie die Verantwortung für Ihr eigenes Leben übernehmen
