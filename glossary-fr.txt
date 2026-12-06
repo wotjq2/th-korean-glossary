@@ -74783,3 +74783,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 바늘 두 개로 번갈아 꿰매=Coudre en allers et retours avec deux aiguilles
 이니셜 새겨 드릴까요=Souhaitez-vous y graver vos initiales ?
 쓸수록 색이 예쁘게 변해=Plus vous l'utilisez, plus la couleur est belle
+
+# --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
+유리가 천 도 넘게 뜨거워=Le verre fondu est plus chaud que mille degrés
+파이프에 숨을 천천히 불어 넣어=Soufflez lentement dans le tuyau
+계속 돌려야 모양이 안 무너져=Vous devez continuer à le faire pivoter pour que la forme ne s'effondre pas
+식을 때 깨질 수 있으니까 조심해=Attention, il peut se casser en refroidissant
+내가 만든 컵이 좀 삐뚤어졌어=La tasse que j'ai faite est sortie un peu tordue
