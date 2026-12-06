@@ -76588,3 +76588,9 @@ PC방 가자=Let's go play games at the internet cafe
 혼자 있으면 외로워=I get lonely when I am alone
 엄마가 반찬 보내 주셨어=Mom sent me some side dishes
 월세 내고 나면 돈이 없어=After paying rent I have no money left
+
+# --- 대화 1499: 메신저 자주 쓰는 말 1379 (중고 거래) (2026-12-06) ---
+중고로 팔았어=I sold it secondhand
+직거래 원해요=I would like to meet in person to buy it
+거의 새 거예요=It is almost new
+택배로 보내 주실 수 있어요=Could you send it by courier?

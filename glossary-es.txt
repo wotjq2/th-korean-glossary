@@ -70785,3 +70785,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 혼자 있으면 외로워=Me siento solo cuando estoy solo
 엄마가 반찬 보내 주셨어=Mamá me envió algunas guarniciones.
 월세 내고 나면 돈이 없어=Después de pagar el alquiler no me queda dinero
+
+# --- 대화 1499: 메신저 자주 쓰는 말 1379 (중고 거래) (2026-12-06) ---
+중고로 팔았어=lo vendí de segunda mano
+직거래 원해요=Me gustaría reunirme en persona para comprarlo.
+거의 새 거예요=es casi nuevo
+택배로 보내 주실 수 있어요=¿Podrías enviarlo por mensajería?

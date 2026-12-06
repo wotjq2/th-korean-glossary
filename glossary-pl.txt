@@ -46142,3 +46142,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 혼자 있으면 외로워=Czuję się samotny, kiedy jestem sam
 엄마가 반찬 보내 주셨어=Mama przysłała mi kilka dodatków
 월세 내고 나면 돈이 없어=Po zapłaceniu czynszu nie mam już pieniędzy
+
+# --- 대화 1499: 메신저 자주 쓰는 말 1379 (중고 거래) (2026-12-06) ---
+중고로 팔았어=Sprzedałem go z drugiej ręki
+직거래 원해요=Chętnie spotkam się osobiście w celu zakupu
+거의 새 거예요=Jest prawie nowy
+택배로 보내 주실 수 있어요=Czy mógłbyś wysłać to kurierem?

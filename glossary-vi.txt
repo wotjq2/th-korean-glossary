@@ -63796,3 +63796,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 혼자 있으면 외로워=Tôi cảm thấy cô đơn khi ở một mình
 엄마가 반찬 보내 주셨어=Mẹ gửi cho tôi ít món ăn kèm
 월세 내고 나면 돈이 없어=Sau khi trả tiền thuê nhà tôi không còn tiền
+
+# --- 대화 1499: 메신저 자주 쓰는 말 1379 (중고 거래) (2026-12-06) ---
+중고로 팔았어=Tôi đã bán nó cũ
+직거래 원해요=Tôi muốn gặp trực tiếp để mua
+거의 새 거예요=Nó gần như mới
+택배로 보내 주실 수 있어요=Bạn có thể gửi nó bằng chuyển phát nhanh được không?

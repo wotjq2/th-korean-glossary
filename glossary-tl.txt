@@ -29370,3 +29370,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 혼자 있으면 외로워=Nagiging lonely ako kapag nag-iisa ako
 엄마가 반찬 보내 주셨어=Pinadalhan ako ni mama ng mga side dishes
 월세 내고 나면 돈이 없어=Pagkatapos magbayad ng renta wala na akong pera
+
+# --- 대화 1499: 메신저 자주 쓰는 말 1379 (중고 거래) (2026-12-06) ---
+중고로 팔았어=Binenta ko ito ng secondhand
+직거래 원해요=Gusto ko sanang makipagkita sa personal para makabili
+거의 새 거예요=Ito ay halos bago
+택배로 보내 주실 수 있어요=Maaari mo bang ipadala ito sa pamamagitan ng courier?

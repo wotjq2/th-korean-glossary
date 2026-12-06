@@ -60889,3 +60889,9 @@ PC방 가자=Ayo main game di warnet
 혼자 있으면 외로워=Saya merasa kesepian ketika saya sendirian
 엄마가 반찬 보내 주셨어=Ibu mengirimiku beberapa lauk pauk
 월세 내고 나면 돈이 없어=Setelah membayar sewa saya tidak punya uang lagi
+
+# --- 대화 1499: 메신저 자주 쓰는 말 1379 (중고 거래) (2026-12-06) ---
+중고로 팔았어=Saya menjualnya bekas
+직거래 원해요=Saya ingin bertemu langsung untuk membelinya
+거의 새 거예요=Ini hampir baru
+택배로 보내 주실 수 있어요=Bisakah Anda mengirimkannya melalui kurir?
