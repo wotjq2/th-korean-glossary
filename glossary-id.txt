@@ -63205,3 +63205,10 @@ PC방 가자=Ayo main game di warnet
 여기 사람 갇혀 있어요=Ada orang yang terjebak di sini!
 침착해, 곧 구조하러 올 거야=Tetap tenang, mereka akan segera datang menyelamatkan kita
 나 폐소공포증 있어=Saya seorang claustrofobia
+
+# --- 대화 1855: 메신저 자주 쓰는 말 1735 (영화 대사 — 층간소음) (2026-12-06) ---
+윗집 너무 시끄러워=Orang-orang di atas terlalu berisik
+밤에는 좀 조용히 해 주세요=Harap tenang di malam hari
+애들이 뛰어서 죄송해요=Saya minta maaf karena anak-anak berlarian
+새벽 두 시에 세탁기를 돌리면 어떡해요=Bagaimana Anda bisa menyalakan mesin cuci pada jam dua pagi?
+관리실에 얘기해 볼게=Saya akan berbicara dengan kantor gedung

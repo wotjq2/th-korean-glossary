@@ -45823,3 +45823,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 여기 사람 갇혀 있어요=Ci sono persone intrappolate qui!
 침착해, 곧 구조하러 올 거야=Stai calmo, presto verranno a salvarci
 나 폐소공포증 있어=Sono claustrofobico
+
+# --- 대화 1855: 메신저 자주 쓰는 말 1735 (영화 대사 — 층간소음) (2026-12-06) ---
+윗집 너무 시끄러워=Le persone al piano di sopra sono troppo rumorose
+밤에는 좀 조용히 해 주세요=Per favore, fai silenzio di notte
+애들이 뛰어서 죄송해요=Mi dispiace che i bambini corressero in giro
+새벽 두 시에 세탁기를 돌리면 어떡해요=Come puoi far funzionare la lavatrice alle due del mattino?
+관리실에 얘기해 볼게=Parlerò con l'ufficio edilizio

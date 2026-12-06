@@ -42369,3 +42369,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 여기 사람 갇혀 있어요=Burada mahsur kalan insanlar var!
 침착해, 곧 구조하러 올 거야=Sakin olun, yakında bizi kurtarmaya gelecekler
 나 폐소공포증 있어=ben klostrofobiğim
+
+# --- 대화 1855: 메신저 자주 쓰는 말 1735 (영화 대사 — 층간소음) (2026-12-06) ---
+윗집 너무 시끄러워=Üst kattaki insanlar çok gürültülü
+밤에는 좀 조용히 해 주세요=Lütfen geceleri sessiz olun
+애들이 뛰어서 죄송해요=Üzgünüm çocuklar etrafta koşuyordu
+새벽 두 시에 세탁기를 돌리면 어떡해요=Çamaşır makinesini sabahın ikisinde nasıl çalıştırabilirsin?
+관리실에 얘기해 볼게=Bina ofisi ile konuşacağım

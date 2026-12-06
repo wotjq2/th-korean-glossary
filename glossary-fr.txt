@@ -73057,3 +73057,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 여기 사람 갇혀 있어요=Il y a des gens coincés ici !
 침착해, 곧 구조하러 올 거야=Restez calme, ils viendront bientôt nous secourir
 나 폐소공포증 있어=je suis claustrophobe
+
+# --- 대화 1855: 메신저 자주 쓰는 말 1735 (영화 대사 — 층간소음) (2026-12-06) ---
+윗집 너무 시끄러워=Les gens à l'étage sont beaucoup trop bruyants
+밤에는 좀 조용히 해 주세요=S'il te plaît, sois silencieux la nuit
+애들이 뛰어서 죄송해요=Je suis désolé que les enfants couraient partout
+새벽 두 시에 세탁기를 돌리면 어떡해요=Comment faire fonctionner la machine à laver à deux heures du matin ?
+관리실에 얘기해 볼게=Je parlerai au bureau du bâtiment
