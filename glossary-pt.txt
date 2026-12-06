@@ -47298,3 +47298,10 @@ PC방 가자=Vamos jogar no cibercafé
 밥이랑 김치는 무료예요=Arroz e kimchi são grátis
 여기서 버티면 꼭 합격할 거야=Se eu aguentar morar aqui, com certeza passarei no exame
 엄마한테는 잘 지낸다고 했어=Eu disse à minha mãe que estava bem
+
+# --- 대화 1789: 메신저 자주 쓰는 말 1669 (영화 대사 — 식당 사장) (2026-12-06) ---
+요즘 장사가 너무 안 돼=Os negócios têm estado muito ruins ultimamente
+단골손님이 다 떠났어=Todos os clientes regulares se foram
+가게 문을 닫아야 할 것 같아=Acho que vou ter que fechar o restaurante
+이 맛이 30년 된 비법이야=Este sabor vem de uma receita secreta de trinta anos
+오늘은 서비스로 드릴게요=Este está por conta da casa hoje

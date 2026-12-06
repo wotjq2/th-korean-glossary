@@ -72623,3 +72623,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 밥이랑 김치는 무료예요=Le riz et le kimchi sont gratuits
 여기서 버티면 꼭 합격할 거야=Si je supporte de vivre ici, je réussirai certainement l'examen
 엄마한테는 잘 지낸다고 했어=J'ai dit à ma mère que j'allais bien
+
+# --- 대화 1789: 메신저 자주 쓰는 말 1669 (영화 대사 — 식당 사장) (2026-12-06) ---
+요즘 장사가 너무 안 돼=Les affaires vont vraiment mal ces derniers temps
+단골손님이 다 떠났어=Tous les clients réguliers sont partis
+가게 문을 닫아야 할 것 같아=Je pense que je vais devoir fermer le restaurant
+이 맛이 30년 된 비법이야=Cette saveur est issue d'une recette secrète vieille de trente ans
+오늘은 서비스로 드릴게요=Celui-ci est à la maison aujourd'hui
