@@ -43735,3 +43735,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 하루 종일 먹어 대=Mangiano tutto il giorno
 옆집이 밤새 떠들어 대=I vicini hanno fatto rumore tutta la notte
 개가 계속 짖어 대=Il cane continua ad abbaiare senza sosta
+
+# --- 대화 1536: 메신저 자주 쓰는 말 1416 (~아 내다) (2026-12-06) ---
+끝까지 버텨 냈어=Ho resistito fino alla fine
+범인을 찾아냈어=Hanno trovato il colpevole
+그 어려운 시험을 이겨 냈어=Ho superato quell'esame difficile
+아픈 걸 잘 견뎌 냈어=Hai sopportato bene il dolore
+드디어 답을 알아냈어=Finalmente ho capito la risposta

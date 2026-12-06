@@ -64034,3 +64034,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 하루 종일 먹어 대=Họ ăn suốt ngày
 옆집이 밤새 떠들어 대=Hàng xóm ồn ào suốt đêm
 개가 계속 짖어 대=Con chó cứ sủa không ngừng
+
+# --- 대화 1536: 메신저 자주 쓰는 말 1416 (~아 내다) (2026-12-06) ---
+끝까지 버텨 냈어=Tôi đã kiên trì cho đến cuối cùng
+범인을 찾아냈어=Họ đã tìm ra thủ phạm
+그 어려운 시험을 이겨 냈어=Tôi đã vượt qua kỳ thi khó khăn đó
+아픈 걸 잘 견뎌 냈어=Bạn đã chịu đựng nỗi đau tốt
+드디어 답을 알아냈어=Cuối cùng tôi đã tìm ra câu trả lời

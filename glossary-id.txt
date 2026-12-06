@@ -61123,3 +61123,10 @@ PC방 가자=Ayo main game di warnet
 하루 종일 먹어 대=Mereka makan sepanjang hari
 옆집이 밤새 떠들어 대=Para tetangga membuat keributan sepanjang malam
 개가 계속 짖어 대=Anjing itu terus menggonggong tanpa henti
+
+# --- 대화 1536: 메신저 자주 쓰는 말 1416 (~아 내다) (2026-12-06) ---
+끝까지 버텨 냈어=Saya bertahan sampai akhir
+범인을 찾아냈어=Mereka menemukan pelakunya
+그 어려운 시험을 이겨 냈어=Saya berhasil melewati ujian berat itu
+아픈 걸 잘 견뎌 냈어=Anda menahan rasa sakit dengan baik
+드디어 답을 알아냈어=Saya akhirnya menemukan jawabannya
