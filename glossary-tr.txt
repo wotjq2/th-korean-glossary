@@ -39919,3 +39919,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 껍질 어떻게 까요=Nasıl soyulur?
 한 킬로에 얼마예요=Bir kilo ne kadar?
 호텔에 두리안 가져가면 안 돼=Durian'ı otele getiremezsiniz
+
+# --- 대화 1480: 메신저 자주 쓰는 말 1360 (태국 음식 주문) (2026-12-06) ---
+팟타이 하나 주세요=Bir pad thai lütfen
+쏨땀 너무 매워=Som tam çok baharatlı
+찹쌀밥도 주세요=Yapışkan pirinç de lütfen
+똠얌꿍 국물 진짜 맛있다=Tom yum çorbası gerçekten çok iyi

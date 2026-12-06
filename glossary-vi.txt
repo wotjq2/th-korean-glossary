@@ -63660,3 +63660,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 껍질 어떻게 까요=Làm thế nào để bạn bóc nó?
 한 킬로에 얼마예요=Bao nhiêu tiền một kg?
 호텔에 두리안 가져가면 안 돼=Bạn không được mang sầu riêng vào khách sạn
+
+# --- 대화 1480: 메신저 자주 쓰는 말 1360 (태국 음식 주문) (2026-12-06) ---
+팟타이 하나 주세요=Làm ơn cho một miếng pad thai
+쏨땀 너무 매워=Som tam cay quá
+찹쌀밥도 주세요=Xin cả xôi nữa nhé
+똠얌꿍 국물 진짜 맛있다=Súp tom yum thực sự rất ngon

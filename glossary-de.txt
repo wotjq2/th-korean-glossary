@@ -47266,3 +47266,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 껍질 어떻게 까요=Wie schält man es?
 한 킬로에 얼마예요=Wie viel kostet ein Kilo?
 호텔에 두리안 가져가면 안 돼=Durian darf nicht ins Hotel mitgebracht werden
+
+# --- 대화 1480: 메신저 자주 쓰는 말 1360 (태국 음식 주문) (2026-12-06) ---
+팟타이 하나 주세요=Ein Pad Thai, bitte
+쏨땀 너무 매워=Der Som Tam ist viel zu scharf
+찹쌀밥도 주세요=Bitte auch Klebreis
+똠얌꿍 국물 진짜 맛있다=Die Tom-Yum-Suppe ist wirklich gut
