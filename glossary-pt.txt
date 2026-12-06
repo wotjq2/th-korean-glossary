@@ -48602,3 +48602,10 @@ PC방 가자=Vamos jogar no cibercafé
 이유식은 묽게 만들어야 해=A comida do bebê deve ser macia e líquida
 처음 먹는 재료는 하나씩 줘 봐=Dê novos alimentos, um de cada vez
 입가에 다 묻었네=Há comida em volta da sua boca
+
+# --- 대화 1986: 메신저 자주 쓰는 말 1866 (영화 대사 — 동아리 가입) (2026-12-07) ---
+신입 부원 모집합니다=Estamos recrutando novos associados para o clube!
+동아리 면접 보러 왔어요=Eu vim para a entrevista do clube
+회비는 한 학기에 얼마예요=Quanto são as taxas do clube por semestre?
+연습은 일주일에 몇 번 해요=Quantas vezes por semana você pratica?
+악기 못 해도 들어갈 수 있어요=Posso participar mesmo que não saiba tocar nenhum instrumento?

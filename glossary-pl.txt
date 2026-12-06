@@ -49302,3 +49302,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이유식은 묽게 만들어야 해=Jedzenie dla niemowląt musi być miękkie i rzadkie
 처음 먹는 재료는 하나씩 줘 봐=Podawaj nowe pokarmy pojedynczo
 입가에 다 묻었네=Wokół ust jest jedzenie
+
+# --- 대화 1986: 메신저 자주 쓰는 말 1866 (영화 대사 — 동아리 가입) (2026-12-07) ---
+신입 부원 모집합니다=Rekrutujemy nowych członków klubu!
+동아리 면접 보러 왔어요=Przyszedłem na rozmowę w klubie
+회비는 한 학기에 얼마예요=Ile wynoszą opłaty klubowe za semestr?
+연습은 일주일에 몇 번 해요=Ile razy w tygodniu ćwiczysz?
+악기 못 해도 들어갈 수 있어요=Czy mogę dołączyć, nawet jeśli nie umiem grać na instrumencie?

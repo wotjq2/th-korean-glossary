@@ -36794,3 +36794,10 @@ PC방 가자=Jom main game kat internet cafe
 이유식은 묽게 만들어야 해=Makanan bayi perlu dibuat lembut dan cair
 처음 먹는 재료는 하나씩 줘 봐=Berikan makanan baru satu demi satu
 입가에 다 묻었네=Terdapat makanan di sekeliling mulut anda
+
+# --- 대화 1986: 메신저 자주 쓰는 말 1866 (영화 대사 — 동아리 가입) (2026-12-07) ---
+신입 부원 모집합니다=Kami sedang merekrut ahli kelab baru!
+동아리 면접 보러 왔어요=Saya datang untuk temuduga kelab
+회비는 한 학기에 얼마예요=Berapakah yuran kelab setiap semester?
+연습은 일주일에 몇 번 해요=Berapa kali seminggu anda berlatih?
+악기 못 해도 들어갈 수 있어요=Bolehkah saya menyertai walaupun saya tidak boleh bermain alat muzik?
