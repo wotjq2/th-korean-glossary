@@ -32555,14 +32555,14 @@ PC방 가자=Maglaro tayo sa internet cafe
 결혼식 꼭 와야 돼=Talagang kailangan mong pumunta sa kasal
 축가 불러 줄 수 있어=Pwede ka bang kumanta sa kasal ko?
 
-# --- 대화 1990: 메신저 자주 쓰는 말 1870 (영화 대사 — 귀성길) (2026-12-07) ---
-고향 내려가는 데 일곱 시간 걸렸어=Tumagal ng pitong oras bago makarating sa aking bayan
-명절이라 기차표가 다 매진이야=Sold out na ang lahat ng ticket sa tren dahil sa holiday
-엄마가 반찬 잔뜩 싸 주셨어=Nag-impake si Nanay ng maraming side dishes para sa akin
-올라가는 길은 더 막히겠지=Lalong lalala ang traffic sa daan pabalik
-
 # --- 대화 1991: 메신저 자주 쓰는 말 1871 (영화 대사 — 반려 식물) (2026-12-07) ---
 물을 너무 많이 줬나 봐=Masyado yata akong nadiligan
 화분이 작아서 분갈이해야 해=Masyadong maliit ang flower pot, kailangan kong ilipat ang halaman sa mas malaking paso
 햇빛 드는 창가에 둬=Ilagay ito sa isang maaraw na bintana
 새싹이 났어=Isang bagong usbong ang lumitaw!
+
+# --- 대화 1990: 메신저 자주 쓰는 말 1870 (영화 대사 — 귀성길) (2026-12-07) ---
+고향 내려가는 데 일곱 시간 걸렸어=Tumagal ng pitong oras bago makarating sa aking bayan
+명절이라 기차표가 다 매진이야=Sold out na ang lahat ng ticket sa tren dahil sa holiday
+엄마가 반찬 잔뜩 싸 주셨어=Nag-impake si Nanay ng maraming side dishes para sa akin
+올라가는 길은 더 막히겠지=Lalong lalala ang traffic sa daan pabalik
