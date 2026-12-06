@@ -63224,3 +63224,10 @@ PC방 가자=Ayo main game di warnet
 시험 시작 10분 전입니다=Sepuluh menit sampai ujian dimulai
 수능 끝났다=Ujian masuk perguruan tinggi telah selesai!
 재수는 절대 안 할 거야=Saya tidak akan pernah mengulang ujian satu tahun lagi
+
+# --- 대화 1858: 메신저 자주 쓰는 말 1738 (영화 대사 — 유치원 첫날) (2026-12-06) ---
+엄마, 가지 마=Bu, jangan pergi!
+끝나면 바로 데리러 올게=Aku akan datang menjemputmu segera setelah semuanya selesai
+친구들이랑 사이좋게 지내=Bergaullah dengan baik dengan teman-teman Anda
+선생님 말씀 잘 들어=Dengarkan gurumu
+오늘 유치원에서 뭐 했어=Apa yang kamu lakukan di taman kanak-kanak hari ini?

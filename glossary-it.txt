@@ -45843,3 +45843,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 시험 시작 10분 전입니다=Dieci minuti all'inizio dell'esame
 수능 끝났다=L'esame di ammissione all'università è finito!
 재수는 절대 안 할 거야=Non ripeterò mai l'esame per un altro anno
+
+# --- 대화 1858: 메신저 자주 쓰는 말 1738 (영화 대사 — 유치원 첫날) (2026-12-06) ---
+엄마, 가지 마=Mamma, non andare!
+끝나면 바로 데리러 올게=Verrò a prenderti non appena sarà finito
+친구들이랑 사이좋게 지내=Vai d'accordo con i tuoi amici
+선생님 말씀 잘 들어=Ascolta il tuo insegnante
+오늘 유치원에서 뭐 했어=Cosa hai fatto oggi all'asilo?

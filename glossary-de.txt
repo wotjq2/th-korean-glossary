@@ -49737,3 +49737,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 시험 시작 10분 전입니다=Noch zehn Minuten bis die Prüfung beginnt
 수능 끝났다=Die Hochschulaufnahmeprüfung ist vorbei!
 재수는 절대 안 할 거야=Ich werde die Prüfung kein weiteres Jahr wiederholen
+
+# --- 대화 1858: 메신저 자주 쓰는 말 1738 (영화 대사 — 유치원 첫날) (2026-12-06) ---
+엄마, 가지 마=Mama, geh nicht!
+끝나면 바로 데리러 올게=Ich werde dich abholen, sobald es vorbei ist
+친구들이랑 사이좋게 지내=Kommt gut mit euren Freunden klar
+선생님 말씀 잘 들어=Hören Sie Ihrem Lehrer zu
+오늘 유치원에서 뭐 했어=Was hast du heute im Kindergarten gemacht?

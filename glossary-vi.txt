@@ -66119,3 +66119,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 시험 시작 10분 전입니다=Còn mười phút nữa là bắt đầu kỳ thi
 수능 끝났다=Kỳ thi tuyển sinh đại học đã kết thúc!
 재수는 절대 안 할 거야=Tôi sẽ không bao giờ thi lại vào năm khác
+
+# --- 대화 1858: 메신저 자주 쓰는 말 1738 (영화 대사 — 유치원 첫날) (2026-12-06) ---
+엄마, 가지 마=Mẹ ơi, đừng đi!
+끝나면 바로 데리러 올게=Tôi sẽ đến đón bạn ngay khi nó kết thúc
+친구들이랑 사이좋게 지내=Hòa hợp tốt với bạn bè của bạn
+선생님 말씀 잘 들어=Hãy lắng nghe giáo viên của bạn
+오늘 유치원에서 뭐 했어=Hôm nay bạn đã làm gì ở trường mẫu giáo?

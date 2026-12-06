@@ -35968,3 +35968,10 @@ PC방 가자=Jom main game kat internet cafe
 시험 시작 10분 전입니다=Sepuluh minit sebelum peperiksaan bermula
 수능 끝났다=Peperiksaan kemasukan kolej telah tamat!
 재수는 절대 안 할 거야=Saya tidak akan mengambil semula peperiksaan setahun lagi
+
+# --- 대화 1858: 메신저 자주 쓰는 말 1738 (영화 대사 — 유치원 첫날) (2026-12-06) ---
+엄마, 가지 마=Ibu, jangan pergi!
+끝나면 바로 데리러 올게=Saya akan datang menjemput anda sebaik sahaja ia selesai
+친구들이랑 사이좋게 지내=Bergaul mesra dengan rakan-rakan anda
+선생님 말씀 잘 들어=Dengar cakap cikgu
+오늘 유치원에서 뭐 했어=Apa yang anda lakukan di tadika hari ini?

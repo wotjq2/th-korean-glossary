@@ -42389,3 +42389,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 시험 시작 10분 전입니다=Sınavın başlamasına on dakika kaldı
 수능 끝났다=Üniversiteye giriş sınavı bitti!
 재수는 절대 안 할 거야=Bir daha asla sınava tekrar girmeyeceğim
+
+# --- 대화 1858: 메신저 자주 쓰는 말 1738 (영화 대사 — 유치원 첫날) (2026-12-06) ---
+엄마, 가지 마=Anne, gitme!
+끝나면 바로 데리러 올게=Biter bitmez seni almaya geleceğim
+친구들이랑 사이좋게 지내=Arkadaşlarınızla iyi geçinin
+선생님 말씀 잘 들어=Öğretmenini dinle
+오늘 유치원에서 뭐 했어=Bugün anaokulunda ne yaptın?

@@ -73078,3 +73078,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 시험 시작 10분 전입니다=Dix minutes avant le début de l'examen
 수능 끝났다=L'examen d'entrée à l'université est terminé !
 재수는 절대 안 할 거야=Je ne repasserai jamais l'examen une autre année
+
+# --- 대화 1858: 메신저 자주 쓰는 말 1738 (영화 대사 — 유치원 첫날) (2026-12-06) ---
+엄마, 가지 마=Maman, ne pars pas !
+끝나면 바로 데리러 올게=Je viendrai te chercher dès que ce sera fini
+친구들이랑 사이좋게 지내=S'entendre bien avec vos amis
+선생님 말씀 잘 들어=Écoute ton professeur
+오늘 유치원에서 뭐 했어=Qu'as-tu fait à la maternelle aujourd'hui ?
