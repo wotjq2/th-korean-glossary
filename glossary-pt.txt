@@ -49881,3 +49881,9 @@ PC방 가자=Vamos jogar no cibercafé
 이탈리아어라서 하나도 못 알아듣겠어=Está em italiano, então não consigo entender uma palavra
 세 시간짜리라서 중간에 졸았어=Tinha três horas de duração, então adormeci um pouco no meio
 끝나니까 다들 일어나서 박수 쳤어=Quando terminou, todos se levantaram e bateram palmas
+
+# --- 대화 2172: 메신저 자주 쓰는 말 2052 (영화 대사 — 내시경) (2026-12-07) ---
+검사 전날 밤부터 아무것도 먹으면 안 돼요=Você não deve comer nada da noite anterior ao teste
+눈 떠 보니까 벌써 끝났어=Quando abri os olhos já estava acabado
+작은 용종이 있어서 떼어 냈어요=Havia um pequeno pólipo, então o removemos
+마취 깰 때까지 운전하지 마세요=Não dirija até que o efeito do sedativo passe
