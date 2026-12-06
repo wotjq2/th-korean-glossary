@@ -50805,13 +50805,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 옷장 안에 숨어 있다가 잠들었어=Schowałam się do szafy i zasnęłam
 커튼 밑으로 발이 다 보여=Widzę twoje stopy pod zasłoną
 
-# --- 대화 2207: 메신저 자주 쓰는 말 2087 (영화 대사 — 공기놀이) (2026-12-07) ---
-공기 다섯 알 챙겨 왔어=Przyniosłem pięć małych kamieni do koreańskiej gry w walety
-하나 던지고 바닥 거 집어=Podrzuć jednego do góry i złap tego, który leży na podłodze
-앗, 떨어뜨렸다, 이제 네 차례야=Ups, upuściłem to, teraz twoja kolej
-손등으로 받는 게 제일 어려워=Najtrudniej jest złapać je za grzbiet dłoni
-너 왜 이렇게 공기를 잘해=Dlaczego jesteś taki dobry w tę grę w kamienie?
-
 # --- 대화 2208: 메신저 자주 쓰는 말 2088 (영화 대사 — 팽이) (2026-12-07) ---
 줄을 팽이에 단단히 감아=Owiń ciasno sznurek wokół bączka
 바닥에 던지면서 확 잡아당겨=Rzuć nim na ziemię i jednocześnie mocno pociągnij za sznurek
@@ -50852,3 +50845,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 신발 끈이 끼일 뻔했어=Moje sznurowadło prawie się w nie wplątało
 반대 방향으로 잘못 탔어=Wsiadłem na ten jadący w złym kierunku
 유모차는 엘리베이터 타세요=Jeśli masz wózek dziecięcy, skorzystaj z windy
+
+# --- 대화 2207: 메신저 자주 쓰는 말 2087 (영화 대사 — 공기놀이) (2026-12-07) ---
+공기 다섯 알 챙겨 왔어=Przyniosłem pięć małych kamieni do naszej gry w rzuć i złap
+하나 던지고 바닥 거 집어=Podrzuć jednego do góry i złap tego, który leży na podłodze
+앗, 떨어뜨렸다, 이제 네 차례야=Ups, upuściłem to, teraz twoja kolej
+손등으로 받는 게 제일 어려워=Najtrudniej jest złapać je za grzbiet dłoni
+너 왜 이렇게 공기를 잘해=Dlaczego jesteś taki dobry w tę grę w kamienie?

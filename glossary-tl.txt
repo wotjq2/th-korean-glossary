@@ -34015,13 +34015,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 옷장 안에 숨어 있다가 잠들었어=Nagtago ako sa loob ng aparador at nakatulog
 커튼 밑으로 발이 다 보여=Nakikita ko ang iyong mga paa sa ilalim ng kurtina
 
-# --- 대화 2207: 메신저 자주 쓰는 말 2087 (영화 대사 — 공기놀이) (2026-12-07) ---
-공기 다섯 알 챙겨 왔어=Dinala ko ang limang maliliit na bato para sa Korean jacks game
-하나 던지고 바닥 거 집어=Ihagis ang isa at kunin ang isa sa sahig
-앗, 떨어뜨렸다, 이제 네 차례야=Oops, nalaglag ko ito, ngayon na ang iyong turn
-손등으로 받는 게 제일 어려워=Ang paghuli sa kanila sa likod ng kamay ay ang pinakamahirap na bahagi
-너 왜 이렇게 공기를 잘해=Bakit ang galing mo sa larong bato na ito?
-
 # --- 대화 2208: 메신저 자주 쓰는 말 2088 (영화 대사 — 팽이) (2026-12-07) ---
 줄을 팽이에 단단히 감아=Paikutin nang mahigpit ang string sa umiikot na tuktok
 바닥에 던지면서 확 잡아당겨=Ihagis ito sa lupa at sabay hila sa pisi
@@ -34062,3 +34055,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 신발 끈이 끼일 뻔했어=Halos sumabit ang sintas ng sapatos ko
 반대 방향으로 잘못 탔어=Sumakay ako sa maling direksyon
 유모차는 엘리베이터 타세요=Mangyaring sumakay sa elevator kung mayroon kang baby stroller
+
+# --- 대화 2207: 메신저 자주 쓰는 말 2087 (영화 대사 — 공기놀이) (2026-12-07) ---
+공기 다섯 알 챙겨 왔어=Dinala ko ang limang maliliit na bato para sa larong toss-and-catch namin
+하나 던지고 바닥 거 집어=Ihagis ang isa at kunin ang isa sa sahig
+앗, 떨어뜨렸다, 이제 네 차례야=Oops, nalaglag ko ito, ngayon na ang iyong turn
+손등으로 받는 게 제일 어려워=Ang paghuli sa kanila sa likod ng kamay ay ang pinakamahirap na bahagi
+너 왜 이렇게 공기를 잘해=Bakit ang galing mo sa larong bato na ito?

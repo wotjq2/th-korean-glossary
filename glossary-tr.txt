@@ -44731,13 +44731,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 옷장 안에 숨어 있다가 잠들었어=Dolabın içine saklandım ve uykuya daldım
 커튼 밑으로 발이 다 보여=Perdenin altında ayaklarını görebiliyorum
 
-# --- 대화 2207: 메신저 자주 쓰는 말 2087 (영화 대사 — 공기놀이) (2026-12-07) ---
-공기 다섯 알 챙겨 왔어=Kore valeleri oyunu için beş küçük taşı getirdim
-하나 던지고 바닥 거 집어=Birini yukarı fırlat ve yerdekini tut
-앗, 떨어뜨렸다, 이제 네 차례야=Ayy ben düşürdüm şimdi sıra sizde
-손등으로 받는 게 제일 어려워=Onları elin tersiyle yakalamak en zor kısımdır
-너 왜 이렇게 공기를 잘해=Bu taş oyununda neden bu kadar iyisin?
-
 # --- 대화 2208: 메신저 자주 쓰는 말 2088 (영화 대사 — 팽이) (2026-12-07) ---
 줄을 팽이에 단단히 감아=İpi topacın etrafına sıkıca sarın
 바닥에 던지면서 확 잡아당겨=Yere atın ve aynı anda ipi sertçe çekin
@@ -44778,3 +44771,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 신발 끈이 끼일 뻔했어=Ayakkabı bağcığım neredeyse ona sıkışacaktı
 반대 방향으로 잘못 탔어=Yanlış yöne gidene bindim
 유모차는 엘리베이터 타세요=Bebek arabanız varsa lütfen asansöre binin
+
+# --- 대화 2207: 메신저 자주 쓰는 말 2087 (영화 대사 — 공기놀이) (2026-12-07) ---
+공기 다섯 알 챙겨 왔어=Beş küçük taşı fırlat-yakala oyunumuz için getirdim
+하나 던지고 바닥 거 집어=Birini yukarı fırlat ve yerdekini tut
+앗, 떨어뜨렸다, 이제 네 차례야=Ayy ben düşürdüm şimdi sıra sizde
+손등으로 받는 게 제일 어려워=Onları elin tersiyle yakalamak en zor kısımdır
+너 왜 이렇게 공기를 잘해=Bu taş oyununda neden bu kadar iyisin?
