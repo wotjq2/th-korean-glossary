@@ -48652,3 +48652,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 빨리 나아서 퇴원해야지=Gute Besserung, damit Sie das Krankenhaus verlassen können
 푹 쉬어, 아무 걱정 말고=Gönnen Sie sich ausreichend Ruhe und machen Sie sich um nichts Sorgen
 면회 시간 끝났습니다=Die Besuchszeiten sind vorbei
+
+# --- 대화 1688: 메신저 자주 쓰는 말 1568 (영화 대사 — 유산 상속) (2026-12-06) ---
+유언장이 있어=Es gibt ein Testament
+아버지가 그럴 리가 없어=Papa würde das niemals tun
+유산 때문에 형제끼리 싸우다니=Geschwister streiten um ein Erbe
+유언장이 조작됐어=Das Testament wurde gefälscht

@@ -62141,3 +62141,9 @@ PC방 가자=Ayo main game di warnet
 빨리 나아서 퇴원해야지=Cepat sembuh agar bisa keluar dari rumah sakit
 푹 쉬어, 아무 걱정 말고=Istirahat yang cukup dan jangan khawatir tentang apa pun
 면회 시간 끝났습니다=Jam berkunjung sudah habis
+
+# --- 대화 1688: 메신저 자주 쓰는 말 1568 (영화 대사 — 유산 상속) (2026-12-06) ---
+유언장이 있어=Ada kemauan
+아버지가 그럴 리가 없어=Ayah tidak akan pernah melakukan itu
+유산 때문에 형제끼리 싸우다니=Kakak beradik berebut warisan
+유언장이 조작됐어=Surat wasiat itu dipalsukan

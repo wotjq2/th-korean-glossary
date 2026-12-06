@@ -30612,3 +30612,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 빨리 나아서 퇴원해야지=Magpagaling ka para makalabas ka ng ospital
 푹 쉬어, 아무 걱정 말고=Magpahinga nang husto at huwag mag-alala tungkol sa anumang bagay
 면회 시간 끝났습니다=Tapos na ang mga oras ng pagbisita
+
+# --- 대화 1688: 메신저 자주 쓰는 말 1568 (영화 대사 — 유산 상속) (2026-12-06) ---
+유언장이 있어=May kalooban
+아버지가 그럴 리가 없어=Hinding-hindi gagawin iyon ni Tatay
+유산 때문에 형제끼리 싸우다니=Magkakapatid na nag-aaway dahil sa mana
+유언장이 조작됐어=Ang kalooban ay huwad
