@@ -49825,3 +49825,10 @@ PC방 가자=Vamos jogar no cibercafé
 블랙박스에 다 찍혔을 거야=A câmera do painel deve ter gravado tudo
 보험 회사 부를게요=Vou ligar para minha seguradora
 범퍼만 살짝 긁혔어=Apenas o pára-choque ficou um pouco arranhado
+
+# --- 대화 2164: 메신저 자주 쓰는 말 2044 (영화 대사 — 졸음운전) (2026-12-07) ---
+눈이 자꾸 감겨, 졸려 죽겠어=Mal consigo manter os olhos abertos, estou com muito sono
+다음 졸음쉼터에서 좀 쉬었다 가자=Devíamos fazer uma pequena pausa na próxima área de descanso
+창문 열고 찬 바람 좀 쐬어=Abra a janela e tome um pouco de ar frio
+졸음운전은 음주운전만큼 위험해=Dirigir sonolento é tão perigoso quanto dirigir bêbado
+깜빡 졸았는데 차선을 넘었어=Cochilei por um segundo e cruzei para a próxima pista
