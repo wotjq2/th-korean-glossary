@@ -73787,3 +73787,7 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 비자 기간이 얼마 안 남았어=Il ne reste plus beaucoup de temps sur mon visa
 쉐어하우스 방 하나 남았어요=Reste-t-il une chambre dans la sharehouse ?
 일 끝나고 영어 학원 다녀=Je vais au cours d'anglais après le travail
+
+# --- 대화 1966: 메신저 자주 쓰는 말 1846 (영화 대사 — 탁구장) (2026-12-07) ---
+네트에 걸렸어, 다시=Ça a encore frappé le net
+스매싱 진짜 세다=Ton smash est vraiment puissant
