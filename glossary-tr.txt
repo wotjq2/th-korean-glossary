@@ -41503,3 +41503,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 여기서 같이 도망치자=Buradan birlikte kaçmalıyız
 가족들이 너를 기다리고 있어=Ailen seni bekliyor
 의심하는 자는 벌을 받는다=Şüphe edenler cezalandırılacak
+
+# --- 대화 1721: 메신저 자주 쓰는 말 1601 (영화 대사 — 경호원) (2026-12-06) ---
+제 뒤에 계세요=Arkamda kal
+이동 경로를 바꿔=Rotayı değiştir
+저격수다, 엎드려=Keskin nişancı, aşağı in!
+목숨 걸고 지키겠습니다=seni hayatım pahasına koruyacağım
+차 대기시켜=Arabayı hazır bulundurun
