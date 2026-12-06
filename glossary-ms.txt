@@ -34966,3 +34966,9 @@ PC방 가자=Jom main game kat internet cafe
 어디로 모실까요=Mana boleh saya bawa awak?
 앞차 좀 따라가 주세요=Sila ikut kereta itu
 제일 빠른 길로 가 주세요=Sila ambil laluan terpantas
+
+# --- 대화 1700: 메신저 자주 쓰는 말 1580 (영화 대사 — 기차 여행) (2026-12-06) ---
+창밖 좀 봐, 너무 예쁘다=Lihatlah ke luar tingkap, ia sangat cantik
+이번 역은 종착역입니다=Ini adalah perhentian terakhir
+기차 놓치겠다, 뛰어=Kita akan terlepas kereta api, lari!
+같이 여행하니까 좋다=Seronok melancong bersama

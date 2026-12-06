@@ -65117,3 +65117,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 어디로 모실까요=Tôi có thể đưa bạn đi đâu?
 앞차 좀 따라가 주세요=Hãy đi theo chiếc xe đó
 제일 빠른 길로 가 주세요=Hãy chọn con đường nhanh nhất
+
+# --- 대화 1700: 메신저 자주 쓰는 말 1580 (영화 대사 — 기차 여행) (2026-12-06) ---
+창밖 좀 봐, 너무 예쁘다=Nhìn ra ngoài cửa sổ, đẹp quá
+이번 역은 종착역입니다=Đây là điểm dừng cuối cùng
+기차 놓치겠다, 뛰어=Chúng ta sẽ lỡ chuyến tàu, chạy đi!
+같이 여행하니까 좋다=Thật tuyệt khi được đi du lịch cùng nhau

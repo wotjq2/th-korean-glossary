@@ -44829,3 +44829,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 어디로 모실까요=Dove posso portarti?
 앞차 좀 따라가 주세요=Per favore, segui quella macchina
 제일 빠른 길로 가 주세요=Per favore prendi il percorso più veloce
+
+# --- 대화 1700: 메신저 자주 쓰는 말 1580 (영화 대사 — 기차 여행) (2026-12-06) ---
+창밖 좀 봐, 너무 예쁘다=Guarda fuori dalla finestra, è così bello
+이번 역은 종착역입니다=Questa è l'ultima fermata
+기차 놓치겠다, 뛰어=Perderemo il treno, corri!
+같이 여행하니까 좋다=È bello viaggiare insieme
