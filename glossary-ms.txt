@@ -33887,3 +33887,9 @@ PC방 가자=Jom main game kat internet cafe
 그 어려운 시험을 이겨 냈어=Saya telah melalui peperiksaan yang sukar itu
 아픈 걸 잘 견뎌 냈어=Anda menahan kesakitan dengan baik
 드디어 답을 알아냈어=Saya akhirnya mengetahui jawapannya
+
+# --- 대화 1537: 메신저 자주 쓰는 말 1417 (~어 치우다) (2026-12-06) ---
+피자 한 판을 다 먹어 치웠어=Saya makan keseluruhan pizza sendirian
+숙제 후딱 해 치웠어=Saya mengetuk kerja rumah saya dengan cepat
+설거지 먼저 해 치울게=Saya akan selesai membasuh pinggan terlebih dahulu
+일을 하루 만에 해 치웠어=Saya menyelesaikan kerja dalam satu hari

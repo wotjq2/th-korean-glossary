@@ -47645,3 +47645,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 그 어려운 시험을 이겨 냈어=Ich habe diese harte Prüfung bestanden
 아픈 걸 잘 견뎌 냈어=Du hast den Schmerz gut ertragen
 드디어 답을 알아냈어=Endlich habe ich die Antwort herausgefunden
+
+# --- 대화 1537: 메신저 자주 쓰는 말 1417 (~어 치우다) (2026-12-06) ---
+피자 한 판을 다 먹어 치웠어=Ich habe ganz alleine eine ganze Pizza gegessen
+숙제 후딱 해 치웠어=Ich habe meine Hausaufgaben schnell erledigt
+밀린 빨래 해 치우자=Wir sollten die aufgestapelte Wäsche erledigen
+설거지 먼저 해 치울게=Ich werde zuerst das Geschirr fertig spülen
+일을 하루 만에 해 치웠어=Ich habe die Arbeit an einem einzigen Tag abgeschlossen

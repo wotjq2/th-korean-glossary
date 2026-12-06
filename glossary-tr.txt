@@ -40301,3 +40301,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 그 어려운 시험을 이겨 냈어=O zorlu sınavdan geçtim
 아픈 걸 잘 견뎌 냈어=Acıya iyi dayandın
 드디어 답을 알아냈어=Sonunda cevabı buldum
+
+# --- 대화 1537: 메신저 자주 쓰는 말 1417 (~어 치우다) (2026-12-06) ---
+피자 한 판을 다 먹어 치웠어=Bütün bir pizzayı tek başıma yedim
+숙제 후딱 해 치웠어=Ödevimi hızla bitirdim
+밀린 빨래 해 치우자=Birikmiş çamaşırları bitirmeliyiz
+설거지 먼저 해 치울게=Önce bulaşıkları yıkamayı bitireceğim
+일을 하루 만에 해 치웠어=İşi bir günde bitirdim
