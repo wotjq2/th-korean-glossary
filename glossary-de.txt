@@ -50329,3 +50329,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 시끄러워서 죄송합니다, 일주일만 양해 부탁드려요=Entschuldigen Sie den Lärm, bitte haben Sie nur eine Woche Geduld mit uns
 화장실 타일도 새로 바꿀 거야=Wir werden auch die Badezimmerfliesen ersetzen
 견적이 생각보다 많이 나왔어=Der Kostenvoranschlag fiel viel höher aus, als ich erwartet hatte
+
+# --- 대화 1949: 메신저 자주 쓰는 말 1829 (영화 대사 — 보일러 고장) (2026-12-07) ---
+보일러가 또 고장 났어=Der Kessel ist erneut kaputt gegangen
+샤워하는데 찬물만 나와=Aus der Dusche kommt nur kaltes Wasser
+방바닥이 얼음장 같아=Der Boden ist kalt wie Eis
+오늘 밤은 전기장판 깔고 자자=Heute Nacht werden wir auf der Heizdecke schlafen

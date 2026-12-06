@@ -36552,3 +36552,9 @@ PC방 가자=Jom main game kat internet cafe
 시끄러워서 죄송합니다, 일주일만 양해 부탁드려요=Maaf atas kebisingan, harap bersabar dengan kami selama seminggu sahaja
 화장실 타일도 새로 바꿀 거야=Kami akan menggantikan jubin bilik mandi juga
 견적이 생각보다 많이 나왔어=Anggaran keluar jauh lebih tinggi daripada yang saya jangkakan
+
+# --- 대화 1949: 메신저 자주 쓰는 말 1829 (영화 대사 — 보일러 고장) (2026-12-07) ---
+보일러가 또 고장 났어=Dandang rosak lagi
+샤워하는데 찬물만 나와=Hanya air sejuk yang keluar ketika mandi
+방바닥이 얼음장 같아=Lantainya sejuk seperti ais
+오늘 밤은 전기장판 깔고 자자=Malam ini kita akan tidur di atas selimut elektrik
