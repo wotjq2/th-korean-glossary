@@ -71595,3 +71595,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 들켰어, 철수해=Nous avons été repérés, retirez-vous !
 이 대화는 없었던 거야=Cette conversation n'a jamais eu lieu
 아무도 믿지 마=Ne faites confiance à personne
+
+# --- 대화 1626: 메신저 자주 쓰는 말 1506 (영화 대사 — 감옥) (2026-12-06) ---
+면회 왔어=je suis venu te rendre visite
+형기를 마치고 나왔어=Je suis sorti après avoir purgé ma peine
+여기서 반드시 나갈 거야=Je sors d'ici quoi qu'il arrive
+가석방 심사가 다음 달이야=Mon audience de libération conditionnelle a lieu le mois prochain
