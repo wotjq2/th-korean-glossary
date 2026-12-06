@@ -72095,3 +72095,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 # --- 대화 1703: 메신저 자주 쓰는 말 1583 (영화 대사 — 무대 뒤) (2026-12-06) ---
 실수해도 괜찮아, 즐겨=Ce n'est pas grave si vous faites une erreur, profitez-en
 앙코르! 앙코르=Bis! Bis!
+
+# --- 대화 1704: 메신저 자주 쓰는 말 1584 (영화 대사 — 노부부) (2026-12-06) ---
+당신 만나서 행복했어요=J'étais heureux parce que je t'ai rencontré
+다음 생에도 우리 만나요=J'espère que nous nous reverrons dans la prochaine vie
+손잡고 산책이나 갑시다=Nous devrions aller nous promener en nous tenant la main
+우리 벌써 결혼한 지 50년이네=Nous sommes déjà mariés depuis cinquante ans
