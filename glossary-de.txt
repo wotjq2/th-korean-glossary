@@ -47761,3 +47761,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 비가 안 오는 한 경기는 열려=Das Spiel findet statt, solange es nicht regnet
 내가 아는 한 그런 일은 없었어=Soweit ich weiß, ist nichts dergleichen passiert
 특별한 일이 없는 한 갈게=Sofern nicht etwas Unerwartetes passiert, werde ich gehen
+
+# --- 대화 1554: 메신저 자주 쓰는 말 1434 (~ㄴ들) (2026-12-06) ---
+이제 와서 후회한들 무슨 소용이야=Es hat keinen Sinn, es jetzt zu bereuen
+울어 본들 소용없어=Weinen wird nicht helfen
+지금 간들 이미 늦었어=Selbst wenn wir jetzt gehen, ist es bereits zu spät
+화낸들 달라질 건 없어=Wütend zu werden wird nichts ändern
+말한들 알아듣겠어=Selbst wenn ich es ihnen sage, werden sie es nicht verstehen

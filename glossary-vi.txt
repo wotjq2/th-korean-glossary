@@ -64156,3 +64156,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 비가 안 오는 한 경기는 열려=Trò chơi sẽ tiếp tục miễn là trời không mưa
 내가 아는 한 그런 일은 없었어=Theo tôi biết thì chưa hề có chuyện như vậy xảy ra
 특별한 일이 없는 한 갈게=Trừ khi có chuyện gì bất ngờ xảy ra, tôi sẽ đi
+
+# --- 대화 1554: 메신저 자주 쓰는 말 1434 (~ㄴ들) (2026-12-06) ---
+이제 와서 후회한들 무슨 소용이야=Bây giờ hối tiếc cũng chẳng ích gì
+울어 본들 소용없어=Khóc sẽ không giúp ích gì
+지금 간들 이미 늦었어=Dù bây giờ chúng ta có đi thì cũng đã quá muộn rồi
+화낸들 달라질 건 없어=Nóng giận cũng không thay đổi được gì
+말한들 알아듣겠어=Dù tôi có nói họ cũng không hiểu

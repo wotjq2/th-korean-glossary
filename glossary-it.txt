@@ -43858,3 +43858,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 비가 안 오는 한 경기는 열려=La partita andrà avanti finché non pioverà
 내가 아는 한 그런 일은 없었어=Per quanto ne so, non è successo niente del genere
 특별한 일이 없는 한 갈게=A meno che non accada qualcosa di inaspettato, andrò
+
+# --- 대화 1554: 메신저 자주 쓰는 말 1434 (~ㄴ들) (2026-12-06) ---
+이제 와서 후회한들 무슨 소용이야=È inutile pentirsene adesso
+울어 본들 소용없어=Piangere non aiuterà
+지금 간들 이미 늦었어=Anche se andiamo adesso, è già troppo tardi
+화낸들 달라질 건 없어=Arrabbiarsi non cambierà nulla
+말한들 알아듣겠어=Anche se glielo dicessi, non capirebbero

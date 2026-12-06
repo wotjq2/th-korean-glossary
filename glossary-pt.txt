@@ -45770,3 +45770,10 @@ PC방 가자=Vamos jogar no cibercafé
 비가 안 오는 한 경기는 열려=O jogo continuará enquanto não chover
 내가 아는 한 그런 일은 없었어=Pelo que eu sei, nada disso aconteceu
 특별한 일이 없는 한 갈게=A menos que algo inesperado aconteça, eu irei
+
+# --- 대화 1554: 메신저 자주 쓰는 말 1434 (~ㄴ들) (2026-12-06) ---
+이제 와서 후회한들 무슨 소용이야=Não adianta se arrepender agora
+울어 본들 소용없어=Chorar não vai ajudar
+지금 간들 이미 늦었어=Mesmo se formos agora, já é tarde demais
+화낸들 달라질 건 없어=Ficar com raiva não vai mudar nada
+말한들 알아듣겠어=Mesmo se eu contar a eles, eles não entenderão

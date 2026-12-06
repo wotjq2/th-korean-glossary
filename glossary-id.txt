@@ -61246,3 +61246,9 @@ PC방 가자=Ayo main game di warnet
 비가 안 오는 한 경기는 열려=Pertandingan akan dilanjutkan selama tidak turun hujan
 내가 아는 한 그런 일은 없었어=Sejauh yang saya tahu, hal seperti itu tidak terjadi
 특별한 일이 없는 한 갈게=Kecuali terjadi sesuatu yang tidak terduga, saya akan pergi
+
+# --- 대화 1554: 메신저 자주 쓰는 말 1434 (~ㄴ들) (2026-12-06) ---
+이제 와서 후회한들 무슨 소용이야=Tidak ada gunanya menyesalinya sekarang
+울어 본들 소용없어=Menangis tidak akan membantu
+지금 간들 이미 늦었어=Meski kita pergi sekarang, itu sudah terlambat
+말한들 알아듣겠어=Kalaupun aku beritahu mereka, mereka tidak akan mengerti

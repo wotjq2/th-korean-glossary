@@ -40415,3 +40415,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 비가 안 오는 한 경기는 열려=Yağmur yağmadığı sürece maç devam edecek
 내가 아는 한 그런 일은 없었어=bildiğim kadarıyla öyle bir şey olmadı
 특별한 일이 없는 한 갈게=Beklenmeyen bir şey olmazsa giderim
+
+# --- 대화 1554: 메신저 자주 쓰는 말 1434 (~ㄴ들) (2026-12-06) ---
+이제 와서 후회한들 무슨 소용이야=Artık pişman olmanın faydası yok
+울어 본들 소용없어=Ağlamak işe yaramayacak
+지금 간들 이미 늦었어=Şimdi gitsek bile artık çok geç
+말한들 알아듣겠어=Anlatsam da anlamazlar
