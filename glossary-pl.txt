@@ -48598,3 +48598,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 국거리용으로 주세요=Daj mi trochę do zupy
 오늘 고기 좋은 거 들어왔어요=Mamy dzisiaj świetne mięso
 뼈는 따로 싸 드릴까요=Czy mam owinąć kości osobno?
+
+# --- 대화 1876: 메신저 자주 쓰는 말 1756 (영화 대사 — 약국) (2026-12-06) ---
+하루 세 번 식후 30분에 드세요=Weź to trzy razy dziennie, trzydzieści minut po posiłku
+이 약은 졸릴 수 있어요=Ten lek może powodować senność
+처방전 가져오셨어요=Przyniosłeś receptę?
+술이랑 같이 드시면 안 돼요=Nie należy go łączyć z alkoholem
+감기약 좀 주세요=Proszę, daj mi jakiś lek na przeziębienie

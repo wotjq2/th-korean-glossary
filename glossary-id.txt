@@ -63344,3 +63344,10 @@ PC방 가자=Ayo main game di warnet
 국거리용으로 주세요=Beri aku sedikit untuk sup
 오늘 고기 좋은 거 들어왔어요=Kami mendapat daging enak hari ini
 뼈는 따로 싸 드릴까요=Haruskah saya membungkus tulangnya secara terpisah?
+
+# --- 대화 1876: 메신저 자주 쓰는 말 1756 (영화 대사 — 약국) (2026-12-06) ---
+하루 세 번 식후 30분에 드세요=Minumlah tiga kali sehari, tiga puluh menit setelah makan
+이 약은 졸릴 수 있어요=Obat ini mungkin membuat Anda mengantuk
+처방전 가져오셨어요=Apakah Anda membawa resep?
+술이랑 같이 드시면 안 돼요=Jangan meminumnya dengan alkohol
+감기약 좀 주세요=Tolong beri saya obat flu

@@ -66238,3 +66238,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 국거리용으로 주세요=Cho tôi một ít súp
 오늘 고기 좋은 거 들어왔어요=Hôm nay chúng ta có một ít thịt ngon
 뼈는 따로 싸 드릴까요=Tôi có nên bọc xương riêng biệt không?
+
+# --- 대화 1876: 메신저 자주 쓰는 말 1756 (영화 대사 — 약국) (2026-12-06) ---
+하루 세 번 식후 30분에 드세요=Uống ba lần một ngày, ba mươi phút sau bữa ăn
+이 약은 졸릴 수 있어요=Thuốc này có thể làm bạn buồn ngủ
+처방전 가져오셨어요=Bạn có mang theo đơn thuốc không?
+술이랑 같이 드시면 안 돼요=Đừng dùng nó với rượu
+감기약 좀 주세요=Làm ơn cho tôi một ít thuốc cảm

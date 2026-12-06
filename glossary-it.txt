@@ -45963,3 +45963,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 국거리용으로 주세요=Datemene un po' per la zuppa
 오늘 고기 좋은 거 들어왔어요=Abbiamo mangiato dell'ottima carne oggi
 뼈는 따로 싸 드릴까요=Avvolgo le ossa separatamente?
+
+# --- 대화 1876: 메신저 자주 쓰는 말 1756 (영화 대사 — 약국) (2026-12-06) ---
+하루 세 번 식후 30분에 드세요=Prendilo tre volte al giorno, trenta minuti dopo i pasti
+이 약은 졸릴 수 있어요=Questo medicinale può darti sonnolenza
+술이랑 같이 드시면 안 돼요=Non prenderlo con l'alcol
+감기약 좀 주세요=Per favore, dammi qualche medicina per il raffreddore

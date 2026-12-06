@@ -42509,3 +42509,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 국거리용으로 주세요=Bana çorba için biraz ver
 오늘 고기 좋은 거 들어왔어요=Bugün harika etlerimiz var
 뼈는 따로 싸 드릴까요=Kemikleri ayrı ayrı mı saracağım?
+
+# --- 대화 1876: 메신저 자주 쓰는 말 1756 (영화 대사 — 약국) (2026-12-06) ---
+하루 세 번 식후 30분에 드세요=Yemeklerden otuz dakika sonra günde üç kez alın
+이 약은 졸릴 수 있어요=Bu ilaç uykunuzu getirebilir
+처방전 가져오셨어요=Reçeteyi getirdin mi?
+술이랑 같이 드시면 안 돼요=Alkolle birlikte almayın
+감기약 좀 주세요=Lütfen bana biraz soğuk algınlığı ilacı ver
