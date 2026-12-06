@@ -49125,3 +49125,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 자정 전에 돌아가야 해=Ich muss vor Mitternacht zurück
 발 밟아서 죄송해요=Tut mir leid, dass ich Ihnen auf den Fuß getreten bin
 오늘 밤 가장 아름다운 분이세요=Du bist heute Abend der schönste Mensch hier
+
+# --- 대화 1765: 메신저 자주 쓰는 말 1645 (영화 대사 — 저승사자) (2026-12-06) ---
+당신은 이미 죽었습니다=Du bist bereits tot
+명부에 이름이 올라 있어요=Ihr Name steht auf der Totenliste
+가족들한테 마지막 인사를 하고 싶어요=Ich möchte mich ein letztes Mal von meiner Familie verabschieden
+이 차를 마시면 모든 걸 잊게 됩니다=Wenn Sie diesen Tee trinken, werden Sie alles vergessen

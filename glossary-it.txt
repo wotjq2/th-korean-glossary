@@ -45227,3 +45227,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 자정 전에 돌아가야 해=Devo tornare prima di mezzanotte
 발 밟아서 죄송해요=Scusa se ti ho pestato il piede
 오늘 밤 가장 아름다운 분이세요=Sei la persona più bella qui stasera
+
+# --- 대화 1765: 메신저 자주 쓰는 말 1645 (영화 대사 — 저승사자) (2026-12-06) ---
+당신은 이미 죽었습니다=Sei già morto
+명부에 이름이 올라 있어요=Il tuo nome è sulla lista dei morti
+가족들한테 마지막 인사를 하고 싶어요=Voglio dire un ultimo addio alla mia famiglia
+이 차를 마시면 모든 걸 잊게 됩니다=Se bevi questo tè, dimenticherai tutto
