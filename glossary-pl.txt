@@ -50292,13 +50292,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 사진이랑 색깔이 좀 다르네=Kolor trochę różni się od tego na zdjęciu
 상자는 버리지 말고 일단 둬=Nie wyrzucaj jeszcze pudełka, po prostu zachowaj je na razie
 
-# --- 대화 2133: 메신저 자주 쓰는 말 2013 (영화 대사 — 헌 옷 기부) (2026-12-07) ---
-작아진 아이 옷은 기부하자=Powinniśmy oddać ubrania, które są teraz za małe dla dzieci
-빨아서 깨끗하게 개서 보내=Umyj je, złóż starannie i wyślij
-헌 옷 수거함이 어디 있어=Gdzie jest pojemnik na stare ubrania?
-구멍 난 옷은 받지 않는대=Mówią, że nie przyjmują ubrań z dziurami
-누군가 따뜻하게 입으면 좋겠다=Mam nadzieję, że ktoś je nosi i będzie mu ciepło
-
 # --- 대화 2134: 메신저 자주 쓰는 말 2014 (영화 대사 — 금혼식) (2026-12-07) ---
 결혼한 지 오십 년 됐어=Minęło pięćdziesiąt lat od naszego ślubu
 할머니가 다시 웨딩드레스를 입으셨어=Babcia znów założyła suknię ślubną
@@ -50333,3 +50326,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 콘센트 있는 자리는 벌써 다 찼어=Wszystkie miejsca z gniazdkami elektrycznymi są już zajęte
 가방 끌어안고 자, 도둑맞을라=Trzymaj torbę mocno podczas snu, w przeciwnym razie może zostać skradziona
 바닥이 너무 차가워서 한숨도 못 잤어=Podłoga była tak zimna, że w ogóle nie mogłem spać
+
+# --- 대화 2133: 메신저 자주 쓰는 말 2013 (영화 대사 — 헌 옷 기부) (2026-12-07) ---
+작아진 아이 옷은 기부하자=Powinniśmy oddać ubrania, które są teraz za małe dla dzieci
+빨아서 깨끗하게 개서 보내=Umyj je, złóż starannie i wyślij
+헌 옷 수거함이 어디 있어=Gdzie jest pojemnik na stare ubrania?
+구멍 난 옷은 받지 않는대=Mówią, że nie przyjmują ubrań z dziurami
+누군가 따뜻하게 입으면 좋겠다=Mam nadzieję, że ktoś je nosi i będzie mu ciepło

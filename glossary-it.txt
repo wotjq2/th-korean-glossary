@@ -47671,13 +47671,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 사진이랑 색깔이 좀 다르네=Il colore è leggermente diverso dall'immagine
 상자는 버리지 말고 일단 둬=Non buttare ancora la scatola, conservala per ora
 
-# --- 대화 2133: 메신저 자주 쓰는 말 2013 (영화 대사 — 헌 옷 기부) (2026-12-07) ---
-작아진 아이 옷은 기부하자=Dovremmo donare adesso i vestiti che sono troppo piccoli per i bambini
-빨아서 깨끗하게 개서 보내=Lavateli, piegateli con cura e inviateli
-헌 옷 수거함이 어디 있어=Dov'è il contenitore per la raccolta dei vecchi vestiti?
-구멍 난 옷은 받지 않는대=Dicono che non accettano vestiti con buchi
-누군가 따뜻하게 입으면 좋겠다=Spero che qualcuno li indossi e stia al caldo
-
 # --- 대화 2134: 메신저 자주 쓰는 말 2014 (영화 대사 — 금혼식) (2026-12-07) ---
 결혼한 지 오십 년 됐어=Sono passati cinquant'anni da quando ci siamo sposati
 할머니가 다시 웨딩드레스를 입으셨어=La nonna ha indossato di nuovo un abito da sposa
@@ -47712,3 +47705,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 콘센트 있는 자리는 벌써 다 찼어=Tutti i posti dotati di presa di corrente sono già occupati
 가방 끌어안고 자, 도둑맞을라=Tieni stretta la borsa mentre dormi, altrimenti potrebbe essere rubata
 바닥이 너무 차가워서 한숨도 못 잤어=Il pavimento era così freddo che non riuscivo a dormire affatto
+
+# --- 대화 2133: 메신저 자주 쓰는 말 2013 (영화 대사 — 헌 옷 기부) (2026-12-07) ---
+작아진 아이 옷은 기부하자=Dovremmo donare adesso i vestiti che sono troppo piccoli per i bambini
+빨아서 깨끗하게 개서 보내=Lavateli, piegateli con cura e inviateli
+헌 옷 수거함이 어디 있어=Dov'è il contenitore per la raccolta dei vecchi vestiti?
+구멍 난 옷은 받지 않는대=Dicono che non accettano vestiti con buchi
+누군가 따뜻하게 입으면 좋겠다=Spero che qualcuno li indossi e stia al caldo

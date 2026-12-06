@@ -33510,13 +33510,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 사진이랑 색깔이 좀 다르네=Medyo iba ang kulay sa picture
 상자는 버리지 말고 일단 둬=Huwag itapon ang kahon, itago lamang ito sa ngayon
 
-# --- 대화 2133: 메신저 자주 쓰는 말 2013 (영화 대사 — 헌 옷 기부) (2026-12-07) ---
-작아진 아이 옷은 기부하자=Dapat nating ibigay ang mga damit na napakaliit para sa mga bata ngayon
-빨아서 깨끗하게 개서 보내=Hugasan, tiklupin nang maayos, at ipadala
-헌 옷 수거함이 어디 있어=Nasaan ang collection box para sa mga lumang damit?
-구멍 난 옷은 받지 않는대=Hindi daw sila tumatanggap ng mga damit na may butas
-누군가 따뜻하게 입으면 좋겠다=Sana may magsuot ng mga ito at manatiling mainit
-
 # --- 대화 2134: 메신저 자주 쓰는 말 2014 (영화 대사 — 금혼식) (2026-12-07) ---
 결혼한 지 오십 년 됐어=Limampung taon na ang nakalipas mula nang ikasal kami
 할머니가 다시 웨딩드레스를 입으셨어=Nagsuot ulit ng damit pangkasal si Lola
@@ -33549,3 +33542,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 콘센트 있는 자리는 벌써 다 찼어=Ang lahat ng mga spot na may mga saksakan ng kuryente ay nakuha na
 가방 끌어안고 자, 도둑맞을라=Hawakan nang mahigpit ang iyong bag habang natutulog ka, o baka ito ay manakaw
 바닥이 너무 차가워서 한숨도 못 잤어=Ang lamig ng sahig kaya hindi ako makatulog
+
+# --- 대화 2133: 메신저 자주 쓰는 말 2013 (영화 대사 — 헌 옷 기부) (2026-12-07) ---
+작아진 아이 옷은 기부하자=Dapat nating ibigay ang mga damit na napakaliit para sa mga bata ngayon
+빨아서 깨끗하게 개서 보내=Hugasan, tiklupin nang maayos, at ipadala
+구멍 난 옷은 받지 않는대=Hindi daw sila tumatanggap ng mga damit na may butas
+누군가 따뜻하게 입으면 좋겠다=Sana may magsuot ng mga ito at manatiling mainit
