@@ -43909,3 +43909,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 점프 기술 백 번 넘게 연습했어=Zıplama numarasını yüz defadan fazla çalıştım
 계단 난간 타고 내려오는 거 봤어=Beni merdiven korkuluğundan kayarken gördün mü?
 넘어져도 괜찮아, 다시 올라타=Düşmek sorun değil, kaykaya geri dönmek
+
+# --- 대화 2086: 메신저 자주 쓰는 말 1966 (영화 대사 — 다트) (2026-12-07) ---
+과녁 한가운데 맞혔어=Hedefin tam ortasına vurdum!
+팔꿈치는 고정하고 손목으로만 던져=Dirseğinizi sabit tutun ve yalnızca bileğinizle fırlatın
+다트판 밖으로 날아갔어=Dart tahtasının hemen üstünden uçtu
+진 사람이 오늘 술값 내기다=Kaybeden bu geceki içkilerin parasını öder
+세 개 던졌는데 하나도 안 꽂혔어=Üç dart attım ama hiçbiri saplanmadı
