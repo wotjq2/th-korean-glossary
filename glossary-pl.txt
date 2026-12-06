@@ -49644,3 +49644,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 한타에서 다 잡았어, 역전이야=Zmiażdżyli całą drużynę w wielkiej walce, to jest powrót!
 프로게이머 손이 진짜 빠르다=Profesjonalni gracze mają naprawdę szybkie ręce
 우승 트로피 들어 올리는 거 봐=Spójrz, oni podnoszą trofeum mistrzowskie
+
+# --- 대화 2036: 메신저 자주 쓰는 말 1916 (영화 대사 — 스쿼시) (2026-12-07) ---
+공이 벽에 튕겨서 엄청 빨리 와=Piłka odbija się od ściany i bardzo szybko wraca
+보호 안경 꼭 써=Upewnij się, że nosisz okulary ochronne
+십 분 쳤는데 벌써 숨차=Graliśmy tylko dziesięć minut, a już brak mi tchu
+공이 바닥에 두 번 튀면 끝이야=Jeśli piłka odbije się dwukrotnie od podłogi, wymiana kończy się
+라켓 휘두를 때 내 쪽으로 휘두르지 마=Nie kieruj rakietą w moją stronę
