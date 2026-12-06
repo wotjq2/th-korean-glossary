@@ -49710,3 +49710,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 벚꽃 아래서 사진 찍어 줘=Zrób mi zdjęcie pod kwiatami wiśni
 돗자리 펴고 도시락 먹자=Powinniśmy rozłożyć matę i zjeść suchy prowiant
 비 오면 다 질 텐데=Jeśli spadnie deszcz, wszystkie kwiaty spadną
+
+# --- 대화 2046: 메신저 자주 쓰는 말 1926 (영화 대사 — 단풍 구경) (2026-12-07) ---
+산이 온통 빨갛게 물들었네=Cała góra zrobiła się czerwona
+이번 주말이 단풍 절정이래=Mówią, że w ten weekend przypada szczyt kolorów jesieni
+단풍 보러 온 차 때문에 길이 꽉 막혔어=Droga jest zakorkowana samochodami, które przyjechały zobaczyć kolory jesieni
+바람 부니까 낙엽이 우수수 떨어져=Kiedy wieje wiatr, spadają suche, opadłe liście
