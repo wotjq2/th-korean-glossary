@@ -47270,3 +47270,10 @@ PC방 가자=Vamos jogar no cibercafé
 백성을 괴롭힌 죄, 용서치 않겠다=Eu não vou te perdoar por atormentar o povo
 저 탐관오리를 당장 포박하라=Prendam esse funcionário corrupto imediatamente!
 나리, 살려 주십시오=Meu senhor, por favor, poupe minha vida!
+
+# --- 대화 1785: 메신저 자주 쓰는 말 1665 (영화 대사 — 과거 시험) (2026-12-06) ---
+시험 제목이 걸렸다, 붓을 들어라=O tópico do exame está postado, pegue seus pincéis
+장원 급제했습니다=Passei no exame estadual em primeiro lugar!
+또 낙방이야=Eu falhei no exame novamente
+어머니, 급제해서 돌아오겠습니다=Mãe, voltarei depois de passar no exame
+한양까지 걸어서 열흘이야=São dez dias de caminhada até a capital

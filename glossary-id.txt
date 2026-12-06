@@ -62739,3 +62739,10 @@ PC방 가자=Ayo main game di warnet
 백성을 괴롭힌 죄, 용서치 않겠다=Aku tidak akan memaafkanmu karena telah menyiksa orang
 저 탐관오리를 당장 포박하라=Tangkap pejabat korup itu segera!
 나리, 살려 주십시오=Tuanku, tolong ampuni hidupku!
+
+# --- 대화 1785: 메신저 자주 쓰는 말 1665 (영화 대사 — 과거 시험) (2026-12-06) ---
+시험 제목이 걸렸다, 붓을 들어라=Topik ujian telah diposting, ambil kuas Anda
+장원 급제했습니다=Saya lulus ujian negara sebagai juara pertama!
+또 낙방이야=Saya gagal dalam ujian lagi
+어머니, 급제해서 돌아오겠습니다=Ibu, saya akan kembali setelah lulus ujian
+한양까지 걸어서 열흘이야=Dibutuhkan sepuluh hari berjalan kaki ke ibu kota

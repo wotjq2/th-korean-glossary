@@ -35490,3 +35490,9 @@ PC방 가자=Jom main game kat internet cafe
 이 마패를 보아라=Lihat lencana diraja ini!
 백성을 괴롭힌 죄, 용서치 않겠다=Saya tidak akan memaafkan anda kerana menyeksa rakyat
 나리, 살려 주십시오=Tuanku, tolong selamatkan nyawaku!
+
+# --- 대화 1785: 메신저 자주 쓰는 말 1665 (영화 대사 — 과거 시험) (2026-12-06) ---
+장원 급제했습니다=Saya lulus peperiksaan negeri di tempat pertama!
+또 낙방이야=Saya gagal peperiksaan sekali lagi
+어머니, 급제해서 돌아오겠습니다=Ibu, saya akan kembali selepas lulus peperiksaan
+한양까지 걸어서 열흘이야=Ia adalah sepuluh hari berjalan kaki ke ibu kota

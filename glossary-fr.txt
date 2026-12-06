@@ -72596,3 +72596,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 백성을 괴롭힌 죄, 용서치 않겠다=Je ne te pardonnerai pas d'avoir tourmenté les gens
 저 탐관오리를 당장 포박하라=Arrêtez immédiatement ce fonctionnaire corrompu !
 나리, 살려 주십시오=Monseigneur, s'il vous plaît, épargnez-moi la vie !
+
+# --- 대화 1785: 메신저 자주 쓰는 말 1665 (영화 대사 — 과거 시험) (2026-12-06) ---
+시험 제목이 걸렸다, 붓을 들어라=Le sujet de l'examen est affiché, prenez vos pinceaux
+장원 급제했습니다=J'ai réussi l'examen d'État en première place !
+또 낙방이야=J'ai encore échoué à l'examen
+어머니, 급제해서 돌아오겠습니다=Mère, je reviendrai après avoir réussi l'examen
+한양까지 걸어서 열흘이야=C'est une dizaine de jours de marche jusqu'à la capitale

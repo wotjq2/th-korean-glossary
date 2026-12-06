@@ -31210,3 +31210,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 이 마패를 보아라=Tingnan ang royal badge na ito!
 백성을 괴롭힌 죄, 용서치 않겠다=Hindi kita patatawarin sa iyong pagpapahirap sa mga tao
 나리, 살려 주십시오=Panginoon, mangyaring iligtas ang aking buhay!
+
+# --- 대화 1785: 메신저 자주 쓰는 말 1665 (영화 대사 — 과거 시험) (2026-12-06) ---
+시험 제목이 걸렸다, 붓을 들어라=Ang paksa ng pagsusulit ay nai-post, kunin ang iyong mga brush
+장원 급제했습니다=Nakapasa ako sa pagsusulit ng estado sa unang lugar!
+또 낙방이야=Bumagsak na naman ako sa pagsusulit
+어머니, 급제해서 돌아오겠습니다=Inay, babalik ako pagkatapos kong makapasa sa pagsusulit
+한양까지 걸어서 열흘이야=Ito ay isang sampung araw na paglalakad patungo sa kabisera
