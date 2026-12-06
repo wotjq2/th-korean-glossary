@@ -67990,13 +67990,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 눈보라 때문에 앞이 하나도 안 보여=Tôi không thể nhìn thấy gì phía trước vì bão tuyết
 다 달리고 나면 개들한테 고기 줘=Chạy xong cho chó ăn thịt
 
-# --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
-신발에 아이젠 단단히 끼워=Buộc chặt các gai kim loại để đi trên băng vào giày của bạn
-가이드 발자국만 따라 밟아=Chỉ đi theo bước chân của người hướng dẫn
-저 갈라진 틈에 빠지면 끝이야=Nếu bạn rơi vào vết nứt đó thì mọi chuyện sẽ kết thúc
-얼음이 이렇게 파란 줄 몰랐어=Tôi không biết băng có thể có màu xanh thế này
-빙하가 해마다 녹아서 줄어들고 있대=Họ nói sông băng đang tan chảy và co lại mỗi năm
-
 # --- 대화 2139: 메신저 자주 쓰는 말 2019 (영화 대사 — 늪) (2026-12-07) ---
 발이 늪에 빠져서 안 빠져=Chân tôi mắc kẹt trong đầm lầy và không thể thoát ra được!
 허우적대면 더 빨리 가라앉아=Nếu bạn vùng vẫy, bạn sẽ chìm nhanh hơn
@@ -68030,3 +68023,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 속았지? 장난이야=Lừa bạn! Đó là một trò đùa!
 선생님 몰래 교실 자리를 다 바꿨어=Chúng tôi đổi chỗ trong lớp mà thầy cô không hề hay biết
 오늘은 무슨 말을 해도 못 믿겠어=Hôm nay tôi không thể tin bất cứ điều gì ai nói
+
+# --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
+신발에 아이젠 단단히 끼워=Buộc chặt các gai kim loại để đi trên băng vào giày của bạn
+가이드 발자국만 따라 밟아=Chỉ đi theo bước chân của người hướng dẫn
+저 갈라진 틈에 빠지면 끝이야=Nếu bạn rơi vào vết nứt đó thì mọi chuyện sẽ kết thúc
+얼음이 이렇게 파란 줄 몰랐어=Tôi không biết băng có thể có màu xanh thế này
+빙하가 해마다 녹아서 줄어들고 있대=Họ nói sông băng đang tan chảy và co lại mỗi năm

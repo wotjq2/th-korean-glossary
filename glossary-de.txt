@@ -51609,13 +51609,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 눈보라 때문에 앞이 하나도 안 보여=Wegen des Schneesturms kann ich vor mir nichts sehen
 다 달리고 나면 개들한테 고기 줘=Geben Sie den Hunden nach dem Auslauf etwas Fleisch
 
-# --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
-신발에 아이젠 단단히 끼워=Befestigen Sie die Metallspikes zum Gehen auf Eis fest an Ihren Schuhen
-가이드 발자국만 따라 밟아=Gehen Sie nur in die Fußstapfen des Führers
-저 갈라진 틈에 빠지면 끝이야=Wenn du in diese Spalte fällst, ist alles vorbei
-얼음이 이렇게 파란 줄 몰랐어=Ich wusste nicht, dass Eis so blau sein kann
-빙하가 해마다 녹아서 줄어들고 있대=Man sagt, dass der Gletscher jedes Jahr schmilzt und schrumpft
-
 # --- 대화 2139: 메신저 자주 쓰는 말 2019 (영화 대사 — 늪) (2026-12-07) ---
 발이 늪에 빠져서 안 빠져=Mein Fuß steckt im Sumpf fest und kommt nicht heraus!
 허우적대면 더 빨리 가라앉아=Wenn Sie Schwierigkeiten haben, sinken Sie schneller
@@ -51650,3 +51643,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 선생님 몰래 교실 자리를 다 바꿨어=Wir haben alle Plätze im Klassenzimmer getauscht, ohne dass der Lehrer davon wusste
 오늘은 무슨 말을 해도 못 믿겠어=Heute kann ich nichts glauben, was irgendjemand sagt
 장난도 정도껏 해야지=Man sollte einen Witz nicht zu weit treiben
+
+# --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
+신발에 아이젠 단단히 끼워=Befestigen Sie die Metallspikes zum Gehen auf Eis fest an Ihren Schuhen
+저 갈라진 틈에 빠지면 끝이야=Wenn du in diese Spalte fällst, ist alles vorbei
+얼음이 이렇게 파란 줄 몰랐어=Ich wusste nicht, dass Eis so blau sein kann
+빙하가 해마다 녹아서 줄어들고 있대=Man sagt, dass der Gletscher jedes Jahr schmilzt und schrumpft

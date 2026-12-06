@@ -47720,13 +47720,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 눈보라 때문에 앞이 하나도 안 보여=Non riesco a vedere nulla davanti a me a causa della tempesta di neve
 다 달리고 나면 개들한테 고기 줘=Dopo la corsa, dai un po' di carne ai cani
 
-# --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
-신발에 아이젠 단단히 끼워=Fissa saldamente le punte di metallo per camminare sul ghiaccio alle scarpe
-가이드 발자국만 따라 밟아=Cammina solo seguendo le orme della guida
-저 갈라진 틈에 빠지면 끝이야=Se cadi in quella fessura, è tutto finito
-얼음이 이렇게 파란 줄 몰랐어=Non sapevo che il ghiaccio potesse essere così blu
-빙하가 해마다 녹아서 줄어들고 있대=Dicono che il ghiacciaio si scioglie e si ritira ogni anno
-
 # --- 대화 2139: 메신저 자주 쓰는 말 2019 (영화 대사 — 늪) (2026-12-07) ---
 발이 늪에 빠져서 안 빠져=Il mio piede è bloccato nella palude e non ne esce!
 허우적대면 더 빨리 가라앉아=Se lotti, affonderai più velocemente
@@ -47761,3 +47754,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 선생님 몰래 교실 자리를 다 바꿨어=Ci siamo scambiati tutti i posti in classe senza che l'insegnante lo sapesse
 오늘은 무슨 말을 해도 못 믿겠어=Oggi non posso credere a niente di quello che dice nessuno
 장난도 정도껏 해야지=Non dovresti esagerare con lo scherzo
+
+# --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
+신발에 아이젠 단단히 끼워=Fissa saldamente le punte di metallo per camminare sul ghiaccio alle scarpe
+가이드 발자국만 따라 밟아=Cammina solo seguendo le orme della guida
+저 갈라진 틈에 빠지면 끝이야=Se cadi in quella fessura, è tutto finito
+얼음이 이렇게 파란 줄 몰랐어=Non sapevo che il ghiaccio potesse essere così blu
+빙하가 해마다 녹아서 줄어들고 있대=Dicono che il ghiacciaio si scioglie e si ritira ogni anno

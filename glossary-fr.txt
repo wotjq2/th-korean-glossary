@@ -74964,13 +74964,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 눈보라 때문에 앞이 하나도 안 보여=Je ne vois rien devant moi à cause de la tempête de neige
 다 달리고 나면 개들한테 고기 줘=Après la course, donnez de la viande aux chiens
 
-# --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
-신발에 아이젠 단단히 끼워=Fixez fermement les pointes métalliques pour marcher sur la glace sur vos chaussures
-가이드 발자국만 따라 밟아=Marchez uniquement sur les traces du guide
-저 갈라진 틈에 빠지면 끝이야=Si tu tombes dans cette fissure, c'est fini
-얼음이 이렇게 파란 줄 몰랐어=Je ne savais pas que la glace pouvait être aussi bleue
-빙하가 해마다 녹아서 줄어들고 있대=On dit que le glacier fond et rétrécit chaque année
-
 # --- 대화 2139: 메신저 자주 쓰는 말 2019 (영화 대사 — 늪) (2026-12-07) ---
 발이 늪에 빠져서 안 빠져=Mon pied est coincé dans le marais et ne veut pas en sortir !
 허우적대면 더 빨리 가라앉아=Si tu luttes, tu couleras plus vite
@@ -75005,3 +74998,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 선생님 몰래 교실 자리를 다 바꿨어=Nous avons échangé tous les sièges de la classe sans que le professeur ne le sache
 오늘은 무슨 말을 해도 못 믿겠어=Aujourd'hui, je ne peux pas croire ce que quelqu'un dit
 장난도 정도껏 해야지=Tu ne devrais pas pousser une blague trop loin
+
+# --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
+신발에 아이젠 단단히 끼워=Fixez fermement les pointes métalliques pour marcher sur la glace sur vos chaussures
+가이드 발자국만 따라 밟아=Marchez uniquement sur les traces du guide
+저 갈라진 틈에 빠지면 끝이야=Si tu tombes dans cette fissure, c'est fini
+얼음이 이렇게 파란 줄 몰랐어=Je ne savais pas que la glace pouvait être aussi bleue
+빙하가 해마다 녹아서 줄어들고 있대=On dit que le glacier fond et rétrécit chaque année

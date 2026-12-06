@@ -33556,13 +33556,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 눈보라 때문에 앞이 하나도 안 보여=Wala akong makita sa unahan dahil sa snowstorm
 다 달리고 나면 개들한테 고기 줘=Pagkatapos tumakbo, bigyan ang mga aso ng ilang karne
 
-# --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
-신발에 아이젠 단단히 끼워=Itali ang mga metal spike para sa paglalakad sa yelo nang mahigpit sa iyong sapatos
-가이드 발자국만 따라 밟아=Maglakad lamang sa mga yapak ng gabay
-저 갈라진 틈에 빠지면 끝이야=Kung mahulog ka sa lamat na iyon, tapos na ang lahat
-얼음이 이렇게 파란 줄 몰랐어=Hindi ko alam na ganito pala ka-asul ang yelo
-빙하가 해마다 녹아서 줄어들고 있대=Sinasabi nila na ang glacier ay natutunaw at lumiliit bawat taon
-
 # --- 대화 2139: 메신저 자주 쓰는 말 2019 (영화 대사 — 늪) (2026-12-07) ---
 발이 늪에 빠져서 안 빠져=Ang paa ko ay naipit sa latian at hindi lalabas!
 허우적대면 더 빨리 가라앉아=Kung magpupumiglas ka, mas mabilis kang lulubog
@@ -33597,3 +33590,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 선생님 몰래 교실 자리를 다 바꿨어=Pinagpalit namin lahat ng upuan sa classroom ng hindi alam ng teacher
 오늘은 무슨 말을 해도 못 믿겠어=Ngayon hindi ako makapaniwala sa anumang sasabihin ng sinuman
 장난도 정도껏 해야지=Hindi ka dapat masyadong magbiro
+
+# --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
+가이드 발자국만 따라 밟아=Maglakad lamang sa mga yapak ng gabay
+저 갈라진 틈에 빠지면 끝이야=Kung mahulog ka sa lamat na iyon, tapos na ang lahat
+얼음이 이렇게 파란 줄 몰랐어=Hindi ko alam na ganito pala ka-asul ang yelo
+빙하가 해마다 녹아서 줄어들고 있대=Sinasabi nila na ang glacier ay natutunaw at lumiliit bawat taon
