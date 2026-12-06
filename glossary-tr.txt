@@ -41840,3 +41840,7 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 너무 떨려서 무대에 못 나가겠어=Sahneye çıkamayacak kadar gerginim
 1등 상품이 뭐야=Birincilik ödülü nedir?
 춤 연습 일주일 했어=Bir hafta boyunca dans provası yaptık
+
+# --- 대화 1775: 메신저 자주 쓰는 말 1655 (영화 대사 — 밴드 공연) (2026-12-06) ---
+마이크 테스트, 원, 투=Mikrofon testi, bir, iki
+공연장이 꽉 찼어=Mekan tamamen insanlarla dolu

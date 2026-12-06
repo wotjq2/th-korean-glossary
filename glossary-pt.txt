@@ -47205,3 +47205,8 @@ PC방 가자=Vamos jogar no cibercafé
 너무 떨려서 무대에 못 나가겠어=Estou muito nervoso para subir no palco
 1등 상품이 뭐야=Qual é o primeiro prêmio?
 춤 연습 일주일 했어=Praticamos a dança por uma semana
+
+# --- 대화 1775: 메신저 자주 쓰는 말 1655 (영화 대사 — 밴드 공연) (2026-12-06) ---
+마이크 테스트, 원, 투=Teste de microfone, um, dois
+다음이 마지막 곡입니다=Essa próxima é nossa última música
+공연장이 꽉 찼어=O local está completamente cheio de gente
