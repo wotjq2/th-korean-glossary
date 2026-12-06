@@ -73419,3 +73419,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이 건물은 500년 전에 지어졌어요=Ce bâtiment a été construit il y a cinq cents ans
 일행에서 떨어지지 마세요=Ne vous séparez pas du groupe
 깃발 보고 따라오세요=Suivez le drapeau
+
+# --- 대화 1911: 메신저 자주 쓰는 말 1791 (영화 대사 — 사원·절) (2026-12-06) ---
+신발 벗고 들어가세요=Enlevez vos chaussures avant d'entrer
+어깨가 드러나는 옷은 안 돼요=Les vêtements qui montrent vos épaules ne sont pas autorisés
+스님께 공손하게 인사해=Inclinez-vous poliment devant le moine
+불상을 가리키면 안 돼=Vous ne devez pas pointer du doigt la statue de Bouddha
+향 하나 피우고 소원 빌자=Nous allumerons de l'encens et ferons un vœu

@@ -50073,3 +50073,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 이 건물은 500년 전에 지어졌어요=Dieses Gebäude wurde vor fünfhundert Jahren erbaut
 일행에서 떨어지지 마세요=Lassen Sie sich nicht von der Gruppe trennen
 깃발 보고 따라오세요=Folgen Sie der Flagge
+
+# --- 대화 1911: 메신저 자주 쓰는 말 1791 (영화 대사 — 사원·절) (2026-12-06) ---
+신발 벗고 들어가세요=Ziehen Sie Ihre Schuhe aus, bevor Sie hineingehen
+어깨가 드러나는 옷은 안 돼요=Kleidung, die die Schultern zeigt, ist nicht erlaubt
+스님께 공손하게 인사해=Verneige dich höflich vor dem Mönch
+불상을 가리키면 안 돼=Sie dürfen nicht auf die Buddha-Statue zeigen
+향 하나 피우고 소원 빌자=Wir werden Räucherstäbchen anzünden und uns etwas wünschen
