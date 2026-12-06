@@ -41228,3 +41228,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 목소리가 작다=Daha yüksek sesle konuşun!
 휴가 나가면 뭐 할 거야=İzinde ne yapacaksın?
 제대까지 얼마 남았어=Askerliğin bitmesine ne kadar kaldı?
+
+# --- 대화 1676: 메신저 자주 쓰는 말 1556 (영화 대사 — 첫 출근) (2026-12-06) ---
+오늘부터 같이 일하게 됐습니다=Bugünden itibaren sizinle çalışacağım
+제 자리는 어디예요=Masam nerede?
+모르는 건 언제든 물어봐=Bir şey bilmiyorsan bana istediğin zaman sor
+첫날부터 지각이야=İlk gününüzde geç mi kaldınız?
+환영회는 오늘 저녁이에요=Hoş geldin partisi bu akşam
