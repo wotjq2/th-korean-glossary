@@ -39850,3 +39850,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 # --- 대화 1470: 메신저 자주 쓰는 말 1350 (수하물) (2026-12-06) ---
 기내에 들고 탈 수 있어요=Bunu uçakta yanıma alabilir miyim?
 추가 요금 얼마예요=Ekstra ücret ne kadar?
+
+# --- 대화 1471: 메신저 자주 쓰는 말 1351 (에어비앤비·민박) (2026-12-06) ---
+호스트한테 연락해 봐=Ev sahibiyle iletişime geçmeyi deneyin
+수건 더 있어요=Daha fazla havlun var mı?
+현관 비밀번호가 안 맞아요=Kapı kodu çalışmıyor
+주방 써도 돼요=Mutfağı kullanabilir miyim?
+리뷰 좋게 써 줄게요=Size iyi bir inceleme bırakacağım
+체크아웃은 열한 시까지예요=Çıkış saati on bire kadar

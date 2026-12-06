@@ -45937,3 +45937,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 기내에 들고 탈 수 있어요=Czy mogę to zabrać do samolotu?
 추가 요금 얼마예요=Ile wynosi dodatkowa opłata?
 분실 신고하려고요=Chciałbym zgłosić zaginięcie mojego bagażu
+
+# --- 대화 1471: 메신저 자주 쓰는 말 1351 (에어비앤비·민박) (2026-12-06) ---
+호스트한테 연락해 봐=Spróbuj skontaktować się z gospodarzem
+수건 더 있어요=Masz więcej ręczników?
+현관 비밀번호가 안 맞아요=Kod do drzwi nie działa
+주방 써도 돼요=Czy mogę skorzystać z kuchni?
+리뷰 좋게 써 줄게요=Zostawię ci dobrą recenzję
+체크아웃은 열한 시까지예요=Wymeldowanie następuje o jedenastej
