@@ -70829,3 +70829,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 사자니 비싸고 안 사자니 아쉬워=C'est cher à l'achat, mais je regretterais de ne pas l'acheter
 참자니 화나고 따지자니 귀찮아=Le retenir me rend fou, mais se disputer est un problème
 기다리자니 너무 오래 걸려=Attendre serait trop long
+
+# --- 대화 1511: 메신저 자주 쓰는 말 1391 (~랍시고) (2026-12-06) ---
+도와준답시고 다 망쳐 놨어=Ils ont dit qu'ils aidaient, mais ils ont tout gâché
+운동한답시고 하루 하고 말았어=Ils ont dit qu'ils s'entraîneraient mais ont arrêté après un jour
+공부한답시고 핸드폰만 봐=Ils disent qu'ils étudient, mais ils regardent simplement leur téléphone
+고친답시고 더 망가뜨렸어=Ils ont essayé de le réparer et l'ont encore plus cassé

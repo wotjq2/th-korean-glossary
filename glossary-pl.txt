@@ -46227,3 +46227,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 사자니 비싸고 안 사자니 아쉬워=Jest drogi, ale żałuję, że go nie kupiłem
 참자니 화나고 따지자니 귀찮아=Trzymanie tego w sobie doprowadza mnie do szału, ale kłótnie są kłopotliwe
 기다리자니 너무 오래 걸려=Oczekiwanie trwałoby zbyt długo
+
+# --- 대화 1511: 메신저 자주 쓰는 말 1391 (~랍시고) (2026-12-06) ---
+도와준답시고 다 망쳐 놨어=Mówili, że pomagają, ale wszystko zepsuli
+공부한답시고 핸드폰만 봐=Mówią, że się uczą, ale tylko patrzą na telefon
+고친답시고 더 망가뜨렸어=Próbowali to naprawić i zepsuli jeszcze bardziej

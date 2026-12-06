@@ -33729,3 +33729,9 @@ PC방 가자=Jom main game kat internet cafe
 혼자 가자니 심심해=Pergi bersendirian pasti membosankan
 사자니 비싸고 안 사자니 아쉬워=Ia mahal untuk dibeli, tetapi saya akan menyesal tidak membelinya
 기다리자니 너무 오래 걸려=Menunggu akan mengambil masa terlalu lama
+
+# --- 대화 1511: 메신저 자주 쓰는 말 1391 (~랍시고) (2026-12-06) ---
+도와준답시고 다 망쳐 놨어=Mereka berkata mereka membantu, tetapi mereka merosakkan segala-galanya
+운동한답시고 하루 하고 말았어=Mereka berkata mereka akan bersenam tetapi berhenti selepas satu hari
+공부한답시고 핸드폰만 봐=Mereka mengatakan mereka sedang belajar, tetapi mereka hanya melihat telefon mereka
+고친답시고 더 망가뜨렸어=Mereka cuba memperbaikinya dan memecahkannya lagi

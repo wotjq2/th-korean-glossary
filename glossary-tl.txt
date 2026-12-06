@@ -29453,3 +29453,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 사자니 비싸고 안 사자니 아쉬워=Mahal ang bibilhin, pero pagsisisihan kong hindi ko ito binili
 참자니 화나고 따지자니 귀찮아=Ang paghawak nito ay nagagalit sa akin, ngunit ang pakikipagtalo ay abala
 기다리자니 너무 오래 걸려=Magtatagal ang paghihintay
+
+# --- 대화 1511: 메신저 자주 쓰는 말 1391 (~랍시고) (2026-12-06) ---
+도와준답시고 다 망쳐 놨어=Tinutulungan daw nila, pero sinira nila ang lahat
+운동한답시고 하루 하고 말았어=Magwowork out daw sila pero huminto after one day
+공부한답시고 핸드폰만 봐=Nag-aaral daw sila, pero nakatingin lang sa phone nila
+고친답시고 더 망가뜨렸어=Sinubukan nilang ayusin at lalo pang nasira

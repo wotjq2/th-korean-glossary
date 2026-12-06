@@ -70871,3 +70871,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 혼자 가자니 심심해=Ir solo seria aburrido
 사자니 비싸고 안 사자니 아쉬워=Es caro de comprar, pero me arrepentiría de no comprarlo.
 기다리자니 너무 오래 걸려=Esperar tomaría demasiado tiempo
+
+# --- 대화 1511: 메신저 자주 쓰는 말 1391 (~랍시고) (2026-12-06) ---
+도와준답시고 다 망쳐 놨어=Dijeron que estaban ayudando, pero arruinaron todo.
+운동한답시고 하루 하고 말았어=Dijeron que harían ejercicio pero renunciaron después de un día.
+공부한답시고 핸드폰만 봐=Dicen que están estudiando, pero solo miran su teléfono
+고친답시고 더 망가뜨렸어=Intentaron arreglarlo y lo rompieron aún más.

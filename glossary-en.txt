@@ -76676,3 +76676,9 @@ PC방 가자=Let's go play games at the internet cafe
 사자니 비싸고 안 사자니 아쉬워=It is expensive to buy, but I would regret not buying it
 참자니 화나고 따지자니 귀찮아=Holding it in makes me mad, but arguing is a hassle
 기다리자니 너무 오래 걸려=Waiting would take too long
+
+# --- 대화 1511: 메신저 자주 쓰는 말 1391 (~랍시고) (2026-12-06) ---
+도와준답시고 다 망쳐 놨어=They said they were helping, but they ruined everything
+운동한답시고 하루 하고 말았어=They said they would work out but quit after one day
+공부한답시고 핸드폰만 봐=They say they are studying, but they just look at their phone
+고친답시고 더 망가뜨렸어=They tried to fix it and broke it even more

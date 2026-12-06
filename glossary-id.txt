@@ -60974,3 +60974,9 @@ PC방 가자=Ayo main game di warnet
 사자니 비싸고 안 사자니 아쉬워=Memang mahal untuk membelinya, tapi saya menyesal tidak membelinya
 참자니 화나고 따지자니 귀찮아=Menahannya membuatku marah, tapi berdebat itu merepotkan
 기다리자니 너무 오래 걸려=Menunggu akan memakan waktu terlalu lama
+
+# --- 대화 1511: 메신저 자주 쓰는 말 1391 (~랍시고) (2026-12-06) ---
+도와준답시고 다 망쳐 놨어=Mereka bilang mereka membantu, tapi mereka merusak segalanya
+운동한답시고 하루 하고 말았어=Mereka mengatakan akan berolahraga tetapi berhenti setelah satu hari
+공부한답시고 핸드폰만 봐=Mereka bilang sedang belajar, tapi mereka hanya melihat ponselnya
+고친답시고 더 망가뜨렸어=Mereka mencoba memperbaikinya dan semakin merusaknya
