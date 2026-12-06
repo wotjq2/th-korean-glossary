@@ -49233,3 +49233,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 오늘 밤 선상 파티가 있대=Heute Abend gibt es eine Party auf dem Schiff
 다음 기항지는 어디예요=An welchem Hafen macht das Schiff als nächstes Halt?
 배가 기울고 있어=Das Schiff kippt!
+
+# --- 대화 1782: 메신저 자주 쓰는 말 1662 (영화 대사 — 인어) (2026-12-06) ---
+나한테 다리가 생겼어=Ich habe jetzt Beine
+해가 뜨기 전에 바다로 돌아가야 해=Ich muss vor Sonnenaufgang zum Meer zurückkehren
+목소리를 주면 소원을 들어주지=Gib mir deine Stimme und ich werde deinen Wunsch erfüllen
+걷는 게 이렇게 아픈 줄 몰랐어=Ich wusste nicht, dass das Gehen so weh tun würde
+나를 구해 준 사람이 너였구나=Du warst also derjenige, der mich gerettet hat

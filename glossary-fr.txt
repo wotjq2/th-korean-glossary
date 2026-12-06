@@ -72576,3 +72576,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 오늘 밤 선상 파티가 있대=Il y a une fête sur le bateau ce soir
 다음 기항지는 어디예요=Dans quel port le navire s'arrête-t-il ensuite ?
 배가 기울고 있어=Le navire penche !
+
+# --- 대화 1782: 메신저 자주 쓰는 말 1662 (영화 대사 — 인어) (2026-12-06) ---
+나한테 다리가 생겼어=j'ai des jambes maintenant
+해가 뜨기 전에 바다로 돌아가야 해=Je dois retourner à la mer avant le lever du soleil
+목소리를 주면 소원을 들어주지=Donne-moi ta voix et j'exaucerai ton souhait
+걷는 게 이렇게 아픈 줄 몰랐어=Je ne savais pas que marcher ferait autant de mal
+나를 구해 준 사람이 너였구나=Alors c'est toi qui m'as sauvé
