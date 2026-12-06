@@ -74714,3 +74714,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 충전 다 될 때까지 사십 분 걸린대=On dit qu'il faut quarante minutes pour remplir la batterie
 충전기가 다 차 있어서 기다려야 해=Tous les chargeurs sont pris, donc il faut attendre
 충전 끝났으면 차 좀 빼 주세요=Si vous en avez fini avec le chargeur, veuillez déplacer votre voiture
+
+# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
+케이블카 타고 산 정상까지 올라가자=Nous devrions prendre le téléphérique jusqu'au sommet de la montagne.
+바람 불어서 케이블카가 흔들려=Le vent fait tanguer le téléphérique
+나 높은 데 무서워, 밑에 보지 마=J'ai le vertige, ne regarde pas en bas
+바닥이 유리라서 발밑이 다 보여=Le sol est en verre pour que vous puissiez voir juste sous vos pieds
+내려갈 때는 걸어서 가자=En descendant, nous devrions marcher
