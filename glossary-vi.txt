@@ -65439,3 +65439,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 # --- 대화 1754: 메신저 자주 쓰는 말 1634 (영화 대사 — 조폭) (2026-12-06) ---
 배신자는 절대 용서 못 해=Tôi không bao giờ có thể tha thứ cho kẻ phản bội
 여기는 우리 구역이야=Đây là lãnh thổ của chúng tôi
+
+# --- 대화 1755: 메신저 자주 쓰는 말 1635 (영화 대사 — 실종 신고) (2026-12-06) ---
+아이가 없어졌어요=Con tôi đang mất tích!
+무슨 옷을 입고 있었어요=Đứa trẻ đang mặc gì?
+24시간이 지나야 실종 신고가 되나요=Chúng ta có phải đợi 24 giờ để báo cáo một người mất tích không?
+동네에 전단지를 붙이자=Chúng ta nên dán tờ rơi tìm người mất tích xung quanh khu vực lân cận

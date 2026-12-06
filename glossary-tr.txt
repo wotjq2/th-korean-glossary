@@ -41710,3 +41710,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 여기는 우리 구역이야=Burası bizim bölgemiz
 형님, 이제 손 씻겠습니다=Patron, çeteden tamamen ayrılıyorum
 돈은 내일까지 갚아라=Yarına kadar parayı geri ödeyin
+
+# --- 대화 1755: 메신저 자주 쓰는 말 1635 (영화 대사 — 실종 신고) (2026-12-06) ---
+아이가 없어졌어요=Çocuğum kayıp!
+무슨 옷을 입고 있었어요=Çocuk ne giyiyordu?
+24시간이 지나야 실종 신고가 되나요=Kayıp bir kişiyi ihbar etmek için yirmi dört saat beklememiz gerekiyor mu?
+동네에 전단지를 붙이자=Mahalleye kayıp ilanları asmalıyız

@@ -49060,3 +49060,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 여기는 우리 구역이야=Das ist unser Territorium
 형님, 이제 손 씻겠습니다=Boss, ich trete endgültig aus der Bande aus
 돈은 내일까지 갚아라=Zahlen Sie das Geld bis morgen zurück
+
+# --- 대화 1755: 메신저 자주 쓰는 말 1635 (영화 대사 — 실종 신고) (2026-12-06) ---
+아이가 없어졌어요=Mein Kind wird vermisst!
+무슨 옷을 입고 있었어요=Was trug das Kind?
+24시간이 지나야 실종 신고가 되나요=Müssen wir vierundzwanzig Stunden warten, um eine vermisste Person zu melden?
+동네에 전단지를 붙이자=Wir sollten in der Nachbarschaft Flugblätter über vermisste Personen aushängen
