@@ -73043,3 +73043,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 휘발유요, 경유요=Essence ou diesel ?
 5만 원어치만 넣어 주세요=S'il vous plaît, mettez juste cinquante mille won de carburant
 세차도 해 드릴까요=Souhaitez-vous également un lavage de voiture ?
+
+# --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
+여기 주차하시면 안 돼요=Vous ne pouvez pas vous garer ici
+차가 견인됐어=Ma voiture a été remorquée
+또 주차 딱지 붙었네=J'ai eu une autre contravention de stationnement
+차 좀 빼 주시겠어요=Pourriez-vous déplacer votre voiture, s'il vous plaît ?
+주차장이 꽉 찼어=Le parking est plein

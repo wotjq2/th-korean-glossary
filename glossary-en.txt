@@ -78941,3 +78941,10 @@ PC방 가자=Let's go play games at the internet cafe
 휘발유요, 경유요=Gasoline or diesel?
 5만 원어치만 넣어 주세요=Please put in just fifty thousand won of fuel
 세차도 해 드릴까요=Would you like a car wash too?
+
+# --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
+여기 주차하시면 안 돼요=You cannot park here
+차가 견인됐어=My car got towed
+또 주차 딱지 붙었네=I got another parking ticket
+차 좀 빼 주시겠어요=Could you move your car, please?
+주차장이 꽉 찼어=The parking lot is full

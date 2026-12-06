@@ -42355,3 +42355,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 휘발유요, 경유요=Benzin mi dizel mi?
 5만 원어치만 넣어 주세요=Lütfen sadece elli bin won yakıt koyun
 세차도 해 드릴까요=Siz de araba yıkamak ister misiniz?
+
+# --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
+여기 주차하시면 안 돼요=Buraya park edemezsin
+차가 견인됐어=Arabam çekildi
+또 주차 딱지 붙었네=Bir park cezası daha aldım
+차 좀 빼 주시겠어요=Arabanı çeker misin lütfen?
+주차장이 꽉 찼어=Otopark dolu

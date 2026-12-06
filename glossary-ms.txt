@@ -35936,3 +35936,10 @@ PC방 가자=Jom main game kat internet cafe
 휘발유요, 경유요=Petrol atau diesel?
 5만 원어치만 넣어 주세요=Sila masukkan hanya lima puluh ribu won minyak
 세차도 해 드릴까요=Adakah anda mahu mencuci kereta juga?
+
+# --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
+여기 주차하시면 안 돼요=Anda tidak boleh meletak kereta di sini
+차가 견인됐어=Kereta saya ditarik
+또 주차 딱지 붙었네=Saya mendapat tiket parkir lagi
+차 좀 빼 주시겠어요=Tolong pindahkan kereta anda?
+주차장이 꽉 찼어=Tempat letak kereta penuh

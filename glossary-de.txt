@@ -49702,3 +49702,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 휘발유요, 경유요=Benzin oder Diesel?
 5만 원어치만 넣어 주세요=Bitte füllen Sie nur fünfzigtausend Won Treibstoff ein
 세차도 해 드릴까요=Wünschen Sie auch eine Autowäsche?
+
+# --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
+여기 주차하시면 안 돼요=Sie können hier nicht parken
+차가 견인됐어=Mein Auto wurde abgeschleppt
+또 주차 딱지 붙었네=Ich habe einen weiteren Strafzettel bekommen
+차 좀 빼 주시겠어요=Könnten Sie bitte Ihr Auto bewegen?
+주차장이 꽉 찼어=Der Parkplatz ist voll

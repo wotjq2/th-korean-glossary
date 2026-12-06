@@ -63191,3 +63191,10 @@ PC방 가자=Ayo main game di warnet
 # --- 대화 1852: 메신저 자주 쓰는 말 1732 (영화 대사 — 주유소) (2026-12-06) ---
 휘발유요, 경유요=Bensin atau solar?
 세차도 해 드릴까요=Apakah Anda ingin cuci mobil juga?
+
+# --- 대화 1853: 메신저 자주 쓰는 말 1733 (영화 대사 — 주차 딱지·견인) (2026-12-06) ---
+여기 주차하시면 안 돼요=Anda tidak bisa parkir di sini
+차가 견인됐어=Mobilku diderek
+또 주차 딱지 붙었네=Saya mendapat tiket parkir lagi
+차 좀 빼 주시겠어요=Bisakah Anda memindahkan mobil Anda?
+주차장이 꽉 찼어=Tempat parkir penuh
