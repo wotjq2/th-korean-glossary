@@ -63126,3 +63126,8 @@ PC방 가자=Ayo main game di warnet
 때가 엄청 나온다=Begitu banyak kulit mati yang terkelupas
 목욕 끝나고 바나나 우유 먹자=Selesai mandi, kami minum susu pisang
 탕에 들어가기 전에 씻고 들어가=Cuci sebelum Anda masuk ke kamar mandi
+
+# --- 대화 1841: 메신저 자주 쓰는 말 1721 (영화 대사 — 수산시장) (2026-12-06) ---
+이 광어 얼마예요=Berapa harga ikan pipih ini?
+매운탕거리도 싸 주세요=Silakan bungkus tulangnya juga, untuk sup ikan pedas
+많이 사셨으니까 하나 더 드릴게=Anda membeli banyak, jadi saya akan menambahkan satu lagi

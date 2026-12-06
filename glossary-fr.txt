@@ -72975,3 +72975,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 때가 엄청 나온다=Tant de peaux mortes se détachent
 목욕 끝나고 바나나 우유 먹자=Après le bain, on prend du lait de banane
 탕에 들어가기 전에 씻고 들어가=Lavez-vous avant d'entrer dans le bain
+
+# --- 대화 1841: 메신저 자주 쓰는 말 1721 (영화 대사 — 수산시장) (2026-12-06) ---
+이 광어 얼마예요=Combien coûte ce poisson plat ?
+매운탕거리도 싸 주세요=Veuillez également emballer les arêtes pour un ragoût de poisson épicé.
+오늘 들어온 거 맞아요=Est-ce vraiment arrivé aujourd'hui ?
+많이 사셨으니까 하나 더 드릴게=Vous en avez acheté beaucoup, alors je vais en ajouter un de plus
