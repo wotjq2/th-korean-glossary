@@ -48260,3 +48260,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 밤새 동네를 찾아다녔어=Ho perquisito tutto il quartiere tutta la notte
 화 안 낼 테니까 집에 가자=Non mi arrabbierò, quindi vieni a casa con me
 집이 답답해서 그냥 나오고 싶었어=Mi sentivo soffocare a casa, quindi volevo solo uscire
+
+# --- 대화 2217: 메신저 자주 쓰는 말 2097 (영화 대사 — 저금통) (2026-12-07) ---
+저금통에 동전 모으는 중이야=Sto risparmiando monete nel mio salvadanaio
+저금통이 꽉 차서 더 안 들어가=Il salvadanaio è pieno, quindi non entrano più monete
+돼지 저금통 배를 가르자=Dovremmo aprire il salvadanaio
+다 세어 보니까 삼만 원 넘어=Li ho contati tutti e sono più di trentamila won
+이 돈으로 엄마 생일 선물 살 거야=Con questi soldi comprerò alla mamma un regalo di compleanno

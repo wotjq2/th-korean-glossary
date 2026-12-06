@@ -50188,3 +50188,10 @@ PC방 가자=Vamos jogar no cibercafé
 밤새 동네를 찾아다녔어=Eu procurei em todo o bairro a noite toda
 화 안 낼 테니까 집에 가자=Eu não vou ficar com raiva, então venha para casa comigo
 집이 답답해서 그냥 나오고 싶었어=Me senti sufocado em casa, então só queria sair
+
+# --- 대화 2217: 메신저 자주 쓰는 말 2097 (영화 대사 — 저금통) (2026-12-07) ---
+저금통에 동전 모으는 중이야=Estou guardando moedas no meu cofrinho
+저금통이 꽉 차서 더 안 들어가=O cofrinho está cheio, então não entram mais moedas
+돼지 저금통 배를 가르자=Devíamos abrir o cofrinho
+다 세어 보니까 삼만 원 넘어=Eu contei tudo e são mais de trinta mil won
+이 돈으로 엄마 생일 선물 살 거야=Vou comprar um presente de aniversário para mamãe com esse dinheiro

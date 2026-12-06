@@ -52145,3 +52145,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 밤새 동네를 찾아다녔어=Ich habe die ganze Nacht die ganze Nachbarschaft abgesucht
 화 안 낼 테니까 집에 가자=Ich werde nicht böse sein, also komm mit nach Hause
 집이 답답해서 그냥 나오고 싶었어=Ich fühlte mich zu Hause erstickt und wollte einfach raus
+
+# --- 대화 2217: 메신저 자주 쓰는 말 2097 (영화 대사 — 저금통) (2026-12-07) ---
+저금통에 동전 모으는 중이야=Ich spare Münzen in meinem Sparschwein
+저금통이 꽉 차서 더 안 들어가=Das Sparschwein ist voll, es kommen also keine Münzen mehr rein
+돼지 저금통 배를 가르자=Wir sollten das Sparschwein aufschneiden
+다 세어 보니까 삼만 원 넘어=Ich habe alles gezählt und es sind über dreißigtausend Won
+이 돈으로 엄마 생일 선물 살 거야=Mit diesem Geld werde ich Mama ein Geburtstagsgeschenk kaufen
