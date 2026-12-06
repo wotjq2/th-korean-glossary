@@ -74383,3 +74383,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 아파트 단지까지 멧돼지가 나타났대=On dit qu'un sanglier est même apparu dans le complexe d'appartements
 고구마를 다 파먹었어=Il a déterré et mangé toutes les patates douces
 빨리 신고해=Signalez-le vite !
+
+# --- 대화 2054: 메신저 자주 쓰는 말 1934 (영화 대사 — 길고양이 밥 주기) (2026-12-07) ---
+이 시간이면 고양이들이 밥 먹으러 와=A cette heure de la journée les chats viennent manger
+겨울이라 물이 얼지 않게 해 줘야 해=C'est l'hiver, nous devons donc empêcher l'eau de geler.
+스티로폼으로 겨울집 만들어 줬어=Je leur ai fabriqué un abri d'hiver en polystyrène
+저 치즈 고양이가 새끼를 낳았어=Ce chat orange avait des chatons
+사람을 무서워해서 가까이 안 와=Il a peur des gens, donc il ne s'en approchera pas

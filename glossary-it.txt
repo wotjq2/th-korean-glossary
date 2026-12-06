@@ -47143,3 +47143,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 아파트 단지까지 멧돼지가 나타났대=Dicono che nel condominio sia comparso addirittura un cinghiale
 고구마를 다 파먹었어=Ha dissotterrato e mangiato tutte le patate dolci
 빨리 신고해=Segnalacelo velocemente!
+
+# --- 대화 2054: 메신저 자주 쓰는 말 1934 (영화 대사 — 길고양이 밥 주기) (2026-12-07) ---
+이 시간이면 고양이들이 밥 먹으러 와=A quest'ora i gatti vengono a mangiare
+겨울이라 물이 얼지 않게 해 줘야 해=È inverno, quindi dobbiamo evitare che l'acqua geli
+스티로폼으로 겨울집 만들어 줬어=Per loro ho realizzato un rifugio invernale in polistirolo
+저 치즈 고양이가 새끼를 낳았어=Quel gatto arancione aveva dei gattini
+사람을 무서워해서 가까이 안 와=Ha paura delle persone, quindi non si avvicinerà
