@@ -41631,3 +41631,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 
 # --- 대화 1741: 메신저 자주 쓰는 말 1621 (영화 대사 — 게임) (2026-12-06) ---
 딱 한 판만 더 하자=Sadece bir tur daha oynamalıyız
+
+# --- 대화 1742: 메신저 자주 쓰는 말 1622 (영화 대사 — 마라톤) (2026-12-06) ---
+다리에 쥐가 났어=bacağıma kramp giriyor
+결승선이 보여=Bitiş çizgisini görebiliyorum!
+완주만 해도 대단한 거야=Tüm yarışı bitirmek bile büyük bir başarı
+숨이 턱까지 차=Tamamen nefessiz kaldım
