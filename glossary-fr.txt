@@ -74423,3 +74423,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 오늘 안에 이 논 다 베야 해=Nous devons couper tout le riz de cette rizière aujourd'hui
 햅쌀로 지은 밥은 진짜 맛있어=Le riz cuit à partir de la nouvelle récolte est vraiment délicieux
 올해 농사 잘 지었어=Votre récolte a-t-elle été bonne cette année ?
+
+# --- 대화 2060: 메신저 자주 쓰는 말 1940 (영화 대사 — 장 담그기) (2026-12-07) ---
+메주 냄새가 집 안에 가득해=Toute la maison sent les blocs de soja fermentés
+항아리에 소금물 붓고 메주 넣어=Versez de l'eau salée dans le pot en argile et mettez les blocs de soja dedans
+해 좋을 때 장독 뚜껑 열어 놔=Ouvrez les couvercles des pots de sauce lorsque le soleil est au rendez-vous
+된장은 몇 달 더 익어야 해=La pâte de soja doit fermenter encore quelques mois
+할머니 손맛은 아무도 못 따라가=Personne ne peut lui donner un goût aussi bon que grand-mère.
