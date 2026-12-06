@@ -37270,3 +37270,9 @@ PC방 가자=Jom main game kat internet cafe
 새장 문 열어 놓지 마, 날아가=Jangan biarkan pintu sangkar terbuka, ia akan terbang
 깃털이 자꾸 빠지는데 아픈 걸까=Bulunya terus gugur, mungkinkah ia sakit?
 해바라기씨를 제일 좋아해=Ia paling menyukai biji bunga matahari
+
+# --- 대화 2056: 메신저 자주 쓰는 말 1936 (영화 대사 — 햄스터) (2026-12-07) ---
+볼에 해바라기씨를 잔뜩 넣었어=Ia menyumbat pipinya yang penuh dengan biji bunga matahari
+밤새 쳇바퀴 돌리는 소리 때문에 못 잤어=Saya tidak dapat tidur kerana bunyinya berjalan di atas roda sepanjang malam
+햄스터가 케이지에서 탈출했어=Hamster itu melarikan diri dari sangkarnya!
+햄스터는 혼자 키워야 싸우지 않아=Hamster harus disimpan sendiri supaya mereka tidak melawan
