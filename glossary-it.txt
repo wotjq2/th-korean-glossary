@@ -46971,3 +46971,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 오늘 밤은 바닷가에 차 세우고 자자=Dovremmo parcheggiare in riva al mare e dormire lì stanotte
 높이 제한 있으니까 저 터널 못 지나가=C'è un limite di altezza, quindi non possiamo attraversare quel tunnel
 차 안에서 라면 끓여 먹으니까 꿀맛이다=Il ramen cucinato all'interno del furgone ha un sapore incredibile
+
+# --- 대화 2029: 메신저 자주 쓰는 말 1909 (영화 대사 — 침대칸 기차) (2026-12-07) ---
+나는 윗칸에서 잘게=Dormirò nella cuccetta superiore
+아랫칸이 더 편해요=La cuccetta inferiore è più comoda?
+기차가 덜컹거려서 잠이 안 와=Il treno continua a sferragliare e non riesco ad addormentarmi
+아침에 눈 뜨면 다른 나라야=Quando ci sveglieremo la mattina, saremo in un altro paese
+짐은 침대 밑에 넣어 두세요=Metti i bagagli sotto il letto
