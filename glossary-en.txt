@@ -78533,3 +78533,10 @@ PC방 가자=Let's go play games at the internet cafe
 등대 불이 꺼져 있어=The lighthouse light is off
 육지로 나가고 싶어=I want to go to the mainland
 이 섬에서는 다들 가족 같아=On this island, everyone is like family
+
+# --- 대화 1792: 메신저 자주 쓰는 말 1672 (영화 대사 — 일기예보) (2026-12-06) ---
+내일은 전국에 비가 내리겠습니다=It will rain across the whole country tomorrow
+외출하실 때 우산 챙기세요=Take an umbrella when you go out
+폭염 특보가 내려졌습니다=A heat wave warning has been issued
+일교차가 크니 감기 조심하세요=The temperature difference between day and night is big, so be careful not to catch a cold
+주말에는 맑겠습니다=The weather will be sunny over the weekend

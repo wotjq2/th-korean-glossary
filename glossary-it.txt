@@ -45406,3 +45406,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 등대 불이 꺼져 있어=La luce del faro è spenta
 육지로 나가고 싶어=Voglio andare sulla terraferma
 이 섬에서는 다들 가족 같아=Su quest'isola tutti sono come una famiglia
+
+# --- 대화 1792: 메신저 자주 쓰는 말 1672 (영화 대사 — 일기예보) (2026-12-06) ---
+내일은 전국에 비가 내리겠습니다=Domani pioverà su tutto il paese
+외출하실 때 우산 챙기세요=Prendi un ombrello quando esci
+폭염 특보가 내려졌습니다=È stato emesso un avviso di ondata di caldo
+일교차가 크니 감기 조심하세요=La differenza di temperatura tra il giorno e la notte è grande, quindi fai attenzione a non prendere un raffreddore
+주말에는 맑겠습니다=Nel fine settimana il tempo sarà soleggiato

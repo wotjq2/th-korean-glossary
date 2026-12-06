@@ -48040,3 +48040,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 등대 불이 꺼져 있어=Światło latarni morskiej jest wyłączone
 육지로 나가고 싶어=Chcę pojechać na kontynent
 이 섬에서는 다들 가족 같아=Na tej wyspie wszyscy są jak rodzina
+
+# --- 대화 1792: 메신저 자주 쓰는 말 1672 (영화 대사 — 일기예보) (2026-12-06) ---
+내일은 전국에 비가 내리겠습니다=Jutro w całym kraju będzie padać deszcz
+외출하실 때 우산 챙기세요=Kiedy wychodzisz, weź parasol
+폭염 특보가 내려졌습니다=Wydano ostrzeżenie przed falą upałów
+일교차가 크니 감기 조심하세요=Różnica temperatur między dniem i nocą jest duża, dlatego należy uważać, aby się nie przeziębić
+주말에는 맑겠습니다=W weekend pogoda będzie słoneczna

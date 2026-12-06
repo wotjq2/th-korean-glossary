@@ -65684,3 +65684,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 등대 불이 꺼져 있어=Ngọn hải đăng đã tắt
 육지로 나가고 싶어=Tôi muốn đi đến đất liền
 이 섬에서는 다들 가족 같아=Trên hòn đảo này, mọi người đều như gia đình
+
+# --- 대화 1792: 메신저 자주 쓰는 말 1672 (영화 대사 — 일기예보) (2026-12-06) ---
+내일은 전국에 비가 내리겠습니다=Ngày mai trời sẽ mưa trên khắp cả nước
+외출하실 때 우산 챙기세요=Mang theo ô khi đi ra ngoài
+폭염 특보가 내려졌습니다=Cảnh báo đợt nắng nóng đã được đưa ra
+일교차가 크니 감기 조심하세요=Chênh lệch nhiệt độ giữa ngày và đêm rất lớn nên hãy cẩn thận kẻo bị cảm lạnh
+주말에는 맑겠습니다=Thời tiết sẽ nắng vào cuối tuần

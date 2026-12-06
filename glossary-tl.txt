@@ -31259,3 +31259,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 등대 불이 꺼져 있어=Patay ang ilaw ng parola
 육지로 나가고 싶어=Gusto kong pumunta sa mainland
 이 섬에서는 다들 가족 같아=Sa islang ito, lahat ay parang pamilya
+
+# --- 대화 1792: 메신저 자주 쓰는 말 1672 (영화 대사 — 일기예보) (2026-12-06) ---
+내일은 전국에 비가 내리겠습니다=Uulan sa buong bansa bukas
+외출하실 때 우산 챙기세요=Kumuha ng payong kapag lalabas ka
+폭염 특보가 내려졌습니다=Isang babala ng heat wave ang inilabas
+일교차가 크니 감기 조심하세요=Malaki ang pagkakaiba ng temperatura sa pagitan ng araw at gabi, kaya mag-ingat na huwag magkaroon ng sipon
+주말에는 맑겠습니다=Magiging maaraw ang panahon sa katapusan ng linggo

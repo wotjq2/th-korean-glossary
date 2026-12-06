@@ -41951,3 +41951,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 등대 불이 꺼져 있어=Deniz fenerinin ışığı kapalı
 육지로 나가고 싶어=Ana karaya gitmek istiyorum
 이 섬에서는 다들 가족 같아=Bu adada herkes aile gibidir
+
+# --- 대화 1792: 메신저 자주 쓰는 말 1672 (영화 대사 — 일기예보) (2026-12-06) ---
+내일은 전국에 비가 내리겠습니다=Yarın tüm yurtta yağmur yağacak
+외출하실 때 우산 챙기세요=Dışarı çıktığınızda şemsiye alın
+폭염 특보가 내려졌습니다=Sıcak hava dalgası uyarısı yapıldı
+일교차가 크니 감기 조심하세요=Gece ile gündüz arasındaki sıcaklık farkı büyüktür, bu nedenle üşütmemeye dikkat edin
+주말에는 맑겠습니다=Hafta sonu hava güneşli olacak
