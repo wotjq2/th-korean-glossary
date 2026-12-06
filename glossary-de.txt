@@ -50053,3 +50053,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 수하물 표 가지고 계세요=Haben Sie Ihren Gepäckausgabeanhänger?
 가방이 무슨 색이에요=Welche Farbe hat deine Tasche?
 찾으면 호텔로 보내 드릴게요=Wenn wir es finden, senden wir es an Ihr Hotel
+
+# --- 대화 1908: 메신저 자주 쓰는 말 1788 (영화 대사 — 비행기 결항) (2026-12-06) ---
+항공편이 결항됐습니다=Der Flug wurde abgesagt
+호텔은 항공사에서 제공합니다=Die Fluggesellschaft stellt ein Hotel zur Verfügung
+공항에서 밤새게 생겼어=Sieht so aus, als würde ich die Nacht am Flughafen verbringen
+태풍 때문에 모든 비행기가 멈췄어=Alle Flüge wurden wegen des Taifuns eingestellt

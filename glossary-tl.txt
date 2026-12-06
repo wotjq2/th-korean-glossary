@@ -32010,3 +32010,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 가방이 무슨 색이에요=Anong kulay ng bag mo?
 찾으면 호텔로 보내 드릴게요=Kung mahanap namin ito, ipapadala namin ito sa iyong hotel
 갈아입을 옷도 없는데 어떡해=Wala man lang akong damit na mapapalitan, anong gagawin ko
+
+# --- 대화 1908: 메신저 자주 쓰는 말 1788 (영화 대사 — 비행기 결항) (2026-12-06) ---
+항공편이 결항됐습니다=Kinansela ang flight
+호텔은 항공사에서 제공합니다=Magbibigay ang airline ng isang hotel
+공항에서 밤새게 생겼어=Mukhang magpapalipas ako ng gabi sa airport
+태풍 때문에 모든 비행기가 멈췄어=Tumigil lahat ng byahe dahil sa bagyo

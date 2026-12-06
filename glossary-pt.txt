@@ -48081,3 +48081,9 @@ PC방 가자=Vamos jogar no cibercafé
 가방이 무슨 색이에요=Qual é a cor da sua bolsa?
 찾으면 호텔로 보내 드릴게요=Se encontrarmos, enviaremos para o seu hotel
 갈아입을 옷도 없는데 어떡해=Eu nem tenho roupa para vestir, o que eu faço
+
+# --- 대화 1908: 메신저 자주 쓰는 말 1788 (영화 대사 — 비행기 결항) (2026-12-06) ---
+항공편이 결항됐습니다=O voo foi cancelado
+호텔은 항공사에서 제공합니다=A companhia aérea fornecerá um hotel
+공항에서 밤새게 생겼어=Parece que vou passar a noite no aeroporto
+태풍 때문에 모든 비행기가 멈췄어=Todos os voos pararam por causa do tufão

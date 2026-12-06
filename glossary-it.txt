@@ -46158,3 +46158,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 수하물 표 가지고 계세요=Hai l'etichetta per il ritiro bagagli?
 가방이 무슨 색이에요=Di che colore è la tua borsa?
 찾으면 호텔로 보내 드릴게요=Se lo troviamo, lo invieremo al tuo hotel
+
+# --- 대화 1908: 메신저 자주 쓰는 말 1788 (영화 대사 — 비행기 결항) (2026-12-06) ---
+항공편이 결항됐습니다=Il volo è stato cancellato
+호텔은 항공사에서 제공합니다=La compagnia aerea fornirà un hotel
+공항에서 밤새게 생겼어=Sembra che passerò la notte all'aeroporto
+태풍 때문에 모든 비행기가 멈췄어=Tutti i voli sono stati interrotti a causa del tifone

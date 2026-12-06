@@ -66438,3 +66438,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 수하물 표 가지고 계세요=Bạn có thẻ nhận hành lý không?
 가방이 무슨 색이에요=Túi của bạn màu gì?
 찾으면 호텔로 보내 드릴게요=Nếu chúng tôi tìm thấy nó, chúng tôi sẽ gửi nó đến khách sạn của bạn
+
+# --- 대화 1908: 메신저 자주 쓰는 말 1788 (영화 대사 — 비행기 결항) (2026-12-06) ---
+항공편이 결항됐습니다=Chuyến bay đã bị hủy
+호텔은 항공사에서 제공합니다=Hãng hàng không sẽ cung cấp một khách sạn
+공항에서 밤새게 생겼어=Có vẻ như tôi sẽ qua đêm ở sân bay
+태풍 때문에 모든 비행기가 멈췄어=Tất cả chuyến bay đều dừng vì bão

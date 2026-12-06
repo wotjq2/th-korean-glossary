@@ -73429,3 +73429,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 수하물 표 가지고 계세요=¿Tiene su etiqueta de reclamo de equipaje?
 가방이 무슨 색이에요=¿De qué color es tu bolso?
 찾으면 호텔로 보내 드릴게요=Si lo encontramos, lo enviaremos a su hotel.
+
+# --- 대화 1908: 메신저 자주 쓰는 말 1788 (영화 대사 — 비행기 결항) (2026-12-06) ---
+항공편이 결항됐습니다=El vuelo ha sido cancelado.
+호텔은 항공사에서 제공합니다=La aerolínea proporcionará un hotel.
+공항에서 밤새게 생겼어=Parece que voy a pasar la noche en el aeropuerto.
+태풍 때문에 모든 비행기가 멈췄어=Todos los vuelos suspendidos a causa del tifón

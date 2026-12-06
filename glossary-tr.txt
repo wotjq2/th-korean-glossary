@@ -42705,3 +42705,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 가방이 무슨 색이에요=Çantan ne renk?
 찾으면 호텔로 보내 드릴게요=Eğer bulursak otelinize göndereceğiz
 갈아입을 옷도 없는데 어떡해=Üzerimi değiştirecek kıyafetim bile yok, ne yapacağım
+
+# --- 대화 1908: 메신저 자주 쓰는 말 1788 (영화 대사 — 비행기 결항) (2026-12-06) ---
+항공편이 결항됐습니다=Uçuş iptal edildi
+호텔은 항공사에서 제공합니다=Havayolu otel sağlayacak
+공항에서 밤새게 생겼어=Görünüşe göre geceyi havaalanında geçireceğim
+태풍 때문에 모든 비행기가 멈췄어=Tayfun nedeniyle tüm uçuşlar durduruldu
