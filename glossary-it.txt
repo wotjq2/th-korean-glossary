@@ -47670,3 +47670,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 구성품 다 들어 있는지 확인해=Controlla che tutti gli articoli inclusi siano all'interno
 사진이랑 색깔이 좀 다르네=Il colore è leggermente diverso dall'immagine
 상자는 버리지 말고 일단 둬=Non buttare ancora la scatola, conservala per ora
+
+# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
+해외에서 주문한 게 아직도 안 왔어=La cosa che ho ordinato dall'estero non è ancora arrivata
+배송 조회해 보니까 세관에 걸려 있대=Ho monitorato la consegna e dice che è trattenuta in dogana
+관세를 따로 내야 한대=Dicono che devo pagare le tasse di importazione separatamente
+배송비가 물건값보다 비싸=La spedizione costa più dell'oggetto stesso
+한 달 만에 드디어 받았어=Dopo un mese intero, finalmente l'ho capito

@@ -74914,3 +74914,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 구성품 다 들어 있는지 확인해=Vérifiez que tous les éléments inclus sont à l'intérieur
 사진이랑 색깔이 좀 다르네=La couleur est un peu différente de la photo
 상자는 버리지 말고 일단 둬=Ne jetez pas la boîte pour l’instant, gardez-la pour le moment
+
+# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
+해외에서 주문한 게 아직도 안 왔어=Ce que j'ai commandé à l'étranger n'est toujours pas arrivé
+배송 조회해 보니까 세관에 걸려 있대=J'ai suivi la livraison et il est dit qu'elle est retenue à la douane
+관세를 따로 내야 한대=Ils disent que je dois payer la taxe d'importation séparément
+배송비가 물건값보다 비싸=Les frais de port sont plus élevés que l'article lui-même
+한 달 만에 드디어 받았어=Après un mois entier, je l'ai enfin eu

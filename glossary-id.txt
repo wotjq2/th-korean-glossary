@@ -65040,3 +65040,10 @@ PC방 가자=Ayo main game di warnet
 구성품 다 들어 있는지 확인해=Periksa apakah semua item yang disertakan ada di dalamnya
 사진이랑 색깔이 좀 다르네=Warnanya sedikit berbeda dari gambar
 상자는 버리지 말고 일단 둬=Jangan membuang kotaknya dulu, simpan saja dulu
+
+# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
+해외에서 주문한 게 아직도 안 왔어=Barang yang saya pesan dari luar negeri masih belum sampai
+배송 조회해 보니까 세관에 걸려 있대=Saya melacak pengirimannya dan katanya disimpan di bea cukai
+관세를 따로 내야 한대=Mereka bilang saya harus membayar pajak impor secara terpisah
+배송비가 물건값보다 비싸=Biaya pengiriman lebih mahal dari barang itu sendiri
+한 달 만에 드디어 받았어=Setelah sebulan penuh, saya akhirnya mendapatkannya

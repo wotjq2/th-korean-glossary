@@ -33509,3 +33509,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 구성품 다 들어 있는지 확인해=Tingnan kung nasa loob ang lahat ng kasamang item
 사진이랑 색깔이 좀 다르네=Medyo iba ang kulay sa picture
 상자는 버리지 말고 일단 둬=Huwag itapon ang kahon, itago lamang ito sa ngayon
+
+# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
+해외에서 주문한 게 아직도 안 왔어=Hindi pa rin dumarating yung inorder ko from overseas
+배송 조회해 보니까 세관에 걸려 있대=Nasubaybayan ko ang paghahatid at sinasabing ito ay gaganapin sa customs
+관세를 따로 내야 한대=Sabi nila kailangan kong magbayad ng import tax ng hiwalay
+배송비가 물건값보다 비싸=Ang pagpapadala ay nagkakahalaga ng higit sa item mismo
+한 달 만에 드디어 받았어=After a whole month, nakuha ko na rin

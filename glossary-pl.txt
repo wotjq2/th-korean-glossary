@@ -50291,3 +50291,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 구성품 다 들어 있는지 확인해=Sprawdź, czy w środku znajdują się wszystkie dołączone elementy
 사진이랑 색깔이 좀 다르네=Kolor trochę różni się od tego na zdjęciu
 상자는 버리지 말고 일단 둬=Nie wyrzucaj jeszcze pudełka, po prostu zachowaj je na razie
+
+# --- 대화 2131: 메신저 자주 쓰는 말 2011 (영화 대사 — 해외 직구) (2026-12-07) ---
+해외에서 주문한 게 아직도 안 왔어=To, co zamówiłem za granicą, nadal nie dotarło
+배송 조회해 보니까 세관에 걸려 있대=Śledziłem dostawę i jest napisane, że jest przetrzymywana w urzędzie celnym
+관세를 따로 내야 한대=Mówią, że muszę zapłacić podatek importowy osobno
+배송비가 물건값보다 비싸=Wysyłka kosztuje więcej niż sam przedmiot
+한 달 만에 드디어 받았어=Po całym miesiącu w końcu mi się udało
