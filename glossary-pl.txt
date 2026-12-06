@@ -50361,13 +50361,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 그 사람 마음은 이미 정해져 있었어=Ta osoba już podjęła decyzję
 우리 셋 사이가 예전 같지 않아=Sprawy między naszą trójką nie są już takie jak dawniej
 
-# --- 대화 2143: 메신저 자주 쓰는 말 2023 (영화 대사 — 만우절) (2026-12-07) ---
-오늘 만우절인 거 알지=Wiecie, że dzisiaj jest Prima Aprilis, prawda?
-속았지? 장난이야=Oszukałem cię! To był żart!
-선생님 몰래 교실 자리를 다 바꿨어=Bez wiedzy nauczyciela zamieniliśmy się miejscami w klasie
-오늘은 무슨 말을 해도 못 믿겠어=Dziś nie mogę wierzyć w nic, co ktoś mówi
-장난도 정도껏 해야지=Nie należy przesadzać z żartami
-
 # --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
 신발에 아이젠 단단히 끼워=Przymocuj mocno do butów metalowe kolce umożliwiające chodzenie po lodzie
 가이드 발자국만 따라 밟아=Spaceruj wyłącznie śladami przewodnika
@@ -50381,3 +50374,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 빨래가 안에 그대로 갇혀 있어=Pranie utknęło w środku
 수리 기사님이 내일이나 오신대=Mówią, że technik naprawy może przyjechać dopiero jutro
 오늘은 빨래방 가야겠다=Chyba będę musiała dzisiaj iść do pralni
+
+# --- 대화 2143: 메신저 자주 쓰는 말 2023 (영화 대사 — 만우절) (2026-12-07) ---
+오늘 만우절인 거 알지=Wiecie, że dzisiaj jest Prima Aprilis, prawda?
+속았지? 장난이야=Oszukałem cię! To był żart!
+선생님 몰래 교실 자리를 다 바꿨어=Bez wiedzy nauczyciela zamieniliśmy się miejscami w klasie
+오늘은 무슨 말을 해도 못 믿겠어=Dziś nie mogę wierzyć w nic, co ktoś mówi
+장난도 정도껏 해야지=Nie należy przesadzać z żartami

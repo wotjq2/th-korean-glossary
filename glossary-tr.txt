@@ -44286,13 +44286,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 그 사람 마음은 이미 정해져 있었어=O kişi zaten kararını vermişti
 우리 셋 사이가 예전 같지 않아=Üçümüzün arası eskisi gibi değil
 
-# --- 대화 2143: 메신저 자주 쓰는 말 2023 (영화 대사 — 만우절) (2026-12-07) ---
-오늘 만우절인 거 알지=Bugünün 1 Nisan Şaka Günü olduğunu biliyorsun değil mi?
-속았지? 장난이야=Seni kandırdım! Bu bir şakaydı!
-선생님 몰래 교실 자리를 다 바꿨어=Öğretmenin haberi olmadan sınıftaki tüm koltukları değiştirdik
-오늘은 무슨 말을 해도 못 믿겠어=Bugün kimsenin söylediği hiçbir şeye inanamıyorum
-장난도 정도껏 해야지=Şakayı fazla ileri götürmemek lazım
-
 # --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
 신발에 아이젠 단단히 끼워=Buz üzerinde yürümek için metal çivileri ayakkabınıza sıkıca takın
 가이드 발자국만 따라 밟아=Yalnızca rehberin izinden yürüyün
@@ -44305,3 +44298,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 빨래가 안에 그대로 갇혀 있어=Çamaşırlar içeride kaldı
 수리 기사님이 내일이나 오신대=Tamircinin yarına kadar gelemeyeceğini söylüyorlar
 오늘은 빨래방 가야겠다=Sanırım bugün çamaşırhaneye gitmem gerekecek
+
+# --- 대화 2143: 메신저 자주 쓰는 말 2023 (영화 대사 — 만우절) (2026-12-07) ---
+오늘 만우절인 거 알지=Bugünün 1 Nisan Şaka Günü olduğunu biliyorsun değil mi?
+속았지? 장난이야=Seni kandırdım! Bu bir şakaydı!
+선생님 몰래 교실 자리를 다 바꿨어=Öğretmenin haberi olmadan sınıftaki tüm koltukları değiştirdik
+오늘은 무슨 말을 해도 못 믿겠어=Bugün kimsenin söylediği hiçbir şeye inanamıyorum
+장난도 정도껏 해야지=Şakayı fazla ileri götürmemek lazım

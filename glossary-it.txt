@@ -47741,13 +47741,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 그 사람 마음은 이미 정해져 있었어=Quella persona aveva già deciso
 우리 셋 사이가 예전 같지 않아=Le cose tra noi tre non sono più come una volta
 
-# --- 대화 2143: 메신저 자주 쓰는 말 2023 (영화 대사 — 만우절) (2026-12-07) ---
-오늘 만우절인 거 알지=Lo sai che oggi è il primo di aprile, vero?
-속았지? 장난이야=Ti ho ingannato! Era uno scherzo!
-선생님 몰래 교실 자리를 다 바꿨어=Ci siamo scambiati tutti i posti in classe senza che l'insegnante lo sapesse
-오늘은 무슨 말을 해도 못 믿겠어=Oggi non posso credere a niente di quello che dice nessuno
-장난도 정도껏 해야지=Non dovresti esagerare con lo scherzo
-
 # --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
 신발에 아이젠 단단히 끼워=Fissa saldamente le punte di metallo per camminare sul ghiaccio alle scarpe
 가이드 발자국만 따라 밟아=Cammina solo seguendo le orme della guida
@@ -47761,3 +47754,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 빨래가 안에 그대로 갇혀 있어=La biancheria è incastrata all'interno
 수리 기사님이 내일이나 오신대=Dicono che il tecnico riparatore non potrà venire fino a domani
 오늘은 빨래방 가야겠다=Credo che oggi dovrò andare in lavanderia
+
+# --- 대화 2143: 메신저 자주 쓰는 말 2023 (영화 대사 — 만우절) (2026-12-07) ---
+오늘 만우절인 거 알지=Lo sai che oggi è il primo di aprile, vero?
+속았지? 장난이야=Ti ho ingannato! Era uno scherzo!
+선생님 몰래 교실 자리를 다 바꿨어=Ci siamo scambiati tutti i posti in classe senza che l'insegnante lo sapesse
+오늘은 무슨 말을 해도 못 믿겠어=Oggi non posso credere a niente di quello che dice nessuno
+장난도 정도껏 해야지=Non dovresti esagerare con lo scherzo

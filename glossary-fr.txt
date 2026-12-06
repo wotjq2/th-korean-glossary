@@ -74985,13 +74985,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 그 사람 마음은 이미 정해져 있었어=Cette personne avait déjà pris sa décision
 우리 셋 사이가 예전 같지 않아=Les choses entre nous trois ne sont plus comme avant
 
-# --- 대화 2143: 메신저 자주 쓰는 말 2023 (영화 대사 — 만우절) (2026-12-07) ---
-오늘 만우절인 거 알지=Vous savez que c'est le poisson d'avril aujourd'hui, n'est-ce pas ?
-속았지? 장난이야=Je t'ai trompé ! C'était une blague !
-선생님 몰래 교실 자리를 다 바꿨어=Nous avons échangé tous les sièges de la classe sans que le professeur ne le sache
-오늘은 무슨 말을 해도 못 믿겠어=Aujourd'hui, je ne peux pas croire ce que quelqu'un dit
-장난도 정도껏 해야지=Tu ne devrais pas pousser une blague trop loin
-
 # --- 대화 2138: 메신저 자주 쓰는 말 2018 (영화 대사 — 빙하 트레킹) (2026-12-07) ---
 신발에 아이젠 단단히 끼워=Fixez fermement les pointes métalliques pour marcher sur la glace sur vos chaussures
 가이드 발자국만 따라 밟아=Marchez uniquement sur les traces du guide
@@ -75005,3 +74998,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 빨래가 안에 그대로 갇혀 있어=Le linge est coincé à l’intérieur
 수리 기사님이 내일이나 오신대=Ils disent que le réparateur ne peut pas venir avant demain
 오늘은 빨래방 가야겠다=Je suppose que je vais devoir aller à la laverie aujourd'hui
+
+# --- 대화 2143: 메신저 자주 쓰는 말 2023 (영화 대사 — 만우절) (2026-12-07) ---
+오늘 만우절인 거 알지=Vous savez que c'est le poisson d'avril aujourd'hui, n'est-ce pas ?
+속았지? 장난이야=Je t'ai trompé ! C'était une blague !
+선생님 몰래 교실 자리를 다 바꿨어=Nous avons échangé tous les sièges de la classe sans que le professeur ne le sache
+오늘은 무슨 말을 해도 못 믿겠어=Aujourd'hui, je ne peux pas croire ce que quelqu'un dit
+장난도 정도껏 해야지=Tu ne devrais pas pousser une blague trop loin
