@@ -49738,13 +49738,6 @@ PC방 가자=Vamos jogar no cibercafé
 여름 잘 나라고 부채를 선물하는 날이야=É um dia para dar leques de presente para que as pessoas passem bem o verão
 단오에는 쑥을 문에 걸어 둬=Em Dano, as pessoas penduram artemísia na porta
 
-# --- 대화 2151: 메신저 자주 쓰는 말 2031 (영화 대사 — 초복 삼계탕) (2026-12-07) ---
-오늘 초복이라 삼계탕 먹어야지=É o primeiro dos dias mais quentes do verão, então temos que comer canja de galinha com ginseng
-삼계탕집 앞에 줄이 끝도 없어=A fila do lado de fora do restaurante de canja de galinha com ginseng continua para sempre
-더울 때 뜨거운 거 먹어야 힘이 난대=Dizem que comer algo quente quando está quente dá energia
-닭 배 속에 찹쌀이랑 대추가 들어 있어=Tem arroz pegajoso e jujubas dentro do frango
-인삼은 남기지 말고 다 먹어=Não deixe o ginseng, coma tudo
-
 # --- 대화 2152: 메신저 자주 쓰는 말 2032 (영화 대사 — 불합격) (2026-12-07) ---
 떨어졌어, 명단에 내 이름이 없어=Eu falhei, meu nome não está na lista
 일 년 더 준비해야 하나 봐=Acho que tenho que me preparar para mais um ano
@@ -49784,3 +49777,10 @@ PC방 가자=Vamos jogar no cibercafé
 만장일치가 나올 때까지 못 나가=Não podemos sair desta sala até que a votação seja unânime
 한 사람의 인생이 우리 손에 달려 있어=A vida de uma pessoa está em nossas mãos
 피고인은 무죄입니다=O réu não é culpado
+
+# --- 대화 2151: 메신저 자주 쓰는 말 2031 (영화 대사 — 초복 삼계탕) (2026-12-07) ---
+오늘 초복이라 삼계탕 먹어야지=É o primeiro dos dias mais quentes do verão, então temos que comer canja de galinha com ginseng
+삼계탕집 앞에 줄이 끝도 없어=A fila do lado de fora do restaurante de canja de galinha com ginseng continua para sempre
+더울 때 뜨거운 거 먹어야 힘이 난대=Dizem que comer algo quente quando está quente dá energia
+닭 배 속에 찹쌀이랑 대추가 들어 있어=Tem arroz pegajoso e jujubas dentro do frango
+인삼은 남기지 말고 다 먹어=Não deixe o ginseng, coma tudo

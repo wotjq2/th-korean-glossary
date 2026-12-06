@@ -68079,13 +68079,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 여름 잘 나라고 부채를 선물하는 날이야=Là ngày tặng quà quạt tay để mọi người vượt qua mùa hè vui vẻ
 단오에는 쑥을 문에 걸어 둬=Trên Dano, người ta treo ngải cứu trên cửa
 
-# --- 대화 2151: 메신저 자주 쓰는 말 2031 (영화 대사 — 초복 삼계탕) (2026-12-07) ---
-오늘 초복이라 삼계탕 먹어야지=Trời đầu hè nóng nực nên phải ăn canh gà nhân sâm
-삼계탕집 앞에 줄이 끝도 없어=Dòng người xếp hàng bên ngoài quán súp gà nhân sâm cứ kéo dài mãi
-더울 때 뜨거운 거 먹어야 힘이 난대=Người ta nói ăn đồ nóng khi trời nóng sẽ mang lại năng lượng
-닭 배 속에 찹쌀이랑 대추가 들어 있어=Có xôi và táo tàu bên trong con gà
-인삼은 남기지 말고 다 먹어=Đừng bỏ nhân sâm, hãy ăn hết
-
 # --- 대화 2152: 메신저 자주 쓰는 말 2032 (영화 대사 — 불합격) (2026-12-07) ---
 떨어졌어, 명단에 내 이름이 없어=Tôi thất bại, tên tôi không có trong danh sách
 일 년 더 준비해야 하나 봐=Tôi đoán tôi phải chuẩn bị cho một năm nữa
@@ -68123,3 +68116,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 만장일치가 나올 때까지 못 나가=Chúng ta không thể rời khỏi phòng này cho đến khi cuộc bỏ phiếu được nhất trí
 한 사람의 인생이 우리 손에 달려 있어=Mạng sống của một người nằm trong tay chúng ta
 피고인은 무죄입니다=Bị cáo không có tội
+
+# --- 대화 2151: 메신저 자주 쓰는 말 2031 (영화 대사 — 초복 삼계탕) (2026-12-07) ---
+오늘 초복이라 삼계탕 먹어야지=Trời đầu hè nóng nực nên phải ăn canh gà nhân sâm
+삼계탕집 앞에 줄이 끝도 없어=Dòng người xếp hàng bên ngoài quán súp gà nhân sâm cứ kéo dài mãi
+더울 때 뜨거운 거 먹어야 힘이 난대=Người ta nói ăn đồ nóng khi trời nóng sẽ mang lại năng lượng
+닭 배 속에 찹쌀이랑 대추가 들어 있어=Có xôi và táo tàu bên trong con gà
+인삼은 남기지 말고 다 먹어=Đừng bỏ nhân sâm, hãy ăn hết

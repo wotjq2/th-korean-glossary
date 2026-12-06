@@ -75067,13 +75067,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 여름 잘 나라고 부채를 선물하는 날이야=Es un día para regalar abanicos para que la gente pase bien el verano.
 단오에는 쑥을 문에 걸어 둬=En Dano, la gente cuelga artemisa en la puerta.
 
-# --- 대화 2151: 메신저 자주 쓰는 말 2031 (영화 대사 — 초복 삼계탕) (2026-12-07) ---
-오늘 초복이라 삼계탕 먹어야지=Es el primero de los días más calurosos del verano, por eso tenemos que comer sopa de pollo con ginseng.
-삼계탕집 앞에 줄이 끝도 없어=La cola frente al restaurante de sopa de pollo con ginseng es interminable
-더울 때 뜨거운 거 먹어야 힘이 난대=Dicen que comer algo caliente cuando hace calor da energía
-닭 배 속에 찹쌀이랑 대추가 들어 있어=Hay arroz pegajoso y azufaifas dentro del pollo.
-인삼은 남기지 말고 다 먹어=No dejes el ginseng, cómelo todo.
-
 # --- 대화 2152: 메신저 자주 쓰는 말 2032 (영화 대사 — 불합격) (2026-12-07) ---
 떨어졌어, 명단에 내 이름이 없어=Fallé, mi nombre no está en la lista.
 일 년 더 준비해야 하나 봐=Supongo que tengo que prepararme para un año más.
@@ -75113,3 +75106,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 만장일치가 나올 때까지 못 나가=No podemos salir de esta sala hasta que la votación sea unánime.
 한 사람의 인생이 우리 손에 달려 있어=La vida de una persona está en nuestras manos.
 피고인은 무죄입니다=El acusado no es culpable.
+
+# --- 대화 2151: 메신저 자주 쓰는 말 2031 (영화 대사 — 초복 삼계탕) (2026-12-07) ---
+오늘 초복이라 삼계탕 먹어야지=Es el primero de los días más calurosos del verano, por eso tenemos que comer sopa de pollo con ginseng.
+삼계탕집 앞에 줄이 끝도 없어=La cola frente al restaurante de sopa de pollo con ginseng es interminable
+더울 때 뜨거운 거 먹어야 힘이 난대=Dicen que comer algo caliente cuando hace calor da energía
+닭 배 속에 찹쌀이랑 대추가 들어 있어=Hay arroz pegajoso y azufaifas dentro del pollo.
+인삼은 남기지 말고 다 먹어=No dejes el ginseng, cómelo todo.

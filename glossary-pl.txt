@@ -50430,13 +50430,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 여름 잘 나라고 부채를 선물하는 날이야=Jest to dzień, w którym wręcza się wachlarze w formie prezentów, aby ludzie dobrze przetrwali lato
 단오에는 쑥을 문에 걸어 둬=Na Dano ludzie wieszają bylicę na drzwiach
 
-# --- 대화 2151: 메신저 자주 쓰는 말 2031 (영화 대사 — 초복 삼계탕) (2026-12-07) ---
-오늘 초복이라 삼계탕 먹어야지=Jest pierwszy z najgorętszych letnich dni, dlatego warto zjeść rosół z żeń-szeniem
-삼계탕집 앞에 줄이 끝도 없어=Kolejka przed restauracją z kurczakiem z żeń-szeniem ciągnie się w nieskończoność
-더울 때 뜨거운 거 먹어야 힘이 난대=Mówią, że zjedzenie czegoś gorącego, gdy jest gorąco, dodaje energii
-닭 배 속에 찹쌀이랑 대추가 들어 있어=Wewnątrz kurczaka znajduje się lepki ryż i jujuby
-인삼은 남기지 말고 다 먹어=Nie zostawiaj żeń-szenia, zjedz go w całości
-
 # --- 대화 2152: 메신저 자주 쓰는 말 2032 (영화 대사 — 불합격) (2026-12-07) ---
 떨어졌어, 명단에 내 이름이 없어=Nie udało mi się, mojego nazwiska nie ma na liście
 일 년 더 준비해야 하나 봐=Chyba muszę się przygotować na kolejny rok
@@ -50476,3 +50469,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 만장일치가 나올 때까지 못 나가=Nie możemy opuścić tej sali, dopóki głosowanie nie będzie jednomyślne
 한 사람의 인생이 우리 손에 달려 있어=Życie jednego człowieka jest w naszych rękach
 피고인은 무죄입니다=Oskarżony jest niewinny
+
+# --- 대화 2151: 메신저 자주 쓰는 말 2031 (영화 대사 — 초복 삼계탕) (2026-12-07) ---
+오늘 초복이라 삼계탕 먹어야지=Jest pierwszy z najgorętszych letnich dni, dlatego warto zjeść rosół z żeń-szeniem
+삼계탕집 앞에 줄이 끝도 없어=Kolejka przed restauracją z kurczakiem z żeń-szeniem ciągnie się w nieskończoność
+더울 때 뜨거운 거 먹어야 힘이 난대=Mówią, że zjedzenie czegoś gorącego, gdy jest gorąco, dodaje energii
+닭 배 속에 찹쌀이랑 대추가 들어 있어=Wewnątrz kurczaka znajduje się lepki ryż i jujuby
+인삼은 남기지 말고 다 먹어=Nie zostawiaj żeń-szenia, zjedz go w całości
