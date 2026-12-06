@@ -36022,3 +36022,10 @@ PC방 가자=Jom main game kat internet cafe
 좌석 등받이를 세워 주세요=Sila letakkan tempat duduk anda tegak
 소고기랑 닭고기 중에 뭐로 하시겠어요=Adakah anda mahu daging lembu atau ayam?
 곧 착륙하겠습니다=Kami akan mendarat sebentar lagi
+
+# --- 대화 1866: 메신저 자주 쓰는 말 1746 (영화 대사 — 시내버스) (2026-12-06) ---
+이 버스 시청 가요=Adakah bas ini pergi ke Dewan Bandaraya?
+저 내릴게요=Saya turun dari sini!
+하차 벨 좀 눌러 주세요=Sila tekan butang berhenti
+교통카드 잔액이 부족합니다=Baki kad transit anda terlalu rendah
+버스 방금 놓쳤어=Saya baru terlepas bas

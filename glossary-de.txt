@@ -49792,3 +49792,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 좌석 등받이를 세워 주세요=Bitte stellen Sie Ihren Sitz wieder aufrecht
 소고기랑 닭고기 중에 뭐로 하시겠어요=Möchten Sie Rind oder Huhn?
 곧 착륙하겠습니다=Wir werden in Kürze landen
+
+# --- 대화 1866: 메신저 자주 쓰는 말 1746 (영화 대사 — 시내버스) (2026-12-06) ---
+이 버스 시청 가요=Fährt dieser Bus zum Rathaus?
+저 내릴게요=Ich steige hier aus!
+하차 벨 좀 눌러 주세요=Bitte drücken Sie die Stopp-Taste
+교통카드 잔액이 부족합니다=Das Guthaben Ihrer ÖPNV-Karte ist zu niedrig
+버스 방금 놓쳤어=Ich habe gerade den Bus verpasst

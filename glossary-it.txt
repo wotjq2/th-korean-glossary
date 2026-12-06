@@ -45898,3 +45898,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 좌석 등받이를 세워 주세요=Per favore, rimetti il sedile in posizione verticale
 소고기랑 닭고기 중에 뭐로 하시겠어요=Vuoi manzo o pollo?
 곧 착륙하겠습니다=Atterreremo a breve
+
+# --- 대화 1866: 메신저 자주 쓰는 말 1746 (영화 대사 — 시내버스) (2026-12-06) ---
+이 버스 시청 가요=Questo autobus va al municipio?
+저 내릴게요=Scendo qui!
+하차 벨 좀 눌러 주세요=Si prega di premere il pulsante di arresto
+교통카드 잔액이 부족합니다=Il saldo della tua carta per i trasporti è troppo basso
+버스 방금 놓쳤어=Ho appena perso l'autobus
