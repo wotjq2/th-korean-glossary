@@ -46218,3 +46218,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 아기가 아주 건강해요=Il bambino è molto sano
 입덧이 너무 심해요=La mia nausea mattutina è davvero forte
 성별 궁금하세요=Vuoi sapere se è maschio o femmina?
+
+# --- 대화 1917: 메신저 자주 쓰는 말 1797 (영화 대사 — 학부모 상담) (2026-12-06) ---
+아이가 수업 시간에 자꾸 졸아요=Tuo figlio continua a sonnecchiare in classe
+친구들이랑은 잘 지내나요=Mio figlio va d'accordo con gli amici?
+집에서는 말을 잘 안 해요=Mio figlio parla a malapena a casa
+수학을 특히 잘해요=Tuo figlio è particolarmente bravo in matematica
+칭찬을 많이 해 주세요=Per favore, loda molto tuo figlio

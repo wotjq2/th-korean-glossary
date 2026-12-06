@@ -73460,3 +73460,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 지금 몇 주예요=A combien de semaines de grossesse es-tu ?
 입덧이 너무 심해요=Mes nausées matinales sont vraiment graves
 성별 궁금하세요=Voulez-vous savoir si c'est un garçon ou une fille ?
+
+# --- 대화 1917: 메신저 자주 쓰는 말 1797 (영화 대사 — 학부모 상담) (2026-12-06) ---
+아이가 수업 시간에 자꾸 졸아요=Votre enfant continue de s'endormir en classe
+친구들이랑은 잘 지내나요=Mon enfant s'entend-il bien avec ses amis ?
+집에서는 말을 잘 안 해요=Mon enfant parle à peine à la maison
+수학을 특히 잘해요=Votre enfant est particulièrement bon en mathématiques
+칭찬을 많이 해 주세요=S'il vous plaît, félicitez beaucoup votre enfant

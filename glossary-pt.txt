@@ -48142,3 +48142,10 @@ PC방 가자=Vamos jogar no cibercafé
 지금 몇 주예요=Com quantas semanas você está grávida?
 입덧이 너무 심해요=Meu enjôo matinal é muito ruim
 성별 궁금하세요=Gostaria de saber se é menino ou menina?
+
+# --- 대화 1917: 메신저 자주 쓰는 말 1797 (영화 대사 — 학부모 상담) (2026-12-06) ---
+아이가 수업 시간에 자꾸 졸아요=Seu filho continua cochilando na aula
+친구들이랑은 잘 지내나요=Meu filho se dá bem com os amigos?
+집에서는 말을 잘 안 해요=Meu filho mal fala em casa
+수학을 특히 잘해요=Seu filho é especialmente bom em matemática
+칭찬을 많이 해 주세요=Por favor, elogie muito seu filho

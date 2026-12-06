@@ -32069,3 +32069,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 지금 몇 주예요=Ilang linggo kang buntis?
 입덧이 너무 심해요=Grabe talaga ang morning sickness ko
 성별 궁금하세요=Gusto mo bang malaman kung ito ay lalaki o babae?
+
+# --- 대화 1917: 메신저 자주 쓰는 말 1797 (영화 대사 — 학부모 상담) (2026-12-06) ---
+아이가 수업 시간에 자꾸 졸아요=Ang iyong anak ay patuloy na natutulog sa klase
+친구들이랑은 잘 지내나요=Mahusay ba ang pakikitungo ng aking anak sa mga kaibigan?
+집에서는 말을 잘 안 해요=Ang aking anak ay halos hindi nagsasalita sa bahay
+수학을 특히 잘해요=Ang iyong anak ay lalong magaling sa matematika
+칭찬을 많이 해 주세요=Mangyaring purihin ng marami ang iyong anak

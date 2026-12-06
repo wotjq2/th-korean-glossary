@@ -50113,3 +50113,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 지금 몇 주예요=Wie viele Wochen sind Sie schwanger?
 입덧이 너무 심해요=Meine morgendliche Übelkeit ist wirklich schlimm
 성별 궁금하세요=Möchten Sie wissen, ob es ein Junge oder ein Mädchen ist?
+
+# --- 대화 1917: 메신저 자주 쓰는 말 1797 (영화 대사 — 학부모 상담) (2026-12-06) ---
+아이가 수업 시간에 자꾸 졸아요=Ihr Kind schläft ständig im Unterricht ein
+친구들이랑은 잘 지내나요=Versteht sich mein Kind gut mit Freunden?
+집에서는 말을 잘 안 해요=Mein Kind spricht zu Hause kaum
+수학을 특히 잘해요=Ihr Kind ist besonders gut in Mathe
+칭찬을 많이 해 주세요=Bitte loben Sie Ihr Kind viel

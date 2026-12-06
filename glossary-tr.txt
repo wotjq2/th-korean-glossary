@@ -42766,3 +42766,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 지금 몇 주예요=Kaç haftalık hamilesiniz?
 입덧이 너무 심해요=Sabah bulantılarım çok kötü
 성별 궁금하세요=Kız mı erkek mi olduğunu bilmek ister misiniz?
+
+# --- 대화 1917: 메신저 자주 쓰는 말 1797 (영화 대사 — 학부모 상담) (2026-12-06) ---
+아이가 수업 시간에 자꾸 졸아요=Çocuğunuz sınıfta uyuklamaya devam ediyor
+친구들이랑은 잘 지내나요=Çocuğum arkadaşlarıyla iyi anlaşıyor mu?
+집에서는 말을 잘 안 해요=Çocuğum evde çok az konuşuyor
+수학을 특히 잘해요=Çocuğunuz özellikle matematikte iyidir
+칭찬을 많이 해 주세요=Lütfen çocuğunuzu çok övün

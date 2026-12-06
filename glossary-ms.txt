@@ -36340,3 +36340,10 @@ PC방 가자=Jom main game kat internet cafe
 지금 몇 주예요=Anda mengandung berapa minggu?
 입덧이 너무 심해요=Morning sickness saya sangat teruk
 성별 궁금하세요=Adakah anda ingin tahu sama ada ia lelaki atau perempuan?
+
+# --- 대화 1917: 메신저 자주 쓰는 말 1797 (영화 대사 — 학부모 상담) (2026-12-06) ---
+아이가 수업 시간에 자꾸 졸아요=Anak anda terus mengantuk di dalam kelas
+친구들이랑은 잘 지내나요=Adakah anak saya bergaul mesra dengan rakan-rakan?
+집에서는 말을 잘 안 해요=Anak saya jarang bercakap di rumah
+수학을 특히 잘해요=Anak anda sangat mahir dalam matematik
+칭찬을 많이 해 주세요=Tolong puji anak anda banyak-banyak
