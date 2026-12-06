@@ -64100,3 +64100,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 사과고 뭐고 필요 없어=Tôi không cần một lời xin lỗi hay bất cứ điều gì
 씻고 뭐고 그냥 잤어=Tôi thậm chí không tắm, tôi chỉ đi ngủ
 너무 피곤해서 화장이고 뭐고 다 귀찮아=Tôi mệt đến mức không thể bận tâm đến việc trang điểm hay bất cứ thứ gì
+
+# --- 대화 1546: 메신저 자주 쓰는 말 1426 (~ㄴ다 ~ㄴ다 하면서) (2026-12-06) ---
+간다 간다 하면서 안 가=Họ cứ nói rằng họ sẽ rời đi nhưng không bao giờ làm vậy
+담배 끊는다 끊는다 하면서 못 끊어=Họ cứ nói sẽ bỏ thuốc lá nhưng không bao giờ làm được
+한다 한다 하면서 안 해=Bạn luôn nói rằng bạn sẽ làm điều đó nhưng bạn không bao giờ làm được
+다이어트한다 한다 하면서 또 먹어=Bạn liên tục nói rằng bạn đang ăn kiêng nhưng bạn vẫn tiếp tục ăn
+청소한다 한다 하면서 일주일 지났어=Tôi cứ nói tôi sẽ dọn dẹp, và một tuần trôi qua

@@ -71051,3 +71051,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 사과고 뭐고 필요 없어=Je n'ai pas besoin d'excuses ou quoi que ce soit
 씻고 뭐고 그냥 잤어=Je ne me suis même pas lavé, je me suis juste endormi
 너무 피곤해서 화장이고 뭐고 다 귀찮아=Je suis tellement fatiguée que je ne peux pas me soucier du maquillage ou quoi que ce soit
+
+# --- 대화 1546: 메신저 자주 쓰는 말 1426 (~ㄴ다 ~ㄴ다 하면서) (2026-12-06) ---
+간다 간다 하면서 안 가=Ils n'arrêtent pas de dire qu'ils partent mais ne le font jamais
+담배 끊는다 끊는다 하면서 못 끊어=Ils n'arrêtent pas de dire qu'ils arrêteront de fumer, mais ils ne le font jamais
+한다 한다 하면서 안 해=Tu n'arrêtes pas de dire que tu le feras mais tu ne le fais jamais
+다이어트한다 한다 하면서 또 먹어=Tu n'arrêtes pas de dire que tu es au régime mais tu continues à manger
+청소한다 한다 하면서 일주일 지났어=Je n'arrêtais pas de dire que je ferais le ménage, et une semaine s'est écoulée

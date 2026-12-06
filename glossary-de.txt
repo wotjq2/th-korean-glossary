@@ -47706,3 +47706,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 사과고 뭐고 필요 없어=Ich brauche keine Entschuldigung oder so
 씻고 뭐고 그냥 잤어=Ich habe mich nicht einmal gewaschen, sondern bin einfach schlafen gegangen
 너무 피곤해서 화장이고 뭐고 다 귀찮아=Ich bin so müde, dass ich mich nicht um Make-up oder ähnliches kümmern kann
+
+# --- 대화 1546: 메신저 자주 쓰는 말 1426 (~ㄴ다 ~ㄴ다 하면서) (2026-12-06) ---
+간다 간다 하면서 안 가=Sie sagen immer wieder, dass sie gehen, tun es aber nie
+담배 끊는다 끊는다 하면서 못 끊어=Sie sagen immer wieder, sie würden mit dem Rauchen aufhören, tun es aber nie
+한다 한다 하면서 안 해=Du sagst ständig, dass du es tun wirst, aber du tust es nie
+다이어트한다 한다 하면서 또 먹어=Du sagst ständig, dass du auf Diät bist, aber du isst weiter
+청소한다 한다 하면서 일주일 지났어=Ich sagte immer wieder, ich würde putzen, und eine Woche verging

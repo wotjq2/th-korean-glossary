@@ -29671,3 +29671,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 사과고 뭐고 필요 없어=Hindi ko kailangan ng apology o ano pa man
 씻고 뭐고 그냥 잤어=Hindi man lang ako naghilamos, natulog na lang ako
 너무 피곤해서 화장이고 뭐고 다 귀찮아=Pagod na pagod ako hindi ako mapakali sa makeup o kahit ano
+
+# --- 대화 1546: 메신저 자주 쓰는 말 1426 (~ㄴ다 ~ㄴ다 하면서) (2026-12-06) ---
+간다 간다 하면서 안 가=Paulit-ulit nilang sinasabi na aalis sila ngunit hindi kailanman
+담배 끊는다 끊는다 하면서 못 끊어=Paulit-ulit nilang sinasabi na titigil sila sa paninigarilyo ngunit hindi kailanman gagawin
+한다 한다 하면서 안 해=Paulit-ulit mong sinasabi na gagawin mo pero hindi mo gagawin
+다이어트한다 한다 하면서 또 먹어=Paulit-ulit mong sinasabi na nagda-diet ka pero patuloy kang kumakain
+청소한다 한다 하면서 일주일 지났어=Paulit-ulit kong sinasabi na maglilinis ako, at lumipas ang isang linggo

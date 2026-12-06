@@ -40362,3 +40362,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 사과고 뭐고 필요 없어=Özüre ya da başka bir şeye ihtiyacım yok
 씻고 뭐고 그냥 잤어=Yıkanmadım bile, hemen uyudum
 너무 피곤해서 화장이고 뭐고 다 귀찮아=O kadar yorgunum ki makyaj falanla uğraşamıyorum
+
+# --- 대화 1546: 메신저 자주 쓰는 말 1426 (~ㄴ다 ~ㄴ다 하면서) (2026-12-06) ---
+간다 간다 하면서 안 가=Gideceklerini söylüyorlar ama asla ayrılmıyorlar
+담배 끊는다 끊는다 하면서 못 끊어=Sigarayı bırakacaklarını söylüyorlar ama asla bırakmıyorlar
+한다 한다 하면서 안 해=Sürekli yapacağını söylüyorsun ama asla yapmıyorsun
+다이어트한다 한다 하면서 또 먹어=Diyette olduğunu söyleyip duruyorsun ama yemeye devam ediyorsun
+청소한다 한다 하면서 일주일 지났어=Temizleyeceğimi söyleyip duruyordum ve bir hafta geçti

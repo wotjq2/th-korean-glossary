@@ -45715,3 +45715,10 @@ PC방 가자=Vamos jogar no cibercafé
 사과고 뭐고 필요 없어=Eu não preciso de desculpas nem nada
 씻고 뭐고 그냥 잤어=Eu nem lavei, só fui dormir
 너무 피곤해서 화장이고 뭐고 다 귀찮아=Estou tão cansada que não posso me incomodar com maquiagem nem nada
+
+# --- 대화 1546: 메신저 자주 쓰는 말 1426 (~ㄴ다 ~ㄴ다 하면서) (2026-12-06) ---
+간다 간다 하면서 안 가=Eles continuam dizendo que estão indo embora, mas nunca o fazem
+담배 끊는다 끊는다 하면서 못 끊어=Eles continuam dizendo que vão parar de fumar, mas nunca o fazem
+한다 한다 하면서 안 해=Você continua dizendo que vai fazer isso, mas nunca faz
+다이어트한다 한다 하면서 또 먹어=Você continua dizendo que está de dieta, mas continua comendo
+청소한다 한다 하면서 일주일 지났어=Continuei dizendo que iria limpar, e uma semana se passou

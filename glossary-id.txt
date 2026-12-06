@@ -61191,3 +61191,10 @@ PC방 가자=Ayo main game di warnet
 사과고 뭐고 필요 없어=Saya tidak butuh permintaan maaf atau apa pun
 씻고 뭐고 그냥 잤어=Aku bahkan tidak mandi, aku hanya pergi tidur
 너무 피곤해서 화장이고 뭐고 다 귀찮아=Saya sangat lelah sehingga saya tidak bisa diganggu dengan riasan atau apa pun
+
+# --- 대화 1546: 메신저 자주 쓰는 말 1426 (~ㄴ다 ~ㄴ다 하면서) (2026-12-06) ---
+간다 간다 하면서 안 가=Mereka terus mengatakan bahwa mereka akan pergi tetapi tidak pernah melakukannya
+담배 끊는다 끊는다 하면서 못 끊어=Mereka terus mengatakan mereka akan berhenti merokok tetapi tidak pernah melakukannya
+한다 한다 하면서 안 해=Anda terus mengatakan Anda akan melakukannya tetapi Anda tidak pernah melakukannya
+다이어트한다 한다 하면서 또 먹어=Anda terus mengatakan Anda sedang diet tetapi Anda tetap makan
+청소한다 한다 하면서 일주일 지났어=Saya terus mengatakan saya akan bersih-bersih, dan seminggu berlalu
