@@ -71437,3 +71437,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 뒤에 따라온다=Ils sont juste derrière nous
 여기서 빠져나가야 돼=Nous devons sortir d'ici
 시간이 없어, 서둘러=Il n'y a pas de temps, dépêchez-vous !
+
+# --- 대화 1603: 메신저 자주 쓰는 말 1483 (영화 대사 — 복수극) (2026-12-06) ---
+반드시 복수할 거야=Je vais certainement me venger
+네가 한 짓 그대로 갚아 주지=Je te rembourserai exactement ce que tu as fait
+이 순간만을 기다렸어=J'attendais ce moment
+날 기억해=Vous souvenez-vous de moi?
+죗값을 치르게 될 거야=Vous paierez pour vos crimes

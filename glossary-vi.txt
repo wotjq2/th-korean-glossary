@@ -64485,3 +64485,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 뒤에 따라온다=Họ ở ngay sau chúng ta
 여기서 빠져나가야 돼=Chúng ta phải ra khỏi đây
 시간이 없어, 서둘러=Không có thời gian đâu, nhanh lên!
+
+# --- 대화 1603: 메신저 자주 쓰는 말 1483 (영화 대사 — 복수극) (2026-12-06) ---
+반드시 복수할 거야=Tôi chắc chắn sẽ trả thù được
+네가 한 짓 그대로 갚아 주지=Tôi sẽ trả lại cho bạn chính xác những gì bạn đã làm
+이 순간만을 기다렸어=Tôi đã chờ đợi khoảnh khắc này
+날 기억해=Bạn có nhớ tôi không?
+죗값을 치르게 될 거야=Bạn sẽ phải trả giá cho tội ác của mình
