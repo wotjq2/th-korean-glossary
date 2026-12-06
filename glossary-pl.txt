@@ -47141,3 +47141,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 너도 손해 볼 건 없잖아=Ty też nie masz nic do stracenia
 이건 거절할 수 없는 제안이야=To propozycja nie do odrzucenia
 반은 지금, 나머지는 일이 끝나면=Połowa teraz, reszta po zakończeniu pracy
+
+# --- 대화 1649: 메신저 자주 쓰는 말 1529 (영화 대사 — 썸·밀당) (2026-12-06) ---
+나 헷갈리게 하지 마=Przestań wysyłać mi mieszane sygnały
+너 나 좋아하지=Lubisz mnie, prawda?
+그냥 친구 사이야=Jesteśmy tylko przyjaciółmi

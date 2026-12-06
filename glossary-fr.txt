@@ -71749,3 +71749,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 너도 손해 볼 건 없잖아=Tu n'as rien à perdre non plus
 이건 거절할 수 없는 제안이야=C'est une offre que vous ne pouvez pas refuser
 반은 지금, 나머지는 일이 끝나면=La moitié maintenant, le reste quand le travail est terminé
+
+# --- 대화 1649: 메신저 자주 쓰는 말 1529 (영화 대사 — 썸·밀당) (2026-12-06) ---
+우리 무슨 사이야=Que sommes-nous l'un pour l'autre ?
+나 헷갈리게 하지 마=Arrête de m'envoyer des signaux contradictoires
+너 나 좋아하지=Tu m'aimes bien, n'est-ce pas ?
+그냥 친구 사이야=Nous sommes juste amis
