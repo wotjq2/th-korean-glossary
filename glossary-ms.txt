@@ -36631,3 +36631,10 @@ PC방 가자=Jom main game kat internet cafe
 무대에 서니까 다리가 떨려=Kaki saya menggigil di atas pentas
 우리 반은 연극을 해=Kelas kami sedang membuat permainan
 제일 앞줄에서 손 흔들게=Saya akan melambai kepada anda dari barisan hadapan
+
+# --- 대화 1961: 메신저 자주 쓰는 말 1841 (영화 대사 — 회의실) (2026-12-07) ---
+다들 모이셨으면 회의 시작하겠습니다=Jika semua ada di sini, kita akan mulakan mesyuarat
+화면 공유해 주시겠어요=Bolehkah anda berkongsi skrin anda?
+자료는 메일로 보내 드렸습니다=Saya menghantar bahan melalui e-mel
+다음 안건으로 넘어가죠=Kami akan beralih kepada perkara seterusnya dalam agenda
+회의가 너무 길어지네요=Mesyuarat berlarutan terlalu lama

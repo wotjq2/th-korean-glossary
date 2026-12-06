@@ -73752,3 +73752,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 무대에 서니까 다리가 떨려=Mes jambes tremblent sur scène
 우리 반은 연극을 해=Notre classe joue une pièce de théâtre
 제일 앞줄에서 손 흔들게=Je te ferai signe depuis le premier rang
+
+# --- 대화 1961: 메신저 자주 쓰는 말 1841 (영화 대사 — 회의실) (2026-12-07) ---
+다들 모이셨으면 회의 시작하겠습니다=Si tout le monde est là, nous commencerons la réunion
+화면 공유해 주시겠어요=Pourriez-vous partager votre écran ?
+자료는 메일로 보내 드렸습니다=J'ai envoyé le matériel par email
+다음 안건으로 넘어가죠=Nous allons passer au prochain point de l'ordre du jour
+회의가 너무 길어지네요=La réunion s'éternise trop
