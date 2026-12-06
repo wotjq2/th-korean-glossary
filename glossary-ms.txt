@@ -34186,3 +34186,10 @@ PC방 가자=Jom main game kat internet cafe
 조용하나 싶더니 또 싸워=Baru senyap, mereka mula bergaduh lagi
 끝났나 싶더니 하나가 더 남았어=Hanya apabila saya fikir ia sudah berakhir, ada satu lagi yang tinggal
 잠들었나 싶더니 금방 깼어=Saya fikir mereka telah tertidur, tetapi mereka segera bangun
+
+# --- 대화 1583: 메신저 자주 쓰는 말 1463 (~는 마당에) (2026-12-06) ---
+이렇게 된 마당에 숨길 게 뭐 있어=Sekarang bahawa ia telah sampai kepada ini, tiada apa yang perlu disembunyikan
+다 끝난 마당에 무슨 소용이야=Sekarang setelah semuanya berakhir, tidak ada bezanya
+헤어지는 마당에 웃으면서 헤어지자=Oleh kerana kita berpisah, kita harus berpisah dengan senyuman
+급한 마당에 그런 거 따질 시간 없어=Kami tergesa-gesa, tidak ada masa untuk kecoh tentang itu
+돈이 없는 마당에 외식은 무슨=Kami tidak mempunyai wang, jadi makan di luar tidak menjadi persoalan

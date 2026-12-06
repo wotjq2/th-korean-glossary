@@ -47951,3 +47951,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 조용하나 싶더니 또 싸워=Gerade als es ruhig wurde, fingen sie wieder an zu kämpfen
 끝났나 싶더니 하나가 더 남았어=Gerade als ich dachte, es sei vorbei, war noch einer übrig
 잠들었나 싶더니 금방 깼어=Ich dachte, sie wären eingeschlafen, aber sie wachten sofort auf
+
+# --- 대화 1583: 메신저 자주 쓰는 말 1463 (~는 마당에) (2026-12-06) ---
+다 끝난 마당에 무슨 소용이야=Jetzt, wo alles vorbei ist, macht es keinen Unterschied mehr
+헤어지는 마당에 웃으면서 헤어지자=Da sich unsere Wege trennen, sollten wir uns mit einem Lächeln trennen
+급한 마당에 그런 거 따질 시간 없어=Wir haben es eilig, wir haben keine Zeit, uns darüber aufzuregen
+돈이 없는 마당에 외식은 무슨=Da wir kein Geld haben, kommt Essen auswärts nicht in Frage

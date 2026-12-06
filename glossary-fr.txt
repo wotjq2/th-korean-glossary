@@ -71297,3 +71297,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 조용하나 싶더니 또 싸워=Juste quand tout s'est calmé, ils ont recommencé à se battre
 끝났나 싶더니 하나가 더 남았어=Juste au moment où je pensais que c'était fini, il en restait un de plus
 잠들었나 싶더니 금방 깼어=Je pensais qu'ils s'étaient endormis, mais ils se sont réveillés tout de suite
+
+# --- 대화 1583: 메신저 자주 쓰는 말 1463 (~는 마당에) (2026-12-06) ---
+이렇게 된 마당에 숨길 게 뭐 있어=Maintenant qu'on en est là, il n'y a plus rien à cacher
+다 끝난 마당에 무슨 소용이야=Maintenant que tout est fini, ça ne fait plus aucune différence
+헤어지는 마당에 웃으면서 헤어지자=Puisque nous nous séparons, nous devrions nous séparer avec le sourire
+급한 마당에 그런 거 따질 시간 없어=Nous sommes pressés, nous n'avons pas le temps de nous inquiéter de ça
+돈이 없는 마당에 외식은 무슨=Nous n'avons pas d'argent, donc manger au restaurant est hors de question
