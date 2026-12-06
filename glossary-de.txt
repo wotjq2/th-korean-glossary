@@ -50029,3 +50029,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 손가락 번호 지켜서 쳐=Befolgen Sie beim Spielen die Fingersätze
 하루에 한 시간씩은 연습해야 해=Sie müssen mindestens eine Stunde am Tag üben
 연주회가 다음 주라 떨려=Ich bin nervös, weil das Konzert nächste Woche ist
+
+# --- 대화 1904: 메신저 자주 쓰는 말 1784 (영화 대사 — 환전소) (2026-12-06) ---
+달러를 바트로 바꿔 주세요=Bitte tauschen Sie Dollar in Baht um
+수수료가 있나요=Gibt es eine Gebühr?
+공항보다 여기가 더 싸=Hier ist es günstiger als am Flughafen
+잔돈도 섞어서 주세요=Bitte legen Sie auch einige kleine Rechnungen bei

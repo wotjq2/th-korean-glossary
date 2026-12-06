@@ -66414,3 +66414,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 손가락 번호 지켜서 쳐=Thực hiện theo các ngón tay khi bạn chơi
 하루에 한 시간씩은 연습해야 해=Bạn phải luyện tập ít nhất một giờ mỗi ngày
 연주회가 다음 주라 떨려=Tôi lo lắng vì buổi biểu diễn diễn ra vào tuần tới
+
+# --- 대화 1904: 메신저 자주 쓰는 말 1784 (영화 대사 — 환전소) (2026-12-06) ---
+달러를 바트로 바꿔 주세요=Vui lòng đổi đô la thành baht
+수수료가 있나요=Có phải trả phí không?
+공항보다 여기가 더 싸=Ở đây rẻ hơn ở sân bay
+잔돈도 섞어서 주세요=Vui lòng đính kèm thêm một số hóa đơn nhỏ
