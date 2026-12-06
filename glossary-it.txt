@@ -43614,3 +43614,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 동생이 태국에 가 보고 싶어 해=Il mio fratello minore vuole visitare la Tailandia
 남편이 차를 바꾸고 싶어 해=Mio marito vuole comprare una macchina nuova
 친구가 너를 만나고 싶어 해=Il mio amico vuole incontrarti
+
+# --- 대화 1515: 메신저 자주 쓰는 말 1395 (~기 일쑤) (2026-12-06) ---
+지각하기 일쑤야=Sono sempre in ritardo
+밥을 거르기 일쑤야=Salto continuamente i pasti
+밤새 게임하기 일쑤야=Spesso giocano tutta la notte

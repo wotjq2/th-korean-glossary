@@ -40170,3 +40170,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 동생이 태국에 가 보고 싶어 해=Küçük kardeşim Tayland'ı ziyaret etmek istiyor
 남편이 차를 바꾸고 싶어 해=Kocam yeni bir araba almak istiyor
 친구가 너를 만나고 싶어 해=Arkadaşım seninle tanışmak istiyor
+
+# --- 대화 1515: 메신저 자주 쓰는 말 1395 (~기 일쑤) (2026-12-06) ---
+지각하기 일쑤야=her zaman geç kalıyorum
+밥을 거르기 일쑤야=Sürekli öğün atlıyorum
+밤새 게임하기 일쑤야=Genellikle bütün gece boyunca oyun oynarlar

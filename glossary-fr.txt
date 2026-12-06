@@ -70857,3 +70857,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 동생이 태국에 가 보고 싶어 해=Mon jeune frère veut visiter la Thaïlande
 남편이 차를 바꾸고 싶어 해=Mon mari veut acheter une nouvelle voiture
 친구가 너를 만나고 싶어 해=Mon ami veut te rencontrer
+
+# --- 대화 1515: 메신저 자주 쓰는 말 1395 (~기 일쑤) (2026-12-06) ---
+지각하기 일쑤야=je suis tout le temps en retard
+밥을 거르기 일쑤야=Je saute des repas tout le temps
+밤새 게임하기 일쑤야=Ils jouent souvent à des jeux toute la nuit

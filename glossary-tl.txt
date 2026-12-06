@@ -29481,3 +29481,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 동생이 태국에 가 보고 싶어 해=Gustong bumisita ng aking nakababatang kapatid sa Thailand
 남편이 차를 바꾸고 싶어 해=Gusto ng asawa ko na makakuha ng bagong sasakyan
 친구가 너를 만나고 싶어 해=Gusto kang makilala ng kaibigan ko
+
+# --- 대화 1515: 메신저 자주 쓰는 말 1395 (~기 일쑤) (2026-12-06) ---
+지각하기 일쑤야=Nahuhuli ako sa lahat ng oras
+밥을 거르기 일쑤야=Nilaktawan ko ang mga pagkain sa lahat ng oras
+밤새 게임하기 일쑤야=Madalas silang naglalaro magdamag

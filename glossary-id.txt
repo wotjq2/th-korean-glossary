@@ -61002,3 +61002,8 @@ PC방 가자=Ayo main game di warnet
 동생이 태국에 가 보고 싶어 해=Adik saya ingin mengunjungi Thailand
 남편이 차를 바꾸고 싶어 해=Suami saya ingin mendapatkan mobil baru
 친구가 너를 만나고 싶어 해=Temanku ingin bertemu denganmu
+
+# --- 대화 1515: 메신저 자주 쓰는 말 1395 (~기 일쑤) (2026-12-06) ---
+지각하기 일쑤야=Saya selalu terlambat
+밥을 거르기 일쑤야=Saya melewatkan waktu makan sepanjang waktu
+밤새 게임하기 일쑤야=Mereka sering bermain game sepanjang malam
