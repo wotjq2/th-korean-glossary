@@ -40498,3 +40498,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 기다렸다는 듯이 대답했어=Sanki bunu bekliyormuş gibi cevap verdiler
 처음 본다는 듯이 쳐다봤어=Sanki beni daha önce hiç görmemiş gibi bakıyorlardı
 못 들었다는 듯이 지나갔어=Sanki duymamış gibi geçip gittiler
+
+# --- 대화 1567: 메신저 자주 쓰는 말 1447 (~은 고사하고) (2026-12-06) ---
+밥은 고사하고 물도 못 마셨어=bırakın yemek yemeyi, su bile içemedim
+고맙다는 말은 고사하고 인사도 안 했어=Bırakın teşekkür etmeyi, merhaba bile demediler
+저축은 고사하고 생활비도 모자라=bırakın tasarruf etmeyi, yaşam masraflarını bile karşılayamıyorum
+여행은 고사하고 쉴 시간도 없어=bırakın seyahat etmeyi, dinlenmeye bile vaktim yok
+영어는 고사하고 한국어도 어려워=Bırakın İngilizceyi, Korece bile yeterince zor

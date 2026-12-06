@@ -71189,3 +71189,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 기다렸다는 듯이 대답했어=Ils ont répondu comme s'ils l'attendaient
 처음 본다는 듯이 쳐다봤어=Ils m'ont regardé comme s'ils ne m'avaient jamais vu auparavant
 못 들었다는 듯이 지나갔어=Ils sont passés comme s'ils n'avaient pas entendu
+
+# --- 대화 1567: 메신저 자주 쓰는 말 1447 (~은 고사하고) (2026-12-06) ---
+밥은 고사하고 물도 못 마셨어=Je n'ai même pas pu boire de l'eau, encore moins manger
+고맙다는 말은 고사하고 인사도 안 했어=Ils ne m'ont même pas dit bonjour, encore moins merci
+저축은 고사하고 생활비도 모자라=Je ne peux même pas couvrir mes frais de subsistance, encore moins économiser
+여행은 고사하고 쉴 시간도 없어=Je n'ai même pas le temps de me reposer, encore moins de voyager
+영어는 고사하고 한국어도 어려워=Le coréen est déjà assez difficile, encore moins l'anglais

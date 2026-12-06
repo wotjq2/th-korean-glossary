@@ -34086,3 +34086,10 @@ PC방 가자=Jom main game kat internet cafe
 기다렸다는 듯이 대답했어=Mereka menjawab seolah-olah mereka telah menunggunya
 처음 본다는 듯이 쳐다봤어=Mereka memandang saya seperti tidak pernah melihat saya sebelum ini
 못 들었다는 듯이 지나갔어=Mereka berjalan lalu seperti tidak mendengar
+
+# --- 대화 1567: 메신저 자주 쓰는 말 1447 (~은 고사하고) (2026-12-06) ---
+밥은 고사하고 물도 못 마셨어=Saya tidak sempat minum air, apatah lagi untuk makan
+고맙다는 말은 고사하고 인사도 안 했어=Mereka tidak bertanya khabar, apatah lagi mengucapkan terima kasih kepada saya
+저축은 고사하고 생활비도 모자라=Saya tidak dapat menampung kos sara hidup, apatah lagi berjimat
+여행은 고사하고 쉴 시간도 없어=Nak rehat pun tak sempat, apatah lagi travel
+영어는 고사하고 한국어도 어려워=Bahasa Korea sudah cukup sukar, apatah lagi bahasa Inggeris

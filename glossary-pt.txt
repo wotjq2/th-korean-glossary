@@ -45855,3 +45855,10 @@ PC방 가자=Vamos jogar no cibercafé
 기다렸다는 듯이 대답했어=Eles responderam como se estivessem esperando por isso
 처음 본다는 듯이 쳐다봤어=Eles olharam para mim como se nunca tivessem me visto antes
 못 들었다는 듯이 지나갔어=Eles passaram como se não tivessem ouvido
+
+# --- 대화 1567: 메신저 자주 쓰는 말 1447 (~은 고사하고) (2026-12-06) ---
+밥은 고사하고 물도 못 마셨어=Eu nem consegui beber água, muito menos comer
+고맙다는 말은 고사하고 인사도 안 했어=Eles nem disseram olá, muito menos me agradeceram
+저축은 고사하고 생활비도 모자라=Não consigo nem cobrir o custo de vida, muito menos poupar
+여행은 고사하고 쉴 시간도 없어=Não tenho tempo nem para descansar, muito menos viajar
+영어는 고사하고 한국어도 어려워=Coreano já é difícil, muito menos inglês

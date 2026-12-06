@@ -46582,3 +46582,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 기다렸다는 듯이 대답했어=Odpowiedzieli, jakby na to czekali
 처음 본다는 듯이 쳐다봤어=Patrzyli na mnie, jakby nigdy wcześniej mnie nie widzieli
 못 들었다는 듯이 지나갔어=Przeszli obok, jakby nie słyszeli
+
+# --- 대화 1567: 메신저 자주 쓰는 말 1447 (~은 고사하고) (2026-12-06) ---
+밥은 고사하고 물도 못 마셨어=Nie zdążyłam nawet napić się wody, nie mówiąc już o jedzeniu
+고맙다는 말은 고사하고 인사도 안 했어=Nawet się nie przywitali, nie mówiąc już o podziękowaniu
+저축은 고사하고 생활비도 모자라=Nie jestem w stanie pokryć nawet kosztów utrzymania, nie mówiąc już o oszczędzaniu
+여행은 고사하고 쉴 시간도 없어=Nie mam nawet czasu na odpoczynek, nie mówiąc już o podróżach
+영어는 고사하고 한국어도 어려워=Koreański jest wystarczająco trudny, nie mówiąc już o angielskim
