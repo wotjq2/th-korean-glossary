@@ -71257,3 +71257,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 늦어서 뛰다시피 왔어=J'étais en retard, alors j'ai pratiquement couru ici
 그 노래는 매일 듣다시피 해=J'écoute cette chanson pratiquement tous les jours
 밤을 새우다시피 했어=J'étais debout pratiquement toute la nuit
+
+# --- 대화 1577: 메신저 자주 쓰는 말 1457 (~어 빠지다) (2026-12-06) ---
+걔는 게을러 빠졌어=Ils sont incroyablement paresseux
+낡아 빠진 가방 좀 버려=Jetez ce vieux sac usé
+마음이 물러 빠져서 거절을 못 해=Je suis tellement un jeu d'enfant que je ne peux pas dire non
+썩어 빠진 정신부터 고쳐=Corrigez d'abord cette attitude pourrie
