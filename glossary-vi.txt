@@ -66252,3 +66252,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 마취해서 아프지 않을 거예요=Bạn bị tê nên sẽ không đau
 아프면 왼손 드세요=Hãy giơ tay trái lên nếu đau
 사랑니 뽑아야겠어요=Răng khôn của bạn cần phải mọc ra
+
+# --- 대화 1878: 메신저 자주 쓰는 말 1758 (영화 대사 — 안경점) (2026-12-06) ---
+시력 검사부터 할게요=Chúng ta sẽ bắt đầu bằng việc kiểm tra mắt
+이 글자 보이세요=Bạn có nhìn thấy những chữ cái này không?
+눈이 더 나빠졌네요=Thị lực của bạn đã trở nên tồi tệ hơn
+이 안경테 어울려요=Những khung hình này có phù hợp với tôi không?
+렌즈는 한 시간이면 돼요=Các ống kính sẽ sẵn sàng trong một giờ

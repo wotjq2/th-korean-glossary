@@ -73212,3 +73212,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 마취해서 아프지 않을 거예요=Tu es engourdi, donc ça ne fera pas de mal
 아프면 왼손 드세요=Levez la main gauche si ça fait mal
 사랑니 뽑아야겠어요=Votre dent de sagesse doit sortir
+
+# --- 대화 1878: 메신저 자주 쓰는 말 1758 (영화 대사 — 안경점) (2026-12-06) ---
+시력 검사부터 할게요=Nous commencerons par un examen de la vue
+이 글자 보이세요=Pouvez-vous voir ces lettres ?
+눈이 더 나빠졌네요=Votre vue s'est détériorée
+이 안경테 어울려요=Ces montures me conviennent-elles ?
+렌즈는 한 시간이면 돼요=Les lentilles seront prêtes dans une heure
