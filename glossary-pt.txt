@@ -48916,3 +48916,10 @@ PC방 가자=Vamos jogar no cibercafé
 바람이 안 좋아서 오늘은 못 떠요=O vento está ruim, então não podemos voar hoje
 착륙할 때 다리를 들어 주세요=Levante as pernas quando pousarmos
 무서웠는데 내려오니까 또 타고 싶어=Foi assustador, mas agora que pousei quero voar de novo
+
+# --- 대화 2032: 메신저 자주 쓰는 말 1912 (영화 대사 — 해수욕장) (2026-12-07) ---
+파라솔 하나 빌리는 데 얼마예요=Quanto custa alugar um guarda-sol?
+튜브 바람 좀 넣어 줘=Por favor, exploda meu ringue de natação
+부표 밖으로 나가면 위험해요=É perigoso passar pelas bóias
+모래성 다 만들었는데 파도가 쓸어 갔어=Terminei o castelo de areia, mas uma onda o levou embora
+선크림 다시 발라, 등 다 탔어=Coloque mais protetor solar, suas costas ficam queimadas de sol
