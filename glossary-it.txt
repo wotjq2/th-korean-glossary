@@ -48033,3 +48033,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 제 화면 보이세요=Riesci a vedere il mio schermo?
 아래는 잠옷 바지야=Sotto la telecamera indosso i pantaloni del pigiama
 카메라 꺼져 있는 줄 알았어=Pensavo che la mia macchina fotografica fosse spenta
+
+# --- 대화 2184: 메신저 자주 쓰는 말 2064 (영화 대사 — 발표) (2026-12-07) ---
+다음 장으로 넘겨 주세요=Vai alla pagina successiva della presentazione
+발표할 때 손이 덜덜 떨렸어=Mi tremavano le mani mentre facevo la presentazione
+청중 말고 뒤쪽 벽을 보면서 해=Guarda il muro di fondo invece del pubblico
+질문 있으신 분 계신가요=Qualcuno ha qualche domanda?
+리허설 열 번 했는데도 머리가 하얘졌어=Ho provato dieci volte, ma la mia mente era ancora vuota

@@ -38131,3 +38131,10 @@ PC방 가자=Jom main game kat internet cafe
 제 화면 보이세요=Bolehkah anda melihat skrin saya?
 아래는 잠옷 바지야=Di bawah kamera, saya memakai seluar tidur
 카메라 꺼져 있는 줄 알았어=Saya fikir kamera saya dimatikan
+
+# --- 대화 2184: 메신저 자주 쓰는 말 2064 (영화 대사 — 발표) (2026-12-07) ---
+다음 장으로 넘겨 주세요=Sila pergi ke halaman seterusnya pembentangan
+발표할 때 손이 덜덜 떨렸어=Tangan saya menggigil semasa membuat pembentangan
+청중 말고 뒤쪽 벽을 보면서 해=Tengok dinding belakang bukannya penonton
+질문 있으신 분 계신가요=Adakah sesiapa mempunyai sebarang soalan?
+리허설 열 번 했는데도 머리가 하얘졌어=Saya berlatih sepuluh kali, tetapi fikiran saya masih kosong

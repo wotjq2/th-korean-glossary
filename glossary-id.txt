@@ -65399,3 +65399,10 @@ PC방 가자=Ayo main game di warnet
 제 화면 보이세요=Bisakah Anda melihat layar saya?
 아래는 잠옷 바지야=Di bawah kamera, saya memakai celana piyama
 카메라 꺼져 있는 줄 알았어=Saya pikir kamera saya mati
+
+# --- 대화 2184: 메신저 자주 쓰는 말 2064 (영화 대사 — 발표) (2026-12-07) ---
+다음 장으로 넘겨 주세요=Silakan menuju ke halaman presentasi berikutnya
+발표할 때 손이 덜덜 떨렸어=Tangan saya gemetar saat saya memberikan presentasi
+청중 말고 뒤쪽 벽을 보면서 해=Lihatlah ke dinding belakang, bukan ke penonton
+질문 있으신 분 계신가요=Apakah ada yang punya pertanyaan?
+리허설 열 번 했는데도 머리가 하얘졌어=Saya berlatih sepuluh kali, tetapi pikiran saya masih kosong

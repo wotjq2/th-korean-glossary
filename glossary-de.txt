@@ -51922,3 +51922,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 제 화면 보이세요=Kannst du meinen Bildschirm sehen?
 아래는 잠옷 바지야=Unter der Kamera trage ich eine Pyjamahose
 카메라 꺼져 있는 줄 알았어=Ich dachte, meine Kamera wäre ausgeschaltet
+
+# --- 대화 2184: 메신저 자주 쓰는 말 2064 (영화 대사 — 발표) (2026-12-07) ---
+다음 장으로 넘겨 주세요=Bitte gehen Sie zur nächsten Seite der Präsentation
+발표할 때 손이 덜덜 떨렸어=Während ich den Vortrag hielt, zitterten meine Hände
+청중 말고 뒤쪽 벽을 보면서 해=Schauen Sie auf die Rückwand statt auf das Publikum
+질문 있으신 분 계신가요=Hat jemand Fragen?
+리허설 열 번 했는데도 머리가 하얘졌어=Ich habe zehnmal geprobt, aber mein Kopf war immer noch leer

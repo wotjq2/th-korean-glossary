@@ -49964,3 +49964,10 @@ PC방 가자=Vamos jogar no cibercafé
 제 화면 보이세요=Você pode ver minha tela?
 아래는 잠옷 바지야=Abaixo da câmera, estou vestindo calça de pijama
 카메라 꺼져 있는 줄 알았어=Eu pensei que minha câmera estava desligada
+
+# --- 대화 2184: 메신저 자주 쓰는 말 2064 (영화 대사 — 발표) (2026-12-07) ---
+다음 장으로 넘겨 주세요=Por favor, vá para a próxima página da apresentação
+발표할 때 손이 덜덜 떨렸어=Minhas mãos tremiam enquanto eu fazia a apresentação
+청중 말고 뒤쪽 벽을 보면서 해=Olhe para a parede do fundo em vez do público
+질문 있으신 분 계신가요=Alguém tem alguma dúvida?
+리허설 열 번 했는데도 머리가 하얘졌어=Ensaiei dez vezes, mas minha mente ainda ficou em branco
