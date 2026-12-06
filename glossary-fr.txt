@@ -71066,3 +71066,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 봐도 봐도 귀여워=Peu importe combien de fois je le regarde, c'est toujours aussi mignon
 들어도 들어도 좋은 노래야=C'est une chanson dont je ne me lasse jamais
 치워도 치워도 또 어질러져=Peu importe combien je range, ça redevient le désordre
+
+# --- 대화 1548: 메신저 자주 쓰는 말 1428 (~는 날엔) (2026-12-06) ---
+걸리는 날엔 끝장이야=Si nous nous faisons prendre, nous sommes foutus
+엄마가 아는 날엔 큰일 나=Si maman le découvre, j'ai de gros ennuis
+그 사람 화나는 날엔 아무도 못 말려=Quand ils se mettent en colère, personne ne peut les arrêter
+늦잠 자는 날엔 지각이야=Si je dors trop, je serai en retard
+이거 잃어버리는 날엔 큰일이야=Ce serait un désastre si je perdais ça

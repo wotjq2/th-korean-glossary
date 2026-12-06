@@ -47721,3 +47721,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 봐도 봐도 귀여워=Egal wie oft ich hinschaue, es ist immer noch so süß
 들어도 들어도 좋은 노래야=Es ist ein Lied, das mir nie langweilig wird
 치워도 치워도 또 어질러져=Egal wie viel ich aufräume, es wird wieder unordentlich
+
+# --- 대화 1548: 메신저 자주 쓰는 말 1428 (~는 날엔) (2026-12-06) ---
+걸리는 날엔 끝장이야=Wenn wir erwischt werden, sind wir erledigt
+엄마가 아는 날엔 큰일 나=Wenn Mama es herausfindet, stecke ich in großen Schwierigkeiten
+그 사람 화나는 날엔 아무도 못 말려=Wenn sie wütend werden, kann sie niemand aufhalten
+늦잠 자는 날엔 지각이야=Wenn ich verschlafe, komme ich zu spät
+이거 잃어버리는 날엔 큰일이야=Es wäre eine Katastrophe, wenn ich das verlieren würde

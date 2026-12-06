@@ -40377,3 +40377,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 봐도 봐도 귀여워=Ne kadar sık bakarsam bakayım yine de çok tatlı
 들어도 들어도 좋은 노래야=Hiç bıkmadığım bir şarkıdır
 치워도 치워도 또 어질러져=Ne kadar toparlasam da yine ortalık karışıyor
+
+# --- 대화 1548: 메신저 자주 쓰는 말 1428 (~는 날엔) (2026-12-06) ---
+걸리는 날엔 끝장이야=Yakalanırsak işimiz biter
+엄마가 아는 날엔 큰일 나=Eğer annem öğrenirse başım büyük dertte
+그 사람 화나는 날엔 아무도 못 말려=Sinirlendiklerinde kimse onları durduramaz
+늦잠 자는 날엔 지각이야=Fazla uyursam geç kalacağım
+이거 잃어버리는 날엔 큰일이야=Bunu kaybedersem felaket olur
