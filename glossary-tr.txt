@@ -44548,3 +44548,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 피고인에게 징역 삼 년을 선고합니다=Sanığa üç yıl hapis cezası verilmesini emrediyorum
 판결에 불복해서 항소하겠습니다=Karara katılmıyorum ve itiraz edeceğim
 판사님, 한 번만 기회를 주세요=Sayın Yargıç, lütfen bana bir şans daha verin.
+
+# --- 대화 2180: 메신저 자주 쓰는 말 2060 (영화 대사 — 구급차) (2026-12-07) ---
+빨리 구급차 불러=Ambulans çağırın, çabuk!
+사이렌 소리 들리면 길 비켜 줘야 해=Siren sesi duyduğunuzda yoldan çekilmelisiniz
+보호자 한 명만 같이 타세요=Ambulansa yalnızca hastaya refakat eden bir kişi binebilir
+의식이 있어요, 제 말 들려요=Uyanıksın, beni duyabiliyor musun?
+가장 가까운 응급실로 가요=En yakın acil servise gidiyoruz

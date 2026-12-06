@@ -65371,3 +65371,10 @@ PC방 가자=Ayo main game di warnet
 피고인에게 징역 삼 년을 선고합니다=Saya perintahkan terdakwa menjalani hukuman tiga tahun penjara
 판결에 불복해서 항소하겠습니다=Saya tidak setuju dengan keputusan tersebut dan akan mengajukan banding
 판사님, 한 번만 기회를 주세요=Yang Mulia, tolong beri saya satu kesempatan lagi
+
+# --- 대화 2180: 메신저 자주 쓰는 말 2060 (영화 대사 — 구급차) (2026-12-07) ---
+빨리 구급차 불러=Panggil ambulans, cepat!
+사이렌 소리 들리면 길 비켜 줘야 해=Saat Anda mendengar sirene, Anda harus menyingkir
+보호자 한 명만 같이 타세요=Hanya satu orang yang mendampingi pasien yang dapat menaiki ambulans
+의식이 있어요, 제 말 들려요=Kamu sudah bangun, bisakah kamu mendengarku?
+가장 가까운 응급실로 가요=Kami akan pergi ke ruang gawat darurat terdekat

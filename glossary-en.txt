@@ -81176,3 +81176,10 @@ PC방 가자=Let's go play games at the internet cafe
 피고인에게 징역 삼 년을 선고합니다=I order the defendant to serve three years in prison
 판결에 불복해서 항소하겠습니다=I disagree with the decision and will appeal
 판사님, 한 번만 기회를 주세요=Your Honor, please give me just one more chance
+
+# --- 대화 2180: 메신저 자주 쓰는 말 2060 (영화 대사 — 구급차) (2026-12-07) ---
+빨리 구급차 불러=Call an ambulance, quick!
+사이렌 소리 들리면 길 비켜 줘야 해=When you hear a siren, you have to move out of the way
+보호자 한 명만 같이 타세요=Only one person accompanying the patient can ride in the ambulance
+의식이 있어요, 제 말 들려요=You are awake, can you hear me?
+가장 가까운 응급실로 가요=We are going to the nearest emergency room

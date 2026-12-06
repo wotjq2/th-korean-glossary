@@ -68272,3 +68272,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 피고인에게 징역 삼 년을 선고합니다=Tôi ra lệnh cho bị cáo phải ngồi tù ba năm
 판결에 불복해서 항소하겠습니다=Tôi không đồng ý với quyết định này và sẽ kháng cáo
 판사님, 한 번만 기회를 주세요=Thưa ngài, xin hãy cho tôi thêm một cơ hội nữa
+
+# --- 대화 2180: 메신저 자주 쓰는 말 2060 (영화 대사 — 구급차) (2026-12-07) ---
+빨리 구급차 불러=Gọi xe cứu thương, nhanh lên!
+사이렌 소리 들리면 길 비켜 줘야 해=Khi nghe thấy tiếng còi phải tránh đường
+보호자 한 명만 같이 타세요=Chỉ một người đi cùng bệnh nhân mới được đi xe cứu thương
+의식이 있어요, 제 말 들려요=Cậu tỉnh rồi, cậu có nghe thấy tôi không?
+가장 가까운 응급실로 가요=Chúng tôi đang đến phòng cấp cứu gần nhất
