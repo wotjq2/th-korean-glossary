@@ -48824,3 +48824,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 # --- 대화 1716: 메신저 자주 쓰는 말 1596 (영화 대사 — 집들이) (2026-12-06) ---
 빈손으로 와도 되는데=Sie mussten nichts mitbringen
 휴지랑 세제 사 왔어=Ich habe Toilettenpapier und Spülmittel mitgebracht
+
+# --- 대화 1717: 메신저 자주 쓰는 말 1597 (영화 대사 — 정전·폭풍우) (2026-12-06) ---
+손전등 어디 있어=Wo ist die Taschenlampe?
+창문 다 닫아=Schließen Sie alle Fenster
+번개 치는 거 봤어=Hast du den Blitz gesehen?
+비가 그칠 때까지 여기 있자=Wir sollten hier bleiben, bis der Regen aufhört

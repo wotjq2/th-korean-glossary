@@ -78044,3 +78044,9 @@ PC방 가자=Let's go play games at the internet cafe
 집 너무 예쁘다=Your home is so pretty
 빈손으로 와도 되는데=You did not have to bring anything
 휴지랑 세제 사 왔어=I brought toilet paper and detergent
+
+# --- 대화 1717: 메신저 자주 쓰는 말 1597 (영화 대사 — 정전·폭풍우) (2026-12-06) ---
+손전등 어디 있어=Where is the flashlight?
+창문 다 닫아=Close all the windows
+번개 치는 거 봤어=Did you see the lightning?
+비가 그칠 때까지 여기 있자=We should stay here until the rain stops
