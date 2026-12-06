@@ -60980,3 +60980,10 @@ PC방 가자=Ayo main game di warnet
 운동한답시고 하루 하고 말았어=Mereka mengatakan akan berolahraga tetapi berhenti setelah satu hari
 공부한답시고 핸드폰만 봐=Mereka bilang sedang belajar, tapi mereka hanya melihat ponselnya
 고친답시고 더 망가뜨렸어=Mereka mencoba memperbaikinya dan semakin merusaknya
+
+# --- 대화 1512: 메신저 자주 쓰는 말 1392 (~건만) (2026-12-06) ---
+그렇게 말했건만 또 늦었어=Sudah kubilang berkali-kali, tapi kamu terlambat lagi
+열심히 했건만 떨어졌어=Saya bekerja sangat keras, tetapi saya masih gagal
+기다렸건만 안 왔어=Saya menunggu dan menunggu, tetapi mereka tidak pernah datang
+믿었건만 배신당했어=Aku mempercayai mereka, tapi mereka mengkhianatiku
+아꼈건만 결국 깨졌어=Aku merawatnya dengan baik, tapi tetap saja rusak

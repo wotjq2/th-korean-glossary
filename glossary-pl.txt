@@ -46232,3 +46232,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 도와준답시고 다 망쳐 놨어=Mówili, że pomagają, ale wszystko zepsuli
 공부한답시고 핸드폰만 봐=Mówią, że się uczą, ale tylko patrzą na telefon
 고친답시고 더 망가뜨렸어=Próbowali to naprawić i zepsuli jeszcze bardziej
+
+# --- 대화 1512: 메신저 자주 쓰는 말 1392 (~건만) (2026-12-06) ---
+그렇게 말했건만 또 늦었어=Mówiłem ci tyle razy, a ty znowu się spóźniasz
+열심히 했건만 떨어졌어=Pracowałem tak ciężko, ale i tak poniosłem porażkę
+기다렸건만 안 왔어=Czekałem i czekałem, ale nigdy nie przyszli
+믿었건만 배신당했어=Ufałem im, ale mnie zdradzili

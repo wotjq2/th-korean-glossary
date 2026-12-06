@@ -40148,3 +40148,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 운동한답시고 하루 하고 말았어=Çalışacaklarını söylediler ama bir gün sonra bıraktılar
 공부한답시고 핸드폰만 봐=Ders çalıştıklarını söylüyorlar ama sadece telefonlarına bakıyorlar
 고친답시고 더 망가뜨렸어=Düzeltmeye çalıştılar, daha da kırdılar
+
+# --- 대화 1512: 메신저 자주 쓰는 말 1392 (~건만) (2026-12-06) ---
+그렇게 말했건만 또 늦었어=Sana defalarca söyledim ama yine geç kaldın
+열심히 했건만 떨어졌어=Çok çalıştım ama yine de başaramadım
+기다렸건만 안 왔어=Bekledim, bekledim ama gelmediler
+믿었건만 배신당했어=Ben onlara güvendim ama onlar bana ihanet ettiler
+아꼈건만 결국 깨졌어=O kadar iyi baktım ki yine de bozuldu
