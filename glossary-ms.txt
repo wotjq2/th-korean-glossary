@@ -36888,3 +36888,9 @@ PC방 가자=Jom main game kat internet cafe
 획순이 틀렸어요=Urutan sapuan berus adalah salah
 한 획에 쭉 그어야 해=Anda perlu melukis garisan dalam satu gerakan lancar
 이 글씨 액자에 넣어서 걸자=Kita harus membingkai kaligrafi ini dan menggantungnya
+
+# --- 대화 2000: 메신저 자주 쓰는 말 1880 (영화 대사 — 가상현실 게임) (2026-12-07) ---
+헤드셋 쓰니까 진짜 그 안에 있는 것 같아=Dengan set kepala dihidupkan, saya rasa saya benar-benar berada di dalam permainan
+앞에 벽 있어, 조심해=Terdapat dinding di hadapan anda, berhati-hati!
+너무 어지러워서 토할 것 같아=Saya sangat pening saya rasa saya akan muntah
+손잡이 버튼 누르면 총이 나가=Tekan butang pada pengawal untuk menembak pistol

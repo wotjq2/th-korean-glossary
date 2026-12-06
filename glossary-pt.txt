@@ -48697,3 +48697,10 @@ PC방 가자=Vamos jogar no cibercafé
 먹을 너무 많이 묻혔어=Você colocou muita tinta no pincel
 획순이 틀렸어요=A ordem das pinceladas está errada
 한 획에 쭉 그어야 해=Você tem que desenhar a linha em um movimento suave
+
+# --- 대화 2000: 메신저 자주 쓰는 말 1880 (영화 대사 — 가상현실 게임) (2026-12-07) ---
+헤드셋 쓰니까 진짜 그 안에 있는 것 같아=Com o fone de ouvido ligado, parece que estou realmente dentro do jogo
+앞에 벽 있어, 조심해=Há uma parede na sua frente, cuidado!
+너무 어지러워서 토할 것 같아=Estou tão tonto que acho que vou vomitar
+손잡이 버튼 누르면 총이 나가=Pressione o botão no controlador para disparar a arma
+밖에서 보면 너 진짜 웃기다=Você parece muito engraçado visto de fora

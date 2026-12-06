@@ -74012,3 +74012,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 획순이 틀렸어요=L'ordre des coups de pinceau est erroné
 한 획에 쭉 그어야 해=Vous devez tracer la ligne d'un seul mouvement fluide
 이 글씨 액자에 넣어서 걸자=Nous devrions encadrer cette calligraphie et l'accrocher
+
+# --- 대화 2000: 메신저 자주 쓰는 말 1880 (영화 대사 — 가상현실 게임) (2026-12-07) ---
+헤드셋 쓰니까 진짜 그 안에 있는 것 같아=Avec le casque allumé, j'ai l'impression d'être vraiment dans le jeu
+앞에 벽 있어, 조심해=Il y a un mur devant vous, faites attention !
+너무 어지러워서 토할 것 같아=J'ai tellement le vertige que je crois que je vais vomir
+손잡이 버튼 누르면 총이 나가=Appuyez sur le bouton du contrôleur pour tirer avec le pistolet
+밖에서 보면 너 진짜 웃기다=Tu as l'air vraiment drôle de l'extérieur
