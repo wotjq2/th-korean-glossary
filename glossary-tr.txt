@@ -40484,3 +40484,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 시간 나거든 놀러 와=Vaktin olduğunda gel
 모르거든 물어봐=Bilmiyorsan sorman yeterli
 힘들거든 언제든지 말해=Eğer zorlaşırsa, bana istediğin zaman söyle
+
+# --- 대화 1565: 메신저 자주 쓰는 말 1445 (~아 가면서) (2026-12-06) ---
+쉬어 가면서 해=Çalışırken mola verin
+상황 봐 가면서 하자=Kulaktan kulağa oynayacağız
+간 봐 가면서 소금 넣어=Tadına göre tuz ekleyin
+천천히 읽어 가면서 따라 해=Yavaş yavaş okurken takip edin
+물 마셔 가면서 운동해=Egzersiz yaparken su için

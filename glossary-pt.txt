@@ -45841,3 +45841,10 @@ PC방 가자=Vamos jogar no cibercafé
 시간 나거든 놀러 와=Venha quando tiver tempo
 모르거든 물어봐=Se você não sabe é só perguntar
 힘들거든 언제든지 말해=Se ficar difícil, me diga a qualquer momento
+
+# --- 대화 1565: 메신저 자주 쓰는 말 1445 (~아 가면서) (2026-12-06) ---
+쉬어 가면서 해=Faça pausas enquanto você trabalha
+상황 봐 가면서 하자=Vamos tocar de ouvido
+간 봐 가면서 소금 넣어=Adicione sal à medida que prova
+천천히 읽어 가면서 따라 해=Acompanhe enquanto você lê lentamente
+물 마셔 가면서 운동해=Beba água enquanto você se exercita

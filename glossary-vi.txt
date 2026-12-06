@@ -64226,3 +64226,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 시간 나거든 놀러 와=Hãy đến khi bạn có thời gian
 모르거든 물어봐=Nếu bạn không biết, chỉ cần hỏi
 힘들거든 언제든지 말해=Nếu khó khăn hãy nói với tôi bất cứ lúc nào
+
+# --- 대화 1565: 메신저 자주 쓰는 말 1445 (~아 가면서) (2026-12-06) ---
+쉬어 가면서 해=Nghỉ giải lao trong khi bạn làm việc
+상황 봐 가면서 하자=Chúng tôi sẽ chơi nó bằng tai
+간 봐 가면서 소금 넣어=Thêm muối khi bạn nếm thử
+천천히 읽어 가면서 따라 해=Theo dõi khi bạn đọc nó chậm rãi
+물 마셔 가면서 운동해=Uống nước trong khi tập thể dục
