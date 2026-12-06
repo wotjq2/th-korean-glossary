@@ -66092,3 +66092,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 차가 견인됐어=Xe của tôi bị kéo đi
 차 좀 빼 주시겠어요=Bạn có thể di chuyển xe của bạn được không?
 주차장이 꽉 찼어=Bãi đỗ xe đã đầy
+
+# --- 대화 1854: 메신저 자주 쓰는 말 1734 (영화 대사 — 엘리베이터 갇힘) (2026-12-06) ---
+엘리베이터가 멈췄어=Thang máy dừng lại
+비상벨 눌러=Nhấn nút khẩn cấp!
+여기 사람 갇혀 있어요=Có người bị mắc kẹt ở đây!
+침착해, 곧 구조하러 올 거야=Hãy bình tĩnh, họ sẽ đến giải cứu chúng ta sớm thôi
+나 폐소공포증 있어=Tôi sợ bị nhốt

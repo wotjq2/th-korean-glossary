@@ -45816,3 +45816,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 또 주차 딱지 붙었네=Ho preso un'altra multa per parcheggio
 차 좀 빼 주시겠어요=Potresti spostare la macchina, per favore?
 주차장이 꽉 찼어=Il parcheggio è pieno
+
+# --- 대화 1854: 메신저 자주 쓰는 말 1734 (영화 대사 — 엘리베이터 갇힘) (2026-12-06) ---
+엘리베이터가 멈췄어=L'ascensore si fermò
+비상벨 눌러=Premi il pulsante di emergenza!
+여기 사람 갇혀 있어요=Ci sono persone intrappolate qui!
+침착해, 곧 구조하러 올 거야=Stai calmo, presto verranno a salvarci
+나 폐소공포증 있어=Sono claustrofobico
