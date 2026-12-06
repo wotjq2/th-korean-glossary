@@ -67846,12 +67846,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 날개 부품이 부러졌어=Phần cánh bị gãy
 완성하면 진열장에 넣어 둘 거야=Khi làm xong tôi sẽ cất vào tủ trưng bày
 
-# --- 대화 2117: 메신저 자주 쓰는 말 1997 (영화 대사 — 스티커 사진) (2026-12-07) ---
-머리띠 하나씩 골라서 쓰자=Mỗi chúng ta nên chọn một chiếc băng đô và đội nó vào
-셋 셀 때마다 포즈 바꿔=Thay đổi tư thế của bạn mỗi khi đếm đến ba
-사진 반씩 잘라서 나눠 가지자=Chúng ta nên cắt các bức ảnh làm đôi và giữ lại một ít
-이 사진 핸드폰 케이스에 끼워 둘래=Tôi sẽ giữ bức ảnh này trong ốp điện thoại của mình
-
 # --- 대화 2118: 메신저 자주 쓰는 말 1998 (영화 대사 — 가위눌림) (2026-12-07) ---
 몸이 안 움직이는데 눈은 떠져 있었어=Cơ thể tôi không cử động, nhưng mắt tôi vẫn mở
 방 구석에 누가 서 있는 것 같았어=Cảm giác như có ai đó đang đứng ở góc phòng
@@ -67886,3 +67880,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 엔진 끄고 조용히 기다리세요=Tắt máy và im lặng chờ đợi
 새끼 고래가 엄마 옆에 붙어 다녀=Cá voi con luôn ở gần mẹ
 배보다 고래가 더 커=Cá voi to hơn thuyền
+
+# --- 대화 2117: 메신저 자주 쓰는 말 1997 (영화 대사 — 스티커 사진) (2026-12-07) ---
+머리띠 하나씩 골라서 쓰자=Mỗi chúng ta nên chọn một chiếc băng đô và đội nó vào
+셋 셀 때마다 포즈 바꿔=Thay đổi tư thế của bạn mỗi khi đếm đến ba
+사진 반씩 잘라서 나눠 가지자=Chúng ta nên cắt các bức ảnh làm đôi và giữ lại một ít
+이 사진 핸드폰 케이스에 끼워 둘래=Tôi sẽ giữ bức ảnh này trong ốp điện thoại của mình

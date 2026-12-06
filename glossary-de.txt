@@ -51463,12 +51463,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 날개 부품이 부러졌어=Der Flügelteil ist abgebrochen
 완성하면 진열장에 넣어 둘 거야=Wenn es fertig ist, stelle ich es in die Vitrine
 
-# --- 대화 2117: 메신저 자주 쓰는 말 1997 (영화 대사 — 스티커 사진) (2026-12-07) ---
-머리띠 하나씩 골라서 쓰자=Jeder von uns sollte sich ein Stirnband aussuchen und es aufsetzen
-셋 셀 때마다 포즈 바꿔=Ändern Sie Ihre Pose jedes Mal, wenn es bis drei zählt
-사진 반씩 잘라서 나눠 가지자=Wir sollten die Fotos halbieren und jeder etwas behalten
-이 사진 핸드폰 케이스에 끼워 둘래=Ich werde dieses Foto in meiner Handyhülle behalten
-
 # --- 대화 2118: 메신저 자주 쓰는 말 1998 (영화 대사 — 가위눌림) (2026-12-07) ---
 몸이 안 움직이는데 눈은 떠져 있었어=Mein Körper wollte sich nicht bewegen, aber meine Augen waren offen
 방 구석에 누가 서 있는 것 같았어=Es fühlte sich an, als stünde jemand in der Ecke des Raumes
@@ -51503,3 +51497,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 엔진 끄고 조용히 기다리세요=Schalten Sie den Motor aus und warten Sie ruhig
 새끼 고래가 엄마 옆에 붙어 다녀=Das Walbaby bleibt dicht bei seiner Mutter
 배보다 고래가 더 커=Der Wal ist größer als das Boot
+
+# --- 대화 2117: 메신저 자주 쓰는 말 1997 (영화 대사 — 스티커 사진) (2026-12-07) ---
+머리띠 하나씩 골라서 쓰자=Jeder von uns sollte sich ein Stirnband aussuchen und es aufsetzen
+셋 셀 때마다 포즈 바꿔=Ändern Sie Ihre Pose jedes Mal, wenn es bis drei zählt
+사진 반씩 잘라서 나눠 가지자=Wir sollten die Fotos halbieren und jeder etwas behalten
+이 사진 핸드폰 케이스에 끼워 둘래=Ich werde dieses Foto in meiner Handyhülle behalten

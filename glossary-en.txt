@@ -80741,12 +80741,6 @@ PC방 가자=Let's go play games at the internet cafe
 날개 부품이 부러졌어=The wing part snapped off
 완성하면 진열장에 넣어 둘 거야=When it is finished, I will put it in the display cabinet
 
-# --- 대화 2117: 메신저 자주 쓰는 말 1997 (영화 대사 — 스티커 사진) (2026-12-07) ---
-머리띠 하나씩 골라서 쓰자=Each of us should pick out a headband and put it on
-셋 셀 때마다 포즈 바꿔=Change your pose every time it counts to three
-사진 반씩 잘라서 나눠 가지자=We should cut the photos in half and each keep some
-이 사진 핸드폰 케이스에 끼워 둘래=I am going to keep this photo in my phone case
-
 # --- 대화 2118: 메신저 자주 쓰는 말 1998 (영화 대사 — 가위눌림) (2026-12-07) ---
 몸이 안 움직이는데 눈은 떠져 있었어=My body would not move, but my eyes were open
 방 구석에 누가 서 있는 것 같았어=It felt like someone was standing in the corner of the room
@@ -80781,3 +80775,9 @@ PC방 가자=Let's go play games at the internet cafe
 엔진 끄고 조용히 기다리세요=Switch off the engine and wait quietly
 새끼 고래가 엄마 옆에 붙어 다녀=The baby whale stays close beside its mother
 배보다 고래가 더 커=The whale is bigger than the boat
+
+# --- 대화 2117: 메신저 자주 쓰는 말 1997 (영화 대사 — 스티커 사진) (2026-12-07) ---
+머리띠 하나씩 골라서 쓰자=Each of us should pick out a headband and put it on
+셋 셀 때마다 포즈 바꿔=Change your pose every time it counts to three
+사진 반씩 잘라서 나눠 가지자=We should cut the photos in half and each keep some
+이 사진 핸드폰 케이스에 끼워 둘래=I am going to keep this photo in my phone case

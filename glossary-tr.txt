@@ -44121,12 +44121,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 날개 부품이 부러졌어=Kanat kısmı koptu
 완성하면 진열장에 넣어 둘 거야=Bitince vitrine koyacağım
 
-# --- 대화 2117: 메신저 자주 쓰는 말 1997 (영화 대사 — 스티커 사진) (2026-12-07) ---
-머리띠 하나씩 골라서 쓰자=Her birimiz bir kafa bandı seçip takmalıyız
-셋 셀 때마다 포즈 바꿔=Üçe kadar saydığınız her seferde pozunuzu değiştirin
-사진 반씩 잘라서 나눠 가지자=Fotoğrafları ikiye bölmeliyiz ve her biri bir kısmını saklamalı
-이 사진 핸드폰 케이스에 끼워 둘래=Bu fotoğrafı telefonumun kılıfında saklayacağım
-
 # --- 대화 2118: 메신저 자주 쓰는 말 1998 (영화 대사 — 가위눌림) (2026-12-07) ---
 몸이 안 움직이는데 눈은 떠져 있었어=Vücudum hareket etmiyordu ama gözlerim açıktı
 방 구석에 누가 서 있는 것 같았어=Sanki birisi odanın köşesinde duruyormuş gibi hissettim
@@ -44161,3 +44155,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 엔진 끄고 조용히 기다리세요=Motoru kapatın ve sessizce bekleyin
 새끼 고래가 엄마 옆에 붙어 다녀=Yavru balina annesinin yanında duruyor
 배보다 고래가 더 커=Balina tekneden daha büyük
+
+# --- 대화 2117: 메신저 자주 쓰는 말 1997 (영화 대사 — 스티커 사진) (2026-12-07) ---
+머리띠 하나씩 골라서 쓰자=Her birimiz bir kafa bandı seçip takmalıyız
+셋 셀 때마다 포즈 바꿔=Üçe kadar saydığınız her seferde pozunuzu değiştirin
+사진 반씩 잘라서 나눠 가지자=Fotoğrafları ikiye bölmeliyiz ve her biri bir kısmını saklamalı
+이 사진 핸드폰 케이스에 끼워 둘래=Bu fotoğrafı telefonumun kılıfında saklayacağım
