@@ -72691,3 +72691,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이건 수천 년 된 유물이야=Cet artefact a des milliers d'années
 손대지 마, 부서질 수 있어=N'y touchez pas, il pourrait s'effondrer
 이 무덤에는 저주가 있대=On dit que ce tombeau est maudit
+
+# --- 대화 1799: 메신저 자주 쓰는 말 1679 (영화 대사 — 화산 폭발) (2026-12-06) ---
+산에서 연기가 솟고 있어=La fumée s'élève de la montagne
+화산이 폭발했어=Le volcan est entré en éruption !
+용암이 마을 쪽으로 흘러와=La lave coule vers le village
+화산재 때문에 숨을 못 쉬겠어=Je ne peux pas respirer à cause des cendres volcaniques
+전 주민 대피 명령이 내려졌습니다=Un ordre d'évacuation a été émis pour tous les résidents

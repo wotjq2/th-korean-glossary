@@ -72726,3 +72726,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 이건 수천 년 된 유물이야=Este artefacto tiene miles de años.
 손대지 마, 부서질 수 있어=No lo toques, podría desmoronarse.
 이 무덤에는 저주가 있대=Dicen que esta tumba está maldita
+
+# --- 대화 1799: 메신저 자주 쓰는 말 1679 (영화 대사 — 화산 폭발) (2026-12-06) ---
+산에서 연기가 솟고 있어=El humo se eleva desde la montaña
+화산이 폭발했어=¡El volcán entró en erupción!
+용암이 마을 쪽으로 흘러와=La lava fluye hacia el pueblo.
+화산재 때문에 숨을 못 쉬겠어=No puedo respirar por la ceniza volcánica.
+전 주민 대피 명령이 내려졌습니다=Se ha emitido una orden de evacuación para todos los residentes.
