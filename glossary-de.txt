@@ -47338,3 +47338,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 바다가 보이는 방이야=Das Zimmer bietet Meerblick
 신혼부부라서 케이크 줬어=Sie haben uns einen Kuchen geschenkt, weil wir frisch verheiratet sind
 둘이서만 여행하니까 좋다=Es ist schön, nur zu zweit zu reisen
+
+# --- 대화 1490: 메신저 자주 쓰는 말 1370 (신혼집) (2026-12-06) ---
+신혼집 구했어=Wir haben als Frischverheiratete eine Bleibe gefunden
+가구 같이 고르자=Lasst uns gemeinsam Möbel aussuchen
+침대는 큰 걸로 사자=Kaufen wir ein großes Bett
+커튼 색깔 뭐가 좋을까=Welche Farbe sollen die Vorhänge haben?
+집이 좁아도 행복해=Auch wenn der Ort klein ist, sind wir zufrieden

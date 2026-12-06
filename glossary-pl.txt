@@ -46077,3 +46077,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 바다가 보이는 방이야=Pokój ma widok na ocean
 신혼부부라서 케이크 줬어=Dali nam tort, bo jesteśmy nowożeńcami
 둘이서만 여행하니까 좋다=Miło jest podróżować tylko we dwoje
+
+# --- 대화 1490: 메신저 자주 쓰는 말 1370 (신혼집) (2026-12-06) ---
+신혼집 구했어=Znaleźliśmy miejsce do życia jako nowożeńcy
+가구 같이 고르자=Wybierzmy wspólnie meble
+침대는 큰 걸로 사자=Kupmy duże łóżko
+커튼 색깔 뭐가 좋을까=Jakiego koloru powinny być zasłony?
+집이 좁아도 행복해=Nawet jeśli miejsce jest małe, jesteśmy szczęśliwi

@@ -70680,3 +70680,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 바다가 보이는 방이야=La chambre a une vue sur l'océan
 신혼부부라서 케이크 줬어=Ils nous ont offert un gâteau parce que nous sommes des jeunes mariés
 둘이서만 여행하니까 좋다=C'est agréable de voyager juste nous deux
+
+# --- 대화 1490: 메신저 자주 쓰는 말 1370 (신혼집) (2026-12-06) ---
+신혼집 구했어=Nous avons trouvé un endroit où vivre en tant que jeunes mariés
+가구 같이 고르자=Choisissons ensemble des meubles
+침대는 큰 걸로 사자=Allons acheter un grand lit
+커튼 색깔 뭐가 좋을까=De quelle couleur doivent être les rideaux ?
+집이 좁아도 행복해=Même si le lieu est petit, nous sommes heureux
