@@ -47754,3 +47754,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 아무리 비싸다고 해도 살 거야=Auch wenn es teuer ist, werde ich es kaufen
 안 된다고 해도 한번 해 볼래=Auch wenn sie nein sagen, möchte ich es versuchen
 힘들다고 해도 포기 안 해=Auch wenn es schwer ist, ich werde nicht aufgeben
+
+# --- 대화 1553: 메신저 자주 쓰는 말 1433 (~는 한) (2026-12-06) ---
+내가 살아 있는 한 너를 지킬게=Solange ich lebe, werde ich dich beschützen
+네가 원하는 한 계속 있어도 돼=Sie können so lange bleiben, wie Sie möchten
+비가 안 오는 한 경기는 열려=Das Spiel findet statt, solange es nicht regnet
+내가 아는 한 그런 일은 없었어=Soweit ich weiß, ist nichts dergleichen passiert
+특별한 일이 없는 한 갈게=Sofern nicht etwas Unerwartetes passiert, werde ich gehen

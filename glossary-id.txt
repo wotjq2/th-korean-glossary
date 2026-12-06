@@ -61239,3 +61239,10 @@ PC방 가자=Ayo main game di warnet
 아무리 비싸다고 해도 살 거야=Walaupun mahal, saya akan membelinya
 안 된다고 해도 한번 해 볼래=Meskipun mereka mengatakan tidak, saya ingin mencobanya
 힘들다고 해도 포기 안 해=Meski sulit, saya tidak akan menyerah
+
+# --- 대화 1553: 메신저 자주 쓰는 말 1433 (~는 한) (2026-12-06) ---
+내가 살아 있는 한 너를 지킬게=Selama aku hidup, aku akan melindungimu
+네가 원하는 한 계속 있어도 돼=Anda bisa tinggal selama yang Anda mau
+비가 안 오는 한 경기는 열려=Pertandingan akan dilanjutkan selama tidak turun hujan
+내가 아는 한 그런 일은 없었어=Sejauh yang saya tahu, hal seperti itu tidak terjadi
+특별한 일이 없는 한 갈게=Kecuali terjadi sesuatu yang tidak terduga, saya akan pergi

@@ -71135,3 +71135,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 # --- 대화 1552: 메신저 자주 쓰는 말 1432 (~ㄴ다고 해도) (2026-12-06) ---
 안 된다고 해도 한번 해 볼래=Aunque digan que no, quiero intentarlo.
 힘들다고 해도 포기 안 해=Aunque sea difícil no me rendiré
+
+# --- 대화 1553: 메신저 자주 쓰는 말 1433 (~는 한) (2026-12-06) ---
+내가 살아 있는 한 너를 지킬게=Mientras viva, te protegeré
+네가 원하는 한 계속 있어도 돼=Puedes quedarte todo el tiempo que quieras.
+비가 안 오는 한 경기는 열려=El partido seguirá adelante mientras no llueva.
+내가 아는 한 그런 일은 없었어=Que yo sepa no pasó nada de eso
+특별한 일이 없는 한 갈게=A menos que suceda algo inesperado, iré.
