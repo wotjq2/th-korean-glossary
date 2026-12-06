@@ -45877,3 +45877,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 장미 한 다발 포장해 주세요=Per favore, incarta un mazzo di rose
 이 꽃 꽃말이 뭐예요=Cosa simboleggia questo fiore?
 물은 이틀에 한 번 갈아 주세요=Cambiare l'acqua ogni due giorni
+
+# --- 대화 1863: 메신저 자주 쓰는 말 1743 (영화 대사 — 사진관) (2026-12-06) ---
+자, 웃으세요, 하나 둘 셋=Ok, sorridi, uno, due, tre!
+방금 눈 감으셨어요=Hai appena sbattuto le palpebre
+턱을 조금만 내려 주세요=Abbassa leggermente il mento
+가족사진 찍으러 왔어요=Siamo venuti per fare una foto di famiglia
+증명사진은 내일 찾으러 오세요=Vieni a ritirare le foto identificative domani

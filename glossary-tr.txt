@@ -42424,3 +42424,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이 꽃 꽃말이 뭐예요=Bu çiçek neyi simgeliyor?
 카드에 뭐라고 써 드릴까요=Karta ne yazmalıyım?
 물은 이틀에 한 번 갈아 주세요=Suyu iki günde bir değiştirin
+
+# --- 대화 1863: 메신저 자주 쓰는 말 1743 (영화 대사 — 사진관) (2026-12-06) ---
+자, 웃으세요, 하나 둘 셋=Tamam, gülümse, bir, iki, üç!
+방금 눈 감으셨어요=Sadece göz kırptın
+가족사진 찍으러 왔어요=Aile fotoğrafı çekmeye geldik
+증명사진은 내일 찾으러 오세요=Yarın kimlik fotoğraflarını almaya gel

@@ -73112,3 +73112,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이 꽃 꽃말이 뭐예요=Que symbolise cette fleur ?
 카드에 뭐라고 써 드릴까요=Que dois-je écrire sur la carte ?
 물은 이틀에 한 번 갈아 주세요=Changez l'eau tous les deux jours
+
+# --- 대화 1863: 메신저 자주 쓰는 말 1743 (영화 대사 — 사진관) (2026-12-06) ---
+자, 웃으세요, 하나 둘 셋=D'accord, souriez, un, deux, trois !
+방금 눈 감으셨어요=tu viens de cligner des yeux
+턱을 조금만 내려 주세요=Baissez un peu le menton
+가족사진 찍으러 왔어요=Nous sommes venus prendre une photo de famille
+증명사진은 내일 찾으러 오세요=Venez récupérer les photos d'identité demain
