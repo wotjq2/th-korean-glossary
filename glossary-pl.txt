@@ -50031,3 +50031,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 너무 오래 볶으면 쓴맛이 나=Jeśli pieczesz go zbyt długo, będzie gorzki
 산미 있는 원두로 주세요=Proszę o kawę ziarnistą o jasnej, owocowej kwasowości
 갓 볶은 원두로 내린 커피는 차원이 달라=Kawa parzona ze świeżo palonych ziaren to zupełnie inny poziom
+
+# --- 대화 2093: 메신저 자주 쓰는 말 1973 (영화 대사 — 아이스크림 가게) (2026-12-07) ---
+두 가지 맛 고를 수 있어요=Można wybrać dwa smaki
+빨리 먹어, 다 녹아서 흘러=Zjedz to szybko, topi się i kapie na wszystkie strony
+이 맛 조금 맛봐도 돼요=Czy mogę spróbować trochę tego smaku?
+겨울에 먹는 아이스크림이 더 맛있어=Zimą lody smakują jeszcze lepiej
