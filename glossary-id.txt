@@ -64611,3 +64611,10 @@ PC방 가자=Ayo main game di warnet
 관제실, 응답하라=Ruang kontrol, harap ditanggapi
 위성이 궤도에 무사히 진입했습니다=Satelit telah memasuki orbit dengan aman
 다들 박수 쳐, 우리가 해냈어=Semuanya, bertepuk tangan, kita berhasil!
+
+# --- 대화 2068: 메신저 자주 쓰는 말 1948 (영화 대사 — 반딧불이) (2026-12-07) ---
+저기 봐, 반딧불이야=Lihat ke sana, kunang-kunang!
+손전등 끄면 더 잘 보여=Anda dapat melihatnya lebih baik jika Anda mematikan senter
+잡지 말고 그냥 보기만 해=Jangan tangkap mereka, lihat saja
+물이 깨끗한 곳에만 산대=Mereka bilang mereka hanya tinggal di tempat yang airnya bersih
+어릴 때 시골에서 보던 거랑 똑같다=Ini terlihat seperti apa yang biasa saya lihat di pedesaan saat masih kecil
