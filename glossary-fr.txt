@@ -74859,3 +74859,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 녹음해 놨으니까 들어 봐=Je l'ai enregistré, alors écoute
 옆으로 누워서 자면 덜 곤대=On dit qu'on ronfle moins si on dort sur le côté
 숨이 멈추는 것 같으니까 병원 가 봐=On dirait que ta respiration s'arrête, alors va voir un médecin
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=Le bus du village ne passe qu'une fois toutes les vingt minutes
+기사님, 시장 앞에서 내려 주세요=Chauffeur, s'il vous plaît laissez-moi descendre devant le marché
+이 버스 종점까지 가요=Ce bus va-t-il jusqu'au dernier arrêt ?
+언덕 올라갈 때 버스가 덜덜 떨려=Le bus fait du bruit quand il monte la colline
+기사님이 동네 사람들 얼굴을 다 알아=Le chauffeur connaît les visages de tous les habitants du quartier

@@ -50236,3 +50236,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 녹음해 놨으니까 들어 봐=Nagrałem to, więc posłuchajcie
 옆으로 누워서 자면 덜 곤대=Mówią, że chrapiesz mniej, jeśli śpisz na boku
 숨이 멈추는 것 같으니까 병원 가 봐=Wygląda na to, że przestajesz oddychać, więc idź do lekarza
+
+# --- 대화 2123: 메신저 자주 쓰는 말 2003 (영화 대사 — 마을버스) (2026-12-07) ---
+마을버스 이십 분에 한 대 와=Autobus wiejski przyjeżdża tylko raz na dwadzieścia minut
+기사님, 시장 앞에서 내려 주세요=Kierowco proszę mnie wysadzić przed rynkiem
+이 버스 종점까지 가요=Czy ten autobus dojedzie do ostatniego przystanku?
+언덕 올라갈 때 버스가 덜덜 떨려=Autobus grzechocze, gdy jedzie pod górę
+기사님이 동네 사람들 얼굴을 다 알아=Kierowca zna twarze wszystkich mieszkańców okolicy
