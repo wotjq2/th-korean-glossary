@@ -64619,14 +64619,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 우리가 완전히 속았어=Chúng tôi đã hoàn toàn bị lừa
 처음부터 다 계획된 거였어=Tất cả đã được lên kế hoạch ngay từ đầu
 
-# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
-암호를 대=Đưa tôi mật khẩu
-그는 이중 스파이였어=Anh ta là một điệp viên hai mang
-작전 개시=Hoạt động bắt đầu ngay bây giờ
-들켰어, 철수해=Chúng ta đã bị phát hiện, hãy rút lui!
-이 대화는 없었던 거야=Cuộc trò chuyện này chưa bao giờ diễn ra
-아무도 믿지 마=Đừng tin tưởng bất cứ ai
-
 # --- 대화 1626: 메신저 자주 쓰는 말 1506 (영화 대사 — 감옥) (2026-12-06) ---
 면회 왔어=Tôi đến thăm bạn
 형기를 마치고 나왔어=Tôi đã ra ngoài sau khi thụ án
@@ -66043,3 +66035,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 지구로 돌아가야 해=Chúng ta phải quay trở lại Trái đất
 엔진에 문제가 생겼어=Có vấn đề với động cơ
 여기는 관제센터, 응답하라=Đây là điều khiển nhiệm vụ, vui lòng trả lời
+
+# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
+암호를 대=Đưa tôi mật khẩu
+그는 이중 스파이였어=Anh ta là một điệp viên hai mang
+작전 개시=Hoạt động bắt đầu ngay bây giờ
+이 대화는 없었던 거야=Cuộc trò chuyện này chưa bao giờ diễn ra
+아무도 믿지 마=Đừng tin tưởng bất cứ ai

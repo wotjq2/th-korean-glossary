@@ -77435,14 +77435,6 @@ PC방 가자=Let's go play games at the internet cafe
 우리가 완전히 속았어=We were completely fooled
 처음부터 다 계획된 거였어=It was all planned from the beginning
 
-# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
-암호를 대=Give me the password
-그는 이중 스파이였어=He was a double agent
-작전 개시=The operation begins now
-들켰어, 철수해=We have been spotted, pull out!
-이 대화는 없었던 거야=This conversation never happened
-아무도 믿지 마=Do not trust anyone
-
 # --- 대화 1626: 메신저 자주 쓰는 말 1506 (영화 대사 — 감옥) (2026-12-06) ---
 면회 왔어=I came to visit you
 형기를 마치고 나왔어=I got out after serving my sentence
@@ -78894,3 +78886,11 @@ PC방 가자=Let's go play games at the internet cafe
 지구로 돌아가야 해=We have to get back to Earth
 엔진에 문제가 생겼어=There is a problem with the engine
 여기는 관제센터, 응답하라=This is mission control, please respond
+
+# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
+암호를 대=Give me the password
+그는 이중 스파이였어=He was a double agent
+작전 개시=The operation begins now
+들켰어, 철수해=We have been spotted, get out now!
+이 대화는 없었던 거야=This conversation never happened
+아무도 믿지 마=Do not trust anyone

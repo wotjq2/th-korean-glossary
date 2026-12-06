@@ -61711,13 +61711,6 @@ PC방 가자=Ayo main game di warnet
 우리가 완전히 속았어=Kami benar-benar tertipu
 처음부터 다 계획된 거였어=Itu semua sudah direncanakan sejak awal
 
-# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
-암호를 대=Beri aku kata sandinya
-그는 이중 스파이였어=Dia adalah agen ganda
-작전 개시=Operasi dimulai sekarang
-이 대화는 없었던 거야=Percakapan ini tidak pernah terjadi
-아무도 믿지 마=Jangan percaya siapa pun
-
 # --- 대화 1626: 메신저 자주 쓰는 말 1506 (영화 대사 — 감옥) (2026-12-06) ---
 면회 왔어=Saya datang mengunjungi Anda
 형기를 마치고 나왔어=Saya keluar setelah menjalani hukuman saya
@@ -63064,9 +63057,6 @@ PC방 가자=Ayo main game di warnet
 드디어 검은 띠를 땄어=Saya akhirnya mendapatkan sabuk hitam saya
 송판 격파 성공=Saya memecahkan papan kayu!
 
-# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
-들켰어, 철수해=Kami telah ketahuan, keluar sekarang!
-
 # --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
 답 좀 보여 줘=Biarkan saya melihat jawaban Anda
 시험 문제가 유출됐대=Mereka bilang soal ujiannya bocor
@@ -63147,3 +63137,11 @@ PC방 가자=Ayo main game di warnet
 지구로 돌아가야 해=Kita harus kembali ke Bumi
 엔진에 문제가 생겼어=Ada masalah dengan mesinnya
 여기는 관제센터, 응답하라=Ini adalah kendali misi, harap tanggapi
+
+# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
+암호를 대=Beri aku kata sandinya
+그는 이중 스파이였어=Dia adalah agen ganda
+작전 개시=Operasi dimulai sekarang
+들켰어, 철수해=Kami telah ketahuan, keluar sekarang!
+이 대화는 없었던 거야=Percakapan ini tidak pernah terjadi
+아무도 믿지 마=Jangan percaya siapa pun

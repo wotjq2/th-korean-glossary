@@ -48225,14 +48225,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 우리가 완전히 속았어=Wir haben uns völlig täuschen lassen
 처음부터 다 계획된 거였어=Es war alles von Anfang an geplant
 
-# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
-암호를 대=Gib mir das Passwort
-그는 이중 스파이였어=Er war ein Doppelagent
-작전 개시=Die Operation beginnt jetzt
-들켰어, 철수해=Wir wurden entdeckt, reißt ab!
-이 대화는 없었던 거야=Dieses Gespräch hat nie stattgefunden
-아무도 믿지 마=Vertraue niemandem
-
 # --- 대화 1626: 메신저 자주 쓰는 말 1506 (영화 대사 — 감옥) (2026-12-06) ---
 면회 왔어=Ich bin gekommen, um dich zu besuchen
 형기를 마치고 나왔어=Nach Verbüßung meiner Strafe bin ich rausgekommen
@@ -49656,3 +49648,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 지구로 돌아가야 해=Wir müssen zur Erde zurückkehren
 엔진에 문제가 생겼어=Es liegt ein Problem mit dem Motor vor
 여기는 관제센터, 응답하라=Dies ist Missionskontrolle, bitte antworten Sie
+
+# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
+암호를 대=Gib mir das Passwort
+그는 이중 스파이였어=Er war ein Doppelagent
+작전 개시=Die Operation beginnt jetzt
+들켰어, 철수해=Wir wurden entdeckt, verschwinden Sie jetzt!
+이 대화는 없었던 거야=Dieses Gespräch hat nie stattgefunden
+아무도 믿지 마=Vertraue niemandem

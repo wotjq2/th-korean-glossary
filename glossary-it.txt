@@ -44330,14 +44330,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 우리가 완전히 속았어=Siamo stati completamente ingannati
 처음부터 다 계획된 거였어=Era tutto previsto fin dall'inizio
 
-# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
-암호를 대=Dammi la password
-그는 이중 스파이였어=Era un doppio agente
-작전 개시=L'operazione inizia adesso
-들켰어, 철수해=Siamo stati avvistati, allontanatevi!
-이 대화는 없었던 거야=Questa conversazione non è mai avvenuta
-아무도 믿지 마=Non fidarti di nessuno
-
 # --- 대화 1626: 메신저 자주 쓰는 말 1506 (영화 대사 — 감옥) (2026-12-06) ---
 면회 왔어=Sono venuto a trovarti
 형기를 마치고 나왔어=Sono uscito dopo aver scontato la pena
@@ -45764,3 +45756,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 지구로 돌아가야 해=Dobbiamo tornare sulla Terra
 엔진에 문제가 생겼어=C'è un problema con il motore
 여기는 관제센터, 응답하라=Questo è il controllo missione, per favore rispondi
+
+# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
+암호를 대=Dammi la password
+그는 이중 스파이였어=Era un doppio agente
+작전 개시=L'operazione inizia adesso
+들켰어, 철수해=Siamo stati avvistati, esci adesso!
+이 대화는 없었던 거야=Questa conversazione non è mai avvenuta
+아무도 믿지 마=Non fidarti di nessuno

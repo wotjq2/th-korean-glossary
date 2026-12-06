@@ -46964,13 +46964,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 우리가 완전히 속았어=Byliśmy całkowicie oszukani
 처음부터 다 계획된 거였어=Wszystko było zaplanowane od początku
 
-# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
-암호를 대=Podaj mi hasło
-그는 이중 스파이였어=Był podwójnym agentem
-작전 개시=Operacja rozpoczyna się teraz
-이 대화는 없었던 거야=Ta rozmowa nigdy nie miała miejsca
-아무도 믿지 마=Nie ufaj nikomu
-
 # --- 대화 1626: 메신저 자주 쓰는 말 1506 (영화 대사 — 감옥) (2026-12-06) ---
 면회 왔어=Przyszedłem cię odwiedzić
 형기를 마치고 나왔어=Wyszedłem po odbyciu kary
@@ -48317,9 +48310,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 드디어 검은 띠를 땄어=W końcu zdobyłem czarny pas
 송판 격파 성공=Złamałem drewnianą deskę!
 
-# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
-들켰어, 철수해=Zauważono nas, uciekajcie natychmiast!
-
 # --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
 답 좀 보여 줘=Pokaż mi swoje odpowiedzi
 시험 문제가 유출됐대=Mówią, że wyciekły pytania egzaminacyjne
@@ -48400,3 +48390,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 지구로 돌아가야 해=Musimy wrócić na Ziemię
 엔진에 문제가 생겼어=Wystąpił problem z silnikiem
 여기는 관제센터, 응답하라=Tu kontrola misji, proszę odpowiedzieć
+
+# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
+암호를 대=Podaj mi hasło
+그는 이중 스파이였어=Był podwójnym agentem
+작전 개시=Operacja rozpoczyna się teraz
+들켰어, 철수해=Zauważono nas, uciekajcie natychmiast!
+이 대화는 없었던 거야=Ta rozmowa nigdy nie miała miejsca
+아무도 믿지 마=Nie ufaj nikomu
