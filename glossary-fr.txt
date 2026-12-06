@@ -72684,3 +72684,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 일련번호가 다 똑같아=Les numéros de série sont tous les mêmes
 진짜랑 구별이 안 돼=Vous ne pouvez pas distinguer la fausse monnaie de la vraie monnaie
 인쇄기를 어디에 숨겼어=Où as-tu caché la machine à imprimer ?
+
+# --- 대화 1798: 메신저 자주 쓰는 말 1678 (영화 대사 — 고고학 발굴) (2026-12-06) ---
+여기 뭔가 묻혀 있어=Quelque chose est enterré ici
+붓으로 살살 털어 내=Brossez doucement la saleté
+이건 수천 년 된 유물이야=Cet artefact a des milliers d'années
+손대지 마, 부서질 수 있어=N'y touchez pas, il pourrait s'effondrer
+이 무덤에는 저주가 있대=On dit que ce tombeau est maudit

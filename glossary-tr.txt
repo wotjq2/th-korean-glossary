@@ -41992,3 +41992,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 일련번호가 다 똑같아=Seri numaraları aynı
 진짜랑 구별이 안 돼=Sahte parayı gerçek paradan ayıramazsınız
 인쇄기를 어디에 숨겼어=Baskı makinesini nereye sakladınız?
+
+# --- 대화 1798: 메신저 자주 쓰는 말 1678 (영화 대사 — 고고학 발굴) (2026-12-06) ---
+여기 뭔가 묻혀 있어=Burada bir şey gömülü
+붓으로 살살 털어 내=Üzerindeki kiri yavaşça fırçalayın
+이건 수천 년 된 유물이야=Bu eser binlerce yıllık
+손대지 마, 부서질 수 있어=Dokunmayın, parçalanabilir
+이 무덤에는 저주가 있대=Bu mezarın lanetli olduğunu söylüyorlar
