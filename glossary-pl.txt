@@ -48141,3 +48141,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 대기 명단에 이름 올려 드릴까요=Czy mam umieścić twoje nazwisko na liście oczekujących?
 한 번 메 봐도 될까요=Czy mogę wypróbować to na ramieniu?
 월급 세 달 치야=To kosztuje trzy miesiące mojej pensji
+
+# --- 대화 1807: 메신저 자주 쓰는 말 1687 (영화 대사 — 운전면허 시험) (2026-12-06) ---
+안전벨트부터 매세요=Najpierw zapnij pas bezpieczeństwa
+시동을 꺼뜨렸어=Zatrzymałem samochód
+축하합니다, 합격입니다=Gratulacje, zdałeś

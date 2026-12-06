@@ -72779,3 +72779,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 대기 명단에 이름 올려 드릴까요=¿Pongo tu nombre en la lista de espera?
 한 번 메 봐도 될까요=¿Puedo probarlo en mi hombro?
 월급 세 달 치야=Eso cuesta tres meses de mi salario.
+
+# --- 대화 1807: 메신저 자주 쓰는 말 1687 (영화 대사 — 운전면허 시험) (2026-12-06) ---
+안전벨트부터 매세요=Abróchese el cinturón de seguridad primero
+깜빡이 안 켰어요, 감점입니다=No usaste tu señal de giro, eso es una penalización.
+시동을 꺼뜨렸어=detuve el auto
+축하합니다, 합격입니다=Felicitaciones, pasaste

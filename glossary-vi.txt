@@ -65785,3 +65785,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 대기 명단에 이름 올려 드릴까요=Tôi ghi tên bạn vào danh sách chờ nhé?
 한 번 메 봐도 될까요=Tôi có thể thử nó trên vai tôi được không?
 월급 세 달 치야=Cái đó tốn ba tháng lương của tôi
+
+# --- 대화 1807: 메신저 자주 쓰는 말 1687 (영화 대사 — 운전면허 시험) (2026-12-06) ---
+안전벨트부터 매세요=Hãy thắt dây an toàn trước
+깜빡이 안 켰어요, 감점입니다=Bạn không sử dụng tín hiệu rẽ, đó là một hình phạt
+시동을 꺼뜨렸어=Tôi đã dừng xe
+축하합니다, 합격입니다=Xin chúc mừng, bạn đã vượt qua

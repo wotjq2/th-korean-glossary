@@ -47420,3 +47420,8 @@ PC방 가자=Vamos jogar no cibercafé
 대기 명단에 이름 올려 드릴까요=Devo colocar seu nome na lista de espera?
 한 번 메 봐도 될까요=Posso experimentar no meu ombro?
 월급 세 달 치야=Isso custa três meses do meu salário
+
+# --- 대화 1807: 메신저 자주 쓰는 말 1687 (영화 대사 — 운전면허 시험) (2026-12-06) ---
+안전벨트부터 매세요=Aperte o cinto de segurança primeiro
+시동을 꺼뜨렸어=Eu parei o carro
+축하합니다, 합격입니다=Parabéns você passou
