@@ -47229,3 +47229,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 정말 나를 모르겠어=Naprawdę nie wiesz kim jestem?
 천천히 기억해 내면 돼=Możesz poświęcić trochę czasu na zapamiętywanie
 의사 말로는 일시적인 기억상실이래=Lekarz twierdzi, że to przejściowa utrata pamięci
+
+# --- 대화 1663: 메신저 자주 쓰는 말 1543 (영화 대사 — 몸이 바뀜) (2026-12-06) ---
+우리 몸이 바뀌었어=Zamieniliśmy się ciałami
+이거 내 몸이 아니야=To nie jest moje ciało
+원래대로 돌아가야 해=Musimy się zamienić
+내 얼굴로 이상한 짓 하지 마=Nie rób nic dziwnego z moją twarzą
