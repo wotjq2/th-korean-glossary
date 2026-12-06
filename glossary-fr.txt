@@ -74610,3 +74610,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 다트판 밖으로 날아갔어=Il s'est envolé du jeu de fléchettes
 진 사람이 오늘 술값 내기다=Le perdant paie les boissons ce soir
 세 개 던졌는데 하나도 안 꽂혔어=J'ai lancé trois fléchettes et aucune n'est coincée
+
+# --- 대화 2087: 메신저 자주 쓰는 말 1967 (영화 대사 — 철인 3종) (2026-12-07) ---
+수영 끝나면 바로 자전거로 갈아타=Juste après la baignade, passez au vélo
+바다 수영이 제일 무서워=C'est la baignade dans l'océan qui me fait le plus peur
+마지막 달리기에서 다리가 안 움직여=Lors de la dernière section de course, mes jambes ne bougent pas
+일 년 동안 이 대회만 준비했어=J'ai passé une année entière à m'entraîner juste pour cette course
