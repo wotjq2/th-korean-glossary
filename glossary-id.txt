@@ -61289,3 +61289,10 @@ PC방 가자=Ayo main game di warnet
 혹시나 해서 물어보는 거야=Saya hanya bertanya untuk berjaga-jaga
 추울까 해서 담요 챙겼어=Saya mengemas selimut kalau-kalau cuaca menjadi dingin
 심심할까 해서 책 몇 권 가져왔어=Saya membawa beberapa buku jika Anda bosan
+
+# --- 대화 1561: 메신저 자주 쓰는 말 1441 (~ㄹ지언정) (2026-12-06) ---
+굶을지언정 부탁은 안 해=Saya lebih memilih kelaparan daripada meminta bantuan
+질지언정 포기는 안 해=Aku mungkin kalah, tapi aku tidak akan pernah menyerah
+늦을지언정 꼭 갈게=Aku mungkin terlambat, tapi aku pasti akan datang
+손해를 볼지언정 거짓말은 안 해=Saya lebih memilih rugi daripada berbohong
+욕을 먹을지언정 할 말은 할 거야=Sekalipun saya dikritik, saya akan mengatakan apa yang perlu dikatakan

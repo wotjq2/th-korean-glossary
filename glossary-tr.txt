@@ -40458,3 +40458,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 혹시나 해서 물어보는 거야=sadece durumda soruyorum
 추울까 해서 담요 챙겼어=Hava soğur diye battaniye hazırladım
 심심할까 해서 책 몇 권 가져왔어=Canın sıkılır diye birkaç kitap getirdim
+
+# --- 대화 1561: 메신저 자주 쓰는 말 1441 (~ㄹ지언정) (2026-12-06) ---
+굶을지언정 부탁은 안 해=Yardım istemektense aç kalmayı tercih ederim
+질지언정 포기는 안 해=Kaybedebilirim ama asla pes etmeyeceğim
+늦을지언정 꼭 갈게=Geç kalabilirim ama mutlaka geleceğim
+손해를 볼지언정 거짓말은 안 해=Yalan söylemektense kaybetmeyi tercih ederim
+욕을 먹을지언정 할 말은 할 거야=Eleştirilsem de söylenmesi gerekeni söylerim

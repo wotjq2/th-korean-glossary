@@ -45815,3 +45815,10 @@ PC방 가자=Vamos jogar no cibercafé
 혹시나 해서 물어보는 거야=Só estou perguntando no caso
 추울까 해서 담요 챙겼어=Arrumei um cobertor para o caso de esfriar
 심심할까 해서 책 몇 권 가져왔어=Trouxe alguns livros caso você fique entediado
+
+# --- 대화 1561: 메신저 자주 쓰는 말 1441 (~ㄹ지언정) (2026-12-06) ---
+굶을지언정 부탁은 안 해=Prefiro passar fome do que pedir ajuda
+질지언정 포기는 안 해=Posso perder, mas nunca desistirei
+늦을지언정 꼭 갈게=Posso estar atrasado, mas com certeza irei
+손해를 볼지언정 거짓말은 안 해=Eu prefiro perder do que mentir
+욕을 먹을지언정 할 말은 할 거야=Mesmo que eu seja criticado, direi o que precisa ser dito

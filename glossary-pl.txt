@@ -46543,3 +46543,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 혹시나 해서 물어보는 거야=Pytam na wszelki wypadek
 추울까 해서 담요 챙겼어=Spakowałem koc na wypadek, gdyby zrobiło się zimno
 심심할까 해서 책 몇 권 가져왔어=Przyniosłem kilka książek, na wypadek gdybyś się nudził
+
+# --- 대화 1561: 메신저 자주 쓰는 말 1441 (~ㄹ지언정) (2026-12-06) ---
+굶을지언정 부탁은 안 해=Wolę głodować niż prosić o pomoc
+질지언정 포기는 안 해=Mogę przegrać, ale nigdy się nie poddam
+늦을지언정 꼭 갈게=Może się spóźnię, ale na pewno przyjdę
+손해를 볼지언정 거짓말은 안 해=Wolę przyjąć stratę niż kłamać
+욕을 먹을지언정 할 말은 할 거야=Nawet jeśli zostanę skrytykowany, powiem to, co trzeba powiedzieć
