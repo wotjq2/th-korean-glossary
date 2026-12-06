@@ -33900,3 +33900,11 @@ PC방 가자=Jom main game kat internet cafe
 방심하면 지는 수가 있어=Jika anda lalai, anda boleh kalah
 그냥 두면 더 커지는 수가 있어=Jika anda biarkan sahaja, ia boleh menjadi lebih teruk
 막차 놓치는 수가 있으니까 서둘러=Cepat, atau anda mungkin terlepas kereta api terakhir
+
+# --- 대화 1539: 메신저 자주 쓰는 말 1419 (~ㄴ 모양이야) (2026-12-06) ---
+밤새 비가 온 모양이야=Nampaknya hujan semalaman
+요즘 많이 바쁜 모양이야=Mereka kelihatan sangat sibuk hari ini
+벌써 간 모양이야=Nampaknya mereka sudah pergi
+둘이 화해한 모양이야=Nampaknya mereka berdua sudah berbaik semula
+기분이 좋은 모양이네=Nampaknya anda berada dalam mood yang baik
+그 가게 장사가 잘되는 모양이야=Kedai itu nampaknya berniaga dengan baik

@@ -64054,3 +64054,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 방심하면 지는 수가 있어=Nếu bất cẩn, bạn có thể bị mất
 그냥 두면 더 커지는 수가 있어=Nếu bạn để nó một mình, nó có thể trở nên tồi tệ hơn
 막차 놓치는 수가 있으니까 서둘러=Nhanh lên, nếu không bạn có thể lỡ chuyến tàu cuối cùng
+
+# --- 대화 1539: 메신저 자주 쓰는 말 1419 (~ㄴ 모양이야) (2026-12-06) ---
+밤새 비가 온 모양이야=Hình như trời mưa suốt đêm
+요즘 많이 바쁜 모양이야=Có vẻ như dạo này họ rất bận rộn
+벌써 간 모양이야=Có vẻ như họ đã rời đi rồi
+둘이 화해한 모양이야=Có vẻ như hai người đã làm hòa rồi
+기분이 좋은 모양이네=Có vẻ như bạn đang có tâm trạng tốt
+그 가게 장사가 잘되는 모양이야=Cửa hàng đó có vẻ đang kinh doanh tốt

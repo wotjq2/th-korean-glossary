@@ -29626,3 +29626,11 @@ PC방 가자=Maglaro tayo sa internet cafe
 방심하면 지는 수가 있어=Kung magiging pabaya ka, maaari kang matalo
 그냥 두면 더 커지는 수가 있어=Kung hahayaan mo ito, maaari itong lumala
 막차 놓치는 수가 있으니까 서둘러=Magmadali, o baka makaligtaan mo ang huling tren
+
+# --- 대화 1539: 메신저 자주 쓰는 말 1419 (~ㄴ 모양이야) (2026-12-06) ---
+밤새 비가 온 모양이야=Mukhang umuulan magdamag
+요즘 많이 바쁜 모양이야=Mukhang busy talaga sila ngayon
+벌써 간 모양이야=Mukhang umalis na sila
+둘이 화해한 모양이야=Mukhang nagkasundo na silang dalawa
+기분이 좋은 모양이네=Mukhang maganda ang mood mo
+그 가게 장사가 잘되는 모양이야=Mukhang maganda ang negosyo ng tindahan na iyon

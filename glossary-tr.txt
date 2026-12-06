@@ -40315,3 +40315,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 방심하면 지는 수가 있어=Dikkatsiz davranırsan kaybedebilirsin
 그냥 두면 더 커지는 수가 있어=Eğer onu kendi haline bırakırsan daha da kötüleşebilir
 막차 놓치는 수가 있으니까 서둘러=Acele et, yoksa son treni kaçırabilirsin
+
+# --- 대화 1539: 메신저 자주 쓰는 말 1419 (~ㄴ 모양이야) (2026-12-06) ---
+밤새 비가 온 모양이야=Gece boyunca yağmur yağmış gibi görünüyor
+요즘 많이 바쁜 모양이야=Bu günlerde gerçekten meşgul görünüyorlar
+벌써 간 모양이야=Görünüşe göre çoktan gitmişler
+둘이 화해한 모양이야=İkisi barışmış gibi görünüyor
+기분이 좋은 모양이네=Görünüşe göre iyi bir ruh halindesin
+그 가게 장사가 잘되는 모양이야=Bu dükkan iyi iş yapıyor gibi görünüyor

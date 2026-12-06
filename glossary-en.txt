@@ -76850,3 +76850,11 @@ PC방 가자=Let's go play games at the internet cafe
 방심하면 지는 수가 있어=If you get careless, you could lose
 그냥 두면 더 커지는 수가 있어=If you leave it alone, it could get worse
 막차 놓치는 수가 있으니까 서둘러=Hurry, or you might miss the last train
+
+# --- 대화 1539: 메신저 자주 쓰는 말 1419 (~ㄴ 모양이야) (2026-12-06) ---
+밤새 비가 온 모양이야=It looks like it rained overnight
+요즘 많이 바쁜 모양이야=They seem to be really busy these days
+벌써 간 모양이야=Looks like they already left
+둘이 화해한 모양이야=Looks like the two of them have reconciled
+기분이 좋은 모양이네=Looks like you are in a good mood
+그 가게 장사가 잘되는 모양이야=That shop seems to be doing good business

@@ -71040,3 +71040,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 방심하면 지는 수가 있어=Si te descuidas, podrías perder
 그냥 두면 더 커지는 수가 있어=Si lo dejas así, podría empeorar.
 막차 놓치는 수가 있으니까 서둘러=Date prisa o podrías perder el último tren.
+
+# --- 대화 1539: 메신저 자주 쓰는 말 1419 (~ㄴ 모양이야) (2026-12-06) ---
+밤새 비가 온 모양이야=Parece que llovió durante la noche
+요즘 많이 바쁜 모양이야=Parecen estar muy ocupados estos días.
+벌써 간 모양이야=Parece que ya se fueron
+기분이 좋은 모양이네=Parece que estás de buen humor.
+그 가게 장사가 잘되는 모양이야=Esa tienda parece estar haciendo buenos negocios.

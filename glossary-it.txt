@@ -43755,3 +43755,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 방심하면 지는 수가 있어=Se diventi negligente, potresti perdere
 그냥 두면 더 커지는 수가 있어=Se lo lasci stare, potrebbe peggiorare
 막차 놓치는 수가 있으니까 서둘러=Sbrigati, altrimenti potresti perdere l'ultimo treno
+
+# --- 대화 1539: 메신저 자주 쓰는 말 1419 (~ㄴ 모양이야) (2026-12-06) ---
+밤새 비가 온 모양이야=Sembra che abbia piovuto durante la notte
+요즘 많이 바쁜 모양이야=Sembra che siano davvero impegnati in questi giorni
+벌써 간 모양이야=Sembra che se ne siano già andati
+둘이 화해한 모양이야=Sembra che i due si siano riconciliati
+기분이 좋은 모양이네=Sembra che tu sia di buon umore
+그 가게 장사가 잘되는 모양이야=Sembra che quel negozio stia facendo buoni affari

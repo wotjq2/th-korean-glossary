@@ -46394,3 +46394,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 방심하면 지는 수가 있어=Jeśli będziesz nieostrożny, możesz przegrać
 그냥 두면 더 커지는 수가 있어=Jeśli zostawisz to w spokoju, może się pogorszyć
 막차 놓치는 수가 있으니까 서둘러=Pospiesz się, bo możesz spóźnić się na ostatni pociąg
+
+# --- 대화 1539: 메신저 자주 쓰는 말 1419 (~ㄴ 모양이야) (2026-12-06) ---
+밤새 비가 온 모양이야=Wygląda na to, że w nocy padał deszcz
+요즘 많이 바쁜 모양이야=Wygląda na to, że ostatnio są bardzo zajęci
+벌써 간 모양이야=Wygląda na to, że już wyszli
+둘이 화해한 모양이야=Wygląda na to, że oboje się pogodzili
+기분이 좋은 모양이네=Wygląda na to, że jesteś w dobrym nastroju
+그 가게 장사가 잘되는 모양이야=Wygląda na to, że ten sklep robi dobry interes
