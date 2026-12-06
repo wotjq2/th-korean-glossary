@@ -63542,3 +63542,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 엄마한테 전화 드려=Gọi cho mẹ bạn
 낳아 주셔서 감사합니다=Cảm ơn bạn đã đưa tôi đến thế giới này
 효도해야지=Tôi nên chăm sóc bố mẹ tôi tốt hơn
+
+# --- 대화 1463: 메신저 자주 쓰는 말 1343 (스승의 날) (2026-12-06) ---
+선생님 감사합니다=Cảm ơn thầy
+스승의 날 편지 썼어=Tôi đã viết một lá thư nhân ngày nhà giáo
+덕분에 많이 배웠어요=Tôi đã học được rất nhiều nhờ bạn
+졸업하고 처음 찾아뵙네요=Đây là chuyến thăm đầu tiên của tôi kể từ khi tốt nghiệp
+꽃 사 왔어요=Tôi mang hoa cho bạn

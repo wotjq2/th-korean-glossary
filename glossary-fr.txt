@@ -70486,3 +70486,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 엄마한테 전화 드려=Appelle ta mère
 낳아 주셔서 감사합니다=Merci de m'avoir amené dans ce monde
 효도해야지=Je devrais mieux prendre soin de mes parents
+
+# --- 대화 1463: 메신저 자주 쓰는 말 1343 (스승의 날) (2026-12-06) ---
+선생님 감사합니다=Merci, professeur
+스승의 날 편지 썼어=J'ai écrit une lettre pour la Journée des enseignants
+선생님 보고 싶어요=Tu me manques, professeur
+덕분에 많이 배웠어요=J'ai beaucoup appris grâce à toi
+졸업하고 처음 찾아뵙네요=C'est ma première visite depuis l'obtention de mon diplôme
+꽃 사 왔어요=je t'ai apporté des fleurs
