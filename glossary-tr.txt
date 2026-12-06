@@ -42820,3 +42820,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 일기 한 달 치를 하루에 쓰고 있어=Bir aylık günlük girişlerini bir günde yazıyorum
 개학이 내일이야=Okul yarın yeniden başlıyor
 숙제 좀 보여 줘=Ödevini göreyim
+
+# --- 대화 1925: 메신저 자주 쓰는 말 1805 (영화 대사 — 결혼식 하객) (2026-12-06) ---
+뷔페 먹고 가자=Gitmeden önce büfede yiyeceğiz
+부케 받는 사람은 다음에 결혼한대=Buketi kim yakalarsa bir sonraki evlenir derler
+단체 사진 찍으니까 앞으로 나오세요=Grup fotoğrafı için lütfen öne gelin

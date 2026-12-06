@@ -48194,3 +48194,8 @@ PC방 가자=Vamos jogar no cibercafé
 일기 한 달 치를 하루에 쓰고 있어=Estou escrevendo um mês inteiro de anotações no diário em um dia
 개학이 내일이야=A escola recomeça amanhã
 숙제 좀 보여 줘=Deixe-me ver seu dever de casa
+
+# --- 대화 1925: 메신저 자주 쓰는 말 1805 (영화 대사 — 결혼식 하객) (2026-12-06) ---
+뷔페 먹고 가자=Comeremos no buffet antes de irmos
+부케 받는 사람은 다음에 결혼한대=Dizem que quem pegar o buquê se casará em seguida
+단체 사진 찍으니까 앞으로 나오세요=Por favor, venha para a frente para a foto do grupo
