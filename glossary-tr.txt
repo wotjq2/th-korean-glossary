@@ -41510,3 +41510,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 저격수다, 엎드려=Keskin nişancı, aşağı in!
 목숨 걸고 지키겠습니다=seni hayatım pahasına koruyacağım
 차 대기시켜=Arabayı hazır bulundurun
+
+# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
+답 좀 보여 줘=Cevaplarınızı göreyim
+시험 문제가 유출됐대=Sınav sorularının sızdırıldığını söylüyorlar
+감독관 온다, 고개 숙여=Gözetmen geliyor, başınızı aşağıda tutun
+커닝하다 걸리면 영점이야=Hile yaparken yakalanırsan sıfır alırsın
+시험 끝났다, 펜 내려놔=Zaman doldu, kalemlerinizi bırakın

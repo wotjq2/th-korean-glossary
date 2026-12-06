@@ -48858,3 +48858,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 저격수다, 엎드려=Scharfschütze, runter!
 목숨 걸고 지키겠습니다=Ich werde dich mit meinem Leben beschützen
 차 대기시켜=Halten Sie das Auto bereit
+
+# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
+답 좀 보여 줘=Lassen Sie mich Ihre Antworten sehen
+시험 문제가 유출됐대=Sie sagen, die Prüfungsfragen seien durchgesickert
+커닝하다 걸리면 영점이야=Wenn Sie beim Schummeln erwischt werden, erhalten Sie eine Null
+시험 끝났다, 펜 내려놔=Die Zeit ist abgelaufen, legen Sie Ihre Stifte weg

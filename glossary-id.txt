@@ -62346,3 +62346,10 @@ PC방 가자=Ayo main game di warnet
 이동 경로를 바꿔=Ubah rute
 목숨 걸고 지키겠습니다=Aku akan melindungimu dengan hidupku
 차 대기시켜=Siapkan mobilnya
+
+# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
+답 좀 보여 줘=Biarkan saya melihat jawaban Anda
+시험 문제가 유출됐대=Mereka bilang soal ujiannya bocor
+감독관 온다, 고개 숙여=Pengawas akan datang, tundukkan kepalamu
+커닝하다 걸리면 영점이야=Jika Anda ketahuan menyontek, Anda mendapat nol
+시험 끝났다, 펜 내려놔=Waktunya habis, letakkan penamu

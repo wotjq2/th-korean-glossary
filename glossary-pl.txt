@@ -47597,3 +47597,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 저격수다, 엎드려=Snajper, spadaj!
 목숨 걸고 지키겠습니다=Będę cię chronić swoim życiem
 차 대기시켜=Przygotuj samochód
+
+# --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
+답 좀 보여 줘=Pokaż mi swoje odpowiedzi
+시험 문제가 유출됐대=Mówią, że wyciekły pytania egzaminacyjne
+감독관 온다, 고개 숙여=Nadchodzi proktor, nie spuszczaj głowy
+커닝하다 걸리면 영점이야=Jeśli zostaniesz przyłapany na oszukiwaniu, otrzymasz zero
+시험 끝났다, 펜 내려놔=Czas minął, odłóż długopisy
