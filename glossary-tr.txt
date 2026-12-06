@@ -42794,3 +42794,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 오늘 디저트 나온대=Bugün tatlı var diyorlar!
 줄 서, 새치기하지 마=Sıraya girin, kesinti yok
 조금만 더 주세요=Biraz daha lütfen
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Hocam beni mi görmek istediniz?
+반성문 써 와=Bir özür mektubu yaz ve getir
+다시는 안 그러겠습니다=Bunu bir daha asla yapmayacağım
+부모님 모시고 와=Anne babanı içeri al

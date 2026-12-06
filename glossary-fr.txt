@@ -73486,3 +73486,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 반찬 남기지 말고 다 먹어=Ne laissez aucun accompagnement, mangez tout
 오늘 디저트 나온대=On dit qu'il y a un dessert aujourd'hui !
 조금만 더 주세요=Un peu plus, s'il vous plaît
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Maître, vouliez-vous me voir ?
+왜 불렀는지 알지=Tu sais pourquoi je t'ai envoyé chercher, n'est-ce pas ?
+다시는 안 그러겠습니다=Je ne le ferai plus jamais
+부모님 모시고 와=Faites entrer vos parents

@@ -48879,3 +48879,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 반찬 남기지 말고 다 먹어=Nie zostawiaj żadnych dodatków, zjedz wszystko
 오늘 디저트 나온대=Mówią, że dzisiaj jest deser!
 조금만 더 주세요=Jeszcze trochę, proszę
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Nauczycielu, czy chciałeś mnie widzieć?
+왜 불렀는지 알지=Wiesz, dlaczego po ciebie posłałem, prawda?
+반성문 써 와=Napisz list z przeprosinami i przynieś go
+다시는 안 그러겠습니다=Nigdy więcej tego nie zrobię
+부모님 모시고 와=Sprowadź swoich rodziców

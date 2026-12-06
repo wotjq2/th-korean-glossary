@@ -50141,3 +50141,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 오늘 디저트 나온대=Man sagt, heute gibt es Nachtisch!
 줄 서, 새치기하지 마=Stellen Sie sich an, kein Schneiden
 조금만 더 주세요=Ein bisschen mehr, bitte
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Lehrer, wolltest du mich sehen?
+왜 불렀는지 알지=Du weißt, warum ich nach dir geschickt habe, oder?
+반성문 써 와=Schreiben Sie einen Entschuldigungsbrief und bringen Sie ihn mit
+다시는 안 그러겠습니다=Ich werde es nie wieder tun
+부모님 모시고 와=Bring deine Eltern mit

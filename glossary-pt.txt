@@ -48168,3 +48168,10 @@ PC방 가자=Vamos jogar no cibercafé
 반찬 남기지 말고 다 먹어=Não deixe acompanhamentos, coma tudo
 오늘 디저트 나온대=Dizem que hoje tem sobremesa!
 조금만 더 주세요=Mais um pouco, por favor
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Professor, você queria me ver?
+왜 불렀는지 알지=Você sabe por que mandei chamar você, certo?
+반성문 써 와=Escreva uma carta de desculpas e traga-a
+다시는 안 그러겠습니다=Eu nunca farei isso de novo
+부모님 모시고 와=Traga seus pais

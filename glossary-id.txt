@@ -63629,3 +63629,10 @@ PC방 가자=Ayo main game di warnet
 반찬 남기지 말고 다 먹어=Jangan tinggalkan lauk apa pun, makan semuanya
 오늘 디저트 나온대=Mereka bilang ada makanan penutup hari ini!
 조금만 더 주세요=Tolong sedikit lagi
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Guru, apakah Anda ingin bertemu dengan saya?
+왜 불렀는지 알지=Anda tahu mengapa saya mengirimi Anda, bukan?
+반성문 써 와=Tulis surat permintaan maaf dan bawalah
+다시는 안 그러겠습니다=Saya tidak akan pernah melakukannya lagi
+부모님 모시고 와=Ajak orang tuamu masuk

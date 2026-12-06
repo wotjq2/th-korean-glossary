@@ -79391,3 +79391,10 @@ PC방 가자=Let's go play games at the internet cafe
 오늘 디저트 나온대=They say there is dessert today!
 줄 서, 새치기하지 마=Get in line, no cutting
 조금만 더 주세요=A little more, please
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Teacher, did you want to see me?
+왜 불렀는지 알지=You know why I sent for you, right?
+반성문 써 와=Write a letter of apology and bring it
+다시는 안 그러겠습니다=I will never do it again
+부모님 모시고 와=Bring your parents in

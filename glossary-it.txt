@@ -46244,3 +46244,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 반찬 남기지 말고 다 먹어=Non lasciare nessun contorno, mangialo tutto
 오늘 디저트 나온대=Dicono che oggi c'è il dolce!
 줄 서, 새치기하지 마=Mettiti in fila, senza tagliare
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Maestro, volevi vedermi?
+왜 불렀는지 알지=Sai perché ti ho mandato a chiamare, vero?
+반성문 써 와=Scrivi una lettera di scuse e portala
+다시는 안 그러겠습니다=Non lo farò mai più
+부모님 모시고 와=Porta dentro i tuoi genitori

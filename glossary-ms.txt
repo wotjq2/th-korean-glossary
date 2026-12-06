@@ -36367,3 +36367,9 @@ PC방 가자=Jom main game kat internet cafe
 반찬 남기지 말고 다 먹어=Jangan tinggalkan lauk, makan semua
 오늘 디저트 나온대=Mereka mengatakan ada pencuci mulut hari ini!
 조금만 더 주세요=Sikit lagi, tolong
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+왜 불렀는지 알지=Awak tahu kenapa saya hantar awak, kan?
+반성문 써 와=Tulis surat permohonan maaf dan bawa
+다시는 안 그러겠습니다=Saya tidak akan melakukannya lagi
+부모님 모시고 와=Bawa ibu bapa anda masuk
