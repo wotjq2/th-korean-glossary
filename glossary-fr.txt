@@ -75241,3 +75241,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 성년의 날에는 장미랑 향수를 선물한대=On dit que les gens offrent des roses et du parfum le jour de la majorité
 이제 신분증 당당하게 보여 줄 수 있어=Je peux désormais montrer ma carte d'identité en toute confiance
 이제 네 인생은 네가 책임져야 해=À partir de maintenant, tu dois assumer la responsabilité de ta propre vie
+
+# --- 대화 2179: 메신저 자주 쓰는 말 2059 (영화 대사 — 판사) (2026-12-07) ---
+모두 일어서 주십시오=Tout le monde, s'il vous plaît, levez-vous
+법정에서는 정숙해 주세요=S'il vous plaît, restez silencieux dans la salle d'audience
+피고인에게 징역 삼 년을 선고합니다=J'ordonne au prévenu de purger trois ans de prison
+판결에 불복해서 항소하겠습니다=Je ne suis pas d'accord avec la décision et je ferai appel
+판사님, 한 번만 기회를 주세요=Votre Honneur, s'il vous plaît, donnez-moi juste une chance de plus

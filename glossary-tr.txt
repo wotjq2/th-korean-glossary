@@ -44541,3 +44541,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이제 신분증 당당하게 보여 줄 수 있어=Artık kimlik kartımı güvenle gösterebiliyorum
 어른이 된다는 게 아직 실감이 안 나=Yetişkin olduğum hala gerçekmiş gibi gelmiyor
 이제 네 인생은 네가 책임져야 해=Şu andan itibaren kendi hayatınızın sorumluluğunu almalısınız.
+
+# --- 대화 2179: 메신저 자주 쓰는 말 2059 (영화 대사 — 판사) (2026-12-07) ---
+모두 일어서 주십시오=Lütfen herkes ayağa kalksın
+법정에서는 정숙해 주세요=Lütfen mahkeme salonunda sessiz olun
+피고인에게 징역 삼 년을 선고합니다=Sanığa üç yıl hapis cezası verilmesini emrediyorum
+판결에 불복해서 항소하겠습니다=Karara katılmıyorum ve itiraz edeceğim
+판사님, 한 번만 기회를 주세요=Sayın Yargıç, lütfen bana bir şans daha verin.

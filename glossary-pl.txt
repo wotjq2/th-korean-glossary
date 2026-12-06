@@ -50617,3 +50617,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이제 신분증 당당하게 보여 줄 수 있어=Teraz mogę śmiało pokazać dowód osobisty
 어른이 된다는 게 아직 실감이 안 나=Wciąż nie czuję się realnie, że jestem dorosła
 이제 네 인생은 네가 책임져야 해=Od teraz musisz wziąć odpowiedzialność za swoje życie
+
+# --- 대화 2179: 메신저 자주 쓰는 말 2059 (영화 대사 — 판사) (2026-12-07) ---
+모두 일어서 주십시오=Proszę wstać
+법정에서는 정숙해 주세요=Prosimy o zachowanie ciszy na sali sądowej
+피고인에게 징역 삼 년을 선고합니다=Skazuję oskarżonego na trzy lata więzienia
+판결에 불복해서 항소하겠습니다=Nie zgadzam się z decyzją i złożę odwołanie
+판사님, 한 번만 기회를 주세요=Wysoki Sądzie, proszę dać mi jeszcze jedną szansę
