@@ -48082,3 +48082,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 총 내려놔=Leg die Waffe weg
 누가 보냈어=Wer hat dich geschickt?
 살고 싶으면 말해=Reden Sie, wenn Sie leben wollen
+
+# --- 대화 1602: 메신저 자주 쓰는 말 1482 (영화 대사 — 추격·탈출) (2026-12-06) ---
+뛰어=Laufen!
+이쪽으로=Hier entlang!
+저놈 잡아=Fang ihn!
+뒤에 따라온다=Sie sind direkt hinter uns
+여기서 빠져나가야 돼=Wir müssen hier raus
+시간이 없어, 서둘러=Wir haben keine Zeit, beeilen Sie sich!

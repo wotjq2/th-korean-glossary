@@ -71430,3 +71430,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 총 내려놔=Posez l'arme
 누가 보냈어=Qui t'a envoyé ?
 살고 싶으면 말해=Parle si tu veux vivre
+
+# --- 대화 1602: 메신저 자주 쓰는 말 1482 (영화 대사 — 추격·탈출) (2026-12-06) ---
+뛰어=Courir!
+이쪽으로=Par ici!
+뒤에 따라온다=Ils sont juste derrière nous
+여기서 빠져나가야 돼=Nous devons sortir d'ici
+시간이 없어, 서둘러=Il n'y a pas de temps, dépêchez-vous !

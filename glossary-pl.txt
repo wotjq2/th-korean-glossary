@@ -46824,3 +46824,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 총 내려놔=Odłóż broń
 누가 보냈어=Kto cię przysłał?
 살고 싶으면 말해=Rozmawiaj, jeśli chcesz żyć
+
+# --- 대화 1602: 메신저 자주 쓰는 말 1482 (영화 대사 — 추격·탈출) (2026-12-06) ---
+이쪽으로=Tędy!
+저놈 잡아=Złap go!
+뒤에 따라온다=Są tuż za nami
+여기서 빠져나가야 돼=Musimy się stąd wydostać
+시간이 없어, 서둘러=Nie ma czasu, pospiesz się!
