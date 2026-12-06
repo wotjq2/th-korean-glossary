@@ -48061,3 +48061,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 피고는 유죄입니다=Der Angeklagte ist schuldig
 무죄를 선고합니다=Ich halte den Angeklagten für nicht schuldig
 진실만을 말할 것을 맹세합니다=Ich schwöre, die Wahrheit und nichts als die Wahrheit zu sagen
+
+# --- 대화 1599: 메신저 자주 쓰는 말 1479 (영화 대사 — 고백) (2026-12-06) ---
+처음 본 순간부터 좋아했어=Ich mochte dich seit dem Moment, als ich dich zum ersten Mal sah
+내 마음 받아 줄래=Akzeptierst du meine Gefühle?
+너 없으면 안 될 것 같아=Ich glaube nicht, dass ich ohne dich leben kann
+나도 너 좋아해=Ich mag dich auch
+친구로만 생각했어=Ich habe dich nur als Freund gesehen

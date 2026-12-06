@@ -46804,3 +46804,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 피고는 유죄입니다=Oskarżony jest winny
 무죄를 선고합니다=Uważam, że oskarżony jest niewinny
 진실만을 말할 것을 맹세합니다=Przysięgam mówić prawdę i tylko prawdę
+
+# --- 대화 1599: 메신저 자주 쓰는 말 1479 (영화 대사 — 고백) (2026-12-06) ---
+처음 본 순간부터 좋아했어=Podobasz mi się od chwili, gdy cię pierwszy raz zobaczyłem
+내 마음 받아 줄래=Czy zaakceptujesz moje uczucia?
+너 없으면 안 될 것 같아=Nie sądzę, że mogę żyć bez ciebie
+나도 너 좋아해=Ja też cię lubię
+친구로만 생각했어=Myślałem o tobie tylko jak o przyjacielu
