@@ -62481,3 +62481,9 @@ PC방 가자=Ayo main game di warnet
 편지 자주 쓸게=Saya akan sering menulis surat kepada Anda
 머리 깎으니까 어색하다=Kamu terlihat sangat berbeda dengan rambutmu yang dicukur
 휴가 나오면 제일 먼저 연락해=Hubungi saya dulu ketika Anda mendapat izin
+
+# --- 대화 1744: 메신저 자주 쓰는 말 1624 (영화 대사 — 이민) (2026-12-06) ---
+새로운 나라에서 다시 시작하는 거야=Kami memulai kembali di negara baru
+고향 음식이 그리워=Aku rindu makanan dari rumah
+여기서 꼭 성공할 거야=Aku akan berhasil sampai di sini, apa pun yang terjadi
+비자가 거절됐어=Visa saya ditolak
