@@ -73386,13 +73386,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 가마에서 구우면 색이 달라져요=El color cambia cuando se cuece en el horno.
 내가 만든 컵으로 커피 마시니까 좋다=Se siente bien tomar café de una taza que hice.
 
-# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
-박자가 틀렸어=Tocaste mal el ritmo
-메트로놈 켜고 다시 해 봐=Enciende el metrónomo y vuelve a intentarlo.
-손가락 번호 지켜서 쳐=Sigue la digitación cuando toques.
-하루에 한 시간씩은 연습해야 해=Tienes que practicar al menos una hora al día.
-연주회가 다음 주라 떨려=Estoy nervioso porque el recital es la semana que viene.
-
 # --- 대화 1903: 메신저 자주 쓰는 말 1783 (영화 대사 — 팬 사인회) (2026-12-06) ---
 사인해 주세요=¡Por favor firme esto por mí!
 이름 써 드릴까요=¿Escribo tu nombre?
@@ -73405,3 +73398,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 뻥튀기 튀긴다, 귀 막아=La máquina de arroz inflado está a punto de estallar, ¡tápate los oídos!
 할머니, 이거 한 바구니에 얼마예요=Abuela, ¿cuánto por una canasta de estas?
 많이 파세요=espero que vendas mucho
+
+# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
+박자가 틀렸어=Tocaste mal el ritmo
+메트로놈 켜고 다시 해 봐=Enciende el metrónomo y vuelve a intentarlo.
+손가락 번호 지켜서 쳐=Sigue la digitación cuando toques.
+하루에 한 시간씩은 연습해야 해=Tienes que practicar al menos una hora al día.
+연주회가 다음 주라 떨려=Estoy nervioso porque el recital es la semana que viene.

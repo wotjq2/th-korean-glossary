@@ -42665,12 +42665,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 가마에서 구우면 색이 달라져요=Fırında pişirildiğinde rengi değişir
 내가 만든 컵으로 커피 마시니까 좋다=Yaptığım fincandan kahve içmek güzel bir duygu
 
-# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
-박자가 틀렸어=Ritmi yanlış çaldın
-메트로놈 켜고 다시 해 봐=Metronomu açın ve tekrar deneyin
-하루에 한 시간씩은 연습해야 해=Günde en az bir saat pratik yapmalısınız
-연주회가 다음 주라 떨려=Gerginim çünkü resital gelecek hafta
-
 # --- 대화 1903: 메신저 자주 쓰는 말 1783 (영화 대사 — 팬 사인회) (2026-12-06) ---
 사인해 주세요=Lütfen bunu benim için imzalayın!
 데뷔 때부터 팬이었어요=Çıkışından beri hayranıyım
@@ -42682,3 +42676,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 할머니, 이거 한 바구니에 얼마예요=Büyükanne, bunlardan bir sepet ne kadar?
 많이 파세요=umarım çok satarsın
 국밥 한 그릇 먹고 가자=Gitmeden önce bir kase pirinç çorbası içmeliyiz
+
+# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
+박자가 틀렸어=Ritmi yanlış çaldın
+메트로놈 켜고 다시 해 봐=Metronomu açın ve tekrar deneyin
+하루에 한 시간씩은 연습해야 해=Günde en az bir saat pratik yapmalısınız
+연주회가 다음 주라 떨려=Gerginim çünkü resital gelecek hafta

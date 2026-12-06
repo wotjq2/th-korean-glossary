@@ -36238,11 +36238,6 @@ PC방 가자=Jom main game kat internet cafe
 가마에서 구우면 색이 달라져요=Warna berubah apabila ia dibakar di dalam tanur
 내가 만든 컵으로 커피 마시니까 좋다=Seronok rasanya minum kopi dari cawan yang saya buat
 
-# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
-박자가 틀렸어=Anda salah memainkan irama
-메트로놈 켜고 다시 해 봐=Hidupkan metronom dan cuba lagi
-하루에 한 시간씩은 연습해야 해=Anda perlu berlatih sekurang-kurangnya satu jam sehari
-
 # --- 대화 1903: 메신저 자주 쓰는 말 1783 (영화 대사 — 팬 사인회) (2026-12-06) ---
 사인해 주세요=Tolong tandatangani ini untuk saya!
 데뷔 때부터 팬이었어요=Saya peminat sejak debut awak
@@ -36255,3 +36250,8 @@ PC방 가자=Jom main game kat internet cafe
 할머니, 이거 한 바구니에 얼마예요=Nenek, berapa harga sebakul ini?
 많이 파세요=Saya harap anda menjual banyak
 국밥 한 그릇 먹고 가자=Kita harus ambil semangkuk nasi sup sebelum kita pergi
+
+# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
+박자가 틀렸어=Anda salah memainkan irama
+메트로놈 켜고 다시 해 봐=Hidupkan metronom dan cuba lagi
+하루에 한 시간씩은 연습해야 해=Anda perlu berlatih sekurang-kurangnya satu jam sehari

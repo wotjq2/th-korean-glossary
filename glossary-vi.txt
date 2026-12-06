@@ -66395,13 +66395,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 가마에서 구우면 색이 달라져요=Màu sắc thay đổi khi nung trong lò
 내가 만든 컵으로 커피 마시니까 좋다=Cảm giác thật tuyệt khi uống cà phê từ cốc tôi pha
 
-# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
-박자가 틀렸어=Bạn chơi sai nhịp rồi
-메트로놈 켜고 다시 해 봐=Bật máy đếm nhịp và thử lại
-손가락 번호 지켜서 쳐=Thực hiện theo các ngón tay khi bạn chơi
-하루에 한 시간씩은 연습해야 해=Bạn phải luyện tập ít nhất một giờ mỗi ngày
-연주회가 다음 주라 떨려=Tôi lo lắng vì buổi biểu diễn diễn ra vào tuần tới
-
 # --- 대화 1903: 메신저 자주 쓰는 말 1783 (영화 대사 — 팬 사인회) (2026-12-06) ---
 사인해 주세요=Xin vui lòng ký vào đây cho tôi!
 이름 써 드릴까요=Tôi viết tên bạn nhé?
@@ -66414,3 +66407,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 할머니, 이거 한 바구니에 얼마예요=Bà ơi, một giỏ này bao nhiêu tiền?
 많이 파세요=Chúc bạn bán được nhiều hàng
 국밥 한 그릇 먹고 가자=Chúng ta nên lấy một bát cơm trước khi đi
+
+# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
+박자가 틀렸어=Bạn chơi sai nhịp rồi
+메트로놈 켜고 다시 해 봐=Bật máy đếm nhịp và thử lại
+손가락 번호 지켜서 쳐=Thực hiện theo các ngón tay khi bạn chơi
+하루에 한 시간씩은 연습해야 해=Bạn phải luyện tập ít nhất một giờ mỗi ngày
+연주회가 다음 주라 떨려=Tôi lo lắng vì buổi biểu diễn diễn ra vào tuần tới
