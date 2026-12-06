@@ -73893,3 +73893,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이 필통 다른 색 있어요=Avez-vous cette trousse dans une autre couleur ?
 공책 다섯 권 주세요=Cinq cahiers, s'il vous plaît
 학교 앞 문방구에서 뽑기 했어=J'ai tenté le tirage au sort à la papeterie devant l'école
+
+# --- 대화 1982: 메신저 자주 쓰는 말 1862 (영화 대사 — 철물점) (2026-12-07) ---
+못이랑 망치 주세요=Des clous et un marteau, s'il vous plaît
+형광등이 나갔어=La lumière fluorescente a grillé
+수도꼭지에서 물이 새요=Le robinet fuit
+이 공구는 어떻게 써요=Comment utilisez-vous cet outil ?

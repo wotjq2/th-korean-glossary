@@ -66927,3 +66927,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이 필통 다른 색 있어요=Bạn có hộp bút chì này màu khác không?
 공책 다섯 권 주세요=Cho xin năm cuốn sổ
 학교 앞 문방구에서 뽑기 했어=Tôi đã thử rút thăm may mắn ở cửa hàng văn phòng phẩm trước trường
+
+# --- 대화 1982: 메신저 자주 쓰는 말 1862 (영화 대사 — 철물점) (2026-12-07) ---
+못이랑 망치 주세요=Làm ơn cho một cái đinh và một cái búa
+형광등이 나갔어=Đèn huỳnh quang đã tắt
+수도꼭지에서 물이 새요=Vòi bị rò rỉ
+이 공구는 어떻게 써요=Bạn sử dụng công cụ này như thế nào?
