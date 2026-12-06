@@ -31715,3 +31715,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 드시고 가세요, 가져가세요=Para dito o pumunta?
 진동벨 울리면 가지러 오세요=Halika kunin ito kapag tumunog ang buzzer
 우유는 두유로 바꿔 주세요=Mangyaring ilipat ang gatas sa soy milk
+
+# --- 대화 1861: 메신저 자주 쓰는 말 1741 (영화 대사 — 빵집) (2026-12-06) ---
+방금 나온 빵이에요=Kakalabas lang ng tinapay na ito sa oven
+식빵 잘라 드릴까요=Hihiwain ko ba ang tinapay para sa iyo?
+케이크에 초 몇 개 드릴까요=Ilang kandila ang gusto mo para sa cake?
+이건 오늘 다 팔렸어요=Sold out na ang isang ito para sa araw na ito
+새벽 네 시부터 반죽했어=Nagmamasa ako ng masa mula alas kwatro ng umaga

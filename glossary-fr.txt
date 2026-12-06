@@ -73098,3 +73098,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 드시고 가세요, 가져가세요=Pour ici ou pour partir ?
 진동벨 울리면 가지러 오세요=Viens le chercher quand le buzzer sonne
 우유는 두유로 바꿔 주세요=Veuillez remplacer le lait par du lait de soja
+
+# --- 대화 1861: 메신저 자주 쓰는 말 1741 (영화 대사 — 빵집) (2026-12-06) ---
+방금 나온 빵이에요=Ce pain vient de sortir du four
+식빵 잘라 드릴까요=Dois-je trancher le pain pour toi ?
+케이크에 초 몇 개 드릴까요=Combien de bougies souhaiteriez-vous pour le gâteau ?
+이건 오늘 다 팔렸어요=Celui-ci est épuisé pour aujourd'hui
+새벽 네 시부터 반죽했어=Je pétris la pâte depuis quatre heures du matin

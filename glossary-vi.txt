@@ -66138,3 +66138,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 아이스 아메리카노 한 잔이요=Làm ơn cho một ly Americano đá
 진동벨 울리면 가지러 오세요=Hãy đến nhặt nó khi chuông reo
 우유는 두유로 바꿔 주세요=Hãy chuyển sang sữa đậu nành
+
+# --- 대화 1861: 메신저 자주 쓰는 말 1741 (영화 대사 — 빵집) (2026-12-06) ---
+방금 나온 빵이에요=Bánh mì này vừa mới ra lò
+식빵 잘라 드릴까요=Tôi cắt bánh mì cho bạn nhé?
+케이크에 초 몇 개 드릴까요=Bạn muốn bao nhiêu ngọn nến cho chiếc bánh?
+이건 오늘 다 팔렸어요=Cái này hôm nay hết hàng rồi
+새벽 네 시부터 반죽했어=Tôi đã nhào bột từ bốn giờ sáng

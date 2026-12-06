@@ -45864,3 +45864,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 드시고 가세요, 가져가세요=Per qui o per andare?
 진동벨 울리면 가지러 오세요=Vieni a ritirarlo quando suona il campanello
 우유는 두유로 바꿔 주세요=Per favore, cambia il latte con latte di soia
+
+# --- 대화 1861: 메신저 자주 쓰는 말 1741 (영화 대사 — 빵집) (2026-12-06) ---
+방금 나온 빵이에요=Questo pane è appena uscito dal forno
+식빵 잘라 드릴까요=Ti taglio il pane?
+케이크에 초 몇 개 드릴까요=Quante candeline vorresti per la torta?
+이건 오늘 다 팔렸어요=Questo è esaurito per oggi
+새벽 네 시부터 반죽했어=Sto impastando la pasta dalle quattro del mattino
