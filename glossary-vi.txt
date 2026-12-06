@@ -66647,3 +66647,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 # --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
 볼링화 사이즈가 어떻게 되세요=Cỡ giày bowling của bạn là bao nhiêu?
 진 팀이 저녁 사기=Đội thua mua bữa tối!
+
+# --- 대화 1940: 메신저 자주 쓰는 말 1820 (영화 대사 — 대리운전) (2026-12-07) ---
+대리 불러 줘, 나 술 마셨어=Gọi tôi là tài xế được chỉ định, tôi đã uống rượu rồi
+도착지 주소 말씀해 주세요=Vui lòng cho tôi biết địa chỉ đích
+천천히 안전하게 가 주세요=Hãy lái xe chậm và an toàn
+기사님, 주차까지 해 주실 수 있어요=Tài xế, anh có thể đỗ xe được không?
+요금은 카드로 할게요=Tôi sẽ trả tiền vé bằng thẻ

@@ -46372,3 +46372,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 연속 스트라이크야=Hai abbattuto di nuovo tutti i birilli!
 또 도랑에 빠졌어=La palla rotolò nuovamente fuori dalla corsia
 진 팀이 저녁 사기=La squadra perdente compra la cena!
+
+# --- 대화 1940: 메신저 자주 쓰는 말 1820 (영화 대사 — 대리운전) (2026-12-07) ---
+대리 불러 줘, 나 술 마셨어=Chiamami autista designato, ho bevuto
+도착지 주소 말씀해 주세요=Per favore dimmi l'indirizzo di destinazione
+천천히 안전하게 가 주세요=Si prega di guidare lentamente e in sicurezza
+기사님, 주차까지 해 주실 수 있어요=Autista, potresti parcheggiare anche tu la macchina?
+요금은 카드로 할게요=Pagherò il biglietto con la carta

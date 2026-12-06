@@ -63752,3 +63752,10 @@ PC방 가자=Ayo main game di warnet
 볼링화 사이즈가 어떻게 되세요=Berapa ukuran sepatu bowling Anda?
 연속 스트라이크야=Anda merobohkan semua pinnya lagi!
 진 팀이 저녁 사기=Tim yang kalah membeli makan malam!
+
+# --- 대화 1940: 메신저 자주 쓰는 말 1820 (영화 대사 — 대리운전) (2026-12-07) ---
+대리 불러 줘, 나 술 마셨어=Hubungi saya pengemudi yang ditunjuk, saya sedang minum
+도착지 주소 말씀해 주세요=Tolong beritahu saya alamat tujuan
+천천히 안전하게 가 주세요=Harap berkendara perlahan dan aman
+기사님, 주차까지 해 주실 수 있어요=Sopir, bisakah Anda memarkir mobilnya juga?
+요금은 카드로 할게요=Saya akan membayar ongkosnya dengan kartu

@@ -79521,3 +79521,10 @@ PC방 가자=Let's go play games at the internet cafe
 연속 스트라이크야=You knocked down all the pins again!
 또 도랑에 빠졌어=The ball rolled off the side of the lane again
 진 팀이 저녁 사기=The losing team buys dinner!
+
+# --- 대화 1940: 메신저 자주 쓰는 말 1820 (영화 대사 — 대리운전) (2026-12-07) ---
+대리 불러 줘, 나 술 마셨어=Call me a designated driver, I have been drinking
+도착지 주소 말씀해 주세요=Please tell me the destination address
+천천히 안전하게 가 주세요=Please drive slowly and safely
+기사님, 주차까지 해 주실 수 있어요=Driver, could you park the car too?
+요금은 카드로 할게요=I will pay the fare by card

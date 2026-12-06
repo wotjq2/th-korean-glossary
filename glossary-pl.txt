@@ -49003,3 +49003,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 볼링화 사이즈가 어떻게 되세요=Jaki jest Twój rozmiar buta do gry w kręgle?
 연속 스트라이크야=Znowu powaliłeś wszystkie kręgle!
 진 팀이 저녁 사기=Przegrywająca drużyna kupuje obiad!
+
+# --- 대화 1940: 메신저 자주 쓰는 말 1820 (영화 대사 — 대리운전) (2026-12-07) ---
+대리 불러 줘, 나 술 마셨어=Nazwij mnie wyznaczonym kierowcą, piłem
+도착지 주소 말씀해 주세요=Proszę podać adres docelowy
+천천히 안전하게 가 주세요=Proszę jechać powoli i bezpiecznie
+기사님, 주차까지 해 주실 수 있어요=Kierowco, czy mógłbyś też zaparkować samochód?
+요금은 카드로 할게요=Zapłacę za przejazd kartą

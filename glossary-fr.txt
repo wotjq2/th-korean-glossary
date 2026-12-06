@@ -73612,3 +73612,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 볼링화 사이즈가 어떻게 되세요=Quelle est votre pointure de chaussures de bowling ?
 연속 스트라이크야=Vous avez encore fait tomber toutes les quilles !
 진 팀이 저녁 사기=L'équipe perdante achète le dîner !
+
+# --- 대화 1940: 메신저 자주 쓰는 말 1820 (영화 대사 — 대리운전) (2026-12-07) ---
+대리 불러 줘, 나 술 마셨어=Appelez-moi un chauffeur désigné, j'ai bu
+도착지 주소 말씀해 주세요=S'il vous plaît dites-moi l'adresse de destination
+천천히 안전하게 가 주세요=Veuillez conduire lentement et prudemment
+기사님, 주차까지 해 주실 수 있어요=Chauffeur, pourriez-vous garer la voiture aussi ?
+요금은 카드로 할게요=Je paierai le prix par carte
