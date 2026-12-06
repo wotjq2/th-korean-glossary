@@ -74225,3 +74225,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 물에 빠지면 발을 앞으로 뻗고 누워=Si vous tombez à l’eau, allongez-vous avec les pieds pointés vers l’avant.
 다 젖었는데 너무 재밌다=Je suis trempé, mais c'est tellement amusant
 왼쪽만 저어, 오른쪽은 멈춰=Seuls les gens de gauche continuent de pagayer, ceux de droite s'arrêtent
+
+# --- 대화 2031: 메신저 자주 쓰는 말 1911 (영화 대사 — 패러글라이딩) (2026-12-07) ---
+앞으로 힘껏 뛰세요, 멈추지 말고=Courez aussi fort que vous le pouvez, ne vous arrêtez pas
+와, 진짜 하늘을 날고 있어=Wow, je vole vraiment dans le ciel !
+바람이 안 좋아서 오늘은 못 떠요=Le vent est mauvais, donc nous ne pouvons pas voler aujourd'hui
+착륙할 때 다리를 들어 주세요=Lève tes jambes quand nous atterrissons
+무서웠는데 내려오니까 또 타고 싶어=C'était effrayant, mais maintenant que j'ai atterri, je veux voler à nouveau
