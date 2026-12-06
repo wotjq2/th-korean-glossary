@@ -45007,3 +45007,10 @@ PC방 가자=Vamos jogar no cibercafé
 갓길에 차 세웠어=Eu parei na beira da estrada
 견인차 불러야 돼=Precisamos chamar um caminhão de reboque
 바람이 다 빠졌어=Todo o ar vazou
+
+# --- 대화 1444: 메신저 자주 쓰는 말 1324 (대리운전) (2026-12-06) ---
+대리운전 불러=Ligue para um serviço de motorista designado
+술 마셔서 운전 못 해=Não posso dirigir porque tenho bebido
+대리 기사님 도착했어=O motorista designado chegou
+음주 운전은 절대 안 돼=Nunca dirija bêbado
+차 키 줘=Me dê as chaves do seu carro

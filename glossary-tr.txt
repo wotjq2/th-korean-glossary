@@ -39658,3 +39658,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 갓길에 차 세웠어=yolun kenarına çektim
 견인차 불러야 돼=Bir çekici çağırmamız gerekiyor
 바람이 다 빠졌어=Bütün hava dışarı sızdı
+
+# --- 대화 1444: 메신저 자주 쓰는 말 1324 (대리운전) (2026-12-06) ---
+대리운전 불러=Belirlenmiş bir sürücü servisini arayın
+술 마셔서 운전 못 해=Alkollü olduğum için araba kullanamıyorum
+대리 기사님 도착했어=Belirlenen sürücü geldi
+음주 운전은 절대 안 돼=Asla alkollü araç kullanmayınız
+차 키 줘=Bana arabanın anahtarlarını ver

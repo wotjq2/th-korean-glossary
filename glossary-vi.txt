@@ -63399,3 +63399,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 갓길에 차 세웠어=Tôi tấp xe vào bên đường
 견인차 불러야 돼=Chúng ta cần gọi xe kéo
 바람이 다 빠졌어=Tất cả không khí đã thoát ra ngoài
+
+# --- 대화 1444: 메신저 자주 쓰는 말 1324 (대리운전) (2026-12-06) ---
+대리운전 불러=Gọi cho dịch vụ lái xe được chỉ định
+술 마셔서 운전 못 해=Tôi không thể lái xe vì tôi đã uống rượu
+대리 기사님 도착했어=Người lái xe được chỉ định đã đến
+음주 운전은 절대 안 돼=Đừng bao giờ lái xe khi say rượu
+차 키 줘=Đưa tôi chìa khóa xe của bạn

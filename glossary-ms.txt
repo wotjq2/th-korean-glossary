@@ -33250,3 +33250,10 @@ PC방 가자=Jom main game kat internet cafe
 갓길에 차 세웠어=Saya berhenti ke tepi jalan
 견인차 불러야 돼=Kita perlu memanggil trak tunda
 바람이 다 빠졌어=Semua udara telah bocor keluar
+
+# --- 대화 1444: 메신저 자주 쓰는 말 1324 (대리운전) (2026-12-06) ---
+대리운전 불러=Hubungi perkhidmatan pemandu yang ditetapkan
+술 마셔서 운전 못 해=Saya tidak boleh memandu kerana saya telah minum
+대리 기사님 도착했어=Pemandu yang ditetapkan telah tiba
+음주 운전은 절대 안 돼=Jangan sekali-kali memandu dalam keadaan mabuk
+차 키 줘=Berikan saya kunci kereta awak

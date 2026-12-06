@@ -60495,3 +60495,10 @@ PC방 가자=Ayo main game di warnet
 갓길에 차 세웠어=Aku menepi ke pinggir jalan
 견인차 불러야 돼=Kita perlu memanggil truk derek
 바람이 다 빠졌어=Seluruh udara telah bocor
+
+# --- 대화 1444: 메신저 자주 쓰는 말 1324 (대리운전) (2026-12-06) ---
+대리운전 불러=Hubungi layanan pengemudi yang ditunjuk
+술 마셔서 운전 못 해=Saya tidak bisa mengemudi karena saya sedang minum
+대리 기사님 도착했어=Pengemudi yang ditunjuk telah tiba
+음주 운전은 절대 안 돼=Jangan pernah mengemudi dalam keadaan mabuk
+차 키 줘=Berikan aku kunci mobilmu

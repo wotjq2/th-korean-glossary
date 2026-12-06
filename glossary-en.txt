@@ -76184,3 +76184,10 @@ PC방 가자=Let's go play games at the internet cafe
 갓길에 차 세웠어=I pulled over to the side of the road
 견인차 불러야 돼=We need to call a tow truck
 바람이 다 빠졌어=All the air has leaked out
+
+# --- 대화 1444: 메신저 자주 쓰는 말 1324 (대리운전) (2026-12-06) ---
+대리운전 불러=Call a designated driver service
+술 마셔서 운전 못 해=I cannot drive because I have been drinking
+대리 기사님 도착했어=The designated driver has arrived
+음주 운전은 절대 안 돼=Never drive drunk
+차 키 줘=Give me your car keys

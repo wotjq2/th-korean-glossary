@@ -47002,3 +47002,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 갓길에 차 세웠어=Ich fuhr an den Straßenrand
 견인차 불러야 돼=Wir müssen einen Abschleppwagen rufen
 바람이 다 빠졌어=Die ganze Luft ist entwichen
+
+# --- 대화 1444: 메신저 자주 쓰는 말 1324 (대리운전) (2026-12-06) ---
+대리운전 불러=Rufen Sie einen ausgewiesenen Fahrerdienst an
+술 마셔서 운전 못 해=Ich kann nicht fahren, weil ich getrunken habe
+대리 기사님 도착했어=Der angegebene Fahrer ist angekommen
+음주 운전은 절대 안 돼=Fahren Sie niemals betrunken
+차 키 줘=Gib mir deine Autoschlüssel

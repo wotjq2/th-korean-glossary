@@ -70384,3 +70384,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 갓길에 차 세웠어=Me detuve a un lado de la carretera
 견인차 불러야 돼=Necesitamos llamar a una grúa.
 바람이 다 빠졌어=Todo el aire se ha escapado
+
+# --- 대화 1444: 메신저 자주 쓰는 말 1324 (대리운전) (2026-12-06) ---
+대리운전 불러=Llame a un servicio de conductor designado
+술 마셔서 운전 못 해=No puedo conducir porque he estado bebiendo.
+대리 기사님 도착했어=El conductor designado ha llegado.
+음주 운전은 절대 안 돼=Nunca conduzcas ebrio
+차 키 줘=Dame las llaves de tu auto

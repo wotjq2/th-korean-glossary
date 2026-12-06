@@ -43098,3 +43098,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 갓길에 차 세웠어=Mi sono accostato al lato della strada
 견인차 불러야 돼=Dobbiamo chiamare un carro attrezzi
 바람이 다 빠졌어=Tutta l'aria è fuoriuscita
+
+# --- 대화 1444: 메신저 자주 쓰는 말 1324 (대리운전) (2026-12-06) ---
+대리운전 불러=Chiama un servizio di autisti designato
+술 마셔서 운전 못 해=Non posso guidare perché ho bevuto
+대리 기사님 도착했어=L'autista designato è arrivato
+음주 운전은 절대 안 돼=Non guidare mai ubriaco
+차 키 줘=Dammi le chiavi della tua macchina
