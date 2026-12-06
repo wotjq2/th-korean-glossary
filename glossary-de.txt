@@ -47074,3 +47074,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 분실물 센터에 가 보자=Gehen wir zu den Verlorenen und Gefundenen
 현금은 얼마 없었어=Es war nicht viel Bargeld darin
 찾았어! 가방 안에 있었어=Habe es gefunden! Es war in meiner Tasche
+
+# --- 대화 1453: 메신저 자주 쓰는 말 1333 (액정 깨짐) (2026-12-06) ---
+액정이 깨졌어=Der Bildschirm meines Telefons ist gesprungen
+폰 떨어뜨렸어=Ich habe mein Telefon fallen lassen
+액정 수리비 얼마예요=Wie viel kostet die Reparatur des Bildschirms?
+터치가 안 돼=Der Touchscreen funktioniert nicht
+보호 필름만 깨졌어=Lediglich die Displayschutzfolie ist gerissen
+하루면 고칠 수 있어요=Es kann an einem Tag behoben werden

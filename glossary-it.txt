@@ -43170,3 +43170,12 @@ PC방 가자=Andiamo a giocare all'internet cafè
 분실물 센터에 가 보자=Andiamo agli oggetti smarriti
 현금은 얼마 없었어=Non c'erano molti soldi dentro
 찾았어! 가방 안에 있었어=Trovato! Era nella mia borsa
+
+# --- 대화 1453: 메신저 자주 쓰는 말 1333 (액정 깨짐) (2026-12-06) ---
+액정이 깨졌어=Lo schermo del mio telefono si è rotto
+폰 떨어뜨렸어=Ho lasciato cadere il telefono
+액정 수리비 얼마예요=Quanto costa riparare lo schermo?
+터치가 안 돼=Il touch screen non funziona
+보호 필름만 깨졌어=Si è rotta solo la protezione dello schermo
+케이스 씌워 놓을걸=Avrei dovuto metterlo in discussione
+하루면 고칠 수 있어요=Può essere risolto in un giorno

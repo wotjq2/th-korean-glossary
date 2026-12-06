@@ -76256,3 +76256,12 @@ PC방 가자=Let's go play games at the internet cafe
 분실물 센터에 가 보자=Let's go to the lost and found
 현금은 얼마 없었어=There was not much cash in it
 찾았어! 가방 안에 있었어=Found it! It was in my bag
+
+# --- 대화 1453: 메신저 자주 쓰는 말 1333 (액정 깨짐) (2026-12-06) ---
+액정이 깨졌어=My phone screen cracked
+폰 떨어뜨렸어=I dropped my phone
+액정 수리비 얼마예요=How much does it cost to fix the screen?
+터치가 안 돼=The touch screen does not work
+보호 필름만 깨졌어=Only the screen protector cracked
+케이스 씌워 놓을걸=I should have put a case on it
+하루면 고칠 수 있어요=It can be fixed in a day

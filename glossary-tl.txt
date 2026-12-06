@@ -29047,3 +29047,11 @@ PC방 가자=Maglaro tayo sa internet cafe
 분실물 센터에 가 보자=Pumunta tayo sa nawala at natagpuan
 현금은 얼마 없었어=Walang gaanong pera sa loob nito
 찾았어! 가방 안에 있었어=Nahanap na! Nasa bag ko iyon
+
+# --- 대화 1453: 메신저 자주 쓰는 말 1333 (액정 깨짐) (2026-12-06) ---
+액정이 깨졌어=Nabasag ang screen ng phone ko
+액정 수리비 얼마예요=Magkano ang gastos para ayusin ang screen?
+터치가 안 돼=Hindi gumagana ang touch screen
+보호 필름만 깨졌어=Tanging screen protector lang ang nabasag
+케이스 씌워 놓을걸=Dapat ay nilagyan ko ito ng kaso
+하루면 고칠 수 있어요=Maaari itong ayusin sa isang araw

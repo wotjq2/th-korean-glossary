@@ -45079,3 +45079,12 @@ PC방 가자=Vamos jogar no cibercafé
 분실물 센터에 가 보자=Vamos para os perdidos e achados
 현금은 얼마 없었어=Não havia muito dinheiro nisso
 찾았어! 가방 안에 있었어=Encontrei! Estava na minha bolsa
+
+# --- 대화 1453: 메신저 자주 쓰는 말 1333 (액정 깨짐) (2026-12-06) ---
+액정이 깨졌어=A tela do meu celular quebrou
+폰 떨어뜨렸어=deixei cair meu telefone
+액정 수리비 얼마예요=Quanto custa consertar a tela?
+터치가 안 돼=A tela sensível ao toque não funciona
+보호 필름만 깨졌어=Apenas o protetor de tela quebrou
+케이스 씌워 놓을걸=Eu deveria ter colocado um caso nisso
+하루면 고칠 수 있어요=Pode ser consertado em um dia

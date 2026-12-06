@@ -39730,3 +39730,12 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 분실물 센터에 가 보자=Kayıp eşyaya gidelim
 현금은 얼마 없었어=İçinde fazla para yoktu
 찾았어! 가방 안에 있었어=Buldum! Çantamdaydı
+
+# --- 대화 1453: 메신저 자주 쓰는 말 1333 (액정 깨짐) (2026-12-06) ---
+액정이 깨졌어=Telefonumun ekranı çatladı
+폰 떨어뜨렸어=telefonumu düşürdüm
+액정 수리비 얼마예요=Ekranı tamir etmenin maliyeti ne kadar?
+터치가 안 돼=Dokunmatik ekran çalışmıyor
+보호 필름만 깨졌어=Sadece ekran koruyucusu çatlak
+케이스 씌워 놓을걸=Bu konuda bir dava açmalıydım
+하루면 고칠 수 있어요=Bir günde çözülebilir

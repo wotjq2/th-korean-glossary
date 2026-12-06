@@ -63469,3 +63469,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 신분증도 안에 있었어=ID của tôi cũng có trong đó
 현금은 얼마 없었어=Không có nhiều tiền mặt trong đó
 찾았어! 가방 안에 있었어=Tìm thấy nó! Nó ở trong túi của tôi
+
+# --- 대화 1453: 메신저 자주 쓰는 말 1333 (액정 깨짐) (2026-12-06) ---
+액정이 깨졌어=Màn hình điện thoại của tôi bị nứt
+폰 떨어뜨렸어=Tôi đánh rơi điện thoại của mình
+액정 수리비 얼마예요=Sửa màn hình hết bao nhiêu tiền?
+터치가 안 돼=Màn hình cảm ứng không hoạt động
+보호 필름만 깨졌어=Chỉ bị nứt miếng bảo vệ màn hình thôi
+케이스 씌워 놓을걸=Lẽ ra tôi nên kiện nó
+하루면 고칠 수 있어요=Nó có thể được sửa chữa trong một ngày

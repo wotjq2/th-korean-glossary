@@ -70456,3 +70456,12 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 분실물 센터에 가 보자=Vamos a lo perdido y encontrado
 현금은 얼마 없었어=No había mucho dinero en efectivo
 찾았어! 가방 안에 있었어=¡Lo encontré! estaba en mi bolso
+
+# --- 대화 1453: 메신저 자주 쓰는 말 1333 (액정 깨짐) (2026-12-06) ---
+액정이 깨졌어=La pantalla de mi teléfono se rompió
+폰 떨어뜨렸어=se me cayó mi teléfono
+액정 수리비 얼마예요=¿Cuánto cuesta arreglar la pantalla?
+터치가 안 돼=La pantalla táctil no funciona
+보호 필름만 깨졌어=Sólo se rompió el protector de pantalla
+케이스 씌워 놓을걸=debería haberle puesto un estuche
+하루면 고칠 수 있어요=Se puede arreglar en un día
