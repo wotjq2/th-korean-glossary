@@ -61013,3 +61013,10 @@ PC방 가자=Ayo main game di warnet
 최선을 다했을 따름이에요=Saya baru saja melakukan yang terbaik
 그저 놀라울 따름이야=Sungguh menakjubkan
 부끄러울 따름이에요=Saya hanya merasa malu
+
+# --- 대화 1517: 메신저 자주 쓰는 말 1397 (~ㄴ 반면) (2026-12-06) ---
+언니는 활발한 반면 나는 조용해=Kakak perempuan saya lincah dan mudah bergaul, sedangkan saya pendiam
+가격은 싼 반면 품질이 별로야=Memang murah, tapi kualitasnya tidak bagus
+낮에는 더운 반면 밤에는 추워=Panas di siang hari, tapi dingin di malam hari
+도시는 편리한 반면 시끄러워=Kota ini nyaman, tapi berisik
+일은 힘든 반면 월급은 많아=Pekerjaannya berat, tapi bayarannya bagus

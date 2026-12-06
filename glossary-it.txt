@@ -43625,3 +43625,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 최선을 다했을 따름이에요=Ho semplicemente fatto del mio meglio
 그저 놀라울 따름이야=È semplicemente fantastico
 부끄러울 따름이에요=Sono semplicemente imbarazzato
+
+# --- 대화 1517: 메신저 자주 쓰는 말 1397 (~ㄴ 반면) (2026-12-06) ---
+언니는 활발한 반면 나는 조용해=La mia sorella maggiore è vivace e socievole, mentre io sono tranquilla
+가격은 싼 반면 품질이 별로야=Costa poco, ma la qualità non è eccezionale
+낮에는 더운 반면 밤에는 추워=Fa caldo durante il giorno, ma freddo di notte
+도시는 편리한 반면 시끄러워=La città è comoda, ma rumorosa
+일은 힘든 반면 월급은 많아=Il lavoro è duro, ma la paga è buona
