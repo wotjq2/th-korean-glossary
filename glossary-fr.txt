@@ -74499,3 +74499,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 저수지 물이 거의 바닥났어=Le réservoir est presque complètement sec
 마을 사람들이 모여서 비 오라고 빌었어=Les villageois se sont rassemblés et ont prié pour la pluie
 물 아껴 써, 이제 식수도 모자라=Économisez l’eau, même l’eau potable vient à manquer
+
+# --- 대화 2071: 메신저 자주 쓰는 말 1951 (영화 대사 — 한파) (2026-12-07) ---
+오늘 영하 십오 도래=Ils disent qu'il fera quinze degrés en dessous de zéro aujourd'hui
+수도관 얼었어, 물이 안 나와=Les conduites d'eau ont gelé et aucune eau ne sort
+밤에는 수도꼭지 조금 틀어 놔=Laisser le robinet d'eau couler un peu la nuit
+롱패딩 없으면 밖에 못 나가=Vous ne pouvez pas sortir sans un long manteau matelassé
+귀가 떨어져 나갈 것 같아=J'ai l'impression que mes oreilles vont tomber
