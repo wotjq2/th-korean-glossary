@@ -61152,3 +61152,11 @@ PC방 가자=Ayo main game di warnet
 둘이 화해한 모양이야=Sepertinya keduanya sudah berdamai
 기분이 좋은 모양이네=Sepertinya suasana hatimu sedang bagus
 그 가게 장사가 잘되는 모양이야=Toko itu tampaknya menjalankan bisnis dengan baik
+
+# --- 대화 1540: 메신저 자주 쓰는 말 1420 (~더라니) (2026-12-06) ---
+어쩐지 조용하더라니=Tidak heran suasananya begitu sepi
+어쩐지 싸더라니=Tidak heran harganya sangat murah
+어쩐지 이상하더라니=Saya tahu ada sesuatu yang tidak beres
+어쩐지 안 오더라니 아팠구나=Pantas saja kamu tidak datang, kamu sakit
+어쩐지 피곤해 보이더라니=Pantas saja kamu terlihat lelah
+어쩐지 맛있더라니 엄마가 만들었구나=Pantas saja enak, Ibu yang membuatnya

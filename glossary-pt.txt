@@ -45674,3 +45674,11 @@ PC방 가자=Vamos jogar no cibercafé
 둘이 화해한 모양이야=Parece que os dois se reconciliaram
 기분이 좋은 모양이네=Parece que você está de bom humor
 그 가게 장사가 잘되는 모양이야=Essa loja parece estar fazendo bons negócios
+
+# --- 대화 1540: 메신저 자주 쓰는 말 1420 (~더라니) (2026-12-06) ---
+어쩐지 조용하더라니=Não admira que estivesse tão quieto
+어쩐지 싸더라니=Não admira que fosse tão barato
+어쩐지 이상하더라니=Eu sabia que algo estava errado
+어쩐지 안 오더라니 아팠구나=Não é à toa que você não veio, você estava doente
+어쩐지 피곤해 보이더라니=Não é à toa que você parecia cansado
+어쩐지 맛있더라니 엄마가 만들었구나=Não é à toa que estava uma delícia, mamãe fez

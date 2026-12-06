@@ -46402,3 +46402,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 둘이 화해한 모양이야=Wygląda na to, że oboje się pogodzili
 기분이 좋은 모양이네=Wygląda na to, że jesteś w dobrym nastroju
 그 가게 장사가 잘되는 모양이야=Wygląda na to, że ten sklep robi dobry interes
+
+# --- 대화 1540: 메신저 자주 쓰는 말 1420 (~더라니) (2026-12-06) ---
+어쩐지 조용하더라니=Nic dziwnego, że było tak cicho
+어쩐지 싸더라니=Nic dziwnego, że był taki tani
+어쩐지 이상하더라니=Wiedziałem, że coś jest nie tak
+어쩐지 안 오더라니 아팠구나=Nic dziwnego, że nie przyszedłeś, byłeś chory
+어쩐지 피곤해 보이더라니=Nic dziwnego, że wyglądałeś na zmęczonego
+어쩐지 맛있더라니 엄마가 만들었구나=Nic dziwnego, że było pyszne, mama je zrobiła

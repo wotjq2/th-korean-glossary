@@ -43763,3 +43763,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 둘이 화해한 모양이야=Sembra che i due si siano riconciliati
 기분이 좋은 모양이네=Sembra che tu sia di buon umore
 그 가게 장사가 잘되는 모양이야=Sembra che quel negozio stia facendo buoni affari
+
+# --- 대화 1540: 메신저 자주 쓰는 말 1420 (~더라니) (2026-12-06) ---
+어쩐지 조용하더라니=Non c'è da stupirsi che fosse così tranquillo
+어쩐지 싸더라니=Non c'è da stupirsi che fosse così economico
+어쩐지 이상하더라니=Sapevo che qualcosa non andava
+어쩐지 안 오더라니 아팠구나=Non c'è da stupirsi che tu non sia venuto, eri malato
+어쩐지 피곤해 보이더라니=Non c'è da stupirsi che sembrassi stanco
+어쩐지 맛있더라니 엄마가 만들었구나=Non c'è da stupirsi che fosse delizioso, l'ha preparato la mamma

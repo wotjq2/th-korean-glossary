@@ -64062,3 +64062,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 둘이 화해한 모양이야=Có vẻ như hai người đã làm hòa rồi
 기분이 좋은 모양이네=Có vẻ như bạn đang có tâm trạng tốt
 그 가게 장사가 잘되는 모양이야=Cửa hàng đó có vẻ đang kinh doanh tốt
+
+# --- 대화 1540: 메신저 자주 쓰는 말 1420 (~더라니) (2026-12-06) ---
+어쩐지 이상하더라니=Tôi biết có điều gì đó không ổn
+어쩐지 안 오더라니 아팠구나=Chẳng trách em không đến, em ốm
+어쩐지 피곤해 보이더라니=Không có gì ngạc nhiên khi trông bạn có vẻ mệt mỏi
+어쩐지 맛있더라니 엄마가 만들었구나=Chẳng trách ngon là mẹ làm

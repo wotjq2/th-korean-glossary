@@ -40323,3 +40323,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 둘이 화해한 모양이야=İkisi barışmış gibi görünüyor
 기분이 좋은 모양이네=Görünüşe göre iyi bir ruh halindesin
 그 가게 장사가 잘되는 모양이야=Bu dükkan iyi iş yapıyor gibi görünüyor
+
+# --- 대화 1540: 메신저 자주 쓰는 말 1420 (~더라니) (2026-12-06) ---
+어쩐지 조용하더라니=Bu kadar sessiz olmasına şaşmamalı
+어쩐지 싸더라니=Bu kadar ucuz olmasına şaşmamalı
+어쩐지 이상하더라니=Bir şeylerin ters gittiğini biliyordum
+어쩐지 안 오더라니 아팠구나=Gelmemene şaşmamalı, hastaydın
+어쩐지 피곤해 보이더라니=Yorgun görünmene şaşmamalı
+어쩐지 맛있더라니 엄마가 만들었구나=Lezzetli olmasına şaşmamalı, annem yaptı

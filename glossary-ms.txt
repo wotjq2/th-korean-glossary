@@ -33908,3 +33908,10 @@ PC방 가자=Jom main game kat internet cafe
 둘이 화해한 모양이야=Nampaknya mereka berdua sudah berbaik semula
 기분이 좋은 모양이네=Nampaknya anda berada dalam mood yang baik
 그 가게 장사가 잘되는 모양이야=Kedai itu nampaknya berniaga dengan baik
+
+# --- 대화 1540: 메신저 자주 쓰는 말 1420 (~더라니) (2026-12-06) ---
+어쩐지 조용하더라니=Tidak hairanlah ia begitu sunyi
+어쩐지 싸더라니=Tidak hairanlah ia sangat murah
+어쩐지 이상하더라니=Saya tahu ada sesuatu yang tidak berfungsi
+어쩐지 안 오더라니 아팠구나=Tidak hairanlah anda tidak datang, anda sakit
+어쩐지 피곤해 보이더라니=Tidak hairanlah anda kelihatan letih
