@@ -71311,3 +71311,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 처음 만난 이래로 계속 친하게 지내=Nous sommes proches depuis notre première rencontre
 가게 연 이래로 최고 매출이야=Ce sont les meilleures ventes depuis l'ouverture de la boutique
 회사 들어온 이래로 휴가를 한 번도 못 갔어=Je n'ai pas pris de vacances depuis mon arrivée dans l'entreprise
+
+# --- 대화 1585: 메신저 자주 쓰는 말 1465 (~느니만 못해) (2026-12-06) ---
+괜히 갔어 안 가느니만 못했어=Je n'aurais pas dû y aller, il aurait mieux valu ne pas le faire
+어설프게 고치면 안 고치느니만 못해=Une réparation bâclée est pire que pas de réparation du tout
+그런 사과는 안 하느니만 못해=Des excuses comme ça, c'est pire que pas d'excuses

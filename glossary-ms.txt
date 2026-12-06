@@ -34200,3 +34200,9 @@ PC방 가자=Jom main game kat internet cafe
 처음 만난 이래로 계속 친하게 지내=Kami rapat sejak pertama kali bertemu
 가게 연 이래로 최고 매출이야=Ini adalah jualan terbaik sejak kami membuka kedai
 회사 들어온 이래로 휴가를 한 번도 못 갔어=Saya tidak mengambil satu cuti pun sejak saya menyertai syarikat itu
+
+# --- 대화 1585: 메신저 자주 쓰는 말 1465 (~느니만 못해) (2026-12-06) ---
+그렇게 할 거면 안 하느니만 못해=Jika anda akan melakukannya seperti itu, lebih baik tidak melakukannya sama sekali
+괜히 갔어 안 가느니만 못했어=Saya tidak sepatutnya pergi, lebih baik tidak pergi
+어설프게 고치면 안 고치느니만 못해=Pembaikan yang ceroboh adalah lebih teruk daripada tiada pembaikan sama sekali
+그런 사과는 안 하느니만 못해=Permintaan maaf seperti itu lebih teruk daripada tidak meminta maaf

@@ -64359,3 +64359,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 처음 만난 이래로 계속 친하게 지내=Chúng ta đã thân thiết kể từ lần đầu gặp nhau
 가게 연 이래로 최고 매출이야=Đây là đợt bán hàng tốt nhất kể từ khi chúng tôi mở cửa hàng
 회사 들어온 이래로 휴가를 한 번도 못 갔어=Tôi chưa có một kỳ nghỉ nào kể từ khi gia nhập công ty
+
+# --- 대화 1585: 메신저 자주 쓰는 말 1465 (~느니만 못해) (2026-12-06) ---
+괜히 갔어 안 가느니만 못했어=Đáng lẽ tôi không nên đi, thà không đi còn hơn
+어설프게 고치면 안 고치느니만 못해=Sửa chữa cẩu thả còn tệ hơn là không sửa chữa gì cả
+그런 사과는 안 하느니만 못해=Một lời xin lỗi như thế còn tệ hơn là không xin lỗi
