@@ -72550,3 +72550,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 보상금이 너무 적어요=La compensation est bien trop faible
 포클레인이 오고 있어=La pelleteuse arrive pour démolir les maisons !
 이 골목에 추억이 다 있는데=Tous mes souvenirs sont dans cette ruelle
+
+# --- 대화 1778: 메신저 자주 쓰는 말 1658 (영화 대사 — 파업) (2026-12-06) ---
+우리는 절대 물러서지 않는다=Nous ne reculerons jamais !
+임금 올려 달라는 게 그렇게 큰 욕심이야=Demander une augmentation, est-ce vraiment si gourmand ?
+공장이 멈췄어=L'usine a arrêté de fonctionner
+회사가 드디어 우리 요구를 받아들였어=L'entreprise a finalement accepté nos demandes

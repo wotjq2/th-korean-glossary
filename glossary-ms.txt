@@ -35445,3 +35445,8 @@ PC방 가자=Jom main game kat internet cafe
 보상금이 너무 적어요=Pampasan itu terlalu sedikit
 포클레인이 오고 있어=Mesin jengkaut akan datang untuk merobohkan rumah-rumah!
 이 골목에 추억이 다 있는데=Semua kenangan saya ada di lorong ini
+
+# --- 대화 1778: 메신저 자주 쓰는 말 1658 (영화 대사 — 파업) (2026-12-06) ---
+우리는 절대 물러서지 않는다=Kami tidak akan berundur!
+공장이 멈췄어=Kilang telah berhenti beroperasi
+회사가 드디어 우리 요구를 받아들였어=Syarikat itu akhirnya menerima permintaan kami
