@@ -46757,3 +46757,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이만큼 한 것만 해도 대단해=Już samo dotarcie tak daleko robi wrażenie
 연락해 준 것만 해도 어디야=Przynajmniej się skontaktowaliście, to już coś
 안 다친 것만 해도 천만다행이야=To ogromna ulga, że nikomu nic się nie stało
+
+# --- 대화 1593: 메신저 자주 쓰는 말 1473 (~ㄹ 줄만 알았지) (2026-12-06) ---
+먹을 줄만 알았지 요리는 못 해=Umiem tylko jeść, nie umiem gotować
+쓸 줄만 알았지 모을 줄은 몰라=Wiedzą tylko, jak wydawać pieniądze, a nie jak je oszczędzać
+놀 줄만 알았지 공부는 안 해=Wiedzą tylko, jak się bawić i nigdy się nie uczą
+어지를 줄만 알았지 치울 줄은 몰라=Wiedzą tylko jak narobić bałaganu, a nie jak posprzątać
+받을 줄만 알았지 줄 줄은 몰라=Wiedzą tylko jak brać, a nie jak dawać

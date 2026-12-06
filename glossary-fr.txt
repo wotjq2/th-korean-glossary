@@ -71364,3 +71364,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이만큼 한 것만 해도 대단해=Arriver aussi loin est impressionnant
 연락해 준 것만 해도 어디야=Au moins tu as pris contact, c'est quelque chose
 안 다친 것만 해도 천만다행이야=C'est un immense soulagement que personne n'ait été blessé
+
+# --- 대화 1593: 메신저 자주 쓰는 말 1473 (~ㄹ 줄만 알았지) (2026-12-06) ---
+먹을 줄만 알았지 요리는 못 해=Je sais seulement comment manger, pas comment cuisiner
+쓸 줄만 알았지 모을 줄은 몰라=Ils savent seulement comment dépenser de l’argent, pas comment l’économiser
+놀 줄만 알았지 공부는 안 해=Ils savent seulement jouer et n'étudient jamais
+어지를 줄만 알았지 치울 줄은 몰라=Ils savent seulement comment faire des dégâts, pas comment nettoyer
+받을 줄만 알았지 줄 줄은 몰라=Ils savent seulement comment prendre, pas comment donner

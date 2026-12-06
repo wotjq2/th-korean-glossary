@@ -34252,3 +34252,10 @@ PC방 가자=Jom main game kat internet cafe
 와 준 것만 해도 고마워=Hanya hakikat bahawa anda datang sangat bermakna
 살아 있는 것만 해도 다행이야=Kami bertuah hanya untuk hidup
 안 다친 것만 해도 천만다행이야=Ia adalah satu kelegaan yang besar bahawa tiada siapa yang cedera
+
+# --- 대화 1593: 메신저 자주 쓰는 말 1473 (~ㄹ 줄만 알았지) (2026-12-06) ---
+먹을 줄만 알았지 요리는 못 해=Saya hanya tahu makan, bukan masak
+쓸 줄만 알았지 모을 줄은 몰라=Mereka hanya tahu membelanjakan wang, bukannya menyimpannya
+놀 줄만 알았지 공부는 안 해=Mereka hanya tahu bermain dan tidak pernah belajar
+어지를 줄만 알았지 치울 줄은 몰라=Mereka hanya tahu membuat kacau, bukan cara membersihkan
+받을 줄만 알았지 줄 줄은 몰라=Mereka hanya tahu mengambil, bukan memberi

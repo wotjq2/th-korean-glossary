@@ -40670,3 +40670,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이만큼 한 것만 해도 대단해=Bu kadar ileri gitmek bile etkileyici
 연락해 준 것만 해도 어디야=En azından temasa geçtin, bu da bir şey
 안 다친 것만 해도 천만다행이야=Kimsenin yaralanmaması büyük bir rahatlama
+
+# --- 대화 1593: 메신저 자주 쓰는 말 1473 (~ㄹ 줄만 알았지) (2026-12-06) ---
+먹을 줄만 알았지 요리는 못 해=Sadece yemek yemeyi biliyorum, yemek yapmayı değil
+쓸 줄만 알았지 모을 줄은 몰라=Onlar sadece parayı nasıl harcayacaklarını biliyorlar, nasıl biriktireceklerini değil
+놀 줄만 알았지 공부는 안 해=Sadece oynamayı biliyorlar ve asla ders çalışmıyorlar
+어지를 줄만 알았지 치울 줄은 몰라=Onlar sadece ortalığı karıştırmayı biliyorlar, temizlemeyi değil
+받을 줄만 알았지 줄 줄은 몰라=Sadece almayı biliyorlar, vermeyi değil

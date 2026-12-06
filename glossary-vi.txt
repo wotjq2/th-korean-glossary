@@ -64412,3 +64412,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이만큼 한 것만 해도 대단해=Chỉ cần tiến xa đến mức này là ấn tượng rồi
 연락해 준 것만 해도 어디야=Ít nhất bạn đã liên lạc, đó là điều gì đó
 안 다친 것만 해도 천만다행이야=Thật nhẹ nhõm khi không ai bị thương
+
+# --- 대화 1593: 메신저 자주 쓰는 말 1473 (~ㄹ 줄만 알았지) (2026-12-06) ---
+먹을 줄만 알았지 요리는 못 해=Tôi chỉ biết ăn chứ không biết nấu
+쓸 줄만 알았지 모을 줄은 몰라=Họ chỉ biết tiêu tiền chứ không biết tiết kiệm
+놀 줄만 알았지 공부는 안 해=Chúng chỉ biết chơi mà không bao giờ học
+받을 줄만 알았지 줄 줄은 몰라=Họ chỉ biết nhận mà không biết cho
