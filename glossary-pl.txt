@@ -45821,3 +45821,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 보호 필름만 깨졌어=Pękła jedynie folia ochronna na ekran
 케이스 씌워 놓을걸=Powinienem był założyć sprawę
 하루면 고칠 수 있어요=Można to naprawić w ciągu jednego dnia
+
+# --- 대화 1454: 메신저 자주 쓰는 말 1334 (충전기) (2026-12-06) ---
+이거 C타입이야=Czy to jest kabel USB-C?
+충전이 너무 느려=Ładuje się naprawdę wolno
+보조 배터리 가져왔어=Przyniosłem power bank
+충전기를 집에 두고 왔어=Zostawiłem ładowarkę w domu

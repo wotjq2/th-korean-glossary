@@ -70423,3 +70423,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 보호 필름만 깨졌어=Seul le protecteur d'écran est fissuré
 케이스 씌워 놓을걸=J'aurais dû déposer une plainte là-dessus
 하루면 고칠 수 있어요=Cela peut être réparé en une journée
+
+# --- 대화 1454: 메신저 자주 쓰는 말 1334 (충전기) (2026-12-06) ---
+이거 C타입이야=Est-ce un câble USB-C ?
+충전이 너무 느려=Il se charge très lentement
+보조 배터리 가져왔어=J'ai apporté une banque d'alimentation
+충전기를 집에 두고 왔어=J'ai laissé mon chargeur à la maison

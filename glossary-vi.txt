@@ -63478,3 +63478,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 보호 필름만 깨졌어=Chỉ bị nứt miếng bảo vệ màn hình thôi
 케이스 씌워 놓을걸=Lẽ ra tôi nên kiện nó
 하루면 고칠 수 있어요=Nó có thể được sửa chữa trong một ngày
+
+# --- 대화 1454: 메신저 자주 쓰는 말 1334 (충전기) (2026-12-06) ---
+이거 C타입이야=Đây có phải là cáp USB-C không?
+충전이 너무 느려=Nó đang sạc rất chậm
+보조 배터리 가져왔어=Tôi đã mang theo một cục sạc dự phòng
+충전기를 집에 두고 왔어=Tôi để quên bộ sạc ở nhà

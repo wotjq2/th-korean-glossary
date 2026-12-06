@@ -76265,3 +76265,9 @@ PC방 가자=Let's go play games at the internet cafe
 보호 필름만 깨졌어=Only the screen protector cracked
 케이스 씌워 놓을걸=I should have put a case on it
 하루면 고칠 수 있어요=It can be fixed in a day
+
+# --- 대화 1454: 메신저 자주 쓰는 말 1334 (충전기) (2026-12-06) ---
+이거 C타입이야=Is this a USB-C cable?
+충전이 너무 느려=It is charging really slowly
+보조 배터리 가져왔어=I brought a power bank
+충전기를 집에 두고 왔어=I left my charger at home

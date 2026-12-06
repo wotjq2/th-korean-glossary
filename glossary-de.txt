@@ -47082,3 +47082,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 터치가 안 돼=Der Touchscreen funktioniert nicht
 보호 필름만 깨졌어=Lediglich die Displayschutzfolie ist gerissen
 하루면 고칠 수 있어요=Es kann an einem Tag behoben werden
+
+# --- 대화 1454: 메신저 자주 쓰는 말 1334 (충전기) (2026-12-06) ---
+이거 C타입이야=Ist das ein USB-C-Kabel?
+충전이 너무 느려=Der Ladevorgang ist sehr langsam
+보조 배터리 가져왔어=Ich habe eine Powerbank mitgebracht
+충전기를 집에 두고 왔어=Ich habe mein Ladegerät zu Hause gelassen

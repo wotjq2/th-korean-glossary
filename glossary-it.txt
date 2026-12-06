@@ -43179,3 +43179,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 보호 필름만 깨졌어=Si è rotta solo la protezione dello schermo
 케이스 씌워 놓을걸=Avrei dovuto metterlo in discussione
 하루면 고칠 수 있어요=Può essere risolto in un giorno
+
+# --- 대화 1454: 메신저 자주 쓰는 말 1334 (충전기) (2026-12-06) ---
+이거 C타입이야=È un cavo USB-C?
+충전이 너무 느려=Si sta caricando molto lentamente
+보조 배터리 가져왔어=Ho portato una power bank
+충전기를 집에 두고 왔어=Ho lasciato il caricabatterie a casa

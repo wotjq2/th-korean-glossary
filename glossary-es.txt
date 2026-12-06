@@ -70465,3 +70465,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 보호 필름만 깨졌어=Sólo se rompió el protector de pantalla
 케이스 씌워 놓을걸=debería haberle puesto un estuche
 하루면 고칠 수 있어요=Se puede arreglar en un día
+
+# --- 대화 1454: 메신저 자주 쓰는 말 1334 (충전기) (2026-12-06) ---
+이거 C타입이야=¿Es este un cable USB-C?
+충전이 너무 느려=Se carga muy lento
+보조 배터리 가져왔어=Traje un banco de energía
+충전기를 집에 두고 왔어=Dejé mi cargador en casa
