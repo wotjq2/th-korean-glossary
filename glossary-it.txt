@@ -47122,3 +47122,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 흙더미가 길을 막아 버렸어=Un mucchio di fango ha bloccato la strada
 초등학교 강당이 대피소래=Dicono che l'auditorium delle scuole elementari sia il rifugio
 할머니 혼자 계신데 연락이 안 돼=La nonna è a casa da sola e non riesco a raggiungerla
+
+# --- 대화 2051: 메신저 자주 쓰는 말 1931 (영화 대사 — 바퀴벌레 소동) (2026-12-07) ---
+꺄악! 바퀴벌레다=Eeeek! Uno scarafaggio!
+슬리퍼로 잡아, 빨리=Colpiscilo con una pantofola, veloce!
+날아다니는 바퀴벌레는 진짜 최악이야=Gli scarafaggi volanti sono i peggiori in assoluto
+냉장고 밑으로 들어갔어=E' finito sotto il frigo
+내일 바퀴벌레 약 사 와야겠다=Domani devo comprare il veleno per gli scarafaggi
