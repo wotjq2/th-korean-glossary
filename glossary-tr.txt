@@ -41078,3 +41078,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 # --- 대화 1652: 메신저 자주 쓰는 말 1532 (영화 대사 — 용서 구하기) (2026-12-06) ---
 어떻게 하면 용서해 줄 거야=Beni affetmen için ne yapabilirim?
 용서는 바라지도 않아=Af bile beklemiyorum
+
+# --- 대화 1653: 메신저 자주 쓰는 말 1533 (영화 대사 — 우정) (2026-12-06) ---
+넌 내 최고의 친구야=Sen benim en iyi arkadaşımsın
+우린 영원히 친구야=Sonsuza kadar arkadaş olacağız
+힘들 땐 내가 있잖아=İşler zorlaştığında, bana sahipsin
+네 편은 나밖에 없어=Senin tarafında olan tek kişi benim

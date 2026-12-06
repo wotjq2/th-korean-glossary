@@ -61911,3 +61911,10 @@ PC방 가자=Ayo main game di warnet
 # --- 대화 1652: 메신저 자주 쓰는 말 1532 (영화 대사 — 용서 구하기) (2026-12-06) ---
 어떻게 하면 용서해 줄 거야=Apa yang dapat saya lakukan untuk membuat Anda memaafkan saya?
 용서는 바라지도 않아=Saya bahkan tidak mengharapkan pengampunan
+
+# --- 대화 1653: 메신저 자주 쓰는 말 1533 (영화 대사 — 우정) (2026-12-06) ---
+넌 내 최고의 친구야=kamu adalah teman terbaikku
+우린 영원히 친구야=Kami akan berteman selamanya
+힘들 땐 내가 있잖아=Ketika keadaan menjadi sulit, kamu memilikiku
+친구 좋다는 게 뭐야=Untuk apa teman
+네 편은 나밖에 없어=Saya satu-satunya di pihak Anda

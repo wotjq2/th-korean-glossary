@@ -48425,3 +48425,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 # --- 대화 1652: 메신저 자주 쓰는 말 1532 (영화 대사 — 용서 구하기) (2026-12-06) ---
 어떻게 하면 용서해 줄 거야=Was kann ich tun, damit du mir verzeihst?
 용서는 바라지도 않아=Ich erwarte nicht einmal Vergebung
+
+# --- 대화 1653: 메신저 자주 쓰는 말 1533 (영화 대사 — 우정) (2026-12-06) ---
+넌 내 최고의 친구야=Du bist mein bester Freund
+우린 영원히 친구야=Wir werden für immer Freunde sein
+네 편은 나밖에 없어=Ich bin der Einzige auf deiner Seite
