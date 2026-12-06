@@ -73626,3 +73626,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 세뱃돈은 엄마가 맡아 둘게=Maman gardera ton argent du Nouvel An pour toi
 올해는 꼭 좋은 사람 만나라=Cette année, assurez-vous de rencontrer quelqu'un de bien
 공부 열심히 하고 건강해라=Étudiez dur et restez en bonne santé
+
+# --- 대화 1942: 메신저 자주 쓰는 말 1822 (영화 대사 — 제사) (2026-12-07) ---
+제사상 차리는 것 좀 도와줘=Aide-moi à mettre la table pour le rite commémoratif
+빨간 과일은 동쪽에 놓아=Mettez les fruits rouges du côté est
+향 피우고 술 한 잔 올려=Allumez l'encens et offrez une tasse d'alcool
+제사는 몇 시에 지내요=À quelle heure a lieu la cérémonie commémorative ?
+전 부치느라 허리가 아파=J'ai mal au dos à force de faire frire toutes les crêpes
