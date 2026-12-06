@@ -65818,3 +65818,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 와이어 단단히 묶었어요=Dây có được buộc chắc chắn không?
 안전 매트 위로 떨어지면 돼요=Chỉ cần hạ cánh trên thảm an toàn
 진짜 불붙이는 거예요=Bạn thực sự đang đốt nó à?
+
+# --- 대화 1812: 메신저 자주 쓰는 말 1692 (영화 대사 — 성우 녹음) (2026-12-06) ---
+입 모양에 맞춰서 해 주세요=Hãy khớp chuyển động của miệng
+목소리 톤을 조금만 낮춰 주세요=Làm ơn hạ giọng xuống một chút
+숨소리까지 다 녹음돼요=Ngay cả hơi thở của bạn cũng được ghi lại
+이번엔 할아버지 목소리로 해 볼게요=Lần này tôi sẽ thử bằng giọng của một ông già
+녹음 끝났습니다, 완벽해요=Việc ghi âm đã hoàn tất, nó thật hoàn hảo

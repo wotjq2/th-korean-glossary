@@ -72775,3 +72775,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 아니요, 제가 직접 할게요=Non, je le ferai moi-même
 안전 매트 위로 떨어지면 돼요=Atterrissez simplement sur le tapis de sécurité
 진짜 불붙이는 거예요=Est-ce que tu y mets vraiment le feu ?
+
+# --- 대화 1812: 메신저 자주 쓰는 말 1692 (영화 대사 — 성우 녹음) (2026-12-06) ---
+입 모양에 맞춰서 해 주세요=Veuillez faire correspondre les mouvements de la bouche
+목소리 톤을 조금만 낮춰 주세요=S'il vous plaît baissez un peu le ton de votre voix
+숨소리까지 다 녹음돼요=Même votre respiration est enregistrée
+이번엔 할아버지 목소리로 해 볼게요=Cette fois, je vais l'essayer avec la voix d'un vieil homme
+녹음 끝났습니다, 완벽해요=L'enregistrement est terminé, c'était parfait
