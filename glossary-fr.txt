@@ -75467,3 +75467,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 번개 칠 때는 큰 나무 밑에 있으면 안 돼=Quand il y a des éclairs, il ne faut pas se tenir sous un grand arbre
 컴퓨터 플러그 뽑아 놔=Débranchez l'ordinateur
 방금 바로 근처에 떨어진 것 같아=Je pense que la foudre vient de frapper quelque part très près
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+빨간불인데 그냥 건너면 어떡해=Il ne faut pas traverser quand le feu est rouge
+저기 횡단보도까지 가서 건너자=Nous devrions marcher jusqu'au passage pour piétons là-bas et traverser
+차가 안 와도 신호는 지켜야지=Même si aucune voiture n'arrive, vous devez attendre le signal
+무단횡단하다가 경찰한테 걸렸어=J'ai été arrêté par la police alors que je traversais illégalement la route
+애들이 보고 따라 해=Les enfants le voient et copient ce que vous faites

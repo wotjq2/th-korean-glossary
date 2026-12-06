@@ -50155,3 +50155,10 @@ PC방 가자=Vamos jogar no cibercafé
 천둥소리에 강아지가 침대 밑으로 숨었어=O cachorrinho se escondeu debaixo da cama por causa do trovão
 번개 칠 때는 큰 나무 밑에 있으면 안 돼=Quando há relâmpagos, você não deve ficar debaixo de uma árvore grande
 방금 바로 근처에 떨어진 것 같아=Acho que o raio atingiu algum lugar muito próximo
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+빨간불인데 그냥 건너면 어떡해=Você não deve simplesmente atravessar quando o semáforo está vermelho
+저기 횡단보도까지 가서 건너자=Devíamos caminhar até a faixa de pedestres ali e atravessar
+차가 안 와도 신호는 지켜야지=Mesmo que não haja carros chegando, você deve aguardar o sinal
+무단횡단하다가 경찰한테 걸렸어=Fui pego pela polícia enquanto atravessava a rua ilegalmente
+애들이 보고 따라 해=As crianças veem e copiam o que você faz
