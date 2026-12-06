@@ -70494,3 +70494,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 덕분에 많이 배웠어요=J'ai beaucoup appris grâce à toi
 졸업하고 처음 찾아뵙네요=C'est ma première visite depuis l'obtention de mon diplôme
 꽃 사 왔어요=je t'ai apporté des fleurs
+
+# --- 대화 1464: 메신저 자주 쓰는 말 1344 (설날) (2026-12-06) ---
+세배 드리자=Faisons la révérence du Nouvel An à nos aînés
+떡국 먹으면 한 살 더 먹는 거야=Manger de la soupe aux gâteaux de riz signifie que vous avez un an de plus
+고향 내려가=Vous retournez dans votre ville natale ?
+윷놀이 하자=Jouons au yutnori, un jeu de société coréen
