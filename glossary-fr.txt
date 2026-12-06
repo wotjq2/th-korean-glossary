@@ -73147,3 +73147,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 여기 앉으세요=Veuillez prendre ce siège
 다음 역에서 갈아타야 해=Je dois changer à la prochaine gare
 지하철 고장으로 지각했어요=J'étais en retard parce que le métro était en panne
+
+# --- 대화 1868: 메신저 자주 쓰는 말 1748 (영화 대사 — 할로윈) (2026-12-06) ---
+너 무슨 분장한 거야=Quel costume portez-vous ?
+호박 등불 같이 만들자=Nous devrions fabriquer une lanterne citrouille ensemble
+진짜 귀신인 줄 알았잖아=Je pensais vraiment que tu étais un fantôme
+사탕 너무 많이 먹지 마=Ne mange pas trop de bonbons

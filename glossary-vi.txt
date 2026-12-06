@@ -66187,3 +66187,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 여기 앉으세요=Xin vui lòng ngồi chỗ này
 다음 역에서 갈아타야 해=Tôi phải chuyển ở ga tiếp theo
 지하철 고장으로 지각했어요=Tôi đến muộn vì tàu điện ngầm bị hỏng
+
+# --- 대화 1868: 메신저 자주 쓰는 말 1748 (영화 대사 — 할로윈) (2026-12-06) ---
+너 무슨 분장한 거야=Bạn đang mặc trang phục gì?
+호박 등불 같이 만들자=Chúng ta nên cùng nhau làm một chiếc đèn lồng bí ngô
+진짜 귀신인 줄 알았잖아=Tôi thực sự nghĩ bạn là một con ma
+사탕 너무 많이 먹지 마=Đừng ăn quá nhiều kẹo
