@@ -36112,3 +36112,7 @@ PC방 가자=Jom main game kat internet cafe
 해가 잘 드는 집이에요=Tempat ini mendapat banyak cahaya matahari
 계약서 꼼꼼히 읽어 보세요=Baca kontrak dengan teliti
 집 좀 보러 왔는데요=Saya datang untuk melihat tempat itu
+
+# --- 대화 1880: 메신저 자주 쓰는 말 1760 (영화 대사 — 마트 계산대) (2026-12-06) ---
+이거 1+1 아니에요=Adakah ini bukan beli satu percuma satu?
+앞에 계산 중이에요, 잠시만요=Orang di hadapan anda sedang membayar, sila tunggu sebentar

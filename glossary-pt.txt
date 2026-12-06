@@ -47908,3 +47908,7 @@ PC방 가자=Vamos jogar no cibercafé
 해가 잘 드는 집이에요=Este lugar recebe muita luz solar
 계약서 꼼꼼히 읽어 보세요=Leia o contrato com atenção
 집 좀 보러 왔는데요=vim dar uma olhada no lugar
+
+# --- 대화 1880: 메신저 자주 쓰는 말 1760 (영화 대사 — 마트 계산대) (2026-12-06) ---
+이거 1+1 아니에요=Isso não é compre um e ganhe outro de graça?
+앞에 계산 중이에요, 잠시만요=A pessoa na sua frente está pagando, aguarde um momento

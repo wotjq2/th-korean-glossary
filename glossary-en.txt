@@ -79126,3 +79126,7 @@ PC방 가자=Let's go play games at the internet cafe
 해가 잘 드는 집이에요=This place gets lots of sunlight
 계약서 꼼꼼히 읽어 보세요=Read the contract carefully
 집 좀 보러 왔는데요=I came to look at the place
+
+# --- 대화 1880: 메신저 자주 쓰는 말 1760 (영화 대사 — 마트 계산대) (2026-12-06) ---
+이거 1+1 아니에요=Is this not buy one get one free?
+앞에 계산 중이에요, 잠시만요=The person in front of you is paying, please wait a moment

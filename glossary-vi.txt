@@ -66265,3 +66265,7 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 해가 잘 드는 집이에요=Nơi này nhận được rất nhiều ánh sáng mặt trời
 계약서 꼼꼼히 읽어 보세요=Đọc kỹ hợp đồng
 집 좀 보러 왔는데요=Tôi đến để xem chỗ
+
+# --- 대화 1880: 메신저 자주 쓰는 말 1760 (영화 대사 — 마트 계산대) (2026-12-06) ---
+이거 1+1 아니에요=Đây không phải là mua một tặng một sao?
+앞에 계산 중이에요, 잠시만요=Người trước mặt bạn đang thanh toán, vui lòng đợi một lát

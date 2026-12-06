@@ -42535,3 +42535,7 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 해가 잘 드는 집이에요=Burası çok fazla güneş ışığı alıyor
 계약서 꼼꼼히 읽어 보세요=Sözleşmeyi dikkatlice okuyun
 집 좀 보러 왔는데요=Yere bakmaya geldim
+
+# --- 대화 1880: 메신저 자주 쓰는 말 1760 (영화 대사 — 마트 계산대) (2026-12-06) ---
+이거 1+1 아니에요=Bu bir alana bir bedava değil mi?
+앞에 계산 중이에요, 잠시만요=Önünüzdeki kişi ödüyor, lütfen biraz bekleyin

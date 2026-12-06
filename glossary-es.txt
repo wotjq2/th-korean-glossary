@@ -73263,3 +73263,7 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 해가 잘 드는 집이에요=Este lugar recibe mucha luz solar.
 계약서 꼼꼼히 읽어 보세요=Lea atentamente el contrato
 집 좀 보러 왔는데요=vine a ver el lugar
+
+# --- 대화 1880: 메신저 자주 쓰는 말 1760 (영화 대사 — 마트 계산대) (2026-12-06) ---
+이거 1+1 아니에요=¿No es esto, compre uno y llévese otro gratis?
+앞에 계산 중이에요, 잠시만요=La persona que tienes delante está pagando, espera un momento.

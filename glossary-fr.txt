@@ -73225,3 +73225,7 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 해가 잘 드는 집이에요=Cet endroit reçoit beaucoup de soleil
 계약서 꼼꼼히 읽어 보세요=Lisez attentivement le contrat
 집 좀 보러 왔는데요=Je suis venu voir l'endroit
+
+# --- 대화 1880: 메신저 자주 쓰는 말 1760 (영화 대사 — 마트 계산대) (2026-12-06) ---
+이거 1+1 아니에요=N'est-ce pas acheter un, obtenir un gratuit ?
+앞에 계산 중이에요, 잠시만요=La personne en face de vous paie, veuillez patienter un instant

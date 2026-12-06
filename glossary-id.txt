@@ -63370,3 +63370,7 @@ PC방 가자=Ayo main game di warnet
 해가 잘 드는 집이에요=Tempat ini mendapat banyak sinar matahari
 계약서 꼼꼼히 읽어 보세요=Baca kontraknya dengan cermat
 집 좀 보러 왔는데요=Saya datang untuk melihat tempat itu
+
+# --- 대화 1880: 메신저 자주 쓰는 말 1760 (영화 대사 — 마트 계산대) (2026-12-06) ---
+이거 1+1 아니에요=Bukankah ini beli satu gratis satu?
+앞에 계산 중이에요, 잠시만요=Orang di depan Anda sedang membayar, harap tunggu sebentar

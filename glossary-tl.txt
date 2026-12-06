@@ -31840,3 +31840,7 @@ PC방 가자=Maglaro tayo sa internet cafe
 전세로 나온 집 있어요=Mayroon bang anumang mga lugar para sa isang lump-sum deposit lease?
 해가 잘 드는 집이에요=Ang lugar na ito ay nakakakuha ng maraming sikat ng araw
 계약서 꼼꼼히 읽어 보세요=Basahing mabuti ang kontrata
+
+# --- 대화 1880: 메신저 자주 쓰는 말 1760 (영화 대사 — 마트 계산대) (2026-12-06) ---
+이거 1+1 아니에요=Hindi ba ito buy one get one free?
+앞에 계산 중이에요, 잠시만요=Ang kaharap mo ay nagbabayad, mangyaring maghintay ng ilang sandali
