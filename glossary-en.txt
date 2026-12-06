@@ -79791,3 +79791,9 @@ PC방 가자=Let's go play games at the internet cafe
 도어락 비밀번호를 까먹었어=I forgot the door lock password
 출장비는 따로 있어요=Is there a separate fee for the home visit?
 집주인인 거 확인할 수 있는 거 있어요=Do you have anything that proves you live here?
+
+# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
+굽 좀 갈아 주세요=Please put new heels on my shoes
+광 좀 내 주세요=Please polish my shoes
+신발이 꽉 껴서 좀 늘려 주세요=These shoes are too tight, please stretch them a little
+밑창이 떨어졌어요=The sole of my shoe came off

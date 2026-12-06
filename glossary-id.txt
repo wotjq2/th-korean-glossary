@@ -64019,3 +64019,9 @@ PC방 가자=Ayo main game di warnet
 도어락 비밀번호를 까먹었어=Saya lupa kata sandi kunci pintu
 출장비는 따로 있어요=Apakah ada biaya terpisah untuk kunjungan rumah?
 집주인인 거 확인할 수 있는 거 있어요=Apakah Anda memiliki sesuatu yang membuktikan bahwa Anda tinggal di sini?
+
+# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
+굽 좀 갈아 주세요=Tolong kenakan sepatu hak baru pada sepatu saya
+광 좀 내 주세요=Tolong semir sepatuku
+신발이 꽉 껴서 좀 늘려 주세요=Sepatu ini terlalu ketat, mohon diregangkan sedikit
+밑창이 떨어졌어요=Sol sepatuku terlepas

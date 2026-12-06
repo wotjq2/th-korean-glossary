@@ -48564,3 +48564,9 @@ PC방 가자=Vamos jogar no cibercafé
 도어락 비밀번호를 까먹었어=Esqueci a senha da fechadura da porta
 출장비는 따로 있어요=Existe uma taxa separada para a visita domiciliar?
 집주인인 거 확인할 수 있는 거 있어요=Você tem alguma coisa que prove que você mora aqui?
+
+# --- 대화 1980: 메신저 자주 쓰는 말 1860 (영화 대사 — 구두 수선) (2026-12-07) ---
+굽 좀 갈아 주세요=Por favor, coloque saltos novos nos meus sapatos
+광 좀 내 주세요=Por favor, lustre meus sapatos
+신발이 꽉 껴서 좀 늘려 주세요=Esses sapatos são muito apertados, por favor estique-os um pouco
+밑창이 떨어졌어요=A sola do meu sapato saiu
