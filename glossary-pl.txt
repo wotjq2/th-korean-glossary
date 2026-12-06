@@ -46743,3 +46743,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 배운 대로만 하면 돼=Po prostu zrób to tak, jak się nauczyłeś
 평소에 하던 대로 하면 붙을 거야=Jeśli zrobisz to tak, jak zwykle, zdasz
 내가 말한 대로 해 줘=Proszę, zrób to tak, jak ci mówiłem
+
+# --- 대화 1591: 메신저 자주 쓰는 말 1471 (~ㄹ 생각도 없어) (2026-12-06) ---
+갈 생각도 없어=Nie mam zamiaru iść
+사과할 생각도 없어 보여=Wygląda na to, że nie mają zamiaru przepraszać
+아직 결혼할 생각은 없어=Nie mam jeszcze planów na ślub
+돌려줄 생각을 안 해=Nie wykazują żadnych oznak, że mają go oddać
+그만둘 생각은 꿈에도 안 해 봤어=Nigdy nawet nie marzyłem o rezygnacji

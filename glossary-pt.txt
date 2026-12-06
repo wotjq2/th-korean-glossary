@@ -46015,3 +46015,10 @@ PC방 가자=Vamos jogar no cibercafé
 배운 대로만 하면 돼=Apenas faça do jeito que você aprendeu
 평소에 하던 대로 하면 붙을 거야=Se você fizer da maneira que costuma fazer, você passará
 내가 말한 대로 해 줘=Por favor, faça do jeito que eu te disse
+
+# --- 대화 1591: 메신저 자주 쓰는 말 1471 (~ㄹ 생각도 없어) (2026-12-06) ---
+갈 생각도 없어=não tenho intenção de ir
+사과할 생각도 없어 보여=Eles não parecem ter qualquer intenção de se desculpar
+아직 결혼할 생각은 없어=Ainda não tenho planos de me casar
+돌려줄 생각을 안 해=Eles não mostram nenhum sinal de devolver
+그만둘 생각은 꿈에도 안 해 봤어=Eu nunca sonhei em desistir

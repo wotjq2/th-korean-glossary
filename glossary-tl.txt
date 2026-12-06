@@ -29969,3 +29969,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 배운 대로만 하면 돼=Gawin mo lang ito sa paraang natutunan mo
 평소에 하던 대로 하면 붙을 거야=Kung gagawin mo ito sa paraang karaniwan mong ginagawa, papasa ka
 내가 말한 대로 해 줘=Mangyaring gawin ito sa paraang sinabi ko sa iyo
+
+# --- 대화 1591: 메신저 자주 쓰는 말 1471 (~ㄹ 생각도 없어) (2026-12-06) ---
+갈 생각도 없어=Wala akong balak pumunta
+사과할 생각도 없어 보여=Mukhang wala silang balak humingi ng tawad
+아직 결혼할 생각은 없어=Wala pa akong planong magpakasal
+돌려줄 생각을 안 해=Hindi sila nagpapakita ng tanda ng pagbabalik nito

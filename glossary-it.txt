@@ -44103,3 +44103,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 배운 대로만 하면 돼=Fallo nel modo in cui hai imparato
 평소에 하던 대로 하면 붙을 거야=Se lo fai come fai di solito, passerai
 내가 말한 대로 해 줘=Per favore, fallo come ti ho detto
+
+# --- 대화 1591: 메신저 자주 쓰는 말 1471 (~ㄹ 생각도 없어) (2026-12-06) ---
+갈 생각도 없어=Non ho intenzione di andare
+사과할 생각도 없어 보여=Non sembrano avere alcuna intenzione di scusarsi
+아직 결혼할 생각은 없어=Non ho ancora intenzione di sposarmi
+돌려줄 생각을 안 해=Non mostrano alcun segno di restituirlo
+그만둘 생각은 꿈에도 안 해 봤어=Non ho mai nemmeno sognato di smettere

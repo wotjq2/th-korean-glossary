@@ -48003,3 +48003,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 배운 대로만 하면 돼=Machen Sie es einfach so, wie Sie es gelernt haben
 평소에 하던 대로 하면 붙을 거야=Wenn Sie es so machen, wie Sie es normalerweise tun, werden Sie bestehen
 내가 말한 대로 해 줘=Bitte machen Sie es so, wie ich es Ihnen gesagt habe
+
+# --- 대화 1591: 메신저 자주 쓰는 말 1471 (~ㄹ 생각도 없어) (2026-12-06) ---
+갈 생각도 없어=Ich habe nicht die Absicht zu gehen
+사과할 생각도 없어 보여=Sie scheinen nicht die Absicht zu haben, sich zu entschuldigen
+아직 결혼할 생각은 없어=Ich habe noch keine Pläne zu heiraten
+돌려줄 생각을 안 해=Sie zeigen keine Anzeichen dafür, dass sie es zurückgeben
