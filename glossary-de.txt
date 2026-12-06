@@ -49910,3 +49910,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 이 문제 다시 풀어 와=Lösen Sie dieses Problem erneut und bringen Sie es zurück
 학원 끝나고 떡볶이 먹으러 가자=Nach der Akademie machen wir Tteokbokki
 오늘 학원 빠지면 안 돼=Kann ich die Akademie heute auslassen?
+
+# --- 대화 1885: 메신저 자주 쓰는 말 1765 (영화 대사 — 스터디카페) (2026-12-06) ---
+자리 맡아 놨어=Ich habe einen Sitzplatz für Sie reserviert
+키보드 소리 좀 줄여 주세요=Bitte tippen Sie leiser
+열두 시간째 공부 중이야=Ich habe zwölf Stunden lang gelernt
+시간 연장할게요=Ich möchte meine Zeit verlängern
+잠깐 바람 좀 쐬고 올게=Ich werde für eine Minute etwas frische Luft schnappen

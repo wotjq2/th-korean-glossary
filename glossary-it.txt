@@ -46018,3 +46018,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이 문제 다시 풀어 와=Risolvi di nuovo questo problema e riportalo indietro
 학원 끝나고 떡볶이 먹으러 가자=Dopo l'accademia, andremo a tteokbokki
 오늘 학원 빠지면 안 돼=Posso saltare l'accademia oggi?
+
+# --- 대화 1885: 메신저 자주 쓰는 말 1765 (영화 대사 — 스터디카페) (2026-12-06) ---
+자리 맡아 놨어=Ti ho riservato un posto
+키보드 소리 좀 줄여 주세요=Per favore digita più tranquillamente
+열두 시간째 공부 중이야=Sto studiando da dodici ore
+시간 연장할게요=Vorrei prolungare il mio tempo
+잠깐 바람 좀 쐬고 올게=Vado a prendere una boccata d'aria fresca per un minuto
