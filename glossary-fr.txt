@@ -74977,3 +74977,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이 나뭇가지 잡아, 당길게=Prends cette branche, je vais t'en sortir !
 물속에서 뭔가 움직였어=Quelque chose a bougé dans l'eau
 악어가 있을지도 모르니까 조용히 가=Il y a peut-être des crocodiles, alors bouge-toi tranquillement
+
+# --- 대화 2140: 메신저 자주 쓰는 말 2020 (영화 대사 — 모래폭풍) (2026-12-07) ---
+저기 모래 벽이 다가오고 있어=Un mur de sable arrive vers nous !
+스카프로 코랑 입 가려=Couvrez-vous le nez et la bouche avec un foulard
+고글 없으면 눈 못 떠=Sans lunettes, vous ne pouvez pas ouvrir les yeux
+차 안에 있어, 절대 나가지 마=Restez à l’intérieur de la voiture, ne sortez pas quoi qu’il arrive
+입안이 모래투성이야=Ma bouche est pleine de sable

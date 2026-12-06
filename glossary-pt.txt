@@ -49661,3 +49661,10 @@ PC방 가자=Vamos jogar no cibercafé
 이 나뭇가지 잡아, 당길게=Agarre este galho, eu vou te tirar!
 물속에서 뭔가 움직였어=Algo se moveu na água
 악어가 있을지도 모르니까 조용히 가=Pode haver crocodilos, então ande com calma
+
+# --- 대화 2140: 메신저 자주 쓰는 말 2020 (영화 대사 — 모래폭풍) (2026-12-07) ---
+저기 모래 벽이 다가오고 있어=Uma parede de areia está vindo em nossa direção!
+스카프로 코랑 입 가려=Cubra o nariz e a boca com um lenço
+고글 없으면 눈 못 떠=Sem óculos você não consegue abrir os olhos
+차 안에 있어, 절대 나가지 마=Fique dentro do carro, não saia aconteça o que acontecer
+입안이 모래투성이야=Minha boca está cheia de areia
