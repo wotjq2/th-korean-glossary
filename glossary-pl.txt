@@ -48354,3 +48354,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 
 # --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
 여기는 관제센터, 응답하라=Tu kontrola misji, proszę odpowiedzieć
+
+# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
+들켰어, 철수해=Zauważono nas, uciekajcie natychmiast!

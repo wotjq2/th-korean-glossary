@@ -63102,3 +63102,6 @@ PC방 가자=Ayo main game di warnet
 
 # --- 대화 1596: 메신저 자주 쓰는 말 1476 (영화 대사 — 경찰·수사) (2026-12-06) ---
 꼼짝 마, 경찰이다=POLISI! Jangan bergerak!
+
+# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
+들켰어, 철수해=Kami telah ketahuan, keluar sekarang!
