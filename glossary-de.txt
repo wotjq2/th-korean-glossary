@@ -48133,3 +48133,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 소리 내지 마, 몰려와=Mach keinen Laut, sie werden uns umschwärmen
 문 막아=Blockiere die Tür!
 아직 사람이야=Sie sind immer noch Menschen
+
+# --- 대화 1609: 메신저 자주 쓰는 말 1489 (영화 대사 — 학원물) (2026-12-06) ---
+전학생이 왔대=Ich habe gehört, dass es einen neuen Transferstudenten gibt
+너 몇 학년이야=In welcher Klasse bist du?
+선생님한테 이를 거야=Ich werde dich dem Lehrer melden
+수업 땡땡이치자=Wir sollten den Unterricht schwänzen
+옥상으로 따라와=Folge mir auf das Dach
+반장이 누구야=Wer ist der Klassensprecher?

@@ -77341,3 +77341,11 @@ PC방 가자=Let's go play games at the internet cafe
 소리 내지 마, 몰려와=Do not make a sound, they will swarm us
 문 막아=Block the door!
 아직 사람이야=They are still human
+
+# --- 대화 1609: 메신저 자주 쓰는 말 1489 (영화 대사 — 학원물) (2026-12-06) ---
+전학생이 왔대=I heard there is a new transfer student
+너 몇 학년이야=What grade are you in?
+선생님한테 이를 거야=I will report you to the teacher
+수업 땡땡이치자=We should skip class
+옥상으로 따라와=Follow me to the rooftop
+반장이 누구야=Who is the class president?

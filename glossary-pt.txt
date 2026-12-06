@@ -46148,3 +46148,11 @@ PC방 가자=Vamos jogar no cibercafé
 너 물린 거 아니지=Você não foi mordido, foi?
 문 막아=Bloqueie a porta!
 아직 사람이야=Eles ainda são humanos
+
+# --- 대화 1609: 메신저 자주 쓰는 말 1489 (영화 대사 — 학원물) (2026-12-06) ---
+전학생이 왔대=Ouvi dizer que há um novo aluno transferido
+너 몇 학년이야=Em que série você está?
+선생님한테 이를 거야=Vou denunciar você ao professor
+수업 땡땡이치자=Deveríamos faltar à aula
+옥상으로 따라와=Siga-me até o telhado
+반장이 누구야=Quem é o presidente de classe?
