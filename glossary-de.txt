@@ -51650,13 +51650,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 오늘은 무슨 말을 해도 못 믿겠어=Heute kann ich nichts glauben, was irgendjemand sagt
 장난도 정도껏 해야지=Man sollte einen Witz nicht zu weit treiben
 
-# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
-부럼 깨물면 일 년 동안 부스럼이 안 난대=Man sagt, dass das Knacken von Nüssen mit den Zähnen an diesem Tag dafür sorgt, dass die Haut das ganze Jahr über nicht mehr juckt
-올해 첫 보름달이 엄청 크다=Der erste Vollmond des Jahres ist riesig
-달집 태우면서 소원 빌자=Wir sollten uns etwas wünschen, während das Lagerfeuer brennt
-오곡밥이랑 나물 먹는 날이야=Es ist der Tag, an dem wir Fünfkornreis und gewürztes Gemüse essen
-깡통 돌리다가 불똥 튈라 조심해=Seien Sie vorsichtig, es könnten Funken fliegen, wenn Sie die brennende Dose herumschwenken
-
 # --- 대화 2145: 메신저 자주 쓰는 말 2025 (영화 대사 — 동지 팥죽) (2026-12-07) ---
 오늘이 일 년 중에 밤이 제일 길대=Man sagt, heute Nacht sei die längste Nacht des Jahres
 동지에는 팥죽을 먹어야 해=Zur Wintersonnenwende muss man roten Bohnenbrei essen
@@ -51698,3 +51691,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 수리취떡은 수레바퀴 모양이야=Die Reiskuchen für diesen Tag haben die Form von Wagenrädern
 여름 잘 나라고 부채를 선물하는 날이야=Es ist ein Tag, an dem Handfächer verschenkt werden, damit die Menschen gut durch den Sommer kommen
 단오에는 쑥을 문에 걸어 둬=Auf Dano hängen die Leute Beifuß an die Tür
+
+# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
+올해 첫 보름달이 엄청 크다=Der erste Vollmond des Jahres ist riesig
+달집 태우면서 소원 빌자=Wir sollten uns etwas wünschen, während das Lagerfeuer brennt
+오곡밥이랑 나물 먹는 날이야=Es ist der Tag, an dem wir Fünfkornreis und gewürztes Gemüse essen
+깡통 돌리다가 불똥 튈라 조심해=Seien Sie vorsichtig, es könnten Funken fliegen, wenn Sie die brennende Dose herumschwenken

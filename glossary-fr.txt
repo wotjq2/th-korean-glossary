@@ -75006,13 +75006,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 오늘은 무슨 말을 해도 못 믿겠어=Aujourd'hui, je ne peux pas croire ce que quelqu'un dit
 장난도 정도껏 해야지=Tu ne devrais pas pousser une blague trop loin
 
-# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
-부럼 깨물면 일 년 동안 부스럼이 안 난대=On dit que casser des noix avec les dents ce jour-là éloigne la peau des boutons toute l'année.
-올해 첫 보름달이 엄청 크다=La première pleine lune de l'année est énorme
-달집 태우면서 소원 빌자=Nous devrions faire un vœu pendant que le feu de joie brûle
-오곡밥이랑 나물 먹는 날이야=C'est le jour où nous mangeons du riz aux cinq grains et des légumes verts assaisonnés
-깡통 돌리다가 불똥 튈라 조심해=Soyez prudent, des étincelles peuvent jaillir lorsque vous balancez la canette en feu.
-
 # --- 대화 2145: 메신저 자주 쓰는 말 2025 (영화 대사 — 동지 팥죽) (2026-12-07) ---
 오늘이 일 년 중에 밤이 제일 길대=On dit que ce soir est la nuit la plus longue de l'année
 동지에는 팥죽을 먹어야 해=Au solstice d'hiver, il faut manger du porridge de haricots rouges
@@ -75054,3 +75047,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 수리취떡은 수레바퀴 모양이야=Les galettes de riz de ce jour ont la forme de roues de charrette
 여름 잘 나라고 부채를 선물하는 날이야=C'est une journée pour offrir des éventails en cadeau afin que les gens passent bien l'été.
 단오에는 쑥을 문에 걸어 둬=À Dano, les gens accrochent de l'armoise à la porte
+
+# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
+부럼 깨물면 일 년 동안 부스럼이 안 난대=On dit que casser des noix avec les dents ce jour-là éloigne la peau des boutons toute l'année.
+올해 첫 보름달이 엄청 크다=La première pleine lune de l'année est énorme
+달집 태우면서 소원 빌자=Nous devrions faire un vœu pendant que le feu de joie brûle
+오곡밥이랑 나물 먹는 날이야=C'est le jour où nous mangeons du riz aux cinq grains et des légumes verts assaisonnés
+깡통 돌리다가 불똥 튈라 조심해=Soyez prudent, des étincelles peuvent jaillir lorsque vous balancez la canette en feu.

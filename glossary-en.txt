@@ -80929,13 +80929,6 @@ PC방 가자=Let's go play games at the internet cafe
 오늘은 무슨 말을 해도 못 믿겠어=Today I cannot believe anything anyone says
 장난도 정도껏 해야지=You should not take a joke too far
 
-# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
-부럼 깨물면 일 년 동안 부스럼이 안 난대=They say cracking nuts with your teeth on this day keeps skin boils away all year
-올해 첫 보름달이 엄청 크다=The first full moon of the year is huge
-달집 태우면서 소원 빌자=We should make a wish while the bonfire burns
-오곡밥이랑 나물 먹는 날이야=It is the day we eat five-grain rice and seasoned greens
-깡통 돌리다가 불똥 튈라 조심해=Be careful, sparks may fly when you swing the burning can around
-
 # --- 대화 2145: 메신저 자주 쓰는 말 2025 (영화 대사 — 동지 팥죽) (2026-12-07) ---
 오늘이 일 년 중에 밤이 제일 길대=They say tonight is the longest night of the year
 동지에는 팥죽을 먹어야 해=On the winter solstice, you have to eat red bean porridge
@@ -80977,3 +80970,10 @@ PC방 가자=Let's go play games at the internet cafe
 수리취떡은 수레바퀴 모양이야=The rice cakes for this day are shaped like cart wheels
 여름 잘 나라고 부채를 선물하는 날이야=It is a day for giving hand fans as gifts so people get through the summer well
 단오에는 쑥을 문에 걸어 둬=On Dano, people hang mugwort on the door
+
+# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
+부럼 깨물면 일 년 동안 부스럼이 안 난대=They say cracking nuts with your teeth on this day keeps skin boils away all year
+올해 첫 보름달이 엄청 크다=The first full moon of the year is huge
+달집 태우면서 소원 빌자=We should make a wish while the bonfire burns
+오곡밥이랑 나물 먹는 날이야=It is the day we eat five-grain rice and seasoned greens
+깡통 돌리다가 불똥 튈라 조심해=Be careful, sparks may fly when you swing the burning can around

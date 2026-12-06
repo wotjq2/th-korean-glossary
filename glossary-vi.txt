@@ -68031,13 +68031,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 선생님 몰래 교실 자리를 다 바꿨어=Chúng tôi đổi chỗ trong lớp mà thầy cô không hề hay biết
 오늘은 무슨 말을 해도 못 믿겠어=Hôm nay tôi không thể tin bất cứ điều gì ai nói
 
-# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
-부럼 깨물면 일 년 동안 부스럼이 안 난대=Người ta nói dùng răng bẻ hạt vào ngày này sẽ giúp da hết mụn nhọt quanh năm
-올해 첫 보름달이 엄청 크다=Trăng tròn đầu năm thật lớn
-달집 태우면서 소원 빌자=Chúng ta nên ước nguyện khi lửa trại đang cháy
-오곡밥이랑 나물 먹는 날이야=Đó là ngày chúng ta ăn cơm ngũ cốc và rau xanh
-깡통 돌리다가 불똥 튈라 조심해=Hãy cẩn thận, tia lửa có thể bay ra khi bạn xoay chiếc lon đang cháy xung quanh
-
 # --- 대화 2145: 메신저 자주 쓰는 말 2025 (영화 대사 — 동지 팥죽) (2026-12-07) ---
 오늘이 일 년 중에 밤이 제일 길대=Người ta nói đêm nay là đêm dài nhất trong năm
 동지에는 팥죽을 먹어야 해=Ngày đông chí phải ăn cháo đậu đỏ
@@ -68079,3 +68072,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 수리취떡은 수레바퀴 모양이야=Những chiếc bánh gạo trong ngày này có hình bánh xe đẩy
 여름 잘 나라고 부채를 선물하는 날이야=Là ngày tặng quà quạt tay để mọi người vượt qua mùa hè vui vẻ
 단오에는 쑥을 문에 걸어 둬=Trên Dano, người ta treo ngải cứu trên cửa
+
+# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
+부럼 깨물면 일 년 동안 부스럼이 안 난대=Người ta nói dùng răng bẻ hạt vào ngày này sẽ giúp da hết mụn nhọt quanh năm
+올해 첫 보름달이 엄청 크다=Trăng tròn đầu năm thật lớn
+달집 태우면서 소원 빌자=Chúng ta nên ước nguyện khi lửa trại đang cháy
+오곡밥이랑 나물 먹는 날이야=Đó là ngày chúng ta ăn cơm ngũ cốc và rau xanh
+깡통 돌리다가 불똥 튈라 조심해=Hãy cẩn thận, tia lửa có thể bay ra khi bạn xoay chiếc lon đang cháy xung quanh

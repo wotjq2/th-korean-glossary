@@ -65129,13 +65129,6 @@ PC방 가자=Ayo main game di warnet
 선생님 몰래 교실 자리를 다 바꿨어=Kami bertukar semua kursi di kelas tanpa sepengetahuan guru
 오늘은 무슨 말을 해도 못 믿겠어=Hari ini saya tidak dapat mempercayai apa pun yang dikatakan orang
 
-# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
-부럼 깨물면 일 년 동안 부스럼이 안 난대=Mereka mengatakan memecahkan kacang dengan gigi pada hari ini dapat menghilangkan bisul kulit sepanjang tahun
-올해 첫 보름달이 엄청 크다=Bulan purnama pertama tahun ini sangatlah besar
-달집 태우면서 소원 빌자=Kita harus membuat permohonan selagi api unggun menyala
-오곡밥이랑 나물 먹는 날이야=Ini adalah hari dimana kita makan nasi lima butir dan sayuran berbumbu
-깡통 돌리다가 불똥 튈라 조심해=Hati-hati, percikan api bisa beterbangan saat Anda mengayunkan kaleng yang terbakar
-
 # --- 대화 2145: 메신저 자주 쓰는 말 2025 (영화 대사 — 동지 팥죽) (2026-12-07) ---
 오늘이 일 년 중에 밤이 제일 길대=Mereka bilang malam ini adalah malam terpanjang dalam setahun
 동지에는 팥죽을 먹어야 해=Pada titik balik matahari musim dingin, Anda harus makan bubur kacang merah
@@ -65177,3 +65170,10 @@ PC방 가자=Ayo main game di warnet
 수리취떡은 수레바퀴 모양이야=Kue beras hari ini berbentuk seperti roda gerobak
 여름 잘 나라고 부채를 선물하는 날이야=Ini adalah hari untuk memberikan kipas tangan sebagai hadiah agar orang-orang dapat melewati musim panas dengan baik
 단오에는 쑥을 문에 걸어 둬=Di Dano, orang-orang menggantung mugwort di pintu
+
+# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
+부럼 깨물면 일 년 동안 부스럼이 안 난대=Mereka mengatakan memecahkan kacang dengan gigi pada hari ini dapat menghilangkan bisul kulit sepanjang tahun
+올해 첫 보름달이 엄청 크다=Bulan purnama pertama tahun ini sangatlah besar
+달집 태우면서 소원 빌자=Kita harus membuat permohonan selagi api unggun menyala
+오곡밥이랑 나물 먹는 날이야=Ini adalah hari dimana kita makan nasi lima butir dan sayuran berbumbu
+깡통 돌리다가 불똥 튈라 조심해=Hati-hati, percikan api bisa beterbangan saat Anda mengayunkan kaleng yang terbakar

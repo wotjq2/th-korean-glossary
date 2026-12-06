@@ -44306,13 +44306,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 오늘은 무슨 말을 해도 못 믿겠어=Bugün kimsenin söylediği hiçbir şeye inanamıyorum
 장난도 정도껏 해야지=Şakayı fazla ileri götürmemek lazım
 
-# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
-부럼 깨물면 일 년 동안 부스럼이 안 난대=Bu günde dişlerinizle fındık kırmanın tüm yıl boyunca derideki kaynamaları önlediğini söylüyorlar
-올해 첫 보름달이 엄청 크다=Yılın ilk dolunayı çok büyük
-달집 태우면서 소원 빌자=Şenlik ateşi yanarken bir dilek tutmalıyız
-오곡밥이랑 나물 먹는 날이야=Beş taneli pirinç ve baharatlı yeşillik yediğimiz gün
-깡통 돌리다가 불똥 튈라 조심해=Dikkatli olun, yanan kutuyu salladığınızda kıvılcımlar uçuşabilir
-
 # --- 대화 2145: 메신저 자주 쓰는 말 2025 (영화 대사 — 동지 팥죽) (2026-12-07) ---
 오늘이 일 년 중에 밤이 제일 길대=Bu gecenin yılın en uzun gecesi olduğunu söylüyorlar
 동지에는 팥죽을 먹어야 해=Kış gündönümünde kırmızı fasulye lapası yemelisin
@@ -44354,3 +44347,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 수리취떡은 수레바퀴 모양이야=Bu günün pirinç kekleri araba tekerlekleri şeklinde
 여름 잘 나라고 부채를 선물하는 날이야=İnsanların yazı iyi geçirmesi için el vantilatörlerinin hediye edildiği bir gün.
 단오에는 쑥을 문에 걸어 둬=Dano'da insanlar kapıya pelin asıyor
+
+# --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
+올해 첫 보름달이 엄청 크다=Yılın ilk dolunayı çok büyük
+달집 태우면서 소원 빌자=Şenlik ateşi yanarken bir dilek tutmalıyız
+오곡밥이랑 나물 먹는 날이야=Beş taneli pirinç ve baharatlı yeşillik yediğimiz gün
+깡통 돌리다가 불똥 튈라 조심해=Dikkatli olun, yanan kutuyu salladığınızda kıvılcımlar uçuşabilir
