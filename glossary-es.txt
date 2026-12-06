@@ -74786,13 +74786,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 라벤더 향이라 잠이 잘 올 것 같아=Tiene aroma a lavanda, así que creo que me ayudará a dormir.
 직접 만든 초를 선물하면 좋아하겠다=Les encantará si les doy una vela que hice yo mismo.
 
-# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
-가죽 지갑 직접 만들어 보고 싶어=Quiero intentar hacer yo mismo una cartera de cuero.
-구멍 뚫는 망치질은 일정하게 해=Mantén el martilleo constante cuando perforas los agujeros de costura.
-바늘 두 개로 번갈아 꿰매=Coser de ida y vuelta con dos agujas.
-이니셜 새겨 드릴까요=¿Quieres grabar tus iniciales en él?
-쓸수록 색이 예쁘게 변해=Cuanto más lo usas, más bonito se vuelve el color.
-
 # --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
 유리가 천 도 넘게 뜨거워=El vidrio fundido está a más de mil grados
 파이프에 숨을 천천히 불어 넣어=Sopla tu aliento lentamente en la tubería.
@@ -74827,3 +74820,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 한 달 숙성시켜야 쓸 수 있어=Tienes que dejarlo envejecer durante un mes antes de poder usarlo.
 장갑 끼고 해, 손에 닿으면 따가워=Usa guantes, te pica si toca tu piel.
 쌀뜨물로 만든 비누라 피부에 좋대=Dicen que este jabón está hecho con agua de arroz, por lo que es bueno para la piel.
+
+# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
+가죽 지갑 직접 만들어 보고 싶어=Quiero intentar hacer yo mismo una cartera de cuero.
+구멍 뚫는 망치질은 일정하게 해=Mantén el martilleo constante cuando perforas los agujeros de costura.
+바늘 두 개로 번갈아 꿰매=Coser de ida y vuelta con dos agujas.
+이니셜 새겨 드릴까요=¿Quieres grabar tus iniciales en él?
+쓸수록 색이 예쁘게 변해=Cuanto más lo usas, más bonito se vuelve el color.

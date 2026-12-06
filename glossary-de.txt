@@ -51414,13 +51414,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 라벤더 향이라 잠이 잘 올 것 같아=Es duftet nach Lavendel und ich denke, es wird mir beim Schlafen helfen
 직접 만든 초를 선물하면 좋아하겠다=Sie werden es lieben, wenn ich ihnen eine Kerze schenke, die ich selbst gemacht habe
 
-# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
-가죽 지갑 직접 만들어 보고 싶어=Ich möchte versuchen, selbst eine Lederbrieftasche herzustellen
-구멍 뚫는 망치질은 일정하게 해=Halten Sie Ihren Hammer ruhig, wenn Sie die Nählöcher stanzen
-바늘 두 개로 번갈아 꿰매=Mit zwei Nadeln hin und her nähen
-이니셜 새겨 드릴까요=Möchten Sie, dass Ihre Initialen darauf eingraviert werden?
-쓸수록 색이 예쁘게 변해=Je öfter man es verwendet, desto schöner wird die Farbe
-
 # --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
 유리가 천 도 넘게 뜨거워=Das geschmolzene Glas ist heißer als tausend Grad
 파이프에 숨을 천천히 불어 넣어=Blasen Sie Ihren Atem langsam in die Pfeife
@@ -51455,3 +51448,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 한 달 숙성시켜야 쓸 수 있어=Sie müssen es einen Monat lang reifen lassen, bevor Sie es verwenden können
 장갑 끼고 해, 손에 닿으면 따가워=Tragen Sie Handschuhe, es brennt, wenn es Ihre Haut berührt
 쌀뜨물로 만든 비누라 피부에 좋대=Man sagt, dass diese Seife aus Reiswasser hergestellt wird und daher gut für die Haut ist
+
+# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
+가죽 지갑 직접 만들어 보고 싶어=Ich möchte versuchen, selbst eine Lederbrieftasche herzustellen
+구멍 뚫는 망치질은 일정하게 해=Halten Sie Ihren Hammer ruhig, wenn Sie die Nählöcher stanzen
+바늘 두 개로 번갈아 꿰매=Mit zwei Nadeln hin und her nähen
+이니셜 새겨 드릴까요=Möchten Sie, dass Ihre Initialen darauf eingraviert werden?
+쓸수록 색이 예쁘게 변해=Je öfter man es verwendet, desto schöner wird die Farbe

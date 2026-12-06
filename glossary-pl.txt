@@ -50148,13 +50148,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 라벤더 향이라 잠이 잘 올 것 같아=Ma zapach lawendy, więc myślę, że pomoże mi zasnąć
 직접 만든 초를 선물하면 좋아하겠다=Będą zachwyceni, jeśli podaruję im świeczkę, którą sam zrobiłem
 
-# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
-가죽 지갑 직접 만들어 보고 싶어=Chcę sama spróbować zrobić skórzany portfel
-구멍 뚫는 망치질은 일정하게 해=Utrzymuj młotkowanie stabilnie podczas dziurkowania otworów szwów
-바늘 두 개로 번갈아 꿰매=Szyj w tę i z powrotem dwiema igłami
-이니셜 새겨 드릴까요=Chcesz wygrawerować na nim swoje inicjały?
-쓸수록 색이 예쁘게 변해=Im częściej go używasz, tym ładniejszy staje się kolor
-
 # --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
 유리가 천 도 넘게 뜨거워=Roztopione szkło ma temperaturę wyższą niż tysiąc stopni
 파이프에 숨을 천천히 불어 넣어=Powoli wdmuchuj powietrze do rury
@@ -50188,3 +50181,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 한 달 숙성시켜야 쓸 수 있어=Zanim będzie można go użyć, należy pozostawić go na miesiąc
 장갑 끼고 해, 손에 닿으면 따가워=Noś rękawiczki, bo piecze, jeśli dotkniesz skóry
 쌀뜨물로 만든 비누라 피부에 좋대=Mówią, że to mydło jest zrobione z wody ryżowej, więc jest dobre dla skóry
+
+# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
+가죽 지갑 직접 만들어 보고 싶어=Chcę sama spróbować zrobić skórzany portfel
+구멍 뚫는 망치질은 일정하게 해=Utrzymuj młotkowanie stabilnie podczas dziurkowania otworów szwów
+바늘 두 개로 번갈아 꿰매=Szyj w tę i z powrotem dwiema igłami
+이니셜 새겨 드릴까요=Chcesz wygrawerować na nim swoje inicjały?
+쓸수록 색이 예쁘게 변해=Im częściej go używasz, tym ładniejszy staje się kolor

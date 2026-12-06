@@ -47527,13 +47527,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 라벤더 향이라 잠이 잘 올 것 같아=È profumato alla lavanda, quindi penso che mi aiuterà a dormire
 직접 만든 초를 선물하면 좋아하겠다=Adoreranno se regalo loro una candela che ho fatto io stesso
 
-# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
-가죽 지갑 직접 만들어 보고 싶어=Voglio provare a realizzare io stesso un portafoglio di pelle
-구멍 뚫는 망치질은 일정하게 해=Mantieni il martellamento fermo quando fai i fori per le cuciture
-바늘 두 개로 번갈아 꿰매=Cuci avanti e indietro con due aghi
-이니셜 새겨 드릴까요=Vorresti che le tue iniziali fossero incise sopra?
-쓸수록 색이 예쁘게 변해=Più lo usi, più il colore diventa bello
-
 # --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
 유리가 천 도 넘게 뜨거워=Il vetro fuso è più caldo di mille gradi
 파이프에 숨을 천천히 불어 넣어=Soffia lentamente nel tubo
@@ -47568,3 +47561,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 한 달 숙성시켜야 쓸 수 있어=Devi lasciarlo invecchiare per un mese prima di poterlo utilizzare
 장갑 끼고 해, 손에 닿으면 따가워=Indossa i guanti, brucia se tocca la pelle
 쌀뜨물로 만든 비누라 피부에 좋대=Dicono che questo sapone sia fatto con acqua di riso, quindi fa bene alla pelle
+
+# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
+가죽 지갑 직접 만들어 보고 싶어=Voglio provare a realizzare io stesso un portafoglio di pelle
+구멍 뚫는 망치질은 일정하게 해=Mantieni il martellamento fermo quando fai i fori per le cuciture
+바늘 두 개로 번갈아 꿰매=Cuci avanti e indietro con due aghi
+이니셜 새겨 드릴까요=Vorresti che le tue iniziali fossero incise sopra?
+쓸수록 색이 예쁘게 변해=Più lo usi, più il colore diventa bello

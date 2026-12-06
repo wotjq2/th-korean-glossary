@@ -33372,13 +33372,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 라벤더 향이라 잠이 잘 올 것 같아=Mabango ito ng lavender, kaya sa tingin ko ito ay makakatulong sa akin na makatulog
 직접 만든 초를 선물하면 좋아하겠다=Magugustuhan nila ito kung bibigyan ko sila ng kandila na ginawa ko mismo
 
-# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
-가죽 지갑 직접 만들어 보고 싶어=Gusto kong subukang gumawa ng leather wallet sa aking sarili
-구멍 뚫는 망치질은 일정하게 해=Panatilihing matatag ang iyong pagmamartilyo kapag sinuntok mo ang mga butas ng tahi
-바늘 두 개로 번갈아 꿰매=Tumahi nang pabalik-balik gamit ang dalawang karayom
-이니셜 새겨 드릴까요=Gusto mo bang nakaukit ang iyong inisyal dito?
-쓸수록 색이 예쁘게 변해=Kapag mas ginagamit mo ito, mas maganda ang kulay
-
 # --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
 유리가 천 도 넘게 뜨거워=Ang tunaw na baso ay mas mainit kaysa sa isang libong digri
 파이프에 숨을 천천히 불어 넣어=Huminga ng dahan-dahan sa tubo
@@ -33412,3 +33405,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 색소는 한 방울만 넣어도 진해=Kahit isang patak ng pangkulay ay nagpapalalim ito ng kulay
 장갑 끼고 해, 손에 닿으면 따가워=Magsuot ng guwantes, ito ay sumasakit kung ito ay dumampi sa iyong balat
 쌀뜨물로 만든 비누라 피부에 좋대=Ang sabon daw na ito ay gawa sa tubig ng bigas, kaya maganda ito sa balat
+
+# --- 대화 2111: 메신저 자주 쓰는 말 1991 (영화 대사 — 가죽 공방) (2026-12-07) ---
+가죽 지갑 직접 만들어 보고 싶어=Gusto kong subukang gumawa ng leather wallet sa aking sarili
+바늘 두 개로 번갈아 꿰매=Tumahi nang pabalik-balik gamit ang dalawang karayom
+이니셜 새겨 드릴까요=Gusto mo bang nakaukit ang iyong inisyal dito?
+쓸수록 색이 예쁘게 변해=Kapag mas ginagamit mo ito, mas maganda ang kulay
