@@ -48047,3 +48047,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 커피값만 한 달에 십만 원이 넘어=Solo il caffè costa più di centomila won al mese
 가계부 쓰니까 돈이 어디로 새는지 보여=Da quando ho iniziato a tenere un registro del bilancio familiare, posso vedere dove vanno i soldi
 다음 달부터는 외식 줄이자=Dal prossimo mese dovremmo mangiare meno fuori casa
+
+# --- 대화 2186: 메신저 자주 쓰는 말 2066 (영화 대사 — 체육대회) (2026-12-07) ---
+청군 이겨라=Vai, squadra blu!
+계주 마지막 주자가 너야=Sei l'ultimo corridore nella staffetta
+줄다리기는 다 같이 힘을 모아야 해=Nel tiro alla fune tutti devono collaborare
+우리 반이 일등 했어=La nostra classe è arrivata prima!
