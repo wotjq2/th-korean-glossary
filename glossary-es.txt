@@ -72018,3 +72018,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 # --- 대화 1685: 메신저 자주 쓰는 말 1565 (영화 대사 — 분만실) (2026-12-06) ---
 축하합니다, 건강한 아기예요=Felicitaciones, es un bebé sano.
 아기가 엄마를 닮았네=El bebé se parece a la mamá.
+
+# --- 대화 1686: 메신저 자주 쓰는 말 1566 (영화 대사 — 육아) (2026-12-06) ---
+애가 밤새 안 잤어=El bebé no durmió en toda la noche.
+기저귀 갈아야 해=necesito cambiar el pañal
+드디어 잠들었어=El bebe finalmente se durmió
+분유 탈 시간이야=Es hora de hacer la leche del bebé.
+나도 좀 자고 싶다=yo tambien quiero dormir un poco

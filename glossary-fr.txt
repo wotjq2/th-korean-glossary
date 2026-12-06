@@ -71986,3 +71986,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 # --- 대화 1685: 메신저 자주 쓰는 말 1565 (영화 대사 — 분만실) (2026-12-06) ---
 축하합니다, 건강한 아기예요=Félicitations, c'est un bébé en bonne santé
 아기가 엄마를 닮았네=Le bébé ressemble à la maman
+
+# --- 대화 1686: 메신저 자주 쓰는 말 1566 (영화 대사 — 육아) (2026-12-06) ---
+애가 밤새 안 잤어=Le bébé n'a pas dormi de la nuit
+기저귀 갈아야 해=Je dois changer la couche
+드디어 잠들었어=Le bébé s'est enfin endormi
+분유 탈 시간이야=Il est temps de préparer le lait du bébé
+나도 좀 자고 싶다=Je veux aussi dormir un peu

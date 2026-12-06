@@ -30599,3 +30599,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 # --- 대화 1685: 메신저 자주 쓰는 말 1565 (영화 대사 — 분만실) (2026-12-06) ---
 축하합니다, 건강한 아기예요=Binabati kita, ito ay isang malusog na sanggol
 아기가 엄마를 닮았네=Ang sanggol ay kamukha ng ina
+
+# --- 대화 1686: 메신저 자주 쓰는 말 1566 (영화 대사 — 육아) (2026-12-06) ---
+애가 밤새 안 잤어=Hindi nakatulog ang sanggol buong gabi
+기저귀 갈아야 해=Kailangan kong magpalit ng diaper
+드디어 잠들었어=Sa wakas ay nakatulog ang sanggol
+분유 탈 시간이야=Panahon na upang gawin ang gatas ng sanggol
+나도 좀 자고 싶다=Gusto ko na rin matulog
