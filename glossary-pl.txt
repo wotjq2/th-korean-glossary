@@ -49651,3 +49651,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 십 분 쳤는데 벌써 숨차=Graliśmy tylko dziesięć minut, a już brak mi tchu
 공이 바닥에 두 번 튀면 끝이야=Jeśli piłka odbije się dwukrotnie od podłogi, wymiana kończy się
 라켓 휘두를 때 내 쪽으로 휘두르지 마=Nie kieruj rakietą w moją stronę
+
+# --- 대화 2037: 메신저 자주 쓰는 말 1917 (영화 대사 — 아이스하키) (2026-12-07) ---
+퍽을 골대 안으로 밀어 넣어=Wepchnij krążek do bramki!
+골리가 다 막아 버리네=Bramkarz zatrzymuje każdy strzał
+반칙해서 이 분 동안 못 나와=Zawodnik ten otrzymał karę i musi pauzować przez dwie minuty
+헬멧 끈 꽉 조여=Zaciśnij pasek kasku

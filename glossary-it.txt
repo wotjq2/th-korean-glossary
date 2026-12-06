@@ -47026,3 +47026,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 십 분 쳤는데 벌써 숨차=Abbiamo giocato solo dieci minuti e sono già senza fiato
 공이 바닥에 두 번 튀면 끝이야=Se la palla rimbalza due volte sul pavimento, lo scambio termina
 라켓 휘두를 때 내 쪽으로 휘두르지 마=Non rivolgere la racchetta verso di me
+
+# --- 대화 2037: 메신저 자주 쓰는 말 1917 (영화 대사 — 아이스하키) (2026-12-07) ---
+퍽을 골대 안으로 밀어 넣어=Spingi il disco in porta!
+골리가 다 막아 버리네=Il portiere ferma ogni tiro
+반칙해서 이 분 동안 못 나와=Quel giocatore ha ricevuto un rigore e deve restare fermo per due minuti
+헬멧 끈 꽉 조여=Stringi la cinghia del casco
