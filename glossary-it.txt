@@ -43995,3 +43995,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 잠들 만하면 애가 깨=Proprio quando sto per addormentarmi, il bambino si sveglia
 일 좀 할 만하면 회의가 잡혀=Proprio quando finalmente riesco a portare a termine un po' di lavoro, viene programmato un incontro
 친해질 만하면 이사를 가=Proprio quando ci avviciniamo, si allontanano
+
+# --- 대화 1575: 메신저 자주 쓰는 말 1455 (~는 족족) (2026-12-06) ---
+버는 족족 다 써=Spendo ogni centesimo non appena lo guadagno
+우산을 사는 족족 잃어버려=Ogni ombrello che compro, lo perdo
+화분을 심는 족족 죽어=Ogni pianta che vaso finisce per morire
+만드는 족족 팔려=Tutto ciò che produciamo si esaurisce immediatamente
+간식을 사 오는 족족 애들이 먹어 치워=Ogni spuntino che porto a casa, i bambini lo mangiano subito

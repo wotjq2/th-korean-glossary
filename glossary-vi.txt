@@ -64292,3 +64292,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 잠들 만하면 애가 깨=Vừa lúc tôi sắp ngủ thì em bé thức dậy
 일 좀 할 만하면 회의가 잡혀=Ngay khi tôi cuối cùng cũng có thể hoàn thành công việc thì một cuộc họp đã được lên lịch
 친해질 만하면 이사를 가=Ngay khi chúng ta đến gần, họ lại bỏ đi
+
+# --- 대화 1575: 메신저 자주 쓰는 말 1455 (~는 족족) (2026-12-06) ---
+버는 족족 다 써=Tôi tiêu từng xu ngay khi tôi kiếm được nó
+우산을 사는 족족 잃어버려=Mỗi chiếc ô tôi mua, tôi đều thua
+화분을 심는 족족 죽어=Mỗi cây tôi trồng đều chết
+만드는 족족 팔려=Mọi thứ chúng tôi làm đều bán hết ngay lập tức
+간식을 사 오는 족족 애들이 먹어 치워=Mỗi bữa ăn nhẹ tôi mang về nhà, bọn trẻ ăn ngay

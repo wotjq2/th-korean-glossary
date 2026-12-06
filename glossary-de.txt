@@ -47898,3 +47898,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 잠들 만하면 애가 깨=Gerade als ich einschlafen wollte, wacht das Baby auf
 일 좀 할 만하면 회의가 잡혀=Gerade als ich endlich etwas Arbeit erledigen kann, wird ein Treffen vereinbart
 친해질 만하면 이사를 가=Gerade als wir näher kommen, entfernen sie sich
+
+# --- 대화 1575: 메신저 자주 쓰는 말 1455 (~는 족족) (2026-12-06) ---
+버는 족족 다 써=Ich gebe jeden Cent aus, sobald ich ihn verdiene
+우산을 사는 족족 잃어버려=Jeden Regenschirm, den ich kaufe, verliere ich
+화분을 심는 족족 죽어=Jede Pflanze, die ich eintopfe, stirbt ab
+만드는 족족 팔려=Alles, was wir herstellen, ist sofort ausverkauft
+간식을 사 오는 족족 애들이 먹어 치워=Jeden Snack, den ich mit nach Hause bringe, essen die Kinder sofort

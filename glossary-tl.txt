@@ -29863,3 +29863,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 잠들 만하면 애가 깨=Nang malapit na akong makatulog, ang bata ay nagising
 일 좀 할 만하면 회의가 잡혀=Kapag sa wakas ay makakapagtapos na ako ng trabaho, may nakaiskedyul na pulong
 친해질 만하면 이사를 가=Basta kapag malapit na kami, lumalayo na sila
+
+# --- 대화 1575: 메신저 자주 쓰는 말 1455 (~는 족족) (2026-12-06) ---
+버는 족족 다 써=Ginagastos ko ang bawat sentimo sa sandaling kinikita ko ito
+우산을 사는 족족 잃어버려=Bawat payong na binibili ko, nawawala ako
+화분을 심는 족족 죽어=Ang bawat halaman na aking palayok ay namamatay
+만드는 족족 팔려=Lahat ng ginagawa namin ay nabenta kaagad
+간식을 사 오는 족족 애들이 먹어 치워=Bawat meryenda na iniuuwi ko, kumakain kaagad ang mga bata
