@@ -46054,3 +46054,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 앞에 사고 났나 봐=Sembra che ci sia stato un incidente più avanti
 갓길로 가는 차 좀 봐=Guarda quell'auto che guida nella corsia di emergenza
 국도로 빠지자=Dovremmo uscire dall'autostrada e prendere la strada nazionale
+
+# --- 대화 1891: 메신저 자주 쓰는 말 1771 (영화 대사 — 텃밭) (2026-12-06) ---
+상추 따러 가자=Raccoglieremo la lattuga
+고추가 빨갛게 익었어=I peperoni sono diventati rossi
+아침저녁으로 물 줘야 해=Devi annaffiarli mattina e sera
+벌레가 다 갉아 먹었어=Gli insetti hanno mangiato tutto
+직접 키운 거라 더 맛있다=Ha un sapore migliore perché l'ho coltivato io stesso

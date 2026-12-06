@@ -73290,3 +73290,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 세 시간째 제자리야=Nous n'avons pas bougé depuis trois heures
 앞에 사고 났나 봐=On dirait qu'il y a eu un accident juste devant
 국도로 빠지자=On devrait quitter l'autoroute et prendre la route nationale
+
+# --- 대화 1891: 메신저 자주 쓰는 말 1771 (영화 대사 — 텃밭) (2026-12-06) ---
+상추 따러 가자=Nous allons récolter la laitue
+고추가 빨갛게 익었어=Les poivrons sont devenus rouges
+아침저녁으로 물 줘야 해=Il faut les arroser matin et soir
+벌레가 다 갉아 먹었어=Les insectes ont tout mangé
+직접 키운 거라 더 맛있다=C'est meilleur parce que je l'ai cultivé moi-même
