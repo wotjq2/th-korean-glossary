@@ -46148,3 +46148,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 직거래 원해요=Chętnie spotkam się osobiście w celu zakupu
 거의 새 거예요=Jest prawie nowy
 택배로 보내 주실 수 있어요=Czy mógłbyś wysłać to kurierem?
+
+# --- 대화 1500: 메신저 자주 쓰는 말 1380 (옷 사이즈) (2026-12-06) ---
+허리가 좀 껴요=Jest trochę ciasny w talii
+기장이 길어요=To jest dla mnie za długie
+어깨가 남아요=Jest luźna w ramionach
+딱 맞아요=Pasuje idealnie

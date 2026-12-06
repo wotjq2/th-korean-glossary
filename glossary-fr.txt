@@ -70749,3 +70749,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 직거래 원해요=J'aimerais le rencontrer en personne pour l'acheter
 거의 새 거예요=C'est presque neuf
 택배로 보내 주실 수 있어요=Pourriez-vous l'envoyer par coursier ?
+
+# --- 대화 1500: 메신저 자주 쓰는 말 1380 (옷 사이즈) (2026-12-06) ---
+허리가 좀 껴요=C'est un peu serré autour de la taille
+기장이 길어요=C'est trop long pour moi
+어깨가 남아요=Il est ample au niveau des épaules
+딱 맞아요=Il s'adapte parfaitement

@@ -40061,3 +40061,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 직거래 원해요=Satın almak için şahsen görüşmek isterim
 거의 새 거예요=Neredeyse yeni
 택배로 보내 주실 수 있어요=Kargoyla gönderebilir misiniz?
+
+# --- 대화 1500: 메신저 자주 쓰는 말 1380 (옷 사이즈) (2026-12-06) ---
+허리가 좀 껴요=Bel kısmı biraz dar
+기장이 길어요=Bu benim için çok uzun
+어깨가 남아요=Omuzlarda gevşek
+딱 맞아요=Mükemmel uyuyor

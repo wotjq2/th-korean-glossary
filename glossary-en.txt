@@ -76594,3 +76594,9 @@ PC방 가자=Let's go play games at the internet cafe
 직거래 원해요=I would like to meet in person to buy it
 거의 새 거예요=It is almost new
 택배로 보내 주실 수 있어요=Could you send it by courier?
+
+# --- 대화 1500: 메신저 자주 쓰는 말 1380 (옷 사이즈) (2026-12-06) ---
+허리가 좀 껴요=It is a bit tight around the waist
+기장이 길어요=This is too long on me
+어깨가 남아요=It is loose at the shoulders
+딱 맞아요=It fits perfectly

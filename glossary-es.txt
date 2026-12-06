@@ -70791,3 +70791,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 직거래 원해요=Me gustaría reunirme en persona para comprarlo.
 거의 새 거예요=es casi nuevo
 택배로 보내 주실 수 있어요=¿Podrías enviarlo por mensajería?
+
+# --- 대화 1500: 메신저 자주 쓰는 말 1380 (옷 사이즈) (2026-12-06) ---
+허리가 좀 껴요=Queda un poco apretado en la cintura
+어깨가 남아요=Queda suelto en los hombros
+딱 맞아요=encaja perfectamente

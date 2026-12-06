@@ -63802,3 +63802,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 직거래 원해요=Tôi muốn gặp trực tiếp để mua
 거의 새 거예요=Nó gần như mới
 택배로 보내 주실 수 있어요=Bạn có thể gửi nó bằng chuyển phát nhanh được không?
+
+# --- 대화 1500: 메신저 자주 쓰는 말 1380 (옷 사이즈) (2026-12-06) ---
+허리가 좀 껴요=Nó hơi chật quanh eo
+기장이 길어요=Chuyện này quá dài đối với tôi
+어깨가 남아요=Nó lỏng lẻo ở vai
+딱 맞아요=Nó phù hợp hoàn hảo

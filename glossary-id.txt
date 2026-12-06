@@ -60895,3 +60895,9 @@ PC방 가자=Ayo main game di warnet
 직거래 원해요=Saya ingin bertemu langsung untuk membelinya
 거의 새 거예요=Ini hampir baru
 택배로 보내 주실 수 있어요=Bisakah Anda mengirimkannya melalui kurir?
+
+# --- 대화 1500: 메신저 자주 쓰는 말 1380 (옷 사이즈) (2026-12-06) ---
+허리가 좀 껴요=Pinggangnya agak ketat
+기장이 길어요=Ini terlalu lama bagiku
+어깨가 남아요=Ini longgar di bagian bahu
+딱 맞아요=Ini sangat cocok

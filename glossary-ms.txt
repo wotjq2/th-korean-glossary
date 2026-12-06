@@ -33650,3 +33650,9 @@ PC방 가자=Jom main game kat internet cafe
 직거래 원해요=Saya ingin berjumpa sendiri untuk membelinya
 거의 새 거예요=Ia hampir baru
 택배로 보내 주실 수 있어요=Bolehkah anda menghantarnya melalui kurier?
+
+# --- 대화 1500: 메신저 자주 쓰는 말 1380 (옷 사이즈) (2026-12-06) ---
+허리가 좀 껴요=Ia agak ketat di pinggang
+기장이 길어요=Ini terlalu panjang untuk saya
+어깨가 남아요=Ia longgar di bahu
+딱 맞아요=Ia sesuai dengan sempurna
