@@ -45633,3 +45633,10 @@ PC방 가자=Vamos jogar no cibercafé
 배고프다 못해 어지러워=Estou com tanta fome que sinto tontura
 기다리다 못해 먼저 갔어=Cansei de esperar e saí primeiro
 듣다 못해 방을 나왔어=Eu não aguentava ouvir, então saí da sala
+
+# --- 대화 1534: 메신저 자주 쓰는 말 1414 (~다 보면) (2026-12-06) ---
+하다 보면 익숙해져=Você vai se acostumar com isso à medida que continua fazendo isso
+쭉 걷다 보면 오른쪽에 나와=Continue andando em linha reta e você verá à sua direita
+자주 만나다 보면 친해질 거야=Você se aproximará se se encontrar com frequência
+연습하다 보면 늘 거야=Você vai melhorar com a prática
+바쁘게 지내다 보면 잊혀=Se você se mantiver ocupado, você esquecerá

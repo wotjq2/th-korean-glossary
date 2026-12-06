@@ -71006,3 +71006,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 배고프다 못해 어지러워=tengo tanta hambre que me siento mareado
 기다리다 못해 먼저 갔어=Me cansé de esperar y me fui primero.
 듣다 못해 방을 나왔어=No pude soportar escuchar, así que salí de la habitación.
+
+# --- 대화 1534: 메신저 자주 쓰는 말 1414 (~다 보면) (2026-12-06) ---
+하다 보면 익숙해져=Te acostumbrarás a medida que sigas haciéndolo.
+쭉 걷다 보면 오른쪽에 나와=Sigue recto y lo verás a tu derecha.
+자주 만나다 보면 친해질 거야=Te acercarás más si te encuentras a menudo.
+연습하다 보면 늘 거야=Mejorarás con la práctica
+바쁘게 지내다 보면 잊혀=Si te mantienes ocupado, lo olvidarás.

@@ -64021,3 +64021,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 배고프다 못해 어지러워=Tôi đói đến nỗi tôi cảm thấy chóng mặt
 기다리다 못해 먼저 갔어=Tôi mệt mỏi vì chờ đợi và rời đi trước
 듣다 못해 방을 나왔어=Tôi không thể chịu nổi việc nghe nên đã rời khỏi phòng.
+
+# --- 대화 1534: 메신저 자주 쓰는 말 1414 (~다 보면) (2026-12-06) ---
+하다 보면 익숙해져=Bạn sẽ quen với nó khi bạn tiếp tục làm điều đó
+쭉 걷다 보면 오른쪽에 나와=Hãy đi thẳng và bạn sẽ thấy nó ở bên phải bạn
+자주 만나다 보면 친해질 거야=Bạn sẽ thân thiết hơn nếu gặp nhau thường xuyên
+연습하다 보면 늘 거야=Bạn sẽ tiến bộ nhờ luyện tập
+바쁘게 지내다 보면 잊혀=Nếu bạn cứ bận rộn, bạn sẽ quên

@@ -61110,3 +61110,10 @@ PC방 가자=Ayo main game di warnet
 배고프다 못해 어지러워=Saya sangat lapar sampai saya merasa pusing
 기다리다 못해 먼저 갔어=Aku lelah menunggu dan pergi duluan
 듣다 못해 방을 나왔어=Saya tidak tahan mendengarkannya, jadi saya meninggalkan ruangan
+
+# --- 대화 1534: 메신저 자주 쓰는 말 1414 (~다 보면) (2026-12-06) ---
+하다 보면 익숙해져=Anda akan terbiasa jika terus melakukannya
+쭉 걷다 보면 오른쪽에 나와=Terus berjalan lurus dan Anda akan melihatnya di sebelah kanan Anda
+자주 만나다 보면 친해질 거야=Kalian akan semakin dekat jika sering bertemu
+연습하다 보면 늘 거야=Anda akan meningkat dengan latihan
+바쁘게 지내다 보면 잊혀=Jika Anda tetap sibuk, Anda akan lupa
