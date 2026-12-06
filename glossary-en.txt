@@ -76545,3 +76545,10 @@ PC방 가자=Let's go play games at the internet cafe
 퇴근하고 애 데리러 가야 돼=I have to pick up the kids after work
 할머니가 애 봐 주셔=Grandma looks after the kids
 복직이 걱정돼=I am worried about going back to work
+
+# --- 대화 1493: 메신저 자주 쓰는 말 1373 (기저귀·분유) (2026-12-06) ---
+분유 탈 물 좀 끓여 줘=Boil some water for the baby formula
+아기가 밤새 울었어=The baby cried all night
+기저귀 발진이 생겼어=The baby has diaper rash
+이제 막 잠들었어=The baby just fell asleep
+젖병 소독했어=Did you sterilize the baby bottles?

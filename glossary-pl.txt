@@ -46099,3 +46099,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 퇴근하고 애 데리러 가야 돼=Muszę odebrać dzieci po pracy
 할머니가 애 봐 주셔=Babcia opiekuje się dziećmi
 복직이 걱정돼=Martwię się o powrót do pracy
+
+# --- 대화 1493: 메신저 자주 쓰는 말 1373 (기저귀·분유) (2026-12-06) ---
+분유 탈 물 좀 끓여 줘=Zagotuj trochę wody na mieszankę dla niemowląt
+아기가 밤새 울었어=Dziecko płakało całą noc
+기저귀 발진이 생겼어=Dziecko ma wysypkę pieluszkową
+이제 막 잠들었어=Dziecko właśnie zasnęło
+젖병 소독했어=Czy sterylizowałeś butelki dla niemowląt?

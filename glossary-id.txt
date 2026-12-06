@@ -60848,3 +60848,9 @@ PC방 가자=Ayo main game di warnet
 퇴근하고 애 데리러 가야 돼=Saya harus menjemput anak-anak sepulang kerja
 할머니가 애 봐 주셔=Nenek menjaga anak-anak
 복직이 걱정돼=Saya khawatir untuk kembali bekerja
+
+# --- 대화 1493: 메신저 자주 쓰는 말 1373 (기저귀·분유) (2026-12-06) ---
+아기가 밤새 울었어=Bayi itu menangis sepanjang malam
+기저귀 발진이 생겼어=Bayi mengalami ruam popok
+이제 막 잠들었어=Bayi itu baru saja tertidur
+젖병 소독했어=Apakah Anda mensterilkan botol bayi?

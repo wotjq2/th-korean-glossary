@@ -70702,3 +70702,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 퇴근하고 애 데리러 가야 돼=Je dois récupérer les enfants après le travail
 할머니가 애 봐 주셔=Grand-mère s'occupe des enfants
 복직이 걱정돼=J'ai peur de retourner au travail
+
+# --- 대화 1493: 메신저 자주 쓰는 말 1373 (기저귀·분유) (2026-12-06) ---
+분유 탈 물 좀 끓여 줘=Faire bouillir de l'eau pour le lait maternisé
+아기가 밤새 울었어=Le bébé a pleuré toute la nuit
+기저귀 발진이 생겼어=Le bébé a une érythème fessier
+이제 막 잠들었어=Le bébé vient de s'endormir
+젖병 소독했어=Avez-vous stérilisé les biberons ?

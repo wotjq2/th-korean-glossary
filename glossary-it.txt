@@ -43458,3 +43458,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 퇴근하고 애 데리러 가야 돼=Devo andare a prendere i bambini dopo il lavoro
 할머니가 애 봐 주셔=La nonna si prende cura dei bambini
 복직이 걱정돼=Sono preoccupato di tornare al lavoro
+
+# --- 대화 1493: 메신저 자주 쓰는 말 1373 (기저귀·분유) (2026-12-06) ---
+분유 탈 물 좀 끓여 줘=Fai bollire un po' d'acqua per il latte artificiale
+아기가 밤새 울었어=Il bambino ha pianto tutta la notte
+기저귀 발진이 생겼어=Il bambino ha l'eritema da pannolino
+이제 막 잠들었어=Il bambino si è appena addormentato
+젖병 소독했어=Hai sterilizzato i biberon?

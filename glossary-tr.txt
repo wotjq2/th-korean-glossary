@@ -40013,3 +40013,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 퇴근하고 애 데리러 가야 돼=İşten sonra çocukları almam gerekiyor
 할머니가 애 봐 주셔=Büyükanne çocuklara bakıyor
 복직이 걱정돼=İşe geri dönme konusunda endişeliyim
+
+# --- 대화 1493: 메신저 자주 쓰는 말 1373 (기저귀·분유) (2026-12-06) ---
+분유 탈 물 좀 끓여 줘=Bebek maması için biraz su kaynatın
+아기가 밤새 울었어=Bebek bütün gece ağladı
+기저귀 발진이 생겼어=Bebekte pişik var
+이제 막 잠들었어=Bebek yeni uykuya daldı
+젖병 소독했어=Biberonları sterilize ettiniz mi?
