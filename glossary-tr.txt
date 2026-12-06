@@ -44360,11 +44360,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 떨어진 게 네 탓이 아니야=Başarısız olmak senin hatan değil
 이번엔 운이 없었을 뿐이야=Bu sefer şanssızdın
 
-# --- 대화 2154: 메신저 자주 쓰는 말 2034 (영화 대사 — 문상) (2026-12-07) ---
-장례식장에 갈 때는 검은 옷 입어=Cenazeye giderken siyah elbise giyin
-영정 사진 앞에서 두 번 절해=Ölen kişinin fotoğrafı önünde iki kez eğilin
-조의금 봉투에 이름 쓰는 거 잊지 마=Taziye parası zarfının üzerine isminizi yazmayı unutmayın
-
 # --- 대화 2155: 메신저 자주 쓰는 말 2035 (영화 대사 — 출소) (2026-12-07) ---
 출소하는 날 두부 먹는 거래=Hapisten çıktığın gün tofu yediğini söylüyorlar
 문 앞에서 기다리고 있을게=Seni kapıda bekliyor olacağım
@@ -44399,3 +44394,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 자식들이 차례로 큰절을 올렸어=Çocuklar birer birer diz çöküp eğildiler
 케이크에 초를 육십 개나 꽂았어=Pastanın üzerine altmış mum koyduk
 앞으로 건강하게 오래 사세요=Lütfen sağlıklı kalın ve uzun bir hayat yaşayın
+
+# --- 대화 2154: 메신저 자주 쓰는 말 2034 (영화 대사 — 문상) (2026-12-07) ---
+장례식장에 갈 때는 검은 옷 입어=Cenazeye giderken siyah elbise giyin
+영정 사진 앞에서 두 번 절해=Ölen kişinin fotoğrafı önünde iki kez eğilin
+조의금 봉투에 이름 쓰는 거 잊지 마=Taziye parası zarfının üzerine isminizi yazmayı unutmayın

@@ -75060,11 +75060,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 떨어진 게 네 탓이 아니야=L'échec n'est pas de ta faute
 이번엔 운이 없었을 뿐이야=Tu n'as juste pas eu de chance cette fois
 
-# --- 대화 2154: 메신저 자주 쓰는 말 2034 (영화 대사 — 문상) (2026-12-07) ---
-장례식장에 갈 때는 검은 옷 입어=Portez des vêtements noirs lorsque vous allez à un enterrement
-영정 사진 앞에서 두 번 절해=Inclinez-vous deux fois devant la photo de la personne décédée
-조의금 봉투에 이름 쓰는 거 잊지 마=N'oubliez pas d'écrire votre nom sur l'enveloppe d'argent des condoléances
-
 # --- 대화 2155: 메신저 자주 쓰는 말 2035 (영화 대사 — 출소) (2026-12-07) ---
 출소하는 날 두부 먹는 거래=On dit qu'on mange du tofu le jour où on sort de prison
 문 앞에서 기다리고 있을게=Je t'attendrai à la porte
@@ -75099,3 +75094,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 자식들이 차례로 큰절을 올렸어=Les enfants se sont agenouillés et se sont profondément inclinés un à un
 케이크에 초를 육십 개나 꽂았어=On met soixante bougies sur le gâteau
 앞으로 건강하게 오래 사세요=S'il vous plaît, restez en bonne santé et vivez longtemps
+
+# --- 대화 2154: 메신저 자주 쓰는 말 2034 (영화 대사 — 문상) (2026-12-07) ---
+장례식장에 갈 때는 검은 옷 입어=Portez des vêtements noirs lorsque vous allez à un enterrement
+영정 사진 앞에서 두 번 절해=Inclinez-vous deux fois devant la photo de la personne décédée
+조의금 봉투에 이름 쓰는 거 잊지 마=N'oubliez pas d'écrire votre nom sur l'enveloppe d'argent des condoléances
