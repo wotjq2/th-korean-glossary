@@ -48743,3 +48743,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 오늘 오후에 단수가 있겠습니다=Woda zostanie odcięta dziś po południu
 마을 회관으로 모여 주시기 바랍니다=Prosimy o zebranie się w ratuszu
 택배가 회관에 와 있으니 찾아가세요=Wasze paczki są w ratuszu, proszę je odebrać
+
+# --- 대화 1900: 메신저 자주 쓰는 말 1780 (영화 대사 — 오일장) (2026-12-06) ---
+오늘 장날이야=Dziś dzień targowy
+뻥튀기 튀긴다, 귀 막아=Maszyna do dmuchanego ryżu zaraz pęknie, zakryj uszy!
+할머니, 이거 한 바구니에 얼마예요=Babciu, ile za taki kosz?
+많이 파세요=Mam nadzieję, że dużo sprzedasz
+국밥 한 그릇 먹고 가자=Powinniśmy zjeść miskę zupy ryżowej przed wyjściem
