@@ -74886,3 +74886,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 창틀은 칫솔로 닦으면 깨끗해져=Si vous frottez les cadres des fenêtres avec une brosse à dents, ils deviennent propres
 이거 버려도 되지=C'est bien de jeter ça, n'est-ce pas ?
 청소하다가 잃어버린 반지 찾았어=En nettoyant, j'ai retrouvé la bague que j'avais perdue
+
+# --- 대화 2127: 메신저 자주 쓰는 말 2007 (영화 대사 — 옷장 정리) (2026-12-07) ---
+일 년 동안 안 입은 옷은 다 버려=Débarrassez-vous de tous les vêtements que vous n’avez pas portés depuis un an
+겨울옷은 압축 팩에 넣어 두자=Nous devrions mettre les vêtements d'hiver dans des sacs de rangement sous vide
+이 옷은 추억이 있어서 못 버리겠어=Ce vêtement a des souvenirs, je ne peux donc pas le jeter
+옷걸이가 모자라=Nous n'avons pas assez de cintres
+정리하니까 옷장이 두 배로 넓어졌어=Une fois rangé, le placard paraît deux fois plus grand
