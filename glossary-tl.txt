@@ -30201,3 +30201,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 # --- 대화 1624: 메신저 자주 쓰는 말 1504 (영화 대사 — 도박·사기) (2026-12-06) ---
 우리가 완전히 속았어=Tuluyan na kaming naloko
 처음부터 다 계획된 거였어=Planado na ang lahat sa simula pa lang
+
+# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
+암호를 대=Bigyan mo ako ng password
+그는 이중 스파이였어=Isa siyang double agent
+작전 개시=Magsisimula na ang operasyon
+이 대화는 없었던 거야=Ang pag-uusap na ito ay hindi kailanman nangyari
+아무도 믿지 마=Huwag magtiwala sa sinuman

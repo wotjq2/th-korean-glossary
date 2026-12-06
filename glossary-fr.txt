@@ -71587,3 +71587,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 패를 보여 줘=Montrez vos cartes
 우리가 완전히 속았어=Nous avons été complètement dupés
 처음부터 다 계획된 거였어=Tout était prévu depuis le début
+
+# --- 대화 1625: 메신저 자주 쓰는 말 1505 (영화 대사 — 첩보) (2026-12-06) ---
+암호를 대=Donne-moi le mot de passe
+그는 이중 스파이였어=C'était un agent double
+작전 개시=L'opération commence maintenant
+들켰어, 철수해=Nous avons été repérés, retirez-vous !
+이 대화는 없었던 거야=Cette conversation n'a jamais eu lieu
+아무도 믿지 마=Ne faites confiance à personne
