@@ -44535,3 +44535,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 아이 목소리 좀 들려줘요, 제발=Lütfen çocuğumun sesini duyayım, yalvarıyorum
 통화를 최대한 길게 끌어요, 위치 추적 중이에요=Aramayı mümkün olduğu kadar sürdürün, konumu takip ediyoruz
 엄마! 무서웠어=Anne! Çok korktum!
+
+# --- 대화 2178: 메신저 자주 쓰는 말 2058 (영화 대사 — 성년의 날) (2026-12-07) ---
+드디어 스무 살이다=Nihayet yirmi yaşındayım
+성년의 날에는 장미랑 향수를 선물한대=İnsanların Erişme Günü'nde gül ve parfüm verdiklerini söylüyorlar
+이제 신분증 당당하게 보여 줄 수 있어=Artık kimlik kartımı güvenle gösterebiliyorum
+어른이 된다는 게 아직 실감이 안 나=Yetişkin olduğum hala gerçekmiş gibi gelmiyor
+이제 네 인생은 네가 책임져야 해=Şu andan itibaren kendi hayatınızın sorumluluğunu almalısınız.
