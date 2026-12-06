@@ -41389,3 +41389,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 # --- 대화 1701: 메신저 자주 쓰는 말 1581 (영화 대사 — 전화 통화) (2026-12-06) ---
 나중에 다시 걸게=Seni sonra tekrar arayacağım
 왜 전화를 안 받아=Neden telefonuna cevap vermiyorsun?
+
+# --- 대화 1702: 메신저 자주 쓰는 말 1582 (영화 대사 — 보이스피싱) (2026-12-06) ---
+검찰청입니다=Burası savcılık ofisi
+고객님 계좌가 범죄에 연루됐습니다=Hesabınız bir suçla ilişkilendirildi
+안전한 계좌로 돈을 옮기셔야 합니다=Paranızı güvenli bir hesaba taşımalısınız
+그거 보이스피싱이야, 끊어=Bu bir telefon dolandırıcılığıdır, kapatın!
+절대 송금하지 마=Ne olursa olsun para göndermeyin

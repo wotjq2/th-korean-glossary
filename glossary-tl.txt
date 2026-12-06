@@ -30697,3 +30697,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 # --- 대화 1701: 메신저 자주 쓰는 말 1581 (영화 대사 — 전화 통화) (2026-12-06) ---
 나중에 다시 걸게=Tatawagan kita ulit mamaya
 왜 전화를 안 받아=Bakit hindi mo sinasagot ang iyong telepono?
+
+# --- 대화 1702: 메신저 자주 쓰는 말 1582 (영화 대사 — 보이스피싱) (2026-12-06) ---
+검찰청입니다=Ito ang opisina ng tagausig
+고객님 계좌가 범죄에 연루됐습니다=Na-link ang iyong account sa isang krimen
+안전한 계좌로 돈을 옮기셔야 합니다=Dapat mong ilipat ang iyong pera sa isang ligtas na account
+그거 보이스피싱이야, 끊어=Iyan ay isang panloloko sa telepono, ibaba ang tawag!
+절대 송금하지 마=Huwag magpadala ng anumang pera, anuman ang mangyari

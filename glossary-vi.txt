@@ -65127,3 +65127,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 # --- 대화 1701: 메신저 자주 쓰는 말 1581 (영화 대사 — 전화 통화) (2026-12-06) ---
 나중에 다시 걸게=Tôi sẽ gọi lại cho bạn sau
 왜 전화를 안 받아=Tại sao bạn không trả lời điện thoại của bạn?
+
+# --- 대화 1702: 메신저 자주 쓰는 말 1582 (영화 대사 — 보이스피싱) (2026-12-06) ---
+검찰청입니다=Đây là văn phòng công tố
+고객님 계좌가 범죄에 연루됐습니다=Tài khoản của bạn đã được liên kết với một tội phạm
+안전한 계좌로 돈을 옮기셔야 합니다=Bạn phải chuyển tiền của mình vào một tài khoản an toàn
+그거 보이스피싱이야, 끊어=Đó là một trò lừa đảo qua điện thoại, hãy cúp máy!
+절대 송금하지 마=Đừng gửi bất kỳ khoản tiền nào, bất kể thế nào
