@@ -50396,13 +50396,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 초콜릿을 너무 많이 받아서 다 못 먹겠어=Mam tyle czekolady, że nie jestem w stanie jej zjeść
 올해도 하나도 못 받았어=W tym roku znów nie dostałem ani jednego
 
-# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
-화이트데이에는 사탕으로 답례하는 거야=W Białym Dniu w zamian dajesz cukierki
-받은 것보다 세 배로 갚아야 한대=Mówią, że trzeba oddać trzy razy to, co się dostało
-사탕 바구니가 생각보다 비싸네=Kosze ze słodyczami są droższe niż myślałem
-한 달 전에 초콜릿 준 거 기억하지=Pamiętasz, jak dałem ci czekoladę miesiąc temu, prawda?
-사탕 대신 꽃을 준비했어=Zamiast słodyczy przygotowałam kwiaty
-
 # --- 대화 2148: 메신저 자주 쓰는 말 2028 (영화 대사 — 어린이날) (2026-12-07) ---
 어린이날 선물로 뭐 갖고 싶어=Co chcesz jako prezent na Dzień Dziecka?
 놀이공원에 사람이 너무 많아서 줄만 섰어=Wesołe miasteczko było tak zatłoczone, że pozostało nam jedynie czekać w kolejkach
@@ -50430,3 +50423,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 달집 태우면서 소원 빌자=Powinniśmy pomyśleć życzenie, gdy płonie ognisko
 오곡밥이랑 나물 먹는 날이야=To dzień, w którym jemy pięcioziarnisty ryż i sezonowane warzywa
 깡통 돌리다가 불똥 튈라 조심해=Uważaj, przy obracaniu płonącej puszki mogą wylecieć iskry
+
+# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
+받은 것보다 세 배로 갚아야 한대=Mówią, że trzeba oddać trzy razy to, co się dostało
+사탕 바구니가 생각보다 비싸네=Kosze ze słodyczami są droższe niż myślałem
+한 달 전에 초콜릿 준 거 기억하지=Pamiętasz, jak dałem ci czekoladę miesiąc temu, prawda?
+사탕 대신 꽃을 준비했어=Zamiast słodyczy przygotowałam kwiaty

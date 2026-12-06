@@ -75020,13 +75020,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 초콜릿을 너무 많이 받아서 다 못 먹겠어=J'ai tellement de chocolat que je ne peux pas tout manger
 올해도 하나도 못 받았어=Je n'en ai pas eu un seul cette année encore
 
-# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
-화이트데이에는 사탕으로 답례하는 거야=Le jour blanc, vous donnez des bonbons en retour
-받은 것보다 세 배로 갚아야 한대=Ils disent que tu dois rendre trois fois ce que tu as
-사탕 바구니가 생각보다 비싸네=Les paniers de bonbons sont plus chers que je ne le pensais
-한 달 전에 초콜릿 준 거 기억하지=Tu te souviens que je t'ai donné du chocolat il y a un mois, n'est-ce pas ?
-사탕 대신 꽃을 준비했어=J'ai préparé des fleurs au lieu de bonbons
-
 # --- 대화 2148: 메신저 자주 쓰는 말 2028 (영화 대사 — 어린이날) (2026-12-07) ---
 어린이날 선물로 뭐 갖고 싶어=Que souhaiteriez-vous comme cadeau pour la Journée des Enfants ?
 놀이공원에 사람이 너무 많아서 줄만 섰어=Le parc d'attractions était tellement bondé que nous ne faisions que faire la queue.
@@ -75054,3 +75047,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 달집 태우면서 소원 빌자=Nous devrions faire un vœu pendant que le feu de joie brûle
 오곡밥이랑 나물 먹는 날이야=C'est le jour où nous mangeons du riz aux cinq grains et des légumes verts assaisonnés
 깡통 돌리다가 불똥 튈라 조심해=Soyez prudent, des étincelles peuvent jaillir lorsque vous balancez la canette en feu.
+
+# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
+사탕 바구니가 생각보다 비싸네=Les paniers de bonbons sont plus chers que je ne le pensais
+한 달 전에 초콜릿 준 거 기억하지=Tu te souviens que je t'ai donné du chocolat il y a un mois, n'est-ce pas ?
+사탕 대신 꽃을 준비했어=J'ai préparé des fleurs au lieu de bonbons

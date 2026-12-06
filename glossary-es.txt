@@ -75036,13 +75036,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 초콜릿을 너무 많이 받아서 다 못 먹겠어=Tengo tanto chocolate que no puedo comerlo todo.
 올해도 하나도 못 받았어=No volví a conseguir ni uno este año.
 
-# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
-화이트데이에는 사탕으로 답례하는 거야=En el Día Blanco, das dulces a cambio.
-받은 것보다 세 배로 갚아야 한대=Dicen que tienes que devolver tres veces lo que tienes
-사탕 바구니가 생각보다 비싸네=Las canastas de dulces son más caras de lo que pensaba.
-한 달 전에 초콜릿 준 거 기억하지=¿Recuerdas que te di chocolate hace un mes, verdad?
-사탕 대신 꽃을 준비했어=Preparé flores en lugar de dulces.
-
 # --- 대화 2148: 메신저 자주 쓰는 말 2028 (영화 대사 — 어린이날) (2026-12-07) ---
 어린이날 선물로 뭐 갖고 싶어=¿Qué quieres como regalo para el Día del Niño?
 놀이공원에 사람이 너무 많아서 줄만 섰어=El parque de atracciones estaba tan lleno que lo único que hicimos fue esperar en colas.
@@ -75069,3 +75062,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 달집 태우면서 소원 빌자=Deberíamos pedir un deseo mientras arde la hoguera.
 오곡밥이랑 나물 먹는 날이야=Es el día en que comemos arroz de cinco granos y verduras sazonadas.
 깡통 돌리다가 불똥 튈라 조심해=Tenga cuidado, pueden saltar chispas al girar la lata en llamas.
+
+# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
+사탕 바구니가 생각보다 비싸네=Las canastas de dulces son más caras de lo que pensaba.
+한 달 전에 초콜릿 준 거 기억하지=¿Recuerdas que te di chocolate hace un mes, verdad?
+사탕 대신 꽃을 준비했어=Preparé flores en lugar de dulces.

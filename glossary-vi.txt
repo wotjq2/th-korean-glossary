@@ -68045,13 +68045,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 초콜릿을 너무 많이 받아서 다 못 먹겠어=Tôi có nhiều sô-cô-la đến nỗi tôi không thể ăn hết
 올해도 하나도 못 받았어=Năm nay tôi không nhận được một cái nào nữa
 
-# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
-화이트데이에는 사탕으로 답례하는 거야=Vào ngày Valentine trắng, bạn tặng lại kẹo
-받은 것보다 세 배로 갚아야 한대=Người ta nói rằng bạn phải trả lại gấp ba lần những gì bạn có
-사탕 바구니가 생각보다 비싸네=Giỏ kẹo đắt hơn tôi nghĩ
-한 달 전에 초콜릿 준 거 기억하지=Bạn có nhớ tôi đã tặng bạn sôcôla một tháng trước phải không?
-사탕 대신 꽃을 준비했어=Tôi đã chuẩn bị hoa thay vì kẹo
-
 # --- 대화 2148: 메신저 자주 쓰는 말 2028 (영화 대사 — 어린이날) (2026-12-07) ---
 어린이날 선물로 뭐 갖고 싶어=Bạn muốn quà gì cho Ngày Thiếu nhi?
 놀이공원에 사람이 너무 많아서 줄만 섰어=Công viên giải trí đông đúc đến mức tất cả những gì chúng tôi làm là xếp hàng chờ đợi
@@ -68079,3 +68072,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 달집 태우면서 소원 빌자=Chúng ta nên ước nguyện khi lửa trại đang cháy
 오곡밥이랑 나물 먹는 날이야=Đó là ngày chúng ta ăn cơm ngũ cốc và rau xanh
 깡통 돌리다가 불똥 튈라 조심해=Hãy cẩn thận, tia lửa có thể bay ra khi bạn xoay chiếc lon đang cháy xung quanh
+
+# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
+화이트데이에는 사탕으로 답례하는 거야=Vào ngày Valentine trắng, bạn tặng lại kẹo
+사탕 바구니가 생각보다 비싸네=Giỏ kẹo đắt hơn tôi nghĩ
+한 달 전에 초콜릿 준 거 기억하지=Bạn có nhớ tôi đã tặng bạn sôcôla một tháng trước phải không?
+사탕 대신 꽃을 준비했어=Tôi đã chuẩn bị hoa thay vì kẹo

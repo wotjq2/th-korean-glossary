@@ -65143,13 +65143,6 @@ PC방 가자=Ayo main game di warnet
 초콜릿을 너무 많이 받아서 다 못 먹겠어=Saya mendapat begitu banyak coklat sehingga saya tidak bisa memakan semuanya
 올해도 하나도 못 받았어=Saya tidak mendapatkan satu pun lagi tahun ini
 
-# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
-화이트데이에는 사탕으로 답례하는 거야=Pada Hari Putih, Anda memberikan permen sebagai imbalannya
-받은 것보다 세 배로 갚아야 한대=Mereka mengatakan Anda harus memberi kembali tiga kali lipat dari apa yang Anda dapatkan
-사탕 바구니가 생각보다 비싸네=Keranjang permen lebih mahal dari yang saya kira
-한 달 전에 초콜릿 준 거 기억하지=Kamu ingat aku memberimu coklat sebulan yang lalu, kan?
-사탕 대신 꽃을 준비했어=Saya menyiapkan bunga sebagai pengganti permen
-
 # --- 대화 2148: 메신저 자주 쓰는 말 2028 (영화 대사 — 어린이날) (2026-12-07) ---
 어린이날 선물로 뭐 갖고 싶어=Apa yang Anda inginkan sebagai hadiah untuk Hari Anak?
 놀이공원에 사람이 너무 많아서 줄만 섰어=Taman hiburan itu begitu ramai sehingga yang kami lakukan hanyalah mengantri
@@ -65177,3 +65170,9 @@ PC방 가자=Ayo main game di warnet
 달집 태우면서 소원 빌자=Kita harus membuat permohonan selagi api unggun menyala
 오곡밥이랑 나물 먹는 날이야=Ini adalah hari dimana kita makan nasi lima butir dan sayuran berbumbu
 깡통 돌리다가 불똥 튈라 조심해=Hati-hati, percikan api bisa beterbangan saat Anda mengayunkan kaleng yang terbakar
+
+# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
+받은 것보다 세 배로 갚아야 한대=Mereka mengatakan Anda harus memberi kembali tiga kali lipat dari apa yang Anda dapatkan
+사탕 바구니가 생각보다 비싸네=Keranjang permen lebih mahal dari yang saya kira
+한 달 전에 초콜릿 준 거 기억하지=Kamu ingat aku memberimu coklat sebulan yang lalu, kan?
+사탕 대신 꽃을 준비했어=Saya menyiapkan bunga sebagai pengganti permen

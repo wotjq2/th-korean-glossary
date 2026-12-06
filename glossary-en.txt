@@ -80943,13 +80943,6 @@ PC방 가자=Let's go play games at the internet cafe
 초콜릿을 너무 많이 받아서 다 못 먹겠어=I got so much chocolate that I cannot eat it all
 올해도 하나도 못 받았어=I did not get a single one again this year
 
-# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
-화이트데이에는 사탕으로 답례하는 거야=On White Day, you give candy in return
-받은 것보다 세 배로 갚아야 한대=They say you have to give back three times what you got
-사탕 바구니가 생각보다 비싸네=The candy baskets are more expensive than I thought
-한 달 전에 초콜릿 준 거 기억하지=You remember I gave you chocolate a month ago, right?
-사탕 대신 꽃을 준비했어=I prepared flowers instead of candy
-
 # --- 대화 2148: 메신저 자주 쓰는 말 2028 (영화 대사 — 어린이날) (2026-12-07) ---
 어린이날 선물로 뭐 갖고 싶어=What do you want as a present for Childrens Day?
 놀이공원에 사람이 너무 많아서 줄만 섰어=The amusement park was so crowded that all we did was wait in queues
@@ -80977,3 +80970,10 @@ PC방 가자=Let's go play games at the internet cafe
 달집 태우면서 소원 빌자=We should make a wish while the bonfire burns
 오곡밥이랑 나물 먹는 날이야=It is the day we eat five-grain rice and seasoned greens
 깡통 돌리다가 불똥 튈라 조심해=Be careful, sparks may fly when you swing the burning can around
+
+# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
+화이트데이에는 사탕으로 답례하는 거야=On White Day, you give candy in return
+받은 것보다 세 배로 갚아야 한대=They say you have to give back three times what you got
+사탕 바구니가 생각보다 비싸네=The candy baskets are more expensive than I thought
+한 달 전에 초콜릿 준 거 기억하지=You remember I gave you chocolate a month ago, right?
+사탕 대신 꽃을 준비했어=I prepared flowers instead of candy

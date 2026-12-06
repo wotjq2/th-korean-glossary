@@ -33610,13 +33610,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 초콜릿을 너무 많이 받아서 다 못 먹겠어=Nakakuha ako ng napakaraming tsokolate na hindi ko makakain lahat
 올해도 하나도 못 받았어=Wala akong nakuha kahit isa sa taong ito
 
-# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
-화이트데이에는 사탕으로 답례하는 거야=Sa White Day, nagbibigay ka ng kendi bilang kapalit
-받은 것보다 세 배로 갚아야 한대=Sabi nila kailangan mong ibalik ng tatlong beses ang nakuha mo
-사탕 바구니가 생각보다 비싸네=Ang mga basket ng kendi ay mas mahal kaysa sa naisip ko
-한 달 전에 초콜릿 준 거 기억하지=Naalala mo binigyan kita ng tsokolate isang buwan na ang nakalipas, di ba?
-사탕 대신 꽃을 준비했어=Naghanda ako ng mga bulaklak sa halip na kendi
-
 # --- 대화 2148: 메신저 자주 쓰는 말 2028 (영화 대사 — 어린이날) (2026-12-07) ---
 어린이날 선물로 뭐 갖고 싶어=Ano ang gusto mong regalo para sa Araw ng mga Bata?
 놀이공원에 사람이 너무 많아서 줄만 섰어=Ang amusement park ay sobrang sikip kaya ang ginawa namin ay maghintay ng nakapila
@@ -33640,3 +33633,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 올해 첫 보름달이 엄청 크다=Ang unang kabilugan ng buwan ng taon ay napakalaki
 달집 태우면서 소원 빌자=Dapat tayong mag-wish habang nasusunog ang siga
 오곡밥이랑 나물 먹는 날이야=Ito ang araw na kumakain tayo ng limang butil na kanin at tinimplahan na gulay
+
+# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
+화이트데이에는 사탕으로 답례하는 거야=Sa White Day, nagbibigay ka ng kendi bilang kapalit
+받은 것보다 세 배로 갚아야 한대=Sabi nila kailangan mong ibalik ng tatlong beses ang nakuha mo
+사탕 바구니가 생각보다 비싸네=Ang mga basket ng kendi ay mas mahal kaysa sa naisip ko
+한 달 전에 초콜릿 준 거 기억하지=Naalala mo binigyan kita ng tsokolate isang buwan na ang nakalipas, di ba?
+사탕 대신 꽃을 준비했어=Naghanda ako ng mga bulaklak sa halip na kendi
