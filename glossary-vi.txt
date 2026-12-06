@@ -66545,3 +66545,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 한 표 차이로 졌어=Tôi thua chỉ một phiếu
 개표 결과를 발표하겠습니다=Bây giờ chúng tôi sẽ công bố kết quả kiểm phiếu
 반장 된 거 축하해=Chúc mừng bạn đã trở thành lớp trưởng!
+
+# --- 대화 1924: 메신저 자주 쓰는 말 1804 (영화 대사 — 방학 숙제) (2026-12-06) ---
+방학 숙제 하나도 안 했어=Tôi chưa làm bài tập về nhà trong kỳ nghỉ của mình
+일기 한 달 치를 하루에 쓰고 있어=Tôi đang viết nhật ký cả tháng chỉ trong một ngày
+개학이 내일이야=Ngày mai trường bắt đầu lại
+숙제 좀 보여 줘=Cho tôi xem bài tập về nhà của bạn

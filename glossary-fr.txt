@@ -73506,3 +73506,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 한 표 차이로 졌어=J'ai perdu d'une voix
 개표 결과를 발표하겠습니다=Nous allons maintenant annoncer les résultats du décompte des voix
 반장 된 거 축하해=Félicitations pour être devenu président de classe !
+
+# --- 대화 1924: 메신저 자주 쓰는 말 1804 (영화 대사 — 방학 숙제) (2026-12-06) ---
+방학 숙제 하나도 안 했어=Je n'ai fait aucun de mes devoirs de vacances
+일기 한 달 치를 하루에 쓰고 있어=J'écris un mois entier d'entrées de journal en une seule journée
+개학이 내일이야=L'école reprend demain
+숙제 좀 보여 줘=Laisse-moi voir tes devoirs
