@@ -33840,3 +33840,10 @@ PC방 가자=Jom main game kat internet cafe
 둘이 싸웠나 봐=Nampaknya mereka berdua bergaduh
 배고팠나 봐=Anda pasti lapar
 가게가 문을 닫았나 봐=Kedai nampak tutup
+
+# --- 대화 1530: 메신저 자주 쓰는 말 1410 (~기 망정이지) (2026-12-06) ---
+일찍 왔기 망정이지 큰일 날 뻔했어=Nasib baik kami datang awal, atau kami akan menghadapi masalah
+우산 챙겼기 망정이지 다 젖을 뻔했어=Nasib baik saya bawa payung, kalau tidak saya akan basah kuyup
+네가 있었기 망정이지 혼자였으면 못 했어=Nasib baik awak ada di sini, saya tidak boleh melakukannya seorang diri
+미리 확인했기 망정이지 잘못 갈 뻔했어=Nasib baik saya periksa terlebih dahulu, atau saya akan pergi ke tempat yang salah
+안전벨트 맸기 망정이지 크게 다칠 뻔했어=Nasib baik saya memakai tali pinggang keledar, atau saya mungkin cedera teruk

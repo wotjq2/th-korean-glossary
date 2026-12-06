@@ -47598,3 +47598,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 
 # --- 대화 1529: 메신저 자주 쓰는 말 1409 (~나 보다) (2026-12-06) ---
 가게가 문을 닫았나 봐=Der Laden scheint geschlossen zu sein
+
+# --- 대화 1530: 메신저 자주 쓰는 말 1410 (~기 망정이지) (2026-12-06) ---
+일찍 왔기 망정이지 큰일 날 뻔했어=Gut, dass wir früh gekommen sind, sonst wären wir in Schwierigkeiten geraten
+우산 챙겼기 망정이지 다 젖을 뻔했어=Gut, dass ich einen Regenschirm mitgebracht habe, sonst wäre ich durchnässt geworden
+네가 있었기 망정이지 혼자였으면 못 했어=Gut, dass du hier warst, alleine hätte ich es nicht geschafft
+미리 확인했기 망정이지 잘못 갈 뻔했어=Gut, dass ich vorher nachgeschaut habe, sonst wäre ich an die falsche Stelle gegangen
+안전벨트 맸기 망정이지 크게 다칠 뻔했어=Gut, dass ich angeschnallt war, sonst hätte ich mich schwer verletzen können

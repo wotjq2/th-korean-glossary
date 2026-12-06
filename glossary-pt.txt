@@ -45606,3 +45606,10 @@ PC방 가자=Vamos jogar no cibercafé
 둘이 싸웠나 봐=Parece que os dois brigaram
 배고팠나 봐=Você devia estar com fome
 가게가 문을 닫았나 봐=A loja parece estar fechada
+
+# --- 대화 1530: 메신저 자주 쓰는 말 1410 (~기 망정이지) (2026-12-06) ---
+일찍 왔기 망정이지 큰일 날 뻔했어=Ainda bem que chegamos mais cedo, ou estaríamos em apuros
+우산 챙겼기 망정이지 다 젖을 뻔했어=Ainda bem que eu trouxe um guarda-chuva, ou teria ficado encharcado
+네가 있었기 망정이지 혼자였으면 못 했어=Ainda bem que você estava aqui, eu não poderia ter feito isso sozinho
+미리 확인했기 망정이지 잘못 갈 뻔했어=Ainda bem que verifiquei antes, ou teria ido ao lugar errado
+안전벨트 맸기 망정이지 크게 다칠 뻔했어=Ainda bem que eu estava com o cinto de segurança, ou poderia ter me machucado gravemente

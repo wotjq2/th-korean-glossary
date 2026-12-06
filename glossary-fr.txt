@@ -70940,3 +70940,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 # --- 대화 1529: 메신저 자주 쓰는 말 1409 (~나 보다) (2026-12-06) ---
 둘이 싸웠나 봐=On dirait qu'ils se sont disputés tous les deux
 가게가 문을 닫았나 봐=Le magasin semble être fermé
+
+# --- 대화 1530: 메신저 자주 쓰는 말 1410 (~기 망정이지) (2026-12-06) ---
+일찍 왔기 망정이지 큰일 날 뻔했어=Heureusement que nous sommes arrivés tôt, sinon nous aurions eu des ennuis
+우산 챙겼기 망정이지 다 젖을 뻔했어=Heureusement que j'ai apporté un parapluie, sinon j'aurais été trempé
+네가 있었기 망정이지 혼자였으면 못 했어=Heureusement que tu étais là, je n'aurais pas pu le faire seul
+미리 확인했기 망정이지 잘못 갈 뻔했어=Heureusement que j'ai vérifié avant, sinon je me serais trompé d'endroit
+안전벨트 맸기 망정이지 크게 다칠 뻔했어=Heureusement que j'avais ma ceinture de sécurité, sinon j'aurais pu être gravement blessé

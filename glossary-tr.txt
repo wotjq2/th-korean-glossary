@@ -40253,3 +40253,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 # --- 대화 1529: 메신저 자주 쓰는 말 1409 (~나 보다) (2026-12-06) ---
 둘이 싸웠나 봐=İkisi kavga etmiş gibi görünüyor
 가게가 문을 닫았나 봐=Dükkan kapalı görünüyor
+
+# --- 대화 1530: 메신저 자주 쓰는 말 1410 (~기 망정이지) (2026-12-06) ---
+일찍 왔기 망정이지 큰일 날 뻔했어=İyi ki erken geldik, yoksa başımız belaya girecekti
+우산 챙겼기 망정이지 다 젖을 뻔했어=İyi ki şemsiye getirmişim yoksa sırılsıklam sırılsıklam olurdum
+네가 있었기 망정이지 혼자였으면 못 했어=İyi ki buradaydın, bunu tek başıma yapamazdım
+미리 확인했기 망정이지 잘못 갈 뻔했어=İyi ki önceden kontrol etmiştim, yoksa yanlış yere giderdim
+안전벨트 맸기 망정이지 크게 다칠 뻔했어=İyi ki emniyet kemerim takılıydı yoksa ağır yaralanabilirdim
