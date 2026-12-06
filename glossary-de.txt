@@ -49966,3 +49966,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 비 그칠 때까지 여기서 기다리자=Wir sollten hier warten, bis der Regen aufhört
 다 젖었어=Ich bin durchnässt
 어깨 다 젖잖아, 이쪽으로 와=Deine Schulter wird nass, komm her
+
+# --- 대화 1894: 메신저 자주 쓰는 말 1774 (영화 대사 — 폭염 열대야) (2026-12-06) ---
+너무 더워서 잠이 안 와=Es ist so heiß, dass ich nicht schlafen kann
+오늘 낮 기온이 38도래=Sie sagen, dass es heute 38 Grad haben wird
+수박 잘라 줄까=Soll ich etwas Wassermelone für dich schneiden?
+선풍기 바람이 뜨거워=Sogar der Ventilator bläst heiße Luft
