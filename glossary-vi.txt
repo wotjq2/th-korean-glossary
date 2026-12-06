@@ -65691,3 +65691,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 폭염 특보가 내려졌습니다=Cảnh báo đợt nắng nóng đã được đưa ra
 일교차가 크니 감기 조심하세요=Chênh lệch nhiệt độ giữa ngày và đêm rất lớn nên hãy cẩn thận kẻo bị cảm lạnh
 주말에는 맑겠습니다=Thời tiết sẽ nắng vào cuối tuần
+
+# --- 대화 1793: 메신저 자주 쓰는 말 1673 (영화 대사 — 생방송 앵커) (2026-12-06) ---
+생방송 5초 전=Năm giây cho đến khi chúng tôi phát trực tiếp!
+프롬프터가 멈췄어=Máy nhắc chữ đã dừng lại!
+속보 원고 지금 들어갑니다=Kịch bản tin nóng hiện đang được chuyển đến trường quay
+광고 나가는 동안 화장 고쳐 주세요=Sửa lại lớp trang điểm của tôi trong thời gian nghỉ quảng cáo
+시청자 여러분, 안녕히 주무십시오=Chúc tất cả người xem của chúng tôi ngủ ngon

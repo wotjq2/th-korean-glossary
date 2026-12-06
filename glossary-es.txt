@@ -72685,3 +72685,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 폭염 특보가 내려졌습니다=Se emite alerta por ola de calor
 일교차가 크니 감기 조심하세요=La diferencia de temperatura entre el día y la noche es grande, así que ten cuidado de no resfriarte.
 주말에는 맑겠습니다=El tiempo estará soleado durante el fin de semana
+
+# --- 대화 1793: 메신저 자주 쓰는 말 1673 (영화 대사 — 생방송 앵커) (2026-12-06) ---
+생방송 5초 전=¡Cinco segundos hasta que estemos en vivo!
+프롬프터가 멈췄어=¡El teleprompter se detuvo!
+속보 원고 지금 들어갑니다=El guión de las noticias de última hora se está entregando al estudio ahora.
+광고 나가는 동안 화장 고쳐 주세요=Arreglarme el maquillaje durante la pausa comercial.
+시청자 여러분, 안녕히 주무십시오=Buenas noches a todos nuestros espectadores.

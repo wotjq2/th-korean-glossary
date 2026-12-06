@@ -72651,3 +72651,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 폭염 특보가 내려졌습니다=Une alerte à la canicule a été émise
 일교차가 크니 감기 조심하세요=La différence de température entre le jour et la nuit est grande, alors faites attention à ne pas attraper froid
 주말에는 맑겠습니다=Le temps sera ensoleillé ce week-end
+
+# --- 대화 1793: 메신저 자주 쓰는 말 1673 (영화 대사 — 생방송 앵커) (2026-12-06) ---
+생방송 5초 전=Cinq secondes avant le live !
+프롬프터가 멈췄어=Le téléprompteur s'est arrêté !
+속보 원고 지금 들어갑니다=Le script des dernières nouvelles est en cours de livraison au studio
+시청자 여러분, 안녕히 주무십시오=Bonne nuit à tous nos téléspectateurs

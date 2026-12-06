@@ -49309,3 +49309,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 폭염 특보가 내려졌습니다=Es wurde eine Hitzewellenwarnung herausgegeben
 일교차가 크니 감기 조심하세요=Der Temperaturunterschied zwischen Tag und Nacht ist groß, achten Sie also darauf, sich nicht zu erkälten
 주말에는 맑겠습니다=Das Wetter wird am Wochenende sonnig sein
+
+# --- 대화 1793: 메신저 자주 쓰는 말 1673 (영화 대사 — 생방송 앵커) (2026-12-06) ---
+생방송 5초 전=Noch fünf Sekunden bis wir live gehen!
+프롬프터가 멈췄어=Der Teleprompter blieb stehen!
+속보 원고 지금 들어갑니다=Das Drehbuch für die aktuellen Nachrichten wird jetzt an das Studio geliefert
+광고 나가는 동안 화장 고쳐 주세요=Korrigiere mein Make-up während der Werbepause
+시청자 여러분, 안녕히 주무십시오=Gute Nacht an alle unsere Zuschauer

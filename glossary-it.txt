@@ -45413,3 +45413,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 폭염 특보가 내려졌습니다=È stato emesso un avviso di ondata di caldo
 일교차가 크니 감기 조심하세요=La differenza di temperatura tra il giorno e la notte è grande, quindi fai attenzione a non prendere un raffreddore
 주말에는 맑겠습니다=Nel fine settimana il tempo sarà soleggiato
+
+# --- 대화 1793: 메신저 자주 쓰는 말 1673 (영화 대사 — 생방송 앵커) (2026-12-06) ---
+생방송 5초 전=Cinque secondi alla diretta!
+프롬프터가 멈췄어=Il gobbo si è fermato!
+속보 원고 지금 들어갑니다=La sceneggiatura delle ultime notizie è stata consegnata allo studio adesso
+광고 나가는 동안 화장 고쳐 주세요=Sistemami il trucco durante la pausa pubblicitaria
+시청자 여러분, 안녕히 주무십시오=Buonanotte a tutti i nostri telespettatori

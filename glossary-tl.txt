@@ -31266,3 +31266,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 폭염 특보가 내려졌습니다=Isang babala ng heat wave ang inilabas
 일교차가 크니 감기 조심하세요=Malaki ang pagkakaiba ng temperatura sa pagitan ng araw at gabi, kaya mag-ingat na huwag magkaroon ng sipon
 주말에는 맑겠습니다=Magiging maaraw ang panahon sa katapusan ng linggo
+
+# --- 대화 1793: 메신저 자주 쓰는 말 1673 (영화 대사 — 생방송 앵커) (2026-12-06) ---
+생방송 5초 전=Limang segundo bago tayo mag-live!
+프롬프터가 멈췄어=Tumigil ang teleprompter!
+속보 원고 지금 들어갑니다=Ang script ng breaking news ay inihahatid sa studio ngayon
+광고 나가는 동안 화장 고쳐 주세요=Ayusin mo ang makeup ko sa commercial break
+시청자 여러분, 안녕히 주무십시오=Magandang gabi sa lahat ng ating mga manonood
