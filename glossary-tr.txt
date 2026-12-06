@@ -40691,3 +40691,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 살 거면서 왜 자꾸 고민해=Zaten satın alacaksın, neden tereddüt ediyorsun?
 울 거면서 그 영화를 또 봐=Ağlayacağını biliyorsun, peki neden o filmi tekrar izleyesin ki?
 도와줄 거면서 괜히 튕겨=Her halükarda yardım edeceksin, o yüzden zoru oynamayı bırak
+
+# --- 대화 1596: 메신저 자주 쓰는 말 1476 (영화 대사 — 경찰·수사) (2026-12-06) ---
+꼼짝 마, 경찰이다=Dondurun polis!
+손 머리 위로 올려=Ellerini başının üstüne koy
+당신은 묵비권을 행사할 수 있습니다=Sessiz kalma hakkına sahipsin
+그날 밤 어디 있었어=O gece neredeydin?
+증거가 없잖아=Kanıtın yok
+변호사 불러 줘=Bir avukat istiyorum
