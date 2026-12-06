@@ -37243,3 +37243,10 @@ PC방 가자=Jom main game kat internet cafe
 날아다니는 바퀴벌레는 진짜 최악이야=Lipas terbang adalah yang paling teruk
 냉장고 밑으로 들어갔어=Ia masuk ke bawah peti sejuk
 내일 바퀴벌레 약 사 와야겠다=Saya perlu membeli racun lipas esok
+
+# --- 대화 2052: 메신저 자주 쓰는 말 1932 (영화 대사 — 말벌집) (2026-12-07) ---
+처마 밑에 말벌집이 생겼어=Sarang tebuan muncul di bawah cucur atap
+절대 건드리지 마, 떼로 공격해=Jangan sekali-kali menyentuhnya, mereka menyerang beramai-ramai
+소방서에 전화해서 제거해 달라고 하자=Kita harus menghubungi balai bomba dan meminta mereka mengeluarkannya
+검은 옷 입으면 더 공격한대=Mereka mengatakan tebuan menyerang lebih banyak jika anda memakai hitam
+말벌한테 쏘이면 바로 병원 가야 돼=Jika tebuan menyengat anda, anda perlu pergi ke hospital dengan segera
