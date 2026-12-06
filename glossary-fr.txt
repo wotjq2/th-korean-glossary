@@ -73687,3 +73687,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이 박스는 안방으로 옮겨 주세요=Veuillez déplacer cette boîte dans la chambre principale
 냉장고는 저쪽 벽에 붙여 주세요=S'il te plaît, mets le réfrigérateur contre ce mur
 짐이 생각보다 많네요=Il y a plus de choses que je ne le pensais
+
+# --- 대화 1951: 메신저 자주 쓰는 말 1831 (영화 대사 — 훈련소 입소) (2026-12-07) ---
+머리 짧게 자르니까 어색하다=Les cheveux courts sont si étranges
+부모님께 큰절 올리고 들어가=Inclinez-vous profondément devant vos parents avant d'entrer
+아프지 말고 몸 조심해=Ne tombez pas malade, prenez soin de vous
+울지 마, 금방 휴가 나올게=Ne pleure pas, je serai bientôt à la maison en congé
