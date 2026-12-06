@@ -37954,3 +37954,10 @@ PC방 가자=Jom main game kat internet cafe
 만장일치가 나올 때까지 못 나가=Kami tidak boleh meninggalkan bilik ini sehingga undian sebulat suara
 한 사람의 인생이 우리 손에 달려 있어=Nyawa seorang di tangan kita
 피고인은 무죄입니다=Defendan tidak bersalah
+
+# --- 대화 2158: 메신저 자주 쓰는 말 2038 (영화 대사 — 거짓말탐지기) (2026-12-07) ---
+거짓말탐지기에 손 올려 놓으세요=Letakkan tangan anda pada pengesan pembohongan
+예, 아니요로만 대답하세요=Jawab hanya dengan ya atau tidak
+바늘이 크게 흔들렸어, 거짓말이야=Jarum itu dihayun liar, ia adalah satu pembohongan
+긴장해서 그런 거지 거짓말 아니야=Ini kerana saya gugup, saya tidak berbohong
+그 기계 결과는 재판에서 증거가 안 돼=Keputusan daripada mesin itu tidak boleh digunakan sebagai bukti dalam perbicaraan

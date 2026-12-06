@@ -50476,3 +50476,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 만장일치가 나올 때까지 못 나가=Nie możemy opuścić tej sali, dopóki głosowanie nie będzie jednomyślne
 한 사람의 인생이 우리 손에 달려 있어=Życie jednego człowieka jest w naszych rękach
 피고인은 무죄입니다=Oskarżony jest niewinny
+
+# --- 대화 2158: 메신저 자주 쓰는 말 2038 (영화 대사 — 거짓말탐지기) (2026-12-07) ---
+거짓말탐지기에 손 올려 놓으세요=Połóż rękę na wykrywaczu kłamstw
+예, 아니요로만 대답하세요=Odpowiadaj tylko tak lub nie
+바늘이 크게 흔들렸어, 거짓말이야=Igła kołysała się dziko, to kłamstwo
+긴장해서 그런 거지 거짓말 아니야=To dlatego, że jestem zdenerwowany, nie kłamię
+그 기계 결과는 재판에서 증거가 안 돼=Wyniki uzyskane przez to urządzenie nie mogą zostać wykorzystane jako dowód w procesie

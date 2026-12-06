@@ -81024,3 +81024,10 @@ PC방 가자=Let's go play games at the internet cafe
 만장일치가 나올 때까지 못 나가=We cannot leave this room until the vote is unanimous
 한 사람의 인생이 우리 손에 달려 있어=The life of one person is in our hands
 피고인은 무죄입니다=The defendant is not guilty
+
+# --- 대화 2158: 메신저 자주 쓰는 말 2038 (영화 대사 — 거짓말탐지기) (2026-12-07) ---
+거짓말탐지기에 손 올려 놓으세요=Put your hand on the lie detector
+예, 아니요로만 대답하세요=Answer only with yes or no
+바늘이 크게 흔들렸어, 거짓말이야=The needle swung wildly, it is a lie
+긴장해서 그런 거지 거짓말 아니야=It is because I am nervous, I am not lying
+그 기계 결과는 재판에서 증거가 안 돼=The results from that machine cannot be used as evidence in a trial

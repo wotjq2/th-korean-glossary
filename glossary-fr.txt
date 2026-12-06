@@ -75099,3 +75099,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 만장일치가 나올 때까지 못 나가=Nous ne pouvons pas quitter cette salle tant que le vote n'est pas unanime
 한 사람의 인생이 우리 손에 달려 있어=La vie d'une personne est entre nos mains
 피고인은 무죄입니다=Le prévenu n'est pas coupable
+
+# --- 대화 2158: 메신저 자주 쓰는 말 2038 (영화 대사 — 거짓말탐지기) (2026-12-07) ---
+거짓말탐지기에 손 올려 놓으세요=Mettez la main sur le détecteur de mensonge
+예, 아니요로만 대답하세요=Répondez uniquement par oui ou par non
+바늘이 크게 흔들렸어, 거짓말이야=L'aiguille a basculé sauvagement, c'est un mensonge
+긴장해서 그런 거지 거짓말 아니야=C'est parce que je suis nerveux, je ne mens pas
+그 기계 결과는 재판에서 증거가 안 돼=Les résultats de cette machine ne peuvent pas être utilisés comme preuve dans un essai

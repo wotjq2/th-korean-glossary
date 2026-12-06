@@ -51743,3 +51743,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 만장일치가 나올 때까지 못 나가=Wir können diesen Raum nicht verlassen, bis die Abstimmung einstimmig erfolgt ist
 한 사람의 인생이 우리 손에 달려 있어=Das Leben eines Menschen liegt in unseren Händen
 피고인은 무죄입니다=Der Angeklagte ist nicht schuldig
+
+# --- 대화 2158: 메신저 자주 쓰는 말 2038 (영화 대사 — 거짓말탐지기) (2026-12-07) ---
+거짓말탐지기에 손 올려 놓으세요=Legen Sie Ihre Hand auf den Lügendetektor
+예, 아니요로만 대답하세요=Antworten Sie nur mit Ja oder Nein
+바늘이 크게 흔들렸어, 거짓말이야=Die Nadel schwang wild herum, das ist eine Lüge
+긴장해서 그런 거지 거짓말 아니야=Das liegt daran, dass ich nervös bin, ich lüge nicht
+그 기계 결과는 재판에서 증거가 안 돼=Die Ergebnisse dieser Maschine können nicht als Beweismittel in einem Prozess verwendet werden
