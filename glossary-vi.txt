@@ -68151,13 +68151,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 주인공 바로 뒤에 서 있었는데 편집됐어=Tôi đứng ngay sau diễn viên chính nhưng cảnh có tôi bị cắt bỏ
 밥차 밥이 제일 맛있어=Thức ăn từ xe tải phục vụ là phần tuyệt nhất
 
-# --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
-드디어 우리 영화 개봉이다=Bộ phim của chúng tôi cuối cùng đã ra rạp
-첫날 관객이 십만 명 넘었대=Họ nói số lượng người xem vào ngày đầu tiên là hơn một trăm nghìn
-평론가들 평이 별로야=Đánh giá từ các nhà phê bình không tốt lắm
-소문 나면 관객이 늘 거야=Nếu nhiều người nghe về nó, lượng khán giả sẽ tăng lên
-극장에 몰래 가서 관객 반응 보자=Chúng ta nên lẻn vào rạp và xem phản ứng của khán giả
-
 # --- 대화 2163: 메신저 자주 쓰는 말 2043 (영화 대사 — 접촉 사고) (2026-12-07) ---
 뒤에서 차가 쿵 박았어=Một chiếc ô tô đâm vào phía sau xe của tôi
 블랙박스에 다 찍혔을 거야=Camera hành trình chắc chắn đã ghi lại mọi thứ
@@ -68169,3 +68162,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 창문 열고 찬 바람 좀 쐬어=Mở cửa sổ và hít chút không khí lạnh
 졸음운전은 음주운전만큼 위험해=Lái xe khi buồn ngủ cũng nguy hiểm như say rượu
 깜빡 졸았는데 차선을 넘었어=Tôi ngủ gật trong giây lát và băng sang làn đường tiếp theo
+
+# --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
+드디어 우리 영화 개봉이다=Bộ phim của chúng tôi cuối cùng đã ra rạp
+첫날 관객이 십만 명 넘었대=Họ nói số lượng người xem vào ngày đầu tiên là hơn một trăm nghìn
+평론가들 평이 별로야=Đánh giá từ các nhà phê bình không tốt lắm
+소문 나면 관객이 늘 거야=Nếu nhiều người nghe về nó, lượng khán giả sẽ tăng lên
+극장에 몰래 가서 관객 반응 보자=Chúng ta nên lẻn vào rạp và xem phản ứng của khán giả

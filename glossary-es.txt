@@ -75141,13 +75141,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 주인공 바로 뒤에 서 있었는데 편집됐어=Me paré justo detrás del actor principal, pero la escena conmigo fue eliminada.
 밥차 밥이 제일 맛있어=La comida del camión de catering es la mejor parte.
 
-# --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
-드디어 우리 영화 개봉이다=Nuestra película finalmente se estrena en los cines.
-첫날 관객이 십만 명 넘었대=Dicen que el número de espectadores el primer día superó los cien mil
-평론가들 평이 별로야=Las críticas de los críticos no son muy buenas.
-소문 나면 관객이 늘 거야=Si más personas se enteran, la audiencia crecerá.
-극장에 몰래 가서 관객 반응 보자=Deberíamos colarnos en un teatro y ver cómo reacciona el público.
-
 # --- 대화 2163: 메신저 자주 쓰는 말 2043 (영화 대사 — 접촉 사고) (2026-12-07) ---
 뒤에서 차가 쿵 박았어=Un auto chocó contra la parte trasera de mi auto.
 블랙박스에 다 찍혔을 거야=La cámara del tablero debió haberlo grabado todo.
@@ -75160,3 +75153,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 창문 열고 찬 바람 좀 쐬어=Abre la ventana y toma un poco de aire frío.
 졸음운전은 음주운전만큼 위험해=Conducir con sueño es tan peligroso como conducir ebrio
 깜빡 졸았는데 차선을 넘었어=Me quedé dormido un segundo y pasé al siguiente carril.
+
+# --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
+드디어 우리 영화 개봉이다=Nuestra película finalmente se estrena en los cines.
+첫날 관객이 십만 명 넘었대=Dicen que el número de espectadores el primer día superó los cien mil
+평론가들 평이 별로야=Las críticas de los críticos no son muy buenas.
+소문 나면 관객이 늘 거야=Si más personas se enteran, la audiencia crecerá.
+극장에 몰래 가서 관객 반응 보자=Deberíamos colarnos en un teatro y ver cómo reacciona el público.

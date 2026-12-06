@@ -50505,13 +50505,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 주인공 바로 뒤에 서 있었는데 편집됐어=Stałem tuż za głównym aktorem, ale scena ze mną została usunięta
 밥차 밥이 제일 맛있어=Najlepsze jest jedzenie z ciężarówki cateringowej
 
-# --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
-드디어 우리 영화 개봉이다=Nasz film w końcu trafia do kin
-첫날 관객이 십만 명 넘었대=Mówią, że pierwszego dnia liczba widzów przekroczyła sto tysięcy
-평론가들 평이 별로야=Recenzje krytyków nie są zbyt dobre
-소문 나면 관객이 늘 거야=Jeśli dowie się o tym więcej osób, grono odbiorców urośnie
-극장에 몰래 가서 관객 반응 보자=Powinniśmy zakraść się do teatru i zobaczyć reakcję publiczności
-
 # --- 대화 2163: 메신저 자주 쓰는 말 2043 (영화 대사 — 접촉 사고) (2026-12-07) ---
 뒤에서 차가 쿵 박았어=Samochód wjechał w tył mojego samochodu
 블랙박스에 다 찍혔을 거야=Kamera w desce rozdzielczej musiała wszystko nagrać
@@ -50524,3 +50517,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 창문 열고 찬 바람 좀 쐬어=Otwórz okno i zaczerpnij świeżego powietrza
 졸음운전은 음주운전만큼 위험해=Jazda w stanie senności jest tak samo niebezpieczna, jak jazda pod wpływem alkoholu
 깜빡 졸았는데 차선을 넘었어=Zdrzemnąłem się na chwilę i przeszedłem na następny pas
+
+# --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
+드디어 우리 영화 개봉이다=Nasz film w końcu trafia do kin
+첫날 관객이 십만 명 넘었대=Mówią, że pierwszego dnia liczba widzów przekroczyła sto tysięcy
+평론가들 평이 별로야=Recenzje krytyków nie są zbyt dobre
+소문 나면 관객이 늘 거야=Jeśli dowie się o tym więcej osób, grono odbiorców urośnie
+극장에 몰래 가서 관객 반응 보자=Powinniśmy zakraść się do teatru i zobaczyć reakcję publiczności

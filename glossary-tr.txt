@@ -44428,13 +44428,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 주인공 바로 뒤에 서 있었는데 편집됐어=Başrol oyuncusunun hemen arkasında durdum ama benimle olan sahne kurgulandı
 밥차 밥이 제일 맛있어=Yemek kamyonundaki yiyecekler en iyi kısımdır
 
-# --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
-드디어 우리 영화 개봉이다=Filmimiz nihayet sinemalarda açılıyor
-첫날 관객이 십만 명 넘었대=İlk gün izleyici sayısının yüz binin üzerinde olduğunu söylüyorlar
-평론가들 평이 별로야=Eleştirmenlerin yorumları pek iyi değil
-소문 나면 관객이 늘 거야=Daha çok kişi duyarsa izleyici kitlesi artar
-극장에 몰래 가서 관객 반응 보자=Bir tiyatroya gizlice girip seyircinin nasıl tepki vereceğini izlemeliyiz
-
 # --- 대화 2163: 메신저 자주 쓰는 말 2043 (영화 대사 — 접촉 사고) (2026-12-07) ---
 뒤에서 차가 쿵 박았어=Arabamın arkasına bir araba çarptı
 블랙박스에 다 찍혔을 거야=Kontrol paneli kamerası her şeyi kaydetmiş olmalı
@@ -44447,3 +44440,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 창문 열고 찬 바람 좀 쐬어=Pencereyi aç ve biraz soğuk hava al
 졸음운전은 음주운전만큼 위험해=Uykuluyken araç kullanmak alkollü araç kullanmak kadar tehlikeli
 깜빡 졸았는데 차선을 넘었어=Bir anlığına uyuyakaldım ve bir sonraki şeride geçtim
+
+# --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
+드디어 우리 영화 개봉이다=Filmimiz nihayet sinemalarda açılıyor
+첫날 관객이 십만 명 넘었대=İlk gün izleyici sayısının yüz binin üzerinde olduğunu söylüyorlar
+평론가들 평이 별로야=Eleştirmenlerin yorumları pek iyi değil
+소문 나면 관객이 늘 거야=Daha çok kişi duyarsa izleyici kitlesi artar
+극장에 몰래 가서 관객 반응 보자=Bir tiyatroya gizlice girip seyircinin nasıl tepki vereceğini izlemeliyiz

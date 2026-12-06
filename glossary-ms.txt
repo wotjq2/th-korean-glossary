@@ -37983,13 +37983,6 @@ PC방 가자=Jom main game kat internet cafe
 주인공 바로 뒤에 서 있었는데 편집됐어=Saya berdiri betul-betul di belakang pelakon utama, tetapi adegan dengan saya telah disunting
 밥차 밥이 제일 맛있어=Makanan dari trak katering adalah bahagian yang terbaik
 
-# --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
-드디어 우리 영화 개봉이다=Filem kami akhirnya dibuka di pawagam
-첫날 관객이 십만 명 넘었대=Mereka mengatakan jumlah penonton pada hari pertama melebihi seratus ribu
-평론가들 평이 별로야=Ulasan daripada pengkritik tidak begitu baik
-소문 나면 관객이 늘 거야=Jika lebih ramai orang mendengarnya, penonton akan bertambah
-극장에 몰래 가서 관객 반응 보자=Kita harus menyelinap ke dalam teater dan menonton bagaimana penonton bertindak balas
-
 # --- 대화 2163: 메신저 자주 쓰는 말 2043 (영화 대사 — 접촉 사고) (2026-12-07) ---
 뒤에서 차가 쿵 박았어=Sebuah kereta merempuh belakang keretaku
 블랙박스에 다 찍혔을 거야=Kamera papan pemuka mesti telah merakam segala-galanya
@@ -38001,3 +37994,10 @@ PC방 가자=Jom main game kat internet cafe
 창문 열고 찬 바람 좀 쐬어=Buka tingkap dan dapatkan udara sejuk
 졸음운전은 음주운전만큼 위험해=Memandu dalam keadaan mengantuk sama bahayanya dengan memandu dalam keadaan mabuk
 깜빡 졸았는데 차선을 넘었어=Saya mengantuk seketika dan menyeberang ke lorong seterusnya
+
+# --- 대화 2162: 메신저 자주 쓰는 말 2042 (영화 대사 — 개봉 첫날) (2026-12-07) ---
+드디어 우리 영화 개봉이다=Filem kami akhirnya dibuka di pawagam
+첫날 관객이 십만 명 넘었대=Mereka mengatakan jumlah penonton pada hari pertama melebihi seratus ribu
+평론가들 평이 별로야=Ulasan daripada pengkritik tidak begitu baik
+소문 나면 관객이 늘 거야=Jika lebih ramai orang mendengarnya, penonton akan bertambah
+극장에 몰래 가서 관객 반응 보자=Kita harus menyelinap ke dalam teater dan menonton bagaimana penonton bertindak balas
