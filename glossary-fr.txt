@@ -74136,3 +74136,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 다리 걸기로 넘겼어=Un voyage de jambe a fait tomber l'adversaire !
 올해 천하장사는 누가 될까=Qui sera le grand champion cette année ?
 덩치는 작아도 기술이 좋아=Même s'il est petit, ce lutteur a une grande technique
+
+# --- 대화 2018: 메신저 자주 쓰는 말 1898 (영화 대사 — 헬리콥터 투어) (2026-12-07) ---
+헤드셋 쓰셔야 대화가 들려요=Mettez le casque pour pouvoir nous entendre parler
+곧 이륙합니다, 벨트 매세요=Nous sommes sur le point de décoller, attachez votre ceinture
+아래 좀 봐, 집이 장난감 같아=Regarde en bas, les maisons ressemblent à des jouets
+바람 때문에 좀 흔들려요=Ça tremble un peu à cause du vent
+폭포 위로 한 바퀴 돌아 줄게요=Nous ferons un tour une fois au-dessus de la cascade
