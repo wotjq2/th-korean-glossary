@@ -75134,3 +75134,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 평론가들 평이 별로야=Les critiques des critiques ne sont pas très bonnes
 소문 나면 관객이 늘 거야=Si plus de gens en entendent parler, l'audience augmentera
 극장에 몰래 가서 관객 반응 보자=Nous devrions nous faufiler dans un théâtre et observer la réaction du public.
+
+# --- 대화 2163: 메신저 자주 쓰는 말 2043 (영화 대사 — 접촉 사고) (2026-12-07) ---
+뒤에서 차가 쿵 박았어=Une voiture s'est écrasée à l'arrière de ma voiture
+블랙박스에 다 찍혔을 거야=La caméra du tableau de bord a dû tout enregistrer
+보험 회사 부를게요=Je vais appeler ma compagnie d'assurance
+범퍼만 살짝 긁혔어=Seul le pare-chocs est un peu rayé
