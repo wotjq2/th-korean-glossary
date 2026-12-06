@@ -46326,3 +46326,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 내가 살 테니까 먹고 싶은 거 시켜=Ja płacę, więc zamawiaj, co chcesz
 도와줄 테니까 걱정 마=Pomogę Ci, więc nie martw się
 연락할 테니까 기다리고 있어=Skontaktuję się z Tobą, więc poczekaj
+
+# --- 대화 1528: 메신저 자주 쓰는 말 1408 (~는 김에) (2026-12-06) ---
+나가는 김에 우유 좀 사 와=Ponieważ i tak wychodzisz, kup po drodze trochę mleka
+청소하는 김에 정리도 했어=Sprzątając, też sprzątałam
+시내 간 김에 친구도 만났어=Kiedy byłem w centrum, spotkałem też przyjaciela

@@ -40244,3 +40244,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 내가 살 테니까 먹고 싶은 거 시켜=Ben ödüyorum, o yüzden ne istersen sipariş et
 도와줄 테니까 걱정 마=Sana yardım edeceğim, o yüzden endişelenme
 연락할 테니까 기다리고 있어=Seninle iletişime geçeceğim, o yüzden bekle
+
+# --- 대화 1528: 메신저 자주 쓰는 말 1408 (~는 김에) (2026-12-06) ---
+나가는 김에 우유 좀 사 와=Zaten dışarı çıkacaksın, yolda biraz süt al
+청소하는 김에 정리도 했어=Temizlik yaparken ben de ortalığı topladım
+시내 간 김에 친구도 만났어=Şehir merkezindeyken ben de bir arkadaşımla tanıştım

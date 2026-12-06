@@ -70931,3 +70931,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 내가 살 테니까 먹고 싶은 거 시켜=Je paie, alors commande ce que tu veux
 도와줄 테니까 걱정 마=Je vais t'aider, alors ne t'inquiète pas
 연락할 테니까 기다리고 있어=Je vais vous contacter, alors attendez
+
+# --- 대화 1528: 메신저 자주 쓰는 말 1408 (~는 김에) (2026-12-06) ---
+나가는 김에 우유 좀 사 와=Puisque tu sors quand même, achète du lait en chemin
+청소하는 김에 정리도 했어=Pendant que je faisais le ménage, j'ai rangé aussi
+시내 간 김에 친구도 만났어=Pendant que j'étais en ville, j'ai aussi rencontré un ami

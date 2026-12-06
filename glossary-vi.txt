@@ -63984,3 +63984,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 내가 살 테니까 먹고 싶은 거 시켜=Tôi đang trả tiền, vì vậy hãy gọi bất cứ thứ gì bạn muốn
 도와줄 테니까 걱정 마=Tôi sẽ giúp bạn nên đừng lo lắng
 연락할 테니까 기다리고 있어=Tôi sẽ liên lạc với bạn, vì vậy hãy đợi nhé
+
+# --- 대화 1528: 메신저 자주 쓰는 말 1408 (~는 김에) (2026-12-06) ---
+나가는 김에 우유 좀 사 와=Vì dù sao bạn cũng sắp ra ngoài nên hãy mua một ít sữa trên đường đi
+청소하는 김에 정리도 했어=Trong khi tôi đang dọn dẹp, tôi cũng đã dọn dẹp
+시내 간 김에 친구도 만났어=Khi tôi ở trung tâm thành phố, tôi cũng gặp một người bạn

@@ -29554,3 +29554,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 내가 살 테니까 먹고 싶은 거 시켜=Ako ang nagbabayad, kaya umorder ka ng kahit anong gusto mo
 도와줄 테니까 걱정 마=Tutulungan kita, kaya huwag kang mag-alala
 연락할 테니까 기다리고 있어=Kokontakin kita, kaya maghintay ka lang
+
+# --- 대화 1528: 메신저 자주 쓰는 말 1408 (~는 김에) (2026-12-06) ---
+나가는 김에 우유 좀 사 와=Dahil lalabas ka pa rin, bumili ng gatas sa daan
+청소하는 김에 정리도 했어=Habang naglilinis ako ay nag ayos din ako
+시내 간 김에 친구도 만났어=Habang nasa downtown ako, may nakilala akong kaibigan

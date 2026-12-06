@@ -61074,3 +61074,8 @@ PC방 가자=Ayo main game di warnet
 내가 살 테니까 먹고 싶은 거 시켜=Saya membayar, jadi pesan apa pun yang Anda inginkan
 도와줄 테니까 걱정 마=Aku akan membantumu, jadi jangan khawatir
 연락할 테니까 기다리고 있어=Saya akan menghubungi Anda, jadi tunggu saja
+
+# --- 대화 1528: 메신저 자주 쓰는 말 1408 (~는 김에) (2026-12-06) ---
+나가는 김에 우유 좀 사 와=Karena Anda tetap akan keluar, belilah susu di perjalanan
+청소하는 김에 정리도 했어=Saat saya sedang membersihkan, saya juga merapikannya
+시내 간 김에 친구도 만났어=Saat saya di pusat kota, saya juga bertemu dengan seorang teman

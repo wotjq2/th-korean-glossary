@@ -70972,3 +70972,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 내가 살 테니까 먹고 싶은 거 시켜=Estoy pagando, así que pide lo que quieras.
 도와줄 테니까 걱정 마=Yo te ayudaré, así que no te preocupes.
 연락할 테니까 기다리고 있어=Me pondré en contacto contigo, así que espera.
+
+# --- 대화 1528: 메신저 자주 쓰는 말 1408 (~는 김에) (2026-12-06) ---
+나가는 김에 우유 좀 사 와=Ya que de todos modos vas a salir, compra un poco de leche en el camino.
+청소하는 김에 정리도 했어=Mientras limpiaba, ordenaba también.
+시내 간 김에 친구도 만났어=Mientras estaba en el centro, también conocí a un amigo.

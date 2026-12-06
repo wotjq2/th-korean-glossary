@@ -33831,3 +33831,7 @@ PC방 가자=Jom main game kat internet cafe
 내가 살 테니까 먹고 싶은 거 시켜=Saya bayar, jadi pesanlah apa sahaja yang anda mahu
 도와줄 테니까 걱정 마=Saya akan membantu anda, jadi jangan risau
 연락할 테니까 기다리고 있어=Saya akan menghubungi anda, jadi tunggu sahaja
+
+# --- 대화 1528: 메신저 자주 쓰는 말 1408 (~는 김에) (2026-12-06) ---
+청소하는 김에 정리도 했어=Semasa saya membersihkan, saya mengemas juga
+시내 간 김에 친구도 만났어=Semasa saya di pusat bandar, saya juga bertemu dengan seorang kawan
