@@ -40610,3 +40610,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 헤어지는 마당에 웃으면서 헤어지자=Madem yollarımız ayrılıyor, gülümseyerek ayrılmalıyız
 급한 마당에 그런 거 따질 시간 없어=Acelemiz var, bununla uğraşacak vaktimiz yok
 돈이 없는 마당에 외식은 무슨=Paramız yok, bu yüzden dışarıda yemek söz konusu değil
+
+# --- 대화 1584: 메신저 자주 쓰는 말 1464 (~ㄴ 이래로) (2026-12-06) ---
+태어난 이래로 이렇게 추운 건 처음이야=Bu hayatımda yaşadığım en soğuk şey
+이사 온 이래로 한 번도 안 아팠어=Buraya taşındığımdan beri bir kez bile hastalanmadım
+처음 만난 이래로 계속 친하게 지내=İlk tanıştığımızdan beri yakındık
+가게 연 이래로 최고 매출이야=Bunlar mağazayı açtığımızdan beri en iyi satışlar
+회사 들어온 이래로 휴가를 한 번도 못 갔어=Şirkete katıldığımdan beri tek bir tatil bile yapmadım

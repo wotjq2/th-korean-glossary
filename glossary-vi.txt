@@ -64352,3 +64352,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 헤어지는 마당에 웃으면서 헤어지자=Vì đã chia tay nên hãy mỉm cười chia tay
 급한 마당에 그런 거 따질 시간 없어=Chúng ta đang vội, không có thời gian để lo lắng về điều đó
 돈이 없는 마당에 외식은 무슨=Chúng tôi không có tiền nên không thể đi ăn ngoài được
+
+# --- 대화 1584: 메신저 자주 쓰는 말 1464 (~ㄴ 이래로) (2026-12-06) ---
+태어난 이래로 이렇게 추운 건 처음이야=Đây là lần lạnh nhất tôi từng trải qua trong đời
+이사 온 이래로 한 번도 안 아팠어=Tôi chưa hề bị ốm một lần nào kể từ khi chuyển đến đây
+처음 만난 이래로 계속 친하게 지내=Chúng ta đã thân thiết kể từ lần đầu gặp nhau
+가게 연 이래로 최고 매출이야=Đây là đợt bán hàng tốt nhất kể từ khi chúng tôi mở cửa hàng
+회사 들어온 이래로 휴가를 한 번도 못 갔어=Tôi chưa có một kỳ nghỉ nào kể từ khi gia nhập công ty
