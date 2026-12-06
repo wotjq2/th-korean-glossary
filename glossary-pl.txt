@@ -48647,3 +48647,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 모기 기피제 뿌렸어=Czy spryskałeś środkiem odstraszającym komary?
 장작 더 넣어=Dołóż więcej drewna opałowego
 별이 쏟아질 것 같아=Wygląda na to, że gwiazdy spadają
+
+# --- 대화 1884: 메신저 자주 쓰는 말 1764 (영화 대사 — 학원) (2026-12-06) ---
+숙제 안 해 왔어=Nie odrobiłeś pracy domowej?
+다음 주에 모의고사 있어=W przyszłym tygodniu odbędzie się egzamin praktyczny
+이 문제 다시 풀어 와=Rozwiąż ten problem ponownie i przywróć go
+학원 끝나고 떡볶이 먹으러 가자=Po akademii idziemy na tteokbokki
+오늘 학원 빠지면 안 돼=Czy mogę dzisiaj pominąć akademię?

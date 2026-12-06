@@ -42557,3 +42557,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 모기 기피제 뿌렸어=Sivrisinek kovucu sıktınız mı?
 장작 더 넣어=Daha fazla yakacak odun koyun
 별이 쏟아질 것 같아=Sanki yıldızlar yağıyor
+
+# --- 대화 1884: 메신저 자주 쓰는 말 1764 (영화 대사 — 학원) (2026-12-06) ---
+숙제 안 해 왔어=Ödevini yapmadın mı?
+다음 주에 모의고사 있어=Gelecek hafta deneme sınavı var
+이 문제 다시 풀어 와=Bu sorunu tekrar çözün ve geri getirin
+학원 끝나고 떡볶이 먹으러 가자=Akademiden sonra tteokbokki'ye gidiyoruz
+오늘 학원 빠지면 안 돼=Bugün akademiyi atlayabilir miyim?
