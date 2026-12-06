@@ -46519,3 +46519,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이렇게 매일 늦어서야 되겠어=Jak możesz się tak codziennie spóźniać?
 어른이 돼서 그런 말을 해서야 되겠어=Czy dorosły naprawdę powinien mówić takie rzeczy?
 밥도 안 먹고 일만 해서야 되겠어=Jak możesz po prostu pracować, nie jedząc?
+
+# --- 대화 1557: 메신저 자주 쓰는 말 1437 (~ㄴ 줄 알았으면) (2026-12-06) ---
+비싼 줄 알았으면 안 샀어=Gdybym wiedział, że jest drogi, to bym go nie kupił
+비 올 줄 알았으면 우산 가져올걸=Gdybym wiedział, że będzie padać, wziąłbym parasol
+이렇게 맛있는 줄 알았으면 더 시킬걸=Gdybym wiedział, że jest tak dobry, zamówiłbym więcej

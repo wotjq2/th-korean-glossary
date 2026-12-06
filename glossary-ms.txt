@@ -34021,3 +34021,8 @@ PC방 가자=Jom main game kat internet cafe
 이렇게 매일 늦어서야 되겠어=Macam mana awak boleh lambat setiap hari macam ni?
 어른이 돼서 그런 말을 해서야 되겠어=Patutkah orang dewasa benar-benar berkata seperti itu?
 밥도 안 먹고 일만 해서야 되겠어=Bagaimana anda boleh terus bekerja tanpa makan?
+
+# --- 대화 1557: 메신저 자주 쓰는 말 1437 (~ㄴ 줄 알았으면) (2026-12-06) ---
+비싼 줄 알았으면 안 샀어=Jika saya tahu ia mahal, saya tidak akan membelinya
+비 올 줄 알았으면 우산 가져올걸=Jika saya tahu hujan akan turun, saya akan membawa payung
+이렇게 맛있는 줄 알았으면 더 시킬걸=Jika saya tahu ia sebagus ini, saya akan memesan lebih banyak
