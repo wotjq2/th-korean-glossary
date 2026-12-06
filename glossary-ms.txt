@@ -36512,3 +36512,10 @@ PC방 가자=Jom main game kat internet cafe
 향 피우고 술 한 잔 올려=Nyalakan kemenyan dan tawarkan secawan minuman keras
 제사는 몇 시에 지내요=Pukul berapa upacara peringatan diadakan?
 전 부치느라 허리가 아파=Sakit pinggang sebab goreng semua pancake
+
+# --- 대화 1943: 메신저 자주 쓰는 말 1823 (영화 대사 — 한의원) (2026-12-07) ---
+침 맞으면 많이 아파요=Adakah akupunktur sangat menyakitkan?
+손목 좀 줘 보세요, 맥 짚어 볼게요=Beri saya pergelangan tangan anda, saya akan memeriksa nadi anda
+한약은 하루에 세 번 드세요=Ambil ubat herba tiga kali sehari
+몸이 차가운 체질이시네요=Anda mempunyai perlembagaan badan yang sejuk
+침 꽂은 채로 20분 누워 계세요=Berbaring selama dua puluh minit dengan jarum masuk

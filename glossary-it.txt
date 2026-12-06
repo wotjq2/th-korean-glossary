@@ -46392,3 +46392,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 향 피우고 술 한 잔 올려=Accendete l'incenso e offrite una tazza di liquore
 제사는 몇 시에 지내요=A che ora si tiene il rito commemorativo?
 전 부치느라 허리가 아파=Mi fa male la schiena per aver fritto tutti i pancake
+
+# --- 대화 1943: 메신저 자주 쓰는 말 1823 (영화 대사 — 한의원) (2026-12-07) ---
+침 맞으면 많이 아파요=L'agopuntura fa molto male?
+손목 좀 줘 보세요, 맥 짚어 볼게요=Dammi il tuo polso, ti controllerò il polso
+한약은 하루에 세 번 드세요=Prendi la medicina erboristica tre volte al giorno
+몸이 차가운 체질이시네요=Hai una costituzione corporea fredda
+침 꽂은 채로 20분 누워 계세요=Resta immobile per venti minuti con gli aghi inseriti

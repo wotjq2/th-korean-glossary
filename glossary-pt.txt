@@ -48317,3 +48317,10 @@ PC방 가자=Vamos jogar no cibercafé
 향 피우고 술 한 잔 올려=Acenda o incenso e ofereça uma xícara de bebida alcoólica
 제사는 몇 시에 지내요=A que horas é realizado o rito memorial?
 전 부치느라 허리가 아파=Minhas costas doem de tanto fritar todas as panquecas
+
+# --- 대화 1943: 메신저 자주 쓰는 말 1823 (영화 대사 — 한의원) (2026-12-07) ---
+침 맞으면 많이 아파요=A acupuntura dói muito?
+손목 좀 줘 보세요, 맥 짚어 볼게요=Dê-me seu pulso, eu verificarei seu pulso
+한약은 하루에 세 번 드세요=Tome o fitoterápico três vezes ao dia
+몸이 차가운 체질이시네요=Você tem uma constituição de corpo frio
+침 꽂은 채로 20분 누워 계세요=Fique imóvel por vinte minutos com as agulhas inseridas
