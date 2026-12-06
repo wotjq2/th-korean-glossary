@@ -46485,3 +46485,10 @@ PC방 가자=Vamos jogar no cibercafé
 닻을 올려라=Levante a âncora!
 지도에 표시된 곳이 여기야=Este é o local marcado no mapa
 배가 가라앉고 있어=O navio está afundando!
+
+# --- 대화 1660: 메신저 자주 쓰는 말 1540 (영화 대사 — 수상한 전화) (2026-12-06) ---
+누구세요? 여보세요=Quem é esse? Olá?
+네가 무슨 짓을 했는지 다 알아=Eu sei exatamente o que você fez
+게임을 시작하지=Deixe o jogo começar
+창밖을 봐=Olhe pela janela
+전화 끊지 마=Não desligue

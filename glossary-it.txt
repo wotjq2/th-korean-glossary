@@ -44571,3 +44571,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 보물을 찾았다=Abbiamo trovato il tesoro!
 지도에 표시된 곳이 여기야=Questo è il punto segnato sulla mappa
 배가 가라앉고 있어=La nave sta affondando!
+
+# --- 대화 1660: 메신저 자주 쓰는 말 1540 (영화 대사 — 수상한 전화) (2026-12-06) ---
+누구세요? 여보세요=Chi è questo? Ciao?
+네가 무슨 짓을 했는지 다 알아=So esattamente cosa hai fatto
+게임을 시작하지=Che il gioco abbia inizio
+창밖을 봐=Guarda fuori dalla finestra
+전화 끊지 마=Non riattaccare

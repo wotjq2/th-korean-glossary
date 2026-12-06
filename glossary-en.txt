@@ -77683,3 +77683,10 @@ PC방 가자=Let's go play games at the internet cafe
 닻을 올려라=Raise the anchor!
 지도에 표시된 곳이 여기야=This is the spot marked on the map
 배가 가라앉고 있어=The ship is sinking!
+
+# --- 대화 1660: 메신저 자주 쓰는 말 1540 (영화 대사 — 수상한 전화) (2026-12-06) ---
+누구세요? 여보세요=Who is this? Hello?
+네가 무슨 짓을 했는지 다 알아=I know exactly what you did
+게임을 시작하지=Let the game begin
+창밖을 봐=Look out the window
+전화 끊지 마=Do not hang up
