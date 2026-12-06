@@ -31610,3 +31610,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 통장을 새로 만들고 싶어요=Gusto kong magbukas ng bagong bank account
 이 금액을 송금해 주세요=Mangyaring ilipat ang halagang ito
 비밀번호를 세 번 틀리셨어요=Tatlong beses kang nagpasok ng maling PIN
+
+# --- 대화 1844: 메신저 자주 쓰는 말 1724 (영화 대사 — 우체국 택배) (2026-12-06) ---
+안에 깨지기 쉬운 물건이 있어요=May kung anong marupok sa loob
+택배가 아직 안 왔어요=Hindi pa rin dumating ang package ko
+해외로 보내면 얼마나 걸려요=Gaano katagal ang pagpapadala nito sa ibang bansa?

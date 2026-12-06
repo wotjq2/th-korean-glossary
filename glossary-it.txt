@@ -45759,3 +45759,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 통장을 새로 만들고 싶어요=Vorrei aprire un nuovo conto bancario
 이 금액을 송금해 주세요=Si prega di trasferire questo importo
 비밀번호를 세 번 틀리셨어요=Hai inserito per tre volte il PIN sbagliato
+
+# --- 대화 1844: 메신저 자주 쓰는 말 1724 (영화 대사 — 우체국 택배) (2026-12-06) ---
+안에 깨지기 쉬운 물건이 있어요=C'è qualcosa di fragile dentro
+택배가 아직 안 왔어요=Il mio pacco non è ancora arrivato
+해외로 보내면 얼마나 걸려요=Quanto tempo ci vuole per spedirlo all'estero?

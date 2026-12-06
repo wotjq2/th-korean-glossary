@@ -72993,3 +72993,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 통장을 새로 만들고 싶어요=Je souhaite ouvrir un nouveau compte bancaire
 이 금액을 송금해 주세요=Veuillez transférer ce montant
 비밀번호를 세 번 틀리셨어요=Vous avez saisi trois fois le mauvais code PIN
+
+# --- 대화 1844: 메신저 자주 쓰는 말 1724 (영화 대사 — 우체국 택배) (2026-12-06) ---
+안에 깨지기 쉬운 물건이 있어요=Il y a quelque chose de fragile à l'intérieur
+택배가 아직 안 왔어요=Mon colis n'est toujours pas arrivé
+해외로 보내면 얼마나 걸려요=Combien de temps faut-il pour l'envoyer à l'étranger ?

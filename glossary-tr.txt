@@ -42305,3 +42305,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 통장을 새로 만들고 싶어요=Yeni bir banka hesabı açmak istiyorum
 이 금액을 송금해 주세요=Lütfen bu tutarı aktarın
 비밀번호를 세 번 틀리셨어요=Üç kez yanlış PIN girdiniz
+
+# --- 대화 1844: 메신저 자주 쓰는 말 1724 (영화 대사 — 우체국 택배) (2026-12-06) ---
+안에 깨지기 쉬운 물건이 있어요=İçinde kırılgan bir şey var
+택배가 아직 안 왔어요=Paketim hala gelmedi
+해외로 보내면 얼마나 걸려요=Yurt dışına göndermek ne kadar sürer?
