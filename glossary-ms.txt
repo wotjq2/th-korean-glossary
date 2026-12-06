@@ -35739,3 +35739,9 @@ PC방 가자=Jom main game kat internet cafe
 부품을 주문해야 해서 사흘 걸려요=Kami perlu memesan bahagian, jadi ia akan mengambil masa tiga hari
 브레이크 패드를 갈아야겠네요=Anda perlu menukar pad brek
 엔진오일 교환할 때 됐어요=Sudah tiba masanya untuk menukar minyak enjin
+
+# --- 대화 1822: 메신저 자주 쓰는 말 1702 (영화 대사 — 특수부대 작전) (2026-12-06) ---
+내 신호에 맞춰 진입한다=Kita masuk atas isyarat saya
+인질 확보했다=Kami telah mengamankan tebusan
+적이 셋, 창문 쪽에 있어=Terdapat tiga musuh berhampiran tingkap
+작전 실패, 전원 철수=Misi gagal, semua berundur!

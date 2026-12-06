@@ -65887,3 +65887,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 부품을 주문해야 해서 사흘 걸려요=Chúng tôi cần đặt hàng các bộ phận nên sẽ mất ba ngày
 브레이크 패드를 갈아야겠네요=Bạn cần thay má phanh
 엔진오일 교환할 때 됐어요=Đã đến lúc thay dầu động cơ
+
+# --- 대화 1822: 메신저 자주 쓰는 말 1702 (영화 대사 — 특수부대 작전) (2026-12-06) ---
+내 신호에 맞춰 진입한다=Chúng tôi đi vào theo tín hiệu của tôi
+인질 확보했다=Chúng tôi đã bảo vệ được con tin
+적이 셋, 창문 쪽에 있어=Có ba kẻ thù ở gần cửa sổ
+작전 실패, 전원 철수=Nhiệm vụ thất bại, mọi người rút lui!
+무전 끊지 마=Giữ kết nối radio luôn bật

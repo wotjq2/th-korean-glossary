@@ -78738,3 +78738,10 @@ PC방 가자=Let's go play games at the internet cafe
 부품을 주문해야 해서 사흘 걸려요=We need to order parts, so it will take three days
 브레이크 패드를 갈아야겠네요=You need to replace the brake pads
 엔진오일 교환할 때 됐어요=It is time to change the engine oil
+
+# --- 대화 1822: 메신저 자주 쓰는 말 1702 (영화 대사 — 특수부대 작전) (2026-12-06) ---
+내 신호에 맞춰 진입한다=We go in on my signal
+인질 확보했다=We have secured the hostage
+적이 셋, 창문 쪽에 있어=There are three enemies near the window
+작전 실패, 전원 철수=The mission failed, everyone retreat!
+무전 끊지 마=Keep the radio connection on

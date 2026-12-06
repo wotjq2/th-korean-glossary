@@ -47523,3 +47523,10 @@ PC방 가자=Vamos jogar no cibercafé
 부품을 주문해야 해서 사흘 걸려요=Precisamos encomendar peças, então levará três dias
 브레이크 패드를 갈아야겠네요=Você precisa substituir as pastilhas de freio
 엔진오일 교환할 때 됐어요=É hora de trocar o óleo do motor
+
+# --- 대화 1822: 메신저 자주 쓰는 말 1702 (영화 대사 — 특수부대 작전) (2026-12-06) ---
+내 신호에 맞춰 진입한다=Entramos no meu sinal
+인질 확보했다=Nós protegemos o refém
+적이 셋, 창문 쪽에 있어=Existem três inimigos perto da janela
+작전 실패, 전원 철수=A missão falhou, todos recuam!
+무전 끊지 마=Mantenha a conexão de rádio ligada

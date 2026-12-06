@@ -48242,3 +48242,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 부품을 주문해야 해서 사흘 걸려요=Musimy zamówić części, więc zajmie to trzy dni
 브레이크 패드를 갈아야겠네요=Trzeba wymienić klocki hamulcowe
 엔진오일 교환할 때 됐어요=Nadszedł czas na wymianę oleju silnikowego
+
+# --- 대화 1822: 메신저 자주 쓰는 말 1702 (영화 대사 — 특수부대 작전) (2026-12-06) ---
+내 신호에 맞춰 진입한다=Wchodzimy na mój sygnał
+인질 확보했다=Zabezpieczyliśmy zakładnika
+적이 셋, 창문 쪽에 있어=Przy oknie przebywa trzech wrogów
+무전 끊지 마=Utrzymuj połączenie radiowe włączone
