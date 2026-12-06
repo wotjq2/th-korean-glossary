@@ -40020,3 +40020,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 기저귀 발진이 생겼어=Bebekte pişik var
 이제 막 잠들었어=Bebek yeni uykuya daldı
 젖병 소독했어=Biberonları sterilize ettiniz mi?
+
+# --- 대화 1494: 메신저 자주 쓰는 말 1374 (아기 첫걸음) (2026-12-06) ---
+아기가 처음 걸었어=Bebek ilk adımlarını attı
+엄마라고 했어=Bebek anne dedi!
+뒤집기 했어=Bebek takla attı
+벌써 이렇게 컸네=Zaten çok büyüdüler
+동영상 찍어 둬=Bunun bir videosunu kaydedin

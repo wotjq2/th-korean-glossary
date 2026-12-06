@@ -45373,3 +45373,10 @@ PC방 가자=Vamos jogar no cibercafé
 기저귀 발진이 생겼어=O bebê tem assaduras
 이제 막 잠들었어=O bebê simplesmente adormeceu
 젖병 소독했어=Você esterilizou as mamadeiras?
+
+# --- 대화 1494: 메신저 자주 쓰는 말 1374 (아기 첫걸음) (2026-12-06) ---
+아기가 처음 걸었어=O bebê deu os primeiros passos
+엄마라고 했어=O bebê disse mamãe!
+뒤집기 했어=O bebê rolou
+벌써 이렇게 컸네=Eles já cresceram tanto
+동영상 찍어 둬=Grave um vídeo disso

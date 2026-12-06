@@ -33610,3 +33610,10 @@ PC방 가자=Jom main game kat internet cafe
 기저귀 발진이 생겼어=Bayi mengalami ruam lampin
 이제 막 잠들었어=Bayi itu baru tertidur
 젖병 소독했어=Adakah anda mensterilkan botol bayi?
+
+# --- 대화 1494: 메신저 자주 쓰는 말 1374 (아기 첫걸음) (2026-12-06) ---
+아기가 처음 걸었어=Bayi itu mengambil langkah pertama
+엄마라고 했어=Baby kata mama!
+뒤집기 했어=Bayi itu berguling
+벌써 이렇게 컸네=Mereka telah berkembang begitu banyak
+동영상 찍어 둬=Rakam video mengenainya

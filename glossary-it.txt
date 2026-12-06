@@ -43465,3 +43465,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 기저귀 발진이 생겼어=Il bambino ha l'eritema da pannolino
 이제 막 잠들었어=Il bambino si è appena addormentato
 젖병 소독했어=Hai sterilizzato i biberon?
+
+# --- 대화 1494: 메신저 자주 쓰는 말 1374 (아기 첫걸음) (2026-12-06) ---
+아기가 처음 걸었어=Il bambino ha mosso i primi passi
+엄마라고 했어=Il bambino ha detto mamma!
+뒤집기 했어=Il bambino si è girato
+벌써 이렇게 컸네=Sono già cresciuti così tanto
+동영상 찍어 둬=Registrane un video

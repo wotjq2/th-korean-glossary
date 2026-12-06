@@ -70709,3 +70709,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 기저귀 발진이 생겼어=Le bébé a une érythème fessier
 이제 막 잠들었어=Le bébé vient de s'endormir
 젖병 소독했어=Avez-vous stérilisé les biberons ?
+
+# --- 대화 1494: 메신저 자주 쓰는 말 1374 (아기 첫걸음) (2026-12-06) ---
+아기가 처음 걸었어=Le bébé a fait ses premiers pas
+엄마라고 했어=Le bébé a dit maman !
+뒤집기 했어=Le bébé s'est retourné
+벌써 이렇게 컸네=Ils ont déjà tellement grandi
+동영상 찍어 둬=Enregistrez-en une vidéo
