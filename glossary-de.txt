@@ -50991,3 +50991,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 해 지기 전에 빨리 올라가자=Wir sollten uns beeilen und aufsteigen, bevor die Sonne untergeht
 하늘이 분홍색으로 변했어=Der Himmel wurde rosa
 이렇게 아름다운 일몰은 처음 봐=Ich habe noch nie einen so schönen Sonnenuntergang gesehen
+
+# --- 대화 2048: 메신저 자주 쓰는 말 1928 (영화 대사 — 오로라 여행) (2026-12-07) ---
+오로라가 나타났어=Das Nordlicht erschien!
+영하 삼십 도라서 발가락이 얼 것 같아=Es ist dreißig Grad unter Null, meine Zehen werden frieren
+하늘에서 초록 빛이 춤을 춰=Grünes Licht tanzt am Himmel
+세 시간 기다린 보람이 있다=Es hat sich gelohnt, drei Stunden zu warten
+오늘은 구름이 껴서 못 볼 것 같아=Heute Nacht ist es bewölkt, daher werden wir es wahrscheinlich nicht sehen

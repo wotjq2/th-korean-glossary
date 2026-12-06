@@ -37215,3 +37215,10 @@ PC방 가자=Jom main game kat internet cafe
 해 지기 전에 빨리 올라가자=Kita harus cepat dan naik sebelum matahari terbenam
 하늘이 분홍색으로 변했어=Langit bertukar merah jambu
 이렇게 아름다운 일몰은 처음 봐=Saya tidak pernah melihat matahari terbenam yang begitu indah
+
+# --- 대화 2048: 메신저 자주 쓰는 말 1928 (영화 대사 — 오로라 여행) (2026-12-07) ---
+오로라가 나타났어=Cahaya utara muncul!
+영하 삼십 도라서 발가락이 얼 것 같아=Ia adalah tiga puluh darjah di bawah sifar, jari kaki saya akan membeku
+하늘에서 초록 빛이 춤을 춰=Cahaya hijau menari di langit
+세 시간 기다린 보람이 있다=Ia berbaloi untuk menunggu tiga jam
+오늘은 구름이 껴서 못 볼 것 같아=Malam ini mendung, jadi kita mungkin tidak akan melihatnya
