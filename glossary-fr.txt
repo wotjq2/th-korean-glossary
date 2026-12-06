@@ -73773,3 +73773,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 룸메이트가 외국인이야=Mon colocataire vient d'un autre pays
 학생증은 어디서 만들어요=Où puis-je faire établir ma carte d'étudiant ?
 한국 음식이 벌써 그리워=La cuisine coréenne me manque déjà
+
+# --- 대화 1964: 메신저 자주 쓰는 말 1844 (영화 대사 — 홈스테이) (2026-12-07) ---
+오늘부터 신세 지겠습니다=Merci de m'avoir reçu à partir d'aujourd'hui
+저녁은 일곱 시에 다 같이 먹어=Nous dînons tous ensemble à sept heures
+밤 열 시까지는 들어와야 해=Tu dois être à la maison à dix heures du soir
+제가 한국 음식 해 드릴게요=Je vais te cuisiner de la nourriture coréenne
+여기를 내 집처럼 생각해=Considérez cet endroit comme votre propre maison

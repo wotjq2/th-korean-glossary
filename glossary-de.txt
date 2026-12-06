@@ -50427,3 +50427,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 룸메이트가 외국인이야=Mein Mitbewohner kommt aus einem anderen Land
 학생증은 어디서 만들어요=Wo erhalte ich meinen Studierendenausweis?
 한국 음식이 벌써 그리워=Ich vermisse jetzt schon koreanisches Essen
+
+# --- 대화 1964: 메신저 자주 쓰는 말 1844 (영화 대사 — 홈스테이) (2026-12-07) ---
+오늘부터 신세 지겠습니다=Vielen Dank, dass Sie mich ab heute haben
+저녁은 일곱 시에 다 같이 먹어=Wir essen alle um sieben zusammen zu Abend
+밤 열 시까지는 들어와야 해=Du musst um zehn Uhr abends zu Hause sein
+제가 한국 음식 해 드릴게요=Ich werde etwas koreanisches Essen für Sie kochen
+여기를 내 집처럼 생각해=Betrachten Sie diesen Ort als Ihr eigenes Zuhause
