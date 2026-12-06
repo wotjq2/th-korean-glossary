@@ -46909,3 +46909,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 교신이 끊겼어=Straciliśmy kontakt
 지구로 돌아가야 해=Musimy wrócić na Ziemię
 엔진에 문제가 생겼어=Wystąpił problem z silnikiem
+
+# --- 대화 1614: 메신저 자주 쓰는 말 1494 (영화 대사 — 스포츠) (2026-12-06) ---
+마지막 1분 남았어=Została minuta
+끝날 때까지 끝난 게 아니야=To się nie skończy, dopóki się nie skończy
+한 골만 더=Musimy tylko zdobyć jeszcze jednego gola!
+다 같이 파이팅=Chodźcie wszyscy, możemy to zrobić!

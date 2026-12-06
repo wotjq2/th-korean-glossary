@@ -71518,3 +71518,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 지구로 돌아가야 해=Nous devons retourner sur Terre
 엔진에 문제가 생겼어=Il y a un problème avec le moteur
 여기는 관제센터, 응답하라=C'est le contrôle de mission, entrez
+
+# --- 대화 1614: 메신저 자주 쓰는 말 1494 (영화 대사 — 스포츠) (2026-12-06) ---
+마지막 1분 남았어=Il reste une minute
+끝날 때까지 끝난 게 아니야=Ce n'est pas fini tant que ce n'est pas fini
+다 같이 파이팅=Allez, tout le monde, nous pouvons le faire !
