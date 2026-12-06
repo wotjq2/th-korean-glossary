@@ -45787,3 +45787,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 유리창 두드리지 마=Non bussare al vetro
 이 녀석은 내가 키웠어=Ho cresciuto questo piccoletto io stesso
 오늘 아기 판다가 태어났어요=Oggi è nato un cucciolo di panda
+
+# --- 대화 1849: 메신저 자주 쓰는 말 1729 (영화 대사 — 세탁소) (2026-12-06) ---
+이 얼룩 지울 수 있어요=Si può eliminare questa macchia?
+내일 찾으러 올게요=Verrò a ritirarlo domani
+옷이 줄어들었잖아요=I miei vestiti si sono ristretti!

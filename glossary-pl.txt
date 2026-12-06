@@ -48421,3 +48421,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 유리창 두드리지 마=Nie pukaj w szybę
 이 녀석은 내가 키웠어=Sama wychowałam tego chłopczyka
 오늘 아기 판다가 태어났어요=Dzisiaj na świat przyszła mała panda
+
+# --- 대화 1849: 메신저 자주 쓰는 말 1729 (영화 대사 — 세탁소) (2026-12-06) ---
+이 얼룩 지울 수 있어요=Czy mogą Państwo wywabić tę plamę?
+내일 찾으러 올게요=Przyjdę odebrać jutro
+옷이 줄어들었잖아요=Moje ubrania się skurczyły!
+주머니에 뭐 없는지 확인하세요=Sprawdź, czy nie ma nic w kieszeniach

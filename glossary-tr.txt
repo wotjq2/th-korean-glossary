@@ -42332,3 +42332,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 유리창 두드리지 마=Cama vurmayın
 이 녀석은 내가 키웠어=Bu küçük çocuğu kendim büyüttüm
 오늘 아기 판다가 태어났어요=Bugün bir panda yavrusu doğdu
+
+# --- 대화 1849: 메신저 자주 쓰는 말 1729 (영화 대사 — 세탁소) (2026-12-06) ---
+이 얼룩 지울 수 있어요=Bu lekeyi çıkartabilir misiniz?
+내일 찾으러 올게요=yarın gelip alacağım
+옷이 줄어들었잖아요=Elbiselerim küçüldü!
+주머니에 뭐 없는지 확인하세요=Ceplerde hiçbir şey olup olmadığını kontrol edin

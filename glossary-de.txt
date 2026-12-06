@@ -49679,3 +49679,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 유리창 두드리지 마=Klopfen Sie nicht auf das Glas
 이 녀석은 내가 키웠어=Ich habe diesen kleinen Kerl selbst großgezogen
 오늘 아기 판다가 태어났어요=Heute wurde ein Pandababy geboren
+
+# --- 대화 1849: 메신저 자주 쓰는 말 1729 (영화 대사 — 세탁소) (2026-12-06) ---
+이 얼룩 지울 수 있어요=Koennen Sie diesen Fleck abmachen?
+내일 찾으러 올게요=Ich werde es morgen abholen kommen
+옷이 줄어들었잖아요=Meine Kleidung ist eingelaufen!
+주머니에 뭐 없는지 확인하세요=Überprüfen Sie, ob sich in den Taschen etwas befindet
