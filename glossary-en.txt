@@ -79621,3 +79621,10 @@ PC방 가자=Let's go play games at the internet cafe
 출석 확인하겠습니다, 이름 부르면 대답하세요=I will check who is here, answer when your name is called
 오늘 일찍 끝난대=They say it ends early today
 사격은 몇 시에 해요=What time is the shooting practice?
+
+# --- 대화 1955: 메신저 자주 쓰는 말 1835 (영화 대사 — 천문대) (2026-12-07) ---
+망원경으로 토성 고리가 보여=I can see the rings of Saturn through the telescope!
+저게 북두칠성이야=That is the Big Dipper
+눈이 어둠에 적응할 때까지 기다려=Wait until your eyes adjust to the dark
+별똥별이다, 소원 빌어=A shooting star, make a wish!
+오늘은 구름이 많아서 별이 안 보여요=There are too many clouds tonight to see the stars

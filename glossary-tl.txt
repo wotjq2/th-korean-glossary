@@ -32322,3 +32322,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 출석 확인하겠습니다, 이름 부르면 대답하세요=Titignan ko kung sino ang nandito, sagutin mo kapag tinawag ang pangalan mo
 오늘 일찍 끝난대=Maaga daw magtatapos ngayon
 사격은 몇 시에 해요=Anong oras ang shooting practice?
+
+# --- 대화 1955: 메신저 자주 쓰는 말 1835 (영화 대사 — 천문대) (2026-12-07) ---
+망원경으로 토성 고리가 보여=Nakikita ko ang mga singsing ni Saturn sa pamamagitan ng teleskopyo!
+저게 북두칠성이야=Iyon ay ang Big Dipper
+눈이 어둠에 적응할 때까지 기다려=Maghintay hanggang ang iyong mga mata ay mag-adjust sa dilim
+별똥별이다, 소원 빌어=Isang shooting star, mag-wish!
+오늘은 구름이 많아서 별이 안 보여요=Masyadong maraming ulap ngayong gabi para makita ang mga bituin

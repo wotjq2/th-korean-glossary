@@ -49101,3 +49101,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 군복이 작아서 안 맞아=Mój stary mundur wojskowy jest za mały, nie pasuje
 오늘 일찍 끝난대=Mówią, że dzisiaj kończy się wcześniej
 사격은 몇 시에 해요=O której godzinie odbywają się zajęcia strzeleckie?
+
+# --- 대화 1955: 메신저 자주 쓰는 말 1835 (영화 대사 — 천문대) (2026-12-07) ---
+망원경으로 토성 고리가 보여=Przez teleskop widzę pierścienie Saturna!
+저게 북두칠성이야=To jest Wielki Wóz
+눈이 어둠에 적응할 때까지 기다려=Poczekaj, aż Twoje oczy przyzwyczają się do ciemności
+별똥별이다, 소원 빌어=Spadająca gwiazdo, pomyśl życzenie!
+오늘은 구름이 많아서 별이 안 보여요=Tej nocy jest zbyt wiele chmur, aby zobaczyć gwiazdy

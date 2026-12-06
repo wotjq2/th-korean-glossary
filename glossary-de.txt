@@ -50366,3 +50366,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 군복이 작아서 안 맞아=Meine alte Militäruniform ist zu klein, sie passt nicht
 오늘 일찍 끝난대=Sie sagen, es endet heute früh
 사격은 몇 시에 해요=Um wie viel Uhr findet das Schießtraining statt?
+
+# --- 대화 1955: 메신저 자주 쓰는 말 1835 (영화 대사 — 천문대) (2026-12-07) ---
+망원경으로 토성 고리가 보여=Ich kann die Ringe des Saturn durch das Teleskop sehen!
+저게 북두칠성이야=Das ist der Große Wagen
+눈이 어둠에 적응할 때까지 기다려=Warten Sie, bis sich Ihre Augen an die Dunkelheit gewöhnt haben
+별똥별이다, 소원 빌어=Eine Sternschnuppe, wünsch dir was!
+오늘은 구름이 많아서 별이 안 보여요=Heute Nacht gibt es zu viele Wolken, um die Sterne zu sehen

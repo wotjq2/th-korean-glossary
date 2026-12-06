@@ -66746,3 +66746,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 출석 확인하겠습니다, 이름 부르면 대답하세요=Tôi sẽ kiểm tra xem ai ở đây, trả lời khi tên bạn được gọi
 오늘 일찍 끝난대=Họ nói hôm nay nó kết thúc sớm
 사격은 몇 시에 해요=Buổi tập bắn súng diễn ra vào lúc mấy giờ?
+
+# --- 대화 1955: 메신저 자주 쓰는 말 1835 (영화 대사 — 천문대) (2026-12-07) ---
+망원경으로 토성 고리가 보여=Tôi có thể nhìn thấy các vành đai của Sao Thổ qua kính viễn vọng!
+저게 북두칠성이야=Đó chính là Bắc Đẩu
+눈이 어둠에 적응할 때까지 기다려=Chờ cho đến khi mắt bạn quen với bóng tối
+별똥별이다, 소원 빌어=Một ngôi sao băng, hãy ước một điều ước!
+오늘은 구름이 많아서 별이 안 보여요=Đêm nay mây nhiều quá không ngắm được sao

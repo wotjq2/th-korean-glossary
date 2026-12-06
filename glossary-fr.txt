@@ -73711,3 +73711,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 군복이 작아서 안 맞아=Mon ancien uniforme militaire est trop petit, il ne me va pas
 오늘 일찍 끝난대=Ils disent que ça se termine tôt aujourd'hui
 사격은 몇 시에 해요=A quelle heure est l'entraînement de tir ?
+
+# --- 대화 1955: 메신저 자주 쓰는 말 1835 (영화 대사 — 천문대) (2026-12-07) ---
+망원경으로 토성 고리가 보여=Je peux voir les anneaux de Saturne à travers le télescope !
+저게 북두칠성이야=C'est la Grande Ourse
+눈이 어둠에 적응할 때까지 기다려=Attendez que vos yeux s'habituent à l'obscurité
+별똥별이다, 소원 빌어=Une étoile filante, faites un vœu !
+오늘은 구름이 많아서 별이 안 보여요=Il y a trop de nuages ce soir pour voir les étoiles
