@@ -50420,3 +50420,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 수건 두 장 더 갖다 주세요=Bitte bringen Sie zwei weitere Handtücher mit
 내일 아침 여섯 시에 모닝콜 부탁해요=Bitte wecken Sie mich morgen früh um sechs
 방에 얼음 좀 갖다 주실 수 있어요=Könntest du etwas Eis in mein Zimmer bringen?
+
+# --- 대화 1963: 메신저 자주 쓰는 말 1843 (영화 대사 — 유학 첫날) (2026-12-07) ---
+기숙사 방 배정은 어디서 받아요=Wo erhalte ich die Zuteilung meines Wohnheimzimmers?
+교수님 말이 너무 빨라서 못 알아들었어=Der Professor sprach so schnell, dass ich es nicht verstehen konnte
+룸메이트가 외국인이야=Mein Mitbewohner kommt aus einem anderen Land
+학생증은 어디서 만들어요=Wo erhalte ich meinen Studierendenausweis?
+한국 음식이 벌써 그리워=Ich vermisse jetzt schon koreanisches Essen
