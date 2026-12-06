@@ -73440,3 +73440,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 귀가 아프면 천천히 내려가=Si vous avez mal aux oreilles, descendez lentement
 짝이랑 절대 떨어지지 마=Ne vous séparez jamais de votre copain
 거북이다, 저기 봐=Une tortue, regarde là-bas !
+
+# --- 대화 1914: 메신저 자주 쓰는 말 1794 (영화 대사 — 서핑) (2026-12-06) ---
+파도 온다, 지금 일어나=Une vague arrive, levez-vous maintenant !
+보드 위에서 균형 잡는 게 제일 어려워=Garder l'équilibre sur la planche est la partie la plus difficile
+오늘은 파도가 너무 높아=Les vagues sont trop hautes aujourd'hui
+처음으로 파도를 탔어=J'ai attrapé ma première vague !
+팔로 더 세게 저어=Pagayez plus fort avec vos bras
