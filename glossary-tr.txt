@@ -41965,3 +41965,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 속보 원고 지금 들어갑니다=Son dakika haber senaryosu şu anda stüdyoya teslim ediliyor
 광고 나가는 동안 화장 고쳐 주세요=Reklam arası sırasında makyajımı düzeltiyorum
 시청자 여러분, 안녕히 주무십시오=Tüm izleyicilerimize iyi geceler
+
+# --- 대화 1794: 메신저 자주 쓰는 말 1674 (영화 대사 — 공항 보안 검색) (2026-12-06) ---
+주머니에 있는 거 다 꺼내 주세요=Lütfen cebinizdeki her şeyi çıkarın
+노트북은 가방에서 꺼내 주세요=Lütfen dizüstü bilgisayarınızı çantadan çıkarın
+액체류는 반입이 안 됩니다=Gemide sıvılara izin verilmez
+신발도 벗어야 해요=Ayakkabılarımı da çıkarmam gerekiyor mu?
+가방 좀 열어 봐도 될까요=Çantanı açabilir miyim?

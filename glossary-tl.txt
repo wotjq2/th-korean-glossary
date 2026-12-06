@@ -31273,3 +31273,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 속보 원고 지금 들어갑니다=Ang script ng breaking news ay inihahatid sa studio ngayon
 광고 나가는 동안 화장 고쳐 주세요=Ayusin mo ang makeup ko sa commercial break
 시청자 여러분, 안녕히 주무십시오=Magandang gabi sa lahat ng ating mga manonood
+
+# --- 대화 1794: 메신저 자주 쓰는 말 1674 (영화 대사 — 공항 보안 검색) (2026-12-06) ---
+주머니에 있는 거 다 꺼내 주세요=Mangyaring kunin ang lahat sa iyong mga bulsa
+노트북은 가방에서 꺼내 주세요=Mangyaring kunin ang iyong laptop sa bag
+액체류는 반입이 안 됩니다=Ang mga likido ay hindi pinapayagan sa board
+신발도 벗어야 해요=Kailangan ko na rin bang tanggalin ang sapatos ko?
+가방 좀 열어 봐도 될까요=Maaari ko bang buksan ang iyong bag?

@@ -72692,3 +72692,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 속보 원고 지금 들어갑니다=El guión de las noticias de última hora se está entregando al estudio ahora.
 광고 나가는 동안 화장 고쳐 주세요=Arreglarme el maquillaje durante la pausa comercial.
 시청자 여러분, 안녕히 주무십시오=Buenas noches a todos nuestros espectadores.
+
+# --- 대화 1794: 메신저 자주 쓰는 말 1674 (영화 대사 — 공항 보안 검색) (2026-12-06) ---
+주머니에 있는 거 다 꺼내 주세요=Por favor saca todo de tus bolsillos
+노트북은 가방에서 꺼내 주세요=Por favor saque su computadora portátil de la bolsa.
+액체류는 반입이 안 됩니다=No se permiten líquidos a bordo.
+신발도 벗어야 해요=¿Tengo que quitarme los zapatos también?
+가방 좀 열어 봐도 될까요=¿Puedo abrir tu bolso?

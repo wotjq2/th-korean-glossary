@@ -62801,3 +62801,10 @@ PC방 가자=Ayo main game di warnet
 속보 원고 지금 들어갑니다=Naskah berita terkini sedang dikirim ke studio sekarang
 광고 나가는 동안 화장 고쳐 주세요=Perbaiki riasanku selama jeda iklan
 시청자 여러분, 안녕히 주무십시오=Selamat malam untuk semua pemirsa kami
+
+# --- 대화 1794: 메신저 자주 쓰는 말 1674 (영화 대사 — 공항 보안 검색) (2026-12-06) ---
+주머니에 있는 거 다 꺼내 주세요=Silakan keluarkan semuanya dari saku Anda
+노트북은 가방에서 꺼내 주세요=Silakan keluarkan laptop Anda dari tas
+액체류는 반입이 안 됩니다=Cairan tidak diperbolehkan masuk ke dalam pesawat
+신발도 벗어야 해요=Apa aku juga harus melepas sepatuku?
+가방 좀 열어 봐도 될까요=Bolehkah saya membuka tas Anda?

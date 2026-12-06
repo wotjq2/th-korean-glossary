@@ -45420,3 +45420,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 속보 원고 지금 들어갑니다=La sceneggiatura delle ultime notizie è stata consegnata allo studio adesso
 광고 나가는 동안 화장 고쳐 주세요=Sistemami il trucco durante la pausa pubblicitaria
 시청자 여러분, 안녕히 주무십시오=Buonanotte a tutti i nostri telespettatori
+
+# --- 대화 1794: 메신저 자주 쓰는 말 1674 (영화 대사 — 공항 보안 검색) (2026-12-06) ---
+주머니에 있는 거 다 꺼내 주세요=Per favore, togli tutto dalle tasche
+노트북은 가방에서 꺼내 주세요=Per favore, tira fuori il tuo portatile dalla borsa
+액체류는 반입이 안 됩니다=Non sono ammessi liquidi a bordo
+신발도 벗어야 해요=Devo togliermi anche le scarpe?
+가방 좀 열어 봐도 될까요=Posso aprire la tua borsa?

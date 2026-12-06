@@ -78547,3 +78547,10 @@ PC방 가자=Let's go play games at the internet cafe
 속보 원고 지금 들어갑니다=The breaking news script is being delivered to the studio now
 광고 나가는 동안 화장 고쳐 주세요=Fix my makeup during the commercial break
 시청자 여러분, 안녕히 주무십시오=Good night to all our viewers
+
+# --- 대화 1794: 메신저 자주 쓰는 말 1674 (영화 대사 — 공항 보안 검색) (2026-12-06) ---
+주머니에 있는 거 다 꺼내 주세요=Please take everything out of your pockets
+노트북은 가방에서 꺼내 주세요=Please take your laptop out of the bag
+액체류는 반입이 안 됩니다=Liquids are not allowed on board
+신발도 벗어야 해요=Do I have to take off my shoes too?
+가방 좀 열어 봐도 될까요=May I open your bag?
