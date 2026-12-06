@@ -70471,3 +70471,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 충전이 너무 느려=Se carga muy lento
 보조 배터리 가져왔어=Traje un banco de energía
 충전기를 집에 두고 왔어=Dejé mi cargador en casa
+
+# --- 대화 1455: 메신저 자주 쓰는 말 1335 (호텔 체크인) (2026-12-06) ---
+조식 포함이에요=¿Está incluido el desayuno?
+짐 좀 맡아 주실 수 있어요=¿Podrías quedarte con mi equipaje por un tiempo?
+방 업그레이드 돼요=¿Puedo mejorar mi habitación?

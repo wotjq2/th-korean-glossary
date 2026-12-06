@@ -43185,3 +43185,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 충전이 너무 느려=Si sta caricando molto lentamente
 보조 배터리 가져왔어=Ho portato una power bank
 충전기를 집에 두고 왔어=Ho lasciato il caricabatterie a casa
+
+# --- 대화 1455: 메신저 자주 쓰는 말 1335 (호텔 체크인) (2026-12-06) ---
+조식 포함이에요=La colazione è inclusa?
+짐 좀 맡아 주실 수 있어요=Potresti tenere i miei bagagli per un po'?
+방 업그레이드 돼요=Posso aggiornare la mia stanza?

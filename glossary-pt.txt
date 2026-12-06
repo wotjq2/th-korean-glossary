@@ -45094,3 +45094,8 @@ PC방 가자=Vamos jogar no cibercafé
 충전이 너무 느려=Está carregando muito devagar
 보조 배터리 가져왔어=Eu trouxe um banco de potência
 충전기를 집에 두고 왔어=Deixei meu carregador em casa
+
+# --- 대화 1455: 메신저 자주 쓰는 말 1335 (호텔 체크인) (2026-12-06) ---
+조식 포함이에요=O pequeno-almoço incluído?
+짐 좀 맡아 주실 수 있어요=Você poderia ficar com minha bagagem por um tempo?
+방 업그레이드 돼요=Posso atualizar meu quarto?

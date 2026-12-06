@@ -76271,3 +76271,8 @@ PC방 가자=Let's go play games at the internet cafe
 충전이 너무 느려=It is charging really slowly
 보조 배터리 가져왔어=I brought a power bank
 충전기를 집에 두고 왔어=I left my charger at home
+
+# --- 대화 1455: 메신저 자주 쓰는 말 1335 (호텔 체크인) (2026-12-06) ---
+조식 포함이에요=Is breakfast included?
+짐 좀 맡아 주실 수 있어요=Could you keep my luggage for a while?
+방 업그레이드 돼요=Can I upgrade my room?
