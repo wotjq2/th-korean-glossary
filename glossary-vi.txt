@@ -68252,3 +68252,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 엘리베이터가 고장이래=Họ nói thang máy bị hỏng
 문턱 하나가 나한테는 벽이야=Đối với tôi, ngay cả một bước nhỏ ở ngưỡng cửa cũng giống như một bức tường
 혼자 할 수 있으니까 괜찮아=Mình có thể tự làm được nên không sao đâu
+
+# --- 대화 2177: 메신저 자주 쓰는 말 2057 (영화 대사 — 유괴) (2026-12-07) ---
+아이를 데리고 있다, 경찰에 알리면 끝이야=Chúng tôi có con của bạn, và nếu bạn gọi cảnh sát, mọi chuyện sẽ kết thúc
+돈은 내일까지 준비해=Chuẩn bị sẵn tiền vào ngày mai
+아이 목소리 좀 들려줘요, 제발=Xin hãy cho tôi nghe giọng nói của con tôi, tôi cầu xin bạn
+통화를 최대한 길게 끌어요, 위치 추적 중이에요=Hãy tiếp tục cuộc gọi lâu nhất có thể, chúng tôi đang truy tìm vị trí
+엄마! 무서웠어=Mẹ! Tôi đã rất sợ hãi!

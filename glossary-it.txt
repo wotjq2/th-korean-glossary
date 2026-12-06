@@ -47985,3 +47985,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 엘리베이터가 고장이래=Dicono che l'ascensore è rotto
 문턱 하나가 나한테는 벽이야=Per me anche un piccolo passo davanti alla porta è come un muro
 혼자 할 수 있으니까 괜찮아=Posso farlo da solo, quindi va bene
+
+# --- 대화 2177: 메신저 자주 쓰는 말 2057 (영화 대사 — 유괴) (2026-12-07) ---
+아이를 데리고 있다, 경찰에 알리면 끝이야=Abbiamo tuo figlio e se chiami la polizia è tutto finito
+돈은 내일까지 준비해=Tieni i soldi pronti entro domani
+아이 목소리 좀 들려줘요, 제발=Per favore, fammi sentire la voce di mio figlio, ti prego
+통화를 최대한 길게 끌어요, 위치 추적 중이에요=Continua la chiamata più a lungo possibile, stiamo tracciando la posizione
+엄마! 무서웠어=Mamma! Ero così spaventato!

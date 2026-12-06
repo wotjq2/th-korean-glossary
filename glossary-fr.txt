@@ -75229,3 +75229,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 엘리베이터가 고장이래=Ils disent que l'ascenseur est en panne
 문턱 하나가 나한테는 벽이야=Pour moi, même un petit pas devant une porte est comme un mur
 혼자 할 수 있으니까 괜찮아=Je peux le faire moi-même, donc ça va
+
+# --- 대화 2177: 메신저 자주 쓰는 말 2057 (영화 대사 — 유괴) (2026-12-07) ---
+아이를 데리고 있다, 경찰에 알리면 끝이야=Nous avons votre enfant, et si vous appelez la police, c'est fini
+돈은 내일까지 준비해=Ayez l'argent prêt d'ici demain
+아이 목소리 좀 들려줘요, 제발=S'il te plaît, laisse-moi entendre la voix de mon enfant, je t'en supplie
+통화를 최대한 길게 끌어요, 위치 추적 중이에요=Continuez l'appel aussi longtemps que vous le pouvez, nous traçons l'emplacement
+엄마! 무서웠어=Maman! J'avais tellement peur !
