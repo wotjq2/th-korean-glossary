@@ -48635,3 +48635,7 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 결혼은 집안끼리 하는 거야=Die Ehe findet zwischen zwei Familien statt
 반대하셔도 저희는 결혼할 거예요=Auch wenn Sie dagegen sind, wir werden heiraten
 날짜는 언제로 잡을까요=Wann sollten wir das Datum festlegen?
+
+# --- 대화 1685: 메신저 자주 쓰는 말 1565 (영화 대사 — 분만실) (2026-12-06) ---
+축하합니다, 건강한 아기예요=Herzlichen Glückwunsch, es ist ein gesundes Baby
+아기가 엄마를 닮았네=Das Baby sieht aus wie die Mutter

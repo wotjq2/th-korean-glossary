@@ -41288,3 +41288,7 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 결혼은 집안끼리 하는 거야=Evlilik iki aile arasındadır
 반대하셔도 저희는 결혼할 거예요=Sen karşı olsan bile evleniyoruz
 날짜는 언제로 잡을까요=Tarihi ne zaman ayarlamalıyız?
+
+# --- 대화 1685: 메신저 자주 쓰는 말 1565 (영화 대사 — 분만실) (2026-12-06) ---
+축하합니다, 건강한 아기예요=Tebrikler, sağlıklı bir bebek
+아기가 엄마를 닮았네=Bebek annesine benziyor

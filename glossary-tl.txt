@@ -30595,3 +30595,7 @@ PC방 가자=Maglaro tayo sa internet cafe
 결혼은 집안끼리 하는 거야=Ang kasal ay sa pagitan ng dalawang pamilya
 반대하셔도 저희는 결혼할 거예요=Kahit tutol ka, ikakasal na tayo
 날짜는 언제로 잡을까요=Kailan natin dapat itakda ang petsa?
+
+# --- 대화 1685: 메신저 자주 쓰는 말 1565 (영화 대사 — 분만실) (2026-12-06) ---
+축하합니다, 건강한 아기예요=Binabati kita, ito ay isang malusog na sanggol
+아기가 엄마를 닮았네=Ang sanggol ay kamukha ng ina
