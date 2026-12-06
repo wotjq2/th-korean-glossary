@@ -64014,3 +64014,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 또 그러면 가만 안 둘 줄 알아=Nếu bạn làm điều đó một lần nữa, bạn sẽ hối tiếc
 거짓말하면 끝인 줄 알아=Nếu bạn nói dối, chúng ta sẽ xong việc
 그거 망가뜨리면 물어내야 할 줄 알아=Nếu bạn phá vỡ nó, bạn sẽ phải trả tiền cho nó
+
+# --- 대화 1533: 메신저 자주 쓰는 말 1413 (~다 못해) (2026-12-06) ---
+참다 못해 한마디 했어=Tôi không thể chịu đựng được nữa nên tôi đã nói điều gì đó
+보다 못해 도와줬어=Tôi không thể chỉ đứng nhìn nên tôi đã giúp
+배고프다 못해 어지러워=Tôi đói đến nỗi tôi cảm thấy chóng mặt
+기다리다 못해 먼저 갔어=Tôi mệt mỏi vì chờ đợi và rời đi trước
+듣다 못해 방을 나왔어=Tôi không thể chịu nổi việc nghe nên đã rời khỏi phòng.

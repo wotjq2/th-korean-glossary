@@ -47618,3 +47618,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 또 그러면 가만 안 둘 줄 알아=Wenn Sie das noch einmal tun, wird es Ihnen leid tun
 거짓말하면 끝인 줄 알아=Wenn Sie lügen, sind wir fertig
 그거 망가뜨리면 물어내야 할 줄 알아=Wenn Sie es kaputt machen, müssen Sie dafür bezahlen
+
+# --- 대화 1533: 메신저 자주 쓰는 말 1413 (~다 못해) (2026-12-06) ---
+참다 못해 한마디 했어=Ich konnte es nicht mehr ertragen, also sagte ich etwas
+보다 못해 도와줬어=Ich konnte nicht einfach daneben stehen und zusehen, also habe ich geholfen
+배고프다 못해 어지러워=Ich bin so hungrig, dass mir schwindelig wird
+기다리다 못해 먼저 갔어=Ich hatte das Warten satt und ging zuerst
+듣다 못해 방을 나왔어=Ich konnte es nicht ertragen, zuzuhören, also verließ ich den Raum

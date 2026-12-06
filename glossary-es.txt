@@ -70999,3 +70999,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 또 그러면 가만 안 둘 줄 알아=Si vuelves a hacer eso te arrepentirás.
 거짓말하면 끝인 줄 알아=Si mientes, hemos terminado.
 그거 망가뜨리면 물어내야 할 줄 알아=Si lo rompes tendrás que pagar por ello.
+
+# --- 대화 1533: 메신저 자주 쓰는 말 1413 (~다 못해) (2026-12-06) ---
+참다 못해 한마디 했어=No pude soportarlo más, así que dije algo.
+보다 못해 도와줬어=No podía quedarme quieto y mirar, así que ayudé.
+배고프다 못해 어지러워=tengo tanta hambre que me siento mareado
+기다리다 못해 먼저 갔어=Me cansé de esperar y me fui primero.
+듣다 못해 방을 나왔어=No pude soportar escuchar, así que salí de la habitación.

@@ -46353,3 +46353,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 또 그러면 가만 안 둘 줄 알아=Jeśli zrobisz to jeszcze raz, pożałujesz
 거짓말하면 끝인 줄 알아=Jeśli kłamiesz, jesteśmy skończeni
 그거 망가뜨리면 물어내야 할 줄 알아=Jeśli go złamiesz, będziesz musiał za to zapłacić
+
+# --- 대화 1533: 메신저 자주 쓰는 말 1413 (~다 못해) (2026-12-06) ---
+참다 못해 한마디 했어=Nie mogłem już tego znieść, więc coś powiedziałem
+보다 못해 도와줬어=Nie mogłem po prostu stać i patrzeć, więc pomogłem
+배고프다 못해 어지러워=Jestem tak głodny, że kręci mi się w głowie
+기다리다 못해 먼저 갔어=Znudziło mi się czekanie i wyszłam pierwsza
+듣다 못해 방을 나왔어=Nie mogłem znieść słuchania, więc wyszedłem z pokoju

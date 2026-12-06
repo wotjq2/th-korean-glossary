@@ -33861,3 +33861,9 @@ PC방 가자=Jom main game kat internet cafe
 거짓말하면 끝인 줄 알아=Jika anda berbohong, kami sudah selesai
 다음엔 안 봐줄 줄 알아=Lain kali saya tidak akan biarkan ia meluncur
 그거 망가뜨리면 물어내야 할 줄 알아=Jika anda melanggarnya, anda perlu membayarnya
+
+# --- 대화 1533: 메신저 자주 쓰는 말 1413 (~다 못해) (2026-12-06) ---
+참다 못해 한마디 했어=Saya tidak tahan lagi, jadi saya berkata sesuatu
+배고프다 못해 어지러워=Saya sangat lapar sehingga saya berasa pening
+기다리다 못해 먼저 갔어=Saya penat menunggu dan pergi dahulu
+듣다 못해 방을 나왔어=Saya tidak tahan untuk mendengar, jadi saya keluar dari bilik

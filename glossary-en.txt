@@ -76809,3 +76809,10 @@ PC방 가자=Let's go play games at the internet cafe
 거짓말하면 끝인 줄 알아=If you lie, we are done
 다음엔 안 봐줄 줄 알아=Next time I will not let it slide
 그거 망가뜨리면 물어내야 할 줄 알아=If you break it, you will have to pay for it
+
+# --- 대화 1533: 메신저 자주 쓰는 말 1413 (~다 못해) (2026-12-06) ---
+참다 못해 한마디 했어=I could not take it anymore, so I said something
+보다 못해 도와줬어=I could not just stand by and watch, so I helped
+배고프다 못해 어지러워=I am so hungry that I feel dizzy
+기다리다 못해 먼저 갔어=I got tired of waiting and left first
+듣다 못해 방을 나왔어=I could not bear to listen, so I left the room

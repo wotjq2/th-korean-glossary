@@ -61103,3 +61103,10 @@ PC방 가자=Ayo main game di warnet
 또 그러면 가만 안 둘 줄 알아=Jika Anda melakukannya lagi, Anda akan menyesal
 거짓말하면 끝인 줄 알아=Jika Anda berbohong, kita sudah selesai
 그거 망가뜨리면 물어내야 할 줄 알아=Jika Anda merusaknya, Anda harus membayarnya
+
+# --- 대화 1533: 메신저 자주 쓰는 말 1413 (~다 못해) (2026-12-06) ---
+참다 못해 한마디 했어=Saya tidak tahan lagi, jadi saya mengatakan sesuatu
+보다 못해 도와줬어=Saya tidak bisa hanya berdiam diri dan menonton, jadi saya membantu
+배고프다 못해 어지러워=Saya sangat lapar sampai saya merasa pusing
+기다리다 못해 먼저 갔어=Aku lelah menunggu dan pergi duluan
+듣다 못해 방을 나왔어=Saya tidak tahan mendengarkannya, jadi saya meninggalkan ruangan
