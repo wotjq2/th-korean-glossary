@@ -71523,3 +71523,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 마지막 1분 남았어=Il reste une minute
 끝날 때까지 끝난 게 아니야=Ce n'est pas fini tant que ce n'est pas fini
 다 같이 파이팅=Allez, tout le monde, nous pouvons le faire !
+
+# --- 대화 1615: 메신저 자주 쓰는 말 1495 (영화 대사 — 가족 갈등) (2026-12-06) ---
+넌 왜 맨날 네 멋대로야=Pourquoi fais-tu toujours ce que tu veux ?
+당장 이 집에서 나가=Sortez de cette maison maintenant
+내가 그렇게 키웠어=C'est comme ça que je t'ai élevé ?
+아빠는 나를 한 번도 이해해 준 적 없어=Papa, tu ne m'as jamais compris
