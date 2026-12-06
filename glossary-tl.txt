@@ -29896,3 +29896,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 시간은 하고도 남아=Mayroong higit sa sapat na oras
 너라면 하고도 남을 거야=Madali mo itong magagawa
 그 돈이면 사고도 남아=Ang pera na iyon ay higit pa sa sapat na pambili nito
+
+# --- 대화 1580: 메신저 자주 쓰는 말 1460 (~ㄹ 턱이 없어) (2026-12-06) ---
+그럴 턱이 없어=Walang paraan na totoo
+걔가 그걸 알 턱이 없지=Walang paraan para malaman nila iyon
+나한테 돈이 있을 턱이 없잖아=Walang paraan na magkaroon ako ng pera
+그렇게 놀았는데 붙을 턱이 있나=After goofing off like that, there is no way na nakapasa ako
+걔가 먼저 사과할 턱이 없어=Walang paraan na humingi muna sila ng tawad

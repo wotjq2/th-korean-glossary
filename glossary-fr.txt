@@ -71277,3 +71277,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 시간은 하고도 남아=Il y a plus qu'assez de temps
 너라면 하고도 남을 거야=Vous pouvez facilement le faire
 그 돈이면 사고도 남아=Cet argent est plus que suffisant pour l'acheter
+
+# --- 대화 1580: 메신저 자주 쓰는 말 1460 (~ㄹ 턱이 없어) (2026-12-06) ---
+그럴 턱이 없어=Il n'y a aucun moyen que ce soit vrai
+걔가 그걸 알 턱이 없지=Il n'y a aucun moyen qu'ils le sachent
+나한테 돈이 있을 턱이 없잖아=Il n'y a aucune chance que j'aie de l'argent
+걔가 먼저 사과할 턱이 없어=Il n'y a aucun moyen qu'ils s'excusent d'abord

@@ -61415,3 +61415,9 @@ PC방 가자=Ayo main game di warnet
 시간은 하고도 남아=Ada lebih dari cukup waktu
 너라면 하고도 남을 거야=Anda dapat dengan mudah melakukannya
 그 돈이면 사고도 남아=Uang itu lebih dari cukup untuk membelinya
+
+# --- 대화 1580: 메신저 자주 쓰는 말 1460 (~ㄹ 턱이 없어) (2026-12-06) ---
+그럴 턱이 없어=Tidak mungkin itu benar
+걔가 그걸 알 턱이 없지=Tidak mungkin mereka mengetahui hal itu
+나한테 돈이 있을 턱이 없잖아=Tidak mungkin saya punya uang
+걔가 먼저 사과할 턱이 없어=Tidak mungkin mereka meminta maaf terlebih dahulu

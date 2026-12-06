@@ -64326,3 +64326,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 시간은 하고도 남아=Có quá đủ thời gian
 너라면 하고도 남을 거야=Bạn có thể dễ dàng làm điều đó
 그 돈이면 사고도 남아=Số tiền đó quá đủ để mua nó
+
+# --- 대화 1580: 메신저 자주 쓰는 말 1460 (~ㄹ 턱이 없어) (2026-12-06) ---
+그럴 턱이 없어=Không có cách nào đó là sự thật
+걔가 그걸 알 턱이 없지=Không đời nào họ biết được điều đó
+나한테 돈이 있을 턱이 없잖아=Không đời nào tôi có tiền
+걔가 먼저 사과할 턱이 없어=Không đời nào họ lại xin lỗi trước
