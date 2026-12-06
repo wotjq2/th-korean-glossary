@@ -71608,3 +71608,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 조직을 떠나겠습니다=Je quitte l'organisation
 누가 우리를 팔았어=Qui nous a vendus ?
 입 다물고 있으면 아무 일 없을 거야=Ferme ta bouche et rien ne t'arrivera
+
+# --- 대화 1628: 메신저 자주 쓰는 말 1508 (영화 대사 — 탐정) (2026-12-06) ---
+범인은 이 안에 있습니다=Le coupable est dans cette pièce
+이제 모든 게 맞아떨어져=Maintenant tout a du sens
+처음부터 뭔가 이상했어=Quelque chose n'allait pas depuis le début
+진실은 하나뿐이야=Il n'y a qu'une seule vérité
+결정적인 증거를 찾았어=J'ai trouvé la preuve décisive
