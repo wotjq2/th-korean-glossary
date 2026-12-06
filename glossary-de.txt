@@ -47569,3 +47569,11 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 회사에서 승진하게 됐어=Ich wurde bei der Arbeit befördert
 다음 달에 이사하게 됐어=Es stellt sich heraus, dass ich nächsten Monat umziehe
 태국어를 조금 할 수 있게 됐어=Ich kann jetzt ein wenig Thai sprechen
+
+# --- 대화 1524: 메신저 자주 쓰는 말 1404 (~아 두다) (2026-12-06) ---
+미리 예약해 둬=Reservieren Sie im Voraus
+물 좀 사 둬=Kaufen Sie etwas Wasser, um es immer zur Hand zu haben
+창문 열어 둬=Lassen Sie das Fenster offen
+비밀번호 적어 뒀어=Ich habe das Passwort aufgeschrieben
+음식 냉장고에 넣어 둘게=Ich werde das Essen in den Kühlschrank stellen
+충전해 둬=Halten Sie es aufgeladen

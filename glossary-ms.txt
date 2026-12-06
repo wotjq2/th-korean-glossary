@@ -33809,3 +33809,11 @@ PC방 가자=Jom main game kat internet cafe
 회사에서 승진하게 됐어=Saya dinaikkan pangkat di tempat kerja
 다음 달에 이사하게 됐어=Ternyata saya akan berpindah bulan depan
 태국어를 조금 할 수 있게 됐어=Saya boleh bercakap sedikit bahasa Thai sekarang
+
+# --- 대화 1524: 메신저 자주 쓰는 말 1404 (~아 두다) (2026-12-06) ---
+미리 예약해 둬=Buat tempahan awal
+물 좀 사 둬=Beli air untuk disimpan di tangan
+창문 열어 둬=Biarkan tingkap terbuka
+비밀번호 적어 뒀어=Saya menulis kata laluan
+음식 냉장고에 넣어 둘게=Saya akan meletakkan makanan di dalam peti sejuk
+충전해 둬=Pastikan ia dicas

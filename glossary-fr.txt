@@ -70909,3 +70909,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 회사에서 승진하게 됐어=J'ai été promu au travail
 다음 달에 이사하게 됐어=Il s'avère que je déménage le mois prochain
 태국어를 조금 할 수 있게 됐어=Je peux parler un peu thaï maintenant
+
+# --- 대화 1524: 메신저 자주 쓰는 말 1404 (~아 두다) (2026-12-06) ---
+미리 예약해 둬=Faites une réservation à l'avance
+물 좀 사 둬=Achetez de l'eau à garder à portée de main
+창문 열어 둬=Laisser la fenêtre ouverte
+비밀번호 적어 뒀어=J'ai noté le mot de passe
+음식 냉장고에 넣어 둘게=je vais mettre la nourriture au réfrigérateur
+충전해 둬=Gardez-le chargé
