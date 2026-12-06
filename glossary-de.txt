@@ -48677,3 +48677,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 불길이 너무 세=Das Feuer ist zu stark
 호스 더 가져와=Bringen Sie mehr Schläuche mit!
 천장이 무너진다, 빨리 나와=Die Decke stürzt ein, raus jetzt!
+
+# --- 대화 1692: 메신저 자주 쓰는 말 1572 (영화 대사 — 등산 조난) (2026-12-06) ---
+해 지기 전에 내려가야 해=Wir müssen runter, bevor die Sonne untergeht
+여기서 체온을 유지해야 돼=Wir müssen hier warm bleiben
+구조 헬기다=Es ist der Rettungshubschrauber!
