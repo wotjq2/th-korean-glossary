@@ -45513,3 +45513,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 깜빡이 안 켰어요, 감점입니다=Non hai usato l'indicatore di direzione, questa è una penalità
 시동을 꺼뜨렸어=Ho fermato la macchina
 축하합니다, 합격입니다=Congratulazioni, sei passato
+
+# --- 대화 1808: 메신저 자주 쓰는 말 1688 (영화 대사 — 자전거 배우기) (2026-12-06) ---
+아빠가 뒤에서 잡고 있을게=Tengo la bici da dietro
+손 놓으면 안 돼=Non lasciarti andare!
+페달을 계속 밟아=Continua a pedalare
+앞을 봐, 앞을=Guarda avanti, guarda avanti!
+나 혼자 탔어=L'ho guidato da solo!

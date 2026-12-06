@@ -47425,3 +47425,10 @@ PC방 가자=Vamos jogar no cibercafé
 안전벨트부터 매세요=Aperte o cinto de segurança primeiro
 시동을 꺼뜨렸어=Eu parei o carro
 축하합니다, 합격입니다=Parabéns você passou
+
+# --- 대화 1808: 메신저 자주 쓰는 말 1688 (영화 대사 — 자전거 배우기) (2026-12-06) ---
+아빠가 뒤에서 잡고 있을게=Estou segurando a bicicleta por trás
+손 놓으면 안 돼=Não deixe ir!
+페달을 계속 밟아=Continue pedalando
+앞을 봐, 앞을=Olhe para frente, olhe para frente!
+나 혼자 탔어=Eu montei sozinho!

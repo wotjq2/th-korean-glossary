@@ -48146,3 +48146,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 안전벨트부터 매세요=Najpierw zapnij pas bezpieczeństwa
 시동을 꺼뜨렸어=Zatrzymałem samochód
 축하합니다, 합격입니다=Gratulacje, zdałeś
+
+# --- 대화 1808: 메신저 자주 쓰는 말 1688 (영화 대사 — 자전거 배우기) (2026-12-06) ---
+아빠가 뒤에서 잡고 있을게=Trzymam rower od tyłu
+손 놓으면 안 돼=Nie puszczaj!
+페달을 계속 밟아=Kontynuuj pedałowanie
+앞을 봐, 앞을=Patrz przed siebie, patrz przed siebie!
+나 혼자 탔어=Jeździłem nim sam!

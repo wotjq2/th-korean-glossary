@@ -49408,3 +49408,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 안전벨트부터 매세요=Legen Sie zuerst Ihren Sicherheitsgurt an
 깜빡이 안 켰어요, 감점입니다=Sie haben Ihren Blinker nicht benutzt, das ist eine Strafe
 축하합니다, 합격입니다=Herzlichen Glückwunsch, Sie haben bestanden
+
+# --- 대화 1808: 메신저 자주 쓰는 말 1688 (영화 대사 — 자전거 배우기) (2026-12-06) ---
+아빠가 뒤에서 잡고 있을게=Ich halte das Fahrrad von hinten
+손 놓으면 안 돼=Lass nicht los!
+페달을 계속 밟아=Treten Sie weiter
+앞을 봐, 앞을=Schau nach vorne, schau nach vorne!
+나 혼자 탔어=Ich bin alleine damit gefahren!

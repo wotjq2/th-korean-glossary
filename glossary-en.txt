@@ -78640,3 +78640,10 @@ PC방 가자=Let's go play games at the internet cafe
 깜빡이 안 켰어요, 감점입니다=You did not use your turn signal, that is a penalty
 시동을 꺼뜨렸어=I stalled the car
 축하합니다, 합격입니다=Congratulations, you passed
+
+# --- 대화 1808: 메신저 자주 쓰는 말 1688 (영화 대사 — 자전거 배우기) (2026-12-06) ---
+아빠가 뒤에서 잡고 있을게=I am holding the bike from behind
+손 놓으면 안 돼=Do not let go!
+페달을 계속 밟아=Keep pedaling
+앞을 봐, 앞을=Look ahead, look ahead!
+나 혼자 탔어=I rode it by myself!
