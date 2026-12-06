@@ -72395,3 +72395,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 지금 앞차를 추월해=Dépassez la voiture qui vous précède maintenant !
 타이어 갈러 들어와=Venez au stand changer vos pneus
 1등으로 들어왔어=Nous avons franchi la ligne d'arrivée en première place !
+
+# --- 대화 1754: 메신저 자주 쓰는 말 1634 (영화 대사 — 조폭) (2026-12-06) ---
+배신자는 절대 용서 못 해=Je ne pourrai jamais pardonner à un traître
+여기는 우리 구역이야=C'est notre territoire
+형님, 이제 손 씻겠습니다=Patron, je quitte le gang pour de bon
+돈은 내일까지 갚아라=Remboursez l'argent d'ici demain
