@@ -64001,3 +64001,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 네가 있었기 망정이지 혼자였으면 못 했어=May mà có bạn ở đây, tôi không thể làm việc đó một mình được
 미리 확인했기 망정이지 잘못 갈 뻔했어=May mà tôi đã kiểm tra trước, nếu không tôi đã đi nhầm chỗ
 안전벨트 맸기 망정이지 크게 다칠 뻔했어=May mà tôi đã thắt dây an toàn, nếu không tôi sẽ bị thương nặng đấy
+
+# --- 대화 1531: 메신저 자주 쓰는 말 1411 (~어야 말이지) (2026-12-06) ---
+말을 들어야 말이지=Họ sẽ không lắng nghe
+시간이 있어야 말이지=Tôi chỉ không có thời gian
+돈이 있어야 말이지=Tôi sẽ làm vậy nếu tôi có tiền
+전화를 받아야 말이지=Họ thậm chí sẽ không trả lời điện thoại
+잠이 와야 말이지=Tôi chỉ không thể ngủ được

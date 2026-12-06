@@ -70986,3 +70986,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 우산 챙겼기 망정이지 다 젖을 뻔했어=Menos mal que traje un paraguas, o me hubiera empapado.
 네가 있었기 망정이지 혼자였으면 못 했어=Menos mal que estuviste aquí, no podría haberlo hecho solo.
 안전벨트 맸기 망정이지 크게 다칠 뻔했어=Menos mal que tenía puesto el cinturón de seguridad, o podría haberme lastimado gravemente.
+
+# --- 대화 1531: 메신저 자주 쓰는 말 1411 (~어야 말이지) (2026-12-06) ---
+말을 들어야 말이지=Ellos simplemente no escucharán
+시간이 있어야 말이지=simplemente no tengo tiempo
+돈이 있어야 말이지=Lo haría si tuviera el dinero
+전화를 받아야 말이지=Ni siquiera contestan el teléfono
+잠이 와야 말이지=simplemente no puedo quedarme dormido

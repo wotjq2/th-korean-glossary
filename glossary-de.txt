@@ -47605,3 +47605,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 네가 있었기 망정이지 혼자였으면 못 했어=Gut, dass du hier warst, alleine hätte ich es nicht geschafft
 미리 확인했기 망정이지 잘못 갈 뻔했어=Gut, dass ich vorher nachgeschaut habe, sonst wäre ich an die falsche Stelle gegangen
 안전벨트 맸기 망정이지 크게 다칠 뻔했어=Gut, dass ich angeschnallt war, sonst hätte ich mich schwer verletzen können
+
+# --- 대화 1531: 메신저 자주 쓰는 말 1411 (~어야 말이지) (2026-12-06) ---
+말을 들어야 말이지=Sie werden einfach nicht zuhören
+시간이 있어야 말이지=Ich habe einfach keine Zeit
+돈이 있어야 말이지=Ich würde es tun, wenn ich das Geld hätte
+전화를 받아야 말이지=Sie gehen nicht einmal ans Telefon
+잠이 와야 말이지=Ich kann einfach nicht einschlafen

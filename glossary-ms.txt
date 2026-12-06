@@ -33847,3 +33847,10 @@ PC방 가자=Jom main game kat internet cafe
 네가 있었기 망정이지 혼자였으면 못 했어=Nasib baik awak ada di sini, saya tidak boleh melakukannya seorang diri
 미리 확인했기 망정이지 잘못 갈 뻔했어=Nasib baik saya periksa terlebih dahulu, atau saya akan pergi ke tempat yang salah
 안전벨트 맸기 망정이지 크게 다칠 뻔했어=Nasib baik saya memakai tali pinggang keledar, atau saya mungkin cedera teruk
+
+# --- 대화 1531: 메신저 자주 쓰는 말 1411 (~어야 말이지) (2026-12-06) ---
+말을 들어야 말이지=Mereka hanya tidak akan mendengar
+시간이 있어야 말이지=Saya hanya tidak mempunyai masa
+돈이 있어야 말이지=Saya akan melakukannya jika saya mempunyai wang
+전화를 받아야 말이지=Mereka tidak akan menjawab telefon
+잠이 와야 말이지=Saya tidak boleh tidur

@@ -46340,3 +46340,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 네가 있었기 망정이지 혼자였으면 못 했어=Dobrze, że tu byłeś, nie poradziłbym sobie sam
 미리 확인했기 망정이지 잘못 갈 뻔했어=Dobrze, że sprawdziłem wcześniej, bo bym poszedł w złe miejsce
 안전벨트 맸기 망정이지 크게 다칠 뻔했어=Dobrze, że miałem zapięte pasy, bo mógłbym doznać poważnych obrażeń
+
+# --- 대화 1531: 메신저 자주 쓰는 말 1411 (~어야 말이지) (2026-12-06) ---
+말을 들어야 말이지=Po prostu nie będą słuchać
+시간이 있어야 말이지=Po prostu nie mam czasu
+돈이 있어야 말이지=Zrobiłbym to, gdybym miał pieniądze
+전화를 받아야 말이지=Nawet nie odbiorą telefonu
+잠이 와야 말이지=Po prostu nie mogę zasnąć

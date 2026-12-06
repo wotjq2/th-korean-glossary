@@ -76795,3 +76795,10 @@ PC방 가자=Let's go play games at the internet cafe
 네가 있었기 망정이지 혼자였으면 못 했어=Good thing you were here, I could not have done it alone
 미리 확인했기 망정이지 잘못 갈 뻔했어=Good thing I checked beforehand, or I would have gone to the wrong place
 안전벨트 맸기 망정이지 크게 다칠 뻔했어=Good thing I had my seatbelt on, or I could have been badly hurt
+
+# --- 대화 1531: 메신저 자주 쓰는 말 1411 (~어야 말이지) (2026-12-06) ---
+말을 들어야 말이지=They just will not listen
+시간이 있어야 말이지=I just do not have the time
+돈이 있어야 말이지=I would if I had the money
+전화를 받아야 말이지=They will not even answer the phone
+잠이 와야 말이지=I just cannot fall asleep
