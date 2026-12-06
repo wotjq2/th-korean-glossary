@@ -72168,3 +72168,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 # --- 대화 1710: 메신저 자주 쓰는 말 1590 (영화 대사 — 미용실) (2026-12-06) ---
 끝만 조금 다듬어 주세요=Sólo recorta un poco las puntas, por favor.
 완전히 다른 사람 같아=Pareces una persona completamente diferente.
+
+# --- 대화 1711: 메신저 자주 쓰는 말 1591 (영화 대사 — 헬스장) (2026-12-06) ---
+하나만 더=¡Solo uno más!
+자세가 틀렸어요=Tu postura es incorrecta
+물 좀 마시면서 해=Bebe un poco de agua mientras haces ejercicio.
+포기하지 마, 거의 다 왔어=No te rindas, ya casi has llegado

@@ -46804,3 +46804,9 @@ PC방 가자=Vamos jogar no cibercafé
 # --- 대화 1710: 메신저 자주 쓰는 말 1590 (영화 대사 — 미용실) (2026-12-06) ---
 끝만 조금 다듬어 주세요=Apenas apare um pouco as pontas, por favor
 완전히 다른 사람 같아=Você parece uma pessoa completamente diferente
+
+# --- 대화 1711: 메신저 자주 쓰는 말 1591 (영화 대사 — 헬스장) (2026-12-06) ---
+하나만 더=Só mais um!
+자세가 틀렸어요=Sua postura está errada
+물 좀 마시면서 해=Beba um pouco de água enquanto você se exercita
+포기하지 마, 거의 다 왔어=Não desista, você está quase lá

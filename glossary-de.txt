@@ -48790,3 +48790,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 # --- 대화 1710: 메신저 자주 쓰는 말 1590 (영화 대사 — 미용실) (2026-12-06) ---
 끝만 조금 다듬어 주세요=Schneiden Sie die Enden bitte ein wenig ab
 완전히 다른 사람 같아=Du siehst aus wie ein ganz anderer Mensch
+
+# --- 대화 1711: 메신저 자주 쓰는 말 1591 (영화 대사 — 헬스장) (2026-12-06) ---
+하나만 더=Nur noch eins!
+자세가 틀렸어요=Deine Haltung ist falsch
+물 좀 마시면서 해=Trinken Sie etwas Wasser, während Sie trainieren
+포기하지 마, 거의 다 왔어=Gib nicht auf, du hast es fast geschafft

@@ -44893,3 +44893,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 # --- 대화 1710: 메신저 자주 쓰는 말 1590 (영화 대사 — 미용실) (2026-12-06) ---
 끝만 조금 다듬어 주세요=Taglia solo un po' le estremità, per favore
 완전히 다른 사람 같아=Sembri una persona completamente diversa
+
+# --- 대화 1711: 메신저 자주 쓰는 말 1591 (영화 대사 — 헬스장) (2026-12-06) ---
+하나만 더=Solo uno in più!
+자세가 틀렸어요=La tua postura è sbagliata
+물 좀 마시면서 해=Bevi un po' d'acqua mentre ti alleni
+포기하지 마, 거의 다 왔어=Non mollare, ci sei quasi

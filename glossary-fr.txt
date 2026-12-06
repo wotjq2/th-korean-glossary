@@ -72135,3 +72135,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 끝만 조금 다듬어 주세요=Coupez juste un peu les extrémités, s'il vous plaît
 완전히 다른 사람 같아=Tu ressembles à une personne complètement différente
 머리 망쳤어=Mes cheveux sont abîmés
+
+# --- 대화 1711: 메신저 자주 쓰는 말 1591 (영화 대사 — 헬스장) (2026-12-06) ---
+하나만 더=Juste un de plus !
+물 좀 마시면서 해=Buvez de l'eau pendant que vous vous entraînez
+포기하지 마, 거의 다 왔어=N'abandonne pas, tu y es presque
