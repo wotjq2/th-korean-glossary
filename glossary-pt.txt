@@ -49198,3 +49198,10 @@ PC방 가자=Vamos jogar no cibercafé
 구레나룻은 남겨 주세요=Por favor, deixe minhas costeletas
 이 이발소는 아버지 따라 다니던 데야=Venho a esta barbearia desde que meu pai me trazia
 뒷머리 거울로 보여 드릴게요=Deixe-me mostrar a parte de trás da sua cabeça no espelho
+
+# --- 대화 2073: 메신저 자주 쓰는 말 1953 (영화 대사 — 푸드트럭) (2026-12-07) ---
+푸드트럭 앞에 줄이 엄청 길어=Há uma fila muito longa em frente ao food truck
+오늘 준비한 재료 다 떨어졌어요=Tudo o que preparamos para hoje acabou
+매운맛 하나, 순한맛 하나요=Um picante e um suave, por favor
+다음 주엔 어디서 장사해요=Onde você estará vendendo na próxima semana?
+트럭 하나로 시작해서 가게까지 냈어=Comecei com apenas um caminhão e acabei abrindo um restaurante

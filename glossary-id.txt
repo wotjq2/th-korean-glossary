@@ -64644,3 +64644,10 @@ PC방 가자=Ayo main game di warnet
 구레나룻은 남겨 주세요=Tolong tinggalkan cambangku
 이 이발소는 아버지 따라 다니던 데야=Saya telah datang ke tempat pangkas rambut ini sejak ayah saya sering membawa saya
 뒷머리 거울로 보여 드릴게요=Izinkan saya menunjukkan bagian belakang kepala Anda di cermin
+
+# --- 대화 2073: 메신저 자주 쓰는 말 1953 (영화 대사 — 푸드트럭) (2026-12-07) ---
+푸드트럭 앞에 줄이 엄청 길어=Antrian di depan food truck sangat panjang
+오늘 준비한 재료 다 떨어졌어요=Kami sudah kehabisan semua yang kami persiapkan untuk hari ini
+매운맛 하나, 순한맛 하나요=Tolong, satu pedas dan satu ringan
+다음 주엔 어디서 장사해요=Di mana Anda akan berjualan minggu depan?
+트럭 하나로 시작해서 가게까지 냈어=Saya memulai hanya dengan satu truk dan akhirnya membuka sebuah restoran

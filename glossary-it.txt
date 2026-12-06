@@ -47271,3 +47271,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 구레나룻은 남겨 주세요=Per favore, lasciami le basette
 이 이발소는 아버지 따라 다니던 데야=Vengo in questo barbiere da quando mio padre mi portava
 뒷머리 거울로 보여 드릴게요=Lascia che ti mostri la parte posteriore della tua testa allo specchio
+
+# --- 대화 2073: 메신저 자주 쓰는 말 1953 (영화 대사 — 푸드트럭) (2026-12-07) ---
+푸드트럭 앞에 줄이 엄청 길어=C'è una coda davvero lunga davanti al camion del cibo
+오늘 준비한 재료 다 떨어졌어요=Abbiamo esaurito tutto ciò che avevamo preparato per oggi
+매운맛 하나, 순한맛 하나요=Uno piccante e uno dolce, per favore
+다음 주엔 어디서 장사해요=Dove venderai la prossima settimana?
+트럭 하나로 시작해서 가게까지 냈어=Ho iniziato con un solo camion e ho finito per aprire un ristorante

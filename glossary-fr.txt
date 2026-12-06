@@ -74513,3 +74513,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 구레나룻은 남겨 주세요=S'il te plaît, laisse mes favoris
 이 이발소는 아버지 따라 다니던 데야=Je viens dans ce salon de coiffure depuis que mon père m'amenait
 뒷머리 거울로 보여 드릴게요=Laisse-moi te montrer l'arrière de ta tête dans le miroir
+
+# --- 대화 2073: 메신저 자주 쓰는 말 1953 (영화 대사 — 푸드트럭) (2026-12-07) ---
+푸드트럭 앞에 줄이 엄청 길어=Il y a une très longue file d'attente devant le food truck
+오늘 준비한 재료 다 떨어졌어요=Nous n'avons plus tout ce que nous avions préparé pour aujourd'hui
+매운맛 하나, 순한맛 하나요=Un épicé et un doux, s'il vous plaît
+다음 주엔 어디서 장사해요=Où allez-vous vendre la semaine prochaine ?
+트럭 하나로 시작해서 가게까지 냈어=J'ai commencé avec un seul camion et j'ai fini par ouvrir un restaurant
