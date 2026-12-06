@@ -43847,3 +43847,7 @@ PC방 가자=Andiamo a giocare all'internet cafè
 늦으려니 하고 기다렸어=Ho pensato che avrebbero fatto tardi, quindi ho aspettato
 바쁘려니 하고 연락 안 했어=Ho pensato che fossi occupato, quindi non ti ho contattato
 원래 그런 사람이려니 해=Accetta semplicemente che siano così
+
+# --- 대화 1552: 메신저 자주 쓰는 말 1432 (~ㄴ다고 해도) (2026-12-06) ---
+안 된다고 해도 한번 해 볼래=Anche se dicono di no, voglio provarci
+힘들다고 해도 포기 안 해=Anche se è dura, non mi arrenderò

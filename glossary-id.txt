@@ -61234,3 +61234,8 @@ PC방 가자=Ayo main game di warnet
 늦으려니 하고 기다렸어=Saya pikir mereka akan terlambat, jadi saya menunggu
 바쁘려니 하고 연락 안 했어=Saya pikir Anda sedang sibuk, jadi saya tidak menghubungi Anda
 원래 그런 사람이려니 해=Terima saja bahwa mereka memang seperti itu
+
+# --- 대화 1552: 메신저 자주 쓰는 말 1432 (~ㄴ다고 해도) (2026-12-06) ---
+아무리 비싸다고 해도 살 거야=Walaupun mahal, saya akan membelinya
+안 된다고 해도 한번 해 볼래=Meskipun mereka mengatakan tidak, saya ingin mencobanya
+힘들다고 해도 포기 안 해=Meski sulit, saya tidak akan menyerah
