@@ -48102,3 +48102,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 뒤돌아보지 말고 뛰어=Nie oglądaj się za siebie, po prostu biegnij
 아이 손을 놓쳤어=Straciłem kontrolę nad moim dzieckiem!
 물이 빠질 때까지 여기서 기다려=Poczekaj tutaj, aż woda opadnie
+
+# --- 대화 1801: 메신저 자주 쓰는 말 1681 (영화 대사 — 산불) (2026-12-06) ---
+불길이 마을 쪽으로 번지고 있어=Ogień rozprzestrzenia się w kierunku wsi
+바람 방향이 바뀌면 끝이야=Jeśli wiatr zmieni kierunek, jesteśmy skończeni
+소방 헬기가 물을 뿌리고 있어=Helikopter strażacki zrzuca wodę
+산이 다 타 버렸어=Cała góra spłonęła

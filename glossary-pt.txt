@@ -47381,3 +47381,9 @@ PC방 가자=Vamos jogar no cibercafé
 뒤돌아보지 말고 뛰어=Não olhe para trás, apenas corra
 아이 손을 놓쳤어=Perdi o controle do meu filho!
 물이 빠질 때까지 여기서 기다려=Espere aqui até a água baixar
+
+# --- 대화 1801: 메신저 자주 쓰는 말 1681 (영화 대사 — 산불) (2026-12-06) ---
+불길이 마을 쪽으로 번지고 있어=O fogo está se espalhando em direção à aldeia
+바람 방향이 바뀌면 끝이야=Se o vento mudar de direção, estamos acabados
+소방 헬기가 물을 뿌리고 있어=O helicóptero de bombeiros está jogando água
+산이 다 타 버렸어=A montanha inteira queimou

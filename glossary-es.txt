@@ -72740,3 +72740,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 뒤돌아보지 말고 뛰어=No mires atrás, solo corre.
 아이 손을 놓쳤어=¡Perdí a mi hijo!
 물이 빠질 때까지 여기서 기다려=Espera aquí hasta que baje el agua.
+
+# --- 대화 1801: 메신저 자주 쓰는 말 1681 (영화 대사 — 산불) (2026-12-06) ---
+불길이 마을 쪽으로 번지고 있어=El fuego se está extendiendo hacia el pueblo.
+바람 방향이 바뀌면 끝이야=Si el viento cambia de dirección, estamos acabados.
+소방 헬기가 물을 뿌리고 있어=El helicóptero de bomberos arroja agua.
+산이 다 타 버렸어=Toda la montaña se quemó

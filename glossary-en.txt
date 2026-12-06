@@ -78595,3 +78595,9 @@ PC방 가자=Let's go play games at the internet cafe
 뒤돌아보지 말고 뛰어=Do not look back, just run
 아이 손을 놓쳤어=I lost hold of my child!
 물이 빠질 때까지 여기서 기다려=Wait here until the water goes down
+
+# --- 대화 1801: 메신저 자주 쓰는 말 1681 (영화 대사 — 산불) (2026-12-06) ---
+불길이 마을 쪽으로 번지고 있어=The fire is spreading toward the village
+바람 방향이 바뀌면 끝이야=If the wind changes direction, we are finished
+소방 헬기가 물을 뿌리고 있어=The fire helicopter is dropping water
+산이 다 타 버렸어=The whole mountain burned down

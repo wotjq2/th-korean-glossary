@@ -62849,3 +62849,9 @@ PC방 가자=Ayo main game di warnet
 뒤돌아보지 말고 뛰어=Jangan melihat ke belakang, lari saja
 아이 손을 놓쳤어=Aku kehilangan anakku!
 물이 빠질 때까지 여기서 기다려=Tunggu di sini sampai airnya surut
+
+# --- 대화 1801: 메신저 자주 쓰는 말 1681 (영화 대사 — 산불) (2026-12-06) ---
+불길이 마을 쪽으로 번지고 있어=Api menyebar hingga ke desa
+바람 방향이 바뀌면 끝이야=Jika angin berubah arah, tamatlah kita
+소방 헬기가 물을 뿌리고 있어=Helikopter pemadam kebakaran menjatuhkan air
+산이 다 타 버렸어=Seluruh gunung terbakar

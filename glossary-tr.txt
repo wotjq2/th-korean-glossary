@@ -42013,3 +42013,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 뒤돌아보지 말고 뛰어=Arkana bakma, sadece koş
 아이 손을 놓쳤어=Çocuğumun kontrolünü kaybettim!
 물이 빠질 때까지 여기서 기다려=Su çekilene kadar burada bekleyin
+
+# --- 대화 1801: 메신저 자주 쓰는 말 1681 (영화 대사 — 산불) (2026-12-06) ---
+불길이 마을 쪽으로 번지고 있어=Yangın köye doğru yayılıyor
+바람 방향이 바뀌면 끝이야=Rüzgar yön değiştirirse işimiz biter
+소방 헬기가 물을 뿌리고 있어=İtfaiye helikopteri su atıyor
+산이 다 타 버렸어=Bütün dağ yandı
