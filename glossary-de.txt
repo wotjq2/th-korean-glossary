@@ -50349,12 +50349,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 아프지 말고 몸 조심해=Werden Sie nicht krank, passen Sie auf sich auf
 울지 마, 금방 휴가 나올게=Weine nicht, ich werde bald auf Urlaub zu Hause sein
 
-# --- 대화 1952: 메신저 자주 쓰는 말 1832 (영화 대사 — 예비군 훈련) (2026-12-07) ---
-군복이 작아서 안 맞아=Meine alte Militäruniform ist zu klein, sie passt nicht
-출석 확인하겠습니다, 이름 부르면 대답하세요=Ich werde nachsehen, wer hier ist, und antworten, wenn Ihr Name aufgerufen wird
-오늘 일찍 끝난대=Sie sagen, es endet heute früh
-사격은 몇 시에 해요=Um wie viel Uhr findet das Schießtraining statt?
-
 # --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
 지금은 훈련 상황입니다=Das ist nur eine Übung
 사이렌이 울리면 가까운 대피소로 가세요=Wenn die Sirene ertönt, gehen Sie zum nächsten Tierheim
@@ -50367,3 +50361,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 이 선인장은 백 년 넘었대=Man sagt, dieser Kaktus sei über hundert Jahre alt
 식물은 만지지 마세요=Bitte berühren Sie die Pflanzen nicht
 연꽃이 활짝 피었네=Die Lotusblumen stehen in voller Blüte
+
+# --- 대화 1952: 메신저 자주 쓰는 말 1832 (영화 대사 — 예비군 훈련) (2026-12-07) ---
+군복이 작아서 안 맞아=Meine alte Militäruniform ist zu klein, sie passt nicht
+오늘 일찍 끝난대=Sie sagen, es endet heute früh
+사격은 몇 시에 해요=Um wie viel Uhr findet das Schießtraining statt?

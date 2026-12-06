@@ -49084,12 +49084,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 아프지 말고 몸 조심해=Nie choruj, dbaj o siebie
 울지 마, 금방 휴가 나올게=Nie płacz, niedługo będę w domu na urlopie
 
-# --- 대화 1952: 메신저 자주 쓰는 말 1832 (영화 대사 — 예비군 훈련) (2026-12-07) ---
-군복이 작아서 안 맞아=Mój stary mundur wojskowy jest za mały, nie pasuje
-출석 확인하겠습니다, 이름 부르면 대답하세요=Sprawdzę, kto tu jest, odpowiem, gdy zostanie wywołane twoje imię
-오늘 일찍 끝난대=Mówią, że dzisiaj kończy się wcześniej
-사격은 몇 시에 해요=O której godzinie odbywają się zajęcia strzeleckie?
-
 # --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
 지금은 훈련 상황입니다=To tylko ćwiczenia
 사이렌이 울리면 가까운 대피소로 가세요=Gdy zabrzmi syrena, udaj się do najbliższego schronu
@@ -49102,3 +49096,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이 선인장은 백 년 넘었대=Mówią, że ten kaktus ma ponad sto lat
 식물은 만지지 마세요=Proszę nie dotykać roślin
 연꽃이 활짝 피었네=Kwiaty lotosu są w pełnym rozkwicie
+
+# --- 대화 1952: 메신저 자주 쓰는 말 1832 (영화 대사 — 예비군 훈련) (2026-12-07) ---
+군복이 작아서 안 맞아=Mój stary mundur wojskowy jest za mały, nie pasuje
+오늘 일찍 끝난대=Mówią, że dzisiaj kończy się wcześniej
+사격은 몇 시에 해요=O której godzinie odbywają się zajęcia strzeleckie?

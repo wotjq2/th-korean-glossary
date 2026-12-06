@@ -73725,12 +73725,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 아프지 말고 몸 조심해=No te enfermes, cuídate
 울지 마, 금방 휴가 나올게=No llores, pronto estaré en casa de permiso.
 
-# --- 대화 1952: 메신저 자주 쓰는 말 1832 (영화 대사 — 예비군 훈련) (2026-12-07) ---
-군복이 작아서 안 맞아=Mi viejo uniforme militar es demasiado pequeño, no me queda bien.
-출석 확인하겠습니다, 이름 부르면 대답하세요=Comprobaré quién está aquí, responderé cuando llamen tu nombre.
-오늘 일찍 끝난대=Dicen que hoy termina temprano
-사격은 몇 시에 해요=¿A qué hora es la práctica de tiro?
-
 # --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
 지금은 훈련 상황입니다=Esto es sólo un simulacro
 사이렌이 울리면 가까운 대피소로 가세요=Cuando suene la sirena, dirígete al refugio más cercano.
@@ -73743,3 +73737,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 이 선인장은 백 년 넘었대=Dicen que este cactus tiene más de cien años
 식물은 만지지 마세요=Por favor no toques las plantas.
 연꽃이 활짝 피었네=Las flores de loto están en plena floración.
+
+# --- 대화 1952: 메신저 자주 쓰는 말 1832 (영화 대사 — 예비군 훈련) (2026-12-07) ---
+군복이 작아서 안 맞아=Mi viejo uniforme militar es demasiado pequeño, no me queda bien.
+오늘 일찍 끝난대=Dicen que hoy termina temprano
+사격은 몇 시에 해요=¿A qué hora es la práctica de tiro?

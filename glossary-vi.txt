@@ -66728,12 +66728,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 아프지 말고 몸 조심해=Đừng để bị bệnh, hãy chăm sóc bản thân nhé
 울지 마, 금방 휴가 나올게=Đừng khóc, tôi sẽ về nhà sớm thôi
 
-# --- 대화 1952: 메신저 자주 쓰는 말 1832 (영화 대사 — 예비군 훈련) (2026-12-07) ---
-군복이 작아서 안 맞아=Bộ quân phục cũ của tôi quá nhỏ, không vừa
-출석 확인하겠습니다, 이름 부르면 대답하세요=Tôi sẽ kiểm tra xem ai ở đây, trả lời khi tên bạn được gọi
-오늘 일찍 끝난대=Họ nói hôm nay nó kết thúc sớm
-사격은 몇 시에 해요=Buổi tập bắn súng diễn ra vào lúc mấy giờ?
-
 # --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
 지금은 훈련 상황입니다=Đây chỉ là một cuộc diễn tập
 사이렌이 울리면 가까운 대피소로 가세요=Khi có tiếng còi báo động hãy đến nơi trú ẩn gần nhất
@@ -66746,3 +66740,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이 선인장은 백 년 넘었대=Người ta nói cây xương rồng này đã hơn trăm tuổi
 식물은 만지지 마세요=Xin đừng chạm vào cây
 연꽃이 활짝 피었네=Những bông sen đang nở rộ
+
+# --- 대화 1952: 메신저 자주 쓰는 말 1832 (영화 대사 — 예비군 훈련) (2026-12-07) ---
+군복이 작아서 안 맞아=Bộ quân phục cũ của tôi quá nhỏ, không vừa
+출석 확인하겠습니다, 이름 부르면 대답하세요=Tôi sẽ kiểm tra xem ai ở đây, trả lời khi tên bạn được gọi
+오늘 일찍 끝난대=Họ nói hôm nay nó kết thúc sớm
+사격은 몇 시에 해요=Buổi tập bắn súng diễn ra vào lúc mấy giờ?

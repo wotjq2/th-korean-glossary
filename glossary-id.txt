@@ -63833,12 +63833,6 @@ PC방 가자=Ayo main game di warnet
 아프지 말고 몸 조심해=Jangan sakit, jaga dirimu
 울지 마, 금방 휴가 나올게=Jangan menangis, aku akan segera pulang untuk cuti
 
-# --- 대화 1952: 메신저 자주 쓰는 말 1832 (영화 대사 — 예비군 훈련) (2026-12-07) ---
-군복이 작아서 안 맞아=Seragam militer lama saya terlalu kecil, tidak muat
-출석 확인하겠습니다, 이름 부르면 대답하세요=Saya akan memeriksa siapa yang ada di sini, menjawab ketika nama Anda dipanggil
-오늘 일찍 끝난대=Mereka bilang itu berakhir lebih awal hari ini
-사격은 몇 시에 해요=Jam berapa latihan menembaknya?
-
 # --- 대화 1953: 메신저 자주 쓰는 말 1833 (영화 대사 — 민방위 훈련) (2026-12-07) ---
 지금은 훈련 상황입니다=Ini hanya latihan
 사이렌이 울리면 가까운 대피소로 가세요=Saat sirene berbunyi, pergilah ke shelter terdekat
@@ -63851,3 +63845,9 @@ PC방 가자=Ayo main game di warnet
 이 선인장은 백 년 넘었대=Konon kaktus ini berumur lebih dari seratus tahun
 식물은 만지지 마세요=Tolong jangan sentuh tanamannya
 연꽃이 활짝 피었네=Bunga teratai sedang mekar penuh
+
+# --- 대화 1952: 메신저 자주 쓰는 말 1832 (영화 대사 — 예비군 훈련) (2026-12-07) ---
+군복이 작아서 안 맞아=Seragam militer lama saya terlalu kecil, tidak muat
+출석 확인하겠습니다, 이름 부르면 대답하세요=Saya akan memeriksa siapa yang ada di sini, menjawab ketika nama Anda dipanggil
+오늘 일찍 끝난대=Mereka bilang itu berakhir lebih awal hari ini
+사격은 몇 시에 해요=Jam berapa latihan menembaknya?
