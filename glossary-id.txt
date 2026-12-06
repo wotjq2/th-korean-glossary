@@ -63721,3 +63721,10 @@ PC방 가자=Ayo main game di warnet
 다음에 또 볼 수 있을까요=Bisakah kita bertemu lagi lain kali?
 솔직히 결혼 생각은 아직 없어요=Sejujurnya, saya belum memikirkan tentang pernikahan
 집안끼리 다 아는 사이래=Mereka bilang keluarga kami semua saling kenal
+
+# --- 대화 1935: 메신저 자주 쓰는 말 1815 (영화 대사 — 입사 첫날) (2026-12-07) ---
+오늘부터 출근하게 된 신입입니다=Saya adalah karyawan baru mulai hari ini
+사원증은 오후에 나올 거예요=Kartu ID karyawan Anda akan siap pada sore hari
+모르는 거 있으면 언제든 물어봐요=Tanyakan kepada saya kapan saja jika ada sesuatu yang tidak Anda ketahui
+점심은 다 같이 먹으러 가요=Kami semua pergi makan siang bersama
+첫날이라 너무 긴장돼요=Ini hari pertamaku, jadi aku sangat gugup
