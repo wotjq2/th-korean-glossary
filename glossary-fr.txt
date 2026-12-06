@@ -74246,3 +74246,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 연이 나무에 걸렸어=Le cerf-volant est resté coincé dans un arbre
 우리 연이 제일 높이 올라갔어=Notre cerf-volant est monté le plus haut
 할아버지가 방패연 만드는 법 알려 주셨어=Grand-père m'a appris à fabriquer un cerf-volant bouclier coréen
+
+# --- 대화 2034: 메신저 자주 쓰는 말 1914 (영화 대사 — 한복 대여) (2026-12-07) ---
+한복 입으면 고궁 입장료가 무료래=On dit que l'entrée au palais est gratuite si vous portez du hanbok
+이 색 치마 입어 봐도 돼요=Puis-je essayer une jupe de cette couleur ?
+고름은 이렇게 매는 거예요=C'est comme ça qu'on attache le ruban sur la veste
+몇 시까지 반납해야 해요=A quelle heure dois-je le rendre ?
+한복 입으니까 사진이 다 예쁘게 나와=Chaque photo est jolie quand on porte un hanbok
