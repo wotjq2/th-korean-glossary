@@ -75060,13 +75060,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 떨어진 게 네 탓이 아니야=L'échec n'est pas de ta faute
 이번엔 운이 없었을 뿐이야=Tu n'as juste pas eu de chance cette fois
 
-# --- 대화 2155: 메신저 자주 쓰는 말 2035 (영화 대사 — 출소) (2026-12-07) ---
-출소하는 날 두부 먹는 거래=On dit qu'on mange du tofu le jour où on sort de prison
-문 앞에서 기다리고 있을게=Je t'attendrai à la porte
-오 년 만에 바깥 공기를 마셔 보네=C'est ma première bouffée d'air extérieur depuis cinq ans
-이제 다시는 들어오지 마=Ne reviens plus jamais ici
-그새 세상이 너무 많이 변했어=Le monde a tellement changé entre-temps
-
 # --- 대화 2156: 메신저 자주 쓰는 말 2036 (영화 대사 — 교도소 면회) (2026-12-07) ---
 면회 시간은 십 분밖에 안 돼=Une visite en prison ne dure que dix minutes
 유리창 너머로 손을 맞댔어=Nous avons appuyé nos mains contre la vitre des deux côtés
@@ -75099,3 +75092,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 장례식장에 갈 때는 검은 옷 입어=Portez des vêtements noirs lorsque vous allez à un enterrement
 영정 사진 앞에서 두 번 절해=Inclinez-vous deux fois devant la photo de la personne décédée
 조의금 봉투에 이름 쓰는 거 잊지 마=N'oubliez pas d'écrire votre nom sur l'enveloppe d'argent des condoléances
+
+# --- 대화 2155: 메신저 자주 쓰는 말 2035 (영화 대사 — 출소) (2026-12-07) ---
+출소하는 날 두부 먹는 거래=On dit qu'on mange du tofu le jour où on sort de prison
+문 앞에서 기다리고 있을게=Je t'attendrai à la porte
+오 년 만에 바깥 공기를 마셔 보네=C'est ma première bouffée d'air extérieur depuis cinq ans
+이제 다시는 들어오지 마=Ne reviens plus jamais ici
+그새 세상이 너무 많이 변했어=Le monde a tellement changé entre-temps

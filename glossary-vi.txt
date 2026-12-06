@@ -68086,13 +68086,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 떨어진 게 네 탓이 아니야=Thất bại không phải lỗi của bạn
 이번엔 운이 없었을 뿐이야=Chỉ là lần này bạn không may mắn thôi
 
-# --- 대화 2155: 메신저 자주 쓰는 말 2035 (영화 대사 — 출소) (2026-12-07) ---
-출소하는 날 두부 먹는 거래=Người ta nói bạn ăn đậu phụ vào ngày ra tù
-문 앞에서 기다리고 있을게=Tôi sẽ đợi bạn ở cổng
-오 년 만에 바깥 공기를 마셔 보네=Đây là lần đầu tiên tôi hít thở không khí bên ngoài sau 5 năm
-이제 다시는 들어오지 마=Không bao giờ quay lại đây nữa
-그새 세상이 너무 많이 변했어=Thế giới đã thay đổi rất nhiều trong thời gian này
-
 # --- 대화 2156: 메신저 자주 쓰는 말 2036 (영화 대사 — 교도소 면회) (2026-12-07) ---
 유리창 너머로 손을 맞댔어=Chúng tôi áp tay vào kính từ cả hai phía
 수화기로 얘기해=Nói chuyện qua ống nghe điện thoại
@@ -68123,3 +68116,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 장례식장에 갈 때는 검은 옷 입어=Mặc quần áo màu đen khi đi đám tang
 영정 사진 앞에서 두 번 절해=Cúi đầu hai lần trước di ảnh của người đã chết
 조의금 봉투에 이름 쓰는 거 잊지 마=Đừng quên ghi tên mình lên phong bì đựng tiền chia buồn
+
+# --- 대화 2155: 메신저 자주 쓰는 말 2035 (영화 대사 — 출소) (2026-12-07) ---
+출소하는 날 두부 먹는 거래=Người ta nói bạn ăn đậu phụ vào ngày ra tù
+문 앞에서 기다리고 있을게=Tôi sẽ đợi bạn ở cổng
+오 년 만에 바깥 공기를 마셔 보네=Đây là lần đầu tiên tôi hít thở không khí bên ngoài sau 5 năm
+이제 다시는 들어오지 마=Không bao giờ quay lại đây nữa
+그새 세상이 너무 많이 변했어=Thế giới đã thay đổi rất nhiều trong thời gian này

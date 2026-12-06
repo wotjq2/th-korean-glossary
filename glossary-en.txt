@@ -80985,13 +80985,6 @@ PC방 가자=Let's go play games at the internet cafe
 떨어진 게 네 탓이 아니야=Failing is not your fault
 이번엔 운이 없었을 뿐이야=You were just unlucky this time
 
-# --- 대화 2155: 메신저 자주 쓰는 말 2035 (영화 대사 — 출소) (2026-12-07) ---
-출소하는 날 두부 먹는 거래=They say you eat tofu on the day you get out of prison
-문 앞에서 기다리고 있을게=I will be waiting for you at the gate
-오 년 만에 바깥 공기를 마셔 보네=It is my first breath of outside air in five years
-이제 다시는 들어오지 마=Never come back in here again
-그새 세상이 너무 많이 변했어=The world has changed so much in the meantime
-
 # --- 대화 2156: 메신저 자주 쓰는 말 2036 (영화 대사 — 교도소 면회) (2026-12-07) ---
 면회 시간은 십 분밖에 안 돼=A prison visit lasts only ten minutes
 유리창 너머로 손을 맞댔어=We pressed our hands against the glass from both sides
@@ -81024,3 +81017,10 @@ PC방 가자=Let's go play games at the internet cafe
 장례식장에 갈 때는 검은 옷 입어=Wear black clothes when you go to a funeral
 영정 사진 앞에서 두 번 절해=Bow twice in front of the photo of the person who died
 조의금 봉투에 이름 쓰는 거 잊지 마=Do not forget to write your name on the condolence money envelope
+
+# --- 대화 2155: 메신저 자주 쓰는 말 2035 (영화 대사 — 출소) (2026-12-07) ---
+출소하는 날 두부 먹는 거래=They say you eat tofu on the day you get out of prison
+문 앞에서 기다리고 있을게=I will be waiting for you at the gate
+오 년 만에 바깥 공기를 마셔 보네=It is my first breath of outside air in five years
+이제 다시는 들어오지 마=Never come back in here again
+그새 세상이 너무 많이 변했어=The world has changed so much in the meantime

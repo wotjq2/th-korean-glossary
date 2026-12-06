@@ -49745,13 +49745,6 @@ PC방 가자=Vamos jogar no cibercafé
 떨어진 게 네 탓이 아니야=Falhar não é culpa sua
 이번엔 운이 없었을 뿐이야=Você só teve azar dessa vez
 
-# --- 대화 2155: 메신저 자주 쓰는 말 2035 (영화 대사 — 출소) (2026-12-07) ---
-출소하는 날 두부 먹는 거래=Dizem que você come tofu no dia em que sai da prisão
-문 앞에서 기다리고 있을게=Estarei esperando por você no portão
-오 년 만에 바깥 공기를 마셔 보네=É a minha primeira lufada de ar exterior em cinco anos
-이제 다시는 들어오지 마=Nunca mais volte aqui
-그새 세상이 너무 많이 변했어=O mundo mudou muito nesse meio tempo
-
 # --- 대화 2156: 메신저 자주 쓰는 말 2036 (영화 대사 — 교도소 면회) (2026-12-07) ---
 면회 시간은 십 분밖에 안 돼=Uma visita à prisão dura apenas dez minutos
 유리창 너머로 손을 맞댔어=Pressionamos nossas mãos contra o vidro de ambos os lados
@@ -49784,3 +49777,10 @@ PC방 가자=Vamos jogar no cibercafé
 장례식장에 갈 때는 검은 옷 입어=Use roupas pretas quando for a um funeral
 영정 사진 앞에서 두 번 절해=Curve-se duas vezes diante da foto da pessoa que morreu
 조의금 봉투에 이름 쓰는 거 잊지 마=Não se esqueça de escrever seu nome no envelope de condolências
+
+# --- 대화 2155: 메신저 자주 쓰는 말 2035 (영화 대사 — 출소) (2026-12-07) ---
+출소하는 날 두부 먹는 거래=Dizem que você come tofu no dia em que sai da prisão
+문 앞에서 기다리고 있을게=Estarei esperando por você no portão
+오 년 만에 바깥 공기를 마셔 보네=É a minha primeira lufada de ar exterior em cinco anos
+이제 다시는 들어오지 마=Nunca mais volte aqui
+그새 세상이 너무 많이 변했어=O mundo mudou muito nesse meio tempo
