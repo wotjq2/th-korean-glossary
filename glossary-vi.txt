@@ -64551,12 +64551,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 마법이 통하지 않아=Phép thuật không có tác dụng với nó
 예언이 이루어졌어=Lời tiên tri đã thành hiện thực
 
-# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
-산소가 떨어져 가=Chúng ta sắp hết oxy
-교신이 끊겼어=Chúng tôi đã mất liên lạc
-지구로 돌아가야 해=Chúng ta phải quay trở lại Trái đất
-엔진에 문제가 생겼어=Có vấn đề với động cơ
-
 # --- 대화 1614: 메신저 자주 쓰는 말 1494 (영화 대사 — 스포츠) (2026-12-06) ---
 마지막 1분 남았어=Còn một phút nữa
 끝날 때까지 끝난 게 아니야=Nó chưa kết thúc cho đến khi nó kết thúc
@@ -65969,9 +65963,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 드디어 검은 띠를 땄어=Cuối cùng tôi đã kiếm được đai đen
 송판 격파 성공=Tôi đã làm gãy tấm gỗ!
 
-# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
-여기는 관제센터, 응답하라=Đây là điều khiển nhiệm vụ, vui lòng trả lời
-
 # --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
 답 좀 보여 줘=Hãy cho tôi xem câu trả lời của bạn
 시험 문제가 유출됐대=Họ nói đề thi đã bị rò rỉ
@@ -66045,3 +66036,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 알리바이가 있어=Tôi có bằng chứng ngoại phạm
 증거가 없잖아=Bạn không có bằng chứng
 변호사 불러 줘=Tôi muốn một luật sư
+
+# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
+산소가 떨어져 가=Chúng ta sắp hết oxy
+교신이 끊겼어=Chúng tôi đã mất liên lạc
+지구로 돌아가야 해=Chúng ta phải quay trở lại Trái đất
+엔진에 문제가 생겼어=Có vấn đề với động cơ
+여기는 관제센터, 응답하라=Đây là điều khiển nhiệm vụ, vui lòng trả lời

@@ -71536,12 +71536,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 마법이 통하지 않아=La magia no funciona en eso.
 예언이 이루어졌어=La profecía se ha hecho realidad.
 
-# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
-산소가 떨어져 가=Nos estamos quedando sin oxígeno
-교신이 끊겼어=hemos perdido contacto
-지구로 돌아가야 해=Tenemos que regresar a la Tierra.
-엔진에 문제가 생겼어=Hay un problema con el motor.
-
 # --- 대화 1614: 메신저 자주 쓰는 말 1494 (영화 대사 — 스포츠) (2026-12-06) ---
 마지막 1분 남았어=queda un minuto
 끝날 때까지 끝난 게 아니야=No se acaba hasta que se acaba
@@ -72963,9 +72957,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 드디어 검은 띠를 땄어=Finalmente obtuve mi cinturón negro
 송판 격파 성공=¡Rompí la tabla de madera!
 
-# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
-여기는 관제센터, 응답하라=Este es el control de la misión, por favor responda.
-
 # --- 대화 1722: 메신저 자주 쓰는 말 1602 (영화 대사 — 시험 컨닝) (2026-12-06) ---
 답 좀 보여 줘=Déjame ver tus respuestas
 시험 문제가 유출됐대=Dicen que se filtraron las preguntas del examen
@@ -73038,3 +73029,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 알리바이가 있어=tengo una coartada
 증거가 없잖아=no tienes pruebas
 변호사 불러 줘=quiero un abogado
+
+# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
+산소가 떨어져 가=Nos estamos quedando sin oxígeno
+교신이 끊겼어=hemos perdido contacto
+지구로 돌아가야 해=Tenemos que regresar a la Tierra.
+엔진에 문제가 생겼어=Hay un problema con el motor.
+여기는 관제센터, 응답하라=Este es el control de la misión, por favor responda.

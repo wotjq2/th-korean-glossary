@@ -30118,13 +30118,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 마법이 통하지 않아=Hindi gumagana ang magic dito
 예언이 이루어졌어=Natupad ang propesiya
 
-# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
-산소가 떨어져 가=Nauubusan na kami ng oxygen
-교신이 끊겼어=Nawalan na kami ng contact
-지구로 돌아가야 해=Kailangan nating bumalik sa Earth
-엔진에 문제가 생겼어=May problema sa makina
-여기는 관제센터, 응답하라=Ito ang mission control, pasok ka
-
 # --- 대화 1614: 메신저 자주 쓰는 말 1494 (영화 대사 — 스포츠) (2026-12-06) ---
 마지막 1분 남았어=May isang minuto pa
 끝날 때까지 끝난 게 아니야=Hindi ito natatapos hangga't hindi natatapos
@@ -31615,3 +31608,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 알리바이가 있어=May alibi ako
 증거가 없잖아=Wala kang ebidensya
 변호사 불러 줘=Gusto ko ng abogado
+
+# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
+산소가 떨어져 가=Nauubusan na kami ng oxygen
+교신이 끊겼어=Nawalan na kami ng contact
+지구로 돌아가야 해=Kailangan nating bumalik sa Earth
+엔진에 문제가 생겼어=May problema sa makina
+여기는 관제센터, 응답하라=Ito ay mission control, mangyaring tumugon

@@ -71503,13 +71503,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 마법이 통하지 않아=La magie n'agit pas dessus
 예언이 이루어졌어=La prophétie s'est réalisée
 
-# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
-산소가 떨어져 가=Nous manquons d'oxygène
-교신이 끊겼어=Nous avons perdu le contact
-지구로 돌아가야 해=Nous devons retourner sur Terre
-엔진에 문제가 생겼어=Il y a un problème avec le moteur
-여기는 관제센터, 응답하라=C'est le contrôle de mission, entrez
-
 # --- 대화 1614: 메신저 자주 쓰는 말 1494 (영화 대사 — 스포츠) (2026-12-06) ---
 마지막 1분 남았어=Il reste une minute
 끝날 때까지 끝난 게 아니야=Ce n'est pas fini tant que ce n'est pas fini
@@ -72998,3 +72991,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 알리바이가 있어=j'ai un alibi
 증거가 없잖아=Vous n'avez aucune preuve
 변호사 불러 줘=je veux un avocat
+
+# --- 대화 1613: 메신저 자주 쓰는 말 1493 (영화 대사 — 우주·SF) (2026-12-06) ---
+산소가 떨어져 가=Nous manquons d'oxygène
+교신이 끊겼어=Nous avons perdu le contact
+지구로 돌아가야 해=Nous devons retourner sur Terre
+엔진에 문제가 생겼어=Il y a un problème avec le moteur
+여기는 관제센터, 응답하라=Ceci est le contrôle de mission, veuillez répondre
