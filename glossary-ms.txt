@@ -35663,3 +35663,10 @@ PC방 가자=Jom main game kat internet cafe
 컷! 다시 갈게요=potong! Hentikan kamera! Kami akan merakam adegan itu lagi
 감정 좀 더 실어 주세요=Tolong letakkan lebih banyak emosi ke dalamnya
 오늘 촬영은 여기까지입니다, 수고하셨습니다=Itulah pembalut untuk hari ini, terima kasih atas kerja keras anda
+
+# --- 대화 1811: 메신저 자주 쓰는 말 1691 (영화 대사 — 스턴트) (2026-12-06) ---
+이 장면은 대역이 할 거예요=Beregu aksi akan melakukan adegan ini
+아니요, 제가 직접 할게요=Tidak, saya akan melakukannya sendiri
+와이어 단단히 묶었어요=Adakah wayar diikat dengan selamat?
+안전 매트 위로 떨어지면 돼요=Hanya mendarat di atas tikar keselamatan
+진짜 불붙이는 거예요=Adakah anda benar-benar membakarnya?

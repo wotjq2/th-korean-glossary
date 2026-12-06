@@ -72769,3 +72769,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 오케이, 이번 거 좋았어요=Ok, cette prise était bonne
 감정 좀 더 실어 주세요=S'il vous plaît, mettez-y plus d'émotion
 오늘 촬영은 여기까지입니다, 수고하셨습니다=C'est terminé pour aujourd'hui, merci pour votre travail acharné
+
+# --- 대화 1811: 메신저 자주 쓰는 말 1691 (영화 대사 — 스턴트) (2026-12-06) ---
+이 장면은 대역이 할 거예요=Une doublure fera cette scène
+아니요, 제가 직접 할게요=Non, je le ferai moi-même
+안전 매트 위로 떨어지면 돼요=Atterrissez simplement sur le tapis de sécurité
+진짜 불붙이는 거예요=Est-ce que tu y mets vraiment le feu ?

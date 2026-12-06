@@ -47446,3 +47446,10 @@ PC방 가자=Vamos jogar no cibercafé
 오케이, 이번 거 좋았어요=Ok, essa tomada foi boa
 감정 좀 더 실어 주세요=Por favor, coloque mais emoção nisso
 오늘 촬영은 여기까지입니다, 수고하셨습니다=Isso é um encerramento por hoje, obrigado pelo seu trabalho duro
+
+# --- 대화 1811: 메신저 자주 쓰는 말 1691 (영화 대사 — 스턴트) (2026-12-06) ---
+이 장면은 대역이 할 거예요=Um dublê fará essa cena
+아니요, 제가 직접 할게요=Não, eu mesmo farei isso
+와이어 단단히 묶었어요=O fio está amarrado com segurança?
+안전 매트 위로 떨어지면 돼요=Basta pousar no tapete de segurança
+진짜 불붙이는 거예요=Você está realmente colocando fogo nele?

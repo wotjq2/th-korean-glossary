@@ -48166,3 +48166,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 컷! 다시 갈게요=Cięcie! Zatrzymaj kamerę! Nakręcimy tę scenę jeszcze raz
 감정 좀 더 실어 주세요=Proszę, włóż w to więcej emocji
 오늘 촬영은 여기까지입니다, 수고하셨습니다=To koniec na dzisiaj. Dziękuję za waszą ciężką pracę
+
+# --- 대화 1811: 메신저 자주 쓰는 말 1691 (영화 대사 — 스턴트) (2026-12-06) ---
+이 장면은 대역이 할 거예요=Tę scenę zagra dubler-kaskader
+아니요, 제가 직접 할게요=Nie, zrobię to sam
+와이어 단단히 묶었어요=Czy przewód jest dobrze zamocowany?
+안전 매트 위로 떨어지면 돼요=Po prostu wyląduj na macie bezpieczeństwa
+진짜 불붙이는 거예요=Naprawdę to podpalasz?

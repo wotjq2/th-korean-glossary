@@ -49428,3 +49428,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 컷! 다시 갈게요=Schneiden! Stoppt die Kamera! Wir werden diese Szene noch einmal filmen
 감정 좀 더 실어 주세요=Bitte bringen Sie mehr Emotionen hinein
 오늘 촬영은 여기까지입니다, 수고하셨습니다=Das ist Schluss für heute, vielen Dank für Ihre harte Arbeit
+
+# --- 대화 1811: 메신저 자주 쓰는 말 1691 (영화 대사 — 스턴트) (2026-12-06) ---
+이 장면은 대역이 할 거예요=Ein Stunt-Double wird diese Szene machen
+아니요, 제가 직접 할게요=Nein, ich mache es selbst
+안전 매트 위로 떨어지면 돼요=Landen Sie einfach auf der Sicherheitsmatte
+진짜 불붙이는 거예요=Steckst du es wirklich in Brand?
