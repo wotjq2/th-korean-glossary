@@ -74028,12 +74028,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 수상한 사람 한 명씩 투표하세요=Tout le monde vote pour une personne suspecte
 의사가 나를 살렸네=Le docteur m'a sauvé
 
-# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
-체크메이트, 내가 이겼어=Échec et mat, je gagne
-폰으로 퀸을 잡았어=J'ai capturé la reine avec un pion
-말을 만졌으면 그 말을 움직여야 해=Si vous touchez une pièce d'échecs, vous devez la déplacer
-네 차례야, 시간 가고 있어=C'est ton tour et ton temps est compté
-
 # --- 대화 2004: 메신저 자주 쓰는 말 1884 (영화 대사 — 인형극) (2026-12-07) ---
 얘들아, 인형한테 인사해 볼까=Les enfants, on dit bonjour à la marionnette ?
 뒤에 숨어서 목소리를 바꿔서 해=Cachez-vous derrière et changez de voix
@@ -74053,3 +74047,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 획순이 틀렸어요=L'ordre des coups de pinceau est erroné
 한 획에 쭉 그어야 해=Vous devez tracer la ligne d'un seul mouvement fluide
 이 글씨 액자에 넣어서 걸자=Nous devrions encadrer cette calligraphie et l'accrocher
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Échec et mat, je gagne
+폰으로 퀸을 잡았어=J'ai capturé la reine avec un pion
+말을 만졌으면 그 말을 움직여야 해=Si vous touchez une pièce d'échecs, vous devez la déplacer
+네 차례야, 시간 가고 있어=C'est ton tour et ton temps est compté

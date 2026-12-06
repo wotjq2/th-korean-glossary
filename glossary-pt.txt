@@ -48712,12 +48712,6 @@ PC방 가자=Vamos jogar no cibercafé
 수상한 사람 한 명씩 투표하세요=Todos votam em uma pessoa suspeita
 의사가 나를 살렸네=O médico me salvou
 
-# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
-체크메이트, 내가 이겼어=Xeque-mate, eu ganho
-폰으로 퀸을 잡았어=Eu capturei a rainha com um peão
-말을 만졌으면 그 말을 움직여야 해=Se você tocar em uma peça de xadrez, terá que movê-la
-네 차례야, 시간 가고 있어=É a sua vez e seu tempo está se esgotando
-
 # --- 대화 2004: 메신저 자주 쓰는 말 1884 (영화 대사 — 인형극) (2026-12-07) ---
 얘들아, 인형한테 인사해 볼까=Crianças, vamos cumprimentar o boneco?
 뒤에 숨어서 목소리를 바꿔서 해=Esconda-se atrás e mude sua voz
@@ -48737,3 +48731,9 @@ PC방 가자=Vamos jogar no cibercafé
 먹을 너무 많이 묻혔어=Você colocou muita tinta no pincel
 획순이 틀렸어요=A ordem das pinceladas está errada
 한 획에 쭉 그어야 해=Você tem que desenhar a linha em um movimento suave
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Xeque-mate, eu ganho
+폰으로 퀸을 잡았어=Eu capturei a rainha com um peão
+말을 만졌으면 그 말을 움직여야 해=Se você tocar em uma peça de xadrez, terá que movê-la
+네 차례야, 시간 가고 있어=É a sua vez e seu tempo está se esgotando

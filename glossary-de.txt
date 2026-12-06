@@ -50679,12 +50679,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 수상한 사람 한 명씩 투표하세요=Jeder stimmt für eine verdächtige Person
 의사가 나를 살렸네=Der Arzt hat mich gerettet
 
-# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
-체크메이트, 내가 이겼어=Schachmatt, ich gewinne
-폰으로 퀸을 잡았어=Ich habe die Dame mit einem Bauern geschlagen
-말을 만졌으면 그 말을 움직여야 해=Wenn Sie eine Schachfigur berühren, müssen Sie sie bewegen
-네 차례야, 시간 가고 있어=Sie sind an der Reihe und Ihre Zeit wird knapp
-
 # --- 대화 2004: 메신저 자주 쓰는 말 1884 (영화 대사 — 인형극) (2026-12-07) ---
 얘들아, 인형한테 인사해 볼까=Kinder, sollen wir der Puppe Hallo sagen?
 뒤에 숨어서 목소리를 바꿔서 해=Verstecke dich dahinter und ändere deine Stimme
@@ -50705,3 +50699,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 획순이 틀렸어요=Die Reihenfolge der Pinselstriche ist falsch
 한 획에 쭉 그어야 해=Sie müssen die Linie in einer gleichmäßigen Bewegung zeichnen
 이 글씨 액자에 넣어서 걸자=Wir sollten diese Kalligraphie einrahmen und aufhängen
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Schachmatt, ich gewinne
+폰으로 퀸을 잡았어=Ich habe die Dame mit einem Bauern geschlagen
+말을 만졌으면 그 말을 움직여야 해=Wenn Sie eine Schachfigur berühren, müssen Sie sie bewegen
+네 차례야, 시간 가고 있어=Sie sind an der Reihe und Ihre Zeit wird knapp

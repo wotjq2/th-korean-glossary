@@ -64163,12 +64163,6 @@ PC방 가자=Ayo main game di warnet
 수상한 사람 한 명씩 투표하세요=Semua orang memilih satu orang yang mencurigakan
 의사가 나를 살렸네=Dokter menyelamatkan saya
 
-# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
-체크메이트, 내가 이겼어=Skakmat, aku menang
-폰으로 퀸을 잡았어=Saya menangkap ratu dengan pion
-말을 만졌으면 그 말을 움직여야 해=Jika Anda menyentuh bidak catur, Anda harus memindahkannya
-네 차례야, 시간 가고 있어=Sekarang giliran Anda, dan waktu Anda hampir habis
-
 # --- 대화 2004: 메신저 자주 쓰는 말 1884 (영화 대사 — 인형극) (2026-12-07) ---
 얘들아, 인형한테 인사해 볼까=Anak-anak, bisakah kita menyapa boneka itu?
 뒤에 숨어서 목소리를 바꿔서 해=Bersembunyi di belakang dan ubah suara Anda
@@ -64189,3 +64183,9 @@ PC방 가자=Ayo main game di warnet
 획순이 틀렸어요=Urutan sapuan kuas salah
 한 획에 쭉 그어야 해=Anda harus menggambar garis dalam satu gerakan halus
 이 글씨 액자에 넣어서 걸자=Kita harus membingkai kaligrafi ini dan menggantungnya
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Skakmat, aku menang
+폰으로 퀸을 잡았어=Saya menangkap ratu dengan pion
+말을 만졌으면 그 말을 움직여야 해=Jika Anda menyentuh bidak catur, Anda harus memindahkannya
+네 차례야, 시간 가고 있어=Sekarang giliran Anda, dan waktu Anda hampir habis

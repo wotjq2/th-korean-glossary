@@ -67061,12 +67061,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 수상한 사람 한 명씩 투표하세요=Mọi người bỏ phiếu cho một người đáng ngờ
 의사가 나를 살렸네=Bác sĩ đã cứu tôi
 
-# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
-체크메이트, 내가 이겼어=Chiếu hết, tôi thắng
-폰으로 퀸을 잡았어=Tôi đã bắt được quân hậu bằng một con tốt
-말을 만졌으면 그 말을 움직여야 해=Nếu bạn chạm vào một quân cờ, bạn phải di chuyển nó
-네 차례야, 시간 가고 있어=Đến lượt bạn và thời gian của bạn sắp hết
-
 # --- 대화 2004: 메신저 자주 쓰는 말 1884 (영화 대사 — 인형극) (2026-12-07) ---
 얘들아, 인형한테 인사해 볼까=Các em, chúng ta chào con rối nhé?
 뒤에 숨어서 목소리를 바꿔서 해=Ẩn đằng sau và thay đổi giọng nói của bạn
@@ -67087,3 +67081,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 획순이 틀렸어요=Thứ tự nét vẽ sai
 한 획에 쭉 그어야 해=Bạn phải vẽ đường thẳng bằng một chuyển động mượt mà
 이 글씨 액자에 넣어서 걸자=Chúng ta nên đóng khung bức thư pháp này và treo nó lên
+
+# --- 대화 2003: 메신저 자주 쓰는 말 1883 (영화 대사 — 체스) (2026-12-07) ---
+체크메이트, 내가 이겼어=Chiếu hết, tôi thắng
+폰으로 퀸을 잡았어=Tôi đã bắt được quân hậu bằng một con tốt
+말을 만졌으면 그 말을 움직여야 해=Nếu bạn chạm vào một quân cờ, bạn phải di chuyển nó
+네 차례야, 시간 가고 있어=Đến lượt bạn và thời gian của bạn sắp hết
