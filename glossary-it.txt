@@ -47964,3 +47964,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 교대로 해야 너도 좀 쉬지=Dobbiamo fare i turni così anche tu puoi riposarti
 간호사 선생님, 링거가 다 들어갔어요=Infermiera, la sacca della flebo è vuota
 한 숟가락이라도 더 드세요=Per favore, mangiane almeno un altro cucchiaio
+
+# --- 대화 2174: 메신저 자주 쓰는 말 2054 (영화 대사 — 재활 치료) (2026-12-07) ---
+오늘은 열 걸음만 걸어 봐요=Oggi prova a fare dieci passi
+손잡이 꽉 잡고 천천히=Tieni stretti i corrimano e procedi lentamente
+다시 걸을 수 있을 거라고 했잖아=Ti avevo detto che avresti potuto camminare di nuovo
+아파도 오늘 운동은 다 해야 해요=Anche se fa male, devi finire tutti gli esercizi oggi
+혼자 일어섰어, 봤어=Mi sono alzato da solo, hai visto?

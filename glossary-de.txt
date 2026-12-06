@@ -51853,3 +51853,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 교대로 해야 너도 좀 쉬지=Wir müssen uns abwechseln, damit auch Sie sich ausruhen können
 간호사 선생님, 링거가 다 들어갔어요=Schwester, der Infusionsbeutel ist leer
 한 숟가락이라도 더 드세요=Bitte essen Sie noch mindestens einen Löffel davon
+
+# --- 대화 2174: 메신저 자주 쓰는 말 2054 (영화 대사 — 재활 치료) (2026-12-07) ---
+오늘은 열 걸음만 걸어 봐요=Versuchen Sie heute einfach, zehn Schritte zu gehen
+손잡이 꽉 잡고 천천히=Halten Sie die Handläufe fest und gehen Sie langsam
+다시 걸을 수 있을 거라고 했잖아=Ich habe dir gesagt, dass du wieder laufen kannst
+아파도 오늘 운동은 다 해야 해요=Auch wenn es wehtut, musst du heute alle Übungen machen
+혼자 일어섰어, 봤어=Ich bin alleine aufgestanden, hast du gesehen?

@@ -44508,3 +44508,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 교대로 해야 너도 좀 쉬지=Sen de dinlenebilesin diye sırayla hareket etmeliyiz
 간호사 선생님, 링거가 다 들어갔어요=Hemşire serum torbası boş
 한 숟가락이라도 더 드세요=Lütfen en az bir kaşık daha yiyin
+
+# --- 대화 2174: 메신저 자주 쓰는 말 2054 (영화 대사 — 재활 치료) (2026-12-07) ---
+오늘은 열 걸음만 걸어 봐요=Bugün sadece on adım atmayı dene
+손잡이 꽉 잡고 천천히=Korkulukları sıkı tutun ve yavaşça ilerleyin
+다시 걸을 수 있을 거라고 했잖아=Sana tekrar yürüyebileceğini söylemiştim
+아파도 오늘 운동은 다 해야 해요=Acıtsa bile tüm egzersizleri bugün bitirmelisin
+혼자 일어섰어, 봤어=Kendi başıma ayağa kalktım, gördün mü?
