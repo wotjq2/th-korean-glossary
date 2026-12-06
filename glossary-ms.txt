@@ -37403,3 +37403,10 @@ PC방 가자=Jom main game kat internet cafe
 첫 손님이다, 어서 오세요=Pelanggan pertama kami, selamat datang!
 오픈 기념으로 전 메뉴 반값이에요=Untuk meraikan pembukaan, semua menu adalah separuh harga
 떨려서 어젯밤에 한숨도 못 잤어=Saya sangat gementar sehingga tidak dapat tidur langsung malam tadi
+
+# --- 대화 2076: 메신저 자주 쓰는 말 1956 (영화 대사 — 폐업 정리) (2026-12-07) ---
+다음 달에 가게 문 닫아요=Kami akan tutup kedai untuk kebaikan bulan depan
+재고 정리라서 전부 칠십 퍼센트 할인해요=Ia adalah jualan pelepasan, jadi semuanya diskaun tujuh puluh peratus
+이십 년 장사했는데 아쉽네요=Saya menjalankan kedai ini selama dua puluh tahun, jadi sedih untuk melepaskannya
+단골손님들이 많이 서운해하시더라=Pelanggan tetap kami sangat sedih mendengarnya
+그동안 찾아 주셔서 감사했습니다=Terima kasih kerana datang kepada kami selama ini

@@ -67564,3 +67564,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 첫 손님이다, 어서 오세요=Khách hàng đầu tiên của chúng tôi, chào mừng!
 오픈 기념으로 전 메뉴 반값이에요=Nhân dịp khai trương, mọi thứ trong thực đơn đều giảm giá một nửa
 떨려서 어젯밤에 한숨도 못 잤어=Tôi lo lắng đến nỗi đêm qua không thể ngủ được
+
+# --- 대화 2076: 메신저 자주 쓰는 말 1956 (영화 대사 — 폐업 정리) (2026-12-07) ---
+다음 달에 가게 문 닫아요=Chúng tôi sẽ đóng cửa cửa hàng vào tháng tới
+재고 정리라서 전부 칠십 퍼센트 할인해요=Đây là đợt giảm giá thanh lý nên mọi thứ đều được giảm giá bảy mươi phần trăm
+단골손님들이 많이 서운해하시더라=Khách hàng thường xuyên của chúng tôi thực sự rất buồn khi biết điều đó
+그동안 찾아 주셔서 감사했습니다=Cảm ơn bạn đã đến với chúng tôi suốt những năm qua

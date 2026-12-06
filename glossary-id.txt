@@ -64665,3 +64665,10 @@ PC방 가자=Ayo main game di warnet
 첫 손님이다, 어서 오세요=Pelanggan pertama kami, selamat datang!
 오픈 기념으로 전 메뉴 반값이에요=Untuk merayakan pembukaannya, semua menu dijual setengah harga
 떨려서 어젯밤에 한숨도 못 잤어=Saya sangat gugup sehingga saya tidak bisa tidur sama sekali tadi malam
+
+# --- 대화 2076: 메신저 자주 쓰는 말 1956 (영화 대사 — 폐업 정리) (2026-12-07) ---
+다음 달에 가게 문 닫아요=Kami akan menutup toko untuk selamanya bulan depan
+재고 정리라서 전부 칠십 퍼센트 할인해요=Ini adalah obralan, jadi semuanya mendapat diskon tujuh puluh persen
+이십 년 장사했는데 아쉽네요=Saya menjalankan toko ini selama dua puluh tahun, jadi sangat menyedihkan untuk melepaskannya
+단골손님들이 많이 서운해하시더라=Pelanggan tetap kami sangat sedih mendengarnya
+그동안 찾아 주셔서 감사했습니다=Terima kasih telah datang kepada kami selama ini

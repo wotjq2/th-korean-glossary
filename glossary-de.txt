@@ -51182,3 +51182,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 첫 손님이다, 어서 오세요=Unser erster Kunde, willkommen!
 오픈 기념으로 전 메뉴 반값이에요=Zur Feier der Eröffnung gibt es auf der Speisekarte alles zum halben Preis
 떨려서 어젯밤에 한숨도 못 잤어=Ich war so nervös, dass ich letzte Nacht überhaupt nicht schlafen konnte
+
+# --- 대화 2076: 메신저 자주 쓰는 말 1956 (영화 대사 — 폐업 정리) (2026-12-07) ---
+다음 달에 가게 문 닫아요=Wir schließen den Laden nächsten Monat endgültig
+재고 정리라서 전부 칠십 퍼센트 할인해요=Da es sich um einen Ausverkauf handelt, gibt es auf alles siebzig Prozent Rabatt
+이십 년 장사했는데 아쉽네요=Ich habe diesen Laden zwanzig Jahre lang geführt, daher ist es traurig, ihn aufzugeben
+단골손님들이 많이 서운해하시더라=Unsere Stammkunden waren wirklich traurig, das zu hören
+그동안 찾아 주셔서 감사했습니다=Vielen Dank, dass Sie all die Jahre zu uns gekommen sind

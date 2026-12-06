@@ -49917,3 +49917,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 첫 손님이다, 어서 오세요=Nasz pierwszy klient, witamy!
 오픈 기념으로 전 메뉴 반값이에요=Z okazji otwarcia wszystko w menu jest przecenione o połowę
 떨려서 어젯밤에 한숨도 못 잤어=Byłam tak zdenerwowana, że ostatniej nocy w ogóle nie mogłam spać
+
+# --- 대화 2076: 메신저 자주 쓰는 말 1956 (영화 대사 — 폐업 정리) (2026-12-07) ---
+다음 달에 가게 문 닫아요=Zamykamy sklep na dobre w przyszłym miesiącu
+재고 정리라서 전부 칠십 퍼센트 할인해요=To wyprzedaż, więc wszystko jest przecenione o siedemdziesiąt procent
+이십 년 장사했는데 아쉽네요=Prowadziłem ten sklep przez dwadzieścia lat, więc smutno jest go rozstać
+단골손님들이 많이 서운해하시더라=Naszym stałym klientom było naprawdę przykro to słyszeć
+그동안 찾아 주셔서 감사했습니다=Dziękujemy, że przychodziliście do nas przez te wszystkie lata

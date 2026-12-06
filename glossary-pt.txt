@@ -49219,3 +49219,10 @@ PC방 가자=Vamos jogar no cibercafé
 첫 손님이다, 어서 오세요=Nosso primeiro cliente, seja bem-vindo!
 오픈 기념으로 전 메뉴 반값이에요=Para comemorar a inauguração, tudo no cardápio está pela metade do preço
 떨려서 어젯밤에 한숨도 못 잤어=Eu estava tão nervoso que não consegui dormir ontem à noite
+
+# --- 대화 2076: 메신저 자주 쓰는 말 1956 (영화 대사 — 폐업 정리) (2026-12-07) ---
+다음 달에 가게 문 닫아요=Fecharemos a loja definitivamente no próximo mês
+재고 정리라서 전부 칠십 퍼센트 할인해요=É uma liquidação, então tudo está com setenta por cento de desconto
+이십 년 장사했는데 아쉽네요=Dirigi esta loja por vinte anos, então é triste deixá-la ir
+단골손님들이 많이 서운해하시더라=Nossos clientes regulares ficaram muito tristes ao ouvir isso
+그동안 찾아 주셔서 감사했습니다=Obrigado por ter vindo até nós todos esses anos
