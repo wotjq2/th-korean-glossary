@@ -73973,13 +73973,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 휴게소에서 십오 분 쉬었다 갑니다=Nous ferons une pause de quinze minutes à l'aire de repos
 짐은 아래 짐칸에 넣으세요=Mettez vos sacs dans le coffre à bagages en dessous
 
-# --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
-배 멀미가 너무 심해=J'ai vraiment le mal des transports sur ce bateau
-갑판에 나가서 바람 좀 쐬자=Nous devrions sortir sur le pont pour prendre l'air
-파도가 높아서 배가 결항됐대요=Ils disent que le ferry est annulé parce que les vagues sont hautes
-구명조끼는 의자 밑에 있습니다=Les gilets de sauvetage sont sous votre siège
-차도 같이 실을 수 있어요=Puis-je aussi amener ma voiture sur le ferry ?
-
 # --- 대화 1995: 메신저 자주 쓰는 말 1875 (영화 대사 — 등대) (2026-12-07) ---
 안개가 껴서 앞이 하나도 안 보여=Le brouillard est si épais que je ne vois rien devant moi
 등대 불을 켜야 해=Nous devons allumer la lumière du phare
@@ -74006,3 +73999,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 뒤에 서면 차일 수 있어=Si vous vous tenez derrière la vache, elle pourrait vous donner un coup de pied
 갓 짠 우유로 치즈를 만들어 봐요=Nous ferons du fromage avec du lait fraîchement traite
 양들한테 먹이 줘도 돼요=Puis-je donner à manger aux moutons ?
+
+# --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
+배 멀미가 너무 심해=J'ai vraiment le mal des transports sur ce bateau
+갑판에 나가서 바람 좀 쐬자=Nous devrions sortir sur le pont pour prendre l'air
+파도가 높아서 배가 결항됐대요=Ils disent que le ferry est annulé parce que les vagues sont hautes
+구명조끼는 의자 밑에 있습니다=Les gilets de sauvetage sont sous votre siège
+차도 같이 실을 수 있어요=Puis-je aussi amener ma voiture sur le ferry ?

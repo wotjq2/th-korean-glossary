@@ -43281,12 +43281,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 휴게소에서 십오 분 쉬었다 갑니다=Dinlenme durağında on beş dakika mola vereceğiz
 짐은 아래 짐칸에 넣으세요=Çantalarınızı alttaki bagaj bölmesine koyun
 
-# --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
-갑판에 나가서 바람 좀 쐬자=Biraz temiz hava almak için güverteye çıkmalıyız
-파도가 높아서 배가 결항됐대요=Dalgalar yüksek olduğu için feribotun iptal edildiğini söylüyorlar
-구명조끼는 의자 밑에 있습니다=Can yelekleri koltuğunuzun altında
-차도 같이 실을 수 있어요=Arabamı da feribota getirebilir miyim?
-
 # --- 대화 1995: 메신저 자주 쓰는 말 1875 (영화 대사 — 등대) (2026-12-07) ---
 안개가 껴서 앞이 하나도 안 보여=Sis o kadar yoğun ki ileriyi göremiyorum
 등대 불을 켜야 해=Deniz fenerinin ışığını açmalıyız
@@ -43313,3 +43307,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 뒤에 서면 차일 수 있어=İneğin arkasında durursanız sizi tekmeleyebilir
 갓 짠 우유로 치즈를 만들어 봐요=Taze sağılmış sütle peynir yapacağız
 양들한테 먹이 줘도 돼요=Koyunlara yiyecek verebilir miyim?
+
+# --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
+갑판에 나가서 바람 좀 쐬자=Biraz temiz hava almak için güverteye çıkmalıyız
+파도가 높아서 배가 결항됐대요=Dalgalar yüksek olduğu için feribotun iptal edildiğini söylüyorlar
+구명조끼는 의자 밑에 있습니다=Can yelekleri koltuğunuzun altında
+차도 같이 실을 수 있어요=Arabamı da feribota getirebilir miyim?

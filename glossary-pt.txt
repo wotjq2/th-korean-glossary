@@ -48658,13 +48658,6 @@ PC방 가자=Vamos jogar no cibercafé
 휴게소에서 십오 분 쉬었다 갑니다=Faremos uma pausa de quinze minutos na parada de descanso
 짐은 아래 짐칸에 넣으세요=Coloque suas malas no compartimento de bagagem embaixo
 
-# --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
-배 멀미가 너무 심해=Estou ficando muito enjoado neste barco
-갑판에 나가서 바람 좀 쐬자=Devíamos sair para o convés para tomar um pouco de ar fresco
-파도가 높아서 배가 결항됐대요=Dizem que a balsa foi cancelada porque as ondas estão altas
-구명조끼는 의자 밑에 있습니다=Os coletes salva-vidas estão debaixo do seu assento
-차도 같이 실을 수 있어요=Posso levar meu carro para a balsa também?
-
 # --- 대화 1995: 메신저 자주 쓰는 말 1875 (영화 대사 — 등대) (2026-12-07) ---
 안개가 껴서 앞이 하나도 안 보여=A neblina é tão densa que não consigo ver nada à frente
 등대 불을 켜야 해=Temos que acender a luz do farol
@@ -48691,3 +48684,10 @@ PC방 가자=Vamos jogar no cibercafé
 뒤에 서면 차일 수 있어=Se você ficar atrás da vaca, ela pode te chutar
 갓 짠 우유로 치즈를 만들어 봐요=Faremos queijo com leite recém ordenhado
 양들한테 먹이 줘도 돼요=Posso dar comida às ovelhas?
+
+# --- 대화 1994: 메신저 자주 쓰는 말 1874 (영화 대사 — 여객선) (2026-12-07) ---
+배 멀미가 너무 심해=Estou ficando muito enjoado neste barco
+갑판에 나가서 바람 좀 쐬자=Devíamos sair para o convés para tomar um pouco de ar fresco
+파도가 높아서 배가 결항됐대요=Dizem que a balsa foi cancelada porque as ondas estão altas
+구명조끼는 의자 밑에 있습니다=Os coletes salva-vidas estão debaixo do seu assento
+차도 같이 실을 수 있어요=Posso levar meu carro para a balsa também?
