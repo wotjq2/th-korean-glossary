@@ -77325,3 +77325,11 @@ PC방 가자=Let's go play games at the internet cafe
 방금 무슨 소리 못 들었어=Did you just hear something?
 불 켜지 마, 들킬 거야=Do not turn on the light, they will find us
 여기서 나가야 해=We have to get out of here
+
+# --- 대화 1607: 메신저 자주 쓰는 말 1487 (영화 대사 — 재난) (2026-12-06) ---
+모두 대피하세요=Everyone evacuate!
+건물이 무너진다=The building is collapsing!
+살아남은 사람 있어요=Is anyone still alive?
+높은 곳으로 올라가=Get to higher ground!
+조금만 버텨, 구조대가 오고 있어=Hold on a little longer, the rescue team is coming
+가족이 아직 안에 있어요=My family is still inside!

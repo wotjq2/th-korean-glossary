@@ -71467,3 +71467,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 방금 무슨 소리 못 들었어=Vous venez d'entendre quelque chose ?
 불 켜지 마, 들킬 거야=N'allume pas la lumière, ils nous trouveront
 여기서 나가야 해=Nous devons sortir d'ici
+
+# --- 대화 1607: 메신저 자주 쓰는 말 1487 (영화 대사 — 재난) (2026-12-06) ---
+모두 대피하세요=Tout le monde évacue !
+건물이 무너진다=Le bâtiment s'effondre !
+살아남은 사람 있어요=Est-ce que quelqu'un est encore en vie ?
+높은 곳으로 올라가=Accédez à un terrain plus élevé !
+조금만 버텨, 구조대가 오고 있어=Attendez encore un peu, les secours arrivent
+가족이 아직 안에 있어요=Ma famille est toujours à l'intérieur !

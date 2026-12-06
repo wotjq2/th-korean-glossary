@@ -46133,3 +46133,11 @@ PC방 가자=Vamos jogar no cibercafé
 방금 무슨 소리 못 들었어=Você acabou de ouvir alguma coisa?
 불 켜지 마, 들킬 거야=Não acenda a luz, eles vão nos encontrar
 여기서 나가야 해=Temos que sair daqui
+
+# --- 대화 1607: 메신저 자주 쓰는 말 1487 (영화 대사 — 재난) (2026-12-06) ---
+모두 대피하세요=Todos evacuem!
+건물이 무너진다=O prédio está desabando!
+살아남은 사람 있어요=Alguém ainda está vivo?
+높은 곳으로 올라가=Vá para um terreno mais alto!
+조금만 버텨, 구조대가 오고 있어=Espere mais um pouco, a equipe de resgate está chegando
+가족이 아직 안에 있어요=Minha família ainda está lá dentro!
