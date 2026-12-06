@@ -73297,3 +73297,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 아침저녁으로 물 줘야 해=Il faut les arroser matin et soir
 벌레가 다 갉아 먹었어=Les insectes ont tout mangé
 직접 키운 거라 더 맛있다=C'est meilleur parce que je l'ai cultivé moi-même
+
+# --- 대화 1892: 메신저 자주 쓰는 말 1772 (영화 대사 — 등산 정상) (2026-12-06) ---
+드디어 정상이다=Nous sommes enfin arrivés au sommet !
+여기서 보니까 경치 끝내준다=La vue d'ici est incroyable
+정상에서 먹는 김밥이 최고야=Le gimbap mangé au sommet de la montagne est le meilleur
+내려갈 때 더 조심해야 해=Tu dois être plus prudent en descendant

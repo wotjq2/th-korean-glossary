@@ -46061,3 +46061,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 아침저녁으로 물 줘야 해=Devi annaffiarli mattina e sera
 벌레가 다 갉아 먹었어=Gli insetti hanno mangiato tutto
 직접 키운 거라 더 맛있다=Ha un sapore migliore perché l'ho coltivato io stesso
+
+# --- 대화 1892: 메신저 자주 쓰는 말 1772 (영화 대사 — 등산 정상) (2026-12-06) ---
+드디어 정상이다=Finalmente siamo arrivati in cima!
+여기서 보니까 경치 끝내준다=La vista da qui è incredibile
+정상에서 먹는 김밥이 최고야=Il Gimbap mangiato in cima alla montagna è il migliore
+내려갈 때 더 조심해야 해=Devi stare più attento quando scendi
