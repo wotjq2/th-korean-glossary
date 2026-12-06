@@ -44905,3 +44905,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 평생 팬으로 남을게요=Sarò un tuo fan per sempre
 앞자리 표를 겨우 구했어=Sono riuscito a malapena a ottenere i biglietti in prima fila
 이 순간을 평생 못 잊을 거야=Non dimenticherò mai questo momento
+
+# --- 대화 1713: 메신저 자주 쓰는 말 1593 (영화 대사 — 축구 응원) (2026-12-06) ---
+골이다=Abbiamo segnato un gol!
+심판 눈 감았어=L'arbitro è cieco?
+이건 명백한 반칙이야=Questo è chiaramente un fallo
+승부차기만 남았어=Tutto si riduce ai calci di rigore

@@ -72146,3 +72146,7 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 평생 팬으로 남을게요=Je serai ton fan pour toujours
 앞자리 표를 겨우 구했어=J'ai à peine réussi à avoir des billets au premier rang
 이 순간을 평생 못 잊을 거야=Je n'oublierai jamais ce moment
+
+# --- 대화 1713: 메신저 자주 쓰는 말 1593 (영화 대사 — 축구 응원) (2026-12-06) ---
+골이다=Nous avons marqué un but !
+이건 명백한 반칙이야=C'est clairement une faute
