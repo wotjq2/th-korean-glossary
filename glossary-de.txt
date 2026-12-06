@@ -48235,3 +48235,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 다들 바닥에 엎드려=Alle auf den Boden!
 원하는 게 뭐야=Was willst du?
 경찰에 신고하면 다 죽는다=Wenn jemand die Polizei ruft, sterben alle
+
+# --- 대화 1624: 메신저 자주 쓰는 말 1504 (영화 대사 — 도박·사기) (2026-12-06) ---
+패를 보여 줘=Zeigen Sie Ihre Karten
+우리가 완전히 속았어=Wir haben uns völlig täuschen lassen
+처음부터 다 계획된 거였어=Es war alles von Anfang an geplant

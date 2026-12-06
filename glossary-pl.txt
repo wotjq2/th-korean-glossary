@@ -46973,3 +46973,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 다들 바닥에 엎드려=Wszyscy na podłogę!
 원하는 게 뭐야=Czego chcesz?
 경찰에 신고하면 다 죽는다=Jeśli ktoś wezwie policję, wszyscy zginą
+
+# --- 대화 1624: 메신저 자주 쓰는 말 1504 (영화 대사 — 도박·사기) (2026-12-06) ---
+패를 보여 줘=Pokaż swoje karty
+우리가 완전히 속았어=Byliśmy całkowicie oszukani
+처음부터 다 계획된 거였어=Wszystko było zaplanowane od początku

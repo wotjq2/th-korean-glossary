@@ -71582,3 +71582,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 인질을 풀어 줘=Laissez partir les otages
 원하는 게 뭐야=Que veux-tu?
 경찰에 신고하면 다 죽는다=Si quelqu'un appelle la police, tout le monde meurt
+
+# --- 대화 1624: 메신저 자주 쓰는 말 1504 (영화 대사 — 도박·사기) (2026-12-06) ---
+패를 보여 줘=Montrez vos cartes
+우리가 완전히 속았어=Nous avons été complètement dupés
+처음부터 다 계획된 거였어=Tout était prévu depuis le début

@@ -61720,3 +61720,8 @@ PC방 가자=Ayo main game di warnet
 인질을 풀어 줘=Biarkan para sandera pergi
 원하는 게 뭐야=Apa yang kamu inginkan?
 경찰에 신고하면 다 죽는다=Jika ada yang memanggil polisi, semua orang akan mati
+
+# --- 대화 1624: 메신저 자주 쓰는 말 1504 (영화 대사 — 도박·사기) (2026-12-06) ---
+패를 보여 줘=Tunjukkan kartu Anda
+우리가 완전히 속았어=Kami benar-benar tertipu
+처음부터 다 계획된 거였어=Itu semua sudah direncanakan sejak awal

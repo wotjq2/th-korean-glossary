@@ -77444,3 +77444,9 @@ PC방 가자=Let's go play games at the internet cafe
 인질을 풀어 줘=Let the hostages go
 원하는 게 뭐야=What do you want?
 경찰에 신고하면 다 죽는다=If anyone calls the police, everyone dies
+
+# --- 대화 1624: 메신저 자주 쓰는 말 1504 (영화 대사 — 도박·사기) (2026-12-06) ---
+판돈을 올리지=I raise the bet
+패를 보여 줘=Show your cards
+우리가 완전히 속았어=We were completely fooled
+처음부터 다 계획된 거였어=It was all planned from the beginning
