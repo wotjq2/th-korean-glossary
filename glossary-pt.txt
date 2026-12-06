@@ -45451,3 +45451,10 @@ PC방 가자=Vamos jogar no cibercafé
 전구 좀 갈아 줘=Troque a lâmpada para mim
 멀티탭에 너무 많이 꽂지 마=Não conecte muitas coisas no filtro de linha
 불이 깜빡거려=A luz continua piscando
+
+# --- 대화 1505: 메신저 자주 쓰는 말 1385 (가스) (2026-12-06) ---
+가스 냄새 나=sinto cheiro de gás
+창문 열고 환기해=Abra as janelas para arejar
+불 켜지 마=Não acenda nenhuma luz
+가스 회사에 연락해=Entre em contato com a empresa de gás
+가스레인지 불이 안 켜져=O fogão a gás não acende

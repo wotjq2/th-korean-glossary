@@ -46184,3 +46184,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 전구 좀 갈아 줘=Zmień dla mnie żarówkę
 멀티탭에 너무 많이 꽂지 마=Nie podłączaj zbyt wielu rzeczy do listwy zasilającej
 불이 깜빡거려=Światło ciągle migocze
+
+# --- 대화 1505: 메신저 자주 쓰는 말 1385 (가스) (2026-12-06) ---
+가스 냄새 나=Czuję gaz
+창문 열고 환기해=Otwórz okna, aby je wywietrzyć
+불 켜지 마=Nie włączaj żadnych świateł
+가스 회사에 연락해=Skontaktuj się z firmą gazowniczą
+가스레인지 불이 안 켜져=Kuchenka gazowa nie zapala się

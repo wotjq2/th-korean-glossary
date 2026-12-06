@@ -63839,3 +63839,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 전구 좀 갈아 줘=Thay bóng đèn cho tôi
 멀티탭에 너무 많이 꽂지 마=Không cắm quá nhiều thứ vào ổ điện
 불이 깜빡거려=Ánh sáng cứ nhấp nháy
+
+# --- 대화 1505: 메신저 자주 쓰는 말 1385 (가스) (2026-12-06) ---
+가스 냄새 나=Tôi ngửi thấy mùi gas
+창문 열고 환기해=Mở cửa sổ cho thoáng khí
+불 켜지 마=Không bật bất kỳ đèn nào
+가스 회사에 연락해=Liên hệ với công ty gas
+가스레인지 불이 안 켜져=Bếp gas sẽ không sáng
