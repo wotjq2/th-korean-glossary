@@ -43826,3 +43826,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 그 사람 화나는 날엔 아무도 못 말려=Quando si arrabbiano, nessuno può fermarli
 늦잠 자는 날엔 지각이야=Se dormo troppo, farò tardi
 이거 잃어버리는 날엔 큰일이야=Sarebbe un disastro se lo perdessi
+
+# --- 대화 1549: 메신저 자주 쓰는 말 1429 (~ㄴ 탓) (2026-12-06) ---
+비 온 탓에 길이 막혔어=Il traffico era intenso a causa della pioggia
+남 탓 하지 마=Non incolpare gli altri
+잠을 못 잔 탓인지 머리가 아파=Forse perché non ho dormito bene, ho mal di testa
+나이 탓인지 금방 피곤해=Forse è la mia età, ma mi stanco presto
+날씨 탓만 하지 마=Smettila di dare la colpa di tutto al tempo

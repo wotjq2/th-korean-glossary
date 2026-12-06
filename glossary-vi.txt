@@ -64122,3 +64122,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 그 사람 화나는 날엔 아무도 못 말려=Khi họ tức giận, không ai có thể ngăn cản họ
 늦잠 자는 날엔 지각이야=Nếu tôi ngủ quên, tôi sẽ bị trễ
 이거 잃어버리는 날엔 큰일이야=Sẽ là một thảm họa nếu tôi đánh mất điều này
+
+# --- 대화 1549: 메신저 자주 쓰는 말 1429 (~ㄴ 탓) (2026-12-06) ---
+비 온 탓에 길이 막혔어=Giao thông khó khăn vì trời mưa
+남 탓 하지 마=Đừng đổ lỗi cho người khác
+잠을 못 잔 탓인지 머리가 아파=Có lẽ vì ngủ không ngon nên tôi bị đau đầu.
+나이 탓인지 금방 피곤해=Có lẽ ở độ tuổi của tôi nhưng tôi nhanh chóng mệt mỏi
+날씨 탓만 하지 마=Đừng đổ lỗi mọi thứ cho thời tiết
