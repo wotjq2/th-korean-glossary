@@ -81245,3 +81245,10 @@ PC방 가자=Let's go play games at the internet cafe
 학원비가 월급의 반이야=The cram school fees are half of my salary
 나도 친구들처럼 놀이터에서 놀고 싶어=I want to play at the playground like my friends too
 다른 집 애들도 다 다니니까 어쩔 수 없어=All the other kids go too, so there is no other choice
+
+# --- 대화 2190: 메신저 자주 쓰는 말 2070 (영화 대사 — 소아과) (2026-12-07) ---
+애가 밤새 열이 펄펄 끓었어요=The child had a very high fever all night
+해열제는 몇 시간 간격으로 먹여야 돼요=How many hours apart should I give the fever medicine?
+주사 맞을 때 엄마 손 꼭 잡고 있어=Hold your mother tightly by the hand while you get the shot
+울지 않으면 사탕 줄게=If you do not cry, I will give you a candy
+대기 환자가 많아서 한 시간은 기다려야 해=There are many patients waiting, so we have to wait at least an hour

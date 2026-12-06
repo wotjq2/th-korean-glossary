@@ -75316,3 +75316,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 학원비가 월급의 반이야=Les frais de scolarité représentent la moitié de mon salaire
 나도 친구들처럼 놀이터에서 놀고 싶어=Je veux aussi jouer au terrain de jeu comme mes amis
 다른 집 애들도 다 다니니까 어쩔 수 없어=Tous les autres enfants y vont aussi, donc il n'y a pas d'autre choix
+
+# --- 대화 2190: 메신저 자주 쓰는 말 2070 (영화 대사 — 소아과) (2026-12-07) ---
+애가 밤새 열이 펄펄 끓었어요=L'enfant a eu une très forte fièvre toute la nuit
+해열제는 몇 시간 간격으로 먹여야 돼요=À combien d’heures d’intervalle dois-je administrer le médicament contre la fièvre ?
+주사 맞을 때 엄마 손 꼭 잡고 있어=Tenez fermement votre mère par la main pendant que vous recevez le vaccin.
+울지 않으면 사탕 줄게=Si tu ne pleures pas, je te donnerai un bonbon
+대기 환자가 많아서 한 시간은 기다려야 해=Il y a beaucoup de patients qui attendent, donc il faut attendre au moins une heure

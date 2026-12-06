@@ -44615,3 +44615,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 학원비가 월급의 반이야=Dershane ücretleri maaşımın yarısı kadar
 나도 친구들처럼 놀이터에서 놀고 싶어=Ben de arkadaşlarım gibi oyun parkında oynamak istiyorum
 다른 집 애들도 다 다니니까 어쩔 수 없어=Diğer çocukların hepsi de gidiyor, o yüzden başka seçenek yok
+
+# --- 대화 2190: 메신저 자주 쓰는 말 2070 (영화 대사 — 소아과) (2026-12-07) ---
+애가 밤새 열이 펄펄 끓었어요=Çocuğun bütün gece ateşi çok yüksekti
+해열제는 몇 시간 간격으로 먹여야 돼요=Ateş ilacını kaç saat arayla vermeliyim?
+주사 맞을 때 엄마 손 꼭 잡고 있어=İğneyi yaptırırken annenin elini sıkıca tut
+울지 않으면 사탕 줄게=Ağlamazsan sana şeker vereceğim
+대기 환자가 많아서 한 시간은 기다려야 해=Bekleyen çok hasta var, bu yüzden en az bir saat beklememiz gerekiyor

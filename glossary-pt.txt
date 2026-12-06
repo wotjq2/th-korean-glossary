@@ -50005,3 +50005,10 @@ PC방 가자=Vamos jogar no cibercafé
 학원비가 월급의 반이야=As taxas do cursinho são metade do meu salário
 나도 친구들처럼 놀이터에서 놀고 싶어=Eu quero brincar no parquinho como meus amigos também
 다른 집 애들도 다 다니니까 어쩔 수 없어=Todas as outras crianças vão também, então não há outra escolha
+
+# --- 대화 2190: 메신저 자주 쓰는 말 2070 (영화 대사 — 소아과) (2026-12-07) ---
+애가 밤새 열이 펄펄 끓었어요=A criança teve febre muito alta a noite toda
+해열제는 몇 시간 간격으로 먹여야 돼요=Com quantas horas de intervalo devo dar o remédio para febre?
+주사 맞을 때 엄마 손 꼭 잡고 있어=Segure sua mãe com força pela mão enquanto você toma a injeção
+울지 않으면 사탕 줄게=Se você não chorar eu te darei um doce
+대기 환자가 많아서 한 시간은 기다려야 해=Tem muitos pacientes esperando, então temos que esperar pelo menos uma hora
