@@ -34247,3 +34247,8 @@ PC방 가자=Jom main game kat internet cafe
 아직 결혼할 생각은 없어=Saya belum ada rancangan untuk berkahwin lagi
 돌려줄 생각을 안 해=Mereka tidak menunjukkan tanda untuk mengembalikannya
 그만둘 생각은 꿈에도 안 해 봤어=Saya tidak pernah bermimpi untuk berhenti
+
+# --- 대화 1592: 메신저 자주 쓰는 말 1472 (~ㄴ 것만 해도) (2026-12-06) ---
+와 준 것만 해도 고마워=Hanya hakikat bahawa anda datang sangat bermakna
+살아 있는 것만 해도 다행이야=Kami bertuah hanya untuk hidup
+안 다친 것만 해도 천만다행이야=Ia adalah satu kelegaan yang besar bahawa tiada siapa yang cedera

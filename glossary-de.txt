@@ -48009,3 +48009,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 사과할 생각도 없어 보여=Sie scheinen nicht die Absicht zu haben, sich zu entschuldigen
 아직 결혼할 생각은 없어=Ich habe noch keine Pläne zu heiraten
 돌려줄 생각을 안 해=Sie zeigen keine Anzeichen dafür, dass sie es zurückgeben
+
+# --- 대화 1592: 메신저 자주 쓰는 말 1472 (~ㄴ 것만 해도) (2026-12-06) ---
+와 준 것만 해도 고마워=Allein die Tatsache, dass du gekommen bist, bedeutet mir sehr viel
+살아 있는 것만 해도 다행이야=Wir haben das Glück, am Leben zu sein
+이만큼 한 것만 해도 대단해=Es ist schon beeindruckend, so weit zu kommen
+연락해 준 것만 해도 어디야=Du hast wenigstens Kontakt aufgenommen, das ist schon was
+안 다친 것만 해도 천만다행이야=Es ist eine große Erleichterung, dass niemand verletzt wurde
