@@ -48781,3 +48781,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 사물함 열쇠 여기 있어요=Oto klucz do szafki
 어디서 왔어요=Skąd jesteś?
 오늘 밤에 같이 맥주 한잔할래요=Chcesz dzisiaj wieczorem napić się razem piwa?
+
+# --- 대화 1906: 메신저 자주 쓰는 말 1786 (영화 대사 — 렌터카) (2026-12-06) ---
+보험은 완전 자차로 해 주세요=Proszę o pełne ubezpieczenie
+기름 가득 채워서 반납하세요=Zwróć go z pełnym zbiornikiem
+차에 긁힌 자국 있는지 같이 확인해요=Powinniśmy wspólnie sprawdzić, czy na samochodzie nie ma zadrapań
+국제 운전면허증 보여 주세요=Proszę pokazać mi swoje międzynarodowe prawo jazdy
+반납은 몇 시까지예요=Do jakiego czasu muszę go zwrócić?

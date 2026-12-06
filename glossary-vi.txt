@@ -66426,3 +66426,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 사물함 열쇠 여기 있어요=Đây là chìa khóa tủ
 어디서 왔어요=Bạn đến từ đâu?
 오늘 밤에 같이 맥주 한잔할래요=Bạn có muốn uống bia cùng nhau tối nay không?
+
+# --- 대화 1906: 메신저 자주 쓰는 말 1786 (영화 대사 — 렌터카) (2026-12-06) ---
+보험은 완전 자차로 해 주세요=Vui lòng cung cấp cho tôi bảo hiểm bảo hiểm đầy đủ
+기름 가득 채워서 반납하세요=Trả lại nó với bình đầy
+차에 긁힌 자국 있는지 같이 확인해요=Chúng ta nên cùng nhau kiểm tra các vết xước trên xe
+국제 운전면허증 보여 주세요=Vui lòng cho tôi xem giấy phép lái xe quốc tế của bạn
+반납은 몇 시까지예요=Khi nào tôi phải trả lại nó?

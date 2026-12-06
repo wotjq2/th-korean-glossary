@@ -50041,3 +50041,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 사물함 열쇠 여기 있어요=Hier ist der Schließfachschlüssel
 어디서 왔어요=Woher kommst du?
 오늘 밤에 같이 맥주 한잔할래요=Heute Abend gemeinsam ein Bier trinken gehen?
+
+# --- 대화 1906: 메신저 자주 쓰는 말 1786 (영화 대사 — 렌터카) (2026-12-06) ---
+보험은 완전 자차로 해 주세요=Bitte geben Sie mir eine Vollkaskoversicherung
+기름 가득 채워서 반납하세요=Geben Sie es mit vollem Tank zurück
+차에 긁힌 자국 있는지 같이 확인해요=Wir sollten gemeinsam nach Kratzern am Auto suchen
+국제 운전면허증 보여 주세요=Bitte zeigen Sie mir Ihren internationalen Führerschein
+반납은 몇 시까지예요=Bis wann muss ich es zurückgeben?
