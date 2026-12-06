@@ -63708,3 +63708,9 @@ PC방 가자=Ayo main game di warnet
 주차 스티커가 없으면 못 들어가요=Anda tidak dapat masuk tanpa stiker parkir
 몇 동 몇 호 가세요=Gedung dan unit mana yang Anda kunjungi?
 밤새 순찰 도느라 고생하셨어요=Terima kasih atas kerja keras Anda berpatroli sepanjang malam
+
+# --- 대화 1933: 메신저 자주 쓰는 말 1813 (영화 대사 — 음주 단속) (2026-12-07) ---
+음주 단속 중입니다, 창문 내려 주세요=Ini adalah pos pemeriksaan mengemudi dalam keadaan mabuk, silakan turunkan jendela Anda
+한 잔도 안 마셨어요=Saya tidak minum satu gelas pun
+수치가 나왔습니다, 내리세요=Level Anda melebihi batas, keluar dari mobil
+면허 취소될 수도 있어요=Lisensi Anda bisa dicabut

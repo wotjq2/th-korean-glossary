@@ -73566,3 +73566,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 주차 스티커가 없으면 못 들어가요=Vous ne pouvez pas entrer sans vignette de stationnement
 몇 동 몇 호 가세요=Quel bâtiment et quelle unité visitez-vous ?
 밤새 순찰 도느라 고생하셨어요=Merci pour votre travail acharné à patrouiller toute la nuit
+
+# --- 대화 1933: 메신저 자주 쓰는 말 1813 (영화 대사 — 음주 단속) (2026-12-07) ---
+음주 단속 중입니다, 창문 내려 주세요=Ceci est un point de contrôle pour conduite en état d'ébriété, veuillez baisser votre vitre
+여기 대고 길게 부세요=Souffle longtemps et fort là-dedans
+한 잔도 안 마셨어요=Je n'ai pas bu un seul verre
+수치가 나왔습니다, 내리세요=Votre niveau dépasse la limite, sortez de la voiture
+대리 불렀어야지=Tu aurais dû appeler quelqu'un pour ramener ta voiture à la maison
+면허 취소될 수도 있어요=Votre permis pourrait être révoqué

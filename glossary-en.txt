@@ -79473,3 +79473,11 @@ PC방 가자=Let's go play games at the internet cafe
 주차 스티커가 없으면 못 들어가요=You cannot enter without a parking sticker
 몇 동 몇 호 가세요=Which building and unit are you visiting?
 밤새 순찰 도느라 고생하셨어요=Thank you for your hard work patrolling all night
+
+# --- 대화 1933: 메신저 자주 쓰는 말 1813 (영화 대사 — 음주 단속) (2026-12-07) ---
+음주 단속 중입니다, 창문 내려 주세요=This is a drunk driving checkpoint, please roll down your window
+여기 대고 길게 부세요=Blow long and hard into this
+한 잔도 안 마셨어요=I did not drink a single glass
+수치가 나왔습니다, 내리세요=Your level is over the limit, step out of the car
+대리 불렀어야지=You should have called someone to drive your car home
+면허 취소될 수도 있어요=Your license could be revoked
