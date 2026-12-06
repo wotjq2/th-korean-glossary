@@ -63555,3 +63555,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 떡국 먹으면 한 살 더 먹는 거야=Ăn canh bánh gạo nghĩa là bạn già thêm một tuổi
 고향 내려가=Bạn có về quê hương không?
 윷놀이 하자=Hãy chơi yutnori, một trò chơi board game của Hàn Quốc
+
+# --- 대화 1465: 메신저 자주 쓰는 말 1345 (추석) (2026-12-06) ---
+송편 같이 빚자=Cùng làm bánh gạo songpyeon nhé
+차가 엄청 막혀=Giao thông thật khủng khiếp
+보름달 보면서 소원 빌어=Thực hiện một điều ước khi ngắm trăng tròn
+추석 잘 보내=Chúc Chuseok vui vẻ nhé

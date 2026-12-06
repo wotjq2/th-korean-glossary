@@ -33407,3 +33407,8 @@ PC방 가자=Jom main game kat internet cafe
 떡국 먹으면 한 살 더 먹는 거야=Makan sup kek nasi bermakna anda berumur setahun
 고향 내려가=Adakah anda akan pulang ke kampung halaman anda?
 윷놀이 하자=Mari kita bermain yutnori, permainan papan Korea
+
+# --- 대화 1465: 메신저 자주 쓰는 말 1345 (추석) (2026-12-06) ---
+송편 같이 빚자=Jom buat kek nasi songpyeon sama-sama
+보름달 보면서 소원 빌어=Buat hajat sambil tengok bulan purnama
+추석 잘 보내=Selamat Chuseok

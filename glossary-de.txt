@@ -47160,3 +47160,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 떡국 먹으면 한 살 더 먹는 거야=Wenn man Reiskuchensuppe isst, ist man ein Jahr älter
 고향 내려가=Gehst du zurück in deine Heimatstadt?
 윷놀이 하자=Lass uns Yutnori spielen, ein koreanisches Brettspiel
+
+# --- 대화 1465: 메신저 자주 쓰는 말 1345 (추석) (2026-12-06) ---
+차가 엄청 막혀=Der Verkehr ist schrecklich
+보름달 보면서 소원 빌어=Machen Sie einen Wunsch, während Sie den Vollmond betrachten
+추석 잘 보내=Ich wünsche Ihnen ein frohes Chuseok

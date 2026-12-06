@@ -70500,3 +70500,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 떡국 먹으면 한 살 더 먹는 거야=Manger de la soupe aux gâteaux de riz signifie que vous avez un an de plus
 고향 내려가=Vous retournez dans votre ville natale ?
 윷놀이 하자=Jouons au yutnori, un jeu de société coréen
+
+# --- 대화 1465: 메신저 자주 쓰는 말 1345 (추석) (2026-12-06) ---
+송편 같이 빚자=Préparons ensemble des gâteaux de riz songpyeon
+차가 엄청 막혀=Le trafic est épouvantable
+보름달 보면서 소원 빌어=Faites un vœu en regardant la pleine lune
+추석 잘 보내=Passez un bon Chuseok

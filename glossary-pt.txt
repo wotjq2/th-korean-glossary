@@ -45165,3 +45165,9 @@ PC방 가자=Vamos jogar no cibercafé
 떡국 먹으면 한 살 더 먹는 거야=Comer sopa de bolo de arroz significa que você está um ano mais velho
 고향 내려가=Você vai voltar para sua cidade natal?
 윷놀이 하자=Vamos jogar yutnori, um jogo de tabuleiro coreano
+
+# --- 대화 1465: 메신저 자주 쓰는 말 1345 (추석) (2026-12-06) ---
+송편 같이 빚자=Vamos fazer bolos de arroz songpyeon juntos
+차가 엄청 막혀=O trânsito está terrível
+보름달 보면서 소원 빌어=Faça um desejo enquanto olha para a lua cheia
+추석 잘 보내=Tenha um Chuseok feliz
