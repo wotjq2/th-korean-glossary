@@ -40090,3 +40090,11 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 물이 안 내려가=Su tahliye olmayacak
 휴지 너무 많이 넣지 마=Çok fazla tuvalet kağıdı atmayın
 배관공 불러야겠어=Bence bir tesisatçı çağırmamız lazım
+
+# --- 대화 1504: 메신저 자주 쓰는 말 1384 (전기 문제) (2026-12-06) ---
+전구가 나갔어=Ampul yandı
+두꺼비집 내려갔어=Devre kesici devreye girdi
+콘센트에서 불꽃 튀었어=Prizden kıvılcımlar çıktı
+전구 좀 갈아 줘=Benim için ampulü değiştir
+멀티탭에 너무 많이 꽂지 마=Anahtarlı uzatma kablosuna çok fazla şey takmayın
+불이 깜빡거려=Işık titremeye devam ediyor

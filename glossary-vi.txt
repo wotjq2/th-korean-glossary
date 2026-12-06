@@ -63831,3 +63831,11 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 물이 안 내려가=Nước sẽ không thoát ra
 휴지 너무 많이 넣지 마=Không xả quá nhiều giấy vệ sinh
 배관공 불러야겠어=Tôi nghĩ chúng ta cần gọi thợ sửa ống nước
+
+# --- 대화 1504: 메신저 자주 쓰는 말 1384 (전기 문제) (2026-12-06) ---
+전구가 나갔어=Bóng đèn đã cháy
+두꺼비집 내려갔어=Cầu dao bị ngắt
+콘센트에서 불꽃 튀었어=Tia lửa phát ra từ ổ cắm
+전구 좀 갈아 줘=Thay bóng đèn cho tôi
+멀티탭에 너무 많이 꽂지 마=Không cắm quá nhiều thứ vào ổ điện
+불이 깜빡거려=Ánh sáng cứ nhấp nháy

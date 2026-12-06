@@ -76623,3 +76623,11 @@ PC방 가자=Let's go play games at the internet cafe
 물이 안 내려가=The water will not drain
 휴지 너무 많이 넣지 마=Do not flush too much toilet paper
 배관공 불러야겠어=I think we need to call a plumber
+
+# --- 대화 1504: 메신저 자주 쓰는 말 1384 (전기 문제) (2026-12-06) ---
+전구가 나갔어=The light bulb burned out
+두꺼비집 내려갔어=The circuit breaker tripped
+콘센트에서 불꽃 튀었어=Sparks came out of the outlet
+전구 좀 갈아 줘=Change the light bulb for me
+멀티탭에 너무 많이 꽂지 마=Do not plug too many things into the power strip
+불이 깜빡거려=The light keeps flickering

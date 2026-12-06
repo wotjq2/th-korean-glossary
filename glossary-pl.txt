@@ -46176,3 +46176,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 물이 안 내려가=Woda nie będzie spływać
 휴지 너무 많이 넣지 마=Nie spłukuj zbyt dużej ilości papieru toaletowego
 배관공 불러야겠어=Myślę, że musimy wezwać hydraulika
+
+# --- 대화 1504: 메신저 자주 쓰는 말 1384 (전기 문제) (2026-12-06) ---
+전구가 나갔어=Przepaliła się żarówka
+두꺼비집 내려갔어=Zadziałał wyłącznik automatyczny
+콘센트에서 불꽃 튀었어=Z wylotu wydobyły się iskry
+전구 좀 갈아 줘=Zmień dla mnie żarówkę
+멀티탭에 너무 많이 꽂지 마=Nie podłączaj zbyt wielu rzeczy do listwy zasilającej
+불이 깜빡거려=Światło ciągle migocze
