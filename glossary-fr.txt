@@ -75295,3 +75295,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 청군 이겨라=Allez, équipe bleue !
 계주 마지막 주자가 너야=Vous êtes le dernier coureur de la course de relais
 우리 반이 일등 했어=Notre classe est arrivée première !
+
+# --- 대화 2187: 메신저 자주 쓰는 말 2067 (영화 대사 — 따돌림) (2026-12-07) ---
+요즘 학교에서 다들 나랑 말을 안 해=Ces jours-ci, personne à l'école ne me parle
+점심도 매일 혼자 먹어=Moi aussi, je déjeune seul tous les jours
+누가 내 신발을 또 숨겼어=Quelqu'un a encore caché mes chaussures
+혼자 참지 말고 선생님께 말해=Ne le gardez pas pour vous, parlez-en à votre professeur
+그건 절대 네 잘못이 아니야=Ce n'est jamais de ta faute
