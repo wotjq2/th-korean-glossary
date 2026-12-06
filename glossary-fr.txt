@@ -74644,3 +74644,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 천에 걸러서 물기를 빼=Versez-le dans un chiffon pour égoutter le liquide
 이 치즈는 육 개월 숙성시킨 거야=Ce fromage a été affiné pendant six mois
 내가 만든 치즈로 피자 만들자=On devrait faire une pizza avec le fromage que j'ai fait
+
+# --- 대화 2092: 메신저 자주 쓰는 말 1972 (영화 대사 — 커피 로스팅) (2026-12-07) ---
+원두 볶는 냄새가 너무 좋다=L'odeur des grains de café torréfiés est merveilleuse
+탁탁 튀는 소리 나면 다 된 거야=Quand vous entendez le craquement, c'est fait
+너무 오래 볶으면 쓴맛이 나=Si vous le rôtissez trop longtemps, il aura un goût amer
+산미 있는 원두로 주세요=S'il vous plaît, donnez-moi des grains de café avec une acidité vive et fruitée
+갓 볶은 원두로 내린 커피는 차원이 달라=Le café à base de grains fraîchement torréfiés est à un autre niveau

@@ -51289,3 +51289,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 천에 걸러서 물기를 빼=Gießen Sie es durch ein Tuch, um die Flüssigkeit abtropfen zu lassen
 이 치즈는 육 개월 숙성시킨 거야=Dieser Käse wurde sechs Monate lang gereift
 내가 만든 치즈로 피자 만들자=Wir sollten Pizza mit dem Käse machen, den ich gemacht habe
+
+# --- 대화 2092: 메신저 자주 쓰는 말 1972 (영화 대사 — 커피 로스팅) (2026-12-07) ---
+원두 볶는 냄새가 너무 좋다=Der Duft gerösteter Kaffeebohnen ist wunderbar
+탁탁 튀는 소리 나면 다 된 거야=Wenn Sie das Knacken hören, ist es fertig
+너무 오래 볶으면 쓴맛이 나=Wenn man es zu lange röstet, schmeckt es bitter
+산미 있는 원두로 주세요=Bitte geben Sie mir Kaffeebohnen mit einer hellen, fruchtigen Säure
+갓 볶은 원두로 내린 커피는 차원이 달라=Kaffee aus frisch gerösteten Bohnen ist auf einer anderen Ebene
