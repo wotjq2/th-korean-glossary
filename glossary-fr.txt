@@ -72080,3 +72080,7 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이번 역은 종착역입니다=C'est le dernier arrêt
 기차 놓치겠다, 뛰어=On va rater le train, cours !
 같이 여행하니까 좋다=C'est agréable de voyager ensemble
+
+# --- 대화 1701: 메신저 자주 쓰는 말 1581 (영화 대사 — 전화 통화) (2026-12-06) ---
+나중에 다시 걸게=je te rappellerai plus tard
+왜 전화를 안 받아=Pourquoi tu ne réponds pas à ton téléphone ?

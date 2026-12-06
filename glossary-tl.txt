@@ -30693,3 +30693,7 @@ PC방 가자=Maglaro tayo sa internet cafe
 이번 역은 종착역입니다=Ito ang huling hinto
 기차 놓치겠다, 뛰어=Mamimiss natin ang tren, takbo!
 같이 여행하니까 좋다=Masarap maglakbay nang magkasama
+
+# --- 대화 1701: 메신저 자주 쓰는 말 1581 (영화 대사 — 전화 통화) (2026-12-06) ---
+나중에 다시 걸게=Tatawagan kita ulit mamaya
+왜 전화를 안 받아=Bakit hindi mo sinasagot ang iyong telepono?
