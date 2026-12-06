@@ -39839,3 +39839,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 너무 독해=Bu çok güçlü
 달달한 거 좋아해요=Tatlı içecekleri severim
 무알코올도 있어요=Alkolsüz içecekleriniz de var mı?
+
+# --- 대화 1469: 메신저 자주 쓰는 말 1349 (폭염) (2026-12-06) ---
+오늘 40도래=Bugün havanın 40 derece olduğunu söylüyorlar
+더위 먹었어=Sanırım sıcak bitkinliği yaşıyorum
+밖에 나가기 싫어=Dışarıya çıkmak istemiyorum
+땀이 줄줄 흘러=terden damlıyorum
+아이스크림 녹는다=Dondurma eriyor

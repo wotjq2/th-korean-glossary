@@ -43283,3 +43283,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 너무 독해=È troppo forte
 달달한 거 좋아해요=Mi piacciono le bevande dolci
 무알코올도 있어요=Bevi anche bevande analcoliche?
+
+# --- 대화 1469: 메신저 자주 쓰는 말 1349 (폭염) (2026-12-06) ---
+오늘 40도래=Dicono che oggi ci sono 40 gradi
+더위 먹었어=Penso di avere un colpo di calore
+밖에 나가기 싫어=Non voglio uscire
+땀이 줄줄 흘러=Sono grondante di sudore
+아이스크림 녹는다=Il gelato si sta sciogliendo
