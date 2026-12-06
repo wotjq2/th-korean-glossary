@@ -49178,3 +49178,10 @@ PC방 가자=Vamos jogar no cibercafé
 달이 해를 점점 가리고 있어=A lua está lentamente cobrindo o sol
 대낮인데 갑자기 어두워졌어=É meio dia, mas de repente escureceu
 이런 건 평생 한 번 볼까 말까야=Você pode ver isso apenas uma vez em toda a sua vida
+
+# --- 대화 2070: 메신저 자주 쓰는 말 1950 (영화 대사 — 가뭄) (2026-12-07) ---
+논바닥이 쩍쩍 갈라졌어=O solo seco do arrozal está cheio de rachaduras profundas
+석 달째 비 한 방울 안 왔어=Nem uma única gota de chuva caiu em três meses
+저수지 물이 거의 바닥났어=O reservatório está quase completamente seco
+마을 사람들이 모여서 비 오라고 빌었어=Os aldeões se reuniram e oraram por chuva
+물 아껴 써, 이제 식수도 모자라=Economize água, agora até a água potável está acabando
