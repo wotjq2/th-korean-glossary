@@ -70406,3 +70406,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 씻기가 너무 불편해=C'est si difficile de me laver
 깁스 안이 너무 가려워=Ma peau me démange tellement sous le plâtre
 계단에서 넘어졌어=je suis tombé dans les escaliers
+
+# --- 대화 1452: 메신저 자주 쓰는 말 1332 (지갑 분실) (2026-12-06) ---
+카드 정지해야 돼=Je dois bloquer mes cartes
+누가 주워 갔나 봐=Quelqu'un a dû le récupérer
+신분증도 안에 있었어=Ma carte d'identité y était aussi
+분실물 센터에 가 보자=Allons aux objets perdus et trouvés
+현금은 얼마 없었어=Il n'y avait pas beaucoup d'argent dedans
+찾았어! 가방 안에 있었어=Je l'ai trouvé ! C'était dans mon sac

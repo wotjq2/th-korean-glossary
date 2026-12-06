@@ -63462,3 +63462,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 씻기가 너무 불편해=Thật khó để tự rửa mình
 깁스 안이 너무 가려워=Da tôi rất ngứa khi được bó bột
 계단에서 넘어졌어=Tôi bị ngã ở cầu thang
+
+# --- 대화 1452: 메신저 자주 쓰는 말 1332 (지갑 분실) (2026-12-06) ---
+카드 정지해야 돼=Tôi cần chặn thẻ của mình
+누가 주워 갔나 봐=Chắc chắn có ai đó đã nhặt nó lên
+신분증도 안에 있었어=ID của tôi cũng có trong đó
+현금은 얼마 없었어=Không có nhiều tiền mặt trong đó
+찾았어! 가방 안에 있었어=Tìm thấy nó! Nó ở trong túi của tôi
