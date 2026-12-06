@@ -36863,12 +36863,6 @@ PC방 가자=Jom main game kat internet cafe
 올해는 꿀이 많이 나왔어=Kami mendapat banyak madu tahun ini
 연기를 피우면 벌들이 얌전해져=Lebah menjadi tenang apabila anda menggunakan asap
 
-# --- 대화 1997: 메신저 자주 쓰는 말 1877 (영화 대사 — 과수원) (2026-12-07) ---
-사과는 이렇게 비틀어서 따면 돼=Pusing sahaja epal seperti ini untuk mencabutnya dari pokok
-이건 벌레 먹었네=Pepijat telah memakan yang ini
-따면서 먹어도 돼요=Bolehkah kita memakannya semasa kita menuai?
-올해는 태풍 때문에 많이 떨어졌어=Banyak buah jatuh dari pokok tahun ini kerana taufan
-
 # --- 대화 1998: 메신저 자주 쓰는 말 1878 (영화 대사 — 목장) (2026-12-07) ---
 소젖 짜는 거 처음 해 봐=Ini kali pertama saya memerah susu lembu
 송아지가 우유를 쭉쭉 잘 먹네=Anak lembu itu minum susunya dengan baik
@@ -36881,3 +36875,9 @@ PC방 가자=Jom main game kat internet cafe
 파도가 높아서 배가 결항됐대요=Mereka kata feri dibatalkan kerana ombak tinggi
 구명조끼는 의자 밑에 있습니다=Jaket keselamatan berada di bawah tempat duduk anda
 차도 같이 실을 수 있어요=Bolehkah saya membawa kereta saya ke dalam feri juga?
+
+# --- 대화 1997: 메신저 자주 쓰는 말 1877 (영화 대사 — 과수원) (2026-12-07) ---
+사과는 이렇게 비틀어서 따면 돼=Pusing sahaja epal seperti ini untuk mencabutnya dari pokok
+이건 벌레 먹었네=Pepijat telah memakan yang ini
+따면서 먹어도 돼요=Bolehkah kita memakannya semasa kita menuai?
+올해는 태풍 때문에 많이 떨어졌어=Banyak buah jatuh dari pokok tahun ini kerana taufan

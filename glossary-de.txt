@@ -50638,11 +50638,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 올해는 꿀이 많이 나왔어=Wir haben dieses Jahr viel Honig bekommen
 연기를 피우면 벌들이 얌전해져=Die Bienen beruhigen sich, wenn Sie Rauch verwenden
 
-# --- 대화 1997: 메신저 자주 쓰는 말 1877 (영화 대사 — 과수원) (2026-12-07) ---
-사과는 이렇게 비틀어서 따면 돼=Drehen Sie den Apfel einfach so, um ihn vom Baum zu nehmen
-이건 벌레 먹었네=Ein Käfer hat dieses gefressen
-따면서 먹어도 돼요=Können wir sie während der Ernte essen?
-
 # --- 대화 1998: 메신저 자주 쓰는 말 1878 (영화 대사 — 목장) (2026-12-07) ---
 소젖 짜는 거 처음 해 봐=Das ist das erste Mal, dass ich eine Kuh melke
 송아지가 우유를 쭉쭉 잘 먹네=Das Kalb trinkt seine Milch so gut
@@ -50656,3 +50651,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 파도가 높아서 배가 결항됐대요=Es heißt, die Fähre sei wegen der hohen Wellen ausgefallen
 구명조끼는 의자 밑에 있습니다=Schwimmwesten liegen unter Ihrem Sitz
 차도 같이 실을 수 있어요=Kann ich mein Auto auch auf die Fähre mitnehmen?
+
+# --- 대화 1997: 메신저 자주 쓰는 말 1877 (영화 대사 — 과수원) (2026-12-07) ---
+사과는 이렇게 비틀어서 따면 돼=Drehen Sie den Apfel einfach so, um ihn vom Baum zu nehmen
+이건 벌레 먹었네=Ein Käfer hat dieses gefressen
+따면서 먹어도 돼요=Können wir sie während der Ernte essen?
+올해는 태풍 때문에 많이 떨어졌어=Wegen des Taifuns fielen in diesem Jahr viele Früchte von den Bäumen
