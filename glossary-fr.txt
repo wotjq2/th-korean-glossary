@@ -71615,3 +71615,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 처음부터 뭔가 이상했어=Quelque chose n'allait pas depuis le début
 진실은 하나뿐이야=Il n'y a qu'une seule vérité
 결정적인 증거를 찾았어=J'ai trouvé la preuve décisive
+
+# --- 대화 1629: 메신저 자주 쓰는 말 1509 (영화 대사 — 시간 여행) (2026-12-06) ---
+과거로 돌아가야 해=Je dois retourner dans le passé
+미래가 바뀌었어=Le futur a changé
+지금 몇 년도야=On est en quelle année ?
+나는 미래에서 왔어=Je viens du futur
+역사를 바꾸면 안 돼=Il ne faut pas changer l'histoire
