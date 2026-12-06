@@ -64449,3 +64449,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 보호자분 어디 계세요=Gia đình bệnh nhân ở đâu?
 최선을 다했지만 살리지 못했습니다=Chúng tôi đã làm mọi cách nhưng không thể cứu được họ
 고비는 넘겼어요=Bây giờ họ đã thoát khỏi nguy hiểm
+
+# --- 대화 1598: 메신저 자주 쓰는 말 1478 (영화 대사 — 법정) (2026-12-06) ---
+이의 있습니다=Phản đối!
+이의를 기각합니다=Phản đối bị bác bỏ
+피고는 유죄입니다=Bị cáo có tội
+무죄를 선고합니다=Tôi thấy bị cáo không có tội
+진실만을 말할 것을 맹세합니다=Tôi thề sẽ nói sự thật và không có gì ngoài sự thật

@@ -44155,3 +44155,11 @@ PC방 가자=Andiamo a giocare all'internet cafè
 보호자분 어디 계세요=Dov'è la famiglia del paziente?
 최선을 다했지만 살리지 못했습니다=Abbiamo fatto tutto il possibile, ma non siamo riusciti a salvarli
 고비는 넘겼어요=Adesso sono fuori pericolo
+
+# --- 대화 1598: 메신저 자주 쓰는 말 1478 (영화 대사 — 법정) (2026-12-06) ---
+이의 있습니다=Obiezione!
+이의를 기각합니다=Obiezione respinta
+이의를 인정합니다=Obiezione accolta
+피고는 유죄입니다=L'imputato è colpevole
+무죄를 선고합니다=Ritengo che l'imputato non sia colpevole
+진실만을 말할 것을 맹세합니다=Giuro di dire la verità e nient'altro che la verità
