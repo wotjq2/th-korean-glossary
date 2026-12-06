@@ -50437,13 +50437,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 떨어진 게 네 탓이 아니야=Porażka nie jest twoją winą
 이번엔 운이 없었을 뿐이야=Tym razem po prostu miałeś pecha
 
-# --- 대화 2157: 메신저 자주 쓰는 말 2037 (영화 대사 — 배심원) (2026-12-07) ---
-배심원 여러분, 평결을 내려 주십시오=Członkowie jury, proszę o werdykt
-증거가 부족해서 유죄라고 못 하겠어=Nie ma wystarczających dowodów, więc nie mogę powiedzieć, że jestem winny
-만장일치가 나올 때까지 못 나가=Nie możemy opuścić tej sali, dopóki głosowanie nie będzie jednomyślne
-한 사람의 인생이 우리 손에 달려 있어=Życie jednego człowieka jest w naszych rękach
-피고인은 무죄입니다=Oskarżony jest niewinny
-
 # --- 대화 2151: 메신저 자주 쓰는 말 2031 (영화 대사 — 초복 삼계탕) (2026-12-07) ---
 오늘 초복이라 삼계탕 먹어야지=Jest pierwszy z najgorętszych letnich dni, dlatego warto zjeść rosół z żeń-szeniem
 삼계탕집 앞에 줄이 끝도 없어=Kolejka przed restauracją z kurczakiem z żeń-szeniem ciągnie się w nieskończoność
@@ -50476,3 +50469,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 수화기로 얘기해=Rozmawiaj przez słuchawkę telefonu
 영치금 넣어 놨으니까 필요한 거 사=Wpłaciłem tutaj pieniądze na twoje konto, więc kup to, czego potrzebujesz
 면회 끝나고 돌아설 때가 제일 힘들어=Najtrudniejszą częścią jest odejście po zakończeniu wizyty
+
+# --- 대화 2157: 메신저 자주 쓰는 말 2037 (영화 대사 — 배심원) (2026-12-07) ---
+배심원 여러분, 평결을 내려 주십시오=Członkowie jury, proszę o werdykt
+증거가 부족해서 유죄라고 못 하겠어=Nie ma wystarczających dowodów, więc nie mogę powiedzieć, że jestem winny
+만장일치가 나올 때까지 못 나가=Nie możemy opuścić tej sali, dopóki głosowanie nie będzie jednomyślne
+한 사람의 인생이 우리 손에 달려 있어=Życie jednego człowieka jest w naszych rękach
+피고인은 무죄입니다=Oskarżony jest niewinny
