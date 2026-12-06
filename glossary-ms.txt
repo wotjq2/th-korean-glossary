@@ -34748,3 +34748,10 @@ PC방 가자=Jom main game kat internet cafe
 시스템 오류가 발생했습니다=Ralat sistem telah berlaku
 인간을 이해할 수 없어요=Saya tidak dapat memahami manusia
 전원을 끄지 말아 주세요=Tolong jangan matikan saya
+
+# --- 대화 1666: 메신저 자주 쓰는 말 1546 (영화 대사 — 무인도·조난) (2026-12-06) ---
+구조 신호를 보내자=Kita harus menghantar isyarat menyelamat
+물이 다 떨어졌어=Kami kehabisan air
+불부터 피워야 해=Kita perlu membuat api dahulu
+저기 배가 보여=Saya nampak kapal di sana!
+여기서 나갈 수 있을까=Adakah kita akan keluar dari sini?

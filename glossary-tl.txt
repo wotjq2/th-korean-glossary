@@ -30471,3 +30471,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 시스템 오류가 발생했습니다=May naganap na error sa system
 인간을 이해할 수 없어요=Hindi ko maintindihan ang mga tao
 전원을 끄지 말아 주세요=Mangyaring huwag akong i-off
+
+# --- 대화 1666: 메신저 자주 쓰는 말 1546 (영화 대사 — 무인도·조난) (2026-12-06) ---
+구조 신호를 보내자=Dapat tayong magpadala ng rescue signal
+물이 다 떨어졌어=Naubusan na kami ng tubig
+불부터 피워야 해=Kailangan muna nating gumawa ng apoy
+저기 배가 보여=May nakita akong barko doon!
+여기서 나갈 수 있을까=Aalis na ba tayo dito?

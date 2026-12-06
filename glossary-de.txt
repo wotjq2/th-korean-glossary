@@ -48509,3 +48509,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 시스템 오류가 발생했습니다=Es ist ein Systemfehler aufgetreten
 인간을 이해할 수 없어요=Ich kann Menschen nicht verstehen
 전원을 끄지 말아 주세요=Bitte schalte mich nicht aus
+
+# --- 대화 1666: 메신저 자주 쓰는 말 1546 (영화 대사 — 무인도·조난) (2026-12-06) ---
+구조 신호를 보내자=Wir sollten ein Rettungssignal senden
+물이 다 떨어졌어=Wir haben kein Wasser mehr
+불부터 피워야 해=Wir müssen zuerst ein Feuer machen
+저기 배가 보여=Da drüben sehe ich ein Schiff!
+여기서 나갈 수 있을까=Werden wir jemals hier rauskommen?

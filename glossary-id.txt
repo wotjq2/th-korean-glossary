@@ -61998,3 +61998,10 @@ PC방 가자=Ayo main game di warnet
 시스템 오류가 발생했습니다=Terjadi kesalahan sistem
 인간을 이해할 수 없어요=Saya tidak bisa memahami manusia
 전원을 끄지 말아 주세요=Tolong jangan matikan aku
+
+# --- 대화 1666: 메신저 자주 쓰는 말 1546 (영화 대사 — 무인도·조난) (2026-12-06) ---
+구조 신호를 보내자=Kita harus mengirimkan sinyal penyelamatan
+물이 다 떨어졌어=Kita kehabisan air
+불부터 피워야 해=Kita perlu membuat api terlebih dahulu
+저기 배가 보여=Saya melihat sebuah kapal di sana!
+여기서 나갈 수 있을까=Akankah kita keluar dari sini?

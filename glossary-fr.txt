@@ -71856,3 +71856,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 시스템 오류가 발생했습니다=Une erreur système s'est produite
 인간을 이해할 수 없어요=Je ne peux pas comprendre les humains
 전원을 끄지 말아 주세요=S'il te plaît, ne m'éteigne pas
+
+# --- 대화 1666: 메신저 자주 쓰는 말 1546 (영화 대사 — 무인도·조난) (2026-12-06) ---
+구조 신호를 보내자=Nous devrions envoyer un signal de secours
+물이 다 떨어졌어=Nous sommes à court d'eau
+불부터 피워야 해=Nous devons d'abord faire un feu
+저기 배가 보여=Je vois un bateau là-bas !
+여기서 나갈 수 있을까=Sortirons-nous un jour d'ici ?

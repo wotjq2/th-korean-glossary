@@ -46525,3 +46525,10 @@ PC방 가자=Vamos jogar no cibercafé
 시스템 오류가 발생했습니다=Ocorreu um erro no sistema
 인간을 이해할 수 없어요=Eu não consigo entender os humanos
 전원을 끄지 말아 주세요=Por favor, não me desligue
+
+# --- 대화 1666: 메신저 자주 쓰는 말 1546 (영화 대사 — 무인도·조난) (2026-12-06) ---
+구조 신호를 보내자=Devíamos enviar um sinal de resgate
+물이 다 떨어졌어=Estamos sem água
+불부터 피워야 해=Precisamos fazer uma fogueira primeiro
+저기 배가 보여=Vejo um navio ali!
+여기서 나갈 수 있을까=Será que algum dia sairemos daqui?

@@ -77724,3 +77724,10 @@ PC방 가자=Let's go play games at the internet cafe
 시스템 오류가 발생했습니다=A system error has occurred
 인간을 이해할 수 없어요=I cannot understand humans
 전원을 끄지 말아 주세요=Please do not turn me off
+
+# --- 대화 1666: 메신저 자주 쓰는 말 1546 (영화 대사 — 무인도·조난) (2026-12-06) ---
+구조 신호를 보내자=We should send a rescue signal
+물이 다 떨어졌어=We are out of water
+불부터 피워야 해=We need to make a fire first
+저기 배가 보여=I see a ship over there!
+여기서 나갈 수 있을까=Will we ever get out of here?

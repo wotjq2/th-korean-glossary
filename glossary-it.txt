@@ -44612,3 +44612,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 시스템 오류가 발생했습니다=Si è verificato un errore di sistema
 인간을 이해할 수 없어요=Non riesco a capire gli esseri umani
 전원을 끄지 말아 주세요=Per favore, non spegnermi
+
+# --- 대화 1666: 메신저 자주 쓰는 말 1546 (영화 대사 — 무인도·조난) (2026-12-06) ---
+구조 신호를 보내자=Dovremmo inviare un segnale di salvataggio
+물이 다 떨어졌어=Siamo senza acqua
+불부터 피워야 해=Prima dobbiamo accendere un fuoco
+저기 배가 보여=Vedo una nave laggiù!
+여기서 나갈 수 있을까=Usciremo mai da qui?
