@@ -51080,3 +51080,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 해 좋을 때 장독 뚜껑 열어 놔=Öffnen Sie die Deckel der Soßengläser, während die Sonne scheint
 된장은 몇 달 더 익어야 해=Die Sojabohnenpaste muss noch einige Monate fermentieren
 할머니 손맛은 아무도 못 따라가=Niemand kann es so gut schmecken lassen wie Oma
+
+# --- 대화 2061: 메신저 자주 쓰는 말 1941 (영화 대사 — 만두 빚기) (2026-12-07) ---
+만두소에 넣을 두부는 물기 꼭 짜=Drücken Sie das gesamte Wasser aus dem Tofu, bevor Sie ihn in die Knödelfüllung geben
+피 가장자리에 물 묻혀서 붙여=Befeuchten Sie den Rand der Knödelhülle und drücken Sie sie fest
+네 만두는 왜 이렇게 터졌어=Warum sind deine Knödel so aufgegangen?
+예쁘게 빚으면 예쁜 딸 낳는대=Man sagt, wenn man hübsche Knödel macht, bekommt man eine hübsche Tochter
+찜기에 십오 분만 쪄=Dämpfen Sie sie im Dampfgarer nur fünfzehn Minuten lang
