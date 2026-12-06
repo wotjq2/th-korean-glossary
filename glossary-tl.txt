@@ -32258,3 +32258,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 음식물 쓰레기는 따로 버려야 해=Ang basura ng pagkain ay kailangang itapon nang hiwalay
 이건 일반 쓰레기야=Napupunta ito sa pangkalahatang basura
 박스는 납작하게 접어서 내놔=Patag ang mga kahon bago mo ilabas ang mga ito
+
+# --- 대화 1945: 메신저 자주 쓰는 말 1825 (영화 대사 — 중고차 매장) (2026-12-07) ---
+주행거리가 얼마나 돼요=Ano ang mileage?
+사고 이력은 없나요=Mayroon ba itong kasaysayan ng aksidente?
+시운전 한번 해 봐도 돼요=Maaari ko bang dalhin ito para sa isang test drive?
+이 가격이면 거의 새 차예요=Sa presyo na ito ay halos isang bagong kotse
+조금만 더 깎아 주시면 바로 계약할게요=Kung babaan mo pa ng kaunti, pipirmahan ko agad

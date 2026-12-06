@@ -42958,3 +42958,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 음식물 쓰레기는 따로 버려야 해=Yiyecek atıklarının ayrı olarak atılması gerekiyor
 이건 일반 쓰레기야=Bu genel çöp kutusuna gider
 박스는 납작하게 접어서 내놔=Kutuları dışarı çıkarmadan önce düzleştirin
+
+# --- 대화 1945: 메신저 자주 쓰는 말 1825 (영화 대사 — 중고차 매장) (2026-12-07) ---
+주행거리가 얼마나 돼요=Kilometre nedir?
+사고 이력은 없나요=Herhangi bir kaza geçmişi var mı?
+시운전 한번 해 봐도 돼요=Test sürüşüne çıkarabilir miyim?
+이 가격이면 거의 새 차예요=Bu fiyata neredeyse yeni bir araba
+조금만 더 깎아 주시면 바로 계약할게요=Biraz daha indirirsen hemen imzalarım

@@ -48331,3 +48331,10 @@ PC방 가자=Vamos jogar no cibercafé
 음식물 쓰레기는 따로 버려야 해=Os resíduos alimentares devem ser eliminados separadamente
 이건 일반 쓰레기야=Isso vai para o lixo geral
 박스는 납작하게 접어서 내놔=Achate as caixas antes de colocá-las fora
+
+# --- 대화 1945: 메신저 자주 쓰는 말 1825 (영화 대사 — 중고차 매장) (2026-12-07) ---
+주행거리가 얼마나 돼요=Qual é a quilometragem?
+사고 이력은 없나요=Tem algum histórico de acidentes?
+시운전 한번 해 봐도 돼요=Posso fazer um test drive?
+이 가격이면 거의 새 차예요=Com esse preço é quase um carro novo
+조금만 더 깎아 주시면 바로 계약할게요=Se você abaixar um pouco mais, eu assino imediatamente
