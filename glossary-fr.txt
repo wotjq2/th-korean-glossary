@@ -75323,3 +75323,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 주사 맞을 때 엄마 손 꼭 잡고 있어=Tenez fermement votre mère par la main pendant que vous recevez le vaccin.
 울지 않으면 사탕 줄게=Si tu ne pleures pas, je te donnerai un bonbon
 대기 환자가 많아서 한 시간은 기다려야 해=Il y a beaucoup de patients qui attendent, donc il faut attendre au moins une heure
+
+# --- 대화 2191: 메신저 자주 쓰는 말 2071 (영화 대사 — 과속 단속) (2026-12-07) ---
+앞에 단속 카메라 있어, 속도 줄여=Il y a un radar devant, ralentissez
+방금 번쩍한 거 찍힌 거야=Est-ce que ce flash signifiait que j'étais filmé ?
+과태료 고지서가 집으로 날아왔어=Une contravention pour excès de vitesse est arrivée par la poste chez moi
+제한 속도가 여기서 갑자기 바뀌네=La limite de vitesse change soudainement ici
+카메라 지나자마자 다시 밟는 거 봐=Regardez comme ils accélèrent à nouveau juste après avoir passé la caméra

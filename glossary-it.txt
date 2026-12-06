@@ -48081,3 +48081,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 주사 맞을 때 엄마 손 꼭 잡고 있어=Tieni tua madre stretta per mano mentre fai l'iniezione
 울지 않으면 사탕 줄게=Se non piangi ti darò una caramella
 대기 환자가 많아서 한 시간은 기다려야 해=Ci sono molti pazienti che aspettano, quindi dobbiamo aspettare almeno un'ora
+
+# --- 대화 2191: 메신저 자주 쓰는 말 2071 (영화 대사 — 과속 단속) (2026-12-07) ---
+앞에 단속 카메라 있어, 속도 줄여=C'è un autovelox più avanti, rallenta
+방금 번쩍한 거 찍힌 거야=Quel flash significava che sono stato ripreso dalla telecamera?
+과태료 고지서가 집으로 날아왔어=A casa mia è arrivata per posta una multa per eccesso di velocità
+제한 속도가 여기서 갑자기 바뀌네=Qui il limite di velocità cambia improvvisamente
+카메라 지나자마자 다시 밟는 거 봐=Guarda come accelerano di nuovo subito dopo aver superato la telecamera
