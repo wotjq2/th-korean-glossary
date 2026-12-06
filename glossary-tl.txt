@@ -30328,3 +30328,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 현장 확보해=I-secure ang pinangyarihan ng krimen
 수갑 채워=Ilagay ang posas sa kanya
 놓쳤어, 젠장=Nawala siya sa amin, damn it!
+
+# --- 대화 1644: 메신저 자주 쓰는 말 1524 (영화 대사 — 뉴스 속보) (2026-12-06) ---
+속보입니다=Ito ay nagbabagang balita
+현장을 연결해 보겠습니다=Live kami sa eksena
+피해가 점점 커지고 있습니다=Ang pinsala ay lumalaki
+경찰은 수사에 착수했습니다=Naglunsad ng imbestigasyon ang pulisya
+지금까지 사망자는 없는 것으로 알려졌습니다=Sa ngayon, wala pang naiulat na namatay

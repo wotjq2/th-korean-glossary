@@ -48367,3 +48367,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 현장 확보해=Sichern Sie den Tatort
 수갑 채워=Legen Sie ihm Handschellen an
 놓쳤어, 젠장=Wir haben ihn verloren, verdammt!
+
+# --- 대화 1644: 메신저 자주 쓰는 말 1524 (영화 대사 — 뉴스 속보) (2026-12-06) ---
+속보입니다=Das sind aktuelle Nachrichten
+현장을 연결해 보겠습니다=Wir gehen live vor Ort
+피해가 점점 커지고 있습니다=Der Schaden wächst
+경찰은 수사에 착수했습니다=Die Polizei hat eine Untersuchung eingeleitet
+지금까지 사망자는 없는 것으로 알려졌습니다=Bisher wurden keine Todesfälle gemeldet

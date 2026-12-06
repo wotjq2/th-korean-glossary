@@ -71713,3 +71713,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 현장 확보해=Sécuriser la scène du crime
 수갑 채워=Mettez-lui les menottes
 놓쳤어, 젠장=Nous l'avons perdu, bon sang !
+
+# --- 대화 1644: 메신저 자주 쓰는 말 1524 (영화 대사 — 뉴스 속보) (2026-12-06) ---
+속보입니다=C'est une nouvelle de dernière heure
+현장을 연결해 보겠습니다=Nous allons en direct sur scène
+피해가 점점 커지고 있습니다=Les dégâts s'agrandissent
+경찰은 수사에 착수했습니다=La police a ouvert une enquête
+지금까지 사망자는 없는 것으로 알려졌습니다=Pour l'instant, aucun décès n'a été signalé

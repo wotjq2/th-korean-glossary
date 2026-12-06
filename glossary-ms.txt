@@ -34605,3 +34605,10 @@ PC방 가자=Jom main game kat internet cafe
 현장 확보해=Selamatkan tempat kejadian
 수갑 채워=Letakkan gari padanya
 놓쳤어, 젠장=Kami kehilangan dia, sial!
+
+# --- 대화 1644: 메신저 자주 쓰는 말 1524 (영화 대사 — 뉴스 속보) (2026-12-06) ---
+속보입니다=Ini berita tergempar
+현장을 연결해 보겠습니다=Kami pergi ke tempat kejadian secara langsung
+피해가 점점 커지고 있습니다=Kerosakan semakin meningkat
+경찰은 수사에 착수했습니다=Polis telah melancarkan siasatan
+지금까지 사망자는 없는 것으로 알려졌습니다=Setakat ini, tiada kematian dilaporkan

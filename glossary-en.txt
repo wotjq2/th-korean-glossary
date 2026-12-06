@@ -77579,3 +77579,10 @@ PC방 가자=Let's go play games at the internet cafe
 현장 확보해=Secure the crime scene
 수갑 채워=Put the handcuffs on him
 놓쳤어, 젠장=We lost him, damn it!
+
+# --- 대화 1644: 메신저 자주 쓰는 말 1524 (영화 대사 — 뉴스 속보) (2026-12-06) ---
+속보입니다=This is breaking news
+현장을 연결해 보겠습니다=We go live to the scene
+피해가 점점 커지고 있습니다=The damage is growing
+경찰은 수사에 착수했습니다=Police have launched an investigation
+지금까지 사망자는 없는 것으로 알려졌습니다=So far, no deaths have been reported
