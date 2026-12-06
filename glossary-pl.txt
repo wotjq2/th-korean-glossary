@@ -49943,3 +49943,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 밧줄 잡아당겨서 묶어=Pociągnij mocno linę i zawiąż ją
 머리 숙여, 돛대 넘어온다=Opuść głowę, belka żagla się kołysze!
 바다 한가운데서 보는 노을이 최고야=Zachód słońca, który widzisz na środku morza, jest najlepszy
+
+# --- 대화 2080: 메신저 자주 쓰는 말 1960 (영화 대사 — 직소 퍼즐) (2026-12-07) ---
+천 조각짜리 퍼즐 같이 맞출래=Chcesz wspólnie ułożyć puzzle składające się z tysiąca elementów?
+테두리부터 먼저 맞추는 게 쉬워=Łatwiej jest najpierw ułożyć granicę
+하늘 부분은 다 똑같은 파란색이라 헷갈려=Część nieba jest tak samo niebieska, więc jest to mylące
+마지막 한 조각이 없어졌어=Brakuje ostatniego elementu!
+다 맞추면 액자에 넣어서 걸자=Kiedy już będzie gotowy, powinniśmy go oprawić i powiesić na ścianie

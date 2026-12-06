@@ -43867,3 +43867,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 밧줄 잡아당겨서 묶어=Halatı sıkıca çekin ve bağlayın
 바람 방향 바뀌었어, 뱃머리 돌려=Rüzgar yön değiştirdi, tekneyi diğer tarafa yönlendirin
 바다 한가운데서 보는 노을이 최고야=Denizin ortasında gördüğünüz gün batımı en güzelidir
+
+# --- 대화 2080: 메신저 자주 쓰는 말 1960 (영화 대사 — 직소 퍼즐) (2026-12-07) ---
+천 조각짜리 퍼즐 같이 맞출래=Birlikte bin parçalık bir yapboz yapmaya ne dersiniz?
+테두리부터 먼저 맞추는 게 쉬워=Önce sınırı bir araya getirmek daha kolaydır
+하늘 부분은 다 똑같은 파란색이라 헷갈려=Gökyüzü kısmının hepsi aynı mavi, bu yüzden kafa karıştırıcı
+마지막 한 조각이 없어졌어=Son parça eksik!
+다 맞추면 액자에 넣어서 걸자=Bitince çerçeveletip duvara asmalıyız

@@ -47318,3 +47318,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 머리 숙여, 돛대 넘어온다=Abbassa la testa, la trave della vela oscilla!
 바람 방향 바뀌었어, 뱃머리 돌려=Il vento ha cambiato direzione, governa la barca dall'altra parte
 바다 한가운데서 보는 노을이 최고야=Il tramonto che vedi in mezzo al mare è il più bello
+
+# --- 대화 2080: 메신저 자주 쓰는 말 1960 (영화 대사 — 직소 퍼즐) (2026-12-07) ---
+천 조각짜리 퍼즐 같이 맞출래=Vuoi fare insieme un puzzle da mille pezzi?
+테두리부터 먼저 맞추는 게 쉬워=È più facile mettere insieme prima il confine
+하늘 부분은 다 똑같은 파란색이라 헷갈려=La parte del cielo è tutta uguale blu, quindi crea confusione
+마지막 한 조각이 없어졌어=Manca proprio l'ultimo pezzo!
+다 맞추면 액자에 넣어서 걸자=Una volta finito, dovremmo incorniciarlo e appenderlo al muro

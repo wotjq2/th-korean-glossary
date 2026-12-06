@@ -80483,3 +80483,10 @@ PC방 가자=Let's go play games at the internet cafe
 머리 숙여, 돛대 넘어온다=Get your head down, the sail beam is swinging across!
 바람 방향 바뀌었어, 뱃머리 돌려=The wind changed direction, steer the boat the other way
 바다 한가운데서 보는 노을이 최고야=The sunset you see in the middle of the sea is the best
+
+# --- 대화 2080: 메신저 자주 쓰는 말 1960 (영화 대사 — 직소 퍼즐) (2026-12-07) ---
+천 조각짜리 퍼즐 같이 맞출래=Do you want to do a thousand-piece jigsaw puzzle together?
+테두리부터 먼저 맞추는 게 쉬워=It is easier to put the border together first
+하늘 부분은 다 똑같은 파란색이라 헷갈려=The sky part is all the same blue, so it is confusing
+마지막 한 조각이 없어졌어=The very last piece is missing!
+다 맞추면 액자에 넣어서 걸자=When it is finished, we should frame it and hang it on the wall
