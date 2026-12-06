@@ -74404,3 +74404,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 햄스터가 케이지에서 탈출했어=Le hamster s'est échappé de sa cage !
 손 위에 올려놓으니까 간지러워=Ça chatouille quand je le mets dans ma main
 햄스터는 혼자 키워야 싸우지 않아=Les hamsters doivent rester seuls pour éviter qu'ils ne se battent
+
+# --- 대화 2057: 메신저 자주 쓰는 말 1937 (영화 대사 — 금붕어 어항) (2026-12-07) ---
+어항 물 갈아 줄 때 됐다=Il est temps de changer l'eau du bocal à poissons
+먹이를 너무 많이 주면 물이 금방 더러워져=Si vous leur donnez trop de nourriture, l'eau se salit rapidement
+축제에서 받은 금붕어가 아직 살아 있어=Le poisson rouge que j'ai acheté au festival est toujours vivant
+금붕어가 물 위에 떠 있어, 죽은 거 아니야=Le poisson rouge flotte à la surface de l’eau, est-il mort ?
+금붕어 기억력이 삼 초라던데 진짜야=On dit que les poissons rouges ne se souviennent des choses que pendant trois secondes, est-ce vrai ?

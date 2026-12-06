@@ -80322,3 +80322,10 @@ PC방 가자=Let's go play games at the internet cafe
 햄스터가 케이지에서 탈출했어=The hamster escaped from its cage!
 손 위에 올려놓으니까 간지러워=It tickles when I put it on my hand
 햄스터는 혼자 키워야 싸우지 않아=Hamsters should be kept alone so they do not fight
+
+# --- 대화 2057: 메신저 자주 쓰는 말 1937 (영화 대사 — 금붕어 어항) (2026-12-07) ---
+어항 물 갈아 줄 때 됐다=It is time to change the water in the fishbowl
+먹이를 너무 많이 주면 물이 금방 더러워져=If you give them too much food, the water gets dirty fast
+축제에서 받은 금붕어가 아직 살아 있어=The goldfish I got at the festival is still alive
+금붕어가 물 위에 떠 있어, 죽은 거 아니야=The goldfish is floating on top of the water, is it dead?
+금붕어 기억력이 삼 초라던데 진짜야=They say goldfish only remember things for three seconds, is that true?
