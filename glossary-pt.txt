@@ -47185,3 +47185,10 @@ PC방 가자=Vamos jogar no cibercafé
 낙찰되었습니다=Vendido ao licitante com lance mais alto!
 제가 두 배를 내겠습니다=Eu lancei o dobro do preço
 이 그림은 가짜예요=Essa pintura é falsa
+
+# --- 대화 1772: 메신저 자주 쓰는 말 1652 (영화 대사 — 탈옥) (2026-12-06) ---
+오늘 밤 자정에 움직인다=Nós nos mudamos esta noite à meia-noite
+간수 교대 시간이 유일한 기회야=A mudança de guarda é nossa única chance
+벽 뒤에 터널을 팠어=Eu cavei um túnel atrás da parede
+죄수가 탈출했다=Um prisioneiro escapou!
+밖에 차가 기다리고 있을 거야=Haverá um carro esperando lá fora

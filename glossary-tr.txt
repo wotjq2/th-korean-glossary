@@ -41820,3 +41820,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 더 부르실 분 없으십니까=Daha yüksek teklif vermek isteyen var mı?
 낙찰되었습니다=En yüksek teklifi verene satıldı!
 이 그림은 가짜예요=Bu tablo sahte
+
+# --- 대화 1772: 메신저 자주 쓰는 말 1652 (영화 대사 — 탈옥) (2026-12-06) ---
+오늘 밤 자정에 움직인다=Bu gece gece yarısı hareket ediyoruz
+간수 교대 시간이 유일한 기회야=Nöbetçi vardiya değişikliği tek şansımız
+벽 뒤에 터널을 팠어=Duvarın arkasına bir tünel kazdım
+죄수가 탈출했다=Bir mahkum kaçtı!
+밖에 차가 기다리고 있을 거야=Dışarıda bekleyen bir araba olacak

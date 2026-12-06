@@ -45273,3 +45273,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 더 부르실 분 없으십니까=Qualcuno vuole fare un'offerta più alta?
 낙찰되었습니다=Venduto al miglior offerente!
 이 그림은 가짜예요=Questo dipinto è un falso
+
+# --- 대화 1772: 메신저 자주 쓰는 말 1652 (영화 대사 — 탈옥) (2026-12-06) ---
+오늘 밤 자정에 움직인다=Ci trasferiamo stasera a mezzanotte
+간수 교대 시간이 유일한 기회야=Il cambio del turno della guardia è la nostra unica possibilità
+벽 뒤에 터널을 팠어=Ho scavato un tunnel dietro il muro
+죄수가 탈출했다=Un prigioniero è scappato!
+밖에 차가 기다리고 있을 거야=Ci sarà un'auto che aspetta fuori

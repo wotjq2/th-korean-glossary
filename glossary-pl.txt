@@ -47908,3 +47908,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 더 부르실 분 없으십니까=Czy ktoś chce licytować wyżej?
 낙찰되었습니다=Sprzedane temu, kto zaoferuje najwyższą cenę!
 이 그림은 가짜예요=Ten obraz to podróbka
+
+# --- 대화 1772: 메신저 자주 쓰는 말 1652 (영화 대사 — 탈옥) (2026-12-06) ---
+오늘 밤 자정에 움직인다=Ruszamy dzisiaj o północy
+간수 교대 시간이 유일한 기회야=Zmiana warty to nasza jedyna szansa
+벽 뒤에 터널을 팠어=Wykopałem tunel za ścianą
+죄수가 탈출했다=Więzień uciekł!
+밖에 차가 기다리고 있을 거야=Na zewnątrz będzie czekał samochód
