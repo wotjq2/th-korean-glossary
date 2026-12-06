@@ -50147,3 +50147,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 완전히 굳을 때까지 건드리지 마=Nie dotykaj go, dopóki całkowicie nie stwardnieje
 라벤더 향이라 잠이 잘 올 것 같아=Ma zapach lawendy, więc myślę, że pomoże mi zasnąć
 직접 만든 초를 선물하면 좋아하겠다=Będą zachwyceni, jeśli podaruję im świeczkę, którą sam zrobiłem
+
+# --- 대화 2110: 메신저 자주 쓰는 말 1990 (영화 대사 — 비누 만들기) (2026-12-07) ---
+비누 틀에 천천히 부어=Wlać powoli do pojemnika na mydło
+색소는 한 방울만 넣어도 진해=Już jedna kropla barwnika nadaje głęboki kolor
+한 달 숙성시켜야 쓸 수 있어=Zanim będzie można go użyć, należy pozostawić go na miesiąc
+장갑 끼고 해, 손에 닿으면 따가워=Noś rękawiczki, bo piecze, jeśli dotkniesz skóry
+쌀뜨물로 만든 비누라 피부에 좋대=Mówią, że to mydło jest zrobione z wody ryżowej, więc jest dobre dla skóry
