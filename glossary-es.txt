@@ -71370,3 +71370,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 그게 낫지 싶어=creo que eso seria mejor
 지금쯤 도착했지 싶어=Creo que probablemente ya habrán llegado.
 그 정도면 되지 싶어=creo que eso debería ser suficiente
+
+# --- 대화 1589: 메신저 자주 쓰는 말 1469 (~ㄴ 걸로 하자) (2026-12-06) ---
+없던 걸로 하자=Haremos como si nunca hubiera sucedido
+못 본 걸로 할게=haré como que no lo vi
+그 얘기는 안 들은 걸로 할게=Actuaré como si nunca hubiera escuchado eso.
+오늘 일은 모르는 걸로 해 줘=Por favor actúa como si no supieras lo de hoy.

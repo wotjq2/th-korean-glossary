@@ -34227,3 +34227,10 @@ PC방 가자=Jom main game kat internet cafe
 그게 낫지 싶어=Saya rasa itu lebih baik
 지금쯤 도착했지 싶어=Saya fikir mereka mungkin sudah tiba sekarang
 그 정도면 되지 싶어=Saya rasa itu sudah cukup
+
+# --- 대화 1589: 메신저 자주 쓰는 말 1469 (~ㄴ 걸로 하자) (2026-12-06) ---
+없던 걸로 하자=Kami akan berpura-pura ia tidak pernah berlaku
+못 본 걸로 할게=Saya akan berpura-pura saya tidak melihatnya
+그 얘기는 안 들은 걸로 할게=Saya akan bertindak seolah-olah saya tidak pernah mendengarnya
+오늘 일은 모르는 걸로 해 줘=Sila bertindak seolah-olah anda tidak tahu tentang hari ini
+이번엔 봐준 걸로 할게=Saya akan biarkan ia meluncur kali ini

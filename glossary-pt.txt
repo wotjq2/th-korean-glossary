@@ -46003,3 +46003,9 @@ PC방 가자=Vamos jogar no cibercafé
 그게 낫지 싶어=Eu acho que seria melhor
 지금쯤 도착했지 싶어=Eu acho que eles provavelmente já chegaram
 그 정도면 되지 싶어=Eu acho que isso deveria ser suficiente
+
+# --- 대화 1589: 메신저 자주 쓰는 말 1469 (~ㄴ 걸로 하자) (2026-12-06) ---
+없던 걸로 하자=Vamos fingir que isso nunca aconteceu
+못 본 걸로 할게=Vou fingir que não vi
+그 얘기는 안 들은 걸로 할게=Vou agir como se nunca tivesse ouvido isso
+오늘 일은 모르는 걸로 해 줘=Por favor, aja como se você não soubesse sobre hoje

@@ -77192,3 +77192,10 @@ PC방 가자=Let's go play games at the internet cafe
 그게 낫지 싶어=I think that would be better
 지금쯤 도착했지 싶어=I think they have probably arrived by now
 그 정도면 되지 싶어=I think that should be enough
+
+# --- 대화 1589: 메신저 자주 쓰는 말 1469 (~ㄴ 걸로 하자) (2026-12-06) ---
+없던 걸로 하자=We will pretend it never happened
+못 본 걸로 할게=I will pretend I did not see it
+그 얘기는 안 들은 걸로 할게=I will act as if I never heard that
+오늘 일은 모르는 걸로 해 줘=Please act as if you do not know about today
+이번엔 봐준 걸로 할게=I will let it slide this time

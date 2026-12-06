@@ -61472,3 +61472,9 @@ PC방 가자=Ayo main game di warnet
 그게 낫지 싶어=Saya pikir itu akan lebih baik
 지금쯤 도착했지 싶어=Saya pikir mereka mungkin sudah tiba sekarang
 그 정도면 되지 싶어=Saya pikir itu sudah cukup
+
+# --- 대화 1589: 메신저 자주 쓰는 말 1469 (~ㄴ 걸로 하자) (2026-12-06) ---
+없던 걸로 하자=Kami akan menganggap hal itu tidak pernah terjadi
+못 본 걸로 할게=Saya akan berpura-pura tidak melihatnya
+그 얘기는 안 들은 걸로 할게=Saya akan bertindak seolah-olah saya belum pernah mendengarnya
+오늘 일은 모르는 걸로 해 줘=Tolong bertindak seolah-olah Anda tidak tahu tentang hari ini
