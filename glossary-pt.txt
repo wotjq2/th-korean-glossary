@@ -47787,3 +47787,10 @@ PC방 가자=Vamos jogar no cibercafé
 케이크에 초 몇 개 드릴까요=Quantas velas você gostaria para o bolo?
 이건 오늘 다 팔렸어요=Esse está esgotado por hoje
 새벽 네 시부터 반죽했어=Estou amassando massa desde as quatro da manhã
+
+# --- 대화 1862: 메신저 자주 쓰는 말 1742 (영화 대사 — 꽃집) (2026-12-06) ---
+누구한테 주실 거예요=Para quem são as flores?
+장미 한 다발 포장해 주세요=Por favor, embrulhe um buquê de rosas
+이 꽃 꽃말이 뭐예요=O que esta flor simboliza?
+카드에 뭐라고 써 드릴까요=O que devo escrever no cartão?
+물은 이틀에 한 번 갈아 주세요=Troque a água a cada dois dias
