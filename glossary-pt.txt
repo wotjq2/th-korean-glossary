@@ -45588,3 +45588,6 @@ PC방 가자=Vamos jogar no cibercafé
 버스를 놓치는 바람에 늦었어=Cheguei atrasado porque perdi o ônibus
 늦잠 자는 바람에 아침을 못 먹었어=Dormi demais, então perdi o café da manhã
 길이 막히는 바람에 비행기를 놓쳤어=Perdi meu voo por causa do trânsito
+
+# --- 대화 1526: 메신저 자주 쓰는 말 1406 (~ㄹ 뻔했다) (2026-12-06) ---
+깜빡 잊을 뻔했어=Eu quase esqueci

@@ -63975,3 +63975,7 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 버스를 놓치는 바람에 늦었어=Tôi đến muộn vì lỡ xe buýt
 늦잠 자는 바람에 아침을 못 먹었어=Tôi ngủ quên nên đã bỏ bữa sáng
 길이 막히는 바람에 비행기를 놓쳤어=Tôi đã lỡ chuyến bay vì giao thông
+
+# --- 대화 1526: 메신저 자주 쓰는 말 1406 (~ㄹ 뻔했다) (2026-12-06) ---
+깜빡 잊을 뻔했어=Tôi gần như quên mất
+큰일 날 뻔했다=Đó là một cuộc gọi thân thiết

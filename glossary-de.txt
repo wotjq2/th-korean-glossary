@@ -47582,3 +47582,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 버스를 놓치는 바람에 늦었어=Ich war zu spät, weil ich den Bus verpasst hatte
 늦잠 자는 바람에 아침을 못 먹었어=Ich habe verschlafen und deshalb das Frühstück verpasst
 길이 막히는 바람에 비행기를 놓쳤어=Ich habe meinen Flug wegen des Staus verpasst
+
+# --- 대화 1526: 메신저 자주 쓰는 말 1406 (~ㄹ 뻔했다) (2026-12-06) ---
+깜빡 잊을 뻔했어=Ich hätte es fast vergessen
