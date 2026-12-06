@@ -48723,3 +48723,10 @@ PC방 가자=Vamos jogar no cibercafé
 폰으로 퀸을 잡았어=Eu capturei a rainha com um peão
 말을 만졌으면 그 말을 움직여야 해=Se você tocar em uma peça de xadrez, terá que movê-la
 네 차례야, 시간 가고 있어=É a sua vez e seu tempo está se esgotando
+
+# --- 대화 2004: 메신저 자주 쓰는 말 1884 (영화 대사 — 인형극) (2026-12-07) ---
+얘들아, 인형한테 인사해 볼까=Crianças, vamos cumprimentar o boneco?
+뒤에 숨어서 목소리를 바꿔서 해=Esconda-se atrás e mude sua voz
+실이 엉켜서 인형이 안 움직여=As cordas estão emaranhadas para que o boneco não se mova
+늑대가 나타나면 다 같이 소리쳐 줘=Quando o lobo aparece, todos gritam juntos
+막이 내려가면 인사하러 나가자=Quando a cortina cai, saímos e fazemos uma reverência
