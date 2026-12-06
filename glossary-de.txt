@@ -48756,3 +48756,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 다음 생에도 우리 만나요=Ich hoffe, dass wir uns im nächsten Leben wiedersehen
 손잡고 산책이나 갑시다=Wir sollten Händchen haltend spazieren gehen
 우리 벌써 결혼한 지 50년이네=Wir sind bereits seit fünfzig Jahren verheiratet
+
+# --- 대화 1705: 메신저 자주 쓰는 말 1585 (영화 대사 — 첫 데이트) (2026-12-06) ---
+오늘 진짜 예쁘다=Du siehst heute wirklich hübsch aus
+다음에 또 볼까=Sollten wir uns wiedersehen?
+시간이 너무 빨리 갔다=Die Zeit verging so schnell
