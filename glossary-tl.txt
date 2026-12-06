@@ -31619,3 +31619,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 반납 기한이 지났어요=Lumipas na ang petsa ng pagbabalik
 이 책 대출하고 싶어요=Gusto kong hiramin ang librong ito
 그 책은 지금 다 대출 중이에요=Lahat ng kopya ng aklat na iyon ay na-check out ngayon
+
+# --- 대화 1846: 메신저 자주 쓰는 말 1726 (영화 대사 — 박물관·미술관) (2026-12-06) ---
+플래시는 터뜨리시면 안 돼요=Maaaring hindi mo gamitin ang flash
+이 그림 진품이야=Totoo ba itong painting?
+이 작품은 무엇을 표현한 걸까=Ano ang sinusubukang ipahayag ng piyesang ito?

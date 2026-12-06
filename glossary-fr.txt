@@ -73004,3 +73004,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 반납 기한이 지났어요=La date de retour est passée
 이 책 대출하고 싶어요=J'aimerais emprunter ce livre
 그 책은 지금 다 대출 중이에요=Tous les exemplaires de ce livre sont actuellement extraits
+
+# --- 대화 1846: 메신저 자주 쓰는 말 1726 (영화 대사 — 박물관·미술관) (2026-12-06) ---
+플래시는 터뜨리시면 안 돼요=Vous ne pouvez pas utiliser le flash
+이 그림 진품이야=Ce tableau est-il le vrai ?
+이 작품은 무엇을 표현한 걸까=Qu’est-ce que cette pièce tente d’exprimer ?
