@@ -46575,3 +46575,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 상황 봐 가면서 하자=Zagramy to ze słuchu
 천천히 읽어 가면서 따라 해=Kontynuuj czytanie, czytając powoli
 물 마셔 가면서 운동해=Pij wodę podczas ćwiczeń
+
+# --- 대화 1566: 메신저 자주 쓰는 말 1446 (~ㄴ다는 듯이) (2026-12-06) ---
+다 안다는 듯이 웃었어=Uśmiechali się, jakby wiedzieli wszystko
+아무 일 없었다는 듯이 행동해=Zachowują się tak, jakby nic się nie stało
+기다렸다는 듯이 대답했어=Odpowiedzieli, jakby na to czekali
+처음 본다는 듯이 쳐다봤어=Patrzyli na mnie, jakby nigdy wcześniej mnie nie widzieli
+못 들었다는 듯이 지나갔어=Przeszli obok, jakby nie słyszeli

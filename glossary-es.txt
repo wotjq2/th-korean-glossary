@@ -71217,3 +71217,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 간 봐 가면서 소금 넣어=Añade sal a medida que lo pruebes.
 천천히 읽어 가면서 따라 해=Síguelo mientras lo lees lentamente.
 물 마셔 가면서 운동해=Bebe agua mientras haces ejercicio.
+
+# --- 대화 1566: 메신저 자주 쓰는 말 1446 (~ㄴ다는 듯이) (2026-12-06) ---
+다 안다는 듯이 웃었어=Sonrieron como si lo supieran todo.
+아무 일 없었다는 듯이 행동해=Actúan como si nada hubiera pasado.
+기다렸다는 듯이 대답했어=Respondieron como si lo hubieran estado esperando.
+처음 본다는 듯이 쳐다봤어=Me miraron como si nunca me hubieran visto antes.
+못 들었다는 듯이 지나갔어=Pasaron como si no hubieran oído

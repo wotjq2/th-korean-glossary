@@ -64233,3 +64233,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 간 봐 가면서 소금 넣어=Thêm muối khi bạn nếm thử
 천천히 읽어 가면서 따라 해=Theo dõi khi bạn đọc nó chậm rãi
 물 마셔 가면서 운동해=Uống nước trong khi tập thể dục
+
+# --- 대화 1566: 메신저 자주 쓰는 말 1446 (~ㄴ다는 듯이) (2026-12-06) ---
+다 안다는 듯이 웃었어=Họ mỉm cười như thể họ biết tất cả
+아무 일 없었다는 듯이 행동해=Họ hành động như thể không có chuyện gì xảy ra
+기다렸다는 듯이 대답했어=Họ trả lời như thể họ đã chờ đợi điều đó
+처음 본다는 듯이 쳐다봤어=Họ nhìn tôi như thể họ chưa bao giờ nhìn thấy tôi trước đây
+못 들었다는 듯이 지나갔어=Họ bước qua như chưa hề nghe thấy

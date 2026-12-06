@@ -47838,3 +47838,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 간 봐 가면서 소금 넣어=Fügen Sie nach Belieben Salz hinzu
 천천히 읽어 가면서 따라 해=Machen Sie mit, während Sie es langsam lesen
 물 마셔 가면서 운동해=Trinken Sie Wasser, während Sie trainieren
+
+# --- 대화 1566: 메신저 자주 쓰는 말 1446 (~ㄴ다는 듯이) (2026-12-06) ---
+다 안다는 듯이 웃었어=Sie lächelten, als wüssten sie alles
+아무 일 없었다는 듯이 행동해=Sie tun so, als ob nichts passiert wäre
+기다렸다는 듯이 대답했어=Sie antworteten, als hätten sie darauf gewartet
+처음 본다는 듯이 쳐다봤어=Sie sahen mich an, als hätten sie mich noch nie zuvor gesehen
+못 들었다는 듯이 지나갔어=Sie gingen vorbei, als hätten sie es nicht gehört

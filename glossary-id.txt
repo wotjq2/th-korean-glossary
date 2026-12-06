@@ -61322,3 +61322,10 @@ PC방 가자=Ayo main game di warnet
 간 봐 가면서 소금 넣어=Tambahkan garam sesuai selera Anda
 천천히 읽어 가면서 따라 해=Ikuti terus saat Anda membacanya perlahan
 물 마셔 가면서 운동해=Minumlah air saat Anda berolahraga
+
+# --- 대화 1566: 메신저 자주 쓰는 말 1446 (~ㄴ다는 듯이) (2026-12-06) ---
+다 안다는 듯이 웃었어=Mereka tersenyum seolah mereka tahu segalanya
+아무 일 없었다는 듯이 행동해=Mereka bertindak seolah-olah tidak terjadi apa-apa
+기다렸다는 듯이 대답했어=Mereka menjawab seolah-olah mereka telah menunggunya
+처음 본다는 듯이 쳐다봤어=Mereka menatapku seolah-olah mereka belum pernah melihatku sebelumnya
+못 들었다는 듯이 지나갔어=Mereka berjalan lewat seolah-olah mereka tidak mendengar
