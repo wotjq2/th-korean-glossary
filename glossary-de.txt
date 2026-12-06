@@ -51573,3 +51573,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 콘센트 있는 자리는 벌써 다 찼어=Alle Plätze mit Steckdosen sind bereits vergeben
 가방 끌어안고 자, 도둑맞을라=Halten Sie Ihre Tasche gut fest, während Sie schlafen, sonst könnte sie gestohlen werden
 바닥이 너무 차가워서 한숨도 못 잤어=Der Boden war so kalt, dass ich überhaupt nicht schlafen konnte
+
+# --- 대화 2133: 메신저 자주 쓰는 말 2013 (영화 대사 — 헌 옷 기부) (2026-12-07) ---
+작아진 아이 옷은 기부하자=Die Kleidung, die den Kindern zu klein ist, sollten wir jetzt spenden
+빨아서 깨끗하게 개서 보내=Waschen Sie sie, falten Sie sie ordentlich und versenden Sie sie
+헌 옷 수거함이 어디 있어=Wo ist die Sammelbox für Altkleider?
+구멍 난 옷은 받지 않는대=Sie sagen, dass sie keine Kleidung mit Löchern akzeptieren
+누군가 따뜻하게 입으면 좋겠다=Ich hoffe, jemand trägt sie und bleibt warm
