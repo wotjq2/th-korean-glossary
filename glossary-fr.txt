@@ -71459,3 +71459,11 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 넌 우리 집안이랑 안 어울려=Tu n'es pas assez bien pour notre famille
 회사는 네가 물려받아야 해=Vous devez hériter de l'entreprise
 돈으로 다 되는 줄 알아=Vous pensez que l'argent peut tout acheter ?
+
+# --- 대화 1606: 메신저 자주 쓰는 말 1486 (영화 대사 — 공포·스릴러) (2026-12-06) ---
+거기 누구 있어요=Y a-t-il quelqu'un ?
+절대 문 열지 마=N'ouvrez pas la porte, quoi qu'il arrive
+뒤돌아보지 마=Ne regarde pas en arrière
+방금 무슨 소리 못 들었어=Vous venez d'entendre quelque chose ?
+불 켜지 마, 들킬 거야=N'allume pas la lumière, ils nous trouveront
+여기서 나가야 해=Nous devons sortir d'ici
