@@ -74026,3 +74026,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이 화석은 몇 년 된 거예요=Quel âge a ce fossile ?
 공룡 모형이 움직였어=Le modèle dinosaure a bougé !
 커서 공룡 박사가 될 거야=Quand je serai grand, je serai un scientifique sur les dinosaures
+
+# --- 대화 2002: 메신저 자주 쓰는 말 1882 (영화 대사 — 마피아 게임) (2026-12-07) ---
+밤이 되었습니다, 모두 눈을 감으세요=La nuit est tombée, tout le monde ferme les yeux
+마피아는 고개를 들어 서로 확인하세요=Joueurs mafieux, ouvrez les yeux et regardez-vous
+나 진짜 시민이라니까=Je vous l'ai dit, je suis vraiment un citoyen innocent !
+수상한 사람 한 명씩 투표하세요=Tout le monde vote pour une personne suspecte
+의사가 나를 살렸네=Le docteur m'a sauvé

@@ -49409,3 +49409,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이 화석은 몇 년 된 거예요=Ile lat ma ta skamielina?
 공룡 모형이 움직였어=Model dinozaura się poruszył!
 커서 공룡 박사가 될 거야=Kiedy dorosnę, zostanę naukowcem zajmującym się dinozaurami
+
+# --- 대화 2002: 메신저 자주 쓰는 말 1882 (영화 대사 — 마피아 게임) (2026-12-07) ---
+밤이 되었습니다, 모두 눈을 감으세요=Zapadła noc, wszyscy zamknijcie oczy
+마피아는 고개를 들어 서로 확인하세요=Gracze mafii, otwórzcie oczy i spójrzcie na siebie
+나 진짜 시민이라니까=Mówiłem ci, naprawdę jestem niewinnym obywatelem!
+수상한 사람 한 명씩 투표하세요=Każdy głosuje na jedną podejrzaną osobę
+의사가 나를 살렸네=Lekarz mnie uratował

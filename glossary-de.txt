@@ -50678,3 +50678,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 이 화석은 몇 년 된 거예요=Wie alt ist dieses Fossil?
 공룡 모형이 움직였어=Das Dinosauriermodell ist umgezogen!
 커서 공룡 박사가 될 거야=Wenn ich groß bin, werde ich Dinosaurier-Wissenschaftler
+
+# --- 대화 2002: 메신저 자주 쓰는 말 1882 (영화 대사 — 마피아 게임) (2026-12-07) ---
+밤이 되었습니다, 모두 눈을 감으세요=Die Nacht ist hereingebrochen, alle schließen die Augen
+마피아는 고개를 들어 서로 확인하세요=Mafia-Spieler, öffnet eure Augen und schaut euch an
+나 진짜 시민이라니까=Ich habe dir gesagt, ich bin wirklich ein unschuldiger Bürger!
+수상한 사람 한 명씩 투표하세요=Jeder stimmt für eine verdächtige Person
+의사가 나를 살렸네=Der Arzt hat mich gerettet
