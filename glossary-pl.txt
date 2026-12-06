@@ -47555,3 +47555,7 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 주선자한테 얘기 많이 들었어요=Wiele o tobie słyszałem od naszego swata
 다음에 또 만날 수 있을까요=Czy możemy się jeszcze kiedyś spotkać?
 생각보다 말이 잘 통하네요=Dogadujemy się lepiej, niż się spodziewałem
+
+# --- 대화 1715: 메신저 자주 쓰는 말 1595 (영화 대사 — 이삿날) (2026-12-06) ---
+이 상자는 어디에 둘까요=Gdzie mam umieścić to pudełko?
+이제 여기가 우리 집이야=To jest teraz nasz dom
