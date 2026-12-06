@@ -50016,3 +50016,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 또 찌그러졌어=Es wurde wieder schief
 가마에서 구우면 색이 달라져요=Beim Brennen im Ofen ändert sich die Farbe
 내가 만든 컵으로 커피 마시니까 좋다=Es fühlt sich gut an, Kaffee aus einer Tasse zu trinken, die ich selbst gemacht habe
+
+# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
+박자가 틀렸어=Du hast den Rhythmus falsch gespielt
+메트로놈 켜고 다시 해 봐=Schalten Sie das Metronom ein und versuchen Sie es erneut
+손가락 번호 지켜서 쳐=Befolgen Sie beim Spielen die Fingersätze
+하루에 한 시간씩은 연습해야 해=Sie müssen mindestens eine Stunde am Tag üben
+연주회가 다음 주라 떨려=Ich bin nervös, weil das Konzert nächste Woche ist

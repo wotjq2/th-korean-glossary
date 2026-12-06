@@ -31972,3 +31972,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 손에 힘을 빼세요=Huwag pindutin nang napakalakas gamit ang iyong mga kamay
 가마에서 구우면 색이 달라져요=Nagbabago ang kulay kapag ito ay pinaputok sa tapahan
 내가 만든 컵으로 커피 마시니까 좋다=Ang sarap uminom ng kape mula sa isang tasang ginawa ko
+
+# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
+박자가 틀렸어=Mali ang pagtugtog mo ng ritmo
+메트로놈 켜고 다시 해 봐=I-on ang metronome at subukang muli
+손가락 번호 지켜서 쳐=Sundin ang pagfinger kapag naglalaro ka
+하루에 한 시간씩은 연습해야 해=Kailangan mong magsanay ng hindi bababa sa isang oras sa isang araw
+연주회가 다음 주라 떨려=Kinakabahan ako kasi next week na ang recital

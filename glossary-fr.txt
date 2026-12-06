@@ -73360,3 +73360,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 또 찌그러졌어=C'est encore devenu tordu
 가마에서 구우면 색이 달라져요=La couleur change lors de la cuisson au four
 내가 만든 컵으로 커피 마시니까 좋다=C'est agréable de boire du café dans une tasse que j'ai préparée
+
+# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
+박자가 틀렸어=Tu as mal joué le rythme
+메트로놈 켜고 다시 해 봐=Allumez le métronome et réessayez
+손가락 번호 지켜서 쳐=Suivez le doigté lorsque vous jouez
+하루에 한 시간씩은 연습해야 해=Vous devez pratiquer au moins une heure par jour
+연주회가 다음 주라 떨려=Je suis nerveux parce que le récital a lieu la semaine prochaine

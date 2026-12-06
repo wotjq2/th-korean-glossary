@@ -46122,3 +46122,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 또 찌그러졌어=Si è storto di nuovo
 가마에서 구우면 색이 달라져요=Il colore cambia quando viene cotto nel forno
 내가 만든 컵으로 커피 마시니까 좋다=È bello bere il caffè da una tazza che ho preparato
+
+# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
+박자가 틀렸어=Hai suonato il ritmo in modo sbagliato
+메트로놈 켜고 다시 해 봐=Accendi il metronomo e riprova
+손가락 번호 지켜서 쳐=Segui la diteggiatura mentre suoni
+하루에 한 시간씩은 연습해야 해=Devi esercitarti almeno un'ora al giorno
+연주회가 다음 주라 떨려=Sono nervosa perché il saggio è la prossima settimana

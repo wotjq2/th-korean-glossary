@@ -48757,3 +48757,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 또 찌그러졌어=Znowu się skrzywiło
 가마에서 구우면 색이 달라져요=Kolor zmienia się po wypaleniu w piecu
 내가 만든 컵으로 커피 마시니까 좋다=Miło jest pić kawę z przygotowanej przeze mnie filiżanki
+
+# --- 대화 1902: 메신저 자주 쓰는 말 1782 (영화 대사 — 피아노 연습) (2026-12-06) ---
+박자가 틀렸어=Źle zagrałeś rytm
+메트로놈 켜고 다시 해 봐=Włącz metronom i spróbuj ponownie
+손가락 번호 지켜서 쳐=Podczas gry podążaj za palcowaniem
+하루에 한 시간씩은 연습해야 해=Musisz ćwiczyć co najmniej godzinę dziennie
+연주회가 다음 주라 떨려=Denerwuję się, bo recital jest w przyszłym tygodniu
