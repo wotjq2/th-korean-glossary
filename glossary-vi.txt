@@ -64780,3 +64780,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 경찰에 알리면 끝이야=Nếu bạn báo cảnh sát thì mọi chuyện sẽ kết thúc
 우리 딸 털끝 하나라도 건드리면 가만 안 둬=Nếu bạn chạm vào một sợi tóc trên đầu con gái tôi, bạn sẽ phải trả giá
 혼자 와야 해=Bạn phải đến một mình
+
+# --- 대화 1647: 메신저 자주 쓰는 말 1527 (영화 대사 — 법정 증인) (2026-12-06) ---
+기억나지 않습니다=tôi không nhớ lại
+증인은 사실대로 말하세요=Nhân chứng sẽ trả lời trung thực
+그날 무엇을 보셨습니까=Ngày hôm đó bạn đã thấy gì?
+질문을 바꾸겠습니다=Tôi sẽ đặt lại câu hỏi
+더 이상 질문 없습니다=Không còn câu hỏi nào nữa

@@ -61875,3 +61875,10 @@ PC방 가자=Ayo main game di warnet
 경찰에 알리면 끝이야=Jika Anda memberi tahu polisi, semuanya sudah berakhir
 우리 딸 털끝 하나라도 건드리면 가만 안 둬=Jika Anda menyentuh sehelai rambut di kepala putri saya, Anda akan membayarnya
 혼자 와야 해=Anda harus datang sendiri
+
+# --- 대화 1647: 메신저 자주 쓰는 말 1527 (영화 대사 — 법정 증인) (2026-12-06) ---
+기억나지 않습니다=Saya tidak ingat
+증인은 사실대로 말하세요=Saksi akan menjawab sejujurnya
+그날 무엇을 보셨습니까=Apa yang kamu lihat hari itu?
+질문을 바꾸겠습니다=Saya akan ulangi pertanyaannya
+더 이상 질문 없습니다=Tidak ada pertanyaan lebih lanjut

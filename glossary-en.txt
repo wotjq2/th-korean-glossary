@@ -77601,3 +77601,10 @@ PC방 가자=Let's go play games at the internet cafe
 경찰에 알리면 끝이야=If you tell the police, it is over
 우리 딸 털끝 하나라도 건드리면 가만 안 둬=If you touch a hair on my daughter's head, you will pay
 혼자 와야 해=You have to come alone
+
+# --- 대화 1647: 메신저 자주 쓰는 말 1527 (영화 대사 — 법정 증인) (2026-12-06) ---
+기억나지 않습니다=I do not recall
+증인은 사실대로 말하세요=The witness will answer truthfully
+그날 무엇을 보셨습니까=What did you see that day?
+질문을 바꾸겠습니다=I will rephrase the question
+더 이상 질문 없습니다=No further questions

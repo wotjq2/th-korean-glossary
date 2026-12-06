@@ -48389,3 +48389,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 경찰에 알리면 끝이야=Wenn Sie es der Polizei sagen, ist es vorbei
 우리 딸 털끝 하나라도 건드리면 가만 안 둬=Wenn Sie meiner Tochter auch nur ein Haar krümmen, zahlen Sie dafür
 혼자 와야 해=Du musst alleine kommen
+
+# --- 대화 1647: 메신저 자주 쓰는 말 1527 (영화 대사 — 법정 증인) (2026-12-06) ---
+기억나지 않습니다=Ich erinnere mich nicht
+증인은 사실대로 말하세요=Der Zeuge wird wahrheitsgemäß antworten
+그날 무엇을 보셨습니까=Was hast du an diesem Tag gesehen?
+질문을 바꾸겠습니다=Ich werde die Frage umformulieren
+더 이상 질문 없습니다=Keine weiteren Fragen

@@ -41042,3 +41042,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 경찰에 알리면 끝이야=Polise söylersen iş biter
 우리 딸 털끝 하나라도 건드리면 가만 안 둬=Kızımın saçının teline dokunursan bedelini ödeyeceksin
 혼자 와야 해=Yalnız gelmelisin
+
+# --- 대화 1647: 메신저 자주 쓰는 말 1527 (영화 대사 — 법정 증인) (2026-12-06) ---
+기억나지 않습니다=hatırlamıyorum
+증인은 사실대로 말하세요=Tanık dürüstçe cevap verecek
+그날 무엇을 보셨습니까=O gün ne gördün?
+질문을 바꾸겠습니다=soruyu tekrar yazacağım
+더 이상 질문 없습니다=Başka soru yok
