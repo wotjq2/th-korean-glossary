@@ -50093,13 +50093,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 충전기가 다 차 있어서 기다려야 해=Wszystkie ładowarki są zajęte, więc musimy poczekać
 충전 끝났으면 차 좀 빼 주세요=Jeśli skończysz z ładowarką, przesuń samochód
 
-# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
-케이블카 타고 산 정상까지 올라가자=Powinniśmy wjechać kolejką linową na szczyt góry
-바람 불어서 케이블카가 흔들려=Wiatr powoduje kołysanie kolejki linowej
-나 높은 데 무서워, 밑에 보지 마=Mam lęk wysokości, nie patrz w dół
-바닥이 유리라서 발밑이 다 보여=Podłoga jest wykonana ze szkła, dzięki czemu możesz widzieć tuż pod stopami
-내려갈 때는 걸어서 가자=Schodząc na dół powinniśmy iść pieszo
-
 # --- 대화 2103: 메신저 자주 쓰는 말 1983 (영화 대사 — 빙어 낚시) (2026-12-07) ---
 얼음 두께 충분한지 먼저 확인해=Najpierw sprawdź, czy lód jest wystarczająco gruby
 얼음에 구멍 뚫고 낚싯줄 내려=Wywierć dziurę w lodzie i zarzuć żyłkę w dół
@@ -50140,3 +50133,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 실이 자꾸 엉켜=Nić do szycia ciągle się splątuje
 꽃 한 송이 수놓는 데 일주일 걸렸어=Wyhaftowanie jednego kwiatka zajęło mi tydzień
 할머니가 수놓은 손수건이야=To chusteczka haftowana przez moją babcię
+
+# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
+케이블카 타고 산 정상까지 올라가자=Powinniśmy wjechać kolejką linową na szczyt góry
+바람 불어서 케이블카가 흔들려=Wiatr powoduje kołysanie kolejki linowej
+나 높은 데 무서워, 밑에 보지 마=Mam lęk wysokości, nie patrz w dół
+바닥이 유리라서 발밑이 다 보여=Podłoga jest wykonana ze szkła, dzięki czemu możesz widzieć tuż pod stopami
+내려갈 때는 걸어서 가자=Schodząc na dół powinniśmy iść pieszo

@@ -37582,13 +37582,6 @@ PC방 가자=Jom main game kat internet cafe
 충전기가 다 차 있어서 기다려야 해=Semua pengecas telah diambil, jadi kami perlu menunggu
 충전 끝났으면 차 좀 빼 주세요=Jika anda sudah selesai dengan pengecas, sila alihkan kereta anda
 
-# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
-케이블카 타고 산 정상까지 올라가자=Kita harus menaiki kereta kabel sehingga ke puncak gunung
-바람 불어서 케이블카가 흔들려=Angin membuat kereta kabel itu bergoyang
-나 높은 데 무서워, 밑에 보지 마=Saya takut ketinggian, jangan pandang bawah
-바닥이 유리라서 발밑이 다 보여=Lantainya diperbuat daripada kaca, jadi anda boleh melihat betul-betul di bawah kaki anda
-내려갈 때는 걸어서 가자=Dalam perjalanan turun, kita harus berjalan
-
 # --- 대화 2103: 메신저 자주 쓰는 말 1983 (영화 대사 — 빙어 낚시) (2026-12-07) ---
 얼음 두께 충분한지 먼저 확인해=Mula-mula periksa sama ada ais cukup tebal
 얼음에 구멍 뚫고 낚싯줄 내려=Tebuk lubang di dalam ais dan lepaskan tali pancing ke bawah
@@ -37627,3 +37620,10 @@ PC방 가자=Jom main game kat internet cafe
 실이 자꾸 엉켜=Benang jahitan terus berselirat
 꽃 한 송이 수놓는 데 일주일 걸렸어=Saya mengambil masa seminggu untuk menyulam sekuntum bunga
 할머니가 수놓은 손수건이야=Ini adalah sapu tangan yang nenek saya sulam
+
+# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
+케이블카 타고 산 정상까지 올라가자=Kita harus menaiki kereta kabel sehingga ke puncak gunung
+바람 불어서 케이블카가 흔들려=Angin membuat kereta kabel itu bergoyang
+나 높은 데 무서워, 밑에 보지 마=Saya takut ketinggian, jangan pandang bawah
+바닥이 유리라서 발밑이 다 보여=Lantainya diperbuat daripada kaca, jadi anda boleh melihat betul-betul di bawah kaki anda
+내려갈 때는 걸어서 가자=Dalam perjalanan turun, kita harus berjalan

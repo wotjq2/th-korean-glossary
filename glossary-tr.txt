@@ -44020,13 +44020,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 충전기가 다 차 있어서 기다려야 해=Tüm şarj cihazları dolu, bu yüzden beklemek zorundayız
 충전 끝났으면 차 좀 빼 주세요=Şarj cihazıyla işiniz bittiyse lütfen arabanızı çekin
 
-# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
-케이블카 타고 산 정상까지 올라가자=Dağın zirvesine kadar teleferikle çıkmalıyız
-바람 불어서 케이블카가 흔들려=Rüzgar teleferiği sallıyor
-나 높은 데 무서워, 밑에 보지 마=Yükseklik korkum var aşağıya bakma
-바닥이 유리라서 발밑이 다 보여=Zemin camdan yapılmıştır, böylece ayaklarınızın altını görebilirsiniz
-내려갈 때는 걸어서 가자=Aşağı inerken yürümeliyiz
-
 # --- 대화 2103: 메신저 자주 쓰는 말 1983 (영화 대사 — 빙어 낚시) (2026-12-07) ---
 얼음 두께 충분한지 먼저 확인해=İlk önce buzun yeterince kalın olup olmadığını kontrol edin
 얼음에 구멍 뚫고 낚싯줄 내려=Buza bir delik açın ve oltayı aşağıya bırakın
@@ -44066,3 +44059,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 실이 자꾸 엉켜=Dikiş ipliği düğümlenmeye devam ediyor
 꽃 한 송이 수놓는 데 일주일 걸렸어=Bir çiçeği işlemek bir haftamı aldı
 할머니가 수놓은 손수건이야=Bu büyükannemin işlediği bir mendil
+
+# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
+케이블카 타고 산 정상까지 올라가자=Dağın zirvesine kadar teleferikle çıkmalıyız
+바람 불어서 케이블카가 흔들려=Rüzgar teleferiği sallıyor
+나 높은 데 무서워, 밑에 보지 마=Yükseklik korkum var aşağıya bakma
+바닥이 유리라서 발밑이 다 보여=Zemin camdan yapılmıştır, böylece ayaklarınızın altını görebilirsiniz
+내려갈 때는 걸어서 가자=Aşağı inerken yürümeliyiz

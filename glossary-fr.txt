@@ -74715,13 +74715,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 충전기가 다 차 있어서 기다려야 해=Tous les chargeurs sont pris, donc il faut attendre
 충전 끝났으면 차 좀 빼 주세요=Si vous en avez fini avec le chargeur, veuillez déplacer votre voiture
 
-# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
-케이블카 타고 산 정상까지 올라가자=Nous devrions prendre le téléphérique jusqu'au sommet de la montagne.
-바람 불어서 케이블카가 흔들려=Le vent fait tanguer le téléphérique
-나 높은 데 무서워, 밑에 보지 마=J'ai le vertige, ne regarde pas en bas
-바닥이 유리라서 발밑이 다 보여=Le sol est en verre pour que vous puissiez voir juste sous vos pieds
-내려갈 때는 걸어서 가자=En descendant, nous devrions marcher
-
 # --- 대화 2103: 메신저 자주 쓰는 말 1983 (영화 대사 — 빙어 낚시) (2026-12-07) ---
 얼음 두께 충분한지 먼저 확인해=Vérifiez d'abord que la glace est suffisamment épaisse
 얼음에 구멍 뚫고 낚싯줄 내려=Percez un trou dans la glace et laissez tomber la ligne de pêche
@@ -74762,3 +74755,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 실이 자꾸 엉켜=Le fil à coudre continue de s'emmêler
 꽃 한 송이 수놓는 데 일주일 걸렸어=Il m'a fallu une semaine pour broder une fleur
 할머니가 수놓은 손수건이야=C'est un mouchoir que ma grand-mère a brodé
+
+# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
+케이블카 타고 산 정상까지 올라가자=Nous devrions prendre le téléphérique jusqu'au sommet de la montagne.
+바람 불어서 케이블카가 흔들려=Le vent fait tanguer le téléphérique
+나 높은 데 무서워, 밑에 보지 마=J'ai le vertige, ne regarde pas en bas
+바닥이 유리라서 발밑이 다 보여=Le sol est en verre pour que vous puissiez voir juste sous vos pieds
+내려갈 때는 걸어서 가자=En descendant, nous devrions marcher

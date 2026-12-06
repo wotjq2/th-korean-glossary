@@ -33318,13 +33318,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 충전기가 다 차 있어서 기다려야 해=Ang lahat ng mga charger ay kinuha, kaya kailangan nating maghintay
 충전 끝났으면 차 좀 빼 주세요=Kung tapos ka na sa charger, mangyaring ilipat ang iyong sasakyan
 
-# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
-케이블카 타고 산 정상까지 올라가자=Dapat tayong sumakay sa cable car hanggang sa tuktok ng bundok
-바람 불어서 케이블카가 흔들려=Ang hangin ay nagpapaalog sa cable car
-나 높은 데 무서워, 밑에 보지 마=Takot ako sa taas, wag kang tumingin sa baba
-바닥이 유리라서 발밑이 다 보여=Ang sahig ay gawa sa salamin, kaya makikita mo mismo sa ilalim ng iyong mga paa
-내려갈 때는 걸어서 가자=Sa pagbaba, dapat tayong maglakad
-
 # --- 대화 2103: 메신저 자주 쓰는 말 1983 (영화 대사 — 빙어 낚시) (2026-12-07) ---
 얼음 두께 충분한지 먼저 확인해=Suriin muna kung sapat na ang kapal ng yelo
 얼음에 구멍 뚫고 낚싯줄 내려=Mag-drill ng butas sa yelo at ibaba ang linya ng pangingisda
@@ -33365,3 +33358,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 실이 자꾸 엉켜=Ang sinulid ng pananahi ay patuloy na nagkakagulo
 꽃 한 송이 수놓는 데 일주일 걸렸어=Inabot ako ng isang linggo para magburda ng isang bulaklak
 할머니가 수놓은 손수건이야=Ito ay isang panyo na binurdahan ng aking lola
+
+# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
+케이블카 타고 산 정상까지 올라가자=Dapat tayong sumakay sa cable car hanggang sa tuktok ng bundok
+바람 불어서 케이블카가 흔들려=Ang hangin ay nagpapaalog sa cable car
+나 높은 데 무서워, 밑에 보지 마=Takot ako sa taas, wag kang tumingin sa baba
+바닥이 유리라서 발밑이 다 보여=Ang sahig ay gawa sa salamin, kaya makikita mo mismo sa ilalim ng iyong mga paa
+내려갈 때는 걸어서 가자=Sa pagbaba, dapat tayong maglakad

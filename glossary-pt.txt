@@ -49400,13 +49400,6 @@ PC방 가자=Vamos jogar no cibercafé
 충전기가 다 차 있어서 기다려야 해=Todos os carregadores estão levados, então temos que esperar
 충전 끝났으면 차 좀 빼 주세요=Se você tiver terminado de usar o carregador, mova seu carro
 
-# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
-케이블카 타고 산 정상까지 올라가자=Devíamos andar de teleférico até o topo da montanha
-바람 불어서 케이블카가 흔들려=O vento está fazendo o teleférico balançar
-나 높은 데 무서워, 밑에 보지 마=Tenho medo de altura, não olhe para baixo
-바닥이 유리라서 발밑이 다 보여=O chão é feito de vidro, então você pode ver logo abaixo dos seus pés
-내려갈 때는 걸어서 가자=Na descida, deveríamos caminhar
-
 # --- 대화 2103: 메신저 자주 쓰는 말 1983 (영화 대사 — 빙어 낚시) (2026-12-07) ---
 얼음 두께 충분한지 먼저 확인해=Primeiro verifique se o gelo é espesso o suficiente
 얼음에 구멍 뚫고 낚싯줄 내려=Faça um buraco no gelo e solte a linha de pesca
@@ -49447,3 +49440,10 @@ PC방 가자=Vamos jogar no cibercafé
 실이 자꾸 엉켜=A linha de costura continua ficando emaranhada
 꽃 한 송이 수놓는 데 일주일 걸렸어=Levei uma semana para bordar uma flor
 할머니가 수놓은 손수건이야=Este é um lenço que minha avó bordou
+
+# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
+케이블카 타고 산 정상까지 올라가자=Devíamos andar de teleférico até o topo da montanha
+바람 불어서 케이블카가 흔들려=O vento está fazendo o teleférico balançar
+나 높은 데 무서워, 밑에 보지 마=Tenho medo de altura, não olhe para baixo
+바닥이 유리라서 발밑이 다 보여=O chão é feito de vidro, então você pode ver logo abaixo dos seus pés
+내려갈 때는 걸어서 가자=Na descida, deveríamos caminhar

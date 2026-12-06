@@ -74732,13 +74732,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 충전 다 될 때까지 사십 분 걸린대=Dicen que se necesitan cuarenta minutos para llenar la batería
 충전기가 다 차 있어서 기다려야 해=Todos los cargadores están ocupados, así que tenemos que esperar.
 
-# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
-케이블카 타고 산 정상까지 올라가자=Deberíamos subir en teleférico hasta la cima de la montaña.
-바람 불어서 케이블카가 흔들려=El viento hace balancear el teleférico.
-나 높은 데 무서워, 밑에 보지 마=Tengo miedo a las alturas, no mires hacia abajo
-바닥이 유리라서 발밑이 다 보여=El suelo es de cristal, por lo que puedes ver justo debajo de tus pies.
-내려갈 때는 걸어서 가자=En el camino hacia abajo, deberíamos caminar
-
 # --- 대화 2103: 메신저 자주 쓰는 말 1983 (영화 대사 — 빙어 낚시) (2026-12-07) ---
 얼음 두께 충분한지 먼저 확인해=Primero comprueba que el hielo sea lo suficientemente grueso.
 얼음에 구멍 뚫고 낚싯줄 내려=Haz un agujero en el hielo y deja caer el hilo de pescar.
@@ -74778,3 +74771,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 실이 자꾸 엉켜=El hilo de coser se sigue enredando
 꽃 한 송이 수놓는 데 일주일 걸렸어=Me tomó una semana bordar una flor.
 할머니가 수놓은 손수건이야=Este es un pañuelo que bordó mi abuela.
+
+# --- 대화 2102: 메신저 자주 쓰는 말 1982 (영화 대사 — 케이블카) (2026-12-07) ---
+케이블카 타고 산 정상까지 올라가자=Deberíamos subir en teleférico hasta la cima de la montaña.
+바람 불어서 케이블카가 흔들려=El viento hace balancear el teleférico.
+나 높은 데 무서워, 밑에 보지 마=Tengo miedo a las alturas, no mires hacia abajo
+바닥이 유리라서 발밑이 다 보여=El suelo es de cristal, por lo que puedes ver justo debajo de tus pies.
+내려갈 때는 걸어서 가자=En el camino hacia abajo, deberíamos caminar
