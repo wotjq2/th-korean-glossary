@@ -70389,3 +70389,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 명함에 번호 있어요=Mon numéro est sur la carte de visite
 직함이 바뀌었어요=Mon intitulé de poste a changé
 명함 새로 만들어야 돼=J'ai besoin de créer de nouvelles cartes de visite
+
+# --- 대화 1450: 메신저 자주 쓰는 말 1330 (발표) (2026-12-06) ---
+내일 발표해야 돼=Je dois faire une présentation demain
+발표 너무 떨려=Je suis tellement nerveux à propos de la présentation
+질문 있으세요=Avez-vous des questions ?
+다음 슬라이드로 넘겨 주세요=Veuillez passer à la diapositive suivante
+대본 다 외웠어=J'ai mémorisé tout le script
+발표 잘했어=Tu as fait un excellent travail sur la présentation
+시간이 초과됐어요=Nous avons dépassé le délai

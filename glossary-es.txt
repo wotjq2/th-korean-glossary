@@ -70430,3 +70430,12 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 명함에 번호 있어요=Mi número está en la tarjeta de presentación.
 직함이 바뀌었어요=Mi puesto de trabajo cambió
 명함 새로 만들어야 돼=Necesito hacer nuevas tarjetas de presentación
+
+# --- 대화 1450: 메신저 자주 쓰는 말 1330 (발표) (2026-12-06) ---
+내일 발표해야 돼=tengo que hacer una presentación mañana
+발표 너무 떨려=Estoy muy nervioso por la presentación.
+질문 있으세요=¿Tiene alguna pregunta?
+다음 슬라이드로 넘겨 주세요=Por favor pase a la siguiente diapositiva
+대본 다 외웠어=Memoricé todo el guión.
+발표 잘했어=Hiciste un gran trabajo en la presentación.
+시간이 초과됐어요=Hemos superado el límite de tiempo.

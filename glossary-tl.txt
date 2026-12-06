@@ -29021,3 +29021,12 @@ PC방 가자=Maglaro tayo sa internet cafe
 명함에 번호 있어요=Nasa business card ang number ko
 직함이 바뀌었어요=Nagbago ang titulo ng trabaho ko
 명함 새로 만들어야 돼=Kailangan kong gumawa ng mga bagong business card
+
+# --- 대화 1450: 메신저 자주 쓰는 말 1330 (발표) (2026-12-06) ---
+내일 발표해야 돼=Kailangan kong magbigay ng presentation bukas
+발표 너무 떨려=Kinakabahan ako sa presentation
+질문 있으세요=May tanong ka ba?
+다음 슬라이드로 넘겨 주세요=Mangyaring pumunta sa susunod na slide
+대본 다 외웠어=Kabisado ko ang buong script
+발표 잘했어=Mahusay ang iyong ginawa sa pagtatanghal
+시간이 초과됐어요=Lumampas na tayo sa takdang panahon

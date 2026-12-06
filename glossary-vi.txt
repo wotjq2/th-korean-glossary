@@ -63444,3 +63444,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 명함에 번호 있어요=Số của tôi ở trên danh thiếp
 직함이 바뀌었어요=Chức danh công việc của tôi đã thay đổi
 명함 새로 만들어야 돼=Tôi cần làm danh thiếp mới
+
+# --- 대화 1450: 메신저 자주 쓰는 말 1330 (발표) (2026-12-06) ---
+내일 발표해야 돼=Ngày mai tôi phải thuyết trình
+발표 너무 떨려=Tôi rất lo lắng về bài thuyết trình
+질문 있으세요=Bạn có câu hỏi nào không?
+다음 슬라이드로 넘겨 주세요=Vui lòng chuyển sang slide tiếp theo
+대본 다 외웠어=Tôi đã ghi nhớ toàn bộ kịch bản
+발표 잘했어=Bạn đã làm rất tốt bài thuyết trình
+시간이 초과됐어요=Chúng ta đã vượt quá giới hạn thời gian

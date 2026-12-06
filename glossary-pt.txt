@@ -45053,3 +45053,12 @@ PC방 가자=Vamos jogar no cibercafé
 명함에 번호 있어요=Meu número está no cartão de visita
 직함이 바뀌었어요=Meu cargo mudou
 명함 새로 만들어야 돼=Preciso fazer novos cartões de visita
+
+# --- 대화 1450: 메신저 자주 쓰는 말 1330 (발표) (2026-12-06) ---
+내일 발표해야 돼=Eu tenho que fazer uma apresentação amanhã
+발표 너무 떨려=Estou tão nervoso com a apresentação
+질문 있으세요=Você tem alguma dúvida?
+다음 슬라이드로 넘겨 주세요=Por favor, vá para o próximo slide
+대본 다 외웠어=Eu memorizei todo o roteiro
+발표 잘했어=Você fez um ótimo trabalho na apresentação
+시간이 초과됐어요=Ultrapassamos o limite de tempo

@@ -33295,3 +33295,12 @@ PC방 가자=Jom main game kat internet cafe
 명함에 번호 있어요=Nombor saya ada pada kad perniagaan
 직함이 바뀌었어요=Tajuk kerja saya berubah
 명함 새로 만들어야 돼=Saya perlu membuat kad perniagaan baharu
+
+# --- 대화 1450: 메신저 자주 쓰는 말 1330 (발표) (2026-12-06) ---
+내일 발표해야 돼=Saya perlu membuat pembentangan esok
+발표 너무 떨려=Saya sangat gementar dengan pembentangan
+질문 있으세요=Adakah anda mempunyai sebarang soalan?
+다음 슬라이드로 넘겨 주세요=Sila pergi ke slaid seterusnya
+대본 다 외웠어=Saya menghafal keseluruhan skrip
+발표 잘했어=Anda melakukan kerja yang hebat pada pembentangan
+시간이 초과됐어요=Kami telah melepasi had masa
