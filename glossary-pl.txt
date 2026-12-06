@@ -50148,13 +50148,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 라벤더 향이라 잠이 잘 올 것 같아=Ma zapach lawendy, więc myślę, że pomoże mi zasnąć
 직접 만든 초를 선물하면 좋아하겠다=Będą zachwyceni, jeśli podaruję im świeczkę, którą sam zrobiłem
 
-# --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
-유리가 천 도 넘게 뜨거워=Roztopione szkło ma temperaturę wyższą niż tysiąc stopni
-파이프에 숨을 천천히 불어 넣어=Powoli wdmuchuj powietrze do rury
-계속 돌려야 모양이 안 무너져=Trzeba go ciągle obracać, żeby kształt się nie zapadł
-식을 때 깨질 수 있으니까 조심해=Uważaj, może pęknąć podczas ostygnięcia
-내가 만든 컵이 좀 삐뚤어졌어=Kubek, który zrobiłam, wyszedł trochę krzywy
-
 # --- 대화 2113: 메신저 자주 쓰는 말 1993 (영화 대사 — 분재) (2026-12-07) ---
 이 소나무 분재는 오십 년 된 거야=Ta mała sosna w doniczce ma pięćdziesiąt lat
 가지를 철사로 감아서 모양을 잡아=Owiń gałęzie drutem, aby je uformować
@@ -50188,3 +50181,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 바늘 두 개로 번갈아 꿰매=Szyj w tę i z powrotem dwiema igłami
 이니셜 새겨 드릴까요=Chcesz wygrawerować na nim swoje inicjały?
 쓸수록 색이 예쁘게 변해=Im częściej go używasz, tym ładniejszy staje się kolor
+
+# --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
+유리가 천 도 넘게 뜨거워=Roztopione szkło ma temperaturę wyższą niż tysiąc stopni
+파이프에 숨을 천천히 불어 넣어=Powoli wdmuchuj powietrze do rury
+계속 돌려야 모양이 안 무너져=Trzeba go ciągle obracać, żeby kształt się nie zapadł
+식을 때 깨질 수 있으니까 조심해=Uważaj, może pęknąć podczas ostygnięcia
+내가 만든 컵이 좀 삐뚤어졌어=Kubek, który zrobiłam, wyszedł trochę krzywy

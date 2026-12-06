@@ -74786,13 +74786,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 라벤더 향이라 잠이 잘 올 것 같아=Tiene aroma a lavanda, así que creo que me ayudará a dormir.
 직접 만든 초를 선물하면 좋아하겠다=Les encantará si les doy una vela que hice yo mismo.
 
-# --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
-유리가 천 도 넘게 뜨거워=El vidrio fundido está a más de mil grados
-파이프에 숨을 천천히 불어 넣어=Sopla tu aliento lentamente en la tubería.
-계속 돌려야 모양이 안 무너져=Tienes que seguir girándolo para que la forma no colapse.
-식을 때 깨질 수 있으니까 조심해=Ojo, se puede romper mientras se enfría.
-내가 만든 컵이 좀 삐뚤어졌어=La taza que hice me salió un poco torcida.
-
 # --- 대화 2113: 메신저 자주 쓰는 말 1993 (영화 대사 — 분재) (2026-12-07) ---
 이 소나무 분재는 오십 년 된 거야=Este pequeño pino en maceta tiene cincuenta años
 가지를 철사로 감아서 모양을 잡아=Envuelve las ramas con alambre para darles forma.
@@ -74827,3 +74820,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 바늘 두 개로 번갈아 꿰매=Coser de ida y vuelta con dos agujas.
 이니셜 새겨 드릴까요=¿Quieres grabar tus iniciales en él?
 쓸수록 색이 예쁘게 변해=Cuanto más lo usas, más bonito se vuelve el color.
+
+# --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
+유리가 천 도 넘게 뜨거워=El vidrio fundido está a más de mil grados
+파이프에 숨을 천천히 불어 넣어=Sopla tu aliento lentamente en la tubería.
+계속 돌려야 모양이 안 무너져=Tienes que seguir girándolo para que la forma no colapse.
+식을 때 깨질 수 있으니까 조심해=Ojo, se puede romper mientras se enfría.
+내가 만든 컵이 좀 삐뚤어졌어=La taza que hice me salió un poco torcida.

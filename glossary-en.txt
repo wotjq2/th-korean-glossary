@@ -80692,13 +80692,6 @@ PC방 가자=Let's go play games at the internet cafe
 라벤더 향이라 잠이 잘 올 것 같아=It is lavender scented, so I think it will help me sleep
 직접 만든 초를 선물하면 좋아하겠다=They will love it if I give them a candle I made myself
 
-# --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
-유리가 천 도 넘게 뜨거워=The molten glass is hotter than a thousand degrees
-파이프에 숨을 천천히 불어 넣어=Blow your breath slowly into the pipe
-계속 돌려야 모양이 안 무너져=You have to keep rotating it so the shape does not collapse
-식을 때 깨질 수 있으니까 조심해=Be careful, it can break while it cools down
-내가 만든 컵이 좀 삐뚤어졌어=The cup I made came out a little crooked
-
 # --- 대화 2113: 메신저 자주 쓰는 말 1993 (영화 대사 — 분재) (2026-12-07) ---
 이 소나무 분재는 오십 년 된 거야=This little potted pine tree is fifty years old
 가지를 철사로 감아서 모양을 잡아=Wrap the branches with wire to shape them
@@ -80733,3 +80726,10 @@ PC방 가자=Let's go play games at the internet cafe
 바늘 두 개로 번갈아 꿰매=Sew back and forth with two needles
 이니셜 새겨 드릴까요=Would you like your initials engraved on it?
 쓸수록 색이 예쁘게 변해=The more you use it, the nicer the color gets
+
+# --- 대화 2112: 메신저 자주 쓰는 말 1992 (영화 대사 — 유리 공예) (2026-12-07) ---
+유리가 천 도 넘게 뜨거워=The molten glass is hotter than a thousand degrees
+파이프에 숨을 천천히 불어 넣어=Blow your breath slowly into the pipe
+계속 돌려야 모양이 안 무너져=You have to keep rotating it so the shape does not collapse
+식을 때 깨질 수 있으니까 조심해=Be careful, it can break while it cools down
+내가 만든 컵이 좀 삐뚤어졌어=The cup I made came out a little crooked
