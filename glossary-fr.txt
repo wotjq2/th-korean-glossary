@@ -75269,3 +75269,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 커피값만 한 달에 십만 원이 넘어=Le café coûte à lui seul plus de cent mille wons par mois
 가계부 쓰니까 돈이 어디로 새는지 보여=Depuis que j’ai commencé à tenir un livre de budget familial, je peux voir où va l’argent
 다음 달부터는 외식 줄이자=À partir du mois prochain, on devrait moins manger au restaurant
+
+# --- 대화 2183: 메신저 자주 쓰는 말 2063 (영화 대사 — 화상 회의) (2026-12-07) ---
+음소거 풀고 말씀하세요=Réactivez votre micro avant de parler
+화면이 자꾸 멈춰요=La vidéo continue de s'arrêter
+제 화면 보이세요=Pouvez-vous voir mon écran ?
+아래는 잠옷 바지야=Sous la caméra, je porte un pantalon de pyjama
+카메라 꺼져 있는 줄 알았어=Je pensais que mon appareil photo était éteint

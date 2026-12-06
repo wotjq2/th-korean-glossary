@@ -50645,3 +50645,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 커피값만 한 달에 십만 원이 넘어=Sama kawa kosztuje ponad sto tysięcy wonów miesięcznie
 가계부 쓰니까 돈이 어디로 새는지 보여=Odkąd zaczęłam prowadzić księgę budżetu domowego, widzę, na co idą pieniądze
 다음 달부터는 외식 줄이자=Od przyszłego miesiąca powinniśmy jeść mniej poza domem
+
+# --- 대화 2183: 메신저 자주 쓰는 말 2063 (영화 대사 — 화상 회의) (2026-12-07) ---
+음소거 풀고 말씀하세요=Wyłącz wyciszenie, zanim zaczniesz mówić
+화면이 자꾸 멈춰요=Film ciągle się zatrzymuje
+제 화면 보이세요=Czy widzisz mój ekran?
+아래는 잠옷 바지야=Poniżej aparatu mam na sobie spodnie od piżamy
+카메라 꺼져 있는 줄 알았어=Myślałem, że mój aparat jest wyłączony
