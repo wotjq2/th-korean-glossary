@@ -72934,3 +72934,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 리프트 타는 게 제일 무서워=Prendre les remontées mécaniques est la partie la plus effrayante
 체중을 앞발에 실어=Mettez votre poids sur votre pied avant
 초급 코스부터 내려가자=Nous devrions d'abord descendre la pente des débutants
+
+# --- 대화 1835: 메신저 자주 쓰는 말 1715 (영화 대사 — 승마) (2026-12-06) ---
+고삐를 살짝 당겨=Tirez doucement les rênes
+말이 놀라서 날뛰고 있어=Le cheval a eu peur et se déchaîne
+말 뒤에 서 있으면 위험해=Il est dangereux de se tenir derrière un cheval
+말 위에서는 허리를 펴고 앉아=Asseyez-vous droit lorsque vous êtes à cheval

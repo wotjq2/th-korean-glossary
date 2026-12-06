@@ -31548,3 +31548,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 리프트 타는 게 제일 무서워=Ang pagsakay sa ski lift ay ang pinakanakakatakot na bahagi
 체중을 앞발에 실어=Ilagay ang iyong timbang sa iyong paa sa harap
 초급 코스부터 내려가자=Dapat muna tayong bumaba sa beginner slope
+
+# --- 대화 1835: 메신저 자주 쓰는 말 1715 (영화 대사 — 승마) (2026-12-06) ---
+말이 놀라서 날뛰고 있어=Natakot ang kabayo at tumatakbong ligaw
+말 뒤에 서 있으면 위험해=Mapanganib na tumayo sa likod ng isang kabayo
+말 위에서는 허리를 펴고 앉아=Umupo nang tuwid kapag nakasakay ka sa kabayo

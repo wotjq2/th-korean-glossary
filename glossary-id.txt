@@ -63079,3 +63079,10 @@ PC방 가자=Ayo main game di warnet
 리프트 타는 게 제일 무서워=Mengendarai lift ski adalah bagian yang paling menakutkan
 체중을 앞발에 실어=Letakkan beban Anda di kaki depan
 초급 코스부터 내려가자=Kita harus menuruni lereng pemula terlebih dahulu
+
+# --- 대화 1835: 메신저 자주 쓰는 말 1715 (영화 대사 — 승마) (2026-12-06) ---
+고삐를 살짝 당겨=Tarik kendali dengan lembut
+말이 놀라서 날뛰고 있어=Kuda itu ketakutan dan berlari liar
+말 뒤에 서 있으면 위험해=Berbahaya berdiri di belakang kuda
+말 위에서는 허리를 펴고 앉아=Duduklah tegak saat Anda berada di atas kuda
+말이랑 친해지는 게 먼저야=Mengenal kuda itu adalah hal yang utama
