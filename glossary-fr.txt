@@ -72831,3 +72831,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 다들 미쳤다고 했지=Tout le monde disait que j'étais fou
 천 번 실패하고 얻은 결과야=Ce résultat est venu après mille échecs
 드디어 작동한다=Ça marche enfin !
+
+# --- 대화 1820: 메신저 자주 쓰는 말 1700 (영화 대사 — 백화점) (2026-12-06) ---
+오늘까지 구매하시면 사은품을 드려요=Si vous l'achetez aujourd'hui, vous recevez un cadeau gratuit
+영수증 있으면 환불 가능해요=Vous pouvez obtenir un remboursement si vous avez le reçu
+이 층에 화장실 있어요=Y a-t-il des toilettes à cet étage ?
+백화점 문 닫을 시간이에요=Le grand magasin est sur le point de fermer
+선물용으로 예쁘게 포장해 주세요=S'il vous plaît, emballez-le joliment comme cadeau
