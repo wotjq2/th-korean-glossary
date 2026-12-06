@@ -47612,3 +47612,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 돈이 있어야 말이지=Ich würde es tun, wenn ich das Geld hätte
 전화를 받아야 말이지=Sie gehen nicht einmal ans Telefon
 잠이 와야 말이지=Ich kann einfach nicht einschlafen
+
+# --- 대화 1532: 메신저 자주 쓰는 말 1412 (~ㄴ 줄 알아) (2026-12-06) ---
+늦으면 혼날 줄 알아=Sie werden in Schwierigkeiten geraten, wenn Sie zu spät kommen
+또 그러면 가만 안 둘 줄 알아=Wenn Sie das noch einmal tun, wird es Ihnen leid tun
+거짓말하면 끝인 줄 알아=Wenn Sie lügen, sind wir fertig
+그거 망가뜨리면 물어내야 할 줄 알아=Wenn Sie es kaputt machen, müssen Sie dafür bezahlen

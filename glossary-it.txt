@@ -43709,3 +43709,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 돈이 있어야 말이지=Lo farei se avessi i soldi
 전화를 받아야 말이지=Non risponderanno nemmeno al telefono
 잠이 와야 말이지=Non riesco proprio ad addormentarmi
+
+# --- 대화 1532: 메신저 자주 쓰는 말 1412 (~ㄴ 줄 알아) (2026-12-06) ---
+늦으면 혼날 줄 알아=Sarai nei guai se arrivi in ritardo
+또 그러면 가만 안 둘 줄 알아=Se lo fai di nuovo, te ne pentirai
+거짓말하면 끝인 줄 알아=Se menti, abbiamo finito
+그거 망가뜨리면 물어내야 할 줄 알아=Se lo rompi, dovrai pagare per questo

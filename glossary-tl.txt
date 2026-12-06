@@ -29578,3 +29578,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 돈이 있어야 말이지=Gusto ko kung may pera ako
 전화를 받아야 말이지=Ni hindi nila sasagutin ang telepono
 잠이 와야 말이지=Hindi lang ako makatulog
+
+# --- 대화 1532: 메신저 자주 쓰는 말 1412 (~ㄴ 줄 알아) (2026-12-06) ---
+늦으면 혼날 줄 알아=Mahihirapan ka kung huli ka
+또 그러면 가만 안 둘 줄 알아=Kung gagawin mo ulit iyon, magsisisi ka
+거짓말하면 끝인 줄 알아=Kung magsisinungaling ka, tapos na tayo
+다음엔 안 봐줄 줄 알아=Sa susunod ay hindi ko na hahayaang dumausdos
+그거 망가뜨리면 물어내야 할 줄 알아=Kung sinira mo ito, kailangan mong bayaran ito

@@ -70954,3 +70954,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 돈이 있어야 말이지=Je le ferais si j'avais de l'argent
 전화를 받아야 말이지=Ils ne répondront même pas au téléphone
 잠이 와야 말이지=Je n'arrive tout simplement pas à m'endormir
+
+# --- 대화 1532: 메신저 자주 쓰는 말 1412 (~ㄴ 줄 알아) (2026-12-06) ---
+늦으면 혼날 줄 알아=Vous aurez des ennuis si vous êtes en retard
+또 그러면 가만 안 둘 줄 알아=Si tu recommences, tu le regretteras
+거짓말하면 끝인 줄 알아=Si tu mens, c'est fini
+다음엔 안 봐줄 줄 알아=La prochaine fois, je ne le laisserai pas glisser
+그거 망가뜨리면 물어내야 할 줄 알아=Si vous le cassez, vous devrez le payer

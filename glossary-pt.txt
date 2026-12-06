@@ -45620,3 +45620,9 @@ PC방 가자=Vamos jogar no cibercafé
 돈이 있어야 말이지=Eu faria se tivesse dinheiro
 전화를 받아야 말이지=Eles nem atendem o telefone
 잠이 와야 말이지=Eu simplesmente não consigo dormir
+
+# --- 대화 1532: 메신저 자주 쓰는 말 1412 (~ㄴ 줄 알아) (2026-12-06) ---
+늦으면 혼날 줄 알아=Você terá problemas se chegar atrasado
+또 그러면 가만 안 둘 줄 알아=Se você fizer isso de novo, você vai se arrepender
+거짓말하면 끝인 줄 알아=Se você mentir, terminamos
+그거 망가뜨리면 물어내야 할 줄 알아=Se você quebrar, terá que pagar por isso

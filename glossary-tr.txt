@@ -40267,3 +40267,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 돈이 있어야 말이지=Param olsaydı yapardım
 전화를 받아야 말이지=Telefona bile cevap vermiyorlar
 잠이 와야 말이지=Sadece uyuyamıyorum
+
+# --- 대화 1532: 메신저 자주 쓰는 말 1412 (~ㄴ 줄 알아) (2026-12-06) ---
+늦으면 혼날 줄 알아=Geç kalırsan başın belaya girer
+또 그러면 가만 안 둘 줄 알아=Bir daha yaparsan pişman olursun
+거짓말하면 끝인 줄 알아=Yalan söylersen işimiz biter
+다음엔 안 봐줄 줄 알아=Bir dahaki sefere kaymasına izin vermeyeceğim
+그거 망가뜨리면 물어내야 할 줄 알아=Kırarsan bedelini ödemek zorunda kalırsın

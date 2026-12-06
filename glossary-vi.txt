@@ -64008,3 +64008,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 돈이 있어야 말이지=Tôi sẽ làm vậy nếu tôi có tiền
 전화를 받아야 말이지=Họ thậm chí sẽ không trả lời điện thoại
 잠이 와야 말이지=Tôi chỉ không thể ngủ được
+
+# --- 대화 1532: 메신저 자주 쓰는 말 1412 (~ㄴ 줄 알아) (2026-12-06) ---
+늦으면 혼날 줄 알아=Bạn sẽ gặp rắc rối nếu đến muộn
+또 그러면 가만 안 둘 줄 알아=Nếu bạn làm điều đó một lần nữa, bạn sẽ hối tiếc
+거짓말하면 끝인 줄 알아=Nếu bạn nói dối, chúng ta sẽ xong việc
+그거 망가뜨리면 물어내야 할 줄 알아=Nếu bạn phá vỡ nó, bạn sẽ phải trả tiền cho nó
