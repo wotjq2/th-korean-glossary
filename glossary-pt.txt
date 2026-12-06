@@ -48664,3 +48664,10 @@ PC방 가자=Vamos jogar no cibercafé
 파도가 높아서 배가 결항됐대요=Dizem que a balsa foi cancelada porque as ondas estão altas
 구명조끼는 의자 밑에 있습니다=Os coletes salva-vidas estão debaixo do seu assento
 차도 같이 실을 수 있어요=Posso levar meu carro para a balsa também?
+
+# --- 대화 1995: 메신저 자주 쓰는 말 1875 (영화 대사 — 등대) (2026-12-07) ---
+안개가 껴서 앞이 하나도 안 보여=A neblina é tão densa que não consigo ver nada à frente
+등대 불을 켜야 해=Temos que acender a luz do farol
+저 불빛만 보고 따라오면 돼=Basta seguir essa luz
+할아버지는 평생 이 등대를 지키셨어=O avô cuidou deste farol a vida toda
+배 한 척이 항구로 들어오고 있어=Um barco está chegando ao porto
