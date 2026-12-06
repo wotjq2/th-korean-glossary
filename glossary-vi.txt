@@ -64068,3 +64068,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 어쩐지 안 오더라니 아팠구나=Chẳng trách em không đến, em ốm
 어쩐지 피곤해 보이더라니=Không có gì ngạc nhiên khi trông bạn có vẻ mệt mỏi
 어쩐지 맛있더라니 엄마가 만들었구나=Chẳng trách ngon là mẹ làm
+
+# --- 대화 1541: 메신저 자주 쓰는 말 1421 (~ㄹ락 말락) (2026-12-06) ---
+글씨가 보일락 말락 해=Chữ viết khó nhìn thấy được
+잠이 들락 말락 할 때 전화가 왔어=Điện thoại reo đúng lúc tôi đang ngủ gật
+머리가 어깨에 닿을락 말락 해=Tóc tôi chỉ dài tới vai

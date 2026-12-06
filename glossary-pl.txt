@@ -46410,3 +46410,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 어쩐지 안 오더라니 아팠구나=Nic dziwnego, że nie przyszedłeś, byłeś chory
 어쩐지 피곤해 보이더라니=Nic dziwnego, że wyglądałeś na zmęczonego
 어쩐지 맛있더라니 엄마가 만들었구나=Nic dziwnego, że było pyszne, mama je zrobiła
+
+# --- 대화 1541: 메신저 자주 쓰는 말 1421 (~ㄹ락 말락) (2026-12-06) ---
+글씨가 보일락 말락 해=Napis jest ledwo widoczny
+잠이 들락 말락 할 때 전화가 왔어=Telefon zadzwonił akurat wtedy, gdy zasypiałem
+머리가 어깨에 닿을락 말락 해=Moje włosy ledwo sięgają ramion

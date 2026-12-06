@@ -47675,3 +47675,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 어쩐지 안 오더라니 아팠구나=Kein Wunder, dass du nicht gekommen bist, du warst krank
 어쩐지 피곤해 보이더라니=Kein Wunder, dass du müde aussahst
 어쩐지 맛있더라니 엄마가 만들었구나=Kein Wunder, dass es köstlich war, Mama hat es gemacht
+
+# --- 대화 1541: 메신저 자주 쓰는 말 1421 (~ㄹ락 말락) (2026-12-06) ---
+글씨가 보일락 말락 해=Die Schrift ist kaum sichtbar
+잠이 들락 말락 할 때 전화가 왔어=Das Telefon klingelte gerade, als ich einschlief
+머리가 어깨에 닿을락 말락 해=Meine Haare reichen kaum bis zu meinen Schultern
