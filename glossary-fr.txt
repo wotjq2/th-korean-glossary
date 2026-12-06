@@ -75283,3 +75283,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 청중 말고 뒤쪽 벽을 보면서 해=Regardez le mur du fond au lieu du public
 질문 있으신 분 계신가요=Quelqu'un a-t-il des questions ?
 리허설 열 번 했는데도 머리가 하얘졌어=J'ai répété dix fois, mais mon esprit était toujours vide
+
+# --- 대화 2185: 메신저 자주 쓰는 말 2065 (영화 대사 — 정년퇴직) (2026-12-07) ---
+오늘이 마지막 출근이야=Aujourd'hui c'est mon dernier jour de travail
+삼십 년 동안 이 책상에 앉았어=Je suis resté assis à ce bureau pendant trente ans
+후배들이 꽃다발을 줬어=Mes collègues juniors m'ont offert un bouquet
+내일부터 아침에 갈 데가 없네=A partir de demain, je n'ai nulle part où aller le matin
+그동안 정말 수고 많으셨습니다=Merci beaucoup pour tout votre travail acharné toutes ces années
