@@ -47831,3 +47831,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 구독과 좋아요 부탁드려요=Proszę o subskrypcję i wciśnięcie przycisku Lubię to
 후원 감사합니다=Dziękujemy za darowiznę!
 방송 사고 났다=Coś poszło nie tak podczas transmisji na żywo
+
+# --- 대화 1760: 메신저 자주 쓰는 말 1640 (영화 대사 — 화보 촬영) (2026-12-06) ---
+자연스럽게 웃어 보세요=Spróbuj uśmiechać się naturalnie
+턱을 조금만 당겨 주세요=Opuść trochę brodę, proszę
+조명 좀 더 밝게=Zmień oświetlenie na nieco jaśniejsze
+좋아요, 마지막으로 한 장만 더=Dobrze, tylko ostatnie zdjęcie!
+사진이 실물보다 잘 나왔다=Na zdjęciu wyglądasz jeszcze lepiej niż w rzeczywistości

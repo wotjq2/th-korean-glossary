@@ -72432,3 +72432,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 구독과 좋아요 부탁드려요=Merci de vous abonner et d'appuyer sur le bouton J'aime
 후원 감사합니다=Merci pour le don !
 방송 사고 났다=Quelque chose s'est mal passé lors de la diffusion en direct
+
+# --- 대화 1760: 메신저 자주 쓰는 말 1640 (영화 대사 — 화보 촬영) (2026-12-06) ---
+자연스럽게 웃어 보세요=Essayez de sourire naturellement
+턱을 조금만 당겨 주세요=Baisse un peu le menton, s'il te plaît
+조명 좀 더 밝게=Rendre l'éclairage un peu plus lumineux
+좋아요, 마지막으로 한 장만 더=Bien, juste une dernière photo !
+사진이 실물보다 잘 나왔다=Tu es encore plus belle sur la photo qu'en vrai

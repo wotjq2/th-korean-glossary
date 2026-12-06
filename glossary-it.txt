@@ -45194,3 +45194,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 구독과 좋아요 부탁드려요=Per favore iscriviti e premi il pulsante Mi piace
 후원 감사합니다=Grazie per la donazione!
 방송 사고 났다=Qualcosa è andato storto durante la diretta
+
+# --- 대화 1760: 메신저 자주 쓰는 말 1640 (영화 대사 — 화보 촬영) (2026-12-06) ---
+자연스럽게 웃어 보세요=Prova a sorridere in modo naturale
+턱을 조금만 당겨 주세요=Abbassa un po' il mento, per favore
+조명 좀 더 밝게=Rendi l'illuminazione un po' più intensa
+좋아요, 마지막으로 한 장만 더=Bene, solo un'ultima foto!
+사진이 실물보다 잘 나왔다=Stai ancora meglio nella foto che nella vita reale

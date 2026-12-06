@@ -49092,3 +49092,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 구독과 좋아요 부탁드려요=Bitte abonnieren Sie und klicken Sie auf den Like-Button
 후원 감사합니다=Vielen Dank für die Spende!
 방송 사고 났다=Bei der Live-Übertragung ist ein Fehler aufgetreten
+
+# --- 대화 1760: 메신저 자주 쓰는 말 1640 (영화 대사 — 화보 촬영) (2026-12-06) ---
+자연스럽게 웃어 보세요=Versuchen Sie, natürlich zu lächeln
+턱을 조금만 당겨 주세요=Senken Sie bitte Ihr Kinn ein wenig
+조명 좀 더 밝게=Machen Sie die Beleuchtung etwas heller
+좋아요, 마지막으로 한 장만 더=Gut, nur noch ein letztes Foto!
+사진이 실물보다 잘 나왔다=Du siehst auf dem Foto noch besser aus als im echten Leben
