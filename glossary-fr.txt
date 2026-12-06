@@ -75092,3 +75092,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 수화기로 얘기해=Parlez via le combiné téléphonique
 영치금 넣어 놨으니까 필요한 거 사=Je mets de l'argent sur ton compte ici, alors achète ce dont tu as besoin
 면회 끝나고 돌아설 때가 제일 힘들어=S'éloigner à la fin de la visite est la partie la plus difficile
+
+# --- 대화 2157: 메신저 자주 쓰는 말 2037 (영화 대사 — 배심원) (2026-12-07) ---
+배심원 여러분, 평결을 내려 주십시오=Membres du jury, veuillez donner votre verdict
+증거가 부족해서 유죄라고 못 하겠어=Il n'y a pas assez de preuves, donc je ne peux pas dire coupable
+만장일치가 나올 때까지 못 나가=Nous ne pouvons pas quitter cette salle tant que le vote n'est pas unanime
+한 사람의 인생이 우리 손에 달려 있어=La vie d'une personne est entre nos mains
+피고인은 무죄입니다=Le prévenu n'est pas coupable

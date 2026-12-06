@@ -47849,3 +47849,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 수화기로 얘기해=Parla attraverso il ricevitore del telefono
 영치금 넣어 놨으니까 필요한 거 사=Ho messo i soldi sul tuo conto qui, quindi compra quello che ti serve
 면회 끝나고 돌아설 때가 제일 힘들어=Allontanarsi al termine della visita è la parte più difficile
+
+# --- 대화 2157: 메신저 자주 쓰는 말 2037 (영화 대사 — 배심원) (2026-12-07) ---
+배심원 여러분, 평결을 내려 주십시오=Membri della giuria, vi prego di esprimere il vostro verdetto
+증거가 부족해서 유죄라고 못 하겠어=Non ci sono prove sufficienti, quindi non posso dichiararlo colpevole
+만장일치가 나올 때까지 못 나가=Non possiamo lasciare quest'aula finché il voto non sarà unanime
+한 사람의 인생이 우리 손에 달려 있어=La vita di una persona è nelle nostre mani
+피고인은 무죄입니다=L'imputato non è colpevole
