@@ -52092,3 +52092,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 누구 팽이가 더 오래 도나 보자=Wir werden sehen, wessen Kreisel sich länger dreht
 내 팽이가 부딪쳐서 튕겨 나갔어=Mein Kreisel wurde getroffen und flog heraus
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Es gibt auch Kreisel, die man auf dem Eis weiterdreht, indem man sie aufschlägt
+
+# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
+토끼는 당근만 먹는 게 아니래=Man sagt, Kaninchen fressen nicht nur Karotten
+코를 계속 씰룩거리네=Seine Nase zuckt ständig
+기분 좋으면 깡충깡충 뛰어올라=Wenn es glücklich ist, hüpft und springt es in die Luft

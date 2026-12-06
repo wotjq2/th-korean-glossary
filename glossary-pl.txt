@@ -50818,3 +50818,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 누구 팽이가 더 오래 도나 보자=Zobaczymy, czyj bączek kręci się dłużej
 내 팽이가 부딪쳐서 튕겨 나갔어=Mój bączek został uderzony i wyleciał
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Istnieją również bączki, które kręcisz na lodzie, bijąc je
+
+# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
+토끼는 당근만 먹는 게 아니래=Mówią, że króliki nie jedzą samej marchewki
+귀를 잡고 들면 안 돼=Nie wolno chwytać go za uszy
+코를 계속 씰룩거리네=Jego nos ciągle drga
+기분 좋으면 깡충깡충 뛰어올라=Kiedy jest szczęśliwy, podskakuje i podskakuje w powietrzu
