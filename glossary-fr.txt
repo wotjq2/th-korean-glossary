@@ -74872,3 +74872,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 몸이 마르지 않게 계속 물 뿌려=Continuez à verser de l’eau sur son corps pour qu’il ne se dessèche pas
 다 같이 들어서 바다로 옮기자=Nous devrions tous le soulever ensemble et le porter à la mer
 숨구멍은 막지 않게 조심해=Faites attention à ne pas couvrir l'évent par lequel il respire
+
+# --- 대화 2125: 메신저 자주 쓰는 말 2005 (영화 대사 — 펭귄) (2026-12-07) ---
+펭귄이 뒤뚱뒤뚱 걷는 거 너무 귀여워=La façon dont les pingouins se dandinent est si mignonne
+아빠 펭귄이 발 위에 알을 품고 있어=Le père manchot garde l'œuf au chaud sur ses pattes
+추우니까 다 같이 붙어 있네=Ils sont blottis les uns contre les autres parce qu'il fait froid
+배로 미끄러져서 물에 들어간다=Ils glissent sur le ventre dans l'eau
+저 펭귄만 혼자 반대쪽으로 가=Seulement ce pingouin va dans le sens opposé

@@ -49558,3 +49558,9 @@ PC방 가자=Vamos jogar no cibercafé
 다 같이 들어서 바다로 옮기자=Devíamos todos levantá-lo juntos e levá-lo para o mar
 숨구멍은 막지 않게 조심해=Tenha cuidado para não cobrir o respiradouro através do qual respira
 헤엄쳐서 돌아간다, 살았어=Ele está nadando de volta ao mar, está salvo!
+
+# --- 대화 2125: 메신저 자주 쓰는 말 2005 (영화 대사 — 펭귄) (2026-12-07) ---
+펭귄이 뒤뚱뒤뚱 걷는 거 너무 귀여워=O jeito que os pinguins gingam é tão fofo
+추우니까 다 같이 붙어 있네=Eles estão amontoados porque está frio
+배로 미끄러져서 물에 들어간다=Eles deslizam de barriga para dentro da água
+저 펭귄만 혼자 반대쪽으로 가=Só que um pinguim está indo na direção oposta
