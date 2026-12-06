@@ -75449,13 +75449,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 컴퓨터 플러그 뽑아 놔=Débranchez l'ordinateur
 방금 바로 근처에 떨어진 것 같아=Je pense que la foudre vient de frapper quelque part très près
 
-# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
-빨간불인데 그냥 건너면 어떡해=Il ne faut pas traverser quand le feu est rouge
-저기 횡단보도까지 가서 건너자=Nous devrions marcher jusqu'au passage pour piétons là-bas et traverser
-차가 안 와도 신호는 지켜야지=Même si aucune voiture n'arrive, vous devez attendre le signal
-무단횡단하다가 경찰한테 걸렸어=J'ai été arrêté par la police alors que je traversais illégalement la route
-애들이 보고 따라 해=Les enfants le voient et copient ce que vous faites
-
 # --- 대화 2213: 메신저 자주 쓰는 말 2093 (영화 대사 — 에스컬레이터) (2026-12-07) ---
 에스컬레이터에서는 손잡이를 잡아=Tenez la main courante sur l'escalier roulant
 에스컬레이터에서 뛰면 위험해=Il est dangereux de courir sur l'escalator
@@ -75480,3 +75473,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 예초기 소리 때문에 아무것도 안 들려=Je n'entends rien à cause du bruit du coupe-herbe
 풀숲에 뱀 있을 수 있으니까 장화 신어=Il peut y avoir des serpents dans l'herbe, alors portez des bottes en caoutchouc
 길이 풀로 덮여서 산소를 못 찾겠어=Le chemin est couvert d'herbe, donc je ne trouve pas la tombe
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+빨간불인데 그냥 건너면 어떡해=Il ne faut pas traverser quand le feu est rouge
+저기 횡단보도까지 가서 건너자=Nous devrions marcher jusqu'au passage pour piétons là-bas et traverser
+차가 안 와도 신호는 지켜야지=Même si aucune voiture n'arrive, vous devez attendre le signal
+무단횡단하다가 경찰한테 걸렸어=J'ai été arrêté par la police alors que je traversais illégalement la route
+애들이 보고 따라 해=Les enfants regardent et imitent ce que vous faites

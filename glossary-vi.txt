@@ -68467,12 +68467,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 컴퓨터 플러그 뽑아 놔=Rút phích cắm máy tính
 방금 바로 근처에 떨어진 것 같아=Tôi nghĩ tia sét vừa đánh vào đâu đó rất gần
 
-# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
-저기 횡단보도까지 가서 건너자=Chúng ta nên đi bộ tới lối dành cho người đi bộ ở đằng kia và băng qua
-차가 안 와도 신호는 지켜야지=Dù không có xe nào tới cũng nên chờ tín hiệu
-무단횡단하다가 경찰한테 걸렸어=Tôi bị cảnh sát bắt khi đang băng qua đường trái phép
-애들이 보고 따라 해=Trẻ em nhìn thấy và bắt chước những gì bạn làm
-
 # --- 대화 2213: 메신저 자주 쓰는 말 2093 (영화 대사 — 에스컬레이터) (2026-12-07) ---
 에스컬레이터에서는 손잡이를 잡아=Giữ tay vịn trên thang cuốn
 에스컬레이터에서 뛰면 위험해=Chạy trên thang cuốn rất nguy hiểm
@@ -68499,3 +68493,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 풀숲에 뱀 있을 수 있으니까 장화 신어=Có thể có rắn trên cỏ, vì vậy hãy mang ủng cao su
 길이 풀로 덮여서 산소를 못 찾겠어=Đường đi phủ đầy cỏ nên tìm không thấy mộ
 다 깎고 나니까 훤해졌네=Bây giờ đã được cắt tỉa gọn gàng trông rất gọn gàng
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+저기 횡단보도까지 가서 건너자=Chúng ta nên đi bộ tới lối dành cho người đi bộ ở đằng kia và băng qua
+차가 안 와도 신호는 지켜야지=Dù không có xe nào tới cũng nên chờ tín hiệu
+무단횡단하다가 경찰한테 걸렸어=Tôi bị cảnh sát bắt khi đang băng qua đường trái phép
+애들이 보고 따라 해=Trẻ quan sát và bắt chước những gì bạn làm

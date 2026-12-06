@@ -44745,13 +44745,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 컴퓨터 플러그 뽑아 놔=Bilgisayarın fişini çekin
 방금 바로 근처에 떨어진 것 같아=Sanırım yıldırım çok yakın bir yere çarptı
 
-# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
-빨간불인데 그냥 건너면 어떡해=Kırmızı ışıkta karşıya geçmemelisiniz
-저기 횡단보도까지 가서 건너자=Oradaki yaya geçidine kadar yürümeli ve karşıya geçmeliyiz
-차가 안 와도 신호는 지켜야지=Hiç araba gelmese bile sinyali beklemelisiniz
-무단횡단하다가 경찰한테 걸렸어=Yasadışı yollardan geçerken polise yakalandım
-애들이 보고 따라 해=Çocuklar bunu görür ve yaptıklarınızı kopyalar
-
 # --- 대화 2213: 메신저 자주 쓰는 말 2093 (영화 대사 — 에스컬레이터) (2026-12-07) ---
 에스컬레이터에서는 손잡이를 잡아=Yürüyen merdivendeki tırabzanı tutun
 에스컬레이터에서 뛰면 위험해=Yürüyen merdivende koşmak tehlikeli
@@ -44778,3 +44771,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 풀숲에 뱀 있을 수 있으니까 장화 신어=Çimlerde yılanlar olabilir, bu yüzden lastik çizme giyin
 길이 풀로 덮여서 산소를 못 찾겠어=Yol çimenlerle kaplı olduğundan mezarı bulamıyorum
 다 깎고 나니까 훤해졌네=Şimdi hepsi kırpılmış, çok düzgün görünüyor
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+빨간불인데 그냥 건너면 어떡해=Kırmızı ışıkta karşıya geçmemelisiniz
+저기 횡단보도까지 가서 건너자=Oradaki yaya geçidine kadar yürümeli ve karşıya geçmeliyiz
+차가 안 와도 신호는 지켜야지=Hiç araba gelmese bile sinyali beklemelisiniz
+무단횡단하다가 경찰한테 걸렸어=Yasadışı yollardan geçerken polise yakalandım
+애들이 보고 따라 해=Çocuklar yaptıklarınızı izler ve taklit eder

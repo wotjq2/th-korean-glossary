@@ -38300,13 +38300,6 @@ PC방 가자=Jom main game kat internet cafe
 컴퓨터 플러그 뽑아 놔=Cabut plag komputer
 방금 바로 근처에 떨어진 것 같아=Saya rasa petir menyambar di suatu tempat yang sangat dekat
 
-# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
-빨간불인데 그냥 건너면 어떡해=Anda tidak seharusnya hanya melintas apabila lampu merah
-저기 횡단보도까지 가서 건너자=Kita harus berjalan ke lintasan di sana dan menyeberang
-차가 안 와도 신호는 지켜야지=Walaupun tiada kereta datang, anda harus menunggu isyarat
-무단횡단하다가 경찰한테 걸렸어=Saya ditangkap polis semasa melintas jalan secara haram
-애들이 보고 따라 해=Kanak-kanak melihatnya dan meniru apa yang anda lakukan
-
 # --- 대화 2213: 메신저 자주 쓰는 말 2093 (영화 대사 — 에스컬레이터) (2026-12-07) ---
 에스컬레이터에서는 손잡이를 잡아=Pegang susur tangan pada eskalator
 에스컬레이터에서 뛰면 위험해=Ia berbahaya untuk berlari di atas eskalator
@@ -38332,3 +38325,10 @@ PC방 가자=Jom main game kat internet cafe
 풀숲에 뱀 있을 수 있으니까 장화 신어=Mungkin ada ular di rumput, jadi pakai kasut getah
 길이 풀로 덮여서 산소를 못 찾겠어=Laluan itu ditutup dengan rumput, jadi saya tidak dapat mencari kubur
 다 깎고 나니까 훤해졌네=Kini setelah semuanya dipangkas, ia kelihatan begitu kemas
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+빨간불인데 그냥 건너면 어떡해=Anda tidak seharusnya hanya melintas apabila lampu merah
+저기 횡단보도까지 가서 건너자=Kita harus berjalan ke lintasan di sana dan menyeberang
+차가 안 와도 신호는 지켜야지=Walaupun tiada kereta datang, anda harus menunggu isyarat
+무단횡단하다가 경찰한테 걸렸어=Saya ditangkap polis semasa melintas jalan secara haram
+애들이 보고 따라 해=Kanak-kanak menonton dan meniru apa yang anda lakukan
