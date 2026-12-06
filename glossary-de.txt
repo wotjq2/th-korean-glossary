@@ -47742,3 +47742,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 성공은 노력하기에 달렸어=Der Erfolg hängt davon ab, wie sehr Sie es versuchen
 결과는 네 선택에 달렸어=Das Ergebnis hängt von Ihrer Wahl ab
 그건 가격에 달렸어=Das hängt vom Preis ab
+
+# --- 대화 1551: 메신저 자주 쓰는 말 1431 (~려니 하다) (2026-12-06) ---
+그냥 그러려니 해=Lass es einfach los
+괜찮겠거니 했어=Ich ging davon aus, dass es in Ordnung wäre
+늦으려니 하고 기다렸어=Ich ging davon aus, dass sie zu spät kommen würden, also wartete ich
+바쁘려니 하고 연락 안 했어=Ich dachte, Sie wären beschäftigt, also habe ich Sie nicht kontaktiert
+원래 그런 사람이려니 해=Akzeptiere einfach, dass sie so sind

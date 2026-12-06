@@ -61227,3 +61227,10 @@ PC방 가자=Ayo main game di warnet
 성공은 노력하기에 달렸어=Kesuksesan bergantung pada seberapa keras Anda berusaha
 결과는 네 선택에 달렸어=Hasilnya tergantung pada pilihan Anda
 그건 가격에 달렸어=Itu tergantung pada harganya
+
+# --- 대화 1551: 메신저 자주 쓰는 말 1431 (~려니 하다) (2026-12-06) ---
+그냥 그러려니 해=Biarkan saja
+알아서 하겠거니 했어=Saya pikir mereka akan menanganinya sendiri
+늦으려니 하고 기다렸어=Saya pikir mereka akan terlambat, jadi saya menunggu
+바쁘려니 하고 연락 안 했어=Saya pikir Anda sedang sibuk, jadi saya tidak menghubungi Anda
+원래 그런 사람이려니 해=Terima saja bahwa mereka memang seperti itu

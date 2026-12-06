@@ -40398,3 +40398,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 성공은 노력하기에 달렸어=Başarı ne kadar çabaladığınıza bağlıdır
 결과는 네 선택에 달렸어=Sonuç seçiminize bağlıdır
 그건 가격에 달렸어=Bu fiyata bağlı
+
+# --- 대화 1551: 메신저 자주 쓰는 말 1431 (~려니 하다) (2026-12-06) ---
+알아서 하겠거니 했어=Bu işi kendilerinin halledeceğini düşündüm
+늦으려니 하고 기다렸어=Geç kalacaklarını düşündüm, o yüzden bekledim
+바쁘려니 하고 연락 안 했어=Meşgul olduğunu düşündüm o yüzden seninle iletişime geçmedim
+원래 그런 사람이려니 해=Sadece onların böyle olduğunu kabul et

@@ -33982,3 +33982,9 @@ PC방 가자=Jom main game kat internet cafe
 성공은 노력하기에 달렸어=Kejayaan bergantung pada seberapa keras anda mencuba
 결과는 네 선택에 달렸어=Hasilnya bergantung pada pilihan anda
 그건 가격에 달렸어=Itu bergantung pada harga
+
+# --- 대화 1551: 메신저 자주 쓰는 말 1431 (~려니 하다) (2026-12-06) ---
+괜찮겠거니 했어=Saya mengandaikan ia akan baik-baik saja
+알아서 하겠거니 했어=Saya fikir mereka akan mengendalikannya sendiri
+늦으려니 하고 기다렸어=Saya fikir mereka akan terlambat, jadi saya menunggu
+바쁘려니 하고 연락 안 했어=Saya rasa awak sibuk, jadi saya tidak menghubungi awak

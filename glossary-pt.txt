@@ -45751,3 +45751,10 @@ PC방 가자=Vamos jogar no cibercafé
 성공은 노력하기에 달렸어=O sucesso depende de quanto você tenta
 결과는 네 선택에 달렸어=O resultado depende da sua escolha
 그건 가격에 달렸어=Isso depende do preço
+
+# --- 대화 1551: 메신저 자주 쓰는 말 1431 (~려니 하다) (2026-12-06) ---
+괜찮겠거니 했어=Eu presumi que ficaria tudo bem
+알아서 하겠거니 했어=Achei que eles cuidariam disso sozinhos
+늦으려니 하고 기다렸어=Achei que eles iriam se atrasar, então esperei
+바쁘려니 하고 연락 안 했어=Achei que você estava ocupado, então não entrei em contato com você
+원래 그런 사람이려니 해=Apenas aceite que eles são assim
