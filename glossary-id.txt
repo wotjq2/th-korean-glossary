@@ -64816,3 +64816,10 @@ PC방 가자=Ayo main game di warnet
 집도 차도 다 넘어갔어=Kami kehilangan rumah dan mobil
 가족한테 차마 말을 못 하겠어=Saya tidak bisa memaksakan diri untuk memberi tahu keluarga saya
 바닥부터 다시 시작하면 돼=Kita bisa memulainya lagi dari bawah
+
+# --- 대화 2098: 메신저 자주 쓰는 말 1978 (영화 대사 — 경비행기) (2026-12-07) ---
+조종석 옆자리에 앉아도 돼요=Bolehkah saya duduk di kursi sebelah pilot?
+프로펠러 돌아가는 소리가 엄청 커=Suara baling-baling yang berputar sungguh nyaring
+헤드셋 써야 서로 말 들려=Kami harus memakai headset untuk mendengar satu sama lain
+작은 비행기라 바람에 많이 흔들려=Ini adalah pesawat kecil, jadi banyak berguncang saat tertiup angin
+구름 바로 위를 날고 있어=Kami terbang tepat di atas awan
