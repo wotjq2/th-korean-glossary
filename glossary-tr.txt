@@ -41800,3 +41800,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이 열매 먹어도 되는 거야=Bu meyveyi yemek güvenli midir?
 강을 건너야 해=Nehri geçmemiz lazım
 밤에는 불을 꺼뜨리면 안 돼=Geceleri ateşin sönmesine izin vermemeliyiz
+
+# --- 대화 1769: 메신저 자주 쓰는 말 1649 (영화 대사 — 극지 탐사) (2026-12-06) ---
+눈보라가 몰려온다=Bir kar fırtınası geliyor
+손가락에 감각이 없어=parmaklarımı hissedemiyorum
+잠들면 안 돼, 정신 차려=Uyumayın, uyanık kalın!
+기지까지 10킬로미터 남았어=Üsse on kilometre kaldı
+얼음이 갈라지고 있어=Buz çatlıyor!

@@ -47889,3 +47889,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이 열매 먹어도 되는 거야=Czy jedzenie tego owocu jest bezpieczne?
 강을 건너야 해=Musimy przeprawić się przez rzekę
 밤에는 불을 꺼뜨리면 안 돼=Nie możemy pozwolić, aby ogień zgasł w nocy
+
+# --- 대화 1769: 메신저 자주 쓰는 말 1649 (영화 대사 — 극지 탐사) (2026-12-06) ---
+눈보라가 몰려온다=Nadchodzi zamieć
+손가락에 감각이 없어=Nie czuję palców
+기지까지 10킬로미터 남았어=Do bazy pozostało dziesięć kilometrów
+얼음이 갈라지고 있어=Lód pęka!
