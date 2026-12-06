@@ -46196,3 +46196,11 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 노트북이 안 켜져=Mój laptop nie chce się włączyć
 마우스가 안 움직여=Kursor myszy nie będzie się poruszał
 바이러스 걸린 것 같아=Myślę, że ma wirusa
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=To wygląda na oszustwo
+링크 누르지 마=Nie klikaj linku
+경찰에 신고하자=Zgłośmy to na policję
+은행이라면서 전화 왔어=Ktoś zadzwonił, podając się za pracownika banku
+절대 돈 보내지 마=Nigdy nie wysyłaj im pieniędzy
+가족인 척하는 문자야=To SMS udający, że pochodzi od rodziny

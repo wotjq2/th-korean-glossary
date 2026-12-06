@@ -47456,3 +47456,12 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 노트북이 안 켜져=Mein Laptop lässt sich nicht einschalten
 마우스가 안 움직여=Der Mauszeiger bewegt sich nicht
 바이러스 걸린 것 같아=Ich denke, es hat einen Virus
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=Das sieht nach einem Betrug aus
+링크 누르지 마=Klicken Sie nicht auf den Link
+경찰에 신고하자=Melden wir es der Polizei
+은행이라면서 전화 왔어=Jemand rief an und gab vor, von der Bank zu sein
+절대 돈 보내지 마=Schicken Sie ihnen niemals Geld
+인증번호 알려 주면 안 돼=Geben Sie niemals Ihren Bestätigungscode weiter
+가족인 척하는 문자야=Es handelt sich um einen Text, der vorgibt, aus der Familie zu stammen

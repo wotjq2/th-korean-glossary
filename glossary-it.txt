@@ -43554,3 +43554,12 @@ PC방 가자=Andiamo a giocare all'internet cafè
 노트북이 안 켜져=Il mio portatile non si accende
 마우스가 안 움직여=Il cursore del mouse non si sposterà
 바이러스 걸린 것 같아=Penso che abbia un virus
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=Sembra una truffa
+링크 누르지 마=Non fare clic sul collegamento
+경찰에 신고하자=Segnalatelo alla polizia
+은행이라면서 전화 왔어=Qualcuno ha chiamato dicendo di essere della banca
+절대 돈 보내지 마=Non inviare mai loro denaro
+인증번호 알려 주면 안 돼=Non fornire mai il tuo codice di verifica
+가족인 척하는 문자야=È un testo che finge di provenire dalla famiglia

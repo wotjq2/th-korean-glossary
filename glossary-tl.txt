@@ -29421,3 +29421,12 @@ PC방 가자=Maglaro tayo sa internet cafe
 노트북이 안 켜져=Hindi mag-on ang laptop ko
 마우스가 안 움직여=Hindi gagalaw ang cursor ng mouse
 바이러스 걸린 것 같아=Sa tingin ko may virus ito
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=Mukhang scam ito
+링크 누르지 마=Huwag i-click ang link
+경찰에 신고하자=Isumbong natin sa pulis
+은행이라면서 전화 왔어=May tumawag na nagsasabing galing siya sa bangko
+절대 돈 보내지 마=Huwag kailanman magpadala sa kanila ng pera
+인증번호 알려 주면 안 돼=Huwag kailanman ibigay ang iyong verification code
+가족인 척하는 문자야=Ito ay isang text na nagpapanggap na mula sa pamilya

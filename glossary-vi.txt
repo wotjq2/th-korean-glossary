@@ -63851,3 +63851,12 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 노트북이 안 켜져=Máy tính xách tay của tôi không bật
 마우스가 안 움직여=Con trỏ chuột sẽ không di chuyển
 바이러스 걸린 것 같아=Tôi nghĩ nó có virus
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=Điều này có vẻ giống như một trò lừa đảo
+링크 누르지 마=Không nhấp vào liên kết
+경찰에 신고하자=Chúng ta hãy báo cảnh sát
+은행이라면서 전화 왔어=Có người gọi đến tự xưng là từ ngân hàng
+절대 돈 보내지 마=Đừng bao giờ gửi tiền cho họ
+인증번호 알려 주면 안 돼=Không bao giờ đưa ra mã xác minh của bạn
+가족인 척하는 문자야=Đó là một tin nhắn giả vờ là từ gia đình

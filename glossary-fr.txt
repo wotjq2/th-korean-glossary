@@ -70797,3 +70797,12 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 노트북이 안 켜져=Mon ordinateur portable ne s'allume pas
 마우스가 안 움직여=Le curseur de la souris ne bouge pas
 바이러스 걸린 것 같아=je pense qu'il y a un virus
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=Cela ressemble à une arnaque
+링크 누르지 마=Ne cliquez pas sur le lien
+경찰에 신고하자=Signalons-le à la police
+은행이라면서 전화 왔어=Quelqu'un a appelé en prétendant appartenir à la banque.
+절대 돈 보내지 마=Ne leur envoie jamais d'argent
+인증번호 알려 주면 안 돼=Ne donnez jamais votre code de vérification
+가족인 척하는 문자야=C'est un texte prétendant provenir de la famille

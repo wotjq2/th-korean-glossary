@@ -45463,3 +45463,12 @@ PC방 가자=Vamos jogar no cibercafé
 노트북이 안 켜져=Meu laptop não liga
 마우스가 안 움직여=O cursor do mouse não se moverá
 바이러스 걸린 것 같아=acho que tem vírus
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=Isso parece uma farsa
+링크 누르지 마=Não clique no link
+경찰에 신고하자=Vamos denunciar isso à polícia
+은행이라면서 전화 왔어=Alguém ligou alegando ser do banco
+절대 돈 보내지 마=Nunca envie dinheiro para eles
+인증번호 알려 주면 안 돼=Nunca forneça seu código de verificação
+가족인 척하는 문자야=É um texto fingindo ser de família

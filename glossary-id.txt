@@ -60942,3 +60942,12 @@ PC방 가자=Ayo main game di warnet
 노트북이 안 켜져=Laptop saya tidak mau hidup
 마우스가 안 움직여=Kursor mouse tidak akan bergerak
 바이러스 걸린 것 같아=Menurutku itu ada virusnya
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=Ini terlihat seperti penipuan
+링크 누르지 마=Jangan klik tautannya
+경찰에 신고하자=Mari kita laporkan ke polisi
+은행이라면서 전화 왔어=Seseorang menelepon mengaku dari bank
+절대 돈 보내지 마=Jangan pernah mengirimi mereka uang
+인증번호 알려 주면 안 돼=Jangan pernah memberikan kode verifikasi Anda
+가족인 척하는 문자야=Itu adalah teks yang berpura-pura berasal dari keluarga

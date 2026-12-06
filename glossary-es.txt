@@ -70839,3 +70839,12 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 노트북이 안 켜져=Mi laptop no enciende
 마우스가 안 움직여=El cursor del mouse no se moverá.
 바이러스 걸린 것 같아=creo que tiene un virus
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=Esto parece una estafa
+링크 누르지 마=No hagas clic en el enlace
+경찰에 신고하자=Denunciemoslo a la policia
+은행이라면서 전화 왔어=Alguien llamó diciendo ser del banco.
+절대 돈 보내지 마=Nunca les envíes dinero
+인증번호 알려 주면 안 돼=Nunca des tu código de verificación
+가족인 척하는 문자야=Es un texto que pretende ser de la familia.

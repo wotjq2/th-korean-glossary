@@ -40110,3 +40110,12 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 노트북이 안 켜져=Dizüstü bilgisayarım açılmıyor
 마우스가 안 움직여=Fare imleci hareket etmeyecek
 바이러스 걸린 것 같아=Sanırım virüs var
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=Bu bir dolandırıcılığa benziyor
+링크 누르지 마=Bağlantıya tıklamayın
+경찰에 신고하자=Polise haber verelim
+은행이라면서 전화 왔어=Birisi bankadan olduğunu iddia ederek aradı
+절대 돈 보내지 마=Onlara asla para göndermeyin
+인증번호 알려 주면 안 돼=Doğrulama kodunuzu asla vermeyin
+가족인 척하는 문자야=Aileden geliyormuş gibi görünen bir mesaj

@@ -33698,3 +33698,12 @@ PC방 가자=Jom main game kat internet cafe
 노트북이 안 켜져=Komputer riba saya tidak akan dihidupkan
 마우스가 안 움직여=Kursor tetikus tidak akan bergerak
 바이러스 걸린 것 같아=Saya fikir ia mempunyai virus
+
+# --- 대화 1507: 메신저 자주 쓰는 말 1387 (사기 조심) (2026-12-06) ---
+이거 사기 같아=Ini kelihatan seperti penipuan
+링크 누르지 마=Jangan klik pautan
+경찰에 신고하자=Mari kita laporkan kepada polis
+은행이라면서 전화 왔어=Ada yang menelefon mengaku dari bank
+절대 돈 보내지 마=Jangan sekali-kali menghantar wang kepada mereka
+인증번호 알려 주면 안 돼=Jangan sekali-kali memberikan kod pengesahan anda
+가족인 척하는 문자야=Ia adalah teks yang berpura-pura daripada keluarga
