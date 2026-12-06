@@ -64073,3 +64073,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 글씨가 보일락 말락 해=Chữ viết khó nhìn thấy được
 잠이 들락 말락 할 때 전화가 왔어=Điện thoại reo đúng lúc tôi đang ngủ gật
 머리가 어깨에 닿을락 말락 해=Tóc tôi chỉ dài tới vai
+
+# --- 대화 1542: 메신저 자주 쓰는 말 1422 (~기 짝이 없다) (2026-12-06) ---
+한심하기 짝이 없어=Điều đó thật thảm hại
+이 의자 불편하기 짝이 없어=Chiếc ghế này cực kỳ khó chịu
+그 사람 무례하기 짝이 없어=Người đó thật vô cùng thô lỗ
+위험하기 짝이 없는 길이야=Đó là một con đường cực kỳ nguy hiểm
+억울하기 짝이 없어=Thật không công bằng, tôi thực sự khó chịu

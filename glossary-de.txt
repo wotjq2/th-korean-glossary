@@ -47680,3 +47680,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 글씨가 보일락 말락 해=Die Schrift ist kaum sichtbar
 잠이 들락 말락 할 때 전화가 왔어=Das Telefon klingelte gerade, als ich einschlief
 머리가 어깨에 닿을락 말락 해=Meine Haare reichen kaum bis zu meinen Schultern
+
+# --- 대화 1542: 메신저 자주 쓰는 말 1422 (~기 짝이 없다) (2026-12-06) ---
+한심하기 짝이 없어=Das ist einfach erbärmlich
+이 의자 불편하기 짝이 없어=Dieser Stuhl ist äußerst unbequem
+그 사람 무례하기 짝이 없어=Diese Person ist unglaublich unhöflich
+위험하기 짝이 없는 길이야=Es ist eine äußerst gefährliche Straße
+억울하기 짝이 없어=Es ist so unfair, ich bin wirklich verärgert

@@ -61165,3 +61165,9 @@ PC방 가자=Ayo main game di warnet
 글씨가 보일락 말락 해=Tulisannya hampir tidak terlihat
 잠이 들락 말락 할 때 전화가 왔어=Telepon berdering tepat saat aku tertidur
 머리가 어깨에 닿을락 말락 해=Rambutku hampir tidak mencapai bahuku
+
+# --- 대화 1542: 메신저 자주 쓰는 말 1422 (~기 짝이 없다) (2026-12-06) ---
+이 의자 불편하기 짝이 없어=Kursi ini sangat tidak nyaman
+그 사람 무례하기 짝이 없어=Orang itu sangat kasar
+위험하기 짝이 없는 길이야=Ini adalah jalan yang sangat berbahaya
+억울하기 짝이 없어=Ini sangat tidak adil, saya sungguh kesal
