@@ -43896,3 +43896,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이 가격이면 공짜나 다름없어=A questo prezzo è praticamente gratis
 우린 가족이나 다름없어=Siamo praticamente una famiglia
 새것이나 다름없어=È praticamente nuovo di zecca
+
+# --- 대화 1560: 메신저 자주 쓰는 말 1440 (~ㄹ까 해서) (2026-12-06) ---
+배고플까 해서 간식 사 왔어=Ho pensato che potessi avere fame, quindi ho comprato degli snack
+혹시나 해서 물어보는 거야=Lo chiedo solo per ogni evenienza
+추울까 해서 담요 챙겼어=Ho preparato una coperta nel caso facesse freddo
+심심할까 해서 책 몇 권 가져왔어=Ho portato qualche libro nel caso ti annoiassi

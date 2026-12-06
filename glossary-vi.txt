@@ -64194,3 +64194,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 이 가격이면 공짜나 다름없어=Ở mức giá này, nó gần như miễn phí
 우린 가족이나 다름없어=Chúng tôi thực tế là gia đình
 이긴 거나 다름없어=Chúng tôi có tốt như đã thắng
+
+# --- 대화 1560: 메신저 자주 쓰는 말 1440 (~ㄹ까 해서) (2026-12-06) ---
+배고플까 해서 간식 사 왔어=Tôi nghĩ bạn có thể đói nên tôi đã mua đồ ăn nhẹ
+혹시나 해서 물어보는 거야=Tôi chỉ hỏi trong trường hợp
+추울까 해서 담요 챙겼어=Tôi đắp chăn phòng trường hợp trời lạnh
+심심할까 해서 책 몇 권 가져왔어=Tôi mang theo một vài cuốn sách phòng trường hợp bạn thấy chán
