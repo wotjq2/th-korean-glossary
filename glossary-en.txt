@@ -80957,13 +80957,6 @@ PC방 가자=Let's go play games at the internet cafe
 직접 포장해서 리본까지 달았어=I wrapped them myself and even added a ribbon
 빼빼로 게임 하자, 먼저 떨어지면 지는 거야=We should play the stick cookie game, whoever lets go first loses
 
-# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
-오늘이 단오라서 그네뛰기 대회가 있대=Today is the Dano festival, so they say there is a swing contest
-그네 더 높이 굴러=Swing even higher than that!
-수리취떡은 수레바퀴 모양이야=The rice cakes for this day are shaped like cart wheels
-여름 잘 나라고 부채를 선물하는 날이야=It is a day for giving hand fans as gifts so people get through the summer well
-단오에는 쑥을 문에 걸어 둬=On Dano, people hang mugwort on the door
-
 # --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
 부럼 깨물면 일 년 동안 부스럼이 안 난대=They say cracking nuts with your teeth on this day keeps skin boils away all year
 올해 첫 보름달이 엄청 크다=The first full moon of the year is huge
@@ -80977,3 +80970,10 @@ PC방 가자=Let's go play games at the internet cafe
 사탕 바구니가 생각보다 비싸네=The candy baskets are more expensive than I thought
 한 달 전에 초콜릿 준 거 기억하지=You remember I gave you chocolate a month ago, right?
 사탕 대신 꽃을 준비했어=I prepared flowers instead of candy
+
+# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
+오늘이 단오라서 그네뛰기 대회가 있대=Today is the Dano festival, so they say there is a swing contest
+그네 더 높이 굴러=Swing even higher than that!
+수리취떡은 수레바퀴 모양이야=The rice cakes for this day are shaped like cart wheels
+여름 잘 나라고 부채를 선물하는 날이야=It is a day for giving hand fans as gifts so people get through the summer well
+단오에는 쑥을 문에 걸어 둬=On Dano, people hang mugwort on the door

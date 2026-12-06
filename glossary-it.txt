@@ -47790,13 +47790,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 직접 포장해서 리본까지 달았어=Li ho avvolti io stesso e ho anche aggiunto un nastro
 빼빼로 게임 하자, 먼저 떨어지면 지는 거야=Dovremmo giocare al gioco dei biscotti stecchi, perde chi lascia andare per primo
 
-# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
-오늘이 단오라서 그네뛰기 대회가 있대=Oggi è il festival di Dano, quindi dicono che ci sia una gara di swing
-그네 더 높이 굴러=Oscilla ancora più in alto!
-수리취떡은 수레바퀴 모양이야=Le gallette di riso di questo giorno hanno la forma di ruote di carro
-여름 잘 나라고 부채를 선물하는 날이야=È un giorno in cui regalare ventagli in modo che le persone trascorrano bene l'estate
-단오에는 쑥을 문에 걸어 둬=A Dano la gente appende l'artemisia alla porta
-
 # --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
 부럼 깨물면 일 년 동안 부스럼이 안 난대=Dicono che schiacciare le noci con i denti in questo giorno faccia sì che la pelle non formi bolle tutto l'anno
 올해 첫 보름달이 엄청 크다=La prima luna piena dell'anno è enorme
@@ -47809,3 +47802,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 사탕 바구니가 생각보다 비싸네=I cestini di caramelle sono più costosi di quanto pensassi
 한 달 전에 초콜릿 준 거 기억하지=Ti ricordi che ti ho dato la cioccolata un mese fa, vero?
 사탕 대신 꽃을 준비했어=Ho preparato dei fiori invece delle caramelle
+
+# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
+오늘이 단오라서 그네뛰기 대회가 있대=Oggi è il festival di Dano, quindi dicono che ci sia una gara di swing
+그네 더 높이 굴러=Oscilla ancora più in alto!
+수리취떡은 수레바퀴 모양이야=Le gallette di riso di questo giorno hanno la forma di ruote di carro
+여름 잘 나라고 부채를 선물하는 날이야=È un giorno in cui regalare ventagli in modo che le persone trascorrano bene l'estate
+단오에는 쑥을 문에 걸어 둬=A Dano la gente appende l'artemisia alla porta

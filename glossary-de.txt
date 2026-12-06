@@ -51678,13 +51678,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 직접 포장해서 리본까지 달았어=Ich habe sie selbst eingewickelt und sogar ein Band hinzugefügt
 빼빼로 게임 하자, 먼저 떨어지면 지는 거야=Wir sollten das Stick-Cookie-Spiel spielen, wer zuerst loslässt, verliert
 
-# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
-오늘이 단오라서 그네뛰기 대회가 있대=Heute ist das Dano-Festival, also gibt es angeblich einen Swing-Wettbewerb
-그네 더 높이 굴러=Schwingen Sie noch höher!
-수리취떡은 수레바퀴 모양이야=Die Reiskuchen für diesen Tag haben die Form von Wagenrädern
-여름 잘 나라고 부채를 선물하는 날이야=Es ist ein Tag, an dem Handfächer verschenkt werden, damit die Menschen gut durch den Sommer kommen
-단오에는 쑥을 문에 걸어 둬=Auf Dano hängen die Leute Beifuß an die Tür
-
 # --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
 올해 첫 보름달이 엄청 크다=Der erste Vollmond des Jahres ist riesig
 달집 태우면서 소원 빌자=Wir sollten uns etwas wünschen, während das Lagerfeuer brennt
@@ -51696,3 +51689,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 사탕 바구니가 생각보다 비싸네=Die Süßigkeitenkörbe sind teurer als ich dachte
 한 달 전에 초콜릿 준 거 기억하지=Du erinnerst dich, dass ich dir vor einem Monat Schokolade gegeben habe, oder?
 사탕 대신 꽃을 준비했어=Ich habe Blumen statt Süßigkeiten vorbereitet
+
+# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
+오늘이 단오라서 그네뛰기 대회가 있대=Heute ist das Dano-Festival, also gibt es angeblich einen Swing-Wettbewerb
+그네 더 높이 굴러=Schwingen Sie noch höher!
+수리취떡은 수레바퀴 모양이야=Die Reiskuchen für diesen Tag haben die Form von Wagenrädern
+여름 잘 나라고 부채를 선물하는 날이야=Es ist ein Tag, an dem Handfächer verschenkt werden, damit die Menschen gut durch den Sommer kommen
+단오에는 쑥을 문에 걸어 둬=Auf Dano hängen die Leute Beifuß an die Tür

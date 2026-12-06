@@ -33623,12 +33623,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 직접 포장해서 리본까지 달았어=Ako mismo ang nagbalot sa kanila at nagdagdag pa ng ribbon
 빼빼로 게임 하자, 먼저 떨어지면 지는 거야=Dapat tayong maglaro ng stick cookie game, kung sino ang unang bumitaw ay talo
 
-# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
-오늘이 단오라서 그네뛰기 대회가 있대=Dano festival ngayon, kaya may swing contest daw
-수리취떡은 수레바퀴 모양이야=Ang mga rice cake para sa araw na ito ay hugis ng mga gulong ng kariton
-여름 잘 나라고 부채를 선물하는 날이야=Ito ay isang araw para sa pagbibigay ng mga tagahanga ng kamay bilang mga regalo upang ang mga tao ay magtagumpay sa tag-araw
-단오에는 쑥을 문에 걸어 둬=Sa Dano, ang mga tao ay nagsabit ng mugwort sa pinto
-
 # --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
 올해 첫 보름달이 엄청 크다=Ang unang kabilugan ng buwan ng taon ay napakalaki
 달집 태우면서 소원 빌자=Dapat tayong mag-wish habang nasusunog ang siga
@@ -33640,3 +33634,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 사탕 바구니가 생각보다 비싸네=Ang mga basket ng kendi ay mas mahal kaysa sa naisip ko
 한 달 전에 초콜릿 준 거 기억하지=Naalala mo binigyan kita ng tsokolate isang buwan na ang nakalipas, di ba?
 사탕 대신 꽃을 준비했어=Naghanda ako ng mga bulaklak sa halip na kendi
+
+# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
+오늘이 단오라서 그네뛰기 대회가 있대=Dano festival ngayon, kaya may swing contest daw
+수리취떡은 수레바퀴 모양이야=Ang mga rice cake para sa araw na ito ay hugis ng mga gulong ng kariton
+여름 잘 나라고 부채를 선물하는 날이야=Ito ay isang araw para sa pagbibigay ng mga tagahanga ng kamay bilang mga regalo upang ang mga tao ay magtagumpay sa tag-araw
+단오에는 쑥을 문에 걸어 둬=Sa Dano, ang mga tao ay nagsabit ng mugwort sa pinto

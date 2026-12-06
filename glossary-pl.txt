@@ -50410,13 +50410,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 직접 포장해서 리본까지 달았어=Sama je zapakowałam i nawet dodałam wstążkę
 빼빼로 게임 하자, 먼저 떨어지면 지는 거야=Powinniśmy zagrać w grę z ciasteczkami, kto pierwszy puści, przegrywa
 
-# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
-오늘이 단오라서 그네뛰기 대회가 있대=Dziś jest festiwal Dano, więc mówią, że jest konkurs swingowy
-그네 더 높이 굴러=Huśtaj się jeszcze wyżej!
-수리취떡은 수레바퀴 모양이야=Wafle ryżowe na ten dzień mają kształt kół wozu
-여름 잘 나라고 부채를 선물하는 날이야=Jest to dzień, w którym wręcza się wachlarze w formie prezentów, aby ludzie dobrze przetrwali lato
-단오에는 쑥을 문에 걸어 둬=Na Dano ludzie wieszają bylicę na drzwiach
-
 # --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
 부럼 깨물면 일 년 동안 부스럼이 안 난대=Mówią, że pękanie orzechów zębami tego dnia zapobiegnie czyrakom skóry przez cały rok
 올해 첫 보름달이 엄청 크다=Pierwsza pełnia księżyca w roku jest ogromna
@@ -50429,3 +50422,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 사탕 바구니가 생각보다 비싸네=Kosze ze słodyczami są droższe niż myślałem
 한 달 전에 초콜릿 준 거 기억하지=Pamiętasz, jak dałem ci czekoladę miesiąc temu, prawda?
 사탕 대신 꽃을 준비했어=Zamiast słodyczy przygotowałam kwiaty
+
+# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
+오늘이 단오라서 그네뛰기 대회가 있대=Dziś jest festiwal Dano, więc mówią, że jest konkurs swingowy
+그네 더 높이 굴러=Huśtaj się jeszcze wyżej!
+수리취떡은 수레바퀴 모양이야=Wafle ryżowe na ten dzień mają kształt kół wozu
+여름 잘 나라고 부채를 선물하는 날이야=Jest to dzień, w którym wręcza się wachlarze w formie prezentów, aby ludzie dobrze przetrwali lato
+단오에는 쑥을 문에 걸어 둬=Na Dano ludzie wieszają bylicę na drzwiach

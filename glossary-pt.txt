@@ -49718,13 +49718,6 @@ PC방 가자=Vamos jogar no cibercafé
 직접 포장해서 리본까지 달았어=Eu mesmo os embrulhei e até adicionei uma fita
 빼빼로 게임 하자, 먼저 떨어지면 지는 거야=Devíamos jogar o jogo do biscoito, quem largar primeiro perde
 
-# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
-오늘이 단오라서 그네뛰기 대회가 있대=Hoje é festival de Dano, então dizem que tem concurso de swing
-그네 더 높이 굴러=Balance ainda mais alto que isso!
-수리취떡은 수레바퀴 모양이야=Os bolos de arroz deste dia têm o formato de rodas de carroça
-여름 잘 나라고 부채를 선물하는 날이야=É um dia para dar leques de presente para que as pessoas passem bem o verão
-단오에는 쑥을 문에 걸어 둬=Em Dano, as pessoas penduram artemísia na porta
-
 # --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
 올해 첫 보름달이 엄청 크다=A primeira lua cheia do ano é enorme
 달집 태우면서 소원 빌자=Devíamos fazer um desejo enquanto a fogueira queima
@@ -49737,3 +49730,10 @@ PC방 가자=Vamos jogar no cibercafé
 사탕 바구니가 생각보다 비싸네=As cestas de doces são mais caras do que eu pensava
 한 달 전에 초콜릿 준 거 기억하지=Você lembra que eu te dei chocolate há um mês, certo?
 사탕 대신 꽃을 준비했어=Preparei flores em vez de doces
+
+# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
+오늘이 단오라서 그네뛰기 대회가 있대=Hoje é festival de Dano, então dizem que tem concurso de swing
+그네 더 높이 굴러=Balance ainda mais alto que isso!
+수리취떡은 수레바퀴 모양이야=Os bolos de arroz deste dia têm o formato de rodas de carroça
+여름 잘 나라고 부채를 선물하는 날이야=É um dia para dar leques de presente para que as pessoas passem bem o verão
+단오에는 쑥을 문에 걸어 둬=Em Dano, as pessoas penduram artemísia na porta

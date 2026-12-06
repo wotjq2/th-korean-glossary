@@ -75034,13 +75034,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 직접 포장해서 리본까지 달았어=Je les ai enveloppés moi-même et j'ai même ajouté un ruban
 빼빼로 게임 하자, 먼저 떨어지면 지는 거야=Nous devrions jouer au jeu du stick cookie, celui qui lâche prise en premier perd
 
-# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
-오늘이 단오라서 그네뛰기 대회가 있대=Aujourd'hui c'est le festival de Dano, donc on dit qu'il y a un concours de swing
-그네 더 높이 굴러=Balancez-vous encore plus haut que ça !
-수리취떡은 수레바퀴 모양이야=Les galettes de riz de ce jour ont la forme de roues de charrette
-여름 잘 나라고 부채를 선물하는 날이야=C'est une journée pour offrir des éventails en cadeau afin que les gens passent bien l'été.
-단오에는 쑥을 문에 걸어 둬=À Dano, les gens accrochent de l'armoise à la porte
-
 # --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
 부럼 깨물면 일 년 동안 부스럼이 안 난대=On dit que casser des noix avec les dents ce jour-là éloigne la peau des boutons toute l'année.
 올해 첫 보름달이 엄청 크다=La première pleine lune de l'année est énorme
@@ -75052,3 +75045,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 사탕 바구니가 생각보다 비싸네=Les paniers de bonbons sont plus chers que je ne le pensais
 한 달 전에 초콜릿 준 거 기억하지=Tu te souviens que je t'ai donné du chocolat il y a un mois, n'est-ce pas ?
 사탕 대신 꽃을 준비했어=J'ai préparé des fleurs au lieu de bonbons
+
+# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
+오늘이 단오라서 그네뛰기 대회가 있대=Aujourd'hui c'est le festival de Dano, donc on dit qu'il y a un concours de swing
+그네 더 높이 굴러=Balancez-vous encore plus haut que ça !
+수리취떡은 수레바퀴 모양이야=Les galettes de riz de ce jour ont la forme de roues de charrette
+여름 잘 나라고 부채를 선물하는 날이야=C'est une journée pour offrir des éventails en cadeau afin que les gens passent bien l'été.
+단오에는 쑥을 문에 걸어 둬=À Dano, les gens accrochent de l'armoise à la porte

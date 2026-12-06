@@ -68059,13 +68059,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 직접 포장해서 리본까지 달았어=Tôi đã tự mình gói chúng và thậm chí còn thêm một dải ruy băng
 빼빼로 게임 하자, 먼저 떨어지면 지는 거야=Chúng ta nên chơi trò chơi bánh quy, ai buông trước sẽ thua
 
-# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
-오늘이 단오라서 그네뛰기 대회가 있대=Hôm nay là lễ hội Dano nên người ta nói có cuộc thi đu dây
-그네 더 높이 굴러=Đu thậm chí còn cao hơn thế!
-수리취떡은 수레바퀴 모양이야=Những chiếc bánh gạo trong ngày này có hình bánh xe đẩy
-여름 잘 나라고 부채를 선물하는 날이야=Là ngày tặng quà quạt tay để mọi người vượt qua mùa hè vui vẻ
-단오에는 쑥을 문에 걸어 둬=Trên Dano, người ta treo ngải cứu trên cửa
-
 # --- 대화 2144: 메신저 자주 쓰는 말 2024 (영화 대사 — 정월 대보름) (2026-12-07) ---
 부럼 깨물면 일 년 동안 부스럼이 안 난대=Người ta nói dùng răng bẻ hạt vào ngày này sẽ giúp da hết mụn nhọt quanh năm
 올해 첫 보름달이 엄청 크다=Trăng tròn đầu năm thật lớn
@@ -68078,3 +68071,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 사탕 바구니가 생각보다 비싸네=Giỏ kẹo đắt hơn tôi nghĩ
 한 달 전에 초콜릿 준 거 기억하지=Bạn có nhớ tôi đã tặng bạn sôcôla một tháng trước phải không?
 사탕 대신 꽃을 준비했어=Tôi đã chuẩn bị hoa thay vì kẹo
+
+# --- 대화 2150: 메신저 자주 쓰는 말 2030 (영화 대사 — 단오) (2026-12-07) ---
+오늘이 단오라서 그네뛰기 대회가 있대=Hôm nay là lễ hội Dano nên người ta nói có cuộc thi đu dây
+그네 더 높이 굴러=Đu thậm chí còn cao hơn thế!
+수리취떡은 수레바퀴 모양이야=Những chiếc bánh gạo trong ngày này có hình bánh xe đẩy
+여름 잘 나라고 부채를 선물하는 날이야=Là ngày tặng quà quạt tay để mọi người vượt qua mùa hè vui vẻ
+단오에는 쑥을 문에 걸어 둬=Trên Dano, người ta treo ngải cứu trên cửa
