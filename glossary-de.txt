@@ -51861,13 +51861,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 아파도 오늘 운동은 다 해야 해요=Auch wenn es wehtut, musst du heute alle Übungen machen
 혼자 일어섰어, 봤어=Ich bin alleine aufgestanden, hast du gesehen?
 
-# --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
-여기는 경사로가 없어서 못 들어가=Da es hier keine Rampe gibt, kann ich nicht hineinkommen
-내가 뒤에서 밀어 줄게=Ich werde dich von hinten stoßen
-엘리베이터가 고장이래=Sie sagen, der Aufzug sei kaputt
-문턱 하나가 나한테는 벽이야=Für mich ist schon eine kleine Stufe an einer Tür wie eine Mauer
-혼자 할 수 있으니까 괜찮아=Ich kann es alleine machen, also ist es in Ordnung
-
 # --- 대화 2177: 메신저 자주 쓰는 말 2057 (영화 대사 — 유괴) (2026-12-07) ---
 돈은 내일까지 준비해=Halten Sie das Geld bis morgen bereit
 아이 목소리 좀 들려줘요, 제발=Bitte lass mich die Stimme meines Kindes hören, ich flehe dich an
@@ -51887,3 +51880,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 긁으면 더 번지니까 참아=Wenn Sie daran kratzen, breitet es sich stärker aus, also versuchen Sie, nicht zu kratzen
 연고 바르고 차가운 수건 대=Tragen Sie etwas Salbe auf und halten Sie ein kaltes Handtuch dagegen
 목이 붓는 느낌이면 바로 병원 가야 해=Fühlt sich Ihr Hals geschwollen an, müssen Sie sofort ins Krankenhaus
+
+# --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
+여기는 경사로가 없어서 못 들어가=Da es hier keine Rampe gibt, kann ich nicht hineinkommen
+내가 뒤에서 밀어 줄게=Ich werde dich von hinten stoßen
+엘리베이터가 고장이래=Sie sagen, der Aufzug sei kaputt
+문턱 하나가 나한테는 벽이야=Für mich ist schon eine kleine Stufe an einer Tür wie eine Mauer
+혼자 할 수 있으니까 괜찮아=Ich kann es alleine machen, also ist es in Ordnung

@@ -33802,13 +33802,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 아파도 오늘 운동은 다 해야 해요=Kahit masakit, kailangan mong tapusin ang lahat ng pagsasanay ngayon
 혼자 일어섰어, 봤어=Tumayo ako ng mag-isa, nakita mo ba?
 
-# --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
-여기는 경사로가 없어서 못 들어가=Walang rampa dito, kaya hindi ako makapasok
-내가 뒤에서 밀어 줄게=Itutulak kita mula sa likod
-엘리베이터가 고장이래=Sira daw ang elevator
-문턱 하나가 나한테는 벽이야=Para sa akin, kahit isang maliit na hakbang sa pintuan ay parang pader
-혼자 할 수 있으니까 괜찮아=Kaya ko naman mag-isa kaya ayos lang
-
 # --- 대화 2177: 메신저 자주 쓰는 말 2057 (영화 대사 — 유괴) (2026-12-07) ---
 아이를 데리고 있다, 경찰에 알리면 끝이야=Nasa amin ang iyong anak, at kung tatawag ka ng pulis, tapos na ang lahat
 돈은 내일까지 준비해=Ihanda ang pera bukas
@@ -33828,3 +33821,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 긁으면 더 번지니까 참아=Kung kinakamot mo ito, lalo itong kumakalat, kaya subukang huwag kumamot
 연고 바르고 차가운 수건 대=Maglagay ng ilang ointment at hawakan ito ng malamig na tuwalya
 목이 붓는 느낌이면 바로 병원 가야 해=Kung namamaga ang iyong lalamunan, kailangan mong pumunta kaagad sa ospital
+
+# --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
+여기는 경사로가 없어서 못 들어가=Walang rampa dito, kaya hindi ako makapasok
+내가 뒤에서 밀어 줄게=Itutulak kita mula sa likod
+엘리베이터가 고장이래=Sira daw ang elevator
+혼자 할 수 있으니까 괜찮아=Kaya ko naman mag-isa kaya ayos lang

@@ -38071,13 +38071,6 @@ PC방 가자=Jom main game kat internet cafe
 아파도 오늘 운동은 다 해야 해요=Walaupun sakit, anda perlu menghabiskan semua latihan hari ini
 혼자 일어섰어, 봤어=Saya berdiri sendiri, awak nampak?
 
-# --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
-여기는 경사로가 없어서 못 들어가=Tiada tanjakan di sini, jadi saya tidak boleh masuk
-내가 뒤에서 밀어 줄게=Saya akan tolak awak dari belakang
-엘리베이터가 고장이래=Mereka kata lif rosak
-문턱 하나가 나한테는 벽이야=Bagi saya, walaupun satu langkah kecil di ambang pintu adalah seperti dinding
-혼자 할 수 있으니까 괜찮아=Saya boleh melakukannya sendiri, jadi tidak mengapa
-
 # --- 대화 2177: 메신저 자주 쓰는 말 2057 (영화 대사 — 유괴) (2026-12-07) ---
 아이를 데리고 있다, 경찰에 알리면 끝이야=Kami mempunyai anak anda, dan jika anda menghubungi polis, semuanya akan berakhir
 돈은 내일까지 준비해=Sediakan duit esok
@@ -38098,3 +38091,9 @@ PC방 가자=Jom main game kat internet cafe
 긁으면 더 번지니까 참아=Jika anda menggarunya, ia lebih merebak, jadi cuba jangan menggaru
 연고 바르고 차가운 수건 대=Letakkan sedikit salap dan pegang tuala sejuk padanya
 목이 붓는 느낌이면 바로 병원 가야 해=Jika tekak anda terasa bengkak, anda perlu segera ke hospital
+
+# --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
+여기는 경사로가 없어서 못 들어가=Tiada tanjakan di sini, jadi saya tidak boleh masuk
+내가 뒤에서 밀어 줄게=Saya akan tolak awak dari belakang
+엘리베이터가 고장이래=Mereka kata lif rosak
+혼자 할 수 있으니까 괜찮아=Saya boleh melakukannya sendiri, jadi tidak mengapa

@@ -75230,13 +75230,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 아파도 오늘 운동은 다 해야 해요=Aunque te duela, tienes que terminar todos los ejercicios hoy.
 혼자 일어섰어, 봤어=Me levanté solo, ¿viste?
 
-# --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
-여기는 경사로가 없어서 못 들어가=Aquí no hay rampa, así que no puedo entrar.
-내가 뒤에서 밀어 줄게=te empujaré por detrás
-엘리베이터가 고장이래=Dicen que el ascensor está roto.
-문턱 하나가 나한테는 벽이야=Para mí, incluso un pequeño paso en la puerta es como una pared.
-혼자 할 수 있으니까 괜찮아=Puedo hacerlo yo solo, así que está bien.
-
 # --- 대화 2177: 메신저 자주 쓰는 말 2057 (영화 대사 — 유괴) (2026-12-07) ---
 돈은 내일까지 준비해=Ten el dinero listo para mañana
 아이 목소리 좀 들려줘요, 제발=Por favor déjame escuchar la voz de mi hijo, te lo ruego.
@@ -75256,3 +75249,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 긁으면 더 번지니까 참아=Si lo rascas se propaga más, así que trata de no rascarte.
 연고 바르고 차가운 수건 대=Ponte un ungüento y sostén una toalla fría contra él.
 목이 붓는 느낌이면 바로 병원 가야 해=Si siente la garganta hinchada, debe ir al hospital de inmediato.
+
+# --- 대화 2176: 메신저 자주 쓰는 말 2056 (영화 대사 — 휠체어) (2026-12-07) ---
+여기는 경사로가 없어서 못 들어가=Aquí no hay rampa, así que no puedo entrar.
+내가 뒤에서 밀어 줄게=te empujaré por detrás
+엘리베이터가 고장이래=Dicen que el ascensor está roto.
+혼자 할 수 있으니까 괜찮아=Puedo hacerlo yo solo, así que está bien.
