@@ -72940,3 +72940,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 말이 놀라서 날뛰고 있어=Le cheval a eu peur et se déchaîne
 말 뒤에 서 있으면 위험해=Il est dangereux de se tenir derrière un cheval
 말 위에서는 허리를 펴고 앉아=Asseyez-vous droit lorsque vous êtes à cheval
+
+# --- 대화 1836: 메신저 자주 쓰는 말 1716 (영화 대사 — 양궁) (2026-12-06) ---
+과녁 정중앙이야=Il a touché le point mort de la cible !
+바람을 잘 읽어야 해=Il faut bien juger le vent
+활시위를 끝까지 당겨=Tirez la corde de l'arc jusqu'au bout
+숨을 멈추고 쏴=Retenez votre souffle et relâchez la flèche
+마지막 한 발에 금메달이 걸렸어=La médaille d'or dépend de la dernière flèche
