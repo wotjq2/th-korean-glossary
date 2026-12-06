@@ -73505,13 +73505,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 돗자리 여기 펴자=Extenderemos la alfombra aquí.
 쓰레기는 다 가져가야 해=Tenemos que llevarnos toda nuestra basura con nosotros.
 
-# --- 대화 1919: 메신저 자주 쓰는 말 1799 (영화 대사 — 피구) (2026-12-06) ---
-공 피해=¡Esquiva la pelota!
-맞았으니까 나가=La pelota te golpeó, entonces estás fuera.
-선 밟았어, 아웃=¡Pasaste la línea de la cancha y estás fuera!
-마지막 한 명 남았다=¡Solo queda un jugador!
-공 잡았다, 살았다=¡Cogí la pelota, estoy a salvo!
-
 # --- 대화 1920: 메신저 자주 쓰는 말 1800 (영화 대사 — 급식실) (2026-12-06) ---
 오늘 급식 뭐야=¿Qué hay para el almuerzo escolar hoy?
 반찬 남기지 말고 다 먹어=No dejes guarniciones, cómelo todo.
@@ -73548,3 +73541,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 뷔페 먹고 가자=Comeremos en el buffet antes de irnos.
 부케 받는 사람은 다음에 결혼한대=Dicen que quien pille el ramo será el siguiente en casarse.
 단체 사진 찍으니까 앞으로 나오세요=Por favor, pasa al frente para la foto grupal.
+
+# --- 대화 1919: 메신저 자주 쓰는 말 1799 (영화 대사 — 피구) (2026-12-06) ---
+공 피해=¡Esquiva la pelota!
+맞았으니까 나가=La pelota te golpeó, entonces estás fuera.
+선 밟았어, 아웃=¡Pasaste la línea de la cancha y estás fuera!
+마지막 한 명 남았다=¡Solo queda un jugador!
+공 잡았다, 살았다=¡Cogí la pelota, estoy a salvo!

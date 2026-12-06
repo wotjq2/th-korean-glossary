@@ -46233,12 +46233,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 돗자리 여기 펴자=Stenderemo il tappetino qui
 쓰레기는 다 가져가야 해=Dobbiamo portare con noi tutta la nostra spazzatura
 
-# --- 대화 1919: 메신저 자주 쓰는 말 1799 (영화 대사 — 피구) (2026-12-06) ---
-공 피해=Schiva la palla!
-맞았으니까 나가=La palla ti ha colpito, quindi sei fuori
-마지막 한 명 남았다=È rimasto solo un giocatore!
-공 잡았다, 살았다=Ho preso la palla, sono salvo!
-
 # --- 대화 1920: 메신저 자주 쓰는 말 1800 (영화 대사 — 급식실) (2026-12-06) ---
 오늘 급식 뭐야=Cosa c'è per il pranzo a scuola oggi?
 반찬 남기지 말고 다 먹어=Non lasciare nessun contorno, mangialo tutto
@@ -46275,3 +46269,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 뷔페 먹고 가자=Mangeremo al buffet prima di partire
 부케 받는 사람은 다음에 결혼한대=Dicono che chi prenderà il bouquet si sposerà dopo
 단체 사진 찍으니까 앞으로 나오세요=Per favore, venite davanti per la foto di gruppo
+
+# --- 대화 1919: 메신저 자주 쓰는 말 1799 (영화 대사 — 피구) (2026-12-06) ---
+공 피해=Schiva la palla!
+맞았으니까 나가=La palla ti ha colpito, quindi sei fuori
+마지막 한 명 남았다=È rimasto solo un giocatore!
+공 잡았다, 살았다=Ho preso la palla, sono salvo!

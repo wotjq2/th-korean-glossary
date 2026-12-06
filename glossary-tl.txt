@@ -32084,13 +32084,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 돗자리 여기 펴자=Ikakalat natin ang banig dito
 쓰레기는 다 가져가야 해=Kailangan nating dalhin ang lahat ng ating basura
 
-# --- 대화 1919: 메신저 자주 쓰는 말 1799 (영화 대사 — 피구) (2026-12-06) ---
-공 피해=Dodge ang bola!
-맞았으니까 나가=Tinamaan ka ng bola, kaya lumabas ka
-선 밟았어, 아웃=Tumapak ka sa linya ng korte, labas ka!
-마지막 한 명 남았다=Isang player na lang ang natitira!
-공 잡았다, 살았다=Nasalo ko ang bola, ligtas ako!
-
 # --- 대화 1920: 메신저 자주 쓰는 말 1800 (영화 대사 — 급식실) (2026-12-06) ---
 오늘 급식 뭐야=Ano ang tanghalian sa paaralan ngayon?
 반찬 남기지 말고 다 먹어=Huwag mag-iwan ng anumang side dishes, kainin ang lahat
@@ -32128,3 +32121,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 뷔페 먹고 가자=Kakain muna kami sa buffet bago kami umalis
 부케 받는 사람은 다음에 결혼한대=Sabi nila kung sino ang makahuli ng bouquet ay susunod na ikakasal
 단체 사진 찍으니까 앞으로 나오세요=Mangyaring pumunta sa harap para sa larawan ng grupo
+
+# --- 대화 1919: 메신저 자주 쓰는 말 1799 (영화 대사 — 피구) (2026-12-06) ---
+공 피해=Dodge ang bola!
+맞았으니까 나가=Tinamaan ka ng bola, kaya lumabas ka
+마지막 한 명 남았다=Isang player na lang ang natitira!
+공 잡았다, 살았다=Nasalo ko ang bola, ligtas ako!
