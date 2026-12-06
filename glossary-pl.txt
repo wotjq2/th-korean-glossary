@@ -47690,3 +47690,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 노크 좀 하고 들어와=Zapukaj, zanim wejdziesz
 내 인생에 간섭하지 마=Przestań wtrącać się w moje życie
 요즘 애들은 왜 이러니=Co jest nie tak z dziećmi w dzisiejszych czasach
+
+# --- 대화 1737: 메신저 자주 쓰는 말 1617 (영화 대사 — 치매 부모) (2026-12-06) ---
+엄마, 나야, 나 몰라=Mamo, to ja, nie znasz mnie?
+자꾸 깜빡깜빡하셔=Ciągle zapominają o różnych rzeczach
+아버지가 집을 못 찾아오셨어=Tata nie mógł znaleźć drogi do domu
+그래도 내 이름은 기억하시네=Przynajmniej mama wciąż pamięta moje imię
+요양원에 모셔야 할까=Czy powinniśmy umieścić je w domu opieki?

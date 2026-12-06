@@ -45053,3 +45053,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 내 방에서 나가=Esci dalla mia stanza!
 노크 좀 하고 들어와=Bussa prima di entrare
 내 인생에 간섭하지 마=Smettila di interferire nella mia vita
+
+# --- 대화 1737: 메신저 자주 쓰는 말 1617 (영화 대사 — 치매 부모) (2026-12-06) ---
+엄마, 나야, 나 몰라=Mamma, sono io, non mi conosci?
+자꾸 깜빡깜빡하셔=Continuano a dimenticare le cose
+아버지가 집을 못 찾아오셨어=Papà non riusciva a trovare la strada di casa
+그래도 내 이름은 기억하시네=Almeno la mamma ricorda ancora il mio nome
+요양원에 모셔야 할까=Dovremmo metterli in una casa di cura?
