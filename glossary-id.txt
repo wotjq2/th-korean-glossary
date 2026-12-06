@@ -65543,3 +65543,10 @@ PC방 가자=Ayo main game di warnet
 가는 김에 내 우유도 하나 사다 줘=Selagi kamu di sana, belikan aku sekotak susu juga
 줄이 복도 끝까지 서 있어=Antriannya memanjang sampai ke ujung lorong
 아줌마, 이거 얼마예요=Permisi, berapa harganya?
+
+# --- 대화 2205: 메신저 자주 쓰는 말 2085 (영화 대사 — 인턴) (2026-12-07) ---
+인턴이라고 복사만 시키네=Hanya karena saya magang, mereka hanya menyuruh saya melakukan fotokopi
+석 달 뒤에 정규직 전환 여부가 결정돼=Dalam tiga bulan, mereka akan memutuskan apakah saya menjadi karyawan tetap
+모르는 건 바로바로 물어봐=Tanyakan segera setiap kali ada sesuatu yang Anda tidak tahu
+인턴 월급으로는 월세 내기도 빠듯해=Dengan gaji magang, bahkan membayar sewa pun sulit
+이 보고서 내일 아침까지 정리해 줄 수 있어=Bisakah Anda mengatur laporan ini besok pagi?

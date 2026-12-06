@@ -75432,3 +75432,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 가는 김에 내 우유도 하나 사다 줘=Mientras estés ahí, cómprame también un cartón de leche.
 줄이 복도 끝까지 서 있어=La cola se extiende hasta el final del pasillo.
 아줌마, 이거 얼마예요=Disculpe, ¿cuánto es esto?
+
+# --- 대화 2205: 메신저 자주 쓰는 말 2085 (영화 대사 — 인턴) (2026-12-07) ---
+인턴이라고 복사만 시키네=Solo por ser pasante solo me obligan a fotocopiar
+석 달 뒤에 정규직 전환 여부가 결정돼=En tres meses decidirán si me convierto en empleado a tiempo completo
+모르는 건 바로바로 물어봐=Pregunta de inmediato siempre que haya algo que no sepas.
+인턴 월급으로는 월세 내기도 빠듯해=Con un salario de interno, es difícil incluso pagar el alquiler.
+이 보고서 내일 아침까지 정리해 줄 수 있어=¿Puedes organizar este informe mañana por la mañana?

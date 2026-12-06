@@ -48178,3 +48178,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 가는 김에 내 우유도 하나 사다 줘=Già che ci sei, comprami anche un cartone di latte
 줄이 복도 끝까지 서 있어=La coda si estende fino alla fine del corridoio
 아줌마, 이거 얼마예요=Mi scusi, quanto costa?
+
+# --- 대화 2205: 메신저 자주 쓰는 말 2085 (영화 대사 — 인턴) (2026-12-07) ---
+인턴이라고 복사만 시키네=Solo perché sono stagista mi fanno fare solo fotocopie
+석 달 뒤에 정규직 전환 여부가 결정돼=Tra tre mesi decideranno se diventerò un dipendente a tempo pieno
+모르는 건 바로바로 물어봐=Chiedi subito ogni volta che c'è qualcosa che non sai
+인턴 월급으로는 월세 내기도 빠듯해=Con lo stipendio da stagista è difficile anche pagare l’affitto
+이 보고서 내일 아침까지 정리해 줄 수 있어=Puoi organizzare questo rapporto entro domani mattina?

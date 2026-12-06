@@ -75419,3 +75419,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 가는 김에 내 우유도 하나 사다 줘=Pendant que tu y es, achète-moi aussi un carton de lait
 줄이 복도 끝까지 서 있어=La file d'attente s'étend jusqu'au bout du couloir
 아줌마, 이거 얼마예요=Excusez-moi, c'est combien ?
+
+# --- 대화 2205: 메신저 자주 쓰는 말 2085 (영화 대사 — 인턴) (2026-12-07) ---
+인턴이라고 복사만 시키네=Juste parce que je suis stagiaire, ils me font juste faire des photocopies
+석 달 뒤에 정규직 전환 여부가 결정돼=Dans trois mois, ils décideront si je deviens salarié à temps plein
+모르는 건 바로바로 물어봐=Demandez tout de suite chaque fois qu'il y a quelque chose que vous ne savez pas
+인턴 월급으로는 월세 내기도 빠듯해=Avec un salaire de stagiaire, c'est même difficile de payer le loyer
+이 보고서 내일 아침까지 정리해 줄 수 있어=Pouvez-vous organiser ce rapport d’ici demain matin ?

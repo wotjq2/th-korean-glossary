@@ -50791,3 +50791,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 가는 김에 내 우유도 하나 사다 줘=Jak już tam będziesz, kup mi też karton mleka
 줄이 복도 끝까지 서 있어=Kolejka ciągnie się aż do końca korytarza
 아줌마, 이거 얼마예요=Przepraszam, ile to jest?
+
+# --- 대화 2205: 메신저 자주 쓰는 말 2085 (영화 대사 — 인턴) (2026-12-07) ---
+인턴이라고 복사만 시키네=Tylko dlatego, że jestem stażystką, każą mi tylko kserować
+석 달 뒤에 정규직 전환 여부가 결정돼=Za trzy miesiące zadecydują, czy zostanę pracownikiem etatowym
+모르는 건 바로바로 물어봐=Zapytaj od razu, gdy jest coś, czego nie wiesz
+인턴 월급으로는 월세 내기도 빠듯해=Z pensją stażysty trudno nawet opłacić czynsz
+이 보고서 내일 아침까지 정리해 줄 수 있어=Czy możesz przygotować ten raport na jutro rano?

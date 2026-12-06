@@ -44716,3 +44716,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 가는 김에 내 우유도 하나 사다 줘=Hazır oradayken bana da bir karton süt al
 줄이 복도 끝까지 서 있어=Kuyruk koridorun sonuna kadar uzanıyor
 아줌마, 이거 얼마예요=Affedersiniz, bu ne kadar?
+
+# --- 대화 2205: 메신저 자주 쓰는 말 2085 (영화 대사 — 인턴) (2026-12-07) ---
+인턴이라고 복사만 시키네=Stajyer olduğum için bana sadece fotokopi yaptırıyorlar
+석 달 뒤에 정규직 전환 여부가 결정돼=Üç ay içinde tam zamanlı çalışan olup olmayacağıma karar verecekler
+모르는 건 바로바로 물어봐=Bilmediğiniz bir şey olduğunda hemen sorun
+인턴 월급으로는 월세 내기도 빠듯해=Stajyer maaşıyla kirayı bile ödemek zor
+이 보고서 내일 아침까지 정리해 줄 수 있어=Bu raporu yarın sabaha kadar hazırlayabilir misiniz?

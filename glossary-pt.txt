@@ -50108,3 +50108,10 @@ PC방 가자=Vamos jogar no cibercafé
 가는 김에 내 우유도 하나 사다 줘=Enquanto você estiver aí, compre uma caixa de leite para mim também
 줄이 복도 끝까지 서 있어=A fila se estende até o final do corredor
 아줌마, 이거 얼마예요=Com licença, quanto é isso?
+
+# --- 대화 2205: 메신저 자주 쓰는 말 2085 (영화 대사 — 인턴) (2026-12-07) ---
+인턴이라고 복사만 시키네=Só porque sou estagiário, só me obrigam a fazer fotocópias
+석 달 뒤에 정규직 전환 여부가 결정돼=Em três meses, eles decidirão se me tornarei funcionário em tempo integral
+모르는 건 바로바로 물어봐=Pergunte imediatamente sempre que houver algo que você não sabe
+인턴 월급으로는 월세 내기도 빠듯해=Com salário de estagiário fica difícil até pagar o aluguel
+이 보고서 내일 아침까지 정리해 줄 수 있어=Você pode organizar este relatório até amanhã de manhã?

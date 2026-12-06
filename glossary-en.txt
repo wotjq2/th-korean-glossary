@@ -81349,3 +81349,10 @@ PC방 가자=Let's go play games at the internet cafe
 가는 김에 내 우유도 하나 사다 줘=While you are there, buy me a carton of milk too
 줄이 복도 끝까지 서 있어=The queue stretches all the way to the end of the hallway
 아줌마, 이거 얼마예요=Excuse me, how much is this?
+
+# --- 대화 2205: 메신저 자주 쓰는 말 2085 (영화 대사 — 인턴) (2026-12-07) ---
+인턴이라고 복사만 시키네=Just because I am an intern, they only make me do photocopying
+석 달 뒤에 정규직 전환 여부가 결정돼=In three months, they will decide whether I become a full-time employee
+모르는 건 바로바로 물어봐=Ask right away whenever there is something you do not know
+인턴 월급으로는 월세 내기도 빠듯해=With an intern salary, it is hard to even pay the rent
+이 보고서 내일 아침까지 정리해 줄 수 있어=Can you organize this report by tomorrow morning?

@@ -38271,3 +38271,10 @@ PC방 가자=Jom main game kat internet cafe
 가는 김에 내 우유도 하나 사다 줘=Sementara awak di sana, belikan saya sekotak susu juga
 줄이 복도 끝까지 서 있어=Barisan beratur sehingga ke hujung lorong
 아줌마, 이거 얼마예요=Maaf, ini berapa?
+
+# --- 대화 2205: 메신저 자주 쓰는 말 2085 (영화 대사 — 인턴) (2026-12-07) ---
+인턴이라고 복사만 시키네=Hanya kerana saya seorang pelatih, mereka hanya menyuruh saya membuat fotostat
+석 달 뒤에 정규직 전환 여부가 결정돼=Dalam masa tiga bulan, mereka akan memutuskan sama ada saya menjadi pekerja sepenuh masa
+모르는 건 바로바로 물어봐=Tanya segera apabila ada sesuatu yang anda tidak tahu
+인턴 월급으로는 월세 내기도 빠듯해=Dengan gaji intern, nak bayar sewa pun susah
+이 보고서 내일 아침까지 정리해 줄 수 있어=Bolehkah anda mengatur laporan ini selewat-lewatnya pagi esok?
