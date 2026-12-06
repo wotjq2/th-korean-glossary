@@ -48665,3 +48665,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 현장에 일부러 흔적을 남겼어=Sie hinterließen absichtlich Spuren am Tatort
 곧 다음 희생자가 나올 거야=Bald wird es ein weiteres Opfer geben
 범인은 관심 받고 싶어 해=Der Mörder will Aufmerksamkeit
+
+# --- 대화 1690: 메신저 자주 쓰는 말 1570 (영화 대사 — 변호사 의뢰) (2026-12-06) ---
+제 사건을 맡아 주세요=Bitte übernehmen Sie meinen Fall
+사실대로 다 말씀하셔야 합니다=Du musst mir alles wahrheitsgemäß sagen
+이 사건은 이길 수 있습니다=Wir können diesen Fall gewinnen
+수임료는 얼마예요=Wie hoch ist Ihr Honorar?

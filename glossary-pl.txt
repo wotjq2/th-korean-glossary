@@ -47405,3 +47405,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 현장에 일부러 흔적을 남겼어=Celowo pozostawili ślady na miejscu zdarzenia
 곧 다음 희생자가 나올 거야=Wkrótce będzie kolejna ofiara
 범인은 관심 받고 싶어 해=Zabójca pragnie uwagi
+
+# --- 대화 1690: 메신저 자주 쓰는 말 1570 (영화 대사 — 변호사 의뢰) (2026-12-06) ---
+제 사건을 맡아 주세요=Proszę, zajmij się moją sprawą
+사실대로 다 말씀하셔야 합니다=Musisz mi wszystko powiedzieć zgodnie z prawdą
+이 사건은 이길 수 있습니다=Możemy wygrać tę sprawę
+수임료는 얼마예요=Ile wynosi Twoja opłata?

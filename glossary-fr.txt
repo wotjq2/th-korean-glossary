@@ -72012,3 +72012,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 현장에 일부러 흔적을 남겼어=Ils ont volontairement laissé des traces sur les lieux
 곧 다음 희생자가 나올 거야=Il y aura bientôt une autre victime
 범인은 관심 받고 싶어 해=Le tueur veut de l'attention
+
+# --- 대화 1690: 메신저 자주 쓰는 말 1570 (영화 대사 — 변호사 의뢰) (2026-12-06) ---
+제 사건을 맡아 주세요=S'il te plaît, prends mon cas
+사실대로 다 말씀하셔야 합니다=Tu dois tout me dire honnêtement
+이 사건은 이길 수 있습니다=Nous pouvons gagner cette affaire
+수임료는 얼마예요=Combien coûtent vos honoraires ?

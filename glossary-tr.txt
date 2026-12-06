@@ -41317,3 +41317,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 현장에 일부러 흔적을 남겼어=Olay yerinde bilerek iz bıraktılar
 곧 다음 희생자가 나올 거야=Yakında başka bir kurban daha olacak
 범인은 관심 받고 싶어 해=Katil ilgi istiyor
+
+# --- 대화 1690: 메신저 자주 쓰는 말 1570 (영화 대사 — 변호사 의뢰) (2026-12-06) ---
+제 사건을 맡아 주세요=Lütfen davamı al
+사실대로 다 말씀하셔야 합니다=Bana her şeyi dürüstçe anlatmalısın
+이 사건은 이길 수 있습니다=Bu davayı kazanabiliriz
+수임료는 얼마예요=Ücretiniz ne kadar?

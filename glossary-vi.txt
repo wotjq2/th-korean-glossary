@@ -65055,3 +65055,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 현장에 일부러 흔적을 남겼어=Họ cố tình để lại dấu vết tại hiện trường
 곧 다음 희생자가 나올 거야=Sẽ sớm có nạn nhân khác
 범인은 관심 받고 싶어 해=Kẻ giết người muốn được chú ý
+
+# --- 대화 1690: 메신저 자주 쓰는 말 1570 (영화 대사 — 변호사 의뢰) (2026-12-06) ---
+제 사건을 맡아 주세요=Xin vui lòng nhận trường hợp của tôi
+사실대로 다 말씀하셔야 합니다=Bạn phải kể cho tôi mọi chuyện một cách trung thực
+이 사건은 이길 수 있습니다=Chúng ta có thể thắng vụ này
+수임료는 얼마예요=Lệ phí của bạn là bao nhiêu?
