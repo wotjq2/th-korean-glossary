@@ -47481,3 +47481,10 @@ PC방 가자=Vamos jogar no cibercafé
 그건 통역이 잘못된 겁니다=Isso foi um erro na interpretação
 천천히 말씀해 주시면 통역하기 쉬워요=É mais fácil interpretar se você falar devagar
 이 표현은 우리말로 옮기기가 어려워요=Esta expressão é difícil de traduzir para a nossa língua
+
+# --- 대화 1816: 메신저 자주 쓰는 말 1696 (영화 대사 — 수영장 구조요원) (2026-12-06) ---
+수영장에서 뛰지 마세요=Nada de correr na piscina!
+사람이 물에 빠졌어요=Alguém caiu na água e está se afogando!
+제 목소리 들려요? 숨 쉬어요=Você pode ouvir minha voz? Respirar!
+깊은 곳은 어른만 들어갈 수 있어요=Somente adultos podem entrar no fundo do poço
+수영모 꼭 쓰세요=Por favor, certifique-se de usar uma touca de natação

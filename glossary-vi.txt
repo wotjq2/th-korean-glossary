@@ -65845,3 +65845,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 제 말을 그대로 전해 주세요=Hãy dịch chính xác những lời tôi nói
 그건 통역이 잘못된 겁니다=Đó là một sai lầm trong cách giải thích
 이 표현은 우리말로 옮기기가 어려워요=Biểu thức này khó dịch sang ngôn ngữ của chúng tôi
+
+# --- 대화 1816: 메신저 자주 쓰는 말 1696 (영화 대사 — 수영장 구조요원) (2026-12-06) ---
+수영장에서 뛰지 마세요=Không chạy bên hồ bơi!
+사람이 물에 빠졌어요=Có người rơi xuống nước và chết đuối!
+제 목소리 들려요? 숨 쉬어요=Bạn có thể nghe thấy giọng nói của tôi? Thở!
+깊은 곳은 어른만 들어갈 수 있어요=Chỉ người lớn mới có thể vào vực sâu
+수영모 꼭 쓰세요=Hãy nhớ đội mũ bơi
