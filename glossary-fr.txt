@@ -75442,11 +75442,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 내 팽이가 부딪쳐서 튕겨 나갔어=Ma toupie a été heurtée et s'est envolée
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Il existe aussi des toupies que l'on fait tourner sur la glace en les fouettant
 
-# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
-토끼는 당근만 먹는 게 아니래=On dit que les lapins ne mangent pas que des carottes
-코를 계속 씰룩거리네=Son nez ne cesse de remuer
-기분 좋으면 깡충깡충 뛰어올라=Quand il est heureux, il saute et saute dans les airs
-
 # --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
 추석 전에 할아버지 산소 벌초하러 가야 해=Avant Chuseok, il faut aller couper l'herbe sur la tombe de notre grand-père
 예초기 소리 때문에 아무것도 안 들려=Je n'entends rien à cause du bruit du coupe-herbe
@@ -75481,3 +75476,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 앗, 떨어뜨렸다, 이제 네 차례야=Oups, je l'ai laissé tomber, maintenant c'est ton tour
 손등으로 받는 게 제일 어려워=Les attraper sur le dos de la main est la partie la plus difficile
 너 왜 이렇게 공기를 잘해=Pourquoi es-tu si bon à ce jeu de pierre ?
+
+# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
+토끼는 당근만 먹는 게 아니래=On dit que les lapins ne mangent pas que des carottes
+코를 계속 씰룩거리네=Son nez ne cesse de remuer
+기분 좋으면 깡충깡충 뛰어올라=Quand il est heureux, il saute et saute dans les airs

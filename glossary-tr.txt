@@ -44738,12 +44738,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 내 팽이가 부딪쳐서 튕겨 나갔어=Toprağıma çarptı ve uçtu
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Ayrıca buzun üzerinde çırparak döndürmeye devam ettiğiniz topaçlar da var
 
-# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
-토끼는 당근만 먹는 게 아니래=Tavşanların sadece havuç yemediğini söylüyorlar
-귀를 잡고 들면 안 돼=Kulaklarından tutup kaldırmamalısın
-코를 계속 씰룩거리네=Burnu seğirmeye devam ediyor
-기분 좋으면 깡충깡충 뛰어올라=Mutlu olduğunda zıplıyor ve havaya zıplıyor
-
 # --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
 추석 전에 할아버지 산소 벌초하러 가야 해=Chuseok'tan önce büyükbabamızın mezarındaki çimleri kesmeye gitmeliyiz
 예초기 소리 때문에 아무것도 안 들려=Çim biçme makinesinin gürültüsünden dolayı hiçbir şey duyamıyorum
@@ -44778,3 +44772,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 앗, 떨어뜨렸다, 이제 네 차례야=Ayy ben düşürdüm şimdi sıra sizde
 손등으로 받는 게 제일 어려워=Onları elin tersiyle yakalamak en zor kısımdır
 너 왜 이렇게 공기를 잘해=Bu taş oyununda neden bu kadar iyisin?
+
+# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
+토끼는 당근만 먹는 게 아니래=Tavşanların sadece havuç yemediğini söylüyorlar
+귀를 잡고 들면 안 돼=Kulaklarından tutup kaldırmamalısın
+코를 계속 씰룩거리네=Burnu seğirmeye devam ediyor
+기분 좋으면 깡충깡충 뛰어올라=Mutlu olduğunda zıplıyor ve havaya zıplıyor

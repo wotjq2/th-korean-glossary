@@ -48200,12 +48200,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 내 팽이가 부딪쳐서 튕겨 나갔어=La mia trottola è stata colpita ed è volata via
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Ci sono anche delle trottole che puoi far girare sul ghiaccio frustandole
 
-# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
-토끼는 당근만 먹는 게 아니래=Dicono che i conigli non mangino solo carote
-코를 계속 씰룩거리네=Il suo naso continua a tremare
-전선을 다 갉아 놨어=Ha masticato tutti i cavi elettrici
-기분 좋으면 깡충깡충 뛰어올라=Quando è felice, salta e salta in aria
-
 # --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
 추석 전에 할아버지 산소 벌초하러 가야 해=Prima di Chuseok, dobbiamo andare a tagliare l'erba sulla tomba di nostro nonno
 예초기 소리 때문에 아무것도 안 들려=Non riesco a sentire nulla a causa del rumore del tagliaerba
@@ -48240,3 +48234,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 앗, 떨어뜨렸다, 이제 네 차례야=Ops, mi è caduto, ora tocca a te
 손등으로 받는 게 제일 어려워=Catturarli sul dorso della mano è la parte più difficile
 너 왜 이렇게 공기를 잘해=Perché sei così bravo in questo gioco di pietre?
+
+# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
+토끼는 당근만 먹는 게 아니래=Dicono che i conigli non mangino solo carote
+코를 계속 씰룩거리네=Il suo naso continua a tremare
+전선을 다 갉아 놨어=Ha masticato tutti i cavi elettrici
+기분 좋으면 깡충깡충 뛰어올라=Quando è felice, salta e salta in aria

@@ -68461,13 +68461,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 내 팽이가 부딪쳐서 튕겨 나갔어=Con quay của tôi bị va đập và bay ra ngoài
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Ngoài ra còn có con quay mà bạn tiếp tục quay trên băng bằng cách quất chúng
 
-# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
-토끼는 당근만 먹는 게 아니래=Người ta nói thỏ không chỉ ăn cà rốt
-귀를 잡고 들면 안 돼=Bạn không được nhặt nó lên bằng tai
-코를 계속 씰룩거리네=Mũi nó cứ giật giật
-전선을 다 갉아 놨어=Nó nhai nát hết dây cáp điện
-기분 좋으면 깡충깡충 뛰어올라=Khi vui, nó nhảy cẫng lên không trung
-
 # --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
 추석 전에 할아버지 산소 벌초하러 가야 해=Trước lễ Chuseok, chúng ta phải đi cắt cỏ bên mộ ông nội
 예초기 소리 때문에 아무것도 안 들려=Tôi không thể nghe thấy gì vì tiếng ồn của máy xén cỏ
@@ -68500,3 +68493,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 앗, 떨어뜨렸다, 이제 네 차례야=Ối, tôi làm rơi rồi, giờ đến lượt bạn
 손등으로 받는 게 제일 어려워=Bắt chúng bằng mu bàn tay là phần khó nhất
 너 왜 이렇게 공기를 잘해=Tại sao bạn lại giỏi trò chơi đá này?
+
+# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
+토끼는 당근만 먹는 게 아니래=Người ta nói thỏ không chỉ ăn cà rốt
+코를 계속 씰룩거리네=Mũi nó cứ giật giật
+전선을 다 갉아 놨어=Nó nhai nát hết dây cáp điện
+기분 좋으면 깡충깡충 뛰어올라=Khi vui, nó nhảy cẫng lên không trung

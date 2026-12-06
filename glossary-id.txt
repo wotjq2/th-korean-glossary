@@ -65564,12 +65564,6 @@ PC방 가자=Ayo main game di warnet
 내 팽이가 부딪쳐서 튕겨 나갔어=Gasing saya tertabrak dan terbang keluar
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Ada juga gasing yang terus Anda putar di atas es dengan cara dikocok
 
-# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
-토끼는 당근만 먹는 게 아니래=Katanya kelinci tidak hanya makan wortel
-코를 계속 씰룩거리네=Hidungnya terus bergerak-gerak
-전선을 다 갉아 놨어=Itu mengunyah semua kabel listrik
-기분 좋으면 깡충깡충 뛰어올라=Saat ia gembira, ia melompat dan melompat ke udara
-
 # --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
 추석 전에 할아버지 산소 벌초하러 가야 해=Sebelum Chuseok, kami harus pergi memotong rumput di makam kakek kami
 예초기 소리 때문에 아무것도 안 들려=Saya tidak dapat mendengar apa pun karena suara mesin pemangkas rumput
@@ -65604,3 +65598,9 @@ PC방 가자=Ayo main game di warnet
 앗, 떨어뜨렸다, 이제 네 차례야=Ups, aku menjatuhkannya, sekarang giliranmu
 손등으로 받는 게 제일 어려워=Menangkapnya dengan punggung tangan adalah bagian tersulit
 너 왜 이렇게 공기를 잘해=Mengapa kamu begitu pandai dalam permainan batu ini?
+
+# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
+토끼는 당근만 먹는 게 아니래=Katanya kelinci tidak hanya makan wortel
+코를 계속 씰룩거리네=Hidungnya terus bergerak-gerak
+전선을 다 갉아 놨어=Itu mengunyah semua kabel listrik
+기분 좋으면 깡충깡충 뛰어올라=Saat ia gembira, ia melompat dan melompat ke udara

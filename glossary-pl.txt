@@ -50812,12 +50812,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 내 팽이가 부딪쳐서 튕겨 나갔어=Mój bączek został uderzony i wyleciał
 얼음판에서 채로 쳐서 돌리는 팽이도 있어=Istnieją również bączki, które kręcisz na lodzie, bijąc je
 
-# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
-토끼는 당근만 먹는 게 아니래=Mówią, że króliki nie jedzą samej marchewki
-귀를 잡고 들면 안 돼=Nie wolno chwytać go za uszy
-코를 계속 씰룩거리네=Jego nos ciągle drga
-기분 좋으면 깡충깡충 뛰어올라=Kiedy jest szczęśliwy, podskakuje i podskakuje w powietrzu
-
 # --- 대화 2210: 메신저 자주 쓰는 말 2090 (영화 대사 — 벌초) (2026-12-07) ---
 추석 전에 할아버지 산소 벌초하러 가야 해=Przed Chuseokiem musimy skosić trawę przy grobie naszego dziadka
 예초기 소리 때문에 아무것도 안 들려=Nic nie słyszę z powodu hałasu podkaszarki do trawy
@@ -50852,3 +50846,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 앗, 떨어뜨렸다, 이제 네 차례야=Ups, upuściłem to, teraz twoja kolej
 손등으로 받는 게 제일 어려워=Najtrudniej jest złapać je za grzbiet dłoni
 너 왜 이렇게 공기를 잘해=Dlaczego jesteś taki dobry w tę grę w kamienie?
+
+# --- 대화 2209: 메신저 자주 쓰는 말 2089 (영화 대사 — 토끼) (2026-12-07) ---
+토끼는 당근만 먹는 게 아니래=Mówią, że króliki nie jedzą samej marchewki
+귀를 잡고 들면 안 돼=Nie wolno chwytać go za uszy
+코를 계속 씰룩거리네=Jego nos ciągle drga
+기분 좋으면 깡충깡충 뛰어올라=Kiedy jest szczęśliwy, podskakuje i podskakuje w powietrzu
