@@ -46855,3 +46855,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 불멍 하자=Dovremmo sederci e guardare il fuoco
 여기 별이 쏟아질 것 같아=Sembra che le stelle stiano per riversarsi quaggiù
 밤에 생각보다 추우니까 담요 챙겨=Di notte fa più freddo di quanto pensi, quindi porta una coperta
+
+# --- 대화 2012: 메신저 자주 쓰는 말 1892 (영화 대사 — 갯벌 체험) (2026-12-07) ---
+장화 신어야 발이 안 빠져=Hai bisogno di stivali di gomma altrimenti i tuoi piedi affonderanno
+여기 구멍 있는 데를 파면 조개가 나와=Scavate dove ci sono le buche e troverete le vongole
+물 들어오기 전에 나가야 해=Dobbiamo uscire prima che arrivi la marea
+게가 손가락을 물었어=Un granchio mi ha pizzicato il dito!
+캔 조개로 칼국수 끓여 먹자=Faremo una zuppa di noodles con le vongole che abbiamo raccolto
