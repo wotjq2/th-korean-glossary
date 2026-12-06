@@ -48877,3 +48877,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 얼굴 보기 힘들다 너=Es ist heutzutage so schwer, dich zu sehen
 명절에만 보는 사이잖아=Wir sehen uns nur an Feiertagen
 다들 모이니까 좋다=Es ist schön, dass alle zusammen sind
+
+# --- 대화 1725: 메신저 자주 쓰는 말 1605 (영화 대사 — 진료실) (2026-12-06) ---
+어디가 불편하세요=Was scheint das Problem zu sein?
+검사를 좀 해 봐야겠어요=Wir müssen einige Tests durchführen
+스트레스 때문이에요=Es liegt am Stress
+처방전 드릴게요=Ich werde Ihnen ein Rezept ausstellen
+푹 쉬셔야 합니다=Sie brauchen viel Ruhe

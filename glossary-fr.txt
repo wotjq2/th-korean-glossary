@@ -72219,3 +72219,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 얼굴 보기 힘들다 너=C'est si dur de te voir ces jours-ci
 명절에만 보는 사이잖아=On ne se voit qu'en vacances
 다들 모이니까 좋다=C'est bien que tout le monde soit ensemble
+
+# --- 대화 1725: 메신저 자주 쓰는 말 1605 (영화 대사 — 진료실) (2026-12-06) ---
+어디가 불편하세요=Quel semble être le problème ?
+검사를 좀 해 봐야겠어요=Nous devons faire quelques tests
+스트레스 때문이에요=C'est à cause du stress
+처방전 드릴게요=je vais te donner une ordonnance
+푹 쉬셔야 합니다=Tu as besoin de beaucoup de repos

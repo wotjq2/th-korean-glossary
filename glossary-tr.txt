@@ -41530,3 +41530,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 얼굴 보기 힘들다 너=Bu günlerde seni görmek o kadar zor ki
 명절에만 보는 사이잖아=Sadece tatillerde birbirimizi görüyoruz
 다들 모이니까 좋다=Herkesin bir arada olması güzel
+
+# --- 대화 1725: 메신저 자주 쓰는 말 1605 (영화 대사 — 진료실) (2026-12-06) ---
+어디가 불편하세요=Sorun ne gibi görünüyor?
+검사를 좀 해 봐야겠어요=Bazı testler yapmamız gerekiyor
+스트레스 때문이에요=Bunun nedeni stres
+처방전 드릴게요=sana bir reçete vereceğim
+푹 쉬셔야 합니다=Bol bol dinlenmeye ihtiyacın var

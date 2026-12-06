@@ -47617,3 +47617,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 얼굴 보기 힘들다 너=Tak trudno cię dzisiaj widzieć
 명절에만 보는 사이잖아=Widujemy się tylko w święta
 다들 모이니까 좋다=Miło, że wszyscy są razem
+
+# --- 대화 1725: 메신저 자주 쓰는 말 1605 (영화 대사 — 진료실) (2026-12-06) ---
+어디가 불편하세요=Co wydaje się być problemem?
+검사를 좀 해 봐야겠어요=Musimy przeprowadzić kilka testów
+스트레스 때문이에요=Dzieje się tak ze względu na stres
+처방전 드릴게요=Dam ci receptę
+푹 쉬셔야 합니다=Potrzebujesz dużo odpoczynku
