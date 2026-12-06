@@ -47915,3 +47915,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 벽 뒤에 터널을 팠어=Wykopałem tunel za ścianą
 죄수가 탈출했다=Więzień uciekł!
 밖에 차가 기다리고 있을 거야=Na zewnątrz będzie czekał samochód
+
+# --- 대화 1773: 메신저 자주 쓰는 말 1653 (영화 대사 — 복권 당첨) (2026-12-06) ---
+복권 1등이야=Wygrałem pierwszą nagrodę na loterii!
+번호 다시 확인해 봐=Sprawdź liczby ponownie
+이 사실은 아무한테도 말하지 마=Nie mów o tym nikomu
+회사 당장 그만둘 거야=Od razu rzucam pracę
+갑자기 친척이 이렇게 많아졌네=Nagle mam tak wielu krewnych

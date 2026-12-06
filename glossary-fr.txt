@@ -72519,3 +72519,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 벽 뒤에 터널을 팠어=J'ai creusé un tunnel derrière le mur
 죄수가 탈출했다=Un prisonnier s'est évadé !
 밖에 차가 기다리고 있을 거야=Il y aura une voiture qui attendra dehors
+
+# --- 대화 1773: 메신저 자주 쓰는 말 1653 (영화 대사 — 복권 당첨) (2026-12-06) ---
+복권 1등이야=J'ai gagné le premier prix à la loterie !
+번호 다시 확인해 봐=Vérifiez à nouveau les chiffres
+이 사실은 아무한테도 말하지 마=N'en parle à personne
+회사 당장 그만둘 거야=Je quitte mon travail immédiatement
+갑자기 친척이 이렇게 많아졌네=Soudain, j'ai tellement de parents
