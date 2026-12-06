@@ -66521,12 +66521,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 줄 서, 새치기하지 마=Xếp hàng, không chen lấn
 조금만 더 주세요=Xin thêm một chút nữa
 
-# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
-왜 불렀는지 알지=Bạn biết lý do tại sao tôi gửi cho bạn, phải không?
-반성문 써 와=Viết thư xin lỗi và mang theo
-다시는 안 그러겠습니다=Tôi sẽ không bao giờ làm điều đó một lần nữa
-부모님 모시고 와=Đưa bố mẹ bạn vào
-
 # --- 대화 1922: 메신저 자주 쓰는 말 1802 (영화 대사 — 성적표) (2026-12-06) ---
 성적표 나왔어=Các thẻ báo cáo đã hết
 수학이 많이 올랐네=Điểm toán của bạn đã tăng lên rất nhiều!
@@ -66556,3 +66550,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 맞았으니까 나가=Quả bóng đập vào bạn nên bạn bị loại
 마지막 한 명 남았다=Chỉ còn lại một người chơi!
 공 잡았다, 살았다=Tôi đã bắt được bóng, tôi an toàn!
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+반성문 써 와=Viết thư xin lỗi và mang theo
+다시는 안 그러겠습니다=Tôi sẽ không bao giờ làm điều đó một lần nữa
+부모님 모시고 와=Đưa bố mẹ bạn vào

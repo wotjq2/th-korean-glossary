@@ -79385,13 +79385,6 @@ PC방 가자=Let's go play games at the internet cafe
 줄 서, 새치기하지 마=Get in line, no cutting
 조금만 더 주세요=A little more, please
 
-# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
-선생님, 부르셨어요=Teacher, did you want to see me?
-왜 불렀는지 알지=You know why I sent for you, right?
-반성문 써 와=Write a letter of apology and bring it
-다시는 안 그러겠습니다=I will never do it again
-부모님 모시고 와=Bring your parents in
-
 # --- 대화 1922: 메신저 자주 쓰는 말 1802 (영화 대사 — 성적표) (2026-12-06) ---
 성적표 나왔어=The report cards are out
 엄마한테 어떻게 보여 주지=How am I going to show this to Mom
@@ -79423,3 +79416,10 @@ PC방 가자=Let's go play games at the internet cafe
 선 밟았어, 아웃=You stepped on the court line, you are out!
 마지막 한 명 남았다=Only one player left!
 공 잡았다, 살았다=I caught the ball, I am safe!
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Teacher, did you want to see me?
+왜 불렀는지 알지=You know why I sent for you, right?
+반성문 써 와=Write a letter of apology and bring it
+다시는 안 그러겠습니다=I will never do it again
+부모님 모시고 와=Bring your parents in

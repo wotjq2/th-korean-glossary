@@ -32091,12 +32091,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 줄 서, 새치기하지 마=Pumila, walang cutting
 조금만 더 주세요=Kaunti pa, pakiusap
 
-# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
-왜 불렀는지 알지=Alam mo naman kung bakit kita pinapunta diba?
-반성문 써 와=Sumulat ng isang liham ng paghingi ng tawad at dalhin ito
-다시는 안 그러겠습니다=Hindi ko na uulitin
-부모님 모시고 와=Ipasok ang iyong mga magulang
-
 # --- 대화 1922: 메신저 자주 쓰는 말 1802 (영화 대사 — 성적표) (2026-12-06) ---
 성적표 나왔어=Nakalabas na ang mga report card
 엄마한테 어떻게 보여 주지=Paano ko ito ipapakita kay Mama
@@ -32127,3 +32121,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 맞았으니까 나가=Tinamaan ka ng bola, kaya lumabas ka
 마지막 한 명 남았다=Isang player na lang ang natitira!
 공 잡았다, 살았다=Nasalo ko ang bola, ligtas ako!
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+왜 불렀는지 알지=Alam mo naman kung bakit kita pinapunta diba?
+반성문 써 와=Sumulat ng isang liham ng paghingi ng tawad at dalhin ito
+다시는 안 그러겠습니다=Hindi ko na uulitin
+부모님 모시고 와=Ipasok ang iyong mga magulang

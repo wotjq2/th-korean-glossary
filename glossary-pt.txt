@@ -48163,13 +48163,6 @@ PC방 가자=Vamos jogar no cibercafé
 오늘 디저트 나온대=Dizem que hoje tem sobremesa!
 조금만 더 주세요=Mais um pouco, por favor
 
-# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
-선생님, 부르셨어요=Professor, você queria me ver?
-왜 불렀는지 알지=Você sabe por que mandei chamar você, certo?
-반성문 써 와=Escreva uma carta de desculpas e traga-a
-다시는 안 그러겠습니다=Eu nunca farei isso de novo
-부모님 모시고 와=Traga seus pais
-
 # --- 대화 1922: 메신저 자주 쓰는 말 1802 (영화 대사 — 성적표) (2026-12-06) ---
 엄마한테 어떻게 보여 주지=Como vou mostrar isso para mamãe
 수학이 많이 올랐네=Sua nota de matemática subiu muito!
@@ -48200,3 +48193,10 @@ PC방 가자=Vamos jogar no cibercafé
 선 밟았어, 아웃=Você pisou na linha da quadra, você está fora!
 마지막 한 명 남았다=Resta apenas um jogador!
 공 잡았다, 살았다=Peguei a bola, estou seguro!
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Professor, você queria me ver?
+왜 불렀는지 알지=Você sabe por que mandei chamar você, certo?
+반성문 써 와=Escreva uma carta de desculpas e traga-a
+다시는 안 그러겠습니다=Eu nunca farei isso de novo
+부모님 모시고 와=Traga seus pais

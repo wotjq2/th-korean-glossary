@@ -73481,12 +73481,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 오늘 디저트 나온대=On dit qu'il y a un dessert aujourd'hui !
 조금만 더 주세요=Un peu plus, s'il vous plaît
 
-# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
-선생님, 부르셨어요=Maître, vouliez-vous me voir ?
-왜 불렀는지 알지=Tu sais pourquoi je t'ai envoyé chercher, n'est-ce pas ?
-다시는 안 그러겠습니다=Je ne le ferai plus jamais
-부모님 모시고 와=Faites entrer vos parents
-
 # --- 대화 1922: 메신저 자주 쓰는 말 1802 (영화 대사 — 성적표) (2026-12-06) ---
 성적표 나왔어=Les bulletins sont sortis
 엄마한테 어떻게 보여 주지=Comment vais-je montrer ça à maman
@@ -73517,3 +73511,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 선 밟았어, 아웃=Vous avez marché sur la ligne du terrain, vous êtes éliminé !
 마지막 한 명 남았다=Il ne reste plus qu'un joueur !
 공 잡았다, 살았다=J'ai attrapé le ballon, je suis en sécurité !
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Maître, vouliez-vous me voir ?
+왜 불렀는지 알지=Tu sais pourquoi je t'ai envoyé chercher, n'est-ce pas ?
+다시는 안 그러겠습니다=Je ne le ferai plus jamais
+부모님 모시고 와=Faites entrer vos parents

@@ -63623,13 +63623,6 @@ PC방 가자=Ayo main game di warnet
 오늘 디저트 나온대=Mereka bilang ada makanan penutup hari ini!
 조금만 더 주세요=Tolong sedikit lagi
 
-# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
-선생님, 부르셨어요=Guru, apakah Anda ingin bertemu dengan saya?
-왜 불렀는지 알지=Anda tahu mengapa saya mengirimi Anda, bukan?
-반성문 써 와=Tulis surat permintaan maaf dan bawalah
-다시는 안 그러겠습니다=Saya tidak akan pernah melakukannya lagi
-부모님 모시고 와=Ajak orang tuamu masuk
-
 # --- 대화 1922: 메신저 자주 쓰는 말 1802 (영화 대사 — 성적표) (2026-12-06) ---
 성적표 나왔어=Rapornya sudah keluar
 엄마한테 어떻게 보여 주지=Bagaimana aku akan menunjukkan ini pada Ibu
@@ -63660,3 +63653,9 @@ PC방 가자=Ayo main game di warnet
 맞았으니까 나가=Bolanya mengenaimu, jadi kamu keluar
 마지막 한 명 남았다=Hanya satu pemain yang tersisa!
 공 잡았다, 살았다=Saya menangkap bolanya, saya aman!
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Guru, apakah Anda ingin bertemu dengan saya?
+반성문 써 와=Tulis surat permintaan maaf dan bawalah
+다시는 안 그러겠습니다=Saya tidak akan pernah melakukannya lagi
+부모님 모시고 와=Ajak orang tuamu masuk

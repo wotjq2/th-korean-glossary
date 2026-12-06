@@ -48873,13 +48873,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 오늘 디저트 나온대=Mówią, że dzisiaj jest deser!
 조금만 더 주세요=Jeszcze trochę, proszę
 
-# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
-선생님, 부르셨어요=Nauczycielu, czy chciałeś mnie widzieć?
-왜 불렀는지 알지=Wiesz, dlaczego po ciebie posłałem, prawda?
-반성문 써 와=Napisz list z przeprosinami i przynieś go
-다시는 안 그러겠습니다=Nigdy więcej tego nie zrobię
-부모님 모시고 와=Sprowadź swoich rodziców
-
 # --- 대화 1922: 메신저 자주 쓰는 말 1802 (영화 대사 — 성적표) (2026-12-06) ---
 성적표 나왔어=Karty raportów wyszły
 엄마한테 어떻게 보여 주지=Jak pokażę to mamie
@@ -48909,3 +48902,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 선 밟았어, 아웃=Wkroczyłeś na linię kortu, wypadasz!
 마지막 한 명 남았다=Został już tylko jeden gracz!
 공 잡았다, 살았다=Złapałem piłkę, jestem bezpieczny!
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+선생님, 부르셨어요=Nauczycielu, czy chciałeś mnie widzieć?
+왜 불렀는지 알지=Wiesz, dlaczego po ciebie posłałem, prawda?
+반성문 써 와=Napisz list z przeprosinami i przynieś go
+다시는 안 그러겠습니다=Nigdy więcej tego nie zrobię
+부모님 모시고 와=Sprowadź swoich rodziców

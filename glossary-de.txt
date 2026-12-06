@@ -50135,13 +50135,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 줄 서, 새치기하지 마=Stellen Sie sich an, kein Schneiden
 조금만 더 주세요=Ein bisschen mehr, bitte
 
-# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
-선생님, 부르셨어요=Lehrer, wolltest du mich sehen?
-왜 불렀는지 알지=Du weißt, warum ich nach dir geschickt habe, oder?
-반성문 써 와=Schreiben Sie einen Entschuldigungsbrief und bringen Sie ihn mit
-다시는 안 그러겠습니다=Ich werde es nie wieder tun
-부모님 모시고 와=Bring deine Eltern mit
-
 # --- 대화 1922: 메신저 자주 쓰는 말 1802 (영화 대사 — 성적표) (2026-12-06) ---
 성적표 나왔어=Die Zeugnisse sind raus
 수학이 많이 올랐네=Deine Mathenote hat sich deutlich verbessert!
@@ -50172,3 +50165,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 선 밟았어, 아웃=Du bist auf die Spielfeldlinie getreten, du bist draußen!
 마지막 한 명 남았다=Nur noch ein Spieler übrig!
 공 잡았다, 살았다=Ich habe den Ball gefangen, ich bin in Sicherheit!
+
+# --- 대화 1921: 메신저 자주 쓰는 말 1801 (영화 대사 — 교무실) (2026-12-06) ---
+왜 불렀는지 알지=Du weißt, warum ich nach dir geschickt habe, oder?
+반성문 써 와=Schreiben Sie einen Entschuldigungsbrief und bringen Sie ihn mit
+다시는 안 그러겠습니다=Ich werde es nie wieder tun
+부모님 모시고 와=Bring deine Eltern mit
