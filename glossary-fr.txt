@@ -70533,3 +70533,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 밖에 나가기 싫어=je ne veux pas sortir
 땀이 줄줄 흘러=je dégouline de sueur
 아이스크림 녹는다=La glace fond
+
+# --- 대화 1470: 메신저 자주 쓰는 말 1350 (수하물) (2026-12-06) ---
+기내에 들고 탈 수 있어요=Puis-je emporter ça dans l'avion ?
+추가 요금 얼마예요=Quel est le montant des frais supplémentaires ?
+분실 신고하려고요=Je souhaite signaler la disparition de mes bagages

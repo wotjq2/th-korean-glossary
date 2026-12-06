@@ -70575,3 +70575,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 더위 먹었어=Creo que tengo agotamiento por calor.
 밖에 나가기 싫어=no quiero salir afuera
 아이스크림 녹는다=El helado se esta derritiendo
+
+# --- 대화 1470: 메신저 자주 쓰는 말 1350 (수하물) (2026-12-06) ---
+기내에 들고 탈 수 있어요=¿Puedo llevar esto en el avión?
+추가 요금 얼마예요=¿A cuánto asciende la tarifa adicional?
+분실 신고하려고요=Me gustaría reportar la pérdida de mi equipaje.

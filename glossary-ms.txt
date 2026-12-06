@@ -33438,3 +33438,8 @@ PC방 가자=Jom main game kat internet cafe
 밖에 나가기 싫어=Saya tidak mahu pergi ke luar
 땀이 줄줄 흘러=Saya menitis dengan peluh
 아이스크림 녹는다=Aiskrim dah cair
+
+# --- 대화 1470: 메신저 자주 쓰는 말 1350 (수하물) (2026-12-06) ---
+기내에 들고 탈 수 있어요=Bolehkah saya membawa ini dalam kapal terbang?
+추가 요금 얼마예요=Berapakah bayaran tambahan?
+분실 신고하려고요=Saya ingin melaporkan bagasi saya hilang

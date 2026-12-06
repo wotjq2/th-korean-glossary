@@ -39846,3 +39846,7 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 밖에 나가기 싫어=Dışarıya çıkmak istemiyorum
 땀이 줄줄 흘러=terden damlıyorum
 아이스크림 녹는다=Dondurma eriyor
+
+# --- 대화 1470: 메신저 자주 쓰는 말 1350 (수하물) (2026-12-06) ---
+기내에 들고 탈 수 있어요=Bunu uçakta yanıma alabilir miyim?
+추가 요금 얼마예요=Ekstra ücret ne kadar?

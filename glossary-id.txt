@@ -60683,3 +60683,8 @@ PC방 가자=Ayo main game di warnet
 더위 먹었어=Sepertinya aku kelelahan karena panas
 밖에 나가기 싫어=Saya tidak ingin pergi keluar
 아이스크림 녹는다=Es krimnya meleleh
+
+# --- 대화 1470: 메신저 자주 쓰는 말 1350 (수하물) (2026-12-06) ---
+기내에 들고 탈 수 있어요=Bolehkah saya membawanya ke pesawat?
+추가 요금 얼마예요=Berapa biaya tambahannya?
+분실 신고하려고요=Saya ingin melaporkan bagasi saya hilang

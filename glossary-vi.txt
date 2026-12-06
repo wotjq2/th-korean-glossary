@@ -63587,3 +63587,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 더위 먹었어=Tôi nghĩ tôi bị kiệt sức vì nóng
 밖에 나가기 싫어=tôi không muốn đi ra ngoài
 아이스크림 녹는다=Kem đang tan chảy
+
+# --- 대화 1470: 메신저 자주 쓰는 말 1350 (수하물) (2026-12-06) ---
+기내에 들고 탈 수 있어요=Tôi có thể mang cái này lên máy bay được không?
+추가 요금 얼마예요=Phí bổ sung là bao nhiêu?
+분실 신고하려고요=Tôi muốn báo cáo hành lý của tôi bị thất lạc
