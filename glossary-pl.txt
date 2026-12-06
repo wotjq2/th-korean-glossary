@@ -48799,3 +48799,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 호텔은 항공사에서 제공합니다=Linia lotnicza zapewni hotel
 공항에서 밤새게 생겼어=Wygląda na to, że spędzę noc na lotnisku
 태풍 때문에 모든 비행기가 멈췄어=Wszystkie loty zostały wstrzymane z powodu tajfunu
+
+# --- 대화 1909: 메신저 자주 쓰는 말 1789 (영화 대사 — 기차 놓침) (2026-12-06) ---
+기차가 방금 떠났어=Pociąg właśnie odjechał
+다음 기차로 바꿀 수 있어요=Czy mogę przesiąść się do następnego pociągu?
+입석밖에 없습니다=Pozostały tylko bilety stojące
+딱 1분 늦었어=Spóźniłem się zaledwie o minutę
+환불하면 수수료 나가요=Czy otrzymam zwrot pieniędzy?

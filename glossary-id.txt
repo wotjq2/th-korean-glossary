@@ -63547,3 +63547,10 @@ PC방 가자=Ayo main game di warnet
 호텔은 항공사에서 제공합니다=Maskapai akan menyediakan hotel
 공항에서 밤새게 생겼어=Sepertinya aku akan bermalam di bandara
 태풍 때문에 모든 비행기가 멈췄어=Semua penerbangan terhenti karena topan
+
+# --- 대화 1909: 메신저 자주 쓰는 말 1789 (영화 대사 — 기차 놓침) (2026-12-06) ---
+기차가 방금 떠났어=Kereta baru saja berangkat
+다음 기차로 바꿀 수 있어요=Bisakah saya pindah ke kereta berikutnya?
+입석밖에 없습니다=Hanya tiket standing yang tersisa
+딱 1분 늦었어=Saya terlambat hanya satu menit
+환불하면 수수료 나가요=Apakah ada biaya jika saya mendapatkan pengembalian dana?

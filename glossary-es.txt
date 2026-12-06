@@ -73435,3 +73435,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 호텔은 항공사에서 제공합니다=La aerolínea proporcionará un hotel.
 공항에서 밤새게 생겼어=Parece que voy a pasar la noche en el aeropuerto.
 태풍 때문에 모든 비행기가 멈췄어=Todos los vuelos suspendidos a causa del tifón
+
+# --- 대화 1909: 메신저 자주 쓰는 말 1789 (영화 대사 — 기차 놓침) (2026-12-06) ---
+기차가 방금 떠났어=El tren acaba de salir
+다음 기차로 바꿀 수 있어요=¿Puedo cambiar al siguiente tren?
+입석밖에 없습니다=Sólo quedan entradas permanentes
+딱 1분 늦었어=Llegué tarde solo un minuto
+환불하면 수수료 나가요=¿Hay algún cargo si recibo un reembolso?

@@ -66444,3 +66444,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 호텔은 항공사에서 제공합니다=Hãng hàng không sẽ cung cấp một khách sạn
 공항에서 밤새게 생겼어=Có vẻ như tôi sẽ qua đêm ở sân bay
 태풍 때문에 모든 비행기가 멈췄어=Tất cả chuyến bay đều dừng vì bão
+
+# --- 대화 1909: 메신저 자주 쓰는 말 1789 (영화 대사 — 기차 놓침) (2026-12-06) ---
+기차가 방금 떠났어=Chuyến tàu vừa rời đi
+다음 기차로 바꿀 수 있어요=Tôi có thể đổi sang chuyến tàu tiếp theo không?
+입석밖에 없습니다=Chỉ còn lại vé đứng
+딱 1분 늦었어=Tôi đã trễ chỉ một phút
+환불하면 수수료 나가요=Có phải trả phí nếu tôi được hoàn lại tiền không?

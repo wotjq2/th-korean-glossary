@@ -36286,3 +36286,10 @@ PC방 가자=Jom main game kat internet cafe
 호텔은 항공사에서 제공합니다=Syarikat penerbangan akan menyediakan sebuah hotel
 공항에서 밤새게 생겼어=Nampaknya saya akan bermalam di lapangan terbang
 태풍 때문에 모든 비행기가 멈췄어=Semua penerbangan berhenti kerana taufan
+
+# --- 대화 1909: 메신저 자주 쓰는 말 1789 (영화 대사 — 기차 놓침) (2026-12-06) ---
+기차가 방금 떠났어=Kereta api baru sahaja pergi
+다음 기차로 바꿀 수 있어요=Bolehkah saya menukar ke kereta api seterusnya?
+입석밖에 없습니다=Hanya tiket berdiri sahaja yang tinggal
+딱 1분 늦었어=Saya lewat hanya satu minit
+환불하면 수수료 나가요=Adakah terdapat bayaran jika saya mendapat bayaran balik?

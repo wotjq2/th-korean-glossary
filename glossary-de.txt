@@ -50059,3 +50059,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 호텔은 항공사에서 제공합니다=Die Fluggesellschaft stellt ein Hotel zur Verfügung
 공항에서 밤새게 생겼어=Sieht so aus, als würde ich die Nacht am Flughafen verbringen
 태풍 때문에 모든 비행기가 멈췄어=Alle Flüge wurden wegen des Taifuns eingestellt
+
+# --- 대화 1909: 메신저 자주 쓰는 말 1789 (영화 대사 — 기차 놓침) (2026-12-06) ---
+기차가 방금 떠났어=Der Zug ist gerade abgefahren
+다음 기차로 바꿀 수 있어요=Kann ich in den nächsten Zug umsteigen?
+입석밖에 없습니다=Es sind nur noch Stehplätze verfügbar
+딱 1분 늦었어=Ich war nur eine Minute zu spät
+환불하면 수수료 나가요=Gibt es eine Gebühr, wenn ich eine Rückerstattung erhalte?

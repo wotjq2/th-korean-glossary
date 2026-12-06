@@ -48087,3 +48087,10 @@ PC방 가자=Vamos jogar no cibercafé
 호텔은 항공사에서 제공합니다=A companhia aérea fornecerá um hotel
 공항에서 밤새게 생겼어=Parece que vou passar a noite no aeroporto
 태풍 때문에 모든 비행기가 멈췄어=Todos os voos pararam por causa do tufão
+
+# --- 대화 1909: 메신저 자주 쓰는 말 1789 (영화 대사 — 기차 놓침) (2026-12-06) ---
+기차가 방금 떠났어=O trem acabou de sair
+다음 기차로 바꿀 수 있어요=Posso mudar para o próximo trem?
+입석밖에 없습니다=Restam apenas ingressos permanentes
+딱 1분 늦었어=Eu estava atrasado apenas um minuto
+환불하면 수수료 나가요=Existe alguma taxa se eu receber um reembolso?

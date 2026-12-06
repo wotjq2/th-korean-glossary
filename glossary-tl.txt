@@ -32016,3 +32016,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 호텔은 항공사에서 제공합니다=Magbibigay ang airline ng isang hotel
 공항에서 밤새게 생겼어=Mukhang magpapalipas ako ng gabi sa airport
 태풍 때문에 모든 비행기가 멈췄어=Tumigil lahat ng byahe dahil sa bagyo
+
+# --- 대화 1909: 메신저 자주 쓰는 말 1789 (영화 대사 — 기차 놓침) (2026-12-06) ---
+기차가 방금 떠났어=Kakaalis lang ng tren
+다음 기차로 바꿀 수 있어요=Maaari ba akong lumipat sa susunod na tren?
+입석밖에 없습니다=Tanging standing ticket na lang ang natitira
+딱 1분 늦었어=Na-late ako ng isang minuto lang
+환불하면 수수료 나가요=May bayad ba kung makakuha ako ng refund?
