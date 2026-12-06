@@ -40512,3 +40512,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 충분히 막을 수 있었는데=Kolayca önlenebilirdi
 더 잘할 수 있었는데 아쉬워=Daha iyisini yapabilirdim, hayal kırıklığına uğradım
 같이 갈 수 있었는데 말하지 그랬어=Bana söylemeliydin, birlikte gidebilirdik
+
+# --- 대화 1569: 메신저 자주 쓰는 말 1449 (~면 그만이야) (2026-12-06) ---
+싫으면 안 가면 그만이야=Eğer istemiyorsan gitme
+맛없으면 버리면 그만이지=Tadı güzel değilse çöpe atabiliriz
+안 맞으면 바꾸면 그만이야=Bedeni uymuyorsa değiştirebiliriz
+모르면 물어보면 그만이야=Bilmiyorsan sorabilirsin
+떨어지면 다시 보면 그만이야=Eğer başarısız olursam, tekrar alabilirim

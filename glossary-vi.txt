@@ -64254,3 +64254,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 충분히 막을 수 있었는데=Nó có thể dễ dàng được ngăn chặn
 더 잘할 수 있었는데 아쉬워=Tôi có thể làm tốt hơn, tôi thất vọng
 같이 갈 수 있었는데 말하지 그랬어=Lẽ ra anh nên nói với em, chúng ta đã có thể đi cùng nhau
+
+# --- 대화 1569: 메신저 자주 쓰는 말 1449 (~면 그만이야) (2026-12-06) ---
+싫으면 안 가면 그만이야=Nếu không muốn thì đừng đi
+맛없으면 버리면 그만이지=Nếu nó không ngon, chúng ta có thể vứt nó đi
+안 맞으면 바꾸면 그만이야=Nếu không vừa có thể đổi lại
+모르면 물어보면 그만이야=Nếu bạn không biết, bạn có thể hỏi
+떨어지면 다시 보면 그만이야=Nếu tôi thất bại, tôi có thể làm lại

@@ -45869,3 +45869,10 @@ PC방 가자=Vamos jogar no cibercafé
 충분히 막을 수 있었는데=Poderia facilmente ter sido evitado
 더 잘할 수 있었는데 아쉬워=Eu poderia ter feito melhor, estou decepcionado
 같이 갈 수 있었는데 말하지 그랬어=Você deveria ter me contado, poderíamos ter ido juntos
+
+# --- 대화 1569: 메신저 자주 쓰는 말 1449 (~면 그만이야) (2026-12-06) ---
+싫으면 안 가면 그만이야=Se você não quiser, simplesmente não vá
+맛없으면 버리면 그만이지=Se não tiver um gosto bom, podemos simplesmente jogá-lo fora
+안 맞으면 바꾸면 그만이야=Se não couber, podemos simplesmente trocá-lo
+모르면 물어보면 그만이야=Se você não sabe, basta perguntar
+떨어지면 다시 보면 그만이야=Se eu falhar, posso simplesmente aceitar de novo

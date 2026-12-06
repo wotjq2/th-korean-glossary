@@ -47859,3 +47859,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 충분히 막을 수 있었는데=Es hätte leicht verhindert werden können
 더 잘할 수 있었는데 아쉬워=Ich hätte es besser machen können, ich bin enttäuscht
 같이 갈 수 있었는데 말하지 그랬어=Du hättest es mir sagen sollen, wir hätten zusammen gehen können
+
+# --- 대화 1569: 메신저 자주 쓰는 말 1449 (~면 그만이야) (2026-12-06) ---
+싫으면 안 가면 그만이야=Wenn du nicht willst, gehst du einfach nicht
+맛없으면 버리면 그만이지=Wenn es nicht schmeckt, können wir es einfach wegwerfen
+안 맞으면 바꾸면 그만이야=Sollte es nicht passen, können wir es einfach umtauschen
+모르면 물어보면 그만이야=Wenn Sie es nicht wissen, können Sie einfach nachfragen
+떨어지면 다시 보면 그만이야=Wenn ich versage, kann ich es einfach noch einmal versuchen
