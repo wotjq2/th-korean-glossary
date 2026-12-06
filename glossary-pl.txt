@@ -46716,3 +46716,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 일단 자고 보자=Najpierw się z tym prześpię
 일단 가 보고 생각하자=Powinniśmy najpierw pójść, a potem o tym pomyśleć
 일단 저지르고 보는 성격이야=Jestem typem, który najpierw działa, a potem myśli
+
+# --- 대화 1587: 메신저 자주 쓰는 말 1467 (~면서까지) (2026-12-06) ---
+빚을 내면서까지 차를 살 필요는 없어=Aby kupić samochód, nie trzeba zaciągać długów
+밤을 새우면서까지 할 일은 아니야=Nie warto dla tego spać całą noc
+거짓말하면서까지 이기고 싶어=Czy tak bardzo chcesz wygrać, że będziesz kłamać?
+줄을 서면서까지 먹을 맛은 아니야=Nie wystarczy czekać w kolejce
+휴가를 쓰면서까지 갈 만한 곳이야=Warto poświęcić dzień wolny na zwiedzanie
