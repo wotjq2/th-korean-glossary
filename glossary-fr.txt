@@ -73185,3 +73185,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 오늘은 만선이다=Aujourd'hui le bateau est plein de poissons !
 배가 기울어=Le bateau penche !
 새벽 세 시에 배 나가=Le bateau part à trois heures du matin
+
+# --- 대화 1874: 메신저 자주 쓰는 말 1754 (영화 대사 — 폭설 고립) (2026-12-06) ---
+눈 때문에 길이 다 막혔어=Les routes sont toutes bloquées par la neige
+장작이 얼마 안 남았어=Il ne nous reste plus beaucoup de bois de chauffage
+제설차는 언제 온대=Quand est-ce que le chasse-neige arrive ?
+지붕에 눈 좀 치워야겠어=Nous devons déneiger le toit
+서로 붙어 있어야 따뜻해=Nous devons rester proches pour nous réchauffer
