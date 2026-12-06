@@ -75330,3 +75330,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 과태료 고지서가 집으로 날아왔어=Une contravention pour excès de vitesse est arrivée par la poste chez moi
 제한 속도가 여기서 갑자기 바뀌네=La limite de vitesse change soudainement ici
 카메라 지나자마자 다시 밟는 거 봐=Regardez comme ils accélèrent à nouveau juste après avoir passé la caméra
+
+# --- 대화 2192: 메신저 자주 쓰는 말 2072 (영화 대사 — 송년회) (2026-12-07) ---
+올 한 해 다들 정말 고생 많았어요=Merci à tous pour votre travail acharné cette année
+건배사는 막내가 해 봐=Le plus jeune membre de l'équipe devrait porter le toast
+내년에도 잘 부탁드립니다=J'ai hâte de travailler à nouveau avec vous l'année prochaine
+다음 자리는 노래방으로 가자=Pour le prochain tour, on devrait aller au karaoké
