@@ -42546,3 +42546,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 얼굴에 검댕 묻었어=Yüzünde is var
 이 언덕을 몇 번이나 올라가야 돼=Bu tepeye kaç kez tırmanmamız gerekiyor?
 힘들어도 보람 있다=Zor ama buna değer
+
+# --- 대화 1882: 메신저 자주 쓰는 말 1762 (영화 대사 — 세차장) (2026-12-06) ---
+손세차로 해 주세요=Lütfen arabayı elle yıkayın
+창문 꼭 닫으세요=Pencerelerin kapalı olduğundan emin olun
+세차했더니 비가 오네=Arabayı yıkadım ve şimdi yağmur yağıyor

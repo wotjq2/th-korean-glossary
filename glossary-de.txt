@@ -49892,3 +49892,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 얼굴에 검댕 묻었어=Du hast Ruß im Gesicht
 이 언덕을 몇 번이나 올라가야 돼=Wie oft müssen wir diesen Hügel erklimmen?
 힘들어도 보람 있다=Es ist schwer, aber es lohnt sich
+
+# --- 대화 1882: 메신저 자주 쓰는 말 1762 (영화 대사 — 세차장) (2026-12-06) ---
+손세차로 해 주세요=Bitte waschen Sie das Auto von Hand
+왁스도 발라 드릴까요=Soll ich das Auto auch wachsen?
+창문 꼭 닫으세요=Stellen Sie sicher, dass die Fenster geschlossen sind
+세차했더니 비가 오네=Ich habe das Auto gewaschen und jetzt regnet es

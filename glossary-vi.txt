@@ -66276,3 +66276,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 얼굴에 검댕 묻었어=Bạn có bồ hóng trên mặt
 이 언덕을 몇 번이나 올라가야 돼=Chúng ta phải leo lên ngọn đồi này bao nhiêu lần?
 힘들어도 보람 있다=Thật khó khăn nhưng nó đáng giá
+
+# --- 대화 1882: 메신저 자주 쓰는 말 1762 (영화 대사 — 세차장) (2026-12-06) ---
+손세차로 해 주세요=Hãy rửa xe bằng tay
+창문 꼭 닫으세요=Đảm bảo các cửa sổ đã đóng
+세차했더니 비가 오네=Tôi đã rửa xe và bây giờ trời đang mưa
