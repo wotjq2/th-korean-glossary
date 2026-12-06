@@ -51670,3 +51670,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 반 친구들한테 다 돌리는 의리 초콜릿이야=Es ist Freundschaftsschokolade, die ich jedem in der Klasse schenke
 초콜릿을 너무 많이 받아서 다 못 먹겠어=Ich habe so viel Schokolade, dass ich nicht alles essen kann
 올해도 하나도 못 받았어=Dieses Jahr habe ich kein einziges mehr bekommen
+
+# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
+화이트데이에는 사탕으로 답례하는 거야=Am Weißen Tag gibt man als Gegenleistung Süßigkeiten
+받은 것보다 세 배로 갚아야 한대=Man sagt, man muss das Dreifache zurückgeben, was man bekommen hat
+사탕 바구니가 생각보다 비싸네=Die Süßigkeitenkörbe sind teurer als ich dachte
+한 달 전에 초콜릿 준 거 기억하지=Du erinnerst dich, dass ich dir vor einem Monat Schokolade gegeben habe, oder?
+사탕 대신 꽃을 준비했어=Ich habe Blumen statt Süßigkeiten vorbereitet

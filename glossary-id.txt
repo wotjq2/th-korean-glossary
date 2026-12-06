@@ -65149,3 +65149,10 @@ PC방 가자=Ayo main game di warnet
 반 친구들한테 다 돌리는 의리 초콜릿이야=Ini adalah coklat persahabatan yang kuberikan kepada semua orang di kelas
 초콜릿을 너무 많이 받아서 다 못 먹겠어=Saya mendapat begitu banyak coklat sehingga saya tidak bisa memakan semuanya
 올해도 하나도 못 받았어=Saya tidak mendapatkan satu pun lagi tahun ini
+
+# --- 대화 2147: 메신저 자주 쓰는 말 2027 (영화 대사 — 화이트데이) (2026-12-07) ---
+화이트데이에는 사탕으로 답례하는 거야=Pada Hari Putih, Anda memberikan permen sebagai imbalannya
+받은 것보다 세 배로 갚아야 한대=Mereka mengatakan Anda harus memberi kembali tiga kali lipat dari apa yang Anda dapatkan
+사탕 바구니가 생각보다 비싸네=Keranjang permen lebih mahal dari yang saya kira
+한 달 전에 초콜릿 준 거 기억하지=Kamu ingat aku memberimu coklat sebulan yang lalu, kan?
+사탕 대신 꽃을 준비했어=Saya menyiapkan bunga sebagai pengganti permen
