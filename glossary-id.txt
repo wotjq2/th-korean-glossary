@@ -63429,3 +63429,8 @@ PC방 가자=Ayo main game di warnet
 졸리면 무조건 쉬어야 해=Jika Anda mengantuk, Anda harus istirahat
 화장실 다녀올게=Saya akan ke kamar kecil
 운전 교대하자=Kita harus mengganti driver
+
+# --- 대화 1890: 메신저 자주 쓰는 말 1770 (영화 대사 — 고속도로 정체) (2026-12-06) ---
+세 시간째 제자리야=Kami belum bergerak selama tiga jam
+갓길로 가는 차 좀 봐=Lihatlah mobil yang melaju di jalur darurat
+국도로 빠지자=Kita harus keluar dari jalan raya dan mengambil jalan nasional

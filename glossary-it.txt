@@ -46048,3 +46048,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 졸리면 무조건 쉬어야 해=Se ti viene sonno, devi fare una pausa
 화장실 다녀올게=Vado in bagno
 운전 교대하자=Dovremmo cambiare driver
+
+# --- 대화 1890: 메신저 자주 쓰는 말 1770 (영화 대사 — 고속도로 정체) (2026-12-06) ---
+세 시간째 제자리야=Sono tre ore che non ci muoviamo
+앞에 사고 났나 봐=Sembra che ci sia stato un incidente più avanti
+갓길로 가는 차 좀 봐=Guarda quell'auto che guida nella corsia di emergenza
+국도로 빠지자=Dovremmo uscire dall'autostrada e prendere la strada nazionale

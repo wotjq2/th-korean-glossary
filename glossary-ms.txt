@@ -36171,3 +36171,8 @@ PC방 가자=Jom main game kat internet cafe
 졸리면 무조건 쉬어야 해=Jika anda mengantuk, anda mesti berehat
 화장실 다녀올게=Saya akan ke tandas
 운전 교대하자=Kita patut tukar pemandu
+
+# --- 대화 1890: 메신저 자주 쓰는 말 1770 (영화 대사 — 고속도로 정체) (2026-12-06) ---
+세 시간째 제자리야=Kami tidak bergerak selama tiga jam
+앞에 사고 났나 봐=Nampaknya ada kemalangan di hadapan
+갓길로 가는 차 좀 봐=Lihatlah kereta itu memandu di lorong kecemasan

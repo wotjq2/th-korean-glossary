@@ -42595,3 +42595,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 졸리면 무조건 쉬어야 해=Uykun gelirse ara vermelisin
 화장실 다녀올게=tuvalete gidiyorum
 운전 교대하자=Sürücüleri değiştirmeliyiz
+
+# --- 대화 1890: 메신저 자주 쓰는 말 1770 (영화 대사 — 고속도로 정체) (2026-12-06) ---
+세 시간째 제자리야=Üç saattir hareket etmedik
+앞에 사고 났나 봐=İleride bir kaza olmuş gibi görünüyor
+갓길로 가는 차 좀 봐=Acil durum şeridinde giden şu arabaya bakın
+국도로 빠지자=Otoyoldan çıkıp ulusal yola girmeliyiz

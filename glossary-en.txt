@@ -79187,3 +79187,9 @@ PC방 가자=Let's go play games at the internet cafe
 졸리면 무조건 쉬어야 해=If you get sleepy, you must take a break
 화장실 다녀올게=I am going to the restroom
 운전 교대하자=We should switch drivers
+
+# --- 대화 1890: 메신저 자주 쓰는 말 1770 (영화 대사 — 고속도로 정체) (2026-12-06) ---
+세 시간째 제자리야=We have not moved for three hours
+앞에 사고 났나 봐=Looks like there was an accident up ahead
+갓길로 가는 차 좀 봐=Look at that car driving in the emergency lane
+국도로 빠지자=We should get off the highway and take the national road

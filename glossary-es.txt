@@ -73322,3 +73322,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 졸리면 무조건 쉬어야 해=Si tienes sueño, debes tomar un descanso.
 화장실 다녀올게=voy al baño
 운전 교대하자=Deberíamos cambiar de conductor
+
+# --- 대화 1890: 메신저 자주 쓰는 말 1770 (영화 대사 — 고속도로 정체) (2026-12-06) ---
+세 시간째 제자리야=Llevamos tres horas sin movernos
+앞에 사고 났나 봐=Parece que hubo un accidente más adelante.
+갓길로 가는 차 좀 봐=Mira ese auto circulando por el carril de emergencia.
+국도로 빠지자=Debemos salir de la autovía y tomar la carretera nacional.

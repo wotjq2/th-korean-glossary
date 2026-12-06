@@ -47968,3 +47968,9 @@ PC방 가자=Vamos jogar no cibercafé
 졸리면 무조건 쉬어야 해=Se você ficar com sono, você deve fazer uma pausa
 화장실 다녀올게=eu vou ao banheiro
 운전 교대하자=Deveríamos trocar de motorista
+
+# --- 대화 1890: 메신저 자주 쓰는 말 1770 (영화 대사 — 고속도로 정체) (2026-12-06) ---
+세 시간째 제자리야=Não nos movemos há três horas
+앞에 사고 났나 봐=Parece que houve um acidente à frente
+갓길로 가는 차 좀 봐=Olhe aquele carro dirigindo na faixa de emergência
+국도로 빠지자=Devíamos sair da auto-estrada e seguir pela estrada nacional.
