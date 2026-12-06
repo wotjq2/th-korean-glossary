@@ -72859,3 +72859,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 마녀가 빗자루 타고 날아갔어=La sorcière s'est envolée sur un balai
 솥에서 연기가 피어올라=De la fumée s'élève du chaudron
 마녀사냥은 이제 그만해=Arrêtez la chasse aux sorcières maintenant
+
+# --- 대화 1824: 메신저 자주 쓰는 말 1704 (영화 대사 — 요정) (2026-12-06) ---
+소원 세 가지를 들어줄게=Je t'accorderai trois vœux
+요정을 믿는 아이만 날 볼 수 있어=Seuls les enfants qui croient aux fées peuvent me voir
+날개가 다쳐서 날 수가 없어=Mon aile est blessée, donc je ne peux pas voler
+반짝이는 가루를 뿌리면 날 수 있어=Si tu saupoudres la poussière étincelante, tu peux voler
+요정의 숲에 온 걸 환영해=Bienvenue dans la forêt des fées

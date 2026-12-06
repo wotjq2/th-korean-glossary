@@ -45624,3 +45624,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 마녀가 빗자루 타고 날아갔어=La strega volò via su un manico di scopa
 솥에서 연기가 피어올라=Il fumo si alza dal calderone
 마녀사냥은 이제 그만해=Ferma subito la caccia alle streghe
+
+# --- 대화 1824: 메신저 자주 쓰는 말 1704 (영화 대사 — 요정) (2026-12-06) ---
+소원 세 가지를 들어줄게=Ti esaudirò tre desideri
+요정을 믿는 아이만 날 볼 수 있어=Solo i bambini che credono nelle fate possono vedermi
+날개가 다쳐서 날 수가 없어=La mia ala è ferita, quindi non posso volare
+반짝이는 가루를 뿌리면 날 수 있어=Se cospargi la polvere scintillante, puoi volare
+요정의 숲에 온 걸 환영해=Benvenuti nella foresta delle fate

@@ -47537,3 +47537,10 @@ PC방 가자=Vamos jogar no cibercafé
 마녀가 빗자루 타고 날아갔어=A bruxa voou em uma vassoura
 솥에서 연기가 피어올라=A fumaça está subindo do caldeirão
 마녀사냥은 이제 그만해=Pare a caça às bruxas agora
+
+# --- 대화 1824: 메신저 자주 쓰는 말 1704 (영화 대사 — 요정) (2026-12-06) ---
+소원 세 가지를 들어줄게=Eu lhe concederei três desejos
+요정을 믿는 아이만 날 볼 수 있어=Somente crianças que acreditam em fadas podem me ver
+날개가 다쳐서 날 수가 없어=Minha asa está machucada, então não posso voar
+반짝이는 가루를 뿌리면 날 수 있어=Se você espalhar o pó brilhante, você pode voar
+요정의 숲에 온 걸 환영해=Bem-vindo à floresta das fadas

@@ -49517,3 +49517,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 마녀가 빗자루 타고 날아갔어=Die Hexe flog auf einem Besen davon
 솥에서 연기가 피어올라=Rauch steigt aus dem Kessel
 마녀사냥은 이제 그만해=Stoppen Sie jetzt die Hexenjagd
+
+# --- 대화 1824: 메신저 자주 쓰는 말 1704 (영화 대사 — 요정) (2026-12-06) ---
+소원 세 가지를 들어줄게=Ich werde dir drei Wünsche erfüllen
+요정을 믿는 아이만 날 볼 수 있어=Nur Kinder, die an Feen glauben, können mich sehen
+날개가 다쳐서 날 수가 없어=Mein Flügel ist verletzt, deshalb kann ich nicht fliegen
+반짝이는 가루를 뿌리면 날 수 있어=Wenn Sie den funkelnden Staub verstreuen, können Sie fliegen
+요정의 숲에 온 걸 환영해=Willkommen im Feenwald

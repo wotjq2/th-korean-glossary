@@ -35751,3 +35751,10 @@ PC방 가자=Jom main game kat internet cafe
 마녀가 저주를 걸었어=Ahli sihir itu mengutuk
 마녀가 빗자루 타고 날아갔어=Ahli sihir itu terbang dengan batang penyapu
 마녀사냥은 이제 그만해=Hentikan pemburuan ahli sihir sekarang
+
+# --- 대화 1824: 메신저 자주 쓰는 말 1704 (영화 대사 — 요정) (2026-12-06) ---
+소원 세 가지를 들어줄게=Saya akan mengabulkan tiga permintaan
+요정을 믿는 아이만 날 볼 수 있어=Hanya kanak-kanak yang percaya pada pari-pari boleh melihat saya
+날개가 다쳐서 날 수가 없어=Sayap saya cedera, jadi saya tidak boleh terbang
+반짝이는 가루를 뿌리면 날 수 있어=Jika anda taburkan debu berkilauan, anda boleh terbang
+요정의 숲에 온 걸 환영해=Selamat datang ke hutan dongeng

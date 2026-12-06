@@ -42168,3 +42168,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 마녀가 빗자루 타고 날아갔어=Cadı bir süpürgenin üzerinde uçup gitti
 솥에서 연기가 피어올라=Kazandan duman yükseliyor
 마녀사냥은 이제 그만해=Cadı avına artık son verin
+
+# --- 대화 1824: 메신저 자주 쓰는 말 1704 (영화 대사 — 요정) (2026-12-06) ---
+소원 세 가지를 들어줄게=Sana üç dilek hakkı vereceğim
+요정을 믿는 아이만 날 볼 수 있어=Beni sadece perilere inanan çocuklar görebilir
+날개가 다쳐서 날 수가 없어=Kanadım yaralı, uçamıyorum
+반짝이는 가루를 뿌리면 날 수 있어=Parıldayan tozu serpersen uçabilirsin
+요정의 숲에 온 걸 환영해=Peri ormanına hoş geldiniz
