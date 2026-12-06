@@ -49420,13 +49420,6 @@ PC방 가자=Vamos jogar no cibercafé
 관객들이 다 같이 웃고 박수 쳐=Todo o público ri e bate palmas juntos
 저 탈 표정이 너무 웃겨=O rosto daquela máscara é tão engraçado
 
-# --- 대화 2106: 메신저 자주 쓰는 말 1986 (영화 대사 — 판소리) (2026-12-07) ---
-소리꾼 목소리가 가슴을 울린다=A voz da cantora toca profundamente meu coração
-북 치는 고수가 장단을 맞춰 줘=O baterista toca bateria e mantém o ritmo para o cantor
-중간에 얼쑤 하고 추임새 넣어=Grite gritos de encorajamento no meio da música
-한 곡이 세 시간이 넘는대=Dizem que uma música dura mais de três horas
-소리 배우려고 산에서 십 년을 연습했대=Dizem que o cantor praticou nas montanhas durante dez anos para aprender as músicas
-
 # --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
 꽹과리 소리가 제일 커=O pequeno gongo é o mais alto
 장구 채 이렇게 잡는 거야=É assim que você segura a baqueta para bater o tambor da ampulheta
@@ -49447,3 +49440,10 @@ PC방 가자=Vamos jogar no cibercafé
 나 높은 데 무서워, 밑에 보지 마=Tenho medo de altura, não olhe para baixo
 바닥이 유리라서 발밑이 다 보여=O chão é feito de vidro, então você pode ver logo abaixo dos seus pés
 내려갈 때는 걸어서 가자=Na descida, deveríamos caminhar
+
+# --- 대화 2106: 메신저 자주 쓰는 말 1986 (영화 대사 — 판소리) (2026-12-07) ---
+소리꾼 목소리가 가슴을 울린다=A voz da cantora toca profundamente meu coração
+북 치는 고수가 장단을 맞춰 줘=O baterista toca bateria e mantém o ritmo para o cantor
+중간에 얼쑤 하고 추임새 넣어=Grite gritos de encorajamento no meio da música
+한 곡이 세 시간이 넘는대=Dizem que uma música dura mais de três horas
+소리 배우려고 산에서 십 년을 연습했대=Dizem que o cantor praticou nas montanhas durante dez anos para aprender as músicas

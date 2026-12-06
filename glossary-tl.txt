@@ -33338,13 +33338,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 관객들이 다 같이 웃고 박수 쳐=Nagtawanan at nagpalakpakan ang buong audience
 저 탈 표정이 너무 웃겨=Nakakatawa ang mukha sa maskarang iyon
 
-# --- 대화 2106: 메신저 자주 쓰는 말 1986 (영화 대사 — 판소리) (2026-12-07) ---
-소리꾼 목소리가 가슴을 울린다=Ang boses ng mang-aawit ay tumatak sa puso ko
-북 치는 고수가 장단을 맞춰 줘=Ang drummer ay tumutugtog ng drum at pinapanatili ang ritmo para sa mang-aawit
-중간에 얼쑤 하고 추임새 넣어=Sumigaw ng cheers of encouragement sa gitna ng kanta
-한 곡이 세 시간이 넘는대=Ang isang kanta daw ay tumatagal ng higit sa tatlong oras
-소리 배우려고 산에서 십 년을 연습했대=Sampung taon daw na nagpraktis ang mang-aawit sa kabundukan para matutunan ang mga kanta
-
 # --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
 꽹과리 소리가 제일 커=Ang maliit na gong ang pinakamalakas
 장구 채 이렇게 잡는 거야=Ito ay kung paano mo hawakan ang patpat para sa paghampas ng orasa na tambol
@@ -33365,3 +33358,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 나 높은 데 무서워, 밑에 보지 마=Takot ako sa taas, wag kang tumingin sa baba
 바닥이 유리라서 발밑이 다 보여=Ang sahig ay gawa sa salamin, kaya makikita mo mismo sa ilalim ng iyong mga paa
 내려갈 때는 걸어서 가자=Sa pagbaba, dapat tayong maglakad
+
+# --- 대화 2106: 메신저 자주 쓰는 말 1986 (영화 대사 — 판소리) (2026-12-07) ---
+소리꾼 목소리가 가슴을 울린다=Ang boses ng mang-aawit ay tumatak sa puso ko
+북 치는 고수가 장단을 맞춰 줘=Ang drummer ay tumutugtog ng drum at pinapanatili ang ritmo para sa mang-aawit
+한 곡이 세 시간이 넘는대=Ang isang kanta daw ay tumatagal ng higit sa tatlong oras
+소리 배우려고 산에서 십 년을 연습했대=Sampung taon daw na nagpraktis ang mang-aawit sa kabundukan para matutunan ang mga kanta

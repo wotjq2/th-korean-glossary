@@ -67764,13 +67764,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 관객들이 다 같이 웃고 박수 쳐=Cả khán phòng cùng cười và vỗ tay
 저 탈 표정이 너무 웃겨=Cái mặt trên mặt nạ buồn cười quá
 
-# --- 대화 2106: 메신저 자주 쓰는 말 1986 (영화 대사 — 판소리) (2026-12-07) ---
-소리꾼 목소리가 가슴을 울린다=Giọng hát của ca sĩ chạm đến trái tim tôi sâu sắc
-북 치는 고수가 장단을 맞춰 줘=Người đánh trống đánh trống và giữ nhịp cho ca sĩ
-중간에 얼쑤 하고 추임새 넣어=Hét lên cổ vũ động viên giữa bài hát
-한 곡이 세 시간이 넘는대=Người ta nói một bài hát kéo dài hơn ba giờ
-소리 배우려고 산에서 십 년을 연습했대=Người ta nói ca sĩ đã luyện tập trên núi mười năm để học hát
-
 # --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
 꽹과리 소리가 제일 커=Tiếng chiêng nhỏ là to nhất
 장구 채 이렇게 잡는 거야=Đây là cách bạn cầm gậy đánh trống đồng hồ cát
@@ -67790,3 +67783,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 나 높은 데 무서워, 밑에 보지 마=Tôi sợ độ cao, đừng nhìn xuống
 바닥이 유리라서 발밑이 다 보여=Sàn nhà được làm bằng kính nên bạn có thể nhìn thấy ngay dưới chân mình
 내려갈 때는 걸어서 가자=Trên đường đi xuống, chúng ta nên đi bộ
+
+# --- 대화 2106: 메신저 자주 쓰는 말 1986 (영화 대사 — 판소리) (2026-12-07) ---
+소리꾼 목소리가 가슴을 울린다=Giọng hát của ca sĩ chạm đến trái tim tôi sâu sắc
+북 치는 고수가 장단을 맞춰 줘=Người đánh trống đánh trống và giữ nhịp cho ca sĩ
+중간에 얼쑤 하고 추임새 넣어=Hét lên cổ vũ động viên giữa bài hát
+한 곡이 세 시간이 넘는대=Người ta nói một bài hát kéo dài hơn ba giờ
+소리 배우려고 산에서 십 년을 연습했대=Người ta nói ca sĩ đã luyện tập trên núi mười năm để học hát

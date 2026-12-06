@@ -50113,13 +50113,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 관객들이 다 같이 웃고 박수 쳐=Cała publiczność śmieje się i klaszcze razem
 저 탈 표정이 너무 웃겨=Twarz na tej masce jest taka zabawna
 
-# --- 대화 2106: 메신저 자주 쓰는 말 1986 (영화 대사 — 판소리) (2026-12-07) ---
-소리꾼 목소리가 가슴을 울린다=Głos piosenkarza głęboko porusza moje serce
-북 치는 고수가 장단을 맞춰 줘=Perkusista gra na perkusji i utrzymuje rytm dla piosenkarza
-중간에 얼쑤 하고 추임새 넣어=Wykrzykujcie okrzyki zachęty w środku piosenki
-한 곡이 세 시간이 넘는대=Mówią, że jedna piosenka trwa dłużej niż trzy godziny
-소리 배우려고 산에서 십 년을 연습했대=Mówią, że piosenkarka przez dziesięć lat ćwiczyła w górach, aby nauczyć się piosenek
-
 # --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
 꽹과리 소리가 제일 커=Mały gong jest najgłośniejszy
 장구 채 이렇게 잡는 거야=Tak trzyma się kij do bicia w bębenek klepsydrowy
@@ -50140,3 +50133,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 나 높은 데 무서워, 밑에 보지 마=Mam lęk wysokości, nie patrz w dół
 바닥이 유리라서 발밑이 다 보여=Podłoga jest wykonana ze szkła, dzięki czemu możesz widzieć tuż pod stopami
 내려갈 때는 걸어서 가자=Schodząc na dół powinniśmy iść pieszo
+
+# --- 대화 2106: 메신저 자주 쓰는 말 1986 (영화 대사 — 판소리) (2026-12-07) ---
+소리꾼 목소리가 가슴을 울린다=Głos piosenkarza głęboko porusza moje serce
+북 치는 고수가 장단을 맞춰 줘=Perkusista gra na perkusji i utrzymuje rytm dla piosenkarza
+중간에 얼쑤 하고 추임새 넣어=Wykrzykujcie okrzyki zachęty w środku piosenki
+한 곡이 세 시간이 넘는대=Mówią, że jedna piosenka trwa dłużej niż trzy godziny
+소리 배우려고 산에서 십 년을 연습했대=Mówią, że piosenkarka przez dziesięć lat ćwiczyła w górach, aby nauczyć się piosenek

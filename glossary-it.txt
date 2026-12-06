@@ -47492,13 +47492,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 관객들이 다 같이 웃고 박수 쳐=Tutto il pubblico ride e applaude insieme
 저 탈 표정이 너무 웃겨=La faccia su quella maschera è così divertente
 
-# --- 대화 2106: 메신저 자주 쓰는 말 1986 (영화 대사 — 판소리) (2026-12-07) ---
-소리꾼 목소리가 가슴을 울린다=La voce del cantante tocca profondamente il mio cuore
-북 치는 고수가 장단을 맞춰 줘=Il batterista suona il tamburo e tiene il ritmo per il cantante
-중간에 얼쑤 하고 추임새 넣어=Grida applausi di incoraggiamento nel mezzo della canzone
-한 곡이 세 시간이 넘는대=Dicono che una canzone dura più di tre ore
-소리 배우려고 산에서 십 년을 연습했대=Si dice che il cantante si sia esercitato in montagna per dieci anni per imparare le canzoni
-
 # --- 대화 2107: 메신저 자주 쓰는 말 1987 (영화 대사 — 사물놀이) (2026-12-07) ---
 꽹과리 소리가 제일 커=Il piccolo gong è il più forte
 장구 채 이렇게 잡는 거야=Ecco come tieni il bastone per battere il tamburo della clessidra
@@ -47519,3 +47512,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 나 높은 데 무서워, 밑에 보지 마=Ho paura dell'altezza, non guardare in basso
 바닥이 유리라서 발밑이 다 보여=Il pavimento è di vetro, quindi puoi vedere proprio sotto i tuoi piedi
 내려갈 때는 걸어서 가자=Durante la discesa dovremmo camminare
+
+# --- 대화 2106: 메신저 자주 쓰는 말 1986 (영화 대사 — 판소리) (2026-12-07) ---
+소리꾼 목소리가 가슴을 울린다=La voce del cantante tocca profondamente il mio cuore
+북 치는 고수가 장단을 맞춰 줘=Il batterista suona il tamburo e tiene il ritmo per il cantante
+중간에 얼쑤 하고 추임새 넣어=Grida applausi di incoraggiamento nel mezzo della canzone
+한 곡이 세 시간이 넘는대=Dicono che una canzone dura più di tre ore
+소리 배우려고 산에서 십 년을 연습했대=Si dice che il cantante si sia esercitato in montagna per dieci anni per imparare le canzoni
