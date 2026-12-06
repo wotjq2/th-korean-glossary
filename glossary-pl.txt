@@ -50678,3 +50678,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 누가 내 신발을 또 숨겼어=Ktoś znowu ukrył moje buty
 혼자 참지 말고 선생님께 말해=Nie zatrzymuj tego dla siebie, powiedz swojemu nauczycielowi
 그건 절대 네 잘못이 아니야=To nigdy nie jest twoja wina
+
+# --- 대화 2188: 메신저 자주 쓰는 말 2068 (영화 대사 — 아르바이트) (2026-12-07) ---
+시급이 얼마예요=Ile wynosi stawka godzinowa?
+주말에만 일할 수 있어요=Mogę pracować tylko w weekendy
+사장님이 월급을 또 늦게 줬어=Szef znów zapłacił mi z opóźnieniem
+손님이 없을 때는 앉아 있어도 돼=Można usiąść, gdy nie ma klientów
+첫 알바비로 엄마 선물 샀어=Kupiłem mamie prezent za pierwszą wypłatę w niepełnym wymiarze godzin

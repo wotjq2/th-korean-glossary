@@ -49991,3 +49991,10 @@ PC방 가자=Vamos jogar no cibercafé
 누가 내 신발을 또 숨겼어=Alguém escondeu meus sapatos novamente
 혼자 참지 말고 선생님께 말해=Não guarde isso para você, conte ao seu professor
 그건 절대 네 잘못이 아니야=Isso nunca é culpa sua
+
+# --- 대화 2188: 메신저 자주 쓰는 말 2068 (영화 대사 — 아르바이트) (2026-12-07) ---
+시급이 얼마예요=Quanto é o pagamento por hora?
+주말에만 일할 수 있어요=Só posso trabalhar nos finais de semana
+사장님이 월급을 또 늦게 줬어=O chefe me pagou atrasado novamente
+손님이 없을 때는 앉아 있어도 돼=Você pode sentar quando não há clientes
+첫 알바비로 엄마 선물 샀어=Comprei um presente para minha mãe com meu primeiro salário de meio período
