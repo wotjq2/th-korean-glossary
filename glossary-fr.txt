@@ -71170,3 +71170,8 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 가족을 위해서라면 참을 수 있어=Je peux le supporter pour ma famille
 돈을 모으기 위해서라면 야근도 괜찮아=Cela ne me dérange pas de travailler tard si cela permet d'économiser de l'argent
 이기기 위해서라면 연습을 더 해야 돼=Si nous voulons gagner, nous devons nous entraîner davantage
+
+# --- 대화 1564: 메신저 자주 쓰는 말 1444 (~거든) (2026-12-06) ---
+시간 나거든 놀러 와=Viens quand tu as le temps
+모르거든 물어봐=Si vous ne le savez pas, demandez simplement
+힘들거든 언제든지 말해=Si ça devient difficile, dis-le-moi à tout moment

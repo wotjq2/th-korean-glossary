@@ -71206,3 +71206,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 가족을 위해서라면 참을 수 있어=Puedo soportarlo por mi familia.
 돈을 모으기 위해서라면 야근도 괜찮아=No me importa trabajar hasta tarde si eso significa ahorrar dinero.
 이기기 위해서라면 연습을 더 해야 돼=Si queremos ganar, necesitamos practicar más.
+
+# --- 대화 1564: 메신저 자주 쓰는 말 1444 (~거든) (2026-12-06) ---
+시간 나거든 놀러 와=Ven cuando tengas tiempo
+모르거든 물어봐=Si no lo sabes, solo pregunta
+힘들거든 언제든지 말해=Si se pone difícil, dímelo en cualquier momento.

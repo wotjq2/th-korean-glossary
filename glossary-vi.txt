@@ -64221,3 +64221,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 가족을 위해서라면 참을 수 있어=Tôi có thể chịu đựng nó cho gia đình tôi
 돈을 모으기 위해서라면 야근도 괜찮아=Tôi không ngại làm việc muộn nếu điều đó có nghĩa là tiết kiệm tiền
 이기기 위해서라면 연습을 더 해야 돼=Muốn thắng thì phải luyện tập nhiều hơn
+
+# --- 대화 1564: 메신저 자주 쓰는 말 1444 (~거든) (2026-12-06) ---
+시간 나거든 놀러 와=Hãy đến khi bạn có thời gian
+모르거든 물어봐=Nếu bạn không biết, chỉ cần hỏi
+힘들거든 언제든지 말해=Nếu khó khăn hãy nói với tôi bất cứ lúc nào

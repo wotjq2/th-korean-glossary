@@ -43923,3 +43923,8 @@ PC방 가자=Andiamo a giocare all'internet cafè
 가족을 위해서라면 참을 수 있어=Posso sopportarlo per la mia famiglia
 돈을 모으기 위해서라면 야근도 괜찮아=Non mi dispiace lavorare fino a tardi se questo significa risparmiare denaro
 이기기 위해서라면 연습을 더 해야 돼=Se vogliamo vincere dobbiamo allenarci di più
+
+# --- 대화 1564: 메신저 자주 쓰는 말 1444 (~거든) (2026-12-06) ---
+시간 나거든 놀러 와=Vieni quando hai tempo
+모르거든 물어봐=Se non lo sai, basta chiedere
+힘들거든 언제든지 말해=Se diventa difficile, dimmelo in qualsiasi momento
