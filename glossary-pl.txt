@@ -49349,3 +49349,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 손으로 짜면 흉터 남아요=Jeśli ściśniesz go palcami, pozostanie blizna
 자외선 차단제 꼭 바르세요=Pamiętaj, aby nałożyć krem przeciwsłoneczny
 얼굴이 빨갛게 부어올랐어요=Moja twarz jest czerwona i opuchnięta
+
+# --- 대화 1993: 메신저 자주 쓰는 말 1873 (영화 대사 — 고속버스 터미널) (2026-12-07) ---
+부산 가는 버스는 몇 번 승차장이에요=Jaki numer ma strefa wsiadania do autobusu do Busan?
+우등 버스로 한 장 주세요=Poproszę jeden bilet na autobus premium
+출발 십 분 전에 타세요=Proszę wsiąść do autobusu dziesięć minut przed odjazdem
+짐은 아래 짐칸에 넣으세요=Umieść swoje torby w bagażniku pod spodem

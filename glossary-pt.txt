@@ -48650,3 +48650,10 @@ PC방 가자=Vamos jogar no cibercafé
 손으로 짜면 흉터 남아요=Se você apertar com os dedos, vai deixar uma cicatriz
 자외선 차단제 꼭 바르세요=Certifique-se de colocar protetor solar
 얼굴이 빨갛게 부어올랐어요=Meu rosto está vermelho e inchado
+
+# --- 대화 1993: 메신저 자주 쓰는 말 1873 (영화 대사 — 고속버스 터미널) (2026-12-07) ---
+부산 가는 버스는 몇 번 승차장이에요=Qual é o número da área de embarque do ônibus para Busan?
+우등 버스로 한 장 주세요=Uma passagem para o ônibus premium, por favor
+출발 십 분 전에 타세요=Por favor, entre no ônibus dez minutos antes da partida
+휴게소에서 십오 분 쉬었다 갑니다=Faremos uma pausa de quinze minutos na parada de descanso
+짐은 아래 짐칸에 넣으세요=Coloque suas malas no compartimento de bagagem embaixo
