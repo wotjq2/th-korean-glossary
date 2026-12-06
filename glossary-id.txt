@@ -63482,3 +63482,10 @@ PC방 가자=Ayo main game di warnet
 이렇게 맛있는 김치는 처음이에요=Ini adalah kimchi terlezat yang pernah saya rasakan
 혼자 사는데 챙겨 주셔서 감사해요=Terima kasih telah menjagaku karena aku tinggal sendirian
 다음엔 제가 뭐라도 해 드릴게요=Lain kali aku akan membuatkan sesuatu untukmu
+
+# --- 대화 1899: 메신저 자주 쓰는 말 1779 (영화 대사 — 마을 방송) (2026-12-06) ---
+주민 여러분께 알려 드립니다=Perhatian seluruh warga
+오늘 오후에 단수가 있겠습니다=Sore ini air akan diputus
+마을 회관으로 모여 주시기 바랍니다=Silakan berkumpul di balai desa
+택배가 회관에 와 있으니 찾아가세요=Paket anda sudah ada di balai desa, silahkan diambil
+이상 이장이었습니다=Pengumuman ini dari kepala desa

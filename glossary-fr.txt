@@ -73339,3 +73339,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이렇게 맛있는 김치는 처음이에요=C'est le kimchi le plus délicieux que j'ai jamais mangé
 혼자 사는데 챙겨 주셔서 감사해요=Merci de prendre soin de moi puisque je vis seul
 다음엔 제가 뭐라도 해 드릴게요=La prochaine fois je ferai quelque chose pour toi
+
+# --- 대화 1899: 메신저 자주 쓰는 말 1779 (영화 대사 — 마을 방송) (2026-12-06) ---
+주민 여러분께 알려 드립니다=Attention, tous les résidents
+오늘 오후에 단수가 있겠습니다=L'eau sera coupée cet après-midi
+마을 회관으로 모여 주시기 바랍니다=Merci de vous rassembler à la salle des fêtes
+택배가 회관에 와 있으니 찾아가세요=Vos colis sont à la salle des fêtes, merci de les récupérer
+이상 이장이었습니다=Cette annonce venait du chef du village

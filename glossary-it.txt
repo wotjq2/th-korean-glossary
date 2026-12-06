@@ -46102,3 +46102,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 이렇게 맛있는 김치는 처음이에요=Questo è il kimchi più delizioso che abbia mai mangiato
 혼자 사는데 챙겨 주셔서 감사해요=Grazie per esserti preso cura di me dato che vivo da solo
 다음엔 제가 뭐라도 해 드릴게요=La prossima volta farò qualcosa per te
+
+# --- 대화 1899: 메신저 자주 쓰는 말 1779 (영화 대사 — 마을 방송) (2026-12-06) ---
+주민 여러분께 알려 드립니다=Attenzione, tutti i residenti
+오늘 오후에 단수가 있겠습니다=Nel pomeriggio verrà interrotta l'acqua
+마을 회관으로 모여 주시기 바랍니다=Si prega di riunirsi presso il municipio
+택배가 회관에 와 있으니 찾아가세요=I vostri pacchi sono al municipio, per favore ritirateli

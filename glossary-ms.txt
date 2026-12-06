@@ -36224,3 +36224,9 @@ PC방 가자=Jom main game kat internet cafe
 이렇게 맛있는 김치는 처음이에요=Ini adalah kimchi paling lazat yang pernah saya makan
 혼자 사는데 챙겨 주셔서 감사해요=Terima kasih kerana menjaga saya kerana saya tinggal bersendirian
 다음엔 제가 뭐라도 해 드릴게요=Lain kali saya akan buatkan sesuatu untuk awak
+
+# --- 대화 1899: 메신저 자주 쓰는 말 1779 (영화 대사 — 마을 방송) (2026-12-06) ---
+주민 여러분께 알려 드립니다=Perhatian semua warga
+오늘 오후에 단수가 있겠습니다=Air akan terputus petang ini
+마을 회관으로 모여 주시기 바랍니다=Sila berkumpul di dewan kampung
+이상 이장이었습니다=Pengumuman ini daripada ketua kampung
