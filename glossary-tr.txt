@@ -43655,3 +43655,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 하늘에서 초록 빛이 춤을 춰=Yeşil ışık gökyüzünde dans ediyor
 세 시간 기다린 보람이 있다=Üç saat beklemeye değdi
 오늘은 구름이 껴서 못 볼 것 같아=Bu gece hava bulutlu, muhtemelen göremeyeceğiz
+
+# --- 대화 2049: 메신저 자주 쓰는 말 1929 (영화 대사 — 우박) (2026-12-07) ---
+하늘에서 얼음 덩어리가 떨어져=Gökten buz parçaları düşüyor!
+빨리 건물 안으로 들어가=Çabuk binaya girin!
+사과가 우박 맞아서 다 상했어=Dolu nedeniyle elmalar mahvoldu
