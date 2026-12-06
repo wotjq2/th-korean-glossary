@@ -47754,3 +47754,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 이게 왜 이렇게 비싸=Dlaczego to jest takie drogie?
 반말하지 마세요=Proszę, nie poniżaj się do mnie
 유통기한 지난 거잖아요=To już minęła data ważności
+
+# --- 대화 1748: 메신저 자주 쓰는 말 1628 (영화 대사 — 배달 기사) (2026-12-06) ---
+배달 왔습니다=Twoja dostawa już tu jest
+문 앞에 두고 갈게요=Zostawię to pod drzwiami
+비 오는 날은 배달이 밀려=W deszczowe dni dostawy ulegają opóźnieniu ze względu na zbyt dużą liczbę zamówień
+주소가 잘못됐어요=Adres jest błędny

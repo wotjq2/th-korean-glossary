@@ -62504,3 +62504,9 @@ PC방 가자=Ayo main game di warnet
 이게 왜 이렇게 비싸=Mengapa ini sangat mahal?
 반말하지 마세요=Tolong jangan meremehkanku
 유통기한 지난 거잖아요=Ini sudah melewati tanggal kedaluwarsa
+
+# --- 대화 1748: 메신저 자주 쓰는 말 1628 (영화 대사 — 배달 기사) (2026-12-06) ---
+배달 왔습니다=Pengiriman Anda ada di sini
+문 앞에 두고 갈게요=Aku akan meninggalkannya di pintu
+비 오는 날은 배달이 밀려=Saat hujan, pengiriman tertunda karena terlalu banyak pesanan
+주소가 잘못됐어요=Alamatnya salah

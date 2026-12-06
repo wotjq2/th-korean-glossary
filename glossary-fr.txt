@@ -72356,3 +72356,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이게 왜 이렇게 비싸=Pourquoi est-ce si cher ?
 반말하지 마세요=S'il te plaît, ne me parle pas de haut
 유통기한 지난 거잖아요=La date d'expiration est dépassée
+
+# --- 대화 1748: 메신저 자주 쓰는 말 1628 (영화 대사 — 배달 기사) (2026-12-06) ---
+배달 왔습니다=Votre livraison est ici
+문 앞에 두고 갈게요=je le laisserai à la porte
+비 오는 날은 배달이 밀려=Les jours de pluie, les livraisons sont retardées car il y a trop de commandes
+주소가 잘못됐어요=L'adresse est fausse

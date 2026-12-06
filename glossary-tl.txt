@@ -30971,3 +30971,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 점장 나오라고 해=Kunin mo sa akin ang manager!
 반말하지 마세요=Mangyaring huwag mo akong kausapin
 유통기한 지난 거잖아요=Lampas na ito sa expiration date
+
+# --- 대화 1748: 메신저 자주 쓰는 말 1628 (영화 대사 — 배달 기사) (2026-12-06) ---
+배달 왔습니다=Nandito na ang delivery mo
+문 앞에 두고 갈게요=Iiwan ko ito sa pintuan
+비 오는 날은 배달이 밀려=Sa tag-ulan, nade-delay ang mga delivery dahil masyadong maraming order
+주소가 잘못됐어요=Mali ang address

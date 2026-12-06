@@ -72394,3 +72394,8 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 점장 나오라고 해=¡Consígueme el gerente!
 반말하지 마세요=Por favor no me hables con desdén
 유통기한 지난 거잖아요=Esto ya pasó la fecha de vencimiento.
+
+# --- 대화 1748: 메신저 자주 쓰는 말 1628 (영화 대사 — 배달 기사) (2026-12-06) ---
+배달 왔습니다=Tu entrega está aquí
+문 앞에 두고 갈게요=lo dejaré en la puerta
+비 오는 날은 배달이 밀려=En los días de lluvia las entregas se retrasan porque hay demasiados pedidos

@@ -78241,3 +78241,9 @@ PC방 가자=Let's go play games at the internet cafe
 점장 나오라고 해=Get me the manager!
 반말하지 마세요=Please do not talk down to me
 유통기한 지난 거잖아요=This is past the expiration date
+
+# --- 대화 1748: 메신저 자주 쓰는 말 1628 (영화 대사 — 배달 기사) (2026-12-06) ---
+배달 왔습니다=Your delivery is here
+문 앞에 두고 갈게요=I will leave it at the door
+비 오는 날은 배달이 밀려=On rainy days, deliveries get delayed because there are too many orders
+주소가 잘못됐어요=The address is wrong

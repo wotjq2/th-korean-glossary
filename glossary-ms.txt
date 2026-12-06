@@ -35253,3 +35253,9 @@ PC방 가자=Jom main game kat internet cafe
 점장 나오라고 해=Dapatkan saya pengurus!
 반말하지 마세요=Tolong jangan cakap rendah dengan saya
 유통기한 지난 거잖아요=Ini melepasi tarikh luput
+
+# --- 대화 1748: 메신저 자주 쓰는 말 1628 (영화 대사 — 배달 기사) (2026-12-06) ---
+배달 왔습니다=Penghantaran anda di sini
+문 앞에 두고 갈게요=Saya akan meninggalkannya di depan pintu
+비 오는 날은 배달이 밀려=Pada hari hujan, penghantaran tertangguh kerana terlalu banyak pesanan
+주소가 잘못됐어요=Alamatnya salah

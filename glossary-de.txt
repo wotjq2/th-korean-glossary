@@ -49015,3 +49015,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 점장 나오라고 해=Besorg mir den Manager!
 반말하지 마세요=Bitte rede nicht herab zu mir
 유통기한 지난 거잖아요=Das Ablaufdatum ist überschritten
+
+# --- 대화 1748: 메신저 자주 쓰는 말 1628 (영화 대사 — 배달 기사) (2026-12-06) ---
+배달 왔습니다=Ihre Lieferung ist da
+문 앞에 두고 갈게요=Ich werde es an der Tür lassen
+비 오는 날은 배달이 밀려=An regnerischen Tagen verzögern sich die Lieferungen, weil zu viele Bestellungen vorliegen
+주소가 잘못됐어요=Die Adresse ist falsch

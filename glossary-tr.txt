@@ -41665,3 +41665,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이게 왜 이렇게 비싸=Bu neden bu kadar pahalı?
 반말하지 마세요=Lütfen beni aşağılama
 유통기한 지난 거잖아요=Bunun son kullanma tarihi geçmiş
+
+# --- 대화 1748: 메신저 자주 쓰는 말 1628 (영화 대사 — 배달 기사) (2026-12-06) ---
+배달 왔습니다=Teslimatınız burada
+문 앞에 두고 갈게요=kapıya bırakacağım
+비 오는 날은 배달이 밀려=Yağmurlu günlerde çok fazla sipariş olduğundan teslimatlar gecikiyor
+주소가 잘못됐어요=Adres yanlış
