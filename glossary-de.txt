@@ -49227,3 +49227,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 불을 더 세게 올려=Drehen Sie den Brenner höher!
 착륙할 때 꽉 잡아=Halten Sie sich gut fest, wenn wir landen
 여기서 보니까 세상이 작아 보여=Von hier oben sieht die Welt so klein aus
+
+# --- 대화 1781: 메신저 자주 쓰는 말 1661 (영화 대사 — 크루즈) (2026-12-06) ---
+갑판에 나가서 바다 보자=Wir sollten an Deck gehen und auf das Meer schauen
+오늘 밤 선상 파티가 있대=Heute Abend gibt es eine Party auf dem Schiff
+다음 기항지는 어디예요=An welchem Hafen macht das Schiff als nächstes Halt?
+배가 기울고 있어=Das Schiff kippt!
