@@ -45474,3 +45474,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 바람 방향이 바뀌면 끝이야=Se il vento cambia direzione, siamo finiti
 소방 헬기가 물을 뿌리고 있어=L'elicottero dei vigili del fuoco sta facendo cadere acqua
 산이 다 타 버렸어=L'intera montagna è bruciata
+
+# --- 대화 1802: 메신저 자주 쓰는 말 1682 (영화 대사 — 칠순 잔치) (2026-12-06) ---
+아버지 칠순 축하드려요=Buon settantesimo compleanno, papà
+자식들 다 모이니 좋구나=È così bello avere tutti i miei figli qui
+가족사진 한 장 찍어요=Dovremmo fare una foto di famiglia
+아버지, 그동안 고생 많으셨어요=Papà, grazie per tutto il tuo duro lavoro nel corso degli anni

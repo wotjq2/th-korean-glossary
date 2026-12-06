@@ -72711,3 +72711,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 바람 방향이 바뀌면 끝이야=Si le vent change de direction, c'est fini
 소방 헬기가 물을 뿌리고 있어=L'hélicoptère des pompiers largue de l'eau
 산이 다 타 버렸어=Toute la montagne a brûlé
+
+# --- 대화 1802: 메신저 자주 쓰는 말 1682 (영화 대사 — 칠순 잔치) (2026-12-06) ---
+아버지 칠순 축하드려요=Joyeux soixante-dixième anniversaire, papa
+자식들 다 모이니 좋구나=C'est tellement bon d'avoir tous mes enfants ici
+가족사진 한 장 찍어요=On devrait prendre une photo de famille
+아버지, 그동안 고생 많으셨어요=Papa, merci pour tout ton travail acharné au fil des années

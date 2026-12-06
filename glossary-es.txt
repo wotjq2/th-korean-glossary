@@ -72746,3 +72746,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 바람 방향이 바뀌면 끝이야=Si el viento cambia de dirección, estamos acabados.
 소방 헬기가 물을 뿌리고 있어=El helicóptero de bomberos arroja agua.
 산이 다 타 버렸어=Toda la montaña se quemó
+
+# --- 대화 1802: 메신저 자주 쓰는 말 1682 (영화 대사 — 칠순 잔치) (2026-12-06) ---
+아버지 칠순 축하드려요=Feliz septuagésimo cumpleaños, papá.
+자식들 다 모이니 좋구나=Es tan bueno tener a todos mis hijos aquí.
+가족사진 한 장 찍어요=Deberíamos tomarnos una foto familiar.
+아버지, 그동안 고생 많으셨어요=Papá, gracias por todo tu arduo trabajo a lo largo de los años.
