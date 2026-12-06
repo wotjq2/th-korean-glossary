@@ -70358,3 +70358,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 블랙박스가 꺼져 있었어=La dashcam a été éteinte
 영상 좀 보내 주세요=Merci de m'envoyer la vidéo
 주차 중에도 녹화돼요=Est-ce qu'il enregistre pendant que la voiture est garée ?
+
+# --- 대화 1446: 메신저 자주 쓰는 말 1326 (깜짝 파티) (2026-12-06) ---
+쉿, 비밀이야=Chut, c'est un secret
+불 끄고 숨어=Éteignez les lumières et cachez-vous
+들어온다! 조용히 해=Ils arrivent ! Soyez silencieux
+하나도 몰랐어=Je n'en avais aucune idée du tout
+케이크에 초 꽂아=Mettez les bougies sur le gâteau
