@@ -29779,3 +29779,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 늦을지언정 꼭 갈게=Baka ma-late ako, pero sasama talaga ako
 손해를 볼지언정 거짓말은 안 해=Mas gugustuhin ko pang mawala kaysa magsinungaling
 욕을 먹을지언정 할 말은 할 거야=Kahit mapintasan ako, sasabihin ko ang dapat sabihin
+
+# --- 대화 1562: 메신저 자주 쓰는 말 1442 (~고 싶은 대로) (2026-12-06) ---
+네가 하고 싶은 대로 해=Gawin mo lahat ng gusto mo
+가고 싶은 데 가자=Pwede tayong pumunta kung saan mo gusto
+자고 싶은 만큼 자=Matulog ka hangga't gusto mo
+사고 싶은 거 다 골라=Piliin mo lahat ng gusto mong bilhin
+말하고 싶은 대로 말해=Sabihin mo kung ano ang gusto mong sabihin

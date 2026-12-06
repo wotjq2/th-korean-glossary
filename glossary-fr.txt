@@ -71156,3 +71156,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 늦을지언정 꼭 갈게=Je serai peut-être en retard, mais je viendrai certainement
 손해를 볼지언정 거짓말은 안 해=Je préfère subir une perte plutôt que de mentir
 욕을 먹을지언정 할 말은 할 거야=Même si on me critique, je dirai ce qu'il faut dire
+
+# --- 대화 1562: 메신저 자주 쓰는 말 1442 (~고 싶은 대로) (2026-12-06) ---
+네가 하고 싶은 대로 해=Fais ce que tu veux
+가고 싶은 데 가자=Nous pouvons aller où tu veux
+자고 싶은 만큼 자=Dormez aussi longtemps que vous le souhaitez
+사고 싶은 거 다 골라=Choisissez tout ce que vous voulez acheter
+말하고 싶은 대로 말해=Dis ce que tu veux dire

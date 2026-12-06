@@ -34053,3 +34053,10 @@ PC방 가자=Jom main game kat internet cafe
 늦을지언정 꼭 갈게=Saya mungkin lambat, tetapi saya pasti akan datang
 손해를 볼지언정 거짓말은 안 해=Saya lebih rela rugi daripada berbohong
 욕을 먹을지언정 할 말은 할 거야=Walaupun saya dikritik, saya akan mengatakan apa yang perlu diperkatakan
+
+# --- 대화 1562: 메신저 자주 쓰는 말 1442 (~고 싶은 대로) (2026-12-06) ---
+네가 하고 싶은 대로 해=Lakukan apa sahaja yang anda mahu
+가고 싶은 데 가자=Kami boleh pergi ke mana sahaja anda mahu
+자고 싶은 만큼 자=Tidur selagi anda mahu
+사고 싶은 거 다 골라=Pilih semua yang anda ingin beli
+말하고 싶은 대로 말해=Katakan apa sahaja yang anda mahu katakan
