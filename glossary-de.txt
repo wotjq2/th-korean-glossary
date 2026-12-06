@@ -48820,3 +48820,7 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 조심해서 옮겨 주세요, 깨지는 거예요=Bitte tragen Sie es vorsichtig, es ist zerbrechlich
 이 상자는 어디에 둘까요=Wo soll ich diese Kiste hinstellen?
 이제 여기가 우리 집이야=Das ist jetzt unser Zuhause
+
+# --- 대화 1716: 메신저 자주 쓰는 말 1596 (영화 대사 — 집들이) (2026-12-06) ---
+빈손으로 와도 되는데=Sie mussten nichts mitbringen
+휴지랑 세제 사 왔어=Ich habe Toilettenpapier und Spülmittel mitgebracht

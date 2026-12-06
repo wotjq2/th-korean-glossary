@@ -47559,3 +47559,7 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 # --- 대화 1715: 메신저 자주 쓰는 말 1595 (영화 대사 — 이삿날) (2026-12-06) ---
 이 상자는 어디에 둘까요=Gdzie mam umieścić to pudełko?
 이제 여기가 우리 집이야=To jest teraz nasz dom
+
+# --- 대화 1716: 메신저 자주 쓰는 말 1596 (영화 대사 — 집들이) (2026-12-06) ---
+빈손으로 와도 되는데=Nie trzeba było nic przynosić
+휴지랑 세제 사 왔어=Przyniosłem papier toaletowy i detergent

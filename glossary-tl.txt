@@ -30781,3 +30781,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 조심해서 옮겨 주세요, 깨지는 거예요=Mangyaring dalhin ito nang maingat, ito ay marupok
 이 상자는 어디에 둘까요=Saan ko dapat ilagay ang kahon na ito?
 이제 여기가 우리 집이야=Ito ang aming tahanan ngayon
+
+# --- 대화 1716: 메신저 자주 쓰는 말 1596 (영화 대사 — 집들이) (2026-12-06) ---
+집 너무 예쁘다=Napakaganda ng iyong tahanan
+빈손으로 와도 되는데=Hindi mo kailangang magdala ng kahit ano
+휴지랑 세제 사 왔어=Nagdala ako ng toilet paper at detergent
