@@ -67102,13 +67102,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 토슈즈 신으면 발가락 아파=Ngón chân của tôi bị đau khi đi giày mũi nhọn
 연말 공연에서 백조 역 맡았어=Tôi được nhận vai thiên nga trong vở diễn cuối năm
 
-# --- 대화 2010: 메신저 자주 쓰는 말 1890 (영화 대사 — 타투숍) (2026-12-07) ---
-이 도안으로 팔에 해 주세요=Hãy xăm hình này lên cánh tay của tôi nhé
-생각보다 많이 아파요=Nó đau hơn tôi tưởng
-한번 하면 지우기 힘들어=Đã xăm rồi thì khó xóa lắm
-이틀 동안 물 닿지 않게 하세요=Giữ nó tránh xa nước trong hai ngày
-엄마한테는 비밀이야=Đó là bí mật của mẹ
-
 # --- 대화 2011: 메신저 자주 쓰는 말 1891 (영화 대사 — 글램핑) (2026-12-07) ---
 텐트 안에 침대랑 에어컨까지 있어=Trong lều còn có cả giường và điều hòa
 고기는 숯불에 구워야 맛있지=Thịt ngon nhất khi nướng trên than
@@ -67142,3 +67135,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 굽이 너무 높아서 넘어질 것 같아=Giày của tôi có gót cao đến nỗi tôi cảm thấy như mình sắp ngã
 다음 순서 준비하세요=Người tiếp theo trong hàng xin hãy chuẩn bị sẵn sàng
 지퍼 좀 올려 줄래=Bạn có thể kéo dây kéo sau lưng tôi lên được không?
+
+# --- 대화 2010: 메신저 자주 쓰는 말 1890 (영화 대사 — 타투숍) (2026-12-07) ---
+이 도안으로 팔에 해 주세요=Hãy xăm hình này lên cánh tay của tôi nhé
+생각보다 많이 아파요=Nó đau hơn tôi tưởng
+한번 하면 지우기 힘들어=Đã xăm rồi thì khó xóa lắm
+이틀 동안 물 닿지 않게 하세요=Giữ nó tránh xa nước trong hai ngày
+엄마한테는 비밀이야=Đó là bí mật của mẹ

@@ -49451,13 +49451,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 토슈즈 신으면 발가락 아파=Bolą mnie palce u nóg, kiedy noszę pointy
 연말 공연에서 백조 역 맡았어=Dostałam rolę łabędzia w przedstawieniu na zakończenie roku
 
-# --- 대화 2010: 메신저 자주 쓰는 말 1890 (영화 대사 — 타투숍) (2026-12-07) ---
-이 도안으로 팔에 해 주세요=Proszę, wytatuuj mi ten wzór na ramieniu
-생각보다 많이 아파요=Boli bardziej, niż myślałem
-한번 하면 지우기 힘들어=Gdy już zrobisz tatuaż, trudno go usunąć
-이틀 동안 물 닿지 않게 하세요=Trzymaj go z dala od wody przez dwa dni
-엄마한테는 비밀이야=To tajemnica przed mamą
-
 # --- 대화 2011: 메신저 자주 쓰는 말 1891 (영화 대사 — 글램핑) (2026-12-07) ---
 텐트 안에 침대랑 에어컨까지 있어=W namiocie jest nawet łóżko i klimatyzacja
 고기는 숯불에 구워야 맛있지=Mięso najlepiej smakuje grillowane na węglu drzewnym
@@ -49492,3 +49485,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 굽이 너무 높아서 넘어질 것 같아=Buty mam na tak wysokim obcasie, że mam wrażenie, że upadnę
 다음 순서 준비하세요=Następna osoba w kolejce, proszę się przygotować
 지퍼 좀 올려 줄래=Czy możesz zapiąć zamek błyskawiczny na moich plecach?
+
+# --- 대화 2010: 메신저 자주 쓰는 말 1890 (영화 대사 — 타투숍) (2026-12-07) ---
+이 도안으로 팔에 해 주세요=Proszę, wytatuuj mi ten wzór na ramieniu
+생각보다 많이 아파요=Boli bardziej, niż myślałem
+한번 하면 지우기 힘들어=Gdy już zrobisz tatuaż, trudno go usunąć
+이틀 동안 물 닿지 않게 하세요=Trzymaj go z dala od wody przez dwa dni
+엄마한테는 비밀이야=To tajemnica przed mamą
