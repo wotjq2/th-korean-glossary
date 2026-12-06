@@ -49541,3 +49541,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 멈춰, 이제 그만 닦아=Przestań, koniec zamiatania
 우리 스톤이 하우스 한가운데 들어갔어=Nasz kamień zatrzymał się dokładnie w środku kręgu docelowego
 얼음 위라 미끄러우니까 조심해=Uważaj, lód jest śliski
+
+# --- 대화 2021: 메신저 자주 쓰는 말 1901 (영화 대사 — 페인트칠) (2026-12-07) ---
+마스킹 테이프부터 붙이고 칠해=Najpierw nałóż taśmę maskującą, a następnie pomaluj
+한 번 더 칠해야 색이 고르게 나와=Aby uzyskać równomierny kolor, należy go pomalować jeszcze raz
+페인트 냄새 때문에 창문 열어 놔=Zostaw otwarte okna ze względu na zapach farby
+마르기 전에 만지지 마=Nie dotykaj go zanim wyschnie
+벽 색깔 바꾸니까 방이 넓어 보여=Po zmianie koloru ścian pokój wygląda na większy
