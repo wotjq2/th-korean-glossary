@@ -70995,3 +70995,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 밀린 빨래 해 치우자=Nous devrions faire le linge empilé
 설거지 먼저 해 치울게=Je vais d'abord finir de faire la vaisselle
 일을 하루 만에 해 치웠어=J'ai fini le travail en une seule journée
+
+# --- 대화 1538: 메신저 자주 쓰는 말 1418 (~는 수가 있어) (2026-12-06) ---
+잘못하면 다치는 수가 있어=Vous pourriez vous blesser si vous ne faites pas attention
+그러다 늦는 수가 있어=A ce rythme tu pourrais être en retard
+방심하면 지는 수가 있어=Si tu es négligent, tu pourrais perdre
+그냥 두면 더 커지는 수가 있어=Si tu le laisses tranquille, ça pourrait empirer
+막차 놓치는 수가 있으니까 서둘러=Dépêchez-vous, sinon vous risquez de rater le dernier train

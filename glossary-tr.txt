@@ -40308,3 +40308,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 밀린 빨래 해 치우자=Birikmiş çamaşırları bitirmeliyiz
 설거지 먼저 해 치울게=Önce bulaşıkları yıkamayı bitireceğim
 일을 하루 만에 해 치웠어=İşi bir günde bitirdim
+
+# --- 대화 1538: 메신저 자주 쓰는 말 1418 (~는 수가 있어) (2026-12-06) ---
+잘못하면 다치는 수가 있어=Dikkatli olmazsanız yaralanabilirsiniz
+그러다 늦는 수가 있어=Bu gidişle geç kalabilirsiniz
+방심하면 지는 수가 있어=Dikkatsiz davranırsan kaybedebilirsin
+그냥 두면 더 커지는 수가 있어=Eğer onu kendi haline bırakırsan daha da kötüleşebilir
+막차 놓치는 수가 있으니까 서둘러=Acele et, yoksa son treni kaçırabilirsin

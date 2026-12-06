@@ -71033,3 +71033,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 밀린 빨래 해 치우자=Deberíamos lavar la ropa amontonada.
 설거지 먼저 해 치울게=Primero terminaré de lavar los platos.
 일을 하루 만에 해 치웠어=Terminé el trabajo en un solo día.
+
+# --- 대화 1538: 메신저 자주 쓰는 말 1418 (~는 수가 있어) (2026-12-06) ---
+잘못하면 다치는 수가 있어=Podrías lastimarte si no tienes cuidado
+그러다 늦는 수가 있어=A este paso puede que llegues tarde
+방심하면 지는 수가 있어=Si te descuidas, podrías perder
+그냥 두면 더 커지는 수가 있어=Si lo dejas así, podría empeorar.
+막차 놓치는 수가 있으니까 서둘러=Date prisa o podrías perder el último tren.

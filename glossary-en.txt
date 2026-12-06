@@ -76843,3 +76843,10 @@ PC방 가자=Let's go play games at the internet cafe
 밀린 빨래 해 치우자=We should get the piled-up laundry done
 설거지 먼저 해 치울게=I will finish washing the dishes first
 일을 하루 만에 해 치웠어=I finished the work in a single day
+
+# --- 대화 1538: 메신저 자주 쓰는 말 1418 (~는 수가 있어) (2026-12-06) ---
+잘못하면 다치는 수가 있어=You could get hurt if you are not careful
+그러다 늦는 수가 있어=At this rate you might be late
+방심하면 지는 수가 있어=If you get careless, you could lose
+그냥 두면 더 커지는 수가 있어=If you leave it alone, it could get worse
+막차 놓치는 수가 있으니까 서둘러=Hurry, or you might miss the last train

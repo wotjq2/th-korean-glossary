@@ -33893,3 +33893,10 @@ PC방 가자=Jom main game kat internet cafe
 숙제 후딱 해 치웠어=Saya mengetuk kerja rumah saya dengan cepat
 설거지 먼저 해 치울게=Saya akan selesai membasuh pinggan terlebih dahulu
 일을 하루 만에 해 치웠어=Saya menyelesaikan kerja dalam satu hari
+
+# --- 대화 1538: 메신저 자주 쓰는 말 1418 (~는 수가 있어) (2026-12-06) ---
+잘못하면 다치는 수가 있어=Anda boleh cedera jika anda tidak berhati-hati
+그러다 늦는 수가 있어=Pada kadar ini anda mungkin terlambat
+방심하면 지는 수가 있어=Jika anda lalai, anda boleh kalah
+그냥 두면 더 커지는 수가 있어=Jika anda biarkan sahaja, ia boleh menjadi lebih teruk
+막차 놓치는 수가 있으니까 서둘러=Cepat, atau anda mungkin terlepas kereta api terakhir

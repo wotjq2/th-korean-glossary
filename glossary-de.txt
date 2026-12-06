@@ -47652,3 +47652,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 밀린 빨래 해 치우자=Wir sollten die aufgestapelte Wäsche erledigen
 설거지 먼저 해 치울게=Ich werde zuerst das Geschirr fertig spülen
 일을 하루 만에 해 치웠어=Ich habe die Arbeit an einem einzigen Tag abgeschlossen
+
+# --- 대화 1538: 메신저 자주 쓰는 말 1418 (~는 수가 있어) (2026-12-06) ---
+잘못하면 다치는 수가 있어=Wenn Sie nicht aufpassen, könnten Sie sich verletzen
+그러다 늦는 수가 있어=Bei diesem Tempo könnte es sein, dass Sie zu spät kommen
+방심하면 지는 수가 있어=Wenn Sie unvorsichtig werden, können Sie verlieren
+그냥 두면 더 커지는 수가 있어=Wenn Sie es in Ruhe lassen, könnte es schlimmer werden
+막차 놓치는 수가 있으니까 서둘러=Beeilen Sie sich, sonst verpassen Sie möglicherweise den letzten Zug

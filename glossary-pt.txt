@@ -45659,3 +45659,10 @@ PC방 가자=Vamos jogar no cibercafé
 숙제 후딱 해 치웠어=Eu fiz meu dever de casa rapidamente
 설거지 먼저 해 치울게=Vou terminar de lavar a louça primeiro
 일을 하루 만에 해 치웠어=Terminei o trabalho em um único dia
+
+# --- 대화 1538: 메신저 자주 쓰는 말 1418 (~는 수가 있어) (2026-12-06) ---
+잘못하면 다치는 수가 있어=Você pode se machucar se não tomar cuidado
+그러다 늦는 수가 있어=Nesse ritmo você pode se atrasar
+방심하면 지는 수가 있어=Se você for descuidado, você pode perder
+그냥 두면 더 커지는 수가 있어=Se você deixar isso como está, pode piorar
+막차 놓치는 수가 있으니까 서둘러=Apresse-se ou você pode perder o último trem

@@ -64047,3 +64047,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 숙제 후딱 해 치웠어=Tôi làm bài tập về nhà một cách nhanh chóng
 설거지 먼저 해 치울게=Tôi sẽ rửa bát xong trước
 일을 하루 만에 해 치웠어=Tôi đã hoàn thành công việc trong một ngày
+
+# --- 대화 1538: 메신저 자주 쓰는 말 1418 (~는 수가 있어) (2026-12-06) ---
+잘못하면 다치는 수가 있어=Bạn có thể bị thương nếu không cẩn thận
+그러다 늦는 수가 있어=Với tốc độ này bạn có thể bị trễ
+방심하면 지는 수가 있어=Nếu bất cẩn, bạn có thể bị mất
+그냥 두면 더 커지는 수가 있어=Nếu bạn để nó một mình, nó có thể trở nên tồi tệ hơn
+막차 놓치는 수가 있으니까 서둘러=Nhanh lên, nếu không bạn có thể lỡ chuyến tàu cuối cùng

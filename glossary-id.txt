@@ -61137,3 +61137,10 @@ PC방 가자=Ayo main game di warnet
 밀린 빨래 해 치우자=Kita harus membereskan cucian yang menumpuk
 설거지 먼저 해 치울게=Saya akan menyelesaikan mencuci piring dulu
 일을 하루 만에 해 치웠어=Saya menyelesaikan pekerjaan dalam satu hari
+
+# --- 대화 1538: 메신저 자주 쓰는 말 1418 (~는 수가 있어) (2026-12-06) ---
+잘못하면 다치는 수가 있어=Anda bisa terluka jika tidak berhati-hati
+그러다 늦는 수가 있어=Kalau terus begini, kamu mungkin akan terlambat
+방심하면 지는 수가 있어=Jika Anda ceroboh, Anda bisa kalah
+그냥 두면 더 커지는 수가 있어=Jika dibiarkan, keadaannya bisa menjadi lebih buruk
+막차 놓치는 수가 있으니까 서둘러=Cepatlah, atau kamu mungkin ketinggalan kereta terakhir

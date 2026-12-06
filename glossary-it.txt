@@ -43748,3 +43748,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 밀린 빨래 해 치우자=Dovremmo fare il bucato ammucchiato
 설거지 먼저 해 치울게=Prima finirò di lavare i piatti
 일을 하루 만에 해 치웠어=Ho finito il lavoro in un solo giorno
+
+# --- 대화 1538: 메신저 자주 쓰는 말 1418 (~는 수가 있어) (2026-12-06) ---
+잘못하면 다치는 수가 있어=Potresti farti male se non stai attento
+그러다 늦는 수가 있어=Di questo passo potresti arrivare in ritardo
+방심하면 지는 수가 있어=Se diventi negligente, potresti perdere
+그냥 두면 더 커지는 수가 있어=Se lo lasci stare, potrebbe peggiorare
+막차 놓치는 수가 있으니까 서둘러=Sbrigati, altrimenti potresti perdere l'ultimo treno
