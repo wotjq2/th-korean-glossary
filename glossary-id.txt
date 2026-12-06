@@ -65489,12 +65489,6 @@ PC방 가자=Ayo main game di warnet
 사진 보니까 확 달라졌네=Melihat foto-fotonya, Anda terlihat sangat berbeda
 수술 안 해도 지금이 제일 예뻐=Anda tidak perlu operasi, Anda sudah tercantik seperti sekarang
 
-# --- 대화 2199: 메신저 자주 쓰는 말 2079 (영화 대사 — 아울렛) (2026-12-07) ---
-아울렛은 작년 재고라서 싸=Toko outletnya murah karena menjual barang sisa tahun lalu
-여기까지 차로 한 시간 걸려서 왔는데=Dan kami berkendara satu jam penuh untuk sampai ke sini
-원래 가격에서 칠십 퍼센트 할인이래=Mereka bilang harganya tujuh puluh persen dari harga aslinya
-쇼핑백이 너무 많아서 손이 모자라=Saya mempunyai begitu banyak tas belanja sehingga tangan saya tidak cukup
-
 # --- 대화 2194: 메신저 자주 쓰는 말 2074 (영화 대사 — 첫걸음마) (2026-12-07) ---
 방금 혼자서 한 발짝 뗐어=Beberapa saat yang lalu, bayi itu melangkah sendirian!
 빨리 영상 찍어, 아빠한테 보내 주게=Cepat, rekam videonya agar kami bisa mengirimkannya ke Ayah
@@ -65508,3 +65502,10 @@ PC방 가자=Ayo main game di warnet
 귀에 물이 들어가서 먹먹해요=Air masuk ke telingaku, dan rasanya tersumbat
 콧물 빼고 약 넣어 드릴게요=Saya akan menyedot hidung Anda terlebih dahulu lalu menyemprotkan obatnya
 목이 부어서 침 삼키기도 힘들어요=Tenggorokanku bengkak, bahkan untuk menelan pun sakit
+
+# --- 대화 2199: 메신저 자주 쓰는 말 2079 (영화 대사 — 아울렛) (2026-12-07) ---
+아울렛은 작년 재고라서 싸=Toko outletnya murah karena menjual barang sisa tahun lalu
+내 사이즈는 다 빠졌네=Segala sesuatu dalam ukuran saya sudah terjual habis
+여기까지 차로 한 시간 걸려서 왔는데=Dan kami berkendara satu jam penuh untuk sampai ke sini
+원래 가격에서 칠십 퍼센트 할인이래=Mereka bilang harganya tujuh puluh persen dari harga aslinya
+쇼핑백이 너무 많아서 손이 모자라=Saya mempunyai begitu banyak tas belanja sehingga tangan saya tidak cukup

@@ -75378,13 +75378,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 사진 보니까 확 달라졌네=Mirando las fotos te ves completamente diferente.
 수술 안 해도 지금이 제일 예뻐=No necesitas cirugía, estás más bonita tal como estás ahora.
 
-# --- 대화 2199: 메신저 자주 쓰는 말 2079 (영화 대사 — 아울렛) (2026-12-07) ---
-아울렛은 작년 재고라서 싸=La tienda outlet es barata porque vende productos sobrantes del año pasado.
-내 사이즈는 다 빠졌네=Todos estan fuera de mi talla
-여기까지 차로 한 시간 걸려서 왔는데=Y condujimos una hora entera para llegar aquí.
-원래 가격에서 칠십 퍼센트 할인이래=Dicen que tiene un setenta por ciento de descuento sobre el precio original.
-쇼핑백이 너무 많아서 손이 모자라=Tengo tantas bolsas de compras que no me alcanzan las manos
-
 # --- 대화 2194: 메신저 자주 쓰는 말 2074 (영화 대사 — 첫걸음마) (2026-12-07) ---
 방금 혼자서 한 발짝 뗐어=¡Hace un momento, el bebé dio un paso solo!
 빨리 영상 찍어, 아빠한테 보내 주게=Rápido, graba un vídeo para enviárselo a papá.
@@ -75398,3 +75391,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 귀에 물이 들어가서 먹먹해요=Me entró agua en el oído y lo siento tapado
 콧물 빼고 약 넣어 드릴게요=Primero te succionaré la nariz y luego rociaré el medicamento.
 목이 부어서 침 삼키기도 힘들어요=Tengo la garganta hinchada, me duele incluso al tragar.
+
+# --- 대화 2199: 메신저 자주 쓰는 말 2079 (영화 대사 — 아울렛) (2026-12-07) ---
+아울렛은 작년 재고라서 싸=La tienda outlet es barata porque vende productos sobrantes del año pasado.
+내 사이즈는 다 빠졌네=Todo en mi talla ya está agotado.
+여기까지 차로 한 시간 걸려서 왔는데=Y condujimos una hora entera para llegar aquí.
+원래 가격에서 칠십 퍼센트 할인이래=Dicen que tiene un setenta por ciento de descuento sobre el precio original.
+쇼핑백이 너무 많아서 손이 모자라=Tengo tantas bolsas de compras que no me alcanzan las manos

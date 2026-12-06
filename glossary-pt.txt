@@ -50053,13 +50053,6 @@ PC방 가자=Vamos jogar no cibercafé
 사진 보니까 확 달라졌네=Olhando as fotos você parece completamente diferente
 수술 안 해도 지금이 제일 예뻐=Você não precisa de cirurgia, você é mais bonita do jeito que é agora
 
-# --- 대화 2199: 메신저 자주 쓰는 말 2079 (영화 대사 — 아울렛) (2026-12-07) ---
-아울렛은 작년 재고라서 싸=A loja outlet é barata porque vende produtos que sobraram do ano passado
-내 사이즈는 다 빠졌네=Eles estão todos fora do meu tamanho
-여기까지 차로 한 시간 걸려서 왔는데=E dirigimos uma hora inteira para chegar aqui
-원래 가격에서 칠십 퍼센트 할인이래=Dizem que está setenta por cento abaixo do preço original
-쇼핑백이 너무 많아서 손이 모자라=Tenho tantas sacolas de compras que não tenho mãos suficientes
-
 # --- 대화 2194: 메신저 자주 쓰는 말 2074 (영화 대사 — 첫걸음마) (2026-12-07) ---
 방금 혼자서 한 발짝 뗐어=Há pouco, o bebê deu um passo sozinho!
 빨리 영상 찍어, 아빠한테 보내 주게=Rápido, grave um vídeo para que possamos enviar para o papai
@@ -50073,3 +50066,10 @@ PC방 가자=Vamos jogar no cibercafé
 귀에 물이 들어가서 먹먹해요=A água entrou no meu ouvido e parece entupido
 콧물 빼고 약 넣어 드릴게요=Vou aspirar seu nariz primeiro e depois borrifar o remédio
 목이 부어서 침 삼키기도 힘들어요=Minha garganta está inchada, então dói até engolir
+
+# --- 대화 2199: 메신저 자주 쓰는 말 2079 (영화 대사 — 아울렛) (2026-12-07) ---
+아울렛은 작년 재고라서 싸=A loja outlet é barata porque vende produtos que sobraram do ano passado
+내 사이즈는 다 빠졌네=Tudo do meu tamanho já está esgotado
+여기까지 차로 한 시간 걸려서 왔는데=E dirigimos uma hora inteira para chegar aqui
+원래 가격에서 칠십 퍼센트 할인이래=Dizem que está setenta por cento abaixo do preço original
+쇼핑백이 너무 많아서 손이 모자라=Tenho tantas sacolas de compras que não tenho mãos suficientes

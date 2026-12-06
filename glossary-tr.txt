@@ -44664,12 +44664,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 사진 보니까 확 달라졌네=Fotoğraflara baktığınızda tamamen farklı görünüyorsunuz
 수술 안 해도 지금이 제일 예뻐=Ameliyata gerek yok, şu anki halinle çok güzelsin
 
-# --- 대화 2199: 메신저 자주 쓰는 말 2079 (영화 대사 — 아울렛) (2026-12-07) ---
-아울렛은 작년 재고라서 싸=Outlet mağazası ucuz çünkü geçen yıldan kalan ürünleri satıyor
-여기까지 차로 한 시간 걸려서 왔는데=Ve buraya gelmek için bir saat araba sürdük
-원래 가격에서 칠십 퍼센트 할인이래=Orijinal fiyatının yüzde yetmiş altında olduğunu söylüyorlar
-쇼핑백이 너무 많아서 손이 모자라=O kadar çok alışveriş çantam var ki elim yetmiyor
-
 # --- 대화 2194: 메신저 자주 쓰는 말 2074 (영화 대사 — 첫걸음마) (2026-12-07) ---
 방금 혼자서 한 발짝 뗐어=Az önce bebek tek başına bir adım attı!
 빨리 영상 찍어, 아빠한테 보내 주게=Çabuk, bir video kaydet ki onu babama gönderebilelim
@@ -44682,3 +44676,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 입 벌리고 아 해 보세요=Ağzını aç ve ah de
 귀에 물이 들어가서 먹먹해요=Kulağıma su girdi ve tıkanmış gibi görünüyor
 목이 부어서 침 삼키기도 힘들어요=Boğazım şiştiğinden yutkunmak bile acı veriyor
+
+# --- 대화 2199: 메신저 자주 쓰는 말 2079 (영화 대사 — 아울렛) (2026-12-07) ---
+아울렛은 작년 재고라서 싸=Outlet mağazası ucuz çünkü geçen yıldan kalan ürünleri satıyor
+여기까지 차로 한 시간 걸려서 왔는데=Ve buraya gelmek için bir saat araba sürdük
+원래 가격에서 칠십 퍼센트 할인이래=Orijinal fiyatının yüzde yetmiş altında olduğunu söylüyorlar
+쇼핑백이 너무 많아서 손이 모자라=O kadar çok alışveriş çantam var ki elim yetmiyor
