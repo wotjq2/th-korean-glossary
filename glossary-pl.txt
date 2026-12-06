@@ -48262,3 +48262,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 날개가 다쳐서 날 수가 없어=Moje skrzydło jest uszkodzone, więc nie mogę latać
 반짝이는 가루를 뿌리면 날 수 있어=Jeśli posypiesz musującym pyłem, możesz latać
 요정의 숲에 온 걸 환영해=Witamy w bajkowym lesie
+
+# --- 대화 1825: 메신저 자주 쓰는 말 1705 (영화 대사 — 천사와 악마) (2026-12-06) ---
+네 영혼을 내게 팔아라=Sprzedaj mi swoją duszę
+계약서에 피로 서명해=Podpisz umowę krwią
+천사가 날 지켜 주고 있어=Anioł czuwa nade mną
+악마의 속삭임에 넘어가지 마=Nie poddawaj się podszeptom diabła
+대가는 반드시 치르게 될 거야=Na pewno zapłacisz tę cenę
