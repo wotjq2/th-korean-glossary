@@ -48958,3 +48958,10 @@ PC방 가자=Vamos jogar no cibercafé
 몸싸움 너무 심하다=Os jogadores estão colidindo uns com os outros com muita força
 반칙해서 이 분 동안 못 나와=Esse jogador recebeu um pênalti e terá que ficar de fora por dois minutos
 헬멧 끈 꽉 조여=Aperte a alça do capacete
+
+# --- 대화 2038: 메신저 자주 쓰는 말 1918 (영화 대사 — 체조) (2026-12-07) ---
+평균대 위에서 떨지 마=Não balance na trave de equilíbrio
+착지를 완벽하게 했어=O pouso foi perfeito!
+다리를 더 높이 들어=Levante sua perna mais alto
+몸이 정말 유연하다=Seu corpo é realmente flexível
+매트 위에서 앞구르기 해 봐=Experimente rolar para frente no tapete

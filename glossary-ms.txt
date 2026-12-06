@@ -37147,3 +37147,10 @@ PC방 가자=Jom main game kat internet cafe
 골리가 다 막아 버리네=Penjaga gol menghentikan setiap pukulan
 반칙해서 이 분 동안 못 나와=Pemain itu mendapat penalti dan terpaksa diketepikan selama dua minit
 헬멧 끈 꽉 조여=Ketatkan tali topi keledar anda
+
+# --- 대화 2038: 메신저 자주 쓰는 말 1918 (영화 대사 — 체조) (2026-12-07) ---
+평균대 위에서 떨지 마=Jangan goncang pada balok imbangan
+착지를 완벽하게 했어=Pendaratan adalah sempurna!
+다리를 더 높이 들어=Angkat kaki anda lebih tinggi
+몸이 정말 유연하다=Badan anda benar-benar fleksibel
+매트 위에서 앞구르기 해 봐=Cuba guling ke hadapan di atas tikar

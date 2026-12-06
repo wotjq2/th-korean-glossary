@@ -49657,3 +49657,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 골리가 다 막아 버리네=Bramkarz zatrzymuje każdy strzał
 반칙해서 이 분 동안 못 나와=Zawodnik ten otrzymał karę i musi pauzować przez dwie minuty
 헬멧 끈 꽉 조여=Zaciśnij pasek kasku
+
+# --- 대화 2038: 메신저 자주 쓰는 말 1918 (영화 대사 — 체조) (2026-12-07) ---
+평균대 위에서 떨지 마=Nie potrząsaj równoważnią
+착지를 완벽하게 했어=Lądowanie było idealne!
+다리를 더 높이 들어=Podnieś nogę wyżej
+몸이 정말 유연하다=Twoje ciało jest naprawdę elastyczne
+매트 위에서 앞구르기 해 봐=Spróbuj przechylić się do przodu na macie

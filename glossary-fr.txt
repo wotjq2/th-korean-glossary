@@ -74273,3 +74273,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 골리가 다 막아 버리네=Le gardien arrête chaque tir
 반칙해서 이 분 동안 못 나와=Ce joueur a écopé d'un penalty et doit s'absenter pendant deux minutes.
 헬멧 끈 꽉 조여=Serrez la sangle de votre casque
+
+# --- 대화 2038: 메신저 자주 쓰는 말 1918 (영화 대사 — 체조) (2026-12-07) ---
+평균대 위에서 떨지 마=Ne pas trembler sur la poutre
+착지를 완벽하게 했어=L'atterrissage était parfait !
+다리를 더 높이 들어=Lève ta jambe plus haut
+몸이 정말 유연하다=Votre corps est vraiment flexible
+매트 위에서 앞구르기 해 봐=Essayez un roulement vers l'avant sur le tapis

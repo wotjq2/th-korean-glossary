@@ -43579,3 +43579,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 몸싸움 너무 심하다=Oyuncular birbirlerine çok sert çarpıyorlar
 반칙해서 이 분 동안 못 나와=Bu oyuncu penaltı aldı ve iki dakika oyundan çıkmak zorunda kaldı
 헬멧 끈 꽉 조여=Kask kayışınızı sıkın
+
+# --- 대화 2038: 메신저 자주 쓰는 말 1918 (영화 대사 — 체조) (2026-12-07) ---
+평균대 위에서 떨지 마=Denge aletini sallamayın
+착지를 완벽하게 했어=İniş mükemmeldi!
+다리를 더 높이 들어=Bacağınızı daha yükseğe kaldırın
+몸이 정말 유연하다=Vücudunuz gerçekten esnek
+매트 위에서 앞구르기 해 봐=Minder üzerinde ileri yuvarlanmayı deneyin
