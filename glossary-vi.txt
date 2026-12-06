@@ -63928,3 +63928,8 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 낮에는 더운 반면 밤에는 추워=Ban ngày trời nóng nhưng ban đêm lại lạnh
 도시는 편리한 반면 시끄러워=Thành phố thuận tiện nhưng ồn ào
 일은 힘든 반면 월급은 많아=Công việc tuy vất vả nhưng lương khá tốt
+
+# --- 대화 1518: 메신저 자주 쓰는 말 1398 (~ㄴ 줄 알았다) (2026-12-06) ---
+네가 화난 줄 알았어=Tôi tưởng bạn đang tức giận
+너인 줄 몰랐어=Tôi đã không biết đó là bạn
+이렇게 어려운 줄 몰랐어=Tôi đã không biết nó sẽ khó đến thế này

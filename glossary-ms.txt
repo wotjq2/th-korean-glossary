@@ -33775,3 +33775,8 @@ PC방 가자=Jom main game kat internet cafe
 낮에는 더운 반면 밤에는 추워=Ia panas pada waktu siang, tetapi sejuk pada waktu malam
 도시는 편리한 반면 시끄러워=Bandar ini selesa, tetapi bising
 일은 힘든 반면 월급은 많아=Kerja berat, tetapi gajinya lumayan
+
+# --- 대화 1518: 메신저 자주 쓰는 말 1398 (~ㄴ 줄 알았다) (2026-12-06) ---
+네가 화난 줄 알았어=Saya fikir awak marah
+너인 줄 몰랐어=Saya tidak tahu itu awak
+이렇게 어려운 줄 몰랐어=Saya tidak tahu ia akan menjadi sukar ini

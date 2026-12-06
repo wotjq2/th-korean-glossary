@@ -47535,3 +47535,8 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 낮에는 더운 반면 밤에는 추워=Tagsüber ist es heiß, nachts jedoch kalt
 도시는 편리한 반면 시끄러워=Die Stadt ist praktisch, aber laut
 일은 힘든 반면 월급은 많아=Die Arbeit ist hart, aber die Bezahlung ist gut
+
+# --- 대화 1518: 메신저 자주 쓰는 말 1398 (~ㄴ 줄 알았다) (2026-12-06) ---
+네가 화난 줄 알았어=Ich dachte, du wärst wütend
+너인 줄 몰랐어=Ich wusste nicht, dass du es bist
+이렇게 어려운 줄 몰랐어=Ich wusste nicht, dass es so schwer sein würde
