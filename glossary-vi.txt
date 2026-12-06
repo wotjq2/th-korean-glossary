@@ -65909,13 +65909,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 악마의 속삭임에 넘어가지 마=Đừng nhượng bộ trước lời thì thầm của ma quỷ
 대가는 반드시 치르게 될 거야=Chắc chắn bạn sẽ phải trả giá
 
-# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
-램프를 문지르니까 연기가 나왔어=Khi tôi xoa đèn, khói bay ra
-주인님, 소원을 말씀하세요=Thầy ơi, hãy nói cho con biết mong muốn của thầy
-천 년 만에 밖으로 나왔다=Tôi ra ngoài lần đầu tiên sau một ngàn năm
-사랑하게 만드는 소원은 안 됩니다=Tôi không thể ban điều ước để khiến ai đó phải lòng
-마지막 소원으로 너를 자유롭게 해 줄게=Với mong muốn cuối cùng của tôi, tôi sẽ giải phóng bạn
-
 # --- 대화 1827: 메신저 자주 쓰는 말 1707 (영화 대사 — 거인) (2026-12-06) ---
 이 발자국 좀 봐, 엄청 커=Nhìn dấu chân này to quá
 땅이 흔들리고 있어=Mặt đất đang rung chuyển
@@ -66003,3 +65996,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 감독관 온다, 고개 숙여=Giám thị sắp tới, hãy cúi đầu xuống
 커닝하다 걸리면 영점이야=Nếu bạn bị phát hiện gian lận, bạn sẽ nhận được điểm 0
 시험 끝났다, 펜 내려놔=Hết giờ rồi, hãy đặt bút xuống
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Khi tôi xoa đèn, khói bay ra
+주인님, 소원을 말씀하세요=Chúa ơi, hãy nói cho tôi biết mong muốn của bạn
+천 년 만에 밖으로 나왔다=Tôi ra ngoài lần đầu tiên sau một ngàn năm
+사랑하게 만드는 소원은 안 됩니다=Tôi không thể ban điều ước để khiến ai đó phải lòng
+마지막 소원으로 너를 자유롭게 해 줄게=Với mong muốn cuối cùng của tôi, tôi sẽ giải phóng bạn

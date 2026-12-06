@@ -31484,12 +31484,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 악마의 속삭임에 넘어가지 마=Huwag magpadala sa bulong ng demonyo
 대가는 반드시 치르게 될 거야=Tiyak na babayaran mo ang presyo
 
-# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
-램프를 문지르니까 연기가 나왔어=Nang kinuskos ko ang lampara, lumabas ang usok
-천 년 만에 밖으로 나왔다=Ako ay lumabas sa unang pagkakataon sa isang libong taon
-사랑하게 만드는 소원은 안 됩니다=Hindi ko kayang ibigay ang isang hiling na mapaibig ang isang tao
-마지막 소원으로 너를 자유롭게 해 줄게=Sa huling hiling ko, palalayain kita
-
 # --- 대화 1827: 메신저 자주 쓰는 말 1707 (영화 대사 — 거인) (2026-12-06) ---
 이 발자국 좀 봐, 엄청 커=Tingnan mo itong footprint, napakalaki nito
 땅이 흔들리고 있어=Nanginginig ang lupa
@@ -31570,3 +31564,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 감독관 온다, 고개 숙여=Darating na ang exam supervisor, iyuko mo ang iyong ulo
 커닝하다 걸리면 영점이야=Kung mahuli kang nanloloko, makakakuha ka ng zero
 시험 끝났다, 펜 내려놔=Oras na, ilagay ang iyong mga panulat
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Nang kinuskos ko ang lampara, lumabas ang usok
+천 년 만에 밖으로 나왔다=Ako ay lumabas sa unang pagkakataon sa isang libong taon
+사랑하게 만드는 소원은 안 됩니다=Hindi ko kayang ibigay ang isang hiling na mapaibig ang isang tao
+마지막 소원으로 너를 자유롭게 해 줄게=Sa huling hiling ko, palalayain kita

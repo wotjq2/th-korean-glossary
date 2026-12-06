@@ -48263,13 +48263,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 악마의 속삭임에 넘어가지 마=Nie poddawaj się podszeptom diabła
 대가는 반드시 치르게 될 거야=Na pewno zapłacisz tę cenę
 
-# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
-램프를 문지르니까 연기가 나왔어=Kiedy potarłem lampę, pojawił się dym
-주인님, 소원을 말씀하세요=Mistrzu, powiedz mi swoje życzenie
-천 년 만에 밖으로 나왔다=Wychodzę pierwszy raz od tysiąca lat
-사랑하게 만드는 소원은 안 됩니다=Nie mogę spełnić życzenia, aby ktoś się zakochał
-마지막 소원으로 너를 자유롭게 해 줄게=Moim ostatnim życzeniem cię uwolnię
-
 # --- 대화 1827: 메신저 자주 쓰는 말 1707 (영화 대사 — 거인) (2026-12-06) ---
 이 발자국 좀 봐, 엄청 커=Spójrz na ten ślad, jest ogromny
 땅이 흔들리고 있어=Ziemia się trzęsie
@@ -48357,3 +48350,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 감독관 온다, 고개 숙여=Nadchodzi nadzorca egzaminu, nie spuszczaj głowy
 커닝하다 걸리면 영점이야=Jeśli zostaniesz przyłapany na oszukiwaniu, otrzymasz zero
 시험 끝났다, 펜 내려놔=Czas minął, odłóż długopisy
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Kiedy potarłem lampę, pojawił się dym
+주인님, 소원을 말씀하세요=Panie mój, powiedz mi swoje życzenie
+천 년 만에 밖으로 나왔다=Wychodzę pierwszy raz od tysiąca lat
+사랑하게 만드는 소원은 안 됩니다=Nie mogę spełnić życzenia, aby ktoś się zakochał
+마지막 소원으로 너를 자유롭게 해 줄게=Moim ostatnim życzeniem cię uwolnię

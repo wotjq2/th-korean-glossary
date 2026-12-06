@@ -78760,13 +78760,6 @@ PC방 가자=Let's go play games at the internet cafe
 악마의 속삭임에 넘어가지 마=Do not give in to the whisper of the devil
 대가는 반드시 치르게 될 거야=You will surely pay the price
 
-# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
-램프를 문지르니까 연기가 나왔어=When I rubbed the lamp, smoke came out
-주인님, 소원을 말씀하세요=Master, tell me your wish
-천 년 만에 밖으로 나왔다=I am out for the first time in a thousand years
-사랑하게 만드는 소원은 안 됩니다=I cannot grant a wish to make someone fall in love
-마지막 소원으로 너를 자유롭게 해 줄게=With my last wish, I will set you free
-
 # --- 대화 1827: 메신저 자주 쓰는 말 1707 (영화 대사 — 거인) (2026-12-06) ---
 이 발자국 좀 봐, 엄청 커=Look at this footprint, it is huge
 땅이 흔들리고 있어=The ground is shaking
@@ -78849,3 +78842,10 @@ PC방 가자=Let's go play games at the internet cafe
 감독관 온다, 고개 숙여=The exam supervisor is coming, keep your head down
 커닝하다 걸리면 영점이야=If you get caught cheating, you get a zero
 시험 끝났다, 펜 내려놔=Time is up, put your pens down
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=When I rubbed the lamp, smoke came out
+주인님, 소원을 말씀하세요=My lord, tell me your wish
+천 년 만에 밖으로 나왔다=I am out for the first time in a thousand years
+사랑하게 만드는 소원은 안 됩니다=I cannot grant a wish to make someone fall in love
+마지막 소원으로 너를 자유롭게 해 줄게=With my last wish, I will set you free

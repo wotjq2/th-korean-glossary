@@ -72866,13 +72866,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 악마의 속삭임에 넘어가지 마=Ne cédez pas aux murmures du diable
 대가는 반드시 치르게 될 거야=Vous en paierez sûrement le prix
 
-# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
-램프를 문지르니까 연기가 나왔어=Quand j'ai frotté la lampe, de la fumée est sortie
-주인님, 소원을 말씀하세요=Maître, dis-moi ton souhait
-천 년 만에 밖으로 나왔다=Je sors pour la première fois depuis mille ans
-사랑하게 만드는 소원은 안 됩니다=Je ne peux pas exaucer le souhait de faire tomber quelqu'un amoureux
-마지막 소원으로 너를 자유롭게 해 줄게=Avec mon dernier souhait, je te libérerai
-
 # --- 대화 1827: 메신저 자주 쓰는 말 1707 (영화 대사 — 거인) (2026-12-06) ---
 이 발자국 좀 봐, 엄청 커=Regardez cette empreinte, elle est énorme
 땅이 흔들리고 있어=Le sol tremble
@@ -72953,3 +72946,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 감독관 온다, 고개 숙여=Le surveillant d'examen arrive, garde la tête baissée
 커닝하다 걸리면 영점이야=Si tu es surpris en train de tricher, tu reçois un zéro
 시험 끝났다, 펜 내려놔=Le temps est écoulé, posez vos stylos
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Quand j'ai frotté la lampe, de la fumée est sortie
+주인님, 소원을 말씀하세요=Monseigneur, dites-moi votre souhait
+천 년 만에 밖으로 나왔다=Je sors pour la première fois depuis mille ans
+사랑하게 만드는 소원은 안 됩니다=Je ne peux pas exaucer le souhait de faire tomber quelqu'un amoureux
+마지막 소원으로 너를 자유롭게 해 줄게=Avec mon dernier souhait, je te libérerai

@@ -63010,13 +63010,6 @@ PC방 가자=Ayo main game di warnet
 악마의 속삭임에 넘어가지 마=Jangan menyerah pada bisikan setan
 대가는 반드시 치르게 될 거야=Anda pasti akan membayar harganya
 
-# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
-램프를 문지르니까 연기가 나왔어=Saat saya menggosok lampu, keluar asap
-주인님, 소원을 말씀하세요=Guru, beritahu saya keinginan Anda
-천 년 만에 밖으로 나왔다=Saya keluar untuk pertama kalinya dalam seribu tahun
-사랑하게 만드는 소원은 안 됩니다=Saya tidak bisa mengabulkan keinginan untuk membuat seseorang jatuh cinta
-마지막 소원으로 너를 자유롭게 해 줄게=Dengan permintaan terakhirku, aku akan membebaskanmu
-
 # --- 대화 1827: 메신저 자주 쓰는 말 1707 (영화 대사 — 거인) (2026-12-06) ---
 이 발자국 좀 봐, 엄청 커=Lihatlah jejak kaki ini, sangat besar
 땅이 흔들리고 있어=Tanah bergetar
@@ -63105,3 +63098,10 @@ PC방 가자=Ayo main game di warnet
 감독관 온다, 고개 숙여=Pengawas ujian akan datang, tundukkan kepalamu
 커닝하다 걸리면 영점이야=Jika Anda ketahuan menyontek, Anda mendapat nol
 시험 끝났다, 펜 내려놔=Waktunya habis, letakkan penamu
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Saat saya menggosok lampu, keluar asap
+주인님, 소원을 말씀하세요=Tuanku, beritahu saya keinginanmu
+천 년 만에 밖으로 나왔다=Saya keluar untuk pertama kalinya dalam seribu tahun
+사랑하게 만드는 소원은 안 됩니다=Saya tidak bisa mengabulkan keinginan untuk membuat seseorang jatuh cinta
+마지막 소원으로 너를 자유롭게 해 줄게=Dengan permintaan terakhirku, aku akan membebaskanmu
