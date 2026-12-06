@@ -68414,3 +68414,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 라면 끓일 건데 너도 먹을래=Tôi định làm ramen, bạn có muốn ăn không?
 야식 먹고 바로 누우면 속이 더부룩해=Nếu bạn nằm xuống ngay sau bữa ăn nhẹ vào đêm khuya, dạ dày của bạn sẽ có cảm giác đầy hơi
 다이어트는 내일부터라고 매일 말하잖아=Bạn nói mỗi ngày rằng chế độ ăn kiêng của bạn bắt đầu vào ngày mai
+
+# --- 대화 2201: 메신저 자주 쓰는 말 2081 (영화 대사 — 더치페이) (2026-12-07) ---
+오늘은 각자 계산하자=Ngày nay, mọi người đều trả phần của mình
+내가 일단 카드로 낼 테니까 나중에 보내 줘=Tôi sẽ thanh toán bằng thẻ trước, vì vậy hãy gửi cho tôi phần chia sẻ của bạn sau
+한 사람당 만 이천 원씩이야=Đó là mười hai nghìn won mỗi người
+계좌 번호 단톡방에 올려 줘=Đăng số tài khoản ngân hàng của bạn trong cuộc trò chuyện nhóm
