@@ -42182,3 +42182,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 천사가 날 지켜 주고 있어=Bir melek beni gözetliyor
 악마의 속삭임에 넘어가지 마=Şeytanın fısıltılarına boyun eğmeyin
 대가는 반드시 치르게 될 거야=Bedelini mutlaka ödeyeceksin
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Lambayı ovaladığımda duman çıktı
+주인님, 소원을 말씀하세요=Usta bana isteğini söyle
+천 년 만에 밖으로 나왔다=Bin yıldır ilk kez dışarı çıkıyorum
+사랑하게 만드는 소원은 안 됩니다=Birinin aşık olması dileğini yerine getiremem
+마지막 소원으로 너를 자유롭게 해 줄게=Son dileğimle seni özgür bırakacağım

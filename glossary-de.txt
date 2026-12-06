@@ -49531,3 +49531,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 천사가 날 지켜 주고 있어=Ein Engel wacht über mich
 악마의 속삭임에 넘어가지 마=Geben Sie nicht dem Flüstern des Teufels nach
 대가는 반드시 치르게 될 거야=Sie werden den Preis sicherlich zahlen
+
+# --- 대화 1826: 메신저 자주 쓰는 말 1706 (영화 대사 — 램프의 요정) (2026-12-06) ---
+램프를 문지르니까 연기가 나왔어=Als ich die Lampe rieb, kam Rauch heraus
+주인님, 소원을 말씀하세요=Meister, sag mir deinen Wunsch
+천 년 만에 밖으로 나왔다=Ich bin zum ersten Mal seit tausend Jahren draußen
+사랑하게 만드는 소원은 안 됩니다=Ich kann den Wunsch, jemanden zum Verlieben zu bringen, nicht erfüllen
+마지막 소원으로 너를 자유롭게 해 줄게=Mit meinem letzten Wunsch werde ich dich befreien
