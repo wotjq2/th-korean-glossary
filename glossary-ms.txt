@@ -33780,3 +33780,9 @@ PC방 가자=Jom main game kat internet cafe
 네가 화난 줄 알았어=Saya fikir awak marah
 너인 줄 몰랐어=Saya tidak tahu itu awak
 이렇게 어려운 줄 몰랐어=Saya tidak tahu ia akan menjadi sukar ini
+
+# --- 대화 1519: 메신저 자주 쓰는 말 1399 (~았더라면) (2026-12-06) ---
+일찍 출발했더라면 안 늦었을 텐데=Jika kami pergi lebih awal, kami tidak akan terlambat
+그때 샀더라면 좋았을 텐데=Saya harap saya telah membelinya ketika itu
+미리 말해 줬더라면 좋았을걸=Adalah lebih baik jika anda memberitahu saya lebih awal
+조금만 더 공부했더라면 붙었을 거야=Jika saya belajar lebih sedikit, saya pasti lulus

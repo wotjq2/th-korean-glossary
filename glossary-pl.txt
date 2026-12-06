@@ -46276,3 +46276,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 네가 화난 줄 알았어=Myślałem, że jesteś zły
 너인 줄 몰랐어=Nie wiedziałem, że to ty
 이렇게 어려운 줄 몰랐어=Nie wiedziałem, że to będzie takie trudne
+
+# --- 대화 1519: 메신저 자주 쓰는 말 1399 (~았더라면) (2026-12-06) ---
+일찍 출발했더라면 안 늦었을 텐데=Gdybyśmy wyszli wcześniej, nie spóźnilibyśmy się
+그때 샀더라면 좋았을 텐데=Żałuję, że nie kupiłem go wtedy
+미리 말해 줬더라면 좋았을걸=Byłoby lepiej, gdybyś powiedział mi wcześniej
+조금만 더 공부했더라면 붙었을 거야=Gdybym się trochę więcej pouczył, zdałbym
