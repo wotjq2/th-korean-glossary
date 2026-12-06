@@ -32206,11 +32206,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 무리하지 마시고 할 수 있는 만큼만 하세요=Huwag ipilit ang iyong sarili, gawin lamang ang hangga't maaari
 매트 가져오셨어요=Nagdala ka ba ng banig?
 
-# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
-볼링화 사이즈가 어떻게 되세요=Ano ang size ng bowling shoe mo?
-연속 스트라이크야=Ibinagsak mo muli ang lahat ng mga pin!
-진 팀이 저녁 사기=Bumili ng hapunan ang natalong koponan!
-
 # --- 대화 1938: 메신저 자주 쓰는 말 1818 (영화 대사 — 당구장) (2026-12-07) ---
 큐에 초크 좀 칠해=Maglagay ng chalk sa iyong cue
 한 번에 세 개 넣었어=Nakasubsob ako ng tatlong bola sa isang shot!
@@ -32223,3 +32218,8 @@ PC방 가자=Maglaro tayo sa internet cafe
 여기 라면도 끓여 주나요=Nagluluto ka rin ba ng ramen dito?
 이 만화 완결까지 다 봤어=Binasa ko ang komiks na ito hanggang sa dulo
 시간당 얼마예요=Magkano ito kada oras?
+
+# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
+볼링화 사이즈가 어떻게 되세요=Ano ang size ng bowling shoe mo?
+연속 스트라이크야=Ibinagsak mo muli ang lahat ng mga pin!
+진 팀이 저녁 사기=Bumili ng hapunan ang natalong koponan!

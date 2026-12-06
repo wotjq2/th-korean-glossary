@@ -46354,12 +46354,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 무리하지 마시고 할 수 있는 만큼만 하세요=Non spingerti oltre, fai solo il massimo che puoi
 매트 가져오셨어요=Hai portato un tappetino?
 
-# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
-볼링화 사이즈가 어떻게 되세요=Qual è il tuo numero di scarpe da bowling?
-연속 스트라이크야=Hai abbattuto di nuovo tutti i birilli!
-또 도랑에 빠졌어=La palla rotolò nuovamente fuori dalla corsia
-진 팀이 저녁 사기=La squadra perdente compra la cena!
-
 # --- 대화 1938: 메신저 자주 쓰는 말 1818 (영화 대사 — 당구장) (2026-12-07) ---
 큐에 초크 좀 칠해=Metti un po' di gesso sulla tua stecca
 한 번에 세 개 넣었어=Ho affondato tre palline in un colpo!
@@ -46372,3 +46366,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 여기 라면도 끓여 주나요=Cucini anche il ramen qui?
 이 만화 완결까지 다 봤어=Ho letto questo fumetto fino alla fine
 시간당 얼마예요=Quanto costa all'ora?
+
+# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
+볼링화 사이즈가 어떻게 되세요=Qual è il tuo numero di scarpe da bowling?
+연속 스트라이크야=Hai abbattuto di nuovo tutti i birilli!
+또 도랑에 빠졌어=La palla rotolò nuovamente fuori dalla corsia
+진 팀이 저녁 사기=La squadra perdente compra la cena!

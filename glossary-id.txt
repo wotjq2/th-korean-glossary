@@ -63736,11 +63736,6 @@ PC방 가자=Ayo main game di warnet
 무리하지 마시고 할 수 있는 만큼만 하세요=Jangan memaksakan diri, lakukan saja sebanyak yang Anda bisa
 매트 가져오셨어요=Apakah kamu membawa tikar?
 
-# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
-볼링화 사이즈가 어떻게 되세요=Berapa ukuran sepatu bowling Anda?
-연속 스트라이크야=Anda merobohkan semua pinnya lagi!
-진 팀이 저녁 사기=Tim yang kalah membeli makan malam!
-
 # --- 대화 1938: 메신저 자주 쓰는 말 1818 (영화 대사 — 당구장) (2026-12-07) ---
 한 번에 세 개 넣었어=Saya menenggelamkan tiga bola dalam satu tembakan!
 이번 판은 내가 이길 거야=Saya akan memenangkan pertandingan ini
@@ -63752,3 +63747,8 @@ PC방 가자=Ayo main game di warnet
 여기 라면도 끓여 주나요=Apakah kamu juga memasak ramen di sini?
 이 만화 완결까지 다 봤어=Saya membaca komik ini sampai akhir
 시간당 얼마예요=Berapa biayanya per jam?
+
+# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
+볼링화 사이즈가 어떻게 되세요=Berapa ukuran sepatu bowling Anda?
+연속 스트라이크야=Anda merobohkan semua pinnya lagi!
+진 팀이 저녁 사기=Tim yang kalah membeli makan malam!

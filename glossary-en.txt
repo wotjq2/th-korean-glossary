@@ -79503,12 +79503,6 @@ PC방 가자=Let's go play games at the internet cafe
 무리하지 마시고 할 수 있는 만큼만 하세요=Do not push yourself, only do as much as you can
 매트 가져오셨어요=Did you bring a mat?
 
-# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
-볼링화 사이즈가 어떻게 되세요=What is your bowling shoe size?
-연속 스트라이크야=You knocked down all the pins again!
-또 도랑에 빠졌어=The ball rolled off the side of the lane again
-진 팀이 저녁 사기=The losing team buys dinner!
-
 # --- 대화 1938: 메신저 자주 쓰는 말 1818 (영화 대사 — 당구장) (2026-12-07) ---
 큐에 초크 좀 칠해=Put some chalk on your cue
 한 번에 세 개 넣었어=I sank three balls in one shot!
@@ -79521,3 +79515,9 @@ PC방 가자=Let's go play games at the internet cafe
 여기 라면도 끓여 주나요=Do you cook ramen here too?
 이 만화 완결까지 다 봤어=I read this comic all the way to the end
 시간당 얼마예요=How much is it per hour?
+
+# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
+볼링화 사이즈가 어떻게 되세요=What is your bowling shoe size?
+연속 스트라이크야=You knocked down all the pins again!
+또 도랑에 빠졌어=The ball rolled off the side of the lane again
+진 팀이 저녁 사기=The losing team buys dinner!

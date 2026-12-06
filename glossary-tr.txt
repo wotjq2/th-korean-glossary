@@ -42905,12 +42905,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 무리하지 마시고 할 수 있는 만큼만 하세요=Kendinizi zorlamayın, yapabildiğiniz kadarını yapın
 매트 가져오셨어요=Mat getirdin mi?
 
-# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
-볼링화 사이즈가 어떻게 되세요=Bowling ayakkabı numaranız nedir?
-연속 스트라이크야=Yine bütün lobutları düşürdün!
-또 도랑에 빠졌어=Top yine saha kenarından yuvarlandı
-진 팀이 저녁 사기=Kaybeden takım akşam yemeği ısmarlar!
-
 # --- 대화 1938: 메신저 자주 쓰는 말 1818 (영화 대사 — 당구장) (2026-12-07) ---
 큐에 초크 좀 칠해=İşaretine biraz tebeşir koy
 한 번에 세 개 넣었어=Tek atışta üç topu batırdım!
@@ -42923,3 +42917,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 여기 라면도 끓여 주나요=Burada da mı ramen pişiriyorsun?
 이 만화 완결까지 다 봤어=Bu çizgi romanı sonuna kadar okudum
 시간당 얼마예요=Saatlik ücreti ne kadar?
+
+# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
+볼링화 사이즈가 어떻게 되세요=Bowling ayakkabı numaranız nedir?
+연속 스트라이크야=Yine bütün lobutları düşürdün!
+또 도랑에 빠졌어=Top yine saha kenarından yuvarlandı
+진 팀이 저녁 사기=Kaybeden takım akşam yemeği ısmarlar!

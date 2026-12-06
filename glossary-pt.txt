@@ -48279,11 +48279,6 @@ PC방 가자=Vamos jogar no cibercafé
 무리하지 마시고 할 수 있는 만큼만 하세요=Não se esforce, apenas faça o máximo que puder
 매트 가져오셨어요=Você trouxe um tapete?
 
-# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
-볼링화 사이즈가 어떻게 되세요=Qual é o tamanho do seu sapato de boliche?
-또 도랑에 빠졌어=A bola rolou para fora da pista novamente
-진 팀이 저녁 사기=O time perdedor paga o jantar!
-
 # --- 대화 1938: 메신저 자주 쓰는 말 1818 (영화 대사 — 당구장) (2026-12-07) ---
 큐에 초크 좀 칠해=Coloque um pouco de giz no seu taco
 한 번에 세 개 넣었어=Afundei três bolas de uma só vez!
@@ -48296,3 +48291,8 @@ PC방 가자=Vamos jogar no cibercafé
 여기 라면도 끓여 주나요=Você cozinha ramen aqui também?
 이 만화 완결까지 다 봤어=Eu li essa história em quadrinhos até o fim
 시간당 얼마예요=Quanto custa por hora?
+
+# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
+볼링화 사이즈가 어떻게 되세요=Qual é o tamanho do seu sapato de boliche?
+또 도랑에 빠졌어=A bola rolou para fora da pista novamente
+진 팀이 저녁 사기=O time perdedor paga o jantar!

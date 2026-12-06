@@ -66631,12 +66631,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 무리하지 마시고 할 수 있는 만큼만 하세요=Đừng thúc ép bản thân, chỉ làm những gì có thể
 매트 가져오셨어요=Bạn có mang theo thảm không?
 
-# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
-볼링화 사이즈가 어떻게 되세요=Cỡ giày bowling của bạn là bao nhiêu?
-연속 스트라이크야=Bạn đã đánh đổ tất cả các chân một lần nữa!
-또 도랑에 빠졌어=Bóng lại lăn ra bên lề đường
-진 팀이 저녁 사기=Đội thua mua bữa tối!
-
 # --- 대화 1938: 메신저 자주 쓰는 말 1818 (영화 대사 — 당구장) (2026-12-07) ---
 큐에 초크 좀 칠해=Đặt một ít phấn lên gợi ý của bạn
 한 번에 세 개 넣었어=Tôi đã đánh chìm ba quả bóng trong một lần bắn!
@@ -66649,3 +66643,7 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 여기 라면도 끓여 주나요=Bạn cũng nấu ramen ở đây à?
 이 만화 완결까지 다 봤어=Mình đọc truyện này từ đầu đến cuối
 시간당 얼마예요=Bao nhiêu một giờ?
+
+# --- 대화 1937: 메신저 자주 쓰는 말 1817 (영화 대사 — 볼링장) (2026-12-07) ---
+볼링화 사이즈가 어떻게 되세요=Cỡ giày bowling của bạn là bao nhiêu?
+진 팀이 저녁 사기=Đội thua mua bữa tối!
