@@ -49201,3 +49201,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 시간 다 됐습니다, 손 떼세요=Die Zeit ist abgelaufen, gehen Sie von Ihrem Gericht weg!
 고기가 덜 익었어요=Das Fleisch ist unzureichend gegart
 우승자는… 2번 참가자입니다=Der Gewinner ist... Teilnehmer Nummer zwei!
+
+# --- 대화 1777: 메신저 자주 쓰는 말 1657 (영화 대사 — 재개발 철거) (2026-12-06) ---
+우리 동네가 재개발로 없어진대=Sie sagen, dass unser Viertel zur Sanierung abgerissen wird
+평생 산 집인데 여기서 못 나가=Ich habe mein ganzes Leben in diesem Haus gelebt, ich werde es nicht verlassen
+보상금이 너무 적어요=Die Entschädigung ist viel zu gering
+포클레인이 오고 있어=Die Baggermaschine kommt, um die Häuser abzureißen!
+이 골목에 추억이 다 있는데=Alle meine Erinnerungen sind in dieser Gasse

@@ -72543,3 +72543,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 시간 다 됐습니다, 손 떼세요=Le temps est écoulé, éloignez-vous de votre plat !
 고기가 덜 익었어요=La viande n'est pas assez cuite
 우승자는… 2번 참가자입니다=Le gagnant est... le concurrent numéro deux !
+
+# --- 대화 1777: 메신저 자주 쓰는 말 1657 (영화 대사 — 재개발 철거) (2026-12-06) ---
+우리 동네가 재개발로 없어진대=Ils disent que notre quartier sera démoli pour être réaménagé
+평생 산 집인데 여기서 못 나가=J'ai vécu dans cette maison toute ma vie, je ne pars pas
+보상금이 너무 적어요=La compensation est bien trop faible
+포클레인이 오고 있어=La pelleteuse arrive pour démolir les maisons !
+이 골목에 추억이 다 있는데=Tous mes souvenirs sont dans cette ruelle

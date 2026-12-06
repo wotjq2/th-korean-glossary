@@ -65581,3 +65581,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 시간 다 됐습니다, 손 떼세요=Thời gian đã hết, hãy bước ra khỏi món ăn của bạn!
 고기가 덜 익었어요=Thịt chưa chín kỹ
 우승자는… 2번 참가자입니다=Người chiến thắng là... thí sinh số hai!
+
+# --- 대화 1777: 메신저 자주 쓰는 말 1657 (영화 대사 — 재개발 철거) (2026-12-06) ---
+우리 동네가 재개발로 없어진대=Họ nói khu phố của chúng tôi sẽ bị phá bỏ để tái phát triển
+평생 산 집인데 여기서 못 나가=Tôi đã sống trong ngôi nhà này cả đời, tôi sẽ không rời đi
+보상금이 너무 적어요=Số tiền bồi thường quá ít
+포클레인이 오고 있어=Máy xúc đang đến để phá bỏ những ngôi nhà!
+이 골목에 추억이 다 있는데=Tất cả ký ức của tôi đều ở trong con hẻm này

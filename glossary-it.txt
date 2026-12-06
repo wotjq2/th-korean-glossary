@@ -45303,3 +45303,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 제한 시간은 30분입니다=Il tempo limite è di trenta minuti
 시간 다 됐습니다, 손 떼세요=Il tempo è scaduto, allontanati dal tuo piatto!
 우승자는… 2번 참가자입니다=Il vincitore è... il concorrente numero due!
+
+# --- 대화 1777: 메신저 자주 쓰는 말 1657 (영화 대사 — 재개발 철거) (2026-12-06) ---
+우리 동네가 재개발로 없어진대=Dicono che il nostro quartiere verrà demolito per la riqualificazione
+평생 산 집인데 여기서 못 나가=Ho vissuto in questa casa tutta la mia vita, non me ne vado
+보상금이 너무 적어요=Il compenso è decisamente troppo basso
+포클레인이 오고 있어=L'escavatore sta arrivando per abbattere le case!
+이 골목에 추억이 다 있는데=Tutti i miei ricordi sono in questo vicolo
