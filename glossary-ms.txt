@@ -36053,3 +36053,10 @@ PC방 가자=Jom main game kat internet cafe
 통금 시간 넘었어=Kami telah melepasi perintah berkurung
 이어폰 좀 끼고 들어=Sila gunakan fon telinga anda
 청소 당번 오늘 너야=Anda menjalankan tugas pembersihan hari ini
+
+# --- 대화 1871: 메신저 자주 쓰는 말 1751 (영화 대사 — 전역) (2026-12-06) ---
+전역 축하해=Tahniah kerana menamatkan perkhidmatan tentera anda!
+드디어 민간인이다=Akhirnya, saya orang awam!
+이 군복 이제 안녕=Selamat tinggal pakaian seragam ini sekarang
+후임들아, 잘 지내라=Selamat tinggal, junior saya, kekal sihat
+이제 뭐부터 하지=Apa yang perlu saya lakukan dahulu sekarang?

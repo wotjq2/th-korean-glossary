@@ -63311,3 +63311,10 @@ PC방 가자=Ayo main game di warnet
 통금 시간 넘었어=Kita sudah melewati jam malam
 이어폰 좀 끼고 들어=Silakan gunakan earphone Anda
 청소 당번 오늘 너야=Anda sedang bertugas membersihkan hari ini
+
+# --- 대화 1871: 메신저 자주 쓰는 말 1751 (영화 대사 — 전역) (2026-12-06) ---
+전역 축하해=Selamat telah menyelesaikan dinas militer Anda!
+드디어 민간인이다=Akhirnya, saya warga sipil!
+이 군복 이제 안녕=Selamat tinggal pada seragam ini sekarang
+후임들아, 잘 지내라=Selamat tinggal juniorku, tetap sehat
+이제 뭐부터 하지=Apa yang harus saya lakukan pertama kali sekarang?

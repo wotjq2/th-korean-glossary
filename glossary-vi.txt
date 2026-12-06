@@ -66206,3 +66206,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 통금 시간 넘었어=Chúng ta đã quá giờ giới nghiêm
 이어폰 좀 끼고 들어=Vui lòng sử dụng tai nghe của bạn
 청소 당번 오늘 너야=Hôm nay bạn có nhiệm vụ dọn dẹp
+
+# --- 대화 1871: 메신저 자주 쓰는 말 1751 (영화 대사 — 전역) (2026-12-06) ---
+전역 축하해=Chúc mừng bạn đã hoàn thành nghĩa vụ quân sự!
+드디어 민간인이다=Cuối cùng, tôi là một thường dân!
+이 군복 이제 안녕=Tạm biệt bộ đồng phục này bây giờ
+이제 뭐부터 하지=Tôi nên làm gì đầu tiên bây giờ?

@@ -49824,3 +49824,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 통금 시간 넘었어=Wir haben die Ausgangssperre überschritten
 이어폰 좀 끼고 들어=Bitte verwenden Sie Ihre Kopfhörer
 청소 당번 오늘 너야=Sie haben heute Reinigungsdienst
+
+# --- 대화 1871: 메신저 자주 쓰는 말 1751 (영화 대사 — 전역) (2026-12-06) ---
+전역 축하해=Herzlichen Glückwunsch zum Abschluss Ihres Militärdienstes!
+드디어 민간인이다=Endlich bin ich Zivilist!
+이 군복 이제 안녕=Jetzt verabschieden Sie sich von dieser Uniform
+이제 뭐부터 하지=Was soll ich jetzt zuerst tun?

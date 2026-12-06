@@ -48566,3 +48566,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 통금 시간 넘었어=Minęła godzina policyjna
 이어폰 좀 끼고 들어=Proszę używać słuchawek
 청소 당번 오늘 너야=Dzisiaj jesteś na sprzątaniu
+
+# --- 대화 1871: 메신저 자주 쓰는 말 1751 (영화 대사 — 전역) (2026-12-06) ---
+전역 축하해=Gratulujemy ukończenia służby wojskowej!
+드디어 민간인이다=Wreszcie jestem cywilem!
+후임들아, 잘 지내라=Żegnajcie, moi juniorzy, bądźcie zdrowi
+이제 뭐부터 하지=Co powinienem teraz zrobić w pierwszej kolejności?
