@@ -74616,3 +74616,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 바다 수영이 제일 무서워=C'est la baignade dans l'océan qui me fait le plus peur
 마지막 달리기에서 다리가 안 움직여=Lors de la dernière section de course, mes jambes ne bougent pas
 일 년 동안 이 대회만 준비했어=J'ai passé une année entière à m'entraîner juste pour cette course
+
+# --- 대화 2088: 메신저 자주 쓰는 말 1968 (영화 대사 — 카약) (2026-12-07) ---
+구명조끼 끝까지 잠가=Fermez votre gilet de sauvetage jusqu'en haut
+패들은 양쪽으로 번갈아 저어=Pagayez sur les côtés gauche et droit l'un après l'autre
+카약이 뒤집혔어, 살려 줘=Le kayak s'est retourné, au secours !
+동굴 안까지 카약 타고 들어갈 수 있대=On dit qu'on peut pagayer en kayak jusqu'à la grotte
+물이 너무 맑아서 바닥까지 다 보여=L'eau est si claire qu'on peut voir jusqu'au fond

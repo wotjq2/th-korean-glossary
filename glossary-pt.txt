@@ -49302,3 +49302,10 @@ PC방 가자=Vamos jogar no cibercafé
 바다 수영이 제일 무서워=O mergulho no oceano me assusta mais
 마지막 달리기에서 다리가 안 움직여=Durante a última seção de corrida, minhas pernas não se movem
 일 년 동안 이 대회만 준비했어=Passei um ano inteiro treinando só para essa corrida
+
+# --- 대화 2088: 메신저 자주 쓰는 말 1968 (영화 대사 — 카약) (2026-12-07) ---
+구명조끼 끝까지 잠가=Feche seu colete salva-vidas até o topo
+패들은 양쪽으로 번갈아 저어=Remar nos lados esquerdo e direito, um após o outro
+카약이 뒤집혔어, 살려 줘=O caiaque capotou, socorro!
+동굴 안까지 카약 타고 들어갈 수 있대=Dizem que você pode remar de caiaque direto para a caverna
+물이 너무 맑아서 바닥까지 다 보여=A água é tão clara que dá para ver até o fundo
