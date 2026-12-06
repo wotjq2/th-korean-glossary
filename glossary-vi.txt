@@ -63690,3 +63690,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 오페라글라스 빌려 왔어=Tôi mượn kính opera
 인터미션이 몇 분이에요=Thời gian tạm dừng là bao lâu?
 공연 중에는 촬영 금지예요=Không quay phim trong lúc biểu diễn
+
+# --- 대화 1484: 메신저 자주 쓰는 말 1364 (덕질·굿즈) (2026-12-06) ---
+굿즈 사려고 줄 섰어=Tôi xếp hàng để mua hàng
+사인회 당첨됐어=Tôi đã giành được một suất ở sự kiện ký tặng người hâm mộ
+앨범 열 장 샀어=Tôi đã mua 10 bản album
+덕질하느라 돈 다 썼어=Tôi đã tiêu hết tiền của mình để trở thành một người hâm mộ

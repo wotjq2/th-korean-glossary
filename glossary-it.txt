@@ -43393,3 +43393,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 오페라글라스 빌려 왔어=Ho preso in prestito il binocolo da teatro
 인터미션이 몇 분이에요=Quanto dura l'intervallo?
 공연 중에는 촬영 금지예요=Nessuna ripresa durante lo spettacolo
+
+# --- 대화 1484: 메신저 자주 쓰는 말 1364 (덕질·굿즈) (2026-12-06) ---
+굿즈 사려고 줄 섰어=Ho fatto la fila per comprare la merce
+사인회 당첨됐어=Ho vinto un posto all'evento autografi dei fan
+앨범 열 장 샀어=Ho comprato dieci copie dell'album
+덕질하느라 돈 다 썼어=Ho speso tutti i miei soldi per essere un fan

@@ -70637,3 +70637,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 오페라글라스 빌려 왔어=J'ai emprunté des jumelles d'opéra
 인터미션이 몇 분이에요=Quelle est la durée de l'entracte ?
 공연 중에는 촬영 금지예요=Pas de tournage pendant la représentation
+
+# --- 대화 1484: 메신저 자주 쓰는 말 1364 (덕질·굿즈) (2026-12-06) ---
+굿즈 사려고 줄 섰어=J'ai fait la queue pour acheter des produits
+사인회 당첨됐어=J'ai gagné une place à l'événement de dédicace des fans
+앨범 열 장 샀어=J'ai acheté dix exemplaires de l'album
+덕질하느라 돈 다 썼어=J'ai dépensé tout mon argent pour être fan

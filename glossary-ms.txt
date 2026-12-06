@@ -33541,3 +33541,9 @@ PC방 가자=Jom main game kat internet cafe
 오페라글라스 빌려 왔어=Saya meminjam cermin mata opera
 인터미션이 몇 분이에요=Berapa lama masa rehat?
 공연 중에는 촬영 금지예요=Tiada penggambaran semasa persembahan
+
+# --- 대화 1484: 메신저 자주 쓰는 말 1364 (덕질·굿즈) (2026-12-06) ---
+굿즈 사려고 줄 섰어=Saya beratur untuk membeli barang dagangan
+사인회 당첨됐어=Saya memenangi tempat di acara tandatangan peminat
+앨범 열 장 샀어=Saya membeli sepuluh salinan album itu
+덕질하느라 돈 다 썼어=Saya menghabiskan semua wang saya untuk menjadi peminat
