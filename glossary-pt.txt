@@ -51049,3 +51049,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 체중계 고장 난 거 아니야=Tem certeza de que a balança não está quebrada?
 몸무게는 아침에 재야 정확해=Seu peso será mais preciso se você medi-lo pela manhã
 옷 벗고 다시 재 볼래=Vou tirar a roupa e me pesar novamente
+
+# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
+줄자 좀 잡아 줘=Segure a ponta da fita métrica para mim
+소파 들어갈 자리 재 봐=Meça o espaço onde o sofá ficará
+허리 치수 좀 재 줄게=Vou medir sua cintura para você
+줄자가 확 감기면서 손을 쳤어=A fita métrica rolou rapidamente e bateu na minha mão
+문 폭이 칠십 센티밖에 안 돼=A porta tem apenas setenta centímetros de largura

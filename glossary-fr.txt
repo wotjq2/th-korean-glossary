@@ -76362,3 +76362,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 체중계 고장 난 거 아니야=Etes-vous sûr que la balance n'est pas cassée ?
 몸무게는 아침에 재야 정확해=Votre poids est plus précis si vous le mesurez le matin
 옷 벗고 다시 재 볼래=Je vais me déshabiller et me peser à nouveau
+
+# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
+줄자 좀 잡아 줘=Tiens-moi le bout du ruban à mesurer
+소파 들어갈 자리 재 봐=Mesurez l'espace où ira le canapé
+허리 치수 좀 재 줄게=je mesurerai ton tour de taille pour toi
+줄자가 확 감기면서 손을 쳤어=Le ruban à mesurer est revenu rapidement et m'a touché la main.
+문 폭이 칠십 센티밖에 안 돼=La porte ne fait que soixante-dix centimètres de large
