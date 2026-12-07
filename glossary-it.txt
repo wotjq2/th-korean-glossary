@@ -48288,3 +48288,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 점자 블록 위에 자전거 세워 두면 안 돼=Non è consentito parcheggiare la bicicletta sulla pavimentazione tattile per non vedenti
 점자 메뉴판 있나요=Hai un menu braille?
 처음엔 점이 다 똑같이 느껴져=All'inizio, tutti i punti sembrano uguali
+
+# --- 대화 2221: 메신저 자주 쓰는 말 2101 (영화 대사 — 안내견) (2026-12-07) ---
+안내견은 일하는 중이니까 만지지 마세요=Il cane guida sta lavorando, quindi per favore non toccarlo
+이름 부르거나 먹을 거 주면 안 돼=Non chiamarlo per nome né dargli da mangiare
+안내견은 식당에 들어갈 수 있어요=I cani guida sono ammessi nei ristoranti
+계단 앞에서 딱 멈춰서 알려 줘=Si ferma proprio davanti alle scale per farmi sapere
+은퇴하면 우리 집에서 키우기로 했어=Abbiamo deciso di tenerlo a casa nostra quando andrà in pensione

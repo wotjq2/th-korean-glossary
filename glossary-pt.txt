@@ -50216,3 +50216,10 @@ PC방 가자=Vamos jogar no cibercafé
 점자 블록 위에 자전거 세워 두면 안 돼=Não se deve estacionar bicicleta no pavimento tátil para cegos
 점자 메뉴판 있나요=Você tem um menu em braille?
 처음엔 점이 다 똑같이 느껴져=No início, todos os pontos parecem iguais
+
+# --- 대화 2221: 메신저 자주 쓰는 말 2101 (영화 대사 — 안내견) (2026-12-07) ---
+안내견은 일하는 중이니까 만지지 마세요=O cão-guia está trabalhando, por isso não toque nele
+이름 부르거나 먹을 거 주면 안 돼=Não chame seu nome nem lhe dê comida
+안내견은 식당에 들어갈 수 있어요=Cães-guia são permitidos em restaurantes
+계단 앞에서 딱 멈춰서 알려 줘=Ele para bem na frente da escada para me avisar
+은퇴하면 우리 집에서 키우기로 했어=Decidimos mantê-lo em nossa casa quando ele se aposentar

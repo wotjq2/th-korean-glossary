@@ -75527,3 +75527,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 손끝으로 읽는 거야=Tu le lis du bout des doigts
 점자 메뉴판 있나요=Avez-vous un menu en braille ?
 처음엔 점이 다 똑같이 느껴져=Au début, tous les points se ressemblent
+
+# --- 대화 2221: 메신저 자주 쓰는 말 2101 (영화 대사 — 안내견) (2026-12-07) ---
+안내견은 일하는 중이니까 만지지 마세요=Le chien-guide travaille, alors ne le touchez pas
+이름 부르거나 먹을 거 주면 안 돼=Ne l'appelez pas par son nom et ne lui donnez pas de nourriture
+안내견은 식당에 들어갈 수 있어요=Les chiens-guides sont autorisés dans les restaurants
+계단 앞에서 딱 멈춰서 알려 줘=Il s'arrête juste devant les escaliers pour me le faire savoir
+은퇴하면 우리 집에서 키우기로 했어=Nous avons décidé de le garder chez nous lorsqu'il prendra sa retraite

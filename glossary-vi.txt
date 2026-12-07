@@ -68548,3 +68548,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 점자 블록 위에 자전거 세워 두면 안 돼=Không được đậu xe đạp trên phần đường dành cho người mù
 점자 메뉴판 있나요=Bạn có thực đơn chữ nổi không?
 처음엔 점이 다 똑같이 느껴져=Lúc đầu, tất cả các dấu chấm đều có cảm giác giống nhau
+
+# --- 대화 2221: 메신저 자주 쓰는 말 2101 (영화 대사 — 안내견) (2026-12-07) ---
+안내견은 일하는 중이니까 만지지 마세요=Chó dẫn đường đang làm việc nên vui lòng không chạm vào nó
+이름 부르거나 먹을 거 주면 안 돼=Đừng gọi tên nó hay cho nó ăn
+안내견은 식당에 들어갈 수 있어요=Chó dẫn đường được phép vào nhà hàng
+계단 앞에서 딱 멈춰서 알려 줘=Nó dừng lại ngay trước cầu thang để báo cho tôi biết
+은퇴하면 우리 집에서 키우기로 했어=Chúng tôi quyết định giữ nó ở nhà khi nó nghỉ hưu

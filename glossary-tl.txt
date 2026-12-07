@@ -34106,3 +34106,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 점자 블록 위에 자전거 세워 두면 안 돼=Hindi ka dapat magparada ng bisikleta sa tactile paving para sa mga bulag
 점자 메뉴판 있나요=Mayroon ka bang braille menu?
 처음엔 점이 다 똑같이 느껴져=Sa una, pareho ang pakiramdam ng lahat ng mga tuldok
+
+# --- 대화 2221: 메신저 자주 쓰는 말 2101 (영화 대사 — 안내견) (2026-12-07) ---
+안내견은 일하는 중이니까 만지지 마세요=Gumagana ang guide dog, kaya mangyaring huwag itong hawakan
+이름 부르거나 먹을 거 주면 안 돼=Huwag tawagin ang pangalan nito o bigyan ng pagkain
+안내견은 식당에 들어갈 수 있어요=Pinapayagan ang mga guide dog sa mga restaurant
+계단 앞에서 딱 멈춰서 알려 줘=Huminto ito sa tapat ng hagdan para ipaalam sa akin
+은퇴하면 우리 집에서 키우기로 했어=Nagpasya kaming itago ito sa aming bahay kapag nagretiro na ito
