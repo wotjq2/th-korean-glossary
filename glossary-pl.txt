@@ -51392,3 +51392,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 창문에 방충망 좀 달자=Powinniśmy umieścić w oknach moskitiery
 모기장 안이 아늑하다=Wewnątrz moskitiery jest przytulnie
 나갈 때 모기장 꼭 닫아=Kiedy wychodzisz, pamiętaj o zamknięciu moskitiery
+
+# --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
+셔츠 단추가 떨어졌어=Guzik spadł z mojej koszuli
+단추 좀 달아 줄 수 있어=Czy możesz mi przyszyć ten guzik z powrotem?
+단추를 하나씩 잘못 끼웠잖아=Źle zapiąłeś koszulę, guziki są w niewłaściwych dziurkach
+배불러서 바지 단추 풀었어=Jestem tak pełna, że rozpięłam guzik w spodniach
+단추가 너무 작아서 잠그기 힘들어=Przyciski są tak małe, że trudno je zapiąć
