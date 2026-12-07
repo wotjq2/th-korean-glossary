@@ -76276,3 +76276,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 유통기한 지난 통조림은 버려=Desechar las latas que hayan pasado su fecha de caducidad.
 캔이 찌그러졌으면 먹지 마=Si la lata está abollada, no la comas.
 비상용으로 통조림을 사 놨어=Compré comida enlatada para emergencias.
+
+# --- 대화 2329: 메신저 자주 쓰는 말 2209 (영화 대사 — 지퍼백) (2026-12-07) ---
+남은 반찬은 지퍼백에 넣어 둬=Pon las guarniciones sobrantes en una bolsa con cierre.
+지퍼백 공기 빼고 닫아=Exprime el aire de la bolsa con cremallera antes de sellarla.
+지퍼가 덜 닫혀서 국물이 샜어=La cremallera no estaba cerrada del todo, por lo que el caldo se goteó.
+지퍼백에 날짜 적어 놔=Escribe la fecha en la bolsa con cremallera.
