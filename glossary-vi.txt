@@ -69652,13 +69652,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 집게 손잡이 뜨거워, 조심해=Kẹp rất nóng ở tay cầm, hãy cẩn thận
 집게로 빵 집어서 쟁반에 담아=Dùng kẹp gắp bánh mì lên khay
 
-# --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
-머리끈 하나만 빌려줄래=Tôi có thể mượn dây buộc tóc được không?
-머리끈을 손목에 차고 다녀=Tôi luôn đeo một chiếc dây buộc tóc ở cổ tay
-머리끈은 사도 사도 없어져=Dù tôi có mua bao nhiêu dây buộc tóc thì chúng cũng biến mất
-머리끈이 너무 꽉 껴서 머리 아파=Dây buộc tóc chặt quá khiến tôi đau đầu
-머리 질끈 묶고 시작해야지=Tôi sẽ buộc tóc thật chặt và bắt đầu
-
 # --- 대화 2388: 메신저 자주 쓰는 말 2268 (영화 대사 — 우산) (2026-12-07) ---
 우산 또 지하철에 두고 내렸어=Tôi lại để quên ô ở tàu điện ngầm
 접이식 우산 가방에 넣어 다녀=Giữ một chiếc ô gấp trong túi của bạn
@@ -69693,3 +69686,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 생강은 강판에 갈아서 넣어=Nghiền gừng trước khi thêm vào
 강판에 낀 건 칫솔로 닦아=Làm sạch các mảnh vụn bị kẹt trong dụng cụ xay bằng bàn chải đánh răng
 강판에 끝까지 갈지 말고 조금 남겨=Đừng bào hết mà để lại một ít
+
+# --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
+머리끈 하나만 빌려줄래=Tôi có thể mượn dây buộc tóc được không?
+머리끈을 손목에 차고 다녀=Tôi luôn đeo một chiếc dây buộc tóc ở cổ tay
+머리끈은 사도 사도 없어져=Dù tôi có mua bao nhiêu dây buộc tóc thì chúng cũng biến mất
+머리끈이 너무 꽉 껴서 머리 아파=Dây buộc tóc chặt quá khiến tôi đau đầu
+머리 질끈 묶고 시작해야지=Tôi sẽ buộc tóc thật chặt và bắt đầu

@@ -39473,13 +39473,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 집게 손잡이 뜨거워, 조심해=Penyepit panas pada pemegang, berhati-hati
 집게로 빵 집어서 쟁반에 담아=Gunakan penyepit untuk meletakkan roti di atas dulang
 
-# --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
-머리끈 하나만 빌려줄래=Bolehkah saya meminjam ikat rambut?
-머리끈을 손목에 차고 다녀=Saya sentiasa menyimpan ikatan rambut di pergelangan tangan saya
-머리끈은 사도 사도 없어져=Tidak kira berapa banyak ikatan rambut yang saya beli, semuanya hilang
-머리끈이 너무 꽉 껴서 머리 아파=Ikatan rambutnya sangat ketat sehingga menyebabkan saya sakit kepala
-머리 질끈 묶고 시작해야지=Saya akan mengikat rambut saya ke belakang dan mulakan
-
 # --- 대화 2388: 메신저 자주 쓰는 말 2268 (영화 대사 — 우산) (2026-12-07) ---
 우산 또 지하철에 두고 내렸어=Saya meninggalkan payung saya di kereta bawah tanah semula
 접이식 우산 가방에 넣어 다녀=Simpan payung lipat di dalam beg anda
@@ -39514,3 +39507,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 생강은 강판에 갈아서 넣어=Parut halia sebelum dimasukkan
 강판에 낀 건 칫솔로 닦아=Bersihkan serpihan yang tersangkut dalam parut dengan berus gigi
 강판에 끝까지 갈지 말고 조금 남겨=Jangan parut habis-habisan, biarkan sedikit
+
+# --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
+머리끈 하나만 빌려줄래=Bolehkah saya meminjam ikat rambut?
+머리끈을 손목에 차고 다녀=Saya sentiasa menyimpan ikatan rambut di pergelangan tangan saya
+머리끈은 사도 사도 없어져=Tidak kira berapa banyak ikatan rambut yang saya beli, semuanya hilang
+머리끈이 너무 꽉 껴서 머리 아파=Ikatan rambutnya sangat ketat sehingga menyebabkan saya sakit kepala
+머리 질끈 묶고 시작해야지=Saya akan mengikat rambut saya ke belakang dan mulakan
