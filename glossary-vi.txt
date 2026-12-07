@@ -69096,12 +69096,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 심이 걸려서 안 나와=Kim bấm bị kẹt nên không lấy ra được
 스테이플러 심 빼는 거 어디 있어=Dụng cụ tháo ghim ở đâu?
 
-# --- 대화 2301: 메신저 자주 쓰는 말 2181 (영화 대사 — 연필깎이) (2026-12-07) ---
-연필 좀 깎아 줄래=Bạn có thể gọt bút chì của tôi được không?
-너무 뾰족하게 깎으면 심이 부러져=Nếu bạn gọt bút chì quá nhiều, đầu bút sẽ bị gãy
-칼로 깎으니까 모양이 엉망이야=Mình dùng dao gọt bút chì nên nhìn nó lộn xộn lắm
-연필이 몽당연필이 됐어=Cây bút chì đã thành một mẩu nhỏ
-
 # --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
 중요한 부분에 형광펜 칠해=Dùng highlighter ở những phần quan trọng
 다 칠하면 뭐가 중요한지 모르잖아=Nếu bạn đánh dấu mọi thứ, bạn sẽ không biết điều gì là quan trọng
@@ -69164,3 +69158,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 볼펜 빌려 가서 안 돌려줘=Người ta mượn bút của tôi và không bao giờ trả lại
 볼펜 똑딱거리지 마, 시끄러워=Đừng bấm bút nữa, nó ồn ào quá
 셔츠 주머니에 볼펜 자국 생겼어=Có một vết bút trên túi áo sơ mi của tôi
+
+# --- 대화 2301: 메신저 자주 쓰는 말 2181 (영화 대사 — 연필깎이) (2026-12-07) ---
+연필 좀 깎아 줄래=Bạn có thể gọt bút chì của tôi được không?
+너무 뾰족하게 깎으면 심이 부러져=Nếu bạn gọt bút chì quá nhiều, đầu bút sẽ bị gãy
+칼로 깎으니까 모양이 엉망이야=Mình dùng dao gọt bút chì nên nhìn nó lộn xộn lắm
+연필이 몽당연필이 됐어=Cây bút chì đã thành một mẩu nhỏ

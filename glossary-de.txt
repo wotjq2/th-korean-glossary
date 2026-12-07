@@ -52727,13 +52727,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 심이 걸려서 안 나와=Die Heftklammern sind verklemmt, sodass sie nicht herauskommen
 스테이플러 심 빼는 거 어디 있어=Wo ist der Klammerentferner?
 
-# --- 대화 2301: 메신저 자주 쓰는 말 2181 (영화 대사 — 연필깎이) (2026-12-07) ---
-연필 좀 깎아 줄래=Kannst du meinen Bleistift spitzen?
-너무 뾰족하게 깎으면 심이 부러져=Wenn Sie den Stift zu stark anspitzen, bricht die Spitze ab
-연필깎이 통 좀 비워=Leeren Sie die Späne aus dem Bleistiftspitzer
-칼로 깎으니까 모양이 엉망이야=Ich habe den Bleistift mit einem Messer angespitzt, daher sieht es aus wie ein Durcheinander
-연필이 몽당연필이 됐어=Der Bleistift ist zu einem winzigen Stummel geworden
-
 # --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
 중요한 부분에 형광펜 칠해=Benutzen Sie einen Textmarker an den wichtigen Stellen
 다 칠하면 뭐가 중요한지 모르잖아=Wenn Sie alles hervorheben, wissen Sie nicht, was wichtig ist
@@ -52796,3 +52789,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 볼펜 빌려 가서 안 돌려줘=Die Leute leihen sich meine Stifte und geben sie nie zurück
 볼펜 똑딱거리지 마, 시끄러워=Hören Sie auf, mit dem Stift zu klicken, er ist laut
 셔츠 주머니에 볼펜 자국 생겼어=Auf meiner Hemdtasche ist ein Stiftfleck
+
+# --- 대화 2301: 메신저 자주 쓰는 말 2181 (영화 대사 — 연필깎이) (2026-12-07) ---
+연필 좀 깎아 줄래=Kannst du meinen Bleistift spitzen?
+너무 뾰족하게 깎으면 심이 부러져=Wenn Sie den Stift zu stark anspitzen, bricht die Spitze ab
+연필깎이 통 좀 비워=Leeren Sie die Späne aus dem Bleistiftspitzer
+칼로 깎으니까 모양이 엉망이야=Ich habe den Bleistift mit einem Messer angespitzt, daher sieht es aus wie ein Durcheinander
+연필이 몽당연필이 됐어=Der Bleistift ist zu einem winzigen Stummel geworden
