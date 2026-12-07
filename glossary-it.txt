@@ -48649,3 +48649,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 누가 초인종 누르고 도망갔어=Qualcuno ha suonato il campanello ed è scappato
 초인종이 고장 났나 봐, 소리가 안 나=Il campanello deve essere rotto, non fa rumore
 아기 자니까 초인종 누르지 마세요=Il bambino sta dormendo, per favore non suonare il campanello
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=Salirò sul tetto e stenderò i vestiti ad asciugare
+옥상에서 고기 구워 먹자=Dovremmo grigliare un po' di carne sul tetto
+옥상 문이 잠겨 있어=La porta sul tetto è chiusa a chiave
+여기서 보면 야경이 끝내줘=La vista notturna da qui è incredibile
+난간 쪽으로 가지 마, 위험해=Non avvicinarsi alla ringhiera, è pericoloso

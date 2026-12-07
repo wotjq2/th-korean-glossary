@@ -75885,3 +75885,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 누가 초인종 누르고 도망갔어=Quelqu'un a sonné à la porte et s'est enfui
 초인종이 고장 났나 봐, 소리가 안 나=La sonnette doit être cassée, elle ne fait pas de bruit
 아기 자니까 초인종 누르지 마세요=Le bébé dort, s'il te plaît, ne sonne pas
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=Je vais monter sur le toit et faire sécher les vêtements
+옥상에서 고기 구워 먹자=On devrait griller de la viande sur le toit
+옥상 문이 잠겨 있어=La porte du toit est verrouillée
+여기서 보면 야경이 끝내줘=La vue nocturne d'ici est incroyable
+난간 쪽으로 가지 마, 위험해=Ne vous approchez pas de la balustrade, c'est dangereux

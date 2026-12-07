@@ -52533,3 +52533,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 누가 초인종 누르고 도망갔어=Jemand klingelte an der Tür und rannte weg
 초인종이 고장 났나 봐, 소리가 안 나=Die Türklingel muss kaputt sein, sie gibt keinen Ton von sich
 아기 자니까 초인종 누르지 마세요=Das Baby schläft, bitte klingeln Sie nicht
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=Ich gehe aufs Dach und hänge die Wäsche zum Trocknen auf
+옥상에서 고기 구워 먹자=Wir sollten etwas Fleisch auf dem Dach grillen
+옥상 문이 잠겨 있어=Die Tür zum Dach ist verschlossen
+난간 쪽으로 가지 마, 위험해=Gehen Sie nicht in die Nähe des Geländers, es ist gefährlich
