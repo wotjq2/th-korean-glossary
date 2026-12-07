@@ -51802,3 +51802,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 아령 들다가 팔이 후들거려=Meus braços estão tremendo de tanto levantar os halteres
 아령 하나로 집에서 운동해=Eu faço exercícios em casa com apenas um haltere
 처음엔 가벼운 아령부터 시작해=Comece primeiro com halteres leves
+
+# --- 대화 2453: 메신저 자주 쓰는 말 2333 (영화 대사 — 화장대) (2026-12-07) ---
+화장대 위가 화장품으로 꽉 찼어=O topo da penteadeira está abarrotado de cosméticos
+화장대 서랍에 머리끈 있어=Há laços de cabelo na gaveta da penteadeira
+화장대 거울에 조명 달았어=Coloquei luzes no espelho da penteadeira
+화장대 앞에서 한 시간째 꾸미고 있어=Estou me arrumando na frente da penteadeira há uma hora
+화장대 의자가 너무 낮아=O banco da penteadeira é muito baixo

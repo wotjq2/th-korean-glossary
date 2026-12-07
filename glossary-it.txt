@@ -49877,3 +49877,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 아령 들다가 팔이 후들거려=Mi tremano le braccia per aver sollevato i manubri
 아령 하나로 집에서 운동해=Mi alleno a casa con un solo manubrio
 처음엔 가벼운 아령부터 시작해=Inizia prima con manubri leggeri
+
+# --- 대화 2453: 메신저 자주 쓰는 말 2333 (영화 대사 — 화장대) (2026-12-07) ---
+화장대 위가 화장품으로 꽉 찼어=Il piano della toeletta è pieno di cosmetici
+화장대 서랍에 머리끈 있어=Ci sono degli elastici per i capelli nel cassetto della toeletta
+화장대 거울에 조명 달았어=Ho messo le luci sullo specchio della toeletta
+화장대 앞에서 한 시간째 꾸미고 있어=Mi sto preparando davanti alla toeletta da un'ora
+화장대 의자가 너무 낮아=Lo sgabello della toeletta è troppo basso
