@@ -52642,3 +52642,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 물티슈는 변기에 버리면 안 돼=Feuchttücher dürfen nicht in die Toilette gespült werden
 손이 끈적거려, 물티슈 있어=Meine Hände sind klebrig, hast du ein Feuchttuch?
 애 키우면 물티슈가 필수야=Wenn Sie ein Baby bekommen, sind Feuchttücher ein Muss
+
+# --- 대화 2290: 메신저 자주 쓰는 말 2170 (영화 대사 — 운동화 빨기) (2026-12-07) ---
+운동화가 너무 더러워서 빨아야겠어=Meine Turnschuhe sind so dreckig, dass ich sie waschen muss
+칫솔로 구석구석 문질러=Schrubben Sie jede Ecke mit einer Zahnbürste
+그늘에서 말려야 안 누래져=Trocknen Sie sie im Schatten, damit sie nicht gelb werden
+하얗게 됐다, 새 신발 같아=Sie sind weiß geworden, sie sehen aus wie neue Schuhe
+내일 신어야 하는데 아직 안 말랐어=Ich muss sie morgen tragen, aber sie sind immer noch nicht trocken
