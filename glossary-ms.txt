@@ -38723,13 +38723,6 @@ PC방 가자=Jom main game kat internet cafe
 초인종이 고장 났나 봐, 소리가 안 나=Loceng pintu mesti dipecahkan, ia tidak mengeluarkan bunyi
 아기 자니까 초인종 누르지 마세요=Bayi sedang tidur, tolong jangan bunyikan loceng
 
-# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
-리모컨 또 어디 갔어=Mana pergi alat kawalan jauh lagi?
-리모컨 건전지 다 됐나 봐=Bateri dalam alat kawalan jauh mesti mati
-리모컨 줘, 내가 볼 거 있어=Beri saya alat kawalan jauh, ada sesuatu yang saya mahu tonton
-소파 쿠션 사이에 끼어 있었네=Ia tersangkut di antara kusyen sofa
-채널 좀 그만 돌려=Berhenti menukar saluran berulang kali
-
 # --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
 이어폰 한쪽이 안 들려=Satu sisi fon telinga saya tidak berfungsi
 이어폰 줄이 또 엉켰어=Tali fon telinga berselirat lagi
@@ -38756,3 +38749,10 @@ PC방 가자=Jom main game kat internet cafe
 옥상 문이 잠겨 있어=Pintu bumbung dikunci
 여기서 보면 야경이 끝내줘=Pemandangan malam dari sini sangat menakjubkan
 난간 쪽으로 가지 마, 위험해=Jangan dekat pagar, bahaya
+
+# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
+리모컨 또 어디 갔어=Mana pergi alat kawalan jauh lagi?
+리모컨 건전지 다 됐나 봐=Bateri dalam alat kawalan jauh mesti mati
+리모컨 줘, 내가 볼 거 있어=Beri saya alat kawalan jauh, ada sesuatu yang saya mahu tonton
+소파 쿠션 사이에 끼어 있었네=Ia tersangkut di antara kusyen sofa
+채널 좀 그만 돌려=Berhenti menukar saluran berulang kali

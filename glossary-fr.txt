@@ -75872,13 +75872,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 초인종이 고장 났나 봐, 소리가 안 나=La sonnette doit être cassée, elle ne fait pas de bruit
 아기 자니까 초인종 누르지 마세요=Le bébé dort, s'il te plaît, ne sonne pas
 
-# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
-리모컨 또 어디 갔어=Où est passée la télécommande, encore ?
-리모컨 건전지 다 됐나 봐=Les piles de la télécommande doivent être mortes
-리모컨 줘, 내가 볼 거 있어=Donne-moi la télécommande, il y a quelque chose que je veux regarder
-소파 쿠션 사이에 끼어 있었네=Il était coincé entre les coussins du canapé
-채널 좀 그만 돌려=Arrêtez de changer de chaîne encore et encore
-
 # --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
 이어폰 한쪽이 안 들려=Un côté de mes écouteurs ne fonctionne pas
 이어폰 줄이 또 엉켰어=Le cordon des écouteurs est à nouveau emmêlé
@@ -75906,3 +75899,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 옥상 문이 잠겨 있어=La porte du toit est verrouillée
 여기서 보면 야경이 끝내줘=La vue nocturne d'ici est incroyable
 난간 쪽으로 가지 마, 위험해=Ne vous approchez pas de la balustrade, c'est dangereux
+
+# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
+리모컨 또 어디 갔어=Où est passée la télécommande, encore ?
+리모컨 건전지 다 됐나 봐=Les piles de la télécommande doivent être mortes
+리모컨 줘, 내가 볼 거 있어=Donne-moi la télécommande, il y a quelque chose que je veux regarder
+소파 쿠션 사이에 끼어 있었네=Il était coincé entre les coussins du canapé
+채널 좀 그만 돌려=Arrêtez de changer de chaîne encore et encore

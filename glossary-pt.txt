@@ -50563,13 +50563,6 @@ PC방 가자=Vamos jogar no cibercafé
 초인종이 고장 났나 봐, 소리가 안 나=A campainha deve estar quebrada, não faz barulho
 아기 자니까 초인종 누르지 마세요=O bebê está dormindo, por favor não toque a campainha
 
-# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
-리모컨 또 어디 갔어=Para onde foi o controle remoto novamente?
-리모컨 건전지 다 됐나 봐=As pilhas do controle remoto devem estar descarregadas
-리모컨 줘, 내가 볼 거 있어=Me dê o controle remoto, há algo que eu quero assistir
-소파 쿠션 사이에 끼어 있었네=Estava preso entre as almofadas do sofá
-채널 좀 그만 돌려=Pare de mudar de canal repetidamente
-
 # --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
 이어폰 한쪽이 안 들려=Um lado dos meus fones de ouvido não está funcionando
 이어폰 줄이 또 엉켰어=O fio do fone de ouvido está emaranhado novamente
@@ -50597,3 +50590,10 @@ PC방 가자=Vamos jogar no cibercafé
 옥상 문이 잠겨 있어=A porta do telhado está trancada
 여기서 보면 야경이 끝내줘=A visão noturna daqui é incrível
 난간 쪽으로 가지 마, 위험해=Não chegue perto do corrimão, é perigoso
+
+# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
+리모컨 또 어디 갔어=Para onde foi o controle remoto novamente?
+리모컨 건전지 다 됐나 봐=As pilhas do controle remoto devem estar descarregadas
+리모컨 줘, 내가 볼 거 있어=Me dê o controle remoto, há algo que eu quero assistir
+소파 쿠션 사이에 끼어 있었네=Estava preso entre as almofadas do sofá
+채널 좀 그만 돌려=Pare de mudar de canal repetidamente

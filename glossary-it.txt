@@ -48636,13 +48636,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 초인종이 고장 났나 봐, 소리가 안 나=Il campanello deve essere rotto, non fa rumore
 아기 자니까 초인종 누르지 마세요=Il bambino sta dormendo, per favore non suonare il campanello
 
-# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
-리모컨 또 어디 갔어=Dov'è finito di nuovo il telecomando?
-리모컨 건전지 다 됐나 봐=Le batterie del telecomando devono essere scariche
-리모컨 줘, 내가 볼 거 있어=Dammi il telecomando, c'è qualcosa che voglio guardare
-소파 쿠션 사이에 끼어 있었네=Era incastrato tra i cuscini del divano
-채널 좀 그만 돌려=Smettila di cambiare canale ancora e ancora
-
 # --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
 이어폰 한쪽이 안 들려=Un lato degli auricolari non funziona
 이어폰 줄이 또 엉켰어=Il cavo degli auricolari è di nuovo aggrovigliato
@@ -48670,3 +48663,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 옥상 문이 잠겨 있어=La porta sul tetto è chiusa a chiave
 여기서 보면 야경이 끝내줘=La vista notturna da qui è incredibile
 난간 쪽으로 가지 마, 위험해=Non avvicinarsi alla ringhiera, è pericoloso
+
+# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
+리모컨 또 어디 갔어=Dov'è finito di nuovo il telecomando?
+리모컨 건전지 다 됐나 봐=Le batterie del telecomando devono essere scariche
+리모컨 줘, 내가 볼 거 있어=Dammi il telecomando, c'è qualcosa che voglio guardare
+소파 쿠션 사이에 끼어 있었네=Era incastrato tra i cuscini del divano
+채널 좀 그만 돌려=Smettila di cambiare canale ancora e ancora

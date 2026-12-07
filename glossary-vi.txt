@@ -68892,12 +68892,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 초인종이 고장 났나 봐, 소리가 안 나=Chuông cửa chắc chắn bị hỏng, không phát ra âm thanh
 아기 자니까 초인종 누르지 마세요=Bé đang ngủ xin đừng bấm chuông
 
-# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
-리모컨 또 어디 갔어=Điều khiển từ xa lại đi đâu nữa?
-리모컨 건전지 다 됐나 봐=Chắc pin của remote đã hết
-리모컨 줘, 내가 볼 거 있어=Đưa tôi cái điều khiển, có thứ tôi muốn xem
-소파 쿠션 사이에 끼어 있었네=Nó bị kẹt giữa đệm ghế sofa
-
 # --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
 이어폰 한쪽이 안 들려=Một bên tai nghe của tôi không hoạt động
 이어폰 줄이 또 엉켰어=Dây tai nghe lại bị rối nữa
@@ -68924,3 +68918,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 옥상 문이 잠겨 있어=Cửa lên mái nhà đã bị khóa
 여기서 보면 야경이 끝내줘=Cảnh đêm từ đây thật tuyệt vời
 난간 쪽으로 가지 마, 위험해=Đừng đến gần lan can, nguy hiểm lắm
+
+# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
+리모컨 또 어디 갔어=Điều khiển từ xa lại đi đâu nữa?
+리모컨 건전지 다 됐나 봐=Chắc pin của remote đã hết
+리모컨 줘, 내가 볼 거 있어=Đưa tôi cái điều khiển, có thứ tôi muốn xem
+소파 쿠션 사이에 끼어 있었네=Nó bị kẹt giữa đệm ghế sofa

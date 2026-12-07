@@ -52520,13 +52520,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 초인종이 고장 났나 봐, 소리가 안 나=Die Türklingel muss kaputt sein, sie gibt keinen Ton von sich
 아기 자니까 초인종 누르지 마세요=Das Baby schläft, bitte klingeln Sie nicht
 
-# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
-리모컨 또 어디 갔어=Wo ist nochmal die Fernbedienung geblieben?
-리모컨 건전지 다 됐나 봐=Die Batterien in der Fernbedienung müssen leer sein
-리모컨 줘, 내가 볼 거 있어=Gib mir die Fernbedienung, da ist etwas, das ich sehen möchte
-소파 쿠션 사이에 끼어 있었네=Es steckte zwischen den Sofakissen
-채널 좀 그만 돌려=Hören Sie auf, den Kanal ständig zu wechseln
-
 # --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
 이어폰 한쪽이 안 들려=Eine Seite meiner Kopfhörer funktioniert nicht
 이어폰 줄이 또 엉켰어=Das Kopfhörerkabel ist wieder verheddert
@@ -52553,3 +52546,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 옥상에서 고기 구워 먹자=Wir sollten etwas Fleisch auf dem Dach grillen
 옥상 문이 잠겨 있어=Die Tür zum Dach ist verschlossen
 난간 쪽으로 가지 마, 위험해=Gehen Sie nicht in die Nähe des Geländers, es ist gefährlich
+
+# --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
+리모컨 또 어디 갔어=Wo ist nochmal die Fernbedienung geblieben?
+리모컨 건전지 다 됐나 봐=Die Batterien in der Fernbedienung müssen leer sein
+리모컨 줘, 내가 볼 거 있어=Gib mir die Fernbedienung, da ist etwas, das ich sehen möchte
+소파 쿠션 사이에 끼어 있었네=Es steckte zwischen den Sofakissen
+채널 좀 그만 돌려=Hören Sie auf, den Kanal ständig zu wechseln
