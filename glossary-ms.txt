@@ -39099,13 +39099,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 손님 오셨으니까 차 좀 내 와=Kami ada tetamu, jadi bawalah teh
 쟁반 밑에 행주 깔면 안 미끄러져=Jika anda meletakkan kain di bawahnya, dulang tidak akan tergelincir
 
-# --- 대화 2331: 메신저 자주 쓰는 말 2211 (영화 대사 — 뒤집개) (2026-12-07) ---
-뒤집개 어디 있어=Di manakah spatula?
-아직 뒤집지 마, 밑이 덜 익었어=Jangan terbalikkan lagi, bahagian bawah belum masak
-전이 찢어졌어, 뒤집개가 너무 작아=Pancake Korea koyak, sudip terlalu kecil
-한 번에 휙 뒤집어야 해=Anda perlu membalikkannya dalam satu gerakan pantas
-뒤집개로 꾹 누르지 마=Jangan tekan ke bawah dengan spatula
-
 # --- 대화 2332: 메신저 자주 쓰는 말 2212 (영화 대사 — 채반) (2026-12-07) ---
 채소 씻어서 채반에 받쳐 둬=Basuh sayur-sayuran dan biarkan dalam colander
 물기 좀 빠지면 무쳐=Campurkan bahan perasa setelah air surut
@@ -39132,3 +39125,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 토마토가 안 썰리고 뭉개져=Tomato tidak dipotong, ia hanya hancur
 숫돌에 물 묻혀서 갈아=Basahkan batu asahan dengan air dan kemudian asah pisau
 칼 갈아 주는 아저씨가 왔어=Lelaki mengasah pisau ada di sini
+
+# --- 대화 2331: 메신저 자주 쓰는 말 2211 (영화 대사 — 뒤집개) (2026-12-07) ---
+뒤집개 어디 있어=Di manakah spatula?
+아직 뒤집지 마, 밑이 덜 익었어=Jangan terbalikkan lagi, bahagian bawah belum masak
+전이 찢어졌어, 뒤집개가 너무 작아=Pancake Korea koyak, sudip terlalu kecil
+한 번에 휙 뒤집어야 해=Anda perlu membalikkannya dalam satu gerakan pantas
+뒤집개로 꾹 누르지 마=Jangan tekan ke bawah dengan spatula

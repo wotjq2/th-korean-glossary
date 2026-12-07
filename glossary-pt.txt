@@ -50948,12 +50948,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 손님 오셨으니까 차 좀 내 와=Temos convidados, então traga um pouco de chá
 쟁반 밑에 행주 깔면 안 미끄러져=Se você colocar um pano por baixo, a bandeja não escorregará
 
-# --- 대화 2331: 메신저 자주 쓰는 말 2211 (영화 대사 — 뒤집개) (2026-12-07) ---
-뒤집개 어디 있어=Onde está a espátula?
-아직 뒤집지 마, 밑이 덜 익었어=Não vire ainda, o fundo não está cozido
-한 번에 휙 뒤집어야 해=Você tem que virá-lo em um movimento rápido
-뒤집개로 꾹 누르지 마=Não pressione com a espátula
-
 # --- 대화 2332: 메신저 자주 쓰는 말 2212 (영화 대사 — 채반) (2026-12-07) ---
 채소 씻어서 채반에 받쳐 둬=Lave os legumes e deixe-os na peneira
 물기 좀 빠지면 무쳐=Misture o tempero assim que a água escorrer
@@ -50980,3 +50974,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 숫돌에 물 묻혀서 갈아=Molhe a pedra de amolar com água e afie a faca
 방금 간 칼이라 조심해=Acabei de afiar a faca, então tome cuidado
 칼 갈아 주는 아저씨가 왔어=O homem que afia facas está aqui
+
+# --- 대화 2331: 메신저 자주 쓰는 말 2211 (영화 대사 — 뒤집개) (2026-12-07) ---
+뒤집개 어디 있어=Onde está a espátula?
+아직 뒤집지 마, 밑이 덜 익었어=Não vire ainda, o fundo não está cozido
+전이 찢어졌어, 뒤집개가 너무 작아=A panqueca coreana rasgou, a espátula é muito pequena
+한 번에 휙 뒤집어야 해=Você tem que virá-lo em um movimento rápido
+뒤집개로 꾹 누르지 마=Não pressione com a espátula

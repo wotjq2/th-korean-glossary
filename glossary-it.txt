@@ -49023,13 +49023,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 손님 오셨으니까 차 좀 내 와=Abbiamo ospiti, porta fuori del tè
 쟁반 밑에 행주 깔면 안 미끄러져=Se metti un panno sotto, il vassoio non scivolerà
 
-# --- 대화 2331: 메신저 자주 쓰는 말 2211 (영화 대사 — 뒤집개) (2026-12-07) ---
-뒤집개 어디 있어=Dov'è la spatola?
-아직 뒤집지 마, 밑이 덜 익었어=Non giratela ancora, il fondo non è cotto
-전이 찢어졌어, 뒤집개가 너무 작아=Il pancake coreano si è strappato, la spatola è troppo piccola
-한 번에 휙 뒤집어야 해=Devi girarlo con un movimento rapido
-뒤집개로 꾹 누르지 마=Non premerlo con la spatola
-
 # --- 대화 2332: 메신저 자주 쓰는 말 2212 (영화 대사 — 채반) (2026-12-07) ---
 채소 씻어서 채반에 받쳐 둬=Lavate le verdure e lasciatele nello scolapasta
 물기 좀 빠지면 무쳐=Mescolare il condimento una volta che l'acqua sarà scolata
@@ -49056,3 +49049,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 숫돌에 물 묻혀서 갈아=Bagnare la pietra con acqua e poi affilare il coltello
 방금 간 칼이라 조심해=Ho appena affilato il coltello, quindi fai attenzione
 칼 갈아 주는 아저씨가 왔어=L'uomo che affila i coltelli è qui
+
+# --- 대화 2331: 메신저 자주 쓰는 말 2211 (영화 대사 — 뒤집개) (2026-12-07) ---
+뒤집개 어디 있어=Dov'è la spatola?
+아직 뒤집지 마, 밑이 덜 익었어=Non giratela ancora, il fondo non è cotto
+전이 찢어졌어, 뒤집개가 너무 작아=Il pancake coreano si è strappato, la spatola è troppo piccola
+한 번에 휙 뒤집어야 해=Devi girarlo con un movimento rapido
+뒤집개로 꾹 누르지 마=Non premerlo con la spatola

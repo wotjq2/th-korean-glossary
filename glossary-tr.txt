@@ -45552,13 +45552,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 손님 오셨으니까 차 좀 내 와=Misafirlerimiz var, o yüzden biraz çay getir
 쟁반 밑에 행주 깔면 안 미끄러져=Altına bez koyarsanız tepsi kaymaz
 
-# --- 대화 2331: 메신저 자주 쓰는 말 2211 (영화 대사 — 뒤집개) (2026-12-07) ---
-뒤집개 어디 있어=Spatula nerede?
-아직 뒤집지 마, 밑이 덜 익었어=Henüz çevirmeyin altı pişmedi
-전이 찢어졌어, 뒤집개가 너무 작아=Kore krepi yırtıldı, spatula çok küçük
-한 번에 휙 뒤집어야 해=Hızlı bir hareketle çevirmeniz gerekiyor
-뒤집개로 꾹 누르지 마=Spatula ile bastırmayın
-
 # --- 대화 2332: 메신저 자주 쓰는 말 2212 (영화 대사 — 채반) (2026-12-07) ---
 채소 씻어서 채반에 받쳐 둬=Sebzeleri yıkayıp süzgeçte bırakın
 국수 삶았으면 찬물에 헹궈서 채반에 받쳐=Erişteleri haşladıktan sonra soğuk suyla yıkayıp süzgeçte süzün.
@@ -45585,3 +45578,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 숫돌에 물 묻혀서 갈아=Bileme taşını suyla ıslatın ve ardından bıçağı keskinleştirin
 방금 간 칼이라 조심해=Bıçağı yeni biledim, o yüzden dikkatli ol
 칼 갈아 주는 아저씨가 왔어=Bıçak bileyen adam burada
+
+# --- 대화 2331: 메신저 자주 쓰는 말 2211 (영화 대사 — 뒤집개) (2026-12-07) ---
+뒤집개 어디 있어=Spatula nerede?
+아직 뒤집지 마, 밑이 덜 익었어=Henüz çevirmeyin altı pişmedi
+전이 찢어졌어, 뒤집개가 너무 작아=Kore krepi yırtıldı, spatula çok küçük
+한 번에 휙 뒤집어야 해=Hızlı bir hareketle çevirmeniz gerekiyor
+뒤집개로 꾹 누르지 마=Spatula ile bastırmayın
