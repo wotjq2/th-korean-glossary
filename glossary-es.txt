@@ -76019,12 +76019,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 욕조에서 졸면 위험해=Es peligroso quedarse dormido en la bañera
 아기 목욕시킬 때 물 온도 꼭 확인해=Comprueba siempre la temperatura del agua cuando bañes al bebé
 
-# --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
-핫팩 하나 줄까=¿Quieres un calentador de manos?
-흔들면 금방 따뜻해져=Agítelo y se calienta rápidamente.
-주머니에 핫팩 넣고 다녀=Llevo un calentador de manos en el bolsillo
-피부에 직접 붙이면 화상 입어=Si lo pones directamente sobre tu piel, puedes quemarte.
-
 # --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
 모기장 치고 자자=Deberíamos poner el mosquitero antes de dormir.
 모기장에 구멍이 나서 모기가 들어왔어=Hay un agujero en el mosquitero, por lo que entraron los mosquitos.
@@ -76065,3 +76059,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 암산이 더 빠르겠다=Podría hacerlo más rápido en mi cabeza.
 폰에 계산기 있잖아=Tu teléfono tiene una calculadora.
 영 하나 더 붙였네=Agregaste un cero de más
+
+# --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
+핫팩 하나 줄까=¿Quieres un calentador de manos?
+흔들면 금방 따뜻해져=Agítelo y se calienta rápidamente.
+주머니에 핫팩 넣고 다녀=Llevo un calentador de manos en el bolsillo
+피부에 직접 붙이면 화상 입어=Si lo pones directamente sobre tu piel, puedes quemarte.

@@ -69022,12 +69022,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 욕조에서 졸면 위험해=Ngủ trong bồn tắm rất nguy hiểm
 아기 목욕시킬 때 물 온도 꼭 확인해=Luôn kiểm tra nhiệt độ nước khi tắm cho bé
 
-# --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
-핫팩 하나 줄까=Bạn có muốn một chiếc máy sưởi tay không?
-흔들면 금방 따뜻해져=Lắc nó và nó ấm lên nhanh chóng
-주머니에 핫팩 넣고 다녀=Tôi mang theo máy sưởi tay trong túi
-피부에 직접 붙이면 화상 입어=Nếu bôi trực tiếp lên da, bạn có thể bị bỏng
-
 # --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
 모기장 치고 자자=Chúng ta nên giăng mùng trước khi ngủ
 모기장에 구멍이 나서 모기가 들어왔어=Màn có lỗ nên muỗi chui vào
@@ -69068,3 +69062,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 암산이 더 빠르겠다=Tôi có thể làm điều đó nhanh hơn trong đầu
 폰에 계산기 있잖아=Điện thoại của bạn có một máy tính
 영 하나 더 붙였네=Bạn đã thêm một số không quá nhiều
+
+# --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
+핫팩 하나 줄까=Bạn có muốn một chiếc máy sưởi tay không?
+흔들면 금방 따뜻해져=Lắc nó và nó ấm lên nhanh chóng
+주머니에 핫팩 넣고 다녀=Tôi mang theo máy sưởi tay trong túi
+피부에 직접 붙이면 화상 입어=Nếu bôi trực tiếp lên da, bạn có thể bị bỏng
