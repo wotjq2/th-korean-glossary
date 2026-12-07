@@ -51411,3 +51411,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 감기 걸렸으면 마스크 써=Use uma máscara facial se estiver resfriado
 마스크를 턱에 걸치지 마=Não puxe a máscara facial até o queixo
 마스크 새 거 있어=Você tem uma nova máscara facial?
+
+# --- 대화 2396: 메신저 자주 쓰는 말 2276 (영화 대사 — 립밤) (2026-12-07) ---
+입술이 다 텄어, 립밤 있어=Meus lábios estão todos rachados, você tem protetor labial?
+립밤은 주머니에 늘 넣고 다녀=Eu sempre mantenho protetor labial no bolso
+립밤은 같이 쓰는 거 아니야=Bálsamo labial não é algo que você compartilha
+자기 전에 립밤 듬뿍 발라=Passe bastante protetor labial antes de dormir
+립밤 뚜껑 또 잃어버렸어=Perdi a tampa do meu protetor labial novamente

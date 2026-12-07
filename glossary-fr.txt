@@ -76724,3 +76724,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 감기 걸렸으면 마스크 써=Portez un masque si vous avez un rhume
 마스크를 턱에 걸치지 마=Ne tirez pas votre masque jusqu'à votre menton
 마스크 새 거 있어=Avez-vous un nouveau masque facial?
+
+# --- 대화 2396: 메신저 자주 쓰는 말 2276 (영화 대사 — 립밤) (2026-12-07) ---
+입술이 다 텄어, 립밤 있어=Mes lèvres sont toutes gercées, as-tu du baume à lèvres ?
+립밤은 주머니에 늘 넣고 다녀=Je garde toujours du baume à lèvres dans ma poche
+립밤은 같이 쓰는 거 아니야=Le baume à lèvres n'est pas quelque chose que vous partagez
+자기 전에 립밤 듬뿍 발라=Mettez beaucoup de baume à lèvres avant de vous coucher
+립밤 뚜껑 또 잃어버렸어=J'ai encore perdu le couvercle de mon baume à lèvres

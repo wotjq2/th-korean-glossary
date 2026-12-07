@@ -49487,3 +49487,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 감기 걸렸으면 마스크 써=Indossa una maschera se hai il raffreddore
 마스크를 턱에 걸치지 마=Non abbassare la maschera fino al mento
 마스크 새 거 있어=Hai una nuova maschera per il viso?
+
+# --- 대화 2396: 메신저 자주 쓰는 말 2276 (영화 대사 — 립밤) (2026-12-07) ---
+입술이 다 텄어, 립밤 있어=Le mie labbra sono tutte screpolate, hai del balsamo per le labbra?
+립밤은 주머니에 늘 넣고 다녀=Tengo sempre il balsamo per le labbra in tasca
+립밤은 같이 쓰는 거 아니야=Il balsamo per le labbra non è qualcosa che condividi
+자기 전에 립밤 듬뿍 발라=Metti abbondante balsamo per le labbra prima di andare a letto
