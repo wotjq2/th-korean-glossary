@@ -50727,3 +50727,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 큰 열쇠고리 달면 안 잃어버려=Se você colocar um chaveiro grande nas chaves, não as perderá
 가방에 달린 인형 귀엽다=A bonequinha pendurada na sua bolsa é fofa
 고리가 끊어져서 열쇠가 다 흩어졌어=O chaveiro quebrou e as chaves espalhadas por toda parte
+
+# --- 대화 2296: 메신저 자주 쓰는 말 2176 (영화 대사 — 달력) (2026-12-07) ---
+달력에 동그라미 쳐 놨어=Eu circulei no calendário
+달력 넘기는 걸 깜빡했네, 아직 지난달이야=Esqueci de virar a página do calendário, ainda está no mês passado
+올해도 벌써 한 장 남았네=Só resta uma página do calendário este ano
+빨간 날이 며칠이야=Quantos feriados há este mês?
+약속 날짜를 달력에 적어 둬=Escreva a data do compromisso no calendário

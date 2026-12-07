@@ -51413,3 +51413,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 큰 열쇠고리 달면 안 잃어버려=Jeśli założysz duży breloczek do kluczy, nie zgubisz ich
 가방에 달린 인형 귀엽다=Mała laleczka wisząca na Twojej torbie jest urocza
 고리가 끊어져서 열쇠가 다 흩어졌어=Brelok do kluczy się zepsuł, a klucze porozrzucane były wszędzie
+
+# --- 대화 2296: 메신저 자주 쓰는 말 2176 (영화 대사 — 달력) (2026-12-07) ---
+달력 넘기는 걸 깜빡했네, 아직 지난달이야=Zapomniałem przewrócić stronę kalendarza, nadal jest aktywny ostatni miesiąc
+올해도 벌써 한 장 남았네=W tym roku pozostała już tylko jedna strona kalendarza
+빨간 날이 며칠이야=Ile świąt przypada w tym miesiącu?
+약속 날짜를 달력에 적어 둬=Zapisz datę spotkania w kalendarzu

@@ -48800,3 +48800,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 큰 열쇠고리 달면 안 잃어버려=Se metti un grande portachiavi sulle tue chiavi, non le perderai
 가방에 달린 인형 귀엽다=La bambolina appesa alla tua borsa è carina
 고리가 끊어져서 열쇠가 다 흩어졌어=Il portachiavi si è rotto e le chiavi si sono sparse ovunque
+
+# --- 대화 2296: 메신저 자주 쓰는 말 2176 (영화 대사 — 달력) (2026-12-07) ---
+달력에 동그라미 쳐 놨어=L'ho cerchiato sul calendario
+달력 넘기는 걸 깜빡했네, 아직 지난달이야=Ho dimenticato di girare la pagina del calendario, è ancora acceso il mese scorso
+올해도 벌써 한 장 남았네=Quest'anno è già rimasta solo una pagina del calendario
+빨간 날이 며칠이야=Quanti giorni festivi ci sono questo mese?
+약속 날짜를 달력에 적어 둬=Scrivere la data dell'appuntamento sul calendario

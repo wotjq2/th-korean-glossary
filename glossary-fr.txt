@@ -76038,3 +76038,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 큰 열쇠고리 달면 안 잃어버려=Si vous mettez un gros porte-clés sur vos clés, vous ne les perdrez pas
 가방에 달린 인형 귀엽다=La petite poupée accrochée à ton sac est mignonne
 고리가 끊어져서 열쇠가 다 흩어졌어=Le porte-clés s'est cassé et les clés sont éparpillées partout
+
+# --- 대화 2296: 메신저 자주 쓰는 말 2176 (영화 대사 — 달력) (2026-12-07) ---
+달력에 동그라미 쳐 놨어=Je l'ai encerclé sur le calendrier
+달력 넘기는 걸 깜빡했네, 아직 지난달이야=J'ai oublié de tourner la page du calendrier, il est toujours affiché le mois dernier
+올해도 벌써 한 장 남았네=Il ne reste déjà qu'une page du calendrier cette année
+빨간 날이 며칠이야=Combien de jours fériés y a-t-il ce mois-ci ?
+약속 날짜를 달력에 적어 둬=Écrivez la date du rendez-vous sur le calendrier
