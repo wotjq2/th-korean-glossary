@@ -53277,13 +53277,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 오늘은 운동화 말고 장화 신어=Tragen Sie heute Gummistiefel, keine Turnschuhe
 장화 신으면 발에 땀 차=In Gummistiefeln schwitze ich an den Füßen
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Achten Sie bei der Verwendung der Reibe auf Ihre Finger
-무 좀 강판에 갈아 줘=Reiben Sie etwas Rettich für mich
-생강은 강판에 갈아서 넣어=Reiben Sie den Ingwer, bevor Sie ihn hinzufügen
-강판에 낀 건 칫솔로 닦아=Reinigen Sie die in der Reibe festsitzenden Reste mit einer Zahnbürste
-강판에 끝까지 갈지 말고 조금 남겨=Reiben Sie es nicht ganz herunter, sondern lassen Sie etwas übrig
-
 # --- 대화 2386: 메신저 자주 쓰는 말 2266 (영화 대사 — 집게) (2026-12-07) ---
 고기는 집게로 뒤집어=Drehen Sie das Fleisch mit der Zange um
 생고기 집은 집게로 익은 고기 집지 마=Fassen Sie gekochtes Fleisch nicht mit der Zange an, die Sie für rohes Fleisch verwendet haben
@@ -53325,3 +53318,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 놀이기구 타기 전에 우비 나눠 준대=Ich habe gehört, dass sie vor der Wasserfahrt Regenmäntel verteilen
 편의점에서 일회용 우비 샀어=Ich habe im Supermarkt einen Einweg-Regenmantel gekauft
 우비 입었는데도 바지가 다 젖었어=Meine Hose wurde nass, obwohl ich einen Regenmantel trug
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Achten Sie darauf, sich nicht die Finger an der Reibe zu schneiden
+무 좀 강판에 갈아 줘=Reiben Sie etwas Rettich für mich
+생강은 강판에 갈아서 넣어=Reiben Sie den Ingwer, bevor Sie ihn hinzufügen
+강판에 낀 건 칫솔로 닦아=Reinigen Sie die in der Reibe festsitzenden Reste mit einer Zahnbürste
+강판에 끝까지 갈지 말고 조금 남겨=Reiben Sie es nicht ganz herunter, sondern lassen Sie etwas übrig

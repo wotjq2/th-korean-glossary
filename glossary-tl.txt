@@ -35191,12 +35191,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 오늘은 운동화 말고 장화 신어=Magsuot ng rain boots ngayon, hindi sneakers
 장화 신으면 발에 땀 차=Pinagpapawisan ang mga paa ko sa rain boots
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Panoorin ang iyong mga daliri kapag ginamit mo ang grater
-생강은 강판에 갈아서 넣어=Grasa ang luya bago mo ito idagdag
-강판에 낀 건 칫솔로 닦아=Linisin ang mga piraso na nakaipit sa kudkuran gamit ang isang sipilyo
-강판에 끝까지 갈지 말고 조금 남겨=Huwag lagyan ng rehas ito hanggang sa ibaba, mag-iwan ng kaunti
-
 # --- 대화 2386: 메신저 자주 쓰는 말 2266 (영화 대사 — 집게) (2026-12-07) ---
 고기는 집게로 뒤집어=Baliktarin ang karne gamit ang sipit
 생고기 집은 집게로 익은 고기 집지 마=Huwag kunin ang nilutong karne gamit ang sipit na ginamit mo para sa hilaw na karne
@@ -35237,3 +35231,8 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 놀이기구 타기 전에 우비 나눠 준대=Narinig kong namimigay sila ng kapote bago sumakay sa tubig
 편의점에서 일회용 우비 샀어=Bumili ako ng disposable raincoat sa convenience store
 우비 입었는데도 바지가 다 젖었어=Nabasa ang pantalon ko kahit nakasuot ako ng kapote
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Mag-ingat na huwag gupitin ang iyong mga daliri sa kudkuran
+강판에 낀 건 칫솔로 닦아=Linisin ang mga piraso na nakaipit sa kudkuran gamit ang isang sipilyo
+강판에 끝까지 갈지 말고 조금 남겨=Huwag lagyan ng rehas ito hanggang sa ibaba, mag-iwan ng kaunti

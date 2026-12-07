@@ -51315,13 +51315,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 오늘은 운동화 말고 장화 신어=Use botas de chuva hoje, não tênis
 장화 신으면 발에 땀 차=Meus pés ficam suados com botas de chuva
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Cuidado com os dedos ao usar o ralador
-무 좀 강판에 갈아 줘=Rale um pouco de rabanete para mim
-생강은 강판에 갈아서 넣어=Rale o gengibre antes de adicioná-lo
-강판에 낀 건 칫솔로 닦아=Limpe os pedaços presos no ralador com uma escova de dentes
-강판에 끝까지 갈지 말고 조금 남겨=Não rale até o fim, deixe um pouco
-
 # --- 대화 2386: 메신저 자주 쓰는 말 2266 (영화 대사 — 집게) (2026-12-07) ---
 고기는 집게로 뒤집어=Vire a carne com a pinça
 생고기 집은 집게로 익은 고기 집지 마=Não pegue carne cozida com as pinças que você usou para carne crua
@@ -51363,3 +51356,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 놀이기구 타기 전에 우비 나눠 준대=Ouvi dizer que eles distribuem capas de chuva antes do passeio aquático
 편의점에서 일회용 우비 샀어=Comprei uma capa de chuva descartável na loja de conveniência
 우비 입었는데도 바지가 다 젖었어=Minhas calças ficaram molhadas mesmo eu usando capa de chuva
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Cuidado para não cortar os dedos no ralador
+무 좀 강판에 갈아 줘=Rale um pouco de rabanete para mim
+생강은 강판에 갈아서 넣어=Rale o gengibre antes de adicioná-lo
+강판에 낀 건 칫솔로 닦아=Limpe os pedaços presos no ralador com uma escova de dentes
+강판에 끝까지 갈지 말고 조금 남겨=Não rale até o fim, deixe um pouco
