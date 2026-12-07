@@ -75742,3 +75742,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 등 좀 두드려 줄게=je te tapoterai le dos
 할머니가 손가락 끝을 바늘로 따 주셨어=Grand-mère m'a piqué le bout du doigt avec une aiguille
 속이 꽉 막힌 것 같고 답답해=Mon estomac est bloqué et lourd
+
+# --- 대화 2253: 메신저 자주 쓰는 말 2133 (영화 대사 — 피어싱) (2026-12-07) ---
+귀 뚫으러 가자=On devrait aller se faire percer les oreilles
+매일 소독약 발라 줘야 해=Il faut mettre un antiseptique dessus tous les jours
+귀가 빨갛게 부었어, 염증 났나 봐=Mon oreille est rouge et enflée, je pense qu'elle est infectée
+한 달은 귀걸이 빼지 마세요=Ne retirez pas les boucles d'oreilles pendant un mois

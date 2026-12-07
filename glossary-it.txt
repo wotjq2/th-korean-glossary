@@ -48505,3 +48505,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 등 좀 두드려 줄게=Ti darò una pacca sulla spalla
 할머니가 손가락 끝을 바늘로 따 주셨어=La nonna mi ha punto il polpastrello con un ago
 속이 꽉 막힌 것 같고 답답해=Mi sento lo stomaco bloccato e pesante
+
+# --- 대화 2253: 메신저 자주 쓰는 말 2133 (영화 대사 — 피어싱) (2026-12-07) ---
+귀 뚫으러 가자=Dovremmo andare a farci fare i buchi alle orecchie
+매일 소독약 발라 줘야 해=Devi metterci l'antisettico ogni giorno
+귀가 빨갛게 부었어, 염증 났나 봐=Il mio orecchio è rosso e gonfio, penso che sia infetto
+한 달은 귀걸이 빼지 마세요=Non togliere gli orecchini per un mese
