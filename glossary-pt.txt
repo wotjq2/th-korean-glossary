@@ -50493,3 +50493,10 @@ PC방 가자=Vamos jogar no cibercafé
 요리하니까 공기청정기가 막 돌아가네=O purificador de ar está funcionando muito porque estamos cozinhando
 창문 닫고 틀어야 효과가 있어=Só funciona se você fechar as janelas primeiro
 공기청정기 소리가 너무 시끄러워=O purificador de ar está muito barulhento
+
+# --- 대화 2262: 메신저 자주 쓰는 말 2142 (영화 대사 — 식기세척기) (2026-12-07) ---
+그릇은 식기세척기에 넣어 둬=Coloque a louça na máquina de lavar louça
+식기세척기 세제 다 떨어졌어=Estamos sem detergente para lava-louças
+기름기 많은 건 한 번 헹구고 넣어=Enxágue os pratos gordurosos uma vez antes de colocá-los
+다 돌았으면 문 열어서 말려=Quando o ciclo terminar, abra a porta e deixe a louça secar
+식기세척기 산 뒤로 설거지 싸움이 없어졌어=Desde que compramos uma máquina de lavar louça, não há mais brigas por causa da louça
