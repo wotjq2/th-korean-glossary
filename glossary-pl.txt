@@ -51698,3 +51698,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 빨래 바구니가 넘치겠다=Kosz na pranie zaraz się przepełni
 흰 옷이랑 색깔 옷은 따로 담아=Trzymaj białe ubrania i kolorowe ubrania osobno
 주머니에 휴지 있는지 확인했어=Sprawdziłeś kieszenie pod kątem chusteczek?
+
+# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
+넘어져서 무릎이 까졌어=Upadłem i zadrapałem kolano
+캐릭터 반창고 붙여 줄게=Przykleję ci opatrunek z postaciami z kreskówek
+반창고 뗄 때 아파=Boli, gdy ściągasz bandaż
+물 닿으면 반창고 새로 갈아=Zmień bandaż, jeśli zmoknie

@@ -66454,3 +66454,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 빨래 바구니가 넘치겠다=Keranjang cucian akan meluap
 흰 옷이랑 색깔 옷은 따로 담아=Pisahkan pakaian putih dan pakaian berwarna
 주머니에 휴지 있는지 확인했어=Apakah Anda memeriksa kantong untuk mencari tisu?
+
+# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
+넘어져서 무릎이 까졌어=Aku terjatuh dan lututku tergores
+반창고 있어=Apakah Anda memiliki plester?
+캐릭터 반창고 붙여 줄게=Saya akan memasangkan plester dengan karakter kartun di atasnya untuk Anda
+반창고 뗄 때 아파=Rasanya sakit saat Anda melepas perbannya
+물 닿으면 반창고 새로 갈아=Ganti perban jika basah

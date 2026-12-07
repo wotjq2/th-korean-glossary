@@ -52977,3 +52977,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 빨래 바구니가 넘치겠다=Der Wäschekorb läuft bald über
 흰 옷이랑 색깔 옷은 따로 담아=Bewahren Sie weiße und farbige Kleidung getrennt auf
 주머니에 휴지 있는지 확인했어=Haben Sie in den Taschen nach Taschentüchern gesucht?
+
+# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
+넘어져서 무릎이 까졌어=Ich bin gestürzt und habe mir das Knie aufgeschürft
+반창고 있어=Hast du ein Pflaster?
+캐릭터 반창고 붙여 줄게=Ich werde für Sie ein Pflaster mit Comicfiguren darauf kleben
+반창고 뗄 때 아파=Es tut weh, wenn man den Verband abzieht
+물 닿으면 반창고 새로 갈아=Wechseln Sie den Verband, wenn er nass wird
