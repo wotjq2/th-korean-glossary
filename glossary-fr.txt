@@ -77089,3 +77089,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 쏟은 물 키친타월로 닦아=Essuyez l'eau renversée avec une serviette en papier
 키친타월 한 장만 써, 아껴 써=Utilisez une seule serviette en papier, ne les gaspillez pas
 상추 씻어서 키친타월로 물기 닦아=Lavez la laitue et séchez-la avec une serviette en papier
+
+# --- 대화 2449: 메신저 자주 쓰는 말 2329 (영화 대사 — 먼지떨이) (2026-12-07) ---
+먼지떨이로 선반 좀 털어=Dépoussiérez les étagères avec le plumeau
+먼지 털다가 재채기가 계속 나=Je ne peux pas m'empêcher d'éternuer en époussetant
+먼지떨이는 위에서부터 아래로 써=Utilisez le plumeau de haut en bas
+창틀 구석에 먼지가 그대로야=Il y a encore de la poussière dans les coins du cadre de la fenêtre
+털지 말고 닦아, 먼지 다 날려=Essuyez-le au lieu de le dépoussiérer, sinon la poussière ira partout

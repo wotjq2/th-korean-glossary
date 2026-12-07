@@ -53735,3 +53735,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 쏟은 물 키친타월로 닦아=Wischen Sie das verschüttete Wasser mit einem Papiertuch auf
 키친타월 한 장만 써, 아껴 써=Benutzen Sie nur ein Papiertuch, verschwenden Sie es nicht
 상추 씻어서 키친타월로 물기 닦아=Den Salat waschen und mit einem Papiertuch trocken tupfen
+
+# --- 대화 2449: 메신저 자주 쓰는 말 2329 (영화 대사 — 먼지떨이) (2026-12-07) ---
+먼지떨이로 선반 좀 털어=Stauben Sie die Regale mit dem Staubwedel ab
+먼지 털다가 재채기가 계속 나=Ich kann beim Staubwischen nicht aufhören zu niesen
+먼지떨이는 위에서부터 아래로 써=Benutzen Sie den Staubwedel von oben nach unten
+창틀 구석에 먼지가 그대로야=In den Ecken des Fensterrahmens befindet sich noch Staub
+털지 말고 닦아, 먼지 다 날려=Wischen Sie es ab, anstatt es abzustauben, sonst verteilt sich der Staub überall
