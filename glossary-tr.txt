@@ -45239,13 +45239,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 모자 써, 햇볕에 주근깨 생겨=Şapka tak, güneş sana çiller verecek
 어릴 때부터 주근깨가 콤플렉스였어=Küçüklüğümden beri çillerime dikkat ediyorum
 
-# --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
-눈썹을 너무 진하게 그렸나 봐=Sanırım kaşlarımı çok koyu çizdim
-눈썹이 짝짝이야=Kaşlarım birbirine uymuyor
-눈썹 다듬어 줄까=Kaşlarını kesmemi ister misin?
-눈썹 없으니까 완전 딴 사람 같아=Kaşlarınız olmadan tamamen farklı bir insana benziyorsunuz
-땀 흘려서 눈썹이 다 지워졌어=Terlediğim için kaş makyajım aktı
-
 # --- 대화 2283: 메신저 자주 쓰는 말 2163 (영화 대사 — 쓰레기봉투) (2026-12-07) ---
 쓰레기봉투가 꽉 찼어, 묶어서 내놔=Çöp torbası dolu, bağla ve çıkar
 봉투가 터져서 국물이 샜어=Çanta yırtıldı ve çorba dışarı sızdı
@@ -46155,3 +46148,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 소풍 바구니에 샌드위치 넣었어=Piknik sepetine sandviç koydum
 자전거 바구니에 가방 넣어=Çantanızı bisiklet sepetine koyun
 바구니 손잡이가 끊어졌어=Sepetin sapı kırıldı
+
+# --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
+눈썹을 너무 진하게 그렸나 봐=Sanırım kaşlarımı çok koyu çizdim
+눈썹이 짝짝이야=Kaşlarım birbirine uymuyor
+눈썹 다듬어 줄까=Kaşlarını kesmemi ister misin?
+눈썹 없으니까 완전 딴 사람 같아=Kaşlarınız olmadan tamamen farklı bir insana benziyorsunuz
+땀 흘려서 눈썹이 다 지워졌어=Terlediğim için kaş makyajım aktı

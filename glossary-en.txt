@@ -81879,13 +81879,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 모자 써, 햇볕에 주근깨 생겨=Wear a hat, the sun will give you freckles
 어릴 때부터 주근깨가 콤플렉스였어=I have been self-conscious about my freckles since I was little
 
-# --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
-눈썹을 너무 진하게 그렸나 봐=I think I drew my eyebrows too dark
-눈썹이 짝짝이야=My eyebrows do not match
-눈썹 다듬어 줄까=Do you want me to trim your eyebrows?
-눈썹 없으니까 완전 딴 사람 같아=Without eyebrows, you look like a completely different person
-땀 흘려서 눈썹이 다 지워졌어=My eyebrow makeup all came off because I was sweating
-
 # --- 대화 2283: 메신저 자주 쓰는 말 2163 (영화 대사 — 쓰레기봉투) (2026-12-07) ---
 쓰레기봉투가 꽉 찼어, 묶어서 내놔=The garbage bag is full, tie it up and take it out
 봉투가 터져서 국물이 샜어=The bag tore and the soup leaked out
@@ -82813,3 +82806,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 자전거 바구니에 가방 넣어=Put your bag in the bicycle basket
 바구니 손잡이가 끊어졌어=The handle of the basket broke off
 바구니 하나 가득 땄어=I picked a whole basketful
+
+# --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
+눈썹을 너무 진하게 그렸나 봐=I think I drew my eyebrows too dark
+눈썹이 짝짝이야=My eyebrows do not match
+눈썹 다듬어 줄까=Do you want me to trim your eyebrows?
+눈썹 없으니까 완전 딴 사람 같아=Without eyebrows, you look like a completely different person
+땀 흘려서 눈썹이 다 지워졌어=My eyebrow makeup all came off because I was sweating
