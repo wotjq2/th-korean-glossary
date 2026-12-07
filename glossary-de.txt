@@ -53502,3 +53502,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 손글씨 엽서 받으니까 기분 좋다=Eine handgeschriebene Postkarte zu bekommen, macht mich glücklich
 엽서가 한 달 만에 도착했어=Die Postkarte kam einen Monat später an
 기념품 가게에서 엽서 몇 장 샀어=Ich habe im Souvenirladen ein paar Postkarten gekauft
+
+# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
+보자기로 선물 예쁘게 싸 줘=Verpacken Sie das Geschenk hübsch in einem Geschenkpapier
+명절에 보자기에 싼 선물이 들어왔어=Für den Feiertag bekamen wir ein in Stoff verpacktes Geschenk
+보자기는 버리지 말고 다시 써=Werfen Sie das Wickeltuch nicht weg, sondern verwenden Sie es erneut
+도시락을 보자기에 싸 줬어=Ich habe die Brotdose für euch in ein Tuch eingewickelt

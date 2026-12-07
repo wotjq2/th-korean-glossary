@@ -51540,3 +51540,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 손글씨 엽서 받으니까 기분 좋다=Receber um cartão postal manuscrito me deixa feliz
 엽서가 한 달 만에 도착했어=O cartão postal chegou um mês depois
 기념품 가게에서 엽서 몇 장 샀어=Comprei alguns cartões postais na loja de souvenirs
+
+# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
+보자기로 선물 예쁘게 싸 줘=Embrulhe bem o presente em um pano de embrulho
+보자기 매듭을 못 풀겠어=Não consigo desatar o nó do pano de embrulho
+명절에 보자기에 싼 선물이 들어왔어=Recebemos um presente embrulhado em pano para o feriado
+보자기는 버리지 말고 다시 써=Não jogue fora o pano de embrulho, use-o novamente
+도시락을 보자기에 싸 줬어=Embrulhei a lancheira em um pano para você

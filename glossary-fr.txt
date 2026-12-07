@@ -76853,3 +76853,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 손글씨 엽서 받으니까 기분 좋다=Recevoir une carte postale manuscrite me rend heureux
 엽서가 한 달 만에 도착했어=La carte postale est arrivée un mois plus tard
 기념품 가게에서 엽서 몇 장 샀어=J'ai acheté quelques cartes postales à la boutique de souvenirs
+
+# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
+보자기로 선물 예쁘게 싸 줘=Enveloppez joliment le cadeau dans un tissu d'emballage
+보자기 매듭을 못 풀겠어=Je n'arrive pas à dénouer le nœud du tissu d'emballage
+명절에 보자기에 싼 선물이 들어왔어=Nous avons reçu un cadeau enveloppé dans du tissu pour les vacances
+보자기는 버리지 말고 다시 써=Ne jetez pas le tissu d'emballage, réutilisez-le
+도시락을 보자기에 싸 줬어=J'ai enveloppé la boîte à lunch dans un tissu pour toi
