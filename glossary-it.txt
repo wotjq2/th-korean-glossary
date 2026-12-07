@@ -48432,3 +48432,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 은행 줍는 사람들이 많네=Ci sono molte persone che raccolgono noci di ginkgo
 책 사이에 은행잎을 끼워 말렸어=Ho messo una foglia di ginkgo tra le pagine di un libro per asciugarlo
 은행 구워 먹으면 고소해=Le noci di ginkgo tostate hanno un sapore ricco e delizioso
+
+# --- 대화 2242: 메신저 자주 쓰는 말 2122 (영화 대사 — 도토리) (2026-12-07) ---
+다람쥐가 도토리를 볼에 잔뜩 넣었어=Lo scoiattolo si riempì le guance di ghiande
+도토리는 동물들 먹이니까 줍지 마세요=Le ghiande sono cibo per gli animali, quindi per favore non raccoglierle
+할머니가 도토리묵을 쑤셨어=La nonna ha preparato la gelatina di ghiande
+머리 위로 도토리가 툭 떨어졌어=All'improvviso mi è caduta una ghianda sulla testa
