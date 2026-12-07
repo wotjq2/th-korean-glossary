@@ -48815,12 +48815,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 폰에 계산기 있잖아=Il tuo telefono ha una calcolatrice
 영 하나 더 붙였네=Hai aggiunto uno zero di troppo
 
-# --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
-지우개 좀 빌려줄래=Posso prendere in prestito la tua gomma?
-세게 지우다가 종이가 찢어졌어=Ho cancellato con troppa forza e ho strappato la carta
-볼펜으로 쓴 건 안 지워져=Non puoi cancellare ciò che è scritto a penna
-지우개가 다 닳아서 콩알만 해=Ho usato così tanto la gomma che ora ha le dimensioni di un fagiolo
-
 # --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
 스테이플러 심 다 떨어졌어=La cucitrice ha esaurito i punti metallici
 서류 왼쪽 위에 한 번만 찍어 줘=Metti una graffetta nell'angolo in alto a sinistra dei fogli
@@ -48862,3 +48856,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 볼펜 빌려 가서 안 돌려줘=La gente prende in prestito le mie penne e non le restituisce mai
 볼펜 똑딱거리지 마, 시끄러워=Smetti di fare clic sulla penna, è rumorosa
 셔츠 주머니에 볼펜 자국 생겼어=C'è una macchia di penna sul taschino della mia camicia
+
+# --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
+지우개 좀 빌려줄래=Posso prendere in prestito la tua gomma?
+세게 지우다가 종이가 찢어졌어=Ho cancellato con troppa forza e ho strappato la carta
+볼펜으로 쓴 건 안 지워져=Non puoi cancellare ciò che è scritto a penna
+지우개가 다 닳아서 콩알만 해=Ho usato così tanto la gomma che ora ha le dimensioni di un fagiolo
