@@ -51990,13 +51990,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 젓가락질 잘하네=Dobrze posługujesz się pałeczkami
 젓가락으로 그릇 두드리지 마=Nie uderzaj w miskę pałeczkami
 
-# --- 대화 2382: 메신저 자주 쓰는 말 2262 (영화 대사 — 신발끈) (2026-12-07) ---
-신발끈 풀렸어=Twoje sznurowadło jest rozwiązane
-이리 와, 신발끈 묶어 줄게=Chodź tu, zawiążę ci sznurowadła
-신발끈 밟고 넘어질 뻔했어=Nadepnęłam na sznurówkę i prawie upadłam
-신발끈 두 번 묶어야 안 풀려=Zawiąż sznurowadła dwa razy, aby się nie rozwiązały
-신발끈이 끊어졌어=Pękło mi sznurowadło
-
 # --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
 비 많이 오니까 우비 입어=Mocno pada deszcz, więc załóż płaszcz przeciwdeszczowy
 우비 모자 써, 머리 다 젖는다=Załóż kaptur płaszcza przeciwdeszczowego, włosy ci zamoczą
@@ -52044,3 +52037,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 풀칠 좀 골고루 해=Rozprowadź klej równomiernie
 풀이 약해서 자꾸 떨어져=Klej jest słaby, więc ciągle odkleja się
 딱풀 하나 빌려줄래=Czy możesz mi pożyczyć klej w sztyfcie?
+
+# --- 대화 2382: 메신저 자주 쓰는 말 2262 (영화 대사 — 신발끈) (2026-12-07) ---
+신발끈 풀렸어=Twoje sznurowadło jest rozwiązane
+이리 와, 신발끈 묶어 줄게=Chodź tu, zawiążę ci sznurowadła
+신발끈 밟고 넘어질 뻔했어=Nadepnęłam na sznurówkę i prawie upadłam
+신발끈 두 번 묶어야 안 풀려=Zawiąż sznurowadła w podwójny węzeł, aby się nie poluzowały
+신발끈이 끊어졌어=Pękło mi sznurowadło

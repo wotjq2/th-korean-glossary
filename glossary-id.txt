@@ -66748,13 +66748,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 젓가락질 잘하네=Kamu pandai menggunakan sumpit
 젓가락으로 그릇 두드리지 마=Jangan mengetuk mangkuk dengan sumpit Anda
 
-# --- 대화 2382: 메신저 자주 쓰는 말 2262 (영화 대사 — 신발끈) (2026-12-07) ---
-신발끈 풀렸어=Tali sepatumu terlepas
-이리 와, 신발끈 묶어 줄게=Kemarilah, aku akan mengikatkan tali sepatumu untukmu
-신발끈 밟고 넘어질 뻔했어=Saya menginjak tali sepatu saya dan hampir terjatuh
-신발끈 두 번 묶어야 안 풀려=Ikat tali sepatu Anda dua kali agar tidak terlepas
-신발끈이 끊어졌어=Tali sepatuku putus
-
 # --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
 비 많이 오니까 우비 입어=Hujannya deras, jadi pakailah jas hujan
 우비 모자 써, 머리 다 젖는다=Pasang tudung jas hujanmu, rambutmu akan basah kuyup
@@ -66803,3 +66796,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 풀칠 좀 골고루 해=Oleskan lem secara merata
 풀이 약해서 자꾸 떨어져=Lemnya lemah, jadi lepas terus
 딱풀 하나 빌려줄래=Bisakah Anda meminjamkan saya lem?
+
+# --- 대화 2382: 메신저 자주 쓰는 말 2262 (영화 대사 — 신발끈) (2026-12-07) ---
+신발끈 풀렸어=Tali sepatumu terlepas
+이리 와, 신발끈 묶어 줄게=Kemarilah, aku akan mengikatkan tali sepatumu untukmu
+신발끈 밟고 넘어질 뻔했어=Saya menginjak tali sepatu saya dan hampir terjatuh
+신발끈 두 번 묶어야 안 풀려=Ikat tali sepatu Anda dengan simpul ganda agar tidak lepas
+신발끈이 끊어졌어=Tali sepatuku putus

@@ -76631,13 +76631,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 젓가락질 잘하네=Eres bueno con los palillos.
 젓가락으로 그릇 두드리지 마=No golpees el bol con los palillos.
 
-# --- 대화 2382: 메신저 자주 쓰는 말 2262 (영화 대사 — 신발끈) (2026-12-07) ---
-신발끈 풀렸어=Tu cordón está desatado
-이리 와, 신발끈 묶어 줄게=Ven aquí, te ataré los cordones de los zapatos.
-신발끈 밟고 넘어질 뻔했어=Pisé el cordón de mi zapato y casi me caigo
-신발끈 두 번 묶어야 안 풀려=Átate los cordones dos veces para que no se deshagan
-신발끈이 끊어졌어=Se me rompió el cordón del zapato
-
 # --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
 비 많이 오니까 우비 입어=Está lloviendo mucho, así que ponte un impermeable.
 우비 모자 써, 머리 다 젖는다=Ponte la capucha de tu impermeable, tu cabello se empapará.
@@ -76686,3 +76679,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 풀칠 좀 골고루 해=Extienda el pegamento uniformemente
 풀이 약해서 자꾸 떨어져=El pegamento es débil, por lo que se sigue despegando.
 딱풀 하나 빌려줄래=¿Puedes prestarme una barra de pegamento?
+
+# --- 대화 2382: 메신저 자주 쓰는 말 2262 (영화 대사 — 신발끈) (2026-12-07) ---
+신발끈 풀렸어=Tu cordón está desatado
+이리 와, 신발끈 묶어 줄게=Ven aquí, te ataré los cordones de los zapatos.
+신발끈 밟고 넘어질 뻔했어=Pisé el cordón de mi zapato y casi me caigo
+신발끈 두 번 묶어야 안 풀려=Ata tus cordones con doble nudo para que no se suelten
+신발끈이 끊어졌어=Se me rompió el cordón del zapato
