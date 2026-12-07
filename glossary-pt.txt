@@ -51287,13 +51287,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 접시가 모자라서 설거지 먼저 해야 돼=Não temos pratos suficientes, então precisamos lavar a louça primeiro
 뜨거운 접시니까 조심해=Cuidado, o prato está quente
 
-# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
-풀 뚜껑 안 닫으면 다 말라=Se você não fechar a tampa do bastão de cola, ele seca
-손에 풀 묻었어=Eu tenho cola nas mãos
-풀칠 좀 골고루 해=Espalhe a cola uniformemente
-풀이 약해서 자꾸 떨어져=A cola é fraca, por isso continua soltando
-딱풀 하나 빌려줄래=Você pode me emprestar um bastão de cola?
-
 # --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
 슬리퍼 짝짝이로 신었네=Você está usando chinelos incompatíveis
 화장실 슬리퍼 신고 방에 들어오지 마=Não entre no quarto com chinelos de banheiro
@@ -51363,3 +51356,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 우산 같이 쓰고 가자=Venha caminhar comigo sob meu guarda-chuva
 우산살이 부러졌어=Uma das costelas do guarda-chuva quebrou
 우산 털고 들어와=Sacuda a água do seu guarda-chuva antes de entrar
+
+# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
+풀 뚜껑 안 닫으면 다 말라=Se você não fechar a tampa do bastão de cola, ele seca
+손에 풀 묻었어=Eu tenho cola nas mãos
+풀칠 좀 골고루 해=Espalhe a cola uniformemente
+풀이 약해서 자꾸 떨어져=A cola é fraca, por isso continua soltando
+딱풀 하나 빌려줄래=Você pode me emprestar um bastão de cola?

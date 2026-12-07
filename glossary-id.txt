@@ -66727,13 +66727,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 접시가 모자라서 설거지 먼저 해야 돼=Piring kami tidak cukup, jadi kami perlu mencuci piring terlebih dahulu
 뜨거운 접시니까 조심해=Hati-hati, piringnya panas
 
-# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
-풀 뚜껑 안 닫으면 다 말라=Jika Anda tidak menutup tutup lem, lem akan mengering
-손에 풀 묻었어=Tanganku terkena lem
-풀칠 좀 골고루 해=Oleskan lem secara merata
-풀이 약해서 자꾸 떨어져=Lemnya lemah, jadi lepas terus
-딱풀 하나 빌려줄래=Bisakah Anda meminjamkan saya lem?
-
 # --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
 슬리퍼 짝짝이로 신었네=Anda memakai sandal yang tidak serasi
 화장실 슬리퍼 신고 방에 들어오지 마=Jangan masuk ke kamar dengan sandal kamar mandi
@@ -66803,3 +66796,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 우산 같이 쓰고 가자=Ayo berjalan bersamaku di bawah payungku
 우산살이 부러졌어=Salah satu rusuk payung patah
 우산 털고 들어와=Kibaskan air dari payung Anda sebelum Anda masuk
+
+# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
+풀 뚜껑 안 닫으면 다 말라=Jika Anda tidak menutup tutup lem, lem akan mengering
+손에 풀 묻었어=Tanganku terkena lem
+풀칠 좀 골고루 해=Oleskan lem secara merata
+풀이 약해서 자꾸 떨어져=Lemnya lemah, jadi lepas terus
+딱풀 하나 빌려줄래=Bisakah Anda meminjamkan saya lem?

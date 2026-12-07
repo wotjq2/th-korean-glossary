@@ -39438,13 +39438,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 접시가 모자라서 설거지 먼저 해야 돼=Kami tidak mempunyai pinggan yang mencukupi, jadi kami perlu mencuci pinggan terlebih dahulu
 뜨거운 접시니까 조심해=Hati-hati, pinggan panas
 
-# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
-풀 뚜껑 안 닫으면 다 말라=Jika anda tidak menutup penutup batang gam, ia akan kering
-손에 풀 묻었어=Saya mendapat gam di tangan saya
-풀칠 좀 골고루 해=Ratakan gam
-풀이 약해서 자꾸 떨어져=Gamnya lemah, jadi ia terus terlepas
-딱풀 하나 빌려줄래=Bolehkah anda meminjamkan saya batang gam?
-
 # --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
 슬리퍼 짝짝이로 신었네=Anda memakai selipar yang tidak sepadan
 화장실 슬리퍼 신고 방에 들어오지 마=Jangan masuk ke dalam bilik dalam selipar bilik mandi
@@ -39514,3 +39507,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 우산 같이 쓰고 가자=Mari berjalan dengan saya di bawah payung saya
 우산살이 부러졌어=Salah satu tulang rusuk payung patah
 우산 털고 들어와=Goncangkan air dari payung anda sebelum anda masuk
+
+# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
+풀 뚜껑 안 닫으면 다 말라=Jika anda tidak menutup penutup batang gam, ia akan kering
+손에 풀 묻었어=Saya mendapat gam di tangan saya
+풀칠 좀 골고루 해=Ratakan gam
+풀이 약해서 자꾸 떨어져=Gamnya lemah, jadi ia terus terlepas
+딱풀 하나 빌려줄래=Bolehkah anda meminjamkan saya batang gam?

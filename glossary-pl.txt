@@ -51969,13 +51969,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 접시가 모자라서 설거지 먼저 해야 돼=Nie mamy wystarczającej liczby talerzy, więc najpierw musimy umyć naczynia
 뜨거운 접시니까 조심해=Ostrożnie, talerz jest gorący
 
-# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
-풀 뚜껑 안 닫으면 다 말라=Jeśli nie zamkniesz pokrywki sztyftu kleju, wyschnie
-손에 풀 묻었어=Mam klej na rękach
-풀칠 좀 골고루 해=Rozprowadź klej równomiernie
-풀이 약해서 자꾸 떨어져=Klej jest słaby, więc ciągle odkleja się
-딱풀 하나 빌려줄래=Czy możesz mi pożyczyć klej w sztyfcie?
-
 # --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
 슬리퍼 짝짝이로 신었네=Masz na sobie niedopasowane kapcie
 화장실 슬리퍼 신고 방에 들어오지 마=Nie wchodź do pokoju w kapciach łazienkowych
@@ -52044,3 +52037,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 우산 같이 쓰고 가자=Chodź, przejdź się ze mną pod moim parasolem
 우산살이 부러졌어=Pękło jedno z żeber parasola
 우산 털고 들어와=Przed wejściem strząśnij wodę z parasola
+
+# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
+풀 뚜껑 안 닫으면 다 말라=Jeśli nie zamkniesz pokrywki sztyftu kleju, wyschnie
+손에 풀 묻었어=Mam klej na rękach
+풀칠 좀 골고루 해=Rozprowadź klej równomiernie
+풀이 약해서 자꾸 떨어져=Klej jest słaby, więc ciągle odkleja się
+딱풀 하나 빌려줄래=Czy możesz mi pożyczyć klej w sztyfcie?
