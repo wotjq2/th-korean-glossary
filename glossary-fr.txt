@@ -75824,13 +75824,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 냉수가 안 나와=Aucune eau froide ne sort
 정수기 물에서 이상한 냄새가 나=L'eau du purificateur sent bizarrement
 
-# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
-손톱깎이 어디 있어=Où sont les coupe-ongles ?
-밤에 손톱 깎으면 안 된대=On dit qu'il ne faut pas se couper les ongles la nuit
-손톱을 너무 짧게 깎아서 아파=Je me suis coupé les ongles trop courts et maintenant ça fait mal
-손톱 물어뜯는 버릇 좀 고쳐=Tu devrais arrêter de te ronger les ongles
-신문지 깔고 깎아, 튀니까=Déposez d'abord du journal, les coupures volent partout
-
 # --- 대화 2266: 메신저 자주 쓰는 말 2146 (영화 대사 — 귀지) (2026-12-07) ---
 귀가 간지러워서 귀 좀 파야겠어=Mon oreille me démange, je dois la nettoyer
 면봉 너무 깊이 넣지 마=N'enfoncez pas le coton-tige trop profondément
@@ -75857,3 +75850,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 눈이 빨갛게 충혈됐어, 오늘은 안경 써=Tes yeux sont rouges, porte tes lunettes aujourd'hui
 렌즈 한쪽을 떨어뜨렸어=J'ai laissé tomber une de mes lentilles de contact
 손 씻고 렌즈 만져=Lavez-vous les mains avant de toucher vos lentilles de contact
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Où sont les coupe-ongles ?
+밤에 손톱 깎으면 안 된대=On dit qu'il ne faut pas se couper les ongles la nuit
+손톱을 너무 짧게 깎아서 아파=Je me suis coupé les ongles trop courts et maintenant ça fait mal
+손톱 물어뜯는 버릇 좀 고쳐=Tu devrais arrêter de te ronger les ongles
+신문지 깔고 깎아, 튀니까=Déposez du papier journal avant de vous couper les ongles, les bouts d'ongles volent partout

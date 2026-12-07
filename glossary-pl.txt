@@ -51200,13 +51200,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 냉수가 안 나와=Nie wypływa zimna woda
 정수기 물에서 이상한 냄새가 나=Woda z oczyszczacza ma dziwny zapach
 
-# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
-손톱깎이 어디 있어=Gdzie są obcinacze do paznokci?
-밤에 손톱 깎으면 안 된대=Mówią, że nie należy obcinać paznokci w nocy
-손톱을 너무 짧게 깎아서 아파=Za krótko obcięłam paznokcie i teraz mnie to boli
-손톱 물어뜯는 버릇 좀 고쳐=Powinnaś przestać obgryzać paznokcie
-신문지 깔고 깎아, 튀니까=Najpierw połóż gazetę, wycinki latają wszędzie
-
 # --- 대화 2266: 메신저 자주 쓰는 말 2146 (영화 대사 — 귀지) (2026-12-07) ---
 귀가 간지러워서 귀 좀 파야겠어=Swędzi mnie ucho, muszę to wyczyścić
 면봉 너무 깊이 넣지 마=Nie wpychaj wacika zbyt głęboko
@@ -51233,3 +51226,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 눈이 빨갛게 충혈됐어, 오늘은 안경 써=Twoje oczy są czerwone, załóż dzisiaj okulary
 렌즈 한쪽을 떨어뜨렸어=Upuściłam jedną z soczewek kontaktowych
 손 씻고 렌즈 만져=Umyj ręce przed dotknięciem soczewek kontaktowych
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Gdzie są obcinacze do paznokci?
+밤에 손톱 깎으면 안 된대=Mówią, że nie należy obcinać paznokci w nocy
+손톱을 너무 짧게 깎아서 아파=Za krótko obcięłam paznokcie i teraz mnie to boli
+손톱 물어뜯는 버릇 좀 고쳐=Powinnaś przestać obgryzać paznokcie
+신문지 깔고 깎아, 튀니까=Przed obcięciem paznokci odłóż gazetę, kawałki paznokci walają się wszędzie

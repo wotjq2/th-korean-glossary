@@ -50515,13 +50515,6 @@ PC방 가자=Vamos jogar no cibercafé
 냉수가 안 나와=Não sai água fria
 정수기 물에서 이상한 냄새가 나=A água do purificador tem um cheiro estranho
 
-# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
-손톱깎이 어디 있어=Onde estão os cortadores de unhas?
-밤에 손톱 깎으면 안 된대=Dizem que você não deve cortar as unhas à noite
-손톱을 너무 짧게 깎아서 아파=Cortei minhas unhas muito curtas e agora dói
-손톱 물어뜯는 버릇 좀 고쳐=Você deveria parar de roer as unhas
-신문지 깔고 깎아, 튀니까=Coloque um jornal primeiro, os recortes voam por toda parte
-
 # --- 대화 2266: 메신저 자주 쓰는 말 2146 (영화 대사 — 귀지) (2026-12-07) ---
 귀가 간지러워서 귀 좀 파야겠어=Minha orelha coça, preciso limpá-la
 면봉 너무 깊이 넣지 마=Não empurre o cotonete muito fundo
@@ -50548,3 +50541,10 @@ PC방 가자=Vamos jogar no cibercafé
 눈이 빨갛게 충혈됐어, 오늘은 안경 써=Seus olhos estão vermelhos, use seus óculos hoje
 렌즈 한쪽을 떨어뜨렸어=Deixei cair uma das minhas lentes de contato
 손 씻고 렌즈 만져=Lave as mãos antes de tocar nas lentes de contato
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Onde estão os cortadores de unhas?
+밤에 손톱 깎으면 안 된대=Dizem que você não deve cortar as unhas à noite
+손톱을 너무 짧게 깎아서 아파=Cortei minhas unhas muito curtas e agora dói
+손톱 물어뜯는 버릇 좀 고쳐=Você deveria parar de roer as unhas
+신문지 깔고 깎아, 튀니까=Coloque um pouco de jornal antes de cortar as unhas, os pedaços de unha voam para todos os lados

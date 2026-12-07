@@ -48588,13 +48588,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 냉수가 안 나와=Non esce acqua fredda
 정수기 물에서 이상한 냄새가 나=L'acqua del depuratore ha un odore strano
 
-# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
-손톱깎이 어디 있어=Dove sono i tagliaunghie?
-밤에 손톱 깎으면 안 된대=Dicono che non dovresti tagliarti le unghie di notte
-손톱을 너무 짧게 깎아서 아파=Mi sono tagliata le unghie troppo corte e ora mi fa male
-손톱 물어뜯는 버릇 좀 고쳐=Dovresti smettere di mangiarti le unghie
-신문지 깔고 깎아, 튀니까=Metti prima un po' di giornale, i ritagli volano ovunque
-
 # --- 대화 2266: 메신저 자주 쓰는 말 2146 (영화 대사 — 귀지) (2026-12-07) ---
 귀가 간지러워서 귀 좀 파야겠어=Mi prude l'orecchio, devo pulirlo
 면봉 너무 깊이 넣지 마=Non spingere il bastoncino di cotone troppo in profondità
@@ -48621,3 +48614,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 눈이 빨갛게 충혈됐어, 오늘은 안경 써=I tuoi occhi sono rossi, indossa gli occhiali oggi
 렌즈 한쪽을 떨어뜨렸어=Mi è caduta una delle mie lenti a contatto
 손 씻고 렌즈 만져=Lavati le mani prima di toccare le lenti a contatto
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Dove sono i tagliaunghie?
+밤에 손톱 깎으면 안 된대=Dicono che non dovresti tagliarti le unghie di notte
+손톱을 너무 짧게 깎아서 아파=Mi sono tagliata le unghie troppo corte e ora mi fa male
+손톱 물어뜯는 버릇 좀 고쳐=Dovresti smettere di mangiarti le unghie
+신문지 깔고 깎아, 튀니까=Metti giù un po' di giornale prima di tagliarti le unghie, i pezzetti di unghie volano ovunque

@@ -38675,13 +38675,6 @@ PC방 가자=Jom main game kat internet cafe
 냉수가 안 나와=Tiada air sejuk yang keluar
 정수기 물에서 이상한 냄새가 나=Air dari penulen berbau pelik
 
-# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
-손톱깎이 어디 있어=Di manakah gunting kuku?
-밤에 손톱 깎으면 안 된대=Mereka mengatakan anda tidak boleh memotong kuku anda pada waktu malam
-손톱을 너무 짧게 깎아서 아파=Saya memotong kuku saya terlalu pendek dan sekarang ia menyakitkan
-손톱 물어뜯는 버릇 좀 고쳐=Anda harus berhenti menggigit kuku anda
-신문지 깔고 깎아, 튀니까=Letak surat khabar dulu, keratan berterbangan ke mana-mana
-
 # --- 대화 2266: 메신저 자주 쓰는 말 2146 (영화 대사 — 귀지) (2026-12-07) ---
 귀가 간지러워서 귀 좀 파야겠어=Telinga saya gatal, saya perlu membersihkannya
 면봉 너무 깊이 넣지 마=Jangan tolak kapas terlalu dalam
@@ -38708,3 +38701,10 @@ PC방 가자=Jom main game kat internet cafe
 눈이 빨갛게 충혈됐어, 오늘은 안경 써=Mata anda merah, pakai cermin mata anda hari ini
 렌즈 한쪽을 떨어뜨렸어=Saya menjatuhkan salah satu kanta sentuh saya
 손 씻고 렌즈 만져=Basuh tangan anda sebelum anda menyentuh kanta sentuh anda
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Di manakah gunting kuku?
+밤에 손톱 깎으면 안 된대=Mereka mengatakan anda tidak boleh memotong kuku anda pada waktu malam
+손톱을 너무 짧게 깎아서 아파=Saya memotong kuku saya terlalu pendek dan sekarang ia menyakitkan
+손톱 물어뜯는 버릇 좀 고쳐=Anda harus berhenti menggigit kuku anda
+신문지 깔고 깎아, 튀니까=Letakkan beberapa surat khabar sebelum anda memotong kuku anda, serpihan paku berterbangan ke mana-mana
