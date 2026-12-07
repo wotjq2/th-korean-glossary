@@ -53304,3 +53304,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 생강은 강판에 갈아서 넣어=Reiben Sie den Ingwer, bevor Sie ihn hinzufügen
 강판에 낀 건 칫솔로 닦아=Reinigen Sie die in der Reibe festsitzenden Reste mit einer Zahnbürste
 강판에 끝까지 갈지 말고 조금 남겨=Reiben Sie es nicht ganz herunter, sondern lassen Sie etwas übrig
+
+# --- 대화 2386: 메신저 자주 쓰는 말 2266 (영화 대사 — 집게) (2026-12-07) ---
+고기는 집게로 뒤집어=Drehen Sie das Fleisch mit der Zange um
+생고기 집은 집게로 익은 고기 집지 마=Fassen Sie gekochtes Fleisch nicht mit der Zange an, die Sie für rohes Fleisch verwendet haben
+집게 하나 더 주세요=Noch eine Zange, bitte
+집게 손잡이 뜨거워, 조심해=Der Griff der Zange ist heiß, seien Sie vorsichtig
+집게로 빵 집어서 쟁반에 담아=Legen Sie das Brot mit der Zange auf das Blech

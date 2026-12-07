@@ -52023,3 +52023,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 생강은 강판에 갈아서 넣어=Zetrzyj imbir przed dodaniem
 강판에 낀 건 칫솔로 닦아=Za pomocą szczoteczki do zębów oczyść kawałki, które utknęły na tarce
 강판에 끝까지 갈지 말고 조금 남겨=Nie rozcieraj go do końca, zostaw trochę
+
+# --- 대화 2386: 메신저 자주 쓰는 말 2266 (영화 대사 — 집게) (2026-12-07) ---
+고기는 집게로 뒤집어=Obróć mięso szczypcami
+생고기 집은 집게로 익은 고기 집지 마=Nie zbieraj ugotowanego mięsa szczypcami, których używałeś do surowego mięsa
+집게 하나 더 주세요=Proszę jeszcze jedną parę szczypiec
+집게 손잡이 뜨거워, 조심해=Szczypce są gorące na rękojeści, należy zachować ostrożność
+집게로 빵 집어서 쟁반에 담아=Za pomocą szczypiec połóż chleb na blasze

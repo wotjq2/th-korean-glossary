@@ -76665,3 +76665,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 생강은 강판에 갈아서 넣어=Ralla el jengibre antes de agregarlo.
 강판에 낀 건 칫솔로 닦아=Limpiar los trozos pegados en el rallador con un cepillo de dientes.
 강판에 끝까지 갈지 말고 조금 남겨=No lo ralles del todo, deja un poco
+
+# --- 대화 2386: 메신저 자주 쓰는 말 2266 (영화 대사 — 집게) (2026-12-07) ---
+고기는 집게로 뒤집어=Dar la vuelta a la carne con las pinzas.
+생고기 집은 집게로 익은 고기 집지 마=No recojas la carne cocida con las pinzas que usaste para la carne cruda.
+집게 하나 더 주세요=Un par de pinzas más, por favor.
+집게 손잡이 뜨거워, 조심해=Las pinzas están calientes en el mango, tenga cuidado.
+집게로 빵 집어서 쟁반에 담아=Usa las pinzas para poner el pan en la bandeja.
