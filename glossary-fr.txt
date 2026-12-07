@@ -76578,3 +76578,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 다 쓴 건전지는 따로 버려=Jetez les piles usagées séparément
 건전지 플러스 마이너스 방향 확인해=Vérifiez dans quel sens vont les extrémités positives et négatives des piles.
 편의점에서 건전지 좀 사 와=Procurez-vous des piles au dépanneur
+
+# --- 대화 2375: 메신저 자주 쓰는 말 2255 (영화 대사 — 가위) (2026-12-07) ---
+가위가 하나도 안 잘려=Ces ciseaux ne coupent pas du tout
+가위 건넬 때는 손잡이 쪽으로 줘=Lorsque vous remettez des ciseaux, tendez-les d'abord par la poignée.
+왼손잡이용 가위 있어=Avez-vous des ciseaux pour gauchers ?
+가위 들고 뛰지 마=Ne courez pas avec des ciseaux
+가위 어디 뒀는지 기억이 안 나=Je ne me souviens plus où j'ai mis les ciseaux

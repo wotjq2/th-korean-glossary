@@ -66706,3 +66706,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 다 쓴 건전지는 따로 버려=Buang baterai bekas secara terpisah
 건전지 플러스 마이너스 방향 확인해=Periksa ke arah mana ujung plus dan minus baterai berada
 편의점에서 건전지 좀 사 와=Dapatkan beberapa baterai dari toko serba ada
+
+# --- 대화 2375: 메신저 자주 쓰는 말 2255 (영화 대사 — 가위) (2026-12-07) ---
+가위가 하나도 안 잘려=Gunting ini tidak memotong sama sekali
+가위 건넬 때는 손잡이 쪽으로 줘=Saat Anda menyerahkan gunting, pegang dulu gagangnya
+왼손잡이용 가위 있어=Apakah Anda memiliki gunting kidal?
+가위 들고 뛰지 마=Jangan lari dengan gunting
+가위 어디 뒀는지 기억이 안 나=Saya tidak ingat di mana saya meletakkan gunting itu

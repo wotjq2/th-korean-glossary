@@ -53228,3 +53228,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 다 쓴 건전지는 따로 버려=Entsorgen Sie gebrauchte Batterien getrennt
 건전지 플러스 마이너스 방향 확인해=Überprüfen Sie, in welche Richtung die Plus- und Minuspole der Batterien weisen
 편의점에서 건전지 좀 사 와=Besorgen Sie sich im Supermarkt ein paar Batterien
+
+# --- 대화 2375: 메신저 자주 쓰는 말 2255 (영화 대사 — 가위) (2026-12-07) ---
+가위가 하나도 안 잘려=Diese Schere schneidet überhaupt nicht
+가위 건넬 때는 손잡이 쪽으로 줘=Wenn Sie eine Schere abgeben, halten Sie sie zuerst mit dem Griff heraus
+왼손잡이용 가위 있어=Besitzen Sie eine Schere für Linkshänder?
+가위 들고 뛰지 마=Laufen Sie nicht mit einer Schere
+가위 어디 뒀는지 기억이 안 나=Ich kann mich nicht erinnern, wo ich die Schere hingelegt habe

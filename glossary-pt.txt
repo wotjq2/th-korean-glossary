@@ -51266,3 +51266,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 다 쓴 건전지는 따로 버려=Jogue fora as baterias usadas separadamente
 건전지 플러스 마이너스 방향 확인해=Verifique para que lado vão as extremidades positiva e negativa das baterias
 편의점에서 건전지 좀 사 와=Compre algumas baterias na loja de conveniência
+
+# --- 대화 2375: 메신저 자주 쓰는 말 2255 (영화 대사 — 가위) (2026-12-07) ---
+가위가 하나도 안 잘려=Essa tesoura não corta nada
+가위 건넬 때는 손잡이 쪽으로 줘=Ao entregar a tesoura, segure-a primeiro com a alça
+왼손잡이용 가위 있어=Você tem uma tesoura para canhotos?
+가위 들고 뛰지 마=Não corra com tesoura
+가위 어디 뒀는지 기억이 안 나=Não consigo lembrar onde coloquei a tesoura
