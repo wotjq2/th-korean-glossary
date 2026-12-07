@@ -53090,3 +53090,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 잡은 물고기 아이스박스에 넣어=Legen Sie den Fisch, den wir gefangen haben, in die Kühlbox
 얼음이 벌써 다 녹았어=Das Eis ist bereits geschmolzen
 아이스박스 뚜껑 자꾸 열지 마=Öffnen Sie den Deckel der Kühlbox nicht ständig
+
+# --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
+계량컵으로 정확히 재=Mit dem Messbecher genau abmessen
+베이킹은 양이 조금만 달라도 망해=Beim Backen macht schon ein kleiner Unterschied in der Menge den Geschmack kaputt
+엄마는 눈대중으로 다 맞춰=Mama erkennt jeden Betrag genau nach Augenmaß
+밀가루 두 컵이랑 설탕 반 컵=Zwei Tassen Mehl und eine halbe Tasse Zucker
+계량컵 눈금이 다 지워졌어=Die Markierungen auf dem Messbecher sind alle abgenutzt

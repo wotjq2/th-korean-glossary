@@ -51810,3 +51810,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 잡은 물고기 아이스박스에 넣어=Włóż złowioną rybę do lodówki
 얼음이 벌써 다 녹았어=Lód już się stopił
 아이스박스 뚜껑 자꾸 열지 마=Nie otwieraj pokrywy lodówki
+
+# --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
+계량컵으로 정확히 재=Zmierz go dokładnie za pomocą miarki
+베이킹은 양이 조금만 달라도 망해=W pieczeniu nawet niewielka różnica w ilości niszczy go
+엄마는 눈대중으로 다 맞춰=Mama łapie każdą kwotę na oko
+밀가루 두 컵이랑 설탕 반 컵=Dwie szklanki mąki i pół szklanki cukru
+계량컵 눈금이 다 지워졌어=Wszystkie oznaczenia na miarce zatarły się
