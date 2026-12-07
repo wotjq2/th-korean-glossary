@@ -75781,3 +75781,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 채소랑 물을 많이 먹어야 해=Vous devez manger beaucoup de légumes et boire beaucoup d'eau
 아침에 따뜻한 물 한 잔 마셔 봐=Essayez de boire un verre d'eau tiède le matin
 드디어 속이 시원해졌어=Enfin, mon estomac se sent tellement mieux
+
+# --- 대화 2259: 메신저 자주 쓰는 말 2139 (영화 대사 — 난로) (2026-12-07) ---
+난로 옆으로 와서 몸 좀 녹여=Viens près du radiateur et réchauffe-toi
+난로에 너무 가까이 가지 마, 데어=Ne vous approchez pas trop du radiateur, vous pourriez vous brûler
+난로 켜 놓고 자면 위험해=Il est dangereux de dormir avec le chauffage allumé
+가끔 창문 열어서 환기해=Ouvrir la fenêtre de temps en temps pour aérer la pièce
+난로 위에 고구마 올려놨어=J'ai mis des patates douces sur le feu pour les faire rôtir

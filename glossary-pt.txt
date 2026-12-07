@@ -50472,3 +50472,10 @@ PC방 가자=Vamos jogar no cibercafé
 채소랑 물을 많이 먹어야 해=Você precisa comer muitos vegetais e beber muita água
 아침에 따뜻한 물 한 잔 마셔 봐=Experimente beber um copo de água morna pela manhã
 드디어 속이 시원해졌어=Finalmente, meu estômago está muito melhor
+
+# --- 대화 2259: 메신저 자주 쓰는 말 2139 (영화 대사 — 난로) (2026-12-07) ---
+난로 옆으로 와서 몸 좀 녹여=Venha até o aquecedor e se aqueça
+난로에 너무 가까이 가지 마, 데어=Não chegue muito perto do aquecedor, você pode se queimar
+난로 켜 놓고 자면 위험해=É perigoso dormir com o aquecedor ligado
+가끔 창문 열어서 환기해=Abra a janela de vez em quando para arejar o ambiente
+난로 위에 고구마 올려놨어=Coloquei umas batatas doces no aquecedor para assar
