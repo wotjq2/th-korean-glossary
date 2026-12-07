@@ -67041,3 +67041,9 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 실내화 주머니 놓고 왔어=Saya meninggalkan tas sepatu dalam ruangan saya di rumah
 실내화가 너무 더러워졌어, 빨아야겠다=Sepatu dalam ruangan saya menjadi sangat kotor, saya perlu mencucinya
 실내화 신고 운동장 나가면 안 돼=Jangan pergi ke taman bermain dengan sepatu dalam ruangan Anda
+
+# --- 대화 2424: 메신저 자주 쓰는 말 2304 (영화 대사 — 충전기) (2026-12-07) ---
+충전기 선이 끊어지려고 해=Kabel pengisi daya hampir putus
+이 충전기는 내 폰에 안 맞아=Pengisi daya ini tidak cocok dengan ponsel saya
+충전기 꽂아 놓고 그냥 왔어=Saya membiarkan pengisi daya saya tetap terpasang dan datang tanpa pengisi daya
+충전기 꽂았는데 충전이 안 돼=Saya mencolokkan pengisi daya tetapi tidak mengisi daya

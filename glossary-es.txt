@@ -76923,3 +76923,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 실내화 주머니 놓고 왔어=Dejé mi bolsa de zapatos de interior en casa.
 실내화가 너무 더러워졌어, 빨아야겠다=Mis zapatos de interior se ensuciaron mucho, necesito lavarlos.
 실내화 신고 운동장 나가면 안 돼=No salgas al parque con tus zapatos de interior.
+
+# --- 대화 2424: 메신저 자주 쓰는 말 2304 (영화 대사 — 충전기) (2026-12-07) ---
+충전기 선이 끊어지려고 해=El cable del cargador está a punto de romperse.
+이 충전기는 내 폰에 안 맞아=Este cargador no se adapta a mi teléfono.
+충전기 꽂아 놓고 그냥 왔어=Dejé mi cargador enchufado y vine sin él
+충전기 꽂았는데 충전이 안 돼=Enchufé el cargador pero no carga

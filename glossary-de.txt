@@ -53561,3 +53561,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 실내화 주머니 놓고 왔어=Ich habe meine Indoor-Schuhtasche zu Hause gelassen
 실내화가 너무 더러워졌어, 빨아야겠다=Meine Hallenschuhe sind wirklich dreckig geworden, ich muss sie waschen
 실내화 신고 운동장 나가면 안 돼=Gehen Sie nicht in Ihren Hallenschuhen auf den Spielplatz
+
+# --- 대화 2424: 메신저 자주 쓰는 말 2304 (영화 대사 — 충전기) (2026-12-07) ---
+충전기 선이 끊어지려고 해=Das Ladekabel droht zu reißen
+이 충전기는 내 폰에 안 맞아=Dieses Ladegerät passt nicht zu meinem Telefon
+충전기 꽂아 놓고 그냥 왔어=Ich habe mein Ladegerät eingesteckt gelassen und kam ohne
+충전기 꽂았는데 충전이 안 돼=Ich habe das Ladegerät angeschlossen, aber es lädt nicht

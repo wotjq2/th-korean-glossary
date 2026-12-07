@@ -76915,3 +76915,9 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 실내화 주머니 놓고 왔어=J'ai laissé mon sac à chaussures d'intérieur à la maison
 실내화가 너무 더러워졌어, 빨아야겠다=Mes chaussures d'intérieur sont vraiment sales, je dois les laver
 실내화 신고 운동장 나가면 안 돼=Ne sortez pas au terrain de jeu avec vos chaussures d'intérieur
+
+# --- 대화 2424: 메신저 자주 쓰는 말 2304 (영화 대사 — 충전기) (2026-12-07) ---
+충전기 선이 끊어지려고 해=Le câble du chargeur est sur le point de se casser
+이 충전기는 내 폰에 안 맞아=Ce chargeur ne convient pas à mon téléphone
+충전기 꽂아 놓고 그냥 왔어=J'ai laissé mon chargeur branché et je suis venu sans
+충전기 꽂았는데 충전이 안 돼=J'ai branché le chargeur mais il ne charge pas

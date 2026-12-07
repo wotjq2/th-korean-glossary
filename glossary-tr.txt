@@ -46204,3 +46204,9 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 실내화 주머니 놓고 왔어=Ayakkabı çantamı evde bıraktım
 실내화가 너무 더러워졌어, 빨아야겠다=Evdeki ayakkabılarım çok kirlendi, onları yıkamam gerekiyor
 실내화 신고 운동장 나가면 안 돼=Kapalı ayakkabılarınızla oyun alanına çıkmayın
+
+# --- 대화 2424: 메신저 자주 쓰는 말 2304 (영화 대사 — 충전기) (2026-12-07) ---
+충전기 선이 끊어지려고 해=Şarj kablosu kopmak üzere
+이 충전기는 내 폰에 안 맞아=Bu şarj cihazı telefonuma uymuyor
+충전기 꽂아 놓고 그냥 왔어=Şarj cihazımı takılı bıraktım ve onsuz geldim
+충전기 꽂았는데 충전이 안 돼=Şarj cihazını taktım ancak şarj olmuyor
