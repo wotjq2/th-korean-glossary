@@ -69500,13 +69500,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 안대 자국이 얼굴에 남았어=Mặt nạ ngủ để lại dấu vết trên mặt tôi
 비행기에서 안대 나눠 줬어=Họ phát mặt nạ ngủ trên máy bay
 
-# --- 대화 2361: 메신저 자주 쓰는 말 2241 (영화 대사 — 우산꽂이) (2026-12-07) ---
-젖은 우산은 우산꽂이에 꽂아=Đặt chiếc ô ướt của bạn vào giá đỡ ô
-우산꽂이가 꽉 찼어=Giá đỡ ô đã đầy
-누가 내 우산 가져갔어=Ai đó đã lấy chiếc ô của tôi
-우산이 바뀐 것 같아, 이거 내 거 아니야=Tôi nghĩ ô của chúng ta bị lẫn lộn, cái này không phải của tôi
-우산꽂이 밑에 물이 고였어=Nước đã đọng dưới giàn dù
-
 # --- 대화 2362: 메신저 자주 쓰는 말 2242 (영화 대사 — 냅킨) (2026-12-07) ---
 냅킨 좀 더 갖다 줄래=Bạn có thể mang cho tôi thêm khăn ăn được không?
 입가에 소스 묻었어, 닦아=Bạn có nước sốt quanh miệng, lau sạch đi
@@ -69548,3 +69541,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 머리 말리고 자, 감기 걸려=Lau khô tóc trước khi đi ngủ nếu không bạn sẽ bị cảm lạnh
 드라이기에서 타는 냄새 나=Máy sấy tóc có mùi như có gì đó đang cháy
 찬바람으로 마무리하면 머릿결이 좋아져=Hoàn thiện bằng hơi mát giúp tóc mềm mượt hơn
+
+# --- 대화 2361: 메신저 자주 쓰는 말 2241 (영화 대사 — 우산꽂이) (2026-12-07) ---
+젖은 우산은 우산꽂이에 꽂아=Đặt chiếc ô ướt của bạn vào giá đỡ ô
+우산꽂이가 꽉 찼어=Giá đỡ ô đã đầy
+누가 내 우산 가져갔어=Ai đó đã lấy chiếc ô của tôi
+우산이 바뀐 것 같아, 이거 내 거 아니야=Tôi nghĩ ô của chúng ta bị lẫn lộn, cái này không phải của tôi
+우산꽂이 밑에 물이 고였어=Nước đã đọng dưới giàn dù

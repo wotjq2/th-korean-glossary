@@ -51852,13 +51852,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 안대 자국이 얼굴에 남았어=Maska do spania pozostawiła ślady na mojej twarzy
 비행기에서 안대 나눠 줬어=W samolocie rozdawali maski do spania
 
-# --- 대화 2361: 메신저 자주 쓰는 말 2241 (영화 대사 — 우산꽂이) (2026-12-07) ---
-젖은 우산은 우산꽂이에 꽂아=Połóż mokry parasol na stojaku na parasole
-우산꽂이가 꽉 찼어=Stojak na parasole jest pełny
-누가 내 우산 가져갔어=Ktoś zabrał mój parasol
-우산이 바뀐 것 같아, 이거 내 거 아니야=Chyba nasze parasole się pomieszały, ten nie jest mój
-우산꽂이 밑에 물이 고였어=Pod stojakiem na parasole zebrała się woda
-
 # --- 대화 2362: 메신저 자주 쓰는 말 2242 (영화 대사 — 냅킨) (2026-12-07) ---
 냅킨 좀 더 갖다 줄래=Czy możesz mi przynieść więcej serwetek?
 입가에 소스 묻었어, 닦아=Wokół ust masz sos, wytrzyj go
@@ -51900,3 +51893,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 머리 말리고 자, 감기 걸려=Wysusz włosy przed snem, w przeciwnym razie przeziębisz się
 드라이기에서 타는 냄새 나=Suszarka do włosów śmierdzi, jakby coś się paliło
 찬바람으로 마무리하면 머릿결이 좋아져=Wykończenie chłodnym powietrzem sprawia, że włosy stają się gładsze
+
+# --- 대화 2361: 메신저 자주 쓰는 말 2241 (영화 대사 — 우산꽂이) (2026-12-07) ---
+젖은 우산은 우산꽂이에 꽂아=Połóż mokry parasol na stojaku na parasole
+우산꽂이가 꽉 찼어=Stojak na parasole jest pełny
+누가 내 우산 가져갔어=Ktoś zabrał mój parasol
+우산이 바뀐 것 같아, 이거 내 거 아니야=Chyba nasze parasole się pomieszały, ten nie jest mój
+우산꽂이 밑에 물이 고였어=Pod stojakiem na parasole zebrała się woda

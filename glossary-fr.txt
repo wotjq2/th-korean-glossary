@@ -76483,13 +76483,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 안대 자국이 얼굴에 남았어=Le masque de sommeil a laissé des traces sur mon visage
 비행기에서 안대 나눠 줬어=Ils ont distribué des masques de sommeil dans l'avion
 
-# --- 대화 2361: 메신저 자주 쓰는 말 2241 (영화 대사 — 우산꽂이) (2026-12-07) ---
-젖은 우산은 우산꽂이에 꽂아=Mettez votre parapluie mouillé dans le porte-parapluie
-우산꽂이가 꽉 찼어=Le porte-parapluies est plein
-누가 내 우산 가져갔어=Quelqu'un a pris mon parapluie
-우산이 바뀐 것 같아, 이거 내 거 아니야=Je pense que nos parapluies se sont mélangés, celui-ci n'est pas le mien
-우산꽂이 밑에 물이 고였어=L'eau s'est accumulée sous le porte-parapluie
-
 # --- 대화 2362: 메신저 자주 쓰는 말 2242 (영화 대사 — 냅킨) (2026-12-07) ---
 냅킨 좀 더 갖다 줄래=Pouvez-vous m'apporter d'autres serviettes ?
 입가에 소스 묻었어, 닦아=Tu as de la sauce autour de la bouche, essuie-la
@@ -76531,3 +76524,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 머리 말리고 자, 감기 걸려=Séchez vos cheveux avant de vous coucher sinon vous attraperez froid
 드라이기에서 타는 냄새 나=Le sèche-cheveux sent quelque chose de brûlé
 찬바람으로 마무리하면 머릿결이 좋아져=Terminer avec de l'air frais rend vos cheveux plus lisses
+
+# --- 대화 2361: 메신저 자주 쓰는 말 2241 (영화 대사 — 우산꽂이) (2026-12-07) ---
+젖은 우산은 우산꽂이에 꽂아=Mettez votre parapluie mouillé dans le porte-parapluie
+우산꽂이가 꽉 찼어=Le porte-parapluies est plein
+누가 내 우산 가져갔어=Quelqu'un a pris mon parapluie
+우산이 바뀐 것 같아, 이거 내 거 아니야=Je pense que nos parapluies se sont mélangés, celui-ci n'est pas le mien
+우산꽂이 밑에 물이 고였어=L'eau s'est accumulée sous le porte-parapluie
