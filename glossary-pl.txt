@@ -50922,13 +50922,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 새 틀니가 잇몸에 안 맞아서 아파=Nowa proteza nie pasuje do moich dziąseł i dlatego boli
 밤에는 빼서 씻어 둬야 해=Trzeba je wyjąć na noc i wyczyścić
 
-# --- 대화 2224: 메신저 자주 쓰는 말 2104 (영화 대사 — 돋보기) (2026-12-07) ---
-돋보기 없으면 글씨가 안 보여=Bez okularów do czytania nie widzę liter
-휴대폰을 자꾸 멀리 들고 보네=Trzymasz telefon daleko, żeby na niego spojrzeć
-약 설명서 글씨가 너무 작아=Litery na instrukcjach stosowania leku są za małe
-돋보기 머리에 쓰고 찾고 있잖아=Szukasz okularów do czytania, gdy są na głowie
-나도 이제 돋보기가 필요한 나이야=Ja też jestem w takim wieku, że potrzebuję okularów do czytania
-
 # --- 대화 2225: 메신저 자주 쓰는 말 2105 (영화 대사 — 고산병) (2026-12-07) ---
 높이 올라오니까 숨이 차고 머리가 아파=Teraz, kiedy jesteśmy już tak wysoko, brakuje mi tchu i boli mnie głowa
 고산병 증상이니까 천천히 올라가=Są to objawy choroby wysokościowej, dlatego wspinaj się powoli
@@ -50948,3 +50941,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 거미는 해충을 잡아먹으니까 죽이지 마=Pająki zjadają szkodliwe owady, więc nie zabijaj tego
 종이컵으로 덮어서 밖에 내보내자=Powinniśmy przykryć go papierowym kubkiem i wynieść na zewnątrz
 다리가 여덟 개라서 너무 징그러워=Ma osiem nóg, więc wygląda naprawdę obrzydliwie
+
+# --- 대화 2224: 메신저 자주 쓰는 말 2104 (영화 대사 — 돋보기) (2026-12-07) ---
+돋보기 없으면 글씨가 안 보여=Bez okularów do czytania nie widzę liter
+휴대폰을 자꾸 멀리 들고 보네=Trzymasz telefon daleko, żeby na niego spojrzeć
+약 설명서 글씨가 너무 작아=Litery na instrukcjach stosowania leku są za małe
+돋보기 머리에 쓰고 찾고 있잖아=Szukasz okularów do czytania, gdy są na głowie
+나도 이제 돋보기가 필요한 나이야=Ja też jestem w takim wieku, że potrzebuję okularów do czytania

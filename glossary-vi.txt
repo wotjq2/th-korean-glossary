@@ -68569,13 +68569,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 새 틀니가 잇몸에 안 맞아서 아파=Răng giả mới không vừa với nướu của tôi nên rất đau
 밤에는 빼서 씻어 둬야 해=Bạn phải lấy chúng ra vào ban đêm và làm sạch chúng
 
-# --- 대화 2224: 메신저 자주 쓰는 말 2104 (영화 대사 — 돋보기) (2026-12-07) ---
-돋보기 없으면 글씨가 안 보여=Không có kính đọc sách, tôi không thể nhìn thấy chữ cái
-휴대폰을 자꾸 멀리 들고 보네=Bạn cứ đưa điện thoại ra xa để nhìn
-약 설명서 글씨가 너무 작아=Chữ trên hướng dẫn sử dụng thuốc quá nhỏ
-돋보기 머리에 쓰고 찾고 있잖아=Bạn đang tìm kính đọc sách khi chúng đang ở trên đầu bạn
-나도 이제 돋보기가 필요한 나이야=Tôi cũng đang ở độ tuổi cần kính đọc sách
-
 # --- 대화 2225: 메신저 자주 쓰는 말 2105 (영화 대사 — 고산병) (2026-12-07) ---
 높이 올라오니까 숨이 차고 머리가 아파=Bây giờ chúng ta đang ở trên cao, tôi khó thở và đau đầu
 고산병 증상이니까 천천히 올라가=Đây là triệu chứng của bệnh say độ cao, vì vậy hãy leo lên từ từ
@@ -68595,3 +68588,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 거미는 해충을 잡아먹으니까 죽이지 마=Nhện ăn côn trùng có hại nên đừng giết loài này
 종이컵으로 덮어서 밖에 내보내자=Chúng ta nên đậy lại bằng cốc giấy và mang ra ngoài
 다리가 여덟 개라서 너무 징그러워=Nó có tám chân nên trông rất thô.
+
+# --- 대화 2224: 메신저 자주 쓰는 말 2104 (영화 대사 — 돋보기) (2026-12-07) ---
+돋보기 없으면 글씨가 안 보여=Không có kính đọc sách, tôi không thể nhìn thấy chữ cái
+휴대폰을 자꾸 멀리 들고 보네=Bạn cứ đưa điện thoại ra xa để nhìn
+약 설명서 글씨가 너무 작아=Chữ trên hướng dẫn sử dụng thuốc quá nhỏ
+돋보기 머리에 쓰고 찾고 있잖아=Bạn đang tìm kính đọc sách khi chúng đang ở trên đầu bạn
+나도 이제 돋보기가 필요한 나이야=Tôi cũng đang ở độ tuổi cần kính đọc sách

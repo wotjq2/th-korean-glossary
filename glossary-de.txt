@@ -52194,13 +52194,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 새 틀니가 잇몸에 안 맞아서 아파=Der neue Zahnersatz passt nicht zu meinem Zahnfleisch, deshalb tut es weh
 밤에는 빼서 씻어 둬야 해=Sie müssen sie nachts herausnehmen und reinigen
 
-# --- 대화 2224: 메신저 자주 쓰는 말 2104 (영화 대사 — 돋보기) (2026-12-07) ---
-돋보기 없으면 글씨가 안 보여=Ohne meine Lesebrille kann ich die Buchstaben nicht sehen
-휴대폰을 자꾸 멀리 들고 보네=Sie halten Ihr Telefon immer wieder weit weg, um es anzusehen
-약 설명서 글씨가 너무 작아=Die Buchstaben auf den Medikamentenanweisungen sind zu klein
-돋보기 머리에 쓰고 찾고 있잖아=Sie suchen nach Ihrer Lesebrille, während diese auf Ihrem Kopf sitzt
-나도 이제 돋보기가 필요한 나이야=Ich bin auch in dem Alter, in dem ich eine Lesebrille brauche
-
 # --- 대화 2225: 메신저 자주 쓰는 말 2105 (영화 대사 — 고산병) (2026-12-07) ---
 높이 올라오니까 숨이 차고 머리가 아파=Jetzt, wo wir so hoch sind, bin ich kurzatmig und habe Kopfschmerzen
 고산병 증상이니까 천천히 올라가=Dies sind Symptome der Höhenkrankheit, also steigen Sie langsam auf
@@ -52220,3 +52213,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 거미는 해충을 잡아먹으니까 죽이지 마=Spinnen fressen schädliche Insekten, also töten Sie dieses nicht
 종이컵으로 덮어서 밖에 내보내자=Wir sollten es mit einem Pappbecher abdecken und nach draußen bringen
 다리가 여덟 개라서 너무 징그러워=Es hat acht Beine und sieht daher wirklich eklig aus
+
+# --- 대화 2224: 메신저 자주 쓰는 말 2104 (영화 대사 — 돋보기) (2026-12-07) ---
+돋보기 없으면 글씨가 안 보여=Ohne meine Lesebrille kann ich die Buchstaben nicht sehen
+휴대폰을 자꾸 멀리 들고 보네=Sie halten Ihr Telefon immer wieder weit weg, um es anzusehen
+약 설명서 글씨가 너무 작아=Die Buchstaben auf den Medikamentenanweisungen sind zu klein
+돋보기 머리에 쓰고 찾고 있잖아=Sie suchen nach Ihrer Lesebrille, während diese auf Ihrem Kopf sitzt
+나도 이제 돋보기가 필요한 나이야=Ich bin auch in dem Alter, in dem ich eine Lesebrille brauche

@@ -75563,13 +75563,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 새 틀니가 잇몸에 안 맞아서 아파=La nueva dentadura postiza no se ajusta a mis encías, por eso me duele.
 밤에는 빼서 씻어 둬야 해=Tienes que sacarlos por la noche y limpiarlos.
 
-# --- 대화 2224: 메신저 자주 쓰는 말 2104 (영화 대사 — 돋보기) (2026-12-07) ---
-돋보기 없으면 글씨가 안 보여=Sin mis gafas para leer, no puedo ver las letras.
-휴대폰을 자꾸 멀리 들고 보네=Sigues sosteniendo tu teléfono lejos para mirarlo.
-약 설명서 글씨가 너무 작아=Las letras de las instrucciones del medicamento son demasiado pequeñas.
-돋보기 머리에 쓰고 찾고 있잖아=Buscas tus gafas de lectura mientras las tienes puestas
-나도 이제 돋보기가 필요한 나이야=Estoy en la edad en la que también necesito gafas para leer.
-
 # --- 대화 2225: 메신저 자주 쓰는 말 2105 (영화 대사 — 고산병) (2026-12-07) ---
 높이 올라오니까 숨이 차고 머리가 아파=Ahora que estamos tan alto, me falta el aire y me duele la cabeza.
 고산병 증상이니까 천천히 올라가=Estos son síntomas del mal de altura, así que sube lentamente
@@ -75588,3 +75581,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 거미는 해충을 잡아먹으니까 죽이지 마=Las arañas comen insectos dañinos, así que no mates a éste.
 종이컵으로 덮어서 밖에 내보내자=Debemos taparlo con un vaso de papel y sacarlo afuera.
 다리가 여덟 개라서 너무 징그러워=Tiene ocho patas, por lo que parece realmente asqueroso.
+
+# --- 대화 2224: 메신저 자주 쓰는 말 2104 (영화 대사 — 돋보기) (2026-12-07) ---
+돋보기 없으면 글씨가 안 보여=Sin mis gafas para leer, no puedo ver las letras.
+휴대폰을 자꾸 멀리 들고 보네=Sigues sosteniendo tu teléfono lejos para mirarlo.
+약 설명서 글씨가 너무 작아=Las letras de las instrucciones del medicamento son demasiado pequeñas.
+돋보기 머리에 쓰고 찾고 있잖아=Buscas tus gafas de lectura mientras las tienes puestas
+나도 이제 돋보기가 필요한 나이야=Estoy en la edad en la que también necesito gafas para leer.
