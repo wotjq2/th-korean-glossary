@@ -44833,3 +44833,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 안내견은 식당에 들어갈 수 있어요=Rehber köpeklere restoranlarda izin veriliyor
 계단 앞에서 딱 멈춰서 알려 줘=Bana haber vermek için merdivenlerin hemen önünde duruyor
 은퇴하면 우리 집에서 키우기로 했어=Emekli olduğunda onu evimizde tutmaya karar verdik.
+
+# --- 대화 2222: 메신저 자주 쓰는 말 2102 (영화 대사 — 보청기) (2026-12-07) ---
+할머니, 보청기 끼셨어요=Büyükanne, işitme cihazını takıyor musun?
+보청기 배터리가 다 됐나 봐=İşitme cihazının pilinin bitmiş olduğunu düşünüyorum
+크게 말할 필요 없어, 이제 잘 들려=Yüksek sesle konuşmana gerek yok, artık iyi duyabiliyorum
+보청기가 생각보다 비싸네=İşitme cihazları düşündüğümden daha pahalı

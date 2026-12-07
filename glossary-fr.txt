@@ -75534,3 +75534,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 안내견은 식당에 들어갈 수 있어요=Les chiens-guides sont autorisés dans les restaurants
 계단 앞에서 딱 멈춰서 알려 줘=Il s'arrête juste devant les escaliers pour me le faire savoir
 은퇴하면 우리 집에서 키우기로 했어=Nous avons décidé de le garder chez nous lorsqu'il prendra sa retraite
+
+# --- 대화 2222: 메신저 자주 쓰는 말 2102 (영화 대사 — 보청기) (2026-12-07) ---
+할머니, 보청기 끼셨어요=Grand-mère, tu portes ton appareil auditif ?
+보청기 배터리가 다 됐나 봐=Je pense que la pile de l'aide auditive est morte
+크게 말할 필요 없어, 이제 잘 들려=Tu n'as pas besoin de parler fort, j'entends bien maintenant
+보청기가 생각보다 비싸네=Les aides auditives sont plus chères que je ne le pensais

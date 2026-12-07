@@ -48295,3 +48295,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 안내견은 식당에 들어갈 수 있어요=I cani guida sono ammessi nei ristoranti
 계단 앞에서 딱 멈춰서 알려 줘=Si ferma proprio davanti alle scale per farmi sapere
 은퇴하면 우리 집에서 키우기로 했어=Abbiamo deciso di tenerlo a casa nostra quando andrà in pensione
+
+# --- 대화 2222: 메신저 자주 쓰는 말 2102 (영화 대사 — 보청기) (2026-12-07) ---
+할머니, 보청기 끼셨어요=Nonna, indossi l'apparecchio acustico?
+보청기 배터리가 다 됐나 봐=Penso che la batteria dell'apparecchio acustico sia scarica
+크게 말할 필요 없어, 이제 잘 들려=Non c'è bisogno che parli ad alta voce, ora sento bene
+보청기가 생각보다 비싸네=Gli apparecchi acustici sono più costosi di quanto pensassi

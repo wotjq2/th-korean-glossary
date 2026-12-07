@@ -81468,3 +81468,9 @@ PC방 가자=Let's go play games at the internet cafe
 안내견은 식당에 들어갈 수 있어요=Guide dogs are allowed in restaurants
 계단 앞에서 딱 멈춰서 알려 줘=It stops right in front of the stairs to let me know
 은퇴하면 우리 집에서 키우기로 했어=We decided to keep it at our house when it retires
+
+# --- 대화 2222: 메신저 자주 쓰는 말 2102 (영화 대사 — 보청기) (2026-12-07) ---
+할머니, 보청기 끼셨어요=Grandma, are you wearing your hearing aid?
+보청기 배터리가 다 됐나 봐=I think the hearing aid battery is dead
+크게 말할 필요 없어, 이제 잘 들려=You do not need to speak loudly, I can hear well now
+보청기가 생각보다 비싸네=Hearing aids are more expensive than I thought

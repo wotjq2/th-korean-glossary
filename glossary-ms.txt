@@ -38387,3 +38387,9 @@ PC방 가자=Jom main game kat internet cafe
 안내견은 식당에 들어갈 수 있어요=Anjing pemandu dibenarkan di restoran
 계단 앞에서 딱 멈춰서 알려 줘=Ia berhenti betul-betul di hadapan tangga untuk memberitahu saya
 은퇴하면 우리 집에서 키우기로 했어=Kami memutuskan untuk menyimpannya di rumah kami apabila ia bersara
+
+# --- 대화 2222: 메신저 자주 쓰는 말 2102 (영화 대사 — 보청기) (2026-12-07) ---
+할머니, 보청기 끼셨어요=Nenek, adakah anda memakai alat bantu pendengaran anda?
+보청기 배터리가 다 됐나 봐=Saya rasa bateri alat pendengaran sudah mati
+크게 말할 필요 없어, 이제 잘 들려=Anda tidak perlu bercakap dengan kuat, saya boleh mendengar dengan baik sekarang
+보청기가 생각보다 비싸네=Alat bantu pendengaran lebih mahal daripada yang saya fikirkan
