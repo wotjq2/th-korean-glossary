@@ -35008,13 +35008,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 쿠션으로 때리지 마=Huwag mo akong hampasin ng unan
 소파에 쿠션이 너무 많아서 앉을 데가 없어=Napakaraming unan sa sofa kaya walang mauupuan
 
-# --- 대화 2360: 메신저 자주 쓰는 말 2240 (영화 대사 — 수면 안대) (2026-12-07) ---
-불빛 때문에 안대 쓰고 자=Nakasuot ako ng sleep mask dahil sa liwanag
-안대 쓰니까 금방 잠들었어=Nakatulog agad ako habang nakasuot ng sleep mask
-낮잠 잘 때 안대가 최고야=Ang isang sleep mask ay ang pinakamahusay na bagay para sa naps
-안대 자국이 얼굴에 남았어=Nag-iwan ng marka sa mukha ko ang sleep mask
-비행기에서 안대 나눠 줬어=Namigay sila ng mga sleep mask sa eroplano
-
 # --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
 아이스박스에 얼음 가득 채워=Punan ng yelo ang cooler box
 음료수는 아이스박스에 넣어 놨어=Nilagay ko ang drinks sa cooler box
@@ -35047,3 +35040,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 코 고는 소리 때문에 귀마개 샀어=Bumili ako ng earplugs dahil sa hilik
 귀마개 끼고 있어서 알람을 못 들었어=May mga earplug ako, kaya hindi ko narinig ang alarm
 비행기 탈 때 귀마개 챙겨=Magdala ng mga earplug para sa paglipad
+
+# --- 대화 2360: 메신저 자주 쓰는 말 2240 (영화 대사 — 수면 안대) (2026-12-07) ---
+불빛 때문에 안대 쓰고 자=Nakasuot ako ng sleep mask dahil sa liwanag
+안대 쓰니까 금방 잠들었어=Nakatulog agad ako habang nakasuot ng sleep mask
+낮잠 잘 때 안대가 최고야=Ang isang sleep mask ay ang pinakamahusay na bagay para sa naps
+안대 자국이 얼굴에 남았어=Nag-iwan ng marka sa mukha ko ang sleep mask
+비행기에서 안대 나눠 줬어=Namigay sila ng mga sleep mask sa eroplano

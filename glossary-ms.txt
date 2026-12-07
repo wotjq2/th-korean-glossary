@@ -39279,13 +39279,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 쿠션으로 때리지 마=Jangan pukul saya dengan kusyen
 소파에 쿠션이 너무 많아서 앉을 데가 없어=Terdapat terlalu banyak kusyen di atas sofa sehingga tidak ada tempat untuk duduk
 
-# --- 대화 2360: 메신저 자주 쓰는 말 2240 (영화 대사 — 수면 안대) (2026-12-07) ---
-불빛 때문에 안대 쓰고 자=Saya memakai topeng tidur kerana cahaya
-안대 쓰니까 금방 잠들었어=Saya tertidur serta-merta dengan topeng tidur
-낮잠 잘 때 안대가 최고야=Topeng tidur adalah perkara terbaik untuk tidur siang
-안대 자국이 얼굴에 남았어=Topeng tidur meninggalkan kesan di muka saya
-비행기에서 안대 나눠 줬어=Mereka menghulurkan topeng tidur di dalam pesawat
-
 # --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
 아이스박스에 얼음 가득 채워=Isi kotak penyejuk dengan ais
 음료수는 아이스박스에 넣어 놨어=Saya meletakkan minuman di dalam peti sejuk
@@ -39320,3 +39313,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 코 고는 소리 때문에 귀마개 샀어=Saya membeli penyumbat telinga kerana berdengkur
 귀마개 끼고 있어서 알람을 못 들었어=Saya mempunyai penyumbat telinga, jadi saya tidak mendengar penggera
 비행기 탈 때 귀마개 챙겨=Bawa penyumbat telinga untuk penerbangan
+
+# --- 대화 2360: 메신저 자주 쓰는 말 2240 (영화 대사 — 수면 안대) (2026-12-07) ---
+불빛 때문에 안대 쓰고 자=Saya memakai topeng tidur kerana cahaya
+안대 쓰니까 금방 잠들었어=Saya tertidur serta-merta dengan topeng tidur
+낮잠 잘 때 안대가 최고야=Topeng tidur adalah perkara terbaik untuk tidur siang
+안대 자국이 얼굴에 남았어=Topeng tidur meninggalkan kesan di muka saya
+비행기에서 안대 나눠 줬어=Mereka menghulurkan topeng tidur di dalam pesawat
