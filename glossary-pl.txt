@@ -51559,3 +51559,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 고구마를 호일에 싸서 구웠어=Słodkie ziemniaki zawinęłam w folię i upiekłam
 호일 반짝이는 쪽이 안쪽이야=Czy błyszcząca strona folii wchodzi do środka?
 호일 깔고 구우면 설거지가 편해=Jeśli wyłożysz patelnię folią, zmywanie będzie łatwiejsze
+
+# --- 대화 2318: 메신저 자주 쓰는 말 2198 (영화 대사 — 밀폐용기) (2026-12-07) ---
+밀폐용기 뚜껑 짝이 안 맞아=Pokrywy nie pasują do pojemników
+김치 담았더니 냄새가 안 빠져=Trzymałam w nim kimchi i zapach nie będzie się wydobywał
+반찬은 밀폐용기에 담아서 냉장고에 넣어=Dodatki ułożyć w pojemnikach i przechowywać w lodówce
+냉동실에 넣었더니 용기가 깨졌어=Włożyłam do zamrażarki i pojemnik pękł
