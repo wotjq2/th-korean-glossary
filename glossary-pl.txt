@@ -52341,3 +52341,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 매니큐어 지우는 거 어디 있어=Gdzie jest zmywacz do paznokci?
 매니큐어 바르다가 삐져나왔어=Podczas malowania paznokci na skórze został mi lakier do paznokci
 매니큐어 벗겨져서 지저분해 보여=Mój lakier do paznokci jest odpryskiwany i wygląda niechlujnie
+
+# --- 대화 2433: 메신저 자주 쓰는 말 2313 (영화 대사 — 파스) (2026-12-07) ---
+허리에 파스 좀 붙여 줄래=Czy możesz przykleić plaster łagodzący ból w dolnej części pleców?
+파스 냄새가 온 방에 진동해=Cały pokój śmierdzi plastrem przeciwbólowym
+파스 떼니까 피부가 빨개졌어=Po zdjęciu plastra moja skóra zrobiła się czerwona
+파스 붙이고 자면 좀 나을 거야=Jeśli będziesz spać z naklejonym plastrem, poczujesz się nieco lepiej
+쿨파스 말고 핫파스로 줘=Daj mi plaster rozgrzewający, a nie chłodzący

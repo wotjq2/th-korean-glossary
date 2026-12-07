@@ -49737,3 +49737,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 매니큐어 지우는 거 어디 있어=Dov'è il solvente per unghie?
 매니큐어 바르다가 삐져나왔어=Mi sono sporcato di smalto la pelle mentre mi dipingevo le unghie
 매니큐어 벗겨져서 지저분해 보여=Il mio smalto è scheggiato e sembra disordinato
+
+# --- 대화 2433: 메신저 자주 쓰는 말 2313 (영화 대사 — 파스) (2026-12-07) ---
+허리에 파스 좀 붙여 줄래=Puoi mettere un cerotto antidolorifico sulla parte bassa della schiena?
+파스 냄새가 온 방에 진동해=L'intera stanza puzza di cerotto antidolorifico
+파스 떼니까 피부가 빨개졌어=La mia pelle è diventata rossa quando ho tolto il cerotto
+파스 붙이고 자면 좀 나을 거야=Se dormi con un cerotto ti sentirai un po' meglio
+쿨파스 말고 핫파스로 줘=Datemi un cerotto riscaldante, non rinfrescante

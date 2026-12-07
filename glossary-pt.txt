@@ -51664,3 +51664,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 매니큐어 지우는 거 어디 있어=Onde está o removedor de esmalte?
 매니큐어 바르다가 삐져나왔어=Fiquei com esmalte na pele enquanto pintava as unhas
 매니큐어 벗겨져서 지저분해 보여=Meu esmalte está lascado e parece bagunçado
+
+# --- 대화 2433: 메신저 자주 쓰는 말 2313 (영화 대사 — 파스) (2026-12-07) ---
+허리에 파스 좀 붙여 줄래=Você pode colocar um adesivo para alívio da dor na parte inferior das costas?
+파스 냄새가 온 방에 진동해=A sala inteira cheira a adesivo analgésico
+파스 떼니까 피부가 빨개졌어=Minha pele ficou vermelha quando tirei o adesivo
+파스 붙이고 자면 좀 나을 거야=Se você dormir com um adesivo, vai se sentir um pouco melhor

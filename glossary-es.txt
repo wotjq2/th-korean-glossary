@@ -76985,3 +76985,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 매니큐어 지우는 거 어디 있어=¿Dónde está el quitaesmalte?
 매니큐어 바르다가 삐져나왔어=Me manché esmalte de uñas en la piel mientras me pintaba las uñas.
 매니큐어 벗겨져서 지저분해 보여=Mi esmalte de uñas está desconchado y se ve desordenado.
+
+# --- 대화 2433: 메신저 자주 쓰는 말 2313 (영화 대사 — 파스) (2026-12-07) ---
+허리에 파스 좀 붙여 줄래=¿Puedes ponerme un parche para aliviar el dolor en la parte baja de la espalda?
+파스 냄새가 온 방에 진동해=Toda la habitación apesta a parche analgésico.
+파스 떼니까 피부가 빨개졌어=Mi piel se puso roja cuando me quité el parche.
+파스 붙이고 자면 좀 나을 거야=Si duermes con un parche te sentirás un poco mejor.
+쿨파스 말고 핫파스로 줘=Dame un parche cálido, no uno refrescante.
