@@ -76280,3 +76280,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 쟁반 들고 가다가 다 쏟았어=Je portais le plateau et j'ai tout renversé
 손님 오셨으니까 차 좀 내 와=Nous avons des invités, alors apportez du thé
 쟁반 밑에 행주 깔면 안 미끄러져=Si vous mettez un chiffon en dessous, le plateau ne glissera pas
+
+# --- 대화 2331: 메신저 자주 쓰는 말 2211 (영화 대사 — 뒤집개) (2026-12-07) ---
+뒤집개 어디 있어=Où est la spatule ?
+아직 뒤집지 마, 밑이 덜 익었어=Ne le retournez pas encore, le fond n'est pas cuit
+전이 찢어졌어, 뒤집개가 너무 작아=La crêpe coréenne déchirée, la spatule est trop petite
+한 번에 휙 뒤집어야 해=Vous devez le retourner d'un seul mouvement rapide
+뒤집개로 꾹 누르지 마=Ne pas appuyer dessus avec la spatule
