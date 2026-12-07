@@ -75603,12 +75603,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 쓰레기 버리는 날을 알려 줬어=Je leur ai dit quel jour sortir les poubelles
 우리 애가 영어 배운다고 매일 놀러 가=Mon enfant va chez lui tous les jours pour apprendre l'anglais
 
-# --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
-이 서류 오늘 안에 퀵으로 보내 줘=Envoyez ces documents par coursier moto d'ici la fin de la journée
-기사님이 십 분 뒤에 도착한대=Ils disent que le coursier arrivera dans dix minutes
-비 오는데 오토바이로 오시느라 고생하셨어요=Merci d'avoir fait tout ce chemin en moto sous la pluie
-받는 사람 연락처 꼭 적어 주세요=Assurez-vous de noter le numéro de téléphone de la personne qui le reçoit.
-
 # --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
 참새들이 벼를 다 쪼아 먹어=Les moineaux picorent tout le riz du champ
 허수아비를 세워도 소용없네=Même si on met un épouvantail, ça ne marche pas
@@ -75622,3 +75616,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 까치 둥지 때문에 정전이 됐대=On dit que l'électricité a été coupée à cause d'un nid de pie
 까치가 감나무에 남은 감을 쪼아 먹어=La pie picote les kakis laissés sur l'arbre
 까치밥으로 몇 개는 남겨 두자=On devrait en laisser quelques-uns sur l'arbre pour les oiseaux
+
+# --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
+이 서류 오늘 안에 퀵으로 보내 줘=Envoyez ces documents par coursier moto d'ici la fin de la journée
+기사님이 십 분 뒤에 도착한대=Ils disent que le coursier arrivera dans dix minutes
+비 오는데 오토바이로 오시느라 고생하셨어요=Merci d'avoir fait tout ce chemin en moto sous la pluie
+받는 사람 연락처 꼭 적어 주세요=Assurez-vous de noter le numéro de téléphone de la personne qui le reçoit.

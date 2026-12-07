@@ -68623,12 +68623,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 쓰레기 버리는 날을 알려 줬어=Tôi bảo họ ngày nào nên đổ rác
 우리 애가 영어 배운다고 매일 놀러 가=Con tôi đến nhà họ mỗi ngày để học tiếng Anh
 
-# --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
-이 서류 오늘 안에 퀵으로 보내 줘=Gửi những tài liệu này bằng chuyển phát nhanh xe máy vào cuối ngày hôm nay
-기사님이 십 분 뒤에 도착한대=Họ nói người chuyển phát nhanh sẽ đến trong mười phút nữa
-비 오는데 오토바이로 오시느라 고생하셨어요=Cảm ơn bạn đã đi xe máy suốt chặng đường dưới mưa
-받는 사람 연락처 꼭 적어 주세요=Vui lòng ghi lại số điện thoại của người nhận
-
 # --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
 참새들이 벼를 다 쪼아 먹어=Chim sẻ đang mổ hết lúa trên đồng
 허수아비를 세워도 소용없네=Dù chúng ta có dựng lên một con bù nhìn, nó cũng không có tác dụng
@@ -68640,3 +68634,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 까치 둥지 때문에 정전이 됐대=Người ta nói mất điện vì tổ chim ác là
 까치가 감나무에 남은 감을 쪼아 먹어=Chim ác là đang mổ quả hồng còn sót lại trên cây
 까치밥으로 몇 개는 남겨 두자=Chúng ta nên để lại một ít trên cây cho chim
+
+# --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
+이 서류 오늘 안에 퀵으로 보내 줘=Gửi những tài liệu này bằng chuyển phát nhanh xe máy vào cuối ngày hôm nay
+기사님이 십 분 뒤에 도착한대=Họ nói người chuyển phát nhanh sẽ đến trong mười phút nữa
+비 오는데 오토바이로 오시느라 고생하셨어요=Cảm ơn bạn đã đi xe máy suốt chặng đường dưới mưa
+받는 사람 연락처 꼭 적어 주세요=Vui lòng ghi lại số điện thoại của người nhận

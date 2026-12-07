@@ -75618,12 +75618,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 쓰레기 버리는 날을 알려 줬어=Les dije que día sacar la basura.
 우리 애가 영어 배운다고 매일 놀러 가=Mi hijo va todos los días a su casa a aprender inglés.
 
-# --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
-이 서류 오늘 안에 퀵으로 보내 줘=Envíe estos documentos por mensajería en motocicleta antes del final de hoy.
-기사님이 십 분 뒤에 도착한대=Dicen que el mensajero llegará en diez minutos.
-비 오는데 오토바이로 오시느라 고생하셨어요=Gracias por venir hasta aquí en moto bajo la lluvia.
-받는 사람 연락처 꼭 적어 주세요=Por favor asegúrese de anotar el número de teléfono de la persona que lo recibe.
-
 # --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
 참새들이 벼를 다 쪼아 먹어=Los gorriones picotean todo el arroz del campo.
 허수아비를 세워도 소용없네=Aunque pongamos un espantapájaros, no funciona.
@@ -75637,3 +75631,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 까치 둥지 때문에 정전이 됐대=Dicen que se fue la luz por culpa de un nido de urracas
 까치가 감나무에 남은 감을 쪼아 먹어=La urraca picotea los caquis que quedan en el árbol.
 까치밥으로 몇 개는 남겨 두자=Deberíamos dejar algunos en el árbol para los pájaros.
+
+# --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
+이 서류 오늘 안에 퀵으로 보내 줘=Envíe estos documentos por mensajería en motocicleta antes del final de hoy.
+기사님이 십 분 뒤에 도착한대=Dicen que el mensajero llegará en diez minutos.
+비 오는데 오토바이로 오시느라 고생하셨어요=Gracias por venir hasta aquí en moto bajo la lluvia.
+받는 사람 연락처 꼭 적어 주세요=Por favor asegúrese de anotar el número de teléfono de la persona que lo recibe.

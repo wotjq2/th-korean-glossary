@@ -52249,12 +52249,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 쓰레기 버리는 날을 알려 줬어=Ich habe ihnen gesagt, an welchem Tag sie den Müll rausbringen sollen
 우리 애가 영어 배운다고 매일 놀러 가=Mein Kind geht jeden Tag zu ihnen nach Hause, um Englisch zu lernen
 
-# --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
-이 서류 오늘 안에 퀵으로 보내 줘=Versenden Sie diese Unterlagen bis heute per Motorradkurier
-기사님이 십 분 뒤에 도착한대=Sie sagen, der Kurier werde in zehn Minuten eintreffen
-비 오는데 오토바이로 오시느라 고생하셨어요=Vielen Dank, dass Sie den ganzen Weg mit dem Motorrad im Regen zurückgelegt haben
-받는 사람 연락처 꼭 적어 주세요=Bitte notieren Sie sich unbedingt die Telefonnummer des Empfängers
-
 # --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
 참새들이 벼를 다 쪼아 먹어=Die Spatzen picken den ganzen Reis auf dem Feld
 허수아비를 세워도 소용없네=Obwohl wir eine Vogelscheuche aufstellen, funktioniert es nicht
@@ -52268,3 +52262,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 까치 둥지 때문에 정전이 됐대=Es heißt, der Strom sei wegen eines Elsternestes ausgefallen
 까치가 감나무에 남은 감을 쪼아 먹어=Die Elster pickt an den am Baum verbliebenen Kakis
 까치밥으로 몇 개는 남겨 두자=Wir sollten ein paar davon für die Vögel am Baum lassen
+
+# --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
+이 서류 오늘 안에 퀵으로 보내 줘=Versenden Sie diese Unterlagen bis heute per Motorradkurier
+기사님이 십 분 뒤에 도착한대=Sie sagen, der Kurier werde in zehn Minuten eintreffen
+비 오는데 오토바이로 오시느라 고생하셨어요=Vielen Dank, dass Sie den ganzen Weg mit dem Motorrad im Regen zurückgelegt haben
+받는 사람 연락처 꼭 적어 주세요=Bitte notieren Sie sich unbedingt die Telefonnummer des Empfängers
