@@ -39238,13 +39238,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 생일 초 켜게 라이터 좀 가져와=Bawa pemetik api supaya kita boleh menyalakan lilin hari jadi
 라이터는 비행기에 하나만 가지고 탈 수 있어=Anda hanya boleh mengambil satu pemetik api di dalam pesawat
 
-# --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
-파리채 어디 있어=Di manakah pemukul lalat?
-파리가 음식에 앉았어=Seekor lalat hinggap di atas makanan
-또 놓쳤어, 너무 빨라=Saya terlepas lagi, ia terlalu pantas
-벽에 자국 남으니까 살살 쳐=Pukul perlahan-lahan supaya anda tidak meninggalkan kesan di dinding
-드디어 잡았다=Akhirnya berjaya menangkapnya!
-
 # --- 대화 2352: 메신저 자주 쓰는 말 2232 (영화 대사 — 효자손) (2026-12-07) ---
 등 좀 긁어 줘, 손이 안 닿아=Gores belakang saya untuk saya, saya tidak dapat mencapai
 효자손 어디 갔지=Ke mana perginya pencakar belakang?
@@ -39271,3 +39264,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 연기 때문에 목이 칼칼해=Tekak saya terasa gatal akibat asap
 모기향 옆에 종이 두지 마, 불나=Jangan letak kertas di sebelah lingkaran nyamuk, ia boleh terbakar
 모기향이 벌써 다 탔네=Ubat nyamuk pun dah hangus
+
+# --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
+파리채 어디 있어=Di manakah pemukul lalat?
+파리가 음식에 앉았어=Seekor lalat hinggap di atas makanan
+또 놓쳤어, 너무 빨라=Saya terlepas lagi, ia terlalu pantas
+벽에 자국 남으니까 살살 쳐=Pukul perlahan-lahan supaya anda tidak meninggalkan kesan di dinding
+드디어 잡았다=Akhirnya berjaya menangkapnya!

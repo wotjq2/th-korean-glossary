@@ -53052,13 +53052,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 생일 초 켜게 라이터 좀 가져와=Bringen Sie ein Feuerzeug mit, damit wir die Geburtstagskerzen anzünden können
 라이터는 비행기에 하나만 가지고 탈 수 있어=Im Flugzeug darf nur ein Feuerzeug mitgenommen werden
 
-# --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
-파리채 어디 있어=Wo ist die Fliegenklatsche?
-파리가 음식에 앉았어=Eine Fliege landete auf dem Essen
-또 놓쳤어, 너무 빨라=Ich habe es wieder verpasst, es ist zu schnell
-벽에 자국 남으니까 살살 쳐=Schlagen Sie vorsichtig darauf, damit Sie keine Spuren an der Wand hinterlassen
-드디어 잡았다=Endlich erwischt!
-
 # --- 대화 2352: 메신저 자주 쓰는 말 2232 (영화 대사 — 효자손) (2026-12-07) ---
 등 좀 긁어 줘, 손이 안 닿아=Kratz mir den Rücken, ich kann es nicht erreichen
 효자손 어디 갔지=Wo ist der Rückenkratzer geblieben?
@@ -53083,3 +53076,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 연기 때문에 목이 칼칼해=Mein Hals kratzt vom Rauch
 모기향 옆에 종이 두지 마, 불나=Legen Sie kein Papier neben die Mückenspirale, da diese sich entzünden könnte
 모기향이 벌써 다 탔네=Die Mückenspirale ist bereits durchgebrannt
+
+# --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
+파리채 어디 있어=Wo ist die Fliegenklatsche?
+파리가 음식에 앉았어=Eine Fliege landete auf dem Essen
+또 놓쳤어, 너무 빨라=Ich habe es wieder verpasst, es ist zu schnell
+벽에 자국 남으니까 살살 쳐=Schlagen Sie vorsichtig darauf, damit Sie keine Spuren an der Wand hinterlassen
+드디어 잡았다=Endlich erwischt!
