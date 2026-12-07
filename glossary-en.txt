@@ -82766,12 +82766,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 명함 준 사람 이름이 기억이 안 나=I cannot remember the name of the person who gave me the business card
 명함에 회사 주소가 틀렸어=The company address on the business card is wrong
 
-# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
-영수증 버리지 마, 교환할 때 필요해=Do not throw away the receipt, you need it to exchange things
-영수증 있으면 환불해 드려요=If you have the receipt, we can give you a refund
-지갑이 영수증으로 꽉 찼어=My wallet is stuffed with receipts
-영수증 글씨가 다 날아갔어=The print on the receipt has completely faded
-
 # --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
 여행 가서 엽서 보낼게=I will send you a postcard from my trip
 엽서에 우표 붙였어=Did you stick a postage stamp on the postcard?
@@ -82813,3 +82807,9 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 방향제 뿌린다고 냄새가 없어지진 않아=Spraying air freshener does not get rid of the smell
 방향제 향을 라벤더로 바꿨어=I switched the air freshener scent to lavender
 방향제가 다 말라서 향이 안 나=The air freshener has dried out and lost its scent
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=Do not throw away the receipt, you need it to exchange things
+영수증 있으면 환불해 드려요=If you have the receipt, we can give you a refund
+지갑이 영수증으로 꽉 찼어=My wallet is stuffed with receipts
+영수증 글씨가 다 날아갔어=The print on the receipt has completely faded

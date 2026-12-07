@@ -53469,12 +53469,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 명함 준 사람 이름이 기억이 안 나=Ich kann mich nicht an den Namen der Person erinnern, die mir die Visitenkarte gegeben hat
 명함에 회사 주소가 틀렸어=Die Firmenadresse auf der Visitenkarte ist falsch
 
-# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
-영수증 버리지 마, 교환할 때 필요해=Werfen Sie die Quittung nicht weg, Sie benötigen sie zum Umtausch
-영수증 있으면 환불해 드려요=Wenn Sie die Quittung haben, können wir Ihnen eine Rückerstattung gewähren
-지갑이 영수증으로 꽉 찼어=Mein Portemonnaie ist vollgestopft mit Quittungen
-영수증 글씨가 다 날아갔어=Der Aufdruck auf der Quittung ist völlig verblasst
-
 # --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
 여행 가서 엽서 보낼게=Ich schicke dir eine Postkarte von meiner Reise
 엽서에 우표 붙였어=Hast du eine Briefmarke auf die Postkarte geklebt?
@@ -53514,3 +53508,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 방향제 뿌린다고 냄새가 없어지진 않아=Durch das Aufsprühen eines Lufterfrischers wird der Geruch nicht beseitigt
 방향제 향을 라벤더로 바꿨어=Ich habe den Duft des Lufterfrischers auf Lavendel umgestellt
 방향제가 다 말라서 향이 안 나=Der Lufterfrischer ist ausgetrocknet und hat seinen Duft verloren
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=Werfen Sie die Quittung nicht weg, Sie benötigen sie zum Umtausch
+영수증 있으면 환불해 드려요=Wenn Sie die Quittung haben, können wir Ihnen eine Rückerstattung gewähren
+지갑이 영수증으로 꽉 찼어=Mein Portemonnaie ist vollgestopft mit Quittungen
+영수증 글씨가 다 날아갔어=Der Aufdruck auf der Quittung ist völlig verblasst

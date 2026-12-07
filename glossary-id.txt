@@ -66948,12 +66948,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 명함 준 사람 이름이 기억이 안 나=Saya tidak dapat mengingat nama orang yang memberi saya kartu nama tersebut
 명함에 회사 주소가 틀렸어=Alamat perusahaan di kartu nama salah
 
-# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
-영수증 버리지 마, 교환할 때 필요해=Jangan membuang kwitansinya, Anda membutuhkannya untuk menukar barang
-영수증 있으면 환불해 드려요=Jika Anda memiliki tanda terima, kami dapat memberikan pengembalian dana
-지갑이 영수증으로 꽉 찼어=Dompetku penuh dengan kuitansi
-영수증 글씨가 다 날아갔어=Cetakan di struk sudah pudar seluruhnya
-
 # --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
 여행 가서 엽서 보낼게=Saya akan mengirimi Anda kartu pos dari perjalanan saya
 엽서에 우표 붙였어=Apakah Anda menempelkan prangko pada kartu pos?
@@ -66993,3 +66987,9 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 방향제 뿌린다고 냄새가 없어지진 않아=Menyemprotkan pengharum ruangan tidak menghilangkan baunya
 방향제 향을 라벤더로 바꿨어=Saya mengganti aroma pengharum ruangan ke lavender
 방향제가 다 말라서 향이 안 나=Pengharum ruangan telah mengering dan kehilangan aromanya
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=Jangan membuang kwitansinya, Anda membutuhkannya untuk menukar barang
+영수증 있으면 환불해 드려요=Jika Anda memiliki tanda terima, kami dapat memberikan pengembalian dana
+지갑이 영수증으로 꽉 찼어=Dompetku penuh dengan kuitansi
+영수증 글씨가 다 날아갔어=Cetakan di struk sudah pudar seluruhnya

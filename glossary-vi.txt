@@ -69834,12 +69834,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 명함 준 사람 이름이 기억이 안 나=Tôi không thể nhớ tên người đưa danh thiếp cho tôi
 명함에 회사 주소가 틀렸어=Địa chỉ công ty trên danh thiếp bị sai
 
-# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
-영수증 버리지 마, 교환할 때 필요해=Đừng vứt biên lai, bạn cần nó để đổi đồ
-영수증 있으면 환불해 드려요=Nếu bạn có biên nhận, chúng tôi có thể hoàn lại tiền cho bạn
-지갑이 영수증으로 꽉 찼어=Ví của tôi chứa đầy biên lai
-영수증 글씨가 다 날아갔어=Chữ in trên hóa đơn đã bị mờ hoàn toàn
-
 # --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
 여행 가서 엽서 보낼게=Tôi sẽ gửi cho bạn một tấm bưu thiếp từ chuyến đi của tôi
 엽서에 우표 붙였어=Bạn có dán tem bưu chính lên bưu thiếp không?
@@ -69872,3 +69866,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 생강은 강판에 갈아서 넣어=Nghiền gừng trước khi thêm vào
 강판에 낀 건 칫솔로 닦아=Làm sạch các mảnh vụn bị kẹt trong dụng cụ xay bằng bàn chải đánh răng
 강판에 끝까지 갈지 말고 조금 남겨=Đừng bào hết mà để lại một ít
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=Đừng vứt biên lai, bạn cần nó để đổi đồ
+영수증 있으면 환불해 드려요=Nếu bạn có biên nhận, chúng tôi có thể hoàn lại tiền cho bạn
+지갑이 영수증으로 꽉 찼어=Ví của tôi chứa đầy biên lai
+영수증 글씨가 다 날아갔어=Chữ in trên hóa đơn đã bị mờ hoàn toàn

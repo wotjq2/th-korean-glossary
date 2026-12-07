@@ -51507,12 +51507,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 명함 준 사람 이름이 기억이 안 나=Não consigo lembrar o nome da pessoa que me deu o cartão de visita
 명함에 회사 주소가 틀렸어=O endereço da empresa no cartão de visita está errado
 
-# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
-영수증 버리지 마, 교환할 때 필요해=Não jogue fora o recibo, você precisa dele para trocar coisas
-영수증 있으면 환불해 드려요=Se você tiver o recibo, podemos reembolsá-lo
-지갑이 영수증으로 꽉 찼어=Minha carteira está cheia de recibos
-영수증 글씨가 다 날아갔어=A impressão do recibo desapareceu completamente
-
 # --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
 여행 가서 엽서 보낼게=Vou te enviar um cartão postal da minha viagem
 엽서에 우표 붙였어=Você colou um selo postal no cartão postal?
@@ -51554,3 +51548,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 방향제 뿌린다고 냄새가 없어지진 않아=Pulverizar ambientador não elimina o cheiro
 방향제 향을 라벤더로 바꿨어=Troquei o aroma do ambientador por lavanda
 방향제가 다 말라서 향이 안 나=O ambientador secou e perdeu o cheiro
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=Não jogue fora o recibo, você precisa dele para trocar coisas
+영수증 있으면 환불해 드려요=Se você tiver o recibo, podemos reembolsá-lo
+지갑이 영수증으로 꽉 찼어=Minha carteira está cheia de recibos
+영수증 글씨가 다 날아갔어=A impressão do recibo desapareceu completamente

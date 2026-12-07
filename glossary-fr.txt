@@ -76820,12 +76820,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 명함 준 사람 이름이 기억이 안 나=Je ne me souviens plus du nom de la personne qui m'a donné la carte de visite
 명함에 회사 주소가 틀렸어=L'adresse de l'entreprise sur la carte de visite est fausse
 
-# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
-영수증 버리지 마, 교환할 때 필요해=Ne jetez pas le reçu, vous en avez besoin pour échanger des choses
-영수증 있으면 환불해 드려요=Si vous avez le reçu, nous pouvons vous rembourser
-지갑이 영수증으로 꽉 찼어=Mon portefeuille est rempli de reçus
-영수증 글씨가 다 날아갔어=L'impression sur le reçu est complètement effacée
-
 # --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
 여행 가서 엽서 보낼게=Je t'enverrai une carte postale de mon voyage
 엽서에 우표 붙였어=Avez-vous collé un timbre-poste sur la carte postale ?
@@ -76866,3 +76860,9 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 방향제 뿌린다고 냄새가 없어지진 않아=La pulvérisation d'un assainisseur d'air n'élimine pas l'odeur
 방향제 향을 라벤더로 바꿨어=J'ai changé le parfum du désodorisant en lavande
 방향제가 다 말라서 향이 안 나=Le désodorisant a séché et a perdu son parfum
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=Ne jetez pas le reçu, vous en avez besoin pour échanger des choses
+영수증 있으면 환불해 드려요=Si vous avez le reçu, nous pouvons vous rembourser
+지갑이 영수증으로 꽉 찼어=Mon portefeuille est rempli de reçus
+영수증 글씨가 다 날아갔어=L'impression sur le reçu est complètement effacée

@@ -49582,12 +49582,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 명함 준 사람 이름이 기억이 안 나=Non ricordo il nome della persona che mi ha dato il biglietto da visita
 명함에 회사 주소가 틀렸어=L'indirizzo dell'azienda sul biglietto da visita è sbagliato
 
-# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
-영수증 버리지 마, 교환할 때 필요해=Non buttare via lo scontrino, ti serve per scambiare le cose
-영수증 있으면 환불해 드려요=Se hai la ricevuta possiamo rimborsarti
-지갑이 영수증으로 꽉 찼어=Il mio portafoglio è pieno di ricevute
-영수증 글씨가 다 날아갔어=La stampa sullo scontrino è completamente sbiadita
-
 # --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
 여행 가서 엽서 보낼게=Ti manderò una cartolina del mio viaggio
 엽서에 우표 붙였어=Hai attaccato un francobollo sulla cartolina?
@@ -49626,3 +49620,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 방향제 뿌린다고 냄새가 없어지진 않아=Spruzzare il deodorante per ambienti non elimina l'odore
 방향제 향을 라벤더로 바꿨어=Ho cambiato il profumo del deodorante per ambienti in lavanda
 방향제가 다 말라서 향이 안 나=Il deodorante per ambienti si è seccato e ha perso il suo profumo
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=Non buttare via lo scontrino, ti serve per scambiare le cose
+영수증 있으면 환불해 드려요=Se hai la ricevuta possiamo rimborsarti
+지갑이 영수증으로 꽉 찼어=Il mio portafoglio è pieno di ricevute
+영수증 글씨가 다 날아갔어=La stampa sullo scontrino è completamente sbiadita

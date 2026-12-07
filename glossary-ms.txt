@@ -39657,12 +39657,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 명함 준 사람 이름이 기억이 안 나=Saya tidak ingat nama orang yang memberi saya kad perniagaan
 명함에 회사 주소가 틀렸어=Alamat syarikat pada kad perniagaan adalah salah
 
-# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
-영수증 버리지 마, 교환할 때 필요해=Jangan buang resit, anda memerlukannya untuk menukar barang
-영수증 있으면 환불해 드려요=Jika anda mempunyai resit, kami boleh memberikan anda bayaran balik
-지갑이 영수증으로 꽉 찼어=Dompet saya penuh dengan resit
-영수증 글씨가 다 날아갔어=Cetakan pada resit telah pudar sepenuhnya
-
 # --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
 여행 가서 엽서 보낼게=Saya akan menghantar poskad daripada perjalanan saya
 엽서에 우표 붙였어=Adakah anda melekatkan setem pos pada poskad?
@@ -39703,3 +39697,9 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 방향제 뿌린다고 냄새가 없어지진 않아=Menyembur penyegar udara tidak menghilangkan bau
 방향제 향을 라벤더로 바꿨어=Saya menukar bau penyegar udara kepada lavender
 방향제가 다 말라서 향이 안 나=Penyegar udara telah kering dan hilang baunya
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=Jangan buang resit, anda memerlukannya untuk menukar barang
+영수증 있으면 환불해 드려요=Jika anda mempunyai resit, kami boleh memberikan anda bayaran balik
+지갑이 영수증으로 꽉 찼어=Dompet saya penuh dengan resit
+영수증 글씨가 다 날아갔어=Cetakan pada resit telah pudar sepenuhnya
