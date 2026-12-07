@@ -45917,3 +45917,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 젓가락 떨어뜨렸어, 새 거 주세요=Yemek çubuklarımı düşürdüm, lütfen bana yeni bir çift getir
 젓가락질 잘하네=Yemek çubuklarıyla aranız iyi
 젓가락으로 그릇 두드리지 마=Yemek çubuklarınızla kaseye vurmayın
+
+# --- 대화 2382: 메신저 자주 쓰는 말 2262 (영화 대사 — 신발끈) (2026-12-07) ---
+신발끈 풀렸어=Ayakkabı bağınız çözülmüş
+이리 와, 신발끈 묶어 줄게=Buraya gel, senin için ayakkabı bağlarını bağlayacağım
+신발끈 밟고 넘어질 뻔했어=Ayakkabımın bağına bastım ve neredeyse düşüyordum
+신발끈 두 번 묶어야 안 풀려=Ayakkabınızın bağcıklarını iki kere bağlayın ki çözülmesin
+신발끈이 끊어졌어=Ayakkabımın bağcığı koptu

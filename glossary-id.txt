@@ -66754,3 +66754,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 젓가락 떨어뜨렸어, 새 거 주세요=Aku menjatuhkan sumpitku, tolong bawakan aku sepasang yang baru
 젓가락질 잘하네=Kamu pandai menggunakan sumpit
 젓가락으로 그릇 두드리지 마=Jangan mengetuk mangkuk dengan sumpit Anda
+
+# --- 대화 2382: 메신저 자주 쓰는 말 2262 (영화 대사 — 신발끈) (2026-12-07) ---
+신발끈 풀렸어=Tali sepatumu terlepas
+이리 와, 신발끈 묶어 줄게=Kemarilah, aku akan mengikatkan tali sepatumu untukmu
+신발끈 밟고 넘어질 뻔했어=Saya menginjak tali sepatu saya dan hampir terjatuh
+신발끈 두 번 묶어야 안 풀려=Ikat tali sepatu Anda dua kali agar tidak terlepas
+신발끈이 끊어졌어=Tali sepatuku putus

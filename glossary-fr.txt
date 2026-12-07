@@ -76626,3 +76626,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 젓가락 떨어뜨렸어, 새 거 주세요=J'ai laissé tomber mes baguettes, s'il te plaît, apporte-m'en une nouvelle paire
 젓가락질 잘하네=Tu es doué avec les baguettes
 젓가락으로 그릇 두드리지 마=Ne tapez pas sur le bol avec vos baguettes
+
+# --- 대화 2382: 메신저 자주 쓰는 말 2262 (영화 대사 — 신발끈) (2026-12-07) ---
+신발끈 풀렸어=Ton lacet est dénoué
+이리 와, 신발끈 묶어 줄게=Viens ici, je vais attacher tes lacets pour toi
+신발끈 밟고 넘어질 뻔했어=J'ai marché sur mes lacets et j'ai failli tomber
+신발끈 두 번 묶어야 안 풀려=Attachez vos lacets deux fois pour qu'ils ne se défont pas
+신발끈이 끊어졌어=Mon lacet s'est cassé

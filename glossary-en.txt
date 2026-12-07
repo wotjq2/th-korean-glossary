@@ -82572,3 +82572,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 젓가락 떨어뜨렸어, 새 거 주세요=I dropped my chopsticks, please bring me a new pair
 젓가락질 잘하네=You are good with chopsticks
 젓가락으로 그릇 두드리지 마=Do not tap the bowl with your chopsticks
+
+# --- 대화 2382: 메신저 자주 쓰는 말 2262 (영화 대사 — 신발끈) (2026-12-07) ---
+신발끈 풀렸어=Your shoelace is untied
+이리 와, 신발끈 묶어 줄게=Come here, I will tie your shoelaces for you
+신발끈 밟고 넘어질 뻔했어=I stepped on my shoelace and almost fell
+신발끈 두 번 묶어야 안 풀려=Tie your shoelaces twice so they do not come undone
+신발끈이 끊어졌어=My shoelace snapped
