@@ -76655,13 +76655,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 신발끈 두 번 묶어야 안 풀려=Faites un double nœud à vos lacets pour qu'ils ne se détachent pas
 신발끈이 끊어졌어=Mon lacet s'est cassé
 
-# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
-비 많이 오니까 우비 입어=Il pleut fort, alors mets un imperméable
-우비 모자 써, 머리 다 젖는다=Remonte la capuche de ton imperméable, tes cheveux seront trempés
-놀이기구 타기 전에 우비 나눠 준대=J'ai entendu dire qu'ils distribuaient des imperméables avant le tour aquatique
-편의점에서 일회용 우비 샀어=J'ai acheté un imperméable jetable au dépanneur
-우비 입었는데도 바지가 다 젖었어=Mon pantalon était mouillé même si je portais un imperméable
-
 # --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
 강판에 갈 때 손 조심해=Attention à ne pas vous couper les doigts avec la râpe
 무 좀 강판에 갈아 줘=Râpe-moi du radis
@@ -76724,3 +76717,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 선크림이 눈에 들어가서 따가워=La crème solaire est entrée dans mes yeux et ça pique
 흐린 날에도 선크림 발라야 돼=Vous devriez porter un écran solaire même par temps nuageux
 등에 선크림 좀 발라 줄래=Pouvez-vous me mettre de la crème solaire sur le dos ?
+
+# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
+비 많이 오니까 우비 입어=Il pleut fort, alors mets un imperméable
+우비 모자 써, 머리 다 젖는다=Remonte la capuche de ton imperméable, tes cheveux seront trempés
+놀이기구 타기 전에 우비 나눠 준대=J'ai entendu dire qu'ils distribuaient des imperméables avant le tour aquatique
+편의점에서 일회용 우비 샀어=J'ai acheté un imperméable jetable au dépanneur
+우비 입었는데도 바지가 다 젖었어=Mon pantalon était mouillé même si je portais un imperméable

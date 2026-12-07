@@ -53305,13 +53305,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 신발끈 두 번 묶어야 안 풀려=Binden Sie Ihre Schnürsenkel mit einem Doppelknoten zusammen, damit sie sich nicht lösen
 신발끈이 끊어졌어=Mein Schnürsenkel ist gerissen
 
-# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
-비 많이 오니까 우비 입어=Es regnet stark, also ziehen Sie einen Regenmantel an
-우비 모자 써, 머리 다 젖는다=Ziehen Sie die Kapuze Ihres Regenmantels hoch, sonst werden Ihre Haare durchnässt
-놀이기구 타기 전에 우비 나눠 준대=Ich habe gehört, dass sie vor der Wasserfahrt Regenmäntel verteilen
-편의점에서 일회용 우비 샀어=Ich habe im Supermarkt einen Einweg-Regenmantel gekauft
-우비 입었는데도 바지가 다 젖었어=Meine Hose wurde nass, obwohl ich einen Regenmantel trug
-
 # --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
 강판에 갈 때 손 조심해=Achten Sie darauf, sich nicht die Finger an der Reibe zu schneiden
 무 좀 강판에 갈아 줘=Reiben Sie etwas Rettich für mich
@@ -53374,3 +53367,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 선크림이 눈에 들어가서 따가워=Sonnencreme ist in meine Augen geraten und brennt
 흐린 날에도 선크림 발라야 돼=Auch an bewölkten Tagen sollten Sie Sonnenschutzmittel tragen
 등에 선크림 좀 발라 줄래=Kannst du etwas Sonnencreme auf meinen Rücken auftragen?
+
+# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
+비 많이 오니까 우비 입어=Es regnet stark, also ziehen Sie einen Regenmantel an
+우비 모자 써, 머리 다 젖는다=Ziehen Sie die Kapuze Ihres Regenmantels hoch, sonst werden Ihre Haare durchnässt
+놀이기구 타기 전에 우비 나눠 준대=Ich habe gehört, dass sie vor der Wasserfahrt Regenmäntel verteilen
+편의점에서 일회용 우비 샀어=Ich habe im Supermarkt einen Einweg-Regenmantel gekauft
+우비 입었는데도 바지가 다 젖었어=Meine Hose wurde nass, obwohl ich einen Regenmantel trug

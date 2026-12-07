@@ -35219,13 +35219,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 신발끈 두 번 묶어야 안 풀려=Itali ang iyong mga sintas ng sapatos sa isang dobleng buhol upang hindi ito kumalas
 신발끈이 끊어졌어=Naputol ang sintas ng sapatos ko
 
-# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
-비 많이 오니까 우비 입어=Malakas ang ulan, kaya magsuot ng kapote
-우비 모자 써, 머리 다 젖는다=Ilagay ang hood ng iyong kapote, ang iyong buhok ay mababad
-놀이기구 타기 전에 우비 나눠 준대=Narinig kong namimigay sila ng kapote bago sumakay sa tubig
-편의점에서 일회용 우비 샀어=Bumili ako ng disposable raincoat sa convenience store
-우비 입었는데도 바지가 다 젖었어=Nabasa ang pantalon ko kahit nakasuot ako ng kapote
-
 # --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
 강판에 갈 때 손 조심해=Mag-ingat na huwag gupitin ang iyong mga daliri sa kudkuran
 강판에 낀 건 칫솔로 닦아=Linisin ang mga piraso na nakaipit sa kudkuran gamit ang isang sipilyo
@@ -35283,3 +35276,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 선크림이 눈에 들어가서 따가워=Nakapasok ang sunscreen sa aking mga mata at nanunuot ito
 흐린 날에도 선크림 발라야 돼=Dapat kang magsuot ng sunscreen kahit na sa maulap na araw
 등에 선크림 좀 발라 줄래=Pwede mo bang lagyan ng sunscreen ang likod ko?
+
+# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
+비 많이 오니까 우비 입어=Malakas ang ulan, kaya magsuot ng kapote
+우비 모자 써, 머리 다 젖는다=Ilagay ang hood ng iyong kapote, ang iyong buhok ay mababad
+놀이기구 타기 전에 우비 나눠 준대=Narinig kong namimigay sila ng kapote bago sumakay sa tubig
+편의점에서 일회용 우비 샀어=Bumili ako ng disposable raincoat sa convenience store
+우비 입었는데도 바지가 다 젖었어=Nabasa ang pantalon ko kahit nakasuot ako ng kapote

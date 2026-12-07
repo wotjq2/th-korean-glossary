@@ -52024,13 +52024,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 신발끈 두 번 묶어야 안 풀려=Zawiąż sznurowadła w podwójny węzeł, aby się nie poluzowały
 신발끈이 끊어졌어=Pękło mi sznurowadło
 
-# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
-비 많이 오니까 우비 입어=Mocno pada deszcz, więc załóż płaszcz przeciwdeszczowy
-우비 모자 써, 머리 다 젖는다=Załóż kaptur płaszcza przeciwdeszczowego, włosy ci zamoczą
-놀이기구 타기 전에 우비 나눠 준대=Słyszałem, że rozdawali płaszcze przeciwdeszczowe przed przejażdżką wodną
-편의점에서 일회용 우비 샀어=Kupiłam w sklepie jednorazowy płaszcz przeciwdeszczowy
-우비 입었는데도 바지가 다 젖었어=Moje spodnie zamoczyły się, mimo że miałem na sobie płaszcz przeciwdeszczowy
-
 # --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
 강판에 갈 때 손 조심해=Uważaj, aby nie skaleczyć palców na tarce
 무 좀 강판에 갈아 줘=Zetrzyj dla mnie trochę rzodkiewki
@@ -52093,3 +52086,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 선크림이 눈에 들어가서 따가워=Krem z filtrem przeciwsłonecznym dostał się do oczu i piecze
 흐린 날에도 선크림 발라야 돼=Nawet w pochmurne dni należy nosić kremy z filtrem przeciwsłonecznym
 등에 선크림 좀 발라 줄래=Czy możesz nałożyć mi na plecy trochę kremu z filtrem przeciwsłonecznym?
+
+# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
+비 많이 오니까 우비 입어=Mocno pada deszcz, więc załóż płaszcz przeciwdeszczowy
+놀이기구 타기 전에 우비 나눠 준대=Słyszałem, że rozdawali płaszcze przeciwdeszczowe przed przejażdżką wodną
+편의점에서 일회용 우비 샀어=Kupiłam w sklepie jednorazowy płaszcz przeciwdeszczowy
+우비 입었는데도 바지가 다 젖었어=Moje spodnie zamoczyły się, mimo że miałem na sobie płaszcz przeciwdeszczowy
