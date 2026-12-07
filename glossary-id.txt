@@ -65797,13 +65797,6 @@ PC방 가자=Ayo main game di warnet
 드럼통에 구운 게 제일 맛있어=Yang dipanggang dalam tong logam rasanya paling enak
 김치랑 같이 먹으면 꿀맛이야=Dengan kimchi, rasanya luar biasa
 
-# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
-면 잘라 드릴까요=Bolehkah aku memotongkan mie untukmu?
-식초랑 겨자 넣으면 더 맛있어=Rasanya lebih enak dengan cuka dan mustard
-국물이 살얼음처럼 차가워=Kaldunya sangat dingin hingga ada es tipis di dalamnya
-물냉 먹을래, 비냉 먹을래=Mau mie dingin kuahnya atau yang campur pedas?
-고기 먹고 마무리는 냉면이지=Setelah daging panggang, Anda harus mengakhirinya dengan mie dingin
-
 # --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
 팥은 따로 주세요=Tolong beri saya kacang merah secara terpisah
 녹기 전에 빨리 먹어=Makanlah dengan cepat sebelum meleleh
@@ -65843,3 +65836,10 @@ PC방 가자=Ayo main game di warnet
 은행 줍는 사람들이 많네=Ada banyak orang yang memetik kacang ginkgo
 책 사이에 은행잎을 끼워 말렸어=Saya meletakkan daun ginkgo di antara halaman buku untuk mengeringkannya
 은행 구워 먹으면 고소해=Kacang ginkgo panggang rasanya kaya dan lezat
+
+# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
+면 잘라 드릴까요=Bolehkah aku memotongkan mie untukmu?
+식초랑 겨자 넣으면 더 맛있어=Rasanya lebih enak dengan cuka dan mustard
+국물이 살얼음처럼 차가워=Kaldunya sangat dingin hingga ada es tipis di dalamnya
+물냉 먹을래, 비냉 먹을래=Mau mie dingin kuahnya atau yang campur pedas?
+고기 먹고 마무리는 냉면이지=Setelah daging panggang, Anda harus mengakhirinya dengan mie dingin

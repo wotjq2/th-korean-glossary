@@ -75670,13 +75670,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 드럼통에 구운 게 제일 맛있어=Ceux rôtis dans un fût en métal ont le meilleur goût
 김치랑 같이 먹으면 꿀맛이야=Avec le kimchi, c'est délicieux
 
-# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
-면 잘라 드릴까요=Dois-je couper les nouilles pour toi ?
-식초랑 겨자 넣으면 더 맛있어=C'est meilleur avec du vinaigre et de la moutarde
-국물이 살얼음처럼 차가워=Le bouillon est si froid qu'il contient de la glace fine
-물냉 먹을래, 비냉 먹을래=Voulez-vous les nouilles froides dans un bouillon ou les mélanges épicés ?
-고기 먹고 마무리는 냉면이지=Après la viande grillée, il faut finir par des nouilles froides
-
 # --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
 팥은 따로 주세요=S'il vous plaît, donnez-moi les haricots rouges séparément
 녹기 전에 빨리 먹어=Mangez-le vite avant qu'il ne fonde
@@ -75716,3 +75709,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 은행 줍는 사람들이 많네=Il y a beaucoup de gens qui ramassent des noix de ginkgo
 책 사이에 은행잎을 끼워 말렸어=Je mets une feuille de ginkgo entre les pages d'un livre pour la sécher
 은행 구워 먹으면 고소해=Les noix de ginkgo grillées ont un goût riche et délicieux
+
+# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
+면 잘라 드릴까요=Dois-je couper les nouilles pour toi ?
+식초랑 겨자 넣으면 더 맛있어=C'est meilleur avec du vinaigre et de la moutarde
+국물이 살얼음처럼 차가워=Le bouillon est si froid qu'il contient de la glace fine
+물냉 먹을래, 비냉 먹을래=Voulez-vous les nouilles froides dans un bouillon ou les mélanges épicés ?
+고기 먹고 마무리는 냉면이지=Après la viande grillée, il faut finir par des nouilles froides

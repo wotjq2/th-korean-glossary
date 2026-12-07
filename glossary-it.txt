@@ -48432,13 +48432,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 드럼통에 구운 게 제일 맛있어=Quelli tostati in una botte di metallo hanno un sapore migliore
 김치랑 같이 먹으면 꿀맛이야=Con il kimchi ha un sapore incredibile
 
-# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
-면 잘라 드릴까요=Ti taglio le tagliatelle?
-식초랑 겨자 넣으면 더 맛있어=Ha un sapore migliore con aceto e senape
-국물이 살얼음처럼 차가워=Il brodo è così freddo che contiene ghiaccio sottile
-물냉 먹을래, 비냉 먹을래=Hai voglia delle tagliatelle fredde in brodo o di quelle miste piccanti?
-고기 먹고 마무리는 냉면이지=Dopo la carne alla griglia non potete non concludere con le tagliatelle fredde
-
 # --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
 팥은 따로 주세요=Per favore, dammi i fagioli rossi separatamente
 녹기 전에 빨리 먹어=Mangiatelo velocemente prima che si sciolga
@@ -48478,3 +48471,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 은행 줍는 사람들이 많네=Ci sono molte persone che raccolgono noci di ginkgo
 책 사이에 은행잎을 끼워 말렸어=Ho messo una foglia di ginkgo tra le pagine di un libro per asciugarlo
 은행 구워 먹으면 고소해=Le noci di ginkgo tostate hanno un sapore ricco e delizioso
+
+# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
+면 잘라 드릴까요=Ti taglio le tagliatelle?
+식초랑 겨자 넣으면 더 맛있어=Ha un sapore migliore con aceto e senape
+국물이 살얼음처럼 차가워=Il brodo è così freddo che contiene ghiaccio sottile
+물냉 먹을래, 비냉 먹을래=Hai voglia delle tagliatelle fredde in brodo o di quelle miste piccanti?
+고기 먹고 마무리는 냉면이지=Dopo la carne alla griglia non potete non concludere con le tagliatelle fredde

@@ -51044,13 +51044,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 드럼통에 구운 게 제일 맛있어=Najlepiej smakują te pieczone w metalowej beczce
 김치랑 같이 먹으면 꿀맛이야=Z kimchi smakuje rewelacyjnie
 
-# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
-면 잘라 드릴까요=Mam ci pokroić makaron?
-식초랑 겨자 넣으면 더 맛있어=Lepiej smakuje z octem i musztardą
-국물이 살얼음처럼 차가워=Rosół jest tak zimny, że jest w nim cienki lód
-물냉 먹을래, 비냉 먹을래=Masz ochotę na zimny makaron w bulionie czy na ostro, mieszany?
-고기 먹고 마무리는 냉면이지=Po grillowanym mięsie należy zakończyć zimnym makaronem
-
 # --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
 팥은 따로 주세요=Proszę, daj mi osobno czerwoną fasolę
 녹기 전에 빨리 먹어=Zjedz to szybko, zanim się rozpuści
@@ -51090,3 +51083,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 은행 줍는 사람들이 많네=Jest wielu ludzi zbierających orzechy miłorzębu
 책 사이에 은행잎을 끼워 말렸어=Włożyłem liść miłorzębu między strony książki, żeby go wysuszyć
 은행 구워 먹으면 고소해=Prażone orzechy miłorzębu mają bogaty i pyszny smak
+
+# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
+면 잘라 드릴까요=Mam ci pokroić makaron?
+식초랑 겨자 넣으면 더 맛있어=Lepiej smakuje z octem i musztardą
+국물이 살얼음처럼 차가워=Rosół jest tak zimny, że jest w nim cienki lód
+물냉 먹을래, 비냉 먹을래=Masz ochotę na zimny makaron w bulionie czy na ostro, mieszany?
+고기 먹고 마무리는 냉면이지=Po grillowanym mięsie należy zakończyć zimnym makaronem

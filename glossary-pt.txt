@@ -50360,13 +50360,6 @@ PC방 가자=Vamos jogar no cibercafé
 드럼통에 구운 게 제일 맛있어=Os assados em barril de metal têm o melhor sabor
 김치랑 같이 먹으면 꿀맛이야=Com kimchi, o sabor é incrível
 
-# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
-면 잘라 드릴까요=Devo cortar o macarrão para você?
-식초랑 겨자 넣으면 더 맛있어=Fica melhor com vinagre e mostarda
-국물이 살얼음처럼 차가워=O caldo está tão frio que tem gelo fino
-물냉 먹을래, 비냉 먹을래=Você quer o macarrão frio em caldo ou o misto picante?
-고기 먹고 마무리는 냉면이지=Depois da carne grelhada, tem que finalizar com macarrão frio
-
 # --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
 팥은 따로 주세요=Por favor, me dê o feijão vermelho separadamente
 녹기 전에 빨리 먹어=Coma rapidamente antes que derreta
@@ -50406,3 +50399,10 @@ PC방 가자=Vamos jogar no cibercafé
 은행 줍는 사람들이 많네=Há muitas pessoas colhendo nozes de ginkgo
 책 사이에 은행잎을 끼워 말렸어=Coloquei uma folha de ginkgo entre as páginas de um livro para secar
 은행 구워 먹으면 고소해=Nozes de ginkgo torradas têm um sabor rico e delicioso
+
+# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
+면 잘라 드릴까요=Devo cortar o macarrão para você?
+식초랑 겨자 넣으면 더 맛있어=Fica melhor com vinagre e mostarda
+국물이 살얼음처럼 차가워=O caldo está tão frio que tem gelo fino
+물냉 먹을래, 비냉 먹을래=Você quer o macarrão frio em caldo ou o misto picante?
+고기 먹고 마무리는 냉면이지=Depois da carne grelhada, tem que finalizar com macarrão frio

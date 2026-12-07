@@ -81605,13 +81605,6 @@ PC방 가자=Let's go play games at the internet cafe
 드럼통에 구운 게 제일 맛있어=The ones roasted in a metal barrel taste the best
 김치랑 같이 먹으면 꿀맛이야=With kimchi, it tastes amazing
 
-# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
-면 잘라 드릴까요=Shall I cut the noodles for you?
-식초랑 겨자 넣으면 더 맛있어=It tastes better with vinegar and mustard
-국물이 살얼음처럼 차가워=The broth is so cold it has thin ice in it
-물냉 먹을래, 비냉 먹을래=Do you want the cold noodles in broth or the spicy mixed ones?
-고기 먹고 마무리는 냉면이지=After grilled meat, you have to finish with cold noodles
-
 # --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
 팥은 따로 주세요=Please give me the red beans separately
 녹기 전에 빨리 먹어=Eat it quickly before it melts
@@ -81651,3 +81644,10 @@ PC방 가자=Let's go play games at the internet cafe
 은행 줍는 사람들이 많네=There are lots of people picking up ginkgo nuts
 책 사이에 은행잎을 끼워 말렸어=I put a ginkgo leaf between the pages of a book to dry it
 은행 구워 먹으면 고소해=Roasted ginkgo nuts taste rich and delicious
+
+# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
+면 잘라 드릴까요=Shall I cut the noodles for you?
+식초랑 겨자 넣으면 더 맛있어=It tastes better with vinegar and mustard
+국물이 살얼음처럼 차가워=The broth is so cold it has thin ice in it
+물냉 먹을래, 비냉 먹을래=Do you want the cold noodles in broth or the spicy mixed ones?
+고기 먹고 마무리는 냉면이지=After grilled meat, you have to finish with cold noodles
