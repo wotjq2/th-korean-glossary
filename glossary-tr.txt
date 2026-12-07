@@ -45176,3 +45176,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 소파 혼자 다 차지하지 마=Kanepenin tamamını kaplamayın
 소파가 꺼져서 앉으면 푹 빠져=Kanepe sarktı, bu yüzden oturduğunuzda hemen batıyorsunuz
 고양이가 소파를 다 긁어 놨어=Kedi bütün kanepeyi pençeledi
+
+# --- 대화 2273: 메신저 자주 쓰는 말 2153 (영화 대사 — 초인종) (2026-12-07) ---
+초인종 울렸어, 누가 왔나 봐=Kapı zili çaldı biri burada olmalı
+모르는 사람이면 문 열어 주지 마=Tanımadığınız biriyse kapıyı açmayın
+누가 초인종 누르고 도망갔어=Birisi kapı zilini çaldı ve kaçtı
+초인종이 고장 났나 봐, 소리가 안 나=Kapı zili kırık olmalı, ses çıkarmıyor
+아기 자니까 초인종 누르지 마세요=Bebek uyuyor lütfen zili çalmayın

@@ -50569,3 +50569,10 @@ PC방 가자=Vamos jogar no cibercafé
 소파 혼자 다 차지하지 마=Não ocupe todo o sofá
 소파가 꺼져서 앉으면 푹 빠져=O sofá cedeu, então você afunda quando se senta
 고양이가 소파를 다 긁어 놨어=O gato arranhou todo o sofá
+
+# --- 대화 2273: 메신저 자주 쓰는 말 2153 (영화 대사 — 초인종) (2026-12-07) ---
+초인종 울렸어, 누가 왔나 봐=A campainha tocou, alguém deve estar aqui
+모르는 사람이면 문 열어 주지 마=Se for alguém que você não conhece, não abra a porta
+누가 초인종 누르고 도망갔어=Alguém tocou a campainha e fugiu
+초인종이 고장 났나 봐, 소리가 안 나=A campainha deve estar quebrada, não faz barulho
+아기 자니까 초인종 누르지 마세요=O bebê está dormindo, por favor não toque a campainha

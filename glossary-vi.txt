@@ -68898,3 +68898,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 소파 혼자 다 차지하지 마=Không chiếm toàn bộ ghế sofa
 소파가 꺼져서 앉으면 푹 빠져=Sofa đã bị võng khiến bạn bị lún ngay khi ngồi
 고양이가 소파를 다 긁어 놨어=Con mèo cào lên toàn bộ ghế sofa
+
+# --- 대화 2273: 메신저 자주 쓰는 말 2153 (영화 대사 — 초인종) (2026-12-07) ---
+초인종 울렸어, 누가 왔나 봐=Chuông cửa reo, chắc chắn có người ở đây
+모르는 사람이면 문 열어 주지 마=Nếu là người không quen thì đừng mở cửa
+누가 초인종 누르고 도망갔어=Có người bấm chuông rồi bỏ chạy
+초인종이 고장 났나 봐, 소리가 안 나=Chuông cửa chắc chắn bị hỏng, không phát ra âm thanh
+아기 자니까 초인종 누르지 마세요=Bé đang ngủ xin đừng bấm chuông
