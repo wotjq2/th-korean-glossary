@@ -69680,13 +69680,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 머리끈이 너무 꽉 껴서 머리 아파=Dây buộc tóc chặt quá khiến tôi đau đầu
 머리 질끈 묶고 시작해야지=Tôi sẽ buộc tóc thật chặt và bắt đầu
 
-# --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
-시계가 멈췄어, 배터리 나갔나 봐=Đồng hồ của tôi ngừng hoạt động, chắc là hết pin
-시계 좀 봐 줘, 지금 몇 시야=Nhìn đồng hồ, mấy giờ rồi?
-시계가 오 분 빨라=Đồng hồ chạy nhanh năm phút
-시곗줄이 끊어졌어=Dây đeo đồng hồ của tôi bị đứt
-아빠가 물려주신 시계야=Đây là chiếc đồng hồ mà bố tôi đã truyền lại cho tôi
-
 # --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
 넥타이 매는 법 좀 알려 줘=Hãy chỉ cho tôi cách thắt cà vạt
 넥타이 비뚤어졌어, 이리 와 봐=Cà vạt của bạn không thẳng, lại đây
@@ -69741,3 +69734,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 생강은 강판에 갈아서 넣어=Nghiền gừng trước khi thêm vào
 강판에 낀 건 칫솔로 닦아=Làm sạch các mảnh vụn bị kẹt trong dụng cụ xay bằng bàn chải đánh răng
 강판에 끝까지 갈지 말고 조금 남겨=Đừng bào hết mà để lại một ít
+
+# --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
+시계가 멈췄어, 배터리 나갔나 봐=Đồng hồ của tôi ngừng hoạt động, chắc là hết pin
+시계 좀 봐 줘, 지금 몇 시야=Nhìn đồng hồ, mấy giờ rồi?
+시계가 오 분 빨라=Đồng hồ chạy nhanh năm phút
+시곗줄이 끊어졌어=Dây đeo đồng hồ của tôi bị đứt
+아빠가 물려주신 시계야=Đây là chiếc đồng hồ mà bố tôi đã truyền lại cho tôi

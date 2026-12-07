@@ -82608,13 +82608,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 머리끈이 너무 꽉 껴서 머리 아파=The hair tie is so tight that it gives me a headache
 머리 질끈 묶고 시작해야지=I will tie my hair back tight and get started
 
-# --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
-시계가 멈췄어, 배터리 나갔나 봐=My watch stopped, the battery must be dead
-시계 좀 봐 줘, 지금 몇 시야=Look at your watch, what time is it?
-시계가 오 분 빨라=The watch is five minutes fast
-시곗줄이 끊어졌어=My watch strap broke
-아빠가 물려주신 시계야=This is the watch my dad passed down to me
-
 # --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
 넥타이 매는 법 좀 알려 줘=Show me how to tie a necktie
 넥타이 비뚤어졌어, 이리 와 봐=Your necktie is not straight, come here
@@ -82670,3 +82663,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 생강은 강판에 갈아서 넣어=Grate the ginger before you add it
 강판에 낀 건 칫솔로 닦아=Clean the bits stuck in the grater with a toothbrush
 강판에 끝까지 갈지 말고 조금 남겨=Do not grate it all the way down, leave a little
+
+# --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
+시계가 멈췄어, 배터리 나갔나 봐=My watch stopped, the battery must be dead
+시계 좀 봐 줘, 지금 몇 시야=Look at your watch, what time is it?
+시계가 오 분 빨라=The watch is five minutes fast
+시곗줄이 끊어졌어=My watch strap broke
+아빠가 물려주신 시계야=This is the watch my dad passed down to me
