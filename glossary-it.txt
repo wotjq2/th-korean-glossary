@@ -48834,3 +48834,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 스테이플러에 손가락 찍혔어=Mi sono incastrato il dito nella cucitrice
 심이 걸려서 안 나와=I punti metallici sono inceppati e quindi non escono
 스테이플러 심 빼는 거 어디 있어=Dov'è il levapunti?
+
+# --- 대화 2301: 메신저 자주 쓰는 말 2181 (영화 대사 — 연필깎이) (2026-12-07) ---
+연필 좀 깎아 줄래=Puoi temperarmi la matita?
+너무 뾰족하게 깎으면 심이 부러져=Se affili troppo la matita, la mina si rompe
+연필깎이 통 좀 비워=Svuota i trucioli dal temperamatite
+칼로 깎으니까 모양이 엉망이야=Ho affilato la matita con un coltello, quindi sembra un disastro
+연필이 몽당연필이 됐어=La matita si è trasformata in un minuscolo mozzicone

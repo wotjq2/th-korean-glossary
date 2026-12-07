@@ -50759,3 +50759,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 스테이플러에 손가락 찍혔어=Fiquei com o dedo preso no grampeador
 심이 걸려서 안 나와=Os grampos estão presos, então não sairão
 스테이플러 심 빼는 거 어디 있어=Onde está o removedor de grampos?
+
+# --- 대화 2301: 메신저 자주 쓰는 말 2181 (영화 대사 — 연필깎이) (2026-12-07) ---
+연필 좀 깎아 줄래=Você pode apontar meu lápis?
+너무 뾰족하게 깎으면 심이 부러져=Se você apontar demais o lápis, a grafite quebra
+연필깎이 통 좀 비워=Esvazie as aparas do apontador de lápis
+칼로 깎으니까 모양이 엉망이야=Afiei o lápis com uma faca, então parece uma bagunça
+연필이 몽당연필이 됐어=O lápis se transformou em um pequeno toco
