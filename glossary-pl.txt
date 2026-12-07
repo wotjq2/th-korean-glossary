@@ -51247,3 +51247,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 누워 보고 사야 해=Zanim kupisz, musisz się na nim położyć
 매트리스에 커피 쏟았어=Rozlałam kawę na materac
 새 매트리스 들이니까 꿀잠 잤어=Dzięki nowemu materacowi spałem naprawdę głęboko
+
+# --- 대화 2272: 메신저 자주 쓰는 말 2152 (영화 대사 — 소파) (2026-12-07) ---
+소파에서 자지 말고 들어가서 자=Nie śpij na sofie, idź do łóżka
+소파 밑에서 동전이 나왔어=Znalazłem kilka monet pod kanapą
+소파 혼자 다 차지하지 마=Nie zabieraj całej sofy
+소파가 꺼져서 앉으면 푹 빠져=Sofa zapadła się, więc zatapiasz się w niej, kiedy siedzisz
+고양이가 소파를 다 긁어 놨어=Kot podrapał całą sofę

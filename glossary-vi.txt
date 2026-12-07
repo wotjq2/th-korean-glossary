@@ -68891,3 +68891,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 누워 보고 사야 해=Bạn phải nằm xuống nó trước khi mua nó
 매트리스에 커피 쏟았어=Tôi làm đổ cà phê lên nệm
 새 매트리스 들이니까 꿀잠 잤어=Có tấm nệm mới, tôi ngủ rất sâu
+
+# --- 대화 2272: 메신저 자주 쓰는 말 2152 (영화 대사 — 소파) (2026-12-07) ---
+소파에서 자지 말고 들어가서 자=Đừng ngủ trên ghế sofa, hãy đi ngủ đi
+소파 밑에서 동전이 나왔어=Tôi tìm thấy một số đồng xu dưới ghế sofa
+소파 혼자 다 차지하지 마=Không chiếm toàn bộ ghế sofa
+소파가 꺼져서 앉으면 푹 빠져=Sofa đã bị võng khiến bạn bị lún ngay khi ngồi
+고양이가 소파를 다 긁어 놨어=Con mèo cào lên toàn bộ ghế sofa

@@ -38722,3 +38722,10 @@ PC방 가자=Jom main game kat internet cafe
 누워 보고 사야 해=Anda perlu berbaring di atasnya sebelum anda membelinya
 매트리스에 커피 쏟았어=Saya menumpahkan kopi di atas tilam
 새 매트리스 들이니까 꿀잠 잤어=Dengan tilam baru, saya tidur dengan nyenyak
+
+# --- 대화 2272: 메신저 자주 쓰는 말 2152 (영화 대사 — 소파) (2026-12-07) ---
+소파에서 자지 말고 들어가서 자=Jangan tidur di sofa, pergi tidur
+소파 밑에서 동전이 나왔어=Saya menjumpai beberapa syiling di bawah sofa
+소파 혼자 다 차지하지 마=Jangan ambil seluruh sofa
+소파가 꺼져서 앉으면 푹 빠져=Sofa telah melorot, jadi anda tenggelam betul-betul apabila anda duduk
+고양이가 소파를 다 긁어 놨어=Kucing itu mencakar seluruh sofa

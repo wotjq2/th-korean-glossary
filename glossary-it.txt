@@ -48635,3 +48635,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 누워 보고 사야 해=Devi sdraiarti sopra prima di acquistarlo
 매트리스에 커피 쏟았어=Ho rovesciato il caffè sul materasso
 새 매트리스 들이니까 꿀잠 잤어=Con il materasso nuovo ho dormito davvero profondamente
+
+# --- 대화 2272: 메신저 자주 쓰는 말 2152 (영화 대사 — 소파) (2026-12-07) ---
+소파에서 자지 말고 들어가서 자=Non dormire sul divano, vai a letto
+소파 밑에서 동전이 나왔어=Ho trovato delle monete sotto il divano
+소파 혼자 다 차지하지 마=Non occupare l'intero divano
+소파가 꺼져서 앉으면 푹 빠져=Il divano è ceduto, quindi sprofondi quando ti siedi
+고양이가 소파를 다 긁어 놨어=Il gatto ha artigliato tutto il divano
