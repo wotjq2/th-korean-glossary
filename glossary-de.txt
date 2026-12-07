@@ -52699,13 +52699,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 폰에 계산기 있잖아=Ihr Telefon verfügt über einen Taschenrechner
 영 하나 더 붙였네=Du hast eine Null zu viel hinzugefügt
 
-# --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
-스테이플러 심 다 떨어졌어=Der Hefter hat keine Heftklammern mehr
-서류 왼쪽 위에 한 번만 찍어 줘=Legen Sie eine Heftklammer in die obere linke Ecke des Papiers
-스테이플러에 손가락 찍혔어=Ich habe meinen Finger im Hefter eingeklemmt
-심이 걸려서 안 나와=Die Heftklammern sind verklemmt, sodass sie nicht herauskommen
-스테이플러 심 빼는 거 어디 있어=Wo ist der Klammerentferner?
-
 # --- 대화 2301: 메신저 자주 쓰는 말 2181 (영화 대사 — 연필깎이) (2026-12-07) ---
 연필 좀 깎아 줄래=Kannst du meinen Bleistift spitzen?
 너무 뾰족하게 깎으면 심이 부러져=Wenn Sie den Bleistift zu stark anspitzen, bricht die Mine
@@ -52747,3 +52740,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 지우개 가루 좀 털어=Bürsten Sie die kleinen Radiergummireste weg
 볼펜으로 쓴 건 안 지워져=Sie können nicht löschen, was mit einem Stift geschrieben steht
 지우개가 다 닳아서 콩알만 해=Ich habe den Radiergummi so oft benutzt, dass er jetzt die Größe einer Bohne hat
+
+# --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
+스테이플러 심 다 떨어졌어=Der Hefter hat keine Heftklammern mehr
+서류 왼쪽 위에 한 번만 찍어 줘=Legen Sie eine Heftklammer in die obere linke Ecke des Papiers
+스테이플러에 손가락 찍혔어=Ich habe meinen Finger im Hefter eingeklemmt
+심이 걸려서 안 나와=Die Heftklammern sind verklemmt, sodass sie nicht herauskommen
+스테이플러 심 빼는 거 어디 있어=Wo ist der Klammerentferner?

@@ -51424,13 +51424,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 폰에 계산기 있잖아=Twój telefon ma kalkulator
 영 하나 더 붙였네=Dodałeś o jedno zero za dużo
 
-# --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
-스테이플러 심 다 떨어졌어=W zszywaczu skończyły się zszywki
-서류 왼쪽 위에 한 번만 찍어 줘=Umieść jedną zszywkę w lewym górnym rogu papieru
-스테이플러에 손가락 찍혔어=Palec utknął mi w zszywaczu
-심이 걸려서 안 나와=Zszywki zacięły się i nie wyjdą
-스테이플러 심 빼는 거 어디 있어=Gdzie jest rozszywacz?
-
 # --- 대화 2301: 메신저 자주 쓰는 말 2181 (영화 대사 — 연필깎이) (2026-12-07) ---
 연필 좀 깎아 줄래=Czy możesz zaostrzyć mój ołówek?
 너무 뾰족하게 깎으면 심이 부러져=Jeśli zbyt mocno naostrzysz ołówek, grafit pęknie
@@ -51470,3 +51463,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 지우개 좀 빌려줄래=Czy mogę pożyczyć twoją gumkę?
 지우개 가루 좀 털어=Wytrzyj małe kawałki gumki
 볼펜으로 쓴 건 안 지워져=Nie da się wymazać tego, co jest zapisane piórem
+
+# --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
+스테이플러 심 다 떨어졌어=W zszywaczu skończyły się zszywki
+서류 왼쪽 위에 한 번만 찍어 줘=Umieść jedną zszywkę w lewym górnym rogu papieru
+스테이플러에 손가락 찍혔어=Palec utknął mi w zszywaczu
+심이 걸려서 안 나와=Zszywki zacięły się i nie wyjdą
+스테이플러 심 빼는 거 어디 있어=Gdzie jest rozszywacz?

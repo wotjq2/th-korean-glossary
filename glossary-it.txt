@@ -48815,13 +48815,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 폰에 계산기 있잖아=Il tuo telefono ha una calcolatrice
 영 하나 더 붙였네=Hai aggiunto uno zero di troppo
 
-# --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
-스테이플러 심 다 떨어졌어=La cucitrice ha esaurito i punti metallici
-서류 왼쪽 위에 한 번만 찍어 줘=Metti una graffetta nell'angolo in alto a sinistra dei fogli
-스테이플러에 손가락 찍혔어=Mi sono incastrato il dito nella cucitrice
-심이 걸려서 안 나와=I punti metallici sono inceppati e quindi non escono
-스테이플러 심 빼는 거 어디 있어=Dov'è il levapunti?
-
 # --- 대화 2301: 메신저 자주 쓰는 말 2181 (영화 대사 — 연필깎이) (2026-12-07) ---
 연필 좀 깎아 줄래=Puoi temperarmi la matita?
 너무 뾰족하게 깎으면 심이 부러져=Se affili troppo la matita, la mina si rompe
@@ -48862,3 +48855,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 세게 지우다가 종이가 찢어졌어=Ho cancellato con troppa forza e ho strappato la carta
 볼펜으로 쓴 건 안 지워져=Non puoi cancellare ciò che è scritto a penna
 지우개가 다 닳아서 콩알만 해=Ho usato così tanto la gomma che ora ha le dimensioni di un fagiolo
+
+# --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
+스테이플러 심 다 떨어졌어=La cucitrice ha esaurito i punti metallici
+서류 왼쪽 위에 한 번만 찍어 줘=Metti una graffetta nell'angolo in alto a sinistra dei fogli
+심이 걸려서 안 나와=I punti metallici sono inceppati e quindi non escono
+스테이플러 심 빼는 거 어디 있어=Dov'è il levapunti?

@@ -50742,13 +50742,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 폰에 계산기 있잖아=Seu telefone tem uma calculadora
 영 하나 더 붙였네=Você adicionou um zero a mais
 
-# --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
-스테이플러 심 다 떨어졌어=O grampeador está sem grampos
-서류 왼쪽 위에 한 번만 찍어 줘=Coloque um grampo no canto superior esquerdo dos papéis
-스테이플러에 손가락 찍혔어=Fiquei com o dedo preso no grampeador
-심이 걸려서 안 나와=Os grampos estão presos, então não sairão
-스테이플러 심 빼는 거 어디 있어=Onde está o removedor de grampos?
-
 # --- 대화 2301: 메신저 자주 쓰는 말 2181 (영화 대사 — 연필깎이) (2026-12-07) ---
 연필 좀 깎아 줄래=Você pode apontar meu lápis?
 너무 뾰족하게 깎으면 심이 부러져=Se você apontar demais o lápis, a grafite quebra
@@ -50787,3 +50780,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 지우개 좀 빌려줄래=Posso emprestar sua borracha?
 볼펜으로 쓴 건 안 지워져=Você não pode apagar o que está escrito a caneta
 지우개가 다 닳아서 콩알만 해=Usei tanto a borracha que agora ela está do tamanho de um feijão
+
+# --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
+스테이플러 심 다 떨어졌어=O grampeador está sem grampos
+서류 왼쪽 위에 한 번만 찍어 줘=Coloque um grampo no canto superior esquerdo dos papéis
+스테이플러에 손가락 찍혔어=Fiquei com o dedo preso no grampeador
+심이 걸려서 안 나와=Os grampos estão presos, então não sairão
+스테이플러 심 빼는 거 어디 있어=Onde está o removedor de grampos?
