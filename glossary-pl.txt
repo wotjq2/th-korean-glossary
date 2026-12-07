@@ -51831,3 +51831,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 쿠션 커버 빨아야겠다=Muszę wyprać poszewki na poduszki
 쿠션으로 때리지 마=Nie uderzaj mnie poduszką
 소파에 쿠션이 너무 많아서 앉을 데가 없어=Na sofie jest tyle poduszek, że nie ma gdzie usiąść
+
+# --- 대화 2358: 메신저 자주 쓰는 말 2238 (영화 대사 — 방석) (2026-12-07) ---
+손님 오시니까 방석 좀 꺼내=Nadchodzą goście, więc przygotuj poduszki podłogowe
+바닥이 차니까 방석 깔고 앉아=Podłoga jest zimna, więc usiądź na poduszce
+오래 앉아 있었더니 엉덩이가 아파=Siedziałem tak długo, że boli mnie tyłek
+방석이 납작해졌어=Poduszka podłogowa się rozpłaszczyła
+방석 위에 고양이가 자리 잡았어=Kot usiadł na poduszce podłogowej
