@@ -48478,3 +48478,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 국물이 살얼음처럼 차가워=Il brodo è così freddo che contiene ghiaccio sottile
 물냉 먹을래, 비냉 먹을래=Hai voglia delle tagliatelle fredde in brodo o di quelle miste piccanti?
 고기 먹고 마무리는 냉면이지=Dopo la carne alla griglia non potete non concludere con le tagliatelle fredde
+
+# --- 대화 2249: 메신저 자주 쓰는 말 2129 (영화 대사 — 파마) (2026-12-07) ---
+파마가 너무 뽀글뽀글하게 나왔어=La permanente è venuta troppo riccia
+일주일 만에 파마가 다 풀렸어=La mia permanente si è completamente allentata in appena una settimana
+파마하는 데 세 시간이나 걸렸어=Per ottenere la permanente ci sono volute tre ore intere
+자연스러운 웨이브로 해 주세요=Per favore, dammi onde dall'aspetto naturale
+아줌마 파마 같다고 놀리지 마=Non prendermi in giro dicendomi che sembra una permanente da vecchia signora
