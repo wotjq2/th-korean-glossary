@@ -76916,3 +76916,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 모르는 사람이면 인터폰으로만 얘기해=Si no conoces a la persona, habla sólo por el intercomunicador.
 인터폰 화면이 너무 어두워서 얼굴이 안 보여=La pantalla del intercomunicador está demasiado oscura para ver una cara.
 경비실에서 인터폰 왔어=La oficina de seguridad llamó al intercomunicador.
+
+# --- 대화 2423: 메신저 자주 쓰는 말 2303 (영화 대사 — 전등 스위치) (2026-12-07) ---
+전등 스위치가 어디 있는지 안 보여=no encuentro el interruptor de la luz
+자기 전에 불 끄고 자=Apaga la luz antes de irte a dormir
+스위치를 눌렀는데 불이 안 들어와=Presioné el interruptor pero la luz no se enciende
+화장실 불 켜 놓고 나왔지=Dejaste la luz del baño encendida, ¿verdad?
+스위치에 손이 안 닿아=No puedo alcanzar el interruptor

@@ -52273,3 +52273,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 모르는 사람이면 인터폰으로만 얘기해=Jeżeli nie znasz danej osoby, rozmawiaj wyłącznie przez domofon
 인터폰 화면이 너무 어두워서 얼굴이 안 보여=Ekran domofonu jest zbyt ciemny, aby zobaczyć twarz
 경비실에서 인터폰 왔어=Biuro ochrony zadzwoniło przez domofon
+
+# --- 대화 2423: 메신저 자주 쓰는 말 2303 (영화 대사 — 전등 스위치) (2026-12-07) ---
+전등 스위치가 어디 있는지 안 보여=Nie mogę znaleźć włącznika światła
+자기 전에 불 끄고 자=Wyłącz światło przed pójściem spać
+스위치를 눌렀는데 불이 안 들어와=Przekręciłem włącznik, ale kontrolka się nie zaświeciła
+화장실 불 켜 놓고 나왔지=Zostawiłeś włączone światło w łazience, prawda?
+스위치에 손이 안 닿아=Nie mogę dosięgnąć przełącznika

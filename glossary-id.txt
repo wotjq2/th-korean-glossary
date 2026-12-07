@@ -67034,3 +67034,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 모르는 사람이면 인터폰으로만 얘기해=Jika Anda tidak mengenal orang tersebut, bicaralah melalui interkom saja
 인터폰 화면이 너무 어두워서 얼굴이 안 보여=Layar interkom terlalu gelap untuk melihat wajah
 경비실에서 인터폰 왔어=Kantor keamanan memanggil interkom
+
+# --- 대화 2423: 메신저 자주 쓰는 말 2303 (영화 대사 — 전등 스위치) (2026-12-07) ---
+전등 스위치가 어디 있는지 안 보여=Saya tidak dapat menemukan saklar lampu
+자기 전에 불 끄고 자=Matikan lampu sebelum Anda tidur
+스위치를 눌렀는데 불이 안 들어와=Saya menekan tombolnya tetapi lampunya tidak menyala
+화장실 불 켜 놓고 나왔지=Anda membiarkan lampu kamar mandi menyala, bukan?
+스위치에 손이 안 닿아=Saya tidak dapat mencapai saklarnya

@@ -82855,3 +82855,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 모르는 사람이면 인터폰으로만 얘기해=If you do not know the person, only talk through the intercom
 인터폰 화면이 너무 어두워서 얼굴이 안 보여=The intercom screen is too dark to see a face
 경비실에서 인터폰 왔어=The security office called on the intercom
+
+# --- 대화 2423: 메신저 자주 쓰는 말 2303 (영화 대사 — 전등 스위치) (2026-12-07) ---
+전등 스위치가 어디 있는지 안 보여=I cannot find the light switch
+자기 전에 불 끄고 자=Turn off the light before you go to sleep
+스위치를 눌렀는데 불이 안 들어와=I flipped the switch but the light will not come on
+화장실 불 켜 놓고 나왔지=You left the bathroom light on, right?
+스위치에 손이 안 닿아=I cannot reach the switch

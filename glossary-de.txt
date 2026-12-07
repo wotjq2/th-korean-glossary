@@ -53554,3 +53554,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 모르는 사람이면 인터폰으로만 얘기해=Wenn Sie die Person nicht kennen, sprechen Sie nur über die Gegensprechanlage
 인터폰 화면이 너무 어두워서 얼굴이 안 보여=Der Bildschirm der Gegensprechanlage ist zu dunkel, um ein Gesicht zu erkennen
 경비실에서 인터폰 왔어=Das Sicherheitsbüro meldete sich über die Gegensprechanlage
+
+# --- 대화 2423: 메신저 자주 쓰는 말 2303 (영화 대사 — 전등 스위치) (2026-12-07) ---
+전등 스위치가 어디 있는지 안 보여=Ich kann den Lichtschalter nicht finden
+자기 전에 불 끄고 자=Schalten Sie das Licht aus, bevor Sie schlafen gehen
+스위치를 눌렀는데 불이 안 들어와=Ich habe den Schalter umgelegt, aber das Licht geht nicht an
+화장실 불 켜 놓고 나왔지=Du hast das Badezimmerlicht angelassen, oder?
+스위치에 손이 안 닿아=Ich kann den Schalter nicht erreichen
