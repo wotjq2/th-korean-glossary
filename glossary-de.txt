@@ -53469,3 +53469,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 주걱에 밥풀이 말라붙었어=Reiskörner sind getrocknet und kleben an der Reisschaufel
 밥 다 되면 주걱으로 한 번 섞어=Wenn der Reis fertig ist, rühren Sie ihn einmal mit dem Reisrührer um
 주걱 어디 뒀어=Wo hast du das Reispaddel hingelegt?
+
+# --- 대화 2410: 메신저 자주 쓰는 말 2290 (영화 대사 — 손수건) (2026-12-07) ---
+손수건으로 땀 좀 닦아=Wischen Sie Ihren Schweiß mit einem Taschentuch ab
+손수건 빌려줄까=Möchtest du mein Taschentuch ausleihen?
+요즘 손수건 들고 다니는 사람 별로 없어=Heutzutage tragen nicht mehr viele Menschen ein Taschentuch
+손수건 다려서 반듯하게 접어 놨어=Ich habe die Taschentücher gebügelt und ordentlich gefaltet
+울지 마, 여기 손수건=Weine nicht, hier ist ein Taschentuch

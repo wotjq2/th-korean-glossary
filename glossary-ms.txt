@@ -39657,3 +39657,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 주걱에 밥풀이 말라붙었어=Biji-bijian beras telah kering dan melekat pada senduk nasi
 밥 다 되면 주걱으로 한 번 섞어=Bila nasi dah masak, kacau sekali dengan dayung
 주걱 어디 뒀어=Di manakah anda meletakkan dayung padi?
+
+# --- 대화 2410: 메신저 자주 쓰는 말 2290 (영화 대사 — 손수건) (2026-12-07) ---
+손수건으로 땀 좀 닦아=Lap peluh dengan sapu tangan
+손수건 빌려줄까=Awak nak pinjam sapu tangan saya?
+요즘 손수건 들고 다니는 사람 별로 없어=Tidak ramai yang membawa sapu tangan hari ini
+손수건 다려서 반듯하게 접어 놨어=Aku menggosok sapu tangan dan melipatnya kemas
+울지 마, 여기 손수건=Jangan menangis, ini adalah sapu tangan
