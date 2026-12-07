@@ -52369,3 +52369,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 식탁에서 휴대폰 보지 마=Nie patrz na telefon leżący na stole
 밥 다 먹었으면 식탁 치워=Jeśli skończyłeś jeść, posprzątaj ze stołu
 식탁 다리가 흔들거려=Noga stołu jest chwiejna
+
+# --- 대화 2437: 메신저 자주 쓰는 말 2317 (영화 대사 — 목걸이) (2026-12-07) ---
+이 목걸이 생일 선물로 받은 거야=Dostałam ten naszyjnik w prezencie urodzinowym
+목걸이 줄이 끊어졌어=Łańcuch naszyjnika się zerwał
+목걸이 좀 채워 줄래=Czy możesz zapiąć mi mój naszyjnik?
+목걸이가 엉켜서 못 풀겠어=Mój naszyjnik jest splątany i nie mogę go rozplątać
+목걸이 하니까 훨씬 화사해 보여=Naszyjnik sprawi, że będziesz wyglądać znacznie jaśniej
