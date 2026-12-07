@@ -50955,3 +50955,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 까치 둥지 때문에 정전이 됐대=Mówią, że zabrakło prądu z powodu gniazda sroki
 까치가 감나무에 남은 감을 쪼아 먹어=Sroka dziobi pozostawione na drzewie persymony
 까치밥으로 몇 개는 남겨 두자=Powinniśmy zostawić kilka na drzewie dla ptaków
+
+# --- 대화 2229: 메신저 자주 쓰는 말 2109 (영화 대사 — 비둘기) (2026-12-07) ---
+비둘기한테 먹이 주지 마세요=Proszę nie karmić gołębi
+광장에 비둘기가 너무 많아=Na placu jest za dużo gołębi
+차에 비둘기 똥 떨어졌어=Gołębie odchody spadły na mój samochód
+비둘기가 사람을 안 무서워해=Gołębie nie boją się ludzi
+베란다 실외기 뒤에 둥지를 틀었어=Gołębie założyły gniazdo za klimatyzatorem zewnętrznym na balkonie
