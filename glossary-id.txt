@@ -66261,13 +66261,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 도마 소리가 경쾌하네=Suara potongan di talenan begitu merdu
 도마에 김치 물 들었어=Talenan ternoda oleh kimchi
 
-# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
-계란이 프라이팬에 눌어붙었어=Telurnya menempel di penggorengan
-팬을 먼저 충분히 달궈=Panaskan wajan dengan baik terlebih dahulu
-기름 튀니까 뒤로 물러나=Mundur, minyaknya berceceran
-코팅이 다 벗겨졌어, 새로 사야겠다=Lapisannya sudah terkelupas semua, saya perlu membeli yang baru
-팬 한 번 휙 뒤집어 봐=Gerakkan panci dengan cepat ke atas untuk membalik makanan
-
 # --- 대화 2312: 메신저 자주 쓰는 말 2192 (영화 대사 — 주전자) (2026-12-07) ---
 주전자 물 끓는다, 불 꺼=Ketel sudah mendidih, matikan kompor
 주전자에 보리차 끓여 놨어=Saya membuat teh jelai di ketel
@@ -66323,3 +66316,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 냄비 바닥 다 태웠어=Saya membakar seluruh bagian bawah panci
 손잡이 뜨거우니까 장갑 끼고 잡아=Pegangannya panas, jadi gunakan sarung tangan oven untuk memegangnya
 라면은 양은냄비에 끓여야 맛있어=Ramen paling enak dimasak dalam panci aluminium tipis
+
+# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
+계란이 프라이팬에 눌어붙었어=Telurnya menempel di penggorengan
+팬을 먼저 충분히 달궈=Panaskan wajan dengan baik terlebih dahulu
+기름 튀니까 뒤로 물러나=Mundur, minyaknya berceceran
+코팅이 다 벗겨졌어, 새로 사야겠다=Lapisannya sudah terkelupas semua, saya perlu membeli yang baru
+팬 한 번 휙 뒤집어 봐=Gerakkan panci dengan cepat ke atas untuk membalik makanan

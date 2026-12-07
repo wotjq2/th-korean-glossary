@@ -76145,12 +76145,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 도마 소리가 경쾌하네=El sonido del corte en la tabla de cortar es tan alegre.
 도마에 김치 물 들었어=La tabla de cortar se manchó con kimchi.
 
-# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
-계란이 프라이팬에 눌어붙었어=El huevo pegado a la sartén.
-팬을 먼저 충분히 달궈=Primero calienta bien la sartén
-코팅이 다 벗겨졌어, 새로 사야겠다=Se ha despegado todo el revestimiento, necesito comprar uno nuevo.
-팬 한 번 휙 뒤집어 봐=Dale un tirón rápido a la sartén hacia arriba para voltear la comida.
-
 # --- 대화 2312: 메신저 자주 쓰는 말 2192 (영화 대사 — 주전자) (2026-12-07) ---
 주전자 물 끓는다, 불 꺼=La tetera está hirviendo, apaga el fuego.
 주전자에 보리차 끓여 놨어=Hice té de cebada en la tetera.
@@ -76206,3 +76200,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 냄비 바닥 다 태웠어=Quemé todo el fondo de la olla.
 손잡이 뜨거우니까 장갑 끼고 잡아=El mango está caliente, así que use guantes de cocina para sujetarlo.
 라면은 양은냄비에 끓여야 맛있어=El ramen sabe mejor cocinado en una olla delgada de aluminio
+
+# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
+계란이 프라이팬에 눌어붙었어=El huevo pegado a la sartén.
+팬을 먼저 충분히 달궈=Primero calienta bien la sartén
+코팅이 다 벗겨졌어, 새로 사야겠다=Se ha despegado todo el revestimiento, necesito comprar uno nuevo.
+팬 한 번 휙 뒤집어 봐=Dale un tirón rápido a la sartén hacia arriba para voltear la comida.

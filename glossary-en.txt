@@ -82074,13 +82074,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 도마 소리가 경쾌하네=The sound of chopping on the cutting board is so cheerful
 도마에 김치 물 들었어=The cutting board got stained by kimchi
 
-# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
-계란이 프라이팬에 눌어붙었어=The egg stuck to the frying pan
-팬을 먼저 충분히 달궈=Heat the pan well first
-기름 튀니까 뒤로 물러나=Stand back, the oil is splattering
-코팅이 다 벗겨졌어, 새로 사야겠다=The coating has all peeled off, I need to buy a new one
-팬 한 번 휙 뒤집어 봐=Give the pan a quick jerk upward to flip the food
-
 # --- 대화 2312: 메신저 자주 쓰는 말 2192 (영화 대사 — 주전자) (2026-12-07) ---
 주전자 물 끓는다, 불 꺼=The kettle is boiling, turn off the stove
 주전자에 보리차 끓여 놨어=I made barley tea in the kettle
@@ -82136,3 +82129,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 냄비 바닥 다 태웠어=I burned the whole bottom of the pot
 손잡이 뜨거우니까 장갑 끼고 잡아=The handle is hot, so use oven mitts to hold it
 라면은 양은냄비에 끓여야 맛있어=Ramen tastes best cooked in a thin aluminum pot
+
+# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
+계란이 프라이팬에 눌어붙었어=The egg stuck to the frying pan
+팬을 먼저 충분히 달궈=Heat the pan well first
+기름 튀니까 뒤로 물러나=Stand back, the oil is splattering
+코팅이 다 벗겨졌어, 새로 사야겠다=The coating has all peeled off, I need to buy a new one
+팬 한 번 휙 뒤집어 봐=Give the pan a quick jerk upward to flip the food
