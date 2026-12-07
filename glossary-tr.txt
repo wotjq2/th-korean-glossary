@@ -46076,13 +46076,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 향초가 다 녹아서 심지만 남았어=Mum eridi ve geriye sadece fitil kaldı
 집들이 선물로 향초 어때=Yeni eve taşınma hediyesi olarak kokulu bir muma ne dersiniz?
 
-# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
-차에 방향제 냄새가 너무 독해=Arabanın hava spreyi çok güçlü kokuyor
-화장실에 방향제 하나 놔 줘=Benim için banyoya bir oda spreyi koy
-방향제 뿌린다고 냄새가 없어지진 않아=Oda spreyi püskürtmek kokuyu gidermez
-방향제 향을 라벤더로 바꿨어=Oda spreyi kokusunu lavanta olarak değiştirdim
-방향제가 다 말라서 향이 안 나=Oda spreyi kurumuş ve kokusunu kaybetmiş
-
 # --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
 꽃병 물 좀 갈아 줘=Vazodaki suyu değiştirin
 꽃병 깨뜨렸어, 미안해=Vazoyu kırdım özür dilerim
@@ -46155,3 +46148,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 생강은 강판에 갈아서 넣어=Eklemeden önce zencefili rendeleyin
 강판에 낀 건 칫솔로 닦아=Rendeye sıkışan parçaları diş fırçasıyla temizleyin
 강판에 끝까지 갈지 말고 조금 남겨=Tamamen rendelemeyin, biraz bırakın
+
+# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
+차에 방향제 냄새가 너무 독해=Arabanın hava spreyi çok güçlü kokuyor
+화장실에 방향제 하나 놔 줘=Benim için banyoya bir oda spreyi koy
+방향제 뿌린다고 냄새가 없어지진 않아=Oda spreyi püskürtmek kokuyu gidermez
+방향제 향을 라벤더로 바꿨어=Oda spreyi kokusunu lavanta olarak değiştirdim
+방향제가 다 말라서 향이 안 나=Oda spreyi kurumuş ve kokusunu kaybetmiş

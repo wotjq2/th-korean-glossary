@@ -66914,13 +66914,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 향초가 다 녹아서 심지만 남았어=Lilinnya meleleh dan hanya sumbunya yang tersisa
 집들이 선물로 향초 어때=Bagaimana dengan lilin beraroma sebagai hadiah pindah rumah?
 
-# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
-차에 방향제 냄새가 너무 독해=Pengharum ruangan mobil baunya terlalu menyengat
-화장실에 방향제 하나 놔 줘=Taruh pengharum ruangan di kamar mandi untukku
-방향제 뿌린다고 냄새가 없어지진 않아=Menyemprotkan pengharum ruangan tidak menghilangkan baunya
-방향제 향을 라벤더로 바꿨어=Saya mengganti aroma pengharum ruangan ke lavender
-방향제가 다 말라서 향이 안 나=Pengharum ruangan telah mengering dan kehilangan aromanya
-
 # --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
 꽃병 물 좀 갈아 줘=Ganti air dalam vas
 꽃병 깨뜨렸어, 미안해=Aku memecahkan vasnya, aku minta maaf
@@ -66993,3 +66986,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 생강은 강판에 갈아서 넣어=Parut jahe sebelum Anda menambahkannya
 강판에 낀 건 칫솔로 닦아=Bersihkan bagian yang tersangkut di parutan dengan sikat gigi
 강판에 끝까지 갈지 말고 조금 남겨=Jangan diparut seluruhnya, sisakan sedikit saja
+
+# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
+차에 방향제 냄새가 너무 독해=Pengharum ruangan mobil baunya terlalu menyengat
+화장실에 방향제 하나 놔 줘=Taruh pengharum ruangan di kamar mandi untukku
+방향제 뿌린다고 냄새가 없어지진 않아=Menyemprotkan pengharum ruangan tidak menghilangkan baunya
+방향제 향을 라벤더로 바꿨어=Saya mengganti aroma pengharum ruangan ke lavender
+방향제가 다 말라서 향이 안 나=Pengharum ruangan telah mengering dan kehilangan aromanya

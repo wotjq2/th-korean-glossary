@@ -52154,12 +52154,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 향초가 다 녹아서 심지만 남았어=Świeca się stopiła i został tylko knot
 집들이 선물로 향초 어때=A może świeca zapachowa jako prezent na parapetówkę?
 
-# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
-차에 방향제 냄새가 너무 독해=Odświeżacz do samochodu pachnie zdecydowanie za mocno
-화장실에 방향제 하나 놔 줘=Umieść dla mnie odświeżacz powietrza w łazience
-방향제 향을 라벤더로 바꿨어=Zmieniłam zapach odświeżacza na lawendowy
-방향제가 다 말라서 향이 안 나=Odświeżacz powietrza wysechł i stracił swój zapach
-
 # --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
 꽃병 물 좀 갈아 줘=Zmień wodę w wazonie
 꽃병 깨뜨렸어, 미안해=Przepraszam, stłukłem wazon
@@ -52233,3 +52227,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 생강은 강판에 갈아서 넣어=Zetrzyj imbir przed dodaniem
 강판에 낀 건 칫솔로 닦아=Za pomocą szczoteczki do zębów oczyść kawałki, które utknęły na tarce
 강판에 끝까지 갈지 말고 조금 남겨=Nie rozcieraj go do końca, zostaw trochę
+
+# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
+차에 방향제 냄새가 너무 독해=Odświeżacz do samochodu pachnie zdecydowanie za mocno
+화장실에 방향제 하나 놔 줘=Umieść dla mnie odświeżacz powietrza w łazience
+방향제 향을 라벤더로 바꿨어=Zmieniłam zapach odświeżacza na lawendowy
+방향제가 다 말라서 향이 안 나=Odświeżacz powietrza wysechł i stracił swój zapach
