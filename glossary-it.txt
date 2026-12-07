@@ -48911,13 +48911,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 뚜껑 꽉 안 닫으면 가방에 샌다=Se non chiudi bene il coperchio, perde nella borsa
 일회용 컵 대신 텀블러 써=Usa un bicchiere invece di una tazza usa e getta
 
-# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
-이쑤시개 있어요=Hai degli stuzzicadenti?
-고기가 이 사이에 꼈어=C'è della carne incastrata tra i miei denti
-과일에 이쑤시개 꽂아 놨어=Ho infilato degli stuzzicadenti nella frutta
-이 쑤실 때는 입 가려=Copriti la bocca quando usi uno stuzzicadenti
-식당 나갈 때 이쑤시개 하나 챙겨 가=Prendi uno stuzzicadenti mentre esci dal ristorante
-
 # --- 대화 2316: 메신저 자주 쓰는 말 2196 (영화 대사 — 병따개) (2026-12-07) ---
 병따개 어디 있어=Dov'è l'apribottiglie?
 숟가락으로 따 줄게=Lo aprirò con un cucchiaio
@@ -48959,3 +48952,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 빨대 필요 없어요=Non ho bisogno di una cannuccia
 빨대 꽂아 줄게=Metterò una cannuccia nella tua bevanda per te
 빨대로 거품 불지 마=Smettila di fare bolle con la cannuccia
+
+# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
+이쑤시개 있어요=Hai degli stuzzicadenti?
+고기가 이 사이에 꼈어=C'è della carne incastrata tra i miei denti
+과일에 이쑤시개 꽂아 놨어=Ho infilato degli stuzzicadenti nella frutta
+이 쑤실 때는 입 가려=Copriti la bocca quando usi uno stuzzicadenti
+식당 나갈 때 이쑤시개 하나 챙겨 가=Prendi uno stuzzicadenti mentre esci dal ristorante

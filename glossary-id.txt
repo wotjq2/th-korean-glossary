@@ -66275,13 +66275,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 뚜껑 꽉 안 닫으면 가방에 샌다=Jika Anda tidak menutupnya dengan rapat, maka akan bocor di dalam tas Anda
 일회용 컵 대신 텀블러 써=Gunakan gelas bukan gelas sekali pakai
 
-# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
-이쑤시개 있어요=Apakah kamu punya tusuk gigi?
-고기가 이 사이에 꼈어=Ada daging yang tersangkut di sela-sela gigiku
-과일에 이쑤시개 꽂아 놨어=Saya menusukkan tusuk gigi ke dalam buah
-이 쑤실 때는 입 가려=Tutupi mulut Anda saat menggunakan tusuk gigi
-식당 나갈 때 이쑤시개 하나 챙겨 가=Ambil tusuk gigi saat Anda keluar dari restoran
-
 # --- 대화 2316: 메신저 자주 쓰는 말 2196 (영화 대사 — 병따개) (2026-12-07) ---
 병따개 어디 있어=Dimana pembuka botolnya?
 숟가락으로 따 줄게=Saya akan membukanya dengan sendok
@@ -66323,3 +66316,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 빨대 필요 없어요=Saya tidak butuh sedotan
 빨대 꽂아 줄게=Aku akan menaruh sedotan di minumanmu untukmu
 빨대로 거품 불지 마=Berhentilah meniup gelembung dengan sedotan Anda
+
+# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
+이쑤시개 있어요=Apakah kamu punya tusuk gigi?
+고기가 이 사이에 꼈어=Ada daging yang tersangkut di sela-sela gigiku
+과일에 이쑤시개 꽂아 놨어=Saya menusukkan tusuk gigi ke dalam buah
+이 쑤실 때는 입 가려=Tutupi mulut Anda saat menggunakan tusuk gigi
+식당 나갈 때 이쑤시개 하나 챙겨 가=Ambil tusuk gigi saat Anda keluar dari restoran

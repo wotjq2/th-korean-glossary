@@ -45442,13 +45442,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 뚜껑 꽉 안 닫으면 가방에 샌다=Kapağını sıkı kapatmazsanız çantanıza sızar
 일회용 컵 대신 텀블러 써=Tek kullanımlık bardak yerine bardak kullanın
 
-# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
-이쑤시개 있어요=Kürdan var mı?
-고기가 이 사이에 꼈어=Dişlerimin arasına et sıkıştı
-과일에 이쑤시개 꽂아 놨어=Meyvelerin arasına kürdan soktum
-이 쑤실 때는 입 가려=Kürdan kullanırken ağzınızı kapatın
-식당 나갈 때 이쑤시개 하나 챙겨 가=Restorandan çıkarken bir kürdan alın
-
 # --- 대화 2316: 메신저 자주 쓰는 말 2196 (영화 대사 — 병따개) (2026-12-07) ---
 병따개 어디 있어=Şişe açacağı nerede?
 숟가락으로 따 줄게=Kaşıkla açacağım
@@ -45490,3 +45483,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 빨대 필요 없어요=Pipete ihtiyacım yok
 빨대 꽂아 줄게=Senin için içeceğine pipet koyacağım
 빨대로 거품 불지 마=Pipetinizle baloncuk üflemeyi bırakın
+
+# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
+이쑤시개 있어요=Kürdan var mı?
+고기가 이 사이에 꼈어=Dişlerimin arasına et sıkıştı
+과일에 이쑤시개 꽂아 놨어=Meyvelerin arasına kürdan soktum
+이 쑤실 때는 입 가려=Kürdan kullanırken ağzınızı kapatın
+식당 나갈 때 이쑤시개 하나 챙겨 가=Restorandan çıkarken bir kürdan alın
