@@ -52852,3 +52852,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 국자 어디 갔지=Wo ist die Kelle geblieben?
 국물 흘리지 않게 천천히 옮겨=Tragen Sie es langsam, damit Sie die Suppe nicht verschütten
 국자 냄비에 걸쳐 놔=Legen Sie die Schöpfkelle über den Topfrand
+
+# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
+에어프라이어에 돌리면 바삭해=In der Heißluftfritteuse wird es knusprig
+중간에 한 번 뒤집어 줘=Nach der Hälfte der Zeit einmal umdrehen
+종이 호일 깔면 청소가 편해=Das Auslegen mit Pergamentpapier erleichtert die Reinigung
+냉동 만두 에어프라이어에 구워 먹자=Wir sollten gefrorene Knödel in der Heißluftfritteuse kochen
+에어프라이어 산 뒤로 기름을 거의 안 써=Seit ich die Heißluftfritteuse gekauft habe, verwende ich kaum noch Öl

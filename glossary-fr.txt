@@ -76203,3 +76203,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 국자 어디 갔지=Où est passée la louche ?
 국물 흘리지 않게 천천히 옮겨=Portez-le lentement pour ne pas renverser la soupe
 국자 냄비에 걸쳐 놔=Posez la louche sur le bord du pot
+
+# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
+에어프라이어에 돌리면 바삭해=Il ressort croustillant dans la friteuse à air
+중간에 한 번 뒤집어 줘=Retournez-le une fois à mi-parcours
+종이 호일 깔면 청소가 편해=Le recouvrir de papier sulfurisé facilite le nettoyage
+냉동 만두 에어프라이어에 구워 먹자=Nous devrions faire cuire des boulettes surgelées dans la friteuse à air
+에어프라이어 산 뒤로 기름을 거의 안 써=Depuis l'achat de la friteuse à air, je n'utilise pratiquement pas d'huile

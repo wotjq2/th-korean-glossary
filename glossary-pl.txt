@@ -51572,3 +51572,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 국자 어디 갔지=Gdzie poszła chochla?
 국물 흘리지 않게 천천히 옮겨=Noś go powoli, aby nie rozlać zupy
 국자 냄비에 걸쳐 놔=Połóż chochlę na krawędzi garnka
+
+# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
+에어프라이어에 돌리면 바삭해=Wychodzi chrupiące we frytownicy
+중간에 한 번 뒤집어 줘=W połowie obróć go raz na drugą stronę
+종이 호일 깔면 청소가 편해=Wyłożenie go pergaminem ułatwia czyszczenie
+냉동 만두 에어프라이어에 구워 먹자=Zamrożone knedle powinniśmy ugotować w frytkownicy
+에어프라이어 산 뒤로 기름을 거의 안 써=Odkąd kupiłem frytownicę, prawie nie używam oleju
