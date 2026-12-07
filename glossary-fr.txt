@@ -77103,3 +77103,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 섬유유연제는 헹굼할 때 넣어=Ajouter l'assouplissant pendant le cycle de rinçage
 수건엔 섬유유연제 넣지 마, 물을 안 먹어=N'utilisez pas d'assouplissant sur les serviettes, elles cessent d'absorber l'eau.
 섬유유연제 덕분에 빨래가 뽀송해=Grâce à l'assouplissant, le linge est doux et moelleux
+
+# --- 대화 2451: 메신저 자주 쓰는 말 2331 (영화 대사 — 제습기) (2026-12-07) ---
+제습기 물통 가득 찼어, 비워 줘=Le réservoir d'eau du déshumidificateur est plein, videz-le
+장마철엔 제습기 없으면 못 살아=Je ne peux pas vivre sans déshumidificateur pendant la saison des pluies
+제습기 틀어 놓으면 빨래가 금방 말라=Le linge sèche rapidement si vous laissez le déshumidificateur allumé
+방이 눅눅해서 제습기 틀었어=La pièce était humide, alors j'ai allumé le déshumidificateur
+제습기 때문에 방이 더워졌어=Le déshumidificateur rendait la pièce chaude

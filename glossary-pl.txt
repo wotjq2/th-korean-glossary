@@ -52466,3 +52466,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 섬유유연제는 헹굼할 때 넣어=Dodaj płyn zmiękczający do tkanin podczas cyklu płukania
 수건엔 섬유유연제 넣지 마, 물을 안 먹어=Nie używaj płynu zmiękczającego do ręczników, przestają one wchłaniać wodę
 섬유유연제 덕분에 빨래가 뽀송해=Dzięki zmiękczaczowi do tkanin pranie jest miękkie i puszyste
+
+# --- 대화 2451: 메신저 자주 쓰는 말 2331 (영화 대사 — 제습기) (2026-12-07) ---
+제습기 물통 가득 찼어, 비워 줘=Zbiornik na wodę osuszacza jest pełny, opróżnij go
+장마철엔 제습기 없으면 못 살아=W porze deszczowej nie mogę żyć bez osuszacza
+제습기 틀어 놓으면 빨래가 금방 말라=Pranie schnie szybko, jeśli osuszacz jest włączony
+방이 눅눅해서 제습기 틀었어=W pokoju było wilgotno, więc włączyłem osuszacz
+제습기 때문에 방이 더워졌어=Osuszacz sprawił, że w pomieszczeniu było gorąco

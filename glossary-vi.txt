@@ -70105,3 +70105,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 섬유유연제는 헹굼할 때 넣어=Thêm chất làm mềm vải trong chu trình xả
 수건엔 섬유유연제 넣지 마, 물을 안 먹어=Không dùng nước xả vải lên khăn tắm, chúng sẽ ngừng hút nước
 섬유유연제 덕분에 빨래가 뽀송해=Nhờ có chất làm mềm vải, đồ giặt trở nên mềm mại và bồng bềnh
+
+# --- 대화 2451: 메신저 자주 쓰는 말 2331 (영화 대사 — 제습기) (2026-12-07) ---
+제습기 물통 가득 찼어, 비워 줘=Bình chứa nước của máy hút ẩm đã đầy, hãy đổ đi
+장마철엔 제습기 없으면 못 살아=Không thể sống thiếu máy hút ẩm vào mùa mưa
+제습기 틀어 놓으면 빨래가 금방 말라=Đồ giặt khô nhanh nếu bạn bật máy hút ẩm
+방이 눅눅해서 제습기 틀었어=Phòng ẩm nên mình bật máy hút ẩm
+제습기 때문에 방이 더워졌어=Máy hút ẩm khiến căn phòng nóng bức

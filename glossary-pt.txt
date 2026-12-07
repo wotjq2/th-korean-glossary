@@ -51788,3 +51788,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 섬유유연제는 헹굼할 때 넣어=Adicione o amaciante durante o ciclo de enxágue
 수건엔 섬유유연제 넣지 마, 물을 안 먹어=Não use amaciante nas toalhas, elas param de absorver água
 섬유유연제 덕분에 빨래가 뽀송해=Graças ao amaciante, a roupa fica macia e fofa
+
+# --- 대화 2451: 메신저 자주 쓰는 말 2331 (영화 대사 — 제습기) (2026-12-07) ---
+제습기 물통 가득 찼어, 비워 줘=O tanque de água do desumidificador está cheio, esvazie-o
+장마철엔 제습기 없으면 못 살아=Não consigo viver sem desumidificador na estação das chuvas
+제습기 틀어 놓으면 빨래가 금방 말라=A roupa seca rapidamente se você mantiver o desumidificador ligado
+방이 눅눅해서 제습기 틀었어=A sala estava úmida, então liguei o desumidificador
+제습기 때문에 방이 더워졌어=O desumidificador deixou a sala quente

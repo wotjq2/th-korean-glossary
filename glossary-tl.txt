@@ -35660,3 +35660,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 섬유유연제는 헹굼할 때 넣어=Idagdag ang panlambot ng tela sa panahon ng ikot ng banlawan
 수건엔 섬유유연제 넣지 마, 물을 안 먹어=Huwag gumamit ng pampalambot ng tela sa mga tuwalya, humihinto sila sa pagsipsip ng tubig
 섬유유연제 덕분에 빨래가 뽀송해=Salamat sa panlambot ng tela, malambot at malambot ang labahan
+
+# --- 대화 2451: 메신저 자주 쓰는 말 2331 (영화 대사 — 제습기) (2026-12-07) ---
+제습기 물통 가득 찼어, 비워 줘=Ang tangke ng tubig ng dehumidifier ay puno, walang laman ito
+장마철엔 제습기 없으면 못 살아=Hindi ako mabubuhay nang walang dehumidifier sa tag-ulan
+제습기 틀어 놓으면 빨래가 금방 말라=Mabilis na natutuyo ang paglalaba kung pananatilihin mong naka-on ang dehumidifier
+방이 눅눅해서 제습기 틀었어=Basa ang kwarto, kaya binuksan ko ang dehumidifier
+제습기 때문에 방이 더워졌어=Pinainit ng dehumidifier ang silid
