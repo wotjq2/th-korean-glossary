@@ -48726,13 +48726,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 천장이 낮으니까 머리 조심해=Il soffitto è basso, quindi fai attenzione alla testa
 다락방에서 이상한 소리가 나=C'è uno strano rumore proveniente dalla soffitta
 
-# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
-신발장에서 냄새가 나=C'è un odore proveniente dalla scarpiera
-신발장이 꽉 차서 더 못 넣어=La scarpiera è così piena che non c'è nient'altro
-안 신는 신발은 좀 버려=Butta via le scarpe che non indossi
-신발장에 숯 넣어 두면 냄새 안 나=Se metti il carbone nella scarpiera, smetterà di sentire l'odore
-젖은 신발은 말려서 넣어=Asciugare le scarpe bagnate prima di indossarle
-
 # --- 대화 2287: 메신저 자주 쓰는 말 2167 (영화 대사 — 배수구) (2026-12-07) ---
 배수구가 막혀서 물이 안 내려가=Lo scarico è intasato quindi l'acqua non scende
 음식물 찌꺼기가 걸려 있어=Vi sono incastrati degli avanzi di cibo
@@ -48766,3 +48759,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 안 쓰는 물건은 창고에 넣어 둬=Metti le cose che non usiamo nel ripostiglio
 창고 열쇠 누가 갖고 있어=Chi ha la chiave del ripostiglio?
 창고에 곰팡이가 피었어=Nel magazzino è cresciuta la muffa
+
+# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
+신발장에서 냄새가 나=C'è un odore proveniente dalla scarpiera
+신발장이 꽉 차서 더 못 넣어=La scarpiera è così piena che non c'è nient'altro
+안 신는 신발은 좀 버려=Butta via le scarpe che non indossi
+신발장에 숯 넣어 두면 냄새 안 나=Se metti il carbone nella scarpiera, smetterà di sentire l'odore
+젖은 신발은 말려서 넣어=Asciugare le scarpe bagnate prima di indossarle

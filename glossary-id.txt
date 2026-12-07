@@ -66092,13 +66092,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 천장이 낮으니까 머리 조심해=Langit-langitnya rendah, jadi perhatikan kepalamu
 다락방에서 이상한 소리가 나=Ada suara aneh yang datang dari loteng
 
-# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
-신발장에서 냄새가 나=Ada bau yang berasal dari lemari sepatu
-신발장이 꽉 차서 더 못 넣어=Lemari sepatu sangat penuh sehingga tidak ada lagi yang muat
-안 신는 신발은 좀 버려=Buang sepatu yang tidak Anda pakai
-신발장에 숯 넣어 두면 냄새 안 나=Jika Anda memasukkan arang ke dalam lemari sepatu, baunya akan hilang
-젖은 신발은 말려서 넣어=Keringkan sepatu basah sebelum Anda memasangnya
-
 # --- 대화 2287: 메신저 자주 쓰는 말 2167 (영화 대사 — 배수구) (2026-12-07) ---
 배수구가 막혀서 물이 안 내려가=Saluran airnya mampet, sehingga air tidak turun
 음식물 찌꺼기가 걸려 있어=Sisa makanan tersangkut di dalamnya
@@ -66132,3 +66125,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 안 쓰는 물건은 창고에 넣어 둬=Letakkan barang-barang yang tidak kita gunakan di ruang penyimpanan
 창고 열쇠 누가 갖고 있어=Siapa yang memiliki kunci ruang penyimpanan?
 창고에 곰팡이가 피었어=Jamur telah tumbuh di ruang penyimpanan
+
+# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
+신발장에서 냄새가 나=Ada bau yang berasal dari lemari sepatu
+신발장이 꽉 차서 더 못 넣어=Lemari sepatu sangat penuh sehingga tidak ada lagi yang muat
+안 신는 신발은 좀 버려=Buang sepatu yang tidak Anda pakai
+신발장에 숯 넣어 두면 냄새 안 나=Jika Anda memasukkan arang ke dalam lemari sepatu, baunya akan hilang
+젖은 신발은 말려서 넣어=Keringkan sepatu basah sebelum Anda memasangnya

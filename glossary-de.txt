@@ -52610,13 +52610,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 천장이 낮으니까 머리 조심해=Die Decke ist niedrig, also achten Sie auf Ihren Kopf
 다락방에서 이상한 소리가 나=Aus dem Dachboden kommt ein seltsames Geräusch
 
-# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
-신발장에서 냄새가 나=Aus dem Schuhschrank kommt ein Geruch
-신발장이 꽉 차서 더 못 넣어=Der Schuhschrank ist so voll, dass nichts mehr hineinpasst
-안 신는 신발은 좀 버려=Werfen Sie die Schuhe weg, die Sie nicht tragen
-신발장에 숯 넣어 두면 냄새 안 나=Wenn Sie Holzkohle in den Schuhschrank legen, stoppt das den Geruch
-젖은 신발은 말려서 넣어=Trocknen Sie nasse Schuhe, bevor Sie sie anziehen
-
 # --- 대화 2287: 메신저 자주 쓰는 말 2167 (영화 대사 — 배수구) (2026-12-07) ---
 배수구가 막혀서 물이 안 내려가=Der Abfluss ist verstopft, sodass das Wasser nicht abfließen kann
 음식물 찌꺼기가 걸려 있어=Darin stecken Essensreste fest
@@ -52649,3 +52642,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 안 쓰는 물건은 창고에 넣어 둬=Stellen Sie Dinge, die wir nicht verwenden, in den Lagerraum
 창고 열쇠 누가 갖고 있어=Wer hat den Schlüssel zum Lagerraum?
 창고에 곰팡이가 피었어=Im Lagerraum hat sich Schimmel gebildet
+
+# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
+신발장에서 냄새가 나=Aus dem Schuhschrank kommt ein Geruch
+신발장이 꽉 차서 더 못 넣어=Der Schuhschrank ist so voll, dass nichts mehr hineinpasst
+안 신는 신발은 좀 버려=Werfen Sie die Schuhe weg, die Sie nicht tragen
+신발장에 숯 넣어 두면 냄새 안 나=Wenn Sie Holzkohle in den Schuhschrank legen, stoppt das den Geruch
+젖은 신발은 말려서 넣어=Trocknen Sie nasse Schuhe, bevor Sie sie anziehen

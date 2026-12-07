@@ -50654,13 +50654,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 천장이 낮으니까 머리 조심해=O teto é baixo, então cuidado com a cabeça
 다락방에서 이상한 소리가 나=Há um barulho estranho vindo do sótão
 
-# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
-신발장에서 냄새가 나=Há um cheiro vindo do armário de sapatos
-신발장이 꽉 차서 더 못 넣어=A sapateira está tão cheia que não cabe mais nada
-안 신는 신발은 좀 버려=Jogue fora os sapatos que você não usa
-신발장에 숯 넣어 두면 냄새 안 나=Se você colocar carvão na sapateira, ele acaba com o cheiro
-젖은 신발은 말려서 넣어=Seque os sapatos molhados antes de calçá-los
-
 # --- 대화 2287: 메신저 자주 쓰는 말 2167 (영화 대사 — 배수구) (2026-12-07) ---
 배수구가 막혀서 물이 안 내려가=O ralo está entupido, então a água não desce
 음식물 찌꺼기가 걸려 있어=Restos de comida ficam presos nele
@@ -50693,3 +50686,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 안 쓰는 물건은 창고에 넣어 둬=Coloque coisas que não usamos no depósito
 창고 열쇠 누가 갖고 있어=Quem tem a chave do depósito?
 창고에 곰팡이가 피었어=O mofo cresceu no depósito
+
+# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
+신발장에서 냄새가 나=Há um cheiro vindo do armário de sapatos
+신발장이 꽉 차서 더 못 넣어=A sapateira está tão cheia que não cabe mais nada
+안 신는 신발은 좀 버려=Jogue fora os sapatos que você não usa
+신발장에 숯 넣어 두면 냄새 안 나=Se você colocar carvão na sapateira, ele acaba com o cheiro
+젖은 신발은 말려서 넣어=Seque os sapatos molhados antes de calçá-los
