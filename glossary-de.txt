@@ -53057,3 +53057,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 몇 번을 켜도 불이 안 켜져=Egal wie oft ich es betätige, es leuchtet nicht
 생일 초 켜게 라이터 좀 가져와=Bringen Sie ein Feuerzeug mit, damit wir die Geburtstagskerzen anzünden können
 라이터는 비행기에 하나만 가지고 탈 수 있어=Im Flugzeug darf nur ein Feuerzeug mitgenommen werden
+
+# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
+모기향 피워 놓고 자=Zünden Sie vor dem Schlafengehen eine Mückenspirale an
+모기향 냄새 맡으니까 여름 같다=Der Geruch der Mückenspirale vermittelt ein Gefühl wie im Sommer
+연기 때문에 목이 칼칼해=Mein Hals kratzt vom Rauch
+모기향 옆에 종이 두지 마, 불나=Legen Sie kein Papier neben die Mückenspirale, da diese sich entzünden könnte
+모기향이 벌써 다 탔네=Die Mückenspirale ist bereits durchgebrannt
