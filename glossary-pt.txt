@@ -50775,13 +50775,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 행주 꽉 짜서 널어=Torça o pano de prato e pendure-o
 바닥 닦은 걸로 그릇 닦으면 안 돼=Não limpe a louça com o pano que usou no chão
 
-# --- 대화 2307: 메신저 자주 쓰는 말 2187 (영화 대사 — 수세미) (2026-12-07) ---
-수세미에 세제 좀 묻혀=Coloque um pouco de detergente na esponja
-탄 거는 철수세미로 박박 문질러=Esfregue bem o material queimado com lã de aço
-코팅 팬은 철수세미 쓰면 안 돼=Não use palha de aço em panelas antiaderentes
-수세미 바꿀 때 됐다, 다 해졌어=É hora de uma nova esponja de prato, esta está caindo aos pedaços
-거품이 잘 안 나=O sabonete não está fazendo muita espuma
-
 # --- 대화 2308: 메신저 자주 쓰는 말 2188 (영화 대사 — 앞치마) (2026-12-07) ---
 앞치마 끈 좀 묶어 줄래=Você pode amarrar os cordões do meu avental?
 튀김 할 때는 앞치마 꼭 해=Sempre use um avental ao fritar
@@ -50835,3 +50828,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 빨래집게가 하나도 없네=Não sobrou um único prendedor de roupa
 양말이 떨어져서 아래층 베란다에 있어=Uma meia caiu e caiu na varanda do andar de baixo
 빨래집게 자국 났어=O prendedor de roupa deixou uma marca na minha camisa
+
+# --- 대화 2307: 메신저 자주 쓰는 말 2187 (영화 대사 — 수세미) (2026-12-07) ---
+수세미에 세제 좀 묻혀=Coloque um pouco de detergente na esponja
+탄 거는 철수세미로 박박 문질러=Esfregue bem o material queimado com lã de aço
+코팅 팬은 철수세미 쓰면 안 돼=Não use palha de aço em panelas antiaderentes
+수세미 바꿀 때 됐다, 다 해졌어=É hora de uma nova esponja de prato, esta está caindo aos pedaços
+거품이 잘 안 나=O sabonete não está fazendo muita espuma

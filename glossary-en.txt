@@ -82025,13 +82025,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 행주 꽉 짜서 널어=Wring out the dishcloth and hang it up
 바닥 닦은 걸로 그릇 닦으면 안 돼=Do not wipe the dishes with the cloth you used on the floor
 
-# --- 대화 2307: 메신저 자주 쓰는 말 2187 (영화 대사 — 수세미) (2026-12-07) ---
-수세미에 세제 좀 묻혀=Put some dish soap on the dish sponge
-탄 거는 철수세미로 박박 문질러=Scrub the burnt stuff hard with steel wool
-코팅 팬은 철수세미 쓰면 안 돼=Do not use steel wool on nonstick pans
-수세미 바꿀 때 됐다, 다 해졌어=It is time for a new dish sponge, this one is falling apart
-거품이 잘 안 나=The soap is not making much foam
-
 # --- 대화 2308: 메신저 자주 쓰는 말 2188 (영화 대사 — 앞치마) (2026-12-07) ---
 앞치마 끈 좀 묶어 줄래=Can you tie my apron strings?
 튀김 할 때는 앞치마 꼭 해=Always wear an apron when you deep-fry
@@ -82087,3 +82080,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 양말이 떨어져서 아래층 베란다에 있어=A sock fell and landed on the balcony downstairs
 빨래집게 자국 났어=The laundry clip left a mark on my shirt
 빨래 다 마르면 걷어 줘=When the laundry is dry, bring it inside
+
+# --- 대화 2307: 메신저 자주 쓰는 말 2187 (영화 대사 — 수세미) (2026-12-07) ---
+수세미에 세제 좀 묻혀=Put some dish soap on the dish sponge
+탄 거는 철수세미로 박박 문질러=Scrub the burnt stuff hard with steel wool
+코팅 팬은 철수세미 쓰면 안 돼=Do not use steel wool on nonstick pans
+수세미 바꿀 때 됐다, 다 해졌어=It is time for a new dish sponge, this one is falling apart
+거품이 잘 안 나=The soap is not making much foam

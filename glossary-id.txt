@@ -66214,12 +66214,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 행주 꽉 짜서 널어=Peras serbet dan gantung
 바닥 닦은 걸로 그릇 닦으면 안 돼=Jangan mengelap piring dengan kain yang Anda gunakan di lantai
 
-# --- 대화 2307: 메신저 자주 쓰는 말 2187 (영화 대사 — 수세미) (2026-12-07) ---
-수세미에 세제 좀 묻혀=Taruh sedikit sabun cuci piring pada spons cuci piring
-탄 거는 철수세미로 박박 문질러=Gosok bagian yang terbakar dengan keras menggunakan sabut baja
-코팅 팬은 철수세미 쓰면 안 돼=Jangan gunakan sabut baja pada wajan antilengket
-거품이 잘 안 나=Sabunnya tidak mengeluarkan banyak busa
-
 # --- 대화 2308: 메신저 자주 쓰는 말 2188 (영화 대사 — 앞치마) (2026-12-07) ---
 앞치마 끈 좀 묶어 줄래=Bisakah kamu mengikat tali celemekku?
 튀김 할 때는 앞치마 꼭 해=Selalu kenakan celemek saat Anda menggoreng
@@ -66274,3 +66268,9 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 양말이 떨어져서 아래층 베란다에 있어=Sebuah kaus kaki jatuh dan mendarat di balkon bawah
 빨래집게 자국 났어=Klip cucian meninggalkan bekas di bajuku
 빨래 다 마르면 걷어 줘=Saat cucian sudah kering, bawa ke dalam
+
+# --- 대화 2307: 메신저 자주 쓰는 말 2187 (영화 대사 — 수세미) (2026-12-07) ---
+수세미에 세제 좀 묻혀=Taruh sedikit sabun cuci piring pada spons cuci piring
+탄 거는 철수세미로 박박 문질러=Gosok bagian yang terbakar dengan keras menggunakan sabut baja
+코팅 팬은 철수세미 쓰면 안 돼=Jangan gunakan sabut baja pada wajan antilengket
+거품이 잘 안 나=Sabunnya tidak mengeluarkan banyak busa

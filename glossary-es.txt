@@ -76099,13 +76099,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 행주 꽉 짜서 널어=Exprime el paño de cocina y cuélgalo.
 바닥 닦은 걸로 그릇 닦으면 안 돼=No limpies los platos con el paño que usaste en el piso.
 
-# --- 대화 2307: 메신저 자주 쓰는 말 2187 (영화 대사 — 수세미) (2026-12-07) ---
-수세미에 세제 좀 묻혀=Pon un poco de jabón para platos en la esponja para platos.
-탄 거는 철수세미로 박박 문질러=Frote fuertemente el material quemado con lana de acero.
-코팅 팬은 철수세미 쓰면 안 돼=No utilice lana de acero en sartenes antiadherentes.
-수세미 바꿀 때 됐다, 다 해졌어=Es hora de comprar una nueva esponja para platos, ésta se está cayendo a pedazos.
-거품이 잘 안 나=El jabón no hace mucha espuma.
-
 # --- 대화 2308: 메신저 자주 쓰는 말 2188 (영화 대사 — 앞치마) (2026-12-07) ---
 앞치마 끈 좀 묶어 줄래=¿Puedes atarme los cordones del delantal?
 튀김 할 때는 앞치마 꼭 해=Utilice siempre un delantal cuando fríe
@@ -76157,3 +76150,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 양말이 떨어져서 아래층 베란다에 있어=Un calcetín cayó y aterrizó en el balcón de abajo.
 빨래집게 자국 났어=El clip de la ropa dejó una marca en mi camisa.
 빨래 다 마르면 걷어 줘=Cuando la ropa esté seca, llévala adentro.
+
+# --- 대화 2307: 메신저 자주 쓰는 말 2187 (영화 대사 — 수세미) (2026-12-07) ---
+수세미에 세제 좀 묻혀=Pon un poco de jabón para platos en la esponja para platos.
+탄 거는 철수세미로 박박 문질러=Frote fuertemente el material quemado con lana de acero.
+코팅 팬은 철수세미 쓰면 안 돼=No utilice lana de acero en sartenes antiadherentes.
+수세미 바꿀 때 됐다, 다 해졌어=Es hora de comprar una nueva esponja para platos, ésta se está cayendo a pedazos.
+거품이 잘 안 나=El jabón no hace mucha espuma.
