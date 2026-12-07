@@ -51385,3 +51385,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 주머니에 핫팩 넣고 다녀=Noszę w kieszeni ogrzewacz do rąk
 피부에 직접 붙이면 화상 입어=Jeśli nałożysz go bezpośrednio na skórę, możesz się poparzyć
 핫팩이 벌써 식었어=Ogrzewacz do rąk już wystygł
+
+# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
+모기장 치고 자자=Powinniśmy rozłożyć moskitierę przed snem
+모기장에 구멍이 나서 모기가 들어왔어=W moskitierze jest dziura, więc komary przedostały się do środka
+창문에 방충망 좀 달자=Powinniśmy umieścić w oknach moskitiery
+모기장 안이 아늑하다=Wewnątrz moskitiery jest przytulnie
+나갈 때 모기장 꼭 닫아=Kiedy wychodzisz, pamiętaj o zamknięciu moskitiery

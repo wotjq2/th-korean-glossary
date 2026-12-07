@@ -76010,3 +76010,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 주머니에 핫팩 넣고 다녀=Je porte un chauffe-mains dans ma poche
 피부에 직접 붙이면 화상 입어=Si vous le mettez directement sur votre peau, vous risquez de vous brûler
 핫팩이 벌써 식었어=Le chauffe-mains est déjà devenu froid
+
+# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
+모기장 치고 자자=On devrait installer la moustiquaire avant de dormir
+모기장에 구멍이 나서 모기가 들어왔어=Il y a un trou dans la moustiquaire, donc les moustiques sont entrés
+창문에 방충망 좀 달자=Il faudrait mettre des moustiquaires aux fenêtres
+모기장 안이 아늑하다=On se sent bien à l'intérieur de la moustiquaire
+나갈 때 모기장 꼭 닫아=Assurez-vous de fermer la moustiquaire lorsque vous sortez
