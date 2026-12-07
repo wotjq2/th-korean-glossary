@@ -50987,3 +50987,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 뚜껑 꼭 누르고 돌려, 튄다=Pressione a tampa com força antes de ligá-la ou ela respingará
 얼음 넣으면 칼날 상해=Se você colocar gelo, vai estragar as lâminas
 바나나랑 우유 넣고 갈아 줘=Misture uma banana com um pouco de leite para mim
+
+# --- 대화 2334: 메신저 자주 쓰는 말 2214 (영화 대사 — 보온병) (2026-12-07) ---
+보온병에 따뜻한 차 담아 왔어=Trouxe chá quente em uma garrafa térmica
+아침에 넣은 물이 아직도 뜨거워=A água que coloquei esta manhã ainda está quente
+보온병 뚜껑이 안 열려=A tampa da garrafa térmica não abre
+산 정상에서 마시는 커피가 최고야=Café no topo da montanha é o melhor
+보온병 안에 냄새가 배었어=O interior da garrafa térmica cheira

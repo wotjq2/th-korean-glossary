@@ -52950,3 +52950,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 새벽에 믹서기 돌리면 시끄러워=Der Betrieb des Mixers am frühen Morgen ist zu laut
 얼음 넣으면 칼날 상해=Wenn Sie Eis hineinlegen, werden die Klingen zerstört
 바나나랑 우유 넣고 갈아 줘=Mischen Sie für mich eine Banane mit etwas Milch
+
+# --- 대화 2334: 메신저 자주 쓰는 말 2214 (영화 대사 — 보온병) (2026-12-07) ---
+보온병에 따뜻한 차 담아 왔어=Ich habe warmen Tee in einer Thermoskanne mitgebracht
+아침에 넣은 물이 아직도 뜨거워=Das Wasser, das ich heute Morgen eingefüllt habe, ist immer noch heiß
+보온병 뚜껑이 안 열려=Der Deckel der Thermoskanne lässt sich nicht öffnen
+산 정상에서 마시는 커피가 최고야=Kaffee oben auf dem Berg ist der beste
+보온병 안에 냄새가 배었어=Das Innere der Thermoskanne riecht

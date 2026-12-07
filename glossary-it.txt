@@ -49063,3 +49063,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 새벽에 믹서기 돌리면 시끄러워=Far funzionare il frullatore la mattina presto è troppo rumoroso
 얼음 넣으면 칼날 상해=Se metti del ghiaccio, rovinerai le lame
 바나나랑 우유 넣고 갈아 줘=Per me frulla una banana con un po' di latte
+
+# --- 대화 2334: 메신저 자주 쓰는 말 2214 (영화 대사 — 보온병) (2026-12-07) ---
+보온병에 따뜻한 차 담아 왔어=Ho portato il tè caldo in un thermos
+아침에 넣은 물이 아직도 뜨거워=L'acqua che ho messo stamattina è ancora calda
+보온병 뚜껑이 안 열려=Il coperchio del thermos non si apre
+산 정상에서 마시는 커피가 최고야=Il caffè in cima alla montagna è il migliore
+보온병 안에 냄새가 배었어=L'interno del thermos puzza
