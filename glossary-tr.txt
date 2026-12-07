@@ -46076,13 +46076,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 커튼 쳐, 밖에서 다 보여=Perdeleri kapatın, dışarıdaki insanlar her şeyi görebilir
 고양이가 커튼 타고 올라갔어=Kedi perdelere tırmandı
 
-# --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
-꽃병 물 좀 갈아 줘=Vazodaki suyu değiştirin
-꽃병 깨뜨렸어, 미안해=Vazoyu kırdım özür dilerim
-꽃이 시들었어, 꽃병에서 빼=Çiçekler solmuş, vazodan çıkarın
-꽃병이 쓰러질 것 같아, 안쪽으로 놔=Vazo düşebilir, o yüzden biraz daha geriye taşıyın
-꽃 꽂을 꽃병이 없어=Çiçekleri koyacak vazo yok
-
 # --- 대화 2408: 메신저 자주 쓰는 말 2288 (영화 대사 — 밥그릇) (2026-12-07) ---
 밥그릇 뜨거우니까 조심해=Dikkat et, pirinç kasesi sıcak
 밥그릇에 밥풀 하나도 남기지 마=Kasenizde tek bir pirinç tanesi bile bırakmayın
@@ -46109,3 +46102,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 방향제 뿌린다고 냄새가 없어지진 않아=Oda spreyi püskürtmek kokuyu gidermez
 방향제 향을 라벤더로 바꿨어=Oda spreyi kokusunu lavanta olarak değiştirdim
 방향제가 다 말라서 향이 안 나=Oda spreyi kurumuş ve kokusunu kaybetmiş
+
+# --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
+꽃병 물 좀 갈아 줘=Vazodaki suyu değiştirin
+꽃병 깨뜨렸어, 미안해=Vazoyu kırdım özür dilerim
+꽃이 시들었어, 꽃병에서 빼=Çiçekler solmuş, vazodan çıkarın
+꽃병이 쓰러질 것 같아, 안쪽으로 놔=Vazo düşebilir, o yüzden biraz daha geriye taşıyın
+꽃 꽂을 꽃병이 없어=Çiçekleri koyacak vazo yok

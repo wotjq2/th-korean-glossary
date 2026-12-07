@@ -82732,13 +82732,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 커튼 쳐, 밖에서 다 보여=Close the curtains, people outside can see everything
 고양이가 커튼 타고 올라갔어=The cat climbed up the curtains
 
-# --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
-꽃병 물 좀 갈아 줘=Change the water in the vase
-꽃병 깨뜨렸어, 미안해=I broke the vase, I am sorry
-꽃이 시들었어, 꽃병에서 빼=The flowers wilted, take them out of the vase
-꽃병이 쓰러질 것 같아, 안쪽으로 놔=The vase might fall over, so move it further back
-꽃 꽂을 꽃병이 없어=There is no vase to put the flowers in
-
 # --- 대화 2408: 메신저 자주 쓰는 말 2288 (영화 대사 — 밥그릇) (2026-12-07) ---
 밥그릇 뜨거우니까 조심해=Careful, the rice bowl is hot
 밥그릇에 밥풀 하나도 남기지 마=Do not leave a single grain of rice in your bowl
@@ -82766,3 +82759,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 방향제 뿌린다고 냄새가 없어지진 않아=Spraying air freshener does not get rid of the smell
 방향제 향을 라벤더로 바꿨어=I switched the air freshener scent to lavender
 방향제가 다 말라서 향이 안 나=The air freshener has dried out and lost its scent
+
+# --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
+꽃병 물 좀 갈아 줘=Change the water in the vase
+꽃병 깨뜨렸어, 미안해=I broke the vase, I am sorry
+꽃이 시들었어, 꽃병에서 빼=The flowers wilted, take them out of the vase
+꽃병이 쓰러질 것 같아, 안쪽으로 놔=The vase might fall over, so move it further back
+꽃 꽂을 꽃병이 없어=There is no vase to put the flowers in

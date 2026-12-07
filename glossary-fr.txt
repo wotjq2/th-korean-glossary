@@ -76786,13 +76786,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 커튼 쳐, 밖에서 다 보여=Fermez les rideaux, les gens dehors peuvent tout voir
 고양이가 커튼 타고 올라갔어=Le chat a grimpé sur les rideaux
 
-# --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
-꽃병 물 좀 갈아 줘=Changer l'eau du vase
-꽃병 깨뜨렸어, 미안해=J'ai cassé le vase, je suis désolé
-꽃이 시들었어, 꽃병에서 빼=Les fleurs fanées, sors-les du vase
-꽃병이 쓰러질 것 같아, 안쪽으로 놔=Le vase pourrait tomber, alors reculez-le
-꽃 꽂을 꽃병이 없어=Il n'y a pas de vase pour mettre les fleurs
-
 # --- 대화 2408: 메신저 자주 쓰는 말 2288 (영화 대사 — 밥그릇) (2026-12-07) ---
 밥그릇 뜨거우니까 조심해=Attention, le bol de riz est chaud
 밥그릇에 밥풀 하나도 남기지 마=Ne laissez pas un seul grain de riz dans votre bol
@@ -76820,3 +76813,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 방향제 뿌린다고 냄새가 없어지진 않아=La pulvérisation d'un assainisseur d'air n'élimine pas l'odeur
 방향제 향을 라벤더로 바꿨어=J'ai changé le parfum du désodorisant en lavande
 방향제가 다 말라서 향이 안 나=Le désodorisant a séché et a perdu son parfum
+
+# --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
+꽃병 물 좀 갈아 줘=Changer l'eau du vase
+꽃병 깨뜨렸어, 미안해=J'ai cassé le vase, je suis désolé
+꽃이 시들었어, 꽃병에서 빼=Les fleurs fanées, sors-les du vase
+꽃병이 쓰러질 것 같아, 안쪽으로 놔=Le vase pourrait tomber, alors reculez-le
+꽃 꽂을 꽃병이 없어=Il n'y a pas de vase pour mettre les fleurs
