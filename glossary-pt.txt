@@ -50946,3 +50946,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 숫돌에 물 묻혀서 갈아=Molhe a pedra de amolar com água e afie a faca
 방금 간 칼이라 조심해=Acabei de afiar a faca, então tome cuidado
 칼 갈아 주는 아저씨가 왔어=O homem que afia facas está aqui
+
+# --- 대화 2328: 메신저 자주 쓰는 말 2208 (영화 대사 — 통조림) (2026-12-07) ---
+참치 통조림 하나 따 줘=Abra uma lata de atum para mim
+통조림 뚜껑에 손 베였어=Cortei minha mão na tampa da lata
+유통기한 지난 통조림은 버려=Jogue fora as latas que já passaram do prazo de validade
+캔이 찌그러졌으면 먹지 마=Se a lata estiver amassada, não coma
+비상용으로 통조림을 사 놨어=Comprei comida enlatada para emergências
