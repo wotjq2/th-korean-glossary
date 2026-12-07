@@ -39272,13 +39272,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 날개에 먼지가 잔뜩 꼈어=Bilah kipas diselaputi habuk
 약풍으로 해 줘, 추워=Turunkan kipas ke kelajuan paling rendah, saya kesejukan
 
-# --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
-계량컵으로 정확히 재=Sukat betul-betul dengan cawan penyukat
-베이킹은 양이 조금만 달라도 망해=Dalam penaik, walaupun perbezaan kecil dalam jumlah merosakkannya
-엄마는 눈대중으로 다 맞춰=Ibu mendapat setiap jumlah dengan betul hanya dengan mata
-밀가루 두 컵이랑 설탕 반 컵=Dua cawan tepung dan setengah cawan gula
-계량컵 눈금이 다 지워졌어=Tanda pada cawan penyukat semuanya telah luntur
-
 # --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
 복사기에 종이가 또 걸렸어=Kertas itu tersekat di mesin penyalin semula
 양면으로 열 부만 복사해 줘=Buat sepuluh salinan dua muka untuk saya
@@ -39320,3 +39313,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 잡은 물고기 아이스박스에 넣어=Masukkan ikan yang kita tangkap ke dalam peti sejuk
 얼음이 벌써 다 녹았어=Ais sudah mencair
 아이스박스 뚜껑 자꾸 열지 마=Jangan terus membuka penutup peti sejuk
+
+# --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
+계량컵으로 정확히 재=Sukat betul-betul dengan cawan penyukat
+베이킹은 양이 조금만 달라도 망해=Dalam penaik, walaupun perbezaan kecil dalam jumlah merosakkannya
+엄마는 눈대중으로 다 맞춰=Ibu mengukur setiap bahan dengan betul hanya dengan mata
+밀가루 두 컵이랑 설탕 반 컵=Dua cawan tepung dan setengah cawan gula
+계량컵 눈금이 다 지워졌어=Tanda pada cawan penyukat semuanya telah luntur

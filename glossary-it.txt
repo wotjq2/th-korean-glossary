@@ -49197,13 +49197,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 날개에 먼지가 잔뜩 꼈어=Le pale del ventilatore sono coperte di polvere
 약풍으로 해 줘, 추워=Abbassa la ventola alla velocità più bassa, ho freddo
 
-# --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
-계량컵으로 정확히 재=Misuralo esattamente con il misurino
-베이킹은 양이 조금만 달라도 망해=In cottura anche una piccola differenza nella quantità lo rovina
-엄마는 눈대중으로 다 맞춰=La mamma capisce ogni importo giusto a occhio
-밀가루 두 컵이랑 설탕 반 컵=Due tazze di farina e mezza tazza di zucchero
-계량컵 눈금이 다 지워졌어=I segni sul misurino sono tutti consumati
-
 # --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
 복사기에 종이가 또 걸렸어=La carta si è nuovamente inceppata nella fotocopiatrice
 양면으로 열 부만 복사해 줘=Fammi dieci copie fronte-retro
@@ -49245,3 +49238,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 잡은 물고기 아이스박스에 넣어=Metti il pesce che abbiamo catturato nella scatola più fresca
 얼음이 벌써 다 녹았어=Il ghiaccio si è già sciolto
 아이스박스 뚜껑 자꾸 열지 마=Non continuare ad aprire il coperchio della scatola frigo
+
+# --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
+계량컵으로 정확히 재=Misuralo esattamente con il misurino
+베이킹은 양이 조금만 달라도 망해=In cottura anche una piccola differenza nella quantità lo rovina
+엄마는 눈대중으로 다 맞춰=La mamma misura ogni ingrediente proprio a occhio
+밀가루 두 컵이랑 설탕 반 컵=Due tazze di farina e mezza tazza di zucchero
+계량컵 눈금이 다 지워졌어=I segni sul misurino sono tutti consumati

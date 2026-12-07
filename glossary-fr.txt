@@ -76435,13 +76435,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 날개에 먼지가 잔뜩 꼈어=Les pales du ventilateur sont couvertes de poussière
 약풍으로 해 줘, 추워=Baissez le ventilateur à la vitesse la plus basse, j'ai froid
 
-# --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
-계량컵으로 정확히 재=Mesurez-le exactement avec la tasse à mesurer
-베이킹은 양이 조금만 달라도 망해=En pâtisserie, même une petite différence dans la quantité la gâche
-엄마는 눈대중으로 다 맞춰=Maman obtient chaque montant juste à l'oeil
-밀가루 두 컵이랑 설탕 반 컵=Deux tasses de farine et une demi-tasse de sucre
-계량컵 눈금이 다 지워졌어=Les marques sur la tasse à mesurer sont toutes effacées
-
 # --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
 복사기에 종이가 또 걸렸어=Le papier s'est encore coincé dans le copieur
 양면으로 열 부만 복사해 줘=Fais-moi dix copies recto-verso
@@ -76483,3 +76476,9 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 잡은 물고기 아이스박스에 넣어=Mettez le poisson que nous avons pêché dans la glacière
 얼음이 벌써 다 녹았어=La glace a déjà fondu
 아이스박스 뚜껑 자꾸 열지 마=Ne continuez pas à ouvrir le couvercle de la glacière
+
+# --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
+계량컵으로 정확히 재=Mesurez-le exactement avec la tasse à mesurer
+베이킹은 양이 조금만 달라도 망해=En pâtisserie, même une petite différence dans la quantité la gâche
+밀가루 두 컵이랑 설탕 반 컵=Deux tasses de farine et une demi-tasse de sucre
+계량컵 눈금이 다 지워졌어=Les marques sur la tasse à mesurer sont toutes effacées
