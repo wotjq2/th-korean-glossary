@@ -38333,13 +38333,6 @@ PC방 가자=Jom main game kat internet cafe
 화 안 낼 테니까 집에 가자=Saya tidak akan marah, jadi pulang dengan saya
 집이 답답해서 그냥 나오고 싶었어=Saya berasa lemas di rumah, jadi saya hanya mahu keluar
 
-# --- 대화 2217: 메신저 자주 쓰는 말 2097 (영화 대사 — 저금통) (2026-12-07) ---
-저금통에 동전 모으는 중이야=Saya sedang menyimpan syiling di bank simpanan saya
-저금통이 꽉 차서 더 안 들어가=Piggy bank penuh, jadi tiada lagi syiling masuk
-돼지 저금통 배를 가르자=Kita patut potong celengan
-다 세어 보니까 삼만 원 넘어=Saya mengira semuanya, dan ia melebihi tiga puluh ribu won
-이 돈으로 엄마 생일 선물 살 거야=Saya akan membelikan Ibu hadiah hari jadi dengan wang ini
-
 # --- 대화 2218: 메신저 자주 쓰는 말 2098 (영화 대사 — 삭발) (2026-12-07) ---
 머리를 완전히 밀어 버렸어=Saya cukur semua rambut saya
 이번 시합 각오로 삭발했어=Saya mencukur kepala saya untuk menunjukkan betapa saya bertekad untuk perlawanan ini
@@ -38381,3 +38374,9 @@ PC방 가자=Jom main game kat internet cafe
 거스름돈 나오는 데가 어디야=Mana keluar duit yang saya dapat balik?
 버튼 눌렀는데 불이 안 들어와=Saya menekan butang, tetapi ia tidak menyala
 흔들면 나올지도 몰라=Jika anda menggoncang mesin, ia mungkin terkeluar
+
+# --- 대화 2217: 메신저 자주 쓰는 말 2097 (영화 대사 — 저금통) (2026-12-07) ---
+저금통에 동전 모으는 중이야=Saya sedang menyimpan syiling di bank simpanan saya
+돼지 저금통 배를 가르자=Kita patut potong celengan
+다 세어 보니까 삼만 원 넘어=Saya mengira semuanya, dan ia melebihi tiga puluh ribu won
+이 돈으로 엄마 생일 선물 살 거야=Saya akan membelikan Ibu hadiah hari jadi dengan wang ini

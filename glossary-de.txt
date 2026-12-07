@@ -52125,13 +52125,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 화 안 낼 테니까 집에 가자=Ich werde nicht böse sein, also komm mit nach Hause
 집이 답답해서 그냥 나오고 싶었어=Ich fühlte mich zu Hause erstickt und wollte einfach raus
 
-# --- 대화 2217: 메신저 자주 쓰는 말 2097 (영화 대사 — 저금통) (2026-12-07) ---
-저금통에 동전 모으는 중이야=Ich spare Münzen in meinem Sparschwein
-저금통이 꽉 차서 더 안 들어가=Das Sparschwein ist voll, es kommen also keine Münzen mehr rein
-돼지 저금통 배를 가르자=Wir sollten das Sparschwein aufschneiden
-다 세어 보니까 삼만 원 넘어=Ich habe alles gezählt und es sind über dreißigtausend Won
-이 돈으로 엄마 생일 선물 살 거야=Mit diesem Geld werde ich Mama ein Geburtstagsgeschenk kaufen
-
 # --- 대화 2218: 메신저 자주 쓰는 말 2098 (영화 대사 — 삭발) (2026-12-07) ---
 머리를 완전히 밀어 버렸어=Ich habe mir alle Haare abrasiert
 이번 시합 각오로 삭발했어=Ich habe mir den Kopf rasiert, um zu zeigen, wie entschlossen ich für diesen Kampf bin
@@ -52173,3 +52166,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 거스름돈 나오는 데가 어디야=Woher kommt das Geld, das ich zurückbekomme?
 버튼 눌렀는데 불이 안 들어와=Ich habe den Knopf gedrückt, aber er hat nicht geleuchtet
 흔들면 나올지도 몰라=Wenn Sie die Maschine schütteln, könnte sie herausfallen
+
+# --- 대화 2217: 메신저 자주 쓰는 말 2097 (영화 대사 — 저금통) (2026-12-07) ---
+저금통에 동전 모으는 중이야=Ich spare Münzen in meinem Sparschwein
+저금통이 꽉 차서 더 안 들어가=Das Sparschwein ist voll, es kommen also keine Münzen mehr rein
+돼지 저금통 배를 가르자=Wir sollten das Sparschwein aufschneiden
+다 세어 보니까 삼만 원 넘어=Ich habe alles gezählt und es sind über dreißigtausend Won
+이 돈으로 엄마 생일 선물 살 거야=Mit diesem Geld werde ich Mama ein Geburtstagsgeschenk kaufen
