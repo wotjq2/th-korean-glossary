@@ -75621,3 +75621,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 허수아비를 세워도 소용없네=Même si on met un épouvantail, ça ne marche pas
 아침마다 짹짹거리는 소리에 깨=Chaque matin, je me réveille avec le chant des oiseaux
 참새가 창문에 부딪혔어=Un moineau s'est écrasé contre la fenêtre
+
+# --- 대화 2235: 메신저 자주 쓰는 말 2115 (영화 대사 — 양떼 목장) (2026-12-07) ---
+양한테 건초 줘 봐=Essayez de donner du foin aux moutons
+털을 깎으니까 완전 다른 동물 같아=Avec sa laine tondue, il ressemble à un animal complètement différent
+개가 양떼를 몰고 있어=Le chien garde le troupeau de moutons
+울타리 문 꼭 닫아, 양이 나가=Assurez-vous de fermer la porte de la clôture, sinon les moutons sortiront
+양이 생각보다 냄새가 많이 나=Les moutons sentent plus que ce à quoi je m'attendais

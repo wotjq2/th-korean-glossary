@@ -48383,3 +48383,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 아침마다 짹짹거리는 소리에 깨=Ogni mattina mi sveglio con il cinguettio degli uccelli
 참새가 창문에 부딪혔어=Un passerotto si schiantò contro la finestra
 빵 부스러기 주니까 몰려와=Quando do loro le briciole di pane, si radunano tutti intorno
+
+# --- 대화 2235: 메신저 자주 쓰는 말 2115 (영화 대사 — 양떼 목장) (2026-12-07) ---
+양한테 건초 줘 봐=Prova a dare un po' di fieno alle pecore
+털을 깎으니까 완전 다른 동물 같아=Con la lana tagliata sembra un animale completamente diverso
+개가 양떼를 몰고 있어=Il cane sta pascolando il gregge di pecore
+울타리 문 꼭 닫아, 양이 나가=Assicurati di chiudere il cancello del recinto, altrimenti le pecore usciranno
+양이 생각보다 냄새가 많이 나=Le pecore puzzano più di quanto mi aspettassi

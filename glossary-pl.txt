@@ -50995,3 +50995,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 허수아비를 세워도 소용없네=Nawet jeśli postawiliśmy stracha na wróble, to nie działa
 아침마다 짹짹거리는 소리에 깨=Każdego ranka budzę się przy śpiewie ptaków
 참새가 창문에 부딪혔어=Wróbel uderzył w okno
+
+# --- 대화 2235: 메신저 자주 쓰는 말 2115 (영화 대사 — 양떼 목장) (2026-12-07) ---
+양한테 건초 줘 봐=Spróbuj dać trochę siana owcom
+털을 깎으니까 완전 다른 동물 같아=Po odcięciu wełny wygląda jak zupełnie inne zwierzę
+개가 양떼를 몰고 있어=Pies pasie stado owiec
+울타리 문 꼭 닫아, 양이 나가=Upewnij się, że zamknąłeś bramę w płocie, w przeciwnym razie owce wyjdą na zewnątrz
+양이 생각보다 냄새가 많이 나=Owce śmierdzą bardziej, niż się spodziewałem
