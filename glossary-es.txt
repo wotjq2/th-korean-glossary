@@ -76808,3 +76808,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 화장실에 방향제 하나 놔 줘=Ponme un ambientador en el baño.
 방향제 뿌린다고 냄새가 없어지진 않아=Rociar ambientador no elimina el olor
 방향제 향을 라벤더로 바꿨어=Cambié el aroma del ambientador a lavanda.
+
+# --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
+꽃병 물 좀 갈아 줘=Cambiar el agua del jarrón.
+꽃병 깨뜨렸어, 미안해=Rompí el jarrón, lo siento.
+꽃이 시들었어, 꽃병에서 빼=Las flores se marchitaron, sácalas del jarrón.
+꽃병이 쓰러질 것 같아, 안쪽으로 놔=El jarrón podría caerse, así que muévalo más atrás.
+꽃 꽂을 꽃병이 없어=No hay florero para poner las flores.

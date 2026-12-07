@@ -69813,3 +69813,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 화장실에 방향제 하나 놔 줘=Đặt một máy làm mát không khí trong phòng tắm cho tôi
 방향제 향을 라벤더로 바꿨어=Tôi đã chuyển mùi hương làm mát không khí sang mùi hoa oải hương
 방향제가 다 말라서 향이 안 나=Máy làm mát không khí đã khô và mất mùi hương
+
+# --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
+꽃병 물 좀 갈아 줘=Thay nước trong bình
+꽃병 깨뜨렸어, 미안해=Tôi đã làm vỡ chiếc bình, tôi xin lỗi
+꽃이 시들었어, 꽃병에서 빼=Hoa héo, lấy ra khỏi bình
+꽃병이 쓰러질 것 같아, 안쪽으로 놔=Chiếc bình có thể bị đổ, vì vậy hãy di chuyển nó ra xa hơn
+꽃 꽂을 꽃병이 없어=Không có bình nào để cắm hoa

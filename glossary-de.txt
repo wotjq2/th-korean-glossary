@@ -53448,3 +53448,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 방향제 뿌린다고 냄새가 없어지진 않아=Durch das Aufsprühen eines Lufterfrischers wird der Geruch nicht beseitigt
 방향제 향을 라벤더로 바꿨어=Ich habe den Duft des Lufterfrischers auf Lavendel umgestellt
 방향제가 다 말라서 향이 안 나=Der Lufterfrischer ist ausgetrocknet und hat seinen Duft verloren
+
+# --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
+꽃병 물 좀 갈아 줘=Wechseln Sie das Wasser in der Vase
+꽃병 깨뜨렸어, 미안해=Ich habe die Vase zerbrochen, es tut mir leid
+꽃이 시들었어, 꽃병에서 빼=Die Blumen sind verwelkt, nehmen Sie sie aus der Vase
+꽃병이 쓰러질 것 같아, 안쪽으로 놔=Die Vase könnte umfallen, also stellen Sie sie weiter nach hinten
+꽃 꽂을 꽃병이 없어=Es gibt keine Vase, in die man die Blumen stellen kann
