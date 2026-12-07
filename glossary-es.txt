@@ -75590,13 +75590,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 문지르면 더 다친대=Dicen que frotarlo empeora la lesión
 장갑 두 겹으로 껴=Use dos pares de guantes
 
-# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
-아침에 까치가 울면 반가운 손님이 온대=Dicen que si una urraca llama por la mañana, vendrá un invitado bienvenido
-전봇대 위에 까치가 둥지를 지었어=Una urraca construyó un nido encima del poste de electricidad.
-까치 둥지 때문에 정전이 됐대=Dicen que se fue la luz por culpa de un nido de urracas
-까치가 감나무에 남은 감을 쪼아 먹어=La urraca picotea los caquis que quedan en el árbol.
-까치밥으로 몇 개는 남겨 두자=Deberíamos dejar algunos en el árbol para los pájaros.
-
 # --- 대화 2229: 메신저 자주 쓰는 말 2109 (영화 대사 — 비둘기) (2026-12-07) ---
 비둘기한테 먹이 주지 마세요=Por favor no alimentes a las palomas.
 광장에 비둘기가 너무 많아=Hay demasiadas palomas en la plaza.
@@ -75637,3 +75630,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 아침마다 짹짹거리는 소리에 깨=Cada mañana me despierto con el canto de los pájaros.
 참새가 창문에 부딪혔어=Un gorrión se estrelló contra la ventana.
 빵 부스러기 주니까 몰려와=Cuando les doy migas de pan, se juntan todos alrededor.
+
+# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
+아침에 까치가 울면 반가운 손님이 온대=Dicen que si una urraca llama por la mañana, vendrá un invitado bienvenido
+전봇대 위에 까치가 둥지를 지었어=Una urraca construyó un nido encima del poste de electricidad.
+까치 둥지 때문에 정전이 됐대=Dicen que se fue la luz por culpa de un nido de urracas
+까치가 감나무에 남은 감을 쪼아 먹어=La urraca picotea los caquis que quedan en el árbol.
+까치밥으로 몇 개는 남겨 두자=Deberíamos dejar algunos en el árbol para los pájaros.

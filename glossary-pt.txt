@@ -50264,13 +50264,6 @@ PC방 가자=Vamos jogar no cibercafé
 문지르면 더 다친대=Dizem que esfregar piora a lesão
 장갑 두 겹으로 껴=Use dois pares de luvas
 
-# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
-아침에 까치가 울면 반가운 손님이 온대=Dizem que se uma pega ligar de manhã, um convidado bem-vindo virá
-전봇대 위에 까치가 둥지를 지었어=Uma pega construiu um ninho em cima do poste
-까치 둥지 때문에 정전이 됐대=Dizem que faltou energia por causa de um ninho de pega
-까치가 감나무에 남은 감을 쪼아 먹어=A pega está bicando os caquis deixados na árvore
-까치밥으로 몇 개는 남겨 두자=Devíamos deixar alguns na árvore para os pássaros
-
 # --- 대화 2229: 메신저 자주 쓰는 말 2109 (영화 대사 — 비둘기) (2026-12-07) ---
 비둘기한테 먹이 주지 마세요=Por favor, não alimente os pombos
 광장에 비둘기가 너무 많아=Há muitos pombos na praça
@@ -50311,3 +50304,10 @@ PC방 가자=Vamos jogar no cibercafé
 아침마다 짹짹거리는 소리에 깨=Todas as manhãs eu acordo com o chilrear dos pássaros
 참새가 창문에 부딪혔어=Um pardal bateu na janela
 빵 부스러기 주니까 몰려와=Quando lhes dou migalhas de pão, todos se reúnem
+
+# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
+아침에 까치가 울면 반가운 손님이 온대=Dizem que se uma pega ligar de manhã, um convidado bem-vindo virá
+전봇대 위에 까치가 둥지를 지었어=Uma pega construiu um ninho em cima do poste
+까치 둥지 때문에 정전이 됐대=Dizem que faltou energia por causa de um ninho de pega
+까치가 감나무에 남은 감을 쪼아 먹어=A pega está bicando os caquis deixados na árvore
+까치밥으로 몇 개는 남겨 두자=Devíamos deixar alguns na árvore para os pássaros

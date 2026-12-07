@@ -68596,13 +68596,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 문지르면 더 다친대=Người ta nói chà xát sẽ khiến vết thương nặng hơn
 장갑 두 겹으로 껴=Đeo hai đôi găng tay
 
-# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
-아침에 까치가 울면 반가운 손님이 온대=Người ta nói nếu chim ác là kêu vào buổi sáng, sẽ có một vị khách được chào đón đến
-전봇대 위에 까치가 둥지를 지었어=Chim ác là làm tổ trên cột điện
-까치 둥지 때문에 정전이 됐대=Người ta nói mất điện vì tổ chim ác là
-까치가 감나무에 남은 감을 쪼아 먹어=Chim ác là đang mổ quả hồng còn sót lại trên cây
-까치밥으로 몇 개는 남겨 두자=Chúng ta nên để lại một ít trên cây cho chim
-
 # --- 대화 2229: 메신저 자주 쓰는 말 2109 (영화 대사 — 비둘기) (2026-12-07) ---
 비둘기한테 먹이 주지 마세요=Xin đừng cho chim bồ câu ăn
 광장에 비둘기가 너무 많아=Có quá nhiều chim bồ câu ở quảng trường
@@ -68640,3 +68633,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 참새들이 벼를 다 쪼아 먹어=Chim sẻ đang mổ hết lúa trên đồng
 허수아비를 세워도 소용없네=Dù chúng ta có dựng lên một con bù nhìn, nó cũng không có tác dụng
 참새가 창문에 부딪혔어=Một con chim sẻ đâm vào cửa sổ
+
+# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
+아침에 까치가 울면 반가운 손님이 온대=Người ta nói nếu chim ác là kêu vào buổi sáng, sẽ có một vị khách được chào đón đến
+전봇대 위에 까치가 둥지를 지었어=Chim ác là làm tổ trên cột điện
+까치 둥지 때문에 정전이 됐대=Người ta nói mất điện vì tổ chim ác là
+까치가 감나무에 남은 감을 쪼아 먹어=Chim ác là đang mổ quả hồng còn sót lại trên cây
+까치밥으로 몇 개는 남겨 두자=Chúng ta nên để lại một ít trên cây cho chim

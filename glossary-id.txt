@@ -65701,13 +65701,6 @@ PC방 가자=Ayo main game di warnet
 문지르면 더 다친대=Mereka bilang menggosoknya membuat cederanya semakin parah
 장갑 두 겹으로 껴=Kenakan dua pasang sarung tangan
 
-# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
-아침에 까치가 울면 반가운 손님이 온대=Katanya, jika burung murai memanggil di pagi hari, maka akan datang tamu penyambutan
-전봇대 위에 까치가 둥지를 지었어=Burung murai membuat sarang di atas tiang listrik
-까치 둥지 때문에 정전이 됐대=Kabarnya listrik padam karena sarang burung murai
-까치가 감나무에 남은 감을 쪼아 먹어=Burung murai sedang mematuk buah kesemek yang tertinggal di pohon
-까치밥으로 몇 개는 남겨 두자=Kita harus meninggalkan beberapa di pohon untuk burung-burung
-
 # --- 대화 2229: 메신저 자주 쓰는 말 2109 (영화 대사 — 비둘기) (2026-12-07) ---
 비둘기한테 먹이 주지 마세요=Tolong jangan memberi makan merpati
 광장에 비둘기가 너무 많아=Terlalu banyak merpati di alun-alun
@@ -65748,3 +65741,10 @@ PC방 가자=Ayo main game di warnet
 아침마다 짹짹거리는 소리에 깨=Setiap pagi aku terbangun karena kicauan burung
 참새가 창문에 부딪혔어=Seekor burung pipit menabrak jendela
 빵 부스러기 주니까 몰려와=Saat saya memberi mereka remah roti, mereka semua berkumpul
+
+# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
+아침에 까치가 울면 반가운 손님이 온대=Katanya, jika burung murai memanggil di pagi hari, maka akan datang tamu penyambutan
+전봇대 위에 까치가 둥지를 지었어=Burung murai membuat sarang di atas tiang listrik
+까치 둥지 때문에 정전이 됐대=Kabarnya listrik padam karena sarang burung murai
+까치가 감나무에 남은 감을 쪼아 먹어=Burung murai sedang mematuk buah kesemek yang tertinggal di pohon
+까치밥으로 몇 개는 남겨 두자=Kita harus meninggalkan beberapa di pohon untuk burung-burung

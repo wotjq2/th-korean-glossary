@@ -75575,13 +75575,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 문지르면 더 다친대=On dit que frotter aggrave la blessure
 장갑 두 겹으로 껴=Portez deux paires de gants
 
-# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
-아침에 까치가 울면 반가운 손님이 온대=On dit que si une pie appelle le matin, un invité bienvenu viendra
-전봇대 위에 까치가 둥지를 지었어=Une pie a construit un nid au sommet d’un poteau électrique
-까치 둥지 때문에 정전이 됐대=On dit que l'électricité a été coupée à cause d'un nid de pie
-까치가 감나무에 남은 감을 쪼아 먹어=La pie picote les kakis laissés sur l'arbre
-까치밥으로 몇 개는 남겨 두자=On devrait en laisser quelques-uns sur l'arbre pour les oiseaux
-
 # --- 대화 2229: 메신저 자주 쓰는 말 2109 (영화 대사 — 비둘기) (2026-12-07) ---
 비둘기한테 먹이 주지 마세요=S'il vous plaît, ne nourrissez pas les pigeons
 광장에 비둘기가 너무 많아=Il y a trop de pigeons sur la place
@@ -75622,3 +75615,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 아침마다 짹짹거리는 소리에 깨=Chaque matin, je me réveille avec le chant des oiseaux
 참새가 창문에 부딪혔어=Un moineau s'est écrasé contre la fenêtre
 빵 부스러기 주니까 몰려와=Quand je leur donne de la chapelure, ils se rassemblent tous autour
+
+# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
+아침에 까치가 울면 반가운 손님이 온대=On dit que si une pie appelle le matin, un invité bienvenu viendra
+전봇대 위에 까치가 둥지를 지었어=Une pie a construit un nid au sommet d’un poteau électrique
+까치 둥지 때문에 정전이 됐대=On dit que l'électricité a été coupée à cause d'un nid de pie
+까치가 감나무에 남은 감을 쪼아 먹어=La pie picote les kakis laissés sur l'arbre
+까치밥으로 몇 개는 남겨 두자=On devrait en laisser quelques-uns sur l'arbre pour les oiseaux
