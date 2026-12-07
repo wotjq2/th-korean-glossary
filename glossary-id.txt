@@ -66461,3 +66461,9 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 캐릭터 반창고 붙여 줄게=Saya akan memasangkan plester dengan karakter kartun di atasnya untuk Anda
 반창고 뗄 때 아파=Rasanya sakit saat Anda melepas perbannya
 물 닿으면 반창고 새로 갈아=Ganti perban jika basah
+
+# --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
+체온계 어디 뒀어=Di mana Anda meletakkan termometer?
+열 좀 재 보자=Biarkan saya mengukur suhu tubuh Anda
+삑 소리 날 때까지 기다려=Tunggu sampai berbunyi bip
+열이 삼십구 도까지 올랐어=Demamnya naik hingga tiga puluh sembilan derajat

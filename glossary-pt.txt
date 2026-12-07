@@ -51022,3 +51022,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 캐릭터 반창고 붙여 줄게=Vou colocar um band-aid com personagens de desenhos animados para você
 반창고 뗄 때 아파=Dói quando você tira o curativo
 물 닿으면 반창고 새로 갈아=Troque o curativo se molhar
+
+# --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
+체온계 어디 뒀어=Onde você colocou o termômetro?
+열 좀 재 보자=Deixe-me medir sua temperatura
+삑 소리 날 때까지 기다려=Espere até ouvir um bipe
+삼십칠 도면 괜찮아=Trinta e sete graus está bem
+열이 삼십구 도까지 올랐어=A febre subiu para trinta e nove graus

@@ -82276,3 +82276,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 캐릭터 반창고 붙여 줄게=I will put a band-aid with cartoon characters on it for you
 반창고 뗄 때 아파=It hurts when you pull off the bandage
 물 닿으면 반창고 새로 갈아=Change the bandage if it gets wet
+
+# --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
+체온계 어디 뒀어=Where did you put the thermometer?
+열 좀 재 보자=Let me take your temperature
+삑 소리 날 때까지 기다려=Wait until it beeps
+삼십칠 도면 괜찮아=Thirty-seven degrees is fine
+열이 삼십구 도까지 올랐어=The fever went up to thirty-nine degrees

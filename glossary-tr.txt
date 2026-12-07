@@ -45626,3 +45626,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 캐릭터 반창고 붙여 줄게=Senin için üzerine çizgi film karakterleri olan bir yara bandı koyacağım
 반창고 뗄 때 아파=Bandajı çıkarırken acıyor
 물 닿으면 반창고 새로 갈아=Bandajın ıslanması durumunda değiştirin
+
+# --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
+체온계 어디 뒀어=Termometreyi nereye koydun?
+열 좀 재 보자=Ateşini ölçeyim
+삑 소리 날 때까지 기다려=Bip sesi duyulana kadar bekleyin
+삼십칠 도면 괜찮아=Otuz yedi derece gayet iyi
+열이 삼십구 도까지 올랐어=Ateş otuz dokuz dereceye çıktı

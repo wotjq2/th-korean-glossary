@@ -69349,3 +69349,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 캐릭터 반창고 붙여 줄게=Tôi sẽ dán một miếng băng cá nhân có hình các nhân vật hoạt hình cho bạn
 반창고 뗄 때 아파=Đau khi tháo băng ra
 물 닿으면 반창고 새로 갈아=Thay băng nếu bị ướt
+
+# --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
+체온계 어디 뒀어=Bạn đã đặt nhiệt kế ở đâu?
+열 좀 재 보자=Hãy để tôi đo nhiệt độ cho bạn
+삑 소리 날 때까지 기다려=Đợi đến khi có tiếng bíp
+삼십칠 도면 괜찮아=Ba mươi bảy độ là được
+열이 삼십구 도까지 올랐어=Cơn sốt lên đến ba mươi chín độ

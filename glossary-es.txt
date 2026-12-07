@@ -76345,3 +76345,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 캐릭터 반창고 붙여 줄게=Te pondré una tirita con personajes de dibujos animados.
 반창고 뗄 때 아파=Duele cuando quitas el vendaje.
 물 닿으면 반창고 새로 갈아=Cambiar el vendaje si se moja.
+
+# --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
+체온계 어디 뒀어=¿Dónde pusiste el termómetro?
+열 좀 재 보자=Déjame tomarte la temperatura
+삑 소리 날 때까지 기다려=Espere hasta que suene
+삼십칠 도면 괜찮아=Treinta y siete grados está bien.
+열이 삼십구 도까지 올랐어=La fiebre subió a treinta y nueve grados.

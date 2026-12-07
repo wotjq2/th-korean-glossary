@@ -51704,3 +51704,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 캐릭터 반창고 붙여 줄게=Przykleję ci opatrunek z postaciami z kreskówek
 반창고 뗄 때 아파=Boli, gdy ściągasz bandaż
 물 닿으면 반창고 새로 갈아=Zmień bandaż, jeśli zmoknie
+
+# --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
+체온계 어디 뒀어=Gdzie umieściłeś termometr?
+열 좀 재 보자=Pozwól mi zmierzyć ci temperaturę
+삑 소리 날 때까지 기다려=Poczekaj, aż rozlegnie się sygnał dźwiękowy
+삼십칠 도면 괜찮아=Trzydzieści siedem stopni to w porządku
+열이 삼십구 도까지 올랐어=Gorączka wzrosła do trzydziestu dziewięciu stopni

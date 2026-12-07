@@ -76335,3 +76335,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 캐릭터 반창고 붙여 줄게=Je vais mettre un pansement avec des personnages de dessins animés dessus pour toi
 반창고 뗄 때 아파=Ça fait mal quand tu enlèves le bandage
 물 닿으면 반창고 새로 갈아=Changez le pansement s'il est mouillé
+
+# --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
+체온계 어디 뒀어=Où as-tu mis le thermomètre ?
+열 좀 재 보자=Laisse-moi prendre ta température
+삑 소리 날 때까지 기다려=Attendez qu'il bipe
+삼십칠 도면 괜찮아=Trente-sept degrés, c'est bien
+열이 삼십구 도까지 올랐어=La fièvre est montée jusqu'à trente-neuf degrés
