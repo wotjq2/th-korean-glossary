@@ -45086,3 +45086,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 난로 켜 놓고 자면 위험해=Kalorifer açıkken uyumak tehlikeli
 가끔 창문 열어서 환기해=Odayı havalandırmak için zaman zaman pencereyi açın
 난로 위에 고구마 올려놨어=Kızartmak için ısıtıcıya biraz tatlı patates koydum
+
+# --- 대화 2260: 메신저 자주 쓰는 말 2140 (영화 대사 — 가습기) (2026-12-07) ---
+가습기에 물 좀 채워 줘=Nemlendiriciyi benim için biraz suyla doldurun
+방이 너무 건조해서 목이 아파=Oda o kadar kuru ki boğazım ağrıyor
+가습기는 자주 씻어야 해=Nemlendiriciyi sık sık yıkamanız gerekir
+창문에 물방울이 맺혔어=Pencerede su damlaları oluştu
+습도가 적당해서 숨쉬기 편해=Nem mükemmeldir, bu nedenle nefes almak kolaydır

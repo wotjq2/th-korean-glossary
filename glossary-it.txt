@@ -48552,3 +48552,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 난로 켜 놓고 자면 위험해=È pericoloso dormire con il riscaldamento acceso
 가끔 창문 열어서 환기해=Aprire di tanto in tanto la finestra per aerare la stanza
 난로 위에 고구마 올려놨어=Ho messo sul fuoco alcune patate dolci ad arrostire
+
+# --- 대화 2260: 메신저 자주 쓰는 말 2140 (영화 대사 — 가습기) (2026-12-07) ---
+가습기에 물 좀 채워 줘=Riempi l'umidificatore con un po' d'acqua per me
+방이 너무 건조해서 목이 아파=La stanza è così secca che mi fa male la gola
+가습기는 자주 씻어야 해=Devi lavare spesso l'umidificatore
+창문에 물방울이 맺혔어=Sulla finestra si sono formate gocce d'acqua
+습도가 적당해서 숨쉬기 편해=L'umidità è perfetta, quindi respirare è facile

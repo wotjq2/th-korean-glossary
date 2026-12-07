@@ -50479,3 +50479,10 @@ PC방 가자=Vamos jogar no cibercafé
 난로 켜 놓고 자면 위험해=É perigoso dormir com o aquecedor ligado
 가끔 창문 열어서 환기해=Abra a janela de vez em quando para arejar o ambiente
 난로 위에 고구마 올려놨어=Coloquei umas batatas doces no aquecedor para assar
+
+# --- 대화 2260: 메신저 자주 쓰는 말 2140 (영화 대사 — 가습기) (2026-12-07) ---
+가습기에 물 좀 채워 줘=Encha o umidificador com um pouco de água para mim
+방이 너무 건조해서 목이 아파=A sala está tão seca que minha garganta dói
+가습기는 자주 씻어야 해=Você tem que lavar o umidificador com frequência
+창문에 물방울이 맺혔어=Gotas de água se formaram na janela
+습도가 적당해서 숨쉬기 편해=A umidade é perfeita, então respirar é fácil

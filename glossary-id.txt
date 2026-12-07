@@ -65917,3 +65917,10 @@ PC방 가자=Ayo main game di warnet
 난로 켜 놓고 자면 위험해=Berbahaya jika tidur dengan pemanas menyala
 가끔 창문 열어서 환기해=Buka jendela dari waktu ke waktu untuk mengalirkan udara ke luar ruangan
 난로 위에 고구마 올려놨어=Saya menaruh beberapa ubi di atas pemanas untuk dipanggang
+
+# --- 대화 2260: 메신저 자주 쓰는 말 2140 (영화 대사 — 가습기) (2026-12-07) ---
+가습기에 물 좀 채워 줘=Isi pelembab udara dengan air untuk saya
+방이 너무 건조해서 목이 아파=Ruangannya sangat kering hingga tenggorokanku sakit
+가습기는 자주 씻어야 해=Anda harus sering mencuci pelembab udara
+창문에 물방울이 맺혔어=Tetesan air terbentuk di jendela
+습도가 적당해서 숨쉬기 편해=Kelembapannya sempurna, sehingga mudah bernapas

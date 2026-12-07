@@ -52436,3 +52436,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 난로 켜 놓고 자면 위험해=Es ist gefährlich, bei eingeschalteter Heizung zu schlafen
 가끔 창문 열어서 환기해=Öffnen Sie von Zeit zu Zeit das Fenster, um den Raum zu lüften
 난로 위에 고구마 올려놨어=Ich habe ein paar Süßkartoffeln zum Braten auf die Heizung gestellt
+
+# --- 대화 2260: 메신저 자주 쓰는 말 2140 (영화 대사 — 가습기) (2026-12-07) ---
+가습기에 물 좀 채워 줘=Füllen Sie den Luftbefeuchter für mich mit etwas Wasser
+방이 너무 건조해서 목이 아파=Der Raum ist so trocken, dass mir der Hals weh tut
+가습기는 자주 씻어야 해=Sie müssen den Luftbefeuchter häufig waschen
+창문에 물방울이 맺혔어=Auf dem Fenster haben sich Wassertropfen gebildet
+습도가 적당해서 숨쉬기 편해=Die Luftfeuchtigkeit ist perfekt, sodass das Atmen leicht fällt
