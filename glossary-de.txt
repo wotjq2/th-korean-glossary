@@ -53595,3 +53595,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 마우스 휠이 고장 났어=Das Scrollrad der Maus ist kaputt
 마우스 패드 어디 갔지=Wo ist das Mauspad geblieben?
 마우스 오래 쓰면 손목 아파=Wenn ich längere Zeit eine Computermaus benutze, tut mir das Handgelenk weh
+
+# --- 대화 2429: 메신저 자주 쓰는 말 2309 (영화 대사 — 모니터) (2026-12-07) ---
+모니터 너무 가까이서 보지 마=Sitzen Sie nicht so nah am Computermonitor
+모니터에 먼지가 뽀얗게 앉았어=Der Monitor ist mit einer Staubschicht bedeckt
+모니터 두 대 쓰니까 일이 편해=Mit zwei Monitoren ist das Arbeiten einfacher
+모니터 밝기 좀 낮춰, 눈부셔=Reduzieren Sie die Bildschirmhelligkeit, es ist zu hell
+모니터가 갑자기 꺼졌어=Der Monitor wurde plötzlich schwarz
