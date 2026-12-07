@@ -69165,13 +69165,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 뚜껑 꽉 안 닫으면 가방에 샌다=Nếu bạn không đóng chặt nắp, nó sẽ bị rò rỉ vào túi của bạn
 일회용 컵 대신 텀블러 써=Sử dụng cốc thay vì cốc dùng một lần
 
-# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
-종이 빨대가 금방 흐물흐물해져=Ống hút giấy nhanh chóng bị sũng nước
-버블티는 굵은 빨대로 줘=Cho tôi một ống hút dày để uống trà bong bóng
-빨대 필요 없어요=Tôi không cần ống hút
-빨대 꽂아 줄게=Tôi sẽ đặt ống hút vào đồ uống của bạn cho bạn
-빨대로 거품 불지 마=Ngừng thổi bong bóng bằng ống hút của bạn
-
 # --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
 이쑤시개 있어요=Bạn có tăm xỉa răng không?
 고기가 이 사이에 꼈어=Có miếng thịt kẹt giữa kẽ răng tôi
@@ -69212,3 +69205,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 팬을 먼저 충분히 달궈=Làm nóng chảo trước
 코팅이 다 벗겨졌어, 새로 사야겠다=Lớp sơn bong tróc hết rồi, phải mua cái mới
 팬 한 번 휙 뒤집어 봐=Giật nhanh chảo lên trên để lật thức ăn
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Ống hút giấy nhanh chóng bị sũng nước
+버블티는 굵은 빨대로 줘=Cho tôi một ống hút dày để uống trà bong bóng
+빨대 필요 없어요=Tôi không cần ống hút
+빨대 꽂아 줄게=Tôi sẽ đặt ống hút vào đồ uống của bạn cho bạn
+빨대로 거품 불지 마=Ngừng thổi bong bóng bằng ống hút của bạn

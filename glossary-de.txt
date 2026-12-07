@@ -52797,13 +52797,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 뚜껑 꽉 안 닫으면 가방에 샌다=Wenn Sie den Deckel nicht fest schließen, läuft es in Ihrer Tasche aus
 일회용 컵 대신 텀블러 써=Verwenden Sie einen Becher anstelle eines Einwegbechers
 
-# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
-종이 빨대가 금방 흐물흐물해져=Papierstrohhalme werden so schnell durchnässt
-버블티는 굵은 빨대로 줘=Gib mir einen dicken Strohhalm für den Bubble Tea
-빨대 필요 없어요=Ich brauche keinen Strohhalm
-빨대 꽂아 줄게=Ich werde für dich einen Trinkhalm in dein Getränk stecken
-빨대로 거품 불지 마=Hören Sie auf, mit Ihrem Strohhalm Blasen zu blasen
-
 # --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
 이쑤시개 있어요=Hast du Zahnstocher?
 고기가 이 사이에 꼈어=Zwischen meinen Zähnen steckt Fleisch
@@ -52845,3 +52838,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 기름 튀니까 뒤로 물러나=Treten Sie zurück, das Öl spritzt
 코팅이 다 벗겨졌어, 새로 사야겠다=Die Beschichtung ist vollständig abgeblättert, ich muss eine neue kaufen
 팬 한 번 휙 뒤집어 봐=Bewegen Sie die Pfanne schnell nach oben, um das Essen umzudrehen
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Papierstrohhalme werden so schnell durchnässt
+버블티는 굵은 빨대로 줘=Gib mir einen dicken Strohhalm für den Bubble Tea
+빨대 필요 없어요=Ich brauche keinen Strohhalm
+빨대 꽂아 줄게=Ich werde für dich einen Trinkhalm in dein Getränk stecken
+빨대로 거품 불지 마=Hören Sie auf, mit Ihrem Strohhalm Blasen zu blasen

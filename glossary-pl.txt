@@ -51518,13 +51518,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 뚜껑 꽉 안 닫으면 가방에 샌다=Jeśli nie zamkniesz szczelnie pokrywy, wycieknie do torby
 일회용 컵 대신 텀블러 써=Zamiast jednorazowego kubka używaj kubka
 
-# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
-종이 빨대가 금방 흐물흐물해져=Papierowe słomki bardzo szybko się moczą
-버블티는 굵은 빨대로 줘=Daj mi grubą słomkę do herbaty bąbelkowej
-빨대 필요 없어요=Nie potrzebuję słomki
-빨대 꽂아 줄게=Włożę Ci słomkę do napoju
-빨대로 거품 불지 마=Przestań dmuchać bańki przez słomkę
-
 # --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
 이쑤시개 있어요=Czy masz jakieś wykałaczki?
 고기가 이 사이에 꼈어=Mięso utknęło mi między zębami
@@ -51565,3 +51558,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 기름 튀니까 뒤로 물러나=Odsuń się, olej się rozpryskuje
 코팅이 다 벗겨졌어, 새로 사야겠다=Zeszła cała powłoka, muszę kupić nową
 팬 한 번 휙 뒤집어 봐=Szybko pociągnij patelnię do góry, aby obrócić potrawę
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Papierowe słomki bardzo szybko się moczą
+버블티는 굵은 빨대로 줘=Daj mi grubą słomkę do herbaty bąbelkowej
+빨대 필요 없어요=Nie potrzebuję słomki
+빨대 꽂아 줄게=Włożę Ci słomkę do napoju
+빨대로 거품 불지 마=Przestań dmuchać bańki przez słomkę

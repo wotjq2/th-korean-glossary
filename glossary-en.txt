@@ -82088,13 +82088,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 뚜껑 꽉 안 닫으면 가방에 샌다=If you do not close the lid tightly, it leaks in your bag
 일회용 컵 대신 텀블러 써=Use a tumbler instead of a disposable cup
 
-# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
-종이 빨대가 금방 흐물흐물해져=Paper straws get soggy so quickly
-버블티는 굵은 빨대로 줘=Give me a thick straw for the bubble tea
-빨대 필요 없어요=I do not need a straw
-빨대 꽂아 줄게=I will put a drinking straw in your drink for you
-빨대로 거품 불지 마=Stop blowing bubbles with your straw
-
 # --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
 이쑤시개 있어요=Do you have any toothpicks?
 고기가 이 사이에 꼈어=There is meat stuck between my teeth
@@ -82136,3 +82129,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 기름 튀니까 뒤로 물러나=Stand back, the oil is splattering
 코팅이 다 벗겨졌어, 새로 사야겠다=The coating has all peeled off, I need to buy a new one
 팬 한 번 휙 뒤집어 봐=Give the pan a quick jerk upward to flip the food
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Paper straws get soggy so quickly
+버블티는 굵은 빨대로 줘=Give me a thick straw for the bubble tea
+빨대 필요 없어요=I do not need a straw
+빨대 꽂아 줄게=I will put a drinking straw in your drink for you
+빨대로 거품 불지 마=Stop blowing bubbles with your straw

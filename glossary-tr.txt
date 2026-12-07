@@ -45442,13 +45442,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 뚜껑 꽉 안 닫으면 가방에 샌다=Kapağını sıkı kapatmazsanız çantanıza sızar
 일회용 컵 대신 텀블러 써=Tek kullanımlık bardak yerine bardak kullanın
 
-# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
-종이 빨대가 금방 흐물흐물해져=Kağıt çubukları çok çabuk ıslanıyor
-버블티는 굵은 빨대로 줘=Bana baloncuklu çay için kalın bir pipet ver
-빨대 필요 없어요=Pipete ihtiyacım yok
-빨대 꽂아 줄게=Senin için içeceğine pipet koyacağım
-빨대로 거품 불지 마=Pipetinizle baloncuk üflemeyi bırakın
-
 # --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
 이쑤시개 있어요=Kürdan var mı?
 고기가 이 사이에 꼈어=Dişlerimin arasına et sıkıştı
@@ -45490,3 +45483,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 기름 튀니까 뒤로 물러나=Geri çekilin, yağ sıçrıyor
 코팅이 다 벗겨졌어, 새로 사야겠다=Kaplamanın tamamı soyuldu, yenisini almam gerekiyor
 팬 한 번 휙 뒤집어 봐=Yiyeceği çevirmek için tavayı hızlı bir şekilde yukarı doğru çekin
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Kağıt çubukları çok çabuk ıslanıyor
+버블티는 굵은 빨대로 줘=Bana baloncuklu çay için kalın bir pipet ver
+빨대 필요 없어요=Pipete ihtiyacım yok
+빨대 꽂아 줄게=Senin için içeceğine pipet koyacağım
+빨대로 거품 불지 마=Pipetinizle baloncuk üflemeyi bırakın

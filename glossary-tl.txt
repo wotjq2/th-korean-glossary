@@ -34718,13 +34718,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 뚜껑 꽉 안 닫으면 가방에 샌다=Kung hindi mo isasara nang mahigpit ang takip, ito ay tumutulo sa iyong bag
 일회용 컵 대신 텀블러 써=Gumamit ng tumbler sa halip na isang disposable cup
 
-# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
-종이 빨대가 금방 흐물흐물해져=Ang mga paper straw ay nababad nang napakabilis
-버블티는 굵은 빨대로 줘=Bigyan mo ako ng makapal na straw para sa bubble tea
-빨대 필요 없어요=Hindi ko kailangan ng straw
-빨대 꽂아 줄게=Lalagyan kita ng drinking straw sa inumin mo
-빨대로 거품 불지 마=Itigil ang paghihip ng mga bula gamit ang iyong dayami
-
 # --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
 이쑤시개 있어요=Mayroon ka bang anumang mga toothpick?
 고기가 이 사이에 꼈어=May karne na nakasabit sa pagitan ng aking mga ngipin
@@ -34765,3 +34758,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 팬을 먼저 충분히 달궈=Painitin muna ng mabuti ang kawali
 코팅이 다 벗겨졌어, 새로 사야겠다=Ang patong ay natanggal lahat, kailangan kong bumili ng bago
 팬 한 번 휙 뒤집어 봐=Bigyan ang kawali ng isang mabilis na haltak paitaas upang i-flip ang pagkain
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Ang mga paper straw ay nababad nang napakabilis
+버블티는 굵은 빨대로 줘=Bigyan mo ako ng makapal na straw para sa bubble tea
+빨대 필요 없어요=Hindi ko kailangan ng straw
+빨대 꽂아 줄게=Lalagyan kita ng drinking straw sa inumin mo
+빨대로 거품 불지 마=Itigil ang paghihip ng mga bula gamit ang iyong dayami

@@ -76149,13 +76149,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 뚜껑 꽉 안 닫으면 가방에 샌다=Si vous ne fermez pas bien le couvercle, il coule dans votre sac
 일회용 컵 대신 텀블러 써=Utilisez un gobelet au lieu d'un gobelet jetable
 
-# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
-종이 빨대가 금방 흐물흐물해져=Les pailles en papier deviennent si vite détrempées
-버블티는 굵은 빨대로 줘=Donne-moi une paille épaisse pour le bubble tea
-빨대 필요 없어요=je n'ai pas besoin de paille
-빨대 꽂아 줄게=Je mettrai une paille dans ta boisson pour toi
-빨대로 거품 불지 마=Arrêtez de faire des bulles avec votre paille
-
 # --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
 이쑤시개 있어요=As-tu des cure-dents ?
 고기가 이 사이에 꼈어=Il y a de la viande coincée entre mes dents
@@ -76196,3 +76189,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 기름 튀니까 뒤로 물러나=Reculez, l'huile éclabousse
 코팅이 다 벗겨졌어, 새로 사야겠다=Le revêtement est entièrement décollé, je dois en acheter un nouveau
 팬 한 번 휙 뒤집어 봐=Donnez un coup rapide à la poêle vers le haut pour retourner les aliments.
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Les pailles en papier deviennent si vite détrempées
+버블티는 굵은 빨대로 줘=Donne-moi une paille épaisse pour le bubble tea
+빨대 필요 없어요=je n'ai pas besoin de paille
+빨대 꽂아 줄게=Je mettrai une paille dans ta boisson pour toi
+빨대로 거품 불지 마=Arrêtez de faire des bulles avec votre paille

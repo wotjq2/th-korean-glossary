@@ -76159,13 +76159,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 뚜껑 꽉 안 닫으면 가방에 샌다=Si no cierras bien la tapa, gotea en tu bolso.
 일회용 컵 대신 텀블러 써=Utilice un vaso en lugar de un vaso desechable
 
-# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
-종이 빨대가 금방 흐물흐물해져=Las pajitas de papel se empapan muy rápido
-버블티는 굵은 빨대로 줘=Dame una pajita gruesa para el té de burbujas.
-빨대 필요 없어요=no necesito una pajita
-빨대 꽂아 줄게=Pondré una pajita en tu bebida por ti.
-빨대로 거품 불지 마=Deja de hacer burbujas con tu pajita
-
 # --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
 이쑤시개 있어요=¿Tienes palillos de dientes?
 고기가 이 사이에 꼈어=Hay carne atrapada entre mis dientes.
@@ -76206,3 +76199,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 팬을 먼저 충분히 달궈=Primero calienta bien la sartén
 코팅이 다 벗겨졌어, 새로 사야겠다=Se ha despegado todo el revestimiento, necesito comprar uno nuevo.
 팬 한 번 휙 뒤집어 봐=Dale un tirón rápido a la sartén hacia arriba para voltear la comida.
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Las pajitas de papel se empapan muy rápido
+버블티는 굵은 빨대로 줘=Dame una pajita gruesa para el té de burbujas.
+빨대 필요 없어요=no necesito una pajita
+빨대 꽂아 줄게=Pondré una pajita en tu bebida por ti.
+빨대로 거품 불지 마=Deja de hacer burbujas con tu pajita

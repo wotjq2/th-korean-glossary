@@ -48911,13 +48911,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 뚜껑 꽉 안 닫으면 가방에 샌다=Se non chiudi bene il coperchio, perde nella borsa
 일회용 컵 대신 텀블러 써=Usa un bicchiere invece di una tazza usa e getta
 
-# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
-종이 빨대가 금방 흐물흐물해져=Le cannucce di carta si inzuppano molto rapidamente
-버블티는 굵은 빨대로 줘=Dammi una cannuccia spessa per il bubble tea
-빨대 필요 없어요=Non ho bisogno di una cannuccia
-빨대 꽂아 줄게=Metterò una cannuccia nella tua bevanda per te
-빨대로 거품 불지 마=Smettila di fare bolle con la cannuccia
-
 # --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
 이쑤시개 있어요=Hai degli stuzzicadenti?
 고기가 이 사이에 꼈어=C'è della carne incastrata tra i miei denti
@@ -48959,3 +48952,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 기름 튀니까 뒤로 물러나=Stai indietro, l'olio sta schizzando
 코팅이 다 벗겨졌어, 새로 사야겠다=Il rivestimento si è staccato del tutto, devo comprarne uno nuovo
 팬 한 번 휙 뒤집어 봐=Dai un rapido scatto alla padella verso l'alto per girare il cibo
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Le cannucce di carta si inzuppano molto rapidamente
+버블티는 굵은 빨대로 줘=Dammi una cannuccia spessa per il bubble tea
+빨대 필요 없어요=Non ho bisogno di una cannuccia
+빨대 꽂아 줄게=Metterò una cannuccia nella tua bevanda per te
+빨대로 거품 불지 마=Smettila di fare bolle con la cannuccia
