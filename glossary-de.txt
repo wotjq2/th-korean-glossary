@@ -52415,3 +52415,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 회의 중에 하품하다 들켰어=Ich wurde mitten im Meeting beim Gähnen erwischt
 입 좀 가리고 하품해=Bedecken Sie Ihren Mund, wenn Sie gähnen
 어젯밤에 잠을 설쳤어=Ich habe letzte Nacht nicht gut geschlafen
+
+# --- 대화 2257: 메신저 자주 쓰는 말 2137 (영화 대사 — 재채기) (2026-12-07) ---
+재채기가 나올 것 같은데 안 나와=Ich spüre, wie ein Nieser kommt, aber er will nicht herauskommen
+재채기할 때는 팔로 가려=Bedecken Sie Ihren Mund beim Niesen mit Ihrem Arm
+꽃가루 때문에 재채기가 멈추질 않아=Wegen der Pollen kann ich nicht aufhören zu niesen
+코가 간질간질해=Meine Nase kitzelt
+조용한 데서 재채기 참느라 혼났어=An einem ruhigen Ort fiel es mir schwer, das Niesen zu unterdrücken

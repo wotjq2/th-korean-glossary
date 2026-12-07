@@ -65896,3 +65896,10 @@ PC방 가자=Ayo main game di warnet
 회의 중에 하품하다 들켰어=Saya ketahuan menguap di tengah rapat
 입 좀 가리고 하품해=Tutupi mulut Anda saat menguap
 어젯밤에 잠을 설쳤어=Saya tidak bisa tidur nyenyak tadi malam
+
+# --- 대화 2257: 메신저 자주 쓰는 말 2137 (영화 대사 — 재채기) (2026-12-07) ---
+재채기가 나올 것 같은데 안 나와=Saya merasakan bersin datang, tetapi tidak keluar
+재채기할 때는 팔로 가려=Tutupi mulut Anda dengan lengan saat bersin
+꽃가루 때문에 재채기가 멈추질 않아=Saya tidak bisa berhenti bersin karena serbuk sari
+코가 간질간질해=Hidungku menggelitik
+조용한 데서 재채기 참느라 혼났어=Saya kesulitan menahan bersin di tempat yang sepi

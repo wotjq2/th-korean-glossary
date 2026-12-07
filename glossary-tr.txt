@@ -45065,3 +45065,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 회의 중에 하품하다 들켰어=Toplantının ortasında esnerken yakalandım
 입 좀 가리고 하품해=Esnerken ağzınızı kapatın
 어젯밤에 잠을 설쳤어=dün gece pek iyi uyuyamadım
+
+# --- 대화 2257: 메신저 자주 쓰는 말 2137 (영화 대사 — 재채기) (2026-12-07) ---
+재채기가 나올 것 같은데 안 나와=Bir hapşırığın geldiğini hissediyorum ama çıkmıyor
+재채기할 때는 팔로 가려=Hapşırırken ağzınızı kolunuzla kapatın
+꽃가루 때문에 재채기가 멈추질 않아=Polenler yüzünden hapşırmayı bırakamıyorum
+코가 간질간질해=burnum gıdıklanıyor
+조용한 데서 재채기 참느라 혼났어=Sessiz bir yerde hapşırığımı tutmakta zorlandım

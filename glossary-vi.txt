@@ -68787,3 +68787,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 회의 중에 하품하다 들켰어=Tôi bị bắt gặp đang ngáp giữa cuộc họp
 입 좀 가리고 하품해=Che miệng khi ngáp
 어젯밤에 잠을 설쳤어=Đêm qua tôi ngủ không ngon
+
+# --- 대화 2257: 메신저 자주 쓰는 말 2137 (영화 대사 — 재채기) (2026-12-07) ---
+재채기가 나올 것 같은데 안 나와=Tôi cảm thấy sắp hắt hơi nhưng không thoát ra được
+재채기할 때는 팔로 가려=Che miệng bằng cánh tay khi hắt hơi
+꽃가루 때문에 재채기가 멈추질 않아=Tôi không thể ngừng hắt hơi vì phấn hoa
+코가 간질간질해=Mũi tôi nhột
+조용한 데서 재채기 참느라 혼났어=Tôi gặp khó khăn trong việc nhịn hắt hơi ở một nơi yên tĩnh

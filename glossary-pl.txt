@@ -51143,3 +51143,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 회의 중에 하품하다 들켰어=Przyłapano mnie na ziewaniu w środku spotkania
 입 좀 가리고 하품해=Zakrywaj usta, kiedy ziewasz
 어젯밤에 잠을 설쳤어=Nie spałem dobrze ostatniej nocy
+
+# --- 대화 2257: 메신저 자주 쓰는 말 2137 (영화 대사 — 재채기) (2026-12-07) ---
+재채기가 나올 것 같은데 안 나와=Czuję, że zbliża się kichnięcie, ale ono nie wychodzi
+재채기할 때는 팔로 가려=Kiedy kichasz, zakrywaj usta ramieniem
+꽃가루 때문에 재채기가 멈추질 않아=Przez pyłki nie mogę przestać kichać
+코가 간질간질해=Łaskocze mnie w nosie
+조용한 데서 재채기 참느라 혼났어=Trudno mi było powstrzymać kichnięcie w cichym miejscu

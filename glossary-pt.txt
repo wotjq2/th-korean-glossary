@@ -50459,3 +50459,10 @@ PC방 가자=Vamos jogar no cibercafé
 회의 중에 하품하다 들켰어=Fui pego bocejando no meio da reunião
 입 좀 가리고 하품해=Cubra a boca ao bocejar
 어젯밤에 잠을 설쳤어=Eu não dormi bem ontem à noite
+
+# --- 대화 2257: 메신저 자주 쓰는 말 2137 (영화 대사 — 재채기) (2026-12-07) ---
+재채기가 나올 것 같은데 안 나와=Sinto um espirro chegando, mas não sai
+재채기할 때는 팔로 가려=Cubra a boca com o braço ao espirrar
+꽃가루 때문에 재채기가 멈추질 않아=Não consigo parar de espirrar por causa do pólen
+코가 간질간질해=Meu nariz faz cócegas
+조용한 데서 재채기 참느라 혼났어=Tive dificuldade em segurar um espirro em um lugar tranquilo
