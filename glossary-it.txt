@@ -49119,13 +49119,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 몸무게는 아침에 재야 정확해=Il tuo peso sarà più preciso se lo misuri al mattino
 옷 벗고 다시 재 볼래=Mi toglierò i vestiti e mi peserò di nuovo
 
-# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
-줄자 좀 잡아 줘=Tienimi l'estremità del metro
-소파 들어갈 자리 재 봐=Misura lo spazio in cui andrà il divano
-허리 치수 좀 재 줄게=Misurerò la tua vita per te
-줄자가 확 감기면서 손을 쳤어=Il metro a nastro tornò indietro velocemente e mi colpì la mano
-문 폭이 칠십 센티밖에 안 돼=La porta è larga solo settanta centimetri
-
 # --- 대화 2344: 메신저 자주 쓰는 말 2224 (영화 대사 — 클립) (2026-12-07) ---
 클립으로 서류 좀 묶어 줘=Fissare insieme i fogli con una graffetta
 클립을 펴서 휴대폰 유심 칸 열었어=Ho raddrizzato una graffetta e ho aperto il vassoio della SIM del mio telefono
@@ -49153,3 +49146,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 블라인드 사이로 햇빛이 들어와=La luce del sole entra dalle persiane
 블라인드 날개마다 먼지가 쌓였어=La polvere si è accumulata su ogni stecca delle persiane
 아침엔 블라인드 올려서 햇볕 좀 들이자=Al mattino alzate le tapparelle e lasciate entrare un po' di luce solare
+
+# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
+줄자 좀 잡아 줘=Tienimi l'estremità del metro
+소파 들어갈 자리 재 봐=Misura lo spazio in cui andrà il divano
+허리 치수 좀 재 줄게=Misurerò la tua vita per te
+줄자가 확 감기면서 손을 쳤어=Il metro a nastro tornò indietro velocemente e mi colpì la mano
+문 폭이 칠십 센티밖에 안 돼=La porta è larga solo settanta centimetri

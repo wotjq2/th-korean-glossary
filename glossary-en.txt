@@ -82297,13 +82297,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 몸무게는 아침에 재야 정확해=Your weight is most accurate if you measure it in the morning
 옷 벗고 다시 재 볼래=I will take off my clothes and weigh myself again
 
-# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
-줄자 좀 잡아 줘=Hold the end of the tape measure for me
-소파 들어갈 자리 재 봐=Measure the space where the sofa will go
-허리 치수 좀 재 줄게=I will measure your waist for you
-줄자가 확 감기면서 손을 쳤어=The tape measure rolled back in fast and hit my hand
-문 폭이 칠십 센티밖에 안 돼=The door is only seventy centimeters wide
-
 # --- 대화 2344: 메신저 자주 쓰는 말 2224 (영화 대사 — 클립) (2026-12-07) ---
 클립으로 서류 좀 묶어 줘=Fasten the papers together with a paper clip
 클립을 펴서 휴대폰 유심 칸 열었어=I straightened a paper clip and opened the SIM tray on my phone
@@ -82331,3 +82324,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 블라인드 사이로 햇빛이 들어와=Sunlight is coming in through the blinds
 블라인드 날개마다 먼지가 쌓였어=Dust has piled up on every slat of the blinds
 아침엔 블라인드 올려서 햇볕 좀 들이자=In the morning, raise the blinds and let some sunlight in
+
+# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
+줄자 좀 잡아 줘=Hold the end of the tape measure for me
+소파 들어갈 자리 재 봐=Measure the space where the sofa will go
+허리 치수 좀 재 줄게=I will measure your waist for you
+줄자가 확 감기면서 손을 쳤어=The tape measure rolled back in fast and hit my hand
+문 폭이 칠십 센티밖에 안 돼=The door is only seventy centimeters wide

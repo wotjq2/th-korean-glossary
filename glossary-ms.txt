@@ -39192,13 +39192,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 몸무게는 아침에 재야 정확해=Berat anda adalah paling tepat jika anda mengukurnya pada waktu pagi
 옷 벗고 다시 재 볼래=Saya akan menanggalkan pakaian saya dan menimbang semula
 
-# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
-줄자 좀 잡아 줘=Pegang hujung pita pengukur untuk saya
-소파 들어갈 자리 재 봐=Ukur ruang di mana sofa akan pergi
-허리 치수 좀 재 줄게=Saya akan ukur pinggang awak untuk awak
-줄자가 확 감기면서 손을 쳤어=Pita pengukur berguling ke belakang dengan pantas dan mengenai tangan saya
-문 폭이 칠십 센티밖에 안 돼=Pintu itu hanya selebar tujuh puluh sentimeter
-
 # --- 대화 2344: 메신저 자주 쓰는 말 2224 (영화 대사 — 클립) (2026-12-07) ---
 클립으로 서류 좀 묶어 줘=Kencangkan kertas bersama-sama dengan klip kertas
 클립을 펴서 휴대폰 유심 칸 열었어=Saya membetulkan klip kertas dan membuka dulang SIM pada telefon saya
@@ -39225,3 +39218,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 블라인드 사이로 햇빛이 들어와=Cahaya matahari masuk melalui bidai
 블라인드 날개마다 먼지가 쌓였어=Debu telah bertimbun di setiap bilah bidai
 아침엔 블라인드 올려서 햇볕 좀 들이자=Pada waktu pagi, angkat bidai dan biarkan cahaya matahari masuk
+
+# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
+줄자 좀 잡아 줘=Pegang hujung pita pengukur untuk saya
+소파 들어갈 자리 재 봐=Ukur ruang di mana sofa akan pergi
+허리 치수 좀 재 줄게=Saya akan ukur pinggang awak untuk awak
+줄자가 확 감기면서 손을 쳤어=Pita pengukur berguling ke belakang dengan pantas dan mengenai tangan saya
+문 폭이 칠십 센티밖에 안 돼=Pintu itu hanya selebar tujuh puluh sentimeter

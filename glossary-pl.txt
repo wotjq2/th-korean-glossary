@@ -51724,13 +51724,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 몸무게는 아침에 재야 정확해=Twoja waga będzie najdokładniejsza, jeśli będziesz ją mierzyć rano
 옷 벗고 다시 재 볼래=Zdejmę ubranie i zważę się jeszcze raz
 
-# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
-줄자 좀 잡아 줘=Przytrzymaj dla mnie koniec taśmy mierniczej
-소파 들어갈 자리 재 봐=Zmierz przestrzeń, w której stanie sofa
-허리 치수 좀 재 줄게=Zmierzę ci talię
-줄자가 확 감기면서 손을 쳤어=Taśma miernicza szybko się cofnęła i uderzyła mnie w rękę
-문 폭이 칠십 센티밖에 안 돼=Drzwi mają tylko siedemdziesiąt centymetrów szerokości
-
 # --- 대화 2344: 메신저 자주 쓰는 말 2224 (영화 대사 — 클립) (2026-12-07) ---
 클립을 펴서 휴대폰 유심 칸 열었어=Wyprostowałem spinacz do papieru i otworzyłem tackę SIM w telefonie
 클립이 서랍에 다 엉켜 있어=Wszystkie spinacze są splątane w szufladzie
@@ -51756,3 +51749,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 블라인드 사이로 햇빛이 들어와=Przez żaluzje wpada światło słoneczne
 블라인드 날개마다 먼지가 쌓였어=Kurz zebrał się na każdej listwie żaluzji
 아침엔 블라인드 올려서 햇볕 좀 들이자=Rano podnieś rolety i wpuść trochę światła słonecznego
+
+# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
+줄자 좀 잡아 줘=Przytrzymaj dla mnie koniec taśmy mierniczej
+소파 들어갈 자리 재 봐=Zmierz przestrzeń, w której stanie sofa
+허리 치수 좀 재 줄게=Zmierzę ci talię
+줄자가 확 감기면서 손을 쳤어=Taśma miernicza szybko się cofnęła i uderzyła mnie w rękę
+문 폭이 칠십 센티밖에 안 돼=Drzwi mają tylko siedemdziesiąt centymetrów szerokości

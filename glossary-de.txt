@@ -53005,13 +53005,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 몸무게는 아침에 재야 정확해=Am genauesten ist Ihr Gewicht, wenn Sie es morgens messen
 옷 벗고 다시 재 볼래=Ich werde mich ausziehen und mich noch einmal wiegen
 
-# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
-줄자 좀 잡아 줘=Halten Sie das Ende des Maßbandes für mich
-소파 들어갈 자리 재 봐=Messen Sie den Platz aus, an dem das Sofa stehen soll
-허리 치수 좀 재 줄게=Ich werde Ihre Taille für Sie messen
-줄자가 확 감기면서 손을 쳤어=Das Maßband rollte schnell zurück und traf meine Hand
-문 폭이 칠십 센티밖에 안 돼=Die Tür ist nur siebzig Zentimeter breit
-
 # --- 대화 2344: 메신저 자주 쓰는 말 2224 (영화 대사 — 클립) (2026-12-07) ---
 클립으로 서류 좀 묶어 줘=Befestigen Sie die Papiere mit einer Büroklammer
 클립을 펴서 휴대폰 유심 칸 열었어=Ich richtete eine Büroklammer gerade und öffnete das SIM-Fach meines Telefons
@@ -53039,3 +53032,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 블라인드 사이로 햇빛이 들어와=Sonnenlicht fällt durch die Jalousien
 블라인드 날개마다 먼지가 쌓였어=Auf jeder Lamelle der Jalousien hat sich Staub angesammelt
 아침엔 블라인드 올려서 햇볕 좀 들이자=Fahren Sie morgens die Jalousien hoch und lassen Sie etwas Sonnenlicht herein
+
+# --- 대화 2343: 메신저 자주 쓰는 말 2223 (영화 대사 — 줄자) (2026-12-07) ---
+줄자 좀 잡아 줘=Halten Sie das Ende des Maßbandes für mich
+소파 들어갈 자리 재 봐=Messen Sie den Platz aus, an dem das Sofa stehen soll
+허리 치수 좀 재 줄게=Ich werde Ihre Taille für Sie messen
+줄자가 확 감기면서 손을 쳤어=Das Maßband rollte schnell zurück und traf meine Hand
+문 폭이 칠십 센티밖에 안 돼=Die Tür ist nur siebzig Zentimeter breit
