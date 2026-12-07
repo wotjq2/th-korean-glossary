@@ -76690,13 +76690,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 편의점에서 일회용 우비 샀어=J'ai acheté un imperméable jetable au dépanneur
 우비 입었는데도 바지가 다 젖었어=Mon pantalon était mouillé même si je portais un imperméable
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Attention à ne pas vous couper les doigts avec la râpe
-무 좀 강판에 갈아 줘=Râpe-moi du radis
-생강은 강판에 갈아서 넣어=Râpez le gingembre avant de l'ajouter
-강판에 낀 건 칫솔로 닦아=Nettoyez les morceaux coincés dans la râpe avec une brosse à dents
-강판에 끝까지 갈지 말고 조금 남겨=Ne le râpez pas jusqu'au bout, laissez-en un peu
-
 # --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
 시계가 멈췄어, 배터리 나갔나 봐=Ma montre s'est arrêtée, la pile doit être morte
 시계 좀 봐 줘, 지금 몇 시야=Regarde ta montre, quelle heure est-il ?
@@ -76866,3 +76859,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 눈썹 다듬어 줄까=Tu veux que je te coupe les sourcils ?
 눈썹 없으니까 완전 딴 사람 같아=Sans sourcils, tu ressembles à une personne complètement différente
 땀 흘려서 눈썹이 다 지워졌어=Mon maquillage des sourcils s'est détaché parce que je transpirais
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Attention à ne pas vous couper les doigts avec la râpe
+무 좀 강판에 갈아 줘=Râpe-moi du radis
+생강은 강판에 갈아서 넣어=Râpez le gingembre avant de l'ajouter
+강판에 낀 건 칫솔로 닦아=Nettoyez les morceaux coincés dans la râpe avec une brosse à dents
+강판에 끝까지 갈지 말고 조금 남겨=Ne le râpez pas jusqu'au bout, laissez-en un peu

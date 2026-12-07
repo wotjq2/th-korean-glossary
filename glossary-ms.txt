@@ -39528,13 +39528,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 편의점에서 일회용 우비 샀어=Saya membeli baju hujan pakai buang di kedai serbaneka
 우비 입었는데도 바지가 다 젖었어=Seluar saya basah walaupun saya memakai baju hujan
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Berhati-hati untuk tidak memotong jari anda pada parut
-무 좀 강판에 갈아 줘=Parut sedikit lobak untuk saya
-생강은 강판에 갈아서 넣어=Parut halia sebelum dimasukkan
-강판에 낀 건 칫솔로 닦아=Bersihkan serpihan yang tersangkut dalam parut dengan berus gigi
-강판에 끝까지 갈지 말고 조금 남겨=Jangan parut habis-habisan, biarkan sedikit
-
 # --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
 시계가 멈췄어, 배터리 나갔나 봐=Jam tangan saya berhenti, bateri mesti mati
 시계 좀 봐 줘, 지금 몇 시야=Lihat jam anda, pukul berapa sekarang?
@@ -39703,3 +39696,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 눈썹 다듬어 줄까=Adakah anda mahu saya memotong kening anda?
 눈썹 없으니까 완전 딴 사람 같아=Tanpa kening, anda kelihatan seperti orang yang sama sekali berbeza
 땀 흘려서 눈썹이 다 지워졌어=Solekan kening saya semua tertanggal kerana saya berpeluh
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Berhati-hati untuk tidak memotong jari anda pada parut
+무 좀 강판에 갈아 줘=Parut sedikit lobak untuk saya
+생강은 강판에 갈아서 넣어=Parut halia sebelum dimasukkan
+강판에 낀 건 칫솔로 닦아=Bersihkan serpihan yang tersangkut dalam parut dengan berus gigi
+강판에 끝까지 갈지 말고 조금 남겨=Jangan parut habis-habisan, biarkan sedikit

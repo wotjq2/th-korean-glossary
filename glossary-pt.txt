@@ -51377,13 +51377,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 편의점에서 일회용 우비 샀어=Comprei uma capa de chuva descartável na loja de conveniência
 우비 입었는데도 바지가 다 젖었어=Minhas calças ficaram molhadas mesmo eu usando capa de chuva
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Cuidado para não cortar os dedos no ralador
-무 좀 강판에 갈아 줘=Rale um pouco de rabanete para mim
-생강은 강판에 갈아서 넣어=Rale o gengibre antes de adicioná-lo
-강판에 낀 건 칫솔로 닦아=Limpe os pedaços presos no ralador com uma escova de dentes
-강판에 끝까지 갈지 말고 조금 남겨=Não rale até o fim, deixe um pouco
-
 # --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
 시계가 멈췄어, 배터리 나갔나 봐=Meu relógio parou, a bateria deve estar descarregada
 시계 좀 봐 줘, 지금 몇 시야=Olhe para o seu relógio, que horas são?
@@ -51554,3 +51547,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 눈썹 다듬어 줄까=Você quer que eu corte suas sobrancelhas?
 눈썹 없으니까 완전 딴 사람 같아=Sem sobrancelhas você parece uma pessoa completamente diferente
 땀 흘려서 눈썹이 다 지워졌어=Minha maquiagem da sobrancelha saiu porque eu estava suando
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Cuidado para não cortar os dedos no ralador
+무 좀 강판에 갈아 줘=Rale um pouco de rabanete para mim
+생강은 강판에 갈아서 넣어=Rale o gengibre antes de adicioná-lo
+강판에 낀 건 칫솔로 닦아=Limpe os pedaços presos no ralador com uma escova de dentes
+강판에 끝까지 갈지 말고 조금 남겨=Não rale até o fim, deixe um pouco

@@ -49453,13 +49453,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 편의점에서 일회용 우비 샀어=Ho comprato un impermeabile usa e getta al minimarket
 우비 입었는데도 바지가 다 젖었어=I miei pantaloni si sono bagnati anche se indossavo un impermeabile
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Fare attenzione a non tagliarsi le dita sulla grattugia
-무 좀 강판에 갈아 줘=Grattugia un po' di ravanello per me
-생강은 강판에 갈아서 넣어=Grattugiare lo zenzero prima di aggiungerlo
-강판에 낀 건 칫솔로 닦아=Pulisci i pezzetti rimasti nella grattugia con uno spazzolino da denti
-강판에 끝까지 갈지 말고 조금 남겨=Non grattugiarlo fino in fondo, lasciane un po'
-
 # --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
 시계가 멈췄어, 배터리 나갔나 봐=Il mio orologio si è fermato, la batteria deve essere scarica
 시계 좀 봐 줘, 지금 몇 시야=Guarda l'orologio, che ore sono?
@@ -49626,3 +49619,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 눈썹 다듬어 줄까=Vuoi che ti tagli le sopracciglia?
 눈썹 없으니까 완전 딴 사람 같아=Senza sopracciglia sembri una persona completamente diversa
 땀 흘려서 눈썹이 다 지워졌어=Il trucco delle sopracciglia si è staccato perché stavo sudando
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Fare attenzione a non tagliarsi le dita sulla grattugia
+무 좀 강판에 갈아 줘=Grattugia un po' di ravanello per me
+생강은 강판에 갈아서 넣어=Grattugiare lo zenzero prima di aggiungerlo
+강판에 낀 건 칫솔로 닦아=Pulisci i pezzetti rimasti nella grattugia con uno spazzolino da denti
+강판에 끝까지 갈지 말고 조금 남겨=Non grattugiarlo fino in fondo, lasciane un po'

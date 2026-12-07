@@ -35252,11 +35252,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 편의점에서 일회용 우비 샀어=Bumili ako ng disposable raincoat sa convenience store
 우비 입었는데도 바지가 다 젖었어=Nabasa ang pantalon ko kahit nakasuot ako ng kapote
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Mag-ingat na huwag gupitin ang iyong mga daliri sa kudkuran
-강판에 낀 건 칫솔로 닦아=Linisin ang mga piraso na nakaipit sa kudkuran gamit ang isang sipilyo
-강판에 끝까지 갈지 말고 조금 남겨=Huwag lagyan ng rehas ito hanggang sa ibaba, mag-iwan ng kaunti
-
 # --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
 시계가 멈췄어, 배터리 나갔나 봐=Huminto ang relo ko, patay na siguro ang baterya
 시계 좀 봐 줘, 지금 몇 시야=Tumingin ka sa relo mo, anong oras na?
@@ -35425,3 +35420,8 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 눈썹 다듬어 줄까=Gusto mo bang putulin ko yang kilay mo?
 눈썹 없으니까 완전 딴 사람 같아=Kung walang kilay, mukha kang ibang tao
 땀 흘려서 눈썹이 다 지워졌어=Natanggal lahat ng make-up ko sa kilay dahil pinagpapawisan ako
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Mag-ingat na huwag gupitin ang iyong mga daliri sa kudkuran
+강판에 낀 건 칫솔로 닦아=Linisin ang mga piraso na nakaipit sa kudkuran gamit ang isang sipilyo
+강판에 끝까지 갈지 말고 조금 남겨=Huwag lagyan ng rehas ito hanggang sa ibaba, mag-iwan ng kaunti

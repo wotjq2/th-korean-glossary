@@ -69708,12 +69708,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 편의점에서 일회용 우비 샀어=Tôi mua áo mưa dùng một lần ở cửa hàng tiện lợi
 우비 입었는데도 바지가 다 젖었어=Quần của tôi bị ướt dù tôi đã mặc áo mưa
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-무 좀 강판에 갈아 줘=Bào một ít củ cải cho tôi
-생강은 강판에 갈아서 넣어=Nghiền gừng trước khi thêm vào
-강판에 낀 건 칫솔로 닦아=Làm sạch các mảnh vụn bị kẹt trong dụng cụ xay bằng bàn chải đánh răng
-강판에 끝까지 갈지 말고 조금 남겨=Đừng bào hết mà để lại một ít
-
 # --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
 시계가 멈췄어, 배터리 나갔나 봐=Đồng hồ của tôi ngừng hoạt động, chắc là hết pin
 시계 좀 봐 줘, 지금 몇 시야=Nhìn đồng hồ, mấy giờ rồi?
@@ -69878,3 +69872,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 눈썹 다듬어 줄까=Bạn có muốn tôi tỉa lông mày cho bạn không?
 눈썹 없으니까 완전 딴 사람 같아=Không có lông mày, bạn trông như một người hoàn toàn khác
 땀 흘려서 눈썹이 다 지워졌어=Lớp trang điểm lông mày của tôi bị bong tróc hết vì tôi đổ mồ hôi
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+무 좀 강판에 갈아 줘=Bào một ít củ cải cho tôi
+생강은 강판에 갈아서 넣어=Nghiền gừng trước khi thêm vào
+강판에 낀 건 칫솔로 닦아=Làm sạch các mảnh vụn bị kẹt trong dụng cụ xay bằng bàn chải đánh răng
+강판에 끝까지 갈지 말고 조금 남겨=Đừng bào hết mà để lại một ít

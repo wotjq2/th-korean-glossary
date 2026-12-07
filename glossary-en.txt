@@ -82636,13 +82636,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 편의점에서 일회용 우비 샀어=I bought a disposable raincoat at the convenience store
 우비 입었는데도 바지가 다 젖었어=My pants got wet even though I wore a raincoat
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Be careful not to cut your fingers on the grater
-무 좀 강판에 갈아 줘=Grate some radish for me
-생강은 강판에 갈아서 넣어=Grate the ginger before you add it
-강판에 낀 건 칫솔로 닦아=Clean the bits stuck in the grater with a toothbrush
-강판에 끝까지 갈지 말고 조금 남겨=Do not grate it all the way down, leave a little
-
 # --- 대화 2389: 메신저 자주 쓰는 말 2269 (영화 대사 — 손목시계) (2026-12-07) ---
 시계가 멈췄어, 배터리 나갔나 봐=My watch stopped, the battery must be dead
 시계 좀 봐 줘, 지금 몇 시야=Look at your watch, what time is it?
@@ -82813,3 +82806,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 눈썹 다듬어 줄까=Do you want me to trim your eyebrows?
 눈썹 없으니까 완전 딴 사람 같아=Without eyebrows, you look like a completely different person
 땀 흘려서 눈썹이 다 지워졌어=My eyebrow makeup all came off because I was sweating
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Be careful not to cut your fingers on the grater
+무 좀 강판에 갈아 줘=Grate some radish for me
+생강은 강판에 갈아서 넣어=Grate the ginger before you add it
+강판에 낀 건 칫솔로 닦아=Clean the bits stuck in the grater with a toothbrush
+강판에 끝까지 갈지 말고 조금 남겨=Do not grate it all the way down, leave a little
