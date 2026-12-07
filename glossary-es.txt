@@ -76576,3 +76576,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 니트를 옷걸이에 걸면 어깨가 늘어나=Si cuelgas un suéter de punto en una percha, los hombros se estiran.
 옷걸이가 서로 엉켜서 안 빠져=Las perchas están enredadas y no se separan.
 세탁소 철사 옷걸이 모아서 갖다줘=Recoge las perchas de alambre de la tintorería y llévalas de vuelta.
+
+# --- 대화 2373: 메신저 자주 쓰는 말 2253 (영화 대사 — 손전등) (2026-12-07) ---
+손전등 켜 봐, 아무것도 안 보여=Enciende la linterna, no puedo ver nada.
+손전등 불빛이 점점 약해져=El haz de la linterna se está debilitando.
+얼굴에 손전등 비추지 마, 눈부셔=No apuntes la linterna en mi cara, me ciega.
+휴대폰 손전등이라도 켜=Al menos enciende la linterna de tu teléfono.
+비상용 손전등은 현관에 둬=Mantenga la linterna de emergencia junto a la puerta de entrada.
