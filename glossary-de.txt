@@ -53132,13 +53132,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 안대 자국이 얼굴에 남았어=Die Schlafmaske hinterließ Spuren in meinem Gesicht
 비행기에서 안대 나눠 줬어=Im Flugzeug wurden Schlafmasken verteilt
 
-# --- 대화 2363: 메신저 자주 쓰는 말 2243 (영화 대사 — 포크) (2026-12-07) ---
-포크 하나만 더 주세요=Bitte noch eine Tischgabel
-포크 떨어뜨렸어, 새 걸로 줄래=Ich habe meine Gabel fallen lassen, kann ich eine neue haben?
-젓가락이 불편하면 포크 써=Wenn Ihnen Essstäbchen zu schwer sind, verwenden Sie eine Gabel
-애들은 포크로 먹는 게 편해=Für Kinder ist es einfacher, mit der Gabel zu essen
-포크로 접시 긁지 마, 소리 나=Kratzen Sie den Teller nicht mit der Gabel ab, da sonst Geräusche entstehen
-
 # --- 대화 2364: 메신저 자주 쓰는 말 2244 (영화 대사 — 타이머) (2026-12-07) ---
 타이머 삼 분 맞춰 놔=Stellen Sie den Timer auf drei Minuten ein
 타이머 울렸어, 불 꺼=Der Timer klingelt, schalten Sie den Herd aus
@@ -53180,3 +53173,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 냅킨을 무릎에 깔아=Legen Sie die Serviette auf Ihren Schoß
 콜라를 쏟아서 냅킨으로 닦았어=Ich habe meine Cola verschüttet und sie mit einer Serviette aufgewischt
 냅킨에 전화번호 적어 줬어=Ich schrieb meine Telefonnummer auf eine Serviette und gab sie ihnen
+
+# --- 대화 2363: 메신저 자주 쓰는 말 2243 (영화 대사 — 포크) (2026-12-07) ---
+포크 하나만 더 주세요=Bitte noch eine Tischgabel
+포크 떨어뜨렸어, 새 걸로 줄래=Ich habe meine Gabel fallen lassen, kann ich eine neue haben?
+젓가락이 불편하면 포크 써=Wenn Ihnen Essstäbchen zu schwer sind, verwenden Sie eine Gabel
+애들은 포크로 먹는 게 편해=Für Kinder ist es einfacher, mit der Gabel zu essen
+포크로 접시 긁지 마, 소리 나=Kratzen Sie den Teller nicht mit der Gabel ab, da sonst Geräusche entstehen

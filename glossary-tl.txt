@@ -35048,13 +35048,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 안대 자국이 얼굴에 남았어=Nag-iwan ng marka sa mukha ko ang sleep mask
 비행기에서 안대 나눠 줬어=Namigay sila ng mga sleep mask sa eroplano
 
-# --- 대화 2363: 메신저 자주 쓰는 말 2243 (영화 대사 — 포크) (2026-12-07) ---
-포크 하나만 더 주세요=Isa pang table fork, please
-포크 떨어뜨렸어, 새 걸로 줄래=Nabitawan ko ang tinidor ko, pwede bang kumuha ng bago?
-젓가락이 불편하면 포크 써=Kung mahirap para sa iyo ang chopstick, gumamit ng tinidor
-애들은 포크로 먹는 게 편해=Mas madaling kumain ang mga bata gamit ang tinidor
-포크로 접시 긁지 마, 소리 나=Huwag kiskisan ang plato gamit ang iyong tinidor, ito ay gumagawa ng ingay
-
 # --- 대화 2364: 메신저 자주 쓰는 말 2244 (영화 대사 — 타이머) (2026-12-07) ---
 타이머 삼 분 맞춰 놔=Itakda ang timer sa loob ng tatlong minuto
 타이머 울렸어, 불 꺼=Tumutunog ang timer, patayin ang kalan
@@ -35095,3 +35088,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 냅킨을 무릎에 깔아=Ilagay ang napkin sa iyong kandungan
 콜라를 쏟아서 냅킨으로 닦았어=Tinapon ko ang cola ko at pinunasan ito ng napkin
 냅킨에 전화번호 적어 줬어=Isinulat ko ang numero ng aking telepono sa isang napkin at ibinigay sa kanila
+
+# --- 대화 2363: 메신저 자주 쓰는 말 2243 (영화 대사 — 포크) (2026-12-07) ---
+포크 하나만 더 주세요=Isa pang table fork, please
+포크 떨어뜨렸어, 새 걸로 줄래=Nabitawan ko ang tinidor ko, pwede bang kumuha ng bago?
+젓가락이 불편하면 포크 써=Kung mahirap para sa iyo ang chopstick, gumamit ng tinidor
+애들은 포크로 먹는 게 편해=Mas madaling kumain ang mga bata gamit ang tinidor
+포크로 접시 긁지 마, 소리 나=Huwag kiskisan ang plato gamit ang iyong tinidor, ito ay gumagawa ng ingay

@@ -76483,13 +76483,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 안대 자국이 얼굴에 남았어=Le masque de sommeil a laissé des traces sur mon visage
 비행기에서 안대 나눠 줬어=Ils ont distribué des masques de sommeil dans l'avion
 
-# --- 대화 2363: 메신저 자주 쓰는 말 2243 (영화 대사 — 포크) (2026-12-07) ---
-포크 하나만 더 주세요=Encore une fourchette de table, s'il vous plaît
-포크 떨어뜨렸어, 새 걸로 줄래=J'ai laissé tomber ma fourchette, puis-je en avoir une nouvelle ?
-젓가락이 불편하면 포크 써=Si les baguettes sont dures pour vous, utilisez une fourchette
-애들은 포크로 먹는 게 편해=Il est plus facile pour les enfants de manger avec une fourchette
-포크로 접시 긁지 마, 소리 나=Ne grattez pas l'assiette avec votre fourchette, cela fait du bruit
-
 # --- 대화 2364: 메신저 자주 쓰는 말 2244 (영화 대사 — 타이머) (2026-12-07) ---
 타이머 삼 분 맞춰 놔=Réglez la minuterie sur trois minutes
 타이머 울렸어, 불 꺼=La minuterie sonne, éteignez le poêle
@@ -76531,3 +76524,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 냅킨을 무릎에 깔아=Posez la serviette sur vos genoux
 콜라를 쏟아서 냅킨으로 닦았어=J'ai renversé mon cola et je l'ai essuyé avec une serviette
 냅킨에 전화번호 적어 줬어=J'ai écrit mon numéro de téléphone sur une serviette et je le leur ai donné
+
+# --- 대화 2363: 메신저 자주 쓰는 말 2243 (영화 대사 — 포크) (2026-12-07) ---
+포크 하나만 더 주세요=Encore une fourchette de table, s'il vous plaît
+포크 떨어뜨렸어, 새 걸로 줄래=J'ai laissé tomber ma fourchette, puis-je en avoir une nouvelle ?
+젓가락이 불편하면 포크 써=Si les baguettes sont dures pour vous, utilisez une fourchette
+애들은 포크로 먹는 게 편해=Il est plus facile pour les enfants de manger avec une fourchette
+포크로 접시 긁지 마, 소리 나=Ne grattez pas l'assiette avec votre fourchette, cela fait du bruit

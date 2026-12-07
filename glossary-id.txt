@@ -66610,13 +66610,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 안대 자국이 얼굴에 남았어=Masker tidur meninggalkan bekas di wajahku
 비행기에서 안대 나눠 줬어=Mereka membagikan masker tidur di pesawat
 
-# --- 대화 2363: 메신저 자주 쓰는 말 2243 (영화 대사 — 포크) (2026-12-07) ---
-포크 하나만 더 주세요=Tolong, satu garpu meja lagi
-포크 떨어뜨렸어, 새 걸로 줄래=Garpu saya terjatuh, bisakah saya minta yang baru?
-젓가락이 불편하면 포크 써=Jika sumpit sulit bagi Anda, gunakan garpu
-애들은 포크로 먹는 게 편해=Anak-anak lebih mudah makan dengan garpu
-포크로 접시 긁지 마, 소리 나=Jangan mengikis piring dengan garpu, karena akan menimbulkan bunyi
-
 # --- 대화 2364: 메신저 자주 쓰는 말 2244 (영화 대사 — 타이머) (2026-12-07) ---
 타이머 삼 분 맞춰 놔=Setel pengatur waktu selama tiga menit
 타이머 울렸어, 불 꺼=Timer berbunyi, matikan kompor
@@ -66658,3 +66651,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 냅킨을 무릎에 깔아=Letakkan serbet di pangkuan Anda
 콜라를 쏟아서 냅킨으로 닦았어=Saya menumpahkan cola saya dan menyekanya dengan serbet
 냅킨에 전화번호 적어 줬어=Saya menulis nomor telepon saya di serbet dan memberikannya kepada mereka
+
+# --- 대화 2363: 메신저 자주 쓰는 말 2243 (영화 대사 — 포크) (2026-12-07) ---
+포크 하나만 더 주세요=Tolong, satu garpu meja lagi
+포크 떨어뜨렸어, 새 걸로 줄래=Garpu saya terjatuh, bisakah saya minta yang baru?
+젓가락이 불편하면 포크 써=Jika sumpit sulit bagi Anda, gunakan garpu
+애들은 포크로 먹는 게 편해=Anak-anak lebih mudah makan dengan garpu
+포크로 접시 긁지 마, 소리 나=Jangan mengikis piring dengan garpu, karena akan menimbulkan bunyi
