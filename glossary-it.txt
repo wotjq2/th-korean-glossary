@@ -48419,13 +48419,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 숨이 차서 더는 못 뛰겠어=Sono senza fiato, non posso più correre
 너 반칙이야, 선 밖으로 나갔잖아=Hai infranto le regole, sei andato oltre i confini
 
-# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
-길이 은행잎으로 노랗게 덮였어=La strada è ricoperta di foglie gialle di ginkgo
-은행 열매 밟으면 냄새가 지독해=Se calpesti le noci di ginkgo, hanno un odore terribile
-은행 줍는 사람들이 많네=Ci sono molte persone che raccolgono noci di ginkgo
-책 사이에 은행잎을 끼워 말렸어=Ho messo una foglia di ginkgo tra le pagine di un libro per asciugarlo
-은행 구워 먹으면 고소해=Le noci di ginkgo tostate hanno un sapore ricco e delizioso
-
 # --- 대화 2242: 메신저 자주 쓰는 말 2122 (영화 대사 — 도토리) (2026-12-07) ---
 다람쥐가 도토리를 볼에 잔뜩 넣었어=Lo scoiattolo si riempì le guance di ghiande
 도토리는 동물들 먹이니까 줍지 마세요=Le ghiande sono cibo per gli animali, quindi per favore non raccoglierle
@@ -48478,3 +48471,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 귀가 만두처럼 부었어=Il mio orecchio si è gonfiato come un gnocco
 허리 잡고 뒤로 넘겨=Afferrate la vita e lanciateli all'indietro
 마지막 십 초 버텨=Resisti a questi ultimi dieci secondi!
+
+# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
+길이 은행잎으로 노랗게 덮였어=La strada è ricoperta di foglie gialle di ginkgo
+은행 열매 밟으면 냄새가 지독해=Se calpesti le noci di ginkgo, hanno un odore terribile
+은행 줍는 사람들이 많네=Ci sono molte persone che raccolgono noci di ginkgo
+책 사이에 은행잎을 끼워 말렸어=Ho messo una foglia di ginkgo tra le pagine di un libro per asciugarlo
+은행 구워 먹으면 고소해=Le noci di ginkgo tostate hanno un sapore ricco e delizioso

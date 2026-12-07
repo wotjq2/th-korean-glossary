@@ -65784,13 +65784,6 @@ PC방 가자=Ayo main game di warnet
 숨이 차서 더는 못 뛰겠어=Aku kehabisan nafas, aku tidak bisa berlari lagi
 너 반칙이야, 선 밖으로 나갔잖아=Anda melanggar peraturan, Anda melampaui batas
 
-# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
-길이 은행잎으로 노랗게 덮였어=Jalanan ditutupi daun ginkgo kuning
-은행 열매 밟으면 냄새가 지독해=Jika Anda menginjak kacang ginkgo, baunya tidak sedap
-은행 줍는 사람들이 많네=Ada banyak orang yang memetik kacang ginkgo
-책 사이에 은행잎을 끼워 말렸어=Saya meletakkan daun ginkgo di antara halaman buku untuk mengeringkannya
-은행 구워 먹으면 고소해=Kacang ginkgo panggang rasanya kaya dan lezat
-
 # --- 대화 2242: 메신저 자주 쓰는 말 2122 (영화 대사 — 도토리) (2026-12-07) ---
 다람쥐가 도토리를 볼에 잔뜩 넣었어=Tupai itu mengisi pipinya dengan biji ek
 도토리는 동물들 먹이니까 줍지 마세요=Biji ek adalah makanan bagi hewan, jadi mohon jangan memungutnya
@@ -65843,3 +65836,10 @@ PC방 가자=Ayo main game di warnet
 귀가 만두처럼 부었어=Telingaku bengkak seperti pangsit
 허리 잡고 뒤로 넘겨=Pegang pinggangnya dan lemparkan ke belakang
 마지막 십 초 버텨=Bertahanlah sepuluh detik terakhir ini!
+
+# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
+길이 은행잎으로 노랗게 덮였어=Jalanan ditutupi daun ginkgo kuning
+은행 열매 밟으면 냄새가 지독해=Jika Anda menginjak kacang ginkgo, baunya tidak sedap
+은행 줍는 사람들이 많네=Ada banyak orang yang memetik kacang ginkgo
+책 사이에 은행잎을 끼워 말렸어=Saya meletakkan daun ginkgo di antara halaman buku untuk mengeringkannya
+은행 구워 먹으면 고소해=Kacang ginkgo panggang rasanya kaya dan lezat

@@ -34236,13 +34236,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 숨이 차서 더는 못 뛰겠어=Hingal na hingal ako, hindi na ako makatakbo
 너 반칙이야, 선 밖으로 나갔잖아=Lumabag ka sa mga patakaran, lumabas ka sa hangganan
 
-# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
-길이 은행잎으로 노랗게 덮였어=Ang kalye ay natatakpan ng dilaw na dahon ng ginkgo
-은행 열매 밟으면 냄새가 지독해=Kung matapakan mo ang ginkgo nuts, nakakatakot ang amoy nila
-은행 줍는 사람들이 많네=Maraming tao ang namumulot ng ginkgo nuts
-책 사이에 은행잎을 끼워 말렸어=Naglagay ako ng dahon ng ginkgo sa pagitan ng mga pahina ng isang libro para matuyo ito
-은행 구워 먹으면 고소해=Mayaman at masarap ang lasa ng inihaw na ginkgo nuts
-
 # --- 대화 2242: 메신저 자주 쓰는 말 2122 (영화 대사 — 도토리) (2026-12-07) ---
 다람쥐가 도토리를 볼에 잔뜩 넣었어=Pinuno ng ardilya ang mga pisngi nito na puno ng mga acorn
 도토리는 동물들 먹이니까 줍지 마세요=Ang mga acorn ay pagkain para sa mga hayop, kaya mangyaring huwag kunin ang mga ito
@@ -34293,3 +34286,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 체급 맞추려고 일주일 동안 굶었어=Ginutom ko ang sarili ko sa loob ng isang linggo para bumaba ang timbang ko para sa laban
 허리 잡고 뒤로 넘겨=Hawakan ang baywang at ihagis ito pabalik
 마지막 십 초 버텨=Magtiis nitong huling sampung segundo!
+
+# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
+길이 은행잎으로 노랗게 덮였어=Ang kalye ay natatakpan ng dilaw na dahon ng ginkgo
+은행 열매 밟으면 냄새가 지독해=Kung matapakan mo ang ginkgo nuts, nakakatakot ang amoy nila
+은행 줍는 사람들이 많네=Maraming tao ang namumulot ng ginkgo nuts
+책 사이에 은행잎을 끼워 말렸어=Naglagay ako ng dahon ng ginkgo sa pagitan ng mga pahina ng isang libro para matuyo ito
+은행 구워 먹으면 고소해=Mayaman at masarap ang lasa ng inihaw na ginkgo nuts

@@ -75673,13 +75673,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 숨이 차서 더는 못 뛰겠어=Estoy sin aliento, ya no puedo correr.
 너 반칙이야, 선 밖으로 나갔잖아=Rompiste las reglas, saliste de los límites
 
-# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
-길이 은행잎으로 노랗게 덮였어=La calle está cubierta de hojas de ginkgo amarillas.
-은행 열매 밟으면 냄새가 지독해=Si pisas nueces de ginkgo, huelen fatal
-은행 줍는 사람들이 많네=Hay mucha gente recogiendo nueces de ginkgo.
-책 사이에 은행잎을 끼워 말렸어=Puse una hoja de ginkgo entre las páginas de un libro para secarlo.
-은행 구워 먹으면 고소해=Las nueces de ginkgo tostadas tienen un sabor rico y delicioso
-
 # --- 대화 2242: 메신저 자주 쓰는 말 2122 (영화 대사 — 도토리) (2026-12-07) ---
 다람쥐가 도토리를 볼에 잔뜩 넣었어=La ardilla se llenó las mejillas de bellotas.
 도토리는 동물들 먹이니까 줍지 마세요=Las bellotas son alimento para los animales, así que no las recojas.
@@ -75732,3 +75725,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 귀가 만두처럼 부었어=Mi oreja se hinchó como una bola de masa
 허리 잡고 뒤로 넘겨=Agarra la cintura y tíralos hacia atrás.
 마지막 십 초 버텨=¡Soporta estos últimos diez segundos!
+
+# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
+길이 은행잎으로 노랗게 덮였어=La calle está cubierta de hojas de ginkgo amarillas.
+은행 열매 밟으면 냄새가 지독해=Si pisas nueces de ginkgo, huelen fatal
+은행 줍는 사람들이 많네=Hay mucha gente recogiendo nueces de ginkgo.
+책 사이에 은행잎을 끼워 말렸어=Puse una hoja de ginkgo entre las páginas de un libro para secarlo.
+은행 구워 먹으면 고소해=Las nueces de ginkgo tostadas tienen un sabor rico y delicioso

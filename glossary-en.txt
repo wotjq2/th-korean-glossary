@@ -81592,13 +81592,6 @@ PC방 가자=Let's go play games at the internet cafe
 숨이 차서 더는 못 뛰겠어=I am out of breath, I cannot run anymore
 너 반칙이야, 선 밖으로 나갔잖아=You broke the rules, you went outside the boundary
 
-# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
-길이 은행잎으로 노랗게 덮였어=The street is covered in yellow ginkgo leaves
-은행 열매 밟으면 냄새가 지독해=If you step on ginkgo nuts, they smell terrible
-은행 줍는 사람들이 많네=There are lots of people picking up ginkgo nuts
-책 사이에 은행잎을 끼워 말렸어=I put a ginkgo leaf between the pages of a book to dry it
-은행 구워 먹으면 고소해=Roasted ginkgo nuts taste rich and delicious
-
 # --- 대화 2242: 메신저 자주 쓰는 말 2122 (영화 대사 — 도토리) (2026-12-07) ---
 다람쥐가 도토리를 볼에 잔뜩 넣었어=The squirrel stuffed its cheeks full of acorns
 도토리는 동물들 먹이니까 줍지 마세요=Acorns are food for the animals, so please do not pick them up
@@ -81651,3 +81644,10 @@ PC방 가자=Let's go play games at the internet cafe
 귀가 만두처럼 부었어=My ear swelled up like a dumpling
 허리 잡고 뒤로 넘겨=Grab the waist and throw them backward
 마지막 십 초 버텨=Endure these last ten seconds!
+
+# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
+길이 은행잎으로 노랗게 덮였어=The street is covered in yellow ginkgo leaves
+은행 열매 밟으면 냄새가 지독해=If you step on ginkgo nuts, they smell terrible
+은행 줍는 사람들이 많네=There are lots of people picking up ginkgo nuts
+책 사이에 은행잎을 끼워 말렸어=I put a ginkgo leaf between the pages of a book to dry it
+은행 구워 먹으면 고소해=Roasted ginkgo nuts taste rich and delicious

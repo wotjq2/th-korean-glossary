@@ -44954,13 +44954,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 숨이 차서 더는 못 뛰겠어=Nefesim kesildi, artık koşamıyorum
 너 반칙이야, 선 밖으로 나갔잖아=Kuralları çiğnedin, sınırların dışına çıktın
 
-# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
-길이 은행잎으로 노랗게 덮였어=Sokak sarı ginkgo yapraklarıyla kaplı
-은행 열매 밟으면 냄새가 지독해=Ginkgo fındıklarının üzerine basarsanız berbat kokarlar
-은행 줍는 사람들이 많네=Ginkgo fıstığı toplayan bir sürü insan var
-책 사이에 은행잎을 끼워 말렸어=Bir kitabın sayfalarının arasına kurutmak için bir ginkgo yaprağı koydum
-은행 구워 먹으면 고소해=Kavrulmuş ginkgo fındıklarının tadı zengin ve lezzetlidir
-
 # --- 대화 2242: 메신저 자주 쓰는 말 2122 (영화 대사 — 도토리) (2026-12-07) ---
 다람쥐가 도토리를 볼에 잔뜩 넣었어=Sincap yanaklarını meşe palamutlarıyla doldurdu
 도토리는 동물들 먹이니까 줍지 마세요=Meşe palamudu hayvanlar için yiyecektir, bu yüzden lütfen onları almayın
@@ -45012,3 +45005,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 귀가 만두처럼 부었어=Kulağım mantı gibi şişti
 허리 잡고 뒤로 넘겨=Belinden tut ve geriye doğru fırlat
 마지막 십 초 버텨=Bu son on saniyeye dayanın!
+
+# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
+길이 은행잎으로 노랗게 덮였어=Sokak sarı ginkgo yapraklarıyla kaplı
+은행 열매 밟으면 냄새가 지독해=Ginkgo fındıklarının üzerine basarsanız berbat kokarlar
+은행 줍는 사람들이 많네=Ginkgo fıstığı toplayan bir sürü insan var
+책 사이에 은행잎을 끼워 말렸어=Bir kitabın sayfalarının arasına kurutmak için bir ginkgo yaprağı koydum
+은행 구워 먹으면 고소해=Kavrulmuş ginkgo fındıklarının tadı zengin ve lezzetlidir

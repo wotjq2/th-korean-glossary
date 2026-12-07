@@ -52303,13 +52303,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 숨이 차서 더는 못 뛰겠어=Ich bin außer Atem, ich kann nicht mehr laufen
 너 반칙이야, 선 밖으로 나갔잖아=Du hast die Regeln gebrochen, du bist über die Grenzen hinausgegangen
 
-# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
-길이 은행잎으로 노랗게 덮였어=Die Straße ist mit gelben Ginkgoblättern bedeckt
-은행 열매 밟으면 냄새가 지독해=Wenn man auf Ginkgo-Nüsse tritt, stinken sie fürchterlich
-은행 줍는 사람들이 많네=Es gibt viele Leute, die Ginkgo-Nüsse sammeln
-책 사이에 은행잎을 끼워 말렸어=Zum Trocknen lege ich ein Ginkgoblatt zwischen die Seiten eines Buches
-은행 구워 먹으면 고소해=Geröstete Ginkgo-Nüsse schmecken reichhaltig und köstlich
-
 # --- 대화 2242: 메신저 자주 쓰는 말 2122 (영화 대사 — 도토리) (2026-12-07) ---
 다람쥐가 도토리를 볼에 잔뜩 넣었어=Das Eichhörnchen stopfte seine Wangen mit Eicheln voll
 도토리는 동물들 먹이니까 줍지 마세요=Eicheln sind Futter für die Tiere, also bitte nicht aufsammeln
@@ -52362,3 +52355,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 귀가 만두처럼 부었어=Mein Ohr schwoll an wie ein Knödel
 허리 잡고 뒤로 넘겨=Fassen Sie die Taille und werfen Sie sie nach hinten
 마지막 십 초 버텨=Halte diese letzten zehn Sekunden aus!
+
+# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
+길이 은행잎으로 노랗게 덮였어=Die Straße ist mit gelben Ginkgoblättern bedeckt
+은행 열매 밟으면 냄새가 지독해=Wenn man auf Ginkgo-Nüsse tritt, stinken sie fürchterlich
+은행 줍는 사람들이 많네=Es gibt viele Leute, die Ginkgo-Nüsse sammeln
+책 사이에 은행잎을 끼워 말렸어=Zum Trocknen lege ich ein Ginkgoblatt zwischen die Seiten eines Buches
+은행 구워 먹으면 고소해=Geröstete Ginkgo-Nüsse schmecken reichhaltig und köstlich
