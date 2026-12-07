@@ -34663,12 +34663,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 앞치마 두르니까 요리사 같다=Para kang chef na naka-apron
 앞치마에 손 닦지 마=Huwag punasan ang iyong mga kamay sa apron
 
-# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
-계란이 프라이팬에 눌어붙었어=Ang itlog ay dumikit sa kawali
-팬을 먼저 충분히 달궈=Painitin muna ng mabuti ang kawali
-코팅이 다 벗겨졌어, 새로 사야겠다=Ang patong ay natanggal lahat, kailangan kong bumili ng bago
-팬 한 번 휙 뒤집어 봐=Subukang baligtarin ang pagkain sa pamamagitan ng paghagis ng kawali
-
 # --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
 볼펜이 안 나와=Ang panulat ay hindi sumusulat
 잉크 다 됐나 봐=Naubos na yata ang tinta
@@ -34716,3 +34710,9 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 냄비 바닥 다 태웠어=Sinunog ko ang buong ilalim ng palayok
 손잡이 뜨거우니까 장갑 끼고 잡아=Mainit ang hawakan, kaya gumamit ng oven mitts para hawakan ito
 라면은 양은냄비에 끓여야 맛있어=Ang ramen ay pinakamasarap na niluto sa isang manipis na aluminum pot
+
+# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
+계란이 프라이팬에 눌어붙었어=Ang itlog ay dumikit sa kawali
+팬을 먼저 충분히 달궈=Painitin muna ng mabuti ang kawali
+코팅이 다 벗겨졌어, 새로 사야겠다=Ang patong ay natanggal lahat, kailangan kong bumili ng bago
+팬 한 번 휙 뒤집어 봐=Bigyan ang kawali ng isang mabilis na haltak paitaas upang i-flip ang pagkain

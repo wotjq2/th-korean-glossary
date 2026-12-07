@@ -52741,13 +52741,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 앞치마 두르니까 요리사 같다=Mit dieser Schürze siehst du aus wie ein Koch
 앞치마에 손 닦지 마=Wischen Sie Ihre Hände nicht an der Schürze ab
 
-# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
-계란이 프라이팬에 눌어붙었어=Das Ei klebte an der Bratpfanne
-팬을 먼저 충분히 달궈=Zuerst die Pfanne gut erhitzen
-기름 튀니까 뒤로 물러나=Treten Sie zurück, das Öl spritzt
-코팅이 다 벗겨졌어, 새로 사야겠다=Die Beschichtung ist vollständig abgeblättert, ich muss eine neue kaufen
-팬 한 번 휙 뒤집어 봐=Versuchen Sie, das Essen durch Wenden der Pfanne umzudrehen
-
 # --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
 볼펜이 안 나와=Der Stift schreibt nicht
 잉크 다 됐나 봐=Ich glaube, die Tinte ist aufgebraucht
@@ -52796,3 +52789,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 냄비 바닥 다 태웠어=Ich habe den ganzen Topfboden verbrannt
 손잡이 뜨거우니까 장갑 끼고 잡아=Der Griff ist heiß. Halten Sie ihn daher mit Topflappen fest
 라면은 양은냄비에 끓여야 맛있어=Ramen schmeckt am besten gekocht in einem dünnen Aluminiumtopf
+
+# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
+계란이 프라이팬에 눌어붙었어=Das Ei klebte an der Bratpfanne
+팬을 먼저 충분히 달궈=Zuerst die Pfanne gut erhitzen
+기름 튀니까 뒤로 물러나=Treten Sie zurück, das Öl spritzt
+코팅이 다 벗겨졌어, 새로 사야겠다=Die Beschichtung ist vollständig abgeblättert, ich muss eine neue kaufen
+팬 한 번 휙 뒤집어 봐=Bewegen Sie die Pfanne schnell nach oben, um das Essen umzudrehen
