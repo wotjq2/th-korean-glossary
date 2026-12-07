@@ -50969,3 +50969,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 원숭이 눈 똑바로 쳐다보지 마=Nie patrz małpom prosto w oczy
 먹을 거 손에 들고 있으면 달려들어=Jeśli trzymasz jedzenie w dłoni, rzucają się na ciebie
 새끼 원숭이가 엄마 등에 매달려 있어=Małpka przylega do pleców matki
+
+# --- 대화 2231: 메신저 자주 쓰는 말 2111 (영화 대사 — 회전문) (2026-12-07) ---
+회전문은 천천히 밀어=Powoli pchnij drzwi obrotowe
+회전문에 가방이 끼었어=Moja torba utknęła w drzwiach obrotowych
+한 칸에 둘이 들어가면 좁아=Jest ciasno, jeśli w jedną sekcję wchodzą dwie osoby
+애들이 회전문에서 장난치면 위험해=Zabawa dzieci w drzwiach obrotowych jest niebezpieczna
+옆에 있는 자동문으로 가자=Powinniśmy skorzystać z znajdujących się obok automatycznych drzwi
