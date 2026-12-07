@@ -76515,3 +76515,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 젓가락이 불편하면 포크 써=Si los palillos te resultan difíciles, utiliza un tenedor.
 애들은 포크로 먹는 게 편해=A los niños les resulta más fácil comer con tenedor
 포크로 접시 긁지 마, 소리 나=No raspes el plato con el tenedor, hace ruido.
+
+# --- 대화 2364: 메신저 자주 쓰는 말 2244 (영화 대사 — 타이머) (2026-12-07) ---
+타이머 삼 분 맞춰 놔=Pon el cronómetro en tres minutos.
+타이머 맞춰 놓고 깜빡했어=Puse el cronómetro y luego lo olvidé.
+운동할 때 일 분씩 타이머로 쉬어=Utilice un cronómetro para descansar un minuto a la vez cuando haga ejercicio
+공부할 때 타이머 켜 두면 집중이 잘 돼=Mantener un cronómetro en marcha me ayuda a concentrarme cuando estudio

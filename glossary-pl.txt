@@ -51872,3 +51872,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 젓가락이 불편하면 포크 써=Jeśli pałeczki są dla Ciebie trudne, użyj widelca
 애들은 포크로 먹는 게 편해=Dzieciom łatwiej jest jeść widelcem
 포크로 접시 긁지 마, 소리 나=Nie drap talerza widelcem, powoduje to hałas
+
+# --- 대화 2364: 메신저 자주 쓰는 말 2244 (영화 대사 — 타이머) (2026-12-07) ---
+타이머 삼 분 맞춰 놔=Ustaw minutnik na trzy minuty
+타이머 울렸어, 불 꺼=Minutnik dzwoni, wyłącz kuchenkę
+타이머 맞춰 놓고 깜빡했어=Ustawiłem timer, a potem o nim zapomniałem
+운동할 때 일 분씩 타이머로 쉬어=Użyj timera, aby odpocząć po jednej minucie podczas ćwiczeń
+공부할 때 타이머 켜 두면 집중이 잘 돼=Włączenie minutnika pomaga mi się skoncentrować podczas nauki

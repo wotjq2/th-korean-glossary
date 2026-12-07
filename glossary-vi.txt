@@ -69520,3 +69520,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 젓가락이 불편하면 포크 써=Nếu đũa khó với bạn, hãy dùng nĩa
 애들은 포크로 먹는 게 편해=Trẻ ăn bằng nĩa sẽ dễ dàng hơn
 포크로 접시 긁지 마, 소리 나=Đừng dùng nĩa cạo đĩa, nó sẽ gây ra tiếng ồn
+
+# --- 대화 2364: 메신저 자주 쓰는 말 2244 (영화 대사 — 타이머) (2026-12-07) ---
+타이머 삼 분 맞춰 놔=Đặt đồng hồ hẹn giờ trong ba phút
+타이머 울렸어, 불 꺼=Đồng hồ reo, tắt bếp
+타이머 맞춰 놓고 깜빡했어=Tôi hẹn giờ rồi quên mất
+운동할 때 일 분씩 타이머로 쉬어=Sử dụng đồng hồ bấm giờ để nghỉ ngơi một phút mỗi lần khi tập luyện
+공부할 때 타이머 켜 두면 집중이 잘 돼=Để đồng hồ chạy giúp tôi tập trung khi học

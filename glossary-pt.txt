@@ -51190,3 +51190,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 젓가락이 불편하면 포크 써=Se os pauzinhos forem difíceis para você, use um garfo
 애들은 포크로 먹는 게 편해=É mais fácil para as crianças comerem com garfo
 포크로 접시 긁지 마, 소리 나=Não raspe o prato com o garfo, faz barulho
+
+# --- 대화 2364: 메신저 자주 쓰는 말 2244 (영화 대사 — 타이머) (2026-12-07) ---
+타이머 삼 분 맞춰 놔=Defina o cronômetro para três minutos
+타이머 울렸어, 불 꺼=O cronômetro está tocando, desligue o fogão
+타이머 맞춰 놓고 깜빡했어=Acertei o cronômetro e depois esqueci
+운동할 때 일 분씩 타이머로 쉬어=Use um cronômetro para descansar um minuto de cada vez durante o treino
+공부할 때 타이머 켜 두면 집중이 잘 돼=Manter um cronômetro funcionando me ajuda a me concentrar quando estudo
