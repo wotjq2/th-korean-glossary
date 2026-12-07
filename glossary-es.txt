@@ -75951,13 +75951,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 입술이 파랗게 질렸어, 춥지=Tus labios se han puesto azules, tienes frío, ¿verdad?
 매운 거 먹어서 입술이 얼얼해=Mis labios hormiguean por la comida picante.
 
-# --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
-눈썹을 너무 진하게 그렸나 봐=Creo que me dibujé las cejas demasiado oscuras.
-눈썹이 짝짝이야=mis cejas no coinciden
-눈썹 다듬어 줄까=¿Quieres que te recorte las cejas?
-눈썹 없으니까 완전 딴 사람 같아=Sin cejas, pareces una persona completamente diferente
-땀 흘려서 눈썹이 다 지워졌어=Se me cayó todo el maquillaje de las cejas porque estaba sudando.
-
 # --- 대화 2282: 메신저 자주 쓰는 말 2162 (영화 대사 — 주근깨) (2026-12-07) ---
 여름 지나니까 주근깨가 늘었어=Después del verano tengo más pecas.
 화장으로 주근깨 가려 봐=Intenta cubrir las pecas con maquillaje.
@@ -75970,3 +75963,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 쓰레기봉투 큰 걸로 사 와=Compra las bolsas de basura grandes.
 아무 봉투에나 버리면 벌금 내=Si pones tu basura en cualquier bolsa, te multan
 길고양이가 쓰레기봉투를 다 뜯어 놨어=Los gatos callejeros abrieron todas las bolsas de basura.
+
+# --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
+눈썹을 너무 진하게 그렸나 봐=Creo que me dibujé las cejas demasiado oscuras.
+눈썹이 짝짝이야=mis cejas no coinciden
+눈썹 다듬어 줄까=¿Quieres que te recorte las cejas?
+눈썹 없으니까 완전 딴 사람 같아=Sin cejas, pareces una persona completamente diferente
+땀 흘려서 눈썹이 다 지워졌어=Se me cayó todo el maquillaje de las cejas porque estaba sudando.

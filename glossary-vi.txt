@@ -68953,13 +68953,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 입술이 파랗게 질렸어, 춥지=Môi của bạn đã chuyển sang màu xanh, bạn đang lạnh phải không?
 매운 거 먹어서 입술이 얼얼해=Môi tôi ngứa ran vì đồ ăn cay
 
-# --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
-눈썹을 너무 진하게 그렸나 봐=Tôi nghĩ tôi đã vẽ lông mày quá đậm
-눈썹이 짝짝이야=Lông mày của tôi không khớp
-눈썹 다듬어 줄까=Bạn có muốn tôi tỉa lông mày cho bạn không?
-눈썹 없으니까 완전 딴 사람 같아=Không có lông mày, bạn trông như một người hoàn toàn khác
-땀 흘려서 눈썹이 다 지워졌어=Lớp trang điểm lông mày của tôi bị bong tróc hết vì tôi đổ mồ hôi
-
 # --- 대화 2282: 메신저 자주 쓰는 말 2162 (영화 대사 — 주근깨) (2026-12-07) ---
 여름 지나니까 주근깨가 늘었어=Sau mùa hè, tôi có nhiều tàn nhang hơn
 주근깨가 있어서 더 귀여워=Tàn nhang khiến bạn càng dễ thương hơn
@@ -68973,3 +68966,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 쓰레기봉투 큰 걸로 사 와=Mua túi đựng rác cỡ lớn
 아무 봉투에나 버리면 벌금 내=Nếu bạn bỏ rác vào bất kỳ túi nào, bạn sẽ bị phạt
 길고양이가 쓰레기봉투를 다 뜯어 놨어=Những con mèo hoang xé toạc tất cả các túi rác
+
+# --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
+눈썹을 너무 진하게 그렸나 봐=Tôi nghĩ tôi đã vẽ lông mày quá đậm
+눈썹이 짝짝이야=Lông mày của tôi không khớp
+눈썹 다듬어 줄까=Bạn có muốn tôi tỉa lông mày cho bạn không?
+눈썹 없으니까 완전 딴 사람 같아=Không có lông mày, bạn trông như một người hoàn toàn khác
+땀 흘려서 눈썹이 다 지워졌어=Lớp trang điểm lông mày của tôi bị bong tróc hết vì tôi đổ mồ hôi

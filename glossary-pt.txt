@@ -50626,13 +50626,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 입술이 파랗게 질렸어, 춥지=Seus lábios ficaram azuis, você está com frio, certo?
 매운 거 먹어서 입술이 얼얼해=Meus lábios estão formigando por causa da comida picante
 
-# --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
-눈썹을 너무 진하게 그렸나 봐=Acho que desenhei minhas sobrancelhas muito escuras
-눈썹이 짝짝이야=Minhas sobrancelhas não combinam
-눈썹 다듬어 줄까=Você quer que eu corte suas sobrancelhas?
-눈썹 없으니까 완전 딴 사람 같아=Sem sobrancelhas você parece uma pessoa completamente diferente
-땀 흘려서 눈썹이 다 지워졌어=Minha maquiagem da sobrancelha saiu porque eu estava suando
-
 # --- 대화 2282: 메신저 자주 쓰는 말 2162 (영화 대사 — 주근깨) (2026-12-07) ---
 여름 지나니까 주근깨가 늘었어=Depois do verão, tenho mais sardas
 주근깨가 있어서 더 귀여워=As sardas deixam você ainda mais fofo
@@ -50646,3 +50639,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 쓰레기봉투 큰 걸로 사 와=Compre os grandes sacos de lixo
 아무 봉투에나 버리면 벌금 내=Se você colocar seu lixo em qualquer saco, será multado
 길고양이가 쓰레기봉투를 다 뜯어 놨어=Os gatos vadios rasgaram todos os sacos de lixo
+
+# --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
+눈썹을 너무 진하게 그렸나 봐=Acho que desenhei minhas sobrancelhas muito escuras
+눈썹이 짝짝이야=Minhas sobrancelhas não combinam
+눈썹 다듬어 줄까=Você quer que eu corte suas sobrancelhas?
+눈썹 없으니까 완전 딴 사람 같아=Sem sobrancelhas você parece uma pessoa completamente diferente
+땀 흘려서 눈썹이 다 지워졌어=Minha maquiagem da sobrancelha saiu porque eu estava suando
