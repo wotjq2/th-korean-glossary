@@ -38333,13 +38333,6 @@ PC방 가자=Jom main game kat internet cafe
 화 안 낼 테니까 집에 가자=Saya tidak akan marah, jadi pulang dengan saya
 집이 답답해서 그냥 나오고 싶었어=Saya berasa lemas di rumah, jadi saya hanya mahu keluar
 
-# --- 대화 2218: 메신저 자주 쓰는 말 2098 (영화 대사 — 삭발) (2026-12-07) ---
-머리를 완전히 밀어 버렸어=Saya cukur semua rambut saya
-이번 시합 각오로 삭발했어=Saya mencukur kepala saya untuk menunjukkan betapa saya bertekad untuk perlawanan ini
-머리가 시원해서 좋다=Kepala saya berasa baik dan sejuk
-모자 없으면 머리가 추워=Tanpa topi, kepala saya menjadi sejuk
-다시 자라려면 한참 걸리겠다=Ia akan mengambil masa yang lama untuk tumbuh semula
-
 # --- 대화 2219: 메신저 자주 쓰는 말 2099 (영화 대사 — 수어) (2026-12-07) ---
 수어로 고맙다는 건 이렇게 해=Beginilah cara anda mengucapkan terima kasih dalam bahasa isyarat
 수어를 배워서 친구랑 대화하고 싶어=Saya ingin belajar bahasa isyarat supaya saya boleh bercakap dengan rakan saya
@@ -38380,3 +38373,10 @@ PC방 가자=Jom main game kat internet cafe
 돼지 저금통 배를 가르자=Kita patut potong celengan
 다 세어 보니까 삼만 원 넘어=Saya mengira semuanya, dan ia melebihi tiga puluh ribu won
 이 돈으로 엄마 생일 선물 살 거야=Saya akan membelikan Ibu hadiah hari jadi dengan wang ini
+
+# --- 대화 2218: 메신저 자주 쓰는 말 2098 (영화 대사 — 삭발) (2026-12-07) ---
+머리를 완전히 밀어 버렸어=Saya cukur semua rambut saya
+이번 시합 각오로 삭발했어=Saya mencukur kepala saya untuk menunjukkan betapa saya bertekad untuk perlawanan ini
+머리가 시원해서 좋다=Kepala saya berasa baik dan sejuk
+모자 없으면 머리가 추워=Tanpa topi, kepala saya menjadi sejuk
+다시 자라려면 한참 걸리겠다=Ia akan mengambil masa yang lama untuk tumbuh semula

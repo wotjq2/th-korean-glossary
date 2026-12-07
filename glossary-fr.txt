@@ -75481,12 +75481,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 화 안 낼 테니까 집에 가자=Je ne serai pas en colère, alors reviens à la maison avec moi
 집이 답답해서 그냥 나오고 싶었어=Je me sentais étouffé à la maison, alors je voulais juste sortir
 
-# --- 대화 2218: 메신저 자주 쓰는 말 2098 (영화 대사 — 삭발) (2026-12-07) ---
-머리를 완전히 밀어 버렸어=J'ai rasé tous mes cheveux
-이번 시합 각오로 삭발했어=Je me suis rasé la tête pour montrer à quel point je suis déterminé pour ce match
-모자 없으면 머리가 추워=Sans chapeau, j'ai froid à la tête
-다시 자라려면 한참 걸리겠다=Il lui faudra beaucoup de temps pour repousser
-
 # --- 대화 2219: 메신저 자주 쓰는 말 2099 (영화 대사 — 수어) (2026-12-07) ---
 수어로 고맙다는 건 이렇게 해=C'est comme ça qu'on dit merci en langue des signes
 수어를 배워서 친구랑 대화하고 싶어=Je veux apprendre la langue des signes pour pouvoir parler avec mon ami
@@ -75527,3 +75521,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 돼지 저금통 배를 가르자=Nous devrions ouvrir la tirelire
 다 세어 보니까 삼만 원 넘어=J'ai tout compté, et c'est plus de trente mille won
 이 돈으로 엄마 생일 선물 살 거야=Je vais acheter un cadeau d'anniversaire à maman avec cet argent
+
+# --- 대화 2218: 메신저 자주 쓰는 말 2098 (영화 대사 — 삭발) (2026-12-07) ---
+머리를 완전히 밀어 버렸어=J'ai rasé tous mes cheveux
+이번 시합 각오로 삭발했어=Je me suis rasé la tête pour montrer à quel point je suis déterminé pour ce match
+모자 없으면 머리가 추워=Sans chapeau, j'ai froid à la tête
+다시 자라려면 한참 걸리겠다=Il lui faudra beaucoup de temps pour repousser

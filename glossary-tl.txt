@@ -34062,12 +34062,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 화 안 낼 테니까 집에 가자=Hindi ako magagalit, kaya samahan mo akong umuwi
 집이 답답해서 그냥 나오고 싶었어=I felt suffocated sa bahay, kaya gusto ko na lang lumabas
 
-# --- 대화 2218: 메신저 자주 쓰는 말 2098 (영화 대사 — 삭발) (2026-12-07) ---
-이번 시합 각오로 삭발했어=Nag-ahit ako ng ulo para ipakita kung gaano ako kadeterminado para sa laban na ito
-머리가 시원해서 좋다=Masarap at malamig ang pakiramdam ng ulo ko
-모자 없으면 머리가 추워=Nang walang sombrero, nanlalamig ang ulo ko
-다시 자라려면 한참 걸리겠다=Matagal bago ito lumaki
-
 # --- 대화 2219: 메신저 자주 쓰는 말 2099 (영화 대사 — 수어) (2026-12-07) ---
 수어로 고맙다는 건 이렇게 해=Ganito ka magpasalamat sa sign language
 수어를 배워서 친구랑 대화하고 싶어=Gusto kong matuto ng sign language para makausap ko ang kaibigan ko
@@ -34106,3 +34100,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 돼지 저금통 배를 가르자=Dapat nating buksan ang alkansya
 다 세어 보니까 삼만 원 넘어=Binilang ko lahat, at mahigit tatlumpung libong won
 이 돈으로 엄마 생일 선물 살 거야=Bibilhan ko si Nanay ng regalo sa kaarawan gamit ang perang ito
+
+# --- 대화 2218: 메신저 자주 쓰는 말 2098 (영화 대사 — 삭발) (2026-12-07) ---
+이번 시합 각오로 삭발했어=Nag-ahit ako ng ulo para ipakita kung gaano ako kadeterminado para sa laban na ito
+머리가 시원해서 좋다=Masarap at malamig ang pakiramdam ng ulo ko
+모자 없으면 머리가 추워=Nang walang sombrero, nanlalamig ang ulo ko
+다시 자라려면 한참 걸리겠다=Matagal bago ito lumaki
