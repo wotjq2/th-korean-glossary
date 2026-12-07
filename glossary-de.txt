@@ -52478,3 +52478,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 손톱을 너무 짧게 깎아서 아파=Ich habe meine Nägel zu kurz geschnitten und jetzt tut es weh
 손톱 물어뜯는 버릇 좀 고쳐=Sie sollten aufhören, an Ihren Nägeln zu kauen
 신문지 깔고 깎아, 튀니까=Legen Sie zuerst etwas Zeitungspapier aus, die Zeitungsausschnitte fliegen überall herum
+
+# --- 대화 2266: 메신저 자주 쓰는 말 2146 (영화 대사 — 귀지) (2026-12-07) ---
+귀가 간지러워서 귀 좀 파야겠어=Mein Ohr juckt, ich muss es reinigen
+면봉 너무 깊이 넣지 마=Schieben Sie das Wattestäbchen nicht zu tief hinein
+무릎에 누워 봐, 귀 파 줄게=Leg dich auf meinen Schoß, ich reinige deine Ohren
+귀지가 꽉 막혀서 잘 안 들려=Mein Ohr ist durch Ohrenschmalz verstopft, sodass ich nicht gut hören kann
