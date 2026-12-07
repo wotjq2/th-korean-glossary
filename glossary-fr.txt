@@ -75521,3 +75521,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 조금만 천천히 해 줄래=Pouvez-vous le faire un peu plus lentement ?
 뉴스 화면 구석에 수어 통역사가 나와=Un interprète en langue des signes apparaît dans le coin de l'écran d'information
 얼굴 표정도 문법의 일부래=On dit que les expressions faciales font aussi partie de la grammaire
+
+# --- 대화 2220: 메신저 자주 쓰는 말 2100 (영화 대사 — 점자) (2026-12-07) ---
+엘리베이터 버튼 옆에 점자가 있어=Il y a du braille à côté des boutons de l'ascenseur
+손끝으로 읽는 거야=Tu le lis du bout des doigts
+점자 메뉴판 있나요=Avez-vous un menu en braille ?
+처음엔 점이 다 똑같이 느껴져=Au début, tous les points se ressemblent
