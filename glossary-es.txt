@@ -76849,3 +76849,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 명함이 다 떨어졌어, 새로 찍어야 해=Se me acabaron las tarjetas de visita, necesito imprimir unas nuevas.
 명함 준 사람 이름이 기억이 안 나=No recuerdo el nombre de la persona que me dio la tarjeta de presentación.
 명함에 회사 주소가 틀렸어=La dirección de la empresa en la tarjeta de presentación es incorrecta.
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=No tires el recibo, lo necesitas para cambiar cosas.
+영수증 있으면 환불해 드려요=Si tiene el recibo, podemos darle un reembolso.
+지갑이 영수증으로 꽉 찼어=Mi billetera está llena de recibos.
+영수증 글씨가 다 날아갔어=La impresión del recibo se ha descolorido por completo.

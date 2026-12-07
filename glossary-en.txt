@@ -82786,3 +82786,9 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 명함이 다 떨어졌어, 새로 찍어야 해=I am out of business cards, I need to print new ones
 명함 준 사람 이름이 기억이 안 나=I cannot remember the name of the person who gave me the business card
 명함에 회사 주소가 틀렸어=The company address on the business card is wrong
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=Do not throw away the receipt, you need it to exchange things
+영수증 있으면 환불해 드려요=If you have the receipt, we can give you a refund
+지갑이 영수증으로 꽉 찼어=My wallet is stuffed with receipts
+영수증 글씨가 다 날아갔어=The print on the receipt has completely faded

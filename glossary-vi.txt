@@ -69852,3 +69852,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 명함이 다 떨어졌어, 새로 찍어야 해=Tôi hết danh thiếp rồi, tôi cần in danh thiếp mới
 명함 준 사람 이름이 기억이 안 나=Tôi không thể nhớ tên người đưa danh thiếp cho tôi
 명함에 회사 주소가 틀렸어=Địa chỉ công ty trên danh thiếp bị sai
+
+# --- 대화 2413: 메신저 자주 쓰는 말 2293 (영화 대사 — 영수증) (2026-12-07) ---
+영수증 버리지 마, 교환할 때 필요해=Đừng vứt biên lai, bạn cần nó để đổi đồ
+영수증 있으면 환불해 드려요=Nếu bạn có biên nhận, chúng tôi có thể hoàn lại tiền cho bạn
+지갑이 영수증으로 꽉 찼어=Ví của tôi chứa đầy biên lai
+영수증 글씨가 다 날아갔어=Chữ in trên hóa đơn đã bị mờ hoàn toàn
