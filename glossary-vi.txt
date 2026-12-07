@@ -69846,3 +69846,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 잔돈은 동전지갑에 넣어 둬=Bỏ tiền lẻ vào ví đựng tiền xu
 동전 세는 데 한참 걸렸어=Phải mất nhiều thời gian để đếm tiền
 할머니 동전지갑에서 사탕이 나왔어=Bà tôi có kẹo trong ví đựng tiền xu
+
+# --- 대화 2412: 메신저 자주 쓰는 말 2292 (영화 대사 — 명함) (2026-12-07) ---
+명함은 두 손으로 받아=Nhận danh thiếp bằng cả hai tay
+명함이 다 떨어졌어, 새로 찍어야 해=Tôi hết danh thiếp rồi, tôi cần in danh thiếp mới
+명함 준 사람 이름이 기억이 안 나=Tôi không thể nhớ tên người đưa danh thiếp cho tôi
+명함에 회사 주소가 틀렸어=Địa chỉ công ty trên danh thiếp bị sai

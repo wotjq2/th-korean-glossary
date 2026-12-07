@@ -49596,3 +49596,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 잔돈은 동전지갑에 넣어 둬=Metti il resto nel portamonete
 동전 세는 데 한참 걸렸어=Ci sono voluti secoli per contare le monete
 할머니 동전지갑에서 사탕이 나왔어=Mia nonna aveva delle caramelle nel portamonete
+
+# --- 대화 2412: 메신저 자주 쓰는 말 2292 (영화 대사 — 명함) (2026-12-07) ---
+명함은 두 손으로 받아=Prendi un biglietto da visita con entrambe le mani
+명함이 다 떨어졌어, 새로 찍어야 해=Ho finito i biglietti da visita, devo stamparne di nuovi
+명함 준 사람 이름이 기억이 안 나=Non ricordo il nome della persona che mi ha dato il biglietto da visita
+명함에 회사 주소가 틀렸어=L'indirizzo dell'azienda sul biglietto da visita è sbagliato

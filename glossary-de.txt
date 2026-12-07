@@ -53483,3 +53483,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 잔돈은 동전지갑에 넣어 둬=Stecken Sie das Kleingeld in die Geldbörse
 동전 세는 데 한참 걸렸어=Es dauerte ewig, die Münzen zu zählen
 할머니 동전지갑에서 사탕이 나왔어=Meine Oma hatte Süßigkeiten in ihrer Geldbörse
+
+# --- 대화 2412: 메신저 자주 쓰는 말 2292 (영화 대사 — 명함) (2026-12-07) ---
+명함은 두 손으로 받아=Nehmen Sie eine Visitenkarte mit beiden Händen
+명함이 다 떨어졌어, 새로 찍어야 해=Ich habe keine Visitenkarten mehr, ich muss neue ausdrucken
+명함 준 사람 이름이 기억이 안 나=Ich kann mich nicht an den Namen der Person erinnern, die mir die Visitenkarte gegeben hat
+명함에 회사 주소가 틀렸어=Die Firmenadresse auf der Visitenkarte ist falsch

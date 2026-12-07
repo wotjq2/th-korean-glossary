@@ -39671,3 +39671,9 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 잔돈은 동전지갑에 넣어 둬=Masukkan wang itu ke dalam dompet syiling
 동전 세는 데 한참 걸렸어=Ia mengambil masa yang lama untuk mengira syiling
 할머니 동전지갑에서 사탕이 나왔어=Nenek saya mempunyai gula-gula di dalam beg duit syilingnya
+
+# --- 대화 2412: 메신저 자주 쓰는 말 2292 (영화 대사 — 명함) (2026-12-07) ---
+명함은 두 손으로 받아=Ambil kad perniagaan dengan kedua-dua tangan
+명함이 다 떨어졌어, 새로 찍어야 해=Saya kehabisan kad perniagaan, saya perlu mencetak yang baharu
+명함 준 사람 이름이 기억이 안 나=Saya tidak ingat nama orang yang memberi saya kad perniagaan
+명함에 회사 주소가 틀렸어=Alamat syarikat pada kad perniagaan adalah salah
