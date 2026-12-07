@@ -69191,3 +69191,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 과일에 이쑤시개 꽂아 놨어=Tôi nhét tăm vào trái cây
 이 쑤실 때는 입 가려=Che miệng khi dùng tăm
 식당 나갈 때 이쑤시개 하나 챙겨 가=Lấy một cây tăm trên đường ra khỏi nhà hàng
+
+# --- 대화 2316: 메신저 자주 쓰는 말 2196 (영화 대사 — 병따개) (2026-12-07) ---
+병따개 어디 있어=Dụng cụ mở nắp chai ở đâu?
+숟가락으로 따 줄게=Tôi sẽ mở nó bằng một cái thìa
+병뚜껑이 너무 꽉 닫혀서 안 열려=Nắp chai đóng chặt quá nên không mở được
+고무장갑 끼고 돌리면 잘 열려=Nó mở ra dễ dàng nếu bạn vặn nó bằng găng tay cao su.
+뚜껑 따다가 손 베었어=Tôi cắt tay khi mở nắp

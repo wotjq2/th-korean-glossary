@@ -48938,3 +48938,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 과일에 이쑤시개 꽂아 놨어=Ho infilato degli stuzzicadenti nella frutta
 이 쑤실 때는 입 가려=Copriti la bocca quando usi uno stuzzicadenti
 식당 나갈 때 이쑤시개 하나 챙겨 가=Prendi uno stuzzicadenti mentre esci dal ristorante
+
+# --- 대화 2316: 메신저 자주 쓰는 말 2196 (영화 대사 — 병따개) (2026-12-07) ---
+병따개 어디 있어=Dov'è l'apribottiglie?
+숟가락으로 따 줄게=Lo aprirò con un cucchiaio
+병뚜껑이 너무 꽉 닫혀서 안 열려=Il tappo della bottiglia è così stretto che non si apre
+고무장갑 끼고 돌리면 잘 열려=Si apre facilmente se lo giri indossando i guanti di gomma
+뚜껑 따다가 손 베었어=Mi sono tagliato la mano aprendo il coperchio

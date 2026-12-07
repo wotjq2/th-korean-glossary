@@ -52824,3 +52824,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 과일에 이쑤시개 꽂아 놨어=Ich habe Zahnstocher in die Früchte gesteckt
 이 쑤실 때는 입 가려=Bedecken Sie Ihren Mund, wenn Sie einen Zahnstocher verwenden
 식당 나갈 때 이쑤시개 하나 챙겨 가=Schnappen Sie sich auf dem Weg aus dem Restaurant einen Zahnstocher
+
+# --- 대화 2316: 메신저 자주 쓰는 말 2196 (영화 대사 — 병따개) (2026-12-07) ---
+병따개 어디 있어=Wo ist der Flaschenöffner?
+숟가락으로 따 줄게=Ich werde es mit einem Löffel öffnen
+병뚜껑이 너무 꽉 닫혀서 안 열려=Der Flaschenverschluss sitzt so fest, dass er sich nicht öffnen lässt
+고무장갑 끼고 돌리면 잘 열려=Es lässt sich leicht öffnen, wenn man es mit Gummihandschuhen dreht
+뚜껑 따다가 손 베었어=Ich schnitt mir beim Öffnen des Deckels die Hand auf

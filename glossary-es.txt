@@ -76185,3 +76185,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 과일에 이쑤시개 꽂아 놨어=Clavé palillos en la fruta.
 이 쑤실 때는 입 가려=Cúbrete la boca cuando uses un palillo.
 식당 나갈 때 이쑤시개 하나 챙겨 가=Coge un palillo al salir del restaurante.
+
+# --- 대화 2316: 메신저 자주 쓰는 말 2196 (영화 대사 — 병따개) (2026-12-07) ---
+병따개 어디 있어=¿Dónde está el abridor de botellas?
+숟가락으로 따 줄게=lo abriré con una cuchara
+병뚜껑이 너무 꽉 닫혀서 안 열려=La tapa de la botella está tan apretada que no se abre.
+고무장갑 끼고 돌리면 잘 열려=Se abre fácilmente si lo giras con guantes de goma.
+뚜껑 따다가 손 베었어=Me corté la mano abriendo la tapa

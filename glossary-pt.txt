@@ -50863,3 +50863,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 과일에 이쑤시개 꽂아 놨어=Enfiei palitos na fruta
 이 쑤실 때는 입 가려=Cubra a boca ao usar um palito
 식당 나갈 때 이쑤시개 하나 챙겨 가=Pegue um palito ao sair do restaurante
+
+# --- 대화 2316: 메신저 자주 쓰는 말 2196 (영화 대사 — 병따개) (2026-12-07) ---
+병따개 어디 있어=Onde está o abridor de garrafas?
+숟가락으로 따 줄게=vou abrir com uma colher
+병뚜껑이 너무 꽉 닫혀서 안 열려=A tampa da garrafa está tão apertada que não abre
+고무장갑 끼고 돌리면 잘 열려=Ele abre facilmente se você torcer com luvas de borracha
+뚜껑 따다가 손 베었어=Cortei minha mão abrindo a tampa

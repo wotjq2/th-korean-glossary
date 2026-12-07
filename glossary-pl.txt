@@ -51545,3 +51545,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 과일에 이쑤시개 꽂아 놨어=W owocach wbiłam wykałaczki
 이 쑤실 때는 입 가려=Zakrywaj usta, gdy używasz wykałaczki
 식당 나갈 때 이쑤시개 하나 챙겨 가=Wychodząc z restauracji, weź wykałaczkę
+
+# --- 대화 2316: 메신저 자주 쓰는 말 2196 (영화 대사 — 병따개) (2026-12-07) ---
+병따개 어디 있어=Gdzie jest otwieracz do butelek?
+숟가락으로 따 줄게=Otworzę go łyżką
+병뚜껑이 너무 꽉 닫혀서 안 열려=Zakrętka butelki jest tak mocno dokręcona, że nie można jej otworzyć
+고무장갑 끼고 돌리면 잘 열려=Otwiera się łatwo, jeśli przekręcisz go w gumowych rękawiczkach
+뚜껑 따다가 손 베었어=Rozcięłam sobie rękę, otwierając pokrywkę
