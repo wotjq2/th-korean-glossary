@@ -76631,13 +76631,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 젓가락질 잘하네=Eres bueno con los palillos.
 젓가락으로 그릇 두드리지 마=No golpees el bol con los palillos.
 
-# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
-비 많이 오니까 우비 입어=Está lloviendo mucho, así que ponte un impermeable.
-우비 모자 써, 머리 다 젖는다=Ponte la capucha de tu impermeable, tu cabello se empapará.
-놀이기구 타기 전에 우비 나눠 준대=Escuché que repartieron impermeables antes del paseo acuático.
-편의점에서 일회용 우비 샀어=Compré un impermeable desechable en la tienda de conveniencia.
-우비 입었는데도 바지가 다 젖었어=Mis pantalones se mojaron a pesar de que llevaba impermeable.
-
 # --- 대화 2384: 메신저 자주 쓰는 말 2264 (영화 대사 — 장화) (2026-12-07) ---
 장화 신고 웅덩이에서 첨벙첨벙 놀았어=Chapoteamos en los charcos con nuestras botas de lluvia.
 장화 안에 물 들어갔어=Se metió agua en mis botas de lluvia.
@@ -76686,3 +76679,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 신발끈 밟고 넘어질 뻔했어=Pisé el cordón de mi zapato y casi me caigo
 신발끈 두 번 묶어야 안 풀려=Ata tus cordones con doble nudo para que no se suelten
 신발끈이 끊어졌어=Se me rompió el cordón del zapato
+
+# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
+비 많이 오니까 우비 입어=Está lloviendo mucho, así que ponte un impermeable.
+우비 모자 써, 머리 다 젖는다=Ponte la capucha de tu impermeable, tu cabello se empapará.
+놀이기구 타기 전에 우비 나눠 준대=Escuché que repartieron impermeables antes del paseo acuático.
+편의점에서 일회용 우비 샀어=Compré un impermeable desechable en la tienda de conveniencia.
+우비 입었는데도 바지가 다 젖었어=Mis pantalones se mojaron a pesar de que llevaba impermeable.

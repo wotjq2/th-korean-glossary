@@ -69638,13 +69638,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 젓가락질 잘하네=Bạn dùng đũa rất giỏi
 젓가락으로 그릇 두드리지 마=Không gõ vào bát bằng đũa
 
-# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
-비 많이 오니까 우비 입어=Trời mưa to quá nên mặc áo mưa vào
-우비 모자 써, 머리 다 젖는다=Kéo mũ áo mưa lên, tóc sẽ ướt sũng
-놀이기구 타기 전에 우비 나눠 준대=Tôi nghe nói họ phát áo mưa trước chuyến đi dưới nước
-편의점에서 일회용 우비 샀어=Tôi mua áo mưa dùng một lần ở cửa hàng tiện lợi
-우비 입었는데도 바지가 다 젖었어=Quần của tôi bị ướt dù tôi đã mặc áo mưa
-
 # --- 대화 2384: 메신저 자주 쓰는 말 2264 (영화 대사 — 장화) (2026-12-07) ---
 장화 신고 웅덩이에서 첨벙첨벙 놀았어=Chúng tôi văng tung tóe trong vũng nước trong đôi ủng đi mưa
 장화 안에 물 들어갔어=Nước lọt vào ủng đi mưa của tôi
@@ -69693,3 +69686,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 신발끈 밟고 넘어질 뻔했어=Tôi dẫm phải dây giày và suýt ngã
 신발끈 두 번 묶어야 안 풀려=Buộc dây giày của bạn thành nút thắt đôi để chúng không bị lỏng
 신발끈이 끊어졌어=Dây giày của tôi bị đứt
+
+# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
+비 많이 오니까 우비 입어=Trời mưa to quá nên mặc áo mưa vào
+우비 모자 써, 머리 다 젖는다=Kéo mũ áo mưa lên, tóc sẽ ướt sũng
+놀이기구 타기 전에 우비 나눠 준대=Tôi nghe nói họ phát áo mưa trước chuyến đi dưới nước
+편의점에서 일회용 우비 샀어=Tôi mua áo mưa dùng một lần ở cửa hàng tiện lợi
+우비 입었는데도 바지가 다 젖었어=Quần của tôi bị ướt dù tôi đã mặc áo mưa
