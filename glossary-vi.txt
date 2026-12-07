@@ -69841,12 +69841,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 엽서가 한 달 만에 도착했어=Bưu thiếp đến một tháng sau
 기념품 가게에서 엽서 몇 장 샀어=Tôi mua vài tấm bưu thiếp ở cửa hàng lưu niệm
 
-# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
-바구니에 과일 담아 와=Mang một ít trái cây vào giỏ
-소풍 바구니에 샌드위치 넣었어=Tôi đặt bánh sandwich vào giỏ dã ngoại
-자전거 바구니에 가방 넣어=Đặt túi của bạn vào giỏ xe đạp
-바구니 손잡이가 끊어졌어=Tay cầm của giỏ bị gãy
-
 # --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
 눈썹을 너무 진하게 그렸나 봐=Tôi nghĩ tôi đã vẽ lông mày quá đậm
 눈썹이 짝짝이야=Lông mày của tôi không khớp
@@ -69871,3 +69865,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 명절에 보자기에 싼 선물이 들어왔어=Chúng tôi nhận được một món quà được gói trong vải cho ngày lễ
 보자기는 버리지 말고 다시 써=Đừng vứt vải gói đi mà hãy sử dụng lại
 도시락을 보자기에 싸 줬어=Tôi gói hộp cơm trưa trong một miếng vải cho bạn
+
+# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
+바구니에 과일 담아 와=Mang một ít trái cây vào giỏ
+소풍 바구니에 샌드위치 넣었어=Tôi đặt bánh sandwich vào giỏ dã ngoại
+자전거 바구니에 가방 넣어=Đặt túi của bạn vào giỏ xe đạp
+바구니 손잡이가 끊어졌어=Tay cầm của giỏ bị gãy
