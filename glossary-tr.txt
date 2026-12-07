@@ -46245,3 +46245,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 모니터 두 대 쓰니까 일이 편해=İki monitörle çalışmak daha kolay
 모니터 밝기 좀 낮춰, 눈부셔=Ekran parlaklığını azaltın, çok parlak
 모니터가 갑자기 꺼졌어=Monitör aniden karardı
+
+# --- 대화 2430: 메신저 자주 쓰는 말 2310 (영화 대사 — 휴대폰 케이스) (2026-12-07) ---
+폰 케이스 덕분에 화면 안 깨졌어=Telefon kılıfı sayesinde ekran çatlamadı
+투명 케이스가 누렇게 변했어=Şeffaf telefon kılıfı sarıya döndü
+폰 케이스 새로 바꿨어=Yeni bir telefon kılıfı aldım
+케이스에 카드 넣고 다녀=Kartlarımı telefon kılıfımda saklıyorum
+케이스 벗기니까 폰이 너무 얇아=Telefonum kılıfsız çok ince geliyor

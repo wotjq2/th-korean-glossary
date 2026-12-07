@@ -76956,3 +76956,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 모니터 두 대 쓰니까 일이 편해=Travailler est plus facile avec deux moniteurs
 모니터 밝기 좀 낮춰, 눈부셔=Baissez la luminosité de l'écran, il est trop lumineux
 모니터가 갑자기 꺼졌어=Le moniteur est soudainement devenu noir
+
+# --- 대화 2430: 메신저 자주 쓰는 말 2310 (영화 대사 — 휴대폰 케이스) (2026-12-07) ---
+폰 케이스 덕분에 화면 안 깨졌어=Grâce à la coque du téléphone, l'écran ne s'est pas fissuré
+투명 케이스가 누렇게 변했어=La coque transparente du téléphone est devenue jaune
+폰 케이스 새로 바꿨어=J'ai une nouvelle coque de téléphone
+케이스에 카드 넣고 다녀=Je garde mes cartes dans ma coque de téléphone
+케이스 벗기니까 폰이 너무 얇아=Mon téléphone est si fin sans la coque

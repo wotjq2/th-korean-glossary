@@ -69959,3 +69959,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 모니터 두 대 쓰니까 일이 편해=Làm việc dễ dàng hơn với hai màn hình
 모니터 밝기 좀 낮춰, 눈부셔=Giảm độ sáng màn hình đi, sáng quá
 모니터가 갑자기 꺼졌어=Màn hình đột nhiên chuyển sang màu đen
+
+# --- 대화 2430: 메신저 자주 쓰는 말 2310 (영화 대사 — 휴대폰 케이스) (2026-12-07) ---
+폰 케이스 덕분에 화면 안 깨졌어=Nhờ ốp lưng điện thoại mà màn hình không bị nứt
+투명 케이스가 누렇게 변했어=Vỏ điện thoại trong suốt đã chuyển sang màu vàng
+폰 케이스 새로 바꿨어=Tôi có một chiếc ốp điện thoại mới
+케이스에 카드 넣고 다녀=Tôi giữ thẻ của mình trong ốp điện thoại
+케이스 벗기니까 폰이 너무 얇아=Điện thoại của tôi cảm thấy rất mỏng khi không có vỏ

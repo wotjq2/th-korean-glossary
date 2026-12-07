@@ -53602,3 +53602,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 모니터 두 대 쓰니까 일이 편해=Mit zwei Monitoren ist das Arbeiten einfacher
 모니터 밝기 좀 낮춰, 눈부셔=Reduzieren Sie die Bildschirmhelligkeit, es ist zu hell
 모니터가 갑자기 꺼졌어=Der Monitor wurde plötzlich schwarz
+
+# --- 대화 2430: 메신저 자주 쓰는 말 2310 (영화 대사 — 휴대폰 케이스) (2026-12-07) ---
+폰 케이스 덕분에 화면 안 깨졌어=Dank der Handyhülle ist der Bildschirm nicht gesprungen
+투명 케이스가 누렇게 변했어=Die durchsichtige Handyhülle ist gelb geworden
+폰 케이스 새로 바꿨어=Ich habe eine neue Handyhülle bekommen
+케이스에 카드 넣고 다녀=Ich bewahre meine Karten in meiner Handyhülle auf
+케이스 벗기니까 폰이 너무 얇아=Mein Telefon fühlt sich ohne Hülle so dünn an

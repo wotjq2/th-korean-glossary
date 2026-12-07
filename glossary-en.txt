@@ -82903,3 +82903,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 모니터 두 대 쓰니까 일이 편해=Working is easier with two monitors
 모니터 밝기 좀 낮춰, 눈부셔=Turn down the screen brightness, it is too bright
 모니터가 갑자기 꺼졌어=The monitor suddenly went black
+
+# --- 대화 2430: 메신저 자주 쓰는 말 2310 (영화 대사 — 휴대폰 케이스) (2026-12-07) ---
+폰 케이스 덕분에 화면 안 깨졌어=Thanks to the phone case, the screen did not crack
+투명 케이스가 누렇게 변했어=The clear phone case has turned yellow
+폰 케이스 새로 바꿨어=I got a new phone case
+케이스에 카드 넣고 다녀=I keep my cards in my phone case
+케이스 벗기니까 폰이 너무 얇아=My phone feels so thin without the case

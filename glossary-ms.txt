@@ -39792,3 +39792,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 모니터 두 대 쓰니까 일이 편해=Bekerja lebih mudah dengan dua monitor
 모니터 밝기 좀 낮춰, 눈부셔=Kurangkan kecerahan skrin, ia terlalu terang
 모니터가 갑자기 꺼졌어=Monitor tiba-tiba menjadi hitam
+
+# --- 대화 2430: 메신저 자주 쓰는 말 2310 (영화 대사 — 휴대폰 케이스) (2026-12-07) ---
+폰 케이스 덕분에 화면 안 깨졌어=Terima kasih kepada sarung telefon, skrin tidak retak
+투명 케이스가 누렇게 변했어=Sarung telefon yang jelas telah bertukar menjadi kuning
+폰 케이스 새로 바꿨어=Saya mendapat sarung telefon baharu
+케이스에 카드 넣고 다녀=Saya menyimpan kad saya dalam sarung telefon saya
+케이스 벗기니까 폰이 너무 얇아=Telefon saya terasa sangat nipis tanpa sarungnya
