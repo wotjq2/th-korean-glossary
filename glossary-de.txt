@@ -53051,3 +53051,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 바람 막고 성냥 그어=Blockieren Sie den Wind und zünden Sie das Streichholz an
 애들이 성냥 가지고 놀면 위험해=Für Kinder ist es gefährlich, mit Streichhölzern zu spielen
 요즘 성냥 쓰는 사람이 거의 없지=Heutzutage benutzt kaum noch jemand Streichhölzer
+
+# --- 대화 2349: 메신저 자주 쓰는 말 2229 (영화 대사 — 라이터) (2026-12-07) ---
+라이터 가스가 다 떨어졌어=Das Feuerzeug hat kein Gas mehr
+몇 번을 켜도 불이 안 켜져=Egal wie oft ich es betätige, es leuchtet nicht
+생일 초 켜게 라이터 좀 가져와=Bringen Sie ein Feuerzeug mit, damit wir die Geburtstagskerzen anzünden können
+라이터는 비행기에 하나만 가지고 탈 수 있어=Im Flugzeug darf nur ein Feuerzeug mitgenommen werden

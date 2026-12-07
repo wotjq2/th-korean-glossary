@@ -66528,3 +66528,9 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 바람 막고 성냥 그어=Blokir angin dan nyalakan korek api
 애들이 성냥 가지고 놀면 위험해=Berbahaya bagi anak-anak untuk bermain korek api
 요즘 성냥 쓰는 사람이 거의 없지=Hampir tidak ada orang yang menggunakan korek api saat ini
+
+# --- 대화 2349: 메신저 자주 쓰는 말 2229 (영화 대사 — 라이터) (2026-12-07) ---
+라이터 가스가 다 떨어졌어=Pemantik api kehabisan bensin
+몇 번을 켜도 불이 안 켜져=Tidak peduli berapa kali saya menjentikkannya, itu tidak akan menyala
+생일 초 켜게 라이터 좀 가져와=Bawalah korek api agar kita bisa menyalakan lilin ulang tahun
+라이터는 비행기에 하나만 가지고 탈 수 있어=Anda hanya dapat membawa satu korek api ke dalam pesawat

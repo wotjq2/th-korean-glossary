@@ -51090,3 +51090,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 바람 막고 성냥 그어=Bloqueie o vento e acenda o fósforo
 애들이 성냥 가지고 놀면 위험해=É perigoso para as crianças brincarem com fósforos
 요즘 성냥 쓰는 사람이 거의 없지=Quase ninguém usa fósforos hoje em dia
+
+# --- 대화 2349: 메신저 자주 쓰는 말 2229 (영화 대사 — 라이터) (2026-12-07) ---
+라이터 가스가 다 떨어졌어=O isqueiro está sem gasolina
+몇 번을 켜도 불이 안 켜져=Não importa quantas vezes eu aperte, ele não acenderá
+생일 초 켜게 라이터 좀 가져와=Traga um isqueiro para acendermos as velas de aniversário
+라이터는 비행기에 하나만 가지고 탈 수 있어=Você só pode levar um isqueiro no avião
