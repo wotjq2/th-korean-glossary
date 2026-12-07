@@ -75766,16 +75766,16 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 자기 전에 꼭 끄고 자=Asegúrate de apagarlo antes de dormir.
 전기장판 때문에 피부가 건조해=Se me reseca la piel por culpa de la manta eléctrica
 
-# --- 대화 2255: 메신저 자주 쓰는 말 2135 (영화 대사 — 로봇청소기) (2026-12-07) ---
-로봇청소기가 의자 밑에 또 끼었어=El robot aspirador volvió a quedar atrapado debajo de la silla
-청소 끝나면 알아서 충전하러 가=Cuando termina de limpiar, vuelve a su base para recargar la batería por sí solo.
-고양이가 로봇청소기 위에 타고 다녀=El gato pasea encima del robot aspirador
-바닥에 양말 치워 놔, 빨아들여=Quita los calcetines del suelo o los absorberá.
-외출할 때 켜 두면 와서 깨끗해=Si lo enciendes antes de salir, la casa estará limpia cuando vuelvas.
-
 # --- 대화 2251: 메신저 자주 쓰는 말 2131 (영화 대사 — 딸꾹질) (2026-12-07) ---
 딸꾹질이 멈추질 않아=Mi hipo no para
 숨 꾹 참아 봐=Intenta contener la respiración
 물을 거꾸로 마시면 멈춘대=Dicen que se detiene si bebes agua al revés
 내가 놀래켜 줄까=¿Debería asustarte para que pare?
 밥 너무 빨리 먹어서 그래=es porque comiste muy rapido
+
+# --- 대화 2255: 메신저 자주 쓰는 말 2135 (영화 대사 — 로봇청소기) (2026-12-07) ---
+로봇청소기가 의자 밑에 또 끼었어=El robot aspirador volvió a quedar atrapado debajo de la silla
+청소 끝나면 알아서 충전하러 가=Cuando termina de limpiar, vuelve a su base para recargar la batería por sí solo.
+고양이가 로봇청소기 위에 타고 다녀=El gato pasea encima del robot aspirador
+바닥에 양말 치워 놔, 빨아들여=Quita los calcetines del suelo o los absorberá.
+외출할 때 켜 두면 와서 깨끗해=Si lo enciendes antes de salir, la casa estará limpia cuando vuelvas.

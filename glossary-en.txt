@@ -81685,16 +81685,16 @@ PC방 가자=Let's go play games at the internet cafe
 자기 전에 꼭 끄고 자=Make sure you turn it off before you sleep
 전기장판 때문에 피부가 건조해=My skin gets dry because of the electric blanket
 
-# --- 대화 2255: 메신저 자주 쓰는 말 2135 (영화 대사 — 로봇청소기) (2026-12-07) ---
-로봇청소기가 의자 밑에 또 끼었어=The robot vacuum cleaner got stuck under the chair again
-청소 끝나면 알아서 충전하러 가=When it finishes cleaning, it goes back to its dock to recharge the battery by itself
-고양이가 로봇청소기 위에 타고 다녀=The cat rides around on top of the robot vacuum cleaner
-바닥에 양말 치워 놔, 빨아들여=Clear the socks off the floor, or it will suck them up
-외출할 때 켜 두면 와서 깨끗해=If you turn it on before you go out, the house is clean when you come back
-
 # --- 대화 2251: 메신저 자주 쓰는 말 2131 (영화 대사 — 딸꾹질) (2026-12-07) ---
 딸꾹질이 멈추질 않아=My hiccups will not stop
 숨 꾹 참아 봐=Try holding your breath
 물을 거꾸로 마시면 멈춘대=They say it stops if you drink water upside down
 내가 놀래켜 줄까=Should I scare you to make it stop?
 밥 너무 빨리 먹어서 그래=It is because you ate too fast
+
+# --- 대화 2255: 메신저 자주 쓰는 말 2135 (영화 대사 — 로봇청소기) (2026-12-07) ---
+로봇청소기가 의자 밑에 또 끼었어=The robot vacuum cleaner got stuck under the chair again
+청소 끝나면 알아서 충전하러 가=When it finishes cleaning, it goes back to its dock to recharge the battery by itself
+고양이가 로봇청소기 위에 타고 다녀=The cat rides around on top of the robot vacuum cleaner
+바닥에 양말 치워 놔, 빨아들여=Clear the socks off the floor, or it will suck them up
+외출할 때 켜 두면 와서 깨끗해=If you turn it on before you go out, the house is clean when you come back
