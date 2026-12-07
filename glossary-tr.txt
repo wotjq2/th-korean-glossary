@@ -45491,13 +45491,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 호일 반짝이는 쪽이 안쪽이야=Folyonun parlak tarafı içeriye mi giriyor?
 호일 깔고 구우면 설거지가 편해=Tavayı folyo ile kaplarsanız bulaşık yıkamak daha kolay olur
 
-# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
-국자로 국 좀 떠 줘=Benim için bir kaseye biraz çorba almak için kepçeyi kullan
-건더기도 좀 많이 줘=Bana da bol bol et ve sebze ver
-국자 어디 갔지=Kepçe nereye gitti?
-국물 흘리지 않게 천천히 옮겨=Çorbayı dökmemek için yavaşça taşıyın
-국자 냄비에 걸쳐 놔=Kepçeyi tencerenin kenarına yerleştirin
-
 # --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
 에어프라이어에 돌리면 바삭해=Hava fritözünde çıtır çıtır çıkıyor
 중간에 한 번 뒤집어 줘=Yarısına kadar bir kez ters çevirin
@@ -45538,3 +45531,17 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 옆에 있는 사람은 누구야=Yanındaki kişi kim?
 요즘은 사진을 다 폰에만 저장하잖아=Bugünlerde telefonlarımızda yalnızca fotoğraf saklıyoruz
 엄마가 사진첩을 소중히 간직하고 계셔=Annem fotoğraf albümünü çok dikkatli tutuyor
+
+# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
+국자로 국 좀 떠 줘=Benim için bir kaseye biraz çorba almak için kepçeyi kullan
+건더기도 좀 많이 줘=Bana da bol bol et ve sebze ver
+국자 어디 갔지=Kepçe nereye gitti?
+국물 흘리지 않게 천천히 옮겨=Çorbayı dökmemek için yavaşça taşıyın
+국자 냄비에 걸쳐 놔=Kepçeyi tencerenin kenarına yerleştirin
+
+# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
+셔츠가 구겨졌어, 다려야겠다=Gömleğim buruşmuş, ütülemem gerekiyor
+다리미판 좀 펴 줘=Ütü masasını benim için ayarla
+다리미 켜 놓고 나왔나 봐=Sanırım ütüyü açık bıraktım
+너무 오래 대서 탄 자국이 생겼어=Çok uzun süre tuttum ve yanık izi bıraktım
+바지 주름 칼같이 잡아 줘=Pantolonuma keskin bir kıvrım ütüleyin
