@@ -65700,3 +65700,10 @@ PC방 가자=Ayo main game di warnet
 뜨거운 물 말고 미지근한 물에 담가=Rendam dalam air hangat, bukan air panas
 문지르면 더 다친대=Mereka bilang menggosoknya membuat cederanya semakin parah
 장갑 두 겹으로 껴=Kenakan dua pasang sarung tangan
+
+# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
+아침에 까치가 울면 반가운 손님이 온대=Katanya, jika burung murai memanggil di pagi hari, maka akan datang tamu penyambutan
+전봇대 위에 까치가 둥지를 지었어=Burung murai membuat sarang di atas tiang listrik
+까치 둥지 때문에 정전이 됐대=Kabarnya listrik padam karena sarang burung murai
+까치가 감나무에 남은 감을 쪼아 먹어=Burung murai sedang mematuk buah kesemek yang tertinggal di pohon
+까치밥으로 몇 개는 남겨 두자=Kita harus meninggalkan beberapa di pohon untuk burung-burung

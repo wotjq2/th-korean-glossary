@@ -50948,3 +50948,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 뜨거운 물 말고 미지근한 물에 담가=Namocz je w letniej wodzie, a nie gorącej
 문지르면 더 다친대=Mówią, że pocieranie pogarsza obrażenia
 장갑 두 겹으로 껴=Noś dwie pary rękawiczek
+
+# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
+아침에 까치가 울면 반가운 손님이 온대=Mówią, że jeśli rano zawoła sroka, przybędzie mile widziany gość
+전봇대 위에 까치가 둥지를 지었어=Sroka zbudowała gniazdo na szczycie słupa energetycznego
+까치 둥지 때문에 정전이 됐대=Mówią, że zabrakło prądu z powodu gniazda sroki
+까치가 감나무에 남은 감을 쪼아 먹어=Sroka dziobi pozostawione na drzewie persymony
+까치밥으로 몇 개는 남겨 두자=Powinniśmy zostawić kilka na drzewie dla ptaków

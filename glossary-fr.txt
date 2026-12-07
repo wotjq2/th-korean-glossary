@@ -75574,3 +75574,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 뜨거운 물 말고 미지근한 물에 담가=Faites-les tremper dans de l'eau tiède, pas dans de l'eau chaude
 문지르면 더 다친대=On dit que frotter aggrave la blessure
 장갑 두 겹으로 껴=Portez deux paires de gants
+
+# --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
+아침에 까치가 울면 반가운 손님이 온대=On dit que si une pie appelle le matin, un invité bienvenu viendra
+전봇대 위에 까치가 둥지를 지었어=Une pie a construit un nid au sommet d’un poteau électrique
+까치 둥지 때문에 정전이 됐대=On dit que l'électricité a été coupée à cause d'un nid de pie
+까치가 감나무에 남은 감을 쪼아 먹어=La pie picote les kakis laissés sur l'arbre
+까치밥으로 몇 개는 남겨 두자=On devrait en laisser quelques-uns sur l'arbre pour les oiseaux
