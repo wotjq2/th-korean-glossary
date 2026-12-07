@@ -39271,3 +39271,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 선풍기 틀고 자면 안 좋대=Mereka kata tidur dengan kipas menyala adalah tidak baik untuk anda
 날개에 먼지가 잔뜩 꼈어=Bilah kipas diselaputi habuk
 약풍으로 해 줘, 추워=Turunkan kipas ke kelajuan paling rendah, saya kesejukan
+
+# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
+아이스박스에 얼음 가득 채워=Isi kotak penyejuk dengan ais
+음료수는 아이스박스에 넣어 놨어=Saya meletakkan minuman di dalam peti sejuk
+잡은 물고기 아이스박스에 넣어=Masukkan ikan yang kita tangkap ke dalam peti sejuk
+얼음이 벌써 다 녹았어=Ais sudah mencair
+아이스박스 뚜껑 자꾸 열지 마=Jangan terus membuka penutup peti sejuk

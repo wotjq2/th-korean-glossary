@@ -51121,3 +51121,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 선풍기 틀고 자면 안 좋대=Dizem que dormir com ventilador ligado faz mal
 날개에 먼지가 잔뜩 꼈어=As pás do ventilador estão cobertas de poeira
 약풍으로 해 줘, 추워=Abaixe o ventilador para a velocidade mais baixa, estou com frio
+
+# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
+아이스박스에 얼음 가득 채워=Encha a caixa térmica com gelo
+음료수는 아이스박스에 넣어 놨어=Coloquei as bebidas na caixa térmica
+잡은 물고기 아이스박스에 넣어=Coloque o peixe que pegamos na caixa térmica
+얼음이 벌써 다 녹았어=O gelo já derreteu
+아이스박스 뚜껑 자꾸 열지 마=Não fique abrindo a tampa da caixa térmica

@@ -76434,3 +76434,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 선풍기 틀고 자면 안 좋대=On dit que dormir avec un ventilateur est mauvais pour la santé
 날개에 먼지가 잔뜩 꼈어=Les pales du ventilateur sont couvertes de poussière
 약풍으로 해 줘, 추워=Baissez le ventilateur à la vitesse la plus basse, j'ai froid
+
+# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
+아이스박스에 얼음 가득 채워=Remplissez la glacière de glace
+음료수는 아이스박스에 넣어 놨어=Je mets les boissons dans la glacière
+잡은 물고기 아이스박스에 넣어=Mettez le poisson que nous avons pêché dans la glacière
+얼음이 벌써 다 녹았어=La glace a déjà fondu
+아이스박스 뚜껑 자꾸 열지 마=Ne continuez pas à ouvrir le couvercle de la glacière

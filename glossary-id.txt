@@ -66561,3 +66561,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 회전 좀 눌러, 너만 바람 쐬잖아=Tekan tombol putar, Anda satu-satunya yang mendapatkan udara
 선풍기 틀고 자면 안 좋대=Mereka bilang tidur dengan kipas angin menyala tidak baik untukmu
 약풍으로 해 줘, 추워=Kecilkan kipas angin ke kecepatan paling rendah, saya kedinginan
+
+# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
+아이스박스에 얼음 가득 채워=Isi kotak pendingin dengan es
+음료수는 아이스박스에 넣어 놨어=Aku memasukkan minuman ke dalam kotak pendingin
+잡은 물고기 아이스박스에 넣어=Masukkan ikan yang kita tangkap ke dalam kotak pendingin
+얼음이 벌써 다 녹았어=Esnya sudah mencair
+아이스박스 뚜껑 자꾸 열지 마=Jangan terus-terusan membuka tutup kotak pendingin

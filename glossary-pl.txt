@@ -51803,3 +51803,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 선풍기 틀고 자면 안 좋대=Mówią, że spanie z włączonym wentylatorem jest dla ciebie złe
 날개에 먼지가 잔뜩 꼈어=Łopatki wentylatora są pokryte kurzem
 약풍으로 해 줘, 추워=Zmniejsz wentylator na najniższą prędkość, jest mi zimno
+
+# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
+아이스박스에 얼음 가득 채워=Napełnij lodówkę lodem
+음료수는 아이스박스에 넣어 놨어=Włożyłem napoje do lodówki
+잡은 물고기 아이스박스에 넣어=Włóż złowioną rybę do lodówki
+얼음이 벌써 다 녹았어=Lód już się stopił
+아이스박스 뚜껑 자꾸 열지 마=Nie otwieraj pokrywy lodówki
