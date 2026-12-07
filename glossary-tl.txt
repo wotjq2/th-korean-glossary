@@ -34649,13 +34649,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 심이 걸려서 안 나와=Ang mga staple ay naka-jam, kaya hindi sila lalabas
 스테이플러 심 빼는 거 어디 있어=Nasaan ang staple remover?
 
-# --- 대화 2305: 메신저 자주 쓰는 말 2185 (영화 대사 — 빨래집게) (2026-12-07) ---
-빨래집게로 꼭 집어 놔, 바람에 날아가=I-clip ito nang mahigpit gamit ang mga clothespins, o tangayin ito ng hangin
-빨래집게가 하나도 없네=Walang natira kahit isang sapin
-양말이 떨어져서 아래층 베란다에 있어=May nahulog na medyas at lumapag sa balcony sa ibaba
-빨래집게 자국 났어=Nag-iwan ng marka sa shirt ko ang laundry clip
-빨래 다 마르면 걷어 줘=Kapag tuyo na ang labada, dalhin ito sa loob
-
 # --- 대화 2306: 메신저 자주 쓰는 말 2186 (영화 대사 — 행주) (2026-12-07) ---
 행주에서 냄새나=Amoy ang dishcloth
 행주는 자주 삶아야 해=Kailangan mong pakuluan ang mga dishcloth nang madalas
@@ -34717,3 +34710,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 형광펜이 뒷장까지 번졌어=Ang tinta ng highlighter ay dumaan sa papel hanggang sa likod ng pahina
 색깔별로 정리하니까 보기 편해=Ang pag-uuri ayon sa kulay ay ginagawang madaling basahin
 형광펜 뚜껑 닫아, 말라=Ibalik ang takip sa highlighter, matutuyo ito
+
+# --- 대화 2305: 메신저 자주 쓰는 말 2185 (영화 대사 — 빨래집게) (2026-12-07) ---
+빨래집게로 꼭 집어 놔, 바람에 날아가=I-clip ito nang mahigpit gamit ang mga clothespins, o tangayin ito ng hangin
+빨래집게가 하나도 없네=Walang natira kahit isang sapin
+양말이 떨어져서 아래층 베란다에 있어=May nahulog na medyas at lumapag sa balcony sa ibaba
+빨래집게 자국 났어=Nag-iwan ng marka sa shirt ko ang laundry clip
+빨래 다 마르면 걷어 줘=Kapag tuyo na ang labada, dalhin ito sa loob

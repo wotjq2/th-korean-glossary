@@ -38924,12 +38924,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 심이 걸려서 안 나와=Staples tersekat, jadi ia tidak akan keluar
 스테이플러 심 빼는 거 어디 있어=Di manakah penyingkiran ruji?
 
-# --- 대화 2305: 메신저 자주 쓰는 말 2185 (영화 대사 — 빨래집게) (2026-12-07) ---
-빨래집게로 꼭 집어 놔, 바람에 날아가=Klipkannya dengan ketat dengan penyepit pakaian, atau angin akan menerbangkannya
-빨래집게가 하나도 없네=Tiada satu penyepit baju pun tinggal
-양말이 떨어져서 아래층 베란다에 있어=Stokin terjatuh dan mendarat di balkoni tingkat bawah
-빨래집게 자국 났어=Klip cucian meninggalkan kesan pada baju saya
-
 # --- 대화 2306: 메신저 자주 쓰는 말 2186 (영화 대사 — 행주) (2026-12-07) ---
 행주에서 냄새나=Kain pinggan berbau
 행주는 자주 삶아야 해=Anda perlu kerap merebus kain lap
@@ -38990,3 +38984,9 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 형광펜이 뒷장까지 번졌어=Dakwat penyerlah menembusi kertas ke bahagian belakang halaman
 색깔별로 정리하니까 보기 편해=Isih mengikut warna menjadikannya mudah dibaca
 형광펜 뚜껑 닫아, 말라=Letakkan semula penutup pada penyerlah, ia akan kering
+
+# --- 대화 2305: 메신저 자주 쓰는 말 2185 (영화 대사 — 빨래집게) (2026-12-07) ---
+빨래집게로 꼭 집어 놔, 바람에 날아가=Klipkannya dengan ketat dengan penyepit pakaian, atau angin akan menerbangkannya
+빨래집게가 하나도 없네=Tiada satu penyepit baju pun tinggal
+양말이 떨어져서 아래층 베란다에 있어=Stokin terjatuh dan mendarat di balkoni tingkat bawah
+빨래집게 자국 났어=Klip cucian meninggalkan kesan pada baju saya
