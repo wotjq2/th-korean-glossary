@@ -52285,3 +52285,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 이 충전기는 내 폰에 안 맞아=Ta ładowarka nie pasuje do mojego telefonu
 충전기 꽂아 놓고 그냥 왔어=Zostawiłem ładowarkę podłączoną i przyszedłem bez niej
 충전기 꽂았는데 충전이 안 돼=Podłączyłem ładowarkę, ale nie ładuje
+
+# --- 대화 2425: 메신저 자주 쓰는 말 2305 (영화 대사 — 블루투스 스피커) (2026-12-07) ---
+스피커 소리 좀 줄여, 아래층에서 올라와=Zmniejsz głośność głośnika, w przeciwnym razie przyjdą sąsiedzi z dołu
+블루투스 스피커가 연결이 안 돼=Głośnik Bluetooth nie łączy się
+캠핑 갈 때 스피커 챙겨=Gdy jedziemy na kemping, zabierz ze sobą głośnik Bluetooth
+스피커 배터리 다 됐어=Bateria głośnika Bluetooth jest wyczerpana
+이 스피커 음질 진짜 좋다=Ten głośnik ma naprawdę dobry dźwięk

@@ -51608,3 +51608,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 이 충전기는 내 폰에 안 맞아=Este carregador não cabe no meu telefone
 충전기 꽂아 놓고 그냥 왔어=Deixei meu carregador conectado e vim sem ele
 충전기 꽂았는데 충전이 안 돼=Liguei o carregador mas ele não carrega
+
+# --- 대화 2425: 메신저 자주 쓰는 말 2305 (영화 대사 — 블루투스 스피커) (2026-12-07) ---
+스피커 소리 좀 줄여, 아래층에서 올라와=Abaixe o volume do alto-falante ou os vizinhos de baixo vão subir
+블루투스 스피커가 연결이 안 돼=O alto-falante Bluetooth não conecta
+캠핑 갈 때 스피커 챙겨=Traga o alto-falante Bluetooth quando formos acampar
+스피커 배터리 다 됐어=A bateria do alto-falante Bluetooth acabou
+이 스피커 음질 진짜 좋다=Este alto-falante tem um som muito bom

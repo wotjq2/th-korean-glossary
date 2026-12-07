@@ -39757,3 +39757,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 이 충전기는 내 폰에 안 맞아=Pengecas ini tidak sesuai dengan telefon saya
 충전기 꽂아 놓고 그냥 왔어=Saya membiarkan pengecas saya dipalamkan dan datang tanpa pengecas
 충전기 꽂았는데 충전이 안 돼=Saya memasang pengecas tetapi ia tidak dicas
+
+# --- 대화 2425: 메신저 자주 쓰는 말 2305 (영화 대사 — 블루투스 스피커) (2026-12-07) ---
+스피커 소리 좀 줄여, 아래층에서 올라와=Kurangkan kelantangan pembesar suara, atau jiran di tingkat bawah akan naik
+블루투스 스피커가 연결이 안 돼=Pembesar suara Bluetooth tidak akan bersambung
+캠핑 갈 때 스피커 챙겨=Bawa pembesar suara Bluetooth apabila kita pergi berkhemah
+스피커 배터리 다 됐어=Bateri pembesar suara Bluetooth mati
+이 스피커 음질 진짜 좋다=Pembesar suara ini mempunyai bunyi yang sangat bagus

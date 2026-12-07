@@ -53567,3 +53567,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 이 충전기는 내 폰에 안 맞아=Dieses Ladegerät passt nicht zu meinem Telefon
 충전기 꽂아 놓고 그냥 왔어=Ich habe mein Ladegerät eingesteckt gelassen und kam ohne
 충전기 꽂았는데 충전이 안 돼=Ich habe das Ladegerät angeschlossen, aber es lädt nicht
+
+# --- 대화 2425: 메신저 자주 쓰는 말 2305 (영화 대사 — 블루투스 스피커) (2026-12-07) ---
+스피커 소리 좀 줄여, 아래층에서 올라와=Verringern Sie die Lautsprecherlautstärke, sonst kommen die Nachbarn unten nach oben
+블루투스 스피커가 연결이 안 돼=Der Bluetooth-Lautsprecher stellt keine Verbindung her
+캠핑 갈 때 스피커 챙겨=Bringen Sie den Bluetooth-Lautsprecher mit, wenn wir zelten gehen
+스피커 배터리 다 됐어=Der Akku des Bluetooth-Lautsprechers ist leer
+이 스피커 음질 진짜 좋다=Dieser Lautsprecher hat einen wirklich guten Klang
