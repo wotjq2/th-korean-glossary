@@ -76425,3 +76425,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 연기 때문에 목이 칼칼해=Me pica la garganta por el humo.
 모기향 옆에 종이 두지 마, 불나=No pongas papel junto a la espiral antimosquitos, podría incendiarse.
 모기향이 벌써 다 탔네=La espiral antimosquitos ya se ha quemado.
+
+# --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
+파리채 어디 있어=¿Dónde está el matamoscas?
+파리가 음식에 앉았어=Una mosca se posó en la comida.
+또 놓쳤어, 너무 빨라=Me lo perdí de nuevo, es demasiado rápido.
+벽에 자국 남으니까 살살 쳐=Golpéalo suavemente para no dejar marca en la pared.

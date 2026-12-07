@@ -51782,3 +51782,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 연기 때문에 목이 칼칼해=Gardło mnie drapie od dymu
 모기향 옆에 종이 두지 마, 불나=Nie kładź papieru obok cewki na komary, może się zapalić
 모기향이 벌써 다 탔네=Cewka na komary już się przepaliła
+
+# --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
+파리채 어디 있어=Gdzie jest łapka na muchy?
+파리가 음식에 앉았어=Mucha wylądowała na jedzeniu
+또 놓쳤어, 너무 빨라=Znowu przegapiłem, jest za szybko
+벽에 자국 남으니까 살살 쳐=Uderz delikatnie, aby nie pozostawić śladu na ścianie
+드디어 잡았다=Wreszcie złapałem!

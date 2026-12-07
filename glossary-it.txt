@@ -49178,3 +49178,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 연기 때문에 목이 칼칼해=Mi sento la gola irritata dal fumo
 모기향 옆에 종이 두지 마, 불나=Non mettere la carta vicino alla zanzariera, potrebbe prendere fuoco
 모기향이 벌써 다 탔네=La bobina della zanzara è già bruciata
+
+# --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
+파리채 어디 있어=Dov'è lo scacciamosche?
+파리가 음식에 앉았어=Una mosca si è posata sul cibo
+또 놓쳤어, 너무 빨라=L'ho perso di nuovo, è troppo veloce
+벽에 자국 남으니까 살살 쳐=Colpiscilo delicatamente in modo da non lasciare segni sul muro
