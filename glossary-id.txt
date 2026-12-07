@@ -66153,3 +66153,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 단추를 하나씩 잘못 끼웠잖아=Anda salah mengancingkan baju, kancingnya berada di lubang yang salah
 배불러서 바지 단추 풀었어=Saya sangat kenyang sehingga saya membuka kancing celana saya
 단추가 너무 작아서 잠그기 힘들어=Tombol-tombolnya sangat kecil sehingga sulit untuk diangkat
+
+# --- 대화 2294: 메신저 자주 쓰는 말 2174 (영화 대사 — 안경닦이) (2026-12-07) ---
+안경에 얼룩이 묻었어=Ada noda di kacamataku
+옷으로 닦으면 렌즈에 흠집 나=Jika Anda menyeka lensa dengan baju Anda, Anda akan meninggalkan bekas pada lensa tersebut
+안경닦이 어디 뒀더라=Di mana saya meletakkan kain untuk membersihkan kacamata saya?
+마스크 쓰니까 안경에 김이 서려=Kacamata saya berembun saat saya memakai masker
+안경 쓰고 라면 먹으면 앞이 안 보여=Ketika saya makan ramen dengan kacamata, saya tidak dapat melihat apa pun

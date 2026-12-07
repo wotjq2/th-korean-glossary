@@ -76024,3 +76024,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 단추를 하나씩 잘못 끼웠잖아=Tu as mal boutonné ta chemise, les boutons sont dans les mauvais trous
 배불러서 바지 단추 풀었어=Je suis tellement rassasié que j'ai défait le bouton de mon pantalon
 단추가 너무 작아서 잠그기 힘들어=Les boutons sont si petits qu'ils sont difficiles à fermer
+
+# --- 대화 2294: 메신저 자주 쓰는 말 2174 (영화 대사 — 안경닦이) (2026-12-07) ---
+안경에 얼룩이 묻었어=Il y a une tache sur mes lunettes
+옷으로 닦으면 렌즈에 흠집 나=Si vous essuyez les lentilles avec votre chemise, vous laisserez des traces dessus
+안경닦이 어디 뒀더라=Où ai-je mis le chiffon pour nettoyer mes lunettes ?
+마스크 쓰니까 안경에 김이 서려=Mes lunettes s'embuent quand je porte un masque
+안경 쓰고 라면 먹으면 앞이 안 보여=Quand je mange des ramen avec mes lunettes, je ne vois rien
