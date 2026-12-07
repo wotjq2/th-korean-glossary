@@ -75666,13 +75666,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 대나무 숲길 걸으니까 마음이 편해져=Caminar por el sendero del bosque de bambú me hace sentir en paz.
 여기서 소리 지르면 비밀이 퍼진대=Dicen que si gritas aquí tu secreto se difunde
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=Ganas manteniendo a tu oponente boca abajo sobre la colchoneta.
-체급 맞추려고 일주일 동안 굶었어=Me morí de hambre durante una semana para bajar de peso para el partido.
-귀가 만두처럼 부었어=Mi oreja se hinchó como una bola de masa
-허리 잡고 뒤로 넘겨=Agarra la cintura y tíralos hacia atrás.
-마지막 십 초 버텨=¡Soporta estos últimos diez segundos!
-
 # --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
 잡았다! 이제 네가 술래야=¡Te atrapé! Ahora eres tú quien persigue
 술래한테서 최대한 멀리 도망가=Corre lo más lejos que puedas del cazador.
@@ -75732,3 +75725,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 두피가 따가워요=Me pica el cuero cabelludo
 염색하고 이틀은 감지 마세요=No te laves el cabello durante dos días después de teñirlo
 흰머리 가리려고 염색하는 거야=Lo estoy teñiendo para tapar las canas.
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Ganas manteniendo a tu oponente boca abajo sobre la colchoneta.
+체급 맞추려고 일주일 동안 굶었어=Me morí de hambre durante una semana para bajar de peso para el partido.
+귀가 만두처럼 부었어=Mi oreja se hinchó como una bola de masa
+허리 잡고 뒤로 넘겨=Agarra la cintura y tíralos hacia atrás.
+마지막 십 초 버텨=¡Soporta estos últimos diez segundos!

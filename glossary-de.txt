@@ -52296,13 +52296,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 대나무 숲길 걸으니까 마음이 편해져=Wenn ich den Bambuswaldweg entlang gehe, fühle ich mich friedvoll
 여기서 소리 지르면 비밀이 퍼진대=Man sagt, wenn du hier schreist, verbreitet sich dein Geheimnis
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=Sie gewinnen, indem Sie Ihren Gegner flach auf die Matte drücken
-체급 맞추려고 일주일 동안 굶었어=Ich habe eine Woche lang gehungert, um mein Gewicht für das Spiel zu reduzieren
-귀가 만두처럼 부었어=Mein Ohr schwoll an wie ein Knödel
-허리 잡고 뒤로 넘겨=Fassen Sie die Taille und werfen Sie sie nach hinten
-마지막 십 초 버텨=Halte diese letzten zehn Sekunden aus!
-
 # --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
 잡았다! 이제 네가 술래야=Habe dich erwischt! Jetzt bist du derjenige, der hinterherjagt
 술래한테서 최대한 멀리 도망가=Laufen Sie so weit wie möglich vom Verfolger weg
@@ -52362,3 +52355,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 두피가 따가워요=Meine Kopfhaut brennt
 염색하고 이틀은 감지 마세요=Waschen Sie Ihre Haare nach dem Färben zwei Tage lang nicht
 흰머리 가리려고 염색하는 거야=Ich färbe es, um die grauen Haare abzudecken
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Sie gewinnen, indem Sie Ihren Gegner flach auf die Matte drücken
+체급 맞추려고 일주일 동안 굶었어=Ich habe eine Woche lang gehungert, um mein Gewicht für das Spiel zu reduzieren
+귀가 만두처럼 부었어=Mein Ohr schwoll an wie ein Knödel
+허리 잡고 뒤로 넘겨=Fassen Sie die Taille und werfen Sie sie nach hinten
+마지막 십 초 버텨=Halte diese letzten zehn Sekunden aus!

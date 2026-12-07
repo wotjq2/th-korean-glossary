@@ -38502,13 +38502,6 @@ PC방 가자=Jom main game kat internet cafe
 대나무 숲길 걸으니까 마음이 편해져=Berjalan di sepanjang laluan hutan buluh membuatkan saya berasa tenang
 여기서 소리 지르면 비밀이 퍼진대=Mereka berkata jika anda menjerit di sini, rahsia anda tersebar
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=Anda menang dengan menahan lawan anda di atas tikar
-체급 맞추려고 일주일 동안 굶었어=Saya menahan diri selama seminggu untuk menurunkan berat badan saya untuk perlawanan itu
-귀가 만두처럼 부었어=Telinga saya membengkak seperti ladu
-허리 잡고 뒤로 넘겨=Pegang pinggang dan baling ke belakang
-마지막 십 초 버텨=Bertahanlah sepuluh saat terakhir ini!
-
 # --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
 잡았다! 이제 네가 술래야=Tangkap awak! Sekarang kamu pula yang mengejar
 술래한테서 최대한 멀리 도망가=Lari sejauh yang anda boleh dari pengejar
@@ -38568,3 +38561,10 @@ PC방 가자=Jom main game kat internet cafe
 두피가 따가워요=Kulit kepala saya pedih
 염색하고 이틀은 감지 마세요=Jangan basuh rambut anda selama dua hari selepas mewarnakannya
 흰머리 가리려고 염색하는 거야=Saya mewarnakannya untuk menutup uban
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Anda menang dengan menahan lawan anda di atas tikar
+체급 맞추려고 일주일 동안 굶었어=Saya menahan diri selama seminggu untuk menurunkan berat badan saya untuk perlawanan itu
+귀가 만두처럼 부었어=Telinga saya membengkak seperti ladu
+허리 잡고 뒤로 넘겨=Pegang pinggang dan baling ke belakang
+마지막 십 초 버텨=Bertahanlah sepuluh saat terakhir ini!

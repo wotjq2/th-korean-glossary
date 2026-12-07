@@ -81585,13 +81585,6 @@ PC방 가자=Let's go play games at the internet cafe
 대나무 숲길 걸으니까 마음이 편해져=Walking along the bamboo forest path makes me feel at peace
 여기서 소리 지르면 비밀이 퍼진대=They say if you shout here, your secret spreads
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=You win by holding your opponent down flat on the mat
-체급 맞추려고 일주일 동안 굶었어=I starved myself for a week to get my weight down for the match
-귀가 만두처럼 부었어=My ear swelled up like a dumpling
-허리 잡고 뒤로 넘겨=Grab the waist and throw them backward
-마지막 십 초 버텨=Endure these last ten seconds!
-
 # --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
 잡았다! 이제 네가 술래야=Caught you! Now you are the one who chases
 술래한테서 최대한 멀리 도망가=Run as far away as you can from the chaser
@@ -81651,3 +81644,10 @@ PC방 가자=Let's go play games at the internet cafe
 두피가 따가워요=My scalp is stinging
 염색하고 이틀은 감지 마세요=Do not wash your hair for two days after dyeing it
 흰머리 가리려고 염색하는 거야=I am dyeing it to cover the gray hair
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=You win by holding your opponent down flat on the mat
+체급 맞추려고 일주일 동안 굶었어=I starved myself for a week to get my weight down for the match
+귀가 만두처럼 부었어=My ear swelled up like a dumpling
+허리 잡고 뒤로 넘겨=Grab the waist and throw them backward
+마지막 십 초 버텨=Endure these last ten seconds!

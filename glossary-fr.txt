@@ -75650,13 +75650,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 대나무 숲길 걸으니까 마음이 편해져=Marcher le long du chemin de la forêt de bambous me fait me sentir en paix
 여기서 소리 지르면 비밀이 퍼진대=On dit que si tu cries ici, ton secret se répand
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=Vous gagnez en maintenant votre adversaire à plat sur le tapis
-체급 맞추려고 일주일 동안 굶었어=Je me suis affamé pendant une semaine pour perdre du poids pour le match
-귀가 만두처럼 부었어=Mon oreille a enflé comme une boulette
-허리 잡고 뒤로 넘겨=Attrapez la taille et jetez-les en arrière
-마지막 십 초 버텨=Endurez ces dix dernières secondes !
-
 # --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
 잡았다! 이제 네가 술래야=Je t'ai attrapé ! Maintenant c'est toi qui chasses
 술래한테서 최대한 멀리 도망가=Courez aussi loin que possible du poursuivant
@@ -75716,3 +75709,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 두피가 따가워요=Mon cuir chevelu me pique
 염색하고 이틀은 감지 마세요=Ne lavez pas vos cheveux pendant deux jours après les avoir teints
 흰머리 가리려고 염색하는 거야=Je le teins pour couvrir les cheveux gris
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Vous gagnez en maintenant votre adversaire à plat sur le tapis
+체급 맞추려고 일주일 동안 굶었어=Je me suis affamé pendant une semaine pour perdre du poids pour le match
+귀가 만두처럼 부었어=Mon oreille a enflé comme une boulette
+허리 잡고 뒤로 넘겨=Attrapez la taille et jetez-les en arrière
+마지막 십 초 버텨=Endurez ces dix dernières secondes !

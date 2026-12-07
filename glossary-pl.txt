@@ -51024,13 +51024,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 대나무 숲길 걸으니까 마음이 편해져=Spacer po ścieżce w lesie bambusowym uspokaja mnie
 여기서 소리 지르면 비밀이 퍼진대=Mówią, że jeśli tu krzykniesz, twój sekret się rozejdzie
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=Wygrywasz, przytrzymując przeciwnika płasko na macie
-체급 맞추려고 일주일 동안 굶었어=Głodziłam się przez tydzień, żeby schudnąć przed meczem
-귀가 만두처럼 부었어=Ucho spuchło mi jak kluski
-허리 잡고 뒤로 넘겨=Złap talię i wyrzuć je do tyłu
-마지막 십 초 버텨=Wytrzymaj te ostatnie dziesięć sekund!
-
 # --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
 잡았다! 이제 네가 술래야=Złapałem cię! Teraz to ty gonisz
 술래한테서 최대한 멀리 도망가=Uciekaj jak najdalej od ścigającego
@@ -51090,3 +51083,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 두피가 따가워요=Piecze mnie skóra głowy
 염색하고 이틀은 감지 마세요=Nie myj włosów przez dwa dni po farbowaniu
 흰머리 가리려고 염색하는 거야=Farbuję, żeby zakryć siwe włosy
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Wygrywasz, przytrzymując przeciwnika płasko na macie
+체급 맞추려고 일주일 동안 굶었어=Głodziłam się przez tydzień, żeby schudnąć przed meczem
+귀가 만두처럼 부었어=Ucho spuchło mi jak kluski
+허리 잡고 뒤로 넘겨=Złap talię i wyrzuć je do tyłu
+마지막 십 초 버텨=Wytrzymaj te ostatnie dziesięć sekund!
