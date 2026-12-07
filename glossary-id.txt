@@ -65980,13 +65980,6 @@ PC방 가자=Ayo main game di warnet
 렌즈 한쪽을 떨어뜨렸어=Aku menjatuhkan salah satu lensa kontakku
 손 씻고 렌즈 만져=Cuci tangan Anda sebelum menyentuh lensa kontak Anda
 
-# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
-손톱깎이 어디 있어=Dimana gunting kukunya?
-밤에 손톱 깎으면 안 된대=Mereka bilang kamu tidak boleh memotong kukumu di malam hari
-손톱을 너무 짧게 깎아서 아파=Saya memotong kuku saya terlalu pendek dan sekarang terasa sakit
-손톱 물어뜯는 버릇 좀 고쳐=Anda harus berhenti menggigit kuku Anda
-신문지 깔고 깎아, 튀니까=Letakkan koran sebelum Anda memotong kuku Anda, serpihan kuku akan beterbangan ke mana-mana
-
 # --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
 자기 전에 이 닦았어=Apakah Anda menyikat gigi sebelum tidur?
 칫솔 바꿀 때 됐다=Saatnya membeli sikat gigi baru
@@ -66035,3 +66028,10 @@ PC방 가자=Ayo main game di warnet
 소리가 밖으로 새, 볼륨 좀 줄여=Suaranya bocor, kecilkan volumenya
 무선 이어폰 한 짝을 잃어버렸어=Saya kehilangan salah satu earbud nirkabel saya
 이어폰 끼고 있어서 못 들었어=Aku memakai earphone, jadi aku tidak mendengarmu
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Dimana gunting kukunya?
+밤에 손톱 깎으면 안 된대=Mereka bilang kamu tidak boleh memotong kukumu di malam hari
+손톱을 너무 짧게 깎아서 아파=Saya memotong kuku saya terlalu pendek dan sekarang terasa sakit
+손톱 물어뜯는 버릇 좀 고쳐=Anda harus berhenti menggigit kuku Anda
+신문지 깔고 깎아, 튀니까=Letakkan koran sebelum Anda memotong kuku Anda, serpihan kuku akan beterbangan ke mana-mana

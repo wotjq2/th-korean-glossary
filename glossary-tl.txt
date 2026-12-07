@@ -34427,13 +34427,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 렌즈 한쪽을 떨어뜨렸어=Nabitawan ko ang isa kong contact lens
 손 씻고 렌즈 만져=Hugasan ang iyong mga kamay bago mo hawakan ang iyong mga contact lens
 
-# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
-손톱깎이 어디 있어=Nasaan ang mga nail clippers?
-밤에 손톱 깎으면 안 된대=Sabi nila, huwag mong putulin ang iyong mga kuko sa gabi
-손톱을 너무 짧게 깎아서 아파=Masyadong maikli ang mga kuko ko at ngayon ay masakit na
-손톱 물어뜯는 버릇 좀 고쳐=Dapat mong ihinto ang pagkagat ng iyong mga kuko
-신문지 깔고 깎아, 튀니까=Maglagay ng ilang pahayagan bago mo putulin ang iyong mga kuko, ang mga piraso ng kuko ay lumilipad kung saan-saan
-
 # --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
 자기 전에 이 닦았어=Nagsipilyo ka ba bago matulog?
 칫솔 바꿀 때 됐다=Oras na para kumuha ng bagong toothbrush
@@ -34482,3 +34475,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 소리가 밖으로 새, 볼륨 좀 줄여=Ang tunog ay lumalabas, hinaan ang volume
 무선 이어폰 한 짝을 잃어버렸어=Nawala ko ang isa sa aking wireless earbuds
 이어폰 끼고 있어서 못 들었어=Naka-earphones ako kaya hindi kita narinig
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Nasaan ang mga nail clippers?
+밤에 손톱 깎으면 안 된대=Sabi nila, huwag mong putulin ang iyong mga kuko sa gabi
+손톱을 너무 짧게 깎아서 아파=Masyadong maikli ang mga kuko ko at ngayon ay masakit na
+손톱 물어뜯는 버릇 좀 고쳐=Dapat mong ihinto ang pagkagat ng iyong mga kuko
+신문지 깔고 깎아, 튀니까=Maglagay ng ilang pahayagan bago mo putulin ang iyong mga kuko, ang mga piraso ng kuko ay lumilipad kung saan-saan

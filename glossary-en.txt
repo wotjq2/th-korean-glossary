@@ -81788,13 +81788,6 @@ PC방 가자=Let's go play games at the internet cafe
 렌즈 한쪽을 떨어뜨렸어=I dropped one of my contact lenses
 손 씻고 렌즈 만져=Wash your hands before you touch your contact lenses
 
-# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
-손톱깎이 어디 있어=Where are the nail clippers?
-밤에 손톱 깎으면 안 된대=They say you should not cut your nails at night
-손톱을 너무 짧게 깎아서 아파=I cut my nails too short and now it hurts
-손톱 물어뜯는 버릇 좀 고쳐=You should stop biting your nails
-신문지 깔고 깎아, 튀니까=Put down some newspaper before you cut your nails, the bits of nail fly everywhere
-
 # --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
 자기 전에 이 닦았어=Did you brush your teeth before bed?
 칫솔 바꿀 때 됐다=It is time to get a new toothbrush
@@ -81843,3 +81836,10 @@ PC방 가자=Let's go play games at the internet cafe
 소리가 밖으로 새, 볼륨 좀 줄여=The sound is leaking out, turn the volume down
 무선 이어폰 한 짝을 잃어버렸어=I lost one of my wireless earbuds
 이어폰 끼고 있어서 못 들었어=I had my earphones in, so I did not hear you
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Where are the nail clippers?
+밤에 손톱 깎으면 안 된대=They say you should not cut your nails at night
+손톱을 너무 짧게 깎아서 아파=I cut my nails too short and now it hurts
+손톱 물어뜯는 버릇 좀 고쳐=You should stop biting your nails
+신문지 깔고 깎아, 튀니까=Put down some newspaper before you cut your nails, the bits of nail fly everywhere

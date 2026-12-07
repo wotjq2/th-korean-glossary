@@ -75868,13 +75868,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 렌즈 한쪽을 떨어뜨렸어=Se me cayó uno de mis lentes de contacto
 손 씻고 렌즈 만져=Lávate las manos antes de tocar tus lentes de contacto.
 
-# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
-손톱깎이 어디 있어=¿Dónde están los cortaúñas?
-밤에 손톱 깎으면 안 된대=Dicen que no debes cortarte las uñas por la noche
-손톱을 너무 짧게 깎아서 아파=Me corté las uñas demasiado cortas y ahora me duele
-손톱 물어뜯는 버릇 좀 고쳐=Deberías dejar de morderte las uñas
-신문지 깔고 깎아, 튀니까=Deja un poco de periódico antes de cortarte las uñas, los trozos de uña vuelan por todas partes.
-
 # --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
 자기 전에 이 닦았어=¿Te cepillaste los dientes antes de acostarte?
 칫솔 바꿀 때 됐다=Es hora de conseguir un nuevo cepillo de dientes
@@ -75923,3 +75916,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 소리가 밖으로 새, 볼륨 좀 줄여=El sonido se escapa, baja el volumen.
 무선 이어폰 한 짝을 잃어버렸어=Perdí uno de mis auriculares inalámbricos
 이어폰 끼고 있어서 못 들었어=Tenía mis auriculares puestos, así que no te escuché.
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=¿Dónde están los cortaúñas?
+밤에 손톱 깎으면 안 된대=Dicen que no debes cortarte las uñas por la noche
+손톱을 너무 짧게 깎아서 아파=Me corté las uñas demasiado cortas y ahora me duele
+손톱 물어뜯는 버릇 좀 고쳐=Deberías dejar de morderte las uñas
+신문지 깔고 깎아, 튀니까=Deja un poco de periódico antes de cortarte las uñas, los trozos de uña vuelan por todas partes.

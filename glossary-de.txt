@@ -52499,13 +52499,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 렌즈 한쪽을 떨어뜨렸어=Mir ist eine meiner Kontaktlinsen heruntergefallen
 손 씻고 렌즈 만져=Waschen Sie Ihre Hände, bevor Sie Ihre Kontaktlinsen berühren
 
-# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
-손톱깎이 어디 있어=Wo sind die Nagelknipser?
-밤에 손톱 깎으면 안 된대=Man sagt, man solle nachts nicht die Nägel schneiden
-손톱을 너무 짧게 깎아서 아파=Ich habe meine Nägel zu kurz geschnitten und jetzt tut es weh
-손톱 물어뜯는 버릇 좀 고쳐=Sie sollten aufhören, an Ihren Nägeln zu kauen
-신문지 깔고 깎아, 튀니까=Legen Sie etwas Zeitungspapier aus, bevor Sie Ihre Nägel schneiden, da die Nagelfetzen überall herumfliegen
-
 # --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
 자기 전에 이 닦았어=Hast du deine Zähne vor dem Schlafengehen geputzt?
 칫솔 바꿀 때 됐다=Es ist Zeit für eine neue Zahnbürste
@@ -52553,3 +52546,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 소리가 밖으로 새, 볼륨 좀 줄여=Der Ton dringt aus, drehen Sie die Lautstärke herunter
 무선 이어폰 한 짝을 잃어버렸어=Ich habe einen meiner kabellosen Ohrhörer verloren
 이어폰 끼고 있어서 못 들었어=Ich hatte meine Kopfhörer drin, also habe ich dich nicht gehört
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Wo sind die Nagelknipser?
+밤에 손톱 깎으면 안 된대=Man sagt, man solle nachts nicht die Nägel schneiden
+손톱을 너무 짧게 깎아서 아파=Ich habe meine Nägel zu kurz geschnitten und jetzt tut es weh
+손톱 물어뜯는 버릇 좀 고쳐=Sie sollten aufhören, an Ihren Nägeln zu kauen
+신문지 깔고 깎아, 튀니까=Legen Sie etwas Zeitungspapier aus, bevor Sie Ihre Nägel schneiden, da die Nagelfetzen überall herumfliegen
