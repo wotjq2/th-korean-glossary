@@ -75836,3 +75836,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 면봉 너무 깊이 넣지 마=N'enfoncez pas le coton-tige trop profondément
 무릎에 누워 봐, 귀 파 줄게=Allonge-toi sur mes genoux, je vais nettoyer tes oreilles
 귀지가 꽉 막혀서 잘 안 들려=Mon oreille est bouchée par du cérumen, donc je n'entends pas bien
+
+# --- 대화 2267: 메신저 자주 쓰는 말 2147 (영화 대사 — 우편함) (2026-12-07) ---
+우편함에 고지서가 잔뜩 쌓였어=La boîte aux lettres est pleine de factures à payer
+전단지 좀 그만 넣었으면 좋겠어=J'aimerais qu'ils arrêtent d'y mettre des dépliants
+우편함 열쇠를 잃어버렸어=J'ai perdu la clé de la boîte aux lettres
+손으로 쓴 편지가 와 있었어=Une lettre manuscrite m'attendait
+이사 간 사람 앞으로 우편물이 계속 와=Le courrier continue d'arriver pour la personne qui a déménagé

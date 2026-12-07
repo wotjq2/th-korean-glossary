@@ -51212,3 +51212,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 면봉 너무 깊이 넣지 마=Nie wpychaj wacika zbyt głęboko
 무릎에 누워 봐, 귀 파 줄게=Połóż się na moich kolanach, wyczyszczę ci uszy
 귀지가 꽉 막혀서 잘 안 들려=Moje ucho jest zatkane woskowiną, więc nie słyszę dobrze
+
+# --- 대화 2267: 메신저 자주 쓰는 말 2147 (영화 대사 — 우편함) (2026-12-07) ---
+우편함에 고지서가 잔뜩 쌓였어=Skrzynka pocztowa jest pełna rachunków do zapłacenia
+전단지 좀 그만 넣었으면 좋겠어=Chciałbym, żeby przestali wrzucać tam ulotki
+우편함 열쇠를 잃어버렸어=Zgubiłem klucz do skrzynki pocztowej
+손으로 쓴 편지가 와 있었어=Czekał na mnie odręcznie napisany list
+이사 간 사람 앞으로 우편물이 계속 와=Poczta do osoby, która się wyprowadziła, wciąż przychodzi

@@ -50527,3 +50527,10 @@ PC방 가자=Vamos jogar no cibercafé
 면봉 너무 깊이 넣지 마=Não empurre o cotonete muito fundo
 무릎에 누워 봐, 귀 파 줄게=Deite no meu colo, vou limpar seus ouvidos
 귀지가 꽉 막혀서 잘 안 들려=Meu ouvido está bloqueado com cera, então não consigo ouvir bem
+
+# --- 대화 2267: 메신저 자주 쓰는 말 2147 (영화 대사 — 우편함) (2026-12-07) ---
+우편함에 고지서가 잔뜩 쌓였어=A caixa de correio está cheia de contas para pagar
+전단지 좀 그만 넣었으면 좋겠어=Eu gostaria que eles parassem de colocar panfletos nele
+우편함 열쇠를 잃어버렸어=Perdi a chave da caixa de correio
+손으로 쓴 편지가 와 있었어=Uma carta manuscrita estava esperando por mim
+이사 간 사람 앞으로 우편물이 계속 와=A correspondência continua chegando para a pessoa que se mudou

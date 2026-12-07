@@ -81773,3 +81773,10 @@ PC방 가자=Let's go play games at the internet cafe
 면봉 너무 깊이 넣지 마=Do not push the cotton swab in too deep
 무릎에 누워 봐, 귀 파 줄게=Lie on my lap, I will clean your ears
 귀지가 꽉 막혀서 잘 안 들려=My ear is blocked with earwax, so I cannot hear well
+
+# --- 대화 2267: 메신저 자주 쓰는 말 2147 (영화 대사 — 우편함) (2026-12-07) ---
+우편함에 고지서가 잔뜩 쌓였어=The mailbox is full of bills to pay
+전단지 좀 그만 넣었으면 좋겠어=I wish they would stop putting flyers in it
+우편함 열쇠를 잃어버렸어=I lost the mailbox key
+손으로 쓴 편지가 와 있었어=A handwritten letter was waiting for me
+이사 간 사람 앞으로 우편물이 계속 와=Mail keeps coming for the person who moved out
