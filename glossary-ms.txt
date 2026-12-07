@@ -39623,13 +39623,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 커튼 쳐, 밖에서 다 보여=Tutup langsir, orang luar boleh nampak semuanya
 고양이가 커튼 타고 올라갔어=Kucing itu memanjat langsir
 
-# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
-차에 방향제 냄새가 너무 독해=Bau penyegar udara kereta terlalu kuat
-화장실에 방향제 하나 놔 줘=Letakkan penyegar udara di bilik mandi untuk saya
-방향제 뿌린다고 냄새가 없어지진 않아=Menyembur penyegar udara tidak menghilangkan bau
-방향제 향을 라벤더로 바꿨어=Saya menukar bau penyegar udara kepada lavender
-방향제가 다 말라서 향이 안 나=Penyegar udara telah kering dan hilang baunya
-
 # --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
 꽃병 물 좀 갈아 줘=Tukar air dalam pasu
 꽃병 깨뜨렸어, 미안해=Saya memecahkan pasu itu, saya minta maaf
@@ -39657,3 +39650,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 향초 끌 때는 뚜껑을 덮어=Letakkan penutup untuk memadamkan lilin wangi
 향초가 다 녹아서 심지만 남았어=Lilin meleleh dan hanya sumbu yang tinggal
 집들이 선물로 향초 어때=Bagaimana pula dengan lilin wangi sebagai hadiah pindah rumah?
+
+# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
+차에 방향제 냄새가 너무 독해=Bau penyegar udara kereta terlalu kuat
+화장실에 방향제 하나 놔 줘=Letakkan penyegar udara di bilik mandi untuk saya
+방향제 뿌린다고 냄새가 없어지진 않아=Menyembur penyegar udara tidak menghilangkan bau
+방향제 향을 라벤더로 바꿨어=Saya menukar bau penyegar udara kepada lavender
+방향제가 다 말라서 향이 안 나=Penyegar udara telah kering dan hilang baunya

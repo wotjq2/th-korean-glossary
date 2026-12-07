@@ -51473,13 +51473,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 커튼 쳐, 밖에서 다 보여=Feche as cortinas, as pessoas de fora podem ver tudo
 고양이가 커튼 타고 올라갔어=O gato subiu pelas cortinas
 
-# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
-차에 방향제 냄새가 너무 독해=O ambientador do carro tem um cheiro muito forte
-화장실에 방향제 하나 놔 줘=Coloque um ambientador no banheiro para mim
-방향제 뿌린다고 냄새가 없어지진 않아=Pulverizar ambientador não elimina o cheiro
-방향제 향을 라벤더로 바꿨어=Troquei o aroma do ambientador por lavanda
-방향제가 다 말라서 향이 안 나=O ambientador secou e perdeu o cheiro
-
 # --- 대화 2407: 메신저 자주 쓰는 말 2287 (영화 대사 — 꽃병) (2026-12-07) ---
 꽃병 물 좀 갈아 줘=Troque a água do vaso
 꽃병 깨뜨렸어, 미안해=Eu quebrei o vaso, me desculpe
@@ -51507,3 +51500,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 향초 끌 때는 뚜껑을 덮어=Coloque a tampa para apagar a vela perfumada
 향초가 다 녹아서 심지만 남았어=A vela derreteu e só sobrou o pavio
 집들이 선물로 향초 어때=Que tal uma vela perfumada como presente de inauguração?
+
+# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
+차에 방향제 냄새가 너무 독해=O ambientador do carro tem um cheiro muito forte
+화장실에 방향제 하나 놔 줘=Coloque um ambientador no banheiro para mim
+방향제 뿌린다고 냄새가 없어지진 않아=Pulverizar ambientador não elimina o cheiro
+방향제 향을 라벤더로 바꿨어=Troquei o aroma do ambientador por lavanda
+방향제가 다 말라서 향이 안 나=O ambientador secou e perdeu o cheiro
