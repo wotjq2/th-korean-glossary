@@ -76114,3 +76114,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 행주로 식탁 좀 닦아 줘=Essuyez la table avec le torchon
 행주 꽉 짜서 널어=Essorez le torchon et accrochez-le
 바닥 닦은 걸로 그릇 닦으면 안 돼=N'essuyez pas la vaisselle avec le chiffon que vous avez utilisé sur le sol
+
+# --- 대화 2307: 메신저 자주 쓰는 말 2187 (영화 대사 — 수세미) (2026-12-07) ---
+수세미에 세제 좀 묻혀=Mettez du savon à vaisselle sur l'éponge à vaisselle
+탄 거는 철수세미로 박박 문질러=Frottez fort les choses brûlées avec de la laine d'acier
+코팅 팬은 철수세미 쓰면 안 돼=N'utilisez pas de laine d'acier sur les poêles antiadhésives
+수세미 바꿀 때 됐다, 다 해졌어=Il est temps d'avoir une nouvelle éponge à vaisselle, celle-ci s'effondre
+거품이 잘 안 나=Le savon ne fait pas beaucoup de mousse

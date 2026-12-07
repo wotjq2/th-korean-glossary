@@ -51483,3 +51483,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 행주로 식탁 좀 닦아 줘=Wytrzyj stół ściereczką
 행주 꽉 짜서 널어=Wykręć ściereczkę i powieś ją
 바닥 닦은 걸로 그릇 닦으면 안 돼=Nie wycieraj naczyń szmatką, którą użyłeś do czyszczenia podłogi
+
+# --- 대화 2307: 메신저 자주 쓰는 말 2187 (영화 대사 — 수세미) (2026-12-07) ---
+수세미에 세제 좀 묻혀=Nałóż odrobinę płynu do mycia naczyń na gąbkę do mycia naczyń
+탄 거는 철수세미로 박박 문질러=Przypalone miejsca mocno wyszorować wełną stalową
+코팅 팬은 철수세미 쓰면 안 돼=Nie używaj wełny stalowej na patelniach z powłoką nieprzywierającą
+수세미 바꿀 때 됐다, 다 해졌어=Pora na nową gąbkę do naczyń, ta się rozpada
+거품이 잘 안 나=Mydło nie pieni się zbyt mocno
