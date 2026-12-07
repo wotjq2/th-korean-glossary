@@ -44933,13 +44933,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 설날에 할아버지랑 제기차기 했어=Ay Yeni Yılında büyükbabamla raketle tekmeleme oyunu oynadım
 다리가 후들거려서 더는 못 차겠어=Bacaklarım titriyor artık tekme atamıyorum
 
-# --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
-잡았다! 이제 네가 술래야=Seni yakaladım! Artık kovalayan sensin
-술래한테서 최대한 멀리 도망가=Kovalayandan olabildiğince uzağa koş
-나무 기둥 잡고 있으면 안 잡혀=Ağaca dokunursan yakalanamazsın
-숨이 차서 더는 못 뛰겠어=Nefesim kesildi, artık koşamıyorum
-너 반칙이야, 선 밖으로 나갔잖아=Kuralları çiğnedin, sınırların dışına çıktın
-
 # --- 대화 2239: 메신저 자주 쓰는 말 2119 (영화 대사 — 길거리 인터뷰) (2026-12-07) ---
 잠깐 인터뷰 가능하세요=Kısa bir röportaj için vaktiniz var mı?
 얼굴은 안 나오게 해 주세요=Lütfen yüzümün gösterilmediğinden emin olun
@@ -44967,3 +44960,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 귀가 만두처럼 부었어=Kulağım mantı gibi şişti
 허리 잡고 뒤로 넘겨=Belinden tut ve geriye doğru fırlat
 마지막 십 초 버텨=Bu son on saniyeye dayanın!
+
+# --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
+잡았다! 이제 네가 술래야=Seni yakaladım! Artık kovalayan sensin
+술래한테서 최대한 멀리 도망가=Kovalayandan olabildiğince uzağa koş
+나무 기둥 잡고 있으면 안 잡혀=Ağaca dokunursan yakalanamazsın
+숨이 차서 더는 못 뛰겠어=Nefesim kesildi, artık koşamıyorum
+너 반칙이야, 선 밖으로 나갔잖아=Kuralları çiğnedin, sınırların dışına çıktın

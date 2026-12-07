@@ -75636,13 +75636,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 설날에 할아버지랑 제기차기 했어=J'ai joué au jeu de coups de volant avec grand-père lors du Nouvel An lunaire.
 다리가 후들거려서 더는 못 차겠어=Mes jambes tremblent, je ne peux plus donner de coups de pied
 
-# --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
-잡았다! 이제 네가 술래야=Je t'ai attrapé ! Maintenant c'est toi qui chasses
-술래한테서 최대한 멀리 도망가=Courez aussi loin que possible du poursuivant
-나무 기둥 잡고 있으면 안 잡혀=Si vous touchez l'arbre, vous ne pouvez pas être attrapé
-숨이 차서 더는 못 뛰겠어=Je suis essoufflé, je ne peux plus courir
-너 반칙이야, 선 밖으로 나갔잖아=Tu as enfreint les règles, tu es sorti des limites
-
 # --- 대화 2239: 메신저 자주 쓰는 말 2119 (영화 대사 — 길거리 인터뷰) (2026-12-07) ---
 잠깐 인터뷰 가능하세요=Avez-vous un moment pour une courte interview ?
 얼굴은 안 나오게 해 주세요=S'il vous plaît, assurez-vous que mon visage n'est pas affiché
@@ -75670,3 +75663,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 귀가 만두처럼 부었어=Mon oreille a enflé comme une boulette
 허리 잡고 뒤로 넘겨=Attrapez la taille et jetez-les en arrière
 마지막 십 초 버텨=Endurez ces dix dernières secondes !
+
+# --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
+잡았다! 이제 네가 술래야=Je t'ai attrapé ! Maintenant c'est toi qui chasses
+술래한테서 최대한 멀리 도망가=Courez aussi loin que possible du poursuivant
+나무 기둥 잡고 있으면 안 잡혀=Si vous touchez l'arbre, vous ne pouvez pas être attrapé
+숨이 차서 더는 못 뛰겠어=Je suis essoufflé, je ne peux plus courir
+너 반칙이야, 선 밖으로 나갔잖아=Tu as enfreint les règles, tu es sorti des limites

@@ -34215,13 +34215,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 설날에 할아버지랑 제기차기 했어=Naglaro ako ng shuttlecock kicking game kasama si Lolo noong Lunar New Year
 다리가 후들거려서 더는 못 차겠어=Nanginginig ang mga paa ko, hindi ko na kayang sumipa
 
-# --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
-잡았다! 이제 네가 술래야=Nahuli ka! Ngayon ikaw na ang humahabol
-술래한테서 최대한 멀리 도망가=Tumakbo sa malayo hangga't maaari mula sa chaser
-나무 기둥 잡고 있으면 안 잡혀=Kung hinawakan mo ang puno, hindi ka mahuhuli
-숨이 차서 더는 못 뛰겠어=Hingal na hingal ako, hindi na ako makatakbo
-너 반칙이야, 선 밖으로 나갔잖아=Lumabag ka sa mga patakaran, lumabas ka sa hangganan
-
 # --- 대화 2239: 메신저 자주 쓰는 말 2119 (영화 대사 — 길거리 인터뷰) (2026-12-07) ---
 잠깐 인터뷰 가능하세요=Mayroon ka bang sandali para sa isang maikling panayam?
 얼굴은 안 나오게 해 주세요=Siguraduhing hindi ipinapakita ang aking mukha
@@ -34247,3 +34240,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 상대를 매트에 눕혀야 이겨=Panalo ka sa pamamagitan ng paghawak sa iyong kalaban sa banig
 허리 잡고 뒤로 넘겨=Hawakan ang baywang at ihagis ito pabalik
 마지막 십 초 버텨=Magtiis nitong huling sampung segundo!
+
+# --- 대화 2238: 메신저 자주 쓰는 말 2118 (영화 대사 — 술래잡기) (2026-12-07) ---
+잡았다! 이제 네가 술래야=Nahuli ka! Ngayon ikaw na ang humahabol
+술래한테서 최대한 멀리 도망가=Tumakbo sa malayo hangga't maaari mula sa chaser
+나무 기둥 잡고 있으면 안 잡혀=Kung hinawakan mo ang puno, hindi ka mahuhuli
+숨이 차서 더는 못 뛰겠어=Hingal na hingal ako, hindi na ako makatakbo
+너 반칙이야, 선 밖으로 나갔잖아=Lumabag ka sa mga patakaran, lumabas ka sa hangganan
