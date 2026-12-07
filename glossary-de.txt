@@ -52560,3 +52560,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 보조배터리 충전해 놓는 걸 깜빡했어=Ich habe vergessen, meinen tragbaren Akku aufzuladen
 보조배터리가 너무 뜨거워졌어=Der tragbare Akku wurde sehr heiß
 이거 하나면 폰 세 번은 충전해=Damit kann ich mein Handy dreimal aufladen
+
+# --- 대화 2278: 메신저 자주 쓰는 말 2158 (영화 대사 — 형광등) (2026-12-07) ---
+형광등이 계속 깜빡거려=Das Leuchtstofflicht flackert ständig
+의자 잡아 줘, 형광등 갈게=Halten Sie den Stuhl für mich, ich werde die Lichtröhre austauschen
+불빛이 깜빡여서 눈이 아파=Das flackernde Licht schmerzt in meinen Augen
+LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leuchten umgestiegen sind
+스위치를 꺼도 희미하게 빛나=Es leuchtet schwach, auch wenn ich den Schalter ausschalte

@@ -50604,3 +50604,10 @@ PC방 가자=Vamos jogar no cibercafé
 보조배터리 충전해 놓는 걸 깜빡했어=Esqueci de carregar minha bateria portátil
 보조배터리가 너무 뜨거워졌어=A bateria portátil ficou muito quente
 이거 하나면 폰 세 번은 충전해=Com este, posso carregar meu telefone três vezes
+
+# --- 대화 2278: 메신저 자주 쓰는 말 2158 (영화 대사 — 형광등) (2026-12-07) ---
+형광등이 계속 깜빡거려=A luz fluorescente continua piscando
+의자 잡아 줘, 형광등 갈게=Segure a cadeira para mim, vou substituir o tubo de luz
+불빛이 깜빡여서 눈이 아파=A luz bruxuleante machuca meus olhos
+LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para luzes LED
+스위치를 꺼도 희미하게 빛나=Ele brilha fracamente mesmo depois de desligar o interruptor

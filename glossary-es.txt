@@ -75929,3 +75929,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 보조배터리 충전해 놓는 걸 깜빡했어=Olvidé cargar mi batería portátil
 보조배터리가 너무 뜨거워졌어=La batería portátil se calentó mucho.
 이거 하나면 폰 세 번은 충전해=Con este puedo cargar mi teléfono tres veces
+
+# --- 대화 2278: 메신저 자주 쓰는 말 2158 (영화 대사 — 형광등) (2026-12-07) ---
+형광등이 계속 깜빡거려=La luz fluorescente sigue parpadeando.
+의자 잡아 줘, 형광등 갈게=Sostenme la silla, voy a reemplazar el tubo de luz.
+불빛이 깜빡여서 눈이 아파=La luz parpadeante me duele los ojos.
+LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a luces LED.
+스위치를 꺼도 희미하게 빛나=Brilla levemente incluso después de que apago el interruptor.

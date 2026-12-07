@@ -68931,3 +68931,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 보조배터리 충전해 놓는 걸 깜빡했어=Tôi quên sạc pin di động của mình
 보조배터리가 너무 뜨거워졌어=Pin di động rất nóng
 이거 하나면 폰 세 번은 충전해=Với cái này, tôi có thể sạc điện thoại của mình ba lần
+
+# --- 대화 2278: 메신저 자주 쓰는 말 2158 (영화 대사 — 형광등) (2026-12-07) ---
+형광등이 계속 깜빡거려=Ánh đèn huỳnh quang cứ nhấp nháy
+의자 잡아 줘, 형광등 갈게=Giữ ghế hộ tôi, tôi đi thay ống đèn
+불빛이 깜빡여서 눈이 아파=Ánh sáng nhấp nháy làm tôi đau mắt
+LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chúng tôi chuyển sang đèn LED
+스위치를 꺼도 희미하게 빛나=Nó phát sáng mờ nhạt ngay cả sau khi tôi tắt công tắc

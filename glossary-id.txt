@@ -66042,3 +66042,10 @@ PC방 가자=Ayo main game di warnet
 보조배터리 충전해 놓는 걸 깜빡했어=Saya lupa mengisi baterai portabel saya
 보조배터리가 너무 뜨거워졌어=Baterai portabel menjadi sangat panas
 이거 하나면 폰 세 번은 충전해=Dengan yang ini, saya dapat mengisi daya ponsel saya tiga kali
+
+# --- 대화 2278: 메신저 자주 쓰는 말 2158 (영화 대사 — 형광등) (2026-12-07) ---
+형광등이 계속 깜빡거려=Lampu neon terus berkedip
+의자 잡아 줘, 형광등 갈게=Pegang kursi untuk saya, saya akan mengganti tabung lampu
+불빛이 깜빡여서 눈이 아파=Cahaya yang berkedip-kedip menyakiti mataku
+LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih ke lampu LED
+스위치를 꺼도 희미하게 빛나=Cahayanya redup bahkan setelah saya mematikan saklarnya

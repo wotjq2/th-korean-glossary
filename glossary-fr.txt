@@ -75913,3 +75913,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 보조배터리 충전해 놓는 걸 깜빡했어=J'ai oublié de charger ma batterie portable
 보조배터리가 너무 뜨거워졌어=La batterie portable est devenue très chaude
 이거 하나면 폰 세 번은 충전해=Avec celui-ci, je peux recharger mon téléphone trois fois
+
+# --- 대화 2278: 메신저 자주 쓰는 말 2158 (영화 대사 — 형광등) (2026-12-07) ---
+형광등이 계속 깜빡거려=La lumière fluorescente continue de clignoter
+의자 잡아 줘, 형광등 갈게=Tiens-moi la chaise, je vais remplacer le tube lumineux
+불빛이 깜빡여서 눈이 아파=La lumière vacillante me fait mal aux yeux
+LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que nous sommes passés aux lumières LED
+스위치를 꺼도 희미하게 빛나=Il brille faiblement même après avoir éteint l'interrupteur
