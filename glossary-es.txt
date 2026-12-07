@@ -76868,3 +76868,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 명절에 보자기에 싼 선물이 들어왔어=Recibimos un regalo envuelto en tela para las fiestas.
 보자기는 버리지 말고 다시 써=No tires el paño para envolver, úsalo de nuevo.
 도시락을 보자기에 싸 줬어=Envolví la lonchera en un paño para ti.
+
+# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
+바구니에 과일 담아 와=Trae algo de fruta en una canasta.
+소풍 바구니에 샌드위치 넣었어=Puse sándwiches en la cesta de picnic.
+자전거 바구니에 가방 넣어=Pon tu bolso en la cesta de la bicicleta.
+바구니 손잡이가 끊어졌어=El asa de la cesta se rompió.
