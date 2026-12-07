@@ -76631,3 +76631,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 젓가락 떨어뜨렸어, 새 거 주세요=Se me cayeron los palillos, por favor tráeme un par nuevo.
 젓가락질 잘하네=Eres bueno con los palillos.
 젓가락으로 그릇 두드리지 마=No golpees el bol con los palillos.
+
+# --- 대화 2381: 메신저 자주 쓰는 말 2261 (영화 대사 — 접시) (2026-12-07) ---
+접시 깨졌어, 맨발로 오지 마=Se rompió un plato, no vengas descalzo
+각자 접시에 덜어 먹자=Cada uno de nosotros deberíamos poner un poco en nuestro plato y comer.
+접시가 모자라서 설거지 먼저 해야 돼=No tenemos suficientes platos, así que primero debemos lavar los platos.
+뜨거운 접시니까 조심해=Cuidado, el plato está caliente.

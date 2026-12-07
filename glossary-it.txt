@@ -49383,3 +49383,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 젓가락 떨어뜨렸어, 새 거 주세요=Mi sono cadute le bacchette, per favore portamene un nuovo paio
 젓가락질 잘하네=Sei bravo con le bacchette
 젓가락으로 그릇 두드리지 마=Non toccare la ciotola con le bacchette
+
+# --- 대화 2381: 메신저 자주 쓰는 말 2261 (영화 대사 — 접시) (2026-12-07) ---
+접시 깨졌어, 맨발로 오지 마=Un piatto si è rotto, non avvicinarsi a piedi nudi
+각자 접시에 덜어 먹자=Ognuno di noi dovrebbe metterne un po' nel piatto e mangiarlo
+접시가 모자라서 설거지 먼저 해야 돼=Non abbiamo abbastanza piatti, quindi dobbiamo prima lavarli
+뜨거운 접시니까 조심해=Attenzione, la piastra è calda

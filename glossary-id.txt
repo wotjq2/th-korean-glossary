@@ -66748,3 +66748,9 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 젓가락 떨어뜨렸어, 새 거 주세요=Aku menjatuhkan sumpitku, tolong bawakan aku sepasang yang baru
 젓가락질 잘하네=Kamu pandai menggunakan sumpit
 젓가락으로 그릇 두드리지 마=Jangan mengetuk mangkuk dengan sumpit Anda
+
+# --- 대화 2381: 메신저 자주 쓰는 말 2261 (영화 대사 — 접시) (2026-12-07) ---
+접시 깨졌어, 맨발로 오지 마=Piring pecah, jangan datang tanpa alas kaki
+각자 접시에 덜어 먹자=Masing-masing dari kita harus menaruhnya di piring kita sendiri dan memakannya
+접시가 모자라서 설거지 먼저 해야 돼=Piring kami tidak cukup, jadi kami perlu mencuci piring terlebih dahulu
+뜨거운 접시니까 조심해=Hati-hati, piringnya panas
