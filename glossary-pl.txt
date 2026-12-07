@@ -52245,3 +52245,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 실내화 주머니 놓고 왔어=Zostawiłem torbę na buty w domu w domu
 실내화가 너무 더러워졌어, 빨아야겠다=Moje buty halowe bardzo się zabrudziły, muszę je wyprać
 실내화 신고 운동장 나가면 안 돼=Nie wychodź na plac zabaw w butach halowych
+
+# --- 대화 2419: 메신저 자주 쓰는 말 2299 (영화 대사 — 샌들) (2026-12-07) ---
+샌들 신으니까 발이 시원하다=W sandałach moje stopy są chłodne
+샌들 끈이 발등을 쓸려=Pasek sandała ociera wierzchnią część mojej stopy
+샌들에 양말 신지 마=Nie zakładaj skarpetek do sandałów
+샌들 신고 등산하면 위험해=Chodzenie w sandałach jest niebezpieczne
+샌들 신으면 발가락이 다 보이는데 매니큐어 칠할까=Sandały odsłaniają wszystkie palce u nóg. Czy powinnam pomalować paznokcie u nóg?

@@ -76880,3 +76880,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 실내화 주머니 놓고 왔어=J'ai laissé mon sac à chaussures d'intérieur à la maison
 실내화가 너무 더러워졌어, 빨아야겠다=Mes chaussures d'intérieur sont vraiment sales, je dois les laver
 실내화 신고 운동장 나가면 안 돼=Ne sortez pas au terrain de jeu avec vos chaussures d'intérieur
+
+# --- 대화 2419: 메신저 자주 쓰는 말 2299 (영화 대사 — 샌들) (2026-12-07) ---
+샌들 신으니까 발이 시원하다=Mes pieds sont frais dans des sandales
+샌들 끈이 발등을 쓸려=La bride de la sandale frotte le dessus de mon pied
+샌들에 양말 신지 마=Ne portez pas de chaussettes avec des sandales
+샌들 신고 등산하면 위험해=Marcher en sandales est dangereux
+샌들 신으면 발가락이 다 보이는데 매니큐어 칠할까=Les sandales montrent tous mes orteils, dois-je me peindre les ongles ?
