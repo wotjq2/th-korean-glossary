@@ -76413,13 +76413,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 생일 초 켜게 라이터 좀 가져와=Trae un encendedor para que podamos encender las velas del cumpleaños.
 라이터는 비행기에 하나만 가지고 탈 수 있어=Sólo puedes llevar un encendedor en el avión.
 
-# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
-모기향 피워 놓고 자=Enciende una espiral antimosquitos antes de irte a dormir
-모기향 냄새 맡으니까 여름 같다=El olor de la espiral antimosquitos hace que parezca verano.
-연기 때문에 목이 칼칼해=Me pica la garganta por el humo.
-모기향 옆에 종이 두지 마, 불나=No pongas papel junto a la espiral antimosquitos, podría incendiarse.
-모기향이 벌써 다 탔네=La espiral antimosquitos ya se ha quemado.
-
 # --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
 파리채 어디 있어=¿Dónde está el matamoscas?
 파리가 음식에 앉았어=Una mosca se posó en la comida.
@@ -76445,3 +76438,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 바람 막고 성냥 그어=Bloquea el viento y enciende la cerilla.
 애들이 성냥 가지고 놀면 위험해=Es peligroso que los niños jueguen con cerillas.
 요즘 성냥 쓰는 사람이 거의 없지=Casi nadie usa cerillas hoy en día.
+
+# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
+모기향 피워 놓고 자=Enciende una espiral antimosquitos antes de irte a dormir
+모기향 냄새 맡으니까 여름 같다=El olor de la espiral antimosquitos hace que parezca verano.
+연기 때문에 목이 칼칼해=Me pica la garganta por el humo.
+모기향 옆에 종이 두지 마, 불나=No pongas papel junto a la espiral antimosquitos, podría incendiarse.
+모기향이 벌써 다 탔네=La espiral antimosquitos ya se ha quemado.

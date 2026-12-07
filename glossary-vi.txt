@@ -69417,13 +69417,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 생일 초 켜게 라이터 좀 가져와=Mang theo bật lửa để chúng ta có thể thắp nến sinh nhật
 라이터는 비행기에 하나만 가지고 탈 수 있어=Bạn chỉ có thể mang theo một chiếc bật lửa trên máy bay
 
-# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
-모기향 피워 놓고 자=Thắp nhang muỗi trước khi đi ngủ
-모기향 냄새 맡으니까 여름 같다=Mùi nhang muỗi tạo cảm giác như mùa hè
-연기 때문에 목이 칼칼해=Cổ họng tôi cảm thấy ngứa ngáy vì khói
-모기향 옆에 종이 두지 마, 불나=Không đặt giấy cạnh nhang muỗi, nó có thể bắt lửa
-모기향이 벌써 다 탔네=Cuộn muỗi đã cháy hết rồi
-
 # --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
 파리채 어디 있어=Vỉ đập ruồi ở đâu?
 파리가 음식에 앉았어=Một con ruồi đậu vào thức ăn
@@ -69451,3 +69444,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 바람 막고 성냥 그어=Chặn gió và đánh diêm
 애들이 성냥 가지고 놀면 위험해=Trẻ em chơi diêm rất nguy hiểm
 요즘 성냥 쓰는 사람이 거의 없지=Ngày nay hiếm có ai sử dụng diêm
+
+# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
+모기향 피워 놓고 자=Thắp nhang muỗi trước khi đi ngủ
+모기향 냄새 맡으니까 여름 같다=Mùi nhang muỗi tạo cảm giác như mùa hè
+연기 때문에 목이 칼칼해=Cổ họng tôi cảm thấy ngứa ngáy vì khói
+모기향 옆에 종이 두지 마, 불나=Không đặt giấy cạnh nhang muỗi, nó có thể bắt lửa
+모기향이 벌써 다 탔네=Cuộn muỗi đã cháy hết rồi

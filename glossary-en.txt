@@ -82344,13 +82344,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 생일 초 켜게 라이터 좀 가져와=Bring a lighter so we can light the birthday candles
 라이터는 비행기에 하나만 가지고 탈 수 있어=You can only take one lighter on the plane
 
-# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
-모기향 피워 놓고 자=Light a mosquito coil before you go to sleep
-모기향 냄새 맡으니까 여름 같다=The smell of the mosquito coil makes it feel like summer
-연기 때문에 목이 칼칼해=My throat feels scratchy from the smoke
-모기향 옆에 종이 두지 마, 불나=Do not put paper next to the mosquito coil, it could catch fire
-모기향이 벌써 다 탔네=The mosquito coil has already burned out
-
 # --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
 파리채 어디 있어=Where is the fly swatter?
 파리가 음식에 앉았어=A fly landed on the food
@@ -82378,3 +82371,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 바람 막고 성냥 그어=Block the wind and strike the match
 애들이 성냥 가지고 놀면 위험해=It is dangerous for kids to play with matches
 요즘 성냥 쓰는 사람이 거의 없지=Hardly anyone uses matches these days
+
+# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
+모기향 피워 놓고 자=Light a mosquito coil before you go to sleep
+모기향 냄새 맡으니까 여름 같다=The smell of the mosquito coil makes it feel like summer
+연기 때문에 목이 칼칼해=My throat feels scratchy from the smoke
+모기향 옆에 종이 두지 마, 불나=Do not put paper next to the mosquito coil, it could catch fire
+모기향이 벌써 다 탔네=The mosquito coil has already burned out

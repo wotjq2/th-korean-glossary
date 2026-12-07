@@ -49166,13 +49166,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 생일 초 켜게 라이터 좀 가져와=Porta un accendino così possiamo accendere le candeline del compleanno
 라이터는 비행기에 하나만 가지고 탈 수 있어=Puoi portare solo un accendino sull'aereo
 
-# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
-모기향 피워 놓고 자=Accendi una zanzariera prima di andare a dormire
-모기향 냄새 맡으니까 여름 같다=L'odore della zanzariera fa sembrare estate
-연기 때문에 목이 칼칼해=Mi sento la gola irritata dal fumo
-모기향 옆에 종이 두지 마, 불나=Non mettere la carta vicino alla zanzariera, potrebbe prendere fuoco
-모기향이 벌써 다 탔네=La bobina della zanzara è già bruciata
-
 # --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
 파리채 어디 있어=Dov'è lo scacciamosche?
 파리가 음식에 앉았어=Una mosca si è posata sul cibo
@@ -49198,3 +49191,8 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 바람 막고 성냥 그어=Blocca il vento e accendi il fiammifero
 애들이 성냥 가지고 놀면 위험해=È pericoloso per i bambini giocare con i fiammiferi
 요즘 성냥 쓰는 사람이 거의 없지=Quasi nessuno usa i fiammiferi oggigiorno
+
+# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
+모기향 냄새 맡으니까 여름 같다=L'odore della zanzariera fa sembrare estate
+연기 때문에 목이 칼칼해=Mi sento la gola irritata dal fumo
+모기향 옆에 종이 두지 마, 불나=Non mettere la carta vicino alla zanzariera, potrebbe prendere fuoco

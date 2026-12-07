@@ -51769,13 +51769,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 생일 초 켜게 라이터 좀 가져와=Przynieś zapalniczkę, żebyśmy mogli zapalić świeczki urodzinowe
 라이터는 비행기에 하나만 가지고 탈 수 있어=Do samolotu możesz zabrać tylko jedną zapalniczkę
 
-# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
-모기향 피워 놓고 자=Zapal cewkę na komary przed pójściem spać
-모기향 냄새 맡으니까 여름 같다=Zapach cewki na komary przywołuje na myśl lato
-연기 때문에 목이 칼칼해=Gardło mnie drapie od dymu
-모기향 옆에 종이 두지 마, 불나=Nie kładź papieru obok cewki na komary, może się zapalić
-모기향이 벌써 다 탔네=Cewka na komary już się przepaliła
-
 # --- 대화 2351: 메신저 자주 쓰는 말 2231 (영화 대사 — 파리채) (2026-12-07) ---
 파리채 어디 있어=Gdzie jest łapka na muchy?
 파리가 음식에 앉았어=Mucha wylądowała na jedzeniu
@@ -51803,3 +51796,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 바람 막고 성냥 그어=Zablokuj wiatr i zapal zapałkę
 애들이 성냥 가지고 놀면 위험해=Zabawa zapałkami dla dzieci jest niebezpieczna
 요즘 성냥 쓰는 사람이 거의 없지=Obecnie mało kto używa zapałek
+
+# --- 대화 2350: 메신저 자주 쓰는 말 2230 (영화 대사 — 모기향) (2026-12-07) ---
+모기향 피워 놓고 자=Zapal cewkę na komary przed pójściem spać
+모기향 냄새 맡으니까 여름 같다=Zapach cewki na komary przywołuje na myśl lato
+연기 때문에 목이 칼칼해=Gardło mnie drapie od dymu
+모기향 옆에 종이 두지 마, 불나=Nie kładź papieru obok cewki na komary, może się zapalić
+모기향이 벌써 다 탔네=Cewka na komary już się przepaliła
