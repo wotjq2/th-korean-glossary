@@ -34069,13 +34069,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 뉴스 화면 구석에 수어 통역사가 나와=Lumilitaw ang isang sign language interpreter sa sulok ng screen ng balita
 얼굴 표정도 문법의 일부래=Sabi nila, parte din ng grammar ang facial expression
 
-# --- 대화 2220: 메신저 자주 쓰는 말 2100 (영화 대사 — 점자) (2026-12-07) ---
-엘리베이터 버튼 옆에 점자가 있어=May braille sa tabi ng mga button ng elevator
-손끝으로 읽는 거야=Basahin mo ito gamit ang iyong mga daliri
-점자 블록 위에 자전거 세워 두면 안 돼=Hindi ka dapat magparada ng bisikleta sa tactile paving para sa mga bulag
-점자 메뉴판 있나요=Mayroon ka bang braille menu?
-처음엔 점이 다 똑같이 느껴져=Sa una, pareho ang pakiramdam ng lahat ng mga tuldok
-
 # --- 대화 2207: 메신저 자주 쓰는 말 2087 (영화 대사 — 공기놀이) (2026-12-07) ---
 하나 던지고 바닥 거 집어=Ihagis ang isa at kunin ang isa sa sahig
 앗, 떨어뜨렸다, 이제 네 차례야=Oops, nalaglag ko ito, ngayon na ang iyong turn
@@ -34106,3 +34099,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 머리가 시원해서 좋다=Masarap at malamig ang pakiramdam ng ulo ko
 모자 없으면 머리가 추워=Nang walang sombrero, nanlalamig ang ulo ko
 다시 자라려면 한참 걸리겠다=Matagal bago ito lumaki
+
+# --- 대화 2220: 메신저 자주 쓰는 말 2100 (영화 대사 — 점자) (2026-12-07) ---
+엘리베이터 버튼 옆에 점자가 있어=May braille sa tabi ng mga button ng elevator
+손끝으로 읽는 거야=Basahin mo ito gamit ang iyong mga daliri
+점자 블록 위에 자전거 세워 두면 안 돼=Hindi ka dapat magparada ng bisikleta sa tactile paving para sa mga bulag
+점자 메뉴판 있나요=Mayroon ka bang braille menu?
+처음엔 점이 다 똑같이 느껴져=Sa una, pareho ang pakiramdam ng lahat ng mga tuldok

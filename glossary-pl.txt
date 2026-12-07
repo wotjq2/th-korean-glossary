@@ -50860,13 +50860,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 뉴스 화면 구석에 수어 통역사가 나와=W rogu ekranu wiadomości pojawia się tłumacz języka migowego
 얼굴 표정도 문법의 일부래=Mówią, że wyraz twarzy jest również częścią gramatyki
 
-# --- 대화 2220: 메신저 자주 쓰는 말 2100 (영화 대사 — 점자) (2026-12-07) ---
-엘리베이터 버튼 옆에 점자가 있어=Obok przycisków windy znajduje się napis Braille'a
-손끝으로 읽는 거야=Czyta się to opuszkami palców
-점자 블록 위에 자전거 세워 두면 안 돼=Nie wolno parkować roweru na dotykowej nawierzchni dla osób niewidomych
-점자 메뉴판 있나요=Czy masz menu brajlowskie?
-처음엔 점이 다 똑같이 느껴져=Na początku wszystkie kropki wydają się takie same
-
 # --- 대화 2207: 메신저 자주 쓰는 말 2087 (영화 대사 — 공기놀이) (2026-12-07) ---
 공기 다섯 알 챙겨 왔어=Przyniosłem pięć małych kamieni do naszej gry w rzuć i złap
 하나 던지고 바닥 거 집어=Podrzuć jednego do góry i złap tego, który leży na podłodze
@@ -50901,3 +50894,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 머리가 시원해서 좋다=Moja głowa jest przyjemna i chłodna
 모자 없으면 머리가 추워=Bez kapelusza robi mi się zimno w głowę
 다시 자라려면 한참 걸리겠다=Minie dużo czasu, zanim odrośnie
+
+# --- 대화 2220: 메신저 자주 쓰는 말 2100 (영화 대사 — 점자) (2026-12-07) ---
+엘리베이터 버튼 옆에 점자가 있어=Obok przycisków windy znajduje się napis Braille'a
+손끝으로 읽는 거야=Czyta się to opuszkami palców
+점자 블록 위에 자전거 세워 두면 안 돼=Nie wolno parkować roweru na dotykowej nawierzchni dla osób niewidomych
+점자 메뉴판 있나요=Czy masz menu brajlowskie?
+처음엔 점이 다 똑같이 느껴져=Na początku wszystkie kropki wydają się takie same
