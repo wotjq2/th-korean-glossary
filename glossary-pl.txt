@@ -52003,3 +52003,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 신발끈 밟고 넘어질 뻔했어=Nadepnęłam na sznurówkę i prawie upadłam
 신발끈 두 번 묶어야 안 풀려=Zawiąż sznurowadła dwa razy, aby się nie rozwiązały
 신발끈이 끊어졌어=Pękło mi sznurowadło
+
+# --- 대화 2383: 메신저 자주 쓰는 말 2263 (영화 대사 — 우비) (2026-12-07) ---
+비 많이 오니까 우비 입어=Mocno pada deszcz, więc załóż płaszcz przeciwdeszczowy
+우비 모자 써, 머리 다 젖는다=Załóż kaptur płaszcza przeciwdeszczowego, włosy ci zamoczą
+놀이기구 타기 전에 우비 나눠 준대=Słyszałem, że rozdawali płaszcze przeciwdeszczowe przed przejażdżką wodną
+편의점에서 일회용 우비 샀어=Kupiłam w sklepie jednorazowy płaszcz przeciwdeszczowy
+우비 입었는데도 바지가 다 젖었어=Moje spodnie zamoczyły się, mimo że miałem na sobie płaszcz przeciwdeszczowy
