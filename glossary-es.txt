@@ -76446,13 +76446,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 날개에 먼지가 잔뜩 꼈어=Las aspas del ventilador están cubiertas de polvo.
 약풍으로 해 줘, 추워=Baja el ventilador a la velocidad más baja, tengo frío.
 
-# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
-복사기에 종이가 또 걸렸어=El papel se atascó nuevamente en la fotocopiadora.
-양면으로 열 부만 복사해 줘=Haz diez copias a doble cara para mí.
-토너가 떨어져서 글씨가 흐려=Se acabó el tóner, por lo que el texto aparece débil
-복사기 앞에 줄이 길어=Hay una larga fila frente a la fotocopiadora.
-원본 놓고 오면 어떡해=¿Por qué dejaste el original en la fotocopiadora?
-
 # --- 대화 2357: 메신저 자주 쓰는 말 2237 (영화 대사 — 쿠션) (2026-12-07) ---
 쿠션 하나 등 뒤에 받쳐=Pon un cojín detrás de tu espalda
 쿠션 베고 잠깐 누웠다가 잠들었어=Me tumbé un rato en un cojín y me quedé dormido.
@@ -76494,3 +76487,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 엄마는 눈대중으로 다 맞춰=Mamá mide cada ingrediente a simple vista
 밀가루 두 컵이랑 설탕 반 컵=Dos tazas de harina y media taza de azúcar
 계량컵 눈금이 다 지워졌어=Todas las marcas en la taza medidora se han desgastado.
+
+# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
+복사기에 종이가 또 걸렸어=El papel se atascó nuevamente en la fotocopiadora.
+양면으로 열 부만 복사해 줘=Haz diez copias a doble cara para mí.
+토너가 떨어져서 글씨가 흐려=Se acabó el tóner, por lo que el texto aparece débil
+복사기 앞에 줄이 길어=Hay una larga fila frente a la fotocopiadora.
+원본 놓고 오면 어떡해=¿Por qué dejaste el original en la fotocopiadora?

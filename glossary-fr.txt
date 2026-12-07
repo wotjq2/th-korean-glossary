@@ -76435,13 +76435,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 날개에 먼지가 잔뜩 꼈어=Les pales du ventilateur sont couvertes de poussière
 약풍으로 해 줘, 추워=Baissez le ventilateur à la vitesse la plus basse, j'ai froid
 
-# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
-복사기에 종이가 또 걸렸어=Le papier s'est encore coincé dans le copieur
-양면으로 열 부만 복사해 줘=Fais-moi dix copies recto-verso
-토너가 떨어져서 글씨가 흐려=Le toner est épuisé, le texte est donc pâle
-복사기 앞에 줄이 길어=Il y a une longue file d'attente devant le photocopieur
-원본 놓고 오면 어떡해=Pourquoi avez-vous laissé l'original dans le photocopieur ?
-
 # --- 대화 2357: 메신저 자주 쓰는 말 2237 (영화 대사 — 쿠션) (2026-12-07) ---
 쿠션 하나 등 뒤에 받쳐=Mettez un coussin derrière votre dos
 쿠션 베고 잠깐 누웠다가 잠들었어=Je me suis allongé un moment sur un coussin et je me suis endormi
@@ -76482,3 +76475,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 베이킹은 양이 조금만 달라도 망해=En pâtisserie, même une petite différence dans la quantité la gâche
 밀가루 두 컵이랑 설탕 반 컵=Deux tasses de farine et une demi-tasse de sucre
 계량컵 눈금이 다 지워졌어=Les marques sur la tasse à mesurer sont toutes effacées
+
+# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
+복사기에 종이가 또 걸렸어=Le papier s'est encore coincé dans le copieur
+양면으로 열 부만 복사해 줘=Fais-moi dix copies recto-verso
+토너가 떨어져서 글씨가 흐려=Le toner est épuisé, le texte est donc pâle
+복사기 앞에 줄이 길어=Il y a une longue file d'attente devant le photocopieur
+원본 놓고 오면 어떡해=Pourquoi avez-vous laissé l'original dans le photocopieur ?

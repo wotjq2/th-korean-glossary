@@ -66562,13 +66562,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 선풍기 틀고 자면 안 좋대=Mereka bilang tidur dengan kipas angin menyala tidak baik untukmu
 약풍으로 해 줘, 추워=Kecilkan kipas angin ke kecepatan paling rendah, saya kedinginan
 
-# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
-복사기에 종이가 또 걸렸어=Kertasnya kembali macet di mesin fotokopi
-양면으로 열 부만 복사해 줘=Buatlah sepuluh salinan dua sisi untuk saya
-토너가 떨어져서 글씨가 흐려=Tonernya habis, jadi teksnya samar
-복사기 앞에 줄이 길어=Ada antrean panjang di depan mesin fotokopi
-원본 놓고 오면 어떡해=Mengapa Anda meninggalkan dokumen asli di mesin fotokopi?
-
 # --- 대화 2357: 메신저 자주 쓰는 말 2237 (영화 대사 — 쿠션) (2026-12-07) ---
 쿠션 하나 등 뒤에 받쳐=Letakkan bantal di belakang punggung Anda
 쿠션 베고 잠깐 누웠다가 잠들었어=Aku berbaring di atas bantal sebentar dan tertidur
@@ -66609,3 +66602,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 엄마는 눈대중으로 다 맞춰=Ibu mengukur setiap bahan dengan benar hanya dengan melihat
 밀가루 두 컵이랑 설탕 반 컵=Dua cangkir tepung dan setengah cangkir gula
 계량컵 눈금이 다 지워졌어=Tanda-tanda pada gelas ukur semuanya sudah luntur
+
+# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
+복사기에 종이가 또 걸렸어=Kertasnya kembali macet di mesin fotokopi
+양면으로 열 부만 복사해 줘=Buatlah sepuluh salinan dua sisi untuk saya
+토너가 떨어져서 글씨가 흐려=Tonernya habis, jadi teksnya samar
+복사기 앞에 줄이 길어=Ada antrean panjang di depan mesin fotokopi
+원본 놓고 오면 어떡해=Mengapa Anda meninggalkan dokumen asli di mesin fotokopi?

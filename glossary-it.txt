@@ -49197,13 +49197,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 날개에 먼지가 잔뜩 꼈어=Le pale del ventilatore sono coperte di polvere
 약풍으로 해 줘, 추워=Abbassa la ventola alla velocità più bassa, ho freddo
 
-# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
-복사기에 종이가 또 걸렸어=La carta si è nuovamente inceppata nella fotocopiatrice
-양면으로 열 부만 복사해 줘=Fammi dieci copie fronte-retro
-토너가 떨어져서 글씨가 흐려=Il toner è esaurito, quindi il testo è sbiadito
-복사기 앞에 줄이 길어=C'è una lunga fila davanti alla fotocopiatrice
-원본 놓고 오면 어떡해=Perché hai lasciato l'originale nella fotocopiatrice?
-
 # --- 대화 2357: 메신저 자주 쓰는 말 2237 (영화 대사 — 쿠션) (2026-12-07) ---
 쿠션 하나 등 뒤에 받쳐=Metti un cuscino dietro la schiena
 쿠션 베고 잠깐 누웠다가 잠들었어=Mi sono sdraiato un po' su un cuscino e mi sono addormentato
@@ -49245,3 +49238,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 엄마는 눈대중으로 다 맞춰=La mamma misura ogni ingrediente proprio a occhio
 밀가루 두 컵이랑 설탕 반 컵=Due tazze di farina e mezza tazza di zucchero
 계량컵 눈금이 다 지워졌어=I segni sul misurino sono tutti consumati
+
+# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
+복사기에 종이가 또 걸렸어=La carta si è nuovamente inceppata nella fotocopiatrice
+양면으로 열 부만 복사해 줘=Fammi dieci copie fronte-retro
+토너가 떨어져서 글씨가 흐려=Il toner è esaurito, quindi il testo è sbiadito
+복사기 앞에 줄이 길어=C'è una lunga fila davanti alla fotocopiatrice
+원본 놓고 오면 어떡해=Perché hai lasciato l'originale nella fotocopiatrice?

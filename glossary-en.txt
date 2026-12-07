@@ -82379,13 +82379,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 날개에 먼지가 잔뜩 꼈어=The fan blades are covered in dust
 약풍으로 해 줘, 추워=Turn the fan down to the lowest speed, I am cold
 
-# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
-복사기에 종이가 또 걸렸어=The paper got jammed in the copier again
-양면으로 열 부만 복사해 줘=Make ten double-sided copies for me
-토너가 떨어져서 글씨가 흐려=The toner ran out, so the text is faint
-복사기 앞에 줄이 길어=There is a long line in front of the copier
-원본 놓고 오면 어떡해=Why did you leave the original in the copier?
-
 # --- 대화 2357: 메신저 자주 쓰는 말 2237 (영화 대사 — 쿠션) (2026-12-07) ---
 쿠션 하나 등 뒤에 받쳐=Put a cushion behind your back
 쿠션 베고 잠깐 누웠다가 잠들었어=I lay down on a cushion for a bit and fell asleep
@@ -82427,3 +82420,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 엄마는 눈대중으로 다 맞춰=Mom measures every ingredient right just by eye
 밀가루 두 컵이랑 설탕 반 컵=Two cups of flour and half a cup of sugar
 계량컵 눈금이 다 지워졌어=The markings on the measuring cup have all worn off
+
+# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
+복사기에 종이가 또 걸렸어=The paper got jammed in the copier again
+양면으로 열 부만 복사해 줘=Make ten double-sided copies for me
+토너가 떨어져서 글씨가 흐려=The toner ran out, so the text is faint
+복사기 앞에 줄이 길어=There is a long line in front of the copier
+원본 놓고 오면 어떡해=Why did you leave the original in the copier?

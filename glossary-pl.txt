@@ -51804,13 +51804,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 날개에 먼지가 잔뜩 꼈어=Łopatki wentylatora są pokryte kurzem
 약풍으로 해 줘, 추워=Zmniejsz wentylator na najniższą prędkość, jest mi zimno
 
-# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
-복사기에 종이가 또 걸렸어=Papier ponownie zaciął się w kopiarce
-양면으로 열 부만 복사해 줘=Zrób dla mnie dziesięć dwustronnych kopii
-토너가 떨어져서 글씨가 흐려=Skończył się toner, więc tekst jest wyblakły
-복사기 앞에 줄이 길어=Przed kserokopiarką ustawia się długa kolejka
-원본 놓고 오면 어떡해=Dlaczego zostawiłeś oryginał w kopiarce?
-
 # --- 대화 2357: 메신저 자주 쓰는 말 2237 (영화 대사 — 쿠션) (2026-12-07) ---
 쿠션 하나 등 뒤에 받쳐=Połóż poduszkę za plecami
 쿠션 베고 잠깐 누웠다가 잠들었어=Położyłem się na chwilę na poduszce i zasnąłem
@@ -51851,3 +51844,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 엄마는 눈대중으로 다 맞춰=Mama dokładnie mierzy każdy składnik na oko
 밀가루 두 컵이랑 설탕 반 컵=Dwie szklanki mąki i pół szklanki cukru
 계량컵 눈금이 다 지워졌어=Wszystkie oznaczenia na miarce zatarły się
+
+# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
+복사기에 종이가 또 걸렸어=Papier ponownie zaciął się w kopiarce
+양면으로 열 부만 복사해 줘=Zrób dla mnie dziesięć dwustronnych kopii
+토너가 떨어져서 글씨가 흐려=Skończył się toner, więc tekst jest wyblakły
+복사기 앞에 줄이 길어=Przed kserokopiarką ustawia się długa kolejka
+원본 놓고 오면 어떡해=Dlaczego zostawiłeś oryginał w kopiarce?
