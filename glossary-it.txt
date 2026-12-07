@@ -48327,3 +48327,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 뜨거운 물 말고 미지근한 물에 담가=Metteteli a bagno in acqua tiepida, non in acqua calda
 문지르면 더 다친대=Dicono che strofinarlo peggiori il danno
 장갑 두 겹으로 껴=Indossa due paia di guanti
+
+# --- 대화 2227: 메신저 자주 쓰는 말 2107 (영화 대사 — 거미) (2026-12-07) ---
+천장에 거미가 매달려 있어=C'è un ragno appeso al soffitto
+얼굴에 거미줄이 걸렸어=Una ragnatela mi si è incastrata sul viso
+거미는 해충을 잡아먹으니까 죽이지 마=I ragni mangiano insetti dannosi, quindi non ucciderlo
+종이컵으로 덮어서 밖에 내보내자=Dovremmo coprirlo con un bicchiere di carta e portarlo fuori
+다리가 여덟 개라서 너무 징그러워=Ha otto zampe, quindi sembra davvero disgustoso

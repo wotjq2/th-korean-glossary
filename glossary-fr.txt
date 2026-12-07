@@ -75567,3 +75567,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 뜨거운 물 말고 미지근한 물에 담가=Faites-les tremper dans de l'eau tiède, pas dans de l'eau chaude
 문지르면 더 다친대=On dit que le frotter aggrave les dégâts
 장갑 두 겹으로 껴=Portez deux paires de gants
+
+# --- 대화 2227: 메신저 자주 쓰는 말 2107 (영화 대사 — 거미) (2026-12-07) ---
+천장에 거미가 매달려 있어=Il y a une araignée suspendue au plafond
+얼굴에 거미줄이 걸렸어=Une toile d'araignée est restée coincée sur mon visage
+거미는 해충을 잡아먹으니까 죽이지 마=Les araignées mangent des insectes nuisibles, alors ne tuez pas celle-ci
+종이컵으로 덮어서 밖에 내보내자=Nous devrions le couvrir avec un gobelet en papier et le sortir dehors
+다리가 여덟 개라서 너무 징그러워=Il a huit pattes, donc ça a l'air vraiment dégoûtant

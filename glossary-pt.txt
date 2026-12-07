@@ -50256,3 +50256,10 @@ PC방 가자=Vamos jogar no cibercafé
 뜨거운 물 말고 미지근한 물에 담가=Mergulhe-os em água morna, não em água quente
 문지르면 더 다친대=Dizem que esfregar piora o dano
 장갑 두 겹으로 껴=Use dois pares de luvas
+
+# --- 대화 2227: 메신저 자주 쓰는 말 2107 (영화 대사 — 거미) (2026-12-07) ---
+천장에 거미가 매달려 있어=Há uma aranha pendurada no teto
+얼굴에 거미줄이 걸렸어=Uma teia de aranha ficou presa no meu rosto
+거미는 해충을 잡아먹으니까 죽이지 마=As aranhas comem insetos nocivos, então não mate este
+종이컵으로 덮어서 밖에 내보내자=Devíamos cobri-lo com um copo de papel e levá-lo para fora
+다리가 여덟 개라서 너무 징그러워=Tem oito pernas, então parece muito nojento

@@ -44866,3 +44866,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 뜨거운 물 말고 미지근한 물에 담가=Sıcak suya değil ılık suya batırın
 문지르면 더 다친대=Sürtmenin hasarı daha da kötüleştirdiğini söylüyorlar
 장갑 두 겹으로 껴=İki çift eldiven giyin
+
+# --- 대화 2227: 메신저 자주 쓰는 말 2107 (영화 대사 — 거미) (2026-12-07) ---
+천장에 거미가 매달려 있어=Tavandan sarkan bir örümcek var
+얼굴에 거미줄이 걸렸어=Yüzüme örümcek ağı takıldı
+거미는 해충을 잡아먹으니까 죽이지 마=Örümcekler zararlı böcekleri yerler, bu yüzden bunu öldürmeyin
+종이컵으로 덮어서 밖에 내보내자=Üstünü kağıt bardakla kapatıp dışarı çıkarmalıyız
+다리가 여덟 개라서 너무 징그러워=Sekiz bacağı var, bu yüzden gerçekten iğrenç görünüyor

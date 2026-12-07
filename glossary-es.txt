@@ -75581,3 +75581,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 뜨거운 물 말고 미지근한 물에 담가=Remójalos en agua tibia, no en agua caliente.
 문지르면 더 다친대=Dicen que frotarlo empeora el daño
 장갑 두 겹으로 껴=Use dos pares de guantes
+
+# --- 대화 2227: 메신저 자주 쓰는 말 2107 (영화 대사 — 거미) (2026-12-07) ---
+천장에 거미가 매달려 있어=Hay una araña colgando del techo.
+얼굴에 거미줄이 걸렸어=Una telaraña se me quedó pegada en la cara.
+거미는 해충을 잡아먹으니까 죽이지 마=Las arañas comen insectos dañinos, así que no mates a éste.
+종이컵으로 덮어서 밖에 내보내자=Debemos taparlo con un vaso de papel y sacarlo afuera.
+다리가 여덟 개라서 너무 징그러워=Tiene ocho patas, por lo que parece realmente asqueroso.
