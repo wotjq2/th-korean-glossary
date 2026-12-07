@@ -69151,13 +69151,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 도마 소리가 경쾌하네=Tiếng thớt thớt vui tai quá
 도마에 김치 물 들었어=Thớt bị dính kim chi
 
-# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
-냄비 넘친다, 불 줄여=Nồi đang tràn, vặn nhỏ lửa lại!
-냄비 뚜껑 덮어야 빨리 끓어=Đun sôi nhanh hơn khi có nắp đậy trên nồi
-냄비 바닥 다 태웠어=Tôi đốt hết đáy nồi
-손잡이 뜨거우니까 장갑 끼고 잡아=Tay cầm nóng nên dùng găng tay lò nướng để giữ
-라면은 양은냄비에 끓여야 맛있어=Ramen ngon nhất khi nấu trong nồi nhôm mỏng
-
 # --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
 계란이 프라이팬에 눌어붙었어=Trứng dính vào chảo
 팬을 먼저 충분히 달궈=Làm nóng chảo trước
@@ -69212,3 +69205,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 반찬은 밀폐용기에 담아서 냉장고에 넣어=Xếp các món ăn kèm vào hộp đựng và bảo quản trong tủ lạnh
 엄마가 반찬 통 꼭 돌려 달래=Mẹ bảo hãy đảm bảo con trả lại hộp đựng đĩa ăn kèm
 냉동실에 넣었더니 용기가 깨졌어=Mình cho vào tủ đông và hộp đựng bị nứt
+
+# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
+냄비 넘친다, 불 줄여=Nồi đang tràn, vặn nhỏ lửa lại!
+냄비 뚜껑 덮어야 빨리 끓어=Đun sôi nhanh hơn khi có nắp đậy trên nồi
+냄비 바닥 다 태웠어=Tôi đốt hết đáy nồi
+손잡이 뜨거우니까 장갑 끼고 잡아=Tay cầm nóng nên dùng găng tay lò nướng để giữ
+라면은 양은냄비에 끓여야 맛있어=Ramen ngon nhất khi nấu trong nồi nhôm mỏng

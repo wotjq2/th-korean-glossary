@@ -52783,13 +52783,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 도마 소리가 경쾌하네=Das Geräusch des Hackens auf dem Schneidebrett ist so fröhlich
 도마에 김치 물 들었어=Das Schneidebrett war voller Kimchi-Flecken
 
-# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
-냄비 넘친다, 불 줄여=Der Topf läuft über, schalten Sie die Hitze herunter!
-냄비 뚜껑 덮어야 빨리 끓어=Mit dem Deckel auf dem Topf kocht es schneller
-냄비 바닥 다 태웠어=Ich habe den ganzen Topfboden verbrannt
-손잡이 뜨거우니까 장갑 끼고 잡아=Der Griff ist heiß. Halten Sie ihn daher mit Topflappen fest
-라면은 양은냄비에 끓여야 맛있어=Ramen schmeckt am besten gekocht in einem dünnen Aluminiumtopf
-
 # --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
 계란이 프라이팬에 눌어붙었어=Das Ei klebte an der Bratpfanne
 팬을 먼저 충분히 달궈=Zuerst die Pfanne gut erhitzen
@@ -52845,3 +52838,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 반찬은 밀폐용기에 담아서 냉장고에 넣어=Geben Sie die Beilagen in Behälter und bewahren Sie diese im Kühlschrank auf
 엄마가 반찬 통 꼭 돌려 달래=Mama sagt, du sollst unbedingt die Beilagenbehälter zurückgeben
 냉동실에 넣었더니 용기가 깨졌어=Ich habe es in den Gefrierschrank gelegt und der Behälter ist gesprungen
+
+# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
+냄비 넘친다, 불 줄여=Der Topf läuft über, schalten Sie die Hitze herunter!
+냄비 뚜껑 덮어야 빨리 끓어=Mit dem Deckel auf dem Topf kocht es schneller
+냄비 바닥 다 태웠어=Ich habe den ganzen Topfboden verbrannt
+손잡이 뜨거우니까 장갑 끼고 잡아=Der Griff ist heiß. Halten Sie ihn daher mit Topflappen fest
+라면은 양은냄비에 끓여야 맛있어=Ramen schmeckt am besten gekocht in einem dünnen Aluminiumtopf

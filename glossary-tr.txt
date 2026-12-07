@@ -45428,13 +45428,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 도마 소리가 경쾌하네=Kesme tahtasında doğrama sesi çok neşeli
 도마에 김치 물 들었어=Kesme tahtası kimchi yüzünden lekelendi
 
-# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
-냄비 넘친다, 불 줄여=Tencere taşmış, ateşi kısın!
-냄비 뚜껑 덮어야 빨리 끓어=Tencerenin kapağı kapalıyken daha hızlı kaynar
-냄비 바닥 다 태웠어=Tencerenin dibini tamamen yaktım
-손잡이 뜨거우니까 장갑 끼고 잡아=Sap sıcaktır, bu nedenle tutmak için fırın eldiveni kullanın.
-라면은 양은냄비에 끓여야 맛있어=Ramen'in tadı en iyi ince alüminyum tencerede pişirilir
-
 # --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
 계란이 프라이팬에 눌어붙었어=Yumurta tavaya yapıştı
 팬을 먼저 충분히 달궈=Önce tavayı iyice ısıtın
@@ -45490,3 +45483,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 반찬은 밀폐용기에 담아서 냉장고에 넣어=Garnitürleri kaplara koyup buzdolabında saklayın
 엄마가 반찬 통 꼭 돌려 달래=Annem garnitür kaplarını iade ettiğinden emin olmanı söylüyor
 냉동실에 넣었더니 용기가 깨졌어=Dondurucuya koydum kabı çatladı
+
+# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
+냄비 넘친다, 불 줄여=Tencere taşmış, ateşi kısın!
+냄비 뚜껑 덮어야 빨리 끓어=Tencerenin kapağı kapalıyken daha hızlı kaynar
+냄비 바닥 다 태웠어=Tencerenin dibini tamamen yaktım
+손잡이 뜨거우니까 장갑 끼고 잡아=Sap sıcaktır, bu nedenle tutmak için fırın eldiveni kullanın.
+라면은 양은냄비에 끓여야 맛있어=Ramen'in tadı en iyi ince alüminyum tencerede pişirilir

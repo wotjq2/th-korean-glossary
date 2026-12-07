@@ -50822,13 +50822,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 도마 소리가 경쾌하네=O som de cortar na tábua é tão alegre
 도마에 김치 물 들었어=A tábua de corte ficou manchada por kimchi
 
-# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
-냄비 넘친다, 불 줄여=A panela está transbordando, abaixe o fogo!
-냄비 뚜껑 덮어야 빨리 끓어=Ferve mais rápido com a tampa na panela
-냄비 바닥 다 태웠어=queimei todo o fundo da panela
-손잡이 뜨거우니까 장갑 끼고 잡아=A alça está quente, então use luvas de forno para segurá-la
-라면은 양은냄비에 끓여야 맛있어=Ramen fica melhor quando cozido em uma panela fina de alumínio
-
 # --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
 계란이 프라이팬에 눌어붙었어=O ovo grudou na frigideira
 팬을 먼저 충분히 달궈=Aqueça bem a panela primeiro
@@ -50884,3 +50877,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 반찬은 밀폐용기에 담아서 냉장고에 넣어=Coloque os acompanhamentos em recipientes e guarde na geladeira
 엄마가 반찬 통 꼭 돌려 달래=Mamãe diz para você devolver os recipientes dos acompanhamentos
 냉동실에 넣었더니 용기가 깨졌어=Coloquei no freezer e o recipiente quebrou
+
+# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
+냄비 넘친다, 불 줄여=A panela está transbordando, abaixe o fogo!
+냄비 뚜껑 덮어야 빨리 끓어=Ferve mais rápido com a tampa na panela
+냄비 바닥 다 태웠어=queimei todo o fundo da panela
+손잡이 뜨거우니까 장갑 끼고 잡아=A alça está quente, então use luvas de forno para segurá-la
+라면은 양은냄비에 끓여야 맛있어=Ramen fica melhor quando cozido em uma panela fina de alumínio
