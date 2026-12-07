@@ -76803,13 +76803,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 밥그릇 물에 좀 담가 놔=Remojar los tazones de arroz en agua.
 밥그릇 하나 더 꺼내 줘=Saca un plato de arroz más.
 
-# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
-주걱에 물 묻히면 밥이 안 붙어=Si mojas la paleta de arroz, el arroz no se pegará.
-주걱으로 밥 좀 퍼 줘=Saca un poco de arroz para mí con la cuchara de arroz.
-주걱에 밥풀이 말라붙었어=Los granos de arroz se han secado y pegado a la cuchara de arroz.
-밥 다 되면 주걱으로 한 번 섞어=Cuando el arroz esté listo, revuélvelo una vez con la paleta para arroz.
-주걱 어디 뒀어=¿Dónde pusiste la paleta de arroz?
-
 # --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
 향초 켜 놓고 자면 안 돼=No te duermas con la vela aromática encendida
 이 향초 냄새 진짜 좋다=Esta vela aromática huele muy bien
@@ -76829,3 +76822,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 꽃이 시들었어, 꽃병에서 빼=Las flores se marchitaron, sácalas del jarrón.
 꽃병이 쓰러질 것 같아, 안쪽으로 놔=El jarrón podría caerse, así que muévalo más atrás.
 꽃 꽂을 꽃병이 없어=No hay florero para poner las flores.
+
+# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
+주걱에 물 묻히면 밥이 안 붙어=Si mojas la paleta de arroz, el arroz no se pegará.
+주걱으로 밥 좀 퍼 줘=Saca un poco de arroz para mí con la cuchara de arroz.
+주걱에 밥풀이 말라붙었어=Los granos de arroz se han secado y pegado a la cuchara de arroz.
+밥 다 되면 주걱으로 한 번 섞어=Cuando el arroz esté listo, revuélvelo una vez con la paleta para arroz.
+주걱 어디 뒀어=¿Dónde pusiste la paleta de arroz?

@@ -76793,13 +76793,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 밥그릇 물에 좀 담가 놔=Faire tremper les bols de riz dans l'eau
 밥그릇 하나 더 꺼내 줘=Sortez encore un bol de riz
 
-# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
-주걱에 물 묻히면 밥이 안 붙어=Si vous mouillez la palette à riz, le riz ne collera pas
-주걱으로 밥 좀 퍼 줘=Prends du riz pour moi avec la cuillère à riz
-주걱에 밥풀이 말라붙었어=Les grains de riz ont séché et sont restés collés à la cuillère à riz
-밥 다 되면 주걱으로 한 번 섞어=Lorsque le riz est cuit, remuez-le une fois avec la palette à riz
-주걱 어디 뒀어=Où as-tu mis la palette de riz ?
-
 # --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
 향초 켜 놓고 자면 안 돼=Ne vous endormez pas avec la bougie parfumée allumée
 이 향초 냄새 진짜 좋다=Cette bougie parfumée sent vraiment bon
@@ -76820,3 +76813,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 꽃이 시들었어, 꽃병에서 빼=Les fleurs fanées, sors-les du vase
 꽃병이 쓰러질 것 같아, 안쪽으로 놔=Le vase pourrait tomber, alors reculez-le
 꽃 꽂을 꽃병이 없어=Il n'y a pas de vase pour mettre les fleurs
+
+# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
+주걱에 물 묻히면 밥이 안 붙어=Si vous mouillez la palette à riz, le riz ne collera pas
+주걱으로 밥 좀 퍼 줘=Prends du riz pour moi avec la cuillère à riz
+주걱에 밥풀이 말라붙었어=Les grains de riz ont séché et sont restés collés à la cuillère à riz
+밥 다 되면 주걱으로 한 번 섞어=Lorsque le riz est cuit, remuez-le une fois avec la palette à riz
+주걱 어디 뒀어=Où as-tu mis la palette de riz ?

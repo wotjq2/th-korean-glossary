@@ -35352,13 +35352,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 밥그릇 물에 좀 담가 놔=Ibabad ang mga rice bowl sa tubig
 밥그릇 하나 더 꺼내 줘=Kumuha ng isa pang rice bowl
 
-# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
-주걱에 물 묻히면 밥이 안 붙어=Kung nabasa mo ang sagwan ng palay, hindi dumidikit ang palay
-주걱으로 밥 좀 퍼 줘=Sumandok ka ng kanin para sa akin gamit ang rice scoop
-주걱에 밥풀이 말라붙었어=Natuyo na ang mga butil ng bigas at dumikit sa rice scoop
-밥 다 되면 주걱으로 한 번 섞어=Kapag tapos na ang kanin, haluin ito ng isang beses gamit ang rice paddle
-주걱 어디 뒀어=Saan mo inilagay ang sagwan ng palay?
-
 # --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
 향초 켜 놓고 자면 안 돼=Huwag matulog sa mabangong kandila na nasusunog
 이 향초 냄새 진짜 좋다=Mabango talaga itong mabangong kandila
@@ -35379,3 +35372,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 꽃이 시들었어, 꽃병에서 빼=Nalanta ang mga bulaklak, ilabas sa plorera
 꽃병이 쓰러질 것 같아, 안쪽으로 놔=Maaaring mahulog ang plorera, kaya ilipat ito pabalik
 꽃 꽂을 꽃병이 없어=Walang vase na paglalagyan ng mga bulaklak
+
+# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
+주걱에 물 묻히면 밥이 안 붙어=Kung nabasa mo ang sagwan ng palay, hindi dumidikit ang palay
+주걱으로 밥 좀 퍼 줘=Sumandok ka ng kanin para sa akin gamit ang rice scoop
+주걱에 밥풀이 말라붙었어=Natuyo na ang mga butil ng bigas at dumikit sa rice scoop
+밥 다 되면 주걱으로 한 번 섞어=Kapag tapos na ang kanin, haluin ito ng isang beses gamit ang rice paddle
+주걱 어디 뒀어=Saan mo inilagay ang sagwan ng palay?

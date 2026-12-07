@@ -46083,12 +46083,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 밥그릇 물에 좀 담가 놔=Pirinç kaselerini suya batırın
 밥그릇 하나 더 꺼내 줘=Bir pirinç kasesi daha çıkar
 
-# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
-주걱에 물 묻히면 밥이 안 붙어=Pirinç küreği ıslatılırsa pirinç yapışmaz
-주걱에 밥풀이 말라붙었어=Pirinç taneleri kurumuş ve pirinç kepçesine yapışmış
-밥 다 되면 주걱으로 한 번 섞어=Pirinç pişince pirinç küreğiyle bir kez karıştırın
-주걱 어디 뒀어=Pirinç küreği nereye koydun?
-
 # --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
 향초 켜 놓고 자면 안 돼=Kokulu mum yanarken uykuya dalmayın
 이 향초 냄새 진짜 좋다=Bu kokulu mum gerçekten çok güzel kokuyor
@@ -46109,3 +46103,9 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 꽃이 시들었어, 꽃병에서 빼=Çiçekler solmuş, vazodan çıkarın
 꽃병이 쓰러질 것 같아, 안쪽으로 놔=Vazo düşebilir, o yüzden biraz daha geriye taşıyın
 꽃 꽂을 꽃병이 없어=Çiçekleri koyacak vazo yok
+
+# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
+주걱에 물 묻히면 밥이 안 붙어=Pirinç küreği ıslatılırsa pirinç yapışmaz
+주걱에 밥풀이 말라붙었어=Pirinç taneleri kurumuş ve pirinç kepçesine yapışmış
+밥 다 되면 주걱으로 한 번 섞어=Pirinç pişince pirinç küreğiyle bir kez karıştırın
+주걱 어디 뒀어=Pirinç küreği nereye koydun?

@@ -39630,13 +39630,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 밥그릇 물에 좀 담가 놔=Rendam bekas nasi dalam air
 밥그릇 하나 더 꺼내 줘=Keluar satu mangkuk nasi lagi
 
-# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
-주걱에 물 묻히면 밥이 안 붙어=Kalau basahkan kayuh padi, nasi tak melekat
-주걱으로 밥 좀 퍼 줘=Sendukkan nasi untuk saya dengan senduk nasi
-주걱에 밥풀이 말라붙었어=Biji-bijian beras telah kering dan melekat pada senduk nasi
-밥 다 되면 주걱으로 한 번 섞어=Bila nasi dah masak, kacau sekali dengan dayung
-주걱 어디 뒀어=Di manakah anda meletakkan dayung padi?
-
 # --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
 향초 켜 놓고 자면 안 돼=Jangan tertidur dengan lilin wangi yang menyala
 이 향초 냄새 진짜 좋다=Bau lilin wangi ini sungguh harum
@@ -39657,3 +39650,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 꽃이 시들었어, 꽃병에서 빼=Bunga layu, keluarkan dari pasu
 꽃병이 쓰러질 것 같아, 안쪽으로 놔=Pasu itu mungkin terjatuh, jadi gerakkan ia lebih jauh ke belakang
 꽃 꽂을 꽃병이 없어=Tiada pasu untuk meletakkan bunga
+
+# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
+주걱에 물 묻히면 밥이 안 붙어=Kalau basahkan kayuh padi, nasi tak melekat
+주걱으로 밥 좀 퍼 줘=Sendukkan nasi untuk saya dengan senduk nasi
+주걱에 밥풀이 말라붙었어=Biji-bijian beras telah kering dan melekat pada senduk nasi
+밥 다 되면 주걱으로 한 번 섞어=Bila nasi dah masak, kacau sekali dengan dayung
+주걱 어디 뒀어=Di manakah anda meletakkan dayung padi?

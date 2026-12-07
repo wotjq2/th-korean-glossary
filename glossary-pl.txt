@@ -52161,13 +52161,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 밥그릇 물에 좀 담가 놔=Namocz miseczki ryżowe w wodzie
 밥그릇 하나 더 꺼내 줘=Wyjmij jeszcze jedną miskę ryżu
 
-# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
-주걱에 물 묻히면 밥이 안 붙어=Jeśli zmoczysz łopatkę do ryżu, ryż nie będzie się sklejał
-주걱으로 밥 좀 퍼 줘=Nabierz dla mnie trochę ryżu łyżką do ryżu
-주걱에 밥풀이 말라붙었어=Ziarna ryżu wyschły i przykleiły się do łyżki ryżu
-밥 다 되면 주걱으로 한 번 섞어=Gdy ryż będzie gotowy, zamieszaj go raz łopatką do ryżu
-주걱 어디 뒀어=Gdzie położyłeś wiosło ryżowe?
-
 # --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
 향초 켜 놓고 자면 안 돼=Nie zasypiaj przy palącej się świecy zapachowej
 이 향초 냄새 진짜 좋다=Ta świeca zapachowa pachnie naprawdę ładnie
@@ -52187,3 +52180,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 꽃이 시들었어, 꽃병에서 빼=Kwiaty zwiędły, wyjmij je z wazonu
 꽃병이 쓰러질 것 같아, 안쪽으로 놔=Wazon może się przewrócić, więc odsuń go dalej
 꽃 꽂을 꽃병이 없어=Nie ma wazonu, w którym można umieścić kwiaty
+
+# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
+주걱에 물 묻히면 밥이 안 붙어=Jeśli zmoczysz łopatkę do ryżu, ryż nie będzie się sklejał
+주걱으로 밥 좀 퍼 줘=Nabierz dla mnie trochę ryżu łyżką do ryżu
+주걱에 밥풀이 말라붙었어=Ziarna ryżu wyschły i przykleiły się do łyżki ryżu
+밥 다 되면 주걱으로 한 번 섞어=Gdy ryż będzie gotowy, zamieszaj go raz łopatką do ryżu
+주걱 어디 뒀어=Gdzie położyłeś wiosło ryżowe?
