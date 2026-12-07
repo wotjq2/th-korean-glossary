@@ -82095,13 +82095,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 고무장갑 끼고 돌리면 잘 열려=It opens easily if you twist it with rubber gloves on
 뚜껑 따다가 손 베었어=I cut my hand opening the lid
 
-# --- 대화 2317: 메신저 자주 쓰는 말 2197 (영화 대사 — 호일) (2026-12-07) ---
-남은 건 호일로 싸 둬=Wrap the leftovers in foil
-호일은 전자레인지에 넣으면 안 돼=You must not put foil in the microwave
-고구마를 호일에 싸서 구웠어=I wrapped sweet potatoes in foil and roasted them
-호일 반짝이는 쪽이 안쪽이야=Does the shiny side of the foil go on the inside?
-호일 깔고 구우면 설거지가 편해=If you line the pan with foil, washing up is easier
-
 # --- 대화 2318: 메신저 자주 쓰는 말 2198 (영화 대사 — 밀폐용기) (2026-12-07) ---
 밀폐용기 뚜껑 짝이 안 맞아=The lids do not match the containers
 김치 담았더니 냄새가 안 빠져=I kept kimchi in it, and the smell will not come out
@@ -82136,3 +82129,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 과일에 이쑤시개 꽂아 놨어=I stuck toothpicks in the fruit
 이 쑤실 때는 입 가려=Cover your mouth when you use a toothpick
 식당 나갈 때 이쑤시개 하나 챙겨 가=Grab a toothpick on your way out of the restaurant
+
+# --- 대화 2317: 메신저 자주 쓰는 말 2197 (영화 대사 — 호일) (2026-12-07) ---
+남은 건 호일로 싸 둬=Wrap the leftovers in foil
+호일은 전자레인지에 넣으면 안 돼=You must not put foil in the microwave
+고구마를 호일에 싸서 구웠어=I wrapped sweet potatoes in foil and roasted them
+호일 반짝이는 쪽이 안쪽이야=Does the shiny side of the foil go on the inside?
+호일 깔고 구우면 설거지가 편해=If you line the pan with foil, washing up is easier

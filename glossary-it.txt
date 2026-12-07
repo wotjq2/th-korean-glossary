@@ -48918,13 +48918,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 고무장갑 끼고 돌리면 잘 열려=Si apre facilmente se lo giri indossando i guanti di gomma
 뚜껑 따다가 손 베었어=Mi sono tagliato la mano aprendo il coperchio
 
-# --- 대화 2317: 메신저 자주 쓰는 말 2197 (영화 대사 — 호일) (2026-12-07) ---
-남은 건 호일로 싸 둬=Avvolgi gli avanzi nella carta stagnola
-호일은 전자레인지에 넣으면 안 돼=Non devi mettere la pellicola nel microonde
-고구마를 호일에 싸서 구웠어=Ho avvolto le patate dolci nella carta stagnola e le ho arrostite
-호일 반짝이는 쪽이 안쪽이야=Il lato lucido della pellicola va all'interno?
-호일 깔고 구우면 설거지가 편해=Se rivesti la padella con un foglio di alluminio, lavare i piatti sarà più semplice
-
 # --- 대화 2318: 메신저 자주 쓰는 말 2198 (영화 대사 — 밀폐용기) (2026-12-07) ---
 밀폐용기 뚜껑 짝이 안 맞아=I coperchi non corrispondono ai contenitori
 김치 담았더니 냄새가 안 빠져=Ci ho messo dentro il kimchi e l'odore non uscirà
@@ -48959,3 +48952,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 과일에 이쑤시개 꽂아 놨어=Ho infilato degli stuzzicadenti nella frutta
 이 쑤실 때는 입 가려=Copriti la bocca quando usi uno stuzzicadenti
 식당 나갈 때 이쑤시개 하나 챙겨 가=Prendi uno stuzzicadenti mentre esci dal ristorante
+
+# --- 대화 2317: 메신저 자주 쓰는 말 2197 (영화 대사 — 호일) (2026-12-07) ---
+남은 건 호일로 싸 둬=Avvolgi gli avanzi nella carta stagnola
+호일은 전자레인지에 넣으면 안 돼=Non devi mettere la pellicola nel microonde
+고구마를 호일에 싸서 구웠어=Ho avvolto le patate dolci nella carta stagnola e le ho arrostite
+호일 반짝이는 쪽이 안쪽이야=Il lato lucido della pellicola va all'interno?
+호일 깔고 구우면 설거지가 편해=Se rivesti la padella con un foglio di alluminio, lavare i piatti sarà più semplice

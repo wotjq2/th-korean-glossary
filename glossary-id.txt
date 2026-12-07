@@ -66282,13 +66282,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 고무장갑 끼고 돌리면 잘 열려=Ini terbuka dengan mudah jika Anda memutarnya dengan sarung tangan karet
 뚜껑 따다가 손 베었어=Aku memotong tanganku saat membuka tutupnya
 
-# --- 대화 2317: 메신저 자주 쓰는 말 2197 (영화 대사 — 호일) (2026-12-07) ---
-남은 건 호일로 싸 둬=Bungkus sisa makanan dengan kertas timah
-호일은 전자레인지에 넣으면 안 돼=Anda tidak boleh memasukkan kertas timah ke dalam microwave
-고구마를 호일에 싸서 구웠어=Saya membungkus ubi dengan kertas timah dan memanggangnya
-호일 반짝이는 쪽이 안쪽이야=Apakah sisi foil yang mengkilat masuk ke dalam?
-호일 깔고 구우면 설거지가 편해=Jika Anda melapisi loyang dengan kertas timah, mencucinya akan lebih mudah
-
 # --- 대화 2318: 메신저 자주 쓰는 말 2198 (영화 대사 — 밀폐용기) (2026-12-07) ---
 밀폐용기 뚜껑 짝이 안 맞아=Tutupnya tidak sesuai dengan wadahnya
 김치 담았더니 냄새가 안 빠져=Saya menyimpan kimchi di dalamnya, dan baunya tidak keluar
@@ -66323,3 +66316,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 과일에 이쑤시개 꽂아 놨어=Saya menusukkan tusuk gigi ke dalam buah
 이 쑤실 때는 입 가려=Tutupi mulut Anda saat menggunakan tusuk gigi
 식당 나갈 때 이쑤시개 하나 챙겨 가=Ambil tusuk gigi saat Anda keluar dari restoran
+
+# --- 대화 2317: 메신저 자주 쓰는 말 2197 (영화 대사 — 호일) (2026-12-07) ---
+남은 건 호일로 싸 둬=Bungkus sisa makanan dengan kertas timah
+호일은 전자레인지에 넣으면 안 돼=Anda tidak boleh memasukkan kertas timah ke dalam microwave
+고구마를 호일에 싸서 구웠어=Saya membungkus ubi dengan kertas timah dan memanggangnya
+호일 반짝이는 쪽이 안쪽이야=Apakah sisi foil yang mengkilat masuk ke dalam?
+호일 깔고 구우면 설거지가 편해=Jika Anda melapisi loyang dengan kertas timah, mencucinya akan lebih mudah

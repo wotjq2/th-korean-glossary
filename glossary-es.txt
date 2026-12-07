@@ -76166,13 +76166,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 고무장갑 끼고 돌리면 잘 열려=Se abre fácilmente si lo giras con guantes de goma.
 뚜껑 따다가 손 베었어=Me corté la mano abriendo la tapa
 
-# --- 대화 2317: 메신저 자주 쓰는 말 2197 (영화 대사 — 호일) (2026-12-07) ---
-남은 건 호일로 싸 둬=Envolver las sobras en papel de aluminio.
-호일은 전자레인지에 넣으면 안 돼=No debes poner papel de aluminio en el microondas.
-고구마를 호일에 싸서 구웠어=Envolví batatas en papel de aluminio y las asé.
-호일 반짝이는 쪽이 안쪽이야=¿El lado brillante del papel de aluminio va hacia adentro?
-호일 깔고 구우면 설거지가 편해=Si cubres la sartén con papel de aluminio, lavar es más fácil.
-
 # --- 대화 2318: 메신저 자주 쓰는 말 2198 (영화 대사 — 밀폐용기) (2026-12-07) ---
 밀폐용기 뚜껑 짝이 안 맞아=Las tapas no coinciden con los contenedores.
 김치 담았더니 냄새가 안 빠져=Dejé kimchi dentro y el olor no sale.
@@ -76206,3 +76199,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 과일에 이쑤시개 꽂아 놨어=Clavé palillos en la fruta.
 이 쑤실 때는 입 가려=Cúbrete la boca cuando uses un palillo.
 식당 나갈 때 이쑤시개 하나 챙겨 가=Coge un palillo al salir del restaurante.
+
+# --- 대화 2317: 메신저 자주 쓰는 말 2197 (영화 대사 — 호일) (2026-12-07) ---
+남은 건 호일로 싸 둬=Envolver las sobras en papel de aluminio.
+호일은 전자레인지에 넣으면 안 돼=No debes poner papel de aluminio en el microondas.
+고구마를 호일에 싸서 구웠어=Envolví batatas en papel de aluminio y las asé.
+호일 반짝이는 쪽이 안쪽이야=¿El lado brillante del papel de aluminio va hacia adentro?
+호일 깔고 구우면 설거지가 편해=Si cubres la sartén con papel de aluminio, lavar es más fácil.

@@ -76156,12 +76156,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 고무장갑 끼고 돌리면 잘 열려=Il s'ouvre facilement si vous le tournez avec des gants en caoutchouc.
 뚜껑 따다가 손 베었어=Je me suis coupé la main en ouvrant le couvercle
 
-# --- 대화 2317: 메신저 자주 쓰는 말 2197 (영화 대사 — 호일) (2026-12-07) ---
-남은 건 호일로 싸 둬=Enveloppez les restes dans du papier aluminium
-호일은 전자레인지에 넣으면 안 돼=Vous ne devez pas mettre de papier d'aluminium au micro-ondes
-고구마를 호일에 싸서 구웠어=J'ai enveloppé des patates douces dans du papier d'aluminium et je les ai rôties
-호일 깔고 구우면 설거지가 편해=Si vous recouvrez la casserole de papier d'aluminium, la vaisselle est plus facile
-
 # --- 대화 2318: 메신저 자주 쓰는 말 2198 (영화 대사 — 밀폐용기) (2026-12-07) ---
 밀폐용기 뚜껑 짝이 안 맞아=Les couvercles ne correspondent pas aux conteneurs
 김치 담았더니 냄새가 안 빠져=J'ai gardé du kimchi dedans et l'odeur ne sort pas
@@ -76196,3 +76190,9 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 과일에 이쑤시개 꽂아 놨어=J'ai mis des cure-dents dans les fruits
 이 쑤실 때는 입 가려=Couvrez-vous la bouche lorsque vous utilisez un cure-dent
 식당 나갈 때 이쑤시개 하나 챙겨 가=Prenez un cure-dent en sortant du restaurant
+
+# --- 대화 2317: 메신저 자주 쓰는 말 2197 (영화 대사 — 호일) (2026-12-07) ---
+남은 건 호일로 싸 둬=Enveloppez les restes dans du papier aluminium
+호일은 전자레인지에 넣으면 안 돼=Vous ne devez pas mettre de papier d'aluminium au micro-ondes
+고구마를 호일에 싸서 구웠어=J'ai enveloppé des patates douces dans du papier d'aluminium et je les ai rôties
+호일 깔고 구우면 설거지가 편해=Si vous recouvrez la casserole de papier d'aluminium, la vaisselle est plus facile
