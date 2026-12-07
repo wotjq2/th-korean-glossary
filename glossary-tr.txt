@@ -45905,3 +45905,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 천장에서 물 새, 양동이 갖다 대=Tavandan su sızıyor altına kova koyun
 양동이가 무거워서 못 들겠어=Kova kaldıramayacağım kadar ağır
 양동이에 구멍 났나 봐, 물이 새=Sanırım kovada delik var, sızdırıyor
+
+# --- 대화 2380: 메신저 자주 쓰는 말 2260 (영화 대사 — 젓가락) (2026-12-07) ---
+젓가락 짝이 안 맞아=Bu yemek çubukları eşleşmiyor
+나무젓가락 하나 더 주세요=Bir çift tek kullanımlık yemek çubuğu daha lütfen
+젓가락 떨어뜨렸어, 새 거 주세요=Yemek çubuklarımı düşürdüm, lütfen bana yeni bir çift getir
+젓가락질 잘하네=Yemek çubuklarıyla aranız iyi
+젓가락으로 그릇 두드리지 마=Yemek çubuklarınızla kaseye vurmayın
