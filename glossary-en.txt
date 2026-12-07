@@ -82601,13 +82601,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 신발끈 두 번 묶어야 안 풀려=Tie your shoelaces in a double knot so they do not come loose
 신발끈이 끊어졌어=My shoelace snapped
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Be careful not to cut your fingers on the grater
-무 좀 강판에 갈아 줘=Grate some radish for me
-생강은 강판에 갈아서 넣어=Grate the ginger before you add it
-강판에 낀 건 칫솔로 닦아=Clean the bits stuck in the grater with a toothbrush
-강판에 끝까지 갈지 말고 조금 남겨=Do not grate it all the way down, leave a little
-
 # --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
 머리끈 하나만 빌려줄래=Can I borrow a hair tie?
 머리끈을 손목에 차고 다녀=I always keep a hair tie on my wrist
@@ -82670,3 +82663,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 놀이기구 타기 전에 우비 나눠 준대=I heard they hand out raincoats before the water ride
 편의점에서 일회용 우비 샀어=I bought a disposable raincoat at the convenience store
 우비 입었는데도 바지가 다 젖었어=My pants got wet even though I wore a raincoat
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Be careful not to cut your fingers on the grater
+무 좀 강판에 갈아 줘=Grate some radish for me
+생강은 강판에 갈아서 넣어=Grate the ginger before you add it
+강판에 낀 건 칫솔로 닦아=Clean the bits stuck in the grater with a toothbrush
+강판에 끝까지 갈지 말고 조금 남겨=Do not grate it all the way down, leave a little

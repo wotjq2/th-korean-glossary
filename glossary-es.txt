@@ -76666,13 +76666,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 신발끈 두 번 묶어야 안 풀려=Ata tus cordones con doble nudo para que no se suelten
 신발끈이 끊어졌어=Se me rompió el cordón del zapato
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Tenga cuidado de no cortarse los dedos con el rallador.
-무 좀 강판에 갈아 줘=Ralla un poco de rábano para mí.
-생강은 강판에 갈아서 넣어=Ralla el jengibre antes de agregarlo.
-강판에 낀 건 칫솔로 닦아=Limpiar los trozos pegados en el rallador con un cepillo de dientes.
-강판에 끝까지 갈지 말고 조금 남겨=No lo ralles del todo, deja un poco
-
 # --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
 머리끈 하나만 빌려줄래=¿Me pueden prestar una goma para el pelo?
 머리끈을 손목에 차고 다녀=Siempre llevo un lazo para el cabello en mi muñeca.
@@ -76734,3 +76727,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 놀이기구 타기 전에 우비 나눠 준대=Escuché que repartieron impermeables antes del paseo acuático.
 편의점에서 일회용 우비 샀어=Compré un impermeable desechable en la tienda de conveniencia.
 우비 입었는데도 바지가 다 젖었어=Mis pantalones se mojaron a pesar de que llevaba impermeable.
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Tenga cuidado de no cortarse los dedos con el rallador.
+무 좀 강판에 갈아 줘=Ralla un poco de rábano para mí.
+생강은 강판에 갈아서 넣어=Ralla el jengibre antes de agregarlo.
+강판에 낀 건 칫솔로 닦아=Limpiar los trozos pegados en el rallador con un cepillo de dientes.
+강판에 끝까지 갈지 말고 조금 남겨=No lo ralles del todo, deja un poco

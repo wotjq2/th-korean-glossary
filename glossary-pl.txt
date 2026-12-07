@@ -52024,13 +52024,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 신발끈 두 번 묶어야 안 풀려=Zawiąż sznurowadła w podwójny węzeł, aby się nie poluzowały
 신발끈이 끊어졌어=Pękło mi sznurowadło
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Uważaj, aby nie skaleczyć palców na tarce
-무 좀 강판에 갈아 줘=Zetrzyj dla mnie trochę rzodkiewki
-생강은 강판에 갈아서 넣어=Zetrzyj imbir przed dodaniem
-강판에 낀 건 칫솔로 닦아=Za pomocą szczoteczki do zębów oczyść kawałki, które utknęły na tarce
-강판에 끝까지 갈지 말고 조금 남겨=Nie rozcieraj go do końca, zostaw trochę
-
 # --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
 머리끈 하나만 빌려줄래=Czy mogę pożyczyć gumkę do włosów?
 머리끈을 손목에 차고 다녀=Zawsze noszę gumkę do włosów na nadgarstku
@@ -52092,3 +52085,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 놀이기구 타기 전에 우비 나눠 준대=Słyszałem, że rozdawali płaszcze przeciwdeszczowe przed przejażdżką wodną
 편의점에서 일회용 우비 샀어=Kupiłam w sklepie jednorazowy płaszcz przeciwdeszczowy
 우비 입었는데도 바지가 다 젖었어=Moje spodnie zamoczyły się, mimo że miałem na sobie płaszcz przeciwdeszczowy
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Uważaj, aby nie skaleczyć palców na tarce
+무 좀 강판에 갈아 줘=Zetrzyj dla mnie trochę rzodkiewki
+생강은 강판에 갈아서 넣어=Zetrzyj imbir przed dodaniem
+강판에 낀 건 칫솔로 닦아=Za pomocą szczoteczki do zębów oczyść kawałki, które utknęły na tarce
+강판에 끝까지 갈지 말고 조금 남겨=Nie rozcieraj go do końca, zostaw trochę

@@ -45946,13 +45946,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 신발끈 두 번 묶어야 안 풀려=Ayakkabınızın bağcıklarını çift düğümle bağlayın ki gevşemesinler
 신발끈이 끊어졌어=Ayakkabımın bağcığı koptu
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Parmaklarınızı rende üzerinde kesmemeye dikkat edin
-무 좀 강판에 갈아 줘=Benim için biraz turp rendele
-생강은 강판에 갈아서 넣어=Eklemeden önce zencefili rendeleyin
-강판에 낀 건 칫솔로 닦아=Rendeye sıkışan parçaları diş fırçasıyla temizleyin
-강판에 끝까지 갈지 말고 조금 남겨=Tamamen rendelemeyin, biraz bırakın
-
 # --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
 머리끈 하나만 빌려줄래=Saç tokasını ödünç alabilir miyim?
 머리끈을 손목에 차고 다녀=Bileğimde her zaman saç tokası bulundururum
@@ -46014,3 +46007,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 놀이기구 타기 전에 우비 나눠 준대=Su yolculuğundan önce yağmurluk dağıttıklarını duydum
 편의점에서 일회용 우비 샀어=Marketten tek kullanımlık bir yağmurluk aldım
 우비 입었는데도 바지가 다 젖었어=Yağmurluk giymeme rağmen pantolonum ıslandı
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Parmaklarınızı rende üzerinde kesmemeye dikkat edin
+무 좀 강판에 갈아 줘=Benim için biraz turp rendele
+생강은 강판에 갈아서 넣어=Eklemeden önce zencefili rendeleyin
+강판에 낀 건 칫솔로 닦아=Rendeye sıkışan parçaları diş fırçasıyla temizleyin
+강판에 끝까지 갈지 말고 조금 남겨=Tamamen rendelemeyin, biraz bırakın

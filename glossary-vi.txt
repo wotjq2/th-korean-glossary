@@ -69673,13 +69673,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 신발끈 두 번 묶어야 안 풀려=Buộc dây giày của bạn thành nút thắt đôi để chúng không bị lỏng
 신발끈이 끊어졌어=Dây giày của tôi bị đứt
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Hãy cẩn thận để không cắt ngón tay của bạn trên dụng cụ vắt
-무 좀 강판에 갈아 줘=Bào một ít củ cải cho tôi
-생강은 강판에 갈아서 넣어=Nghiền gừng trước khi thêm vào
-강판에 낀 건 칫솔로 닦아=Làm sạch các mảnh vụn bị kẹt trong dụng cụ xay bằng bàn chải đánh răng
-강판에 끝까지 갈지 말고 조금 남겨=Đừng bào hết mà để lại một ít
-
 # --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
 머리끈 하나만 빌려줄래=Tôi có thể mượn dây buộc tóc được không?
 머리끈을 손목에 차고 다녀=Tôi luôn đeo một chiếc dây buộc tóc ở cổ tay
@@ -69742,3 +69735,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 놀이기구 타기 전에 우비 나눠 준대=Tôi nghe nói họ phát áo mưa trước chuyến đi dưới nước
 편의점에서 일회용 우비 샀어=Tôi mua áo mưa dùng một lần ở cửa hàng tiện lợi
 우비 입었는데도 바지가 다 젖었어=Quần của tôi bị ướt dù tôi đã mặc áo mưa
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+무 좀 강판에 갈아 줘=Bào một ít củ cải cho tôi
+생강은 강판에 갈아서 넣어=Nghiền gừng trước khi thêm vào
+강판에 낀 건 칫솔로 닦아=Làm sạch các mảnh vụn bị kẹt trong dụng cụ xay bằng bàn chải đánh răng
+강판에 끝까지 갈지 말고 조금 남겨=Đừng bào hết mà để lại một ít

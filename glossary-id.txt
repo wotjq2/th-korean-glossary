@@ -66783,13 +66783,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 신발끈 두 번 묶어야 안 풀려=Ikat tali sepatu Anda dengan simpul ganda agar tidak lepas
 신발끈이 끊어졌어=Tali sepatuku putus
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Hati-hati jangan sampai jari Anda tergores di parutan
-무 좀 강판에 갈아 줘=Parut lobak untukku
-생강은 강판에 갈아서 넣어=Parut jahe sebelum Anda menambahkannya
-강판에 낀 건 칫솔로 닦아=Bersihkan bagian yang tersangkut di parutan dengan sikat gigi
-강판에 끝까지 갈지 말고 조금 남겨=Jangan diparut seluruhnya, sisakan sedikit saja
-
 # --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
 머리끈 하나만 빌려줄래=Bisakah saya meminjam ikat rambut?
 머리끈을 손목에 차고 다녀=Saya selalu menyimpan ikat rambut di pergelangan tangan saya
@@ -66852,3 +66845,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 놀이기구 타기 전에 우비 나눠 준대=Saya mendengar mereka membagikan jas hujan sebelum naik air
 편의점에서 일회용 우비 샀어=Saya membeli jas hujan sekali pakai di toko serba ada
 우비 입었는데도 바지가 다 젖었어=Celanaku basah padahal aku memakai jas hujan
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Hati-hati jangan sampai jari Anda tergores di parutan
+무 좀 강판에 갈아 줘=Parut lobak untukku
+생강은 강판에 갈아서 넣어=Parut jahe sebelum Anda menambahkannya
+강판에 낀 건 칫솔로 닦아=Bersihkan bagian yang tersangkut di parutan dengan sikat gigi
+강판에 끝까지 갈지 말고 조금 남겨=Jangan diparut seluruhnya, sisakan sedikit saja

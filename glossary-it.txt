@@ -49418,13 +49418,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 신발끈 두 번 묶어야 안 풀려=Lega i lacci delle scarpe con un doppio nodo in modo che non si allentino
 신발끈이 끊어졌어=Mi si è spezzato il laccio delle scarpe
 
-# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
-강판에 갈 때 손 조심해=Fare attenzione a non tagliarsi le dita sulla grattugia
-무 좀 강판에 갈아 줘=Grattugia un po' di ravanello per me
-생강은 강판에 갈아서 넣어=Grattugiare lo zenzero prima di aggiungerlo
-강판에 낀 건 칫솔로 닦아=Pulisci i pezzetti rimasti nella grattugia con uno spazzolino da denti
-강판에 끝까지 갈지 말고 조금 남겨=Non grattugiarlo fino in fondo, lasciane un po'
-
 # --- 대화 2387: 메신저 자주 쓰는 말 2267 (영화 대사 — 머리끈) (2026-12-07) ---
 머리끈 하나만 빌려줄래=Posso prendere in prestito un elastico per i capelli?
 머리끈을 손목에 차고 다녀=Tengo sempre un elastico per capelli al polso
@@ -49487,3 +49480,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 놀이기구 타기 전에 우비 나눠 준대=Ho sentito che distribuiscono impermeabili prima del giro sull'acqua
 편의점에서 일회용 우비 샀어=Ho comprato un impermeabile usa e getta al minimarket
 우비 입었는데도 바지가 다 젖었어=I miei pantaloni si sono bagnati anche se indossavo un impermeabile
+
+# --- 대화 2385: 메신저 자주 쓰는 말 2265 (영화 대사 — 강판) (2026-12-07) ---
+강판에 갈 때 손 조심해=Fare attenzione a non tagliarsi le dita sulla grattugia
+무 좀 강판에 갈아 줘=Grattugia un po' di ravanello per me
+생강은 강판에 갈아서 넣어=Grattugiare lo zenzero prima di aggiungerlo
+강판에 낀 건 칫솔로 닦아=Pulisci i pezzetti rimasti nella grattugia con uno spazzolino da denti
+강판에 끝까지 갈지 말고 조금 남겨=Non grattugiarlo fino in fondo, lasciane un po'
