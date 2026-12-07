@@ -65735,3 +65735,9 @@ PC방 가자=Ayo main game di warnet
 자기 나라 음식을 만들어서 가져왔어=Mereka membuat makanan dari negara mereka dan membawanya ke sana
 쓰레기 버리는 날을 알려 줬어=Saya memberi tahu mereka hari apa mereka harus membuang sampah
 우리 애가 영어 배운다고 매일 놀러 가=Anak saya pergi ke rumah mereka setiap hari untuk belajar bahasa Inggris
+
+# --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
+이 서류 오늘 안에 퀵으로 보내 줘=Kirimkan dokumen-dokumen tersebut melalui kurir sepeda motor paling lambat akhir hari ini
+기사님이 십 분 뒤에 도착한대=Mereka bilang kurir akan tiba dalam sepuluh menit
+비 오는데 오토바이로 오시느라 고생하셨어요=Terima kasih sudah datang sejauh ini dengan sepeda motor di tengah hujan
+받는 사람 연락처 꼭 적어 주세요=Harap pastikan untuk menuliskan nomor telepon orang yang menerimanya

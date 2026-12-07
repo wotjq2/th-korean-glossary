@@ -50983,3 +50983,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 자기 나라 음식을 만들어서 가져왔어=Przygotowali żywność ze swojego kraju i przywieźli ją
 쓰레기 버리는 날을 알려 줬어=Powiedziałem im, w który dzień mają wynieść śmieci
 우리 애가 영어 배운다고 매일 놀러 가=Moje dziecko codziennie przychodzi do ich domu, aby uczyć się angielskiego
+
+# --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
+이 서류 오늘 안에 퀵으로 보내 줘=Wyślij te dokumenty kurierem motocyklowym do końca dnia dzisiejszego
+기사님이 십 분 뒤에 도착한대=Mówią, że kurier przyjedzie za dziesięć minut
+비 오는데 오토바이로 오시느라 고생하셨어요=Dziękuję, że przebyliście tę całą drogę motocyklem w deszczu
+받는 사람 연락처 꼭 적어 주세요=Prosimy pamiętać o zapisaniu numeru telefonu osoby odbierającej przesyłkę
