@@ -51384,3 +51384,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 공항 검색대에서 벨트 풀어야 해=Você tem que tirar o cinto na segurança do aeroporto
 벨트 버클이 고장 났어=A fivela do cinto está quebrada
 바지가 커서 벨트 없으면 흘러내려=As calças são muito grandes, então escorregam sem cinto
+
+# --- 대화 2392: 메신저 자주 쓰는 말 2272 (영화 대사 — 모자) (2026-12-07) ---
+햇볕 세니까 모자 쓰고 나가=O sol está forte, então use chapéu quando sair
+모자를 거꾸로 썼네=Você está com seu chapéu virado para trás
+바람에 모자가 날아갔어=O vento soprou meu chapéu
+실내에서는 모자 벗어=Tire o chapéu dentro de casa
