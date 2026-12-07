@@ -52944,13 +52944,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 한 번에 휙 뒤집어야 해=Sie müssen es mit einer schnellen Bewegung umdrehen
 뒤집개로 꾹 누르지 마=Drücken Sie es nicht mit dem Spatel nach unten
 
-# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
-아침마다 믹서기로 주스 갈아 마셔=Jeden Morgen mache ich Saft im Mixer
-뚜껑 꼭 누르고 돌려, 튄다=Drücken Sie den Deckel fest nach unten, bevor Sie ihn einschalten, sonst spritzt er
-새벽에 믹서기 돌리면 시끄러워=Der Betrieb des Mixers am frühen Morgen ist zu laut
-얼음 넣으면 칼날 상해=Wenn Sie Eis hineinlegen, werden die Klingen zerstört
-바나나랑 우유 넣고 갈아 줘=Mischen Sie für mich eine Banane mit etwas Milch
-
 # --- 대화 2334: 메신저 자주 쓰는 말 2214 (영화 대사 — 보온병) (2026-12-07) ---
 보온병에 따뜻한 차 담아 왔어=Ich habe warmen Tee in einer Thermoskanne mitgebracht
 아침에 넣은 물이 아직도 뜨거워=Das Wasser, das ich heute Morgen eingefüllt habe, ist immer noch heiß
@@ -52991,3 +52984,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 삑 소리 날 때까지 기다려=Warten Sie, bis es piept
 삼십칠 도면 괜찮아=37 Grad sind in Ordnung
 열이 삼십구 도까지 올랐어=Das Fieber stieg auf neununddreißig Grad
+
+# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
+아침마다 믹서기로 주스 갈아 마셔=Jeden Morgen mache ich Saft im Mixer
+뚜껑 꼭 누르고 돌려, 튄다=Drücken Sie den Deckel fest nach unten, bevor Sie ihn einschalten, sonst spritzt er
+새벽에 믹서기 돌리면 시끄러워=Der Betrieb des Mixers am frühen Morgen ist zu laut
+얼음 넣으면 칼날 상해=Wenn Sie Eis hineinlegen, werden die Klingen zerstört
+바나나랑 우유 넣고 갈아 줘=Mischen Sie für mich eine Banane mit etwas Milch

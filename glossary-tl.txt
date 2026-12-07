@@ -34862,13 +34862,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 한 번에 휙 뒤집어야 해=Kailangan mong i-flip ito sa isang mabilis na paggalaw
 뒤집개로 꾹 누르지 마=Huwag pindutin ito gamit ang spatula
 
-# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
-아침마다 믹서기로 주스 갈아 마셔=Tuwing umaga gumagawa ako ng juice sa blender
-뚜껑 꼭 누르고 돌려, 튄다=Pindutin nang husto ang takip bago mo ito i-on, o ito ay tumalsik
-새벽에 믹서기 돌리면 시끄러워=Masyadong maingay ang pagpapatakbo ng blender sa madaling araw
-얼음 넣으면 칼날 상해=Kung maglagay ka ng yelo, masisira ang mga blades
-바나나랑 우유 넣고 갈아 줘=Haluin mo ako ng saging na may kaunting gatas
-
 # --- 대화 2334: 메신저 자주 쓰는 말 2214 (영화 대사 — 보온병) (2026-12-07) ---
 보온병에 따뜻한 차 담아 왔어=Nagdala ako ng mainit na tsaa sa isang termos
 아침에 넣은 물이 아직도 뜨거워=Mainit pa ang tubig na nilagay ko kaninang umaga
@@ -34910,3 +34903,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 삑 소리 날 때까지 기다려=Maghintay hanggang mag-beep ito
 삼십칠 도면 괜찮아=Thirty-seven degrees ay maayos
 열이 삼십구 도까지 올랐어=Umabot sa tatlumpu't siyam na grado ang lagnat
+
+# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
+아침마다 믹서기로 주스 갈아 마셔=Tuwing umaga gumagawa ako ng juice sa blender
+뚜껑 꼭 누르고 돌려, 튄다=Pindutin nang husto ang takip bago mo ito i-on, o ito ay tumalsik
+새벽에 믹서기 돌리면 시끄러워=Masyadong maingay ang pagpapatakbo ng blender sa madaling araw
+얼음 넣으면 칼날 상해=Kung maglagay ka ng yelo, masisira ang mga blades
+바나나랑 우유 넣고 갈아 줘=Haluin mo ako ng saging na may kaunting gatas

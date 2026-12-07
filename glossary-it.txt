@@ -49057,13 +49057,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 한 번에 휙 뒤집어야 해=Devi girarlo con un movimento rapido
 뒤집개로 꾹 누르지 마=Non premerlo con la spatola
 
-# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
-아침마다 믹서기로 주스 갈아 마셔=Ogni mattina preparo il succo nel frullatore
-뚜껑 꼭 누르고 돌려, 튄다=Premi con forza il coperchio prima di accenderlo, altrimenti schizzerà
-새벽에 믹서기 돌리면 시끄러워=Far funzionare il frullatore la mattina presto è troppo rumoroso
-얼음 넣으면 칼날 상해=Se metti del ghiaccio, rovinerai le lame
-바나나랑 우유 넣고 갈아 줘=Per me frulla una banana con un po' di latte
-
 # --- 대화 2334: 메신저 자주 쓰는 말 2214 (영화 대사 — 보온병) (2026-12-07) ---
 보온병에 따뜻한 차 담아 왔어=Ho portato il tè caldo in un thermos
 아침에 넣은 물이 아직도 뜨거워=L'acqua che ho messo stamattina è ancora calda
@@ -49105,3 +49098,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 삑 소리 날 때까지 기다려=Attendere finché non viene emesso un segnale acustico
 삼십칠 도면 괜찮아=Trentasette gradi vanno bene
 열이 삼십구 도까지 올랐어=La febbre salì a trentanove gradi
+
+# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
+아침마다 믹서기로 주스 갈아 마셔=Ogni mattina preparo il succo nel frullatore
+뚜껑 꼭 누르고 돌려, 튄다=Premi con forza il coperchio prima di accenderlo, altrimenti schizzerà
+새벽에 믹서기 돌리면 시끄러워=Far funzionare il frullatore la mattina presto è troppo rumoroso
+얼음 넣으면 칼날 상해=Se metti del ghiaccio, rovinerai le lame
+바나나랑 우유 넣고 갈아 줘=Per me frulla una banana con un po' di latte

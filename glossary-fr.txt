@@ -76295,13 +76295,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 한 번에 휙 뒤집어야 해=Vous devez le retourner d'un seul mouvement rapide
 뒤집개로 꾹 누르지 마=Ne pas appuyer dessus avec la spatule
 
-# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
-아침마다 믹서기로 주스 갈아 마셔=Chaque matin, je fais du jus dans le mixeur
-뚜껑 꼭 누르고 돌려, 튄다=Appuyez fort sur le couvercle avant de l'allumer, sinon il éclaboussera
-새벽에 믹서기 돌리면 시끄러워=Faire fonctionner le mixeur tôt le matin est trop bruyant
-얼음 넣으면 칼날 상해=Si vous mettez de la glace, cela abîmera les lames
-바나나랑 우유 넣고 갈아 줘=Mélange une banane avec du lait pour moi
-
 # --- 대화 2334: 메신저 자주 쓰는 말 2214 (영화 대사 — 보온병) (2026-12-07) ---
 보온병에 따뜻한 차 담아 왔어=J'ai apporté du thé chaud dans un thermos
 아침에 넣은 물이 아직도 뜨거워=L'eau que j'ai mise ce matin est encore chaude
@@ -76342,3 +76335,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 삑 소리 날 때까지 기다려=Attendez qu'il bipe
 삼십칠 도면 괜찮아=Trente-sept degrés, c'est bien
 열이 삼십구 도까지 올랐어=La fièvre est montée jusqu'à trente-neuf degrés
+
+# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
+아침마다 믹서기로 주스 갈아 마셔=Chaque matin, je fais du jus dans le mixeur
+뚜껑 꼭 누르고 돌려, 튄다=Appuyez fort sur le couvercle avant de l'allumer, sinon il éclaboussera
+새벽에 믹서기 돌리면 시끄러워=Faire fonctionner le mixeur tôt le matin est trop bruyant
+얼음 넣으면 칼날 상해=Si vous mettez de la glace, cela abîmera les lames
+바나나랑 우유 넣고 갈아 줘=Mélange une banane avec du lait pour moi

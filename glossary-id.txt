@@ -66420,13 +66420,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 한 번에 휙 뒤집어야 해=Anda harus membaliknya dalam satu gerakan cepat
 뒤집개로 꾹 누르지 마=Jangan menekannya dengan spatula
 
-# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
-아침마다 믹서기로 주스 갈아 마셔=Setiap pagi saya membuat jus dengan blender
-뚜껑 꼭 누르고 돌려, 튄다=Tekan tutupnya dengan kuat sebelum Anda menyalakannya, jika tidak maka akan memercik
-새벽에 믹서기 돌리면 시끄러워=Menjalankan blender di pagi hari terlalu berisik
-얼음 넣으면 칼날 상해=Jika Anda memasukkan es ke dalamnya, bilahnya akan rusak
-바나나랑 우유 넣고 갈아 줘=Blender pisang dengan susu untuk saya
-
 # --- 대화 2334: 메신저 자주 쓰는 말 2214 (영화 대사 — 보온병) (2026-12-07) ---
 보온병에 따뜻한 차 담아 왔어=Saya membawa teh hangat dalam termos
 아침에 넣은 물이 아직도 뜨거워=Air yang saya masukkan pagi ini masih panas
@@ -66467,3 +66460,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 열 좀 재 보자=Biarkan saya mengukur suhu tubuh Anda
 삑 소리 날 때까지 기다려=Tunggu sampai berbunyi bip
 열이 삼십구 도까지 올랐어=Demamnya naik hingga tiga puluh sembilan derajat
+
+# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
+아침마다 믹서기로 주스 갈아 마셔=Setiap pagi saya membuat jus dengan blender
+뚜껑 꼭 누르고 돌려, 튄다=Tekan tutupnya dengan kuat sebelum Anda menyalakannya, jika tidak maka akan memercik
+새벽에 믹서기 돌리면 시끄러워=Menjalankan blender di pagi hari terlalu berisik
+얼음 넣으면 칼날 상해=Jika Anda memasukkan es ke dalamnya, bilahnya akan rusak
+바나나랑 우유 넣고 갈아 줘=Blender pisang dengan susu untuk saya

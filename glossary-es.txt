@@ -76304,13 +76304,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 한 번에 휙 뒤집어야 해=Tienes que darle la vuelta con un movimiento rápido.
 뒤집개로 꾹 누르지 마=No lo presiones con la espátula.
 
-# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
-아침마다 믹서기로 주스 갈아 마셔=Todas las mañanas hago jugo en la licuadora.
-뚜껑 꼭 누르고 돌려, 튄다=Presiona la tapa con fuerza antes de encenderla o salpicará.
-새벽에 믹서기 돌리면 시끄러워=Hacer funcionar la licuadora temprano en la mañana hace demasiado ruido
-얼음 넣으면 칼날 상해=Si le pones hielo, arruinará las cuchillas.
-바나나랑 우유 넣고 갈아 줘=Licúa un plátano con un poco de leche para mí.
-
 # --- 대화 2334: 메신저 자주 쓰는 말 2214 (영화 대사 — 보온병) (2026-12-07) ---
 보온병에 따뜻한 차 담아 왔어=Traje té caliente en un termo.
 아침에 넣은 물이 아직도 뜨거워=El agua que puse esta mañana todavía está caliente.
@@ -76352,3 +76345,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 삑 소리 날 때까지 기다려=Espere hasta que suene
 삼십칠 도면 괜찮아=Treinta y siete grados está bien.
 열이 삼십구 도까지 올랐어=La fiebre subió a treinta y nueve grados.
+
+# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
+아침마다 믹서기로 주스 갈아 마셔=Todas las mañanas hago jugo en la licuadora.
+뚜껑 꼭 누르고 돌려, 튄다=Presiona la tapa con fuerza antes de encenderla o salpicará.
+새벽에 믹서기 돌리면 시끄러워=Hacer funcionar la licuadora temprano en la mañana hace demasiado ruido
+얼음 넣으면 칼날 상해=Si le pones hielo, arruinará las cuchillas.
+바나나랑 우유 넣고 갈아 줘=Licúa un plátano con un poco de leche para mí.

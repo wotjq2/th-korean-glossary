@@ -45586,12 +45586,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 한 번에 휙 뒤집어야 해=Hızlı bir hareketle çevirmeniz gerekiyor
 뒤집개로 꾹 누르지 마=Spatula ile bastırmayın
 
-# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
-아침마다 믹서기로 주스 갈아 마셔=Her sabah blenderde meyve suyu hazırlarım
-뚜껑 꼭 누르고 돌려, 튄다=Açmadan önce kapağı sertçe bastırın, aksi takdirde sıçrar
-얼음 넣으면 칼날 상해=İçine buz koyarsanız bıçaklar bozulur
-바나나랑 우유 넣고 갈아 줘=Benim için bir muzu biraz sütle karıştır
-
 # --- 대화 2334: 메신저 자주 쓰는 말 2214 (영화 대사 — 보온병) (2026-12-07) ---
 보온병에 따뜻한 차 담아 왔어=Termosta sıcak çay getirdim
 아침에 넣은 물이 아직도 뜨거워=Bu sabah koyduğum su hala sıcak
@@ -45633,3 +45627,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 삑 소리 날 때까지 기다려=Bip sesi duyulana kadar bekleyin
 삼십칠 도면 괜찮아=Otuz yedi derece gayet iyi
 열이 삼십구 도까지 올랐어=Ateş otuz dokuz dereceye çıktı
+
+# --- 대화 2333: 메신저 자주 쓰는 말 2213 (영화 대사 — 믹서기) (2026-12-07) ---
+아침마다 믹서기로 주스 갈아 마셔=Her sabah blenderde meyve suyu hazırlarım
+뚜껑 꼭 누르고 돌려, 튄다=Açmadan önce kapağı sertçe bastırın, aksi takdirde sıçrar
+새벽에 믹서기 돌리면 시끄러워=Blenderin sabah erken çalıştırılması çok gürültülü oluyor
+얼음 넣으면 칼날 상해=İçine buz koyarsanız bıçaklar bozulur
+바나나랑 우유 넣고 갈아 줘=Benim için bir muzu biraz sütle karıştır
