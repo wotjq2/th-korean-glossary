@@ -76764,3 +76764,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 의자 바퀴가 하나 빠졌어=Une roue s'est détachée de la chaise
 의자 좀 당겨 앉아=Rapprochez votre chaise
 의자 높이 좀 낮춰 줘=Baisse un peu la chaise pour moi
+
+# --- 대화 2402: 메신저 자주 쓰는 말 2282 (영화 대사 — 책상) (2026-12-07) ---
+책상 위 좀 정리해=Rangez le dessus de votre bureau
+책상이 흔들려, 종이 좀 받쳐=Le bureau vacille, alors mets du papier plié sous son pied
+책상에 낙서하지 마=Ne gribouillez pas sur le bureau
+책상 서랍에 넣어 놨어=Je l'ai mis dans le tiroir du bureau
+책상 앞에 앉으면 졸려=J'ai sommeil dès que je suis assis à mon bureau

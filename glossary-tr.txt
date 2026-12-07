@@ -46054,3 +46054,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 의자 바퀴가 하나 빠졌어=Sandalyenin bir tekerleği yerinden çıktı
 의자 좀 당겨 앉아=Sandalyenizi yakına çekin
 의자 높이 좀 낮춰 줘=Benim için sandalyeyi biraz indir
+
+# --- 대화 2402: 메신저 자주 쓰는 말 2282 (영화 대사 — 책상) (2026-12-07) ---
+책상 위 좀 정리해=Masanızın üstünü düzenleyin
+책상이 흔들려, 종이 좀 받쳐=Masa sallanıyor, bu yüzden ayağının altına katlanmış bir kağıt koyun
+책상에 낙서하지 마=Masanın üzerine karalama yapmayın
+책상 서랍에 넣어 놨어=Masanın çekmecesine koydum
+책상 앞에 앉으면 졸려=Masama oturur oturmaz uykum geliyor

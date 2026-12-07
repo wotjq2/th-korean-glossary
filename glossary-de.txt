@@ -53413,3 +53413,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 의자 바퀴가 하나 빠졌어=Ein Rad löste sich vom Stuhl
 의자 좀 당겨 앉아=Ziehen Sie Ihren Stuhl näher heran
 의자 높이 좀 낮춰 줘=Senken Sie den Stuhl für mich etwas ab
+
+# --- 대화 2402: 메신저 자주 쓰는 말 2282 (영화 대사 — 책상) (2026-12-07) ---
+책상 위 좀 정리해=Räumen Sie die Oberseite Ihres Schreibtisches auf
+책상이 흔들려, 종이 좀 받쳐=Der Schreibtisch wackelt, also legen Sie etwas gefaltetes Papier unter das Bein
+책상에 낙서하지 마=Kritzeln Sie nicht auf dem Schreibtisch
+책상 서랍에 넣어 놨어=Ich habe es in die Schreibtischschublade gelegt
+책상 앞에 앉으면 졸려=Sobald ich an meinem Schreibtisch sitze, werde ich müde

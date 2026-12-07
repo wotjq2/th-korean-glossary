@@ -82710,3 +82710,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 의자 바퀴가 하나 빠졌어=One wheel came off the chair
 의자 좀 당겨 앉아=Pull your chair in closer
 의자 높이 좀 낮춰 줘=Lower the chair a little for me
+
+# --- 대화 2402: 메신저 자주 쓰는 말 2282 (영화 대사 — 책상) (2026-12-07) ---
+책상 위 좀 정리해=Tidy up the top of your desk
+책상이 흔들려, 종이 좀 받쳐=The desk wobbles, so put some folded paper under its leg
+책상에 낙서하지 마=Do not doodle on the desk
+책상 서랍에 넣어 놨어=I put it in the desk drawer
+책상 앞에 앉으면 졸려=I get sleepy as soon as I sit at my desk

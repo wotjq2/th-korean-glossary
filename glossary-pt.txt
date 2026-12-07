@@ -51451,3 +51451,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 의자 바퀴가 하나 빠졌어=Uma roda saiu da cadeira
 의자 좀 당겨 앉아=Puxe sua cadeira para mais perto
 의자 높이 좀 낮춰 줘=Abaixe um pouco a cadeira para mim
+
+# --- 대화 2402: 메신저 자주 쓰는 말 2282 (영화 대사 — 책상) (2026-12-07) ---
+책상 위 좀 정리해=Arrume o topo da sua mesa
+책상이 흔들려, 종이 좀 받쳐=A mesa balança, então coloque um papel dobrado embaixo da perna
+책상에 낙서하지 마=Não rabisque na mesa
+책상 서랍에 넣어 놨어=coloquei na gaveta da escrivaninha
+책상 앞에 앉으면 졸려=Eu fico com sono assim que sento na minha mesa

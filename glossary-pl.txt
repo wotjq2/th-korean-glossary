@@ -52132,3 +52132,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 의자 바퀴가 하나 빠졌어=Jedno koło spadło z krzesła
 의자 좀 당겨 앉아=Przysuń bliżej krzesło
 의자 높이 좀 낮춰 줘=Obniż trochę krzesło
+
+# --- 대화 2402: 메신저 자주 쓰는 말 2282 (영화 대사 — 책상) (2026-12-07) ---
+책상 위 좀 정리해=Uporządkuj blat swojego biurka
+책상이 흔들려, 종이 좀 받쳐=Biurko się chwieje, więc podłóż pod jego nogę złożony papier
+책상에 낙서하지 마=Nie bazgraj na biurku
+책상 서랍에 넣어 놨어=Włożyłem go do szuflady biurka
+책상 앞에 앉으면 졸려=Od razu zasypiam, gdy siadam przy biurku
