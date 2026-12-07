@@ -34516,16 +34516,16 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 화장으로 주근깨 가려 봐=Subukang takpan ng makeup ang mga pekas
 모자 써, 햇볕에 주근깨 생겨=Magsuot ng sombrero, ang araw ay magbibigay sa iyo ng mga pekas
 
-# --- 대화 2283: 메신저 자주 쓰는 말 2163 (영화 대사 — 쓰레기봉투) (2026-12-07) ---
-쓰레기봉투가 꽉 찼어, 묶어서 내놔=Puno na ang garbage bag, itali at ilabas
-봉투가 터져서 국물이 샜어=Napunit ang bag at tumagas ang sabaw
-쓰레기봉투 큰 걸로 사 와=Bumili ng malalaking supot ng basura
-아무 봉투에나 버리면 벌금 내=Kung ilalagay mo ang iyong basura sa anumang bag, pagmumultahin ka
-길고양이가 쓰레기봉투를 다 뜯어 놨어=Pinunit ng mga ligaw na pusa ang lahat ng mga bag ng basura
-
 # --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
 눈썹을 너무 진하게 그렸나 봐=Masyadong maitim yata ang kilay ko
 눈썹이 짝짝이야=Hindi magkatugma ang kilay ko
 눈썹 다듬어 줄까=Gusto mo bang putulin ko yang kilay mo?
 눈썹 없으니까 완전 딴 사람 같아=Kung walang kilay, mukha kang ibang tao
 땀 흘려서 눈썹이 다 지워졌어=Natanggal lahat ng make-up ko sa kilay dahil pinagpapawisan ako
+
+# --- 대화 2283: 메신저 자주 쓰는 말 2163 (영화 대사 — 쓰레기봉투) (2026-12-07) ---
+쓰레기봉투가 꽉 찼어, 묶어서 내놔=Puno na ang garbage bag, itali at ilabas
+봉투가 터져서 국물이 샜어=Napunit ang bag at tumagas ang sabaw
+쓰레기봉투 큰 걸로 사 와=Bumili ng malalaking supot ng basura
+아무 봉투에나 버리면 벌금 내=Kung ilalagay mo ang iyong basura sa anumang bag, pagmumultahin ka
+길고양이가 쓰레기봉투를 다 뜯어 놨어=Pinunit ng mga ligaw na pusa ang lahat ng mga bag ng basura

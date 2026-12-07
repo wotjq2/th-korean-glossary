@@ -52589,16 +52589,16 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 모자 써, 햇볕에 주근깨 생겨=Tragen Sie einen Hut, die Sonne wird Ihnen Sommersprossen bescheren
 어릴 때부터 주근깨가 콤플렉스였어=Seit ich klein war, bin ich mir meiner Sommersprossen bewusst
 
-# --- 대화 2283: 메신저 자주 쓰는 말 2163 (영화 대사 — 쓰레기봉투) (2026-12-07) ---
-쓰레기봉투가 꽉 찼어, 묶어서 내놔=Der Müllsack ist voll, binden Sie ihn zu und nehmen Sie ihn heraus
-봉투가 터져서 국물이 샜어=Der Beutel riss und die Suppe lief aus
-쓰레기봉투 큰 걸로 사 와=Kaufen Sie die großen Müllsäcke
-아무 봉투에나 버리면 벌금 내=Wenn Sie Ihren Müll in eine beliebige Tüte stecken, wird Ihnen ein Bußgeld auferlegt
-길고양이가 쓰레기봉투를 다 뜯어 놨어=Die streunenden Katzen rissen alle Müllsäcke auf
-
 # --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
 눈썹을 너무 진하게 그렸나 봐=Ich glaube, ich habe meine Augenbrauen zu dunkel gezeichnet
 눈썹이 짝짝이야=Meine Augenbrauen passen nicht zusammen
 눈썹 다듬어 줄까=Soll ich deine Augenbrauen kürzen?
 눈썹 없으니까 완전 딴 사람 같아=Ohne Augenbrauen siehst du aus wie ein ganz anderer Mensch
 땀 흘려서 눈썹이 다 지워졌어=Mein Augenbrauen-Make-up löste sich vollständig, weil ich schwitzte
+
+# --- 대화 2283: 메신저 자주 쓰는 말 2163 (영화 대사 — 쓰레기봉투) (2026-12-07) ---
+쓰레기봉투가 꽉 찼어, 묶어서 내놔=Der Müllsack ist voll, binden Sie ihn zu und nehmen Sie ihn heraus
+봉투가 터져서 국물이 샜어=Der Beutel riss und die Suppe lief aus
+쓰레기봉투 큰 걸로 사 와=Kaufen Sie die großen Müllsäcke
+아무 봉투에나 버리면 벌금 내=Wenn Sie Ihren Müll in eine beliebige Tüte stecken, wird Ihnen ein Bußgeld auferlegt
+길고양이가 쓰레기봉투를 다 뜯어 놨어=Die streunenden Katzen rissen alle Müllsäcke auf

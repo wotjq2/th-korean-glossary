@@ -75957,16 +75957,16 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 모자 써, 햇볕에 주근깨 생겨=Usa sombrero, el sol te pondrá pecas.
 어릴 때부터 주근깨가 콤플렉스였어=He sido consciente de mis pecas desde que era pequeña.
 
-# --- 대화 2283: 메신저 자주 쓰는 말 2163 (영화 대사 — 쓰레기봉투) (2026-12-07) ---
-쓰레기봉투가 꽉 찼어, 묶어서 내놔=La bolsa de basura está llena, átala y sácala.
-봉투가 터져서 국물이 샜어=La bolsa se rompió y la sopa se escapó.
-쓰레기봉투 큰 걸로 사 와=Compra las bolsas de basura grandes.
-아무 봉투에나 버리면 벌금 내=Si pones tu basura en cualquier bolsa, te multan
-길고양이가 쓰레기봉투를 다 뜯어 놨어=Los gatos callejeros abrieron todas las bolsas de basura.
-
 # --- 대화 2281: 메신저 자주 쓰는 말 2161 (영화 대사 — 눈썹) (2026-12-07) ---
 눈썹을 너무 진하게 그렸나 봐=Creo que me dibujé las cejas demasiado oscuras.
 눈썹이 짝짝이야=mis cejas no coinciden
 눈썹 다듬어 줄까=¿Quieres que te recorte las cejas?
 눈썹 없으니까 완전 딴 사람 같아=Sin cejas, pareces una persona completamente diferente
 땀 흘려서 눈썹이 다 지워졌어=Se me cayó todo el maquillaje de las cejas porque estaba sudando.
+
+# --- 대화 2283: 메신저 자주 쓰는 말 2163 (영화 대사 — 쓰레기봉투) (2026-12-07) ---
+쓰레기봉투가 꽉 찼어, 묶어서 내놔=La bolsa de basura está llena, átala y sácala.
+봉투가 터져서 국물이 샜어=La bolsa se rompió y la sopa se escapó.
+쓰레기봉투 큰 걸로 사 와=Compra las bolsas de basura grandes.
+아무 봉투에나 버리면 벌금 내=Si pones tu basura en cualquier bolsa, te multan
+길고양이가 쓰레기봉투를 다 뜯어 놨어=Los gatos callejeros abrieron todas las bolsas de basura.
