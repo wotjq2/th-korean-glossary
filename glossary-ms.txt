@@ -38898,13 +38898,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 폰에 계산기 있잖아=Telefon anda mempunyai kalkulator
 영 하나 더 붙였네=Anda menambah satu sifar terlalu banyak
 
-# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
-볼펜이 안 나와=Pen ini tidak akan menulis
-잉크 다 됐나 봐=Saya rasa dakwat sudah habis
-볼펜 빌려 가서 안 돌려줘=Orang meminjam pen saya dan tidak pernah mengembalikannya
-볼펜 똑딱거리지 마, 시끄러워=Berhenti klik pen anda, ia bising
-셔츠 주머니에 볼펜 자국 생겼어=Terdapat kesan pen pada poket baju saya
-
 # --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
 지우개 좀 빌려줄래=Bolehkah saya meminjam pemadam anda?
 세게 지우다가 종이가 찢어졌어=Saya memadam terlalu kuat dan mengoyakkan kertas itu
@@ -38945,3 +38938,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 졸업 사진 액자에 넣어 뒀어=Saya meletakkan gambar graduasi saya dalam bingkai
 액자 유리가 깨졌어=Kaca dalam bingkai itu pecah
 벽에 걸린 사진 다 우리 가족이야=Semua gambar di dinding adalah gambar keluarga kami
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+볼펜이 안 나와=Pena tidak menulis
+잉크 다 됐나 봐=Saya rasa dakwat sudah habis
+볼펜 빌려 가서 안 돌려줘=Orang meminjam pen saya dan tidak pernah mengembalikannya
+볼펜 똑딱거리지 마, 시끄러워=Berhenti klik pen anda, ia bising
+셔츠 주머니에 볼펜 자국 생겼어=Terdapat kesan pen pada poket baju saya

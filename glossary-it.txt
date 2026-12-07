@@ -48815,13 +48815,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 폰에 계산기 있잖아=Il tuo telefono ha una calcolatrice
 영 하나 더 붙였네=Hai aggiunto uno zero di troppo
 
-# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
-볼펜이 안 나와=Questa penna non scriverà
-잉크 다 됐나 봐=Penso che l'inchiostro sia finito
-볼펜 빌려 가서 안 돌려줘=La gente prende in prestito le mie penne e non le restituisce mai
-볼펜 똑딱거리지 마, 시끄러워=Smetti di fare clic sulla penna, è rumorosa
-셔츠 주머니에 볼펜 자국 생겼어=C'è una macchia di penna sul taschino della mia camicia
-
 # --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
 지우개 좀 빌려줄래=Posso prendere in prestito la tua gomma?
 세게 지우다가 종이가 찢어졌어=Ho cancellato con troppa forza e ho strappato la carta
@@ -48862,3 +48855,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 졸업 사진 액자에 넣어 뒀어=Ho messo la foto della mia laurea in una cornice
 액자 유리가 깨졌어=Si è rotto il vetro della cornice
 벽에 걸린 사진 다 우리 가족이야=Tutte le foto sul muro sono della nostra famiglia
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+볼펜이 안 나와=La penna non scrive
+잉크 다 됐나 봐=Penso che l'inchiostro sia finito
+볼펜 빌려 가서 안 돌려줘=La gente prende in prestito le mie penne e non le restituisce mai
+볼펜 똑딱거리지 마, 시끄러워=Smetti di fare clic sulla penna, è rumorosa
+셔츠 주머니에 볼펜 자국 생겼어=C'è una macchia di penna sul taschino della mia camicia

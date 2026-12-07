@@ -51424,12 +51424,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 폰에 계산기 있잖아=Twój telefon ma kalkulator
 영 하나 더 붙였네=Dodałeś o jedno zero za dużo
 
-# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
-잉크 다 됐나 봐=Myślę, że skończył się atrament
-볼펜 빌려 가서 안 돌려줘=Ludzie pożyczają moje długopisy i nigdy ich nie oddają
-볼펜 똑딱거리지 마, 시끄러워=Przestań klikać piórem, jest głośno
-셔츠 주머니에 볼펜 자국 생겼어=W kieszeni koszuli jest plama od długopisu
-
 # --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
 지우개 좀 빌려줄래=Czy mogę pożyczyć twoją gumkę?
 세게 지우다가 종이가 찢어졌어=Wymazałem za mocno i podarłem papier
@@ -51471,3 +51465,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 졸업 사진 액자에 넣어 뒀어=Oprawiłam zdjęcie dyplomowe w ramkę
 액자 유리가 깨졌어=Pękło szkło w ramce
 벽에 걸린 사진 다 우리 가족이야=Wszystkie zdjęcia na ścianie przedstawiają naszą rodzinę
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+볼펜이 안 나와=Pióro nie pisze
+잉크 다 됐나 봐=Myślę, że skończył się atrament
+볼펜 빌려 가서 안 돌려줘=Ludzie pożyczają moje długopisy i nigdy ich nie oddają
+볼펜 똑딱거리지 마, 시끄러워=Przestań klikać piórem, jest głośno
+셔츠 주머니에 볼펜 자국 생겼어=W kieszeni koszuli jest plama od długopisu

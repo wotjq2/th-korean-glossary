@@ -45347,13 +45347,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 폰에 계산기 있잖아=Telefonunuzda hesap makinesi var
 영 하나 더 붙였네=Bir sıfırı çok fazla ekledin
 
-# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
-볼펜이 안 나와=Bu kalem yazmayacak
-잉크 다 됐나 봐=Sanırım mürekkebi bitti
-볼펜 빌려 가서 안 돌려줘=İnsanlar kalemlerimi ödünç alıyor ve asla geri vermiyorlar
-볼펜 똑딱거리지 마, 시끄러워=Kaleminize tıklamayı bırakın, gürültülü
-셔츠 주머니에 볼펜 자국 생겼어=Gömleğimin cebinde kalem lekesi var
-
 # --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
 지우개 좀 빌려줄래=Silgini ödünç alabilir miyim?
 볼펜으로 쓴 건 안 지워져=Kalemle yazılanları silemezsin
@@ -45392,3 +45385,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 졸업 사진 액자에 넣어 뒀어=Mezuniyet fotoğrafımı çerçeveye koydum
 액자 유리가 깨졌어=Çerçevedeki cam kırıldı
 벽에 걸린 사진 다 우리 가족이야=Duvardaki tüm fotoğraflar ailemize ait
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+볼펜이 안 나와=Kalem yazmıyor
+잉크 다 됐나 봐=Sanırım mürekkebi bitti
+볼펜 빌려 가서 안 돌려줘=İnsanlar kalemlerimi ödünç alıyor ve asla geri vermiyorlar
+볼펜 똑딱거리지 마, 시끄러워=Kaleminize tıklamayı bırakın, gürültülü
+셔츠 주머니에 볼펜 자국 생겼어=Gömleğimin cebinde kalem lekesi var
