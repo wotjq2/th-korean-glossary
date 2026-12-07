@@ -52227,12 +52227,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 보자기는 버리지 말고 다시 써=Nie wyrzucaj materiału do pakowania, użyj go ponownie
 도시락을 보자기에 싸 줬어=Zapakowałem dla ciebie pudełko na drugie śniadanie w ściereczkę
 
-# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
-바구니에 과일 담아 와=Przynieś trochę owoców do koszyka
-소풍 바구니에 샌드위치 넣었어=Włożyłem kanapki do kosza piknikowego
-자전거 바구니에 가방 넣어=Włóż torbę do koszyka rowerowego
-바구니 손잡이가 끊어졌어=Ułamany uchwyt koszyka
-
 # --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
 건조대가 꽉 차서 더 못 널어=Suszarka jest pełna, więc nie mogę już wieszać
 건조대가 바람에 넘어졌어=Wieszak do suszenia przewrócił się na wietrze
@@ -52280,3 +52274,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 스위치를 눌렀는데 불이 안 들어와=Przekręciłem włącznik, ale kontrolka się nie zaświeciła
 화장실 불 켜 놓고 나왔지=Zostawiłeś włączone światło w łazience, prawda?
 스위치에 손이 안 닿아=Nie mogę dosięgnąć przełącznika
+
+# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
+바구니에 과일 담아 와=Przynieś trochę owoców do koszyka
+소풍 바구니에 샌드위치 넣었어=Włożyłem kanapki do kosza piknikowego
+자전거 바구니에 가방 넣어=Włóż torbę do koszyka rowerowego
+바구니 손잡이가 끊어졌어=Ułamany uchwyt koszyka

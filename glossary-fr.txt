@@ -76861,12 +76861,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 보자기는 버리지 말고 다시 써=Ne jetez pas le tissu d'emballage, réutilisez-le
 도시락을 보자기에 싸 줬어=J'ai enveloppé la boîte à lunch dans un tissu pour toi
 
-# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
-바구니에 과일 담아 와=Apportez des fruits dans un panier
-소풍 바구니에 샌드위치 넣었어=Je mets des sandwichs dans le panier pique-nique
-자전거 바구니에 가방 넣어=Mettez votre sac dans le panier à vélo
-바구니 손잡이가 끊어졌어=L'anse du panier s'est cassée
-
 # --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
 빨래 건조대 좀 펴 줘=Dépliez le séchoir à linge pour moi
 건조대가 꽉 차서 더 못 널어=Le séchoir est plein, je ne peux donc plus accrocher
@@ -76915,3 +76909,9 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 스위치를 눌렀는데 불이 안 들어와=J'ai appuyé sur l'interrupteur mais la lumière ne s'allume pas
 화장실 불 켜 놓고 나왔지=Vous avez laissé la lumière de la salle de bain allumée, n'est-ce pas ?
 스위치에 손이 안 닿아=Je ne parviens pas à atteindre le commutateur
+
+# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
+바구니에 과일 담아 와=Apportez des fruits dans un panier
+소풍 바구니에 샌드위치 넣었어=Je mets des sandwichs dans le panier pique-nique
+자전거 바구니에 가방 넣어=Mettez votre sac dans le panier à vélo
+바구니 손잡이가 끊어졌어=L'anse du panier s'est cassée

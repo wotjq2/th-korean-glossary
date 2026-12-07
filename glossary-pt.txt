@@ -51548,13 +51548,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 보자기는 버리지 말고 다시 써=Não jogue fora o pano de embrulho, use-o novamente
 도시락을 보자기에 싸 줬어=Embrulhei a lancheira em um pano para você
 
-# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
-바구니에 과일 담아 와=Traga algumas frutas em uma cesta
-소풍 바구니에 샌드위치 넣었어=Coloquei sanduíches na cesta de piquenique
-자전거 바구니에 가방 넣어=Coloque sua bolsa na cesta da bicicleta
-바구니 손잡이가 끊어졌어=A alça da cesta quebrou
-바구니 하나 가득 땄어=Eu escolhi uma cesta inteira
-
 # --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
 건조대가 꽉 차서 더 못 널어=O escorredor está cheio, então não posso mais pendurar
 건조대가 바람에 넘어졌어=O escorredor de roupas explodiu com o vento
@@ -51602,3 +51595,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 스위치를 눌렀는데 불이 안 들어와=Acionei o interruptor mas a luz não acende
 화장실 불 켜 놓고 나왔지=Você deixou a luz do banheiro acesa, certo?
 스위치에 손이 안 닿아=Não consigo alcançar o interruptor
+
+# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
+바구니에 과일 담아 와=Traga algumas frutas em uma cesta
+소풍 바구니에 샌드위치 넣었어=Coloquei sanduíches na cesta de piquenique
+자전거 바구니에 가방 넣어=Coloque sua bolsa na cesta da bicicleta
+바구니 손잡이가 끊어졌어=A alça da cesta quebrou
+바구니 하나 가득 땄어=Eu escolhi uma cesta inteira

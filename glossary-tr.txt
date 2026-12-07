@@ -46150,12 +46150,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 보자기는 버리지 말고 다시 써=Ambalaj bezini atmayın, tekrar kullanın
 도시락을 보자기에 싸 줬어=Öğle yemeği kutusunu senin için bir beze sardım
 
-# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
-바구니에 과일 담아 와=Sepete biraz meyve getir
-소풍 바구니에 샌드위치 넣었어=Piknik sepetine sandviç koydum
-자전거 바구니에 가방 넣어=Çantanızı bisiklet sepetine koyun
-바구니 손잡이가 끊어졌어=Sepetin sapı kırıldı
-
 # --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
 빨래 건조대 좀 펴 줘=Benim için çamaşır kurutma rafını aç
 건조대가 꽉 차서 더 못 널어=Kurutma rafı dolu, bu yüzden daha fazla asamayacağım
@@ -46204,3 +46198,9 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 스위치를 눌렀는데 불이 안 들어와=Anahtarı çevirdim ama ışık yanmıyor
 화장실 불 켜 놓고 나왔지=Banyonun ışığını açık bıraktın, değil mi?
 스위치에 손이 안 닿아=Anahtara ulaşamıyorum
+
+# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
+바구니에 과일 담아 와=Sepete biraz meyve getir
+소풍 바구니에 샌드위치 넣었어=Piknik sepetine sandviç koydum
+자전거 바구니에 가방 넣어=Çantanızı bisiklet sepetine koyun
+바구니 손잡이가 끊어졌어=Sepetin sapı kırıldı

@@ -82807,13 +82807,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 보자기는 버리지 말고 다시 써=Do not throw away the wrapping cloth, use it again
 도시락을 보자기에 싸 줬어=I wrapped the lunch box in a cloth for you
 
-# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
-바구니에 과일 담아 와=Bring some fruit in a basket
-소풍 바구니에 샌드위치 넣었어=I put sandwiches in the picnic basket
-자전거 바구니에 가방 넣어=Put your bag in the bicycle basket
-바구니 손잡이가 끊어졌어=The handle of the basket broke off
-바구니 하나 가득 땄어=I picked a whole basketful
-
 # --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
 빨래 건조대 좀 펴 줘=Unfold the clothes drying rack for me
 건조대가 꽉 차서 더 못 널어=The drying rack is full, so I cannot hang any more
@@ -82862,3 +82855,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 스위치를 눌렀는데 불이 안 들어와=I flipped the switch but the light will not come on
 화장실 불 켜 놓고 나왔지=You left the bathroom light on, right?
 스위치에 손이 안 닿아=I cannot reach the switch
+
+# --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
+바구니에 과일 담아 와=Bring some fruit in a basket
+소풍 바구니에 샌드위치 넣었어=I put sandwiches in the picnic basket
+자전거 바구니에 가방 넣어=Put your bag in the bicycle basket
+바구니 손잡이가 끊어졌어=The handle of the basket broke off
+바구니 하나 가득 땄어=I picked a whole basketful
