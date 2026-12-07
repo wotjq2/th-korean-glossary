@@ -65836,3 +65836,10 @@ PC방 가자=Ayo main game di warnet
 이렇게 큰 감자는 처음 봐=Saya belum pernah melihat kentang sebesar ini
 캔 감자는 그늘에 말려=Keringkan kentang yang sudah digali di tempat teduh
 오늘 저녁은 감자전이다=Malam ini, kami makan pancake kentang
+
+# --- 대화 2248: 메신저 자주 쓰는 말 2128 (영화 대사 — 염색) (2026-12-07) ---
+머리 밝은 갈색으로 염색할까=Haruskah saya mewarnai rambut saya menjadi coklat muda?
+뿌리가 검게 올라와서 다시 해야 해=Akar hitamnya sudah tumbuh, jadi saya harus melakukannya lagi
+두피가 따가워요=Kulit kepalaku perih
+염색하고 이틀은 감지 마세요=Jangan mencuci rambut selama dua hari setelah mewarnainya
+흰머리 가리려고 염색하는 거야=Saya mewarnainya untuk menutupi uban

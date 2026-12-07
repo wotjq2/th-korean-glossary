@@ -45005,3 +45005,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 이렇게 큰 감자는 처음 봐=Hiç bu kadar büyük bir patates görmemiştim
 캔 감자는 그늘에 말려=Kazılmış patatesleri gölgede kurutun
 오늘 저녁은 감자전이다=Bu akşam patatesli gözleme yiyoruz
+
+# --- 대화 2248: 메신저 자주 쓰는 말 2128 (영화 대사 — 염색) (2026-12-07) ---
+머리 밝은 갈색으로 염색할까=Saçlarımı açık kahverengiye mi boyamalıyım?
+뿌리가 검게 올라와서 다시 해야 해=Siyah kökler büyüyor, bu yüzden tekrar yapmam gerekiyor
+두피가 따가워요=Saç derim sızlıyor
+염색하고 이틀은 감지 마세요=Saçınızı boyadıktan sonra iki gün boyunca yıkamayın
+흰머리 가리려고 염색하는 거야=Gri saçları kapatmak için boyuyorum

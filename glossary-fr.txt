@@ -75709,3 +75709,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 이렇게 큰 감자는 처음 봐=Je n'ai jamais vu une si grosse pomme de terre
 캔 감자는 그늘에 말려=Sécher les pommes de terre déterrées à l'ombre
 오늘 저녁은 감자전이다=Ce soir, nous mangeons des galettes de pommes de terre
+
+# --- 대화 2248: 메신저 자주 쓰는 말 2128 (영화 대사 — 염색) (2026-12-07) ---
+머리 밝은 갈색으로 염색할까=Dois-je teindre mes cheveux en châtain clair ?
+뿌리가 검게 올라와서 다시 해야 해=Les racines noires poussent, donc je dois recommencer
+두피가 따가워요=Mon cuir chevelu me pique
+염색하고 이틀은 감지 마세요=Ne lavez pas vos cheveux pendant deux jours après les avoir teints
+흰머리 가리려고 염색하는 거야=Je le teins pour couvrir les cheveux gris
