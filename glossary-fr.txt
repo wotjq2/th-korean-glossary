@@ -75629,13 +75629,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 울타리 문 꼭 닫아, 양이 나가=Assurez-vous de fermer la porte de la clôture, sinon les moutons sortiront
 양이 생각보다 냄새가 많이 나=Les moutons sentent plus que ce à quoi je m'attendais
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=Vous gagnez en maintenant votre adversaire à plat sur le tapis
-체급 맞추려고 일주일 동안 굶었어=J'ai à peine mangé pendant une semaine pour respecter la limite de poids
-귀가 만두처럼 부었어=Mon oreille a enflé comme une boulette
-허리 잡고 뒤로 넘겨=Attrapez la taille et jetez-les en arrière
-마지막 십 초 버텨=Endurez ces dix dernières secondes !
-
 # --- 대화 2237: 메신저 자주 쓰는 말 2117 (영화 대사 — 제기차기) (2026-12-07) ---
 제기를 발 안쪽으로 차야 잘 올라가=Frappez le volant avec l'intérieur du pied pour qu'il remonte bien
 나 스무 개 연속으로 찼어=Je l'ai frappé vingt fois de suite
@@ -75670,3 +75663,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 은행 줍는 사람들이 많네=Il y a beaucoup de gens qui ramassent des noix de ginkgo
 책 사이에 은행잎을 끼워 말렸어=Je mets une feuille de ginkgo entre les pages d'un livre pour la sécher
 은행 구워 먹으면 고소해=Les noix de ginkgo grillées ont un goût de noisette et de saveur
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Vous gagnez en maintenant votre adversaire à plat sur le tapis
+체급 맞추려고 일주일 동안 굶었어=Je me suis affamé pendant une semaine pour perdre du poids pour le match
+귀가 만두처럼 부었어=Mon oreille a enflé comme une boulette
+허리 잡고 뒤로 넘겨=Attrapez la taille et jetez-les en arrière
+마지막 십 초 버텨=Endurez ces dix dernières secondes !

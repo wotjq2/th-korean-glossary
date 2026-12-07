@@ -50319,13 +50319,6 @@ PC방 가자=Vamos jogar no cibercafé
 울타리 문 꼭 닫아, 양이 나가=Certifique-se de fechar o portão da cerca, ou as ovelhas sairão
 양이 생각보다 냄새가 많이 나=As ovelhas cheiram mais do que eu esperava
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=Você vence segurando seu oponente no chão
-체급 맞추려고 일주일 동안 굶었어=Mal comi durante uma semana para atingir o limite de peso
-귀가 만두처럼 부었어=Minha orelha inchou como um bolinho
-허리 잡고 뒤로 넘겨=Agarre a cintura e jogue-os para trás
-마지막 십 초 버텨=Aguente esses últimos dez segundos!
-
 # --- 대화 2237: 메신저 자주 쓰는 말 2117 (영화 대사 — 제기차기) (2026-12-07) ---
 제기를 발 안쪽으로 차야 잘 올라가=Chute a peteca com a parte interna do pé para que ela suba bem
 나 스무 개 연속으로 찼어=Eu chutei vinte vezes seguidas
@@ -50360,3 +50353,10 @@ PC방 가자=Vamos jogar no cibercafé
 은행 줍는 사람들이 많네=Há muitas pessoas colhendo nozes de ginkgo
 책 사이에 은행잎을 끼워 말렸어=Coloquei uma folha de ginkgo entre as páginas de um livro para secar
 은행 구워 먹으면 고소해=Nozes de ginkgo torradas têm sabor de nozes e salgados
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Você vence segurando seu oponente no chão
+체급 맞추려고 일주일 동안 굶었어=Passei fome por uma semana para perder peso para a partida
+귀가 만두처럼 부었어=Minha orelha inchou como um bolinho
+허리 잡고 뒤로 넘겨=Agarre a cintura e jogue-os para trás
+마지막 십 초 버텨=Aguente esses últimos dez segundos!

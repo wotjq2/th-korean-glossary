@@ -68648,13 +68648,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 울타리 문 꼭 닫아, 양이 나가=Hãy chắc chắn rằng bạn đóng cổng hàng rào, nếu không đàn cừu sẽ thoát ra ngoài
 양이 생각보다 냄새가 많이 나=Con cừu có mùi nhiều hơn tôi mong đợi
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=Bạn giành chiến thắng bằng cách đè đối thủ xuống thảm
-체급 맞추려고 일주일 동안 굶었어=Tôi hầu như không ăn trong một tuần để thực hiện giới hạn cân nặng
-귀가 만두처럼 부었어=Tai tôi sưng lên như cái bánh bao
-허리 잡고 뒤로 넘겨=Nắm lấy eo và ném chúng về phía sau
-마지막 십 초 버텨=Hãy chịu đựng mười giây cuối cùng này!
-
 # --- 대화 2237: 메신저 자주 쓰는 말 2117 (영화 대사 — 제기차기) (2026-12-07) ---
 제기를 발 안쪽으로 차야 잘 올라가=Đá cầu bằng má trong bàn chân để nó bay lên tốt
 나 스무 개 연속으로 찼어=Tôi đã đá nó hai mươi lần liên tiếp
@@ -68688,3 +68681,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 은행 줍는 사람들이 많네=Có rất nhiều người đang hái hạt bạch quả
 책 사이에 은행잎을 끼워 말렸어=Tôi đặt một chiếc lá bạch quả vào giữa các trang sách để làm khô nó
 은행 구워 먹으면 고소해=Hạt bạch quả rang có hương vị đậm đà và thơm ngon
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Bạn giành chiến thắng bằng cách đè đối thủ xuống thảm
+체급 맞추려고 일주일 동안 굶었어=Tôi nhịn đói một tuần để giảm cân chuẩn bị cho trận đấu
+귀가 만두처럼 부었어=Tai tôi sưng lên như cái bánh bao
+허리 잡고 뒤로 넘겨=Nắm lấy eo và ném chúng về phía sau
+마지막 십 초 버텨=Hãy chịu đựng mười giây cuối cùng này!

@@ -44926,13 +44926,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 울타리 문 꼭 닫아, 양이 나가=Çit kapısını kapattığınızdan emin olun, yoksa koyunlar dışarı çıkacak
 양이 생각보다 냄새가 많이 나=Koyunlar beklediğimden daha fazla kokuyor
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=Rakibinizi matın üzerinde düz bir şekilde tutarak kazanırsınız
-체급 맞추려고 일주일 동안 굶었어=Kilo sınırına ulaşmak için bir hafta boyunca zar zor yemek yedim
-귀가 만두처럼 부었어=Kulağım mantı gibi şişti
-허리 잡고 뒤로 넘겨=Belinden tut ve geriye doğru fırlat
-마지막 십 초 버텨=Bu son on saniyeye dayanın!
-
 # --- 대화 2237: 메신저 자주 쓰는 말 2117 (영화 대사 — 제기차기) (2026-12-07) ---
 제기를 발 안쪽으로 차야 잘 올라가=Raketle ayağınızın iç kısmıyla vurun ki iyi kalksın
 나 스무 개 연속으로 찼어=Art arda yirmi kez tekmeledim
@@ -44967,3 +44960,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 은행 줍는 사람들이 많네=Ginkgo fıstığı toplayan bir sürü insan var
 책 사이에 은행잎을 끼워 말렸어=Bir kitabın sayfalarının arasına kurutmak için bir ginkgo yaprağı koydum
 은행 구워 먹으면 고소해=Kavrulmuş ginkgo fındıklarının tadı fındıksı ve lezzetlidir
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Rakibinizi matın üzerinde düz bir şekilde tutarak kazanırsınız
+체급 맞추려고 일주일 동안 굶었어=Maça giderken kilomu azaltmak için bir hafta boyunca kendimi aç bıraktım
+귀가 만두처럼 부었어=Kulağım mantı gibi şişti
+허리 잡고 뒤로 넘겨=Belinden tut ve geriye doğru fırlat
+마지막 십 초 버텨=Bu son on saniyeye dayanın!

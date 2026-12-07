@@ -81564,13 +81564,6 @@ PC방 가자=Let's go play games at the internet cafe
 울타리 문 꼭 닫아, 양이 나가=Make sure you close the fence gate, or the sheep will get out
 양이 생각보다 냄새가 많이 나=The sheep smell more than I expected
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=You win by holding your opponent down flat on the mat
-체급 맞추려고 일주일 동안 굶었어=I barely ate for a week to make the weight limit
-귀가 만두처럼 부었어=My ear swelled up like a dumpling
-허리 잡고 뒤로 넘겨=Grab the waist and throw them backward
-마지막 십 초 버텨=Endure these last ten seconds!
-
 # --- 대화 2237: 메신저 자주 쓰는 말 2117 (영화 대사 — 제기차기) (2026-12-07) ---
 제기를 발 안쪽으로 차야 잘 올라가=Kick the shuttlecock with the inside of your foot so it goes up well
 나 스무 개 연속으로 찼어=I kicked it twenty times in a row
@@ -81605,3 +81598,10 @@ PC방 가자=Let's go play games at the internet cafe
 은행 줍는 사람들이 많네=There are lots of people picking up ginkgo nuts
 책 사이에 은행잎을 끼워 말렸어=I put a ginkgo leaf between the pages of a book to dry it
 은행 구워 먹으면 고소해=Roasted ginkgo nuts taste nutty and savory
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=You win by holding your opponent down flat on the mat
+체급 맞추려고 일주일 동안 굶었어=I starved myself for a week to get my weight down for the match
+귀가 만두처럼 부었어=My ear swelled up like a dumpling
+허리 잡고 뒤로 넘겨=Grab the waist and throw them backward
+마지막 십 초 버텨=Endure these last ten seconds!

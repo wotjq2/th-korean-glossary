@@ -65756,13 +65756,6 @@ PC방 가자=Ayo main game di warnet
 울타리 문 꼭 닫아, 양이 나가=Pastikan Anda menutup gerbang pagar, atau domba akan keluar
 양이 생각보다 냄새가 많이 나=Dombanya berbau lebih dari yang saya harapkan
 
-# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
-상대를 매트에 눕혀야 이겨=Anda menang dengan menahan lawan di atas matras
-체급 맞추려고 일주일 동안 굶었어=Saya hampir tidak makan selama seminggu untuk mencapai batas berat badan
-귀가 만두처럼 부었어=Telingaku bengkak seperti pangsit
-허리 잡고 뒤로 넘겨=Pegang pinggangnya dan lemparkan ke belakang
-마지막 십 초 버텨=Bertahanlah sepuluh detik terakhir ini!
-
 # --- 대화 2237: 메신저 자주 쓰는 말 2117 (영화 대사 — 제기차기) (2026-12-07) ---
 제기를 발 안쪽으로 차야 잘 올라가=Tendang shuttlecock dengan bagian dalam kaki Anda agar bisa naik dengan baik
 나 스무 개 연속으로 찼어=Saya menendangnya dua puluh kali berturut-turut
@@ -65797,3 +65790,10 @@ PC방 가자=Ayo main game di warnet
 은행 줍는 사람들이 많네=Ada banyak orang yang memetik kacang ginkgo
 책 사이에 은행잎을 끼워 말렸어=Saya meletakkan daun ginkgo di antara halaman buku untuk mengeringkannya
 은행 구워 먹으면 고소해=Kacang ginkgo panggang rasanya pedas dan gurih
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Anda menang dengan menahan lawan di atas matras
+체급 맞추려고 일주일 동안 굶었어=Saya membuat diri saya kelaparan selama seminggu untuk menurunkan berat badan saya untuk pertandingan
+귀가 만두처럼 부었어=Telingaku bengkak seperti pangsit
+허리 잡고 뒤로 넘겨=Pegang pinggangnya dan lemparkan ke belakang
+마지막 십 초 버텨=Bertahanlah sepuluh detik terakhir ini!
