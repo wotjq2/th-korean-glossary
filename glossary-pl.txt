@@ -51504,3 +51504,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 나무 도마에 곰팡이 폈어=Na drewnianej desce do krojenia wyrosła pleśń
 도마 소리가 경쾌하네=Odgłos siekania na desce do krojenia jest taki wesoły
 도마에 김치 물 들었어=Deska do krojenia została poplamiona przez kimchi
+
+# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
+냄비 넘친다, 불 줄여=Garnek się gotuje, zmniejsz ogień!
+냄비 뚜껑 덮어야 빨리 끓어=Gotuje się szybciej z pokrywką na garnku
+냄비 바닥 다 태웠어=Przypaliłem całe dno garnka
+손잡이 뜨거우니까 장갑 끼고 잡아=Uchwyt jest gorący, dlatego należy go przytrzymać rękawicami kuchennymi
+라면은 양은냄비에 끓여야 맛있어=Ramen najlepiej smakuje ugotowany w cienkim aluminiowym garnku
