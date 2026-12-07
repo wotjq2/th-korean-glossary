@@ -51429,3 +51429,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 볼펜 빌려 가서 안 돌려줘=Ludzie pożyczają moje długopisy i nigdy ich nie oddają
 볼펜 똑딱거리지 마, 시끄러워=Przestań klikać piórem, jest głośno
 셔츠 주머니에 볼펜 자국 생겼어=W kieszeni koszuli jest plama od długopisu
+
+# --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
+지우개 좀 빌려줄래=Czy mogę pożyczyć twoją gumkę?
+세게 지우다가 종이가 찢어졌어=Wymazałem za mocno i podarłem papier
+지우개 가루 좀 털어=Wytrzyj małe kawałki gumki
+볼펜으로 쓴 건 안 지워져=Nie da się wymazać tego, co jest zapisane piórem
+지우개가 다 닳아서 콩알만 해=Używałem gumki tak często, że teraz jest wielkości fasolki

@@ -81996,3 +81996,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 볼펜 빌려 가서 안 돌려줘=People borrow my pens and never give them back
 볼펜 똑딱거리지 마, 시끄러워=Stop clicking your pen, it is noisy
 셔츠 주머니에 볼펜 자국 생겼어=There is a pen stain on my shirt pocket
+
+# --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
+지우개 좀 빌려줄래=Can I borrow your eraser?
+세게 지우다가 종이가 찢어졌어=I erased too hard and tore the paper
+지우개 가루 좀 털어=Brush away the little bits of eraser
+볼펜으로 쓴 건 안 지워져=You cannot erase what is written in pen
+지우개가 다 닳아서 콩알만 해=I have used the eraser so much that it is now the size of a bean

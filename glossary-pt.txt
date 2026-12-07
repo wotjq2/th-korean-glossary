@@ -50746,3 +50746,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 잉크 다 됐나 봐=acho que a tinta acabou
 볼펜 빌려 가서 안 돌려줘=As pessoas pegam minhas canetas emprestadas e nunca as devolvem
 셔츠 주머니에 볼펜 자국 생겼어=Há uma mancha de caneta no bolso da minha camisa
+
+# --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
+지우개 좀 빌려줄래=Posso emprestar sua borracha?
+지우개 가루 좀 털어=Escove os pedacinhos de borracha
+볼펜으로 쓴 건 안 지워져=Você não pode apagar o que está escrito a caneta
+지우개가 다 닳아서 콩알만 해=Usei tanto a borracha que agora ela está do tamanho de um feijão
