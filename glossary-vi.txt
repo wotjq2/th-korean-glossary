@@ -69877,3 +69877,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 건조대가 꽉 차서 더 못 널어=Giá phơi đầy rồi nên không treo được nữa
 건조대가 바람에 넘어졌어=Giá phơi bị gió thổi bay
 건조대 밑에 물 떨어지니까 수건 깔아=Nước nhỏ giọt dưới giàn phơi, nên đặt khăn xuống
+
+# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
+학교에선 실내화로 갈아 신어=Thay giày đi trong nhà ở trường
+실내화에 이름 써 놔=Viết tên của bạn trên đôi giày đi trong nhà của bạn
+실내화 주머니 놓고 왔어=Tôi để quên túi giày đi trong nhà ở nhà
+실내화가 너무 더러워졌어, 빨아야겠다=Giày đi trong nhà của tôi quá bẩn, tôi cần phải giặt chúng
+실내화 신고 운동장 나가면 안 돼=Đừng ra sân chơi với đôi giày đi trong nhà của bạn

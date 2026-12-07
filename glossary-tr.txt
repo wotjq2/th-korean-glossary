@@ -46162,3 +46162,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 건조대가 바람에 넘어졌어=Kurutma rafı rüzgardan dolayı devrildi
 마른 빨래는 건조대에서 걷어=Kuru çamaşırları kurutma rafından çıkarın
 건조대 밑에 물 떨어지니까 수건 깔아=Kurutma rafının altına su damlıyor, bu yüzden yere bir havlu koyun
+
+# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
+학교에선 실내화로 갈아 신어=Okulda iç mekan ayakkabılarınızı değiştirin
+실내화에 이름 써 놔=İsminizi evdeki ayakkabılarınızın üzerine yazın
+실내화 주머니 놓고 왔어=Ayakkabı çantamı evde bıraktım
+실내화가 너무 더러워졌어, 빨아야겠다=Evdeki ayakkabılarım çok kirlendi, onları yıkamam gerekiyor
+실내화 신고 운동장 나가면 안 돼=Kapalı ayakkabılarınızla oyun alanına çıkmayın
