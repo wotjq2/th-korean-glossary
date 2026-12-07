@@ -38938,12 +38938,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 앞치마 두르니까 요리사 같다=Anda kelihatan seperti tukang masak dengan apron itu
 앞치마에 손 닦지 마=Jangan lap tangan anda pada apron
 
-# --- 대화 2309: 메신저 자주 쓰는 말 2189 (영화 대사 — 도마) (2026-12-07) ---
-고기 도마랑 채소 도마는 따로 써=Gunakan papan pemotong berasingan untuk daging dan sayur-sayuran
-도마 밑에 행주 깔아, 미끄러져=Letakkan kain di bawah papan pemotong supaya ia tidak menggelongsor
-나무 도마에 곰팡이 폈어=Acuan telah tumbuh pada papan pemotong kayu
-도마 소리가 경쾌하네=Bunyi mencincang di papan pemotong begitu ceria
-
 # --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
 냄비 넘친다, 불 줄여=Periuk sudah mendidih, kecilkan api!
 냄비 뚜껑 덮어야 빨리 끓어=Ia mendidih lebih cepat dengan penutup pada periuk
@@ -38989,3 +38983,9 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 탄 거는 철수세미로 박박 문질러=Gosok bahan yang terbakar dengan kuat dengan bulu keluli
 코팅 팬은 철수세미 쓰면 안 돼=Jangan gunakan bulu keluli pada kuali nonstick
 거품이 잘 안 나=Sabun tidak menghasilkan banyak buih
+
+# --- 대화 2309: 메신저 자주 쓰는 말 2189 (영화 대사 — 도마) (2026-12-07) ---
+고기 도마랑 채소 도마는 따로 써=Gunakan papan pemotong berasingan untuk daging dan sayur-sayuran
+도마 밑에 행주 깔아, 미끄러져=Letakkan kain di bawah papan pemotong supaya ia tidak menggelongsor
+나무 도마에 곰팡이 폈어=Acuan telah tumbuh pada papan pemotong kayu
+도마 소리가 경쾌하네=Bunyi mencincang di papan pemotong begitu ceria
