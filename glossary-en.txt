@@ -82137,13 +82137,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 호일 반짝이는 쪽이 안쪽이야=Does the shiny side of the foil go on the inside?
 호일 깔고 구우면 설거지가 편해=If you line the pan with foil, washing up is easier
 
-# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
-에어프라이어에 돌리면 바삭해=It comes out crispy in the air fryer
-중간에 한 번 뒤집어 줘=Flip it over once halfway through
-종이 호일 깔면 청소가 편해=Lining it with parchment paper makes cleaning easier
-냉동 만두 에어프라이어에 구워 먹자=We should cook frozen dumplings in the air fryer
-에어프라이어 산 뒤로 기름을 거의 안 써=Since buying the air fryer, I hardly use any oil
-
 # --- 대화 2321: 메신저 자주 쓰는 말 2201 (영화 대사 — 토스터) (2026-12-07) ---
 토스터에 빵 두 쪽 넣어 줘=Put two slices of bread in the toaster
 빵이 다 탔어, 단계를 너무 높였나 봐=The bread is burnt, I must have set it too high
@@ -82192,3 +82185,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 다리미 켜 놓고 나왔나 봐=I think I left the iron on
 너무 오래 대서 탄 자국이 생겼어=I held it on too long and left a scorch mark
 바지 주름 칼같이 잡아 줘=Iron a sharp crease into my pants
+
+# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
+에어프라이어에 돌리면 바삭해=It comes out crispy in the air fryer
+중간에 한 번 뒤집어 줘=Flip it over once halfway through
+종이 호일 깔면 청소가 편해=Lining it with parchment paper makes cleaning easier
+냉동 만두 에어프라이어에 구워 먹자=We should cook frozen dumplings in the air fryer
+에어프라이어 산 뒤로 기름을 거의 안 써=Since buying the air fryer, I hardly use any oil

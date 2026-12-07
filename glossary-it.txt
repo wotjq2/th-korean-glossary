@@ -48960,13 +48960,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 호일 반짝이는 쪽이 안쪽이야=Il lato lucido della pellicola va all'interno?
 호일 깔고 구우면 설거지가 편해=Se rivesti la padella con un foglio di alluminio, lavare i piatti sarà più semplice
 
-# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
-에어프라이어에 돌리면 바삭해=Esce croccante nella friggitrice ad aria
-중간에 한 번 뒤집어 줘=Capovolgilo una volta a metà
-종이 호일 깔면 청소가 편해=Rivestirlo con carta da forno facilita la pulizia
-냉동 만두 에어프라이어에 구워 먹자=Dovremmo cucinare gli gnocchi surgelati nella friggitrice ad aria
-에어프라이어 산 뒤로 기름을 거의 안 써=Da quando ho acquistato la friggitrice ad aria non uso quasi più olio
-
 # --- 대화 2321: 메신저 자주 쓰는 말 2201 (영화 대사 — 토스터) (2026-12-07) ---
 토스터에 빵 두 쪽 넣어 줘=Metti due fette di pane nel tostapane
 빵이 다 탔어, 단계를 너무 높였나 봐=Il pane è bruciato, devo aver impostato un valore troppo alto
@@ -49014,3 +49007,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 다리미판 좀 펴 줘=Preparami l'asse da stiro
 다리미 켜 놓고 나왔나 봐=Credo di aver lasciato il ferro acceso
 너무 오래 대서 탄 자국이 생겼어=L'ho tenuto troppo a lungo e ho lasciato un segno di bruciatura
+
+# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
+에어프라이어에 돌리면 바삭해=Esce croccante nella friggitrice ad aria
+중간에 한 번 뒤집어 줘=Capovolgilo una volta a metà
+종이 호일 깔면 청소가 편해=Rivestirlo con carta da forno facilita la pulizia
+냉동 만두 에어프라이어에 구워 먹자=Dovremmo cucinare gli gnocchi surgelati nella friggitrice ad aria
+에어프라이어 산 뒤로 기름을 거의 안 써=Da quando ho acquistato la friggitrice ad aria non uso quasi più olio

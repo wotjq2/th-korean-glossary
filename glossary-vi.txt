@@ -69213,13 +69213,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 호일 반짝이는 쪽이 안쪽이야=Mặt sáng bóng của giấy bạc có dính vào bên trong không?
 호일 깔고 구우면 설거지가 편해=Nếu bạn lót chảo bằng giấy bạc thì việc rửa sạch sẽ dễ dàng hơn
 
-# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
-에어프라이어에 돌리면 바삭해=Nó trở nên giòn trong nồi chiên không khí
-중간에 한 번 뒤집어 줘=Lật nó lại một lần giữa chừng
-종이 호일 깔면 청소가 편해=Lót nó bằng giấy da giúp việc vệ sinh dễ dàng hơn
-냉동 만두 에어프라이어에 구워 먹자=Chúng ta nên nấu bánh bao đông lạnh bằng nồi chiên không dầu
-에어프라이어 산 뒤로 기름을 거의 안 써=Từ khi mua nồi chiên không dầu tôi hầu như không dùng đến dầu ăn
-
 # --- 대화 2321: 메신저 자주 쓰는 말 2201 (영화 대사 — 토스터) (2026-12-07) ---
 토스터에 빵 두 쪽 넣어 줘=Đặt hai lát bánh mì vào lò nướng bánh
 빵이 다 탔어, 단계를 너무 높였나 봐=Bánh cháy rồi, chắc mình để cao quá
@@ -69268,3 +69261,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 다리미 켜 놓고 나왔나 봐=Tôi nghĩ tôi đã để bàn ủi ở trạng thái bật
 너무 오래 대서 탄 자국이 생겼어=Tôi giữ nó quá lâu và để lại vết cháy sém
 바지 주름 칼같이 잡아 줘=Ủi một nếp gấp sắc nét vào quần của tôi
+
+# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
+에어프라이어에 돌리면 바삭해=Nó trở nên giòn trong nồi chiên không khí
+중간에 한 번 뒤집어 줘=Lật nó lại một lần giữa chừng
+종이 호일 깔면 청소가 편해=Lót nó bằng giấy da giúp việc vệ sinh dễ dàng hơn
+냉동 만두 에어프라이어에 구워 먹자=Chúng ta nên nấu bánh bao đông lạnh bằng nồi chiên không dầu
+에어프라이어 산 뒤로 기름을 거의 안 써=Từ khi mua nồi chiên không dầu tôi hầu như không dùng đến dầu ăn

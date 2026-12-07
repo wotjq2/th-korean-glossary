@@ -76197,13 +76197,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 고구마를 호일에 싸서 구웠어=J'ai enveloppé des patates douces dans du papier d'aluminium et je les ai rôties
 호일 깔고 구우면 설거지가 편해=Si vous recouvrez la casserole de papier d'aluminium, la vaisselle est plus facile
 
-# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
-에어프라이어에 돌리면 바삭해=Il ressort croustillant dans la friteuse à air
-중간에 한 번 뒤집어 줘=Retournez-le une fois à mi-parcours
-종이 호일 깔면 청소가 편해=Le recouvrir de papier sulfurisé facilite le nettoyage
-냉동 만두 에어프라이어에 구워 먹자=Nous devrions faire cuire des boulettes surgelées dans la friteuse à air
-에어프라이어 산 뒤로 기름을 거의 안 써=Depuis l'achat de la friteuse à air, je n'utilise pratiquement pas d'huile
-
 # --- 대화 2321: 메신저 자주 쓰는 말 2201 (영화 대사 — 토스터) (2026-12-07) ---
 토스터에 빵 두 쪽 넣어 줘=Mettez deux tranches de pain dans le grille-pain
 빵이 다 탔어, 단계를 너무 높였나 봐=Le pain est brûlé, j'ai dû le mettre trop haut
@@ -76252,3 +76245,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 다리미 켜 놓고 나왔나 봐=Je pense que j'ai laissé le fer allumé
 너무 오래 대서 탄 자국이 생겼어=Je l'ai tenu trop longtemps et j'ai laissé une marque de brûlure
 바지 주름 칼같이 잡아 줘=Repasser un pli prononcé dans mon pantalon
+
+# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
+에어프라이어에 돌리면 바삭해=Il ressort croustillant dans la friteuse à air
+중간에 한 번 뒤집어 줘=Retournez-le une fois à mi-parcours
+종이 호일 깔면 청소가 편해=Le recouvrir de papier sulfurisé facilite le nettoyage
+냉동 만두 에어프라이어에 구워 먹자=Nous devrions faire cuire des boulettes surgelées dans la friteuse à air
+에어프라이어 산 뒤로 기름을 거의 안 써=Depuis l'achat de la friteuse à air, je n'utilise pratiquement pas d'huile

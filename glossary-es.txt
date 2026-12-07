@@ -76207,13 +76207,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 호일 반짝이는 쪽이 안쪽이야=¿El lado brillante del papel de aluminio va hacia adentro?
 호일 깔고 구우면 설거지가 편해=Si cubres la sartén con papel de aluminio, lavar es más fácil.
 
-# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
-에어프라이어에 돌리면 바삭해=Sale crujiente en la freidora.
-중간에 한 번 뒤집어 줘=Dale la vuelta una vez a la mitad.
-종이 호일 깔면 청소가 편해=Forrarlo con papel pergamino facilita la limpieza.
-냉동 만두 에어프라이어에 구워 먹자=Deberíamos cocinar bolas de masa congeladas en la freidora.
-에어프라이어 산 뒤로 기름을 거의 안 써=Desde que compré la freidora, casi no uso aceite.
-
 # --- 대화 2321: 메신저 자주 쓰는 말 2201 (영화 대사 — 토스터) (2026-12-07) ---
 토스터에 빵 두 쪽 넣어 줘=Pon dos rebanadas de pan en la tostadora.
 빵이 다 탔어, 단계를 너무 높였나 봐=El pan está quemado, debo haberlo puesto demasiado alto.
@@ -76262,3 +76255,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 다리미 켜 놓고 나왔나 봐=Creo que dejé la plancha puesta.
 너무 오래 대서 탄 자국이 생겼어=Lo sostuve demasiado tiempo y dejé una marca quemada.
 바지 주름 칼같이 잡아 줘=Planchar un pliegue agudo en mis pantalones
+
+# --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
+에어프라이어에 돌리면 바삭해=Sale crujiente en la freidora.
+중간에 한 번 뒤집어 줘=Dale la vuelta una vez a la mitad.
+종이 호일 깔면 청소가 편해=Forrarlo con papel pergamino facilita la limpieza.
+냉동 만두 에어프라이어에 구워 먹자=Deberíamos cocinar bolas de masa congeladas en la freidora.
+에어프라이어 산 뒤로 기름을 거의 안 써=Desde que compré la freidora, casi no uso aceite.
