@@ -49356,13 +49356,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 테이프 떼다가 벽지까지 뜯어졌어=Ho staccato il nastro e si è staccata anche la carta da parati
 테이프를 이로 끊지 마=Non mordere il nastro adesivo con i denti
 
-# --- 대화 2379: 메신저 자주 쓰는 말 2259 (영화 대사 — 양동이) (2026-12-07) ---
-양동이에 물 좀 받아 와=Riempi il secchio d'acqua e portalo qui
-천장에서 물 새, 양동이 갖다 대=L'acqua perde dal soffitto, metti un secchio sotto
-양동이가 무거워서 못 들겠어=Il secchio è troppo pesante per me da sollevare
-걸레 빤 물은 양동이째 버려=Versare l'intero secchio dell'acqua sporca dello spazzolone
-양동이에 구멍 났나 봐, 물이 새=Penso che il secchio abbia un buco, perde
-
 # --- 대화 2380: 메신저 자주 쓰는 말 2260 (영화 대사 — 젓가락) (2026-12-07) ---
 젓가락 짝이 안 맞아=Queste bacchette non corrispondono
 나무젓가락 하나 더 주세요=Un altro paio di bacchette usa e getta, per favore
@@ -49389,3 +49382,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 슬리퍼 질질 끌지 마, 시끄러워=Smettila di trascinare le pantofole, è rumoroso
 손님용 슬리퍼 꺼내 놔=Metti fuori le pantofole per gli ospiti
 슬리퍼 신고 어디 가려고=Dove vai in pantofole?
+
+# --- 대화 2379: 메신저 자주 쓰는 말 2259 (영화 대사 — 양동이) (2026-12-07) ---
+양동이에 물 좀 받아 와=Riempi il secchio d'acqua e portalo qui
+천장에서 물 새, 양동이 갖다 대=L'acqua perde dal soffitto, metti un secchio sotto
+양동이가 무거워서 못 들겠어=Il secchio è troppo pesante per me da sollevare
+걸레 빤 물은 양동이째 버려=Versare l'intero secchio dell'acqua sporca dello spazzolone
+양동이에 구멍 났나 봐, 물이 새=Penso che il secchio abbia un buco, perde

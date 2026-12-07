@@ -76593,13 +76593,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 테이프 떼다가 벽지까지 뜯어졌어=J'ai décollé le ruban adhésif et le papier peint s'est détaché avec.
 테이프를 이로 끊지 마=Ne mordez pas le ruban adhésif avec vos dents
 
-# --- 대화 2379: 메신저 자주 쓰는 말 2259 (영화 대사 — 양동이) (2026-12-07) ---
-양동이에 물 좀 받아 와=Remplissez le seau d'eau et apportez-le ici
-천장에서 물 새, 양동이 갖다 대=De l'eau coule du plafond, mets un seau dessous
-양동이가 무거워서 못 들겠어=Le seau est trop lourd pour que je puisse le soulever
-걸레 빤 물은 양동이째 버려=Videz tout le seau d’eau sale de la vadrouille
-양동이에 구멍 났나 봐, 물이 새=Je pense que le seau a un trou, il fuit
-
 # --- 대화 2380: 메신저 자주 쓰는 말 2260 (영화 대사 — 젓가락) (2026-12-07) ---
 젓가락 짝이 안 맞아=Ces baguettes ne correspondent pas
 나무젓가락 하나 더 주세요=Encore une paire de baguettes jetables, s'il vous plaît
@@ -76626,3 +76619,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 슬리퍼 질질 끌지 마, 시끄러워=Arrête de traîner tes pantoufles, c'est bruyant
 손님용 슬리퍼 꺼내 놔=Sortez les pantoufles pour les invités
 슬리퍼 신고 어디 가려고=Où vas-tu en pantoufles ?
+
+# --- 대화 2379: 메신저 자주 쓰는 말 2259 (영화 대사 — 양동이) (2026-12-07) ---
+양동이에 물 좀 받아 와=Remplissez le seau d'eau et apportez-le ici
+천장에서 물 새, 양동이 갖다 대=De l'eau coule du plafond, mets un seau dessous
+양동이가 무거워서 못 들겠어=Le seau est trop lourd pour que je puisse le soulever
+걸레 빤 물은 양동이째 버려=Videz tout le seau d’eau sale de la vadrouille
+양동이에 구멍 났나 봐, 물이 새=Je pense que le seau a un trou, il fuit
