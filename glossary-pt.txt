@@ -50793,3 +50793,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 빨래집게가 하나도 없네=Não sobrou um único prendedor de roupa
 양말이 떨어져서 아래층 베란다에 있어=Uma meia caiu e caiu na varanda do andar de baixo
 빨래집게 자국 났어=O prendedor de roupa deixou uma marca na minha camisa
+
+# --- 대화 2306: 메신저 자주 쓰는 말 2186 (영화 대사 — 행주) (2026-12-07) ---
+행주에서 냄새나=O pano de prato cheira
+행주는 자주 삶아야 해=Você precisa ferver os panos de prato com frequência
+행주로 식탁 좀 닦아 줘=Limpe a mesa com o pano de prato
+행주 꽉 짜서 널어=Torça o pano de prato e pendure-o
+바닥 닦은 걸로 그릇 닦으면 안 돼=Não limpe a louça com o pano que usou no chão
