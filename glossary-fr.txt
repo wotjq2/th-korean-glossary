@@ -75963,13 +75963,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 천장이 낮으니까 머리 조심해=Le plafond est bas, alors surveille ta tête
 다락방에서 이상한 소리가 나=Il y a un bruit étrange venant du grenier
 
-# --- 대화 2285: 메신저 자주 쓰는 말 2165 (영화 대사 — 창고) (2026-12-07) ---
-캠핑 장비는 창고에 있어=Le matériel de camping est dans le débarras
-창고 정리 좀 하자, 발 디딜 틈이 없어=Nous devons ranger le débarras, il n'y a même nulle part où mettre le pied
-안 쓰는 물건은 창고에 넣어 둬=Mettez les choses que nous n'utilisons pas dans la salle de stockage
-창고 열쇠 누가 갖고 있어=Qui a la clé du débarras ?
-창고에 곰팡이가 피었어=La moisissure s'est développée dans le local de stockage
-
 # --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
 신발장에서 냄새가 나=Il y a une odeur provenant du meuble à chaussures
 신발장이 꽉 차서 더 못 넣어=Le meuble à chaussures est tellement plein que rien d'autre n'y rentre
@@ -76003,3 +75996,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 그늘에서 말려야 안 누래져=Séchez-les à l'ombre pour qu'ils ne jaunissent pas
 하얗게 됐다, 새 신발 같아=Elles sont devenues blanches, on dirait des chaussures neuves
 내일 신어야 하는데 아직 안 말랐어=Je dois les porter demain, mais ils ne sont toujours pas secs
+
+# --- 대화 2285: 메신저 자주 쓰는 말 2165 (영화 대사 — 창고) (2026-12-07) ---
+캠핑 장비는 창고에 있어=Le matériel de camping est dans le débarras
+창고 정리 좀 하자, 발 디딜 틈이 없어=Nous devons ranger le débarras, il n'y a même nulle part où mettre le pied
+안 쓰는 물건은 창고에 넣어 둬=Mettez les choses que nous n'utilisons pas dans la salle de stockage
+창고 열쇠 누가 갖고 있어=Qui a la clé du débarras ?
+창고에 곰팡이가 피었어=La moisissure s'est développée dans le local de stockage

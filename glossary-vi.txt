@@ -68981,13 +68981,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 천장이 낮으니까 머리 조심해=Trần nhà thấp nên hãy cẩn thận cái đầu của bạn
 다락방에서 이상한 소리가 나=Có tiếng động lạ phát ra từ gác mái
 
-# --- 대화 2285: 메신저 자주 쓰는 말 2165 (영화 대사 — 창고) (2026-12-07) ---
-캠핑 장비는 창고에 있어=Dụng cụ cắm trại ở trong phòng chứa đồ
-창고 정리 좀 하자, 발 디딜 틈이 없어=Chúng ta cần dọn dẹp phòng chứa đồ, thậm chí không có nơi nào để bước
-안 쓰는 물건은 창고에 넣어 둬=Đặt những thứ chúng ta không sử dụng vào phòng lưu trữ
-창고 열쇠 누가 갖고 있어=Ai có chìa khóa phòng chứa đồ?
-창고에 곰팡이가 피었어=Nấm mốc đã phát triển trong phòng lưu trữ
-
 # --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
 신발장에서 냄새가 나=Có mùi hôi bốc ra từ tủ giày
 신발장이 꽉 차서 더 못 넣어=Tủ giày đầy đến nỗi chẳng còn gì để vừa
@@ -69021,3 +69014,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 그늘에서 말려야 안 누래져=Phơi chúng trong bóng râm để chúng không bị ố vàng
 하얗게 됐다, 새 신발 같아=Chúng đã chuyển sang màu trắng, trông như giày mới
 내일 신어야 하는데 아직 안 말랐어=Tôi cần mặc chúng vào ngày mai nhưng chúng vẫn chưa khô
+
+# --- 대화 2285: 메신저 자주 쓰는 말 2165 (영화 대사 — 창고) (2026-12-07) ---
+캠핑 장비는 창고에 있어=Dụng cụ cắm trại ở trong phòng chứa đồ
+창고 정리 좀 하자, 발 디딜 틈이 없어=Chúng ta cần dọn dẹp phòng chứa đồ, thậm chí không có nơi nào để bước
+안 쓰는 물건은 창고에 넣어 둬=Đặt những thứ chúng ta không sử dụng vào phòng lưu trữ
+창고 열쇠 누가 갖고 있어=Ai có chìa khóa phòng chứa đồ?
+창고에 곰팡이가 피었어=Nấm mốc đã phát triển trong phòng lưu trữ
