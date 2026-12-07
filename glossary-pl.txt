@@ -51724,3 +51724,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 블라인드 사이로 햇빛이 들어와=Przez żaluzje wpada światło słoneczne
 블라인드 날개마다 먼지가 쌓였어=Kurz zebrał się na każdej listwie żaluzji
 아침엔 블라인드 올려서 햇볕 좀 들이자=Rano podnieś rolety i wpuść trochę światła słonecznego
+
+# --- 대화 2342: 메신저 자주 쓰는 말 2222 (영화 대사 — 체중계) (2026-12-07) ---
+체중계 올라가기 무서워=Boję się wejść na wagę
+명절 지나고 삼 킬로 쪘어=Przez wakacje przytyłam trzy kilo
+몸무게는 아침에 재야 정확해=Twoja waga będzie najdokładniejsza, jeśli będziesz ją mierzyć rano
+옷 벗고 다시 재 볼래=Zdejmę ubranie i zważę się jeszcze raz
