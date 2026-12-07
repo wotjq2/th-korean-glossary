@@ -51370,3 +51370,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 시계가 오 분 빨라=O relógio está cinco minutos adiantado
 시곗줄이 끊어졌어=A pulseira do meu relógio quebrou
 아빠가 물려주신 시계야=Este é o relógio que meu pai me passou
+
+# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
+넥타이 매는 법 좀 알려 줘=Mostre-me como amarrar uma gravata
+넥타이 비뚤어졌어, 이리 와 봐=Sua gravata não está reta, venha aqui
+넥타이 너무 꽉 매서 숨 막혀=Minha gravata está tão apertada que mal consigo respirar
+면접 볼 때 넥타이 매야 돼=Preciso usar gravata na entrevista?
+아빠 생일 선물로 넥타이 샀어=Comprei uma gravata para o papai no aniversário dele

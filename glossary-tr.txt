@@ -45972,3 +45972,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 시계가 오 분 빨라=Saat beş dakika ileri
 시곗줄이 끊어졌어=Saatimin kayışı koptu
 아빠가 물려주신 시계야=Bu babamın bana bıraktığı saat
+
+# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
+넥타이 매는 법 좀 알려 줘=Bana nasıl kravat bağlanacağını göster
+넥타이 비뚤어졌어, 이리 와 봐=Kravatın düz değil, buraya gel
+넥타이 너무 꽉 매서 숨 막혀=Kravatım o kadar sıkı ki nefes alamıyorum
+면접 볼 때 넥타이 매야 돼=Mülakata giderken kravat takmam gerekiyor mu?
+아빠 생일 선물로 넥타이 샀어=Babama doğum günü için bir kravat aldım

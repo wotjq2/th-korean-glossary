@@ -76693,3 +76693,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 시계가 오 분 빨라=El reloj está adelantado cinco minutos.
 시곗줄이 끊어졌어=Se me rompió la correa del reloj
 아빠가 물려주신 시계야=Este es el reloj que me pasó mi papá.
+
+# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
+넥타이 매는 법 좀 알려 줘=Muéstrame cómo atar una corbata
+넥타이 비뚤어졌어, 이리 와 봐=Tu corbata no está recta, ven aquí.
+넥타이 너무 꽉 매서 숨 막혀=Mi corbata está tan apretada que casi no puedo respirar.
+면접 볼 때 넥타이 매야 돼=¿Necesito llevar corbata para la entrevista?
+아빠 생일 선물로 넥타이 샀어=Le compré a papá una corbata para su cumpleaños.
