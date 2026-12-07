@@ -82539,13 +82539,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 테이프 떼다가 벽지까지 뜯어졌어=I peeled off the tape and the wallpaper came off with it
 테이프를 이로 끊지 마=Do not bite the sticky tape off with your teeth
 
-# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
-풀 뚜껑 안 닫으면 다 말라=If you do not put the cap back on the glue stick, it dries out
-손에 풀 묻었어=I got glue on my hands
-풀칠 좀 골고루 해=Spread the glue evenly
-풀이 약해서 자꾸 떨어져=The glue is weak, so it keeps coming unstuck
-딱풀 하나 빌려줄래=Can you lend me a glue stick?
-
 # --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
 슬리퍼 짝짝이로 신었네=You are wearing mismatched slippers
 화장실 슬리퍼 신고 방에 들어오지 마=Do not come into the room in the bathroom slippers
@@ -82572,3 +82565,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 각자 접시에 덜어 먹자=Each of us should put some on our own plate and eat
 접시가 모자라서 설거지 먼저 해야 돼=We do not have enough plates, so we need to wash the dishes first
 뜨거운 접시니까 조심해=Careful, the plate is hot
+
+# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
+풀 뚜껑 안 닫으면 다 말라=If you do not close the lid of the glue stick, it dries out
+손에 풀 묻었어=I got glue on my hands
+풀칠 좀 골고루 해=Spread the glue evenly
+풀이 약해서 자꾸 떨어져=The glue is weak, so it keeps coming unstuck
+딱풀 하나 빌려줄래=Can you lend me a glue stick?

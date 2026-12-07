@@ -69611,12 +69611,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 테이프 떼다가 벽지까지 뜯어졌어=Tôi bóc băng dính và giấy dán tường cũng bong ra theo
 테이프를 이로 끊지 마=Không dùng răng cắn miếng băng dính
 
-# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
-손에 풀 묻었어=Tôi bị dính keo vào tay
-풀칠 좀 골고루 해=Trải keo đều
-풀이 약해서 자꾸 떨어져=Keo yếu nên không dán được
-딱풀 하나 빌려줄래=Bạn có thể cho tôi mượn một cây keo được không?
-
 # --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
 슬리퍼 짝짝이로 신었네=Bạn đang mang đôi dép không phù hợp
 화장실 슬리퍼 신고 방에 들어오지 마=Không mang dép đi trong phòng tắm vào phòng
@@ -69643,3 +69637,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 각자 접시에 덜어 먹자=Mỗi người chúng ta nên bày một ít vào đĩa của mình và ăn
 접시가 모자라서 설거지 먼저 해야 돼=Chúng ta không có đủ đĩa nên chúng ta cần phải rửa bát trước
 뜨거운 접시니까 조심해=Cẩn thận, đĩa đang nóng
+
+# --- 대화 2377: 메신저 자주 쓰는 말 2257 (영화 대사 — 풀) (2026-12-07) ---
+풀 뚜껑 안 닫으면 다 말라=Nếu không đậy nắp keo sẽ bị khô
+손에 풀 묻었어=Tôi bị dính keo vào tay
+풀칠 좀 골고루 해=Trải keo đều
+풀이 약해서 자꾸 떨어져=Keo yếu nên không dán được
+딱풀 하나 빌려줄래=Bạn có thể cho tôi mượn một cây keo được không?
