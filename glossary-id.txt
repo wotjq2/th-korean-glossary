@@ -65591,13 +65591,6 @@ PC방 가자=Ayo main game di warnet
 길이 풀로 덮여서 산소를 못 찾겠어=Jalannya tertutup rumput, jadi saya tidak bisa menemukan kuburannya
 다 깎고 나니까 훤해졌네=Sekarang semuanya sudah dipangkas, terlihat sangat rapi
 
-# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
-빨간불인데 그냥 건너면 어떡해=Sebaiknya jangan asal menyeberang saat lampu menyala merah
-저기 횡단보도까지 가서 건너자=Kita harus berjalan ke penyeberangan di sana dan menyeberang
-차가 안 와도 신호는 지켜야지=Sekalipun tidak ada mobil yang datang, sebaiknya tunggu sinyalnya
-무단횡단하다가 경찰한테 걸렸어=Saya ditangkap polisi saat menyeberang jalan secara ilegal
-애들이 보고 따라 해=Anak-anak memperhatikan dan meniru apa yang Anda lakukan
-
 # --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
 자판기가 돈만 먹고 음료가 안 나와=Mesin penjual otomatis mengambil uang saya, tetapi tidak ada minuman yang keluar
 천 원짜리 지폐는 안 받네=Ia tidak menerima uang kertas seribu won
@@ -65653,3 +65646,10 @@ PC방 가자=Ayo main game di warnet
 앗, 떨어뜨렸다, 이제 네 차례야=Ups, aku menjatuhkannya, sekarang giliranmu
 손등으로 받는 게 제일 어려워=Menangkapnya dengan punggung tangan adalah bagian tersulit
 너 왜 이렇게 공기를 잘해=Mengapa kamu begitu pandai dalam permainan batu ini?
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+빨간불인데 그냥 건너면 어떡해=Sebaiknya jangan asal menyeberang saat lampu menyala merah
+저기 횡단보도까지 가서 건너자=Kita harus berjalan ke penyeberangan di sana dan menyeberang
+차가 안 와도 신호는 지켜야지=Sekalipun tidak ada mobil yang datang, sebaiknya tunggu sinyalnya
+무단횡단하다가 경찰한테 걸렸어=Saya ditangkap polisi saat menyeberang jalan secara ilegal
+애들이 보고 따라 해=Anak-anak memperhatikan dan meniru apa yang Anda lakukan

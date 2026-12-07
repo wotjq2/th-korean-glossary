@@ -48226,13 +48226,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 풀숲에 뱀 있을 수 있으니까 장화 신어=Potrebbero esserci dei serpenti nell'erba, quindi indossa stivali di gomma
 길이 풀로 덮여서 산소를 못 찾겠어=Il sentiero è coperto di erba, quindi non riesco a trovare la tomba
 
-# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
-빨간불인데 그냥 건너면 어떡해=Non dovresti attraversare solo quando il semaforo è rosso
-저기 횡단보도까지 가서 건너자=Dovremmo andare fino alle strisce pedonali laggiù e attraversare
-차가 안 와도 신호는 지켜야지=Anche se non arrivano macchine, dovresti aspettare il segnale
-무단횡단하다가 경찰한테 걸렸어=Sono stato sorpreso dalla polizia mentre attraversavo illegalmente la strada
-애들이 보고 따라 해=I bambini guardano e imitano quello che fai
-
 # --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
 자판기가 돈만 먹고 음료가 안 나와=Il distributore automatico ha preso i miei soldi, ma non è uscita alcuna bevanda
 천 원짜리 지폐는 안 받네=Non accetta mille banconote vinte
@@ -48288,3 +48281,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 앗, 떨어뜨렸다, 이제 네 차례야=Ops, mi è caduto, ora tocca a te
 손등으로 받는 게 제일 어려워=Catturarli sul dorso della mano è la parte più difficile
 너 왜 이렇게 공기를 잘해=Perché sei così bravo in questo gioco di pietre?
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+빨간불인데 그냥 건너면 어떡해=Non dovresti attraversare solo quando il semaforo è rosso
+저기 횡단보도까지 가서 건너자=Dovremmo andare fino alle strisce pedonali laggiù e attraversare
+차가 안 와도 신호는 지켜야지=Anche se non arrivano macchine, dovresti aspettare il segnale
+무단횡단하다가 경찰한테 걸렸어=Sono stato sorpreso dalla polizia mentre attraversavo illegalmente la strada
+애들이 보고 따라 해=I bambini guardano e imitano quello che fai

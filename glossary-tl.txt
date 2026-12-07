@@ -34048,13 +34048,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 풀숲에 뱀 있을 수 있으니까 장화 신어=Maaaring may mga ahas sa damuhan, kaya magsuot ng rubber boots
 길이 풀로 덮여서 산소를 못 찾겠어=Ang landas ay natatakpan ng damo, kaya hindi ko mahanap ang libingan
 
-# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
-빨간불인데 그냥 건너면 어떡해=Hindi ka lang dapat tumawid kapag pula ang ilaw
-저기 횡단보도까지 가서 건너자=Dapat tayong maglakad papunta sa tawiran doon at tumawid
-차가 안 와도 신호는 지켜야지=Kahit na walang sasakyan na paparating, dapat mong hintayin ang signal
-무단횡단하다가 경찰한테 걸렸어=Nahuli ako ng pulis habang iligal na tumatawid sa kalsada
-애들이 보고 따라 해=Panoorin at ginagaya ng mga bata ang iyong ginagawa
-
 # --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
 자판기가 돈만 먹고 음료가 안 나와=Kinuha ng vending machine ang pera ko, ngunit walang lumalabas na inumin
 천 원짜리 지폐는 안 받네=Hindi ito tumatanggap ng isang libong won na perang papel
@@ -34108,3 +34101,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 앗, 떨어뜨렸다, 이제 네 차례야=Oops, nalaglag ko ito, ngayon na ang iyong turn
 손등으로 받는 게 제일 어려워=Ang paghuli sa kanila sa likod ng kamay ay ang pinakamahirap na bahagi
 너 왜 이렇게 공기를 잘해=Bakit ang galing mo sa larong bato na ito?
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+빨간불인데 그냥 건너면 어떡해=Hindi ka lang dapat tumawid kapag pula ang ilaw
+저기 횡단보도까지 가서 건너자=Dapat tayong maglakad papunta sa tawiran doon at tumawid
+차가 안 와도 신호는 지켜야지=Kahit na walang sasakyan na paparating, dapat mong hintayin ang signal
+무단횡단하다가 경찰한테 걸렸어=Nahuli ako ng pulis habang iligal na tumatawid sa kalsada

@@ -50839,13 +50839,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 길이 풀로 덮여서 산소를 못 찾겠어=Ścieżka jest porośnięta trawą, więc nie mogę znaleźć grobu
 다 깎고 나니까 훤해졌네=Teraz, kiedy już wszystko zostało przycięte, wygląda bardzo schludnie
 
-# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
-빨간불인데 그냥 건너면 어떡해=Nie należy po prostu przechodzić na czerwonym świetle
-저기 횡단보도까지 가서 건너자=Powinniśmy dojść do tamtejszego przejścia dla pieszych i przejść na drugą stronę
-차가 안 와도 신호는 지켜야지=Nawet jeśli nie nadjeżdża żaden samochód, należy poczekać na sygnał
-무단횡단하다가 경찰한테 걸렸어=Zostałem złapany przez policję podczas nielegalnego przechodzenia przez jezdnię
-애들이 보고 따라 해=Dzieci obserwują i naśladują to, co robisz
-
 # --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
 자판기가 돈만 먹고 음료가 안 나와=Automat wziął moje pieniądze, ale nie wyszedł żaden napój
 천 원짜리 지폐는 안 받네=Nie przyjmuje banknotów tysiąca wygranych
@@ -50901,3 +50894,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 앗, 떨어뜨렸다, 이제 네 차례야=Ups, upuściłem to, teraz twoja kolej
 손등으로 받는 게 제일 어려워=Najtrudniej jest złapać je za grzbiet dłoni
 너 왜 이렇게 공기를 잘해=Dlaczego jesteś taki dobry w tę grę w kamienie?
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+빨간불인데 그냥 건너면 어떡해=Nie należy po prostu przechodzić na czerwonym świetle
+저기 횡단보도까지 가서 건너자=Powinniśmy dojść do tamtejszego przejścia dla pieszych i przejść na drugą stronę
+차가 안 와도 신호는 지켜야지=Nawet jeśli nie nadjeżdża żaden samochód, należy poczekać na sygnał
+무단횡단하다가 경찰한테 걸렸어=Zostałem złapany przez policję podczas nielegalnego przechodzenia przez jezdnię
+애들이 보고 따라 해=Dzieci obserwują i naśladują to, co robisz

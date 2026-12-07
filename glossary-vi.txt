@@ -68487,12 +68487,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 길이 풀로 덮여서 산소를 못 찾겠어=Đường đi phủ đầy cỏ nên tìm không thấy mộ
 다 깎고 나니까 훤해졌네=Bây giờ đã được cắt tỉa gọn gàng trông rất gọn gàng
 
-# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
-저기 횡단보도까지 가서 건너자=Chúng ta nên đi bộ tới lối dành cho người đi bộ ở đằng kia và băng qua
-차가 안 와도 신호는 지켜야지=Dù không có xe nào tới cũng nên chờ tín hiệu
-무단횡단하다가 경찰한테 걸렸어=Tôi bị cảnh sát bắt khi đang băng qua đường trái phép
-애들이 보고 따라 해=Trẻ quan sát và bắt chước những gì bạn làm
-
 # --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
 자판기가 돈만 먹고 음료가 안 나와=Máy bán hàng tự động đã lấy tiền của tôi nhưng không có đồ uống nào được đưa ra
 천 원짜리 지폐는 안 받네=Nó không chấp nhận tiền giấy một nghìn won
@@ -68548,3 +68542,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 앗, 떨어뜨렸다, 이제 네 차례야=Ối, tôi làm rơi rồi, giờ đến lượt bạn
 손등으로 받는 게 제일 어려워=Bắt chúng bằng mu bàn tay là phần khó nhất
 너 왜 이렇게 공기를 잘해=Tại sao bạn lại giỏi trò chơi đá này?
+
+# --- 대화 2212: 메신저 자주 쓰는 말 2092 (영화 대사 — 무단횡단) (2026-12-07) ---
+저기 횡단보도까지 가서 건너자=Chúng ta nên đi bộ tới lối dành cho người đi bộ ở đằng kia và băng qua
+차가 안 와도 신호는 지켜야지=Dù không có xe nào tới cũng nên chờ tín hiệu
+무단횡단하다가 경찰한테 걸렸어=Tôi bị cảnh sát bắt khi đang băng qua đường trái phép
+애들이 보고 따라 해=Trẻ quan sát và bắt chước những gì bạn làm
