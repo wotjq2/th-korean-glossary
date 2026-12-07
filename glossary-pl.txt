@@ -52146,3 +52146,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 서랍 끝까지 닫아, 발 걸려=Zamknij całkowicie szufladę, ktoś się o nią potknie
 맨 아래 서랍 봐 봐=Zajrzyj do dolnej szuflady
 서랍 정리하다가 옛날 편지를 찾았어=Czyszcząc szufladę, znalazłem stary list
+
+# --- 대화 2404: 메신저 자주 쓰는 말 2284 (영화 대사 — 커튼) (2026-12-07) ---
+커튼 좀 걷어, 방이 너무 어두워=Otwórz zasłony, w pokoju jest za ciemno
+암막 커튼 다니까 아침에 못 일어나겠어=Dzięki zasłonom zaciemniającym nigdy nie mogę się obudzić rano
+커튼 빨 때 됐어=Nadszedł czas na pranie zasłon
+커튼 쳐, 밖에서 다 보여=Zasuń zasłony, ludzie na zewnątrz mogą wszystko zobaczyć
+고양이가 커튼 타고 올라갔어=Kot wspiął się po zasłonach

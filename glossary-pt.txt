@@ -51465,3 +51465,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 서랍 끝까지 닫아, 발 걸려=Feche a gaveta completamente, alguém vai tropeçar nela
 맨 아래 서랍 봐 봐=Olhe na gaveta de baixo
 서랍 정리하다가 옛날 편지를 찾았어=Enquanto limpava a gaveta, encontrei uma carta antiga
+
+# --- 대화 2404: 메신저 자주 쓰는 말 2284 (영화 대사 — 커튼) (2026-12-07) ---
+커튼 좀 걷어, 방이 너무 어두워=Abra as cortinas, o quarto está muito escuro
+암막 커튼 다니까 아침에 못 일어나겠어=Com cortinas blackout eu nunca consigo acordar de manhã
+커튼 빨 때 됐어=É hora de lavar as cortinas
+커튼 쳐, 밖에서 다 보여=Feche as cortinas, as pessoas de fora podem ver tudo
+고양이가 커튼 타고 올라갔어=O gato subiu pelas cortinas
