@@ -75982,3 +75982,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 음식물 찌꺼기가 걸려 있어=Des restes de nourriture y sont coincés
 뜨거운 물 부으면 좀 뚫릴 거야=Si vous versez de l'eau chaude dessus, il devrait recommencer à s'écouler.
 배수구에서 하수구 냄새 올라와=Une odeur d'égout sort du drain
+
+# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
+욕조에 물 받아 놨어=J'ai rempli la baignoire d'eau
+물 틀어 놓고 깜빡해서 넘쳤어=J'ai laissé couler l'eau et j'ai oublié, alors elle a débordé
+반신욕 하니까 피로가 풀려=Un bain demi-corps enlève ma fatigue
+욕조에서 졸면 위험해=Il est dangereux de s'endormir dans la baignoire
+아기 목욕시킬 때 물 온도 꼭 확인해=Vérifiez toujours la température de l'eau lorsque vous donnez le bain au bébé

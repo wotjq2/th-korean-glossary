@@ -50673,3 +50673,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 음식물 찌꺼기가 걸려 있어=Restos de comida ficam presos nele
 뜨거운 물 부으면 좀 뚫릴 거야=Se você derramar água quente nele, ele deverá começar a escorrer novamente
 배수구에서 하수구 냄새 올라와=Um cheiro de esgoto está saindo do ralo
+
+# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
+욕조에 물 받아 놨어=Enchi a banheira com água
+물 틀어 놓고 깜빡해서 넘쳤어=Deixei a água correndo e esqueci, então transbordou
+반신욕 하니까 피로가 풀려=Um banho de meio corpo tira meu cansaço
+욕조에서 졸면 위험해=É perigoso adormecer na banheira
+아기 목욕시킬 때 물 온도 꼭 확인해=Verifique sempre a temperatura da água ao dar banho no bebê
