@@ -49628,13 +49628,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 마른 빨래는 건조대에서 걷어=Togliere la biancheria asciutta dallo stendino
 건조대 밑에 물 떨어지니까 수건 깔아=L'acqua gocciola sotto lo stendino, quindi metti giù un asciugamano
 
-# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
-학교에선 실내화로 갈아 신어=Mettiti le scarpe da casa a scuola
-실내화에 이름 써 놔=Scrivi il tuo nome sulle scarpe da casa
-실내화 주머니 놓고 왔어=Ho lasciato a casa la borsa delle scarpe da casa
-실내화가 너무 더러워졌어, 빨아야겠다=Le mie scarpe da casa sono davvero sporche, devo lavarle
-실내화 신고 운동장 나가면 안 돼=Non uscire al parco giochi con le scarpe da casa
-
 # --- 대화 2419: 메신저 자주 쓰는 말 2299 (영화 대사 — 샌들) (2026-12-07) ---
 샌들 신으니까 발이 시원하다=I miei piedi sono freschi nei sandali
 샌들 끈이 발등을 쓸려=Il cinturino del sandalo mi sfrega la parte superiore del piede
@@ -49675,3 +49668,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 소풍 바구니에 샌드위치 넣었어=Metto i panini nel cestino da picnic
 자전거 바구니에 가방 넣어=Metti la borsa nel cestino della bicicletta
 바구니 손잡이가 끊어졌어=Il manico del cestino si è rotto
+
+# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
+학교에선 실내화로 갈아 신어=Mettiti le scarpe da casa a scuola
+실내화에 이름 써 놔=Scrivi il tuo nome sulle scarpe da casa
+실내화 주머니 놓고 왔어=Ho lasciato a casa la borsa delle scarpe da casa
+실내화가 너무 더러워졌어, 빨아야겠다=Le mie scarpe da casa sono davvero sporche, devo lavarle
+실내화 신고 운동장 나가면 안 돼=Non uscire al parco giochi con le scarpe da casa

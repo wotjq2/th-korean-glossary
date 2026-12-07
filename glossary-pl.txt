@@ -52233,13 +52233,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 마른 빨래는 건조대에서 걷어=Zdejmij suche pranie z suszarki
 건조대 밑에 물 떨어지니까 수건 깔아=Woda kapie pod suszarkę, więc odłóż ręcznik
 
-# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
-학교에선 실내화로 갈아 신어=W szkole przebierz się w buty halowe
-실내화에 이름 써 놔=Napisz swoje imię i nazwisko na butach halowych
-실내화 주머니 놓고 왔어=Zostawiłem torbę na buty w domu w domu
-실내화가 너무 더러워졌어, 빨아야겠다=Moje buty halowe bardzo się zabrudziły, muszę je wyprać
-실내화 신고 운동장 나가면 안 돼=Nie wychodź na plac zabaw w butach halowych
-
 # --- 대화 2419: 메신저 자주 쓰는 말 2299 (영화 대사 — 샌들) (2026-12-07) ---
 샌들 신으니까 발이 시원하다=W sandałach moje stopy są chłodne
 샌들 끈이 발등을 쓸려=Pasek sandała ociera wierzchnią część mojej stopy
@@ -52280,3 +52273,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 소풍 바구니에 샌드위치 넣었어=Włożyłem kanapki do kosza piknikowego
 자전거 바구니에 가방 넣어=Włóż torbę do koszyka rowerowego
 바구니 손잡이가 끊어졌어=Ułamany uchwyt koszyka
+
+# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
+학교에선 실내화로 갈아 신어=W szkole przebierz się w buty halowe
+실내화에 이름 써 놔=Napisz swoje imię i nazwisko na butach halowych
+실내화가 너무 더러워졌어, 빨아야겠다=Moje buty halowe bardzo się zabrudziły, muszę je wyprać
+실내화 신고 운동장 나가면 안 돼=Nie wychodź na plac zabaw w butach halowych

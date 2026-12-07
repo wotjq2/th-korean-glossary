@@ -53514,13 +53514,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 마른 빨래는 건조대에서 걷어=Nehmen Sie die trockene Wäsche vom Wäscheständer
 건조대 밑에 물 떨어지니까 수건 깔아=Wasser tropft unter den Wäscheständer, also legen Sie ein Handtuch ab
 
-# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
-학교에선 실내화로 갈아 신어=Ziehen Sie in der Schule Ihre Hallenschuhe an
-실내화에 이름 써 놔=Schreiben Sie Ihren Namen auf Ihre Hallenschuhe
-실내화 주머니 놓고 왔어=Ich habe meine Indoor-Schuhtasche zu Hause gelassen
-실내화가 너무 더러워졌어, 빨아야겠다=Meine Hallenschuhe sind wirklich dreckig geworden, ich muss sie waschen
-실내화 신고 운동장 나가면 안 돼=Gehen Sie nicht in Ihren Hallenschuhen auf den Spielplatz
-
 # --- 대화 2419: 메신저 자주 쓰는 말 2299 (영화 대사 — 샌들) (2026-12-07) ---
 샌들 신으니까 발이 시원하다=Meine Füße fühlen sich in Sandalen kühl an
 샌들 끈이 발등을 쓸려=Der Sandalenriemen reibt an der Oberseite meines Fußes
@@ -53561,3 +53554,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 소풍 바구니에 샌드위치 넣었어=Ich habe Sandwiches in den Picknickkorb gelegt
 자전거 바구니에 가방 넣어=Legen Sie Ihre Tasche in den Fahrradkorb
 바구니 손잡이가 끊어졌어=Der Griff des Korbes ist abgebrochen
+
+# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
+학교에선 실내화로 갈아 신어=Ziehen Sie in der Schule Ihre Hallenschuhe an
+실내화에 이름 써 놔=Schreiben Sie Ihren Namen auf Ihre Hallenschuhe
+실내화 주머니 놓고 왔어=Ich habe meine Indoor-Schuhtasche zu Hause gelassen
+실내화가 너무 더러워졌어, 빨아야겠다=Meine Hallenschuhe sind wirklich dreckig geworden, ich muss sie waschen
+실내화 신고 운동장 나가면 안 돼=Gehen Sie nicht in Ihren Hallenschuhen auf den Spielplatz

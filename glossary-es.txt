@@ -76876,13 +76876,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 마른 빨래는 건조대에서 걷어=Retire la ropa seca del tendedero.
 건조대 밑에 물 떨어지니까 수건 깔아=El agua gotea debajo del tendedero, así que coloque una toalla
 
-# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
-학교에선 실내화로 갈아 신어=Ponte tus zapatos de interior en la escuela.
-실내화에 이름 써 놔=Escribe tu nombre en tus zapatos de interior.
-실내화 주머니 놓고 왔어=Dejé mi bolsa de zapatos de interior en casa.
-실내화가 너무 더러워졌어, 빨아야겠다=Mis zapatos de interior se ensuciaron mucho, necesito lavarlos.
-실내화 신고 운동장 나가면 안 돼=No salgas al parque con tus zapatos de interior.
-
 # --- 대화 2419: 메신저 자주 쓰는 말 2299 (영화 대사 — 샌들) (2026-12-07) ---
 샌들 신으니까 발이 시원하다=Mis pies se sienten frescos con sandalias.
 샌들 끈이 발등을 쓸려=La correa de la sandalia me roza la parte superior del pie.
@@ -76923,3 +76916,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 소풍 바구니에 샌드위치 넣었어=Puse sándwiches en la cesta de picnic.
 자전거 바구니에 가방 넣어=Pon tu bolso en la cesta de la bicicleta.
 바구니 손잡이가 끊어졌어=El asa de la cesta se rompió.
+
+# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
+학교에선 실내화로 갈아 신어=Ponte tus zapatos de interior en la escuela.
+실내화에 이름 써 놔=Escribe tu nombre en tus zapatos de interior.
+실내화 주머니 놓고 왔어=Dejé mi bolsa de zapatos de interior en casa.
+실내화가 너무 더러워졌어, 빨아야겠다=Mis zapatos de interior se ensuciaron mucho, necesito lavarlos.
+실내화 신고 운동장 나가면 안 돼=No salgas al parque con tus zapatos de interior.

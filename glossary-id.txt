@@ -66994,13 +66994,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 마른 빨래는 건조대에서 걷어=Keluarkan cucian kering dari rak pengering
 건조대 밑에 물 떨어지니까 수건 깔아=Air menetes di bawah rak pengering, jadi letakkan handuk di bawah
 
-# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
-학교에선 실내화로 갈아 신어=Gantilah sepatu dalam ruangan Anda di sekolah
-실내화에 이름 써 놔=Tuliskan nama Anda di sepatu dalam ruangan Anda
-실내화 주머니 놓고 왔어=Saya meninggalkan tas sepatu dalam ruangan saya di rumah
-실내화가 너무 더러워졌어, 빨아야겠다=Sepatu dalam ruangan saya menjadi sangat kotor, saya perlu mencucinya
-실내화 신고 운동장 나가면 안 돼=Jangan pergi ke taman bermain dengan sepatu dalam ruangan Anda
-
 # --- 대화 2419: 메신저 자주 쓰는 말 2299 (영화 대사 — 샌들) (2026-12-07) ---
 샌들 신으니까 발이 시원하다=Kakiku terasa sejuk dengan sandal
 샌들 끈이 발등을 쓸려=Tali sandalnya menggesek bagian atas kakiku
@@ -67041,3 +67034,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 소풍 바구니에 샌드위치 넣었어=Saya menaruh sandwich di keranjang piknik
 자전거 바구니에 가방 넣어=Masukkan tas Anda ke dalam keranjang sepeda
 바구니 손잡이가 끊어졌어=Pegangan keranjangnya putus
+
+# --- 대화 2418: 메신저 자주 쓰는 말 2298 (영화 대사 — 실내화) (2026-12-07) ---
+학교에선 실내화로 갈아 신어=Gantilah sepatu dalam ruangan Anda di sekolah
+실내화에 이름 써 놔=Tuliskan nama Anda di sepatu dalam ruangan Anda
+실내화 주머니 놓고 왔어=Saya meninggalkan tas sepatu dalam ruangan saya di rumah
+실내화가 너무 더러워졌어, 빨아야겠다=Sepatu dalam ruangan saya menjadi sangat kotor, saya perlu mencucinya
+실내화 신고 운동장 나가면 안 돼=Jangan pergi ke taman bermain dengan sepatu dalam ruangan Anda
