@@ -51233,12 +51233,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 수건 좀 갖다줄래=Você pode me trazer uma toalha?
 수건이 뻣뻣해서 얼굴이 따가워=A toalha é tão dura que arranha meu rosto
 
-# --- 대화 2372: 메신저 자주 쓰는 말 2252 (영화 대사 — 옷걸이) (2026-12-07) ---
-옷걸이에 걸어 둬야 안 구겨져=Pendure-o em um cabide para não enrugar
-니트를 옷걸이에 걸면 어깨가 늘어나=Se você pendurar um suéter de tricô em um cabide, os ombros ficarão esticados
-옷걸이가 서로 엉켜서 안 빠져=Os cabides estão emaranhados e não se desfazem
-세탁소 철사 옷걸이 모아서 갖다줘=Recolha os cabides de arame da lavanderia e leve-os de volta
-
 # --- 대화 2373: 메신저 자주 쓰는 말 2253 (영화 대사 — 손전등) (2026-12-07) ---
 손전등 켜 봐, 아무것도 안 보여=Ligue a lanterna, não consigo ver nada
 손전등 불빛이 점점 약해져=O feixe da lanterna está ficando mais fraco
@@ -51266,3 +51260,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 샴푸가 눈에 들어가서 따가워=Eu tenho shampoo nos olhos e dói
 이 샴푸 향 진짜 좋다=Esse shampoo tem um cheiro muito bom
 샴푸 하고 린스도 해=Lave o cabelo com shampoo e depois use condicionador também
+
+# --- 대화 2372: 메신저 자주 쓰는 말 2252 (영화 대사 — 옷걸이) (2026-12-07) ---
+옷걸이에 걸어 둬야 안 구겨져=Pendure-o em um cabide para não enrugar
+니트를 옷걸이에 걸면 어깨가 늘어나=Se você pendurar um suéter de tricô em um cabide, os ombros ficarão esticados
+옷걸이가 서로 엉켜서 안 빠져=Os cabides estão emaranhados e não se desfazem
+세탁소 철사 옷걸이 모아서 갖다줘=Recolha os cabides de arame da lavanderia e leve-os de volta

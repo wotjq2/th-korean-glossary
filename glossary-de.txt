@@ -53195,12 +53195,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 수건 좀 갖다줄래=Kannst du mir ein Handtuch bringen?
 수건이 뻣뻣해서 얼굴이 따가워=Das Handtuch ist so steif, dass es mein Gesicht zerkratzt
 
-# --- 대화 2372: 메신저 자주 쓰는 말 2252 (영화 대사 — 옷걸이) (2026-12-07) ---
-옷걸이에 걸어 둬야 안 구겨져=Hängen Sie es auf einen Kleiderbügel, damit es nicht knittert
-니트를 옷걸이에 걸면 어깨가 늘어나=Wenn Sie einen Strickpullover auf einen Kleiderbügel hängen, strecken sich die Schultern
-옷걸이가 서로 엉켜서 안 빠져=Die Kleiderbügel verheddern sich und lassen sich nicht lösen
-세탁소 철사 옷걸이 모아서 갖다줘=Sammeln Sie die Drahtbügel aus der Reinigung und bringen Sie sie zurück
-
 # --- 대화 2373: 메신저 자주 쓰는 말 2253 (영화 대사 — 손전등) (2026-12-07) ---
 손전등 켜 봐, 아무것도 안 보여=Schalten Sie die Taschenlampe ein, ich kann nichts sehen
 손전등 불빛이 점점 약해져=Der Strahl der Taschenlampe wird schwächer
@@ -53228,3 +53222,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 샴푸가 눈에 들어가서 따가워=Ich habe Shampoo in meinen Augen und es brennt
 이 샴푸 향 진짜 좋다=Dieses Shampoo riecht wirklich gut
 샴푸 하고 린스도 해=Waschen Sie Ihre Haare mit Shampoo und verwenden Sie anschließend zusätzlich eine Spülung
+
+# --- 대화 2372: 메신저 자주 쓰는 말 2252 (영화 대사 — 옷걸이) (2026-12-07) ---
+옷걸이에 걸어 둬야 안 구겨져=Hängen Sie es auf einen Kleiderbügel, damit es nicht knittert
+니트를 옷걸이에 걸면 어깨가 늘어나=Wenn Sie einen Strickpullover auf einen Kleiderbügel hängen, strecken sich die Schultern
+옷걸이가 서로 엉켜서 안 빠져=Die Kleiderbügel verheddern sich und lassen sich nicht lösen
+세탁소 철사 옷걸이 모아서 갖다줘=Sammeln Sie die Drahtbügel aus der Reinigung und bringen Sie sie zurück
