@@ -52922,3 +52922,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 지퍼가 덜 닫혀서 국물이 샜어=Der Reißverschluss war nicht ganz geschlossen, sodass die Brühe auslief
 고기는 한 번 먹을 만큼 나눠서 얼려=Frieren Sie das Fleisch in separaten Portionen ein, genug für jeweils eine Mahlzeit
 지퍼백에 날짜 적어 놔=Schreiben Sie das Datum auf die Reißverschlusstasche
+
+# --- 대화 2330: 메신저 자주 쓰는 말 2210 (영화 대사 — 쟁반) (2026-12-07) ---
+쟁반에 담아서 한 번에 가져와=Legen Sie alles auf ein Tablett und bringen Sie es auf einmal mit
+쟁반 기울어진다, 조심해=Das Tablett kippt, seien Sie vorsichtig
+쟁반 들고 가다가 다 쏟았어=Ich trug das Tablett und verschüttete alles
+손님 오셨으니까 차 좀 내 와=Wir haben Gäste, also bringen Sie etwas Tee mit
+쟁반 밑에 행주 깔면 안 미끄러져=Wenn Sie ein Tuch darunter legen, verrutscht das Tablett nicht

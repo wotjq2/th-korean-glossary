@@ -76282,3 +76282,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 지퍼백 공기 빼고 닫아=Exprime el aire de la bolsa con cremallera antes de sellarla.
 지퍼가 덜 닫혀서 국물이 샜어=La cremallera no estaba cerrada del todo, por lo que el caldo se goteó.
 지퍼백에 날짜 적어 놔=Escribe la fecha en la bolsa con cremallera.
+
+# --- 대화 2330: 메신저 자주 쓰는 말 2210 (영화 대사 — 쟁반) (2026-12-07) ---
+쟁반에 담아서 한 번에 가져와=Ponlo todo en una bandeja y tráelo en un solo viaje.
+쟁반 기울어진다, 조심해=La bandeja se inclina, tenga cuidado.
+쟁반 들고 가다가 다 쏟았어=Llevaba la bandeja y derramé todo.
+손님 오셨으니까 차 좀 내 와=Tenemos invitados, así que trae un poco de té.
+쟁반 밑에 행주 깔면 안 미끄러져=Si pones un paño debajo, la bandeja no se deslizará.

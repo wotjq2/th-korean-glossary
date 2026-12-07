@@ -50960,3 +50960,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 지퍼가 덜 닫혀서 국물이 샜어=O zíper não estava totalmente fechado, então o caldo vazou
 고기는 한 번 먹을 만큼 나눠서 얼려=Congele a carne em porções separadas, o suficiente para uma refeição cada
 지퍼백에 날짜 적어 놔=Escreva a data na bolsa com zíper
+
+# --- 대화 2330: 메신저 자주 쓰는 말 2210 (영화 대사 — 쟁반) (2026-12-07) ---
+쟁반에 담아서 한 번에 가져와=Coloque tudo em uma bandeja e leve em uma viagem
+쟁반 기울어진다, 조심해=A bandeja está inclinada, tome cuidado
+쟁반 들고 가다가 다 쏟았어=Eu estava carregando a bandeja e derramei tudo
+손님 오셨으니까 차 좀 내 와=Temos convidados, então traga um pouco de chá
+쟁반 밑에 행주 깔면 안 미끄러져=Se você colocar um pano por baixo, a bandeja não escorregará
