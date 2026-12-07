@@ -82697,13 +82697,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 베개 바뀌면 잠을 못 자=I cannot sleep on a different pillow
 베개 커버 좀 갈아 줘=Change the pillowcase for me
 
-# --- 대화 2400: 메신저 자주 쓰는 말 2280 (영화 대사 — 담요) (2026-12-07) ---
-추우면 무릎에 담요 덮어=If you are cold, put a blanket over your knees
-비행기에서 담요 하나 더 달라고 해=Ask for one more blanket on the plane
-담요에서 정전기가 엄청 나=There is so much static electricity from this blanket
-강아지가 담요 위에서 자고 있어=The puppy is sleeping on the blanket
-담요 둘둘 말고 영화 봤어=I wrapped myself up in a blanket and watched a movie
-
 # --- 대화 2401: 메신저 자주 쓰는 말 2281 (영화 대사 — 의자) (2026-12-07) ---
 의자가 삐걱거려=The chair creaks
 의자 뒤로 너무 젖히지 마, 넘어져=Do not lean back so far in the chair, you will fall over
@@ -82717,3 +82710,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 책상에 낙서하지 마=Do not doodle on the desk
 책상 서랍에 넣어 놨어=I put it in the desk drawer
 책상 앞에 앉으면 졸려=I get sleepy as soon as I sit at my desk
+
+# --- 대화 2400: 메신저 자주 쓰는 말 2280 (영화 대사 — 담요) (2026-12-07) ---
+추우면 무릎에 담요 덮어=If you are cold, put a blanket over your knees
+비행기에서 담요 하나 더 달라고 해=Ask for one more blanket on the plane
+담요에서 정전기가 엄청 나=There is so much static electricity from this blanket
+강아지가 담요 위에서 자고 있어=The puppy is sleeping on the blanket
+담요 둘둘 말고 영화 봤어=I wrapped myself up in a blanket and watched a movie

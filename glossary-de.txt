@@ -53401,12 +53401,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 베개 바뀌면 잠을 못 자=Ich kann nicht auf einem anderen Kissen schlafen
 베개 커버 좀 갈아 줘=Wechseln Sie den Kissenbezug für mich
 
-# --- 대화 2400: 메신저 자주 쓰는 말 2280 (영화 대사 — 담요) (2026-12-07) ---
-추우면 무릎에 담요 덮어=Wenn Ihnen kalt ist, legen Sie eine Decke über Ihre Knie
-비행기에서 담요 하나 더 달라고 해=Bitten Sie im Flugzeug um eine weitere Decke
-강아지가 담요 위에서 자고 있어=Der Welpe schläft auf der Decke
-담요 둘둘 말고 영화 봤어=Ich wickelte mich in eine Decke und schaute mir einen Film an
-
 # --- 대화 2401: 메신저 자주 쓰는 말 2281 (영화 대사 — 의자) (2026-12-07) ---
 의자가 삐걱거려=Der Stuhl knarrt
 의자 뒤로 너무 젖히지 마, 넘어져=Lehnen Sie sich im Stuhl nicht so weit zurück, Sie fallen sonst um
@@ -53420,3 +53414,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 책상에 낙서하지 마=Kritzeln Sie nicht auf dem Schreibtisch
 책상 서랍에 넣어 놨어=Ich habe es in die Schreibtischschublade gelegt
 책상 앞에 앉으면 졸려=Sobald ich an meinem Schreibtisch sitze, werde ich müde
+
+# --- 대화 2400: 메신저 자주 쓰는 말 2280 (영화 대사 — 담요) (2026-12-07) ---
+추우면 무릎에 담요 덮어=Wenn Ihnen kalt ist, legen Sie eine Decke über Ihre Knie
+비행기에서 담요 하나 더 달라고 해=Bitten Sie im Flugzeug um eine weitere Decke
+강아지가 담요 위에서 자고 있어=Der Welpe schläft auf der Decke
+담요 둘둘 말고 영화 봤어=Ich wickelte mich in eine Decke und schaute mir einen Film an

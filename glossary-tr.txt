@@ -46041,13 +46041,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 베개 바뀌면 잠을 못 자=Farklı bir yastıkta uyuyamıyorum
 베개 커버 좀 갈아 줘=Benim için yastık kılıfını değiştir
 
-# --- 대화 2400: 메신저 자주 쓰는 말 2280 (영화 대사 — 담요) (2026-12-07) ---
-추우면 무릎에 담요 덮어=Eğer üşüyorsan dizlerinin üstüne bir battaniye koy
-비행기에서 담요 하나 더 달라고 해=Uçakta bir battaniye daha isteyin
-담요에서 정전기가 엄청 나=Bu battaniyede çok fazla statik elektrik var
-강아지가 담요 위에서 자고 있어=Köpek yavrusu battaniyenin üzerinde uyuyor
-담요 둘둘 말고 영화 봤어=Battaniyeye sarınıp film izledim
-
 # --- 대화 2401: 메신저 자주 쓰는 말 2281 (영화 대사 — 의자) (2026-12-07) ---
 의자가 삐걱거려=Sandalye gıcırdıyor
 의자 뒤로 너무 젖히지 마, 넘어져=Sandalyede o kadar geriye yaslanmayın, düşeceksiniz
@@ -46061,3 +46054,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 책상에 낙서하지 마=Masanın üzerine karalama yapmayın
 책상 서랍에 넣어 놨어=Masanın çekmecesine koydum
 책상 앞에 앉으면 졸려=Masama oturur oturmaz uykum geliyor
+
+# --- 대화 2400: 메신저 자주 쓰는 말 2280 (영화 대사 — 담요) (2026-12-07) ---
+추우면 무릎에 담요 덮어=Eğer üşüyorsan dizlerinin üstüne bir battaniye koy
+비행기에서 담요 하나 더 달라고 해=Uçakta bir battaniye daha isteyin
+담요에서 정전기가 엄청 나=Bu battaniyede çok fazla statik elektrik var
+강아지가 담요 위에서 자고 있어=Köpek yavrusu battaniyenin üzerinde uyuyor
+담요 둘둘 말고 영화 봤어=Battaniyeye sarınıp film izledim
