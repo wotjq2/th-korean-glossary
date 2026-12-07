@@ -76538,3 +76538,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 면도 크림 없으면 비누라도 써=S’il n’y a pas de crème à raser, utilisez au moins du savon
 이틀 면도 안 했더니 수염이 까칠해=Après deux jours sans rasage, le chaume est rêche
 남의 면도기 쓰면 안 돼=N'utilisez jamais un rasoir appartenant à quelqu'un d'autre
+
+# --- 대화 2369: 메신저 자주 쓰는 말 2249 (영화 대사 — 수건) (2026-12-07) ---
+수건에서 쉰내 나=La serviette sent le moisi
+새 수건은 한 번 빨고 써=Lavez une nouvelle serviette une fois avant de l'utiliser
+젖은 수건 바닥에 두지 마=Ne laissez pas la serviette mouillée sur le sol
+수건 좀 갖다줄래=Peux-tu m'apporter une serviette ?
+수건이 뻣뻣해서 얼굴이 따가워=La serviette est si rigide qu'elle me gratte le visage

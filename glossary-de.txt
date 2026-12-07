@@ -53187,3 +53187,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 면도 크림 없으면 비누라도 써=Wenn kein Rasierschaum vorhanden ist, verwenden Sie zumindest Seife
 이틀 면도 안 했더니 수염이 까칠해=Nach zwei Tagen ohne Rasur fühlen sich die Stoppeln rau an
 남의 면도기 쓰면 안 돼=Benutzen Sie niemals einen Rasierer, der jemand anderem gehört
+
+# --- 대화 2369: 메신저 자주 쓰는 말 2249 (영화 대사 — 수건) (2026-12-07) ---
+수건에서 쉰내 나=Das Handtuch riecht muffig
+새 수건은 한 번 빨고 써=Waschen Sie ein neues Handtuch einmal, bevor Sie es verwenden
+젖은 수건 바닥에 두지 마=Lassen Sie das nasse Handtuch nicht auf dem Boden liegen
+수건 좀 갖다줄래=Kannst du mir ein Handtuch bringen?
+수건이 뻣뻣해서 얼굴이 따가워=Das Handtuch ist so steif, dass es mein Gesicht zerkratzt

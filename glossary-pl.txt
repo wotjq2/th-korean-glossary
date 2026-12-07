@@ -51907,3 +51907,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 면도 크림 없으면 비누라도 써=Jeśli nie ma kremu do golenia, użyj przynajmniej mydła
 이틀 면도 안 했더니 수염이 까칠해=Po dwóch dniach bez golenia zarost wydaje się szorstki
 남의 면도기 쓰면 안 돼=Nigdy nie używaj maszynki do golenia należącej do kogoś innego
+
+# --- 대화 2369: 메신저 자주 쓰는 말 2249 (영화 대사 — 수건) (2026-12-07) ---
+수건에서 쉰내 나=Ręcznik pachnie stęchlizną
+새 수건은 한 번 빨고 써=Przed użyciem należy raz wyprać nowy ręcznik
+젖은 수건 바닥에 두지 마=Nie zostawiaj mokrego ręcznika na podłodze
+수건 좀 갖다줄래=Możesz mi przynieść ręcznik?
+수건이 뻣뻣해서 얼굴이 따가워=Ręcznik jest tak sztywny, że drapie mnie po twarzy
