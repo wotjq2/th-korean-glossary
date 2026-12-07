@@ -39184,3 +39184,9 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 멀티탭이 뜨끈뜨끈해, 불나겠다=Jalur kuasa semakin panas, ia boleh mencetuskan api
 충전기 꽂을 자리가 없어=Tiada tempat untuk memasang pengecas saya
 멀티탭 먼지 좀 닦아=Lap habuk dari jalur kuasa
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Turunkan tirai tingkap, cahaya terlalu terang
+블라인드 사이로 햇빛이 들어와=Cahaya matahari masuk melalui bidai
+블라인드 날개마다 먼지가 쌓였어=Debu telah bertimbun di setiap bilah bidai
+아침엔 블라인드 올려서 햇볕 좀 들이자=Pada waktu pagi, angkat bidai dan biarkan cahaya matahari masuk

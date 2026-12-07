@@ -76348,3 +76348,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 멀티탭이 뜨끈뜨끈해, 불나겠다=La multiprise devient chaude, elle pourrait déclencher un incendie
 충전기 꽂을 자리가 없어=Il n'y a pas de place pour brancher mon chargeur
 멀티탭 먼지 좀 닦아=Essuyez la poussière de la multiprise
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Baissez les stores, la lumière est trop forte
+블라인드 줄이 엉켰어=Le cordon des stores s'est emmêlé
+블라인드 사이로 햇빛이 들어와=La lumière du soleil entre à travers les stores
+블라인드 날개마다 먼지가 쌓였어=La poussière s'est accumulée sur chaque lamelle des stores
+아침엔 블라인드 올려서 햇볕 좀 들이자=Le matin, relevez les stores et laissez entrer un peu de soleil

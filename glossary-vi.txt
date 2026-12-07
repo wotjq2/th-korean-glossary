@@ -69362,3 +69362,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 멀티탭이 뜨끈뜨끈해, 불나겠다=Dây nguồn nóng lên, có thể gây cháy
 충전기 꽂을 자리가 없어=Không có chỗ để cắm sạc
 멀티탭 먼지 좀 닦아=Lau sạch bụi khỏi dải nguồn
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Kéo rèm cửa sổ xuống, ánh sáng quá chói
+블라인드 줄이 엉켰어=Dây rèm cửa sổ bị rối
+블라인드 사이로 햇빛이 들어와=Ánh nắng đang chiếu vào qua rèm
+블라인드 날개마다 먼지가 쌓였어=Bụi bám đầy trên từng thanh rèm
+아침엔 블라인드 올려서 햇볕 좀 들이자=Buổi sáng, hãy kéo rèm lên và để một chút ánh nắng chiếu vào

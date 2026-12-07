@@ -51035,3 +51035,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 멀티탭이 뜨끈뜨끈해, 불나겠다=O filtro de linha está esquentando, pode causar um incêndio
 충전기 꽂을 자리가 없어=Não há lugar para conectar meu carregador
 멀티탭 먼지 좀 닦아=Limpe a poeira do filtro de linha
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Abaixe as persianas, a luz está muito forte
+블라인드 줄이 엉켰어=O cordão das persianas ficou emaranhado
+블라인드 사이로 햇빛이 들어와=A luz do sol está entrando pelas cortinas
+블라인드 날개마다 먼지가 쌓였어=A poeira se acumulou em cada ripa das persianas
+아침엔 블라인드 올려서 햇볕 좀 들이자=De manhã, levante as persianas e deixe entrar um pouco de sol

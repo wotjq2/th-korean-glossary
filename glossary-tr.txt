@@ -45640,3 +45640,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 멀티탭이 뜨끈뜨끈해, 불나겠다=Anahtarlı uzatma kablosu ısınıyor, yangına neden olabilir
 충전기 꽂을 자리가 없어=Şarj cihazımı takacak yer yok
 멀티탭 먼지 좀 닦아=Güç şeridindeki tozu silin
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Pencere perdelerini indirin, ışık çok parlak
+블라인드 줄이 엉켰어=Pencere panjurunun ipi birbirine dolandı
+블라인드 사이로 햇빛이 들어와=Güneş ışığı panjurlardan içeri giriyor
+블라인드 날개마다 먼지가 쌓였어=Panjurların her çıtasında toz birikmiş
+아침엔 블라인드 올려서 햇볕 좀 들이자=Sabah panjurları kaldırın ve biraz güneş ışığının içeri girmesine izin verin.

@@ -76358,3 +76358,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 멀티탭이 뜨끈뜨끈해, 불나겠다=La regleta se está calentando, podría provocar un incendio
 충전기 꽂을 자리가 없어=No hay lugar para enchufar mi cargador
 멀티탭 먼지 좀 닦아=Limpia el polvo de la regleta.
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Baja las persianas, la luz es demasiado brillante.
+블라인드 줄이 엉켰어=El cordón de las persianas se enredó.
+블라인드 사이로 햇빛이 들어와=La luz del sol entra por las persianas.
+블라인드 날개마다 먼지가 쌓였어=El polvo se ha acumulado en cada lama de las persianas.
+아침엔 블라인드 올려서 햇볕 좀 들이자=Por la mañana, sube las persianas y deja entrar un poco de luz del sol.

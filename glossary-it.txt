@@ -49111,3 +49111,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 멀티탭이 뜨끈뜨끈해, 불나겠다=La presa multipla si sta surriscaldando e potrebbe provocare un incendio
 충전기 꽂을 자리가 없어=Non c'è posto dove collegare il caricabatterie
 멀티탭 먼지 좀 닦아=Rimuovere la polvere dalla presa multipla
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Abbassate le tapparelle, la luce è troppo forte
+블라인드 줄이 엉켰어=La corda delle tapparelle si è aggrovigliata
+블라인드 사이로 햇빛이 들어와=La luce del sole entra dalle persiane
+블라인드 날개마다 먼지가 쌓였어=La polvere si è accumulata su ogni stecca delle persiane
+아침엔 블라인드 올려서 햇볕 좀 들이자=Al mattino alzate le tapparelle e lasciate entrare un po' di luce solare

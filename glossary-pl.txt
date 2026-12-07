@@ -51717,3 +51717,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 멀티탭이 뜨끈뜨끈해, 불나겠다=Listwa zasilająca nagrzewa się, może spowodować pożar
 충전기 꽂을 자리가 없어=Nie mam gdzie podłączyć ładowarki
 멀티탭 먼지 좀 닦아=Wytrzyj kurz z listwy zasilającej
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Opuść rolety okienne, światło jest zbyt jasne
+블라인드 줄이 엉켰어=Zaplątał się sznur rolet okiennych
+블라인드 사이로 햇빛이 들어와=Przez żaluzje wpada światło słoneczne
+블라인드 날개마다 먼지가 쌓였어=Kurz zebrał się na każdej listwie żaluzji
+아침엔 블라인드 올려서 햇볕 좀 들이자=Rano podnieś rolety i wpuść trochę światła słonecznego
