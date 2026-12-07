@@ -48767,13 +48767,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 욕조에서 졸면 위험해=È pericoloso addormentarsi nella vasca da bagno
 아기 목욕시킬 때 물 온도 꼭 확인해=Controlla sempre la temperatura dell'acqua quando fai il bagno al bambino
 
-# --- 대화 2294: 메신저 자주 쓰는 말 2174 (영화 대사 — 안경닦이) (2026-12-07) ---
-안경에 얼룩이 묻었어=C'è una macchia sui miei occhiali
-옷으로 닦으면 렌즈에 흠집 나=Se pulisci le lenti con la maglietta, lascerai dei segni su di esse
-안경닦이 어디 뒀더라=Dove ho messo il panno per pulire gli occhiali?
-마스크 쓰니까 안경에 김이 서려=I miei occhiali si appannano quando indosso una maschera
-안경 쓰고 라면 먹으면 앞이 안 보여=Quando mangio ramen con gli occhiali, non riesco a vedere nulla
-
 # --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
 열쇠고리가 너무 많아서 무거워=Ho così tanti portachiavi che le mie chiavi sono pesanti
 이 열쇠고리 커플로 맞췄어=Abbiamo comprato questi portachiavi coordinati in coppia
@@ -48814,3 +48807,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 단추를 하나씩 잘못 끼웠잖아=Hai abbottonato male la camicia, i bottoni sono nei buchi sbagliati
 배불러서 바지 단추 풀었어=Sono così pieno che ho slacciato il bottone dei pantaloni
 단추가 너무 작아서 잠그기 힘들어=I pulsanti sono così piccoli che sono difficili da allacciare
+
+# --- 대화 2294: 메신저 자주 쓰는 말 2174 (영화 대사 — 안경닦이) (2026-12-07) ---
+안경에 얼룩이 묻었어=C'è una macchia sui miei occhiali
+옷으로 닦으면 렌즈에 흠집 나=Se pulisci le lenti con la maglietta, lascerai dei segni su di esse
+안경닦이 어디 뒀더라=Dove ho messo il panno per pulire gli occhiali?
+마스크 쓰니까 안경에 김이 서려=I miei occhiali si appannano quando indosso una maschera
+안경 쓰고 라면 먹으면 앞이 안 보여=Quando mangio ramen con gli occhiali, non riesco a vedere nulla

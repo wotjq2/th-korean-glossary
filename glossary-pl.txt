@@ -51379,13 +51379,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 욕조에서 졸면 위험해=Zasypianie w wannie jest niebezpieczne
 아기 목욕시킬 때 물 온도 꼭 확인해=Zawsze sprawdzaj temperaturę wody podczas kąpieli dziecka
 
-# --- 대화 2294: 메신저 자주 쓰는 말 2174 (영화 대사 — 안경닦이) (2026-12-07) ---
-안경에 얼룩이 묻었어=Na moich okularach jest smuga
-옷으로 닦으면 렌즈에 흠집 나=Jeśli przetrzesz soczewki koszulą, pozostawisz na nich ślady
-안경닦이 어디 뒀더라=Gdzie położyłem ściereczkę do czyszczenia okularów?
-마스크 쓰니까 안경에 김이 서려=Kiedy noszę maskę, zaparowują mi okulary
-안경 쓰고 라면 먹으면 앞이 안 보여=Kiedy jem ramen w okularach, nic nie widzę
-
 # --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
 열쇠고리가 너무 많아서 무거워=Mam tyle breloczków do kluczy, że moje klucze są ciężkie
 이 열쇠고리 커플로 맞췄어=Kupiliśmy te pasujące breloczki do kluczy jako para
@@ -51425,3 +51418,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 단추 좀 달아 줄 수 있어=Czy możesz mi przyszyć ten guzik z powrotem?
 배불러서 바지 단추 풀었어=Jestem tak pełna, że rozpięłam guzik w spodniach
 단추가 너무 작아서 잠그기 힘들어=Przyciski są tak małe, że trudno je zapiąć
+
+# --- 대화 2294: 메신저 자주 쓰는 말 2174 (영화 대사 — 안경닦이) (2026-12-07) ---
+안경에 얼룩이 묻었어=Na moich okularach jest smuga
+옷으로 닦으면 렌즈에 흠집 나=Jeśli przetrzesz soczewki koszulą, pozostawisz na nich ślady
+마스크 쓰니까 안경에 김이 서려=Kiedy noszę maskę, zaparowują mi okulary
+안경 쓰고 라면 먹으면 앞이 안 보여=Kiedy jem ramen w okularach, nic nie widzę
