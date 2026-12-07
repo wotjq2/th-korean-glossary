@@ -66132,3 +66132,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 반신욕 하니까 피로가 풀려=Mandi setengah badan menghilangkan rasa lelahku
 욕조에서 졸면 위험해=Berbahaya jika tertidur di bak mandi
 아기 목욕시킬 때 물 온도 꼭 확인해=Selalu periksa suhu air saat Anda memandikan bayi
+
+# --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
+핫팩 하나 줄까=Apakah Anda ingin penghangat tangan?
+흔들면 금방 따뜻해져=Kocok dan itu akan memanas dengan cepat
+주머니에 핫팩 넣고 다녀=Aku membawa penghangat tangan di sakuku
+피부에 직접 붙이면 화상 입어=Jika Anda mengoleskannya langsung ke kulit, Anda bisa terbakar
+핫팩이 벌써 식었어=Penghangat tangan sudah menjadi dingin

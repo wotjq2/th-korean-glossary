@@ -48766,3 +48766,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 반신욕 하니까 피로가 풀려=Un bagno a metà corpo mi toglie la stanchezza
 욕조에서 졸면 위험해=È pericoloso addormentarsi nella vasca da bagno
 아기 목욕시킬 때 물 온도 꼭 확인해=Controlla sempre la temperatura dell'acqua quando fai il bagno al bambino
+
+# --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
+핫팩 하나 줄까=Vuoi uno scaldamani?
+흔들면 금방 따뜻해져=Agitatelo e si scalda velocemente
+주머니에 핫팩 넣고 다녀=Ho uno scaldamani in tasca
+피부에 직접 붙이면 화상 입어=Se lo metti direttamente sulla pelle, potresti bruciarti

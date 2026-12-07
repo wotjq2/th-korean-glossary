@@ -52649,3 +52649,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 반신욕 하니까 피로가 풀려=Ein Halbkörperbad vertreibt meine Müdigkeit
 욕조에서 졸면 위험해=Es ist gefährlich, in der Badewanne einzuschlafen
 아기 목욕시킬 때 물 온도 꼭 확인해=Überprüfen Sie immer die Wassertemperatur, wenn Sie das Baby baden
+
+# --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
+핫팩 하나 줄까=Möchten Sie einen Handwärmer?
+흔들면 금방 따뜻해져=Schütteln Sie es und es wird schnell warm
+주머니에 핫팩 넣고 다녀=Ich habe einen Handwärmer in meiner Tasche
+피부에 직접 붙이면 화상 입어=Wenn Sie es direkt auf Ihre Haut auftragen, können Sie sich verbrennen
+핫팩이 벌써 식었어=Der Handwärmer ist bereits kalt geworden

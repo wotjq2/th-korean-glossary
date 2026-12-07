@@ -76003,3 +76003,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 반신욕 하니까 피로가 풀려=Un bain demi-corps enlève ma fatigue
 욕조에서 졸면 위험해=Il est dangereux de s'endormir dans la baignoire
 아기 목욕시킬 때 물 온도 꼭 확인해=Vérifiez toujours la température de l'eau lorsque vous donnez le bain au bébé
+
+# --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
+핫팩 하나 줄까=Voulez-vous un chauffe-mains?
+흔들면 금방 따뜻해져=Secouez-le et il se réchauffe rapidement
+주머니에 핫팩 넣고 다녀=Je porte un chauffe-mains dans ma poche
+피부에 직접 붙이면 화상 입어=Si vous le mettez directement sur votre peau, vous risquez de vous brûler
+핫팩이 벌써 식었어=Le chauffe-mains est déjà devenu froid
