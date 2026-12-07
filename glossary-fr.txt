@@ -76846,3 +76846,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 영수증 있으면 환불해 드려요=Si vous avez le reçu, nous pouvons vous rembourser
 지갑이 영수증으로 꽉 찼어=Mon portefeuille est rempli de reçus
 영수증 글씨가 다 날아갔어=L'impression sur le reçu est complètement effacée
+
+# --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
+여행 가서 엽서 보낼게=Je t'enverrai une carte postale de mon voyage
+엽서에 우표 붙였어=Avez-vous collé un timbre-poste sur la carte postale ?
+손글씨 엽서 받으니까 기분 좋다=Recevoir une carte postale manuscrite me rend heureux
+엽서가 한 달 만에 도착했어=La carte postale est arrivée un mois plus tard
+기념품 가게에서 엽서 몇 장 샀어=J'ai acheté quelques cartes postales à la boutique de souvenirs

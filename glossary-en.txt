@@ -82792,3 +82792,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 영수증 있으면 환불해 드려요=If you have the receipt, we can give you a refund
 지갑이 영수증으로 꽉 찼어=My wallet is stuffed with receipts
 영수증 글씨가 다 날아갔어=The print on the receipt has completely faded
+
+# --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
+여행 가서 엽서 보낼게=I will send you a postcard from my trip
+엽서에 우표 붙였어=Did you stick a postage stamp on the postcard?
+손글씨 엽서 받으니까 기분 좋다=Getting a handwritten postcard makes me happy
+엽서가 한 달 만에 도착했어=The postcard arrived a month later
+기념품 가게에서 엽서 몇 장 샀어=I bought a few postcards at the souvenir shop

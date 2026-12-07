@@ -76855,3 +76855,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 영수증 있으면 환불해 드려요=Si tiene el recibo, podemos darle un reembolso.
 지갑이 영수증으로 꽉 찼어=Mi billetera está llena de recibos.
 영수증 글씨가 다 날아갔어=La impresión del recibo se ha descolorido por completo.
+
+# --- 대화 2414: 메신저 자주 쓰는 말 2294 (영화 대사 — 엽서) (2026-12-07) ---
+여행 가서 엽서 보낼게=Te enviaré una postal de mi viaje.
+엽서에 우표 붙였어=¿Pegaste un sello postal en la postal?
+손글씨 엽서 받으니까 기분 좋다=Recibir una postal escrita a mano me hace feliz
+엽서가 한 달 만에 도착했어=La postal llegó un mes después.
+기념품 가게에서 엽서 몇 장 샀어=Compré algunas postales en la tienda de souvenirs.
