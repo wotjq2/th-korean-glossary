@@ -75755,3 +75755,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 등이 뜨끈뜨끈해서 일어나기 싫어=J'ai tellement chaud dans le dos que je n'ai pas envie de me lever
 자기 전에 꼭 끄고 자=Assurez-vous de l'éteindre avant de dormir
 전기장판 때문에 피부가 건조해=Ma peau devient sèche à cause de la couverture chauffante
+
+# --- 대화 2255: 메신저 자주 쓰는 말 2135 (영화 대사 — 로봇청소기) (2026-12-07) ---
+로봇청소기가 의자 밑에 또 끼었어=Le robot aspirateur s'est encore coincé sous la chaise
+청소 끝나면 알아서 충전하러 가=Lorsqu'il a fini de nettoyer, il retourne à son dock pour recharger la batterie tout seul
+고양이가 로봇청소기 위에 타고 다녀=Le chat se promène sur le robot aspirateur
+바닥에 양말 치워 놔, 빨아들여=Retirez les chaussettes du sol, sinon cela les aspirera
+외출할 때 켜 두면 와서 깨끗해=Si vous l'allumez avant de sortir, la maison est propre à votre retour

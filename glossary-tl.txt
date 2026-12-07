@@ -34331,3 +34331,10 @@ PC방 가자=Maglaro tayo sa internet cafe
 등이 뜨끈뜨끈해서 일어나기 싫어=Ang init ng likod ko kaya ayaw kong bumangon
 자기 전에 꼭 끄고 자=Tiyaking i-off mo ito bago ka matulog
 전기장판 때문에 피부가 건조해=Natuyo ang balat ko dahil sa electric blanket
+
+# --- 대화 2255: 메신저 자주 쓰는 말 2135 (영화 대사 — 로봇청소기) (2026-12-07) ---
+로봇청소기가 의자 밑에 또 끼었어=Naipit muli sa ilalim ng upuan ang robot vacuum cleaner
+청소 끝나면 알아서 충전하러 가=Kapag natapos na itong maglinis, babalik ito sa dock nito para mag-recharge nang mag-isa ang baterya
+고양이가 로봇청소기 위에 타고 다녀=Ang pusa ay sumasakay sa ibabaw ng robot vacuum cleaner
+바닥에 양말 치워 놔, 빨아들여=Alisin ang mga medyas sa sahig, kung hindi ay sipsipin ito
+외출할 때 켜 두면 와서 깨끗해=Kung bubuksan mo ito bago ka lumabas, malinis ang bahay kapag bumalik ka

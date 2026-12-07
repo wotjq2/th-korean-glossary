@@ -65883,3 +65883,10 @@ PC방 가자=Ayo main game di warnet
 등이 뜨끈뜨끈해서 일어나기 싫어=Punggungku begitu hangat sehingga aku tidak ingin bangun
 자기 전에 꼭 끄고 자=Pastikan Anda mematikannya sebelum Anda tidur
 전기장판 때문에 피부가 건조해=Kulit saya menjadi kering karena selimut listrik
+
+# --- 대화 2255: 메신저 자주 쓰는 말 2135 (영화 대사 — 로봇청소기) (2026-12-07) ---
+로봇청소기가 의자 밑에 또 끼었어=Robot penyedot debu kembali tersangkut di bawah kursi
+청소 끝나면 알아서 충전하러 가=Setelah selesai dibersihkan, ia kembali ke doknya untuk mengisi ulang baterainya sendiri
+고양이가 로봇청소기 위에 타고 다녀=Kucing itu berkeliling di atas robot penyedot debu
+바닥에 양말 치워 놔, 빨아들여=Bersihkan kaus kaki dari lantai, jika tidak kaus kaki akan tersedot
+외출할 때 켜 두면 와서 깨끗해=Jika Anda menyalakannya sebelum keluar, rumah akan bersih saat Anda kembali

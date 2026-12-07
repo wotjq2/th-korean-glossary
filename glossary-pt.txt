@@ -50446,3 +50446,10 @@ PC방 가자=Vamos jogar no cibercafé
 등이 뜨끈뜨끈해서 일어나기 싫어=Minhas costas estão tão quentes que não quero me levantar
 자기 전에 꼭 끄고 자=Certifique-se de desligá-lo antes de dormir
 전기장판 때문에 피부가 건조해=Minha pele fica seca por causa do cobertor elétrico
+
+# --- 대화 2255: 메신저 자주 쓰는 말 2135 (영화 대사 — 로봇청소기) (2026-12-07) ---
+로봇청소기가 의자 밑에 또 끼었어=O aspirador robô ficou preso embaixo da cadeira novamente
+청소 끝나면 알아서 충전하러 가=Ao terminar a limpeza, ele volta ao dock para recarregar a bateria sozinho
+고양이가 로봇청소기 위에 타고 다녀=O gato anda em cima do aspirador robô
+바닥에 양말 치워 놔, 빨아들여=Tire as meias do chão ou elas irão sugá-las
+외출할 때 켜 두면 와서 깨끗해=Se você ligar antes de sair, a casa estará limpa quando você voltar
