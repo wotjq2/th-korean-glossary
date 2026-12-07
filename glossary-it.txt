@@ -48390,3 +48390,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 개가 양떼를 몰고 있어=Il cane sta pascolando il gregge di pecore
 울타리 문 꼭 닫아, 양이 나가=Assicurati di chiudere il cancello del recinto, altrimenti le pecore usciranno
 양이 생각보다 냄새가 많이 나=Le pecore puzzano più di quanto mi aspettassi
+
+# --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
+상대를 매트에 눕혀야 이겨=Vinci tenendo il tuo avversario a terra sul tappeto
+체급 맞추려고 일주일 동안 굶었어=Ho mangiato a malapena per una settimana per raggiungere il limite di peso
+귀가 만두처럼 부었어=Il mio orecchio si è gonfiato come un gnocco
+허리 잡고 뒤로 넘겨=Afferrate la vita e lanciateli all'indietro
+마지막 십 초 버텨=Resisti a questi ultimi dieci secondi!
