@@ -76546,12 +76546,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 수건 좀 갖다줄래=Peux-tu m'apporter une serviette ?
 수건이 뻣뻣해서 얼굴이 따가워=La serviette est si rigide qu'elle me gratte le visage
 
-# --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
-화장실에 휴지가 다 떨어졌어=Il n'y a plus de papier toilette dans la salle de bain
-휴지 거는 방향 때문에 또 싸웠어=Nous nous sommes encore battus pour savoir dans quelle direction le papier toilette devait être suspendu.
-휴지 다 쓰면 심은 버리고 새 걸로 끼워=Lorsqu'il n'y a plus de papier toilette, jetez le noyau en carton et remettez un nouveau rouleau.
-휴지 한 팩 사 와=Acheter un paquet de papier toilette
-
 # --- 대화 2371: 메신저 자주 쓰는 말 2251 (영화 대사 — 샴푸) (2026-12-07) ---
 샴푸 다 썼어, 새로 사야 돼=Le shampoing est parti, nous devons en acheter plus
 샴푸에 물 타서 쓰지 마=Ne pas diluer le shampoing
@@ -76578,3 +76572,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 다 쓴 건전지는 따로 버려=Jetez les piles usagées séparément
 건전지 플러스 마이너스 방향 확인해=Vérifiez dans quel sens vont les extrémités positives et négatives des piles.
 편의점에서 건전지 좀 사 와=Procurez-vous des piles au dépanneur
+
+# --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
+화장실에 휴지가 다 떨어졌어=Il n'y a plus de papier toilette dans la salle de bain
+휴지 좀 갖다줘, 급해=Apportez-moi du papier toilette, c'est urgent !
+휴지 거는 방향 때문에 또 싸웠어=Nous nous sommes encore battus pour savoir dans quelle direction le papier toilette devait être suspendu.
+휴지 다 쓰면 심은 버리고 새 걸로 끼워=Lorsqu'il n'y a plus de papier toilette, jetez le noyau en carton et remettez un nouveau rouleau.
+휴지 한 팩 사 와=Acheter un paquet de papier toilette

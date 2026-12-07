@@ -35110,13 +35110,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 수건 좀 갖다줄래=Pwede mo ba akong dalhan ng tuwalya?
 수건이 뻣뻣해서 얼굴이 따가워=Tigas na tigas ng tuwalya na nakakamot sa mukha ko
 
-# --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
-화장실에 휴지가 다 떨어졌어=Walang naiwang toilet paper sa banyo
-휴지 좀 갖다줘, 급해=Dalhan mo ako ng toilet paper, ito ay kagyat!
-휴지 거는 방향 때문에 또 싸웠어=Muli kaming nag-away kung saan dapat ibitin ang toilet roll
-휴지 다 쓰면 심은 버리고 새 걸로 끼워=Kapag naubos ang toilet paper, itapon ang core ng karton at ilagay sa isang bagong roll
-휴지 한 팩 사 와=Bumili ng isang pakete ng toilet paper
-
 # --- 대화 2371: 메신저 자주 쓰는 말 2251 (영화 대사 — 샴푸) (2026-12-07) ---
 샴푸 다 썼어, 새로 사야 돼=Naubos na ang shampoo, kailangan pa nating bumili
 샴푸에 물 타서 쓰지 마=Huwag lagyan ng tubig ang shampoo
@@ -35143,3 +35136,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 다 쓴 건전지는 따로 버려=Itapon nang hiwalay ang mga ginamit na baterya
 건전지 플러스 마이너스 방향 확인해=Suriin kung saan pupunta ang plus at minus na dulo ng mga baterya
 편의점에서 건전지 좀 사 와=Kumuha ng ilang baterya mula sa convenience store
+
+# --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
+화장실에 휴지가 다 떨어졌어=Walang naiwang toilet paper sa banyo
+휴지 좀 갖다줘, 급해=Dalhan mo ako ng toilet paper, ito ay kagyat!
+휴지 거는 방향 때문에 또 싸웠어=Muli kaming nag-away kung saan dapat ibitin ang toilet roll
+휴지 다 쓰면 심은 버리고 새 걸로 끼워=Kapag naubos ang toilet paper, itapon ang core ng karton at ilagay sa isang bagong roll
+휴지 한 팩 사 와=Bumili ng isang pakete ng toilet paper
