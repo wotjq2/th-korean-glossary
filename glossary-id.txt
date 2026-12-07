@@ -66914,13 +66914,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 커튼 쳐, 밖에서 다 보여=Tutup tirainya, orang di luar bisa melihat semuanya
 고양이가 커튼 타고 올라갔어=Kucing itu memanjat tirai
 
-# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
-향초 켜 놓고 자면 안 돼=Jangan tertidur dengan lilin wangi menyala
-이 향초 냄새 진짜 좋다=Lilin beraroma ini wanginya enak sekali
-향초 끌 때는 뚜껑을 덮어=Tutup untuk mematikan lilin wangi
-향초가 다 녹아서 심지만 남았어=Lilinnya meleleh dan hanya sumbunya yang tersisa
-집들이 선물로 향초 어때=Bagaimana dengan lilin beraroma sebagai hadiah pindah rumah?
-
 # --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
 차에 방향제 냄새가 너무 독해=Pengharum ruangan mobil baunya terlalu menyengat
 화장실에 방향제 하나 놔 줘=Taruh pengharum ruangan di kamar mandi untukku
@@ -66947,3 +66940,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 주걱으로 밥 좀 퍼 줘=Ambilkan nasi untukku dengan sendok nasi
 밥 다 되면 주걱으로 한 번 섞어=Jika nasi sudah matang, aduk sekali dengan rice paddle
 주걱 어디 뒀어=Di mana kamu meletakkan dayung nasi?
+
+# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
+향초 켜 놓고 자면 안 돼=Jangan tertidur dengan lilin wangi menyala
+이 향초 냄새 진짜 좋다=Lilin beraroma ini wanginya enak sekali
+향초 끌 때는 뚜껑을 덮어=Tutup untuk mematikan lilin wangi
+향초가 다 녹아서 심지만 남았어=Lilinnya meleleh dan hanya sumbunya yang tersisa
+집들이 선물로 향초 어때=Bagaimana dengan lilin beraroma sebagai hadiah pindah rumah?

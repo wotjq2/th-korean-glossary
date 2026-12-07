@@ -35345,13 +35345,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 커튼 쳐, 밖에서 다 보여=Isara ang mga kurtina, makikita ng mga tao sa labas ang lahat
 고양이가 커튼 타고 올라갔어=Umakyat ang pusa sa mga kurtina
 
-# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
-향초 켜 놓고 자면 안 돼=Huwag matulog sa mabangong kandila na nasusunog
-이 향초 냄새 진짜 좋다=Mabango talaga itong mabangong kandila
-향초 끌 때는 뚜껑을 덮어=Ilagay ang takip upang patayin ang mabangong kandila
-향초가 다 녹아서 심지만 남았어=Natunaw ang kandila at mitsa na lang ang natitira
-집들이 선물로 향초 어때=Paano ang isang mabangong kandila bilang isang regalo sa bahay?
-
 # --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
 차에 방향제 냄새가 너무 독해=Masyadong malakas ang amoy ng air freshener ng kotse
 화장실에 방향제 하나 놔 줘=Lagyan mo ako ng air freshener sa banyo
@@ -35379,3 +35372,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 주걱에 밥풀이 말라붙었어=Natuyo na ang mga butil ng bigas at dumikit sa rice scoop
 밥 다 되면 주걱으로 한 번 섞어=Kapag tapos na ang kanin, haluin ito ng isang beses gamit ang rice paddle
 주걱 어디 뒀어=Saan mo inilagay ang sagwan ng palay?
+
+# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
+향초 켜 놓고 자면 안 돼=Huwag matulog sa mabangong kandila na nasusunog
+이 향초 냄새 진짜 좋다=Mabango talaga itong mabangong kandila
+향초 끌 때는 뚜껑을 덮어=Ilagay ang takip upang patayin ang mabangong kandila
+향초가 다 녹아서 심지만 남았어=Natunaw ang kandila at mitsa na lang ang natitira
+집들이 선물로 향초 어때=Paano ang isang mabangong kandila bilang isang regalo sa bahay?

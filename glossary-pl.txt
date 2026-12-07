@@ -52154,13 +52154,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 커튼 쳐, 밖에서 다 보여=Zasuń zasłony, ludzie na zewnątrz mogą wszystko zobaczyć
 고양이가 커튼 타고 올라갔어=Kot wspiął się po zasłonach
 
-# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
-향초 켜 놓고 자면 안 돼=Nie zasypiaj przy palącej się świecy zapachowej
-이 향초 냄새 진짜 좋다=Ta świeca zapachowa pachnie naprawdę ładnie
-향초 끌 때는 뚜껑을 덮어=Załóż pokrywkę, aby zgasić świecę zapachową
-향초가 다 녹아서 심지만 남았어=Świeca się stopiła i został tylko knot
-집들이 선물로 향초 어때=A może świeca zapachowa jako prezent na parapetówkę?
-
 # --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
 차에 방향제 냄새가 너무 독해=Odświeżacz do samochodu pachnie zdecydowanie za mocno
 화장실에 방향제 하나 놔 줘=Umieść dla mnie odświeżacz powietrza w łazience
@@ -52187,3 +52180,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 주걱에 밥풀이 말라붙었어=Ziarna ryżu wyschły i przykleiły się do łyżki ryżu
 밥 다 되면 주걱으로 한 번 섞어=Gdy ryż będzie gotowy, zamieszaj go raz łopatką do ryżu
 주걱 어디 뒀어=Gdzie położyłeś wiosło ryżowe?
+
+# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
+향초 켜 놓고 자면 안 돼=Nie zasypiaj przy palącej się świecy zapachowej
+이 향초 냄새 진짜 좋다=Ta świeca zapachowa pachnie naprawdę ładnie
+향초 끌 때는 뚜껑을 덮어=Załóż pokrywkę, aby zgasić świecę zapachową
+향초가 다 녹아서 심지만 남았어=Świeca się stopiła i został tylko knot
+집들이 선물로 향초 어때=A może świeca zapachowa jako prezent na parapetówkę?

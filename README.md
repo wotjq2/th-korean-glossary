@@ -55,3 +55,10 @@
 
 - 지은이: Tatoeba 기여자들. 라이선스: 크리에이티브 커먼즈 저작자표시 2.0 프랑스 (CC BY 2.0 FR, <https://creativecommons.org/licenses/by/2.0/fr/>).
 - 변경 사항: 띄어쓰기를 뺀 20자 이하이고 영어 번역이 하나뿐인 한국어 문장만 골랐고, 사람 이름이 든 문장은 뺐습니다. 나머지 언어 값은 영어 번역을 구글 번역으로 옮긴 것이고(일본어·중국어는 Tatoeba 번역이 없을 때만), 다시 한국어로 되돌려 뜻이 틀어진 값은 그 언어에서 뺐습니다. 대부분의 언어가 원문 뜻으로 돌아오지 않는 문장(영어 번역부터 어긋난 것)은 모든 언어에서 뺐습니다. 이미 있던 한국어 줄은 바꾸지 않았습니다.
+
+### 받는 말 표 — 영화·영상 자막 통계 (OpenSubtitles, 2026-12-07)
+
+`receive-xx-ko.txt` 파일(그 언어 줄=한국어)은 영화·영상에 자주 나오는 짧은 줄(どうも, ハイ, よし, もしもし？ 같은 말)을 사람 자막이 가장 많이 쓴 한국어로 바꾸는 표입니다. 구글 번역이나 문장 용어집이 어긋나는 줄만 넣었습니다. 어떤 줄이 자주 나오고 사람 번역가들이 그 줄을 어떻게 옮겼는지는 OPUS 의 OpenSubtitles 2024 자료(사람이 만든 자막 쌍, <https://opus.nlpl.eu/OpenSubtitles/corpus/version/OpenSubtitles>)로 셌습니다. 자막의 원래 출처는 OpenSubtitles(<http://www.opensubtitles.org/>)입니다.
+
+- 인용: P. Lison and J. Tiedemann, 2016, *OpenSubtitles2016: Extracting Large Parallel Corpora from Movie and TV Subtitles*. In Proceedings of the 10th International Conference on Language Resources and Evaluation (LREC 2016).
+- 넣은 것: 여러 영화에서 자주 나오는 짧은 줄과, 사람 자막이 가장 많이 쓴 짧은 한국어(12자 안)뿐입니다. 긴 대사·이름·한 작품에만 나온 줄은 넣지 않았고, 자막 파일 자체는 이 저장소에 없습니다.

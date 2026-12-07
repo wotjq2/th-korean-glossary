@@ -76796,13 +76796,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 커튼 쳐, 밖에서 다 보여=Cierra las cortinas, la gente de afuera puede ver todo.
 고양이가 커튼 타고 올라갔어=El gato trepó por las cortinas.
 
-# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
-향초 켜 놓고 자면 안 돼=No te duermas con la vela aromática encendida
-이 향초 냄새 진짜 좋다=Esta vela aromática huele muy bien
-향초 끌 때는 뚜껑을 덮어=Pon la tapa para apagar la vela aromática.
-향초가 다 녹아서 심지만 남았어=La vela se derritió y solo queda la mecha.
-집들이 선물로 향초 어때=¿Qué tal una vela aromática como regalo de inauguración?
-
 # --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
 차에 방향제 냄새가 너무 독해=El ambientador del coche huele demasiado fuerte
 화장실에 방향제 하나 놔 줘=Ponme un ambientador en el baño.
@@ -76829,3 +76822,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 주걱에 밥풀이 말라붙었어=Los granos de arroz se han secado y pegado a la cuchara de arroz.
 밥 다 되면 주걱으로 한 번 섞어=Cuando el arroz esté listo, revuélvelo una vez con la paleta para arroz.
 주걱 어디 뒀어=¿Dónde pusiste la paleta de arroz?
+
+# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
+향초 켜 놓고 자면 안 돼=No te duermas con la vela aromática encendida
+이 향초 냄새 진짜 좋다=Esta vela aromática huele muy bien
+향초 끌 때는 뚜껑을 덮어=Pon la tapa para apagar la vela aromática.
+향초가 다 녹아서 심지만 남았어=La vela se derritió y solo queda la mecha.
+집들이 선물로 향초 어때=¿Qué tal una vela aromática como regalo de inauguración?

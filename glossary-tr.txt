@@ -46076,13 +46076,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 커튼 쳐, 밖에서 다 보여=Perdeleri kapatın, dışarıdaki insanlar her şeyi görebilir
 고양이가 커튼 타고 올라갔어=Kedi perdelere tırmandı
 
-# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
-향초 켜 놓고 자면 안 돼=Kokulu mum yanarken uykuya dalmayın
-이 향초 냄새 진짜 좋다=Bu kokulu mum gerçekten çok güzel kokuyor
-향초 끌 때는 뚜껑을 덮어=Kokulu mumu söndürmek için kapağı kapatın
-향초가 다 녹아서 심지만 남았어=Mum eridi ve geriye sadece fitil kaldı
-집들이 선물로 향초 어때=Yeni eve taşınma hediyesi olarak kokulu bir muma ne dersiniz?
-
 # --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
 차에 방향제 냄새가 너무 독해=Arabanın hava spreyi çok güçlü kokuyor
 화장실에 방향제 하나 놔 줘=Benim için banyoya bir oda spreyi koy
@@ -46109,3 +46102,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 주걱에 밥풀이 말라붙었어=Pirinç taneleri kurumuş ve pirinç kepçesine yapışmış
 밥 다 되면 주걱으로 한 번 섞어=Pirinç pişince pirinç küreğiyle bir kez karıştırın
 주걱 어디 뒀어=Pirinç küreği nereye koydun?
+
+# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
+향초 켜 놓고 자면 안 돼=Kokulu mum yanarken uykuya dalmayın
+이 향초 냄새 진짜 좋다=Bu kokulu mum gerçekten çok güzel kokuyor
+향초 끌 때는 뚜껑을 덮어=Kokulu mumu söndürmek için kapağı kapatın
+향초가 다 녹아서 심지만 남았어=Mum eridi ve geriye sadece fitil kaldı
+집들이 선물로 향초 어때=Yeni eve taşınma hediyesi olarak kokulu bir muma ne dersiniz?
