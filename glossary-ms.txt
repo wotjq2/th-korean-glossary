@@ -38535,3 +38535,10 @@ PC방 가자=Jom main game kat internet cafe
 껍질 까니까 속이 노랗네=Apabila saya mengupasnya, bahagian dalamnya berwarna kuning terang
 드럼통에 구운 게 제일 맛있어=Yang dipanggang dalam tong logam rasanya paling sedap
 김치랑 같이 먹으면 꿀맛이야=Dengan kimchi, rasanya luar biasa
+
+# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
+면 잘라 드릴까요=Boleh saya potong mee untuk awak?
+식초랑 겨자 넣으면 더 맛있어=Lebih sedap dengan cuka dan sawi
+국물이 살얼음처럼 차가워=Kuahnya sangat sejuk sehingga mempunyai ais nipis di dalamnya
+물냉 먹을래, 비냉 먹을래=Adakah anda mahu mee sejuk dalam kuah atau yang dicampur pedas?
+고기 먹고 마무리는 냉면이지=Selepas daging panggang, anda perlu menghabiskan dengan mee sejuk

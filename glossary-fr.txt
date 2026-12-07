@@ -75683,3 +75683,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 껍질 까니까 속이 노랗네=Quand je l'ai décollé, l'intérieur était jaune vif
 드럼통에 구운 게 제일 맛있어=Ceux rôtis dans un fût en métal ont le meilleur goût
 김치랑 같이 먹으면 꿀맛이야=Avec le kimchi, c'est délicieux
+
+# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
+면 잘라 드릴까요=Dois-je couper les nouilles pour toi ?
+식초랑 겨자 넣으면 더 맛있어=C'est meilleur avec du vinaigre et de la moutarde
+국물이 살얼음처럼 차가워=Le bouillon est si froid qu'il contient de la glace fine
+물냉 먹을래, 비냉 먹을래=Voulez-vous les nouilles froides dans un bouillon ou les mélanges épicés ?
+고기 먹고 마무리는 냉면이지=Après la viande grillée, il faut finir par des nouilles froides

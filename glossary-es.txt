@@ -75699,3 +75699,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 껍질 까니까 속이 노랗네=Cuando lo pelé, el interior era de color amarillo brillante.
 드럼통에 구운 게 제일 맛있어=Los asados en barril de metal saben mejor
 김치랑 같이 먹으면 꿀맛이야=Con kimchi tiene un sabor delicioso
+
+# --- 대화 2244: 메신저 자주 쓰는 말 2124 (영화 대사 — 냉면) (2026-12-07) ---
+면 잘라 드릴까요=¿Te corto los fideos?
+식초랑 겨자 넣으면 더 맛있어=Sabe mejor con vinagre y mostaza.
+국물이 살얼음처럼 차가워=El caldo está tan frío que tiene hielo fino.
+물냉 먹을래, 비냉 먹을래=¿Quieres los fideos fríos en caldo o los picantes mixtos?
+고기 먹고 마무리는 냉면이지=Después de la carne a la brasa, hay que terminar con fideos fríos.
