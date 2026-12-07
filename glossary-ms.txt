@@ -39540,3 +39540,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 모자를 거꾸로 썼네=Anda mempunyai topi anda di belakang
 바람에 모자가 날아갔어=Angin menerbangkan topi saya
 실내에서는 모자 벗어=Tanggalkan topi anda di dalam rumah
+
+# --- 대화 2393: 메신저 자주 쓰는 말 2273 (영화 대사 — 마스크) (2026-12-07) ---
+마스크 쓰니까 안경에 김 서려=Cermin mata saya berkabus apabila saya memakai topeng muka
+마스크 끈 때문에 귀가 아파=Tali topeng muka membuatkan telinga saya sakit
+감기 걸렸으면 마스크 써=Pakai topeng muka jika anda selsema
+마스크를 턱에 걸치지 마=Jangan tarik topeng muka anda hingga ke dagu
+마스크 새 거 있어=Adakah anda mempunyai topeng muka baru?
