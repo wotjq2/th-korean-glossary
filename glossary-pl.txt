@@ -51151,13 +51151,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 코가 간질간질해=Łaskocze mnie w nosie
 조용한 데서 재채기 참느라 혼났어=Trudno mi było powstrzymać kichnięcie w cichym miejscu
 
-# --- 대화 2258: 메신저 자주 쓰는 말 2138 (영화 대사 — 변비) (2026-12-07) ---
-사흘째 화장실을 못 갔어=Od trzech dni nie mogę iść do toalety
-배가 더부룩하고 답답해=Mój brzuch jest wzdęty i ciężki
-채소랑 물을 많이 먹어야 해=Trzeba jeść dużo warzyw i pić dużo wody
-아침에 따뜻한 물 한 잔 마셔 봐=Spróbuj wypić rano szklankę ciepłej wody
-드디어 속이 시원해졌어=Wreszcie mój żołądek czuje się o wiele lepiej
-
 # --- 대화 2259: 메신저 자주 쓰는 말 2139 (영화 대사 — 난로) (2026-12-07) ---
 난로 옆으로 와서 몸 좀 녹여=Przyjdź do grzejnika i ogrzej się
 난로에 너무 가까이 가지 마, 데어=Nie zbliżaj się zbyt blisko grzejnika, możesz się poparzyć
@@ -51185,3 +51178,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 기름기 많은 건 한 번 헹구고 넣어=Przed włożeniem tłustych naczyń należy raz je opłukać
 다 돌았으면 문 열어서 말려=Po zakończeniu cyklu otwórz drzwiczki i poczekaj, aż naczynia wyschną
 식기세척기 산 뒤로 설거지 싸움이 없어졌어=Odkąd kupiliśmy zmywarkę, nie ma już kłótni o naczynia
+
+# --- 대화 2258: 메신저 자주 쓰는 말 2138 (영화 대사 — 변비) (2026-12-07) ---
+사흘째 화장실을 못 갔어=Od trzech dni nie mogę iść do toalety
+배가 더부룩하고 답답해=Mój brzuch jest wzdęty i ciężki
+채소랑 물을 많이 먹어야 해=Trzeba jeść dużo warzyw i pić dużo wody
+아침에 따뜻한 물 한 잔 마셔 봐=Spróbuj wypić rano szklankę ciepłej wody
+드디어 속이 시원해졌어=Wreszcie mój żołądek czuje się o wiele lepiej

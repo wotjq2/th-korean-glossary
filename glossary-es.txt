@@ -75793,13 +75793,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 코가 간질간질해=me hace cosquillas la nariz
 조용한 데서 재채기 참느라 혼났어=Me costó contener un estornudo en un lugar tranquilo.
 
-# --- 대화 2258: 메신저 자주 쓰는 말 2138 (영화 대사 — 변비) (2026-12-07) ---
-사흘째 화장실을 못 갔어=Hace tres días que no puedo ir al baño.
-배가 더부룩하고 답답해=Mi estomago se siente hinchado y pesado
-채소랑 물을 많이 먹어야 해=Necesitas comer muchas verduras y beber mucha agua.
-아침에 따뜻한 물 한 잔 마셔 봐=Intenta beber un vaso de agua tibia por la mañana.
-드디어 속이 시원해졌어=Finalmente, mi estómago se siente mucho mejor.
-
 # --- 대화 2259: 메신저 자주 쓰는 말 2139 (영화 대사 — 난로) (2026-12-07) ---
 난로 옆으로 와서 몸 좀 녹여=Acércate al calentador y caliéntate.
 난로에 너무 가까이 가지 마, 데어=No te acerques demasiado al calentador, te quemarás.
@@ -75827,3 +75820,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 기름기 많은 건 한 번 헹구고 넣어=Enjuague los platos grasosos una vez antes de ponerlos.
 다 돌았으면 문 열어서 말려=Cuando finalice el ciclo, abra la puerta y deje que los platos se sequen.
 식기세척기 산 뒤로 설거지 싸움이 없어졌어=Desde que compramos lavavajillas, ya no hay peleas por los platos.
+
+# --- 대화 2258: 메신저 자주 쓰는 말 2138 (영화 대사 — 변비) (2026-12-07) ---
+사흘째 화장실을 못 갔어=Hace tres días que no puedo ir al baño.
+배가 더부룩하고 답답해=Mi estomago se siente hinchado y pesado
+채소랑 물을 많이 먹어야 해=Necesitas comer muchas verduras y beber mucha agua.
+아침에 따뜻한 물 한 잔 마셔 봐=Intenta beber un vaso de agua tibia por la mañana.
+드디어 속이 시원해졌어=Finalmente, mi estómago se siente mucho mejor.
