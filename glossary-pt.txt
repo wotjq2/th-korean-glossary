@@ -51397,3 +51397,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 감기 걸렸으면 마스크 써=Use uma máscara facial se estiver resfriado
 마스크를 턱에 걸치지 마=Não puxe a máscara facial até o queixo
 마스크 새 거 있어=Você tem uma nova máscara facial?
+
+# --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
+들어올 때 손 소독제 발라=Use desinfetante para as mãos ao entrar
+손 소독제 바르니까 손이 끈적해=Minhas mãos ficam pegajosas depois do desinfetante para as mãos
+손 소독제 알코올 냄새가 독해=O cheiro de álcool do desinfetante para as mãos é forte
+손 소독제 다 떨어졌어=Estamos sem desinfetante para as mãos
+손 소독제는 눈에 닿으면 안 돼=Não deixe o desinfetante para as mãos entrar em contato com seus olhos

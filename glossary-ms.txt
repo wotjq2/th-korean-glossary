@@ -39547,3 +39547,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 감기 걸렸으면 마스크 써=Pakai topeng muka jika anda selsema
 마스크를 턱에 걸치지 마=Jangan tarik topeng muka anda hingga ke dagu
 마스크 새 거 있어=Adakah anda mempunyai topeng muka baru?
+
+# --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
+들어올 때 손 소독제 발라=Gunakan pembersih tangan apabila anda masuk
+손 소독제 바르니까 손이 끈적해=Tangan saya rasa melekit selepas hand sanitizer
+손 소독제 알코올 냄새가 독해=Bau alkohol pembersih tangan adalah kuat
+손 소독제 다 떨어졌어=Kami kehabisan hand sanitizer
+손 소독제는 눈에 닿으면 안 돼=Jangan biarkan hand sanitizer masuk ke dalam mata anda

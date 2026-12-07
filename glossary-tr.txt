@@ -46000,3 +46000,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 감기 걸렸으면 마스크 써=Soğuk algınlığınız varsa yüz maskesi takın
 마스크를 턱에 걸치지 마=Yüz maskenizi çenenize doğru çekmeyin
 마스크 새 거 있어=Yeni bir yüz maskeniz var mı?
+
+# --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
+들어올 때 손 소독제 발라=İçeri girdiğinizde el dezenfektanı kullanın
+손 소독제 바르니까 손이 끈적해=El antiseptiğinden sonra ellerim yapış yapış oluyor
+손 소독제 알코올 냄새가 독해=El dezenfektanının alkol kokusu güçlü
+손 소독제 다 떨어졌어=El dezenfektanımız bitti
+손 소독제는 눈에 닿으면 안 돼=El dezenfektanının gözlerinize kaçmasına izin vermeyin

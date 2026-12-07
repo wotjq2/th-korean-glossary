@@ -66838,3 +66838,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 감기 걸렸으면 마스크 써=Kenakan masker wajah jika Anda sedang pilek
 마스크를 턱에 걸치지 마=Jangan menarik masker hingga ke dagu
 마스크 새 거 있어=Apakah Anda punya masker wajah baru?
+
+# --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
+들어올 때 손 소독제 발라=Gunakan pembersih tangan saat Anda masuk
+손 소독제 바르니까 손이 끈적해=Tangan saya terasa lengket setelah hand sanitizer
+손 소독제 알코올 냄새가 독해=Bau alkohol pada pembersih tangan sangat menyengat
+손 소독제 다 떨어졌어=Kami kehabisan pembersih tangan
+손 소독제는 눈에 닿으면 안 돼=Jangan biarkan pembersih tangan masuk ke mata Anda

@@ -76710,3 +76710,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 감기 걸렸으면 마스크 써=Portez un masque si vous avez un rhume
 마스크를 턱에 걸치지 마=Ne tirez pas votre masque jusqu'à votre menton
 마스크 새 거 있어=Avez-vous un nouveau masque facial?
+
+# --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
+들어올 때 손 소독제 발라=Utilisez un désinfectant pour les mains lorsque vous entrez
+손 소독제 바르니까 손이 끈적해=Mes mains sont collantes après le désinfectant pour les mains
+손 소독제 알코올 냄새가 독해=L'odeur d'alcool du désinfectant pour les mains est forte
+손 소독제 다 떨어졌어=Nous n'avons plus de désinfectant pour les mains
+손 소독제는 눈에 닿으면 안 돼=Ne laissez pas le désinfectant pour les mains entrer en contact avec vos yeux

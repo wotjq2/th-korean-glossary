@@ -76720,3 +76720,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 감기 걸렸으면 마스크 써=Use una mascarilla si está resfriado.
 마스크를 턱에 걸치지 마=No baje la mascarilla hasta la barbilla
 마스크 새 거 있어=¿Tienes una mascarilla nueva?
+
+# --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
+들어올 때 손 소독제 발라=Use desinfectante para manos cuando entre
+손 소독제 바르니까 손이 끈적해=Mis manos se sienten pegajosas después del desinfectante para manos.
+손 소독제 알코올 냄새가 독해=El olor a alcohol del desinfectante para manos es fuerte.
+손 소독제 다 떨어졌어=Nos hemos quedado sin desinfectante para manos
+손 소독제는 눈에 닿으면 안 돼=No dejes que el desinfectante para manos entre en contacto con tus ojos.

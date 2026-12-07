@@ -82656,3 +82656,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 감기 걸렸으면 마스크 써=Wear a face mask if you have a cold
 마스크를 턱에 걸치지 마=Do not pull your face mask down to your chin
 마스크 새 거 있어=Do you have a new face mask?
+
+# --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
+들어올 때 손 소독제 발라=Use hand sanitizer when you come in
+손 소독제 바르니까 손이 끈적해=My hands feel sticky after the hand sanitizer
+손 소독제 알코올 냄새가 독해=The alcohol smell of the hand sanitizer is strong
+손 소독제 다 떨어졌어=We are out of hand sanitizer
+손 소독제는 눈에 닿으면 안 돼=Do not let hand sanitizer get in your eyes

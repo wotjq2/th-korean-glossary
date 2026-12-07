@@ -49473,3 +49473,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 감기 걸렸으면 마스크 써=Indossa una maschera se hai il raffreddore
 마스크를 턱에 걸치지 마=Non abbassare la maschera fino al mento
 마스크 새 거 있어=Hai una nuova maschera per il viso?
+
+# --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
+들어올 때 손 소독제 발라=Usa il disinfettante per le mani quando entri
+손 소독제 바르니까 손이 끈적해=Le mie mani sembrano appiccicose dopo il disinfettante per le mani
+손 소독제 알코올 냄새가 독해=L'odore di alcol del disinfettante per le mani è forte
+손 소독제 다 떨어졌어=Abbiamo finito il disinfettante per le mani
+손 소독제는 눈에 닿으면 안 돼=Non lasciare che il disinfettante per le mani entri negli occhi

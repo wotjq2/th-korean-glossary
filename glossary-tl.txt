@@ -35269,3 +35269,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 감기 걸렸으면 마스크 써=Magsuot ng face mask kung mayroon kang sipon
 마스크를 턱에 걸치지 마=Huwag hilahin ang iyong face mask pababa sa iyong baba
 마스크 새 거 있어=May bago ka bang face mask?
+
+# --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
+들어올 때 손 소독제 발라=Gumamit ng hand sanitizer kapag papasok ka
+손 소독제 바르니까 손이 끈적해=Malagkit ang mga kamay ko pagkatapos ng hand sanitizer
+손 소독제 알코올 냄새가 독해=Malakas ang amoy ng alcohol ng hand sanitizer
+손 소독제 다 떨어졌어=Wala na po kaming hand sanitizer
+손 소독제는 눈에 닿으면 안 돼=Huwag hayaang makapasok ang hand sanitizer sa iyong mga mata

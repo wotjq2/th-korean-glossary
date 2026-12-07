@@ -69728,3 +69728,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 감기 걸렸으면 마스크 써=Đeo khẩu trang nếu bạn bị cảm lạnh
 마스크를 턱에 걸치지 마=Không kéo mặt nạ xuống cằm
 마스크 새 거 있어=Bạn có mặt nạ mới không?
+
+# --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
+들어올 때 손 소독제 발라=Sử dụng nước rửa tay khi vào
+손 소독제 바르니까 손이 끈적해=Tay tôi cảm thấy dính sau khi dùng nước rửa tay
+손 소독제 알코올 냄새가 독해=Mùi cồn của nước rửa tay rất nồng
+손 소독제 다 떨어졌어=Chúng tôi hết nước rửa tay
+손 소독제는 눈에 닿으면 안 돼=Đừng để nước rửa tay dính vào mắt
