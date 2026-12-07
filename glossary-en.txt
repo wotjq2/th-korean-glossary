@@ -82889,3 +82889,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 키보드 자판이 하나 빠졌어=One of the keys came off the keyboard
 한영 키 좀 눌러, 영어로 쳐지잖아=Press the language key, it is typing in English
 키보드에 물 쏟았어=I spilled water on the keyboard
+
+# --- 대화 2428: 메신저 자주 쓰는 말 2308 (영화 대사 — 마우스) (2026-12-07) ---
+마우스가 안 움직여, 배터리 갈아야 하나=The computer mouse will not move, do I need new batteries?
+더블클릭 해야 열려=You have to double-click to open it
+마우스 휠이 고장 났어=The scroll wheel on the mouse is broken
+마우스 패드 어디 갔지=Where did the mouse pad go?
+마우스 오래 쓰면 손목 아파=Using a computer mouse for a long time hurts my wrist

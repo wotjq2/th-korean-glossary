@@ -51629,3 +51629,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 키보드 자판이 하나 빠졌어=Uma das teclas saiu do teclado
 한영 키 좀 눌러, 영어로 쳐지잖아=Pressione a tecla do idioma, ele está digitando em inglês
 키보드에 물 쏟았어=Eu derramei água no teclado
+
+# --- 대화 2428: 메신저 자주 쓰는 말 2308 (영화 대사 — 마우스) (2026-12-07) ---
+마우스가 안 움직여, 배터리 갈아야 하나=O mouse do computador não se move, preciso de baterias novas?
+더블클릭 해야 열려=Você tem que clicar duas vezes para abri-lo
+마우스 휠이 고장 났어=A roda de rolagem do mouse está quebrada
+마우스 패드 어디 갔지=Para onde foi o mouse pad?
+마우스 오래 쓰면 손목 아파=Usar um mouse de computador por muito tempo machuca meu pulso

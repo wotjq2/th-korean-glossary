@@ -35499,3 +35499,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 키보드 자판이 하나 빠졌어=Ang isa sa mga susi ay natanggal sa keyboard
 한영 키 좀 눌러, 영어로 쳐지잖아=Pindutin ang language key, nagta-type ito sa English
 키보드에 물 쏟았어=Nabuhusan ako ng tubig sa keyboard
+
+# --- 대화 2428: 메신저 자주 쓰는 말 2308 (영화 대사 — 마우스) (2026-12-07) ---
+마우스가 안 움직여, 배터리 갈아야 하나=Ang mouse ng computer ay hindi gumagalaw, kailangan ko ba ng mga bagong baterya?
+더블클릭 해야 열려=Kailangan mong mag-double click para buksan ito
+마우스 휠이 고장 났어=Nasira ang scroll wheel sa mouse
+마우스 패드 어디 갔지=Saan napunta ang mouse pad?
+마우스 오래 쓰면 손목 아파=Masakit sa pulso ang paggamit ng computer mouse sa mahabang panahon

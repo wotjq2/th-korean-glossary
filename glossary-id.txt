@@ -67068,3 +67068,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 키보드 자판이 하나 빠졌어=Salah satu tombol terlepas dari keyboard
 한영 키 좀 눌러, 영어로 쳐지잖아=Tekan tombol bahasa, itu mengetik dalam bahasa Inggris
 키보드에 물 쏟았어=Saya menumpahkan air ke keyboard
+
+# --- 대화 2428: 메신저 자주 쓰는 말 2308 (영화 대사 — 마우스) (2026-12-07) ---
+마우스가 안 움직여, 배터리 갈아야 하나=Mouse komputer tidak dapat bergerak, apakah saya memerlukan baterai baru?
+더블클릭 해야 열려=Anda harus mengklik dua kali untuk membukanya
+마우스 휠이 고장 났어=Roda gulir pada mouse rusak
+마우스 패드 어디 갔지=Kemana perginya alas mouse?
+마우스 오래 쓰면 손목 아파=Menggunakan mouse komputer dalam waktu lama membuat pergelangan tangan saya sakit

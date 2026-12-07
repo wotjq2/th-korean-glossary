@@ -46231,3 +46231,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 키보드 자판이 하나 빠졌어=Tuşlardan biri klavyeden çıktı
 한영 키 좀 눌러, 영어로 쳐지잖아=Dil tuşuna basın, İngilizce yazıyor
 키보드에 물 쏟았어=Klavyeye su döktüm
+
+# --- 대화 2428: 메신저 자주 쓰는 말 2308 (영화 대사 — 마우스) (2026-12-07) ---
+마우스가 안 움직여, 배터리 갈아야 하나=Bilgisayar faresi hareket etmiyor, yeni pillere ihtiyacım var mı?
+더블클릭 해야 열려=Açmak için çift tıklamanız gerekiyor
+마우스 휠이 고장 났어=Farenin kaydırma tekerleği bozuk
+마우스 패드 어디 갔지=Mouse pad nereye gitti?
+마우스 오래 쓰면 손목 아파=Uzun süre bilgisayar faresi kullanmak bileğimi acıtıyor

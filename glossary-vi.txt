@@ -69945,3 +69945,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 키보드 자판이 하나 빠졌어=Một trong các phím bị rơi ra khỏi bàn phím
 한영 키 좀 눌러, 영어로 쳐지잖아=Nhấn phím ngôn ngữ, nó đang gõ tiếng Anh
 키보드에 물 쏟았어=Tôi làm đổ nước lên bàn phím
+
+# --- 대화 2428: 메신저 자주 쓰는 말 2308 (영화 대사 — 마우스) (2026-12-07) ---
+마우스가 안 움직여, 배터리 갈아야 하나=Chuột máy tính không di chuyển, tôi có cần pin mới không?
+더블클릭 해야 열려=Bạn phải bấm đúp để mở nó
+마우스 휠이 고장 났어=Bánh xe cuộn trên chuột bị hỏng
+마우스 패드 어디 갔지=Bàn di chuột đã đi đâu?
+마우스 오래 쓰면 손목 아파=Dùng chuột máy tính lâu bị đau cổ tay
