@@ -50590,3 +50590,10 @@ PC방 가자=Vamos jogar no cibercafé
 리모컨 줘, 내가 볼 거 있어=Me dê o controle remoto, há algo que eu quero assistir
 소파 쿠션 사이에 끼어 있었네=Estava preso entre as almofadas do sofá
 채널 좀 그만 돌려=Pare de mudar de canal repetidamente
+
+# --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
+이어폰 한쪽이 안 들려=Um lado dos meus fones de ouvido não está funcionando
+이어폰 줄이 또 엉켰어=O fio do fone de ouvido está emaranhado novamente
+소리가 밖으로 새, 볼륨 좀 줄여=O som está vazando, abaixe o volume
+무선 이어폰 한 짝을 잃어버렸어=Perdi um dos meus fones de ouvido sem fio
+이어폰 끼고 있어서 못 들었어=Eu estava com meus fones de ouvido, então não ouvi você

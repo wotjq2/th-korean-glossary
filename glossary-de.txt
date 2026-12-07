@@ -52546,3 +52546,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 리모컨 줘, 내가 볼 거 있어=Gib mir die Fernbedienung, da ist etwas, das ich sehen möchte
 소파 쿠션 사이에 끼어 있었네=Es steckte zwischen den Sofakissen
 채널 좀 그만 돌려=Hören Sie auf, den Kanal ständig zu wechseln
+
+# --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
+이어폰 한쪽이 안 들려=Eine Seite meiner Kopfhörer funktioniert nicht
+이어폰 줄이 또 엉켰어=Das Kopfhörerkabel ist wieder verheddert
+소리가 밖으로 새, 볼륨 좀 줄여=Der Ton dringt aus, drehen Sie die Lautstärke herunter
+무선 이어폰 한 짝을 잃어버렸어=Ich habe einen meiner kabellosen Ohrhörer verloren
+이어폰 끼고 있어서 못 들었어=Ich hatte meine Kopfhörer drin, also habe ich dich nicht gehört

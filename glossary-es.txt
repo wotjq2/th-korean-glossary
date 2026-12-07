@@ -75916,3 +75916,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 리모컨 줘, 내가 볼 거 있어=Dame el control remoto, hay algo que quiero ver.
 소파 쿠션 사이에 끼어 있었네=Estaba atrapado entre los cojines del sofá.
 채널 좀 그만 돌려=Deja de cambiar de canal una y otra vez
+
+# --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
+이어폰 한쪽이 안 들려=Un lado de mis auriculares no funciona
+이어폰 줄이 또 엉켰어=El cable del auricular se enreda nuevamente.
+소리가 밖으로 새, 볼륨 좀 줄여=El sonido se escapa, baja el volumen.
+무선 이어폰 한 짝을 잃어버렸어=Perdí uno de mis auriculares inalámbricos
+이어폰 끼고 있어서 못 들었어=Tenía mis auriculares puestos, así que no te escuché.

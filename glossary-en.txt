@@ -81836,3 +81836,10 @@ PC방 가자=Let's go play games at the internet cafe
 리모컨 줘, 내가 볼 거 있어=Give me the remote, there is something I want to watch
 소파 쿠션 사이에 끼어 있었네=It was stuck between the sofa cushions
 채널 좀 그만 돌려=Stop changing the channel over and over
+
+# --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
+이어폰 한쪽이 안 들려=One side of my earphones is not working
+이어폰 줄이 또 엉켰어=The earphone cord is tangled again
+소리가 밖으로 새, 볼륨 좀 줄여=The sound is leaking out, turn the volume down
+무선 이어폰 한 짝을 잃어버렸어=I lost one of my wireless earbuds
+이어폰 끼고 있어서 못 들었어=I had my earphones in, so I did not hear you

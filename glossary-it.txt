@@ -48663,3 +48663,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 리모컨 줘, 내가 볼 거 있어=Dammi il telecomando, c'è qualcosa che voglio guardare
 소파 쿠션 사이에 끼어 있었네=Era incastrato tra i cuscini del divano
 채널 좀 그만 돌려=Smettila di cambiare canale ancora e ancora
+
+# --- 대화 2276: 메신저 자주 쓰는 말 2156 (영화 대사 — 이어폰) (2026-12-07) ---
+이어폰 한쪽이 안 들려=Un lato degli auricolari non funziona
+이어폰 줄이 또 엉켰어=Il cavo degli auricolari è di nuovo aggrovigliato
+소리가 밖으로 새, 볼륨 좀 줄여=Il suono fuoriesce, abbassa il volume
+무선 이어폰 한 짝을 잃어버렸어=Ho perso uno dei miei auricolari wireless
+이어폰 끼고 있어서 못 들었어=Avevo gli auricolari, quindi non ti ho sentito
