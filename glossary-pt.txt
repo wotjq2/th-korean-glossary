@@ -51657,3 +51657,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 물뿌리개에 물 받아 와=Encha o regador com água
 애들이 물뿌리개로 장난쳐=As crianças estão brincando com o regador
 베란다 화분은 이틀에 한 번 물 줘=Regue as plantas da varanda uma vez a cada dois dias
+
+# --- 대화 2432: 메신저 자주 쓰는 말 2312 (영화 대사 — 매니큐어) (2026-12-07) ---
+매니큐어 아직 안 말랐어, 만지지 마=Meu esmalte ainda não está seco, não toque nele
+매니큐어 색깔 예쁘다=Essa cor de esmalte é linda
+매니큐어 지우는 거 어디 있어=Onde está o removedor de esmalte?
+매니큐어 바르다가 삐져나왔어=Fiquei com esmalte na pele enquanto pintava as unhas
+매니큐어 벗겨져서 지저분해 보여=Meu esmalte está lascado e parece bagunçado
