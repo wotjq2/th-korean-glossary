@@ -52180,3 +52180,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 할머니가 밥을 고봉으로 퍼 주셨어=Babcia nasypała mi ryżu wysoko do miski
 밥그릇 물에 좀 담가 놔=Namocz miseczki ryżowe w wodzie
 밥그릇 하나 더 꺼내 줘=Wyjmij jeszcze jedną miskę ryżu
+
+# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
+주걱에 물 묻히면 밥이 안 붙어=Jeśli zmoczysz łopatkę do ryżu, ryż nie będzie się sklejał
+주걱으로 밥 좀 퍼 줘=Nabierz dla mnie trochę ryżu łyżką do ryżu
+주걱에 밥풀이 말라붙었어=Ziarna ryżu wyschły i przykleiły się do łyżki ryżu
+밥 다 되면 주걱으로 한 번 섞어=Gdy ryż będzie gotowy, zamieszaj go raz łopatką do ryżu
+주걱 어디 뒀어=Gdzie położyłeś wiosło ryżowe?

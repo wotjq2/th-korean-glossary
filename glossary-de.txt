@@ -53462,3 +53462,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 할머니가 밥을 고봉으로 퍼 주셨어=Oma schüttete den Reis hoch in meine Schüssel
 밥그릇 물에 좀 담가 놔=Die Reisschalen in Wasser einweichen
 밥그릇 하나 더 꺼내 줘=Holen Sie noch eine Reisschüssel heraus
+
+# --- 대화 2409: 메신저 자주 쓰는 말 2289 (영화 대사 — 주걱) (2026-12-07) ---
+주걱에 물 묻히면 밥이 안 붙어=Wenn Sie das Reispaddel nass machen, bleibt der Reis nicht kleben
+주걱으로 밥 좀 퍼 줘=Schaufeln Sie mit dem Reislöffel etwas Reis für mich
+주걱에 밥풀이 말라붙었어=Reiskörner sind getrocknet und kleben an der Reisschaufel
+밥 다 되면 주걱으로 한 번 섞어=Wenn der Reis fertig ist, rühren Sie ihn einmal mit dem Reisrührer um
+주걱 어디 뒀어=Wo hast du das Reispaddel hingelegt?
