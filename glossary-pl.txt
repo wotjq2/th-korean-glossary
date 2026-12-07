@@ -51171,3 +51171,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 가습기는 자주 씻어야 해=Trzeba często myć nawilżacz
 창문에 물방울이 맺혔어=Na oknie utworzyły się krople wody
 습도가 적당해서 숨쉬기 편해=Wilgotność jest idealna, więc oddychanie jest łatwe
+
+# --- 대화 2261: 메신저 자주 쓰는 말 2141 (영화 대사 — 공기청정기) (2026-12-07) ---
+미세먼지 때문에 공기청정기를 하루 종일 틀어=Używam oczyszczacza powietrza przez cały dzień ze względu na zakurzone i zanieczyszczone powietrze
+필터 갈 때가 됐나 봐, 빨간불이 들어왔어=Chyba czas wymienić filtr, zapaliła się czerwona kontrolka
+요리하니까 공기청정기가 막 돌아가네=Oczyszczacz powietrza ciężko pracuje, bo my gotujemy
+창문 닫고 틀어야 효과가 있어=Działa to tylko wtedy, gdy najpierw zamkniesz okna
+공기청정기 소리가 너무 시끄러워=Oczyszczacz powietrza pracuje zbyt głośno

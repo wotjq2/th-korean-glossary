@@ -68815,3 +68815,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 가습기는 자주 씻어야 해=Bạn phải vệ sinh máy tạo độ ẩm thường xuyên
 창문에 물방울이 맺혔어=Giọt nước đã hình thành trên cửa sổ
 습도가 적당해서 숨쉬기 편해=Độ ẩm hoàn hảo nên dễ thở
+
+# --- 대화 2261: 메신저 자주 쓰는 말 2141 (영화 대사 — 공기청정기) (2026-12-07) ---
+미세먼지 때문에 공기청정기를 하루 종일 틀어=Tôi chạy máy lọc không khí cả ngày vì không khí bụi bặm, ô nhiễm
+필터 갈 때가 됐나 봐, 빨간불이 들어왔어=Chắc đã đến lúc phải thay bộ lọc rồi, đèn đỏ bật sáng
+요리하니까 공기청정기가 막 돌아가네=Máy lọc không khí đang hoạt động chăm chỉ vì chúng ta đang nấu ăn
+창문 닫고 틀어야 효과가 있어=Nó chỉ hoạt động nếu bạn đóng cửa sổ trước
+공기청정기 소리가 너무 시끄러워=Máy lọc không khí quá ồn

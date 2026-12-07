@@ -50486,3 +50486,10 @@ PC방 가자=Vamos jogar no cibercafé
 가습기는 자주 씻어야 해=Você tem que lavar o umidificador com frequência
 창문에 물방울이 맺혔어=Gotas de água se formaram na janela
 습도가 적당해서 숨쉬기 편해=A umidade é perfeita, então respirar é fácil
+
+# --- 대화 2261: 메신저 자주 쓰는 말 2141 (영화 대사 — 공기청정기) (2026-12-07) ---
+미세먼지 때문에 공기청정기를 하루 종일 틀어=Eu uso o purificador de ar o dia todo por causa do ar empoeirado e poluído
+필터 갈 때가 됐나 봐, 빨간불이 들어왔어=Deve ser hora de trocar o filtro, a luz vermelha acendeu
+요리하니까 공기청정기가 막 돌아가네=O purificador de ar está funcionando muito porque estamos cozinhando
+창문 닫고 틀어야 효과가 있어=Só funciona se você fechar as janelas primeiro
+공기청정기 소리가 너무 시끄러워=O purificador de ar está muito barulhento

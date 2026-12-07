@@ -38647,3 +38647,10 @@ PC방 가자=Jom main game kat internet cafe
 방이 너무 건조해서 목이 아파=Bilik itu sangat kering sehingga tekak saya sakit
 창문에 물방울이 맺혔어=Titisan air telah terbentuk di tingkap
 습도가 적당해서 숨쉬기 편해=Kelembapan adalah sempurna, jadi mudah bernafas
+
+# --- 대화 2261: 메신저 자주 쓰는 말 2141 (영화 대사 — 공기청정기) (2026-12-07) ---
+미세먼지 때문에 공기청정기를 하루 종일 틀어=Saya menjalankan penapis udara sepanjang hari kerana udara yang berdebu dan tercemar
+필터 갈 때가 됐나 봐, 빨간불이 들어왔어=Mesti masa nak tukar filter, lampu merah menyala
+요리하니까 공기청정기가 막 돌아가네=Penapis udara bekerja keras kerana kami sedang memasak
+창문 닫고 틀어야 효과가 있어=Ia hanya berfungsi jika anda menutup tingkap terlebih dahulu
+공기청정기 소리가 너무 시끄러워=Penapis udara terlalu kuat

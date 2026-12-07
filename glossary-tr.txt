@@ -45093,3 +45093,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 가습기는 자주 씻어야 해=Nemlendiriciyi sık sık yıkamanız gerekir
 창문에 물방울이 맺혔어=Pencerede su damlaları oluştu
 습도가 적당해서 숨쉬기 편해=Nem mükemmeldir, bu nedenle nefes almak kolaydır
+
+# --- 대화 2261: 메신저 자주 쓰는 말 2141 (영화 대사 — 공기청정기) (2026-12-07) ---
+미세먼지 때문에 공기청정기를 하루 종일 틀어=Tozlu ve kirli hava nedeniyle hava temizleme cihazını tüm gün çalıştırıyorum
+필터 갈 때가 됐나 봐, 빨간불이 들어왔어=Filtreyi değiştirme zamanı gelmiş olmalı, kırmızı ışık yandı
+요리하니까 공기청정기가 막 돌아가네=Yemek pişirdiğimiz için hava temizleyici çok çalışıyor
+창문 닫고 틀어야 효과가 있어=Yalnızca önce pencereleri kapatırsanız çalışır
+공기청정기 소리가 너무 시끄러워=Hava temizleyicinin sesi çok yüksek

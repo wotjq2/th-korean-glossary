@@ -52443,3 +52443,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 가습기는 자주 씻어야 해=Sie müssen den Luftbefeuchter häufig waschen
 창문에 물방울이 맺혔어=Auf dem Fenster haben sich Wassertropfen gebildet
 습도가 적당해서 숨쉬기 편해=Die Luftfeuchtigkeit ist perfekt, sodass das Atmen leicht fällt
+
+# --- 대화 2261: 메신저 자주 쓰는 말 2141 (영화 대사 — 공기청정기) (2026-12-07) ---
+미세먼지 때문에 공기청정기를 하루 종일 틀어=Wegen der staubigen, verschmutzten Luft lasse ich den Luftreiniger den ganzen Tag laufen
+필터 갈 때가 됐나 봐, 빨간불이 들어왔어=Es muss Zeit sein, den Filter auszutauschen, das rote Licht leuchtete auf
+요리하니까 공기청정기가 막 돌아가네=Der Luftreiniger arbeitet hart, weil wir kochen
+창문 닫고 틀어야 효과가 있어=Es funktioniert nur, wenn Sie zuerst die Fenster schließen
+공기청정기 소리가 너무 시끄러워=Der Luftreiniger ist zu laut

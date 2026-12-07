@@ -75813,3 +75813,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 가습기는 자주 씻어야 해=Tienes que lavar el humidificador con frecuencia.
 창문에 물방울이 맺혔어=Se han formado gotas de agua en la ventana.
 습도가 적당해서 숨쉬기 편해=La humedad es perfecta, por lo que respirar es fácil.
+
+# --- 대화 2261: 메신저 자주 쓰는 말 2141 (영화 대사 — 공기청정기) (2026-12-07) ---
+미세먼지 때문에 공기청정기를 하루 종일 틀어=Utilizo el purificador de aire todo el día debido al aire polvoriento y contaminado.
+필터 갈 때가 됐나 봐, 빨간불이 들어왔어=Debe ser hora de reemplazar el filtro, se encendió la luz roja.
+요리하니까 공기청정기가 막 돌아가네=El purificador de aire trabaja duro porque estamos cocinando.
+창문 닫고 틀어야 효과가 있어=Solo funciona si cierras las ventanas primero.
+공기청정기 소리가 너무 시끄러워=El purificador de aire hace demasiado ruido.

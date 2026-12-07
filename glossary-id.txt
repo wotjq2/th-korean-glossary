@@ -65924,3 +65924,10 @@ PC방 가자=Ayo main game di warnet
 가습기는 자주 씻어야 해=Anda harus sering mencuci pelembab udara
 창문에 물방울이 맺혔어=Tetesan air terbentuk di jendela
 습도가 적당해서 숨쉬기 편해=Kelembapannya sempurna, sehingga mudah bernapas
+
+# --- 대화 2261: 메신저 자주 쓰는 말 2141 (영화 대사 — 공기청정기) (2026-12-07) ---
+미세먼지 때문에 공기청정기를 하루 종일 틀어=Saya menjalankan alat pembersih udara sepanjang hari karena udaranya berdebu dan tercemar
+필터 갈 때가 됐나 봐, 빨간불이 들어왔어=Pasti sudah waktunya ganti filter, lampu merahnya menyala
+요리하니까 공기청정기가 막 돌아가네=Alat pembersih udara bekerja keras karena kita sedang memasak
+창문 닫고 틀어야 효과가 있어=Ini hanya berfungsi jika Anda menutup jendela terlebih dahulu
+공기청정기 소리가 너무 시끄러워=Alat pembersih udara terlalu keras
