@@ -76501,3 +76501,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 누가 내 우산 가져갔어=Alguien tomó mi paraguas
 우산이 바뀐 것 같아, 이거 내 거 아니야=Creo que nuestros paraguas se mezclaron, este no es mío.
 우산꽂이 밑에 물이 고였어=El agua se ha acumulado debajo del paragüero.
+
+# --- 대화 2362: 메신저 자주 쓰는 말 2242 (영화 대사 — 냅킨) (2026-12-07) ---
+냅킨 좀 더 갖다 줄래=¿Puedes traerme más servilletas?
+입가에 소스 묻었어, 닦아=Tienes un poco de salsa alrededor de la boca, límpiala.
+냅킨을 무릎에 깔아=Coloca la servilleta en tu regazo.
+콜라를 쏟아서 냅킨으로 닦았어=Derramé mi cola y la limpié con una servilleta.
+냅킨에 전화번호 적어 줬어=Escribí mi número de teléfono en una servilleta y se los di.
