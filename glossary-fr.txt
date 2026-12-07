@@ -76510,3 +76510,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 타이머 맞춰 놓고 깜빡했어=J'ai réglé la minuterie et je l'ai oublié
 운동할 때 일 분씩 타이머로 쉬어=Utilisez une minuterie pour vous reposer une minute à la fois lorsque vous vous entraînez
 공부할 때 타이머 켜 두면 집중이 잘 돼=Faire fonctionner un minuteur m'aide à me concentrer lorsque j'étudie
+
+# --- 대화 2365: 메신저 자주 쓰는 말 2245 (영화 대사 — 알람시계) (2026-12-07) ---
+알람 소리를 못 들었어=Je n'ai pas entendu l'alarme
+알람 끄고 다시 잤어=J'ai éteint l'alarme et je me suis rendormi
+늦잠 잘까 봐 알람시계를 두 개 맞췄어=J'ai réglé deux réveils au cas où je dormirais trop longtemps
+알람시계 소리가 너무 시끄러워=Le réveil est beaucoup trop fort
+알람시계를 멀리 둬야 일어나=Je dois mettre le réveil loin pour me lever

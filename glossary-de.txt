@@ -53159,3 +53159,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 타이머 맞춰 놓고 깜빡했어=Ich habe den Timer eingestellt und es dann vergessen
 운동할 때 일 분씩 타이머로 쉬어=Verwenden Sie einen Timer, um beim Training jeweils eine Minute Pause zu machen
 공부할 때 타이머 켜 두면 집중이 잘 돼=Wenn ich einen Timer laufen lasse, kann ich mich beim Lernen besser konzentrieren
+
+# --- 대화 2365: 메신저 자주 쓰는 말 2245 (영화 대사 — 알람시계) (2026-12-07) ---
+알람 소리를 못 들었어=Ich habe den Alarm nicht gehört
+알람 끄고 다시 잤어=Ich schaltete den Wecker aus und schlief wieder ein
+늦잠 잘까 봐 알람시계를 두 개 맞췄어=Für den Fall, dass ich verschlafe, stelle ich mir zwei Wecker
+알람시계 소리가 너무 시끄러워=Der Wecker ist viel zu laut
+알람시계를 멀리 둬야 일어나=Ich muss den Wecker weit weg stellen, um aufzustehen

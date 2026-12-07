@@ -51197,3 +51197,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 타이머 맞춰 놓고 깜빡했어=Acertei o cronômetro e depois esqueci
 운동할 때 일 분씩 타이머로 쉬어=Use um cronômetro para descansar um minuto de cada vez durante o treino
 공부할 때 타이머 켜 두면 집중이 잘 돼=Manter um cronômetro funcionando me ajuda a me concentrar quando estudo
+
+# --- 대화 2365: 메신저 자주 쓰는 말 2245 (영화 대사 — 알람시계) (2026-12-07) ---
+알람 소리를 못 들었어=Eu não ouvi o alarme
+알람 끄고 다시 잤어=Desliguei o alarme e voltei a dormir
+늦잠 잘까 봐 알람시계를 두 개 맞췄어=Coloquei dois despertadores para o caso de dormir demais
+알람시계 소리가 너무 시끄러워=O despertador está muito alto
+알람시계를 멀리 둬야 일어나=Tenho que colocar o despertador longe para acordar
