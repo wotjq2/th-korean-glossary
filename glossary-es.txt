@@ -77027,3 +77027,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 유통기한 지난 건 냉장고에서 다 버려=Tira todo lo que haya en el frigorífico y que haya pasado su fecha de caducidad.
 냉장고에서 이상한 소리 나=El frigorífico hace un ruido extraño.
 반찬은 냉장고 두 번째 칸에 있어=Las guarniciones están en el segundo estante del frigorífico.
+
+# --- 대화 2439: 메신저 자주 쓰는 말 2319 (영화 대사 — 에어컨) (2026-12-07) ---
+에어컨 온도 좀 올려, 너무 추워=Sube la temperatura del aire acondicionado, hace demasiado frío.
+에어컨 틀어도 시원하지가 않아=Incluso con el aire acondicionado encendido no enfría.
+에어컨 필터 청소할 때 됐어=Es hora de limpiar el filtro del aire acondicionado.
+에어컨에서 물이 떨어져=Gotea agua del aire acondicionado.
+에어컨 켜 놓고 자면 감기 걸려=Te resfriarás si duermes con el aire acondicionado encendido

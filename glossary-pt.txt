@@ -51705,3 +51705,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 유통기한 지난 건 냉장고에서 다 버려=Jogue fora na geladeira tudo que já passou do prazo de validade
 냉장고에서 이상한 소리 나=A geladeira está fazendo um barulho estranho
 반찬은 냉장고 두 번째 칸에 있어=Os acompanhamentos ficam na segunda prateleira da geladeira
+
+# --- 대화 2439: 메신저 자주 쓰는 말 2319 (영화 대사 — 에어컨) (2026-12-07) ---
+에어컨 온도 좀 올려, 너무 추워=Aumente a temperatura do ar condicionado, está muito frio
+에어컨 틀어도 시원하지가 않아=Mesmo com o ar condicionado ligado não é legal
+에어컨 필터 청소할 때 됐어=É hora de limpar o filtro do ar condicionado
+에어컨에서 물이 떨어져=A água está pingando do ar condicionado
+에어컨 켜 놓고 자면 감기 걸려=Você vai pegar um resfriado se dormir com o ar condicionado ligado

@@ -82966,3 +82966,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 유통기한 지난 건 냉장고에서 다 버려=Throw out everything in the fridge that is past its expiration date
 냉장고에서 이상한 소리 나=The fridge is making a strange noise
 반찬은 냉장고 두 번째 칸에 있어=The side dishes are on the second shelf of the fridge
+
+# --- 대화 2439: 메신저 자주 쓰는 말 2319 (영화 대사 — 에어컨) (2026-12-07) ---
+에어컨 온도 좀 올려, 너무 추워=Turn the air conditioner temperature up, it is too cold
+에어컨 틀어도 시원하지가 않아=Even with the air conditioner on, it is not cool
+에어컨 필터 청소할 때 됐어=It is time to clean the air conditioner filter
+에어컨에서 물이 떨어져=Water is dripping from the air conditioner
+에어컨 켜 놓고 자면 감기 걸려=You will catch a cold if you sleep with the air conditioner on

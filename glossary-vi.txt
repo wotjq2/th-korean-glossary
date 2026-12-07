@@ -70022,3 +70022,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 유통기한 지난 건 냉장고에서 다 버려=Vứt bỏ mọi thứ trong tủ lạnh đã quá hạn sử dụng
 냉장고에서 이상한 소리 나=Tủ lạnh phát ra tiếng động lạ
 반찬은 냉장고 두 번째 칸에 있어=Các món ăn phụ ở kệ thứ hai của tủ lạnh
+
+# --- 대화 2439: 메신저 자주 쓰는 말 2319 (영화 대사 — 에어컨) (2026-12-07) ---
+에어컨 온도 좀 올려, 너무 추워=Tăng nhiệt độ điều hòa lên, trời lạnh quá
+에어컨 틀어도 시원하지가 않아=Bật điều hòa vẫn không mát
+에어컨 필터 청소할 때 됐어=Đã đến lúc phải vệ sinh bộ lọc điều hòa
+에어컨에서 물이 떨어져=Nước chảy ra từ điều hòa
+에어컨 켜 놓고 자면 감기 걸려=Bạn sẽ bị cảm lạnh nếu bật điều hòa khi ngủ

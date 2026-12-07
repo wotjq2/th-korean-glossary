@@ -52383,3 +52383,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 유통기한 지난 건 냉장고에서 다 버려=Wyrzuć wszystko, co znajduje się w lodówce, a data ważności minęła
 냉장고에서 이상한 소리 나=Lodówka wydaje dziwne dźwięki
 반찬은 냉장고 두 번째 칸에 있어=Dodatki znajdują się na drugiej półce lodówki
+
+# --- 대화 2439: 메신저 자주 쓰는 말 2319 (영화 대사 — 에어컨) (2026-12-07) ---
+에어컨 온도 좀 올려, 너무 추워=Zwiększ temperaturę klimatyzatora, jest za zimno
+에어컨 틀어도 시원하지가 않아=Nawet przy włączonej klimatyzacji nie jest chłodno
+에어컨 필터 청소할 때 됐어=Nadszedł czas na wyczyszczenie filtra klimatyzatora
+에어컨에서 물이 떨어져=Z klimatyzatora kapie woda
+에어컨 켜 놓고 자면 감기 걸려=Jeśli będziesz spać przy włączonej klimatyzacji, przeziębisz się

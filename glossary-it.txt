@@ -49779,3 +49779,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 유통기한 지난 건 냉장고에서 다 버려=Buttare nel frigorifero tutto quello che ha superato la data di scadenza
 냉장고에서 이상한 소리 나=Il frigorifero fa uno strano rumore
 반찬은 냉장고 두 번째 칸에 있어=I contorni sono sul secondo ripiano del frigorifero
+
+# --- 대화 2439: 메신저 자주 쓰는 말 2319 (영화 대사 — 에어컨) (2026-12-07) ---
+에어컨 온도 좀 올려, 너무 추워=Alzare la temperatura dell'aria condizionata, fa troppo freddo
+에어컨 틀어도 시원하지가 않아=Anche con il condizionatore acceso non fa fresco
+에어컨 필터 청소할 때 됐어=È ora di pulire il filtro del condizionatore d'aria
+에어컨에서 물이 떨어져=L'acqua gocciola dal condizionatore d'aria
+에어컨 켜 놓고 자면 감기 걸려=Se dormi con l'aria condizionata accesa ti prenderai un raffreddore
