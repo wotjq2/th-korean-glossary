@@ -46183,3 +46183,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 눈 오는 날엔 부츠 신어=Karlı günlerde bot giyin
 부츠 벗기 힘드니까 좀 당겨 줘=Bu çizmeleri çıkarmama yardım et, çıkarmak çok zor
 부츠는 신발장에 안 들어가=Botlar ayakkabı dolabına sığmıyor
+
+# --- 대화 2421: 메신저 자주 쓰는 말 2301 (영화 대사 — 도어락) (2026-12-07) ---
+도어락 비밀번호 바꿨어=Kapı kilit kodunu değiştirdim
+도어락 배터리가 다 됐나 봐, 삑삑거려=Kapı kilidi sürekli bip sesi çıkarıyor, pil zayıf olmalı
+비밀번호 누를 때 손으로 가려=Kodu girerken tuş takımını elinizle kapatın
+비밀번호를 까먹어서 못 들어가=Kodu unuttuğum için giremiyorum
+도어락이 안 열려, 관리실에 전화해=Kapı kilidi açılmıyor, yönetim ofisini arayın

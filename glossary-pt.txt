@@ -51581,3 +51581,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 눈 오는 날엔 부츠 신어=Use botas em dias de neve
 부츠 벗기 힘드니까 좀 당겨 줘=Ajude-me a tirar essas botas, elas são difíceis de tirar
 부츠는 신발장에 안 들어가=As botas não cabem na sapateira
+
+# --- 대화 2421: 메신저 자주 쓰는 말 2301 (영화 대사 — 도어락) (2026-12-07) ---
+도어락 비밀번호 바꿨어=Alterei o código da fechadura da porta
+도어락 배터리가 다 됐나 봐, 삑삑거려=A fechadura da porta continua apitando, a bateria deve estar fraca
+비밀번호 누를 때 손으로 가려=Cubra o teclado com a mão ao inserir o código
+비밀번호를 까먹어서 못 들어가=Esqueci o código, então não consigo entrar
+도어락이 안 열려, 관리실에 전화해=A fechadura da porta não abre, ligue para o escritório de gerenciamento

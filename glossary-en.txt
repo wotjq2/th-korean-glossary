@@ -82841,3 +82841,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 눈 오는 날엔 부츠 신어=Wear boots on snowy days
 부츠 벗기 힘드니까 좀 당겨 줘=Help me pull these boots off, they are hard to get off
 부츠는 신발장에 안 들어가=The boots do not fit in the shoe cabinet
+
+# --- 대화 2421: 메신저 자주 쓰는 말 2301 (영화 대사 — 도어락) (2026-12-07) ---
+도어락 비밀번호 바꿨어=I changed the door lock code
+도어락 배터리가 다 됐나 봐, 삑삑거려=The door lock keeps beeping, the battery must be low
+비밀번호 누를 때 손으로 가려=Cover the keypad with your hand when you enter the code
+비밀번호를 까먹어서 못 들어가=I forgot the code, so I cannot get in
+도어락이 안 열려, 관리실에 전화해=The door lock will not open, call the management office

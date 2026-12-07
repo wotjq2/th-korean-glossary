@@ -67020,3 +67020,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 눈 오는 날엔 부츠 신어=Kenakan sepatu bot pada hari bersalju
 부츠 벗기 힘드니까 좀 당겨 줘=Bantu aku melepas sepatu bot ini, sulit dilepaskan
 부츠는 신발장에 안 들어가=Sepatu bot tidak muat di lemari sepatu
+
+# --- 대화 2421: 메신저 자주 쓰는 말 2301 (영화 대사 — 도어락) (2026-12-07) ---
+도어락 비밀번호 바꿨어=Saya mengubah kode kunci pintu
+도어락 배터리가 다 됐나 봐, 삑삑거려=Kunci pintu berbunyi bip terus, baterai pasti lemah
+비밀번호 누를 때 손으로 가려=Tutupi keypad dengan tangan Anda saat memasukkan kode
+비밀번호를 까먹어서 못 들어가=Saya lupa kodenya, jadi saya tidak bisa masuk
+도어락이 안 열려, 관리실에 전화해=Kunci pintu tidak dapat dibuka, hubungi kantor manajemen

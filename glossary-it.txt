@@ -49654,3 +49654,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 눈 오는 날엔 부츠 신어=Indossa gli stivali nelle giornate nevose
 부츠 벗기 힘드니까 좀 당겨 줘=Aiutami a togliermi questi stivali, sono difficili da togliere
 부츠는 신발장에 안 들어가=Gli stivali non entrano nella scarpiera
+
+# --- 대화 2421: 메신저 자주 쓰는 말 2301 (영화 대사 — 도어락) (2026-12-07) ---
+도어락 비밀번호 바꿨어=Ho cambiato il codice della serratura della porta
+도어락 배터리가 다 됐나 봐, 삑삑거려=La serratura della porta continua a suonare, la batteria deve essere scarica
+비밀번호 누를 때 손으로 가려=Copri la tastiera con la mano quando inserisci il codice
+비밀번호를 까먹어서 못 들어가=Ho dimenticato il codice quindi non posso entrare
+도어락이 안 열려, 관리실에 전화해=La serratura della porta non si apre, chiamare la direzione

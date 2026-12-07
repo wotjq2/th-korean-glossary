@@ -39730,3 +39730,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 눈 오는 날엔 부츠 신어=Pakai but pada hari bersalji
 부츠 벗기 힘드니까 좀 당겨 줘=Bantu saya menanggalkan but ini, ia sukar untuk ditanggalkan
 부츠는 신발장에 안 들어가=But tidak muat di dalam kabinet kasut
+
+# --- 대화 2421: 메신저 자주 쓰는 말 2301 (영화 대사 — 도어락) (2026-12-07) ---
+도어락 비밀번호 바꿨어=Saya menukar kod kunci pintu
+도어락 배터리가 다 됐나 봐, 삑삑거려=Kunci pintu terus berbunyi, bateri mesti lemah
+비밀번호 누를 때 손으로 가려=Tutup pad kekunci dengan tangan anda apabila anda memasukkan kod
+비밀번호를 까먹어서 못 들어가=Saya terlupa kod itu, jadi saya tidak boleh masuk
+도어락이 안 열려, 관리실에 전화해=Kunci pintu tidak akan dibuka, hubungi pejabat pengurusan

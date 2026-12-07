@@ -35451,3 +35451,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 눈 오는 날엔 부츠 신어=Magsuot ng bota sa mga araw ng niyebe
 부츠 벗기 힘드니까 좀 당겨 줘=Tulungan akong alisin ang mga bota na ito, mahirap tanggalin
 부츠는 신발장에 안 들어가=Ang mga bota ay hindi magkasya sa cabinet ng sapatos
+
+# --- 대화 2421: 메신저 자주 쓰는 말 2301 (영화 대사 — 도어락) (2026-12-07) ---
+도어락 비밀번호 바꿨어=Pinalitan ko ang lock code ng pinto
+도어락 배터리가 다 됐나 봐, 삑삑거려=Ang lock ng pinto ay patuloy na nagbeep, ang baterya ay dapat na mababa
+비밀번호 누를 때 손으로 가려=Takpan ang keypad gamit ang iyong kamay kapag ipinasok mo ang code
+비밀번호를 까먹어서 못 들어가=Nakalimutan ko ang code, kaya hindi ako makapasok
+도어락이 안 열려, 관리실에 전화해=Ang lock ng pinto ay hindi magbubukas, tumawag sa opisina ng pamamahala

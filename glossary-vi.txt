@@ -69898,3 +69898,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 눈 오는 날엔 부츠 신어=Mang bốt vào những ngày tuyết rơi
 부츠 벗기 힘드니까 좀 당겨 줘=Giúp tôi cởi đôi bốt này ra, khó cởi lắm
 부츠는 신발장에 안 들어가=Đôi bốt không vừa trong tủ giày
+
+# --- 대화 2421: 메신저 자주 쓰는 말 2301 (영화 대사 — 도어락) (2026-12-07) ---
+도어락 비밀번호 바꿨어=Tôi đã thay đổi mã khóa cửa
+도어락 배터리가 다 됐나 봐, 삑삑거려=Khóa cửa liên tục kêu bíp, chắc hẳn pin yếu
+비밀번호 누를 때 손으로 가려=Dùng tay che bàn phím khi nhập mã
+비밀번호를 까먹어서 못 들어가=Mình quên mã nên không vào được
+도어락이 안 열려, 관리실에 전화해=Khóa cửa không mở được, gọi tới văn phòng quản lý
