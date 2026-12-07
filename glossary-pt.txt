@@ -51135,3 +51135,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 엄마는 눈대중으로 다 맞춰=Mamãe acerta todas as quantias apenas de olho
 밀가루 두 컵이랑 설탕 반 컵=Duas xícaras de farinha e meia xícara de açúcar
 계량컵 눈금이 다 지워졌어=As marcas no copo medidor estão todas gastas
+
+# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
+복사기에 종이가 또 걸렸어=O papel ficou preso na copiadora novamente
+양면으로 열 부만 복사해 줘=Faça dez cópias frente e verso para mim
+토너가 떨어져서 글씨가 흐려=O toner acabou, então o texto está fraco
+복사기 앞에 줄이 길어=Há uma longa fila na frente da copiadora
+원본 놓고 오면 어떡해=Por que você deixou o original na copiadora?

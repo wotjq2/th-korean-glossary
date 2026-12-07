@@ -45741,3 +45741,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 베이킹은 양이 조금만 달라도 망해=Pişirme sırasında miktardaki küçük bir fark bile onu bozar
 밀가루 두 컵이랑 설탕 반 컵=İki su bardağı un ve yarım su bardağı şeker
 계량컵 눈금이 다 지워졌어=Ölçüm kabı üzerindeki işaretlerin tamamı aşınmış
+
+# --- 대화 2356: 메신저 자주 쓰는 말 2236 (영화 대사 — 복사기) (2026-12-07) ---
+복사기에 종이가 또 걸렸어=Kağıt yine fotokopi makinesinde sıkıştı
+양면으로 열 부만 복사해 줘=Benim için on çift taraflı kopya çıkar
+토너가 떨어져서 글씨가 흐려=Toner bitti, bu yüzden metin soluk
+복사기 앞에 줄이 길어=Fotokopi makinesinin önünde uzun bir kuyruk var
+원본 놓고 오면 어떡해=Orijinali neden fotokopi makinesinde bıraktınız?
