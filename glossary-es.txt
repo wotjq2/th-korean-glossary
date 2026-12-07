@@ -76557,13 +76557,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 수건 좀 갖다줄래=¿Puedes traerme una toalla?
 수건이 뻣뻣해서 얼굴이 따가워=La toalla es tan dura que me rasca la cara.
 
-# --- 대화 2371: 메신저 자주 쓰는 말 2251 (영화 대사 — 샴푸) (2026-12-07) ---
-샴푸 다 썼어, 새로 사야 돼=Se acabó el champú, tenemos que comprar más.
-샴푸에 물 타서 쓰지 마=No diluyas el champú.
-샴푸가 눈에 들어가서 따가워=Me entró champú en los ojos y me pica.
-이 샴푸 향 진짜 좋다=Este champú huele muy bien
-샴푸 하고 린스도 해=Champú y luego use acondicionador también.
-
 # --- 대화 2372: 메신저 자주 쓰는 말 2252 (영화 대사 — 옷걸이) (2026-12-07) ---
 옷걸이에 걸어 둬야 안 구겨져=Cuélgalo en una percha para que no se arrugue.
 니트를 옷걸이에 걸면 어깨가 늘어나=Si cuelgas un suéter de punto en una percha, los hombros se estiran.
@@ -76590,3 +76583,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 휴지 거는 방향 때문에 또 싸웠어=Volvimos a pelear sobre cómo colgar el papel higiénico.
 휴지 다 쓰면 심은 버리고 새 걸로 끼워=Cuando se acabe el papel higiénico, tira el núcleo de cartón y pon un rollo nuevo.
 휴지 한 팩 사 와=Compra un paquete de papel higiénico.
+
+# --- 대화 2371: 메신저 자주 쓰는 말 2251 (영화 대사 — 샴푸) (2026-12-07) ---
+샴푸 다 썼어, 새로 사야 돼=Se acabó el champú, tenemos que comprar más.
+샴푸에 물 타서 쓰지 마=No diluyas el champú.
+샴푸가 눈에 들어가서 따가워=Me entró champú en los ojos y me pica.
+이 샴푸 향 진짜 좋다=Este champú huele muy bien
+샴푸 하고 린스도 해=Lávate el cabello con champú y luego usa acondicionador también.

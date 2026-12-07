@@ -69563,13 +69563,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 수건 좀 갖다줄래=Bạn có thể mang cho tôi một chiếc khăn được không?
 수건이 뻣뻣해서 얼굴이 따가워=Chiếc khăn cứng đến mức làm xước mặt tôi
 
-# --- 대화 2371: 메신저 자주 쓰는 말 2251 (영화 대사 — 샴푸) (2026-12-07) ---
-샴푸 다 썼어, 새로 사야 돼=Dầu gội đã hết, chúng ta cần mua thêm
-샴푸에 물 타서 쓰지 마=Đừng làm chảy nước dầu gội
-샴푸가 눈에 들어가서 따가워=Tôi bị dầu gội bắn vào mắt và ngứa ngáy
-이 샴푸 향 진짜 좋다=Dầu gội này có mùi rất dễ chịu
-샴푸 하고 린스도 해=Gội đầu rồi dùng dầu xả nữa
-
 # --- 대화 2372: 메신저 자주 쓰는 말 2252 (영화 대사 — 옷걸이) (2026-12-07) ---
 옷걸이에 걸어 둬야 안 구겨져=Treo nó trên móc treo quần áo để nó không bị nhăn
 니트를 옷걸이에 걸면 어깨가 늘어나=Nếu bạn treo chiếc áo len dệt kim lên móc áo, vai sẽ giãn ra
@@ -69596,3 +69589,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 휴지 거는 방향 때문에 또 싸웠어=Chúng tôi lại tranh nhau xem cuộn giấy vệ sinh nên treo theo hướng nào
 휴지 다 쓰면 심은 버리고 새 걸로 끼워=Khi hết giấy vệ sinh, hãy vứt lõi bìa cứng và thay cuộn giấy mới vào
 휴지 한 팩 사 와=Mua một gói giấy vệ sinh
+
+# --- 대화 2371: 메신저 자주 쓰는 말 2251 (영화 대사 — 샴푸) (2026-12-07) ---
+샴푸 다 썼어, 새로 사야 돼=Dầu gội đã hết, chúng ta cần mua thêm
+샴푸에 물 타서 쓰지 마=Đừng làm chảy nước dầu gội
+샴푸가 눈에 들어가서 따가워=Tôi bị dầu gội bắn vào mắt và ngứa ngáy
+이 샴푸 향 진짜 좋다=Dầu gội này có mùi rất dễ chịu
+샴푸 하고 린스도 해=Gội đầu bằng dầu gội và sau đó dùng dầu xả

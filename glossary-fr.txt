@@ -76546,13 +76546,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 수건 좀 갖다줄래=Peux-tu m'apporter une serviette ?
 수건이 뻣뻣해서 얼굴이 따가워=La serviette est si rigide qu'elle me gratte le visage
 
-# --- 대화 2371: 메신저 자주 쓰는 말 2251 (영화 대사 — 샴푸) (2026-12-07) ---
-샴푸 다 썼어, 새로 사야 돼=Le shampoing est parti, nous devons en acheter plus
-샴푸에 물 타서 쓰지 마=Ne pas diluer le shampoing
-샴푸가 눈에 들어가서 따가워=J'ai du shampoing dans les yeux et ça pique
-이 샴푸 향 진짜 좋다=Ce shampoing sent vraiment bon
-샴푸 하고 린스도 해=Faites un shampoing puis utilisez également un revitalisant
-
 # --- 대화 2372: 메신저 자주 쓰는 말 2252 (영화 대사 — 옷걸이) (2026-12-07) ---
 옷걸이에 걸어 둬야 안 구겨져=Accrochez-le sur un cintre pour qu'il ne se froisse pas
 니트를 옷걸이에 걸면 어깨가 늘어나=Si vous accrochez un pull en tricot sur un cintre, les épaules s'étirent
@@ -76579,3 +76572,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 휴지 거는 방향 때문에 또 싸웠어=Nous nous sommes encore battus pour savoir dans quelle direction le papier toilette devait être suspendu.
 휴지 다 쓰면 심은 버리고 새 걸로 끼워=Lorsqu'il n'y a plus de papier toilette, jetez le noyau en carton et remettez un nouveau rouleau.
 휴지 한 팩 사 와=Acheter un paquet de papier toilette
+
+# --- 대화 2371: 메신저 자주 쓰는 말 2251 (영화 대사 — 샴푸) (2026-12-07) ---
+샴푸 다 썼어, 새로 사야 돼=Le shampoing est parti, nous devons en acheter plus
+샴푸에 물 타서 쓰지 마=Ne pas diluer le shampoing
+샴푸가 눈에 들어가서 따가워=J'ai du shampoing dans les yeux et ça pique
+이 샴푸 향 진짜 좋다=Ce shampoing sent vraiment bon
+샴푸 하고 린스도 해=Lavez vos cheveux avec du shampoing, puis utilisez également un après-shampoing
