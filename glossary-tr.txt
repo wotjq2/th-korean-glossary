@@ -45729,13 +45729,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 선풍기 틀고 자면 안 좋대=Vantilatörle uyumanın zararlı olduğunu söylüyorlar
 약풍으로 해 줘, 추워=Fanı en düşük hıza düşürün, üşüyorum
 
-# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
-아이스박스에 얼음 가득 채워=Soğutucu kutusunu buzla doldurun
-음료수는 아이스박스에 넣어 놨어=İçecekleri soğutucu kutuya koydum
-잡은 물고기 아이스박스에 넣어=Yakaladığımız balıkları soğutucu kutuya koyun
-얼음이 벌써 다 녹았어=Buz çoktan eridi
-아이스박스 뚜껑 자꾸 열지 마=Soğutucu kutunun kapağını sürekli açmayın.
-
 # --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
 계량컵으로 정확히 재=Ölçüm kabıyla tam olarak ölçün
 베이킹은 양이 조금만 달라도 망해=Pişirme sırasında miktardaki küçük bir fark bile onu bozar
@@ -45775,3 +45768,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 낮잠 잘 때 안대가 최고야=Uyku maskesi kestirmek için en iyi şeydir
 안대 자국이 얼굴에 남았어=Uyku maskesi yüzümde iz bıraktı
 비행기에서 안대 나눠 줬어=Uçakta uyku maskesi dağıttılar
+
+# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
+아이스박스에 얼음 가득 채워=Soğutucu kutusunu buzla doldurun
+음료수는 아이스박스에 넣어 놨어=İçecekleri soğutucu kutuya koydum
+잡은 물고기 아이스박스에 넣어=Yakaladığımız balıkları soğutucu kutuya koyun
+얼음이 벌써 다 녹았어=Buz çoktan eridi
+아이스박스 뚜껑 자꾸 열지 마=Soğutucu kutunun kapağını sürekli açmayın.

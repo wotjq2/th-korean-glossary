@@ -53084,13 +53084,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 선풍기 틀고 자면 안 좋대=Man sagt, dass es schlecht für die Gesundheit ist, mit eingeschaltetem Ventilator zu schlafen
 날개에 먼지가 잔뜩 꼈어=Die Lüfterblätter sind mit Staub bedeckt
 
-# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
-아이스박스에 얼음 가득 채워=Füllen Sie die Kühlbox mit Eis
-음료수는 아이스박스에 넣어 놨어=Ich habe die Getränke in die Kühlbox gelegt
-잡은 물고기 아이스박스에 넣어=Legen Sie den Fisch, den wir gefangen haben, in die Kühlbox
-얼음이 벌써 다 녹았어=Das Eis ist bereits geschmolzen
-아이스박스 뚜껑 자꾸 열지 마=Öffnen Sie den Deckel der Kühlbox nicht ständig
-
 # --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
 계량컵으로 정확히 재=Mit dem Messbecher genau abmessen
 베이킹은 양이 조금만 달라도 망해=Beim Backen macht schon ein kleiner Unterschied in der Menge den Geschmack kaputt
@@ -53131,3 +53124,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 낮잠 잘 때 안대가 최고야=Eine Schlafmaske ist das Beste für den Mittagsschlaf
 안대 자국이 얼굴에 남았어=Die Schlafmaske hinterließ Spuren in meinem Gesicht
 비행기에서 안대 나눠 줬어=Im Flugzeug wurden Schlafmasken verteilt
+
+# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
+아이스박스에 얼음 가득 채워=Füllen Sie die Kühlbox mit Eis
+음료수는 아이스박스에 넣어 놨어=Ich habe die Getränke in die Kühlbox gelegt
+잡은 물고기 아이스박스에 넣어=Legen Sie den Fisch, den wir gefangen haben, in die Kühlbox
+얼음이 벌써 다 녹았어=Das Eis ist bereits geschmolzen
+아이스박스 뚜껑 자꾸 열지 마=Öffnen Sie den Deckel der Kühlbox nicht ständig

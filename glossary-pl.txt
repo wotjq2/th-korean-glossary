@@ -51804,13 +51804,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 날개에 먼지가 잔뜩 꼈어=Łopatki wentylatora są pokryte kurzem
 약풍으로 해 줘, 추워=Zmniejsz wentylator na najniższą prędkość, jest mi zimno
 
-# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
-아이스박스에 얼음 가득 채워=Napełnij lodówkę lodem
-음료수는 아이스박스에 넣어 놨어=Włożyłem napoje do lodówki
-잡은 물고기 아이스박스에 넣어=Włóż złowioną rybę do lodówki
-얼음이 벌써 다 녹았어=Lód już się stopił
-아이스박스 뚜껑 자꾸 열지 마=Nie otwieraj pokrywy lodówki
-
 # --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
 계량컵으로 정확히 재=Zmierz go dokładnie za pomocą miarki
 베이킹은 양이 조금만 달라도 망해=W pieczeniu nawet niewielka różnica w ilości niszczy go
@@ -51852,3 +51845,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 낮잠 잘 때 안대가 최고야=Maska do spania to najlepsza rzecz na drzemki
 안대 자국이 얼굴에 남았어=Maska do spania pozostawiła ślady na mojej twarzy
 비행기에서 안대 나눠 줬어=W samolocie rozdawali maski do spania
+
+# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
+아이스박스에 얼음 가득 채워=Napełnij lodówkę lodem
+음료수는 아이스박스에 넣어 놨어=Włożyłem napoje do lodówki
+잡은 물고기 아이스박스에 넣어=Włóż złowioną rybę do lodówki
+얼음이 벌써 다 녹았어=Lód już się stopił

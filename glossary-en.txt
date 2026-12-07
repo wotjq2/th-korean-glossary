@@ -82379,13 +82379,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 날개에 먼지가 잔뜩 꼈어=The fan blades are covered in dust
 약풍으로 해 줘, 추워=Turn the fan down to the lowest speed, I am cold
 
-# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
-아이스박스에 얼음 가득 채워=Fill the cooler box with ice
-음료수는 아이스박스에 넣어 놨어=I put the drinks in the cooler box
-잡은 물고기 아이스박스에 넣어=Put the fish we caught in the cooler box
-얼음이 벌써 다 녹았어=The ice has already melted
-아이스박스 뚜껑 자꾸 열지 마=Do not keep opening the lid of the cooler box
-
 # --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
 계량컵으로 정확히 재=Measure it exactly with the measuring cup
 베이킹은 양이 조금만 달라도 망해=In baking, even a small difference in the amount ruins it
@@ -82427,3 +82420,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 낮잠 잘 때 안대가 최고야=A sleep mask is the best thing for naps
 안대 자국이 얼굴에 남았어=The sleep mask left marks on my face
 비행기에서 안대 나눠 줬어=They handed out sleep masks on the plane
+
+# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
+아이스박스에 얼음 가득 채워=Fill the cooler box with ice
+음료수는 아이스박스에 넣어 놨어=I put the drinks in the cooler box
+잡은 물고기 아이스박스에 넣어=Put the fish we caught in the cooler box
+얼음이 벌써 다 녹았어=The ice has already melted
+아이스박스 뚜껑 자꾸 열지 마=Do not keep opening the lid of the cooler box

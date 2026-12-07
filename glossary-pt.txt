@@ -51122,13 +51122,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 날개에 먼지가 잔뜩 꼈어=As pás do ventilador estão cobertas de poeira
 약풍으로 해 줘, 추워=Abaixe o ventilador para a velocidade mais baixa, estou com frio
 
-# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
-아이스박스에 얼음 가득 채워=Encha a caixa térmica com gelo
-음료수는 아이스박스에 넣어 놨어=Coloquei as bebidas na caixa térmica
-잡은 물고기 아이스박스에 넣어=Coloque o peixe que pegamos na caixa térmica
-얼음이 벌써 다 녹았어=O gelo já derreteu
-아이스박스 뚜껑 자꾸 열지 마=Não fique abrindo a tampa da caixa térmica
-
 # --- 대화 2355: 메신저 자주 쓰는 말 2235 (영화 대사 — 계량컵) (2026-12-07) ---
 계량컵으로 정확히 재=Meça exatamente com o copo medidor
 베이킹은 양이 조금만 달라도 망해=Na panificação, mesmo uma pequena diferença na quantidade estraga tudo
@@ -51170,3 +51163,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 낮잠 잘 때 안대가 최고야=Uma máscara de dormir é a melhor coisa para cochilos
 안대 자국이 얼굴에 남았어=A máscara de dormir deixou marcas no meu rosto
 비행기에서 안대 나눠 줬어=Eles distribuíram máscaras de dormir no avião
+
+# --- 대화 2354: 메신저 자주 쓰는 말 2234 (영화 대사 — 아이스박스) (2026-12-07) ---
+아이스박스에 얼음 가득 채워=Encha a caixa térmica com gelo
+음료수는 아이스박스에 넣어 놨어=Coloquei as bebidas na caixa térmica
+잡은 물고기 아이스박스에 넣어=Coloque o peixe que pegamos na caixa térmica
+얼음이 벌써 다 녹았어=O gelo já derreteu
+아이스박스 뚜껑 자꾸 열지 마=Não fique abrindo a tampa da caixa térmica
