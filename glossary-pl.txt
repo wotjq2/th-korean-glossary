@@ -50976,3 +50976,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 한 칸에 둘이 들어가면 좁아=Jest ciasno, jeśli w jedną sekcję wchodzą dwie osoby
 애들이 회전문에서 장난치면 위험해=Zabawa dzieci w drzwiach obrotowych jest niebezpieczna
 옆에 있는 자동문으로 가자=Powinniśmy skorzystać z znajdujących się obok automatycznych drzwi
+
+# --- 대화 2232: 메신저 자주 쓰는 말 2112 (영화 대사 — 외국인 이웃) (2026-12-07) ---
+옆집에 새로 이사 온 사람이 외국인이래=Mówią, że nowy sąsiad, który wprowadził się obok, jest obcokrajowcem
+한국어로 천천히 말하면 다 알아들어=Jeśli będziesz mówić powoli po koreańsku, wszystko zrozumieją
+자기 나라 음식을 만들어서 가져왔어=Przygotowali żywność ze swojego kraju i przywieźli ją
+쓰레기 버리는 날을 알려 줬어=Powiedziałem im, w który dzień mają wynieść śmieci
+우리 애가 영어 배운다고 매일 놀러 가=Moje dziecko codziennie przychodzi do ich domu, aby uczyć się angielskiego
