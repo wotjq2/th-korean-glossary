@@ -50927,12 +50927,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 냉동 만두 에어프라이어에 구워 먹자=Devíamos cozinhar bolinhos congelados na frigideira
 에어프라이어 산 뒤로 기름을 거의 안 써=Desde que comprei a fritadeira, quase não uso óleo
 
-# --- 대화 2327: 메신저 자주 쓰는 말 2207 (영화 대사 — 칼갈이) (2026-12-07) ---
-칼이 안 들어, 좀 갈아야겠어=A faca está cega, preciso afiá-la
-숫돌에 물 묻혀서 갈아=Molhe a pedra de amolar com água e afie a faca
-방금 간 칼이라 조심해=Acabei de afiar a faca, então tome cuidado
-칼 갈아 주는 아저씨가 왔어=O homem que afia facas está aqui
-
 # --- 대화 2328: 메신저 자주 쓰는 말 2208 (영화 대사 — 통조림) (2026-12-07) ---
 참치 통조림 하나 따 줘=Abra uma lata de atum para mim
 통조림 뚜껑에 손 베였어=Cortei minha mão na tampa da lata
@@ -50980,3 +50974,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 다리미 켜 놓고 나왔나 봐=Acho que deixei o ferro ligado
 너무 오래 대서 탄 자국이 생겼어=Eu segurei por muito tempo e deixei uma marca de queimadura
 바지 주름 칼같이 잡아 줘=Passe um vinco acentuado em minhas calças
+
+# --- 대화 2327: 메신저 자주 쓰는 말 2207 (영화 대사 — 칼갈이) (2026-12-07) ---
+칼이 안 들어, 좀 갈아야겠어=A faca está cega, preciso afiá-la
+숫돌에 물 묻혀서 갈아=Molhe a pedra de amolar com água e afie a faca
+방금 간 칼이라 조심해=Acabei de afiar a faca, então tome cuidado
+칼 갈아 주는 아저씨가 왔어=O homem que afia facas está aqui

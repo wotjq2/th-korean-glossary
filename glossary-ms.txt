@@ -39078,12 +39078,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 냉동 만두 에어프라이어에 구워 먹자=Kita harus memasak ladu beku dalam penggoreng udara
 에어프라이어 산 뒤로 기름을 거의 안 써=Sejak beli air fryer, saya jarang guna minyak
 
-# --- 대화 2327: 메신저 자주 쓰는 말 2207 (영화 대사 — 칼갈이) (2026-12-07) ---
-칼이 안 들어, 좀 갈아야겠어=Pisau itu kusam, saya perlu mengasahnya
-토마토가 안 썰리고 뭉개져=Tomato tidak dipotong, ia hanya hancur
-숫돌에 물 묻혀서 갈아=Basahkan batu asahan dengan air dan kemudian asah pisau
-칼 갈아 주는 아저씨가 왔어=Lelaki mengasah pisau ada di sini
-
 # --- 대화 2328: 메신저 자주 쓰는 말 2208 (영화 대사 — 통조림) (2026-12-07) ---
 참치 통조림 하나 따 줘=Buka satu tin tuna untuk saya
 통조림 뚜껑에 손 베였어=Saya memotong tangan saya pada penutup tin
@@ -39132,3 +39126,9 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 다리미 켜 놓고 나왔나 봐=Saya rasa saya meninggalkan seterika
 너무 오래 대서 탄 자국이 생겼어=Saya memegangnya terlalu lama dan meninggalkan kesan hangus
 바지 주름 칼같이 잡아 줘=Seterika lipatan tajam ke dalam seluar saya
+
+# --- 대화 2327: 메신저 자주 쓰는 말 2207 (영화 대사 — 칼갈이) (2026-12-07) ---
+칼이 안 들어, 좀 갈아야겠어=Pisau itu kusam, saya perlu mengasahnya
+토마토가 안 썰리고 뭉개져=Tomato tidak dipotong, ia hanya hancur
+숫돌에 물 묻혀서 갈아=Basahkan batu asahan dengan air dan kemudian asah pisau
+칼 갈아 주는 아저씨가 왔어=Lelaki mengasah pisau ada di sini
