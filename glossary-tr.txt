@@ -45899,3 +45899,9 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 화장실 슬리퍼 신고 방에 들어오지 마=Banyo terliğiyle odaya girmeyin
 슬리퍼 질질 끌지 마, 시끄러워=Terliklerinizi sürüklemeyi bırakın, gürültü var
 슬리퍼 신고 어디 가려고=Terliklerle nereye gidiyorsun?
+
+# --- 대화 2379: 메신저 자주 쓰는 말 2259 (영화 대사 — 양동이) (2026-12-07) ---
+양동이에 물 좀 받아 와=Kovayı suyla doldurup buraya getirin
+천장에서 물 새, 양동이 갖다 대=Tavandan su sızıyor altına kova koyun
+양동이가 무거워서 못 들겠어=Kova kaldıramayacağım kadar ağır
+양동이에 구멍 났나 봐, 물이 새=Sanırım kovada delik var, sızdırıyor
