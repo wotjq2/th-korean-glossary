@@ -76542,3 +76542,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 젓가락이 불편하면 포크 써=Si los palillos te resultan difíciles, utiliza un tenedor.
 애들은 포크로 먹는 게 편해=A los niños les resulta más fácil comer con tenedor
 포크로 접시 긁지 마, 소리 나=No raspes el plato con el tenedor, hace ruido.
+
+# --- 대화 2368: 메신저 자주 쓰는 말 2248 (영화 대사 — 면도기) (2026-12-07) ---
+면도하다가 턱을 베였어=Me corto la barbilla mientras me afeito
+면도날 바꿀 때 됐어=Es hora de cambiar la hoja de afeitar
+면도 크림 없으면 비누라도 써=Si no hay crema de afeitar, al menos usa jabón.
+이틀 면도 안 했더니 수염이 까칠해=Después de dos días sin afeitar, la barba se siente áspera
+남의 면도기 쓰면 안 돼=Nunca uses una navaja que pertenezca a otra persona.

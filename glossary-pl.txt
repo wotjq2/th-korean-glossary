@@ -51900,3 +51900,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 젓가락이 불편하면 포크 써=Jeśli pałeczki są dla Ciebie trudne, użyj widelca
 애들은 포크로 먹는 게 편해=Dzieciom łatwiej jest jeść widelcem
 포크로 접시 긁지 마, 소리 나=Nie drap talerza widelcem, powoduje to hałas
+
+# --- 대화 2368: 메신저 자주 쓰는 말 2248 (영화 대사 — 면도기) (2026-12-07) ---
+면도하다가 턱을 베였어=Podczas golenia zaciąłem się podbródkiem
+면도날 바꿀 때 됐어=Najwyższy czas zmienić żyletkę
+면도 크림 없으면 비누라도 써=Jeśli nie ma kremu do golenia, użyj przynajmniej mydła
+이틀 면도 안 했더니 수염이 까칠해=Po dwóch dniach bez golenia zarost wydaje się szorstki
+남의 면도기 쓰면 안 돼=Nigdy nie używaj maszynki do golenia należącej do kogoś innego
