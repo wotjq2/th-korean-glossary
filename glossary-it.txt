@@ -48493,13 +48493,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 요즘 너무 피곤해서 코피가 자주 나=Sono così stanco ultimamente che mi viene spesso il sangue dal naso
 콧등을 찬 수건으로 눌러 줘=Tieni un asciugamano freddo sul ponte del naso
 
-# --- 대화 2251: 메신저 자주 쓰는 말 2131 (영화 대사 — 딸꾹질) (2026-12-07) ---
-딸꾹질이 멈추질 않아=Il mio singhiozzo non si fermerà
-숨 꾹 참아 봐=Prova a trattenere il respiro
-물을 거꾸로 마시면 멈춘대=Dicono che si ferma se bevi l'acqua sottosopra
-내가 놀래켜 줄까=Dovrei spaventarti per farlo smettere?
-밥 너무 빨리 먹어서 그래=È perché hai mangiato troppo in fretta
-
 # --- 대화 2252: 메신저 자주 쓰는 말 2132 (영화 대사 — 체했어) (2026-12-07) ---
 점심 먹은 게 체한 것 같아=Penso che il mio pranzo non venga digerito bene
 등 좀 두드려 줄게=Ti darò una pacca sulla spalla
@@ -48525,3 +48518,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 고양이가 로봇청소기 위에 타고 다녀=Il gatto gira sul robot aspirapolvere
 바닥에 양말 치워 놔, 빨아들여=Togli i calzini dal pavimento, altrimenti li risucchierà
 외출할 때 켜 두면 와서 깨끗해=Se lo accendi prima di uscire, la casa sarà pulita al tuo ritorno
+
+# --- 대화 2251: 메신저 자주 쓰는 말 2131 (영화 대사 — 딸꾹질) (2026-12-07) ---
+딸꾹질이 멈추질 않아=Il mio singhiozzo non si fermerà
+숨 꾹 참아 봐=Prova a trattenere il respiro
+물을 거꾸로 마시면 멈춘대=Dicono che si ferma se bevi l'acqua sottosopra
+내가 놀래켜 줄까=Dovrei spaventarti per farlo smettere?
+밥 너무 빨리 먹어서 그래=È perché hai mangiato troppo in fretta

@@ -81666,13 +81666,6 @@ PC방 가자=Let's go play games at the internet cafe
 요즘 너무 피곤해서 코피가 자주 나=I have been so tired lately that I get nosebleeds often
 콧등을 찬 수건으로 눌러 줘=Hold a cold towel against the bridge of your nose
 
-# --- 대화 2251: 메신저 자주 쓰는 말 2131 (영화 대사 — 딸꾹질) (2026-12-07) ---
-딸꾹질이 멈추질 않아=My hiccups will not stop
-숨 꾹 참아 봐=Try holding your breath
-물을 거꾸로 마시면 멈춘대=They say it stops if you drink water upside down
-내가 놀래켜 줄까=Should I scare you to make it stop?
-밥 너무 빨리 먹어서 그래=It is because you ate too fast
-
 # --- 대화 2252: 메신저 자주 쓰는 말 2132 (영화 대사 — 체했어) (2026-12-07) ---
 점심 먹은 게 체한 것 같아=I think my lunch is not digesting well
 등 좀 두드려 줄게=I will pat you on the back
@@ -81698,3 +81691,10 @@ PC방 가자=Let's go play games at the internet cafe
 고양이가 로봇청소기 위에 타고 다녀=The cat rides around on top of the robot vacuum cleaner
 바닥에 양말 치워 놔, 빨아들여=Clear the socks off the floor, or it will suck them up
 외출할 때 켜 두면 와서 깨끗해=If you turn it on before you go out, the house is clean when you come back
+
+# --- 대화 2251: 메신저 자주 쓰는 말 2131 (영화 대사 — 딸꾹질) (2026-12-07) ---
+딸꾹질이 멈추질 않아=My hiccups will not stop
+숨 꾹 참아 봐=Try holding your breath
+물을 거꾸로 마시면 멈춘대=They say it stops if you drink water upside down
+내가 놀래켜 줄까=Should I scare you to make it stop?
+밥 너무 빨리 먹어서 그래=It is because you ate too fast

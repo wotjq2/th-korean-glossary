@@ -75731,12 +75731,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 요즘 너무 피곤해서 코피가 자주 나=Je suis tellement fatigué ces derniers temps que j'ai souvent des saignements de nez
 콧등을 찬 수건으로 눌러 줘=Tenez une serviette froide contre l'arête de votre nez
 
-# --- 대화 2251: 메신저 자주 쓰는 말 2131 (영화 대사 — 딸꾹질) (2026-12-07) ---
-딸꾹질이 멈추질 않아=Mon hoquet ne s'arrêtera pas
-숨 꾹 참아 봐=Essayez de retenir votre souffle
-물을 거꾸로 마시면 멈춘대=On dit que ça s'arrête si tu bois de l'eau à l'envers
-밥 너무 빨리 먹어서 그래=C'est parce que tu as mangé trop vite
-
 # --- 대화 2252: 메신저 자주 쓰는 말 2132 (영화 대사 — 체했어) (2026-12-07) ---
 점심 먹은 게 체한 것 같아=Je pense que mon déjeuner ne digère pas bien
 등 좀 두드려 줄게=je te tapoterai le dos
@@ -75762,3 +75756,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 고양이가 로봇청소기 위에 타고 다녀=Le chat se promène sur le robot aspirateur
 바닥에 양말 치워 놔, 빨아들여=Retirez les chaussettes du sol, sinon cela les aspirera
 외출할 때 켜 두면 와서 깨끗해=Si vous l'allumez avant de sortir, la maison est propre à votre retour
+
+# --- 대화 2251: 메신저 자주 쓰는 말 2131 (영화 대사 — 딸꾹질) (2026-12-07) ---
+딸꾹질이 멈추질 않아=Mon hoquet ne s'arrêtera pas
+숨 꾹 참아 봐=Essayez de retenir votre souffle
+물을 거꾸로 마시면 멈춘대=On dit que ça s'arrête si tu bois de l'eau à l'envers
+밥 너무 빨리 먹어서 그래=C'est parce que tu as mangé trop vite

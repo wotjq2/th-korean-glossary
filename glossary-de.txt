@@ -52377,13 +52377,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 요즘 너무 피곤해서 코피가 자주 나=Ich war in letzter Zeit so müde, dass ich oft Nasenbluten bekomme
 콧등을 찬 수건으로 눌러 줘=Halten Sie ein kaltes Handtuch an Ihren Nasenrücken
 
-# --- 대화 2251: 메신저 자주 쓰는 말 2131 (영화 대사 — 딸꾹질) (2026-12-07) ---
-딸꾹질이 멈추질 않아=Mein Schluckauf wird nicht aufhören
-숨 꾹 참아 봐=Versuchen Sie, den Atem anzuhalten
-물을 거꾸로 마시면 멈춘대=Man sagt, dass es aufhört, wenn man Wasser verkehrt herum trinkt
-내가 놀래켜 줄까=Soll ich dir Angst machen, damit es aufhört?
-밥 너무 빨리 먹어서 그래=Es liegt daran, dass Sie zu schnell gegessen haben
-
 # --- 대화 2252: 메신저 자주 쓰는 말 2132 (영화 대사 — 체했어) (2026-12-07) ---
 점심 먹은 게 체한 것 같아=Ich glaube, mein Mittagessen wird nicht gut verdaut
 등 좀 두드려 줄게=Ich werde dir auf die Schulter klopfen
@@ -52409,3 +52402,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 고양이가 로봇청소기 위에 타고 다녀=Die Katze reitet auf dem Roboterstaubsauger herum
 바닥에 양말 치워 놔, 빨아들여=Entfernen Sie die Socken vom Boden, sonst werden sie aufgesaugt
 외출할 때 켜 두면 와서 깨끗해=Wenn Sie es einschalten, bevor Sie das Haus verlassen, ist das Haus sauber, wenn Sie zurückkommen
+
+# --- 대화 2251: 메신저 자주 쓰는 말 2131 (영화 대사 — 딸꾹질) (2026-12-07) ---
+딸꾹질이 멈추질 않아=Mein Schluckauf wird nicht aufhören
+숨 꾹 참아 봐=Versuchen Sie, den Atem anzuhalten
+물을 거꾸로 마시면 멈춘대=Man sagt, dass es aufhört, wenn man Wasser verkehrt herum trinkt
+내가 놀래켜 줄까=Soll ich dir Angst machen, damit es aufhört?
+밥 너무 빨리 먹어서 그래=Es liegt daran, dass Sie zu schnell gegessen haben
