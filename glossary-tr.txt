@@ -45600,13 +45600,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 마당에 낙엽이 잔뜩 쌓였어=Avlu düşen yapraklarla kaplı
 빗자루 거꾸로 세워 둬=Süpürgeyi baş aşağı tutun
 
-# --- 대화 2336: 메신저 자주 쓰는 말 2216 (영화 대사 — 걸레) (2026-12-07) ---
-걸레 꽉 짜서 닦아=Paçavrayı iyice sıkın ve ardından silin
-바닥이 미끄러우니까 마르면 들어와=Zemin kaygan, kuruyunca gelin
-걸레랑 행주는 따로 빨아=Yer bezlerini ve bulaşık havlularını ayrı ayrı yıkayın
-물걸레질하니까 발바닥이 깨끗해=Paspastan sonra ayaklarımın altları temiz kalıyor
-걸레에서 쉰내 나=Yer bezinin ekşi bir kokusu var
-
 # --- 대화 2337: 메신저 자주 쓰는 말 2217 (영화 대사 — 빨래 바구니) (2026-12-07) ---
 벗은 옷은 빨래 바구니에 넣어=Çıkardığınız kıyafetleri çamaşır sepetine koyun
 양말 뒤집어서 넣지 마=Çoraplarınızı ters sokmayın
@@ -45634,3 +45627,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 새벽에 믹서기 돌리면 시끄러워=Blenderin sabah erken çalıştırılması çok gürültülü oluyor
 얼음 넣으면 칼날 상해=İçine buz koyarsanız bıçaklar bozulur
 바나나랑 우유 넣고 갈아 줘=Benim için bir muzu biraz sütle karıştır
+
+# --- 대화 2336: 메신저 자주 쓰는 말 2216 (영화 대사 — 걸레) (2026-12-07) ---
+걸레 꽉 짜서 닦아=Paçavrayı iyice sıkın ve ardından silin
+바닥이 미끄러우니까 마르면 들어와=Zemin kaygan, kuruyunca gelin
+걸레랑 행주는 따로 빨아=Yer bezlerini ve bulaşık havlularını ayrı ayrı yıkayın
+물걸레질하니까 발바닥이 깨끗해=Paspastan sonra ayaklarımın altları temiz kalıyor
+걸레에서 쉰내 나=Yer bezinin ekşi bir kokusu var

@@ -52958,12 +52958,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 마당에 낙엽이 잔뜩 쌓였어=Der Hof ist mit abgefallenem Laub bedeckt
 빗자루 거꾸로 세워 둬=Stellen Sie den Besen auf den Kopf
 
-# --- 대화 2336: 메신저 자주 쓰는 말 2216 (영화 대사 — 걸레) (2026-12-07) ---
-바닥이 미끄러우니까 마르면 들어와=Der Boden ist rutschig, also kommen Sie herein, sobald er getrocknet ist
-걸레랑 행주는 따로 빨아=Waschen Sie die Bodenlappen und die Geschirrtücher separat
-물걸레질하니까 발바닥이 깨끗해=Nach dem Wischen bleiben meine Fußsohlen sauber
-걸레에서 쉰내 나=Der Bodenlappen hat einen säuerlichen Geruch
-
 # --- 대화 2337: 메신저 자주 쓰는 말 2217 (영화 대사 — 빨래 바구니) (2026-12-07) ---
 벗은 옷은 빨래 바구니에 넣어=Legen Sie die Kleidung, die Sie ausziehen, in den Wäschekorb
 양말 뒤집어서 넣지 마=Ziehen Sie Ihre Socken nicht auf links hinein
@@ -52991,3 +52985,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 새벽에 믹서기 돌리면 시끄러워=Der Betrieb des Mixers am frühen Morgen ist zu laut
 얼음 넣으면 칼날 상해=Wenn Sie Eis hineinlegen, werden die Klingen zerstört
 바나나랑 우유 넣고 갈아 줘=Mischen Sie für mich eine Banane mit etwas Milch
+
+# --- 대화 2336: 메신저 자주 쓰는 말 2216 (영화 대사 — 걸레) (2026-12-07) ---
+바닥이 미끄러우니까 마르면 들어와=Der Boden ist rutschig, also kommen Sie herein, sobald er getrocknet ist
+걸레랑 행주는 따로 빨아=Waschen Sie die Bodenlappen und die Geschirrtücher separat
+물걸레질하니까 발바닥이 깨끗해=Nach dem Wischen bleiben meine Fußsohlen sauber
+걸레에서 쉰내 나=Der Bodenlappen hat einen säuerlichen Geruch

@@ -76309,13 +76309,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 마당에 낙엽이 잔뜩 쌓였어=La cour est couverte de feuilles mortes
 빗자루 거꾸로 세워 둬=Mettez le balai à l'envers
 
-# --- 대화 2336: 메신저 자주 쓰는 말 2216 (영화 대사 — 걸레) (2026-12-07) ---
-걸레 꽉 짜서 닦아=Essorez fort le chiffon, puis essuyez
-바닥이 미끄러우니까 마르면 들어와=Le sol est glissant, alors entrez une fois qu'il sèche
-걸레랑 행주는 따로 빨아=Lavez les chiffons de sol et les torchons séparément
-물걸레질하니까 발바닥이 깨끗해=Après avoir passé la serpillière, la plante de mes pieds reste propre
-걸레에서 쉰내 나=Le chiffon de sol a une odeur aigre
-
 # --- 대화 2337: 메신저 자주 쓰는 말 2217 (영화 대사 — 빨래 바구니) (2026-12-07) ---
 벗은 옷은 빨래 바구니에 넣어=Mettez les vêtements que vous enlevez dans le panier à linge
 양말 뒤집어서 넣지 마=Ne mettez pas vos chaussettes à l’envers
@@ -76342,3 +76335,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 새벽에 믹서기 돌리면 시끄러워=Faire fonctionner le mixeur tôt le matin est trop bruyant
 얼음 넣으면 칼날 상해=Si vous mettez de la glace, cela abîmera les lames
 바나나랑 우유 넣고 갈아 줘=Mélange une banane avec du lait pour moi
+
+# --- 대화 2336: 메신저 자주 쓰는 말 2216 (영화 대사 — 걸레) (2026-12-07) ---
+걸레 꽉 짜서 닦아=Essorez fort le chiffon, puis essuyez
+바닥이 미끄러우니까 마르면 들어와=Le sol est glissant, alors entrez une fois qu'il sèche
+걸레랑 행주는 따로 빨아=Lavez les chiffons de sol et les torchons séparément
+물걸레질하니까 발바닥이 깨끗해=Après avoir passé la serpillière, la plante de mes pieds reste propre
+걸레에서 쉰내 나=Le chiffon de sol a une odeur aigre

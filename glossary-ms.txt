@@ -39147,13 +39147,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 마당에 낙엽이 잔뜩 쌓였어=Halaman rumah ditutup dengan daun-daun yang gugur
 빗자루 거꾸로 세워 둬=Berdiri penyapu terbalik
 
-# --- 대화 2336: 메신저 자주 쓰는 말 2216 (영화 대사 — 걸레) (2026-12-07) ---
-걸레 꽉 짜서 닦아=Kencangkan kain buruk, kemudian lap
-바닥이 미끄러우니까 마르면 들어와=Lantainya licin, jadi masuklah setelah kering
-걸레랑 행주는 따로 빨아=Basuh kain lantai dan tuala pinggan mangkuk secara berasingan
-물걸레질하니까 발바닥이 깨끗해=Selepas mengemop, bahagian bawah kaki saya kekal bersih
-걸레에서 쉰내 나=Kain lantai mempunyai bau masam
-
 # --- 대화 2337: 메신저 자주 쓰는 말 2217 (영화 대사 — 빨래 바구니) (2026-12-07) ---
 벗은 옷은 빨래 바구니에 넣어=Letakkan pakaian yang anda tanggalkan ke dalam bakul pakaian
 양말 뒤집어서 넣지 마=Jangan masukkan stokin anda ke dalam ke luar
@@ -39181,3 +39174,9 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 새벽에 믹서기 돌리면 시끄러워=Menjalankan pengisar pada awal pagi terlalu bising
 얼음 넣으면 칼날 상해=Jika anda meletakkan ais, ia akan merosakkan bilah
 바나나랑 우유 넣고 갈아 줘=Blend sebiji pisang dengan sedikit susu untuk saya
+
+# --- 대화 2336: 메신저 자주 쓰는 말 2216 (영화 대사 — 걸레) (2026-12-07) ---
+바닥이 미끄러우니까 마르면 들어와=Lantainya licin, jadi masuklah setelah kering
+걸레랑 행주는 따로 빨아=Basuh kain lantai dan tuala pinggan mangkuk secara berasingan
+물걸레질하니까 발바닥이 깨끗해=Selepas mengemop, bahagian bawah kaki saya kekal bersih
+걸레에서 쉰내 나=Kain lantai mempunyai bau masam
