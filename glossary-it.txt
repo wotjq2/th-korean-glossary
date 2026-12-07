@@ -49506,3 +49506,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 날 좋으니까 이불 좀 널어=È una bella giornata, quindi stendi la biancheria da letto al sole
 이제 겨울 이불 꺼내야겠다=È ora di tirare fuori la coperta invernale
 이불 속에서 나오기 싫어=Non voglio uscire da sotto le coperte
+
+# --- 대화 2399: 메신저 자주 쓰는 말 2279 (영화 대사 — 베개) (2026-12-07) ---
+베개가 너무 높아서 목이 아파=Il cuscino è troppo alto e mi fa male il collo
+베개에 침 흘렸어=Ho sbavato sul cuscino
+베개 바뀌면 잠을 못 자=Non riesco a dormire su un cuscino diverso
+베개 커버 좀 갈아 줘=Cambiami la federa

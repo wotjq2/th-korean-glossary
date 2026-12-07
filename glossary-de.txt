@@ -53394,3 +53394,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 날 좋으니까 이불 좀 널어=Es ist ein schöner Tag, also hängen Sie die Bettwäsche in die Sonne
 이제 겨울 이불 꺼내야겠다=Zeit, die Winterdecke herauszuholen
 이불 속에서 나오기 싫어=Ich möchte nicht unter der Decke hervorkommen
+
+# --- 대화 2399: 메신저 자주 쓰는 말 2279 (영화 대사 — 베개) (2026-12-07) ---
+베개가 너무 높아서 목이 아파=Das Kissen ist zu hoch, deshalb schmerzt mein Nacken
+베개에 침 흘렸어=Ich sabberte auf das Kissen
+베개 바뀌면 잠을 못 자=Ich kann nicht auf einem anderen Kissen schlafen
+베개 커버 좀 갈아 줘=Wechseln Sie den Kissenbezug für mich
