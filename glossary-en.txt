@@ -81982,3 +81982,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 올해도 벌써 한 장 남았네=Only one page of the calendar is left this year already
 빨간 날이 며칠이야=How many public holidays are there this month?
 약속 날짜를 달력에 적어 둬=Write the appointment date on the calendar
+
+# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
+계산기 좀 빌려줘=Lend me your calculator
+암산이 더 빠르겠다=I could do it faster in my head
+계산이 안 맞아, 다시 해 봐=The total is wrong, add it up again
+폰에 계산기 있잖아=Your phone has a calculator
+영 하나 더 붙였네=You added one zero too many

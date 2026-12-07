@@ -51419,3 +51419,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 올해도 벌써 한 장 남았네=W tym roku pozostała już tylko jedna strona kalendarza
 빨간 날이 며칠이야=Ile świąt przypada w tym miesiącu?
 약속 날짜를 달력에 적어 둬=Zapisz datę spotkania w kalendarzu
+
+# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
+계산기 좀 빌려줘=Pożycz mi swój kalkulator
+암산이 더 빠르겠다=W głowie mógłbym to zrobić szybciej
+계산이 안 맞아, 다시 해 봐=Suma jest błędna. Dodaj ją ponownie
+폰에 계산기 있잖아=Twój telefon ma kalkulator
+영 하나 더 붙였네=Dodałeś o jedno zero za dużo

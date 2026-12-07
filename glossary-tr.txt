@@ -45339,3 +45339,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 올해도 벌써 한 장 남았네=Bu yıl zaten takvimin yalnızca bir sayfası kaldı
 빨간 날이 며칠이야=Bu ay kaç resmi tatil var?
 약속 날짜를 달력에 적어 둬=Randevu tarihini takvime yazın
+
+# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
+계산기 좀 빌려줘=Hesap makineni bana ödünç ver
+암산이 더 빠르겠다=Bunu kafamda daha hızlı yapabilirdim
+계산이 안 맞아, 다시 해 봐=Toplam yanlış, tekrar toplayın
+폰에 계산기 있잖아=Telefonunuzda hesap makinesi var
+영 하나 더 붙였네=Bir sıfırı çok fazla ekledin

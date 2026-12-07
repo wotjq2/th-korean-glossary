@@ -48807,3 +48807,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 올해도 벌써 한 장 남았네=Quest'anno è già rimasta solo una pagina del calendario
 빨간 날이 며칠이야=Quanti giorni festivi ci sono questo mese?
 약속 날짜를 달력에 적어 둬=Scrivere la data dell'appuntamento sul calendario
+
+# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
+계산기 좀 빌려줘=Prestami la tua calcolatrice
+암산이 더 빠르겠다=Potrei farlo più velocemente nella mia testa
+계산이 안 맞아, 다시 해 봐=Il totale è sbagliato, sommalo di nuovo
+폰에 계산기 있잖아=Il tuo telefono ha una calcolatrice
+영 하나 더 붙였네=Hai aggiunto uno zero di troppo
