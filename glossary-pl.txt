@@ -51406,3 +51406,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 안경닦이 어디 뒀더라=Gdzie położyłem ściereczkę do czyszczenia okularów?
 마스크 쓰니까 안경에 김이 서려=Kiedy noszę maskę, zaparowują mi okulary
 안경 쓰고 라면 먹으면 앞이 안 보여=Kiedy jem ramen w okularach, nic nie widzę
+
+# --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
+열쇠고리가 너무 많아서 무거워=Mam tyle breloczków do kluczy, że moje klucze są ciężkie
+이 열쇠고리 커플로 맞췄어=Kupiliśmy te pasujące breloczki do kluczy jako para
+큰 열쇠고리 달면 안 잃어버려=Jeśli założysz duży breloczek do kluczy, nie zgubisz ich
+가방에 달린 인형 귀엽다=Mała laleczka wisząca na Twojej torbie jest urocza
+고리가 끊어져서 열쇠가 다 흩어졌어=Brelok do kluczy się zepsuł, a klucze porozrzucane były wszędzie
