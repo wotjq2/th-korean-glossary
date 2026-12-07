@@ -50563,13 +50563,6 @@ PC방 가자=Vamos jogar no cibercafé
 초인종이 고장 났나 봐, 소리가 안 나=A campainha deve estar quebrada, não faz barulho
 아기 자니까 초인종 누르지 마세요=O bebê está dormindo, por favor não toque a campainha
 
-# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
-옥상에 빨래 널고 올게=Vou subir no telhado e pendurar as roupas para secar
-옥상에서 고기 구워 먹자=Devíamos grelhar um pouco de carne no telhado
-옥상 문이 잠겨 있어=A porta do telhado está trancada
-여기서 보면 야경이 끝내줘=A visão noturna daqui é incrível
-난간 쪽으로 가지 마, 위험해=Não chegue perto do corrimão, é perigoso
-
 # --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
 리모컨 또 어디 갔어=Para onde foi o controle remoto novamente?
 리모컨 건전지 다 됐나 봐=As pilhas do controle remoto devem estar descarregadas
@@ -50597,3 +50590,10 @@ PC방 가자=Vamos jogar no cibercafé
 치실 쓰니까 잇몸에서 피가 나=Minhas gengivas sangram quando uso fio dental
 치약을 너무 많이 짰어=Eu espremi muita pasta de dente
 삼 분 동안 구석구석 닦아야 해=Você tem que escovar todas as partes dos dentes por três minutos
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=Vou subir no telhado e pendurar as roupas para secar
+옥상에서 고기 구워 먹자=Devíamos grelhar um pouco de carne no telhado
+옥상 문이 잠겨 있어=A porta do telhado está trancada
+여기서 보면 야경이 끝내줘=A visão noturna daqui é incrível
+난간 쪽으로 가지 마, 위험해=Não chegue perto do corrimão, é perigoso

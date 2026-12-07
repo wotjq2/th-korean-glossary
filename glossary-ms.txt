@@ -38723,13 +38723,6 @@ PC방 가자=Jom main game kat internet cafe
 초인종이 고장 났나 봐, 소리가 안 나=Loceng pintu mesti dipecahkan, ia tidak mengeluarkan bunyi
 아기 자니까 초인종 누르지 마세요=Bayi sedang tidur, tolong jangan bunyikan loceng
 
-# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
-옥상에 빨래 널고 올게=Saya akan naik ke atas bumbung dan menyidai pakaian untuk dijemur
-옥상에서 고기 구워 먹자=Kita patut memanggang daging di atas bumbung
-옥상 문이 잠겨 있어=Pintu bumbung dikunci
-여기서 보면 야경이 끝내줘=Pemandangan malam dari sini sangat menakjubkan
-난간 쪽으로 가지 마, 위험해=Jangan dekat pagar, bahaya
-
 # --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
 리모컨 또 어디 갔어=Mana pergi alat kawalan jauh lagi?
 리모컨 건전지 다 됐나 봐=Bateri dalam alat kawalan jauh mesti mati
@@ -38756,3 +38749,10 @@ PC방 가자=Jom main game kat internet cafe
 치실 쓰니까 잇몸에서 피가 나=Gusi saya berdarah apabila saya menggunakan benang gigi
 치약을 너무 많이 짰어=Saya memerah ubat gigi terlalu banyak
 삼 분 동안 구석구석 닦아야 해=Anda perlu memberus setiap bahagian gigi anda selama tiga minit
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=Saya akan naik ke atas bumbung dan menyidai pakaian untuk dijemur
+옥상에서 고기 구워 먹자=Kita patut memanggang daging di atas bumbung
+옥상 문이 잠겨 있어=Pintu bumbung dikunci
+여기서 보면 야경이 끝내줘=Pemandangan malam dari sini sangat menakjubkan
+난간 쪽으로 가지 마, 위험해=Jangan dekat pagar, bahaya

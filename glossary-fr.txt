@@ -75872,13 +75872,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 초인종이 고장 났나 봐, 소리가 안 나=La sonnette doit être cassée, elle ne fait pas de bruit
 아기 자니까 초인종 누르지 마세요=Le bébé dort, s'il te plaît, ne sonne pas
 
-# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
-옥상에 빨래 널고 올게=Je vais monter sur le toit et faire sécher les vêtements
-옥상에서 고기 구워 먹자=On devrait griller de la viande sur le toit
-옥상 문이 잠겨 있어=La porte du toit est verrouillée
-여기서 보면 야경이 끝내줘=La vue nocturne d'ici est incroyable
-난간 쪽으로 가지 마, 위험해=Ne vous approchez pas de la balustrade, c'est dangereux
-
 # --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
 리모컨 또 어디 갔어=Où est passée la télécommande, encore ?
 리모컨 건전지 다 됐나 봐=Les piles de la télécommande doivent être mortes
@@ -75906,3 +75899,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 치실 쓰니까 잇몸에서 피가 나=Mes gencives saignent lorsque j'utilise du fil dentaire
 치약을 너무 많이 짰어=J'ai mis trop de dentifrice
 삼 분 동안 구석구석 닦아야 해=Vous devez brosser chaque partie de vos dents pendant trois minutes
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=Je vais monter sur le toit et faire sécher les vêtements
+옥상에서 고기 구워 먹자=On devrait griller de la viande sur le toit
+옥상 문이 잠겨 있어=La porte du toit est verrouillée
+여기서 보면 야경이 끝내줘=La vue nocturne d'ici est incroyable
+난간 쪽으로 가지 마, 위험해=Ne vous approchez pas de la balustrade, c'est dangereux

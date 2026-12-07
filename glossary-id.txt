@@ -66001,13 +66001,6 @@ PC방 가자=Ayo main game di warnet
 초인종이 고장 났나 봐, 소리가 안 나=Bel pintu pasti rusak, tidak mengeluarkan suara
 아기 자니까 초인종 누르지 마세요=Bayi sedang tidur, tolong jangan membunyikan bel
 
-# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
-옥상에 빨래 널고 올게=Saya akan naik ke atap dan menjemur pakaian hingga kering
-옥상에서 고기 구워 먹자=Kita harus memanggang daging di atap
-옥상 문이 잠겨 있어=Pintu ke atap terkunci
-여기서 보면 야경이 끝내줘=Pemandangan malam dari sini sungguh menakjubkan
-난간 쪽으로 가지 마, 위험해=Jangan mendekati pagar, itu berbahaya
-
 # --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
 리모컨 또 어디 갔어=Kemana perginya remote control itu lagi?
 리모컨 건전지 다 됐나 봐=Baterai di remote pasti sudah mati
@@ -66035,3 +66028,10 @@ PC방 가자=Ayo main game di warnet
 치실 쓰니까 잇몸에서 피가 나=Gusi saya berdarah saat menggunakan benang gigi
 치약을 너무 많이 짰어=Saya memeras terlalu banyak pasta gigi
 삼 분 동안 구석구석 닦아야 해=Anda harus menyikat setiap bagian gigi selama tiga menit
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=Saya akan naik ke atap dan menjemur pakaian hingga kering
+옥상에서 고기 구워 먹자=Kita harus memanggang daging di atap
+옥상 문이 잠겨 있어=Pintu ke atap terkunci
+여기서 보면 야경이 끝내줘=Pemandangan malam dari sini sungguh menakjubkan
+난간 쪽으로 가지 마, 위험해=Jangan mendekati pagar, itu berbahaya

@@ -75889,13 +75889,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 초인종이 고장 났나 봐, 소리가 안 나=El timbre debe estar roto, no hace ruido.
 아기 자니까 초인종 누르지 마세요=El bebé está durmiendo, por favor no toques el timbre.
 
-# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
-옥상에 빨래 널고 올게=Subiré a la azotea y tenderé la ropa a secar.
-옥상에서 고기 구워 먹자=Deberíamos asar algo de carne en la azotea.
-옥상 문이 잠겨 있어=La puerta del techo está cerrada.
-여기서 보면 야경이 끝내줘=La vista nocturna desde aquí es increíble.
-난간 쪽으로 가지 마, 위험해=No te acerques a la barandilla, es peligroso.
-
 # --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
 리모컨 또 어디 갔어=¿Adónde volvió a ir el control remoto?
 리모컨 건전지 다 됐나 봐=Las pilas del mando a distancia deben estar agotadas.
@@ -75923,3 +75916,9 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 치실 쓰니까 잇몸에서 피가 나=Me sangran las encías cuando uso hilo dental
 치약을 너무 많이 짰어=Exprimí demasiada pasta de dientes
 삼 분 동안 구석구석 닦아야 해=Tienes que cepillarte cada parte de los dientes durante tres minutos.
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=Subiré a la azotea y tenderé la ropa a secar.
+옥상에서 고기 구워 먹자=Deberíamos asar algo de carne en la azotea.
+여기서 보면 야경이 끝내줘=La vista nocturna desde aquí es increíble.
+난간 쪽으로 가지 마, 위험해=No te acerques a la barandilla, es peligroso.

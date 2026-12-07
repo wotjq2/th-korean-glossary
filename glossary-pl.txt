@@ -51248,13 +51248,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 초인종이 고장 났나 봐, 소리가 안 나=Dzwonek do drzwi musi być zepsuty, nie wydaje dźwięku
 아기 자니까 초인종 누르지 마세요=Dziecko śpi, proszę nie dzwonić
 
-# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
-옥상에 빨래 널고 올게=Pójdę na dach i powieszę ubrania, żeby wyschły
-옥상에서 고기 구워 먹자=Powinniśmy ugrillować trochę mięsa na dachu
-옥상 문이 잠겨 있어=Drzwi na dach są zamknięte
-여기서 보면 야경이 끝내줘=Nocny widok stąd jest niesamowity
-난간 쪽으로 가지 마, 위험해=Nie zbliżaj się do poręczy, jest to niebezpieczne
-
 # --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
 리모컨 또 어디 갔어=Gdzie znowu podział się pilot?
 리모컨 건전지 다 됐나 봐=Baterie w pilocie muszą być wyczerpane
@@ -51282,3 +51275,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 치실 쓰니까 잇몸에서 피가 나=Kiedy używam nici dentystycznej, krwawią mi dziąsła
 치약을 너무 많이 짰어=Wycisnąłem za dużo pasty do zębów
 삼 분 동안 구석구석 닦아야 해=Musisz myć każdą część zębów przez trzy minuty
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=Pójdę na dach i powieszę ubrania, żeby wyschły
+옥상에서 고기 구워 먹자=Powinniśmy ugrillować trochę mięsa na dachu
+옥상 문이 잠겨 있어=Drzwi na dach są zamknięte
+여기서 보면 야경이 끝내줘=Nocny widok stąd jest niesamowity
+난간 쪽으로 가지 마, 위험해=Nie zbliżaj się do poręczy, jest to niebezpieczne

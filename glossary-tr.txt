@@ -45170,13 +45170,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 초인종이 고장 났나 봐, 소리가 안 나=Kapı zili kırık olmalı, ses çıkarmıyor
 아기 자니까 초인종 누르지 마세요=Bebek uyuyor lütfen zili çalmayın
 
-# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
-옥상에 빨래 널고 올게=Çatıya çıkıp çamaşırları kuruması için dışarıya asacağım
-옥상에서 고기 구워 먹자=Çatıda biraz et kızartmalıyız
-옥상 문이 잠겨 있어=Çatının kapısı kilitli
-여기서 보면 야경이 끝내줘=Buradan gece manzarası muhteşem
-난간 쪽으로 가지 마, 위험해=Korkuluklara yaklaşmayın, tehlikelidir
-
 # --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
 리모컨 또 어디 갔어=Uzaktan kumanda yine nereye gitti?
 리모컨 건전지 다 됐나 봐=Uzaktan kumandanın pilleri bitmiş olmalı
@@ -45204,3 +45197,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 치실 쓰니까 잇몸에서 피가 나=Diş ipi kullandığımda diş etlerim kanıyor
 치약을 너무 많이 짰어=Çok fazla diş macunu sıktım
 삼 분 동안 구석구석 닦아야 해=Dişlerinizin her yerini üç dakika fırçalamalısınız.
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=Çatıya çıkıp çamaşırları kuruması için dışarıya asacağım
+옥상에서 고기 구워 먹자=Çatıda biraz et kızartmalıyız
+옥상 문이 잠겨 있어=Çatının kapısı kilitli
+여기서 보면 야경이 끝내줘=Buradan gece manzarası muhteşem
+난간 쪽으로 가지 마, 위험해=Korkuluklara yaklaşmayın, tehlikelidir

@@ -68892,12 +68892,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 초인종이 고장 났나 봐, 소리가 안 나=Chuông cửa chắc chắn bị hỏng, không phát ra âm thanh
 아기 자니까 초인종 누르지 마세요=Bé đang ngủ xin đừng bấm chuông
 
-# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
-옥상에서 고기 구워 먹자=Chúng ta nên nướng ít thịt trên sân thượng
-옥상 문이 잠겨 있어=Cửa lên mái nhà đã bị khóa
-여기서 보면 야경이 끝내줘=Cảnh đêm từ đây thật tuyệt vời
-난간 쪽으로 가지 마, 위험해=Đừng đến gần lan can, nguy hiểm lắm
-
 # --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
 리모컨 또 어디 갔어=Điều khiển từ xa lại đi đâu nữa?
 리모컨 건전지 다 됐나 봐=Chắc pin của remote đã hết
@@ -68924,3 +68918,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 치실 쓰니까 잇몸에서 피가 나=Nướu của tôi bị chảy máu khi tôi dùng chỉ nha khoa
 치약을 너무 많이 짰어=Tôi đã vắt quá nhiều kem đánh răng
 삼 분 동안 구석구석 닦아야 해=Bạn phải đánh răng từng phần trong ba phút
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에서 고기 구워 먹자=Chúng ta nên nướng ít thịt trên sân thượng
+옥상 문이 잠겨 있어=Cửa lên mái nhà đã bị khóa
+여기서 보면 야경이 끝내줘=Cảnh đêm từ đây thật tuyệt vời
+난간 쪽으로 가지 마, 위험해=Đừng đến gần lan can, nguy hiểm lắm

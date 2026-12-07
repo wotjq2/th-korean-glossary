@@ -81809,13 +81809,6 @@ PC방 가자=Let's go play games at the internet cafe
 초인종이 고장 났나 봐, 소리가 안 나=The doorbell must be broken, it does not make a sound
 아기 자니까 초인종 누르지 마세요=The baby is sleeping, please do not ring the bell
 
-# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
-옥상에 빨래 널고 올게=I will go up to the rooftop and hang the clothes out to dry
-옥상에서 고기 구워 먹자=We should grill some meat on the rooftop
-옥상 문이 잠겨 있어=The door to the roof is locked
-여기서 보면 야경이 끝내줘=The night view from here is amazing
-난간 쪽으로 가지 마, 위험해=Do not go near the railing, it is dangerous
-
 # --- 대화 2275: 메신저 자주 쓰는 말 2155 (영화 대사 — 리모컨) (2026-12-07) ---
 리모컨 또 어디 갔어=Where did the remote control go again?
 리모컨 건전지 다 됐나 봐=The batteries in the remote must be dead
@@ -81843,3 +81836,10 @@ PC방 가자=Let's go play games at the internet cafe
 치실 쓰니까 잇몸에서 피가 나=My gums bleed when I use dental floss
 치약을 너무 많이 짰어=I squeezed out too much toothpaste
 삼 분 동안 구석구석 닦아야 해=You have to brush every part of your teeth for three minutes
+
+# --- 대화 2274: 메신저 자주 쓰는 말 2154 (영화 대사 — 옥상) (2026-12-07) ---
+옥상에 빨래 널고 올게=I will go up to the rooftop and hang the clothes out to dry
+옥상에서 고기 구워 먹자=We should grill some meat on the rooftop
+옥상 문이 잠겨 있어=The door to the roof is locked
+여기서 보면 야경이 끝내줘=The night view from here is amazing
+난간 쪽으로 가지 마, 위험해=Do not go near the railing, it is dangerous
