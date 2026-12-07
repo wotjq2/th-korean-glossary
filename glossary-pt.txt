@@ -50413,3 +50413,10 @@ PC방 가자=Vamos jogar no cibercafé
 파마하는 데 세 시간이나 걸렸어=Conseguir um permanente levou três horas inteiras
 자연스러운 웨이브로 해 주세요=Por favor, me dê ondas com aparência natural
 아줌마 파마 같다고 놀리지 마=Não me provoque dizendo que parece um permanente de velhinha
+
+# --- 대화 2250: 메신저 자주 쓰는 말 2130 (영화 대사 — 코피) (2026-12-07) ---
+너 코피 나=Seu nariz está sangrando
+고개를 뒤로 젖히지 말고 앞으로 숙여=Não incline a cabeça para trás, incline-a para frente
+휴지로 콧구멍 꽉 막아=Tampe bem a narina com um lenço de papel
+요즘 너무 피곤해서 코피가 자주 나=Tenho estado tão cansado ultimamente que tenho sangramento nasal com frequência
+콧등을 찬 수건으로 눌러 줘=Segure uma toalha fria contra a ponte do nariz

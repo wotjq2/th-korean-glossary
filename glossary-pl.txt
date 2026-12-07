@@ -51097,3 +51097,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 파마하는 데 세 시간이나 걸렸어=Zrobienie trwałej trwało całe trzy godziny
 자연스러운 웨이브로 해 주세요=Proszę, daj mi naturalnie wyglądające fale
 아줌마 파마 같다고 놀리지 마=Nie drażnij mnie, że wygląda jak trwała trwała starszej pani
+
+# --- 대화 2250: 메신저 자주 쓰는 말 2130 (영화 대사 — 코피) (2026-12-07) ---
+너 코피 나=Twój nos krwawi
+고개를 뒤로 젖히지 말고 앞으로 숙여=Nie odchylaj głowy do tyłu, pochyl ją do przodu
+휴지로 콧구멍 꽉 막아=Zatkaj mocno nozdrze chusteczką
+요즘 너무 피곤해서 코피가 자주 나=Ostatnio jestem tak zmęczona, że często dostaję krwawień z nosa
+콧등을 찬 수건으로 눌러 줘=Przyłóż zimny ręcznik do grzbietu nosa

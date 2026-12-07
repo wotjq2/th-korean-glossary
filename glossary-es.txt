@@ -75739,3 +75739,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 파마하는 데 세 시간이나 걸렸어=Hacerse la permanente tomó tres horas enteras
 자연스러운 웨이브로 해 주세요=Por favor dame ondas de aspecto natural.
 아줌마 파마 같다고 놀리지 마=No me burles que parece una permanente de anciana.
+
+# --- 대화 2250: 메신저 자주 쓰는 말 2130 (영화 대사 — 코피) (2026-12-07) ---
+너 코피 나=Tu nariz esta sangrando
+고개를 뒤로 젖히지 말고 앞으로 숙여=No incline la cabeza hacia atrás, inclínela hacia adelante.
+휴지로 콧구멍 꽉 막아=Tape bien su fosa nasal con un pañuelo
+요즘 너무 피곤해서 코피가 자주 나=He estado tan cansado últimamente que me sangra la nariz con frecuencia.
+콧등을 찬 수건으로 눌러 줘=Sostén una toalla fría contra el puente de tu nariz.

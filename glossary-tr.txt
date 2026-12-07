@@ -45019,3 +45019,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 파마하는 데 세 시간이나 걸렸어=Perma yaptırmak tam üç saat sürdü
 자연스러운 웨이브로 해 주세요=Lütfen bana doğal görünümlü dalgalar ver
 아줌마 파마 같다고 놀리지 마=Yaşlı kadın permasına benziyor diye benimle dalga geçme
+
+# --- 대화 2250: 메신저 자주 쓰는 말 2130 (영화 대사 — 코피) (2026-12-07) ---
+너 코피 나=Burnun kanıyor
+고개를 뒤로 젖히지 말고 앞으로 숙여=Başınızı geriye eğmeyin, öne doğru eğin
+휴지로 콧구멍 꽉 막아=Burun deliğinizi bir mendille sıkıca kapatın
+요즘 너무 피곤해서 코피가 자주 나=Son zamanlarda o kadar yoruldum ki sık sık burnum kanıyor
+콧등을 찬 수건으로 눌러 줘=Burnunuzun köprüsüne soğuk bir havlu tutun
