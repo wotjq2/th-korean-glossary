@@ -50694,13 +50694,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 욕조에서 졸면 위험해=É perigoso adormecer na banheira
 아기 목욕시킬 때 물 온도 꼭 확인해=Verifique sempre a temperatura da água ao dar banho no bebê
 
-# --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
-셔츠 단추가 떨어졌어=Um botão caiu da minha camisa
-단추 좀 달아 줄 수 있어=Você pode costurar este botão de volta para mim?
-단추를 하나씩 잘못 끼웠잖아=Você abotoou a camisa errado, os botões estão nos buracos errados
-배불러서 바지 단추 풀었어=Estou tão cheio que desabotoei a calça
-단추가 너무 작아서 잠그기 힘들어=Os botões são tão pequenos que são difíceis de fechar
-
 # --- 대화 2294: 메신저 자주 쓰는 말 2174 (영화 대사 — 안경닦이) (2026-12-07) ---
 안경에 얼룩이 묻었어=Há uma mancha nos meus óculos
 옷으로 닦으면 렌즈에 흠집 나=Se você limpar as lentes com a camisa, deixará marcas nelas
@@ -50741,3 +50734,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 창문에 방충망 좀 달자=Deveríamos colocar telas contra insetos nas janelas
 모기장 안이 아늑하다=É aconchegante dentro do mosquiteiro
 나갈 때 모기장 꼭 닫아=Certifique-se de fechar a rede mosquiteira quando sair
+
+# --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
+셔츠 단추가 떨어졌어=Um botão caiu da minha camisa
+단추 좀 달아 줄 수 있어=Você pode costurar este botão de volta para mim?
+단추를 하나씩 잘못 끼웠잖아=Você abotoou a camisa errado, os botões estão nos buracos errados
+배불러서 바지 단추 풀었어=Estou tão cheio que desabotoei a calça
+단추가 너무 작아서 잠그기 힘들어=Os botões são tão pequenos que são difíceis de fechar

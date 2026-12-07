@@ -81941,13 +81941,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 욕조에서 졸면 위험해=It is dangerous to fall asleep in the bathtub
 아기 목욕시킬 때 물 온도 꼭 확인해=Always check the water temperature when you bathe the baby
 
-# --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
-셔츠 단추가 떨어졌어=A button fell off my shirt
-단추 좀 달아 줄 수 있어=Can you sew this button back on for me?
-단추를 하나씩 잘못 끼웠잖아=You buttoned your shirt up wrong, the buttons are in the wrong holes
-배불러서 바지 단추 풀었어=I am so full that I undid the button on my pants
-단추가 너무 작아서 잠그기 힘들어=The buttons are so small that they are hard to do up
-
 # --- 대화 2294: 메신저 자주 쓰는 말 2174 (영화 대사 — 안경닦이) (2026-12-07) ---
 안경에 얼룩이 묻었어=There is a smudge on my eyeglasses
 옷으로 닦으면 렌즈에 흠집 나=If you wipe the lenses with your shirt, you will leave marks on them
@@ -81989,3 +81982,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 창문에 방충망 좀 달자=We should put insect screens on the windows
 모기장 안이 아늑하다=It feels cozy inside the mosquito net
 나갈 때 모기장 꼭 닫아=Make sure to close the mosquito net when you go out
+
+# --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
+셔츠 단추가 떨어졌어=A button fell off my shirt
+단추 좀 달아 줄 수 있어=Can you sew this button back on for me?
+단추를 하나씩 잘못 끼웠잖아=You buttoned your shirt up wrong, the buttons are in the wrong holes
+배불러서 바지 단추 풀었어=I am so full that I undid the button on my pants
+단추가 너무 작아서 잠그기 힘들어=The buttons are so small that they are hard to do up

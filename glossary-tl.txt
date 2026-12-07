@@ -34576,13 +34576,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 욕조에서 졸면 위험해=Mapanganib na makatulog sa bathtub
 아기 목욕시킬 때 물 온도 꼭 확인해=Palaging suriin ang temperatura ng tubig kapag pinaliguan mo ang sanggol
 
-# --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
-셔츠 단추가 떨어졌어=May nahulog na butones sa shirt ko
-단추 좀 달아 줄 수 있어=Maaari mo bang tahiin muli ang butones na ito para sa akin?
-단추를 하나씩 잘못 끼웠잖아=Mali ang pagkakabutton mo ng iyong shirt, maling butas ang mga butones
-배불러서 바지 단추 풀었어=Busog na busog ako kaya tinanggal ko ang butones ng pantalon ko
-단추가 너무 작아서 잠그기 힘들어=Ang mga pindutan ay napakaliit na ang mga ito ay mahirap gawin
-
 # --- 대화 2294: 메신저 자주 쓰는 말 2174 (영화 대사 — 안경닦이) (2026-12-07) ---
 안경에 얼룩이 묻었어=May dumi sa eyeglass ko
 옷으로 닦으면 렌즈에 흠집 나=Kung pupunasan mo ang mga lente gamit ang iyong kamiseta, mag-iiwan ka ng mga marka sa mga ito
@@ -34623,3 +34616,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 모기장에 구멍이 나서 모기가 들어왔어=May butas ang kulambo kaya nakapasok ang mga lamok
 모기장 안이 아늑하다=Maaliwalas sa loob ng kulambo
 나갈 때 모기장 꼭 닫아=Siguraduhing isara ang kulambo kapag lalabas ka
+
+# --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
+셔츠 단추가 떨어졌어=May nahulog na butones sa shirt ko
+단추 좀 달아 줄 수 있어=Maaari mo bang tahiin muli ang butones na ito para sa akin?
+단추를 하나씩 잘못 끼웠잖아=Mali ang pagkakabutton mo ng iyong shirt, maling butas ang mga butones
+배불러서 바지 단추 풀었어=Busog na busog ako kaya tinanggal ko ang butones ng pantalon ko
+단추가 너무 작아서 잠그기 힘들어=Ang mga pindutan ay napakaliit na ang mga ito ay mahirap gawin

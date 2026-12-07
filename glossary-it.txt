@@ -48767,13 +48767,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 욕조에서 졸면 위험해=È pericoloso addormentarsi nella vasca da bagno
 아기 목욕시킬 때 물 온도 꼭 확인해=Controlla sempre la temperatura dell'acqua quando fai il bagno al bambino
 
-# --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
-셔츠 단추가 떨어졌어=Mi è caduto un bottone dalla camicia
-단추 좀 달아 줄 수 있어=Puoi ricucirmi questo bottone?
-단추를 하나씩 잘못 끼웠잖아=Hai abbottonato male la camicia, i bottoni sono nei buchi sbagliati
-배불러서 바지 단추 풀었어=Sono così pieno che ho slacciato il bottone dei pantaloni
-단추가 너무 작아서 잠그기 힘들어=I pulsanti sono così piccoli che sono difficili da allacciare
-
 # --- 대화 2294: 메신저 자주 쓰는 말 2174 (영화 대사 — 안경닦이) (2026-12-07) ---
 안경에 얼룩이 묻었어=C'è una macchia sui miei occhiali
 옷으로 닦으면 렌즈에 흠집 나=Se pulisci le lenti con la maglietta, lascerai dei segni su di esse
@@ -48814,3 +48807,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 창문에 방충망 좀 달자=Dovremmo mettere le zanzariere alle finestre
 모기장 안이 아늑하다=Ci si sente a proprio agio all'interno della zanzariera
 나갈 때 모기장 꼭 닫아=Assicurati di chiudere la zanzariera quando esci
+
+# --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
+셔츠 단추가 떨어졌어=Mi è caduto un bottone dalla camicia
+단추 좀 달아 줄 수 있어=Puoi ricucirmi questo bottone?
+단추를 하나씩 잘못 끼웠잖아=Hai abbottonato male la camicia, i bottoni sono nei buchi sbagliati
+배불러서 바지 단추 풀었어=Sono così pieno che ho slacciato il bottone dei pantaloni
+단추가 너무 작아서 잠그기 힘들어=I pulsanti sono così piccoli che sono difficili da allacciare
