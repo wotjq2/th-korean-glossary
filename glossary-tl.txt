@@ -34636,13 +34636,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 액자 유리가 깨졌어=Nabasag ang salamin sa frame
 벽에 걸린 사진 다 우리 가족이야=Ang lahat ng mga larawan sa dingding ay sa aming pamilya
 
-# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
-볼펜이 안 나와=Ang panulat ay hindi sumusulat
-잉크 다 됐나 봐=Naubos na yata ang tinta
-볼펜 빌려 가서 안 돌려줘=Hinihiram ng mga tao ang aking mga panulat at hindi na ibabalik ang mga ito
-볼펜 똑딱거리지 마, 시끄러워=Itigil ang pag-click sa iyong panulat, ito ay maingay
-셔츠 주머니에 볼펜 자국 생겼어=May mantsa ng panulat sa bulsa ng shirt ko
-
 # --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
 지우개 좀 빌려줄래=Maaari ko bang hiramin ang iyong pambura?
 세게 지우다가 종이가 찢어졌어=Binura ko ng sobrang lakas at pinunit ang papel
@@ -34717,3 +34710,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 팬을 먼저 충분히 달궈=Painitin muna ng mabuti ang kawali
 코팅이 다 벗겨졌어, 새로 사야겠다=Ang patong ay natanggal lahat, kailangan kong bumili ng bago
 팬 한 번 휙 뒤집어 봐=Subukang baligtarin ang pagkain sa pamamagitan ng paghagis ng kawali
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+볼펜이 안 나와=Ang panulat ay hindi sumusulat
+잉크 다 됐나 봐=Naubos na yata ang tinta
+볼펜 빌려 가서 안 돌려줘=Hinihiram ng mga tao ang aking mga panulat at hindi na ibabalik ang mga ito
+볼펜 똑딱거리지 마, 시끄러워=Itigil ang pag-click sa iyong panulat, ito ay maingay
+셔츠 주머니에 볼펜 자국 생겼어=May mantsa ng panulat sa bulsa ng shirt ko

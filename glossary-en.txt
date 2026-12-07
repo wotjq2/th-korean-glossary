@@ -82004,13 +82004,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 액자 유리가 깨졌어=The glass in the frame broke
 벽에 걸린 사진 다 우리 가족이야=All the photos on the wall are of our family
 
-# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
-볼펜이 안 나와=The pen is not writing
-잉크 다 됐나 봐=I think the ink has run out
-볼펜 빌려 가서 안 돌려줘=People borrow my pens and never give them back
-볼펜 똑딱거리지 마, 시끄러워=Stop clicking your pen, it is noisy
-셔츠 주머니에 볼펜 자국 생겼어=There is a pen stain on my shirt pocket
-
 # --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
 지우개 좀 빌려줄래=Can I borrow your eraser?
 세게 지우다가 종이가 찢어졌어=I erased too hard and tore the paper
@@ -82087,3 +82080,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 기름 튀니까 뒤로 물러나=Stand back, the oil is splattering
 코팅이 다 벗겨졌어, 새로 사야겠다=The coating has all peeled off, I need to buy a new one
 팬 한 번 휙 뒤집어 봐=Try flipping the food by tossing the pan
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+볼펜이 안 나와=The pen is not writing
+잉크 다 됐나 봐=I think the ink has run out
+볼펜 빌려 가서 안 돌려줘=People borrow my pens and never give them back
+볼펜 똑딱거리지 마, 시끄러워=Stop clicking your pen, it is noisy
+셔츠 주머니에 볼펜 자국 생겼어=There is a pen stain on my shirt pocket

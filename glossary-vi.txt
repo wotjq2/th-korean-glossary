@@ -69083,13 +69083,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 액자 유리가 깨졌어=Kính trong khung bị vỡ
 벽에 걸린 사진 다 우리 가족이야=Tất cả các bức ảnh trên tường là của gia đình chúng tôi
 
-# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
-볼펜이 안 나와=Cây bút không viết
-잉크 다 됐나 봐=Tôi nghĩ là mực đã hết
-볼펜 빌려 가서 안 돌려줘=Người ta mượn bút của tôi và không bao giờ trả lại
-볼펜 똑딱거리지 마, 시끄러워=Đừng bấm bút nữa, nó ồn ào quá
-셔츠 주머니에 볼펜 자국 생겼어=Có một vết bút trên túi áo sơ mi của tôi
-
 # --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
 지우개 좀 빌려줄래=Tôi có thể mượn cục tẩy của bạn được không?
 세게 지우다가 종이가 찢어졌어=Tôi xóa quá mạnh và xé giấy
@@ -69164,3 +69157,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 기름 튀니까 뒤로 물러나=Đứng lại, dầu đang bắn tung tóe
 코팅이 다 벗겨졌어, 새로 사야겠다=Lớp sơn bong tróc hết rồi, phải mua cái mới
 팬 한 번 휙 뒤집어 봐=Hãy thử lật đồ ăn bằng cách ném chảo
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+볼펜이 안 나와=Cây bút không viết
+잉크 다 됐나 봐=Tôi nghĩ là mực đã hết
+볼펜 빌려 가서 안 돌려줘=Người ta mượn bút của tôi và không bao giờ trả lại
+볼펜 똑딱거리지 마, 시끄러워=Đừng bấm bút nữa, nó ồn ào quá
+셔츠 주머니에 볼펜 자국 생겼어=Có một vết bút trên túi áo sơ mi của tôi

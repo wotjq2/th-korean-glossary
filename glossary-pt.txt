@@ -50756,12 +50756,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 액자 유리가 깨졌어=O vidro da moldura quebrou
 벽에 걸린 사진 다 우리 가족이야=Todas as fotos na parede são da nossa família
 
-# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
-볼펜이 안 나와=A caneta não está escrevendo
-잉크 다 됐나 봐=acho que a tinta acabou
-볼펜 빌려 가서 안 돌려줘=As pessoas pegam minhas canetas emprestadas e nunca as devolvem
-셔츠 주머니에 볼펜 자국 생겼어=Há uma mancha de caneta no bolso da minha camisa
-
 # --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
 지우개 좀 빌려줄래=Posso emprestar sua borracha?
 볼펜으로 쓴 건 안 지워져=Você não pode apagar o que está escrito a caneta
@@ -50835,3 +50829,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 기름 튀니까 뒤로 물러나=Afaste-se, o óleo está respingando
 코팅이 다 벗겨졌어, 새로 사야겠다=O revestimento descascou todo, preciso comprar um novo
 팬 한 번 휙 뒤집어 봐=Experimente virar a comida jogando a panela
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+볼펜이 안 나와=A caneta não está escrevendo
+잉크 다 됐나 봐=acho que a tinta acabou
+볼펜 빌려 가서 안 돌려줘=As pessoas pegam minhas canetas emprestadas e nunca as devolvem
+셔츠 주머니에 볼펜 자국 생겼어=Há uma mancha de caneta no bolso da minha camisa

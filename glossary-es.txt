@@ -76080,11 +76080,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 액자 유리가 깨졌어=El cristal del marco se rompió.
 벽에 걸린 사진 다 우리 가족이야=Todas las fotos en la pared son de nuestra familia.
 
-# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
-잉크 다 됐나 봐=creo que se acabo la tinta
-볼펜 빌려 가서 안 돌려줘=La gente toma prestados mis bolígrafos y nunca los devuelve.
-셔츠 주머니에 볼펜 자국 생겼어=Hay una mancha de bolígrafo en el bolsillo de mi camisa.
-
 # --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
 지우개 좀 빌려줄래=¿Me prestas tu borrador?
 세게 지우다가 종이가 찢어졌어=Borré demasiado fuerte y rompí el papel.
@@ -76158,3 +76153,8 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 팬을 먼저 충분히 달궈=Primero calienta bien la sartén
 코팅이 다 벗겨졌어, 새로 사야겠다=Se ha despegado todo el revestimiento, necesito comprar uno nuevo.
 팬 한 번 휙 뒤집어 봐=Intente voltear la comida tirando la sartén.
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+잉크 다 됐나 봐=creo que se acabo la tinta
+볼펜 빌려 가서 안 돌려줘=La gente toma prestados mis bolígrafos y nunca los devuelve.
+셔츠 주머니에 볼펜 자국 생겼어=Hay una mancha de bolígrafo en el bolsillo de mi camisa.

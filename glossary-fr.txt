@@ -76067,12 +76067,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 액자 유리가 깨졌어=Le verre du cadre s'est cassé
 벽에 걸린 사진 다 우리 가족이야=Toutes les photos au mur sont de notre famille
 
-# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
-볼펜이 안 나와=Le stylo n'écrit pas
-잉크 다 됐나 봐=Je pense que l'encre est épuisée
-볼펜 빌려 가서 안 돌려줘=Les gens empruntent mes stylos et ne les rendent jamais
-셔츠 주머니에 볼펜 자국 생겼어=Il y a une tache de stylo sur la poche de ma chemise
-
 # --- 대화 2299: 메신저 자주 쓰는 말 2179 (영화 대사 — 지우개) (2026-12-07) ---
 지우개 좀 빌려줄래=Puis-je emprunter ta gomme ?
 세게 지우다가 종이가 찢어졌어=J'ai effacé trop fort et j'ai déchiré le papier
@@ -76148,3 +76142,9 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 기름 튀니까 뒤로 물러나=Reculez, l'huile éclabousse
 코팅이 다 벗겨졌어, 새로 사야겠다=Le revêtement est entièrement décollé, je dois en acheter un nouveau
 팬 한 번 휙 뒤집어 봐=Essayez de retourner la nourriture en jetant la poêle
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+볼펜이 안 나와=Le stylo n'écrit pas
+잉크 다 됐나 봐=Je pense que l'encre est épuisée
+볼펜 빌려 가서 안 돌려줘=Les gens empruntent mes stylos et ne les rendent jamais
+셔츠 주머니에 볼펜 자국 생겼어=Il y a une tache de stylo sur la poche de ma chemise
