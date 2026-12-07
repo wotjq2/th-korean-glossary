@@ -48732,3 +48732,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 안 쓰는 물건은 창고에 넣어 둬=Metti le cose che non usiamo nel ripostiglio
 창고 열쇠 누가 갖고 있어=Chi ha la chiave del ripostiglio?
 창고에 곰팡이가 피었어=Nel magazzino è cresciuta la muffa
+
+# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
+신발장에서 냄새가 나=C'è un odore proveniente dalla scarpiera
+신발장이 꽉 차서 더 못 넣어=La scarpiera è così piena che non c'è nient'altro
+안 신는 신발은 좀 버려=Butta via le scarpe che non indossi
+신발장에 숯 넣어 두면 냄새 안 나=Se metti il carbone nella scarpiera, smetterà di sentire l'odore
+젖은 신발은 말려서 넣어=Asciugare le scarpe bagnate prima di indossarle

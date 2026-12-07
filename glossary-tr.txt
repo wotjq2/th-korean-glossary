@@ -45265,3 +45265,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 안 쓰는 물건은 창고에 넣어 둬=Kullanmadığımız eşyaları depoya koyun
 창고 열쇠 누가 갖고 있어=Deponun anahtarı kimde?
 창고에 곰팡이가 피었어=Depo odasında küf oluştu
+
+# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
+신발장에서 냄새가 나=Ayakkabı dolabından koku geliyor
+신발장이 꽉 차서 더 못 넣어=Ayakkabı dolabı o kadar dolu ki başka hiçbir şey sığmıyor
+안 신는 신발은 좀 버려=Giymediğiniz ayakkabıları atın
+신발장에 숯 넣어 두면 냄새 안 나=Ayakkabı dolabına kömür koyarsanız kokuyu keser
+젖은 신발은 말려서 넣어=Islak ayakkabıları giymeden önce kurulayın

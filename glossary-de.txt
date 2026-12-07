@@ -52615,3 +52615,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 안 쓰는 물건은 창고에 넣어 둬=Stellen Sie Dinge, die wir nicht verwenden, in den Lagerraum
 창고 열쇠 누가 갖고 있어=Wer hat den Schlüssel zum Lagerraum?
 창고에 곰팡이가 피었어=Im Lagerraum hat sich Schimmel gebildet
+
+# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
+신발장에서 냄새가 나=Aus dem Schuhschrank kommt ein Geruch
+신발장이 꽉 차서 더 못 넣어=Der Schuhschrank ist so voll, dass nichts mehr hineinpasst
+안 신는 신발은 좀 버려=Werfen Sie die Schuhe weg, die Sie nicht tragen
+신발장에 숯 넣어 두면 냄새 안 나=Wenn Sie Holzkohle in den Schuhschrank legen, stoppt das den Geruch
+젖은 신발은 말려서 넣어=Trocknen Sie nasse Schuhe, bevor Sie sie anziehen

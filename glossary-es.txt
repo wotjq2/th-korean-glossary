@@ -75984,3 +75984,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 안 쓰는 물건은 창고에 넣어 둬=Poner cosas que no utilizamos en el trastero
 창고 열쇠 누가 갖고 있어=¿Quién tiene la llave del trastero?
 창고에 곰팡이가 피었어=Ha crecido moho en el trastero.
+
+# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
+신발장에서 냄새가 나=Sale un olor del zapatero.
+신발장이 꽉 차서 더 못 넣어=El zapatero está tan lleno que no cabe nada más.
+안 신는 신발은 좀 버려=Tira los zapatos que no uses
+신발장에 숯 넣어 두면 냄새 안 나=Si pones carbón en el zapatero, se acaba el olor.
+젖은 신발은 말려서 넣어=Seque los zapatos mojados antes de ponérselos.

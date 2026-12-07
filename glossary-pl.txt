@@ -51344,3 +51344,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 안 쓰는 물건은 창고에 넣어 둬=Rzeczy, których nie używamy, przechowuj w schowku
 창고 열쇠 누가 갖고 있어=Kto ma klucz do magazynu?
 창고에 곰팡이가 피었어=W magazynie rozwinęła się pleśń
+
+# --- 대화 2286: 메신저 자주 쓰는 말 2166 (영화 대사 — 신발장) (2026-12-07) ---
+신발장에서 냄새가 나=Z szafki na buty wydobywa się zapach
+신발장이 꽉 차서 더 못 넣어=Szafka na buty jest tak pełna, że nic innego się nie zmieści
+안 신는 신발은 좀 버려=Wyrzuć buty, których nie nosisz
+신발장에 숯 넣어 두면 냄새 안 나=Jeśli włożysz węgiel drzewny do szafki na buty, zniknie nieprzyjemny zapach
+젖은 신발은 말려서 넣어=Wysusz mokre buty przed ich założeniem
