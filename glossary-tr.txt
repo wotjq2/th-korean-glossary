@@ -45441,3 +45441,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 기름 튀니까 뒤로 물러나=Geri çekilin, yağ sıçrıyor
 코팅이 다 벗겨졌어, 새로 사야겠다=Kaplamanın tamamı soyuldu, yenisini almam gerekiyor
 팬 한 번 휙 뒤집어 봐=Yiyeceği çevirmek için tavayı hızlı bir şekilde yukarı doğru çekin
+
+# --- 대화 2312: 메신저 자주 쓰는 말 2192 (영화 대사 — 주전자) (2026-12-07) ---
+주전자 물 끓는다, 불 꺼=Çaydanlık kaynıyor, ocağı kapatın
+주전자에 보리차 끓여 놨어=Çaydanlıkta arpa çayı yaptım
+주전자 안에 물때가 끼었어=Su ısıtıcısının içinde kireç var
+휘파람 소리 나면 다 끓은 거야=Düdük çalınca su kaynıyor
+손잡이까지 뜨거워, 조심해=Sap bile sıcak, dikkatli olun
