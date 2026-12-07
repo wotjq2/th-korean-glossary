@@ -51303,3 +51303,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 자석이 약해서 자꾸 떨어져=Magnes jest słaby, więc ciągle spada
 휴대폰 옆에 자석 두지 마=Nie umieszczaj magnesów w pobliżu telefonu
 갈 때마다 자석 하나씩 사 와=Z każdego miejsca, do którego się udam, przywożę jeden magnes
+
+# --- 대화 2280: 메신저 자주 쓰는 말 2160 (영화 대사 — 입술) (2026-12-07) ---
+입술이 다 텄어=Moje usta są całe suche i popękane
+립밤 좀 빌려줄래=Czy mogę pożyczyć twój balsam do ust?
+입술 뜯지 마, 피 나=Przestań skubać usta, bo będą krwawić
+입술이 파랗게 질렸어, 춥지=Twoje usta zrobiły się niebieskie, jest Ci zimno, prawda?
+매운 거 먹어서 입술이 얼얼해=Usta mrowią mnie od pikantnego jedzenia
