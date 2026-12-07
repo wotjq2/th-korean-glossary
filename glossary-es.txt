@@ -76091,3 +76091,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 연필깎이 통 좀 비워=Vaciar las virutas del sacapuntas.
 칼로 깎으니까 모양이 엉망이야=Afilé el lápiz con un cuchillo, así que parece un desastre.
 연필이 몽당연필이 됐어=El lápiz se ha convertido en un pequeño trozo.
+
+# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
+중요한 부분에 형광펜 칠해=Utilice un resaltador en las partes importantes.
+다 칠하면 뭐가 중요한지 모르잖아=Si resaltas todo, no puedes decir lo que importa.
+형광펜이 뒷장까지 번졌어=La tinta del resaltador empapó hasta el reverso de la página.
+색깔별로 정리하니까 보기 편해=Ordenar por color facilita la lectura
+형광펜 뚜껑 닫아, 말라=Vuelve a ponerle el capuchón al iluminador, se secará.
