@@ -51963,13 +51963,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 테이프 떼다가 벽지까지 뜯어졌어=Odkleiłem taśmę, a razem z nią odeszła tapeta
 테이프를 이로 끊지 마=Nie odgryzaj taśmy klejącej zębami
 
-# --- 대화 2380: 메신저 자주 쓰는 말 2260 (영화 대사 — 젓가락) (2026-12-07) ---
-젓가락 짝이 안 맞아=Te pałeczki nie pasują
-나무젓가락 하나 더 주세요=Proszę jeszcze jedną parę jednorazowych pałeczek
-젓가락 떨어뜨렸어, 새 거 주세요=Upuściłem pałeczki. Proszę, przynieś mi nową parę
-젓가락질 잘하네=Dobrze posługujesz się pałeczkami
-젓가락으로 그릇 두드리지 마=Nie uderzaj w miskę pałeczkami
-
 # --- 대화 2381: 메신저 자주 쓰는 말 2261 (영화 대사 — 접시) (2026-12-07) ---
 접시 깨졌어, 맨발로 오지 마=Zepsuł się talerz, nie przychodź boso
 각자 접시에 덜어 먹자=Każdy z nas powinien nałożyć trochę na swój talerz i zjeść
@@ -51996,3 +51989,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 양동이가 무거워서 못 들겠어=Wiadro jest za ciężkie, żebym mógł je podnieść
 걸레 빤 물은 양동이째 버려=Wylej całe wiadro brudnej wody z mopa
 양동이에 구멍 났나 봐, 물이 새=Myślę, że wiadro ma dziurę, przecieka
+
+# --- 대화 2380: 메신저 자주 쓰는 말 2260 (영화 대사 — 젓가락) (2026-12-07) ---
+젓가락 짝이 안 맞아=Te pałeczki nie pasują
+나무젓가락 하나 더 주세요=Proszę jeszcze jedną parę jednorazowych pałeczek
+젓가락 떨어뜨렸어, 새 거 주세요=Upuściłem pałeczki. Proszę, przynieś mi nową parę
+젓가락질 잘하네=Dobrze posługujesz się pałeczkami
+젓가락으로 그릇 두드리지 마=Nie uderzaj w miskę pałeczkami

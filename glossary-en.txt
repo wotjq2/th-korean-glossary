@@ -82539,13 +82539,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 테이프 떼다가 벽지까지 뜯어졌어=I peeled off the tape and the wallpaper came off with it
 테이프를 이로 끊지 마=Do not bite the sticky tape off with your teeth
 
-# --- 대화 2380: 메신저 자주 쓰는 말 2260 (영화 대사 — 젓가락) (2026-12-07) ---
-젓가락 짝이 안 맞아=These chopsticks do not match
-나무젓가락 하나 더 주세요=One more pair of disposable chopsticks, please
-젓가락 떨어뜨렸어, 새 거 주세요=I dropped my chopsticks, please bring me a new pair
-젓가락질 잘하네=You are good with chopsticks
-젓가락으로 그릇 두드리지 마=Do not tap the bowl with your chopsticks
-
 # --- 대화 2381: 메신저 자주 쓰는 말 2261 (영화 대사 — 접시) (2026-12-07) ---
 접시 깨졌어, 맨발로 오지 마=A plate broke, do not come over barefoot
 각자 접시에 덜어 먹자=Each of us should put some on our own plate and eat
@@ -82572,3 +82565,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 양동이가 무거워서 못 들겠어=The bucket is too heavy for me to lift
 걸레 빤 물은 양동이째 버려=Pour out the whole bucket of dirty mop water
 양동이에 구멍 났나 봐, 물이 새=I think the bucket has a hole, it is leaking
+
+# --- 대화 2380: 메신저 자주 쓰는 말 2260 (영화 대사 — 젓가락) (2026-12-07) ---
+젓가락 짝이 안 맞아=These chopsticks do not match
+나무젓가락 하나 더 주세요=One more pair of disposable chopsticks, please
+젓가락 떨어뜨렸어, 새 거 주세요=I dropped my chopsticks, please bring me a new pair
+젓가락질 잘하네=You are good with chopsticks
+젓가락으로 그릇 두드리지 마=Do not tap the bowl with your chopsticks
