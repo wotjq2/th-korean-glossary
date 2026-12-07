@@ -51955,3 +51955,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 왼손잡이용 가위 있어=Czy masz nożyczki dla leworęcznych?
 가위 들고 뛰지 마=Nie biegaj z nożyczkami
 가위 어디 뒀는지 기억이 안 나=Nie pamiętam, gdzie położyłem nożyczki
+
+# --- 대화 2376: 메신저 자주 쓰는 말 2256 (영화 대사 — 스카치테이프) (2026-12-07) ---
+테이프 끝을 못 찾겠어=Nie mogę znaleźć końca taśmy klejącej
+선물 포장하게 테이프 좀 줘=Daj mi taśmę klejącą, żebym mógł owinąć prezent
+테이프가 손에 자꾸 달라붙어=Taśma klejąca ciągle przykleja mi się do palców
+테이프 떼다가 벽지까지 뜯어졌어=Odkleiłem taśmę, a razem z nią odeszła tapeta
+테이프를 이로 끊지 마=Nie odgryzaj taśmy klejącej zębami

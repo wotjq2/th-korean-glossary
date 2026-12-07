@@ -76585,3 +76585,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 왼손잡이용 가위 있어=Avez-vous des ciseaux pour gauchers ?
 가위 들고 뛰지 마=Ne courez pas avec des ciseaux
 가위 어디 뒀는지 기억이 안 나=Je ne me souviens plus où j'ai mis les ciseaux
+
+# --- 대화 2376: 메신저 자주 쓰는 말 2256 (영화 대사 — 스카치테이프) (2026-12-07) ---
+테이프 끝을 못 찾겠어=Je ne trouve pas le bout du ruban adhésif
+선물 포장하게 테이프 좀 줘=Donne-moi du ruban adhésif pour que je puisse emballer le cadeau
+테이프가 손에 자꾸 달라붙어=Le ruban adhésif continue de coller à mes doigts
+테이프 떼다가 벽지까지 뜯어졌어=J'ai décollé le ruban adhésif et le papier peint s'est détaché avec.
+테이프를 이로 끊지 마=Ne mordez pas le ruban adhésif avec vos dents

@@ -49348,3 +49348,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 왼손잡이용 가위 있어=Hai le forbici per mancini?
 가위 들고 뛰지 마=Non correre con le forbici
 가위 어디 뒀는지 기억이 안 나=Non riesco a ricordare dove ho messo le forbici
+
+# --- 대화 2376: 메신저 자주 쓰는 말 2256 (영화 대사 — 스카치테이프) (2026-12-07) ---
+테이프 끝을 못 찾겠어=Non riesco a trovare la fine del nastro adesivo
+선물 포장하게 테이프 좀 줘=Dammi del nastro adesivo così posso incartare il regalo
+테이프가 손에 자꾸 달라붙어=Il nastro adesivo continua ad attaccarsi alle mie dita
+테이프 떼다가 벽지까지 뜯어졌어=Ho staccato il nastro e si è staccata anche la carta da parati
+테이프를 이로 끊지 마=Non mordere il nastro adesivo con i denti

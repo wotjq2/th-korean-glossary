@@ -82531,3 +82531,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 왼손잡이용 가위 있어=Do you have left-handed scissors?
 가위 들고 뛰지 마=Do not run with scissors
 가위 어디 뒀는지 기억이 안 나=I cannot remember where I put the scissors
+
+# --- 대화 2376: 메신저 자주 쓰는 말 2256 (영화 대사 — 스카치테이프) (2026-12-07) ---
+테이프 끝을 못 찾겠어=I cannot find the end of the sticky tape
+선물 포장하게 테이프 좀 줘=Give me some sticky tape so I can wrap the present
+테이프가 손에 자꾸 달라붙어=The sticky tape keeps sticking to my fingers
+테이프 떼다가 벽지까지 뜯어졌어=I peeled off the tape and the wallpaper came off with it
+테이프를 이로 끊지 마=Do not bite the sticky tape off with your teeth
