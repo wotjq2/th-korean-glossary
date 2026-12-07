@@ -69363,13 +69363,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 충전기 꽂을 자리가 없어=Không có chỗ để cắm sạc
 멀티탭 먼지 좀 닦아=Lau sạch bụi khỏi dải nguồn
 
-# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
-블라인드 좀 내려 줘, 눈부셔=Kéo rèm cửa sổ xuống, ánh sáng quá chói
-블라인드 줄이 엉켰어=Dây rèm cửa sổ bị rối
-블라인드 사이로 햇빛이 들어와=Ánh nắng đang chiếu vào qua rèm
-블라인드 날개마다 먼지가 쌓였어=Bụi bám đầy trên từng thanh rèm
-아침엔 블라인드 올려서 햇볕 좀 들이자=Buổi sáng, hãy kéo rèm lên và để một chút ánh nắng chiếu vào
-
 # --- 대화 2342: 메신저 자주 쓰는 말 2222 (영화 대사 — 체중계) (2026-12-07) ---
 체중계 올라가기 무서워=Tôi sợ bước lên bàn cân
 명절 지나고 삼 킬로 쪘어=Tôi đã tăng 3kg trong kỳ nghỉ lễ
@@ -69404,3 +69397,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 바람 불어서 양산이 뒤집혔어=Gió thổi chiếc dù của tôi từ trong ra ngoài
 양산 같이 쓸래=Bạn có muốn chia sẻ chiếc ô của tôi không?
 비 올 때 양산 쓰면 금방 망가져=Dùng dù đi trời mưa sẽ nhanh hỏng
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Kéo rèm cửa sổ xuống, ánh sáng quá chói
+블라인드 줄이 엉켰어=Dây rèm cửa sổ bị rối
+블라인드 사이로 햇빛이 들어와=Ánh nắng đang chiếu vào qua rèm
+블라인드 날개마다 먼지가 쌓였어=Bụi bám đầy trên từng thanh rèm
+아침엔 블라인드 올려서 햇볕 좀 들이자=Buổi sáng, hãy kéo rèm lên và để một chút ánh nắng chiếu vào

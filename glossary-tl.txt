@@ -34916,13 +34916,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 충전기 꽂을 자리가 없어=Walang lugar na maisaksak sa aking charger
 멀티탭 먼지 좀 닦아=Punasan ang alikabok sa power strip
 
-# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
-블라인드 좀 내려 줘, 눈부셔=Ibaba ang mga blind sa bintana, masyadong maliwanag ang ilaw
-블라인드 줄이 엉켰어=Nagulo ang kurdon ng mga kurtina sa bintana
-블라인드 사이로 햇빛이 들어와=Ang liwanag ng araw ay pumapasok sa pamamagitan ng mga blind
-블라인드 날개마다 먼지가 쌓였어=Nakatambak ang alikabok sa bawat tabing ng mga blind
-아침엔 블라인드 올려서 햇볕 좀 들이자=Sa umaga, itaas ang mga blind at hayaang makapasok ang sinag ng araw
-
 # --- 대화 2342: 메신저 자주 쓰는 말 2222 (영화 대사 — 체중계) (2026-12-07) ---
 체중계 올라가기 무서워=Natatakot akong tumapak sa timbangan
 명절 지나고 삼 킬로 쪘어=Tumaas ako ng tatlong kilo noong bakasyon
@@ -34955,3 +34948,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 바람 불어서 양산이 뒤집혔어=Nililipad ng hangin ang aking payong sa labas
 양산 같이 쓸래=Gusto mo bang ibahagi ang aking payong?
 비 올 때 양산 쓰면 금방 망가져=Kung gagamit ka ng parasol sa ulan, mabilis itong masira
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Ibaba ang mga blind sa bintana, masyadong maliwanag ang ilaw
+블라인드 줄이 엉켰어=Nagulo ang kurdon ng mga kurtina sa bintana
+블라인드 사이로 햇빛이 들어와=Ang liwanag ng araw ay pumapasok sa pamamagitan ng mga blind
+블라인드 날개마다 먼지가 쌓였어=Nakatambak ang alikabok sa bawat tabing ng mga blind
+아침엔 블라인드 올려서 햇볕 좀 들이자=Sa umaga, itaas ang mga blind at hayaang makapasok ang sinag ng araw

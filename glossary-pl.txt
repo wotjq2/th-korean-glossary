@@ -51718,13 +51718,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 충전기 꽂을 자리가 없어=Nie mam gdzie podłączyć ładowarki
 멀티탭 먼지 좀 닦아=Wytrzyj kurz z listwy zasilającej
 
-# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
-블라인드 좀 내려 줘, 눈부셔=Opuść rolety okienne, światło jest zbyt jasne
-블라인드 줄이 엉켰어=Zaplątał się sznur rolet okiennych
-블라인드 사이로 햇빛이 들어와=Przez żaluzje wpada światło słoneczne
-블라인드 날개마다 먼지가 쌓였어=Kurz zebrał się na każdej listwie żaluzji
-아침엔 블라인드 올려서 햇볕 좀 들이자=Rano podnieś rolety i wpuść trochę światła słonecznego
-
 # --- 대화 2342: 메신저 자주 쓰는 말 2222 (영화 대사 — 체중계) (2026-12-07) ---
 체중계 올라가기 무서워=Boję się wejść na wagę
 명절 지나고 삼 킬로 쪘어=Przez wakacje przytyłam trzy kilo
@@ -51756,3 +51749,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 바람 불어서 양산이 뒤집혔어=Wiatr wyrzucił moją parasolkę na lewą stronę
 양산 같이 쓸래=Czy chcesz podzielić się moim parasolem?
 비 올 때 양산 쓰면 금방 망가져=Jeśli używasz parasola podczas deszczu, szybko się on zniszczy
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Opuść rolety okienne, światło jest zbyt jasne
+블라인드 줄이 엉켰어=Zaplątał się sznur rolet okiennych
+블라인드 사이로 햇빛이 들어와=Przez żaluzje wpada światło słoneczne
+블라인드 날개마다 먼지가 쌓였어=Kurz zebrał się na każdej listwie żaluzji
+아침엔 블라인드 올려서 햇볕 좀 들이자=Rano podnieś rolety i wpuść trochę światła słonecznego

@@ -51036,13 +51036,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 충전기 꽂을 자리가 없어=Não há lugar para conectar meu carregador
 멀티탭 먼지 좀 닦아=Limpe a poeira do filtro de linha
 
-# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
-블라인드 좀 내려 줘, 눈부셔=Abaixe as persianas, a luz está muito forte
-블라인드 줄이 엉켰어=O cordão das persianas ficou emaranhado
-블라인드 사이로 햇빛이 들어와=A luz do sol está entrando pelas cortinas
-블라인드 날개마다 먼지가 쌓였어=A poeira se acumulou em cada ripa das persianas
-아침엔 블라인드 올려서 햇볕 좀 들이자=De manhã, levante as persianas e deixe entrar um pouco de sol
-
 # --- 대화 2342: 메신저 자주 쓰는 말 2222 (영화 대사 — 체중계) (2026-12-07) ---
 체중계 올라가기 무서워=Estou com medo de subir na balança
 명절 지나고 삼 킬로 쪘어=Ganhei três quilos nas férias
@@ -51077,3 +51070,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 바람 불어서 양산이 뒤집혔어=O vento soprou meu guarda-sol do avesso
 양산 같이 쓸래=Você quer compartilhar meu guarda-sol?
 비 올 때 양산 쓰면 금방 망가져=Se você usar um guarda-sol na chuva, ele quebra rapidamente
+
+# --- 대화 2341: 메신저 자주 쓰는 말 2221 (영화 대사 — 블라인드) (2026-12-07) ---
+블라인드 좀 내려 줘, 눈부셔=Abaixe as persianas, a luz está muito forte
+블라인드 줄이 엉켰어=O cordão das persianas ficou emaranhado
+블라인드 사이로 햇빛이 들어와=A luz do sol está entrando pelas cortinas
+블라인드 날개마다 먼지가 쌓였어=A poeira se acumulou em cada ripa das persianas
+아침엔 블라인드 올려서 햇볕 좀 들이자=De manhã, levante as persianas e deixe entrar um pouco de sol
