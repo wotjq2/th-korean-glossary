@@ -76406,3 +76406,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 장바구니가 너무 무거워서 손이 아파=La bolsa de la compra pesa tanto que me duelen las manos.
 접어서 가방에 넣고 다녀=Lo doblo y lo guardo en mi bolso.
 계란은 장바구니 맨 위에 올려=Pon los huevos en la parte superior de la bolsa de compras.
+
+# --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
+성냥이 눅눅해서 불이 안 붙어=Las cerillas están húmedas, por lo que no se encienden.
+바람 막고 성냥 그어=Bloquea el viento y enciende la cerilla.
+애들이 성냥 가지고 놀면 위험해=Es peligroso que los niños jueguen con cerillas.
+요즘 성냥 쓰는 사람이 거의 없지=Casi nadie usa cerillas hoy en día.

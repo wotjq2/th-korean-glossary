@@ -51762,3 +51762,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 장바구니가 너무 무거워서 손이 아파=Torba z zakupami jest tak ciężka, że bolą mnie ręce
 접어서 가방에 넣고 다녀=Składam go i chowam do torby
 계란은 장바구니 맨 위에 올려=Połóż jajka na samej górze torby na zakupy
+
+# --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
+성냥 한 개비만 줘=Daj mi tylko jedną zapałkę
+성냥이 눅눅해서 불이 안 붙어=Zapałki są wilgotne, więc nie zapalą się
+바람 막고 성냥 그어=Zablokuj wiatr i zapal zapałkę
+애들이 성냥 가지고 놀면 위험해=Zabawa zapałkami dla dzieci jest niebezpieczna
+요즘 성냥 쓰는 사람이 거의 없지=Obecnie mało kto używa zapałek
