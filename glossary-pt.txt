@@ -50694,13 +50694,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 욕조에서 졸면 위험해=É perigoso adormecer na banheira
 아기 목욕시킬 때 물 온도 꼭 확인해=Verifique sempre a temperatura da água ao dar banho no bebê
 
-# --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
-열쇠고리가 너무 많아서 무거워=Tenho tantos chaveiros que minhas chaves ficam pesadas
-이 열쇠고리 커플로 맞췄어=Compramos esses chaveiros combinando como casal
-큰 열쇠고리 달면 안 잃어버려=Se você colocar um chaveiro grande nas chaves, não as perderá
-가방에 달린 인형 귀엽다=A bonequinha pendurada na sua bolsa é fofa
-고리가 끊어져서 열쇠가 다 흩어졌어=O chaveiro quebrou e as chaves espalhadas por toda parte
-
 # --- 대화 2296: 메신저 자주 쓰는 말 2176 (영화 대사 — 달력) (2026-12-07) ---
 달력에 동그라미 쳐 놨어=Eu circulei no calendário
 달력 넘기는 걸 깜빡했네, 아직 지난달이야=Esqueci de virar a página do calendário, ainda está no mês passado
@@ -50741,3 +50734,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 안경닦이 어디 뒀더라=Onde coloquei o pano para limpar meus óculos?
 마스크 쓰니까 안경에 김이 서려=Meus óculos embaçam quando uso máscara
 안경 쓰고 라면 먹으면 앞이 안 보여=Quando como ramen de óculos, não consigo ver nada
+
+# --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
+열쇠고리가 너무 많아서 무거워=Tenho tantos chaveiros que minhas chaves ficam pesadas
+이 열쇠고리 커플로 맞췄어=Compramos esses chaveiros combinando como casal
+큰 열쇠고리 달면 안 잃어버려=Se você colocar um chaveiro grande nas chaves, não as perderá
+가방에 달린 인형 귀엽다=A bonequinha pendurada na sua bolsa é fofa
+고리가 끊어져서 열쇠가 다 흩어졌어=O chaveiro quebrou e as chaves espalhadas por toda parte

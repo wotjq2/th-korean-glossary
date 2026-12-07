@@ -76004,13 +76004,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 욕조에서 졸면 위험해=Il est dangereux de s'endormir dans la baignoire
 아기 목욕시킬 때 물 온도 꼭 확인해=Vérifiez toujours la température de l'eau lorsque vous donnez le bain au bébé
 
-# --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
-열쇠고리가 너무 많아서 무거워=J'ai tellement de porte-clés que mes clés sont lourdes
-이 열쇠고리 커플로 맞췄어=Nous avons acheté ces porte-clés assortis en couple
-큰 열쇠고리 달면 안 잃어버려=Si vous mettez un gros porte-clés sur vos clés, vous ne les perdrez pas
-가방에 달린 인형 귀엽다=La petite poupée accrochée à ton sac est mignonne
-고리가 끊어져서 열쇠가 다 흩어졌어=Le porte-clés s'est cassé et les clés sont éparpillées partout
-
 # --- 대화 2296: 메신저 자주 쓰는 말 2176 (영화 대사 — 달력) (2026-12-07) ---
 달력에 동그라미 쳐 놨어=Je l'ai encerclé sur le calendrier
 달력 넘기는 걸 깜빡했네, 아직 지난달이야=J'ai oublié de tourner la page du calendrier, il est toujours affiché le mois dernier
@@ -76052,3 +76045,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 안경닦이 어디 뒀더라=Où ai-je mis le chiffon pour nettoyer mes lunettes ?
 마스크 쓰니까 안경에 김이 서려=Mes lunettes s'embuent quand je porte un masque
 안경 쓰고 라면 먹으면 앞이 안 보여=Quand je mange des ramen avec mes lunettes, je ne vois rien
+
+# --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
+열쇠고리가 너무 많아서 무거워=J'ai tellement de porte-clés que mes clés sont lourdes
+이 열쇠고리 커플로 맞췄어=Nous avons acheté ces porte-clés assortis en couple
+큰 열쇠고리 달면 안 잃어버려=Si vous mettez un gros porte-clés sur vos clés, vous ne les perdrez pas
+가방에 달린 인형 귀엽다=La petite poupée accrochée à ton sac est mignonne
+고리가 끊어져서 열쇠가 다 흩어졌어=Le porte-clés s'est cassé et les clés sont éparpillées partout

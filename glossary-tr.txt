@@ -45300,12 +45300,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 욕조에서 졸면 위험해=Küvette uykuya dalmak tehlikelidir
 아기 목욕시킬 때 물 온도 꼭 확인해=Bebeği yıkarken daima su sıcaklığını kontrol edin
 
-# --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
-열쇠고리가 너무 많아서 무거워=O kadar çok anahtarlığım var ki anahtarlarım ağır geliyor
-이 열쇠고리 커플로 맞췄어=Bu uyumlu anahtarlıkları çift olarak aldık
-가방에 달린 인형 귀엽다=Çantanda asılı olan küçük bebek çok tatlı
-고리가 끊어져서 열쇠가 다 흩어졌어=Anahtarlık kırıldı ve anahtarlar her yere dağıldı
-
 # --- 대화 2296: 메신저 자주 쓰는 말 2176 (영화 대사 — 달력) (2026-12-07) ---
 달력에 동그라미 쳐 놨어=Takvimde daire içine aldım
 달력 넘기는 걸 깜빡했네, 아직 지난달이야=Takvim sayfasını çevirmeyi unuttum, hâlâ geçen aya ait
@@ -45346,3 +45340,9 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 안경닦이 어디 뒀더라=Gözlüklerimi temizlemek için bezi nereye koydum?
 마스크 쓰니까 안경에 김이 서려=Maske taktığımda gözlüğüm buğulanıyor
 안경 쓰고 라면 먹으면 앞이 안 보여=Gözlüklerimi takarak ramen yediğimde hiçbir şey göremiyorum
+
+# --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
+열쇠고리가 너무 많아서 무거워=O kadar çok anahtarlığım var ki anahtarlarım ağır geliyor
+이 열쇠고리 커플로 맞췄어=Bu uyumlu anahtarlıkları çift olarak aldık
+가방에 달린 인형 귀엽다=Çantanda asılı olan küçük bebek çok tatlı
+고리가 끊어져서 열쇠가 다 흩어졌어=Anahtarlık kırıldı ve anahtarlar her yere dağıldı

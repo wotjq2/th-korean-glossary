@@ -81941,13 +81941,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 욕조에서 졸면 위험해=It is dangerous to fall asleep in the bathtub
 아기 목욕시킬 때 물 온도 꼭 확인해=Always check the water temperature when you bathe the baby
 
-# --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
-열쇠고리가 너무 많아서 무거워=I have so many keychains that my keys are heavy
-이 열쇠고리 커플로 맞췄어=We bought these matching keychains as a couple
-큰 열쇠고리 달면 안 잃어버려=If you put a big keychain on your keys, you will not lose them
-가방에 달린 인형 귀엽다=The little doll hanging on your bag is cute
-고리가 끊어져서 열쇠가 다 흩어졌어=The key ring broke and the keys scattered everywhere
-
 # --- 대화 2296: 메신저 자주 쓰는 말 2176 (영화 대사 — 달력) (2026-12-07) ---
 달력에 동그라미 쳐 놨어=I circled it on the calendar
 달력 넘기는 걸 깜빡했네, 아직 지난달이야=I forgot to turn the calendar page, it is still on last month
@@ -81989,3 +81982,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 안경닦이 어디 뒀더라=Where did I put the cloth for cleaning my glasses?
 마스크 쓰니까 안경에 김이 서려=My eyeglasses fog up when I wear a mask
 안경 쓰고 라면 먹으면 앞이 안 보여=When I eat ramen with my eyeglasses on, I cannot see a thing
+
+# --- 대화 2295: 메신저 자주 쓰는 말 2175 (영화 대사 — 열쇠고리) (2026-12-07) ---
+열쇠고리가 너무 많아서 무거워=I have so many keychains that my keys are heavy
+이 열쇠고리 커플로 맞췄어=We bought these matching keychains as a couple
+큰 열쇠고리 달면 안 잃어버려=If you put a big keychain on your keys, you will not lose them
+가방에 달린 인형 귀엽다=The little doll hanging on your bag is cute
+고리가 끊어져서 열쇠가 다 흩어졌어=The key ring broke and the keys scattered everywhere
