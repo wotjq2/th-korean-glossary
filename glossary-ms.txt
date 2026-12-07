@@ -39737,3 +39737,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 비밀번호 누를 때 손으로 가려=Tutup pad kekunci dengan tangan anda apabila anda memasukkan kod
 비밀번호를 까먹어서 못 들어가=Saya terlupa kod itu, jadi saya tidak boleh masuk
 도어락이 안 열려, 관리실에 전화해=Kunci pintu tidak akan dibuka, hubungi pejabat pengurusan
+
+# --- 대화 2422: 메신저 자주 쓰는 말 2302 (영화 대사 — 인터폰) (2026-12-07) ---
+인터폰 울렸어, 누구지=Interkom berbunyi, siapa itu?
+택배 기사님이 인터폰 눌렀어=Pemandu penghantaran membunyikan interkom
+모르는 사람이면 인터폰으로만 얘기해=Jika anda tidak mengenali orang itu, hanya bercakap melalui interkom
+인터폰 화면이 너무 어두워서 얼굴이 안 보여=Skrin interkom terlalu gelap untuk melihat wajah
+경비실에서 인터폰 왔어=Pejabat keselamatan menghubungi interkom

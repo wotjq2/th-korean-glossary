@@ -35458,3 +35458,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 비밀번호 누를 때 손으로 가려=Takpan ang keypad gamit ang iyong kamay kapag ipinasok mo ang code
 비밀번호를 까먹어서 못 들어가=Nakalimutan ko ang code, kaya hindi ako makapasok
 도어락이 안 열려, 관리실에 전화해=Ang lock ng pinto ay hindi magbubukas, tumawag sa opisina ng pamamahala
+
+# --- 대화 2422: 메신저 자주 쓰는 말 2302 (영화 대사 — 인터폰) (2026-12-07) ---
+인터폰 울렸어, 누구지=Tumunog ang intercom, sino ito?
+택배 기사님이 인터폰 눌렀어=Nag-buzz ang delivery driver ng intercom
+모르는 사람이면 인터폰으로만 얘기해=Kung hindi mo kilala ang tao, makipag-usap lamang sa pamamagitan ng intercom
+인터폰 화면이 너무 어두워서 얼굴이 안 보여=Masyadong madilim ang screen ng intercom para makakita ng mukha
+경비실에서 인터폰 왔어=Tumawag ang security office sa intercom

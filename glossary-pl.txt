@@ -52266,3 +52266,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 비밀번호 누를 때 손으로 가려=Podczas wpisywania kodu zasłoń klawiaturę dłonią
 비밀번호를 까먹어서 못 들어가=Zapomniałem kodu i nie mogę wejść
 도어락이 안 열려, 관리실에 전화해=Zamek w drzwiach nie otwiera się, zadzwoń do dyrekcji
+
+# --- 대화 2422: 메신저 자주 쓰는 말 2302 (영화 대사 — 인터폰) (2026-12-07) ---
+인터폰 울렸어, 누구지=Zabrzęczał domofon. Kto to jest?
+택배 기사님이 인터폰 눌렀어=Kierowca dostawy włączył domofon
+모르는 사람이면 인터폰으로만 얘기해=Jeżeli nie znasz danej osoby, rozmawiaj wyłącznie przez domofon
+인터폰 화면이 너무 어두워서 얼굴이 안 보여=Ekran domofonu jest zbyt ciemny, aby zobaczyć twarz
+경비실에서 인터폰 왔어=Biuro ochrony zadzwoniło przez domofon

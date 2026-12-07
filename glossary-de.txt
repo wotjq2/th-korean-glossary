@@ -53547,3 +53547,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 비밀번호 누를 때 손으로 가려=Bedecken Sie die Tastatur mit Ihrer Hand, wenn Sie den Code eingeben
 비밀번호를 까먹어서 못 들어가=Ich habe den Code vergessen und komme daher nicht rein
 도어락이 안 열려, 관리실에 전화해=Das Türschloss lässt sich nicht öffnen. Rufen Sie die Verwaltung an
+
+# --- 대화 2422: 메신저 자주 쓰는 말 2302 (영화 대사 — 인터폰) (2026-12-07) ---
+인터폰 울렸어, 누구지=Die Gegensprechanlage summte, wer ist da?
+택배 기사님이 인터폰 눌렀어=Der Lieferfahrer summte über die Gegensprechanlage
+모르는 사람이면 인터폰으로만 얘기해=Wenn Sie die Person nicht kennen, sprechen Sie nur über die Gegensprechanlage
+인터폰 화면이 너무 어두워서 얼굴이 안 보여=Der Bildschirm der Gegensprechanlage ist zu dunkel, um ein Gesicht zu erkennen
+경비실에서 인터폰 왔어=Das Sicherheitsbüro meldete sich über die Gegensprechanlage
