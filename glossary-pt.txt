@@ -50514,3 +50514,10 @@ PC방 가자=Vamos jogar no cibercafé
 정수기 관리하는 분이 오늘 오신대=O técnico do purificador de água vem hoje
 냉수가 안 나와=Não sai água fria
 정수기 물에서 이상한 냄새가 나=A água do purificador tem um cheiro estranho
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Onde estão os cortadores de unhas?
+밤에 손톱 깎으면 안 된대=Dizem que você não deve cortar as unhas à noite
+손톱을 너무 짧게 깎아서 아파=Cortei minhas unhas muito curtas e agora dói
+손톱 물어뜯는 버릇 좀 고쳐=Você deveria parar de roer as unhas
+신문지 깔고 깎아, 튀니까=Coloque um jornal primeiro, os recortes voam por toda parte

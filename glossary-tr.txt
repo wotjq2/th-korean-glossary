@@ -45121,3 +45121,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 정수기 관리하는 분이 오늘 오신대=Su arıtma teknisyeni bugün geliyor
 냉수가 안 나와=Soğuk su çıkmıyor
 정수기 물에서 이상한 냄새가 나=Arıtma cihazından gelen su tuhaf kokuyor
+
+# --- 대화 2265: 메신저 자주 쓰는 말 2145 (영화 대사 — 손톱 깎기) (2026-12-07) ---
+손톱깎이 어디 있어=Tırnak makası nerede?
+밤에 손톱 깎으면 안 된대=Geceleri tırnaklarını kesmemen gerektiğini söylüyorlar
+손톱을 너무 짧게 깎아서 아파=Tırnaklarımı çok kısa kestim ve artık acıyor
+손톱 물어뜯는 버릇 좀 고쳐=Tırnaklarını yemeyi bırakmalısın
+신문지 깔고 깎아, 튀니까=Önce biraz gazete koyun, kupürler her yere uçuşuyor
