@@ -53243,13 +53243,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 테이프 떼다가 벽지까지 뜯어졌어=Ich habe das Klebeband abgezogen und die Tapete löste sich mit
 테이프를 이로 끊지 마=Reißen Sie das Klebeband nicht mit den Zähnen ab
 
-# --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
-슬리퍼 짝짝이로 신었네=Sie tragen nicht passende Hausschuhe
-화장실 슬리퍼 신고 방에 들어오지 마=Kommen Sie nicht in Badepantoffeln ins Zimmer
-슬리퍼 질질 끌지 마, 시끄러워=Hören Sie auf, Ihre Hausschuhe zu schleppen, es ist laut
-손님용 슬리퍼 꺼내 놔=Legen Sie die Hausschuhe für die Gäste bereit
-슬리퍼 신고 어디 가려고=Wohin gehst du in Hausschuhen?
-
 # --- 대화 2379: 메신저 자주 쓰는 말 2259 (영화 대사 — 양동이) (2026-12-07) ---
 양동이에 물 좀 받아 와=Füllen Sie den Eimer mit Wasser und bringen Sie es hierher
 천장에서 물 새, 양동이 갖다 대=Wasser tropft von der Decke, stellen Sie einen Eimer darunter
@@ -53276,3 +53269,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 풀칠 좀 골고루 해=Verteilen Sie den Kleber gleichmäßig
 풀이 약해서 자꾸 떨어져=Der Kleber ist schwach und löst sich daher immer wieder
 딱풀 하나 빌려줄래=Kannst du mir einen Klebestift leihen?
+
+# --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
+슬리퍼 짝짝이로 신었네=Sie tragen nicht passende Hausschuhe
+화장실 슬리퍼 신고 방에 들어오지 마=Kommen Sie nicht in Badepantoffeln ins Zimmer
+슬리퍼 질질 끌지 마, 시끄러워=Hören Sie auf, Ihre Hausschuhe zu schleppen, es ist laut
+손님용 슬리퍼 꺼내 놔=Legen Sie die Hausschuhe für die Gäste bereit
+슬리퍼 신고 어디 가려고=Wohin gehst du in Hausschuhen?

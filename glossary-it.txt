@@ -49356,13 +49356,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 테이프 떼다가 벽지까지 뜯어졌어=Ho staccato il nastro e si è staccata anche la carta da parati
 테이프를 이로 끊지 마=Non mordere il nastro adesivo con i denti
 
-# --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
-슬리퍼 짝짝이로 신었네=Indossi delle pantofole spaiate
-화장실 슬리퍼 신고 방에 들어오지 마=Non entrare in camera con le ciabatte da bagno
-슬리퍼 질질 끌지 마, 시끄러워=Smettila di trascinare le pantofole, è rumoroso
-손님용 슬리퍼 꺼내 놔=Metti fuori le pantofole per gli ospiti
-슬리퍼 신고 어디 가려고=Dove vai in pantofole?
-
 # --- 대화 2379: 메신저 자주 쓰는 말 2259 (영화 대사 — 양동이) (2026-12-07) ---
 양동이에 물 좀 받아 와=Riempi il secchio d'acqua e portalo qui
 천장에서 물 새, 양동이 갖다 대=L'acqua perde dal soffitto, metti un secchio sotto
@@ -49389,3 +49382,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 풀칠 좀 골고루 해=Distribuire la colla in modo uniforme
 풀이 약해서 자꾸 떨어져=La colla è debole, quindi continua a staccarsi
 딱풀 하나 빌려줄래=Puoi prestarmi una colla stick?
+
+# --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
+슬리퍼 짝짝이로 신었네=Indossi delle pantofole spaiate
+화장실 슬리퍼 신고 방에 들어오지 마=Non entrare in camera con le ciabatte da bagno
+슬리퍼 질질 끌지 마, 시끄러워=Smettila di trascinare le pantofole, è rumoroso
+손님용 슬리퍼 꺼내 놔=Metti fuori le pantofole per gli ospiti
+슬리퍼 신고 어디 가려고=Dove vai in pantofole?

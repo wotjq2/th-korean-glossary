@@ -76605,12 +76605,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 테이프 떼다가 벽지까지 뜯어졌어=Quité la cinta y se desprendió el papel tapiz.
 테이프를 이로 끊지 마=No muerdas la cinta adhesiva con los dientes.
 
-# --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
-화장실 슬리퍼 신고 방에 들어오지 마=No entres a la habitación en zapatillas de baño.
-슬리퍼 질질 끌지 마, 시끄러워=Deja de arrastrar tus pantuflas, hace ruido.
-손님용 슬리퍼 꺼내 놔=Saca las zapatillas para los invitados.
-슬리퍼 신고 어디 가려고=¿Adónde vas en pantuflas?
-
 # --- 대화 2379: 메신저 자주 쓰는 말 2259 (영화 대사 — 양동이) (2026-12-07) ---
 양동이에 물 좀 받아 와=Llena el balde con agua y tráelo aquí.
 천장에서 물 새, 양동이 갖다 대=El agua gotea del techo, pon un balde debajo.
@@ -76637,3 +76631,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 풀칠 좀 골고루 해=Extienda el pegamento uniformemente
 풀이 약해서 자꾸 떨어져=El pegamento es débil, por lo que se sigue despegando.
 딱풀 하나 빌려줄래=¿Puedes prestarme una barra de pegamento?
+
+# --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
+화장실 슬리퍼 신고 방에 들어오지 마=No entres a la habitación en zapatillas de baño.
+슬리퍼 질질 끌지 마, 시끄러워=Deja de arrastrar tus pantuflas, hace ruido.
+손님용 슬리퍼 꺼내 놔=Saca las zapatillas para los invitados.
+슬리퍼 신고 어디 가려고=¿Adónde vas en pantuflas?

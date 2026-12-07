@@ -45887,12 +45887,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 테이프 떼다가 벽지까지 뜯어졌어=Bandı çıkardım ve duvar kağıdı da onunla birlikte çıktı
 테이프를 이로 끊지 마=Yapışkan bandı dişlerinizle ısırmayın
 
-# --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
-슬리퍼 짝짝이로 신었네=Uyumsuz terlikler giyiyorsun
-화장실 슬리퍼 신고 방에 들어오지 마=Banyo terliğiyle odaya girmeyin
-슬리퍼 질질 끌지 마, 시끄러워=Terliklerinizi sürüklemeyi bırakın, gürültü var
-슬리퍼 신고 어디 가려고=Terliklerle nereye gidiyorsun?
-
 # --- 대화 2379: 메신저 자주 쓰는 말 2259 (영화 대사 — 양동이) (2026-12-07) ---
 양동이에 물 좀 받아 와=Kovayı suyla doldurup buraya getirin
 천장에서 물 새, 양동이 갖다 대=Tavandan su sızıyor altına kova koyun
@@ -45917,3 +45911,9 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 풀칠 좀 골고루 해=Tutkalı eşit şekilde yayın
 풀이 약해서 자꾸 떨어져=Tutkal zayıf olduğundan sürekli çözülüyor
 딱풀 하나 빌려줄래=Bana bir yapıştırıcı çubuğu ödünç verebilir misin?
+
+# --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
+슬리퍼 짝짝이로 신었네=Uyumsuz terlikler giyiyorsun
+화장실 슬리퍼 신고 방에 들어오지 마=Banyo terliğiyle odaya girmeyin
+슬리퍼 질질 끌지 마, 시끄러워=Terliklerinizi sürüklemeyi bırakın, gürültü var
+슬리퍼 신고 어디 가려고=Terliklerle nereye gidiyorsun?

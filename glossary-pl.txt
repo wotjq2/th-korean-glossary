@@ -51963,13 +51963,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 테이프 떼다가 벽지까지 뜯어졌어=Odkleiłem taśmę, a razem z nią odeszła tapeta
 테이프를 이로 끊지 마=Nie odgryzaj taśmy klejącej zębami
 
-# --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
-슬리퍼 짝짝이로 신었네=Masz na sobie niedopasowane kapcie
-화장실 슬리퍼 신고 방에 들어오지 마=Nie wchodź do pokoju w kapciach łazienkowych
-슬리퍼 질질 끌지 마, 시끄러워=Przestań ciągnąć kapcie, jest głośno
-손님용 슬리퍼 꺼내 놔=Rozłóż kapcie dla gości
-슬리퍼 신고 어디 가려고=Gdzie idziesz w kapciach?
-
 # --- 대화 2379: 메신저 자주 쓰는 말 2259 (영화 대사 — 양동이) (2026-12-07) ---
 양동이에 물 좀 받아 와=Napełnij wiadro wodą i przynieś je tutaj
 천장에서 물 새, 양동이 갖다 대=Z sufitu cieknie woda, podłóż pod nią wiadro
@@ -51996,3 +51989,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 풀칠 좀 골고루 해=Rozprowadź klej równomiernie
 풀이 약해서 자꾸 떨어져=Klej jest słaby, więc ciągle odkleja się
 딱풀 하나 빌려줄래=Czy możesz mi pożyczyć klej w sztyfcie?
+
+# --- 대화 2378: 메신저 자주 쓰는 말 2258 (영화 대사 — 슬리퍼) (2026-12-07) ---
+슬리퍼 짝짝이로 신었네=Masz na sobie niedopasowane kapcie
+화장실 슬리퍼 신고 방에 들어오지 마=Nie wchodź do pokoju w kapciach łazienkowych
+슬리퍼 질질 끌지 마, 시끄러워=Przestań ciągnąć kapcie, jest głośno
+손님용 슬리퍼 꺼내 놔=Rozłóż kapcie dla gości
+슬리퍼 신고 어디 가려고=Gdzie idziesz w kapciach?
