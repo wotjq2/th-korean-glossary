@@ -52881,13 +52881,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 요즘은 사진을 다 폰에만 저장하잖아=Heutzutage speichern wir Fotos nur noch auf unseren Handys
 엄마가 사진첩을 소중히 간직하고 계셔=Mama bewahrt das Fotoalbum sehr sorgfältig auf
 
-# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
-국자로 국 좀 떠 줘=Schöpfe mit der Schöpfkelle etwas Suppe für mich in eine Schüssel
-건더기도 좀 많이 줘=Gib mir auch viel Fleisch und Gemüse
-국자 어디 갔지=Wo ist die Kelle geblieben?
-국물 흘리지 않게 천천히 옮겨=Tragen Sie es langsam, damit Sie die Suppe nicht verschütten
-국자 냄비에 걸쳐 놔=Legen Sie die Schöpfkelle über den Topfrand
-
 # --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
 셔츠가 구겨졌어, 다려야겠다=Mein Hemd ist zerknittert, ich muss es bügeln
 다리미판 좀 펴 줘=Stell das Bügelbrett für mich auf
@@ -52943,3 +52936,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 국수 삶았으면 찬물에 헹궈서 채반에 받쳐=Nachdem Sie die Nudeln gekocht haben, spülen Sie sie in kaltem Wasser ab und lassen Sie sie im Sieb abtropfen
 채반 구멍에 밥알이 끼었어=Reiskörner blieben in den Löchern des Siebs stecken
 큰 채반 하나 사야겠어=Ich sollte ein großes Sieb kaufen
+
+# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
+국자로 국 좀 떠 줘=Schöpfe mit der Schöpfkelle etwas Suppe für mich in eine Schüssel
+건더기도 좀 많이 줘=Gib mir auch viel Fleisch und Gemüse
+국자 어디 갔지=Wo ist die Kelle geblieben?
+국물 흘리지 않게 천천히 옮겨=Tragen Sie es langsam, damit Sie die Suppe nicht verschütten
+국자 냄비에 걸쳐 놔=Legen Sie die Schöpfkelle über den Topfrand

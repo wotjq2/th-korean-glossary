@@ -82172,13 +82172,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 요즘은 사진을 다 폰에만 저장하잖아=These days we only keep photos on our phones
 엄마가 사진첩을 소중히 간직하고 계셔=Mom keeps the photo album very carefully
 
-# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
-국자로 국 좀 떠 줘=Use the ladle to scoop some soup into a bowl for me
-건더기도 좀 많이 줘=Give me lots of the meat and vegetables too
-국자 어디 갔지=Where did the ladle go?
-국물 흘리지 않게 천천히 옮겨=Carry it slowly so you do not spill the soup
-국자 냄비에 걸쳐 놔=Lay the ladle across the edge of the pot
-
 # --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
 셔츠가 구겨졌어, 다려야겠다=My shirt is wrinkled, I need to iron it
 다리미판 좀 펴 줘=Set up the ironing board for me
@@ -82234,3 +82227,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 국수 삶았으면 찬물에 헹궈서 채반에 받쳐=After boiling the noodles, rinse them in cold water and drain them in the colander
 채반 구멍에 밥알이 끼었어=Grains of rice got stuck in the holes of the colander
 큰 채반 하나 사야겠어=I should buy a big colander
+
+# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
+국자로 국 좀 떠 줘=Use the ladle to scoop some soup into a bowl for me
+건더기도 좀 많이 줘=Give me lots of the meat and vegetables too
+국자 어디 갔지=Where did the ladle go?
+국물 흘리지 않게 천천히 옮겨=Carry it slowly so you do not spill the soup
+국자 냄비에 걸쳐 놔=Lay the ladle across the edge of the pot

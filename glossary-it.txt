@@ -48995,13 +48995,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 요즘은 사진을 다 폰에만 저장하잖아=Al giorno d'oggi conserviamo solo foto sui nostri telefoni
 엄마가 사진첩을 소중히 간직하고 계셔=La mamma conserva l'album fotografico con molta attenzione
 
-# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
-국자로 국 좀 떠 줘=Usa il mestolo per versare un po' di zuppa in una ciotola
-건더기도 좀 많이 줘=Dammi anche molta carne e verdure
-국자 어디 갔지=Dov'è finito il mestolo?
-국물 흘리지 않게 천천히 옮겨=Trasportalo lentamente per non versare la zuppa
-국자 냄비에 걸쳐 놔=Appoggia il mestolo lungo il bordo della pentola
-
 # --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
 셔츠가 구겨졌어, 다려야겠다=La mia camicia è spiegazzata, devo stirarla
 다리미판 좀 펴 줘=Preparami l'asse da stiro
@@ -49056,3 +49049,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 국수 삶았으면 찬물에 헹궈서 채반에 받쳐=Dopo aver lessato le tagliatelle, sciacquatele in acqua fredda e scolatele nello scolapasta
 채반 구멍에 밥알이 끼었어=I chicchi di riso sono rimasti incastrati nei fori dello scolapasta
 큰 채반 하나 사야겠어=Dovrei comprare uno scolapasta grande
+
+# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
+국자로 국 좀 떠 줘=Usa il mestolo per versare un po' di zuppa in una ciotola
+건더기도 좀 많이 줘=Dammi anche molta carne e verdure
+국자 어디 갔지=Dov'è finito il mestolo?
+국물 흘리지 않게 천천히 옮겨=Trasportalo lentamente per non versare la zuppa
+국자 냄비에 걸쳐 놔=Appoggia il mestolo lungo il bordo della pentola

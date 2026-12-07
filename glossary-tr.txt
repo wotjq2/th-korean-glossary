@@ -45525,13 +45525,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 요즘은 사진을 다 폰에만 저장하잖아=Bugünlerde telefonlarımızda yalnızca fotoğraf saklıyoruz
 엄마가 사진첩을 소중히 간직하고 계셔=Annem fotoğraf albümünü çok dikkatli tutuyor
 
-# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
-국자로 국 좀 떠 줘=Benim için bir kaseye biraz çorba almak için kepçeyi kullan
-건더기도 좀 많이 줘=Bana da bol bol et ve sebze ver
-국자 어디 갔지=Kepçe nereye gitti?
-국물 흘리지 않게 천천히 옮겨=Çorbayı dökmemek için yavaşça taşıyın
-국자 냄비에 걸쳐 놔=Kepçeyi tencerenin kenarına yerleştirin
-
 # --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
 셔츠가 구겨졌어, 다려야겠다=Gömleğim buruşmuş, ütülemem gerekiyor
 다리미판 좀 펴 줘=Ütü masasını benim için ayarla
@@ -45585,3 +45578,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 국수 삶았으면 찬물에 헹궈서 채반에 받쳐=Erişteleri haşladıktan sonra soğuk suyla yıkayıp süzgeçte süzün.
 채반 구멍에 밥알이 끼었어=Kevgir deliklerine pirinç taneleri sıkıştı
 큰 채반 하나 사야겠어=Büyük bir kevgir almalıyım
+
+# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
+국자로 국 좀 떠 줘=Benim için bir kaseye biraz çorba almak için kepçeyi kullan
+건더기도 좀 많이 줘=Bana da bol bol et ve sebze ver
+국자 어디 갔지=Kepçe nereye gitti?
+국물 흘리지 않게 천천히 옮겨=Çorbayı dökmemek için yavaşça taşıyın
+국자 냄비에 걸쳐 놔=Kepçeyi tencerenin kenarına yerleştirin

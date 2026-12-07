@@ -51601,13 +51601,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 요즘은 사진을 다 폰에만 저장하잖아=W dzisiejszych czasach zdjęcia przechowujemy wyłącznie w telefonach
 엄마가 사진첩을 소중히 간직하고 계셔=Mama bardzo starannie przechowuje album ze zdjęciami
 
-# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
-국자로 국 좀 떠 줘=Za pomocą chochli nabierz dla mnie trochę zupy do miski
-건더기도 좀 많이 줘=Daj mi też dużo mięsa i warzyw
-국자 어디 갔지=Gdzie poszła chochla?
-국물 흘리지 않게 천천히 옮겨=Noś go powoli, aby nie rozlać zupy
-국자 냄비에 걸쳐 놔=Połóż chochlę na krawędzi garnka
-
 # --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
 셔츠가 구겨졌어, 다려야겠다=Moja koszula jest pognieciona, muszę ją wyprasować
 다리미판 좀 펴 줘=Przygotuj dla mnie deskę do prasowania
@@ -51663,3 +51656,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 국수 삶았으면 찬물에 헹궈서 채반에 받쳐=Makaron po ugotowaniu opłucz go w zimnej wodzie i odcedź na durszlaku
 채반 구멍에 밥알이 끼었어=Ziarna ryżu utknęły w otworach durszlaka
 큰 채반 하나 사야겠어=Powinienem kupić duży durszlak
+
+# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
+국자로 국 좀 떠 줘=Za pomocą chochli nabierz dla mnie trochę zupy do miski
+건더기도 좀 많이 줘=Daj mi też dużo mięsa i warzyw
+국자 어디 갔지=Gdzie poszła chochla?
+국물 흘리지 않게 천천히 옮겨=Noś go powoli, aby nie rozlać zupy
+국자 냄비에 걸쳐 놔=Połóż chochlę na krawędzi garnka

@@ -39072,13 +39072,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 요즘은 사진을 다 폰에만 저장하잖아=Hari ini kami hanya menyimpan gambar pada telefon kami
 엄마가 사진첩을 소중히 간직하고 계셔=Ibu menyimpan album foto itu dengan berhati-hati
 
-# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
-국자로 국 좀 떠 줘=Gunakan senduk untuk mencedok sup ke dalam mangkuk untuk saya
-건더기도 좀 많이 줘=Beri saya banyak daging dan sayur-sayuran juga
-국자 어디 갔지=Mana perginya senduk itu?
-국물 흘리지 않게 천천히 옮겨=Bawa perlahan-lahan supaya sup tidak tumpah
-국자 냄비에 걸쳐 놔=Letakkan senduk di sepanjang tepi periuk
-
 # --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
 셔츠가 구겨졌어, 다려야겠다=Baju saya berkedut, saya perlu menggosoknya
 다리미판 좀 펴 줘=Sediakan papan seterika untuk saya
@@ -39132,3 +39125,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 국수 삶았으면 찬물에 헹궈서 채반에 받쳐=Selepas mendidih mee, bilas dalam air sejuk dan toskan dalam colander
 채반 구멍에 밥알이 끼었어=Biji-bijian beras tersangkut dalam lubang colander
 큰 채반 하나 사야겠어=Saya patut beli colander besar
+
+# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
+국자로 국 좀 떠 줘=Gunakan senduk untuk mencedok sup ke dalam mangkuk untuk saya
+건더기도 좀 많이 줘=Beri saya banyak daging dan sayur-sayuran juga
+국자 어디 갔지=Mana perginya senduk itu?
+국물 흘리지 않게 천천히 옮겨=Bawa perlahan-lahan supaya sup tidak tumpah
+국자 냄비에 걸쳐 놔=Letakkan senduk di sepanjang tepi periuk

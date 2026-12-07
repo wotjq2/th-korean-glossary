@@ -50920,13 +50920,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 요즘은 사진을 다 폰에만 저장하잖아=Hoje em dia só guardamos fotos em nossos telefones
 엄마가 사진첩을 소중히 간직하고 계셔=Mamãe guarda o álbum de fotos com muito cuidado
 
-# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
-국자로 국 좀 떠 줘=Use a concha para colocar um pouco de sopa em uma tigela para mim
-건더기도 좀 많이 줘=Dê-me muita carne e vegetais também
-국자 어디 갔지=Para onde foi a concha?
-국물 흘리지 않게 천천히 옮겨=Leve devagar para não derramar a sopa
-국자 냄비에 걸쳐 놔=Coloque a concha na borda da panela
-
 # --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
 셔츠가 구겨졌어, 다려야겠다=Minha camisa está amassada, preciso passá-la
 다리미판 좀 펴 줘=Prepare a tábua de passar para mim
@@ -50980,3 +50973,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 국수 삶았으면 찬물에 헹궈서 채반에 받쳐=Depois de ferver o macarrão, enxágue-o em água fria e escorra na peneira
 채반 구멍에 밥알이 끼었어=Grãos de arroz ficaram presos nos buracos da peneira
 큰 채반 하나 사야겠어=Eu deveria comprar uma peneira grande
+
+# --- 대화 2319: 메신저 자주 쓰는 말 2199 (영화 대사 — 국자) (2026-12-07) ---
+국자로 국 좀 떠 줘=Use a concha para colocar um pouco de sopa em uma tigela para mim
+건더기도 좀 많이 줘=Dê-me muita carne e vegetais também
+국자 어디 갔지=Para onde foi a concha?
+국물 흘리지 않게 천천히 옮겨=Leve devagar para não derramar a sopa
+국자 냄비에 걸쳐 놔=Coloque a concha na borda da panela
