@@ -52404,3 +52404,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 내 목도리 빌려줄게=Pożyczę ci mój szalik
 목도리 하니까 하나도 안 추워=W szaliku wcale mi nie jest zimno
 목도리로 얼굴 반을 가렸어=Zakryłam pół twarzy szalikiem
+
+# --- 대화 2442: 메신저 자주 쓰는 말 2322 (영화 대사 — 양말) (2026-12-07) ---
+양말에 또 구멍 났네=W mojej skarpetce znów jest dziura
+양말 짝짝이로 신었어=Mam na sobie niedopasowane skarpetki
+양말 뒤집어서 벗어 놓지 마=Nie zostawiaj skarpetek na lewą stronę
+양말 한 짝이 세탁기에서 사라졌어=Jedna skarpetka zniknęła w pralce
+수면 양말 신고 자면 따뜻해=Spanie w puszystych skarpetkach zapewnia ciepło
