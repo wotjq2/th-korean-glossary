@@ -51450,13 +51450,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 심이 걸려서 안 나와=Zszywki zacięły się i nie wyjdą
 스테이플러 심 빼는 거 어디 있어=Gdzie jest rozszywacz?
 
-# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
-중요한 부분에 형광펜 칠해=Użyj rozświetlacza na ważnych partiach
-다 칠하면 뭐가 중요한지 모르잖아=Jeśli wszystko podkreślisz, nie będziesz wiedział, co jest ważne
-형광펜이 뒷장까지 번졌어=Atrament zakreślacza przedostał się przez papier na tył strony
-색깔별로 정리하니까 보기 편해=Sortowanie według kolorów ułatwia czytanie
-형광펜 뚜껑 닫아, 말라=Załóż skuwkę z powrotem na rozświetlacz, wyschnie
-
 # --- 대화 2305: 메신저 자주 쓰는 말 2185 (영화 대사 — 빨래집게) (2026-12-07) ---
 빨래집게로 꼭 집어 놔, 바람에 날아가=Przypnij go ciasno spinaczami do bielizny, w przeciwnym razie wiatr go rozwieje
 빨래집게가 하나도 없네=Nie pozostał ani jeden spinacz do bielizny
@@ -51518,3 +51511,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 너무 뾰족하게 깎으면 심이 부러져=Jeśli za bardzo zaostrzysz ołówek, jego końcówka pęknie
 연필깎이 통 좀 비워=Usuń wióry z temperówki
 연필이 몽당연필이 됐어=Ołówek zamienił się w malutki kikut
+
+# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
+중요한 부분에 형광펜 칠해=Użyj rozświetlacza na ważnych partiach
+형광펜이 뒷장까지 번졌어=Atrament zakreślacza przedostał się przez papier na tył strony
+색깔별로 정리하니까 보기 편해=Sortowanie według kolorów ułatwia czytanie
+형광펜 뚜껑 닫아, 말라=Załóż skuwkę z powrotem na rozświetlacz, wyschnie

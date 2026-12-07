@@ -50768,13 +50768,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 심이 걸려서 안 나와=Os grampos estão presos, então não sairão
 스테이플러 심 빼는 거 어디 있어=Onde está o removedor de grampos?
 
-# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
-중요한 부분에 형광펜 칠해=Use um marcador nas partes importantes
-다 칠하면 뭐가 중요한지 모르잖아=Se você destacar tudo, não saberá o que é importante
-형광펜이 뒷장까지 번졌어=A tinta do marcador passou pelo papel até o verso da página
-색깔별로 정리하니까 보기 편해=Classificar por cor facilita a leitura
-형광펜 뚜껑 닫아, 말라=Coloque a tampa de volta no marcador, ela vai secar
-
 # --- 대화 2305: 메신저 자주 쓰는 말 2185 (영화 대사 — 빨래집게) (2026-12-07) ---
 빨래집게로 꼭 집어 놔, 바람에 날아가=Prenda-o firmemente com prendedores de roupa, ou o vento irá levá-lo embora
 빨래집게가 하나도 없네=Não sobrou um único prendedor de roupa
@@ -50835,3 +50828,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 연필깎이 통 좀 비워=Esvazie as aparas do apontador de lápis
 칼로 깎으니까 모양이 엉망이야=Afiei o lápis com uma faca, então parece uma bagunça
 연필이 몽당연필이 됐어=O lápis se transformou em um pequeno toco
+
+# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
+중요한 부분에 형광펜 칠해=Use um marcador nas partes importantes
+다 칠하면 뭐가 중요한지 모르잖아=Se você destacar tudo, não saberá o que é importante
+형광펜이 뒷장까지 번졌어=A tinta do marcador passou pelo papel até o verso da página
+색깔별로 정리하니까 보기 편해=Classificar por cor facilita a leitura
+형광펜 뚜껑 닫아, 말라=Coloque a tampa de volta no marcador, ela vai secar

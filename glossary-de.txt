@@ -52727,13 +52727,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 심이 걸려서 안 나와=Die Heftklammern sind verklemmt, sodass sie nicht herauskommen
 스테이플러 심 빼는 거 어디 있어=Wo ist der Klammerentferner?
 
-# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
-중요한 부분에 형광펜 칠해=Benutzen Sie einen Textmarker an den wichtigen Stellen
-다 칠하면 뭐가 중요한지 모르잖아=Wenn Sie alles hervorheben, wissen Sie nicht, was wichtig ist
-형광펜이 뒷장까지 번졌어=Die Textmarkertinte drang durch das Papier bis zur Rückseite der Seite
-색깔별로 정리하니까 보기 편해=Die Sortierung nach Farben erleichtert die Lesbarkeit
-형광펜 뚜껑 닫아, 말라=Setzen Sie die Kappe wieder auf den Textmarker, er trocknet aus
-
 # --- 대화 2305: 메신저 자주 쓰는 말 2185 (영화 대사 — 빨래집게) (2026-12-07) ---
 빨래집게로 꼭 집어 놔, 바람에 날아가=Befestigen Sie es mit Wäscheklammern fest, sonst bläst der Wind es weg
 빨래집게가 하나도 없네=Es ist keine einzige Wäscheklammer mehr übrig
@@ -52796,3 +52789,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 연필깎이 통 좀 비워=Leeren Sie die Späne aus dem Bleistiftspitzer
 칼로 깎으니까 모양이 엉망이야=Ich habe den Bleistift mit einem Messer angespitzt, daher sieht es aus wie ein Durcheinander
 연필이 몽당연필이 됐어=Der Bleistift ist zu einem winzigen Stummel geworden
+
+# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
+중요한 부분에 형광펜 칠해=Benutzen Sie einen Textmarker an den wichtigen Stellen
+다 칠하면 뭐가 중요한지 모르잖아=Wenn Sie alles hervorheben, wissen Sie nicht, was wichtig ist
+형광펜이 뒷장까지 번졌어=Die Textmarkertinte drang durch das Papier bis zur Rückseite der Seite
+색깔별로 정리하니까 보기 편해=Die Sortierung nach Farben erleichtert die Lesbarkeit
+형광펜 뚜껑 닫아, 말라=Setzen Sie die Kappe wieder auf den Textmarker, er trocknet aus
