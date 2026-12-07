@@ -52397,3 +52397,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 장갑 안 끼면 손 얼어=Twoje ręce zamarzną, jeśli nie będziesz nosić rękawiczek
 털장갑 따뜻하다=Te wełniane rękawiczki są ciepłe
 엄마가 뜬 장갑이야=Moja mama zrobiła na drutach te rękawiczki
+
+# --- 대화 2441: 메신저 자주 쓰는 말 2321 (영화 대사 — 목도리) (2026-12-07) ---
+목도리 단단히 두르고 나가=Przed wyjściem szczelnie owiń szalik
+이 목도리 까끌까끌해서 목이 가려워=Ten szalik drapie i swędzi mnie szyja
+내 목도리 빌려줄게=Pożyczę ci mój szalik
+목도리 하니까 하나도 안 추워=W szaliku wcale mi nie jest zimno
+목도리로 얼굴 반을 가렸어=Zakryłam pół twarzy szalikiem

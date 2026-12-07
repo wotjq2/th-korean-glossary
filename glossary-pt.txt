@@ -51719,3 +51719,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 장갑 안 끼면 손 얼어=Suas mãos congelarão se você não usar luvas
 털장갑 따뜻하다=Estas luvas de lã são quentes
 엄마가 뜬 장갑이야=Minha mãe tricotou essas luvas
+
+# --- 대화 2441: 메신저 자주 쓰는 말 2321 (영화 대사 — 목도리) (2026-12-07) ---
+목도리 단단히 두르고 나가=Enrole bem o lenço antes de sair
+이 목도리 까끌까끌해서 목이 가려워=Este lenço arranha e faz meu pescoço coçar
+내 목도리 빌려줄게=vou te emprestar meu lenço
+목도리 하니까 하나도 안 추워=Com um lenço, não estou com frio
+목도리로 얼굴 반을 가렸어=Cobri metade do meu rosto com meu lenço

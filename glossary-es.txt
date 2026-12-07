@@ -77041,3 +77041,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 장갑 안 끼면 손 얼어=Se te congelarán las manos si no usas guantes
 털장갑 따뜻하다=Estos guantes de lana son calentitos
 엄마가 뜬 장갑이야=Mi mamá tejió estos guantes
+
+# --- 대화 2441: 메신저 자주 쓰는 말 2321 (영화 대사 — 목도리) (2026-12-07) ---
+목도리 단단히 두르고 나가=Envuelve bien tu bufanda antes de salir.
+내 목도리 빌려줄게=te prestaré mi bufanda
+목도리 하니까 하나도 안 추워=Con bufanda puesta no tengo nada de frio
+목도리로 얼굴 반을 가렸어=Me cubrí la mitad de la cara con mi bufanda.
