@@ -49078,13 +49078,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 흰 옷이랑 색깔 옷은 따로 담아=Tieni separati i vestiti bianchi e quelli colorati
 주머니에 휴지 있는지 확인했어=Hai controllato se nelle tasche sono presenti i fazzoletti?
 
-# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
-넘어져서 무릎이 까졌어=Sono caduto e mi sono sbucciato il ginocchio
-반창고 있어=Hai un cerotto?
-캐릭터 반창고 붙여 줄게=Ti metterò sopra un cerotto con i personaggi dei cartoni animati
-반창고 뗄 때 아파=Fa male quando togli la benda
-물 닿으면 반창고 새로 갈아=Cambia la benda se si bagna
-
 # --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
 체온계 어디 뒀어=Dove hai messo il termometro?
 열 좀 재 보자=Lascia che ti misuri la temperatura
@@ -49105,3 +49098,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 걸레랑 행주는 따로 빨아=Lavare separatamente gli stracci e gli strofinacci
 물걸레질하니까 발바닥이 깨끗해=Dopo aver lavato, la pianta dei piedi rimane pulita
 걸레에서 쉰내 나=Lo straccio per pavimenti ha un odore acre
+
+# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
+넘어져서 무릎이 까졌어=Sono caduto e mi sono sbucciato il ginocchio
+반창고 있어=Hai un cerotto?
+캐릭터 반창고 붙여 줄게=Ti metterò sopra un cerotto con i personaggi dei cartoni animati
+반창고 뗄 때 아파=Fa male quando togli la benda
+물 닿으면 반창고 새로 갈아=Cambia la benda se si bagna

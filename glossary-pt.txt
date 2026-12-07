@@ -51003,13 +51003,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 흰 옷이랑 색깔 옷은 따로 담아=Mantenha as roupas brancas e as roupas coloridas separadas
 주머니에 휴지 있는지 확인했어=Você checou os bolsos em busca de lenços?
 
-# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
-넘어져서 무릎이 까졌어=Eu caí e ralei meu joelho
-반창고 있어=Você tem um band-aid?
-캐릭터 반창고 붙여 줄게=Vou colocar um band-aid com personagens de desenhos animados para você
-반창고 뗄 때 아파=Dói quando você tira o curativo
-물 닿으면 반창고 새로 갈아=Troque o curativo se molhar
-
 # --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
 체온계 어디 뒀어=Onde você colocou o termômetro?
 열 좀 재 보자=Deixe-me medir sua temperatura
@@ -51029,3 +51022,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 걸레랑 행주는 따로 빨아=Lave os panos de chão e os panos de prato separadamente
 물걸레질하니까 발바닥이 깨끗해=Depois de esfregar, a planta dos meus pés permanece limpa
 걸레에서 쉰내 나=O pano de chão tem um cheiro azedo
+
+# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
+넘어져서 무릎이 까졌어=Eu caí e ralei meu joelho
+반창고 있어=Você tem um band-aid?
+캐릭터 반창고 붙여 줄게=Vou colocar um band-aid com personagens de desenhos animados para você
+반창고 뗄 때 아파=Dói quando você tira o curativo
+물 닿으면 반창고 새로 갈아=Troque o curativo se molhar

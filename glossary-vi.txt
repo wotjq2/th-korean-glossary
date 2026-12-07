@@ -69330,12 +69330,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 흰 옷이랑 색깔 옷은 따로 담아=Giữ quần áo trắng và quần áo màu riêng biệt
 주머니에 휴지 있는지 확인했어=Bạn đã kiểm tra túi khăn giấy chưa?
 
-# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
-넘어져서 무릎이 까졌어=Tôi bị ngã và trầy xước đầu gối
-캐릭터 반창고 붙여 줄게=Tôi sẽ dán một miếng băng cá nhân có hình các nhân vật hoạt hình cho bạn
-반창고 뗄 때 아파=Đau khi tháo băng ra
-물 닿으면 반창고 새로 갈아=Thay băng nếu bị ướt
-
 # --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
 체온계 어디 뒀어=Bạn đã đặt nhiệt kế ở đâu?
 열 좀 재 보자=Hãy để tôi đo nhiệt độ cho bạn
@@ -69356,3 +69350,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 걸레랑 행주는 따로 빨아=Giặt riêng giẻ lau sàn và khăn lau bát đĩa
 물걸레질하니까 발바닥이 깨끗해=Lau xong lòng bàn chân luôn sạch sẽ
 걸레에서 쉰내 나=Giẻ lau sàn có mùi chua
+
+# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
+넘어져서 무릎이 까졌어=Tôi bị ngã và trầy xước đầu gối
+캐릭터 반창고 붙여 줄게=Tôi sẽ dán một miếng băng cá nhân có hình các nhân vật hoạt hình cho bạn
+반창고 뗄 때 아파=Đau khi tháo băng ra
+물 닿으면 반창고 새로 갈아=Thay băng nếu bị ướt

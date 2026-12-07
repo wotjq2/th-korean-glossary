@@ -45607,13 +45607,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 흰 옷이랑 색깔 옷은 따로 담아=Beyaz çamaşırlarla renkli çamaşırları ayrı tutun
 주머니에 휴지 있는지 확인했어=Ceplerde mendil olup olmadığını kontrol ettin mi?
 
-# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
-넘어져서 무릎이 까졌어=Düştüm ve dizimi sıyırdım
-반창고 있어=Yara bandın var mı?
-캐릭터 반창고 붙여 줄게=Senin için üzerine çizgi film karakterleri olan bir yara bandı koyacağım
-반창고 뗄 때 아파=Bandajı çıkarırken acıyor
-물 닿으면 반창고 새로 갈아=Bandajın ıslanması durumunda değiştirin
-
 # --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
 체온계 어디 뒀어=Termometreyi nereye koydun?
 열 좀 재 보자=Ateşini ölçeyim
@@ -45634,3 +45627,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 걸레랑 행주는 따로 빨아=Yer bezlerini ve bulaşık havlularını ayrı ayrı yıkayın
 물걸레질하니까 발바닥이 깨끗해=Paspastan sonra ayaklarımın altları temiz kalıyor
 걸레에서 쉰내 나=Yer bezinin ekşi bir kokusu var
+
+# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
+넘어져서 무릎이 까졌어=Düştüm ve dizimi sıyırdım
+반창고 있어=Yara bandın var mı?
+캐릭터 반창고 붙여 줄게=Senin için üzerine çizgi film karakterleri olan bir yara bandı koyacağım
+반창고 뗄 때 아파=Bandajı çıkarırken acıyor
+물 닿으면 반창고 새로 갈아=Bandajın ıslanması durumunda değiştirin

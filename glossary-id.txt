@@ -66441,13 +66441,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 흰 옷이랑 색깔 옷은 따로 담아=Pisahkan pakaian putih dan pakaian berwarna
 주머니에 휴지 있는지 확인했어=Apakah Anda memeriksa kantong untuk mencari tisu?
 
-# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
-넘어져서 무릎이 까졌어=Aku terjatuh dan lututku tergores
-반창고 있어=Apakah Anda memiliki plester?
-캐릭터 반창고 붙여 줄게=Saya akan memasangkan plester dengan karakter kartun di atasnya untuk Anda
-반창고 뗄 때 아파=Rasanya sakit saat Anda melepas perbannya
-물 닿으면 반창고 새로 갈아=Ganti perban jika basah
-
 # --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
 체온계 어디 뒀어=Di mana Anda meletakkan termometer?
 열 좀 재 보자=Biarkan saya mengukur suhu tubuh Anda
@@ -66467,3 +66460,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 걸레랑 행주는 따로 빨아=Cuci kain lap lantai dan handuk piring secara terpisah
 물걸레질하니까 발바닥이 깨끗해=Setelah mengepel, bagian bawah kaki saya tetap bersih
 걸레에서 쉰내 나=Kain lantai berbau asam
+
+# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
+넘어져서 무릎이 까졌어=Aku terjatuh dan lututku tergores
+반창고 있어=Apakah Anda memiliki plester?
+캐릭터 반창고 붙여 줄게=Saya akan memasangkan plester dengan karakter kartun di atasnya untuk Anda
+반창고 뗄 때 아파=Rasanya sakit saat Anda melepas perbannya
+물 닿으면 반창고 새로 갈아=Ganti perban jika basah

@@ -34883,13 +34883,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 흰 옷이랑 색깔 옷은 따로 담아=Panatilihing hiwalay ang mga puting damit at mga kulay na damit
 주머니에 휴지 있는지 확인했어=Sinuri mo ba ang mga bulsa kung may tissue?
 
-# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
-넘어져서 무릎이 까졌어=Natumba ako at napahawak sa tuhod ko
-반창고 있어=May band-aid ka ba?
-캐릭터 반창고 붙여 줄게=Maglalagay ako ng band-aid na may mga cartoon character para sa iyo
-반창고 뗄 때 아파=Masakit kapag tinanggal mo ang benda
-물 닿으면 반창고 새로 갈아=Baguhin ang bendahe kung ito ay nabasa
-
 # --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
 체온계 어디 뒀어=Saan mo inilagay ang thermometer?
 열 좀 재 보자=Hayaan mong kunin ko ang iyong temperatura
@@ -34909,3 +34902,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 걸레랑 행주는 따로 빨아=Hugasan nang hiwalay ang mga basahan sa sahig at ang mga tuwalya sa pinggan
 물걸레질하니까 발바닥이 깨끗해=Pagkatapos maglinis, nananatiling malinis ang ilalim ng aking mga paa
 걸레에서 쉰내 나=Ang basahan sa sahig ay may maasim na amoy
+
+# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
+넘어져서 무릎이 까졌어=Natumba ako at napahawak sa tuhod ko
+반창고 있어=May band-aid ka ba?
+캐릭터 반창고 붙여 줄게=Maglalagay ako ng band-aid na may mga cartoon character para sa iyo
+반창고 뗄 때 아파=Masakit kapag tinanggal mo ang benda
+물 닿으면 반창고 새로 갈아=Baguhin ang bendahe kung ito ay nabasa

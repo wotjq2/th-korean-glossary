@@ -52965,13 +52965,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 흰 옷이랑 색깔 옷은 따로 담아=Bewahren Sie weiße und farbige Kleidung getrennt auf
 주머니에 휴지 있는지 확인했어=Haben Sie in den Taschen nach Taschentüchern gesucht?
 
-# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
-넘어져서 무릎이 까졌어=Ich bin gestürzt und habe mir das Knie aufgeschürft
-반창고 있어=Hast du ein Pflaster?
-캐릭터 반창고 붙여 줄게=Ich werde für Sie ein Pflaster mit Comicfiguren darauf kleben
-반창고 뗄 때 아파=Es tut weh, wenn man den Verband abzieht
-물 닿으면 반창고 새로 갈아=Wechseln Sie den Verband, wenn er nass wird
-
 # --- 대화 2339: 메신저 자주 쓰는 말 2219 (영화 대사 — 체온계) (2026-12-07) ---
 체온계 어디 뒀어=Wo hast du das Thermometer hingelegt?
 열 좀 재 보자=Lassen Sie mich Ihre Temperatur messen
@@ -52991,3 +52984,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 걸레랑 행주는 따로 빨아=Waschen Sie die Bodenlappen und die Geschirrtücher separat
 물걸레질하니까 발바닥이 깨끗해=Nach dem Wischen bleiben meine Fußsohlen sauber
 걸레에서 쉰내 나=Der Bodenlappen hat einen säuerlichen Geruch
+
+# --- 대화 2338: 메신저 자주 쓰는 말 2218 (영화 대사 — 반창고) (2026-12-07) ---
+넘어져서 무릎이 까졌어=Ich bin gestürzt und habe mir das Knie aufgeschürft
+반창고 있어=Hast du ein Pflaster?
+캐릭터 반창고 붙여 줄게=Ich werde für Sie ein Pflaster mit Comicfiguren darauf kleben
+반창고 뗄 때 아파=Es tut weh, wenn man den Verband abzieht
+물 닿으면 반창고 새로 갈아=Wechseln Sie den Verband, wenn er nass wird
