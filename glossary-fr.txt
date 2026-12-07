@@ -76676,13 +76676,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 바람에 모자가 날아갔어=Le vent a emporté mon chapeau
 실내에서는 모자 벗어=Enlève ton chapeau à l'intérieur
 
-# --- 대화 2393: 메신저 자주 쓰는 말 2273 (영화 대사 — 마스크) (2026-12-07) ---
-마스크 쓰니까 안경에 김 서려=Mes lunettes s'embuent quand je porte un masque
-마스크 끈 때문에 귀가 아파=Les sangles du masque me font mal aux oreilles
-감기 걸렸으면 마스크 써=Portez un masque si vous avez un rhume
-마스크를 턱에 걸치지 마=Ne tirez pas votre masque jusqu'à votre menton
-마스크 새 거 있어=Avez-vous un nouveau masque facial?
-
 # --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
 들어올 때 손 소독제 발라=Utilisez un désinfectant pour les mains lorsque vous entrez
 손 소독제 바르니까 손이 끈적해=Mes mains sont collantes après le désinfectant pour les mains
@@ -76724,3 +76717,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 넥타이 너무 꽉 매서 숨 막혀=Ma cravate est si serrée que je peux à peine respirer
 면접 볼 때 넥타이 매야 돼=Dois-je porter une cravate pour l'entretien ?
 아빠 생일 선물로 넥타이 샀어=J'ai acheté une cravate à papa pour son anniversaire
+
+# --- 대화 2393: 메신저 자주 쓰는 말 2273 (영화 대사 — 마스크) (2026-12-07) ---
+마스크 쓰니까 안경에 김 서려=Mes lunettes s'embuent quand je porte un masque
+마스크 끈 때문에 귀가 아파=Les sangles du masque me font mal aux oreilles
+감기 걸렸으면 마스크 써=Portez un masque si vous avez un rhume
+마스크를 턱에 걸치지 마=Ne tirez pas votre masque jusqu'à votre menton
+마스크 새 거 있어=Avez-vous un nouveau masque facial?

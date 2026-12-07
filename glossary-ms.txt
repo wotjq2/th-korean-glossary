@@ -39514,13 +39514,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 바람에 모자가 날아갔어=Angin menerbangkan topi saya
 실내에서는 모자 벗어=Tanggalkan topi anda di dalam rumah
 
-# --- 대화 2393: 메신저 자주 쓰는 말 2273 (영화 대사 — 마스크) (2026-12-07) ---
-마스크 쓰니까 안경에 김 서려=Cermin mata saya berkabus apabila saya memakai topeng muka
-마스크 끈 때문에 귀가 아파=Tali topeng muka membuatkan telinga saya sakit
-감기 걸렸으면 마스크 써=Pakai topeng muka jika anda selsema
-마스크를 턱에 걸치지 마=Jangan tarik topeng muka anda hingga ke dagu
-마스크 새 거 있어=Adakah anda mempunyai topeng muka baru?
-
 # --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
 들어올 때 손 소독제 발라=Gunakan pembersih tangan apabila anda masuk
 손 소독제 바르니까 손이 끈적해=Tangan saya rasa melekit selepas hand sanitizer
@@ -39561,3 +39554,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 넥타이 너무 꽉 매서 숨 막혀=Tali leher saya sangat ketat sehingga saya sukar bernafas
 면접 볼 때 넥타이 매야 돼=Adakah saya perlu memakai tali leher untuk temu duga?
 아빠 생일 선물로 넥타이 샀어=Saya membelikan ayah tali leher untuk hari lahirnya
+
+# --- 대화 2393: 메신저 자주 쓰는 말 2273 (영화 대사 — 마스크) (2026-12-07) ---
+마스크 쓰니까 안경에 김 서려=Cermin mata saya berkabus apabila saya memakai topeng muka
+마스크 끈 때문에 귀가 아파=Tali topeng muka membuatkan telinga saya sakit
+감기 걸렸으면 마스크 써=Pakai topeng muka jika anda selsema
+마스크를 턱에 걸치지 마=Jangan tarik topeng muka anda hingga ke dagu
+마스크 새 거 있어=Adakah anda mempunyai topeng muka baru?

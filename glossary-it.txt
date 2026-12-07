@@ -49439,13 +49439,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 바람에 모자가 날아갔어=Il vento mi ha portato via il cappello
 실내에서는 모자 벗어=Togliti il cappello in casa
 
-# --- 대화 2393: 메신저 자주 쓰는 말 2273 (영화 대사 — 마스크) (2026-12-07) ---
-마스크 쓰니까 안경에 김 서려=I miei occhiali si appannano quando indosso una maschera
-마스크 끈 때문에 귀가 아파=Le cinghie della maschera facciale mi fanno male alle orecchie
-감기 걸렸으면 마스크 써=Indossa una maschera se hai il raffreddore
-마스크를 턱에 걸치지 마=Non abbassare la maschera fino al mento
-마스크 새 거 있어=Hai una nuova maschera per il viso?
-
 # --- 대화 2394: 메신저 자주 쓰는 말 2274 (영화 대사 — 손 소독제) (2026-12-07) ---
 들어올 때 손 소독제 발라=Usa il disinfettante per le mani quando entri
 손 소독제 바르니까 손이 끈적해=Le mie mani sembrano appiccicose dopo il disinfettante per le mani
@@ -49487,3 +49480,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 넥타이 너무 꽉 매서 숨 막혀=La mia cravatta è così stretta che quasi non riesco a respirare
 면접 볼 때 넥타이 매야 돼=È necessario indossare la cravatta per il colloquio?
 아빠 생일 선물로 넥타이 샀어=Ho comprato a papà una cravatta per il suo compleanno
+
+# --- 대화 2393: 메신저 자주 쓰는 말 2273 (영화 대사 — 마스크) (2026-12-07) ---
+마스크 쓰니까 안경에 김 서려=I miei occhiali si appannano quando indosso una maschera
+마스크 끈 때문에 귀가 아파=Le cinghie della maschera facciale mi fanno male alle orecchie
+감기 걸렸으면 마스크 써=Indossa una maschera se hai il raffreddore
+마스크를 턱에 걸치지 마=Non abbassare la maschera fino al mento
+마스크 새 거 있어=Hai una nuova maschera per il viso?
