@@ -51511,3 +51511,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 냄비 바닥 다 태웠어=Przypaliłem całe dno garnka
 손잡이 뜨거우니까 장갑 끼고 잡아=Uchwyt jest gorący, dlatego należy go przytrzymać rękawicami kuchennymi
 라면은 양은냄비에 끓여야 맛있어=Ramen najlepiej smakuje ugotowany w cienkim aluminiowym garnku
+
+# --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
+계란이 프라이팬에 눌어붙었어=Jajko przykleiło się do patelni
+팬을 먼저 충분히 달궈=Najpierw dobrze rozgrzej patelnię
+기름 튀니까 뒤로 물러나=Odsuń się, olej się rozpryskuje
+코팅이 다 벗겨졌어, 새로 사야겠다=Zeszła cała powłoka, muszę kupić nową
+팬 한 번 휙 뒤집어 봐=Spróbuj obrócić potrawę, rzucając patelnią
