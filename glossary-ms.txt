@@ -39279,13 +39279,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 쿠션으로 때리지 마=Jangan pukul saya dengan kusyen
 소파에 쿠션이 너무 많아서 앉을 데가 없어=Terdapat terlalu banyak kusyen di atas sofa sehingga tidak ada tempat untuk duduk
 
-# --- 대화 2359: 메신저 자주 쓰는 말 2239 (영화 대사 — 귀마개) (2026-12-07) ---
-윗집 공사 소리 때문에 귀마개 꼈어=Saya memasang penyumbat telinga kerana bunyi pembinaan di tingkat atas
-귀마개 없으면 잠을 못 자=Saya tidak boleh tidur tanpa penyumbat telinga
-코 고는 소리 때문에 귀마개 샀어=Saya membeli penyumbat telinga kerana berdengkur
-귀마개 끼고 있어서 알람을 못 들었어=Saya mempunyai penyumbat telinga, jadi saya tidak mendengar penggera
-비행기 탈 때 귀마개 챙겨=Bawa penyumbat telinga untuk penerbangan
-
 # --- 대화 2360: 메신저 자주 쓰는 말 2240 (영화 대사 — 수면 안대) (2026-12-07) ---
 불빛 때문에 안대 쓰고 자=Saya memakai topeng tidur kerana cahaya
 안대 쓰니까 금방 잠들었어=Saya tertidur serta-merta dengan topeng tidur
@@ -39320,3 +39313,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 오래 앉아 있었더니 엉덩이가 아파=Saya duduk terlalu lama sehingga bahagian bawah saya sakit
 방석이 납작해졌어=Kusyen lantai telah menjadi rata
 방석 위에 고양이가 자리 잡았어=Kucing itu telah duduk di atas kusyen lantai
+
+# --- 대화 2359: 메신저 자주 쓰는 말 2239 (영화 대사 — 귀마개) (2026-12-07) ---
+윗집 공사 소리 때문에 귀마개 꼈어=Saya memasang penyumbat telinga kerana bunyi pembinaan di tingkat atas
+귀마개 없으면 잠을 못 자=Saya tidak boleh tidur tanpa penyumbat telinga
+코 고는 소리 때문에 귀마개 샀어=Saya membeli penyumbat telinga kerana berdengkur
+귀마개 끼고 있어서 알람을 못 들었어=Saya mempunyai penyumbat telinga, jadi saya tidak mendengar penggera
+비행기 탈 때 귀마개 챙겨=Bawa penyumbat telinga untuk penerbangan

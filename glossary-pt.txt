@@ -51129,13 +51129,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 쿠션으로 때리지 마=Não me bata com a almofada
 소파에 쿠션이 너무 많아서 앉을 데가 없어=Há tantas almofadas no sofá que não há onde sentar
 
-# --- 대화 2359: 메신저 자주 쓰는 말 2239 (영화 대사 — 귀마개) (2026-12-07) ---
-윗집 공사 소리 때문에 귀마개 꼈어=Coloquei protetores de ouvido por causa do barulho da construção lá em cima
-귀마개 없으면 잠을 못 자=Não consigo dormir sem protetores de ouvido
-코 고는 소리 때문에 귀마개 샀어=Comprei protetores de ouvido por causa do ronco
-귀마개 끼고 있어서 알람을 못 들었어=Eu estava com protetores de ouvido, então não ouvi o alarme
-비행기 탈 때 귀마개 챙겨=Traga protetores de ouvido para o voo
-
 # --- 대화 2360: 메신저 자주 쓰는 말 2240 (영화 대사 — 수면 안대) (2026-12-07) ---
 불빛 때문에 안대 쓰고 자=Eu uso uma máscara de dormir por causa da luz
 안대 쓰니까 금방 잠들었어=Adormeci imediatamente com a máscara de dormir
@@ -51169,3 +51162,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 오래 앉아 있었더니 엉덩이가 아파=Fiquei sentado por tanto tempo que meu traseiro dói
 방석이 납작해졌어=A almofada do chão ficou plana
 방석 위에 고양이가 자리 잡았어=O gato se acomodou na almofada do chão
+
+# --- 대화 2359: 메신저 자주 쓰는 말 2239 (영화 대사 — 귀마개) (2026-12-07) ---
+윗집 공사 소리 때문에 귀마개 꼈어=Coloquei protetores de ouvido por causa do barulho da construção lá em cima
+귀마개 없으면 잠을 못 자=Não consigo dormir sem protetores de ouvido
+코 고는 소리 때문에 귀마개 샀어=Comprei protetores de ouvido por causa do ronco
+귀마개 끼고 있어서 알람을 못 들었어=Eu estava com protetores de ouvido, então não ouvi o alarme
+비행기 탈 때 귀마개 챙겨=Traga protetores de ouvido para o voo
