@@ -69931,3 +69931,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 캠핑 갈 때 스피커 챙겨=Mang theo loa Bluetooth khi đi cắm trại
 스피커 배터리 다 됐어=Pin loa Bluetooth đã hết
 이 스피커 음질 진짜 좋다=Loa này âm thanh rất hay
+
+# --- 대화 2426: 메신저 자주 쓰는 말 2306 (영화 대사 — 노트북) (2026-12-07) ---
+노트북이 너무 뜨거워=Laptop đang rất nóng
+노트북에 커피 쏟았어=Tôi làm đổ cà phê vào máy tính xách tay của tôi
+노트북 배터리가 금방 닳아=Pin laptop nhanh hết
+노트북 충전기 챙겼어=Bạn đã đóng gói bộ sạc máy tính xách tay?
+카페에서 노트북으로 일해=Tôi làm việc trên máy tính xách tay của mình tại một quán cà phê

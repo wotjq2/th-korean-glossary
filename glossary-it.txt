@@ -49688,3 +49688,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 캠핑 갈 때 스피커 챙겨=Porta l'altoparlante Bluetooth quando andiamo in campeggio
 스피커 배터리 다 됐어=La batteria dell'altoparlante Bluetooth è scarica
 이 스피커 음질 진짜 좋다=Questo altoparlante ha un suono davvero buono
+
+# --- 대화 2426: 메신저 자주 쓰는 말 2306 (영화 대사 — 노트북) (2026-12-07) ---
+노트북이 너무 뜨거워=Il portatile sta diventando davvero caldo
+노트북에 커피 쏟았어=Ho rovesciato il caffè sul mio portatile
+노트북 배터리가 금방 닳아=La batteria del portatile si scarica velocemente
+노트북 충전기 챙겼어=Hai messo in valigia il caricabatterie del portatile?
+카페에서 노트북으로 일해=Lavoro sul mio portatile in un bar

@@ -51615,3 +51615,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 캠핑 갈 때 스피커 챙겨=Traga o alto-falante Bluetooth quando formos acampar
 스피커 배터리 다 됐어=A bateria do alto-falante Bluetooth acabou
 이 스피커 음질 진짜 좋다=Este alto-falante tem um som muito bom
+
+# --- 대화 2426: 메신저 자주 쓰는 말 2306 (영화 대사 — 노트북) (2026-12-07) ---
+노트북이 너무 뜨거워=O laptop está ficando muito quente
+노트북에 커피 쏟았어=Eu derramei café no meu laptop
+노트북 배터리가 금방 닳아=A bateria do laptop acaba rapidamente
+노트북 충전기 챙겼어=Você embalou o carregador do laptop?
+카페에서 노트북으로 일해=Eu trabalho no meu laptop em um café

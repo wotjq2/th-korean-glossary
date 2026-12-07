@@ -52292,3 +52292,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 캠핑 갈 때 스피커 챙겨=Gdy jedziemy na kemping, zabierz ze sobą głośnik Bluetooth
 스피커 배터리 다 됐어=Bateria głośnika Bluetooth jest wyczerpana
 이 스피커 음질 진짜 좋다=Ten głośnik ma naprawdę dobry dźwięk
+
+# --- 대화 2426: 메신저 자주 쓰는 말 2306 (영화 대사 — 노트북) (2026-12-07) ---
+노트북이 너무 뜨거워=Laptop bardzo się nagrzewa
+노트북에 커피 쏟았어=Wylałem kawę na laptopa
+노트북 배터리가 금방 닳아=Bateria laptopa szybko się rozładowuje
+노트북 충전기 챙겼어=Spakowałeś ładowarkę do laptopa?
+카페에서 노트북으로 일해=Pracuję na laptopie w kawiarni

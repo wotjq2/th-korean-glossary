@@ -82875,3 +82875,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 캠핑 갈 때 스피커 챙겨=Bring the Bluetooth speaker when we go camping
 스피커 배터리 다 됐어=The Bluetooth speaker battery is dead
 이 스피커 음질 진짜 좋다=This speaker has really good sound
+
+# --- 대화 2426: 메신저 자주 쓰는 말 2306 (영화 대사 — 노트북) (2026-12-07) ---
+노트북이 너무 뜨거워=The laptop is getting really hot
+노트북에 커피 쏟았어=I spilled coffee on my laptop
+노트북 배터리가 금방 닳아=The laptop battery runs down fast
+노트북 충전기 챙겼어=Did you pack the laptop charger?
+카페에서 노트북으로 일해=I work on my laptop at a cafe

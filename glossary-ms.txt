@@ -39764,3 +39764,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 캠핑 갈 때 스피커 챙겨=Bawa pembesar suara Bluetooth apabila kita pergi berkhemah
 스피커 배터리 다 됐어=Bateri pembesar suara Bluetooth mati
 이 스피커 음질 진짜 좋다=Pembesar suara ini mempunyai bunyi yang sangat bagus
+
+# --- 대화 2426: 메신저 자주 쓰는 말 2306 (영화 대사 — 노트북) (2026-12-07) ---
+노트북이 너무 뜨거워=Komputer riba semakin panas
+노트북에 커피 쏟았어=Saya menumpahkan kopi pada komputer riba saya
+노트북 배터리가 금방 닳아=Bateri komputer riba cepat habis
+노트북 충전기 챙겼어=Adakah anda mengemas pengecas komputer riba?
+카페에서 노트북으로 일해=Saya bekerja pada komputer riba saya di sebuah kafe
