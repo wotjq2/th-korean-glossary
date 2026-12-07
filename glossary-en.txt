@@ -82386,13 +82386,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 쿠션으로 때리지 마=Do not hit me with the cushion
 소파에 쿠션이 너무 많아서 앉을 데가 없어=There are so many cushions on the sofa that there is nowhere to sit
 
-# --- 대화 2358: 메신저 자주 쓰는 말 2238 (영화 대사 — 방석) (2026-12-07) ---
-손님 오시니까 방석 좀 꺼내=Guests are coming, so bring out the floor cushions
-바닥이 차니까 방석 깔고 앉아=The floor is cold, so sit on a cushion
-오래 앉아 있었더니 엉덩이가 아파=I sat for so long that my bottom hurts
-방석이 납작해졌어=The floor cushion has gone flat
-방석 위에 고양이가 자리 잡았어=The cat has settled down on the floor cushion
-
 # --- 대화 2359: 메신저 자주 쓰는 말 2239 (영화 대사 — 귀마개) (2026-12-07) ---
 윗집 공사 소리 때문에 귀마개 꼈어=I put in earplugs because of the construction noise upstairs
 귀마개 없으면 잠을 못 자=I cannot sleep without earplugs
@@ -82427,3 +82420,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 토너가 떨어져서 글씨가 흐려=The toner ran out, so the text is faint
 복사기 앞에 줄이 길어=There is a long line in front of the copier
 원본 놓고 오면 어떡해=Why did you leave the original in the copier?
+
+# --- 대화 2358: 메신저 자주 쓰는 말 2238 (영화 대사 — 방석) (2026-12-07) ---
+손님 오시니까 방석 좀 꺼내=Guests are coming, so bring out the floor cushions
+바닥이 차니까 방석 깔고 앉아=The floor is cold, so sit on a cushion
+오래 앉아 있었더니 엉덩이가 아파=I sat for so long that my bottom hurts
+방석이 납작해졌어=The floor cushion has gone flat
+방석 위에 고양이가 자리 잡았어=The cat has settled down on the floor cushion

@@ -69459,13 +69459,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 쿠션으로 때리지 마=Đừng đánh tôi bằng đệm
 소파에 쿠션이 너무 많아서 앉을 데가 없어=Có quá nhiều đệm trên ghế sofa đến nỗi không có chỗ để ngồi
 
-# --- 대화 2358: 메신저 자주 쓰는 말 2238 (영화 대사 — 방석) (2026-12-07) ---
-손님 오시니까 방석 좀 꺼내=Khách sắp tới nên mang đệm trải sàn ra nhé
-바닥이 차니까 방석 깔고 앉아=Sàn nhà lạnh nên hãy ngồi trên đệm
-오래 앉아 있었더니 엉덩이가 아파=Tôi ngồi lâu đến nỗi đau cả mông
-방석이 납작해졌어=Đệm sàn đã bị xẹp
-방석 위에 고양이가 자리 잡았어=Con mèo đã nằm yên trên tấm đệm sàn
-
 # --- 대화 2359: 메신저 자주 쓰는 말 2239 (영화 대사 — 귀마개) (2026-12-07) ---
 윗집 공사 소리 때문에 귀마개 꼈어=Tôi đeo nút bịt tai vì tiếng ồn xây dựng ở tầng trên
 귀마개 없으면 잠을 못 자=Tôi không thể ngủ nếu không có nút tai
@@ -69499,3 +69492,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 토너가 떨어져서 글씨가 흐려=Hết mực nên chữ mờ
 복사기 앞에 줄이 길어=Có một hàng dài trước máy photocopy
 원본 놓고 오면 어떡해=Tại sao bạn lại để bản gốc trong máy photocopy?
+
+# --- 대화 2358: 메신저 자주 쓰는 말 2238 (영화 대사 — 방석) (2026-12-07) ---
+손님 오시니까 방석 좀 꺼내=Khách sắp tới nên mang đệm trải sàn ra nhé
+바닥이 차니까 방석 깔고 앉아=Sàn nhà lạnh nên hãy ngồi trên đệm
+오래 앉아 있었더니 엉덩이가 아파=Tôi ngồi lâu đến nỗi đau cả mông
+방석이 납작해졌어=Đệm sàn đã bị xẹp
+방석 위에 고양이가 자리 잡았어=Con mèo đã nằm yên trên tấm đệm sàn
