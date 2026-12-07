@@ -76963,3 +76963,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 폰 케이스 새로 바꿨어=J'ai une nouvelle coque de téléphone
 케이스에 카드 넣고 다녀=Je garde mes cartes dans ma coque de téléphone
 케이스 벗기니까 폰이 너무 얇아=Mon téléphone est si fin sans la coque
+
+# --- 대화 2431: 메신저 자주 쓰는 말 2311 (영화 대사 — 물뿌리개) (2026-12-07) ---
+물뿌리개로 화분에 물 좀 줘=Arrosez les pots de plantes avec l'arrosoir
+물 너무 많이 주면 뿌리가 썩어=Si on arrose trop, les racines pourrissent
+물뿌리개에 물 받아 와=Remplissez l'arrosoir avec de l'eau
+애들이 물뿌리개로 장난쳐=Les enfants jouent avec l'arrosoir
+베란다 화분은 이틀에 한 번 물 줘=Arrosez les plantes de balcon une fois tous les deux jours
