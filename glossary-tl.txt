@@ -34663,13 +34663,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 앞치마 두르니까 요리사 같다=Para kang chef na naka-apron
 앞치마에 손 닦지 마=Huwag punasan ang iyong mga kamay sa apron
 
-# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
-냄비 넘친다, 불 줄여=Ang kaldero ay kumukulo, hinaan ang apoy!
-냄비 뚜껑 덮어야 빨리 끓어=Mas mabilis itong kumulo na may takip sa kaldero
-냄비 바닥 다 태웠어=Sinunog ko ang buong ilalim ng palayok
-손잡이 뜨거우니까 장갑 끼고 잡아=Mainit ang hawakan, kaya gumamit ng oven mitts para hawakan ito
-라면은 양은냄비에 끓여야 맛있어=Ang ramen ay pinakamasarap na niluto sa isang manipis na aluminum pot
-
 # --- 대화 2311: 메신저 자주 쓰는 말 2191 (영화 대사 — 프라이팬) (2026-12-07) ---
 계란이 프라이팬에 눌어붙었어=Ang itlog ay dumikit sa kawali
 팬을 먼저 충분히 달궈=Painitin muna ng mabuti ang kawali
@@ -34716,3 +34709,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 나무 도마에 곰팡이 폈어=Lumaki ang amag sa kahoy na cutting board
 도마 소리가 경쾌하네=Napakasaya ng tunog ng pagpuputol sa cutting board
 도마에 김치 물 들었어=Nabahiran ng kimchi ang cutting board
+
+# --- 대화 2310: 메신저 자주 쓰는 말 2190 (영화 대사 — 냄비) (2026-12-07) ---
+냄비 넘친다, 불 줄여=Umaapaw ang kaldero, hinaan mo ang init!
+냄비 뚜껑 덮어야 빨리 끓어=Mas mabilis itong kumulo na may takip sa kaldero
+냄비 바닥 다 태웠어=Sinunog ko ang buong ilalim ng palayok
+손잡이 뜨거우니까 장갑 끼고 잡아=Mainit ang hawakan, kaya gumamit ng oven mitts para hawakan ito
+라면은 양은냄비에 끓여야 맛있어=Ang ramen ay pinakamasarap na niluto sa isang manipis na aluminum pot
