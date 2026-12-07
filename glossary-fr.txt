@@ -75467,13 +75467,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 풀숲에 뱀 있을 수 있으니까 장화 신어=Il peut y avoir des serpents dans l'herbe, alors portez des bottes en caoutchouc
 길이 풀로 덮여서 산소를 못 찾겠어=Le chemin est couvert d'herbe, donc je ne trouve pas la tombe
 
-# --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
-자판기가 돈만 먹고 음료가 안 나와=Le distributeur automatique a pris mon argent, mais aucune boisson n'est sortie
-천 원짜리 지폐는 안 받네=Il n'accepte pas les billets de mille wons
-거스름돈 나오는 데가 어디야=Où sort l’argent que je récupère ?
-버튼 눌렀는데 불이 안 들어와=J'ai appuyé sur le bouton mais il ne s'allume pas
-흔들면 나올지도 몰라=Si vous secouez la machine, elle pourrait sortir
-
 # --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
 열 명 예약해 놓고 아무도 안 왔어=Une table pour dix personnes était réservée et personne n'est venu
 예약한 번호로 전화해도 안 받아=Ils ne répondent pas même lorsque j'appelle le numéro avec lequel ils ont réservé
@@ -75527,3 +75520,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 차가 안 와도 신호는 지켜야지=Même si aucune voiture n'arrive, vous devez attendre le signal
 무단횡단하다가 경찰한테 걸렸어=J'ai été arrêté par la police alors que je traversais illégalement la route
 애들이 보고 따라 해=Les enfants regardent et imitent ce que vous faites
+
+# --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
+자판기가 돈만 먹고 음료가 안 나와=Le distributeur automatique a pris mon argent, mais aucune boisson n'est sortie
+천 원짜리 지폐는 안 받네=Il n'accepte pas les billets de mille wons
+거스름돈 나오는 데가 어디야=Où sort l’argent que je récupère ?
+버튼 눌렀는데 불이 안 들어와=J'ai appuyé sur le bouton mais il ne s'allume pas
+흔들면 나올지도 몰라=Si vous secouez la machine, elle pourrait sortir

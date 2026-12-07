@@ -52111,13 +52111,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 길이 풀로 덮여서 산소를 못 찾겠어=Der Weg ist mit Gras bedeckt, sodass ich das Grab nicht finden kann
 다 깎고 나니까 훤해졌네=Jetzt, wo alles zugeschnitten ist, sieht es so ordentlich aus
 
-# --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
-자판기가 돈만 먹고 음료가 안 나와=Der Automat nahm mein Geld, aber es kam kein Getränk heraus
-천 원짜리 지폐는 안 받네=Es werden keine Tausend-Won-Banknoten akzeptiert
-거스름돈 나오는 데가 어디야=Woher kommt das Geld, das ich zurückbekomme?
-버튼 눌렀는데 불이 안 들어와=Ich habe den Knopf gedrückt, aber er hat nicht geleuchtet
-흔들면 나올지도 몰라=Wenn Sie die Maschine schütteln, könnte sie herausfallen
-
 # --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
 열 명 예약해 놓고 아무도 안 왔어=Ein Tisch für zehn Personen war reserviert, aber niemand kam
 예약한 번호로 전화해도 안 받아=Sie antworten nicht, selbst wenn ich die Nummer anrufe, mit der sie gebucht haben
@@ -52173,3 +52166,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 차가 안 와도 신호는 지켜야지=Auch wenn keine Autos kommen, sollten Sie auf das Signal warten
 무단횡단하다가 경찰한테 걸렸어=Ich wurde von der Polizei beim illegalen Überqueren der Straße erwischt
 애들이 보고 따라 해=Kinder schauen zu und ahmen nach, was Sie tun
+
+# --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
+자판기가 돈만 먹고 음료가 안 나와=Der Automat nahm mein Geld, aber es kam kein Getränk heraus
+천 원짜리 지폐는 안 받네=Es werden keine Tausend-Won-Banknoten akzeptiert
+거스름돈 나오는 데가 어디야=Woher kommt das Geld, das ich zurückbekomme?
+버튼 눌렀는데 불이 안 들어와=Ich habe den Knopf gedrückt, aber er hat nicht geleuchtet
+흔들면 나올지도 몰라=Wenn Sie die Maschine schütteln, könnte sie herausfallen

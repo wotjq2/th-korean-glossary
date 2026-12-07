@@ -48226,13 +48226,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 풀숲에 뱀 있을 수 있으니까 장화 신어=Potrebbero esserci dei serpenti nell'erba, quindi indossa stivali di gomma
 길이 풀로 덮여서 산소를 못 찾겠어=Il sentiero è coperto di erba, quindi non riesco a trovare la tomba
 
-# --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
-자판기가 돈만 먹고 음료가 안 나와=Il distributore automatico ha preso i miei soldi, ma non è uscita alcuna bevanda
-천 원짜리 지폐는 안 받네=Non accetta mille banconote vinte
-거스름돈 나오는 데가 어디야=Da dove escono i soldi che mi restituiscono?
-버튼 눌렀는데 불이 안 들어와=Ho premuto il pulsante, ma non si è acceso
-흔들면 나올지도 몰라=Se si scuote la macchina, potrebbe fuoriuscire
-
 # --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
 열 명 예약해 놓고 아무도 안 왔어=Era stato prenotato un tavolo per dieci e non è venuto nessuno
 예약한 번호로 전화해도 안 받아=Non rispondono nemmeno quando chiamo il numero con cui hanno prenotato
@@ -48288,3 +48281,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 차가 안 와도 신호는 지켜야지=Anche se non arrivano macchine, dovresti aspettare il segnale
 무단횡단하다가 경찰한테 걸렸어=Sono stato sorpreso dalla polizia mentre attraversavo illegalmente la strada
 애들이 보고 따라 해=I bambini guardano e imitano quello che fai
+
+# --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
+자판기가 돈만 먹고 음료가 안 나와=Il distributore automatico ha preso i miei soldi, ma non è uscita alcuna bevanda
+천 원짜리 지폐는 안 받네=Non accetta mille banconote vinte
+거스름돈 나오는 데가 어디야=Da dove escono i soldi che mi restituiscono?
+버튼 눌렀는데 불이 안 들어와=Ho premuto il pulsante, ma non si è acceso
+흔들면 나올지도 몰라=Se si scuote la macchina, potrebbe fuoriuscire

@@ -34048,13 +34048,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 풀숲에 뱀 있을 수 있으니까 장화 신어=Maaaring may mga ahas sa damuhan, kaya magsuot ng rubber boots
 길이 풀로 덮여서 산소를 못 찾겠어=Ang landas ay natatakpan ng damo, kaya hindi ko mahanap ang libingan
 
-# --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
-자판기가 돈만 먹고 음료가 안 나와=Kinuha ng vending machine ang pera ko, ngunit walang lumalabas na inumin
-천 원짜리 지폐는 안 받네=Hindi ito tumatanggap ng isang libong won na perang papel
-거스름돈 나오는 데가 어디야=Saan ba lumalabas ang perang ibinalik ko?
-버튼 눌렀는데 불이 안 들어와=Pinindot ko ang button, ngunit hindi ito umilaw
-흔들면 나올지도 몰라=Kung inalog mo ang makina, baka lumabas ito
-
 # --- 대화 2215: 메신저 자주 쓰는 말 2095 (영화 대사 — 노쇼) (2026-12-07) ---
 열 명 예약해 놓고 아무도 안 왔어=Isang mesa para sa sampu ang na-book, at walang dumating
 예약한 번호로 전화해도 안 받아=Hindi sila sumasagot kahit tawagan ko ang number na pinag-book nila
@@ -34107,3 +34100,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 저기 횡단보도까지 가서 건너자=Dapat tayong maglakad papunta sa tawiran doon at tumawid
 차가 안 와도 신호는 지켜야지=Kahit na walang sasakyan na paparating, dapat mong hintayin ang signal
 무단횡단하다가 경찰한테 걸렸어=Nahuli ako ng pulis habang iligal na tumatawid sa kalsada
+
+# --- 대화 2214: 메신저 자주 쓰는 말 2094 (영화 대사 — 자판기) (2026-12-07) ---
+자판기가 돈만 먹고 음료가 안 나와=Kinuha ng vending machine ang pera ko, ngunit walang lumalabas na inumin
+천 원짜리 지폐는 안 받네=Hindi ito tumatanggap ng isang libong won na perang papel
+버튼 눌렀는데 불이 안 들어와=Pinindot ko ang button, ngunit hindi ito umilaw
+흔들면 나올지도 몰라=Kung inalog mo ang makina, baka lumabas ito
