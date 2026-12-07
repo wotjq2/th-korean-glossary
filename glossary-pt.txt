@@ -51670,3 +51670,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 파스 냄새가 온 방에 진동해=A sala inteira cheira a adesivo analgésico
 파스 떼니까 피부가 빨개졌어=Minha pele ficou vermelha quando tirei o adesivo
 파스 붙이고 자면 좀 나을 거야=Se você dormir com um adesivo, vai se sentir um pouco melhor
+
+# --- 대화 2434: 메신저 자주 쓰는 말 2314 (영화 대사 — 쓰레기통) (2026-12-07) ---
+쓰레기통 꽉 찼어, 좀 비워=A lata de lixo está cheia, esvazie-a
+쓰레기통에서 냄새 올라와=A lata de lixo está começando a cheirar
+그건 일반 쓰레기통에 버리면 안 돼=Você não pode jogar isso na lata de lixo normal
+쓰레기통 뚜껑이 안 닫혀=A tampa da lata de lixo não fecha
+고양이가 쓰레기통 뒤집어 놨어=O gato derrubou a lata de lixo

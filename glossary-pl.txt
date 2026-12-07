@@ -52348,3 +52348,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 파스 떼니까 피부가 빨개졌어=Po zdjęciu plastra moja skóra zrobiła się czerwona
 파스 붙이고 자면 좀 나을 거야=Jeśli będziesz spać z naklejonym plastrem, poczujesz się nieco lepiej
 쿨파스 말고 핫파스로 줘=Daj mi plaster rozgrzewający, a nie chłodzący
+
+# --- 대화 2434: 메신저 자주 쓰는 말 2314 (영화 대사 — 쓰레기통) (2026-12-07) ---
+쓰레기통 꽉 찼어, 좀 비워=Kosz na śmieci jest pełny, opróżnij go
+쓰레기통에서 냄새 올라와=Kosz na śmieci zaczyna śmierdzieć
+그건 일반 쓰레기통에 버리면 안 돼=Nie można tego wyrzucić do zwykłego kosza na śmieci
+쓰레기통 뚜껑이 안 닫혀=Pokrywa kosza na śmieci nie zamyka się
+고양이가 쓰레기통 뒤집어 놨어=Kot przewrócił kosz na śmieci

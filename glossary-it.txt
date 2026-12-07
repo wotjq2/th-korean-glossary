@@ -49744,3 +49744,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 파스 떼니까 피부가 빨개졌어=La mia pelle è diventata rossa quando ho tolto il cerotto
 파스 붙이고 자면 좀 나을 거야=Se dormi con un cerotto ti sentirai un po' meglio
 쿨파스 말고 핫파스로 줘=Datemi un cerotto riscaldante, non rinfrescante
+
+# --- 대화 2434: 메신저 자주 쓰는 말 2314 (영화 대사 — 쓰레기통) (2026-12-07) ---
+쓰레기통 꽉 찼어, 좀 비워=Il cestino è pieno, svuotalo
+쓰레기통에서 냄새 올라와=Il bidone della spazzatura comincia a puzzare
+그건 일반 쓰레기통에 버리면 안 돼=Non puoi gettarlo nel normale cestino della spazzatura
+쓰레기통 뚜껑이 안 닫혀=Il coperchio del cestino non si chiude
+고양이가 쓰레기통 뒤집어 놨어=Il gatto ha rovesciato il bidone della spazzatura

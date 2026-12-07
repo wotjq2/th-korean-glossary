@@ -76984,3 +76984,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 파스 떼니까 피부가 빨개졌어=Ma peau est devenue rouge quand j'ai enlevé le patch
 파스 붙이고 자면 좀 나을 거야=Si vous dormez avec un patch, vous vous sentirez un peu mieux
 쿨파스 말고 핫파스로 줘=Donnez-moi un patch chauffant, pas un patch rafraîchissant
+
+# --- 대화 2434: 메신저 자주 쓰는 말 2314 (영화 대사 — 쓰레기통) (2026-12-07) ---
+쓰레기통 꽉 찼어, 좀 비워=La poubelle est pleine, vide-la
+쓰레기통에서 냄새 올라와=La poubelle commence à sentir
+그건 일반 쓰레기통에 버리면 안 돼=Tu ne peux pas jeter ça à la poubelle ordinaire
+쓰레기통 뚜껑이 안 닫혀=Le couvercle de la poubelle ne ferme pas
+고양이가 쓰레기통 뒤집어 놨어=Le chat a renversé la poubelle

@@ -82931,3 +82931,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 파스 떼니까 피부가 빨개졌어=My skin turned red when I took off the patch
 파스 붙이고 자면 좀 나을 거야=If you sleep with a patch on, it will feel a bit better
 쿨파스 말고 핫파스로 줘=Give me a warming patch, not a cooling one
+
+# --- 대화 2434: 메신저 자주 쓰는 말 2314 (영화 대사 — 쓰레기통) (2026-12-07) ---
+쓰레기통 꽉 찼어, 좀 비워=The trash can is full, empty it
+쓰레기통에서 냄새 올라와=The trash can is starting to smell
+그건 일반 쓰레기통에 버리면 안 돼=You cannot throw that in the regular trash can
+쓰레기통 뚜껑이 안 닫혀=The trash can lid will not close
+고양이가 쓰레기통 뒤집어 놨어=The cat knocked over the trash can

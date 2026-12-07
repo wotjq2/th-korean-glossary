@@ -39820,3 +39820,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 파스 떼니까 피부가 빨개졌어=Kulit saya menjadi merah apabila saya menanggalkan tampalan itu
 파스 붙이고 자면 좀 나을 거야=Jika anda tidur dengan tampalan, ia akan berasa lebih baik
 쿨파스 말고 핫파스로 줘=Beri saya tampalan pemanasan, bukan penyejuk
+
+# --- 대화 2434: 메신저 자주 쓰는 말 2314 (영화 대사 — 쓰레기통) (2026-12-07) ---
+쓰레기통 꽉 찼어, 좀 비워=Tong sampah penuh, kosongkan
+쓰레기통에서 냄새 올라와=Tong sampah mula berbau
+그건 일반 쓰레기통에 버리면 안 돼=Anda tidak boleh membuangnya ke dalam tong sampah biasa
+쓰레기통 뚜껑이 안 닫혀=Penutup tong sampah tidak akan ditutup
+고양이가 쓰레기통 뒤집어 놨어=Kucing itu mengetuk tong sampah
