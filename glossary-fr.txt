@@ -76162,3 +76162,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 텀블러 안에 커피 냄새가 배었어=L'odeur du café s'est imprégnée du gobelet
 뚜껑 꽉 안 닫으면 가방에 샌다=Si vous ne fermez pas bien le couvercle, il coule dans votre sac
 일회용 컵 대신 텀블러 써=Utilisez un gobelet au lieu d'un gobelet jetable
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Les pailles en papier deviennent si vite détrempées
+버블티는 굵은 빨대로 줘=Donne-moi une paille épaisse pour le bubble tea
+빨대 필요 없어요=je n'ai pas besoin de paille
+빨대 꽂아 줄게=Je mettrai une paille dans ta boisson pour toi
+빨대로 거품 불지 마=Arrêtez de faire des bulles avec votre paille

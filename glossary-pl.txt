@@ -51531,3 +51531,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 텀블러 안에 커피 냄새가 배었어=Zapach kawy wsiąkł w kubek
 뚜껑 꽉 안 닫으면 가방에 샌다=Jeśli nie zamkniesz szczelnie pokrywy, wycieknie do torby
 일회용 컵 대신 텀블러 써=Zamiast jednorazowego kubka używaj kubka
+
+# --- 대화 2314: 메신저 자주 쓰는 말 2194 (영화 대사 — 빨대) (2026-12-07) ---
+종이 빨대가 금방 흐물흐물해져=Papierowe słomki bardzo szybko się moczą
+버블티는 굵은 빨대로 줘=Daj mi grubą słomkę do herbaty bąbelkowej
+빨대 필요 없어요=Nie potrzebuję słomki
+빨대 꽂아 줄게=Włożę Ci słomkę do napoju
+빨대로 거품 불지 마=Przestań dmuchać bańki przez słomkę
