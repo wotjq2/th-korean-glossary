@@ -65776,3 +65776,10 @@ PC방 가자=Ayo main game di warnet
 나무 기둥 잡고 있으면 안 잡혀=Jika Anda menyentuh pohon itu, Anda tidak dapat ditangkap
 숨이 차서 더는 못 뛰겠어=Aku kehabisan nafas, aku tidak bisa berlari lagi
 너 반칙이야, 선 밖으로 나갔잖아=Anda melanggar peraturan, Anda melampaui batas
+
+# --- 대화 2239: 메신저 자주 쓰는 말 2119 (영화 대사 — 길거리 인터뷰) (2026-12-07) ---
+잠깐 인터뷰 가능하세요=Apakah Anda punya waktu untuk wawancara singkat?
+얼굴은 안 나오게 해 주세요=Tolong pastikan wajah saya tidak ditampilkan
+이거 오늘 저녁 뉴스에 나가요=Apakah ini akan menjadi berita malam ini?
+마이크 앞에 서니까 머리가 하얘졌어=Ketika saya berdiri di depan mikrofon, pikiran saya menjadi kosong
+엄마가 티비에서 나 봤대=Rupanya, Ibu melihatku di TV

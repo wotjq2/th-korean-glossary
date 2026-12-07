@@ -50339,3 +50339,10 @@ PC방 가자=Vamos jogar no cibercafé
 나무 기둥 잡고 있으면 안 잡혀=Se você estiver tocando a árvore, você não poderá ser pego
 숨이 차서 더는 못 뛰겠어=Estou sem fôlego, não posso mais correr
 너 반칙이야, 선 밖으로 나갔잖아=Você quebrou as regras, você saiu dos limites
+
+# --- 대화 2239: 메신저 자주 쓰는 말 2119 (영화 대사 — 길거리 인터뷰) (2026-12-07) ---
+잠깐 인터뷰 가능하세요=Você tem um momento para uma breve entrevista?
+얼굴은 안 나오게 해 주세요=Por favor, certifique-se de que meu rosto não seja mostrado
+이거 오늘 저녁 뉴스에 나가요=Isso estará no noticiário esta noite?
+마이크 앞에 서니까 머리가 하얘졌어=Quando fiquei na frente do microfone, minha mente ficou em branco
+엄마가 티비에서 나 봤대=Aparentemente, mamãe me viu na TV

@@ -68667,3 +68667,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 나무 기둥 잡고 있으면 안 잡혀=Nếu bạn chạm vào cây, bạn không thể bị bắt
 숨이 차서 더는 못 뛰겠어=Tôi hết hơi rồi, tôi không thể chạy được nữa
 너 반칙이야, 선 밖으로 나갔잖아=Bạn đã phá vỡ các quy tắc, bạn đã đi ra ngoài ranh giới
+
+# --- 대화 2239: 메신저 자주 쓰는 말 2119 (영화 대사 — 길거리 인터뷰) (2026-12-07) ---
+잠깐 인터뷰 가능하세요=Bạn có thời gian cho một cuộc phỏng vấn ngắn không?
+얼굴은 안 나오게 해 주세요=Hãy chắc chắn rằng khuôn mặt của tôi không được hiển thị
+이거 오늘 저녁 뉴스에 나가요=Chuyện này sẽ có trên bản tin tối nay phải không?
+마이크 앞에 서니까 머리가 하얘졌어=Khi đứng trước micro đầu óc tôi trống rỗng
+엄마가 티비에서 나 봤대=Hình như mẹ đã nhìn thấy tôi trên TV

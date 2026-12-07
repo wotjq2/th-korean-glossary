@@ -81584,3 +81584,10 @@ PC방 가자=Let's go play games at the internet cafe
 나무 기둥 잡고 있으면 안 잡혀=If you are touching the tree, you cannot be caught
 숨이 차서 더는 못 뛰겠어=I am out of breath, I cannot run anymore
 너 반칙이야, 선 밖으로 나갔잖아=You broke the rules, you went outside the boundary
+
+# --- 대화 2239: 메신저 자주 쓰는 말 2119 (영화 대사 — 길거리 인터뷰) (2026-12-07) ---
+잠깐 인터뷰 가능하세요=Do you have a moment for a short interview?
+얼굴은 안 나오게 해 주세요=Please make sure my face is not shown
+이거 오늘 저녁 뉴스에 나가요=Will this be on the news tonight?
+마이크 앞에 서니까 머리가 하얘졌어=When I stood in front of the microphone, my mind went blank
+엄마가 티비에서 나 봤대=Apparently, Mom saw me on TV

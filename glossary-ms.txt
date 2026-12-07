@@ -38501,3 +38501,10 @@ PC방 가자=Jom main game kat internet cafe
 나무 기둥 잡고 있으면 안 잡혀=Jika anda menyentuh pokok itu, anda tidak boleh ditangkap
 숨이 차서 더는 못 뛰겠어=Saya sesak nafas, saya tidak boleh berlari lagi
 너 반칙이야, 선 밖으로 나갔잖아=Anda melanggar peraturan, anda keluar dari sempadan
+
+# --- 대화 2239: 메신저 자주 쓰는 말 2119 (영화 대사 — 길거리 인터뷰) (2026-12-07) ---
+잠깐 인터뷰 가능하세요=Adakah anda mempunyai masa untuk temuduga pendek?
+얼굴은 안 나오게 해 주세요=Tolong pastikan muka saya tidak ditunjukkan
+이거 오늘 저녁 뉴스에 나가요=Adakah ini akan menjadi berita malam ini?
+마이크 앞에 서니까 머리가 하얘졌어=Apabila saya berdiri di hadapan mikrofon, fikiran saya menjadi kosong
+엄마가 티비에서 나 봤대=Rupa-rupanya, ibu nampak saya di kaca TV
