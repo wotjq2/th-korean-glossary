@@ -45722,3 +45722,9 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 거기 거기, 아 시원하다=Evet, işte orada, ah, bu çok iyi hissettiriyor
 할아버지 선물로 효자손 사 드렸어=Büyükbabama hediye olarak sırt kaşıyıcı aldım
 너무 세게 긁으면 피 나=Çok sert kaşarsan kanar
+
+# --- 대화 2353: 메신저 자주 쓰는 말 2233 (영화 대사 — 선풍기) (2026-12-07) ---
+선풍기 좀 틀어 줘=Elektrikli fanı açın
+회전 좀 눌러, 너만 바람 쐬잖아=Döndürme düğmesine basın, hava alan tek kişi sizsiniz
+선풍기 틀고 자면 안 좋대=Vantilatörle uyumanın zararlı olduğunu söylüyorlar
+약풍으로 해 줘, 추워=Fanı en düşük hıza düşürün, üşüyorum

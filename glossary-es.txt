@@ -76438,3 +76438,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 거기 거기, 아 시원하다=Sí, ahí mismo, ah, eso se siente tan bien.
 할아버지 선물로 효자손 사 드렸어=Le compré al abuelo un rascador de espalda como regalo.
 너무 세게 긁으면 피 나=Si te rascas demasiado fuerte, sangrará.
+
+# --- 대화 2353: 메신저 자주 쓰는 말 2233 (영화 대사 — 선풍기) (2026-12-07) ---
+선풍기 좀 틀어 줘=Enciende el ventilador eléctrico
+회전 좀 눌러, 너만 바람 쐬잖아=Presiona el botón de rotación, eres el único que recibe aire.
+선풍기 틀고 자면 안 좋대=Dicen que dormir con el ventilador encendido es malo para la salud
+날개에 먼지가 잔뜩 꼈어=Las aspas del ventilador están cubiertas de polvo.
+약풍으로 해 줘, 추워=Baja el ventilador a la velocidad más baja, tengo frío.

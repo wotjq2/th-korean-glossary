@@ -76428,3 +76428,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 거기 거기, 아 시원하다=Oui, juste là, ah, ça fait du bien
 할아버지 선물로 효자손 사 드렸어=J'ai acheté à grand-père un gratte-dos en cadeau
 너무 세게 긁으면 피 나=Si tu grattes trop fort, ça va saigner
+
+# --- 대화 2353: 메신저 자주 쓰는 말 2233 (영화 대사 — 선풍기) (2026-12-07) ---
+선풍기 좀 틀어 줘=Allumez le ventilateur électrique
+회전 좀 눌러, 너만 바람 쐬잖아=Appuyez sur le bouton de rotation, vous êtes le seul à recevoir de l'air
+선풍기 틀고 자면 안 좋대=On dit que dormir avec un ventilateur est mauvais pour la santé
+날개에 먼지가 잔뜩 꼈어=Les pales du ventilateur sont couvertes de poussière
+약풍으로 해 줘, 추워=Baissez le ventilateur à la vitesse la plus basse, j'ai froid
