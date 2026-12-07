@@ -52207,3 +52207,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 물 많이 마시고 술은 마시지 마=Trinken Sie viel Wasser und keinen Alkohol
 더 심해지면 바로 내려가야 해=Wenn es schlimmer wird, muss man sofort wieder runter
 첫날은 무리하지 말고 쉬어=Übertreiben Sie es am ersten Tag nicht, gönnen Sie sich eine Pause
+
+# --- 대화 2226: 메신저 자주 쓰는 말 2106 (영화 대사 — 동상) (2026-12-07) ---
+동상 걸린 것 같아, 손끝이 하얘=Ich glaube, es sind Erfrierungen, meine Fingerspitzen sind weiß
+뜨거운 물 말고 미지근한 물에 담가=Weichen Sie sie in lauwarmem Wasser ein, nicht in heißem Wasser
+문지르면 더 다친대=Sie sagen, dass das Reiben den Schaden verschlimmert
+장갑 두 겹으로 껴=Tragen Sie zwei Paar Handschuhe
