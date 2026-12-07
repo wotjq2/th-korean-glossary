@@ -48614,3 +48614,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 거울 볼 때마다 늙은 게 보여=Ogni volta che mi guardo allo specchio, vedo quanto sono invecchiato
 셔츠 주름 좀 펴고 나가=Appiana le pieghe della maglietta prima di uscire
 나이 들면 다 생기는 거야=Tutti li ottengono quando invecchiano
+
+# --- 대화 2269: 메신저 자주 쓰는 말 2149 (영화 대사 — 렌즈) (2026-12-07) ---
+렌즈 끼고 자면 안 돼=Non devi dormire con le lenti a contatto
+렌즈가 눈에서 안 빠져=La lente a contatto non uscirà dal mio occhio
+눈이 빨갛게 충혈됐어, 오늘은 안경 써=I tuoi occhi sono rossi, indossa gli occhiali oggi
+렌즈 한쪽을 떨어뜨렸어=Mi è caduta una delle mie lenti a contatto
+손 씻고 렌즈 만져=Lavati le mani prima di toccare le lenti a contatto
