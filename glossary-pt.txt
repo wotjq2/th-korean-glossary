@@ -51554,3 +51554,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 자전거 바구니에 가방 넣어=Coloque sua bolsa na cesta da bicicleta
 바구니 손잡이가 끊어졌어=A alça da cesta quebrou
 바구니 하나 가득 땄어=Eu escolhi uma cesta inteira
+
+# --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
+건조대가 꽉 차서 더 못 널어=O escorredor está cheio, então não posso mais pendurar
+건조대가 바람에 넘어졌어=O escorredor de roupas explodiu com o vento
+마른 빨래는 건조대에서 걷어=Retire a roupa seca do escorredor
+건조대 밑에 물 떨어지니까 수건 깔아=A água pinga embaixo do escorredor, então coloque uma toalha

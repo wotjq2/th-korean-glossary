@@ -82813,3 +82813,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 자전거 바구니에 가방 넣어=Put your bag in the bicycle basket
 바구니 손잡이가 끊어졌어=The handle of the basket broke off
 바구니 하나 가득 땄어=I picked a whole basketful
+
+# --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
+빨래 건조대 좀 펴 줘=Unfold the clothes drying rack for me
+건조대가 꽉 차서 더 못 널어=The drying rack is full, so I cannot hang any more
+건조대가 바람에 넘어졌어=The drying rack blew over in the wind
+마른 빨래는 건조대에서 걷어=Take the dry laundry off the drying rack
+건조대 밑에 물 떨어지니까 수건 깔아=Water drips under the drying rack, so put a towel down

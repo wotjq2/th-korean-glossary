@@ -76874,3 +76874,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 소풍 바구니에 샌드위치 넣었어=Puse sándwiches en la cesta de picnic.
 자전거 바구니에 가방 넣어=Pon tu bolso en la cesta de la bicicleta.
 바구니 손잡이가 끊어졌어=El asa de la cesta se rompió.
+
+# --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
+빨래 건조대 좀 펴 줘=Despliega el tendedero para mí.
+건조대가 꽉 차서 더 못 널어=El tendedero está lleno, así que no puedo colgar más
+건조대가 바람에 넘어졌어=El tendedero se volcó con el viento.
+마른 빨래는 건조대에서 걷어=Retire la ropa seca del tendedero.
+건조대 밑에 물 떨어지니까 수건 깔아=El agua gotea debajo del tendedero, así que coloque una toalla

@@ -53512,3 +53512,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 소풍 바구니에 샌드위치 넣었어=Ich habe Sandwiches in den Picknickkorb gelegt
 자전거 바구니에 가방 넣어=Legen Sie Ihre Tasche in den Fahrradkorb
 바구니 손잡이가 끊어졌어=Der Griff des Korbes ist abgebrochen
+
+# --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
+빨래 건조대 좀 펴 줘=Klappen Sie den Wäscheständer für mich auf
+건조대가 꽉 차서 더 못 널어=Der Wäscheständer ist voll, ich kann also nichts mehr aufhängen
+건조대가 바람에 넘어졌어=Der Wäscheständer wehte im Wind um
+마른 빨래는 건조대에서 걷어=Nehmen Sie die trockene Wäsche vom Wäscheständer
+건조대 밑에 물 떨어지니까 수건 깔아=Wasser tropft unter den Wäscheständer, also legen Sie ein Handtuch ab

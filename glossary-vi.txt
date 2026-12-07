@@ -69871,3 +69871,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 소풍 바구니에 샌드위치 넣었어=Tôi đặt bánh sandwich vào giỏ dã ngoại
 자전거 바구니에 가방 넣어=Đặt túi của bạn vào giỏ xe đạp
 바구니 손잡이가 끊어졌어=Tay cầm của giỏ bị gãy
+
+# --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
+빨래 건조대 좀 펴 줘=Mở giá phơi quần áo cho tôi
+건조대가 꽉 차서 더 못 널어=Giá phơi đầy rồi nên không treo được nữa
+건조대가 바람에 넘어졌어=Giá phơi bị gió thổi bay
+건조대 밑에 물 떨어지니까 수건 깔아=Nước nhỏ giọt dưới giàn phơi, nên đặt khăn xuống

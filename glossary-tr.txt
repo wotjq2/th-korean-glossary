@@ -46155,3 +46155,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 소풍 바구니에 샌드위치 넣었어=Piknik sepetine sandviç koydum
 자전거 바구니에 가방 넣어=Çantanızı bisiklet sepetine koyun
 바구니 손잡이가 끊어졌어=Sepetin sapı kırıldı
+
+# --- 대화 2417: 메신저 자주 쓰는 말 2297 (영화 대사 — 빨래 건조대) (2026-12-07) ---
+빨래 건조대 좀 펴 줘=Benim için çamaşır kurutma rafını aç
+건조대가 꽉 차서 더 못 널어=Kurutma rafı dolu, bu yüzden daha fazla asamayacağım
+건조대가 바람에 넘어졌어=Kurutma rafı rüzgardan dolayı devrildi
+마른 빨래는 건조대에서 걷어=Kuru çamaşırları kurutma rafından çıkarın
+건조대 밑에 물 떨어지니까 수건 깔아=Kurutma rafının altına su damlıyor, bu yüzden yere bir havlu koyun
