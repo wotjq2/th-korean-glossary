@@ -51324,3 +51324,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 화장으로 주근깨 가려 봐=Spróbuj zakryć piegi makijażem
 모자 써, 햇볕에 주근깨 생겨=Noś kapelusz, słońce zrobi ci piegi
 어릴 때부터 주근깨가 콤플렉스였어=Od małego wstydziłam się swoich piegów
+
+# --- 대화 2283: 메신저 자주 쓰는 말 2163 (영화 대사 — 쓰레기봉투) (2026-12-07) ---
+쓰레기봉투가 꽉 찼어, 묶어서 내놔=Worek na śmieci jest pełny, zawiąż go i wyjmij
+봉투가 터져서 국물이 샜어=Worek się rozdarł i zupa wyciekła
+쓰레기봉투 큰 걸로 사 와=Kup duże worki na śmieci
+아무 봉투에나 버리면 벌금 내=Jeśli wrzucisz śmieci do dowolnego worka, zostaniesz ukarany grzywną
+길고양이가 쓰레기봉투를 다 뜯어 놨어=Bezdomne koty rozerwały wszystkie worki na śmieci
