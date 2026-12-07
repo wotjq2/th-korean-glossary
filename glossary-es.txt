@@ -76407,12 +76407,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 접어서 가방에 넣고 다녀=Lo doblo y lo guardo en mi bolso.
 계란은 장바구니 맨 위에 올려=Pon los huevos en la parte superior de la bolsa de compras.
 
-# --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
-성냥이 눅눅해서 불이 안 붙어=Las cerillas están húmedas, por lo que no se encienden.
-바람 막고 성냥 그어=Bloquea el viento y enciende la cerilla.
-애들이 성냥 가지고 놀면 위험해=Es peligroso que los niños jueguen con cerillas.
-요즘 성냥 쓰는 사람이 거의 없지=Casi nadie usa cerillas hoy en día.
-
 # --- 대화 2349: 메신저 자주 쓰는 말 2229 (영화 대사 — 라이터) (2026-12-07) ---
 라이터 가스가 다 떨어졌어=El encendedor se ha quedado sin gasolina.
 몇 번을 켜도 불이 안 켜져=No importa cuántas veces lo golpee, no se enciende.
@@ -76445,3 +76439,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 선풍기 틀고 자면 안 좋대=Dicen que dormir con el ventilador encendido es malo para la salud
 날개에 먼지가 잔뜩 꼈어=Las aspas del ventilador están cubiertas de polvo.
 약풍으로 해 줘, 추워=Baja el ventilador a la velocidad más baja, tengo frío.
+
+# --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
+성냥이 눅눅해서 불이 안 붙어=Las cerillas están húmedas, por lo que no se encienden.
+바람 막고 성냥 그어=Bloquea el viento y enciende la cerilla.
+애들이 성냥 가지고 놀면 위험해=Es peligroso que los niños jueguen con cerillas.
+요즘 성냥 쓰는 사람이 거의 없지=Casi nadie usa cerillas hoy en día.

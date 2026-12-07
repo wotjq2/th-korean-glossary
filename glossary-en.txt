@@ -82338,13 +82338,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 접어서 가방에 넣고 다녀=I fold it up and keep it in my bag
 계란은 장바구니 맨 위에 올려=Put the eggs at the very top of the shopping bag
 
-# --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
-성냥 한 개비만 줘=Give me just one matchstick
-성냥이 눅눅해서 불이 안 붙어=The matches are damp, so they will not light
-바람 막고 성냥 그어=Block the wind and strike the match
-애들이 성냥 가지고 놀면 위험해=It is dangerous for kids to play with matches
-요즘 성냥 쓰는 사람이 거의 없지=Hardly anyone uses matches these days
-
 # --- 대화 2349: 메신저 자주 쓰는 말 2229 (영화 대사 — 라이터) (2026-12-07) ---
 라이터 가스가 다 떨어졌어=The lighter is out of gas
 몇 번을 켜도 불이 안 켜져=No matter how many times I flick it, it will not light
@@ -82378,3 +82371,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 선풍기 틀고 자면 안 좋대=They say sleeping with a fan on is bad for you
 날개에 먼지가 잔뜩 꼈어=The fan blades are covered in dust
 약풍으로 해 줘, 추워=Turn the fan down to the lowest speed, I am cold
+
+# --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
+성냥 한 개비만 줘=Give me just one matchstick
+성냥이 눅눅해서 불이 안 붙어=The matches are damp, so they will not light
+바람 막고 성냥 그어=Block the wind and strike the match
+애들이 성냥 가지고 놀면 위험해=It is dangerous for kids to play with matches
+요즘 성냥 쓰는 사람이 거의 없지=Hardly anyone uses matches these days

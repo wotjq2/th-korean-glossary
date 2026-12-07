@@ -76396,12 +76396,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 접어서 가방에 넣고 다녀=Je le plie et le garde dans mon sac
 계란은 장바구니 맨 위에 올려=Mettez les œufs tout en haut du panier
 
-# --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
-성냥이 눅눅해서 불이 안 붙어=Les allumettes sont humides, elles ne s'allumeront donc pas
-바람 막고 성냥 그어=Bloquez le vent et frappez l'allumette
-애들이 성냥 가지고 놀면 위험해=Il est dangereux pour les enfants de jouer avec des allumettes
-요즘 성냥 쓰는 사람이 거의 없지=Presque personne n’utilise d’allumettes de nos jours
-
 # --- 대화 2349: 메신저 자주 쓰는 말 2229 (영화 대사 — 라이터) (2026-12-07) ---
 라이터 가스가 다 떨어졌어=Le briquet est à court d'essence
 몇 번을 켜도 불이 안 켜져=Peu importe combien de fois je l'effleure, il ne s'allumera pas
@@ -76435,3 +76429,9 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 선풍기 틀고 자면 안 좋대=On dit que dormir avec un ventilateur est mauvais pour la santé
 날개에 먼지가 잔뜩 꼈어=Les pales du ventilateur sont couvertes de poussière
 약풍으로 해 줘, 추워=Baissez le ventilateur à la vitesse la plus basse, j'ai froid
+
+# --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
+성냥이 눅눅해서 불이 안 붙어=Les allumettes sont humides, elles ne s'allumeront donc pas
+바람 막고 성냥 그어=Bloquez le vent et frappez l'allumette
+애들이 성냥 가지고 놀면 위험해=Il est dangereux pour les enfants de jouer avec des allumettes
+요즘 성냥 쓰는 사람이 거의 없지=Presque personne n’utilise d’allumettes de nos jours

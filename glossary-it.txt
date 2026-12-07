@@ -49160,12 +49160,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 접어서 가방에 넣고 다녀=Lo piego e lo tengo nella borsa
 계란은 장바구니 맨 위에 올려=Metti le uova in cima al sacchetto della spesa
 
-# --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
-성냥이 눅눅해서 불이 안 붙어=I fiammiferi sono umidi, quindi non si accendono
-바람 막고 성냥 그어=Blocca il vento e accendi il fiammifero
-애들이 성냥 가지고 놀면 위험해=È pericoloso per i bambini giocare con i fiammiferi
-요즘 성냥 쓰는 사람이 거의 없지=Quasi nessuno usa i fiammiferi oggigiorno
-
 # --- 대화 2349: 메신저 자주 쓰는 말 2229 (영화 대사 — 라이터) (2026-12-07) ---
 라이터 가스가 다 떨어졌어=L'accendino è senza gas
 몇 번을 켜도 불이 안 켜져=Non importa quante volte lo accarezzo, non si accenderà
@@ -49198,3 +49192,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 선풍기 틀고 자면 안 좋대=Dicono che dormire con il ventilatore acceso fa male
 날개에 먼지가 잔뜩 꼈어=Le pale del ventilatore sono coperte di polvere
 약풍으로 해 줘, 추워=Abbassa la ventola alla velocità più bassa, ho freddo
+
+# --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
+성냥이 눅눅해서 불이 안 붙어=I fiammiferi sono umidi, quindi non si accendono
+바람 막고 성냥 그어=Blocca il vento e accendi il fiammifero
+애들이 성냥 가지고 놀면 위험해=È pericoloso per i bambini giocare con i fiammiferi
+요즘 성냥 쓰는 사람이 거의 없지=Quasi nessuno usa i fiammiferi oggigiorno
