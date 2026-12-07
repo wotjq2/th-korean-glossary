@@ -38702,13 +38702,6 @@ PC방 가자=Jom main game kat internet cafe
 렌즈 한쪽을 떨어뜨렸어=Saya menjatuhkan salah satu kanta sentuh saya
 손 씻고 렌즈 만져=Basuh tangan anda sebelum anda menyentuh kanta sentuh anda
 
-# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
-자기 전에 이 닦았어=Adakah anda menggosok gigi sebelum tidur?
-칫솔 바꿀 때 됐다=Sudah tiba masanya untuk mendapatkan berus gigi baru
-치실 쓰니까 잇몸에서 피가 나=Gusi saya berdarah apabila saya menggunakan benang gigi
-치약을 너무 많이 짰어=Saya memerah ubat gigi terlalu banyak
-삼 분 동안 구석구석 닦아야 해=Anda perlu memberus setiap bahagian gigi anda selama tiga minit
-
 # --- 대화 2271: 메신저 자주 쓰는 말 2151 (영화 대사 — 매트리스) (2026-12-07) ---
 매트리스가 너무 푹신해서 허리가 아파=Tilam empuk sangat sampai sakit pinggang
 매트리스는 가끔 뒤집어 줘야 해=Anda harus membalikkan tilam itu dari semasa ke semasa
@@ -38756,3 +38749,10 @@ PC방 가자=Jom main game kat internet cafe
 밤에 손톱 깎으면 안 된대=Mereka mengatakan anda tidak boleh memotong kuku anda pada waktu malam
 손톱을 너무 짧게 깎아서 아파=Saya memotong kuku saya terlalu pendek dan sekarang ia menyakitkan
 손톱 물어뜯는 버릇 좀 고쳐=Anda harus berhenti menggigit kuku anda
+
+# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
+자기 전에 이 닦았어=Adakah anda menggosok gigi sebelum tidur?
+칫솔 바꿀 때 됐다=Sudah tiba masanya untuk mendapatkan berus gigi baru
+치실 쓰니까 잇몸에서 피가 나=Gusi saya berdarah apabila saya menggunakan benang gigi
+치약을 너무 많이 짰어=Saya memerah ubat gigi terlalu banyak
+삼 분 동안 구석구석 닦아야 해=Anda perlu memberus setiap bahagian gigi anda selama tiga minit

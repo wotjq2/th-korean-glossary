@@ -75851,13 +75851,6 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 렌즈 한쪽을 떨어뜨렸어=J'ai laissé tomber une de mes lentilles de contact
 손 씻고 렌즈 만져=Lavez-vous les mains avant de toucher vos lentilles de contact
 
-# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
-자기 전에 이 닦았어=Vous êtes-vous brossé les dents avant de vous coucher ?
-칫솔 바꿀 때 됐다=Il est temps d'acheter une nouvelle brosse à dents
-치실 쓰니까 잇몸에서 피가 나=Mes gencives saignent lorsque j'utilise du fil dentaire
-치약을 너무 많이 짰어=J'ai mis trop de dentifrice
-삼 분 동안 구석구석 닦아야 해=Vous devez brosser chaque partie de vos dents pendant trois minutes
-
 # --- 대화 2271: 메신저 자주 쓰는 말 2151 (영화 대사 — 매트리스) (2026-12-07) ---
 매트리스가 너무 푹신해서 허리가 아파=Le matelas est si mou que j'ai mal au bas du dos
 매트리스는 가끔 뒤집어 줘야 해=Vous devriez retourner le matelas de temps en temps
@@ -75906,3 +75899,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 손톱을 너무 짧게 깎아서 아파=Je me suis coupé les ongles trop courts et maintenant ça fait mal
 손톱 물어뜯는 버릇 좀 고쳐=Tu devrais arrêter de te ronger les ongles
 신문지 깔고 깎아, 튀니까=Déposez du papier journal avant de vous couper les ongles, les bouts d'ongles volent partout
+
+# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
+자기 전에 이 닦았어=Vous êtes-vous brossé les dents avant de vous coucher ?
+칫솔 바꿀 때 됐다=Il est temps d'acheter une nouvelle brosse à dents
+치실 쓰니까 잇몸에서 피가 나=Mes gencives saignent lorsque j'utilise du fil dentaire
+치약을 너무 많이 짰어=J'ai mis trop de dentifrice
+삼 분 동안 구석구석 닦아야 해=Vous devez brosser chaque partie de vos dents pendant trois minutes

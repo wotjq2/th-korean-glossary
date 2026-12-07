@@ -81788,13 +81788,6 @@ PC방 가자=Let's go play games at the internet cafe
 렌즈 한쪽을 떨어뜨렸어=I dropped one of my contact lenses
 손 씻고 렌즈 만져=Wash your hands before you touch your contact lenses
 
-# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
-자기 전에 이 닦았어=Did you brush your teeth before bed?
-칫솔 바꿀 때 됐다=It is time to get a new toothbrush
-치실 쓰니까 잇몸에서 피가 나=My gums bleed when I use dental floss
-치약을 너무 많이 짰어=I squeezed out too much toothpaste
-삼 분 동안 구석구석 닦아야 해=You have to brush every part of your teeth for three minutes
-
 # --- 대화 2271: 메신저 자주 쓰는 말 2151 (영화 대사 — 매트리스) (2026-12-07) ---
 매트리스가 너무 푹신해서 허리가 아파=The mattress is so soft that my lower back hurts
 매트리스는 가끔 뒤집어 줘야 해=You should flip the mattress over now and then
@@ -81843,3 +81836,10 @@ PC방 가자=Let's go play games at the internet cafe
 손톱을 너무 짧게 깎아서 아파=I cut my nails too short and now it hurts
 손톱 물어뜯는 버릇 좀 고쳐=You should stop biting your nails
 신문지 깔고 깎아, 튀니까=Put down some newspaper before you cut your nails, the bits of nail fly everywhere
+
+# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
+자기 전에 이 닦았어=Did you brush your teeth before bed?
+칫솔 바꿀 때 됐다=It is time to get a new toothbrush
+치실 쓰니까 잇몸에서 피가 나=My gums bleed when I use dental floss
+치약을 너무 많이 짰어=I squeezed out too much toothpaste
+삼 분 동안 구석구석 닦아야 해=You have to brush every part of your teeth for three minutes

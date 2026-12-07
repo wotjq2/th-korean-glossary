@@ -75868,13 +75868,6 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 렌즈 한쪽을 떨어뜨렸어=Se me cayó uno de mis lentes de contacto
 손 씻고 렌즈 만져=Lávate las manos antes de tocar tus lentes de contacto.
 
-# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
-자기 전에 이 닦았어=¿Te cepillaste los dientes antes de acostarte?
-칫솔 바꿀 때 됐다=Es hora de conseguir un nuevo cepillo de dientes
-치실 쓰니까 잇몸에서 피가 나=Me sangran las encías cuando uso hilo dental
-치약을 너무 많이 짰어=Exprimí demasiada pasta de dientes
-삼 분 동안 구석구석 닦아야 해=Tienes que cepillarte cada parte de los dientes durante tres minutos.
-
 # --- 대화 2271: 메신저 자주 쓰는 말 2151 (영화 대사 — 매트리스) (2026-12-07) ---
 매트리스가 너무 푹신해서 허리가 아파=El colchón es tan blando que me duele la espalda baja.
 매트리스는 가끔 뒤집어 줘야 해=Deberías darle la vuelta al colchón de vez en cuando.
@@ -75923,3 +75916,10 @@ TV 보다가 잠들었어=me quedé dormido viendo la televisión
 손톱을 너무 짧게 깎아서 아파=Me corté las uñas demasiado cortas y ahora me duele
 손톱 물어뜯는 버릇 좀 고쳐=Deberías dejar de morderte las uñas
 신문지 깔고 깎아, 튀니까=Deja un poco de periódico antes de cortarte las uñas, los trozos de uña vuelan por todas partes.
+
+# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
+자기 전에 이 닦았어=¿Te cepillaste los dientes antes de acostarte?
+칫솔 바꿀 때 됐다=Es hora de conseguir un nuevo cepillo de dientes
+치실 쓰니까 잇몸에서 피가 나=Me sangran las encías cuando uso hilo dental
+치약을 너무 많이 짰어=Exprimí demasiada pasta de dientes
+삼 분 동안 구석구석 닦아야 해=Tienes que cepillarte cada parte de los dientes durante tres minutos.
