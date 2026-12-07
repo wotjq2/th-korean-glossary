@@ -52881,13 +52881,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 요즘은 사진을 다 폰에만 저장하잖아=Heutzutage speichern wir Fotos nur noch auf unseren Handys
 엄마가 사진첩을 소중히 간직하고 계셔=Mama bewahrt das Fotoalbum sehr sorgfältig auf
 
-# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
-셔츠가 구겨졌어, 다려야겠다=Mein Hemd ist zerknittert, ich muss es bügeln
-다리미판 좀 펴 줘=Stell das Bügelbrett für mich auf
-다리미 켜 놓고 나왔나 봐=Ich glaube, ich habe das Bügeleisen angelassen
-너무 오래 대서 탄 자국이 생겼어=Ich habe es zu lange gehalten und einen Brandfleck hinterlassen
-바지 주름 칼같이 잡아 줘=Bügele eine scharfe Bügelfalte in meine Hose
-
 # --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
 에어프라이어에 돌리면 바삭해=In der Heißluftfritteuse wird es knusprig
 중간에 한 번 뒤집어 줘=Nach der Hälfte der Zeit einmal umdrehen
@@ -52943,3 +52936,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 국자 어디 갔지=Wo ist die Kelle geblieben?
 국물 흘리지 않게 천천히 옮겨=Tragen Sie es langsam, damit Sie die Suppe nicht verschütten
 국자 냄비에 걸쳐 놔=Legen Sie die Schöpfkelle über den Topfrand
+
+# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
+셔츠가 구겨졌어, 다려야겠다=Mein Hemd ist zerknittert, ich muss es bügeln
+다리미판 좀 펴 줘=Stell das Bügelbrett für mich auf
+다리미 켜 놓고 나왔나 봐=Ich glaube, ich habe das Bügeleisen angelassen
+너무 오래 대서 탄 자국이 생겼어=Ich habe es zu lange gehalten und einen Brandfleck hinterlassen
+바지 주름 칼같이 잡아 줘=Bügele eine scharfe Bügelfalte in meine Hose

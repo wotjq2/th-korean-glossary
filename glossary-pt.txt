@@ -50920,13 +50920,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 요즘은 사진을 다 폰에만 저장하잖아=Hoje em dia só guardamos fotos em nossos telefones
 엄마가 사진첩을 소중히 간직하고 계셔=Mamãe guarda o álbum de fotos com muito cuidado
 
-# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
-셔츠가 구겨졌어, 다려야겠다=Minha camisa está amassada, preciso passá-la
-다리미판 좀 펴 줘=Prepare a tábua de passar para mim
-다리미 켜 놓고 나왔나 봐=Acho que deixei o ferro ligado
-너무 오래 대서 탄 자국이 생겼어=Eu segurei por muito tempo e deixei uma marca de queimadura
-바지 주름 칼같이 잡아 줘=Passe um vinco acentuado em minhas calças
-
 # --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
 에어프라이어에 돌리면 바삭해=Fica crocante na airfryer
 중간에 한 번 뒤집어 줘=Vire-o uma vez na metade
@@ -50980,3 +50973,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 국자 어디 갔지=Para onde foi a concha?
 국물 흘리지 않게 천천히 옮겨=Leve devagar para não derramar a sopa
 국자 냄비에 걸쳐 놔=Coloque a concha na borda da panela
+
+# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
+셔츠가 구겨졌어, 다려야겠다=Minha camisa está amassada, preciso passá-la
+다리미판 좀 펴 줘=Prepare a tábua de passar para mim
+다리미 켜 놓고 나왔나 봐=Acho que deixei o ferro ligado
+너무 오래 대서 탄 자국이 생겼어=Eu segurei por muito tempo e deixei uma marca de queimadura
+바지 주름 칼같이 잡아 줘=Passe um vinco acentuado em minhas calças

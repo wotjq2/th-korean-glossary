@@ -48995,12 +48995,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 요즘은 사진을 다 폰에만 저장하잖아=Al giorno d'oggi conserviamo solo foto sui nostri telefoni
 엄마가 사진첩을 소중히 간직하고 계셔=La mamma conserva l'album fotografico con molta attenzione
 
-# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
-셔츠가 구겨졌어, 다려야겠다=La mia camicia è spiegazzata, devo stirarla
-다리미판 좀 펴 줘=Preparami l'asse da stiro
-다리미 켜 놓고 나왔나 봐=Credo di aver lasciato il ferro acceso
-너무 오래 대서 탄 자국이 생겼어=L'ho tenuto troppo a lungo e ho lasciato un segno di bruciatura
-
 # --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
 에어프라이어에 돌리면 바삭해=Esce croccante nella friggitrice ad aria
 중간에 한 번 뒤집어 줘=Capovolgilo una volta a metà
@@ -49056,3 +49050,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 국자 어디 갔지=Dov'è finito il mestolo?
 국물 흘리지 않게 천천히 옮겨=Trasportalo lentamente per non versare la zuppa
 국자 냄비에 걸쳐 놔=Appoggia il mestolo lungo il bordo della pentola
+
+# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
+셔츠가 구겨졌어, 다려야겠다=La mia camicia è spiegazzata, devo stirarla
+다리미판 좀 펴 줘=Preparami l'asse da stiro
+다리미 켜 놓고 나왔나 봐=Credo di aver lasciato il ferro acceso
+너무 오래 대서 탄 자국이 생겼어=L'ho tenuto troppo a lungo e ho lasciato un segno di bruciatura

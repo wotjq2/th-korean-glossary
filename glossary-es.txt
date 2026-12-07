@@ -76242,13 +76242,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 요즘은 사진을 다 폰에만 저장하잖아=Hoy en día solo guardamos fotos en nuestros teléfonos.
 엄마가 사진첩을 소중히 간직하고 계셔=Mamá guarda el álbum de fotos con mucho cuidado.
 
-# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
-셔츠가 구겨졌어, 다려야겠다=Mi camisa está arrugada, necesito plancharla.
-다리미판 좀 펴 줘=Prepara la tabla de planchar para mí.
-다리미 켜 놓고 나왔나 봐=Creo que dejé la plancha puesta.
-너무 오래 대서 탄 자국이 생겼어=Lo sostuve demasiado tiempo y dejé una marca quemada.
-바지 주름 칼같이 잡아 줘=Planchar un pliegue agudo en mis pantalones
-
 # --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
 에어프라이어에 돌리면 바삭해=Sale crujiente en la freidora.
 중간에 한 번 뒤집어 줘=Dale la vuelta una vez a la mitad.
@@ -76303,3 +76296,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 국자 어디 갔지=¿Adónde se fue el cucharón?
 국물 흘리지 않게 천천히 옮겨=Llévalo despacio para que no se derrame la sopa.
 국자 냄비에 걸쳐 놔=Coloca el cucharón sobre el borde de la olla.
+
+# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
+셔츠가 구겨졌어, 다려야겠다=Mi camisa está arrugada, necesito plancharla.
+다리미판 좀 펴 줘=Prepara la tabla de planchar para mí.
+다리미 켜 놓고 나왔나 봐=Creo que dejé la plancha puesta.
+너무 오래 대서 탄 자국이 생겼어=Lo sostuve demasiado tiempo y dejé una marca quemada.
+바지 주름 칼같이 잡아 줘=Planchar un pliegue agudo en mis pantalones

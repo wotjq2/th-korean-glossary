@@ -82172,13 +82172,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 요즘은 사진을 다 폰에만 저장하잖아=These days we only keep photos on our phones
 엄마가 사진첩을 소중히 간직하고 계셔=Mom keeps the photo album very carefully
 
-# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
-셔츠가 구겨졌어, 다려야겠다=My shirt is wrinkled, I need to iron it
-다리미판 좀 펴 줘=Set up the ironing board for me
-다리미 켜 놓고 나왔나 봐=I think I left the iron on
-너무 오래 대서 탄 자국이 생겼어=I held it on too long and left a scorch mark
-바지 주름 칼같이 잡아 줘=Iron a sharp crease into my pants
-
 # --- 대화 2320: 메신저 자주 쓰는 말 2200 (영화 대사 — 에어프라이어) (2026-12-07) ---
 에어프라이어에 돌리면 바삭해=It comes out crispy in the air fryer
 중간에 한 번 뒤집어 줘=Flip it over once halfway through
@@ -82234,3 +82227,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 국자 어디 갔지=Where did the ladle go?
 국물 흘리지 않게 천천히 옮겨=Carry it slowly so you do not spill the soup
 국자 냄비에 걸쳐 놔=Lay the ladle across the edge of the pot
+
+# --- 대화 2326: 메신저 자주 쓰는 말 2206 (영화 대사 — 다리미) (2026-12-07) ---
+셔츠가 구겨졌어, 다려야겠다=My shirt is wrinkled, I need to iron it
+다리미판 좀 펴 줘=Set up the ironing board for me
+다리미 켜 놓고 나왔나 봐=I think I left the iron on
+너무 오래 대서 탄 자국이 생겼어=I held it on too long and left a scorch mark
+바지 주름 칼같이 잡아 줘=Iron a sharp crease into my pants
