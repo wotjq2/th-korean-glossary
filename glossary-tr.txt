@@ -45266,13 +45266,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 뜨거운 물 부으면 좀 뚫릴 거야=Üzerine sıcak su dökerseniz tekrar akmaya başlayacaktır.
 배수구에서 하수구 냄새 올라와=Kanalizasyondan kanalizasyon kokusu geliyor
 
-# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
-욕조에 물 받아 놨어=Küveti suyla doldurdum
-물 틀어 놓고 깜빡해서 넘쳤어=Suyu açık bıraktım unuttum o yüzden taştı
-반신욕 하니까 피로가 풀려=Yarım vücut banyosu yorgunluğumu alıyor
-욕조에서 졸면 위험해=Küvette uykuya dalmak tehlikelidir
-아기 목욕시킬 때 물 온도 꼭 확인해=Bebeği yıkarken daima su sıcaklığını kontrol edin
-
 # --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
 물티슈 한 장 줘=Bana ıslak mendil ver
 물티슈 뚜껑 안 닫으면 말라=Kapağı kapatmazsanız ıslak mendiller kurur
@@ -45299,3 +45292,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 안 신는 신발은 좀 버려=Giymediğiniz ayakkabıları atın
 신발장에 숯 넣어 두면 냄새 안 나=Ayakkabı dolabına kömür koyarsanız kokuyu keser
 젖은 신발은 말려서 넣어=Islak ayakkabıları giymeden önce kurulayın
+
+# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
+욕조에 물 받아 놨어=Küveti suyla doldurdum
+물 틀어 놓고 깜빡해서 넘쳤어=Suyu açık bıraktım unuttum o yüzden taştı
+반신욕 하니까 피로가 풀려=Yarım vücut banyosu yorgunluğumu alıyor
+욕조에서 졸면 위험해=Küvette uykuya dalmak tehlikelidir
+아기 목욕시킬 때 물 온도 꼭 확인해=Bebeği yıkarken daima su sıcaklığını kontrol edin

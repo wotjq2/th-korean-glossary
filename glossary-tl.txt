@@ -34543,13 +34543,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 뜨거운 물 부으면 좀 뚫릴 거야=Kung ibubuhos mo ito ng mainit na tubig, dapat itong magsimulang matuyo muli
 배수구에서 하수구 냄새 올라와=Ang amoy ng imburnal ay lumalabas mula sa paagusan
 
-# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
-욕조에 물 받아 놨어=Nilagyan ko ng tubig ang bathtub
-물 틀어 놓고 깜빡해서 넘쳤어=Iniwan kong umaagos ang tubig at nakalimutan ko, kaya umapaw
-반신욕 하니까 피로가 풀려=Ang isang half-body bath ay nakakaalis ng aking pagod
-욕조에서 졸면 위험해=Mapanganib na makatulog sa bathtub
-아기 목욕시킬 때 물 온도 꼭 확인해=Palaging suriin ang temperatura ng tubig kapag pinaliguan mo ang sanggol
-
 # --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
 물티슈 한 장 줘=Bigyan mo ako ng wet wipe
 물티슈 뚜껑 안 닫으면 말라=Kung hindi mo isasara ang takip, matutuyo ang mga basang punasan
@@ -34575,3 +34568,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 안 신는 신발은 좀 버려=Itapon ang mga sapatos na hindi mo isinusuot
 신발장에 숯 넣어 두면 냄새 안 나=Kung maglalagay ka ng uling sa cabinet ng sapatos, pinipigilan nito ang amoy
 젖은 신발은 말려서 넣어=Patuyuin ang basang sapatos bago mo ito ilagay
+
+# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
+욕조에 물 받아 놨어=Nilagyan ko ng tubig ang bathtub
+물 틀어 놓고 깜빡해서 넘쳤어=Iniwan kong umaagos ang tubig at nakalimutan ko, kaya umapaw
+반신욕 하니까 피로가 풀려=Ang isang half-body bath ay nakakaalis ng aking pagod
+욕조에서 졸면 위험해=Mapanganib na makatulog sa bathtub
+아기 목욕시킬 때 물 온도 꼭 확인해=Palaging suriin ang temperatura ng tubig kapag pinaliguan mo ang sanggol

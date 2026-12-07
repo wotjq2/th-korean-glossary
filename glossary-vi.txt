@@ -68987,13 +68987,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 뜨거운 물 부으면 좀 뚫릴 거야=Nếu bạn đổ nước nóng xuống, nó sẽ bắt đầu thoát nước trở lại
 배수구에서 하수구 냄새 올라와=Mùi cống thoát ra từ cống
 
-# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
-욕조에 물 받아 놨어=Tôi đổ đầy nước vào bồn tắm
-물 틀어 놓고 깜빡해서 넘쳤어=Mình để nước chảy quên nên tràn
-반신욕 하니까 피로가 풀려=Tắm nửa người làm tôi quên đi mệt mỏi
-욕조에서 졸면 위험해=Ngủ trong bồn tắm rất nguy hiểm
-아기 목욕시킬 때 물 온도 꼭 확인해=Luôn kiểm tra nhiệt độ nước khi tắm cho bé
-
 # --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
 물티슈 한 장 줘=Đưa tôi khăn ướt
 물티슈 뚜껑 안 닫으면 말라=Nếu bạn không đóng nắp, khăn ướt sẽ khô
@@ -69021,3 +69014,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 안 신는 신발은 좀 버려=Vứt bỏ đôi giày bạn không mang
 신발장에 숯 넣어 두면 냄새 안 나=Bỏ than vào tủ giày sẽ hết mùi
 젖은 신발은 말려서 넣어=Lau khô giày ướt trước khi mang vào
+
+# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
+욕조에 물 받아 놨어=Tôi đổ đầy nước vào bồn tắm
+물 틀어 놓고 깜빡해서 넘쳤어=Mình để nước chảy quên nên tràn
+반신욕 하니까 피로가 풀려=Tắm nửa người làm tôi quên đi mệt mỏi
+욕조에서 졸면 위험해=Ngủ trong bồn tắm rất nguy hiểm
+아기 목욕시킬 때 물 온도 꼭 확인해=Luôn kiểm tra nhiệt độ nước khi tắm cho bé

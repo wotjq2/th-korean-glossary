@@ -38819,12 +38819,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 뜨거운 물 부으면 좀 뚫릴 거야=Jika anda menuang air panas ke bawahnya, ia akan mula mengalir semula
 배수구에서 하수구 냄새 올라와=Bau pembetung keluar dari longkang
 
-# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
-욕조에 물 받아 놨어=Saya mengisi tab mandi dengan air
-반신욕 하니까 피로가 풀려=Mandi separuh badan menghilangkan penat saya
-욕조에서 졸면 위험해=Ia berbahaya untuk tertidur di dalam tab mandi
-아기 목욕시킬 때 물 온도 꼭 확인해=Sentiasa periksa suhu air semasa anda memandikan bayi
-
 # --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
 물티슈 한 장 줘=Berikan saya lap basah
 물티슈 뚜껑 안 닫으면 말라=Jika anda tidak menutup penutup, kain lap basah akan kering
@@ -38852,3 +38846,9 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 안 신는 신발은 좀 버려=Buang kasut yang anda tidak pakai
 신발장에 숯 넣어 두면 냄새 안 나=Jika anda meletakkan arang dalam kabinet kasut, ia menghentikan bau
 젖은 신발은 말려서 넣어=Keringkan kasut basah sebelum anda meletakkannya
+
+# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
+욕조에 물 받아 놨어=Saya mengisi tab mandi dengan air
+반신욕 하니까 피로가 풀려=Mandi separuh badan menghilangkan penat saya
+욕조에서 졸면 위험해=Ia berbahaya untuk tertidur di dalam tab mandi
+아기 목욕시킬 때 물 온도 꼭 확인해=Sentiasa periksa suhu air semasa anda memandikan bayi

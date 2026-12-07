@@ -75984,13 +75984,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 뜨거운 물 부으면 좀 뚫릴 거야=Si le viertes agua caliente, debería comenzar a drenar nuevamente.
 배수구에서 하수구 냄새 올라와=Del desagüe sale un olor a cloaca
 
-# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
-욕조에 물 받아 놨어=Llené la bañera con agua
-물 틀어 놓고 깜빡해서 넘쳤어=Dejé el agua corriendo y se me olvidó y se desbordó
-반신욕 하니까 피로가 풀려=Un baño de medio cuerpo me quita el cansancio
-욕조에서 졸면 위험해=Es peligroso quedarse dormido en la bañera
-아기 목욕시킬 때 물 온도 꼭 확인해=Comprueba siempre la temperatura del agua cuando bañes al bebé
-
 # --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
 물티슈 한 장 줘=Dame una toallita húmeda
 물티슈 뚜껑 안 닫으면 말라=Si no cierras la tapa, las toallitas húmedas se secan.
@@ -76018,3 +76011,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 안 신는 신발은 좀 버려=Tira los zapatos que no uses
 신발장에 숯 넣어 두면 냄새 안 나=Si pones carbón en el zapatero, se acaba el olor.
 젖은 신발은 말려서 넣어=Seque los zapatos mojados antes de ponérselos.
+
+# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
+욕조에 물 받아 놨어=Llené la bañera con agua
+물 틀어 놓고 깜빡해서 넘쳤어=Dejé el agua corriendo y se me olvidó y se desbordó
+반신욕 하니까 피로가 풀려=Un baño de medio cuerpo me quita el cansancio
+욕조에서 졸면 위험해=Es peligroso quedarse dormido en la bañera
+아기 목욕시킬 때 물 온도 꼭 확인해=Comprueba siempre la temperatura del agua cuando bañes al bebé

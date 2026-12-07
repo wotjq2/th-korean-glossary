@@ -75969,13 +75969,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 뜨거운 물 부으면 좀 뚫릴 거야=Si vous versez de l'eau chaude dessus, il devrait recommencer à s'écouler.
 배수구에서 하수구 냄새 올라와=Une odeur d'égout sort du drain
 
-# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
-욕조에 물 받아 놨어=J'ai rempli la baignoire d'eau
-물 틀어 놓고 깜빡해서 넘쳤어=J'ai laissé couler l'eau et j'ai oublié, alors elle a débordé
-반신욕 하니까 피로가 풀려=Un bain demi-corps enlève ma fatigue
-욕조에서 졸면 위험해=Il est dangereux de s'endormir dans la baignoire
-아기 목욕시킬 때 물 온도 꼭 확인해=Vérifiez toujours la température de l'eau lorsque vous donnez le bain au bébé
-
 # --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
 물티슈 한 장 줘=Donne-moi une lingette humide
 물티슈 뚜껑 안 닫으면 말라=Si vous ne fermez pas le couvercle, les lingettes humides sèchent
@@ -76003,3 +75996,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 안 신는 신발은 좀 버려=Jetez les chaussures que vous ne portez pas
 신발장에 숯 넣어 두면 냄새 안 나=Si vous mettez du charbon de bois dans le meuble à chaussures, cela stoppe l'odeur
 젖은 신발은 말려서 넣어=Séchez les chaussures mouillées avant de les enfiler
+
+# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
+욕조에 물 받아 놨어=J'ai rempli la baignoire d'eau
+물 틀어 놓고 깜빡해서 넘쳤어=J'ai laissé couler l'eau et j'ai oublié, alors elle a débordé
+반신욕 하니까 피로가 풀려=Un bain demi-corps enlève ma fatigue
+욕조에서 졸면 위험해=Il est dangereux de s'endormir dans la baignoire
+아기 목욕시킬 때 물 온도 꼭 확인해=Vérifiez toujours la température de l'eau lorsque vous donnez le bain au bébé

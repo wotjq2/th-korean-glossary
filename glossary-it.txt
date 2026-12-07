@@ -48732,13 +48732,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 뜨거운 물 부으면 좀 뚫릴 거야=Se ci versi dentro dell'acqua calda, dovrebbe ricominciare a drenare
 배수구에서 하수구 냄새 올라와=Dallo scarico esce odore di fogna
 
-# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
-욕조에 물 받아 놨어=Ho riempito la vasca da bagno con acqua
-물 틀어 놓고 깜빡해서 넘쳤어=Ho lasciato l'acqua corrente e me ne sono dimenticata, quindi è traboccata
-반신욕 하니까 피로가 풀려=Un bagno a metà corpo mi toglie la stanchezza
-욕조에서 졸면 위험해=È pericoloso addormentarsi nella vasca da bagno
-아기 목욕시킬 때 물 온도 꼭 확인해=Controlla sempre la temperatura dell'acqua quando fai il bagno al bambino
-
 # --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
 물티슈 한 장 줘=Dammi una salvietta bagnata
 물티슈 뚜껑 안 닫으면 말라=Se non si chiude il coperchio, le salviette umidificate si seccano
@@ -48766,3 +48759,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 안 신는 신발은 좀 버려=Butta via le scarpe che non indossi
 신발장에 숯 넣어 두면 냄새 안 나=Se metti il carbone nella scarpiera, smetterà di sentire l'odore
 젖은 신발은 말려서 넣어=Asciugare le scarpe bagnate prima di indossarle
+
+# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
+욕조에 물 받아 놨어=Ho riempito la vasca da bagno con acqua
+물 틀어 놓고 깜빡해서 넘쳤어=Ho lasciato l'acqua corrente e me ne sono dimenticata, quindi è traboccata
+반신욕 하니까 피로가 풀려=Un bagno a metà corpo mi toglie la stanchezza
+욕조에서 졸면 위험해=È pericoloso addormentarsi nella vasca da bagno
+아기 목욕시킬 때 물 온도 꼭 확인해=Controlla sempre la temperatura dell'acqua quando fai il bagno al bambino

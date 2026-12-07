@@ -51345,13 +51345,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 뜨거운 물 부으면 좀 뚫릴 거야=Jeśli nalejesz do niego gorącej wody, powinna zacząć ponownie spływać
 배수구에서 하수구 냄새 올라와=Z odpływu wydobywa się zapach ścieków
 
-# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
-욕조에 물 받아 놨어=Napełniłam wannę wodą
-물 틀어 놓고 깜빡해서 넘쳤어=Zostawiłem odkręconą wodę i zapomniałem, więc się wylała
-반신욕 하니까 피로가 풀려=Kąpiel połowy ciała usuwa zmęczenie
-욕조에서 졸면 위험해=Zasypianie w wannie jest niebezpieczne
-아기 목욕시킬 때 물 온도 꼭 확인해=Zawsze sprawdzaj temperaturę wody podczas kąpieli dziecka
-
 # --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
 물티슈 한 장 줘=Daj mi mokrą chusteczkę
 물티슈 뚜껑 안 닫으면 말라=Jeśli nie zamkniesz wieczka, wilgotne chusteczki wyschną
@@ -51378,3 +51371,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 안 신는 신발은 좀 버려=Wyrzuć buty, których nie nosisz
 신발장에 숯 넣어 두면 냄새 안 나=Jeśli włożysz węgiel drzewny do szafki na buty, zniknie nieprzyjemny zapach
 젖은 신발은 말려서 넣어=Wysusz mokre buty przed ich założeniem
+
+# --- 대화 2288: 메신저 자주 쓰는 말 2168 (영화 대사 — 욕조) (2026-12-07) ---
+욕조에 물 받아 놨어=Napełniłam wannę wodą
+물 틀어 놓고 깜빡해서 넘쳤어=Zostawiłem odkręconą wodę i zapomniałem, więc się wylała
+반신욕 하니까 피로가 풀려=Kąpiel połowy ciała usuwa zmęczenie
+욕조에서 졸면 위험해=Zasypianie w wannie jest niebezpieczne
+아기 목욕시킬 때 물 온도 꼭 확인해=Zawsze sprawdzaj temperaturę wody podczas kąpieli dziecka
