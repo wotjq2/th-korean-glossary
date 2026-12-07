@@ -65777,13 +65777,6 @@ PC방 가자=Ayo main game di warnet
 대나무 숲길 걸으니까 마음이 편해져=Menyusuri jalan setapak di hutan bambu membuatku merasa damai
 여기서 소리 지르면 비밀이 퍼진대=Mereka bilang kalau kamu berteriak di sini, rahasiamu akan tersebar
 
-# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
-길이 은행잎으로 노랗게 덮였어=Jalanan ditutupi daun ginkgo kuning
-은행 열매 밟으면 냄새가 지독해=Jika Anda menginjak kacang ginkgo, baunya tidak sedap
-은행 줍는 사람들이 많네=Ada banyak orang yang memetik kacang ginkgo
-책 사이에 은행잎을 끼워 말렸어=Saya meletakkan daun ginkgo di antara halaman buku untuk mengeringkannya
-은행 구워 먹으면 고소해=Kacang ginkgo panggang rasanya pedas dan gurih
-
 # --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
 상대를 매트에 눕혀야 이겨=Anda menang dengan menahan lawan di atas matras
 체급 맞추려고 일주일 동안 굶었어=Saya membuat diri saya kelaparan selama seminggu untuk menurunkan berat badan saya untuk pertandingan
@@ -65797,3 +65790,10 @@ PC방 가자=Ayo main game di warnet
 나무 기둥 잡고 있으면 안 잡혀=Jika Anda menyentuh pohon itu, Anda tidak dapat ditangkap
 숨이 차서 더는 못 뛰겠어=Aku kehabisan nafas, aku tidak bisa berlari lagi
 너 반칙이야, 선 밖으로 나갔잖아=Anda melanggar peraturan, Anda melampaui batas
+
+# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
+길이 은행잎으로 노랗게 덮였어=Jalanan ditutupi daun ginkgo kuning
+은행 열매 밟으면 냄새가 지독해=Jika Anda menginjak kacang ginkgo, baunya tidak sedap
+은행 줍는 사람들이 많네=Ada banyak orang yang memetik kacang ginkgo
+책 사이에 은행잎을 끼워 말렸어=Saya meletakkan daun ginkgo di antara halaman buku untuk mengeringkannya
+은행 구워 먹으면 고소해=Kacang ginkgo panggang rasanya kaya dan lezat

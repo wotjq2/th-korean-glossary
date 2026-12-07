@@ -50340,13 +50340,6 @@ PC방 가자=Vamos jogar no cibercafé
 대나무 숲길 걸으니까 마음이 편해져=Caminhar pelo caminho da floresta de bambu me faz sentir em paz
 여기서 소리 지르면 비밀이 퍼진대=Dizem que se você gritar aqui, seu segredo se espalha
 
-# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
-길이 은행잎으로 노랗게 덮였어=A rua está coberta de folhas amarelas de ginkgo
-은행 열매 밟으면 냄새가 지독해=Se você pisar em nozes de ginkgo, elas cheiram mal
-은행 줍는 사람들이 많네=Há muitas pessoas colhendo nozes de ginkgo
-책 사이에 은행잎을 끼워 말렸어=Coloquei uma folha de ginkgo entre as páginas de um livro para secar
-은행 구워 먹으면 고소해=Nozes de ginkgo torradas têm sabor de nozes e salgados
-
 # --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
 상대를 매트에 눕혀야 이겨=Você vence segurando seu oponente no chão
 체급 맞추려고 일주일 동안 굶었어=Passei fome por uma semana para perder peso para a partida
@@ -50360,3 +50353,10 @@ PC방 가자=Vamos jogar no cibercafé
 나무 기둥 잡고 있으면 안 잡혀=Se você estiver tocando a árvore, você não poderá ser pego
 숨이 차서 더는 못 뛰겠어=Estou sem fôlego, não posso mais correr
 너 반칙이야, 선 밖으로 나갔잖아=Você quebrou as regras, você saiu dos limites
+
+# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
+길이 은행잎으로 노랗게 덮였어=A rua está coberta de folhas amarelas de ginkgo
+은행 열매 밟으면 냄새가 지독해=Se você pisar em nozes de ginkgo, elas cheiram mal
+은행 줍는 사람들이 많네=Há muitas pessoas colhendo nozes de ginkgo
+책 사이에 은행잎을 끼워 말렸어=Coloquei uma folha de ginkgo entre as páginas de um livro para secar
+은행 구워 먹으면 고소해=Nozes de ginkgo torradas têm um sabor rico e delicioso

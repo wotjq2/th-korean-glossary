@@ -68669,13 +68669,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 대나무 숲길 걸으니까 마음이 편해져=Đi dọc theo con đường rừng tre khiến tôi cảm thấy bình yên
 여기서 소리 지르면 비밀이 퍼진대=Người ta nói nếu bạn hét lên ở đây, bí mật của bạn sẽ lan rộng
 
-# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
-길이 은행잎으로 노랗게 덮였어=Đường phố phủ đầy lá bạch quả vàng
-은행 열매 밟으면 냄새가 지독해=Nếu bạn giẫm phải hạt bạch quả, chúng có mùi rất kinh khủng
-은행 줍는 사람들이 많네=Có rất nhiều người đang hái hạt bạch quả
-책 사이에 은행잎을 끼워 말렸어=Tôi đặt một chiếc lá bạch quả vào giữa các trang sách để làm khô nó
-은행 구워 먹으면 고소해=Hạt bạch quả rang có hương vị đậm đà và thơm ngon
-
 # --- 대화 2236: 메신저 자주 쓰는 말 2116 (영화 대사 — 레슬링) (2026-12-07) ---
 상대를 매트에 눕혀야 이겨=Bạn giành chiến thắng bằng cách đè đối thủ xuống thảm
 체급 맞추려고 일주일 동안 굶었어=Tôi nhịn đói một tuần để giảm cân chuẩn bị cho trận đấu
@@ -68688,3 +68681,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 나무 기둥 잡고 있으면 안 잡혀=Nếu bạn chạm vào cây, bạn không thể bị bắt
 숨이 차서 더는 못 뛰겠어=Tôi hết hơi rồi, tôi không thể chạy được nữa
 너 반칙이야, 선 밖으로 나갔잖아=Bạn đã phá vỡ các quy tắc, bạn đã đi ra ngoài ranh giới
+
+# --- 대화 2241: 메신저 자주 쓰는 말 2121 (영화 대사 — 은행잎) (2026-12-07) ---
+길이 은행잎으로 노랗게 덮였어=Đường phố phủ đầy lá bạch quả vàng
+은행 열매 밟으면 냄새가 지독해=Nếu bạn giẫm phải hạt bạch quả, chúng có mùi rất kinh khủng
+은행 줍는 사람들이 많네=Có rất nhiều người đang hái hạt bạch quả
+책 사이에 은행잎을 끼워 말렸어=Tôi đặt một chiếc lá bạch quả vào giữa các trang sách để làm khô nó
+은행 구워 먹으면 고소해=Hạt bạch quả rang hương vị đậm đà và thơm ngon
