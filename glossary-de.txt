@@ -52194,12 +52194,6 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 새 틀니가 잇몸에 안 맞아서 아파=Der neue Zahnersatz passt nicht zu meinem Zahnfleisch, deshalb tut es weh
 밤에는 빼서 씻어 둬야 해=Sie müssen sie nachts herausnehmen und reinigen
 
-# --- 대화 2226: 메신저 자주 쓰는 말 2106 (영화 대사 — 동상) (2026-12-07) ---
-동상 걸린 것 같아, 손끝이 하얘=Ich glaube, es sind Erfrierungen, meine Fingerspitzen sind weiß
-뜨거운 물 말고 미지근한 물에 담가=Weichen Sie sie in lauwarmem Wasser ein, nicht in heißem Wasser
-문지르면 더 다친대=Sie sagen, dass das Reiben den Schaden verschlimmert
-장갑 두 겹으로 껴=Tragen Sie zwei Paar Handschuhe
-
 # --- 대화 2227: 메신저 자주 쓰는 말 2107 (영화 대사 — 거미) (2026-12-07) ---
 천장에 거미가 매달려 있어=Von der Decke hängt eine Spinne
 얼굴에 거미줄이 걸렸어=Ein Spinnennetz blieb in meinem Gesicht hängen
@@ -52220,3 +52214,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 물 많이 마시고 술은 마시지 마=Trinken Sie viel Wasser und keinen Alkohol
 더 심해지면 바로 내려가야 해=Wenn es schlimmer wird, muss man sofort wieder runter
 첫날은 무리하지 말고 쉬어=Übertreiben Sie es am ersten Tag nicht, gönnen Sie sich eine Pause
+
+# --- 대화 2226: 메신저 자주 쓰는 말 2106 (영화 대사 — 동상) (2026-12-07) ---
+동상 걸린 것 같아, 손끝이 하얘=Ich glaube, es sind Erfrierungen, meine Fingerspitzen sind weiß
+뜨거운 물 말고 미지근한 물에 담가=Weichen Sie sie in lauwarmem Wasser ein, nicht in heißem Wasser
+문지르면 더 다친대=Man sagt, dass das Reiben die Verletzung verschlimmert
+장갑 두 겹으로 껴=Tragen Sie zwei Paar Handschuhe

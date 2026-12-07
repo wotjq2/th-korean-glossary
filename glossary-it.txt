@@ -48309,12 +48309,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 새 틀니가 잇몸에 안 맞아서 아파=La nuova protesi non si adatta alle mie gengive, quindi fa male
 밤에는 빼서 씻어 둬야 해=Devi portarli fuori di notte e pulirli
 
-# --- 대화 2226: 메신저 자주 쓰는 말 2106 (영화 대사 — 동상) (2026-12-07) ---
-동상 걸린 것 같아, 손끝이 하얘=Penso che sia congelamento, le mie dita sono bianche
-뜨거운 물 말고 미지근한 물에 담가=Metteteli a bagno in acqua tiepida, non in acqua calda
-문지르면 더 다친대=Dicono che strofinarlo peggiori il danno
-장갑 두 겹으로 껴=Indossa due paia di guanti
-
 # --- 대화 2227: 메신저 자주 쓰는 말 2107 (영화 대사 — 거미) (2026-12-07) ---
 천장에 거미가 매달려 있어=C'è un ragno appeso al soffitto
 얼굴에 거미줄이 걸렸어=Una ragnatela mi si è incastrata sul viso
@@ -48335,3 +48329,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 물 많이 마시고 술은 마시지 마=Bevi molta acqua e non bere alcolici
 더 심해지면 바로 내려가야 해=Se peggiora, devi tornare giù subito
 첫날은 무리하지 말고 쉬어=Non esagerare il primo giorno, riposati
+
+# --- 대화 2226: 메신저 자주 쓰는 말 2106 (영화 대사 — 동상) (2026-12-07) ---
+동상 걸린 것 같아, 손끝이 하얘=Penso che sia congelamento, le mie dita sono bianche
+뜨거운 물 말고 미지근한 물에 담가=Metteteli a bagno in acqua tiepida, non in acqua calda
+문지르면 더 다친대=Dicono che strofinarlo peggiori la ferita
+장갑 두 겹으로 껴=Indossa due paia di guanti

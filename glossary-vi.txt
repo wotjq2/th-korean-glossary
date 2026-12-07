@@ -68569,12 +68569,6 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 새 틀니가 잇몸에 안 맞아서 아파=Răng giả mới không vừa với nướu của tôi nên rất đau
 밤에는 빼서 씻어 둬야 해=Bạn phải lấy chúng ra vào ban đêm và làm sạch chúng
 
-# --- 대화 2226: 메신저 자주 쓰는 말 2106 (영화 대사 — 동상) (2026-12-07) ---
-동상 걸린 것 같아, 손끝이 하얘=Tôi nghĩ là tê cóng, đầu ngón tay tôi trắng bệch
-뜨거운 물 말고 미지근한 물에 담가=Ngâm chúng trong nước ấm, không phải nước nóng
-문지르면 더 다친대=Người ta nói chà xát sẽ khiến vết thương nặng hơn
-장갑 두 겹으로 껴=Đeo hai đôi găng tay
-
 # --- 대화 2227: 메신저 자주 쓰는 말 2107 (영화 대사 — 거미) (2026-12-07) ---
 천장에 거미가 매달려 있어=Có một con nhện treo trên trần nhà
 얼굴에 거미줄이 걸렸어=Một mạng nhện dính vào mặt tôi
@@ -68595,3 +68589,9 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 물 많이 마시고 술은 마시지 마=Uống nhiều nước và không uống rượu
 더 심해지면 바로 내려가야 해=Nếu nặng hơn thì phải quay lại ngay
 첫날은 무리하지 말고 쉬어=Đừng làm việc quá sức vào ngày đầu tiên, hãy nghỉ ngơi
+
+# --- 대화 2226: 메신저 자주 쓰는 말 2106 (영화 대사 — 동상) (2026-12-07) ---
+동상 걸린 것 같아, 손끝이 하얘=Tôi nghĩ là tê cóng, đầu ngón tay tôi trắng bệch
+뜨거운 물 말고 미지근한 물에 담가=Ngâm chúng trong nước ấm, không phải nước nóng
+문지르면 더 다친대=Người ta nói chà xát sẽ khiến vết thương nặng hơn
+장갑 두 겹으로 껴=Đeo hai đôi găng tay
