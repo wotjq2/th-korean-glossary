@@ -76476,3 +76476,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 코 고는 소리 때문에 귀마개 샀어=J'ai acheté des bouchons d'oreilles à cause du ronflement
 귀마개 끼고 있어서 알람을 못 들었어=J'avais des bouchons d'oreilles, donc je n'ai pas entendu l'alarme
 비행기 탈 때 귀마개 챙겨=Apportez des bouchons d'oreilles pour le vol
+
+# --- 대화 2360: 메신저 자주 쓰는 말 2240 (영화 대사 — 수면 안대) (2026-12-07) ---
+불빛 때문에 안대 쓰고 자=Je porte un masque de sommeil à cause de la lumière
+안대 쓰니까 금방 잠들었어=Je me suis endormi tout de suite avec le masque de sommeil
+낮잠 잘 때 안대가 최고야=Un masque de sommeil est la meilleure chose pour les siestes
+안대 자국이 얼굴에 남았어=Le masque de sommeil a laissé des traces sur mon visage
+비행기에서 안대 나눠 줬어=Ils ont distribué des masques de sommeil dans l'avion

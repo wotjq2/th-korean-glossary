@@ -53124,3 +53124,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 코 고는 소리 때문에 귀마개 샀어=Wegen des Schnarchens habe ich mir Ohrstöpsel gekauft
 귀마개 끼고 있어서 알람을 못 들었어=Da ich Ohrstöpsel dabei hatte, habe ich den Alarm nicht gehört
 비행기 탈 때 귀마개 챙겨=Bringen Sie Ohrstöpsel für den Flug mit
+
+# --- 대화 2360: 메신저 자주 쓰는 말 2240 (영화 대사 — 수면 안대) (2026-12-07) ---
+불빛 때문에 안대 쓰고 자=Wegen des Lichts trage ich eine Schlafmaske
+안대 쓰니까 금방 잠들었어=Mit der Schlafmaske bin ich sofort eingeschlafen
+낮잠 잘 때 안대가 최고야=Eine Schlafmaske ist das Beste für den Mittagsschlaf
+안대 자국이 얼굴에 남았어=Die Schlafmaske hinterließ Spuren in meinem Gesicht
+비행기에서 안대 나눠 줬어=Im Flugzeug wurden Schlafmasken verteilt
