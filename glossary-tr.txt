@@ -45378,3 +45378,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 형광펜이 뒷장까지 번졌어=Vurgulayıcı mürekkebi sayfanın arkasına kadar ıslanmış
 색깔별로 정리하니까 보기 편해=Renge göre sıralama okumayı kolaylaştırır
 형광펜 뚜껑 닫아, 말라=Fosforlu kalemin kapağını tekrar takın, kuruyacaktır
+
+# --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
+내 일기장 몰래 봤어=Gizlice günlüğümü mü okudun?
+일기장에 자물쇠 달려 있어=Günlüğümün kilidi var
+매일 쓰기로 했는데 사흘 만에 포기했어=Her gün yazmaya karar verdim ama üç gün sonra vazgeçtim
+어릴 때 쓴 일기 읽으니까 웃겨=Çocukken yazdığım günlüğü okumak çok komik
+오늘 있었던 일을 일기에 적었어=Bugün olanları günlüğüme yazdım

@@ -48848,3 +48848,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 형광펜이 뒷장까지 번졌어=L'inchiostro dell'evidenziatore è penetrato fino al retro della pagina
 색깔별로 정리하니까 보기 편해=L'ordinamento per colore facilita la lettura
 형광펜 뚜껑 닫아, 말라=Rimetti il cappuccio sull'evidenziatore, si asciugherà
+
+# --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
+내 일기장 몰래 봤어=Hai letto di nascosto il mio diario?
+일기장에 자물쇠 달려 있어=Il mio diario è chiuso a chiave
+매일 쓰기로 했는데 사흘 만에 포기했어=Ho deciso di scrivere ogni giorno, ma ho rinunciato dopo tre giorni
+어릴 때 쓴 일기 읽으니까 웃겨=Leggere il diario che scrivevo da bambino è esilarante
+오늘 있었던 일을 일기에 적었어=Ho scritto quello che è successo oggi nel mio diario

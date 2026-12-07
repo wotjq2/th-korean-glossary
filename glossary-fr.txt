@@ -76086,3 +76086,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 형광펜이 뒷장까지 번졌어=L'encre du surligneur est imprégnée jusqu'au dos de la page
 색깔별로 정리하니까 보기 편해=Le tri par couleur facilite la lecture
 형광펜 뚜껑 닫아, 말라=Remettez le capuchon sur le surligneur, il va sécher
+
+# --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
+내 일기장 몰래 봤어=As-tu secrètement lu mon journal ?
+일기장에 자물쇠 달려 있어=Mon journal est verrouillé
+매일 쓰기로 했는데 사흘 만에 포기했어=J'ai décidé d'écrire tous les jours, mais j'ai abandonné au bout de trois jours
+어릴 때 쓴 일기 읽으니까 웃겨=Lire le journal que j'ai écrit quand j'étais enfant est hilarant
+오늘 있었던 일을 일기에 적었어=J'ai écrit ce qui s'est passé aujourd'hui dans mon journal

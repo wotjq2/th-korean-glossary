@@ -51457,3 +51457,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 형광펜이 뒷장까지 번졌어=Atrament zakreślacza przesiąkł aż do tyłu strony
 색깔별로 정리하니까 보기 편해=Sortowanie według kolorów ułatwia czytanie
 형광펜 뚜껑 닫아, 말라=Załóż skuwkę z powrotem na rozświetlacz, wyschnie
+
+# --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
+내 일기장 몰래 봤어=Czy potajemnie czytałeś mój pamiętnik?
+일기장에 자물쇠 달려 있어=Mój pamiętnik ma kłódkę
+매일 쓰기로 했는데 사흘 만에 포기했어=Postanowiłam pisać codziennie, ale po trzech dniach poddałam się
+어릴 때 쓴 일기 읽으니까 웃겨=Czytanie pamiętnika, który pisałem jako dziecko, było zabawne
+오늘 있었던 일을 일기에 적었어=Zapisałam w pamiętniku to, co się dzisiaj wydarzyło

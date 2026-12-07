@@ -69101,3 +69101,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 형광펜이 뒷장까지 번졌어=Mực bút đánh dấu thấm tới tận mặt sau của trang giấy
 색깔별로 정리하니까 보기 편해=Sắp xếp theo màu sắc giúp dễ đọc
 형광펜 뚜껑 닫아, 말라=Đậy nắp lại bút đánh dấu, nó sẽ khô
+
+# --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
+내 일기장 몰래 봤어=Bạn đã bí mật đọc nhật ký của tôi?
+일기장에 자물쇠 달려 있어=Nhật ký của tôi có khóa trên đó
+매일 쓰기로 했는데 사흘 만에 포기했어=Tôi quyết định viết mỗi ngày, nhưng tôi đã bỏ cuộc sau ba ngày
+어릴 때 쓴 일기 읽으니까 웃겨=Đọc nhật ký hồi bé tôi viết buồn cười quá
+오늘 있었던 일을 일기에 적었어=Tôi đã viết lại những gì xảy ra hôm nay vào nhật ký của mình
