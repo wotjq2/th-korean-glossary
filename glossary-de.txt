@@ -52698,3 +52698,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 계산이 안 맞아, 다시 해 봐=Die Summe ist falsch, addieren Sie sie erneut
 폰에 계산기 있잖아=Ihr Telefon verfügt über einen Taschenrechner
 영 하나 더 붙였네=Du hast eine Null zu viel hinzugefügt
+
+# --- 대화 2298: 메신저 자주 쓰는 말 2178 (영화 대사 — 볼펜) (2026-12-07) ---
+잉크 다 됐나 봐=Ich glaube, die Tinte ist aufgebraucht
+볼펜 빌려 가서 안 돌려줘=Die Leute leihen sich meine Stifte und geben sie nie zurück
+볼펜 똑딱거리지 마, 시끄러워=Hören Sie auf, mit dem Stift zu klicken, er ist laut
+셔츠 주머니에 볼펜 자국 생겼어=Auf meiner Hemdtasche ist ein Stiftfleck
