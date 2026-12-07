@@ -76556,3 +76556,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 젖은 수건 바닥에 두지 마=No dejes la toalla mojada en el suelo.
 수건 좀 갖다줄래=¿Puedes traerme una toalla?
 수건이 뻣뻣해서 얼굴이 따가워=La toalla es tan dura que me rasca la cara.
+
+# --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
+화장실에 휴지가 다 떨어졌어=No queda papel higiénico en el baño.
+휴지 좀 갖다줘, 급해=¡Tráeme papel higiénico, es urgente!
+휴지 거는 방향 때문에 또 싸웠어=Volvimos a pelear sobre cómo colgar el papel higiénico.
+휴지 다 쓰면 심은 버리고 새 걸로 끼워=Cuando se acabe el papel higiénico, tira el núcleo de cartón y pon un rollo nuevo.
+휴지 한 팩 사 와=Compra un paquete de papel higiénico.

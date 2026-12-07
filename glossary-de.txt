@@ -53194,3 +53194,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 젖은 수건 바닥에 두지 마=Lassen Sie das nasse Handtuch nicht auf dem Boden liegen
 수건 좀 갖다줄래=Kannst du mir ein Handtuch bringen?
 수건이 뻣뻣해서 얼굴이 따가워=Das Handtuch ist so steif, dass es mein Gesicht zerkratzt
+
+# --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
+화장실에 휴지가 다 떨어졌어=Es gibt kein Toilettenpapier mehr im Badezimmer
+휴지 좀 갖다줘, 급해=Bring mir Toilettenpapier, es ist dringend!
+휴지 거는 방향 때문에 또 싸웠어=Wir stritten uns wieder darüber, wie die Toilettenpapierrolle hängen sollte
+휴지 다 쓰면 심은 버리고 새 걸로 끼워=Wenn das Toilettenpapier aufgebraucht ist, werfen Sie den Pappkern weg und legen Sie eine neue Rolle auf
+휴지 한 팩 사 와=Kaufen Sie eine Packung Toilettenpapier

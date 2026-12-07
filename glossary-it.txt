@@ -49308,3 +49308,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 젖은 수건 바닥에 두지 마=Non lasciare l'asciugamano bagnato sul pavimento
 수건 좀 갖다줄래=Puoi portarmi un asciugamano?
 수건이 뻣뻣해서 얼굴이 따가워=L'asciugamano è così rigido che mi graffia la faccia
+
+# --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
+화장실에 휴지가 다 떨어졌어=Non c'è più carta igienica nel bagno
+휴지 좀 갖다줘, 급해=Portami un po' di carta igienica, è urgente!
+휴지 거는 방향 때문에 또 싸웠어=Abbiamo litigato ancora su come dovesse pendere il rotolo di carta igienica
+휴지 다 쓰면 심은 버리고 새 걸로 끼워=Quando la carta igienica finisce, butta via l'anima di cartone e inserisci un nuovo rotolo
+휴지 한 팩 사 와=Acquista un pacchetto di carta igienica
