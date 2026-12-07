@@ -69994,3 +69994,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 그건 일반 쓰레기통에 버리면 안 돼=Bạn không thể ném nó vào thùng rác thông thường
 쓰레기통 뚜껑이 안 닫혀=Nắp thùng rác không đóng được
 고양이가 쓰레기통 뒤집어 놨어=Con mèo làm đổ thùng rác
+
+# --- 대화 2435: 메신저 자주 쓰는 말 2315 (영화 대사 — 책장) (2026-12-07) ---
+책장에 책이 더 안 들어가=Không còn cuốn sách nào vừa trên giá sách nữa
+책장 조립하는 거 좀 도와줘=Giúp tôi xếp kệ sách lại với nhau
+책장이 앞으로 기울었어, 위험해=Giá sách nghiêng về phía trước, nguy hiểm
+책장 위에 먼지가 수북해=Trên kệ sách có một lớp bụi dày
+책을 크기별로 꽂아 놨어=Tôi sắp xếp sách theo kích cỡ

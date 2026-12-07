@@ -82938,3 +82938,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 그건 일반 쓰레기통에 버리면 안 돼=You cannot throw that in the regular trash can
 쓰레기통 뚜껑이 안 닫혀=The trash can lid will not close
 고양이가 쓰레기통 뒤집어 놨어=The cat knocked over the trash can
+
+# --- 대화 2435: 메신저 자주 쓰는 말 2315 (영화 대사 — 책장) (2026-12-07) ---
+책장에 책이 더 안 들어가=No more books fit on the bookshelf
+책장 조립하는 거 좀 도와줘=Help me put the bookshelf together
+책장이 앞으로 기울었어, 위험해=The bookshelf is leaning forward, it is dangerous
+책장 위에 먼지가 수북해=There is a thick layer of dust on top of the bookshelf
+책을 크기별로 꽂아 놨어=I arranged the books by size

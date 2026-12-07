@@ -67117,3 +67117,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 그건 일반 쓰레기통에 버리면 안 돼=Anda tidak bisa membuangnya ke tempat sampah biasa
 쓰레기통 뚜껑이 안 닫혀=Tutup tempat sampah tidak bisa ditutup
 고양이가 쓰레기통 뒤집어 놨어=Kucing itu menjatuhkan tempat sampah
+
+# --- 대화 2435: 메신저 자주 쓰는 말 2315 (영화 대사 — 책장) (2026-12-07) ---
+책장에 책이 더 안 들어가=Tidak ada lagi buku yang muat di rak buku
+책장 조립하는 거 좀 도와줘=Bantu aku merapikan rak buku
+책장이 앞으로 기울었어, 위험해=Rak bukunya condong ke depan, berbahaya
+책장 위에 먼지가 수북해=Ada lapisan debu tebal di atas rak buku
+책을 크기별로 꽂아 놨어=Saya mengatur buku-buku berdasarkan ukurannya

@@ -49751,3 +49751,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 그건 일반 쓰레기통에 버리면 안 돼=Non puoi gettarlo nel normale cestino della spazzatura
 쓰레기통 뚜껑이 안 닫혀=Il coperchio del cestino non si chiude
 고양이가 쓰레기통 뒤집어 놨어=Il gatto ha rovesciato il bidone della spazzatura
+
+# --- 대화 2435: 메신저 자주 쓰는 말 2315 (영화 대사 — 책장) (2026-12-07) ---
+책장에 책이 더 안 들어가=Non ci sono più libri sullo scaffale
+책장 조립하는 거 좀 도와줘=Aiutami a mettere insieme la libreria
+책장이 앞으로 기울었어, 위험해=La libreria è inclinata in avanti, è pericoloso
+책장 위에 먼지가 수북해=C'è uno spesso strato di polvere sopra la libreria
+책을 크기별로 꽂아 놨어=Ho organizzato i libri per dimensione
