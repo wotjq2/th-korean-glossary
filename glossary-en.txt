@@ -82351,13 +82351,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 할아버지 선물로 효자손 사 드렸어=I bought Grandpa a back scratcher as a present
 너무 세게 긁으면 피 나=If you scratch too hard, it will bleed
 
-# --- 대화 2353: 메신저 자주 쓰는 말 2233 (영화 대사 — 선풍기) (2026-12-07) ---
-선풍기 좀 틀어 줘=Turn on the electric fan
-회전 좀 눌러, 너만 바람 쐬잖아=Press the rotate button, you are the only one getting any air
-선풍기 틀고 자면 안 좋대=They say sleeping with a fan on is bad for you
-날개에 먼지가 잔뜩 꼈어=The fan blades are covered in dust
-약풍으로 해 줘, 추워=Turn the fan down to the lowest speed, I am cold
-
 # --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
 성냥 한 개비만 줘=Give me just one matchstick
 성냥이 눅눅해서 불이 안 붙어=The matches are damp, so they will not light
@@ -82378,3 +82371,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 또 놓쳤어, 너무 빨라=I missed it again, it is too fast
 벽에 자국 남으니까 살살 쳐=Hit it gently so you do not leave a mark on the wall
 드디어 잡았다=Finally caught it!
+
+# --- 대화 2353: 메신저 자주 쓰는 말 2233 (영화 대사 — 선풍기) (2026-12-07) ---
+선풍기 좀 틀어 줘=Turn on the electric fan
+회전 좀 눌러, 너만 바람 쐬잖아=Press the rotate button, you are the only one getting any air
+선풍기 틀고 자면 안 좋대=They say sleeping with a fan on is bad for you
+날개에 먼지가 잔뜩 꼈어=The fan blades are covered in dust
+약풍으로 해 줘, 추워=Turn the fan down to the lowest speed, I am cold

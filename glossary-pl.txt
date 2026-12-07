@@ -51776,13 +51776,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 할아버지 선물로 효자손 사 드렸어=Kupiłem dziadkowi drapak do pleców w prezencie
 너무 세게 긁으면 피 나=Jeżeli będziesz drapać zbyt mocno, zacznie krwawić
 
-# --- 대화 2353: 메신저 자주 쓰는 말 2233 (영화 대사 — 선풍기) (2026-12-07) ---
-선풍기 좀 틀어 줘=Włącz wentylator elektryczny
-회전 좀 눌러, 너만 바람 쐬잖아=Naciśnij przycisk obracania, tylko Ty dostajesz powietrze
-선풍기 틀고 자면 안 좋대=Mówią, że spanie z włączonym wentylatorem jest dla ciebie złe
-날개에 먼지가 잔뜩 꼈어=Łopatki wentylatora są pokryte kurzem
-약풍으로 해 줘, 추워=Zmniejsz wentylator na najniższą prędkość, jest mi zimno
-
 # --- 대화 2348: 메신저 자주 쓰는 말 2228 (영화 대사 — 성냥) (2026-12-07) ---
 성냥 한 개비만 줘=Daj mi tylko jedną zapałkę
 성냥이 눅눅해서 불이 안 붙어=Zapałki są wilgotne, więc nie zapalą się
@@ -51803,3 +51796,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 또 놓쳤어, 너무 빨라=Znowu przegapiłem, jest za szybko
 벽에 자국 남으니까 살살 쳐=Uderz delikatnie, aby nie pozostawić śladu na ścianie
 드디어 잡았다=Wreszcie złapałem!
+
+# --- 대화 2353: 메신저 자주 쓰는 말 2233 (영화 대사 — 선풍기) (2026-12-07) ---
+선풍기 좀 틀어 줘=Włącz wentylator elektryczny
+회전 좀 눌러, 너만 바람 쐬잖아=Naciśnij przycisk obracania, tylko Ty dostajesz powietrze
+선풍기 틀고 자면 안 좋대=Mówią, że spanie z włączonym wentylatorem jest dla ciebie złe
+날개에 먼지가 잔뜩 꼈어=Łopatki wentylatora są pokryte kurzem
+약풍으로 해 줘, 추워=Zmniejsz wentylator na najniższą prędkość, jest mi zimno
