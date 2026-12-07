@@ -52376,3 +52376,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 목걸이 좀 채워 줄래=Czy możesz zapiąć mi mój naszyjnik?
 목걸이가 엉켜서 못 풀겠어=Mój naszyjnik jest splątany i nie mogę go rozplątać
 목걸이 하니까 훨씬 화사해 보여=Naszyjnik sprawi, że będziesz wyglądać znacznie jaśniej
+
+# --- 대화 2438: 메신저 자주 쓰는 말 2318 (영화 대사 — 냉장고) (2026-12-07) ---
+냉장고 문 좀 닫아, 다 녹겠다=Zamknij drzwi lodówki, wszystko się stopi
+냉장고 정리 좀 해야겠다=Muszę sprzątnąć lodówkę
+유통기한 지난 건 냉장고에서 다 버려=Wyrzuć wszystko, co znajduje się w lodówce, a data ważności minęła
+냉장고에서 이상한 소리 나=Lodówka wydaje dziwne dźwięki
+반찬은 냉장고 두 번째 칸에 있어=Dodatki znajdują się na drugiej półce lodówki

@@ -51698,3 +51698,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 목걸이 좀 채워 줄래=Você pode prender meu colar para mim?
 목걸이가 엉켜서 못 풀겠어=Meu colar está emaranhado e não consigo desembaraçá-lo
 목걸이 하니까 훨씬 화사해 보여=O colar faz você parecer muito mais brilhante
+
+# --- 대화 2438: 메신저 자주 쓰는 말 2318 (영화 대사 — 냉장고) (2026-12-07) ---
+냉장고 문 좀 닫아, 다 녹겠다=Feche a porta da geladeira, tudo vai derreter
+냉장고 정리 좀 해야겠다=preciso limpar a geladeira
+유통기한 지난 건 냉장고에서 다 버려=Jogue fora na geladeira tudo que já passou do prazo de validade
+냉장고에서 이상한 소리 나=A geladeira está fazendo um barulho estranho
+반찬은 냉장고 두 번째 칸에 있어=Os acompanhamentos ficam na segunda prateleira da geladeira

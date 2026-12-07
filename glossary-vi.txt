@@ -70015,3 +70015,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 목걸이 좀 채워 줄래=Bạn có thể buộc vòng cổ cho tôi được không?
 목걸이가 엉켜서 못 풀겠어=Vòng cổ của tôi bị rối và tôi không thể gỡ nó ra được
 목걸이 하니까 훨씬 화사해 보여=Chiếc vòng cổ khiến bạn trông tươi sáng hơn rất nhiều
+
+# --- 대화 2438: 메신저 자주 쓰는 말 2318 (영화 대사 — 냉장고) (2026-12-07) ---
+냉장고 문 좀 닫아, 다 녹겠다=Đóng cửa tủ lạnh lại, mọi thứ sẽ tan chảy
+냉장고 정리 좀 해야겠다=Tôi cần dọn dẹp tủ lạnh
+유통기한 지난 건 냉장고에서 다 버려=Vứt bỏ mọi thứ trong tủ lạnh đã quá hạn sử dụng
+냉장고에서 이상한 소리 나=Tủ lạnh phát ra tiếng động lạ
+반찬은 냉장고 두 번째 칸에 있어=Các món ăn phụ ở kệ thứ hai của tủ lạnh
