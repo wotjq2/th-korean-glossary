@@ -51691,3 +51691,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 걸레랑 행주는 따로 빨아=Umyj oddzielnie szmaty do podłogi i ściereczki do naczyń
 물걸레질하니까 발바닥이 깨끗해=Po wycieraniu spody moich stóp pozostają czyste
 걸레에서 쉰내 나=Szmata podłogowa ma kwaśny zapach
+
+# --- 대화 2337: 메신저 자주 쓰는 말 2217 (영화 대사 — 빨래 바구니) (2026-12-07) ---
+벗은 옷은 빨래 바구니에 넣어=Zdjęte ubrania włóż do kosza na pranie
+양말 뒤집어서 넣지 마=Nie wkładaj skarpetek na lewą stronę
+빨래 바구니가 넘치겠다=Kosz na pranie zaraz się przepełni
+흰 옷이랑 색깔 옷은 따로 담아=Trzymaj białe ubrania i kolorowe ubrania osobno
+주머니에 휴지 있는지 확인했어=Sprawdziłeś kieszenie pod kątem chusteczek?

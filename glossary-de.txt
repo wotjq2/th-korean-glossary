@@ -52970,3 +52970,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 걸레랑 행주는 따로 빨아=Waschen Sie die Bodenlappen und die Geschirrtücher separat
 물걸레질하니까 발바닥이 깨끗해=Nach dem Wischen bleiben meine Fußsohlen sauber
 걸레에서 쉰내 나=Der Bodenlappen hat einen säuerlichen Geruch
+
+# --- 대화 2337: 메신저 자주 쓰는 말 2217 (영화 대사 — 빨래 바구니) (2026-12-07) ---
+벗은 옷은 빨래 바구니에 넣어=Legen Sie die Kleidung, die Sie ausziehen, in den Wäschekorb
+양말 뒤집어서 넣지 마=Ziehen Sie Ihre Socken nicht auf links hinein
+빨래 바구니가 넘치겠다=Der Wäschekorb läuft bald über
+흰 옷이랑 색깔 옷은 따로 담아=Bewahren Sie weiße und farbige Kleidung getrennt auf
+주머니에 휴지 있는지 확인했어=Haben Sie in den Taschen nach Taschentüchern gesucht?

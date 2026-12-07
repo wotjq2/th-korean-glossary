@@ -66447,3 +66447,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 걸레랑 행주는 따로 빨아=Cuci kain lap lantai dan handuk piring secara terpisah
 물걸레질하니까 발바닥이 깨끗해=Setelah mengepel, bagian bawah kaki saya tetap bersih
 걸레에서 쉰내 나=Kain lantai berbau asam
+
+# --- 대화 2337: 메신저 자주 쓰는 말 2217 (영화 대사 — 빨래 바구니) (2026-12-07) ---
+벗은 옷은 빨래 바구니에 넣어=Masukkan pakaian yang Anda lepas ke dalam keranjang cucian
+양말 뒤집어서 넣지 마=Jangan memasukkan kaus kaki Anda ke dalam
+빨래 바구니가 넘치겠다=Keranjang cucian akan meluap
+흰 옷이랑 색깔 옷은 따로 담아=Pisahkan pakaian putih dan pakaian berwarna
+주머니에 휴지 있는지 확인했어=Apakah Anda memeriksa kantong untuk mencari tisu?
