@@ -77006,3 +77006,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 책장이 앞으로 기울었어, 위험해=La estantería está inclinada hacia adelante, es peligroso.
 책장 위에 먼지가 수북해=Hay una gruesa capa de polvo encima de la estantería.
 책을 크기별로 꽂아 놨어=Ordené los libros por tamaño.
+
+# --- 대화 2436: 메신저 자주 쓰는 말 2316 (영화 대사 — 식탁) (2026-12-07) ---
+식탁 좀 닦아 줄래=¿Puedes limpiar la mesa del comedor?
+식탁에 수저 좀 놔=Coloca las cucharas y los palillos sobre la mesa.
+식탁에서 휴대폰 보지 마=No mires tu teléfono en la mesa
+밥 다 먹었으면 식탁 치워=Si terminas de comer, limpia la mesa.
+식탁 다리가 흔들거려=La pata de la mesa se tambalea

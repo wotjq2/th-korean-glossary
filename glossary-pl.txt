@@ -52362,3 +52362,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 책장이 앞으로 기울었어, 위험해=Regał pochyla się do przodu, jest to niebezpieczne
 책장 위에 먼지가 수북해=Na półce z książkami leży gruba warstwa kurzu
 책을 크기별로 꽂아 놨어=Ułożyłem książki według rozmiaru
+
+# --- 대화 2436: 메신저 자주 쓰는 말 2316 (영화 대사 — 식탁) (2026-12-07) ---
+식탁 좀 닦아 줄래=Czy możesz wytrzeć stół w jadalni?
+식탁에 수저 좀 놔=Rozłóż łyżki i pałeczki na stole
+식탁에서 휴대폰 보지 마=Nie patrz na telefon leżący na stole
+밥 다 먹었으면 식탁 치워=Jeśli skończyłeś jeść, posprzątaj ze stołu
+식탁 다리가 흔들거려=Noga stołu jest chwiejna

@@ -49758,3 +49758,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 책장이 앞으로 기울었어, 위험해=La libreria è inclinata in avanti, è pericoloso
 책장 위에 먼지가 수북해=C'è uno spesso strato di polvere sopra la libreria
 책을 크기별로 꽂아 놨어=Ho organizzato i libri per dimensione
+
+# --- 대화 2436: 메신저 자주 쓰는 말 2316 (영화 대사 — 식탁) (2026-12-07) ---
+식탁 좀 닦아 줄래=Puoi pulire il tavolo da pranzo?
+식탁에 수저 좀 놔=Disporre i cucchiai e le bacchette sul tavolo
+식탁에서 휴대폰 보지 마=Non guardare il telefono a tavola
+밥 다 먹었으면 식탁 치워=Se hai finito di mangiare, sparecchia il tavolo
+식탁 다리가 흔들거려=La gamba del tavolo è traballante
