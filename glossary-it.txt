@@ -49547,3 +49547,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 커튼 빨 때 됐어=È ora di lavare le tende
 커튼 쳐, 밖에서 다 보여=Chiudi le tende, le persone fuori possono vedere tutto
 고양이가 커튼 타고 올라갔어=Il gatto si è arrampicato sulle tende
+
+# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
+향초 켜 놓고 자면 안 돼=Non addormentarti con la candela profumata accesa
+이 향초 냄새 진짜 좋다=Questa candela profumata ha un profumo davvero gradevole
+향초 끌 때는 뚜껑을 덮어=Metti il coperchio per spegnere la candela profumata
+향초가 다 녹아서 심지만 남았어=La candela si è fusa e rimane solo lo stoppino
+집들이 선물로 향초 어때=Che ne dici di una candela profumata come regalo di inaugurazione della casa?

@@ -51472,3 +51472,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 커튼 빨 때 됐어=É hora de lavar as cortinas
 커튼 쳐, 밖에서 다 보여=Feche as cortinas, as pessoas de fora podem ver tudo
 고양이가 커튼 타고 올라갔어=O gato subiu pelas cortinas
+
+# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
+향초 켜 놓고 자면 안 돼=Não adormeça com a vela perfumada acesa
+이 향초 냄새 진짜 좋다=Esta vela perfumada tem um cheiro muito bom
+향초 끌 때는 뚜껑을 덮어=Coloque a tampa para apagar a vela perfumada
+향초가 다 녹아서 심지만 남았어=A vela derreteu e só sobrou o pavio
+집들이 선물로 향초 어때=Que tal uma vela perfumada como presente de inauguração?

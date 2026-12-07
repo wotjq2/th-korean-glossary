@@ -53434,3 +53434,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 커튼 빨 때 됐어=Es ist Zeit, die Vorhänge zu waschen
 커튼 쳐, 밖에서 다 보여=Schließen Sie die Vorhänge, die Leute draußen können alles sehen
 고양이가 커튼 타고 올라갔어=Die Katze kletterte an den Vorhängen hoch
+
+# --- 대화 2405: 메신저 자주 쓰는 말 2285 (영화 대사 — 향초) (2026-12-07) ---
+향초 켜 놓고 자면 안 돼=Schlafen Sie nicht ein, während die Duftkerze brennt
+이 향초 냄새 진짜 좋다=Diese Duftkerze riecht wirklich gut
+향초 끌 때는 뚜껑을 덮어=Setzen Sie den Deckel auf, um die Duftkerze zu löschen
+향초가 다 녹아서 심지만 남았어=Die Kerze ist geschmolzen und nur noch der Docht ist übrig
+집들이 선물로 향초 어때=Wie wäre es mit einer Duftkerze als Einweihungsgeschenk?
