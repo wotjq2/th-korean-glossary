@@ -50548,3 +50548,10 @@ PC방 가자=Vamos jogar no cibercafé
 손톱을 너무 짧게 깎아서 아파=Cortei minhas unhas muito curtas e agora dói
 손톱 물어뜯는 버릇 좀 고쳐=Você deveria parar de roer as unhas
 신문지 깔고 깎아, 튀니까=Coloque um pouco de jornal antes de cortar as unhas, os pedaços de unha voam para todos os lados
+
+# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
+자기 전에 이 닦았어=Você escovou os dentes antes de dormir?
+칫솔 바꿀 때 됐다=É hora de comprar uma nova escova de dentes
+치실 쓰니까 잇몸에서 피가 나=Minhas gengivas sangram quando uso fio dental
+치약을 너무 많이 짰어=Eu espremi muita pasta de dente
+삼 분 동안 구석구석 닦아야 해=Você tem que escovar todas as partes dos dentes por três minutos

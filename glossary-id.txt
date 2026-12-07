@@ -65986,3 +65986,10 @@ PC방 가자=Ayo main game di warnet
 손톱을 너무 짧게 깎아서 아파=Saya memotong kuku saya terlalu pendek dan sekarang terasa sakit
 손톱 물어뜯는 버릇 좀 고쳐=Anda harus berhenti menggigit kuku Anda
 신문지 깔고 깎아, 튀니까=Letakkan koran sebelum Anda memotong kuku Anda, serpihan kuku akan beterbangan ke mana-mana
+
+# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
+자기 전에 이 닦았어=Apakah Anda menyikat gigi sebelum tidur?
+칫솔 바꿀 때 됐다=Saatnya membeli sikat gigi baru
+치실 쓰니까 잇몸에서 피가 나=Gusi saya berdarah saat menggunakan benang gigi
+치약을 너무 많이 짰어=Saya memeras terlalu banyak pasta gigi
+삼 분 동안 구석구석 닦아야 해=Anda harus menyikat setiap bagian gigi selama tiga menit

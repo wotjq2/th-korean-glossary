@@ -52505,3 +52505,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 손톱을 너무 짧게 깎아서 아파=Ich habe meine Nägel zu kurz geschnitten und jetzt tut es weh
 손톱 물어뜯는 버릇 좀 고쳐=Sie sollten aufhören, an Ihren Nägeln zu kauen
 신문지 깔고 깎아, 튀니까=Legen Sie etwas Zeitungspapier aus, bevor Sie Ihre Nägel schneiden, da die Nagelfetzen überall herumfliegen
+
+# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
+자기 전에 이 닦았어=Hast du deine Zähne vor dem Schlafengehen geputzt?
+칫솔 바꿀 때 됐다=Es ist Zeit für eine neue Zahnbürste
+치실 쓰니까 잇몸에서 피가 나=Mein Zahnfleisch blutet, wenn ich Zahnseide verwende
+치약을 너무 많이 짰어=Ich habe zu viel Zahnpasta herausgedrückt
+삼 분 동안 구석구석 닦아야 해=Sie müssen jeden Teil Ihrer Zähne drei Minuten lang putzen

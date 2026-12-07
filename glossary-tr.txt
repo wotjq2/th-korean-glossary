@@ -45155,3 +45155,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 손톱을 너무 짧게 깎아서 아파=Tırnaklarımı çok kısa kestim ve artık acıyor
 손톱 물어뜯는 버릇 좀 고쳐=Tırnaklarını yemeyi bırakmalısın
 신문지 깔고 깎아, 튀니까=Tırnaklarınızı kesmeden önce bir kenara gazete koyun, tırnak parçaları her yere uçar
+
+# --- 대화 2270: 메신저 자주 쓰는 말 2150 (영화 대사 — 양치) (2026-12-07) ---
+자기 전에 이 닦았어=Yatmadan önce dişlerinizi fırçaladınız mı?
+칫솔 바꿀 때 됐다=Yeni bir diş fırçası almanın zamanı geldi
+치실 쓰니까 잇몸에서 피가 나=Diş ipi kullandığımda diş etlerim kanıyor
+치약을 너무 많이 짰어=Çok fazla diş macunu sıktım
+삼 분 동안 구석구석 닦아야 해=Dişlerinizin her yerini üç dakika fırçalamalısınız.
