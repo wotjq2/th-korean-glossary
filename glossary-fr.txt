@@ -75540,3 +75540,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 보청기 배터리가 다 됐나 봐=Je pense que la pile de l'aide auditive est morte
 크게 말할 필요 없어, 이제 잘 들려=Tu n'as pas besoin de parler fort, j'entends bien maintenant
 보청기가 생각보다 비싸네=Les aides auditives sont plus chères que je ne le pensais
+
+# --- 대화 2223: 메신저 자주 쓰는 말 2103 (영화 대사 — 틀니) (2026-12-07) ---
+할아버지 틀니가 컵에 담겨 있어=Grand-père a laissé le dentier trempé dans une tasse
+틀니라서 딱딱한 건 못 씹어=J'ai un dentier, donc je ne peux pas mâcher des aliments durs
+틀니를 어디다 뒀는지 모르겠네=Je ne sais pas où je mets mon dentier
+새 틀니가 잇몸에 안 맞아서 아파=Le nouveau dentier ne s'adapte pas à mes gencives, donc ça fait mal
+밤에는 빼서 씻어 둬야 해=Il faut les sortir la nuit et les nettoyer
