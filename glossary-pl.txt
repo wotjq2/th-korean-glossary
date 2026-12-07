@@ -51490,3 +51490,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 코팅 팬은 철수세미 쓰면 안 돼=Nie używaj wełny stalowej na patelniach z powłoką nieprzywierającą
 수세미 바꿀 때 됐다, 다 해졌어=Pora na nową gąbkę do naczyń, ta się rozpada
 거품이 잘 안 나=Mydło nie pieni się zbyt mocno
+
+# --- 대화 2308: 메신저 자주 쓰는 말 2188 (영화 대사 — 앞치마) (2026-12-07) ---
+앞치마 끈 좀 묶어 줄래=Czy możesz zawiązać sznurki do mojego fartucha?
+튀김 할 때는 앞치마 꼭 해=Podczas smażenia w głębokim tłuszczu zawsze noś fartuch
+앞치마 안 했다가 옷에 다 튀었어=Nie miałam na sobie fartucha, który rozpryskał się po całym ubraniu
+앞치마 두르니까 요리사 같다=W tym fartuchu wyglądasz jak szef kuchni
+앞치마에 손 닦지 마=Nie wycieraj rąk o fartuch
