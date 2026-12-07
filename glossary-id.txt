@@ -65817,3 +65817,8 @@ PC방 가자=Ayo main game di warnet
 국물이 살얼음처럼 차가워=Kaldunya sangat dingin hingga ada es tipis di dalamnya
 물냉 먹을래, 비냉 먹을래=Mau mie dingin kuahnya atau yang campur pedas?
 고기 먹고 마무리는 냉면이지=Setelah daging panggang, Anda harus mengakhirinya dengan mie dingin
+
+# --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
+팥은 따로 주세요=Tolong beri saya kacang merah secara terpisah
+녹기 전에 빨리 먹어=Makanlah dengan cepat sebelum meleleh
+머리가 띵할 정도로 차가워=Es ini sangat dingin hingga membuatku pusing

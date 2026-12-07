@@ -51064,3 +51064,8 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 국물이 살얼음처럼 차가워=Rosół jest tak zimny, że jest w nim cienki lód
 물냉 먹을래, 비냉 먹을래=Masz ochotę na zimny makaron w bulionie czy na ostro, mieszany?
 고기 먹고 마무리는 냉면이지=Po grillowanym mięsie należy zakończyć zimnym makaronem
+
+# --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
+팥은 따로 주세요=Proszę, daj mi osobno czerwoną fasolę
+녹기 전에 빨리 먹어=Zjedz to szybko, zanim się rozpuści
+머리가 띵할 정도로 차가워=Ten lód jest tak zimny, że boli mnie głowa

@@ -44987,3 +44987,8 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 국물이 살얼음처럼 차가워=Et suyu o kadar soğuk ki içinde ince buz var
 물냉 먹을래, 비냉 먹을래=Et suyunda soğuk erişte mi istersiniz, yoksa baharatlı karışık olanları mı?
 고기 먹고 마무리는 냉면이지=Izgara etin ardından soğuk erişte ile bitirmeniz gerekir.
+
+# --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
+팥은 따로 주세요=Lütfen bana kırmızı fasulyeleri ayrı ayrı ver
+녹기 전에 빨리 먹어=Erimeden çabuk yiyin
+머리가 띵할 정도로 차가워=Bu buz o kadar soğuk ki başımı ağrıtıyor

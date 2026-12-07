@@ -81625,3 +81625,8 @@ PC방 가자=Let's go play games at the internet cafe
 국물이 살얼음처럼 차가워=The broth is so cold it has thin ice in it
 물냉 먹을래, 비냉 먹을래=Do you want the cold noodles in broth or the spicy mixed ones?
 고기 먹고 마무리는 냉면이지=After grilled meat, you have to finish with cold noodles
+
+# --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
+팥은 따로 주세요=Please give me the red beans separately
+녹기 전에 빨리 먹어=Eat it quickly before it melts
+머리가 띵할 정도로 차가워=This ice is so cold that it gives me a headache

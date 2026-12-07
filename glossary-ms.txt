@@ -38542,3 +38542,8 @@ PC방 가자=Jom main game kat internet cafe
 국물이 살얼음처럼 차가워=Kuahnya sangat sejuk sehingga mempunyai ais nipis di dalamnya
 물냉 먹을래, 비냉 먹을래=Adakah anda mahu mee sejuk dalam kuah atau yang dicampur pedas?
 고기 먹고 마무리는 냉면이지=Selepas daging panggang, anda perlu menghabiskan dengan mee sejuk
+
+# --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
+팥은 따로 주세요=Tolong beri saya kacang merah secara berasingan
+녹기 전에 빨리 먹어=Makan cepat sebelum cair
+머리가 띵할 정도로 차가워=Ais ni sejuk sangat sampai pening kepala

@@ -50380,3 +50380,8 @@ PC방 가자=Vamos jogar no cibercafé
 국물이 살얼음처럼 차가워=O caldo está tão frio que tem gelo fino
 물냉 먹을래, 비냉 먹을래=Você quer o macarrão frio em caldo ou o misto picante?
 고기 먹고 마무리는 냉면이지=Depois da carne grelhada, tem que finalizar com macarrão frio
+
+# --- 대화 2245: 메신저 자주 쓰는 말 2125 (영화 대사 — 팥빙수) (2026-12-07) ---
+팥은 따로 주세요=Por favor, me dê o feijão vermelho separadamente
+녹기 전에 빨리 먹어=Coma rapidamente antes que derreta
+머리가 띵할 정도로 차가워=Esse gelo é tão frio que me dá dor de cabeça
