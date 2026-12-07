@@ -65729,13 +65729,6 @@ PC방 가자=Ayo main game di warnet
 쓰레기 버리는 날을 알려 줬어=Saya memberi tahu mereka hari apa mereka harus membuang sampah
 우리 애가 영어 배운다고 매일 놀러 가=Anak saya pergi ke rumah mereka setiap hari untuk belajar bahasa Inggris
 
-# --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
-참새들이 벼를 다 쪼아 먹어=Burung pipit sedang mematuk semua padi yang ada di sawah
-허수아비를 세워도 소용없네=Padahal kita pasang orang-orangan sawah, tapi tidak berhasil
-아침마다 짹짹거리는 소리에 깨=Setiap pagi aku terbangun karena kicauan burung
-참새가 창문에 부딪혔어=Seekor burung pipit menabrak jendela
-빵 부스러기 주니까 몰려와=Saat saya memberi mereka remah roti, mereka semua berkumpul
-
 # --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
 아침에 까치가 울면 반가운 손님이 온대=Katanya, jika burung murai memanggil di pagi hari, maka akan datang tamu penyambutan
 전봇대 위에 까치가 둥지를 지었어=Burung murai membuat sarang di atas tiang listrik
@@ -65748,3 +65741,10 @@ PC방 가자=Ayo main game di warnet
 기사님이 십 분 뒤에 도착한대=Mereka bilang kurir akan tiba dalam sepuluh menit
 비 오는데 오토바이로 오시느라 고생하셨어요=Terima kasih sudah datang sejauh ini dengan sepeda motor di tengah hujan
 받는 사람 연락처 꼭 적어 주세요=Harap pastikan untuk menuliskan nomor telepon orang yang menerimanya
+
+# --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
+참새들이 벼를 다 쪼아 먹어=Burung pipit sedang mematuk semua padi yang ada di sawah
+허수아비를 세워도 소용없네=Padahal kita pasang orang-orangan sawah, tapi tidak berhasil
+아침마다 짹짹거리는 소리에 깨=Setiap pagi aku terbangun karena kicauan burung
+참새가 창문에 부딪혔어=Seekor burung pipit menabrak jendela
+빵 부스러기 주니까 몰려와=Saat saya memberi mereka remah roti, mereka semua berkumpul

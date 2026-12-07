@@ -50977,13 +50977,6 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 쓰레기 버리는 날을 알려 줬어=Powiedziałem im, w który dzień mają wynieść śmieci
 우리 애가 영어 배운다고 매일 놀러 가=Moje dziecko codziennie przychodzi do ich domu, aby uczyć się angielskiego
 
-# --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
-참새들이 벼를 다 쪼아 먹어=Wróble dziobią cały ryż na polu
-허수아비를 세워도 소용없네=Nawet jeśli postawiliśmy stracha na wróble, to nie działa
-아침마다 짹짹거리는 소리에 깨=Każdego ranka budzę się przy śpiewie ptaków
-참새가 창문에 부딪혔어=Wróbel uderzył w okno
-빵 부스러기 주니까 몰려와=Kiedy daję im bułkę tartą, wszyscy się zbierają
-
 # --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
 아침에 까치가 울면 반가운 손님이 온대=Mówią, że jeśli rano zawoła sroka, przybędzie mile widziany gość
 전봇대 위에 까치가 둥지를 지었어=Sroka zbudowała gniazdo na szczycie słupa energetycznego
@@ -50996,3 +50989,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 기사님이 십 분 뒤에 도착한대=Mówią, że kurier przyjedzie za dziesięć minut
 비 오는데 오토바이로 오시느라 고생하셨어요=Dziękuję, że przebyliście tę całą drogę motocyklem w deszczu
 받는 사람 연락처 꼭 적어 주세요=Prosimy pamiętać o zapisaniu numeru telefonu osoby odbierającej przesyłkę
+
+# --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
+참새들이 벼를 다 쪼아 먹어=Wróble dziobią cały ryż na polu
+허수아비를 세워도 소용없네=Nawet jeśli postawiliśmy stracha na wróble, to nie działa
+아침마다 짹짹거리는 소리에 깨=Każdego ranka budzę się przy śpiewie ptaków
+참새가 창문에 부딪혔어=Wróbel uderzył w okno

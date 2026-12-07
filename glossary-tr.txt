@@ -44902,12 +44902,6 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 쓰레기 버리는 날을 알려 줬어=Onlara çöpü hangi gün çıkaracaklarını söyledim
 우리 애가 영어 배운다고 매일 놀러 가=Çocuğum her gün İngilizce öğrenmek için onların evine gidiyor
 
-# --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
-참새들이 벼를 다 쪼아 먹어=Serçeler tarladaki bütün pirinçleri gagalıyor
-아침마다 짹짹거리는 소리에 깨=Her sabah kuşların cıvıltısıyla uyanıyorum
-참새가 창문에 부딪혔어=Bir serçe pencereye çarptı
-빵 부스러기 주니까 몰려와=Onlara ekmek kırıntısı verdiğimde hepsi toplanıyor
-
 # --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
 아침에 까치가 울면 반가운 손님이 온대=Sabah bir saksağan çağırırsa, hoş bir misafir gelir derler
 전봇대 위에 까치가 둥지를 지었어=Bir saksağan elektrik direğinin üstüne yuva yaptı
@@ -44918,3 +44912,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 # --- 대화 2233: 메신저 자주 쓰는 말 2113 (영화 대사 — 퀵서비스) (2026-12-07) ---
 이 서류 오늘 안에 퀵으로 보내 줘=Bu belgeleri bugün sonuna kadar motosikletli kurye ile gönderin.
 받는 사람 연락처 꼭 적어 주세요=Lütfen alıcı kişinin telefon numarasını yazdığınızdan emin olun.
+
+# --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
+참새들이 벼를 다 쪼아 먹어=Serçeler tarladaki bütün pirinçleri gagalıyor
+아침마다 짹짹거리는 소리에 깨=Her sabah kuşların cıvıltısıyla uyanıyorum
+참새가 창문에 부딪혔어=Bir serçe pencereye çarptı
+빵 부스러기 주니까 몰려와=Onlara ekmek kırıntısı verdiğimde hepsi toplanıyor

@@ -81537,13 +81537,6 @@ PC방 가자=Let's go play games at the internet cafe
 쓰레기 버리는 날을 알려 줬어=I told them which day to take out the trash
 우리 애가 영어 배운다고 매일 놀러 가=My kid goes over to their house every day to learn English
 
-# --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
-참새들이 벼를 다 쪼아 먹어=The sparrows are pecking at all the rice in the field
-허수아비를 세워도 소용없네=Even though we put up a scarecrow, it does not work
-아침마다 짹짹거리는 소리에 깨=Every morning I wake up to the birds chirping
-참새가 창문에 부딪혔어=A sparrow crashed into the window
-빵 부스러기 주니까 몰려와=When I give them bread crumbs, they all gather around
-
 # --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
 아침에 까치가 울면 반가운 손님이 온대=They say if a magpie calls in the morning, a welcome guest will come
 전봇대 위에 까치가 둥지를 지었어=A magpie built a nest on top of the utility pole
@@ -81556,3 +81549,10 @@ PC방 가자=Let's go play games at the internet cafe
 기사님이 십 분 뒤에 도착한대=They say the courier will arrive in ten minutes
 비 오는데 오토바이로 오시느라 고생하셨어요=Thank you for coming all this way on a motorcycle in the rain
 받는 사람 연락처 꼭 적어 주세요=Please make sure to write down the phone number of the person receiving it
+
+# --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
+참새들이 벼를 다 쪼아 먹어=The sparrows are pecking at all the rice in the field
+허수아비를 세워도 소용없네=Even though we put up a scarecrow, it does not work
+아침마다 짹짹거리는 소리에 깨=Every morning I wake up to the birds chirping
+참새가 창문에 부딪혔어=A sparrow crashed into the window
+빵 부스러기 주니까 몰려와=When I give them bread crumbs, they all gather around

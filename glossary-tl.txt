@@ -34182,13 +34182,6 @@ PC방 가자=Maglaro tayo sa internet cafe
 쓰레기 버리는 날을 알려 줬어=Sinabi ko sa kanila kung anong araw ang pagtatapon ng basura
 우리 애가 영어 배운다고 매일 놀러 가=Ang aking anak ay pumupunta sa kanilang bahay araw-araw upang matuto ng Ingles
 
-# --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
-참새들이 벼를 다 쪼아 먹어=Ang mga maya ay tumutusok sa lahat ng palay sa bukid
-허수아비를 세워도 소용없네=Kahit na naglalagay kami ng panakot, hindi ito gumagana
-아침마다 짹짹거리는 소리에 깨=Tuwing umaga nagigising ako sa huni ng mga ibon
-참새가 창문에 부딪혔어=Isang maya ang bumagsak sa bintana
-빵 부스러기 주니까 몰려와=Kapag binibigyan ko sila ng mga mumo ng tinapay, lahat sila ay nagtitipon
-
 # --- 대화 2228: 메신저 자주 쓰는 말 2108 (영화 대사 — 까치) (2026-12-07) ---
 아침에 까치가 울면 반가운 손님이 온대=Sabi nila, kapag tumawag ang magpie sa umaga, may darating na bisita
 전봇대 위에 까치가 둥지를 지었어=Isang magpie ang nagtayo ng pugad sa ibabaw ng poste ng utility
@@ -34201,3 +34194,9 @@ PC방 가자=Maglaro tayo sa internet cafe
 기사님이 십 분 뒤에 도착한대=Ang sabi nila ay darating ang courier sa loob ng sampung minuto
 비 오는데 오토바이로 오시느라 고생하셨어요=Salamat sa pagdaan dito sakay ng motorsiklo sa ulan
 받는 사람 연락처 꼭 적어 주세요=Pakitiyak na isulat ang numero ng telepono ng taong tumatanggap nito
+
+# --- 대화 2234: 메신저 자주 쓰는 말 2114 (영화 대사 — 참새) (2026-12-07) ---
+참새들이 벼를 다 쪼아 먹어=Ang mga maya ay tumutusok sa lahat ng palay sa bukid
+허수아비를 세워도 소용없네=Kahit na naglalagay kami ng panakot, hindi ito gumagana
+아침마다 짹짹거리는 소리에 깨=Tuwing umaga nagigising ako sa huni ng mga ibon
+빵 부스러기 주니까 몰려와=Kapag binibigyan ko sila ng mga mumo ng tinapay, lahat sila ay nagtitipon
