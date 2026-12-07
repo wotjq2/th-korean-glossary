@@ -53581,3 +53581,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 노트북 배터리가 금방 닳아=Der Akku des Laptops ist schnell leer
 노트북 충전기 챙겼어=Hast du das Laptop-Ladegerät eingepackt?
 카페에서 노트북으로 일해=Ich arbeite an meinem Laptop in einem Café
+
+# --- 대화 2427: 메신저 자주 쓰는 말 2307 (영화 대사 — 키보드) (2026-12-07) ---
+키보드 소리가 너무 시끄러워=Das Klackern der Tastatur ist zu laut
+키보드 사이에 과자 부스러기가 끼었어=Snackkrümel blieben zwischen den Computertasten stecken
+키보드 자판이 하나 빠졌어=Eine der Tasten löste sich von der Tastatur
+한영 키 좀 눌러, 영어로 쳐지잖아=Drücken Sie die Sprachtaste, es wird Englisch eingegeben
+키보드에 물 쏟았어=Ich habe Wasser auf die Tastatur verschüttet

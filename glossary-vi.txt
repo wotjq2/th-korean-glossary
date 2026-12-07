@@ -69938,3 +69938,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 노트북 배터리가 금방 닳아=Pin laptop nhanh hết
 노트북 충전기 챙겼어=Bạn đã đóng gói bộ sạc máy tính xách tay?
 카페에서 노트북으로 일해=Tôi làm việc trên máy tính xách tay của mình tại một quán cà phê
+
+# --- 대화 2427: 메신저 자주 쓰는 말 2307 (영화 대사 — 키보드) (2026-12-07) ---
+키보드 소리가 너무 시끄러워=Tiếng gõ bàn phím quá lớn
+키보드 사이에 과자 부스러기가 끼었어=Vụn đồ ăn vặt bị kẹt giữa các phím máy tính
+키보드 자판이 하나 빠졌어=Một trong các phím bị rơi ra khỏi bàn phím
+한영 키 좀 눌러, 영어로 쳐지잖아=Nhấn phím ngôn ngữ, nó đang gõ tiếng Anh
+키보드에 물 쏟았어=Tôi làm đổ nước lên bàn phím

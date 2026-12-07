@@ -49695,3 +49695,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 노트북 배터리가 금방 닳아=La batteria del portatile si scarica velocemente
 노트북 충전기 챙겼어=Hai messo in valigia il caricabatterie del portatile?
 카페에서 노트북으로 일해=Lavoro sul mio portatile in un bar
+
+# --- 대화 2427: 메신저 자주 쓰는 말 2307 (영화 대사 — 키보드) (2026-12-07) ---
+키보드 소리가 너무 시끄러워=Il rumore della tastiera è troppo forte
+키보드 사이에 과자 부스러기가 끼었어=Le briciole di snack sono rimaste intrappolate tra i tasti del computer
+키보드 자판이 하나 빠졌어=Uno dei tasti si è staccato dalla tastiera
+한영 키 좀 눌러, 영어로 쳐지잖아=Premere il tasto della lingua, si sta digitando in inglese
+키보드에 물 쏟았어=Ho versato dell'acqua sulla tastiera

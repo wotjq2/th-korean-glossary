@@ -46224,3 +46224,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 노트북 배터리가 금방 닳아=Dizüstü bilgisayarın pili hızla tükeniyor
 노트북 충전기 챙겼어=Dizüstü bilgisayarın şarj cihazını paketlediniz mi?
 카페에서 노트북으로 일해=Bir kafede dizüstü bilgisayarımda çalışıyorum
+
+# --- 대화 2427: 메신저 자주 쓰는 말 2307 (영화 대사 — 키보드) (2026-12-07) ---
+키보드 소리가 너무 시끄러워=Klavye tıkırtısı çok yüksek
+키보드 사이에 과자 부스러기가 끼었어=Bilgisayarın tuşlarının arasına atıştırmalık kırıntıları sıkıştı
+키보드 자판이 하나 빠졌어=Tuşlardan biri klavyeden çıktı
+한영 키 좀 눌러, 영어로 쳐지잖아=Dil tuşuna basın, İngilizce yazıyor
+키보드에 물 쏟았어=Klavyeye su döktüm

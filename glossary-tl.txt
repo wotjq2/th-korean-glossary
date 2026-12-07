@@ -35492,3 +35492,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 노트북 배터리가 금방 닳아=Mabilis maubos ang baterya ng laptop
 노트북 충전기 챙겼어=Naimpake mo ba ang charger ng laptop?
 카페에서 노트북으로 일해=Nagtatrabaho ako sa aking laptop sa isang cafe
+
+# --- 대화 2427: 메신저 자주 쓰는 말 2307 (영화 대사 — 키보드) (2026-12-07) ---
+키보드 소리가 너무 시끄러워=Masyadong malakas ang kalabog ng keyboard
+키보드 사이에 과자 부스러기가 끼었어=Naipit ang mga mumo ng meryenda sa pagitan ng mga susi ng computer
+키보드 자판이 하나 빠졌어=Ang isa sa mga susi ay natanggal sa keyboard
+한영 키 좀 눌러, 영어로 쳐지잖아=Pindutin ang language key, nagta-type ito sa English
+키보드에 물 쏟았어=Nabuhusan ako ng tubig sa keyboard

@@ -67061,3 +67061,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 노트북 배터리가 금방 닳아=Baterai laptop cepat habis
 노트북 충전기 챙겼어=Apakah Anda mengemas pengisi daya laptop?
 카페에서 노트북으로 일해=Aku mengerjakan laptopku di sebuah kafe
+
+# --- 대화 2427: 메신저 자주 쓰는 말 2307 (영화 대사 — 키보드) (2026-12-07) ---
+키보드 소리가 너무 시끄러워=Suara ketukan keyboard terlalu keras
+키보드 사이에 과자 부스러기가 끼었어=Remah makanan ringan tersangkut di antara tombol komputer
+키보드 자판이 하나 빠졌어=Salah satu tombol terlepas dari keyboard
+한영 키 좀 눌러, 영어로 쳐지잖아=Tekan tombol bahasa, itu mengetik dalam bahasa Inggris
+키보드에 물 쏟았어=Saya menumpahkan air ke keyboard

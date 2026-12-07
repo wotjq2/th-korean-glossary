@@ -39771,3 +39771,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 노트북 배터리가 금방 닳아=Bateri komputer riba cepat habis
 노트북 충전기 챙겼어=Adakah anda mengemas pengecas komputer riba?
 카페에서 노트북으로 일해=Saya bekerja pada komputer riba saya di sebuah kafe
+
+# --- 대화 2427: 메신저 자주 쓰는 말 2307 (영화 대사 — 키보드) (2026-12-07) ---
+키보드 소리가 너무 시끄러워=Ketukan papan kekunci terlalu kuat
+키보드 사이에 과자 부스러기가 끼었어=Serbuk snek tersangkut di antara kekunci komputer
+키보드 자판이 하나 빠졌어=Salah satu kekunci terkeluar dari papan kekunci
+한영 키 좀 눌러, 영어로 쳐지잖아=Tekan kekunci bahasa, ia sedang menaip dalam bahasa Inggeris
+키보드에 물 쏟았어=Saya menumpahkan air pada papan kekunci

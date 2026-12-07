@@ -82882,3 +82882,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 노트북 배터리가 금방 닳아=The laptop battery runs down fast
 노트북 충전기 챙겼어=Did you pack the laptop charger?
 카페에서 노트북으로 일해=I work on my laptop at a cafe
+
+# --- 대화 2427: 메신저 자주 쓰는 말 2307 (영화 대사 — 키보드) (2026-12-07) ---
+키보드 소리가 너무 시끄러워=The keyboard clacking is too loud
+키보드 사이에 과자 부스러기가 끼었어=Snack crumbs got stuck between the computer keys
+키보드 자판이 하나 빠졌어=One of the keys came off the keyboard
+한영 키 좀 눌러, 영어로 쳐지잖아=Press the language key, it is typing in English
+키보드에 물 쏟았어=I spilled water on the keyboard
