@@ -50680,3 +50680,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 반신욕 하니까 피로가 풀려=Um banho de meio corpo tira meu cansaço
 욕조에서 졸면 위험해=É perigoso adormecer na banheira
 아기 목욕시킬 때 물 온도 꼭 확인해=Verifique sempre a temperatura da água ao dar banho no bebê
+
+# --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
+물티슈 뚜껑 안 닫으면 말라=Se você não fechar a tampa, os lenços umedecidos ressecam
+물티슈는 변기에 버리면 안 돼=Você não deve jogar lenços umedecidos no vaso sanitário
+손이 끈적거려, 물티슈 있어=Minhas mãos estão pegajosas, você tem um lenço umedecido?
+애 키우면 물티슈가 필수야=Quando você tem um bebê, lenços umedecidos são obrigatórios

@@ -38838,3 +38838,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 반신욕 하니까 피로가 풀려=Mandi separuh badan menghilangkan penat saya
 욕조에서 졸면 위험해=Ia berbahaya untuk tertidur di dalam tab mandi
 아기 목욕시킬 때 물 온도 꼭 확인해=Sentiasa periksa suhu air semasa anda memandikan bayi
+
+# --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
+물티슈 한 장 줘=Berikan saya lap basah
+물티슈 뚜껑 안 닫으면 말라=Jika anda tidak menutup penutup, kain lap basah akan kering
+물티슈는 변기에 버리면 안 돼=Anda tidak boleh menyiram kain lap basah ke dalam tandas
+손이 끈적거려, 물티슈 있어=Tangan saya melekit, adakah anda mempunyai tisu basah?
+애 키우면 물티슈가 필수야=Apabila anda mempunyai bayi, tisu basah adalah satu kemestian

@@ -75989,3 +75989,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 반신욕 하니까 피로가 풀려=Un bain demi-corps enlève ma fatigue
 욕조에서 졸면 위험해=Il est dangereux de s'endormir dans la baignoire
 아기 목욕시킬 때 물 온도 꼭 확인해=Vérifiez toujours la température de l'eau lorsque vous donnez le bain au bébé
+
+# --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
+물티슈 한 장 줘=Donne-moi une lingette humide
+물티슈 뚜껑 안 닫으면 말라=Si vous ne fermez pas le couvercle, les lingettes humides sèchent
+물티슈는 변기에 버리면 안 돼=Vous ne devez pas jeter les lingettes humides dans les toilettes
+손이 끈적거려, 물티슈 있어=Mes mains sont collantes, avez-vous une lingette humide ?
+애 키우면 물티슈가 필수야=Quand on a un bébé, les lingettes humides sont indispensables

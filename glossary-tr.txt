@@ -45285,3 +45285,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 반신욕 하니까 피로가 풀려=Yarım vücut banyosu yorgunluğumu alıyor
 욕조에서 졸면 위험해=Küvette uykuya dalmak tehlikelidir
 아기 목욕시킬 때 물 온도 꼭 확인해=Bebeği yıkarken daima su sıcaklığını kontrol edin
+
+# --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
+물티슈 한 장 줘=Bana ıslak mendil ver
+물티슈 뚜껑 안 닫으면 말라=Kapağı kapatmazsanız ıslak mendiller kurur
+물티슈는 변기에 버리면 안 돼=Islak mendilleri tuvalete atmayın
+손이 끈적거려, 물티슈 있어=Ellerim yapış yapış oluyor, ıslak mendilin var mı?
+애 키우면 물티슈가 필수야=Bebeğiniz olduğunda ıslak mendil şarttır

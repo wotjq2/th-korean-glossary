@@ -48752,3 +48752,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 반신욕 하니까 피로가 풀려=Un bagno a metà corpo mi toglie la stanchezza
 욕조에서 졸면 위험해=È pericoloso addormentarsi nella vasca da bagno
 아기 목욕시킬 때 물 온도 꼭 확인해=Controlla sempre la temperatura dell'acqua quando fai il bagno al bambino
+
+# --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
+물티슈 한 장 줘=Dammi una salvietta bagnata
+물티슈 뚜껑 안 닫으면 말라=Se non si chiude il coperchio, le salviette umidificate si seccano
+물티슈는 변기에 버리면 안 돼=Non gettare le salviette umidificate nel WC
+손이 끈적거려, 물티슈 있어=Ho le mani appiccicose, hai una salvietta bagnata?
+애 키우면 물티슈가 필수야=Quando hai un bambino, le salviettine umidificate sono un must

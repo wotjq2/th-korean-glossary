@@ -69007,3 +69007,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 반신욕 하니까 피로가 풀려=Tắm nửa người làm tôi quên đi mệt mỏi
 욕조에서 졸면 위험해=Ngủ trong bồn tắm rất nguy hiểm
 아기 목욕시킬 때 물 온도 꼭 확인해=Luôn kiểm tra nhiệt độ nước khi tắm cho bé
+
+# --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
+물티슈 한 장 줘=Đưa tôi khăn ướt
+물티슈 뚜껑 안 닫으면 말라=Nếu bạn không đóng nắp, khăn ướt sẽ khô
+물티슈는 변기에 버리면 안 돼=Bạn không được xả khăn ướt xuống bồn cầu
+손이 끈적거려, 물티슈 있어=Tay tôi dính quá, bạn có khăn ướt không?
+애 키우면 물티슈가 필수야=Khi bạn có em bé, khăn ướt là thứ không thể thiếu

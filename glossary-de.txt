@@ -52635,3 +52635,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 반신욕 하니까 피로가 풀려=Ein Halbkörperbad vertreibt meine Müdigkeit
 욕조에서 졸면 위험해=Es ist gefährlich, in der Badewanne einzuschlafen
 아기 목욕시킬 때 물 온도 꼭 확인해=Überprüfen Sie immer die Wassertemperatur, wenn Sie das Baby baden
+
+# --- 대화 2289: 메신저 자주 쓰는 말 2169 (영화 대사 — 물티슈) (2026-12-07) ---
+물티슈 한 장 줘=Gib mir ein Feuchttuch
+물티슈 뚜껑 안 닫으면 말라=Wenn Sie den Deckel nicht schließen, trocknen die Feuchttücher aus
+물티슈는 변기에 버리면 안 돼=Feuchttücher dürfen nicht in die Toilette gespült werden
+손이 끈적거려, 물티슈 있어=Meine Hände sind klebrig, hast du ein Feuchttuch?
+애 키우면 물티슈가 필수야=Wenn Sie ein Baby bekommen, sind Feuchttücher ein Muss
