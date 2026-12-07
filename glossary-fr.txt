@@ -76483,13 +76483,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 안대 자국이 얼굴에 남았어=Le masque de sommeil a laissé des traces sur mon visage
 비행기에서 안대 나눠 줬어=Ils ont distribué des masques de sommeil dans l'avion
 
-# --- 대화 2362: 메신저 자주 쓰는 말 2242 (영화 대사 — 냅킨) (2026-12-07) ---
-냅킨 좀 더 갖다 줄래=Pouvez-vous m'apporter d'autres serviettes ?
-입가에 소스 묻었어, 닦아=Tu as de la sauce autour de la bouche, essuie-la
-냅킨을 무릎에 깔아=Posez la serviette sur vos genoux
-콜라를 쏟아서 냅킨으로 닦았어=J'ai renversé mon cola et je l'ai essuyé avec une serviette
-냅킨에 전화번호 적어 줬어=J'ai écrit mon numéro de téléphone sur une serviette et je le leur ai donné
-
 # --- 대화 2363: 메신저 자주 쓰는 말 2243 (영화 대사 — 포크) (2026-12-07) ---
 포크 하나만 더 주세요=Encore une fourchette de table, s'il vous plaît
 포크 떨어뜨렸어, 새 걸로 줄래=J'ai laissé tomber ma fourchette, puis-je en avoir une nouvelle ?
@@ -76531,3 +76524,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 누가 내 우산 가져갔어=Quelqu'un a pris mon parapluie
 우산이 바뀐 것 같아, 이거 내 거 아니야=Je pense que nos parapluies se sont mélangés, celui-ci n'est pas le mien
 우산꽂이 밑에 물이 고였어=L'eau s'est accumulée sous le porte-parapluie
+
+# --- 대화 2362: 메신저 자주 쓰는 말 2242 (영화 대사 — 냅킨) (2026-12-07) ---
+냅킨 좀 더 갖다 줄래=Pouvez-vous m'apporter d'autres serviettes ?
+입가에 소스 묻었어, 닦아=Tu as de la sauce autour de la bouche, essuie-la
+냅킨을 무릎에 깔아=Posez la serviette sur vos genoux
+콜라를 쏟아서 냅킨으로 닦았어=J'ai renversé mon cola et je l'ai essuyé avec une serviette
+냅킨에 전화번호 적어 줬어=J'ai écrit mon numéro de téléphone sur une serviette et je le leur ai donné
