@@ -49334,3 +49334,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 얼굴에 손전등 비추지 마, 눈부셔=Non puntarmi la torcia in faccia, è accecante
 휴대폰 손전등이라도 켜=Almeno accendi la torcia sul tuo telefono
 비상용 손전등은 현관에 둬=Tieni la torcia di emergenza vicino alla porta d'ingresso
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=Le batterie devono essere scariche, non si accenderà
+건전지 크기가 안 맞아=La dimensione della batteria non è adatta
+다 쓴 건전지는 따로 버려=Gettare separatamente le batterie usate
+건전지 플러스 마이너스 방향 확인해=Controllare in che direzione vanno i poli positivo e negativo delle batterie
+편의점에서 건전지 좀 사 와=Prendi delle batterie dal minimarket

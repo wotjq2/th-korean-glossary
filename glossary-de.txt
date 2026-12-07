@@ -53221,3 +53221,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 얼굴에 손전등 비추지 마, 눈부셔=Richten Sie mir nicht die Taschenlampe ins Gesicht, sie blendet
 휴대폰 손전등이라도 켜=Schalten Sie zumindest die Taschenlampe Ihres Telefons ein
 비상용 손전등은 현관에 둬=Bewahren Sie die Notfalltaschenlampe neben der Haustür auf
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=Die Batterien müssen leer sein, es lässt sich nicht einschalten
+건전지 크기가 안 맞아=Die Batteriegröße passt nicht
+다 쓴 건전지는 따로 버려=Entsorgen Sie gebrauchte Batterien getrennt
+건전지 플러스 마이너스 방향 확인해=Überprüfen Sie, in welche Richtung die Plus- und Minuspole der Batterien weisen
+편의점에서 건전지 좀 사 와=Besorgen Sie sich im Supermarkt ein paar Batterien

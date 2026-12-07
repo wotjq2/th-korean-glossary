@@ -76583,3 +76583,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 얼굴에 손전등 비추지 마, 눈부셔=No apuntes la linterna en mi cara, me ciega.
 휴대폰 손전등이라도 켜=Al menos enciende la linterna de tu teléfono.
 비상용 손전등은 현관에 둬=Mantenga la linterna de emergencia junto a la puerta de entrada.
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=Las pilas deben estar agotadas, no enciende.
+건전지 크기가 안 맞아=El tamaño de la batería no encaja
+다 쓴 건전지는 따로 버려=Deseche las baterías usadas por separado
+건전지 플러스 마이너스 방향 확인해=Compruebe en qué dirección van los extremos más y menos de las baterías.
+편의점에서 건전지 좀 사 와=Consigue algunas baterías en la tienda de conveniencia.

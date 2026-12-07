@@ -82517,3 +82517,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 얼굴에 손전등 비추지 마, 눈부셔=Do not shine the flashlight in my face, it is blinding
 휴대폰 손전등이라도 켜=At least turn on the flashlight on your phone
 비상용 손전등은 현관에 둬=Keep the emergency flashlight by the front door
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=The batteries must be dead, it will not turn on
+건전지 크기가 안 맞아=The battery size does not fit
+다 쓴 건전지는 따로 버려=Throw away used batteries separately
+건전지 플러스 마이너스 방향 확인해=Check which way the plus and minus ends of the batteries go
+편의점에서 건전지 좀 사 와=Get some batteries from the convenience store
