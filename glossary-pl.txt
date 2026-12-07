@@ -52390,3 +52390,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 에어컨 필터 청소할 때 됐어=Nadszedł czas na wyczyszczenie filtra klimatyzatora
 에어컨에서 물이 떨어져=Z klimatyzatora kapie woda
 에어컨 켜 놓고 자면 감기 걸려=Jeśli będziesz spać przy włączonej klimatyzacji, przeziębisz się
+
+# --- 대화 2440: 메신저 자주 쓰는 말 2320 (영화 대사 — 겨울 장갑) (2026-12-07) ---
+장갑 한 짝을 잃어버렸어=Zgubiłem jedną z rękawiczek
+장갑 끼고는 휴대폰이 안 눌려=Nie mogę korzystać z telefonu w rękawiczkach
+장갑 안 끼면 손 얼어=Twoje ręce zamarzną, jeśli nie będziesz nosić rękawiczek
+털장갑 따뜻하다=Te wełniane rękawiczki są ciepłe
+엄마가 뜬 장갑이야=Moja mama zrobiła na drutach te rękawiczki

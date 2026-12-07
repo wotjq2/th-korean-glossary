@@ -49786,3 +49786,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 에어컨 필터 청소할 때 됐어=È ora di pulire il filtro del condizionatore d'aria
 에어컨에서 물이 떨어져=L'acqua gocciola dal condizionatore d'aria
 에어컨 켜 놓고 자면 감기 걸려=Se dormi con l'aria condizionata accesa ti prenderai un raffreddore
+
+# --- 대화 2440: 메신저 자주 쓰는 말 2320 (영화 대사 — 겨울 장갑) (2026-12-07) ---
+장갑 한 짝을 잃어버렸어=Ho perso uno dei miei guanti
+장갑 끼고는 휴대폰이 안 눌려=Non posso usare il telefono con i guanti
+장갑 안 끼면 손 얼어=Le tue mani si congeleranno se non indossi i guanti
+털장갑 따뜻하다=Questi guanti di lana sono caldi
+엄마가 뜬 장갑이야=Mia mamma ha lavorato a maglia questi guanti

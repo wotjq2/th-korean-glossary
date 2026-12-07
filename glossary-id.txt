@@ -67152,3 +67152,10 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 에어컨 필터 청소할 때 됐어=Saatnya membersihkan filter AC
 에어컨에서 물이 떨어져=Air menetes dari AC
 에어컨 켜 놓고 자면 감기 걸려=Anda akan masuk angin jika tidur dengan AC menyala
+
+# --- 대화 2440: 메신저 자주 쓰는 말 2320 (영화 대사 — 겨울 장갑) (2026-12-07) ---
+장갑 한 짝을 잃어버렸어=Saya kehilangan salah satu sarung tangan saya
+장갑 끼고는 휴대폰이 안 눌려=Saya tidak bisa menggunakan ponsel saya dengan sarung tangan
+장갑 안 끼면 손 얼어=Tangan Anda akan membeku jika Anda tidak memakai sarung tangan
+털장갑 따뜻하다=Sarung tangan wol ini hangat
+엄마가 뜬 장갑이야=Ibuku merajut sarung tangan ini

@@ -51712,3 +51712,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 에어컨 필터 청소할 때 됐어=É hora de limpar o filtro do ar condicionado
 에어컨에서 물이 떨어져=A água está pingando do ar condicionado
 에어컨 켜 놓고 자면 감기 걸려=Você vai pegar um resfriado se dormir com o ar condicionado ligado
+
+# --- 대화 2440: 메신저 자주 쓰는 말 2320 (영화 대사 — 겨울 장갑) (2026-12-07) ---
+장갑 한 짝을 잃어버렸어=Perdi uma das minhas luvas
+장갑 끼고는 휴대폰이 안 눌려=Não consigo usar meu telefone com luvas
+장갑 안 끼면 손 얼어=Suas mãos congelarão se você não usar luvas
+털장갑 따뜻하다=Estas luvas de lã são quentes
+엄마가 뜬 장갑이야=Minha mãe tricotou essas luvas
