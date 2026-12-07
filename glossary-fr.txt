@@ -76231,3 +76231,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 커피 자국이 안 지워져=Les taches de café ne s'enlèveront pas
 커플 머그컵 샀어=Nous avons acheté des tasses assorties
 컵이 뜨거우니까 손잡이 잡아=La tasse est chaude, alors tenez-la par la poignée
+
+# --- 대화 2324: 메신저 자주 쓰는 말 2204 (영화 대사 — 공책) (2026-12-07) ---
+공책 좀 보여 줘, 필기를 못 했어=Montre-moi ton cahier, j'ai raté de prendre des notes
+공책 한 장만 찢어 줄래=Pourriez-vous m'arracher une page de votre cahier ?
+새 공책 첫 장은 글씨를 예쁘게 쓰게 돼=Sur la première page d'un nouveau cahier, j'écris toujours proprement
+공책에 낙서 좀 그만해=Arrêtez de griffonner dans votre cahier
+공책을 다 써서 새로 사야 해=J'ai épuisé mon ordinateur portable, je dois donc en acheter un nouveau

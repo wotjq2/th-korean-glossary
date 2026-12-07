@@ -52880,3 +52880,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 커피 자국이 안 지워져=Die Kaffeeflecken lösen sich nicht
 커플 머그컵 샀어=Wir haben passende Tassen gekauft
 컵이 뜨거우니까 손잡이 잡아=Die Tasse ist heiß, also halten Sie sie am Griff fest
+
+# --- 대화 2324: 메신저 자주 쓰는 말 2204 (영화 대사 — 공책) (2026-12-07) ---
+공책 좀 보여 줘, 필기를 못 했어=Zeig mir dein Notizbuch, ich habe es versäumt, Notizen zu machen
+공책 한 장만 찢어 줄래=Könnten Sie für mich eine Seite aus Ihrem Notizbuch herausreißen?
+새 공책 첫 장은 글씨를 예쁘게 쓰게 돼=Auf der ersten Seite eines neuen Notizbuchs schreibe ich immer ordentlich
+공책에 낙서 좀 그만해=Hören Sie auf, in Ihrem Notizbuch zu kritzeln
+공책을 다 써서 새로 사야 해=Da mein Notebook aufgebraucht ist, muss ich mir ein neues kaufen

@@ -50919,3 +50919,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 커피 자국이 안 지워져=As manchas de café não vão sair
 커플 머그컵 샀어=Compramos canecas combinando
 컵이 뜨거우니까 손잡이 잡아=A xícara está quente, então segure-a pela alça
+
+# --- 대화 2324: 메신저 자주 쓰는 말 2204 (영화 대사 — 공책) (2026-12-07) ---
+공책 좀 보여 줘, 필기를 못 했어=Mostre-me seu caderno, senti falta de fazer anotações
+공책 한 장만 찢어 줄래=Você poderia arrancar uma página do seu caderno para mim?
+새 공책 첫 장은 글씨를 예쁘게 쓰게 돼=Na primeira página de um caderno novo, sempre escrevo com cuidado
+공책에 낙서 좀 그만해=Pare de rabiscar no seu caderno
+공책을 다 써서 새로 사야 해=Eu usei meu notebook, então preciso comprar um novo

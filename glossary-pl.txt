@@ -51600,3 +51600,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 커피 자국이 안 지워져=Plamy z kawy nie znikną
 커플 머그컵 샀어=Kupiliśmy pasujące kubki
 컵이 뜨거우니까 손잡이 잡아=Filiżanka jest gorąca, więc trzymaj ją za uchwyt
+
+# --- 대화 2324: 메신저 자주 쓰는 말 2204 (영화 대사 — 공책) (2026-12-07) ---
+공책 좀 보여 줘, 필기를 못 했어=Pokaż mi swój notatnik, przegapiłem robienie notatek
+공책 한 장만 찢어 줄래=Czy mógłbyś wyrwać mi kartkę ze swojego notatnika?
+새 공책 첫 장은 글씨를 예쁘게 쓰게 돼=Na pierwszej stronie nowego zeszytu zawsze piszę starannie
+공책에 낙서 좀 그만해=Przestań bazgrać w swoim notatniku
+공책을 다 써서 새로 사야 해=Zużyłem notebooka, więc muszę kupić nowy
