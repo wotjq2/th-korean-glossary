@@ -50237,13 +50237,6 @@ PC방 가자=Vamos jogar no cibercafé
 새 틀니가 잇몸에 안 맞아서 아파=As novas dentaduras não cabem nas minhas gengivas, então dói
 밤에는 빼서 씻어 둬야 해=Você tem que tirá-los à noite e limpá-los
 
-# --- 대화 2225: 메신저 자주 쓰는 말 2105 (영화 대사 — 고산병) (2026-12-07) ---
-높이 올라오니까 숨이 차고 머리가 아파=Agora que estamos tão alto, estou com falta de ar e dor de cabeça
-고산병 증상이니까 천천히 올라가=Estes são sintomas do mal da altitude, então suba devagar
-물 많이 마시고 술은 마시지 마=Beba muita água e não beba álcool
-더 심해지면 바로 내려가야 해=Se piorar, você terá que voltar imediatamente
-첫날은 무리하지 말고 쉬어=Não exagere no primeiro dia, descanse
-
 # --- 대화 2226: 메신저 자주 쓰는 말 2106 (영화 대사 — 동상) (2026-12-07) ---
 동상 걸린 것 같아, 손끝이 하얘=Eu acho que é congelamento, minhas pontas dos dedos estão brancas
 뜨거운 물 말고 미지근한 물에 담가=Mergulhe-os em água morna, não em água quente
@@ -50263,3 +50256,10 @@ PC방 가자=Vamos jogar no cibercafé
 약 설명서 글씨가 너무 작아=As letras nas instruções do medicamento são muito pequenas
 돋보기 머리에 쓰고 찾고 있잖아=Você está procurando seus óculos de leitura enquanto eles estão na sua cabeça
 나도 이제 돋보기가 필요한 나이야=Estou na idade em que também preciso de óculos de leitura
+
+# --- 대화 2225: 메신저 자주 쓰는 말 2105 (영화 대사 — 고산병) (2026-12-07) ---
+높이 올라오니까 숨이 차고 머리가 아파=Agora que estamos tão alto, estou com falta de ar e dor de cabeça
+고산병 증상이니까 천천히 올라가=Estes são sintomas do mal da altitude, então suba devagar
+물 많이 마시고 술은 마시지 마=Beba muita água e não beba álcool
+더 심해지면 바로 내려가야 해=Se piorar, você terá que voltar imediatamente
+첫날은 무리하지 말고 쉬어=Não exagere no primeiro dia, descanse

@@ -48309,12 +48309,6 @@ PC방 가자=Andiamo a giocare all'internet cafè
 새 틀니가 잇몸에 안 맞아서 아파=La nuova protesi non si adatta alle mie gengive, quindi fa male
 밤에는 빼서 씻어 둬야 해=Devi portarli fuori di notte e pulirli
 
-# --- 대화 2225: 메신저 자주 쓰는 말 2105 (영화 대사 — 고산병) (2026-12-07) ---
-높이 올라오니까 숨이 차고 머리가 아파=Ora che siamo così in alto, mi manca il fiato e ho mal di testa
-고산병 증상이니까 천천히 올라가=Questi sono sintomi di mal di montagna, quindi sali lentamente
-물 많이 마시고 술은 마시지 마=Bevi molta acqua e non bere alcolici
-더 심해지면 바로 내려가야 해=Se peggiora, devi tornare giù subito
-
 # --- 대화 2226: 메신저 자주 쓰는 말 2106 (영화 대사 — 동상) (2026-12-07) ---
 동상 걸린 것 같아, 손끝이 하얘=Penso che sia congelamento, le mie dita sono bianche
 뜨거운 물 말고 미지근한 물에 담가=Metteteli a bagno in acqua tiepida, non in acqua calda
@@ -48334,3 +48328,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 약 설명서 글씨가 너무 작아=Le lettere sulle istruzioni del medicinale sono troppo piccole
 돋보기 머리에 쓰고 찾고 있잖아=Cerchi i tuoi occhiali da lettura mentre li hai in testa
 나도 이제 돋보기가 필요한 나이야=Ho un'età in cui ho bisogno anche degli occhiali da lettura
+
+# --- 대화 2225: 메신저 자주 쓰는 말 2105 (영화 대사 — 고산병) (2026-12-07) ---
+높이 올라오니까 숨이 차고 머리가 아파=Ora che siamo così in alto, mi manca il fiato e ho mal di testa
+고산병 증상이니까 천천히 올라가=Questi sono sintomi di mal di montagna, quindi sali lentamente
+물 많이 마시고 술은 마시지 마=Bevi molta acqua e non bere alcolici
+더 심해지면 바로 내려가야 해=Se peggiora, devi tornare giù subito
+첫날은 무리하지 말고 쉬어=Non esagerare il primo giorno, riposati
