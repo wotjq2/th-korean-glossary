@@ -75991,3 +75991,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 안 신는 신발은 좀 버려=Tira los zapatos que no uses
 신발장에 숯 넣어 두면 냄새 안 나=Si pones carbón en el zapatero, se acaba el olor.
 젖은 신발은 말려서 넣어=Seque los zapatos mojados antes de ponérselos.
+
+# --- 대화 2287: 메신저 자주 쓰는 말 2167 (영화 대사 — 배수구) (2026-12-07) ---
+배수구가 막혀서 물이 안 내려가=El desagüe está tapado, por lo que el agua no baja
+음식물 찌꺼기가 걸려 있어=Hay restos de comida atrapados en él.
+뜨거운 물 부으면 좀 뚫릴 거야=Si le viertes agua caliente, debería comenzar a drenar nuevamente.
+배수구에서 하수구 냄새 올라와=Del desagüe sale un olor a cloaca

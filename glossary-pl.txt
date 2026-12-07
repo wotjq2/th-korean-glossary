@@ -51351,3 +51351,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 안 신는 신발은 좀 버려=Wyrzuć buty, których nie nosisz
 신발장에 숯 넣어 두면 냄새 안 나=Jeśli włożysz węgiel drzewny do szafki na buty, zniknie nieprzyjemny zapach
 젖은 신발은 말려서 넣어=Wysusz mokre buty przed ich założeniem
+
+# --- 대화 2287: 메신저 자주 쓰는 말 2167 (영화 대사 — 배수구) (2026-12-07) ---
+배수구가 막혀서 물이 안 내려가=Odpływ jest zatkany, więc woda nie spływa
+음식물 찌꺼기가 걸려 있어=Zalegają w nim resztki jedzenia
+뜨거운 물 부으면 좀 뚫릴 거야=Jeśli nalejesz do niego gorącej wody, powinna zacząć ponownie spływać
+배수구에서 하수구 냄새 올라와=Z odpływu wydobywa się zapach ścieków

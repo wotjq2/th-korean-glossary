@@ -52622,3 +52622,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 안 신는 신발은 좀 버려=Werfen Sie die Schuhe weg, die Sie nicht tragen
 신발장에 숯 넣어 두면 냄새 안 나=Wenn Sie Holzkohle in den Schuhschrank legen, stoppt das den Geruch
 젖은 신발은 말려서 넣어=Trocknen Sie nasse Schuhe, bevor Sie sie anziehen
+
+# --- 대화 2287: 메신저 자주 쓰는 말 2167 (영화 대사 — 배수구) (2026-12-07) ---
+배수구가 막혀서 물이 안 내려가=Der Abfluss ist verstopft, sodass das Wasser nicht abfließen kann
+음식물 찌꺼기가 걸려 있어=Darin stecken Essensreste fest
+뜨거운 물 부으면 좀 뚫릴 거야=Wenn Sie heißes Wasser hineingießen, sollte es wieder abfließen
+배수구에서 하수구 냄새 올라와=Aus dem Abfluss steigt ein Abwassergeruch auf

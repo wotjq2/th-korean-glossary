@@ -48739,3 +48739,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 안 신는 신발은 좀 버려=Butta via le scarpe che non indossi
 신발장에 숯 넣어 두면 냄새 안 나=Se metti il carbone nella scarpiera, smetterà di sentire l'odore
 젖은 신발은 말려서 넣어=Asciugare le scarpe bagnate prima di indossarle
+
+# --- 대화 2287: 메신저 자주 쓰는 말 2167 (영화 대사 — 배수구) (2026-12-07) ---
+배수구가 막혀서 물이 안 내려가=Lo scarico è intasato quindi l'acqua non scende
+음식물 찌꺼기가 걸려 있어=Vi sono incastrati degli avanzi di cibo
+뜨거운 물 부으면 좀 뚫릴 거야=Se ci versi dentro dell'acqua calda, dovrebbe ricominciare a drenare
+배수구에서 하수구 냄새 올라와=Dallo scarico esce odore di fogna

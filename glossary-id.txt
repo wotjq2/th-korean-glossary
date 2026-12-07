@@ -66105,3 +66105,9 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 안 신는 신발은 좀 버려=Buang sepatu yang tidak Anda pakai
 신발장에 숯 넣어 두면 냄새 안 나=Jika Anda memasukkan arang ke dalam lemari sepatu, baunya akan hilang
 젖은 신발은 말려서 넣어=Keringkan sepatu basah sebelum Anda memasangnya
+
+# --- 대화 2287: 메신저 자주 쓰는 말 2167 (영화 대사 — 배수구) (2026-12-07) ---
+배수구가 막혀서 물이 안 내려가=Saluran airnya mampet, sehingga air tidak turun
+음식물 찌꺼기가 걸려 있어=Sisa makanan tersangkut di dalamnya
+뜨거운 물 부으면 좀 뚫릴 거야=Jika Anda menuangkan air panas ke dalamnya, air akan mulai terkuras lagi
+배수구에서 하수구 냄새 올라와=Bau selokan muncul dari saluran pembuangan
