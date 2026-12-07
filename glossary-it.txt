@@ -49554,3 +49554,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 향초 끌 때는 뚜껑을 덮어=Metti il coperchio per spegnere la candela profumata
 향초가 다 녹아서 심지만 남았어=La candela si è fusa e rimane solo lo stoppino
 집들이 선물로 향초 어때=Che ne dici di una candela profumata come regalo di inaugurazione della casa?
+
+# --- 대화 2406: 메신저 자주 쓰는 말 2286 (영화 대사 — 방향제) (2026-12-07) ---
+차에 방향제 냄새가 너무 독해=Il deodorante per auto ha un odore troppo forte
+화장실에 방향제 하나 놔 줘=Mettimi un deodorante per ambienti in bagno
+방향제 뿌린다고 냄새가 없어지진 않아=Spruzzare il deodorante per ambienti non elimina l'odore
+방향제 향을 라벤더로 바꿨어=Ho cambiato il profumo del deodorante per ambienti in lavanda
+방향제가 다 말라서 향이 안 나=Il deodorante per ambienti si è seccato e ha perso il suo profumo
