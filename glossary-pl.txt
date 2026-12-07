@@ -52086,3 +52086,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 손 소독제 알코올 냄새가 독해=Alkoholowy zapach środka do dezynfekcji rąk jest silny
 손 소독제 다 떨어졌어=Zabrakło nam środka do dezynfekcji rąk
 손 소독제는 눈에 닿으면 안 돼=Nie pozwól, aby środek do dezynfekcji rąk dostał się do oczu
+
+# --- 대화 2395: 메신저 자주 쓰는 말 2275 (영화 대사 — 선크림) (2026-12-07) ---
+선크림 두 시간마다 덧발라=Nakładaj ponownie krem przeciwsłoneczny co dwie godziny
+선크림 바르니까 얼굴이 하얗게 떠=Moja twarz wygląda blado, kiedy nakładam krem przeciwsłoneczny
+선크림이 눈에 들어가서 따가워=Krem z filtrem przeciwsłonecznym dostał się do oczu i piecze
+흐린 날에도 선크림 발라야 돼=Nawet w pochmurne dni należy nosić kremy z filtrem przeciwsłonecznym
+등에 선크림 좀 발라 줄래=Czy możesz nałożyć mi na plecy trochę kremu z filtrem przeciwsłonecznym?

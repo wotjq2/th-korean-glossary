@@ -53367,3 +53367,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 손 소독제 알코올 냄새가 독해=Der Alkoholgeruch des Händedesinfektionsmittels ist stark
 손 소독제 다 떨어졌어=Wir haben kein Händedesinfektionsmittel mehr
 손 소독제는 눈에 닿으면 안 돼=Lassen Sie kein Händedesinfektionsmittel in Ihre Augen gelangen
+
+# --- 대화 2395: 메신저 자주 쓰는 말 2275 (영화 대사 — 선크림) (2026-12-07) ---
+선크림 두 시간마다 덧발라=Tragen Sie alle zwei Stunden erneut Sonnenschutzmittel auf
+선크림 바르니까 얼굴이 하얗게 떠=Mein Gesicht sieht weiß aus, wenn ich Sonnencreme auftrage
+선크림이 눈에 들어가서 따가워=Sonnencreme ist in meine Augen geraten und brennt
+흐린 날에도 선크림 발라야 돼=Auch an bewölkten Tagen sollten Sie Sonnenschutzmittel tragen
+등에 선크림 좀 발라 줄래=Kannst du etwas Sonnencreme auf meinen Rücken auftragen?

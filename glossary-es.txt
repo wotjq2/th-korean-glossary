@@ -76727,3 +76727,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 손 소독제 알코올 냄새가 독해=El olor a alcohol del desinfectante para manos es fuerte.
 손 소독제 다 떨어졌어=Nos hemos quedado sin desinfectante para manos
 손 소독제는 눈에 닿으면 안 돼=No dejes que el desinfectante para manos entre en contacto con tus ojos.
+
+# --- 대화 2395: 메신저 자주 쓰는 말 2275 (영화 대사 — 선크림) (2026-12-07) ---
+선크림 두 시간마다 덧발라=Vuelva a aplicar protector solar cada dos horas.
+선크림 바르니까 얼굴이 하얗게 떠=Mi cara se ve blanca cuando me pongo protector solar.
+선크림이 눈에 들어가서 따가워=Me entró protector solar en los ojos y me pica.
+흐린 날에도 선크림 발라야 돼=Debes usar protector solar incluso en días nublados
+등에 선크림 좀 발라 줄래=¿Puedes ponerme un poco de protector solar en la espalda?
