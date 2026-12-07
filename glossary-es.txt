@@ -76352,3 +76352,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 캐릭터 반창고 붙여 줄게=Te pondré una tirita con personajes de dibujos animados.
 반창고 뗄 때 아파=Duele cuando quitas el vendaje.
 물 닿으면 반창고 새로 갈아=Cambiar el vendaje si se moja.
+
+# --- 대화 2340: 메신저 자주 쓰는 말 2220 (영화 대사 — 멀티탭) (2026-12-07) ---
+안 쓸 때는 스위치 꺼 놔=Apague el interruptor cuando no lo esté usando.
+멀티탭이 뜨끈뜨끈해, 불나겠다=La regleta se está calentando, podría provocar un incendio
+충전기 꽂을 자리가 없어=No hay lugar para enchufar mi cargador
+멀티탭 먼지 좀 닦아=Limpia el polvo de la regleta.

@@ -52991,3 +52991,9 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 캐릭터 반창고 붙여 줄게=Ich werde für Sie ein Pflaster mit Comicfiguren darauf kleben
 반창고 뗄 때 아파=Es tut weh, wenn man den Verband abzieht
 물 닿으면 반창고 새로 갈아=Wechseln Sie den Verband, wenn er nass wird
+
+# --- 대화 2340: 메신저 자주 쓰는 말 2220 (영화 대사 — 멀티탭) (2026-12-07) ---
+안 쓸 때는 스위치 꺼 놔=Schalten Sie den Schalter aus, wenn Sie ihn nicht verwenden
+멀티탭이 뜨끈뜨끈해, 불나겠다=Die Steckdosenleiste wird heiß, es könnte ein Feuer entstehen
+충전기 꽂을 자리가 없어=Es gibt keinen Platz, an dem ich mein Ladegerät anschließen kann
+멀티탭 먼지 좀 닦아=Wischen Sie den Staub von der Steckdosenleiste ab

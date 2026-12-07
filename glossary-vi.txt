@@ -69356,3 +69356,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 캐릭터 반창고 붙여 줄게=Tôi sẽ dán một miếng băng cá nhân có hình các nhân vật hoạt hình cho bạn
 반창고 뗄 때 아파=Đau khi tháo băng ra
 물 닿으면 반창고 새로 갈아=Thay băng nếu bị ướt
+
+# --- 대화 2340: 메신저 자주 쓰는 말 2220 (영화 대사 — 멀티탭) (2026-12-07) ---
+안 쓸 때는 스위치 꺼 놔=Tắt công tắc khi bạn không sử dụng
+멀티탭이 뜨끈뜨끈해, 불나겠다=Dây nguồn nóng lên, có thể gây cháy
+충전기 꽂을 자리가 없어=Không có chỗ để cắm sạc
+멀티탭 먼지 좀 닦아=Lau sạch bụi khỏi dải nguồn

@@ -49105,3 +49105,9 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 캐릭터 반창고 붙여 줄게=Ti metterò sopra un cerotto con i personaggi dei cartoni animati
 반창고 뗄 때 아파=Fa male quando togli la benda
 물 닿으면 반창고 새로 갈아=Cambia la benda se si bagna
+
+# --- 대화 2340: 메신저 자주 쓰는 말 2220 (영화 대사 — 멀티탭) (2026-12-07) ---
+안 쓸 때는 스위치 꺼 놔=Spegnere l'interruttore quando non lo si utilizza
+멀티탭이 뜨끈뜨끈해, 불나겠다=La presa multipla si sta surriscaldando e potrebbe provocare un incendio
+충전기 꽂을 자리가 없어=Non c'è posto dove collegare il caricabatterie
+멀티탭 먼지 좀 닦아=Rimuovere la polvere dalla presa multipla

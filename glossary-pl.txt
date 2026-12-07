@@ -51711,3 +51711,9 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 캐릭터 반창고 붙여 줄게=Przykleję ci opatrunek z postaciami z kreskówek
 반창고 뗄 때 아파=Boli, gdy ściągasz bandaż
 물 닿으면 반창고 새로 갈아=Zmień bandaż, jeśli zmoknie
+
+# --- 대화 2340: 메신저 자주 쓰는 말 2220 (영화 대사 — 멀티탭) (2026-12-07) ---
+안 쓸 때는 스위치 꺼 놔=Wyłącz przełącznik, jeśli go nie używasz
+멀티탭이 뜨끈뜨끈해, 불나겠다=Listwa zasilająca nagrzewa się, może spowodować pożar
+충전기 꽂을 자리가 없어=Nie mam gdzie podłączyć ładowarki
+멀티탭 먼지 좀 닦아=Wytrzyj kurz z listwy zasilającej

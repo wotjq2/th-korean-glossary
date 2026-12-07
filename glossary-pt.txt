@@ -51029,3 +51029,9 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 캐릭터 반창고 붙여 줄게=Vou colocar um band-aid com personagens de desenhos animados para você
 반창고 뗄 때 아파=Dói quando você tira o curativo
 물 닿으면 반창고 새로 갈아=Troque o curativo se molhar
+
+# --- 대화 2340: 메신저 자주 쓰는 말 2220 (영화 대사 — 멀티탭) (2026-12-07) ---
+안 쓸 때는 스위치 꺼 놔=Desligue o interruptor quando não estiver usando-o
+멀티탭이 뜨끈뜨끈해, 불나겠다=O filtro de linha está esquentando, pode causar um incêndio
+충전기 꽂을 자리가 없어=Não há lugar para conectar meu carregador
+멀티탭 먼지 좀 닦아=Limpe a poeira do filtro de linha
