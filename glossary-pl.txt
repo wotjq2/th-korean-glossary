@@ -51538,3 +51538,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 빨대 필요 없어요=Nie potrzebuję słomki
 빨대 꽂아 줄게=Włożę Ci słomkę do napoju
 빨대로 거품 불지 마=Przestań dmuchać bańki przez słomkę
+
+# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
+이쑤시개 있어요=Czy masz jakieś wykałaczki?
+고기가 이 사이에 꼈어=Mięso utknęło mi między zębami
+과일에 이쑤시개 꽂아 놨어=W owocach wbiłam wykałaczki
+이 쑤실 때는 입 가려=Zakrywaj usta, gdy używasz wykałaczki
+식당 나갈 때 이쑤시개 하나 챙겨 가=Wychodząc z restauracji, weź wykałaczkę

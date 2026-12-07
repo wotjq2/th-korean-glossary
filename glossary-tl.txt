@@ -34737,3 +34737,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 빨대 필요 없어요=Hindi ko kailangan ng straw
 빨대 꽂아 줄게=Lalagyan kita ng drinking straw sa inumin mo
 빨대로 거품 불지 마=Itigil ang paghihip ng mga bula gamit ang iyong dayami
+
+# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
+이쑤시개 있어요=Mayroon ka bang anumang mga toothpick?
+고기가 이 사이에 꼈어=May karne na nakasabit sa pagitan ng aking mga ngipin
+과일에 이쑤시개 꽂아 놨어=Nagdikit ako ng mga toothpick sa prutas
+이 쑤실 때는 입 가려=Takpan ang iyong bibig kapag gumagamit ka ng palito
+식당 나갈 때 이쑤시개 하나 챙겨 가=Kumuha ng toothpick sa iyong paglabas ng restaurant

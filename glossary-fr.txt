@@ -76169,3 +76169,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 빨대 필요 없어요=je n'ai pas besoin de paille
 빨대 꽂아 줄게=Je mettrai une paille dans ta boisson pour toi
 빨대로 거품 불지 마=Arrêtez de faire des bulles avec votre paille
+
+# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
+이쑤시개 있어요=As-tu des cure-dents ?
+고기가 이 사이에 꼈어=Il y a de la viande coincée entre mes dents
+과일에 이쑤시개 꽂아 놨어=J'ai mis des cure-dents dans les fruits
+이 쑤실 때는 입 가려=Couvrez-vous la bouche lorsque vous utilisez un cure-dent
+식당 나갈 때 이쑤시개 하나 챙겨 가=Prenez un cure-dent en sortant du restaurant

@@ -52817,3 +52817,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 빨대 필요 없어요=Ich brauche keinen Strohhalm
 빨대 꽂아 줄게=Ich werde für dich einen Trinkhalm in dein Getränk stecken
 빨대로 거품 불지 마=Hören Sie auf, mit Ihrem Strohhalm Blasen zu blasen
+
+# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
+이쑤시개 있어요=Hast du Zahnstocher?
+고기가 이 사이에 꼈어=Zwischen meinen Zähnen steckt Fleisch
+과일에 이쑤시개 꽂아 놨어=Ich habe Zahnstocher in die Früchte gesteckt
+이 쑤실 때는 입 가려=Bedecken Sie Ihren Mund, wenn Sie einen Zahnstocher verwenden
+식당 나갈 때 이쑤시개 하나 챙겨 가=Schnappen Sie sich auf dem Weg aus dem Restaurant einen Zahnstocher

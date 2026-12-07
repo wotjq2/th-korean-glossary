@@ -50856,3 +50856,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 빨대 필요 없어요=Eu não preciso de um canudo
 빨대 꽂아 줄게=Vou colocar um canudo na sua bebida para você
 빨대로 거품 불지 마=Pare de soprar bolhas com seu canudo
+
+# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
+이쑤시개 있어요=Você tem palitos de dente?
+고기가 이 사이에 꼈어=Há carne presa entre meus dentes
+과일에 이쑤시개 꽂아 놨어=Enfiei palitos na fruta
+이 쑤실 때는 입 가려=Cubra a boca ao usar um palito
+식당 나갈 때 이쑤시개 하나 챙겨 가=Pegue um palito ao sair do restaurante

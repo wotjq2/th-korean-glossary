@@ -82108,3 +82108,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 빨대 필요 없어요=I do not need a straw
 빨대 꽂아 줄게=I will put a drinking straw in your drink for you
 빨대로 거품 불지 마=Stop blowing bubbles with your straw
+
+# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
+이쑤시개 있어요=Do you have any toothpicks?
+고기가 이 사이에 꼈어=There is meat stuck between my teeth
+과일에 이쑤시개 꽂아 놨어=I stuck toothpicks in the fruit
+이 쑤실 때는 입 가려=Cover your mouth when you use a toothpick
+식당 나갈 때 이쑤시개 하나 챙겨 가=Grab a toothpick on your way out of the restaurant

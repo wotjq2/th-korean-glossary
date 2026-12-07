@@ -76178,3 +76178,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 빨대 필요 없어요=no necesito una pajita
 빨대 꽂아 줄게=Pondré una pajita en tu bebida por ti.
 빨대로 거품 불지 마=Deja de hacer burbujas con tu pajita
+
+# --- 대화 2315: 메신저 자주 쓰는 말 2195 (영화 대사 — 이쑤시개) (2026-12-07) ---
+이쑤시개 있어요=¿Tienes palillos de dientes?
+고기가 이 사이에 꼈어=Hay carne atrapada entre mis dientes.
+과일에 이쑤시개 꽂아 놨어=Clavé palillos en la fruta.
+이 쑤실 때는 입 가려=Cúbrete la boca cuando uses un palillo.
+식당 나갈 때 이쑤시개 하나 챙겨 가=Coge un palillo al salir del restaurante.
