@@ -52803,3 +52803,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 주전자 안에 물때가 끼었어=Im Wasserkocher befinden sich Kalkablagerungen
 휘파람 소리 나면 다 끓은 거야=Wenn es pfeift, kocht das Wasser
 손잡이까지 뜨거워, 조심해=Selbst der Griff ist heiß, seien Sie vorsichtig
+
+# --- 대화 2313: 메신저 자주 쓰는 말 2193 (영화 대사 — 텀블러) (2026-12-07) ---
+텀블러 가져오면 할인해 줘요=Wenn Sie Ihren eigenen Becher mitbringen, erhalten Sie einen Rabatt
+아침에 넣은 커피가 아직 따뜻해=Der Kaffee, den ich heute Morgen eingefüllt habe, ist noch warm
+텀블러 안에 커피 냄새가 배었어=Der Kaffeegeruch ist in das Glas eingedrungen
+뚜껑 꽉 안 닫으면 가방에 샌다=Wenn Sie den Deckel nicht fest schließen, läuft es in Ihrer Tasche aus
+일회용 컵 대신 텀블러 써=Verwenden Sie einen Becher anstelle eines Einwegbechers
