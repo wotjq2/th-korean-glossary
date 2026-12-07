@@ -34583,13 +34583,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 빨간 날이 며칠이야=Ilang public holiday ang mayroon ngayong buwan?
 약속 날짜를 달력에 적어 둬=Isulat ang petsa ng appointment sa kalendaryo
 
-# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
-계산기 좀 빌려줘=Pahiram sa akin ng iyong calculator
-암산이 더 빠르겠다=Maaari kong gawin ito nang mas mabilis sa aking ulo
-계산이 안 맞아, 다시 해 봐=Mali ang kabuuan, dagdagan muli
-폰에 계산기 있잖아=May calculator ang iyong telepono
-영 하나 더 붙였네=Nagdagdag ka ng isang zero nang napakarami
-
 # --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
 핫팩 하나 줄까=Gusto mo ba ng pampainit ng kamay?
 흔들면 금방 따뜻해져=Iling ito at mabilis itong uminit
@@ -34623,3 +34616,9 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 큰 열쇠고리 달면 안 잃어버려=Kung maglalagay ka ng malaking keychain sa iyong mga susi, hindi mo ito mawawala
 가방에 달린 인형 귀엽다=Ang cute ng maliit na manika na nakasabit sa bag mo
 고리가 끊어져서 열쇠가 다 흩어졌어=Nabasag ang key ring at nagkalat ang mga susi kung saan-saan
+
+# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
+계산기 좀 빌려줘=Pahiram sa akin ng iyong calculator
+암산이 더 빠르겠다=Maaari kong gawin ito nang mas mabilis sa aking ulo
+폰에 계산기 있잖아=May calculator ang iyong telepono
+영 하나 더 붙였네=Nagdagdag ka ng isang zero nang napakarami

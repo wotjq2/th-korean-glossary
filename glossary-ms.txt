@@ -38860,13 +38860,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 빨간 날이 며칠이야=Berapakah cuti umum pada bulan ini?
 약속 날짜를 달력에 적어 둬=Tulis tarikh temu janji pada kalendar
 
-# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
-계산기 좀 빌려줘=Pinjamkan saya kalkulator anda
-암산이 더 빠르겠다=Saya boleh melakukannya dengan lebih cepat dalam kepala saya
-계산이 안 맞아, 다시 해 봐=Jumlahnya salah, tambah lagi
-폰에 계산기 있잖아=Telefon anda mempunyai kalkulator
-영 하나 더 붙였네=Anda menambah satu sifar terlalu banyak
-
 # --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
 핫팩 하나 줄까=Adakah anda mahu penghangat tangan?
 흔들면 금방 따뜻해져=Goncang dan ia cepat panas
@@ -38898,3 +38891,9 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 큰 열쇠고리 달면 안 잃어버려=Jika anda meletakkan rantai kunci besar pada kunci anda, anda tidak akan kehilangannya
 가방에 달린 인형 귀엽다=Anak patung kecil yang tergantung pada beg anda adalah comel
 고리가 끊어져서 열쇠가 다 흩어졌어=Cincin kunci pecah dan kunci bertaburan di merata tempat
+
+# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
+계산기 좀 빌려줘=Pinjamkan saya kalkulator anda
+암산이 더 빠르겠다=Saya boleh melakukannya dengan lebih cepat dalam kepala saya
+폰에 계산기 있잖아=Telefon anda mempunyai kalkulator
+영 하나 더 붙였네=Anda menambah satu sifar terlalu banyak

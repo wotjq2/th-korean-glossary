@@ -69029,12 +69029,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 빨간 날이 며칠이야=Tháng này có bao nhiêu ngày nghỉ lễ?
 약속 날짜를 달력에 적어 둬=Viết ngày hẹn lên lịch
 
-# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
-계산기 좀 빌려줘=Cho tôi mượn máy tính của bạn
-암산이 더 빠르겠다=Tôi có thể làm điều đó nhanh hơn trong đầu
-폰에 계산기 있잖아=Điện thoại của bạn có một máy tính
-영 하나 더 붙였네=Bạn đã thêm một số không quá nhiều
-
 # --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
 핫팩 하나 줄까=Bạn có muốn một chiếc máy sưởi tay không?
 흔들면 금방 따뜻해져=Lắc nó và nó ấm lên nhanh chóng
@@ -69068,3 +69062,9 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 큰 열쇠고리 달면 안 잃어버려=Nếu bạn đặt một chiếc móc khóa lớn trên chìa khóa của mình, bạn sẽ không làm mất chúng
 가방에 달린 인형 귀엽다=Con búp bê nhỏ treo trên túi của bạn thật dễ thương
 고리가 끊어져서 열쇠가 다 흩어졌어=Vòng chìa khóa bị gãy và chìa khóa vương vãi khắp nơi
+
+# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
+계산기 좀 빌려줘=Cho tôi mượn máy tính của bạn
+암산이 더 빠르겠다=Tôi có thể làm điều đó nhanh hơn trong đầu
+폰에 계산기 있잖아=Điện thoại của bạn có một máy tính
+영 하나 더 붙였네=Bạn đã thêm một số không quá nhiều

@@ -81948,13 +81948,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 빨간 날이 며칠이야=How many public holidays are there this month?
 약속 날짜를 달력에 적어 둬=Write the appointment date on the calendar
 
-# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
-계산기 좀 빌려줘=Lend me your calculator
-암산이 더 빠르겠다=I could do it faster in my head
-계산이 안 맞아, 다시 해 봐=The total is wrong, add it up again
-폰에 계산기 있잖아=Your phone has a calculator
-영 하나 더 붙였네=You added one zero too many
-
 # --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
 핫팩 하나 줄까=Do you want a hand warmer?
 흔들면 금방 따뜻해져=Shake it and it warms up quickly
@@ -81989,3 +81982,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 큰 열쇠고리 달면 안 잃어버려=If you put a big keychain on your keys, you will not lose them
 가방에 달린 인형 귀엽다=The little doll hanging on your bag is cute
 고리가 끊어져서 열쇠가 다 흩어졌어=The key ring broke and the keys scattered everywhere
+
+# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
+계산기 좀 빌려줘=Lend me your calculator
+암산이 더 빠르겠다=I could do it faster in my head
+계산이 안 맞아, 다시 해 봐=The total is wrong, add it up again
+폰에 계산기 있잖아=Your phone has a calculator
+영 하나 더 붙였네=You added one zero too many

@@ -76026,12 +76026,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 빨간 날이 며칠이야=¿Cuántos días festivos hay este mes?
 약속 날짜를 달력에 적어 둬=Escribe la fecha de la cita en el calendario.
 
-# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
-계산기 좀 빌려줘=prestame tu calculadora
-암산이 더 빠르겠다=Podría hacerlo más rápido en mi cabeza.
-폰에 계산기 있잖아=Tu teléfono tiene una calculadora.
-영 하나 더 붙였네=Agregaste un cero de más
-
 # --- 대화 2291: 메신저 자주 쓰는 말 2171 (영화 대사 — 핫팩) (2026-12-07) ---
 핫팩 하나 줄까=¿Quieres un calentador de manos?
 흔들면 금방 따뜻해져=Agítelo y se calienta rápidamente.
@@ -76065,3 +76059,9 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 큰 열쇠고리 달면 안 잃어버려=Si le pones un llavero grande a tus llaves, no las perderás
 가방에 달린 인형 귀엽다=La muñequita que cuelga de tu bolso es linda.
 고리가 끊어져서 열쇠가 다 흩어졌어=El llavero se rompió y las llaves esparcidas por todos lados.
+
+# --- 대화 2297: 메신저 자주 쓰는 말 2177 (영화 대사 — 계산기) (2026-12-07) ---
+계산기 좀 빌려줘=prestame tu calculadora
+암산이 더 빠르겠다=Podría hacerlo más rápido en mi cabeza.
+폰에 계산기 있잖아=Tu teléfono tiene una calculadora.
+영 하나 더 붙였네=Agregaste un cero de más
