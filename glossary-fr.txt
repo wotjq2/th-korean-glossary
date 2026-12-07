@@ -75920,3 +75920,10 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 불빛이 깜빡여서 눈이 아파=La lumière vacillante me fait mal aux yeux
 LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que nous sommes passés aux lumières LED
 스위치를 꺼도 희미하게 빛나=Il brille faiblement même après avoir éteint l'interrupteur
+
+# --- 대화 2279: 메신저 자주 쓰는 말 2159 (영화 대사 — 자석) (2026-12-07) ---
+냉장고에 여행 기념 자석이 가득해=Le frigo est plein de magnets souvenirs de nos voyages
+자석으로 메모 좀 붙여 놔=Collez le mémo avec un aimant
+자석이 약해서 자꾸 떨어져=L'aimant est faible, donc il continue de tomber
+휴대폰 옆에 자석 두지 마=Ne placez pas d'aimants à proximité de votre téléphone
+갈 때마다 자석 하나씩 사 와=Chaque endroit où je vais, je ramène un aimant

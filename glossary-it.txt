@@ -48684,3 +48684,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 불빛이 깜빡여서 눈이 아파=La luce tremolante mi fa male agli occhi
 LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati alle luci a LED
 스위치를 꺼도 희미하게 빛나=Si illumina debolmente anche dopo aver spento l'interruttore
+
+# --- 대화 2279: 메신저 자주 쓰는 말 2159 (영화 대사 — 자석) (2026-12-07) ---
+냉장고에 여행 기념 자석이 가득해=Il frigorifero è pieno di magneti ricordo dei nostri viaggi
+자석으로 메모 좀 붙여 놔=Attacca il promemoria con una calamita
+자석이 약해서 자꾸 떨어져=Il magnete è debole, quindi continua a cadere
+휴대폰 옆에 자석 두지 마=Non posizionare magneti vicino al telefono

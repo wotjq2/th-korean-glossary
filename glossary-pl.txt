@@ -51296,3 +51296,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 불빛이 깜빡여서 눈이 아파=Migające światło razi mnie w oczy
 LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, jest znacznie jaśniej
 스위치를 꺼도 희미하게 빛나=Świeci słabo nawet po wyłączeniu wyłącznika
+
+# --- 대화 2279: 메신저 자주 쓰는 말 2159 (영화 대사 — 자석) (2026-12-07) ---
+냉장고에 여행 기념 자석이 가득해=Lodówka jest pełna pamiątkowych magnesów z naszych wycieczek
+자석으로 메모 좀 붙여 놔=Przyklej notatkę za pomocą magnesu
+자석이 약해서 자꾸 떨어져=Magnes jest słaby, więc ciągle spada
+휴대폰 옆에 자석 두지 마=Nie umieszczaj magnesów w pobliżu telefonu
+갈 때마다 자석 하나씩 사 와=Z każdego miejsca, do którego się udam, przywożę jeden magnes
