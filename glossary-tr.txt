@@ -45033,3 +45033,9 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 물을 거꾸로 마시면 멈춘대=Suyu ters içersen durur derler
 내가 놀래켜 줄까=Bunu durdurmak için seni korkutmalı mıyım?
 밥 너무 빨리 먹어서 그래=Çok hızlı yediğin için
+
+# --- 대화 2252: 메신저 자주 쓰는 말 2132 (영화 대사 — 체했어) (2026-12-07) ---
+점심 먹은 게 체한 것 같아=Öğle yemeğimin iyi sindirilmediğini düşünüyorum
+등 좀 두드려 줄게=senin sırtını sıvazlayacağım
+할머니가 손가락 끝을 바늘로 따 주셨어=Büyükannem parmağımın ucuna bir iğne batırdı
+속이 꽉 막힌 것 같고 답답해=Midem tıkalı ve ağır hissediyor

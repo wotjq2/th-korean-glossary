@@ -48499,3 +48499,9 @@ PC방 가자=Andiamo a giocare all'internet cafè
 물을 거꾸로 마시면 멈춘대=Dicono che si ferma se bevi l'acqua sottosopra
 내가 놀래켜 줄까=Dovrei spaventarti per farlo smettere?
 밥 너무 빨리 먹어서 그래=È perché hai mangiato troppo in fretta
+
+# --- 대화 2252: 메신저 자주 쓰는 말 2132 (영화 대사 — 체했어) (2026-12-07) ---
+점심 먹은 게 체한 것 같아=Penso che il mio pranzo non venga digerito bene
+등 좀 두드려 줄게=Ti darò una pacca sulla spalla
+할머니가 손가락 끝을 바늘로 따 주셨어=La nonna mi ha punto il polpastrello con un ago
+속이 꽉 막힌 것 같고 답답해=Mi sento lo stomaco bloccato e pesante

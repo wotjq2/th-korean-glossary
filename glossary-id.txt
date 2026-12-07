@@ -65864,3 +65864,9 @@ PC방 가자=Ayo main game di warnet
 물을 거꾸로 마시면 멈춘대=Mereka bilang itu berhenti jika Anda minum air secara terbalik
 내가 놀래켜 줄까=Haruskah aku menakutimu untuk menghentikannya?
 밥 너무 빨리 먹어서 그래=Itu karena kamu makan terlalu cepat
+
+# --- 대화 2252: 메신저 자주 쓰는 말 2132 (영화 대사 — 체했어) (2026-12-07) ---
+점심 먹은 게 체한 것 같아=Saya pikir makan siang saya tidak dicerna dengan baik
+등 좀 두드려 줄게=Aku akan menepuk punggungmu
+할머니가 손가락 끝을 바늘로 따 주셨어=Nenek menusuk ujung jariku dengan jarum
+속이 꽉 막힌 것 같고 답답해=Perutku terasa tersumbat dan berat

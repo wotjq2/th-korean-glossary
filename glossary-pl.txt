@@ -51111,3 +51111,9 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 물을 거꾸로 마시면 멈춘대=Mówią, że to przestaje działać, jeśli pijesz wodę do góry nogami
 내가 놀래켜 줄까=Mam cię przestraszyć, żeby to przestało?
 밥 너무 빨리 먹어서 그래=To dlatego, że jadłeś za szybko
+
+# --- 대화 2252: 메신저 자주 쓰는 말 2132 (영화 대사 — 체했어) (2026-12-07) ---
+점심 먹은 게 체한 것 같아=Myślę, że mój lunch nie jest dobrze trawiony
+등 좀 두드려 줄게=Poklepię Cię po plecach
+할머니가 손가락 끝을 바늘로 따 주셨어=Babcia ukłuła mnie igłą w czubek palca
+속이 꽉 막힌 것 같고 답답해=Mój żołądek jest zablokowany i ciężki

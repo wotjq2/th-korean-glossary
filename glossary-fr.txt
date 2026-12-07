@@ -75736,3 +75736,9 @@ PC방 가자=Allons jouer à des jeux au cybercafé
 숨 꾹 참아 봐=Essayez de retenir votre souffle
 물을 거꾸로 마시면 멈춘대=On dit que ça s'arrête si tu bois de l'eau à l'envers
 밥 너무 빨리 먹어서 그래=C'est parce que tu as mangé trop vite
+
+# --- 대화 2252: 메신저 자주 쓰는 말 2132 (영화 대사 — 체했어) (2026-12-07) ---
+점심 먹은 게 체한 것 같아=Je pense que mon déjeuner ne digère pas bien
+등 좀 두드려 줄게=je te tapoterai le dos
+할머니가 손가락 끝을 바늘로 따 주셨어=Grand-mère m'a piqué le bout du doigt avec une aiguille
+속이 꽉 막힌 것 같고 답답해=Mon estomac est bloqué et lourd
