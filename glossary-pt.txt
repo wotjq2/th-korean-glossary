@@ -51514,13 +51514,6 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 엽서가 한 달 만에 도착했어=O cartão postal chegou um mês depois
 기념품 가게에서 엽서 몇 장 샀어=Comprei alguns cartões postais na loja de souvenirs
 
-# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
-보자기로 선물 예쁘게 싸 줘=Embrulhe bem o presente em um pano de embrulho
-보자기 매듭을 못 풀겠어=Não consigo desatar o nó do pano de embrulho
-명절에 보자기에 싼 선물이 들어왔어=Recebemos um presente embrulhado em pano para o feriado
-보자기는 버리지 말고 다시 써=Não jogue fora o pano de embrulho, use-o novamente
-도시락을 보자기에 싸 줬어=Embrulhei a lancheira em um pano para você
-
 # --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
 바구니에 과일 담아 와=Traga algumas frutas em uma cesta
 소풍 바구니에 샌드위치 넣었어=Coloquei sanduíches na cesta de piquenique
@@ -51554,3 +51547,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 영수증 있으면 환불해 드려요=Se você tiver o recibo, podemos reembolsá-lo
 지갑이 영수증으로 꽉 찼어=Minha carteira está cheia de recibos
 영수증 글씨가 다 날아갔어=A impressão do recibo desapareceu completamente
+
+# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
+보자기로 선물 예쁘게 싸 줘=Embrulhe bem o presente em um pano de embrulho
+보자기 매듭을 못 풀겠어=Não consigo desatar o nó do pano de embrulho
+명절에 보자기에 싼 선물이 들어왔어=Recebemos um presente embrulhado em pano para o feriado
+보자기는 버리지 말고 다시 써=Não jogue fora o pano de embrulho, use-o novamente
+도시락을 보자기에 싸 줬어=Embrulhei a lancheira em um pano para você

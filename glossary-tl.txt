@@ -35388,12 +35388,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 엽서가 한 달 만에 도착했어=Dumating ang postcard makalipas ang isang buwan
 기념품 가게에서 엽서 몇 장 샀어=Bumili ako ng ilang mga postcard sa souvenir shop
 
-# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
-보자기 매듭을 못 풀겠어=Hindi ko maalis ang pagkakatali sa telang nakabalot
-명절에 보자기에 싼 선물이 들어왔어=Nakakuha kami ng regalong nakabalot sa tela para sa holiday
-보자기는 버리지 말고 다시 써=Huwag itapon ang pambalot na tela, gamitin itong muli
-도시락을 보자기에 싸 줬어=Binalot ko ng tela ang lunch box para sa iyo
-
 # --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
 바구니에 과일 담아 와=Magdala ng ilang prutas sa isang basket
 소풍 바구니에 샌드위치 넣었어=Naglagay ako ng sandwich sa picnic basket
@@ -35425,3 +35419,9 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 영수증 있으면 환불해 드려요=Kung mayroon kang resibo, maaari ka naming bigyan ng refund
 지갑이 영수증으로 꽉 찼어=Puno ng resibo ang wallet ko
 영수증 글씨가 다 날아갔어=Ang naka-print sa resibo ay ganap na kumupas
+
+# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
+보자기 매듭을 못 풀겠어=Hindi ko maalis ang pagkakatali sa telang nakabalot
+명절에 보자기에 싼 선물이 들어왔어=Nakakuha kami ng regalong nakabalot sa tela para sa holiday
+보자기는 버리지 말고 다시 써=Huwag itapon ang pambalot na tela, gamitin itong muli
+도시락을 보자기에 싸 줬어=Binalot ko ng tela ang lunch box para sa iyo

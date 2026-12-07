@@ -66955,11 +66955,6 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 엽서가 한 달 만에 도착했어=Kartu pos itu tiba sebulan kemudian
 기념품 가게에서 엽서 몇 장 샀어=Saya membeli beberapa kartu pos di toko suvenir
 
-# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
-명절에 보자기에 싼 선물이 들어왔어=Kami mendapat hadiah yang dibungkus kain untuk liburan
-보자기는 버리지 말고 다시 써=Kain pembungkusnya jangan dibuang, gunakan kembali
-도시락을 보자기에 싸 줬어=Aku membungkus kotak makan siang itu dengan kain untukmu
-
 # --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
 바구니에 과일 담아 와=Bawalah beberapa buah dalam keranjang
 소풍 바구니에 샌드위치 넣었어=Saya menaruh sandwich di keranjang piknik
@@ -66993,3 +66988,8 @@ LED로 바꾸니까 훨씬 밝네=Jauh lebih terang sekarang karena kami beralih
 영수증 있으면 환불해 드려요=Jika Anda memiliki tanda terima, kami dapat memberikan pengembalian dana
 지갑이 영수증으로 꽉 찼어=Dompetku penuh dengan kuitansi
 영수증 글씨가 다 날아갔어=Cetakan di struk sudah pudar seluruhnya
+
+# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
+명절에 보자기에 싼 선물이 들어왔어=Kami mendapat hadiah yang dibungkus kain untuk liburan
+보자기는 버리지 말고 다시 써=Kain pembungkusnya jangan dibuang, gunakan kembali
+도시락을 보자기에 싸 줬어=Aku membungkus kotak makan siang itu dengan kain untukmu

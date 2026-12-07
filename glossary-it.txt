@@ -49589,11 +49589,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 엽서가 한 달 만에 도착했어=La cartolina è arrivata un mese dopo
 기념품 가게에서 엽서 몇 장 샀어=Ho comprato alcune cartoline al negozio di souvenir
 
-# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
-명절에 보자기에 싼 선물이 들어왔어=Abbiamo ricevuto un regalo avvolto in un panno per le vacanze
-보자기는 버리지 말고 다시 써=Non buttare via il panno di imballaggio, riutilizzalo
-도시락을 보자기에 싸 줬어=Ho avvolto il cestino del pranzo in un panno per te
-
 # --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
 바구니에 과일 담아 와=Porta un po' di frutta in un cestino
 소풍 바구니에 샌드위치 넣었어=Metto i panini nel cestino da picnic
@@ -49626,3 +49621,8 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 영수증 있으면 환불해 드려요=Se hai la ricevuta possiamo rimborsarti
 지갑이 영수증으로 꽉 찼어=Il mio portafoglio è pieno di ricevute
 영수증 글씨가 다 날아갔어=La stampa sullo scontrino è completamente sbiadita
+
+# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
+명절에 보자기에 싼 선물이 들어왔어=Abbiamo ricevuto un regalo avvolto in un panno per le vacanze
+보자기는 버리지 말고 다시 써=Non buttare via il panno di imballaggio, riutilizzalo
+도시락을 보자기에 싸 줬어=Ho avvolto il cestino del pranzo in un panno per te

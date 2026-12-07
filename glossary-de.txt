@@ -53476,12 +53476,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 엽서가 한 달 만에 도착했어=Die Postkarte kam einen Monat später an
 기념품 가게에서 엽서 몇 장 샀어=Ich habe im Souvenirladen ein paar Postkarten gekauft
 
-# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
-보자기로 선물 예쁘게 싸 줘=Verpacken Sie das Geschenk hübsch in einem Geschenkpapier
-명절에 보자기에 싼 선물이 들어왔어=Für den Feiertag bekamen wir ein in Stoff verpacktes Geschenk
-보자기는 버리지 말고 다시 써=Werfen Sie das Wickeltuch nicht weg, sondern verwenden Sie es erneut
-도시락을 보자기에 싸 줬어=Ich habe die Brotdose für euch in ein Tuch eingewickelt
-
 # --- 대화 2416: 메신저 자주 쓰는 말 2296 (영화 대사 — 바구니) (2026-12-07) ---
 바구니에 과일 담아 와=Bringen Sie etwas Obst in einem Korb mit
 소풍 바구니에 샌드위치 넣었어=Ich habe Sandwiches in den Picknickkorb gelegt
@@ -53514,3 +53508,7 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 영수증 있으면 환불해 드려요=Wenn Sie die Quittung haben, können wir Ihnen eine Rückerstattung gewähren
 지갑이 영수증으로 꽉 찼어=Mein Portemonnaie ist vollgestopft mit Quittungen
 영수증 글씨가 다 날아갔어=Der Aufdruck auf der Quittung ist völlig verblasst
+
+# --- 대화 2415: 메신저 자주 쓰는 말 2295 (영화 대사 — 보자기) (2026-12-07) ---
+명절에 보자기에 싼 선물이 들어왔어=Für den Feiertag bekamen wir ein in Stoff verpacktes Geschenk
+도시락을 보자기에 싸 줬어=Ich habe die Brotdose für euch in ein Tuch eingewickelt
