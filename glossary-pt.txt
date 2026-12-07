@@ -50453,3 +50453,9 @@ PC방 가자=Vamos jogar no cibercafé
 고양이가 로봇청소기 위에 타고 다녀=O gato anda em cima do aspirador robô
 바닥에 양말 치워 놔, 빨아들여=Tire as meias do chão ou elas irão sugá-las
 외출할 때 켜 두면 와서 깨끗해=Se você ligar antes de sair, a casa estará limpa quando você voltar
+
+# --- 대화 2256: 메신저 자주 쓰는 말 2136 (영화 대사 — 하품) (2026-12-07) ---
+하품은 옮는다더니 진짜네=Dizem que bocejos são contagiosos e é verdade
+회의 중에 하품하다 들켰어=Fui pego bocejando no meio da reunião
+입 좀 가리고 하품해=Cubra a boca ao bocejar
+어젯밤에 잠을 설쳤어=Eu não dormi bem ontem à noite

@@ -65890,3 +65890,9 @@ PC방 가자=Ayo main game di warnet
 고양이가 로봇청소기 위에 타고 다녀=Kucing itu berkeliling di atas robot penyedot debu
 바닥에 양말 치워 놔, 빨아들여=Bersihkan kaus kaki dari lantai, jika tidak kaus kaki akan tersedot
 외출할 때 켜 두면 와서 깨끗해=Jika Anda menyalakannya sebelum keluar, rumah akan bersih saat Anda kembali
+
+# --- 대화 2256: 메신저 자주 쓰는 말 2136 (영화 대사 — 하품) (2026-12-07) ---
+하품은 옮는다더니 진짜네=Mereka bilang menguap itu menular, dan itu benar
+회의 중에 하품하다 들켰어=Saya ketahuan menguap di tengah rapat
+입 좀 가리고 하품해=Tutupi mulut Anda saat menguap
+어젯밤에 잠을 설쳤어=Saya tidak bisa tidur nyenyak tadi malam

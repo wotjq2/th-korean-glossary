@@ -52409,3 +52409,9 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 고양이가 로봇청소기 위에 타고 다녀=Die Katze reitet auf dem Roboterstaubsauger herum
 바닥에 양말 치워 놔, 빨아들여=Entfernen Sie die Socken vom Boden, sonst werden sie aufgesaugt
 외출할 때 켜 두면 와서 깨끗해=Wenn Sie es einschalten, bevor Sie das Haus verlassen, ist das Haus sauber, wenn Sie zurückkommen
+
+# --- 대화 2256: 메신저 자주 쓰는 말 2136 (영화 대사 — 하품) (2026-12-07) ---
+하품은 옮는다더니 진짜네=Man sagt, Gähnen sei ansteckend, und das stimmt
+회의 중에 하품하다 들켰어=Ich wurde mitten im Meeting beim Gähnen erwischt
+입 좀 가리고 하품해=Bedecken Sie Ihren Mund, wenn Sie gähnen
+어젯밤에 잠을 설쳤어=Ich habe letzte Nacht nicht gut geschlafen
