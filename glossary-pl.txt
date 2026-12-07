@@ -52031,13 +52031,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 머리끈이 너무 꽉 껴서 머리 아파=Opaska do włosów jest tak ciasna, że boli mnie głowa
 머리 질끈 묶고 시작해야지=Związuję mocno włosy i zaczynam
 
-# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
-넥타이 매는 법 좀 알려 줘=Pokaż mi, jak zawiązać krawat
-넥타이 비뚤어졌어, 이리 와 봐=Twój krawat nie jest prosty, chodź tutaj
-넥타이 너무 꽉 매서 숨 막혀=Krawat mam tak ciasny, że ledwo mogę oddychać
-면접 볼 때 넥타이 매야 돼=Czy na rozmowę kwalifikacyjną muszę mieć krawat?
-아빠 생일 선물로 넥타이 샀어=Kupiłem tacie krawat na urodziny
-
 # --- 대화 2391: 메신저 자주 쓰는 말 2271 (영화 대사 — 벨트) (2026-12-07) ---
 벨트 구멍을 하나 더 뚫어야겠어=Muszę wybić jeszcze jedną dziurę w pasku
 살쪄서 벨트가 안 잠겨=Przybrałem na wadze, więc pasek nie chce się zapiąć
@@ -52092,3 +52085,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 시계가 오 분 빨라=Zegarek spieszy się o pięć minut
 시곗줄이 끊어졌어=Zepsuł mi się pasek od zegarka
 아빠가 물려주신 시계야=To jest zegarek, który przekazał mi mój tata
+
+# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
+넥타이 매는 법 좀 알려 줘=Pokaż mi, jak zawiązać krawat
+넥타이 비뚤어졌어, 이리 와 봐=Twój krawat nie jest prosty, chodź tutaj
+넥타이 너무 꽉 매서 숨 막혀=Krawat mam tak ciasny, że ledwo mogę oddychać
+면접 볼 때 넥타이 매야 돼=Czy na rozmowę kwalifikacyjną muszę mieć krawat?
+아빠 생일 선물로 넥타이 샀어=Kupiłem tacie krawat na urodziny

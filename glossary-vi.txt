@@ -69680,13 +69680,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 머리끈이 너무 꽉 껴서 머리 아파=Dây buộc tóc chặt quá khiến tôi đau đầu
 머리 질끈 묶고 시작해야지=Tôi sẽ buộc tóc thật chặt và bắt đầu
 
-# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
-넥타이 매는 법 좀 알려 줘=Hãy chỉ cho tôi cách thắt cà vạt
-넥타이 비뚤어졌어, 이리 와 봐=Cà vạt của bạn không thẳng, lại đây
-넥타이 너무 꽉 매서 숨 막혀=Cà vạt của tôi chật đến mức tôi khó thở
-면접 볼 때 넥타이 매야 돼=Tôi có cần đeo cà vạt khi phỏng vấn không?
-아빠 생일 선물로 넥타이 샀어=Tôi mua cho bố một chiếc cà vạt nhân dịp sinh nhật ông
-
 # --- 대화 2391: 메신저 자주 쓰는 말 2271 (영화 대사 — 벨트) (2026-12-07) ---
 벨트 구멍을 하나 더 뚫어야겠어=Tôi cần đục thêm một lỗ nữa trên thắt lưng của mình
 살쪄서 벨트가 안 잠겨=Tôi tăng cân nên thắt lưng không thắt chặt được
@@ -69741,3 +69734,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 시계가 오 분 빨라=Đồng hồ chạy nhanh năm phút
 시곗줄이 끊어졌어=Dây đeo đồng hồ của tôi bị đứt
 아빠가 물려주신 시계야=Đây là chiếc đồng hồ mà bố tôi đã truyền lại cho tôi
+
+# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
+넥타이 매는 법 좀 알려 줘=Hãy chỉ cho tôi cách thắt cà vạt
+넥타이 비뚤어졌어, 이리 와 봐=Cà vạt của bạn không thẳng, lại đây
+넥타이 너무 꽉 매서 숨 막혀=Cà vạt của tôi chật đến mức tôi khó thở
+면접 볼 때 넥타이 매야 돼=Tôi có cần đeo cà vạt khi phỏng vấn không?
+아빠 생일 선물로 넥타이 샀어=Tôi mua cho bố một chiếc cà vạt nhân dịp sinh nhật ông

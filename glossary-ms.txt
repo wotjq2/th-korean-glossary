@@ -39501,13 +39501,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 머리끈이 너무 꽉 껴서 머리 아파=Ikatan rambutnya sangat ketat sehingga menyebabkan saya sakit kepala
 머리 질끈 묶고 시작해야지=Saya akan mengikat rambut saya ke belakang dan mulakan
 
-# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
-넥타이 매는 법 좀 알려 줘=Tunjukkan saya cara mengikat tali leher
-넥타이 비뚤어졌어, 이리 와 봐=Tali leher awak tak lurus, mari sini
-넥타이 너무 꽉 매서 숨 막혀=Tali leher saya sangat ketat sehingga saya sukar bernafas
-면접 볼 때 넥타이 매야 돼=Adakah saya perlu memakai tali leher untuk temu duga?
-아빠 생일 선물로 넥타이 샀어=Saya membelikan ayah tali leher untuk hari lahirnya
-
 # --- 대화 2391: 메신저 자주 쓰는 말 2271 (영화 대사 — 벨트) (2026-12-07) ---
 벨트 구멍을 하나 더 뚫어야겠어=Saya perlu tebuk satu lubang lagi pada tali pinggang saya
 살쪄서 벨트가 안 잠겨=Saya mendapat berat badan, jadi tali pinggang saya tidak akan diikat
@@ -39561,3 +39554,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 시계 좀 봐 줘, 지금 몇 시야=Lihat jam anda, pukul berapa sekarang?
 시곗줄이 끊어졌어=Tali jam saya putus
 아빠가 물려주신 시계야=Ini jam tangan ayah saya turunkan kepada saya
+
+# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
+넥타이 매는 법 좀 알려 줘=Tunjukkan saya cara mengikat tali leher
+넥타이 비뚤어졌어, 이리 와 봐=Tali leher awak tak lurus, mari sini
+넥타이 너무 꽉 매서 숨 막혀=Tali leher saya sangat ketat sehingga saya sukar bernafas
+면접 볼 때 넥타이 매야 돼=Adakah saya perlu memakai tali leher untuk temu duga?
+아빠 생일 선물로 넥타이 샀어=Saya membelikan ayah tali leher untuk hari lahirnya

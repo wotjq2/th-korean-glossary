@@ -35225,13 +35225,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 머리끈이 너무 꽉 껴서 머리 아파=Mahigpit ang pagkakatali ng buhok kaya masakit ang ulo ko
 머리 질끈 묶고 시작해야지=Itinali ko ang buhok ko ng mahigpit at magsisimula na
 
-# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
-넥타이 매는 법 좀 알려 줘=Ipakita sa akin kung paano magtali ng kurbata
-넥타이 비뚤어졌어, 이리 와 봐=Hindi straight ang necktie mo, halika dito
-넥타이 너무 꽉 매서 숨 막혀=Mahigpit ang necktie ko na halos hindi na ako makahinga
-면접 볼 때 넥타이 매야 돼=Kailangan ko bang magsuot ng necktie sa interbyu?
-아빠 생일 선물로 넥타이 샀어=Binili ko si Tatay ng necktie para sa kanyang kaarawan
-
 # --- 대화 2391: 메신저 자주 쓰는 말 2271 (영화 대사 — 벨트) (2026-12-07) ---
 벨트 구멍을 하나 더 뚫어야겠어=Kailangan ko pang butasin ang sinturon ko
 살쪄서 벨트가 안 잠겨=Tumaba ako, kaya hindi mag-fasten ang sinturon ko
@@ -35283,3 +35276,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 시계가 오 분 빨라=Limang minuto ang bilis ng relo
 시곗줄이 끊어졌어=Nasira ang strap ng relo ko
 아빠가 물려주신 시계야=Ito ang relo na ipinasa sa akin ng aking ama
+
+# --- 대화 2390: 메신저 자주 쓰는 말 2270 (영화 대사 — 넥타이) (2026-12-07) ---
+넥타이 매는 법 좀 알려 줘=Ipakita sa akin kung paano magtali ng kurbata
+넥타이 비뚤어졌어, 이리 와 봐=Hindi straight ang necktie mo, halika dito
+넥타이 너무 꽉 매서 숨 막혀=Mahigpit ang necktie ko na halos hindi na ako makahinga
+면접 볼 때 넥타이 매야 돼=Kailangan ko bang magsuot ng necktie sa interbyu?
+아빠 생일 선물로 넥타이 샀어=Binili ko si Tatay ng necktie para sa kanyang kaarawan
