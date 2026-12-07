@@ -68863,3 +68863,10 @@ PC방 가자=Hãy đi chơi game ở quán cà phê internet
 우편함 열쇠를 잃어버렸어=Tôi bị mất chìa khóa hộp thư
 손으로 쓴 편지가 와 있었어=Một lá thư viết tay đang đợi tôi
 이사 간 사람 앞으로 우편물이 계속 와=Thư liên tục được gửi đến cho người đã chuyển đi
+
+# --- 대화 2268: 메신저 자주 쓰는 말 2148 (영화 대사 — 주름) (2026-12-07) ---
+눈가에 주름이 생겼어=Bây giờ tôi có nếp nhăn quanh mắt
+웃을 때 생기는 주름은 예뻐=Những nếp nhăn khi cười rất đẹp
+거울 볼 때마다 늙은 게 보여=Mỗi lần nhìn vào gương, tôi thấy mình đã già đi bao nhiêu
+셔츠 주름 좀 펴고 나가=Làm phẳng nếp nhăn trên áo trước khi ra ngoài
+나이 들면 다 생기는 거야=Mọi người đều nhận được chúng khi họ già đi

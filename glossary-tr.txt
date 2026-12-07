@@ -45141,3 +45141,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 우편함 열쇠를 잃어버렸어=Posta kutusu anahtarını kaybettim
 손으로 쓴 편지가 와 있었어=El yazısıyla yazılmış bir mektup beni bekliyordu
 이사 간 사람 앞으로 우편물이 계속 와=Taşınan kişiye posta gelmeye devam ediyor
+
+# --- 대화 2268: 메신저 자주 쓰는 말 2148 (영화 대사 — 주름) (2026-12-07) ---
+눈가에 주름이 생겼어=Artık göz çevremde kırışıklıklar var
+웃을 때 생기는 주름은 예뻐=Gülümsemekten kaynaklanan kırışıklıklar çok güzel
+거울 볼 때마다 늙은 게 보여=Aynaya her baktığımda kaç yaşlandığımı görüyorum
+셔츠 주름 좀 펴고 나가=Dışarı çıkmadan önce gömleğinizdeki kırışıklıkları düzeltin
+나이 들면 다 생기는 거야=Herkes yaşlandıkça bunları alır
