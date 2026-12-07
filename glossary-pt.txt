@@ -51781,3 +51781,10 @@ LED로 바꾸니까 훨씬 밝네=Está muito mais claro agora que mudamos para 
 먼지떨이는 위에서부터 아래로 써=Use o espanador de cima para baixo
 창틀 구석에 먼지가 그대로야=Ainda há poeira nos cantos da moldura da janela
 털지 말고 닦아, 먼지 다 날려=Limpe-o em vez de tirar o pó, ou a poeira irá para todo lado
+
+# --- 대화 2450: 메신저 자주 쓰는 말 2330 (영화 대사 — 섬유유연제) (2026-12-07) ---
+섬유유연제 향이 진짜 좋다=O amaciante tem um cheiro muito bom
+섬유유연제 너무 많이 넣었나 봐, 미끌거려=Acho que coloquei muito amaciante, parece escorregadio
+섬유유연제는 헹굼할 때 넣어=Adicione o amaciante durante o ciclo de enxágue
+수건엔 섬유유연제 넣지 마, 물을 안 먹어=Não use amaciante nas toalhas, elas param de absorver água
+섬유유연제 덕분에 빨래가 뽀송해=Graças ao amaciante, a roupa fica macia e fofa

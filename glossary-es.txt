@@ -77103,3 +77103,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 먼지떨이는 위에서부터 아래로 써=Usa el plumero de arriba a abajo.
 창틀 구석에 먼지가 그대로야=Todavía hay polvo en las esquinas del marco de la ventana.
 털지 말고 닦아, 먼지 다 날려=Límpielo en lugar de quitarle el polvo o el polvo irá a todas partes.
+
+# --- 대화 2450: 메신저 자주 쓰는 말 2330 (영화 대사 — 섬유유연제) (2026-12-07) ---
+섬유유연제 향이 진짜 좋다=El suavizante huele muy bien
+섬유유연제 너무 많이 넣었나 봐, 미끌거려=Creo que puse demasiado suavizante, se siente resbaladizo
+섬유유연제는 헹굼할 때 넣어=Agregue el suavizante de telas durante el ciclo de enjuague.
+수건엔 섬유유연제 넣지 마, 물을 안 먹어=No utilices suavizante en las toallas, dejan de absorber agua.
+섬유유연제 덕분에 빨래가 뽀송해=Gracias al suavizante, la ropa queda suave y esponjosa.
