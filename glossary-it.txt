@@ -48767,13 +48767,6 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 욕조에서 졸면 위험해=È pericoloso addormentarsi nella vasca da bagno
 아기 목욕시킬 때 물 온도 꼭 확인해=Controlla sempre la temperatura dell'acqua quando fai il bagno al bambino
 
-# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
-모기장 치고 자자=Dovremmo mettere la zanzariera prima di dormire
-모기장에 구멍이 나서 모기가 들어왔어=C'è un buco nella zanzariera, quindi le zanzare entrano
-창문에 방충망 좀 달자=Dovremmo mettere le zanzariere alle finestre
-모기장 안이 아늑하다=Ci si sente a proprio agio all'interno della zanzariera
-나갈 때 모기장 꼭 닫아=Assicurati di chiudere la zanzariera quando esci
-
 # --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
 셔츠 단추가 떨어졌어=Mi è caduto un bottone dalla camicia
 단추 좀 달아 줄 수 있어=Puoi ricucirmi questo bottone?
@@ -48814,3 +48807,10 @@ LED로 바꾸니까 훨씬 밝네=È molto più luminoso ora che siamo passati a
 흔들면 금방 따뜻해져=Agitatelo e si scalda velocemente
 주머니에 핫팩 넣고 다녀=Ho uno scaldamani in tasca
 피부에 직접 붙이면 화상 입어=Se lo metti direttamente sulla pelle, potresti bruciarti
+
+# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
+모기장 치고 자자=Dovremmo mettere la zanzariera prima di dormire
+모기장에 구멍이 나서 모기가 들어왔어=C'è un buco nella zanzariera, quindi le zanzare entrano
+창문에 방충망 좀 달자=Dovremmo mettere le zanzariere alle finestre
+모기장 안이 아늑하다=Ci si sente a proprio agio all'interno della zanzariera
+나갈 때 모기장 꼭 닫아=Assicurati di chiudere la zanzariera quando esci

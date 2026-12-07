@@ -45300,13 +45300,6 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 욕조에서 졸면 위험해=Küvette uykuya dalmak tehlikelidir
 아기 목욕시킬 때 물 온도 꼭 확인해=Bebeği yıkarken daima su sıcaklığını kontrol edin
 
-# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
-모기장 치고 자자=Uyumadan önce cibinliği çekmeliyiz
-모기장에 구멍이 나서 모기가 들어왔어=Cibinlikte bir delik var, bu yüzden sivrisinekler içeri giriyor
-창문에 방충망 좀 달자=Pencerelere sineklik koymalıyız
-모기장 안이 아늑하다=Cibinliğin içinde rahat hissettiriyor
-나갈 때 모기장 꼭 닫아=Dışarı çıktığınızda cibinliği mutlaka kapatın
-
 # --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
 셔츠 단추가 떨어졌어=Gömleğimin düğmesi düştü
 단추 좀 달아 줄 수 있어=Bu düğmeyi benim için tekrar dikebilir misin?
@@ -45346,3 +45339,10 @@ LED로 바꾸니까 훨씬 밝네=LED ışıklara geçtiğimiz için artık orta
 흔들면 금방 따뜻해져=Sallayın ve çabuk ısınır
 주머니에 핫팩 넣고 다녀=Cebimde el ısıtıcısı taşıyorum
 피부에 직접 붙이면 화상 입어=Doğrudan cildinize sürerseniz yanabilirsiniz.
+
+# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
+모기장 치고 자자=Uyumadan önce cibinliği çekmeliyiz
+모기장에 구멍이 나서 모기가 들어왔어=Cibinlikte bir delik var, bu yüzden sivrisinekler içeri giriyor
+창문에 방충망 좀 달자=Pencerelere sineklik koymalıyız
+모기장 안이 아늑하다=Cibinliğin içinde rahat hissettiriyor
+나갈 때 모기장 꼭 닫아=Dışarı çıktığınızda cibinliği mutlaka kapatın

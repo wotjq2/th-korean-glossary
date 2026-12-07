@@ -34576,13 +34576,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 욕조에서 졸면 위험해=Mapanganib na makatulog sa bathtub
 아기 목욕시킬 때 물 온도 꼭 확인해=Palaging suriin ang temperatura ng tubig kapag pinaliguan mo ang sanggol
 
-# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
-모기장 치고 자자=Dapat nating ilagay ang kulambo bago tayo matulog
-모기장에 구멍이 나서 모기가 들어왔어=May butas ang kulambo kaya nakapasok ang mga lamok
-창문에 방충망 좀 달자=Dapat nating ilagay ang mga screen ng insekto sa mga bintana
-모기장 안이 아늑하다=Maaliwalas sa loob ng kulambo
-나갈 때 모기장 꼭 닫아=Siguraduhing isara ang kulambo kapag lalabas ka
-
 # --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
 셔츠 단추가 떨어졌어=May nahulog na butones sa shirt ko
 단추 좀 달아 줄 수 있어=Maaari mo bang tahiin muli ang butones na ito para sa akin?
@@ -34624,3 +34617,9 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 주머니에 핫팩 넣고 다녀=May dala akong hand warmer sa bulsa ko
 피부에 직접 붙이면 화상 입어=Kung direktang ilalagay mo ito sa iyong balat, maaari kang masunog
 핫팩이 벌써 식었어=Lumalamig na ang hand warmer
+
+# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
+모기장 치고 자자=Dapat nating ilagay ang kulambo bago tayo matulog
+모기장에 구멍이 나서 모기가 들어왔어=May butas ang kulambo kaya nakapasok ang mga lamok
+모기장 안이 아늑하다=Maaliwalas sa loob ng kulambo
+나갈 때 모기장 꼭 닫아=Siguraduhing isara ang kulambo kapag lalabas ka

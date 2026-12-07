@@ -38853,13 +38853,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 욕조에서 졸면 위험해=Ia berbahaya untuk tertidur di dalam tab mandi
 아기 목욕시킬 때 물 온도 꼭 확인해=Sentiasa periksa suhu air semasa anda memandikan bayi
 
-# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
-모기장 치고 자자=Kita hendaklah memasang kelambu sebelum tidur
-모기장에 구멍이 나서 모기가 들어왔어=Kelambu ada lubang, jadi nyamuk masuk
-창문에 방충망 좀 달자=Kita harus meletakkan skrin serangga pada tingkap
-모기장 안이 아늑하다=Terasa nyaman di dalam kelambu
-나갈 때 모기장 꼭 닫아=Pastikan anda menutup kelambu apabila anda keluar
-
 # --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
 셔츠 단추가 떨어졌어=Satu butang jatuh dari baju saya
 단추 좀 달아 줄 수 있어=Bolehkah anda menjahit butang ini kembali untuk saya?
@@ -38899,3 +38892,9 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 흔들면 금방 따뜻해져=Goncang dan ia cepat panas
 주머니에 핫팩 넣고 다녀=Saya membawa pemanasan tangan di dalam poket saya
 피부에 직접 붙이면 화상 입어=Jika anda meletakkannya terus pada kulit anda, anda boleh melecur
+
+# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
+모기장 치고 자자=Kita hendaklah memasang kelambu sebelum tidur
+모기장에 구멍이 나서 모기가 들어왔어=Kelambu ada lubang, jadi nyamuk masuk
+모기장 안이 아늑하다=Terasa nyaman di dalam kelambu
+나갈 때 모기장 꼭 닫아=Pastikan anda menutup kelambu apabila anda keluar

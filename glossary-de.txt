@@ -52650,13 +52650,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 욕조에서 졸면 위험해=Es ist gefährlich, in der Badewanne einzuschlafen
 아기 목욕시킬 때 물 온도 꼭 확인해=Überprüfen Sie immer die Wassertemperatur, wenn Sie das Baby baden
 
-# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
-모기장 치고 자자=Wir sollten das Moskitonetz aufhängen, bevor wir schlafen
-모기장에 구멍이 나서 모기가 들어왔어=Es gibt ein Loch im Moskitonetz, sodass Mücken eindringen können
-창문에 방충망 좀 달자=Wir sollten Insektenschutzgitter an den Fenstern anbringen
-모기장 안이 아늑하다=Im Moskitonetz fühlt es sich gemütlich an
-나갈 때 모기장 꼭 닫아=Achten Sie darauf, das Moskitonetz zu schließen, wenn Sie das Haus verlassen
-
 # --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
 셔츠 단추가 떨어졌어=Ein Knopf fiel von meinem Hemd
 단추 좀 달아 줄 수 있어=Kannst du diesen Knopf für mich wieder annähen?
@@ -52698,3 +52691,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 주머니에 핫팩 넣고 다녀=Ich habe einen Handwärmer in meiner Tasche
 피부에 직접 붙이면 화상 입어=Wenn Sie es direkt auf Ihre Haut auftragen, können Sie sich verbrennen
 핫팩이 벌써 식었어=Der Handwärmer ist bereits kalt geworden
+
+# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
+모기장 치고 자자=Wir sollten das Moskitonetz aufhängen, bevor wir schlafen
+모기장에 구멍이 나서 모기가 들어왔어=Es gibt ein Loch im Moskitonetz, sodass Mücken eindringen können
+창문에 방충망 좀 달자=Wir sollten Insektenschutzgitter an den Fenstern anbringen
+모기장 안이 아늑하다=Im Moskitonetz fühlt es sich gemütlich an
+나갈 때 모기장 꼭 닫아=Achten Sie darauf, das Moskitonetz zu schließen, wenn Sie das Haus verlassen

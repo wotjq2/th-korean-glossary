@@ -69022,13 +69022,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 욕조에서 졸면 위험해=Ngủ trong bồn tắm rất nguy hiểm
 아기 목욕시킬 때 물 온도 꼭 확인해=Luôn kiểm tra nhiệt độ nước khi tắm cho bé
 
-# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
-모기장 치고 자자=Chúng ta nên giăng mùng trước khi ngủ
-모기장에 구멍이 나서 모기가 들어왔어=Màn có lỗ nên muỗi chui vào
-창문에 방충망 좀 달자=Chúng ta nên dán lưới chống côn trùng trên cửa sổ
-모기장 안이 아늑하다=Cảm giác thật ấm cúng khi ở trong màn chống muỗi
-나갈 때 모기장 꼭 닫아=Đảm bảo đóng mùng khi ra ngoài
-
 # --- 대화 2293: 메신저 자주 쓰는 말 2173 (영화 대사 — 단추) (2026-12-07) ---
 셔츠 단추가 떨어졌어=Một chiếc cúc rơi khỏi áo tôi
 단추 좀 달아 줄 수 있어=Bạn có thể khâu lại nút này cho tôi được không?
@@ -69068,3 +69061,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 흔들면 금방 따뜻해져=Lắc nó và nó ấm lên nhanh chóng
 주머니에 핫팩 넣고 다녀=Tôi mang theo máy sưởi tay trong túi
 피부에 직접 붙이면 화상 입어=Nếu bôi trực tiếp lên da, bạn có thể bị bỏng
+
+# --- 대화 2292: 메신저 자주 쓰는 말 2172 (영화 대사 — 모기장) (2026-12-07) ---
+모기장 치고 자자=Chúng ta nên giăng mùng trước khi ngủ
+모기장에 구멍이 나서 모기가 들어왔어=Màn có lỗ nên muỗi chui vào
+창문에 방충망 좀 달자=Chúng ta nên dán lưới chống côn trùng trên cửa sổ
+모기장 안이 아늑하다=Cảm giác thật ấm cúng khi ở trong màn chống muỗi
+나갈 때 모기장 꼭 닫아=Đảm bảo đóng mùng khi ra ngoài
