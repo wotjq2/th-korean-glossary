@@ -76564,13 +76564,6 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 휴대폰 손전등이라도 켜=Al menos enciende la linterna de tu teléfono.
 비상용 손전등은 현관에 둬=Mantenga la linterna de emergencia junto a la puerta de entrada.
 
-# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
-건전지 다 됐나 봐, 안 켜져=Las pilas deben estar agotadas, no enciende.
-건전지 크기가 안 맞아=El tamaño de la batería no encaja
-다 쓴 건전지는 따로 버려=Deseche las baterías usadas por separado
-건전지 플러스 마이너스 방향 확인해=Compruebe en qué dirección van los extremos más y menos de las baterías.
-편의점에서 건전지 좀 사 와=Consigue algunas baterías en la tienda de conveniencia.
-
 # --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
 화장실에 휴지가 다 떨어졌어=No queda papel higiénico en el baño.
 휴지 좀 갖다줘, 급해=¡Tráeme papel higiénico, es urgente!
@@ -76590,3 +76583,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 니트를 옷걸이에 걸면 어깨가 늘어나=Si cuelgas un suéter de punto en una percha, los hombros se estiran.
 옷걸이가 서로 엉켜서 안 빠져=Las perchas están enredadas y no se separan.
 세탁소 철사 옷걸이 모아서 갖다줘=Recoge las perchas de alambre de la tintorería y llévalas de vuelta.
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=Las pilas deben estar agotadas, no enciende.
+건전지 크기가 안 맞아=El tamaño de la batería no encaja
+다 쓴 건전지는 따로 버려=Deseche las baterías usadas por separado
+건전지 플러스 마이너스 방향 확인해=Compruebe en qué dirección van los extremos más y menos de las baterías.
+편의점에서 건전지 좀 사 와=Consigue algunas baterías en la tienda de conveniencia.

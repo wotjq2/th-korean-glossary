@@ -53202,13 +53202,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 휴대폰 손전등이라도 켜=Schalten Sie zumindest die Taschenlampe Ihres Telefons ein
 비상용 손전등은 현관에 둬=Bewahren Sie die Notfalltaschenlampe neben der Haustür auf
 
-# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
-건전지 다 됐나 봐, 안 켜져=Die Batterien müssen leer sein, es lässt sich nicht einschalten
-건전지 크기가 안 맞아=Die Batteriegröße passt nicht
-다 쓴 건전지는 따로 버려=Entsorgen Sie gebrauchte Batterien getrennt
-건전지 플러스 마이너스 방향 확인해=Überprüfen Sie, in welche Richtung die Plus- und Minuspole der Batterien weisen
-편의점에서 건전지 좀 사 와=Besorgen Sie sich im Supermarkt ein paar Batterien
-
 # --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
 화장실에 휴지가 다 떨어졌어=Es gibt kein Toilettenpapier mehr im Badezimmer
 휴지 좀 갖다줘, 급해=Bring mir Toilettenpapier, es ist dringend!
@@ -53228,3 +53221,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 니트를 옷걸이에 걸면 어깨가 늘어나=Wenn Sie einen Strickpullover auf einen Kleiderbügel hängen, strecken sich die Schultern
 옷걸이가 서로 엉켜서 안 빠져=Die Kleiderbügel verheddern sich und lassen sich nicht lösen
 세탁소 철사 옷걸이 모아서 갖다줘=Sammeln Sie die Drahtbügel aus der Reinigung und bringen Sie sie zurück
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=Die Batterien müssen leer sein, es lässt sich nicht einschalten
+건전지 크기가 안 맞아=Die Batteriegröße passt nicht
+다 쓴 건전지는 따로 버려=Entsorgen Sie gebrauchte Batterien getrennt
+건전지 플러스 마이너스 방향 확인해=Überprüfen Sie, in welche Richtung die Plus- und Minuspole der Batterien weisen
+편의점에서 건전지 좀 사 와=Besorgen Sie sich im Supermarkt ein paar Batterien

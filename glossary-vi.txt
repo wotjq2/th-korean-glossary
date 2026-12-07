@@ -69570,13 +69570,6 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 휴대폰 손전등이라도 켜=Ít nhất hãy bật đèn pin trên điện thoại của bạn lên
 비상용 손전등은 현관에 둬=Để đèn pin khẩn cấp cạnh cửa trước
 
-# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
-건전지 다 됐나 봐, 안 켜져=Chắc hết pin nên không lên được
-건전지 크기가 안 맞아=Kích thước pin không phù hợp
-다 쓴 건전지는 따로 버려=Vứt bỏ pin đã sử dụng riêng
-건전지 플러스 마이너스 방향 확인해=Kiểm tra xem cực dương và cực âm của pin đi theo hướng nào
-편의점에서 건전지 좀 사 와=Mua một số pin từ cửa hàng tiện lợi
-
 # --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
 화장실에 휴지가 다 떨어졌어=Không còn giấy vệ sinh trong phòng tắm
 휴지 좀 갖다줘, 급해=Mang cho tôi ít giấy vệ sinh, cần gấp lắm!
@@ -69596,3 +69589,10 @@ LED로 바꾸니까 훨씬 밝네=Bây giờ trời sáng hơn nhiều khi chún
 니트를 옷걸이에 걸면 어깨가 늘어나=Nếu bạn treo chiếc áo len dệt kim lên móc áo, vai sẽ giãn ra
 옷걸이가 서로 엉켜서 안 빠져=Các móc treo bị vướng vào nhau và không thể tách rời
 세탁소 철사 옷걸이 모아서 갖다줘=Thu thập các móc treo dây từ tiệm giặt khô và mang chúng trở lại
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=Chắc hết pin nên không lên được
+건전지 크기가 안 맞아=Kích thước pin không phù hợp
+다 쓴 건전지는 따로 버려=Vứt bỏ pin đã sử dụng riêng
+건전지 플러스 마이너스 방향 확인해=Kiểm tra xem cực dương và cực âm của pin đi theo hướng nào
+편의점에서 건전지 좀 사 와=Mua một số pin từ cửa hàng tiện lợi

@@ -35117,13 +35117,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 휴대폰 손전등이라도 켜=I-on man lang ang flashlight sa iyong telepono
 비상용 손전등은 현관에 둬=Itago ang emergency flashlight sa harap ng pintuan
 
-# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
-건전지 다 됐나 봐, 안 켜져=Ang mga baterya ay dapat na patay, hindi ito bubukas
-건전지 크기가 안 맞아=Hindi kasya ang laki ng baterya
-다 쓴 건전지는 따로 버려=Itapon nang hiwalay ang mga ginamit na baterya
-건전지 플러스 마이너스 방향 확인해=Suriin kung saan pupunta ang plus at minus na dulo ng mga baterya
-편의점에서 건전지 좀 사 와=Kumuha ng ilang baterya mula sa convenience store
-
 # --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
 화장실에 휴지가 다 떨어졌어=Walang naiwang toilet paper sa banyo
 휴지 좀 갖다줘, 급해=Dalhan mo ako ng toilet paper, ito ay kagyat!
@@ -35142,3 +35135,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 옷걸이에 걸어 둬야 안 구겨져=Isabit ito sa sampayan ng mga damit para hindi kumulubot
 니트를 옷걸이에 걸면 어깨가 늘어나=Kung magsabit ka ng knit sweater sa isang hanger, ang mga balikat ay nakaunat
 세탁소 철사 옷걸이 모아서 갖다줘=Kunin ang mga hanger ng wire mula sa dry cleaner at ibalik ang mga ito
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=Ang mga baterya ay dapat na patay, hindi ito bubukas
+건전지 크기가 안 맞아=Hindi kasya ang laki ng baterya
+다 쓴 건전지는 따로 버려=Itapon nang hiwalay ang mga ginamit na baterya
+건전지 플러스 마이너스 방향 확인해=Suriin kung saan pupunta ang plus at minus na dulo ng mga baterya
+편의점에서 건전지 좀 사 와=Kumuha ng ilang baterya mula sa convenience store

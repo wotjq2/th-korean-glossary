@@ -76553,13 +76553,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 휴대폰 손전등이라도 켜=Allumez au moins la lampe de poche de votre téléphone
 비상용 손전등은 현관에 둬=Gardez la lampe de poche de secours près de la porte d’entrée
 
-# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
-건전지 다 됐나 봐, 안 켜져=Les piles doivent être mortes, il ne s'allumera pas
-건전지 크기가 안 맞아=La taille de la batterie ne convient pas
-다 쓴 건전지는 따로 버려=Jetez les piles usagées séparément
-건전지 플러스 마이너스 방향 확인해=Vérifiez dans quel sens vont les extrémités positives et négatives des piles.
-편의점에서 건전지 좀 사 와=Procurez-vous des piles au dépanneur
-
 # --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
 화장실에 휴지가 다 떨어졌어=Il n'y a plus de papier toilette dans la salle de bain
 휴지 좀 갖다줘, 급해=Apportez-moi du papier toilette, c'est urgent !
@@ -76578,3 +76571,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 옷걸이에 걸어 둬야 안 구겨져=Accrochez-le sur un cintre pour qu'il ne se froisse pas
 니트를 옷걸이에 걸면 어깨가 늘어나=Si vous accrochez un pull en tricot sur un cintre, les épaules s'étirent
 세탁소 철사 옷걸이 모아서 갖다줘=Récupérez les cintres en fil de fer chez le pressing et rapportez-les
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=Les piles doivent être mortes, il ne s'allumera pas
+건전지 크기가 안 맞아=La taille de la batterie ne convient pas
+다 쓴 건전지는 따로 버려=Jetez les piles usagées séparément
+건전지 플러스 마이너스 방향 확인해=Vérifiez dans quel sens vont les extrémités positives et négatives des piles.
+편의점에서 건전지 좀 사 와=Procurez-vous des piles au dépanneur

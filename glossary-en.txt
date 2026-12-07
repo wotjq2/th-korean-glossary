@@ -82498,13 +82498,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 휴대폰 손전등이라도 켜=At least turn on the flashlight on your phone
 비상용 손전등은 현관에 둬=Keep the emergency flashlight by the front door
 
-# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
-건전지 다 됐나 봐, 안 켜져=The batteries must be dead, it will not turn on
-건전지 크기가 안 맞아=The battery size does not fit
-다 쓴 건전지는 따로 버려=Throw away used batteries separately
-건전지 플러스 마이너스 방향 확인해=Check which way the plus and minus ends of the batteries go
-편의점에서 건전지 좀 사 와=Get some batteries from the convenience store
-
 # --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
 화장실에 휴지가 다 떨어졌어=There is no toilet paper left in the bathroom
 휴지 좀 갖다줘, 급해=Bring me some toilet paper, it is urgent!
@@ -82524,3 +82517,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 니트를 옷걸이에 걸면 어깨가 늘어나=If you hang a knit sweater on a hanger, the shoulders stretch out
 옷걸이가 서로 엉켜서 안 빠져=The hangers are tangled together and will not come apart
 세탁소 철사 옷걸이 모아서 갖다줘=Collect the wire hangers from the dry cleaner and take them back
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=The batteries must be dead, it will not turn on
+건전지 크기가 안 맞아=The battery size does not fit
+다 쓴 건전지는 따로 버려=Throw away used batteries separately
+건전지 플러스 마이너스 방향 확인해=Check which way the plus and minus ends of the batteries go
+편의점에서 건전지 좀 사 와=Get some batteries from the convenience store

@@ -51922,13 +51922,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 휴대폰 손전등이라도 켜=Przynajmniej włącz latarkę w telefonie
 비상용 손전등은 현관에 둬=Trzymaj latarkę awaryjną przy drzwiach wejściowych
 
-# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
-건전지 다 됐나 봐, 안 켜져=Baterie muszą być wyczerpane, nie da się włączyć
-건전지 크기가 안 맞아=Rozmiar baterii nie pasuje
-다 쓴 건전지는 따로 버려=Wyrzucaj zużyte baterie osobno
-건전지 플러스 마이너스 방향 확인해=Sprawdź, w którą stronę biegną bieguny plus i minus baterii
-편의점에서 건전지 좀 사 와=Kup baterie w sklepie spożywczym
-
 # --- 대화 2370: 메신저 자주 쓰는 말 2250 (영화 대사 — 두루마리 휴지) (2026-12-07) ---
 화장실에 휴지가 다 떨어졌어=W łazience nie ma już papieru toaletowego
 휴지 좀 갖다줘, 급해=Przynieś mi trochę papieru toaletowego, to pilne!
@@ -51948,3 +51941,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 니트를 옷걸이에 걸면 어깨가 늘어나=Jeśli powiesisz sweter z dzianiny na wieszaku, ramiona się rozciągają
 옷걸이가 서로 엉켜서 안 빠져=Wieszaki są ze sobą splątane i nie rozłączą się
 세탁소 철사 옷걸이 모아서 갖다줘=Zbierz druciane wieszaki z pralni chemicznej i zabierz je z powrotem
+
+# --- 대화 2374: 메신저 자주 쓰는 말 2254 (영화 대사 — 건전지) (2026-12-07) ---
+건전지 다 됐나 봐, 안 켜져=Baterie muszą być wyczerpane, nie da się włączyć
+건전지 크기가 안 맞아=Rozmiar baterii nie pasuje
+다 쓴 건전지는 따로 버려=Wyrzucaj zużyte baterie osobno
+건전지 플러스 마이너스 방향 확인해=Sprawdź, w którą stronę biegną bieguny plus i minus baterii
+편의점에서 건전지 좀 사 와=Kup baterie w sklepie spożywczym
