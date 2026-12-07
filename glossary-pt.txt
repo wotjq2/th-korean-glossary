@@ -50597,3 +50597,10 @@ PC방 가자=Vamos jogar no cibercafé
 리모컨 줘, 내가 볼 거 있어=Me dê o controle remoto, há algo que eu quero assistir
 소파 쿠션 사이에 끼어 있었네=Estava preso entre as almofadas do sofá
 채널 좀 그만 돌려=Pare de mudar de canal repetidamente
+
+# --- 대화 2277: 메신저 자주 쓰는 말 2157 (영화 대사 — 보조배터리) (2026-12-07) ---
+폰 배터리가 다 됐어, 보조배터리 좀 빌려줘=A bateria do meu telefone está quase vazia, empreste-me sua bateria portátil
+보조배터리는 부치는 짐에 넣으면 안 돼=Você não pode colocar baterias portáteis na bagagem despachada
+보조배터리 충전해 놓는 걸 깜빡했어=Esqueci de carregar minha bateria portátil
+보조배터리가 너무 뜨거워졌어=A bateria portátil ficou muito quente
+이거 하나면 폰 세 번은 충전해=Com este, posso carregar meu telefone três vezes

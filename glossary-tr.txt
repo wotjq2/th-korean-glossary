@@ -45204,3 +45204,10 @@ PC방 가자=Haydi internet kafede oyun oynayalım
 리모컨 줘, 내가 볼 거 있어=Uzaktan kumandayı ver, izlemek istediğim bir şey var
 소파 쿠션 사이에 끼어 있었네=Koltuk minderlerinin arasına sıkıştı
 채널 좀 그만 돌려=Kanalı tekrar tekrar değiştirmeyi bırakın
+
+# --- 대화 2277: 메신저 자주 쓰는 말 2157 (영화 대사 — 보조배터리) (2026-12-07) ---
+폰 배터리가 다 됐어, 보조배터리 좀 빌려줘=Telefonumun pili neredeyse boş, taşınabilir pilini bana ödünç ver
+보조배터리는 부치는 짐에 넣으면 안 돼=Taşınabilir pilleri kontrol edilen bagajınıza koyamazsınız
+보조배터리 충전해 놓는 걸 깜빡했어=Taşınabilir pilimi şarj etmeyi unuttum
+보조배터리가 너무 뜨거워졌어=Taşınabilir pil gerçekten ısındı
+이거 하나면 폰 세 번은 충전해=Bununla telefonumu üç kez şarj edebilirim
