@@ -76065,3 +76065,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 지우개 가루 좀 털어=Brossez les petits morceaux de gomme
 볼펜으로 쓴 건 안 지워져=On ne peut pas effacer ce qui est écrit au stylo
 지우개가 다 닳아서 콩알만 해=J'ai tellement utilisé la gomme qu'elle a maintenant la taille d'un haricot
+
+# --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
+스테이플러 심 다 떨어졌어=L'agrafeuse n'a plus d'agrafes
+서류 왼쪽 위에 한 번만 찍어 줘=Mettez une agrafe dans le coin supérieur gauche des papiers
+스테이플러에 손가락 찍혔어=Je me suis coincé le doigt dans l'agrafeuse
+심이 걸려서 안 나와=Les agrafes sont coincées et ne sortent donc pas
+스테이플러 심 빼는 거 어디 있어=Où est le dégrafeur ?

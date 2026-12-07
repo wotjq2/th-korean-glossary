@@ -38910,3 +38910,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 세게 지우다가 종이가 찢어졌어=Saya memadam terlalu kuat dan mengoyakkan kertas itu
 볼펜으로 쓴 건 안 지워져=Anda tidak boleh memadam apa yang tertulis dalam pen
 지우개가 다 닳아서 콩알만 해=Saya telah menggunakan pemadam terlalu banyak sehingga kini saiznya sebesar kacang
+
+# --- 대화 2300: 메신저 자주 쓰는 말 2180 (영화 대사 — 스테이플러) (2026-12-07) ---
+스테이플러 심 다 떨어졌어=stapler kehabisan staples
+서류 왼쪽 위에 한 번만 찍어 줘=Letakkan satu ruji di sudut kiri atas kertas
+스테이플러에 손가락 찍혔어=Jari saya tersangkut di stapler
+심이 걸려서 안 나와=Staples tersekat, jadi ia tidak akan keluar
+스테이플러 심 빼는 거 어디 있어=Di manakah penyingkiran ruji?
