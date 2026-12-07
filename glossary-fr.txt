@@ -77082,3 +77082,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 침낭 돌돌 말아서 가방에 넣어=Enroulez le sac de couchage et mettez-le dans le sac à dos
 여름용 침낭이라 밤에 추웠어=C'était un sac de couchage d'été, donc j'avais froid la nuit
 침낭 하나에 둘이 들어가기엔 좁아=Un sac de couchage est trop petit pour deux personnes
+
+# --- 대화 2448: 메신저 자주 쓰는 말 2328 (영화 대사 — 키친타월) (2026-12-07) ---
+키친타월로 기름 좀 빼=Utilisez une serviette en papier pour absorber l'huile
+키친타월 다 떨어졌어=Nous n'avons plus de serviettes en papier
+쏟은 물 키친타월로 닦아=Essuyez l'eau renversée avec une serviette en papier
+키친타월 한 장만 써, 아껴 써=Utilisez une seule serviette en papier, ne les gaspillez pas
+상추 씻어서 키친타월로 물기 닦아=Lavez la laitue et séchez-la avec une serviette en papier

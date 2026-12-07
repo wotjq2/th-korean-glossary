@@ -52446,3 +52446,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 침낭 돌돌 말아서 가방에 넣어=Zwiń śpiwór i włóż go do plecaka
 여름용 침낭이라 밤에 추웠어=Był to śpiwór letni, więc w nocy było mi zimno
 침낭 하나에 둘이 들어가기엔 좁아=Jeden śpiwór jest za mały dla dwóch osób
+
+# --- 대화 2448: 메신저 자주 쓰는 말 2328 (영화 대사 — 키친타월) (2026-12-07) ---
+키친타월로 기름 좀 빼=Użyj papierowego ręcznika, aby wchłonąć olej
+키친타월 다 떨어졌어=Nie mamy już ręczników papierowych
+쏟은 물 키친타월로 닦아=Wytrzyj rozlaną wodę ręcznikiem papierowym
+키친타월 한 장만 써, 아껴 써=Używaj tylko jednego ręcznika papierowego, nie marnuj go
+상추 씻어서 키친타월로 물기 닦아=Sałatę myjemy i osuszamy ręcznikiem papierowym

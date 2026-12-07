@@ -77089,3 +77089,10 @@ LED로 바꾸니까 훨씬 밝네=Es mucho más brillante ahora que cambiamos a 
 침낭 돌돌 말아서 가방에 넣어=Enrolla el saco de dormir y mételo en la mochila.
 여름용 침낭이라 밤에 추웠어=Era un saco de dormir de verano, así que tenía frío por la noche.
 침낭 하나에 둘이 들어가기엔 좁아=Un saco de dormir es demasiado pequeño para dos personas.
+
+# --- 대화 2448: 메신저 자주 쓰는 말 2328 (영화 대사 — 키친타월) (2026-12-07) ---
+키친타월로 기름 좀 빼=Use una toalla de papel para absorber el aceite.
+키친타월 다 떨어졌어=No nos quedan toallas de papel.
+쏟은 물 키친타월로 닦아=Limpia el agua derramada con una toalla de papel.
+키친타월 한 장만 써, 아껴 써=Utilice sólo una toalla de papel, no las desperdicie
+상추 씻어서 키친타월로 물기 닦아=Lavar la lechuga y secarla con una toalla de papel.
