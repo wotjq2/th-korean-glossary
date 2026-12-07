@@ -51424,13 +51424,6 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 폰에 계산기 있잖아=Twój telefon ma kalkulator
 영 하나 더 붙였네=Dodałeś o jedno zero za dużo
 
-# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
-중요한 부분에 형광펜 칠해=Użyj rozświetlacza na ważnych partiach
-다 칠하면 뭐가 중요한지 모르잖아=Jeśli podkreślisz wszystko, nie będziesz w stanie stwierdzić, co jest ważne
-형광펜이 뒷장까지 번졌어=Atrament zakreślacza przesiąkł aż do tyłu strony
-색깔별로 정리하니까 보기 편해=Sortowanie według kolorów ułatwia czytanie
-형광펜 뚜껑 닫아, 말라=Załóż skuwkę z powrotem na rozświetlacz, wyschnie
-
 # --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
 내 일기장 몰래 봤어=Czy potajemnie czytałeś mój pamiętnik?
 일기장에 자물쇠 달려 있어=Mój pamiętnik ma kłódkę
@@ -51469,3 +51462,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 너무 뾰족하게 깎으면 심이 부러져=Jeśli za bardzo zaostrzysz ołówek, jego końcówka pęknie
 연필깎이 통 좀 비워=Usuń wióry z temperówki
 연필이 몽당연필이 됐어=Ołówek zamienił się w malutki kikut
+
+# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
+중요한 부분에 형광펜 칠해=Użyj rozświetlacza na ważnych partiach
+다 칠하면 뭐가 중요한지 모르잖아=Jeśli wszystko podkreślisz, nie będziesz wiedział, co jest ważne
+형광펜이 뒷장까지 번졌어=Atrament zakreślacza przedostał się przez papier na tył strony
+색깔별로 정리하니까 보기 편해=Sortowanie według kolorów ułatwia czytanie
+형광펜 뚜껑 닫아, 말라=Załóż skuwkę z powrotem na rozświetlacz, wyschnie

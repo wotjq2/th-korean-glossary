@@ -81990,13 +81990,6 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 폰에 계산기 있잖아=Your phone has a calculator
 영 하나 더 붙였네=You added one zero too many
 
-# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
-중요한 부분에 형광펜 칠해=Use a highlighter on the important parts
-다 칠하면 뭐가 중요한지 모르잖아=If you highlight everything, you cannot tell what matters
-형광펜이 뒷장까지 번졌어=The highlighter ink soaked through to the back of the page
-색깔별로 정리하니까 보기 편해=Sorting by color makes it easy to read
-형광펜 뚜껑 닫아, 말라=Put the cap back on the highlighter, it will dry out
-
 # --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
 내 일기장 몰래 봤어=Did you secretly read my diary?
 일기장에 자물쇠 달려 있어=My diary has a lock on it
@@ -82038,3 +82031,10 @@ LED로 바꾸니까 훨씬 밝네=It is much brighter now that we switched to LE
 연필깎이 통 좀 비워=Empty out the shavings from the pencil sharpener
 칼로 깎으니까 모양이 엉망이야=I sharpened the pencil with a knife, so it looks like a mess
 연필이 몽당연필이 됐어=The pencil has turned into a tiny stub
+
+# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
+중요한 부분에 형광펜 칠해=Use a highlighter on the important parts
+다 칠하면 뭐가 중요한지 모르잖아=If you highlight everything, you will not know what is important
+형광펜이 뒷장까지 번졌어=The highlighter ink went through the paper to the back of the page
+색깔별로 정리하니까 보기 편해=Sorting by color makes it easy to read
+형광펜 뚜껑 닫아, 말라=Put the cap back on the highlighter, it will dry out

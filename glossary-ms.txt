@@ -38898,13 +38898,6 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 폰에 계산기 있잖아=Telefon anda mempunyai kalkulator
 영 하나 더 붙였네=Anda menambah satu sifar terlalu banyak
 
-# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
-중요한 부분에 형광펜 칠해=Gunakan penyerlah pada bahagian penting
-다 칠하면 뭐가 중요한지 모르잖아=Jika anda menyerlahkan segala-galanya, anda tidak boleh memberitahu perkara yang penting
-형광펜이 뒷장까지 번졌어=Dakwat penyerlah meresap ke bahagian belakang halaman
-색깔별로 정리하니까 보기 편해=Isih mengikut warna menjadikannya mudah dibaca
-형광펜 뚜껑 닫아, 말라=Letakkan semula penutup pada penyerlah, ia akan kering
-
 # --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
 내 일기장 몰래 봤어=Adakah anda diam-diam membaca diari saya?
 일기장에 자물쇠 달려 있어=Diari saya mempunyai kunci di atasnya
@@ -38944,3 +38937,10 @@ LED로 바꾸니까 훨씬 밝네=Ia lebih terang sekarang kerana kami bertukar 
 연필깎이 통 좀 비워=Kosongkan serutan dari pengasah pensel
 칼로 깎으니까 모양이 엉망이야=Saya mengasah pensil dengan pisau, jadi ia kelihatan seperti kucar-kacir
 연필이 몽당연필이 됐어=Pensel itu telah bertukar menjadi rintisan kecil
+
+# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
+중요한 부분에 형광펜 칠해=Gunakan penyerlah pada bahagian penting
+다 칠하면 뭐가 중요한지 모르잖아=Jika anda menyerlahkan semuanya, anda tidak akan tahu apa yang penting
+형광펜이 뒷장까지 번졌어=Dakwat penyerlah menembusi kertas ke bahagian belakang halaman
+색깔별로 정리하니까 보기 편해=Isih mengikut warna menjadikannya mudah dibaca
+형광펜 뚜껑 닫아, 말라=Letakkan semula penutup pada penyerlah, ia akan kering

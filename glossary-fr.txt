@@ -76053,13 +76053,6 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 폰에 계산기 있잖아=Votre téléphone a une calculatrice
 영 하나 더 붙였네=Tu as ajouté un zéro de trop
 
-# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
-중요한 부분에 형광펜 칠해=Utilisez un surligneur sur les parties importantes
-다 칠하면 뭐가 중요한지 모르잖아=Si vous mettez tout en évidence, vous ne pouvez pas dire ce qui compte
-형광펜이 뒷장까지 번졌어=L'encre du surligneur est imprégnée jusqu'au dos de la page
-색깔별로 정리하니까 보기 편해=Le tri par couleur facilite la lecture
-형광펜 뚜껑 닫아, 말라=Remettez le capuchon sur le surligneur, il va sécher
-
 # --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
 내 일기장 몰래 봤어=As-tu secrètement lu mon journal ?
 일기장에 자물쇠 달려 있어=Mon journal est verrouillé
@@ -76100,3 +76093,10 @@ LED로 바꾸니까 훨씬 밝네=C'est beaucoup plus lumineux maintenant que no
 연필깎이 통 좀 비워=Videz les copeaux du taille-crayon
 칼로 깎으니까 모양이 엉망이야=J'ai taillé le crayon avec un couteau, donc ça ressemble à un gâchis
 연필이 몽당연필이 됐어=Le crayon s'est transformé en un petit bout
+
+# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
+중요한 부분에 형광펜 칠해=Utilisez un surligneur sur les parties importantes
+다 칠하면 뭐가 중요한지 모르잖아=Si vous mettez tout en valeur, vous ne saurez pas ce qui est important
+형광펜이 뒷장까지 번졌어=L'encre du surligneur a traversé le papier jusqu'au dos de la page
+색깔별로 정리하니까 보기 편해=Le tri par couleur facilite la lecture
+형광펜 뚜껑 닫아, 말라=Remettez le capuchon sur le surligneur, il va sécher

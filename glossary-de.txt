@@ -52699,13 +52699,6 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 폰에 계산기 있잖아=Ihr Telefon verfügt über einen Taschenrechner
 영 하나 더 붙였네=Du hast eine Null zu viel hinzugefügt
 
-# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
-중요한 부분에 형광펜 칠해=Benutzen Sie einen Textmarker an den wichtigen Stellen
-다 칠하면 뭐가 중요한지 모르잖아=Wenn Sie alles hervorheben, können Sie nicht erkennen, worauf es ankommt
-형광펜이 뒷장까지 번졌어=Die Textmarker-Tinte ist bis zur Rückseite der Seite durchgesickert
-색깔별로 정리하니까 보기 편해=Die Sortierung nach Farben erleichtert die Lesbarkeit
-형광펜 뚜껑 닫아, 말라=Setzen Sie die Kappe wieder auf den Textmarker, er trocknet aus
-
 # --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
 내 일기장 몰래 봤어=Hast du heimlich mein Tagebuch gelesen?
 일기장에 자물쇠 달려 있어=Mein Tagebuch hat ein Schloss
@@ -52747,3 +52740,10 @@ LED로 바꾸니까 훨씬 밝네=Es ist jetzt viel heller, seit wir auf LED-Leu
 연필깎이 통 좀 비워=Leeren Sie die Späne aus dem Bleistiftspitzer
 칼로 깎으니까 모양이 엉망이야=Ich habe den Bleistift mit einem Messer angespitzt, daher sieht es aus wie ein Durcheinander
 연필이 몽당연필이 됐어=Der Bleistift ist zu einem winzigen Stummel geworden
+
+# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
+중요한 부분에 형광펜 칠해=Benutzen Sie einen Textmarker an den wichtigen Stellen
+다 칠하면 뭐가 중요한지 모르잖아=Wenn Sie alles hervorheben, wissen Sie nicht, was wichtig ist
+형광펜이 뒷장까지 번졌어=Die Textmarkertinte drang durch das Papier bis zur Rückseite der Seite
+색깔별로 정리하니까 보기 편해=Die Sortierung nach Farben erleichtert die Lesbarkeit
+형광펜 뚜껑 닫아, 말라=Setzen Sie die Kappe wieder auf den Textmarker, er trocknet aus

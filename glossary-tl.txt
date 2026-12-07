@@ -34623,13 +34623,6 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 폰에 계산기 있잖아=May calculator ang iyong telepono
 영 하나 더 붙였네=Nagdagdag ka ng isang zero nang napakarami
 
-# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
-중요한 부분에 형광펜 칠해=Gumamit ng highlighter sa mahahalagang bahagi
-다 칠하면 뭐가 중요한지 모르잖아=Kung i-highlight mo ang lahat, hindi mo masasabi kung ano ang mahalaga
-형광펜이 뒷장까지 번졌어=Ang tinta ng highlighter ay nabasa sa likod ng pahina
-색깔별로 정리하니까 보기 편해=Ang pag-uuri ayon sa kulay ay ginagawang madaling basahin
-형광펜 뚜껑 닫아, 말라=Ibalik ang takip sa highlighter, matutuyo ito
-
 # --- 대화 2303: 메신저 자주 쓰는 말 2183 (영화 대사 — 일기장) (2026-12-07) ---
 내 일기장 몰래 봤어=Palihim mo bang binasa ang diary ko?
 일기장에 자물쇠 달려 있어=May lock ang diary ko
@@ -34669,3 +34662,10 @@ LED로 바꾸니까 훨씬 밝네=Mas maliwanag na ngayong lumipat kami sa LED l
 연필깎이 통 좀 비워=Alisin ang mga shavings mula sa sharpener ng lapis
 칼로 깎으니까 모양이 엉망이야=Pinahasa ko ang lapis gamit ang kutsilyo, kaya parang ang gulo
 연필이 몽당연필이 됐어=Ang lapis ay naging isang maliit na usbong
+
+# --- 대화 2302: 메신저 자주 쓰는 말 2182 (영화 대사 — 형광펜) (2026-12-07) ---
+중요한 부분에 형광펜 칠해=Gumamit ng highlighter sa mahahalagang bahagi
+다 칠하면 뭐가 중요한지 모르잖아=Kung i-highlight mo ang lahat, hindi mo malalaman kung ano ang mahalaga
+형광펜이 뒷장까지 번졌어=Ang tinta ng highlighter ay dumaan sa papel hanggang sa likod ng pahina
+색깔별로 정리하니까 보기 편해=Ang pag-uuri ayon sa kulay ay ginagawang madaling basahin
+형광펜 뚜껑 닫아, 말라=Ibalik ang takip sa highlighter, matutuyo ito
