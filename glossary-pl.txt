@@ -52099,3 +52099,10 @@ LED로 바꾸니까 훨씬 밝네=Teraz, gdy przeszliśmy na oświetlenie LED, j
 립밤은 같이 쓰는 거 아니야=Balsam do ust nie jest czymś, czym się dzielisz
 자기 전에 립밤 듬뿍 발라=Nałóż dużą ilość balsamu do ust przed snem
 립밤 뚜껑 또 잃어버렸어=Znów zgubiłam wieczko balsamu do ust
+
+# --- 대화 2397: 메신저 자주 쓰는 말 2277 (영화 대사 — 핸드크림) (2026-12-07) ---
+핸드크림 안 바르면 손이 갈라져=Jeśli nie użyję kremu do rąk, moje dłonie pękają
+핸드크림 바르고 나니까 끈적거려=Po kremie do rąk mam lepkie dłonie
+이 핸드크림 향 너무 좋다=Ten krem do rąk przepięknie pachnie
+핸드크림 조금만 짜 줄래=Czy możesz wycisnąć dla mnie trochę kremu do rąk?
+설거지하고 나면 핸드크림 꼭 발라=Zawsze po umyciu naczyń nakładaj krem do rąk
