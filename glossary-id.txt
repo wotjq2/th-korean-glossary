@@ -65945,3 +65945,10 @@ PC방 가자=Ayo main game di warnet
 보온으로 해 놔, 이따 먹게=Atur agar tetap hangat agar kita bisa memakannya nanti
 취사 버튼 누르는 걸 깜빡했어=Saya lupa menyalakan penanak nasi
 밥이 질게 됐어, 물을 너무 많이 넣었나 봐=Nasinya lembek, pasti saya terlalu banyak menambahkan air
+
+# --- 대화 2264: 메신저 자주 쓰는 말 2144 (영화 대사 — 정수기) (2026-12-07) ---
+정수기 온수 조심해, 엄청 뜨거워=Hati-hati dengan air panas dari dispenser air, sangat panas
+컵라면 물은 정수기 온수로 부어=Gunakan air panas dari dispenser untuk mie cup
+정수기 관리하는 분이 오늘 오신대=Teknisi pemurni air akan datang hari ini
+냉수가 안 나와=Tidak ada air dingin yang keluar
+정수기 물에서 이상한 냄새가 나=Air dari alat pemurni berbau aneh

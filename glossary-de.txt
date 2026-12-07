@@ -52464,3 +52464,10 @@ PC방 가자=Lass uns im Internetcafé spielen gehen
 보온으로 해 놔, 이따 먹게=Stellen Sie es so ein, dass es warm bleibt, damit wir es später essen können
 취사 버튼 누르는 걸 깜빡했어=Ich habe vergessen, den Reiskocher zu starten
 밥이 질게 됐어, 물을 너무 많이 넣었나 봐=Der Reis war matschig, ich habe wohl zu viel Wasser hinzugefügt
+
+# --- 대화 2264: 메신저 자주 쓰는 말 2144 (영화 대사 — 정수기) (2026-12-07) ---
+정수기 온수 조심해, 엄청 뜨거워=Seien Sie vorsichtig mit dem heißen Wasser aus dem Wasserspender, es ist sehr heiß
+컵라면 물은 정수기 온수로 부어=Für die Tassennudeln das heiße Wasser aus dem Spender verwenden
+정수기 관리하는 분이 오늘 오신대=Der Wasseraufbereitungstechniker kommt heute
+냉수가 안 나와=Es kommt kein kaltes Wasser heraus
+정수기 물에서 이상한 냄새가 나=Das Wasser aus dem Reiniger riecht seltsam
