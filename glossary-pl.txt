@@ -51185,3 +51185,10 @@ PC방 가자=Chodźmy pograć w gry w kafejce internetowej
 채소랑 물을 많이 먹어야 해=Trzeba jeść dużo warzyw i pić dużo wody
 아침에 따뜻한 물 한 잔 마셔 봐=Spróbuj wypić rano szklankę ciepłej wody
 드디어 속이 시원해졌어=Wreszcie mój żołądek czuje się o wiele lepiej
+
+# --- 대화 2263: 메신저 자주 쓰는 말 2143 (영화 대사 — 밥솥) (2026-12-07) ---
+밥솥에 밥 안쳐 놨어=Zacząłem gotować ryż w urządzeniu do gotowania ryżu
+쌀은 세 번 씻어=Umyj ryż trzykrotnie
+보온으로 해 놔, 이따 먹게=Ustaw tak, aby było ciepłe, abyśmy mogli zjeść je później
+취사 버튼 누르는 걸 깜빡했어=Zapomniałem włączyć urządzenie do gotowania ryżu
+밥이 질게 됐어, 물을 너무 많이 넣었나 봐=Ryż wyszedł rozmazany, widocznie dodałam za dużo wody

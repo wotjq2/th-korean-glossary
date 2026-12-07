@@ -48573,3 +48573,10 @@ PC방 가자=Andiamo a giocare all'internet cafè
 채소랑 물을 많이 먹어야 해=È necessario mangiare molta verdura e bere molta acqua
 아침에 따뜻한 물 한 잔 마셔 봐=Prova a bere un bicchiere di acqua tiepida al mattino
 드디어 속이 시원해졌어=Finalmente il mio stomaco si sente molto meglio
+
+# --- 대화 2263: 메신저 자주 쓰는 말 2143 (영화 대사 — 밥솥) (2026-12-07) ---
+밥솥에 밥 안쳐 놨어=Ho iniziato a cuocere il riso nel cuociriso
+쌀은 세 번 씻어=Lavare il riso tre volte
+보온으로 해 놔, 이따 먹게=Mettilo in caldo così possiamo mangiarlo più tardi
+취사 버튼 누르는 걸 깜빡했어=Ho dimenticato di avviare il cuociriso
+밥이 질게 됐어, 물을 너무 많이 넣었나 봐=Il riso è venuto molliccio, devo aver aggiunto troppa acqua

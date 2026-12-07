@@ -38661,3 +38661,9 @@ PC방 가자=Jom main game kat internet cafe
 채소랑 물을 많이 먹어야 해=Anda perlu makan banyak sayur-sayuran dan minum banyak air
 아침에 따뜻한 물 한 잔 마셔 봐=Cuba minum segelas air suam pada waktu pagi
 드디어 속이 시원해졌어=Akhirnya, perut saya berasa lebih baik
+
+# --- 대화 2263: 메신저 자주 쓰는 말 2143 (영화 대사 — 밥솥) (2026-12-07) ---
+밥솥에 밥 안쳐 놨어=Saya mula memasak nasi dalam periuk nasi
+쌀은 세 번 씻어=Basuh beras tiga kali
+보온으로 해 놔, 이따 먹게=Tetapkan supaya hangat supaya kita boleh makan kemudian
+취사 버튼 누르는 걸 깜빡했어=Saya terlupa untuk menghidupkan periuk nasi

@@ -81746,3 +81746,10 @@ PC방 가자=Let's go play games at the internet cafe
 채소랑 물을 많이 먹어야 해=You need to eat lots of vegetables and drink lots of water
 아침에 따뜻한 물 한 잔 마셔 봐=Try drinking a glass of warm water in the morning
 드디어 속이 시원해졌어=Finally, my stomach feels so much better
+
+# --- 대화 2263: 메신저 자주 쓰는 말 2143 (영화 대사 — 밥솥) (2026-12-07) ---
+밥솥에 밥 안쳐 놨어=I started cooking rice in the rice cooker
+쌀은 세 번 씻어=Wash the rice three times
+보온으로 해 놔, 이따 먹게=Set it to keep warm so we can eat it later
+취사 버튼 누르는 걸 깜빡했어=I forgot to start the rice cooker
+밥이 질게 됐어, 물을 너무 많이 넣었나 봐=The rice came out mushy, I must have added too much water
