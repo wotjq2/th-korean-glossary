@@ -62,3 +62,11 @@
 
 - 인용: P. Lison and J. Tiedemann, 2016, *OpenSubtitles2016: Extracting Large Parallel Corpora from Movie and TV Subtitles*. In Proceedings of the 10th International Conference on Language Resources and Evaluation (LREC 2016).
 - 넣은 것: 여러 영화에서 자주 나오는 짧은 줄과, 사람 자막이 가장 많이 쓴 짧은 한국어(12자 안)뿐입니다. 긴 대사·이름·한 작품에만 나온 줄은 넣지 않았고, 자막 파일 자체는 이 저장소에 없습니다.
+
+### 배운 말 표 — 구글 번역이 자주 틀리는 표현 (2026-12-11)
+
+`learn-xx-ko.txt` 파일은 사람이 만든 영화·드라마 자막(OPUS OpenSubtitles, 위와 같은 자료)과 이 저장소의 검토한 문장을 구글 번역과 견줘, 구글이 자주 다르게 옮기는 표현을 찾은 것입니다. 배울 때 쓰지 않은 줄로 시험해 나아진 것만 남기고 사람이 한 번 더 살펴봤습니다. 30개 언어가 같은 방법입니다.
+
+- `机长|선장,엔지니어=기장` — 원문에 `机长` 이 있으면 번역의 '선장·엔지니어' 를 '기장' 으로(조사도 맞춥니다). 번역에 이미 '기장' 이 있으면 그대로 둡니다.
+- `医学院=>의대` — 원문의 그 자리에 한국어를 넣어 번역기에 묻고, 답에 그 말이 살아 있을 때만 씁니다.
+- 자막의 대사는 이 저장소에 없고, 표현(낱말 1~3개)과 그 한국어만 있습니다.
