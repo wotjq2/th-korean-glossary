@@ -1,2 +1,12 @@
 # 배운 말 표(it → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-
+insetto=>bug !pl,ko
+borsetta=>bag !ru
+foto=>picture
+strano=>weird !es,tr,zh-TW
+rabbia=>rage !zh,id,de,pl,ms
+università=>college !th,ar,fr,tr,he,zh-TW,my
+cantina=>basement !es,ar,ms
+patente=>driver's license !en,pt,zh-TW,ms,tl,ko
+mago=>wizard !fr,ru,he
+le lezioni=>class !vi
+cinema=>movie !th,fr

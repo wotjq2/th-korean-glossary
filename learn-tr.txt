@@ -1,2 +1,8 @@
 # 배운 말 표(tr → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-
+tatil=>vacation !he
+devletin=>national government !fr,he,it
+garip=>weird !es,de,ja,vi,it,ko
+yolculuk=>trip !th,ru,ja,he
+belgeleri=>papers !pt,ru,id,de,zh-TW
+ilgimi=>interest in !pl,zh-TW
+fotoğrafı=>picture !th,id,de,pl
