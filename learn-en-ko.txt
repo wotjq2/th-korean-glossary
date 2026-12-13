@@ -1,6 +1,6 @@
 # 배운 말 표(en → 한국어): 사람 자막과 구글 번역을 견줘 찾은, 구글이 자주 틀리는 표현. 설명은 README 의 '배운 말 표'.
 id|아이디=신분증
-for a minute|잠시=잠깐
+for the rest|생애=평생
 old lady=>할머니
 here's to=>건배
 your old man|늙은이=아빠

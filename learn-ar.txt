@@ -1,11 +1,15 @@
 # 배운 말 표(ar → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-الظلام=>darkness !fr,de,ja
-الشيطان=>a devil !th,zh
-مكالمة=>phone !zh,pt,de,zh-TW,km,ko
-الإنسان=>human !it
-المشاكل=>trouble !th,pt,de,zh-TW
-الأولاد=>kids !es
-دولارات=>bucks !ja,pl,ms
-البسكويت=>biscuits !pt,he
-والد=>dad !fr,de,tr,pl
-السحرة=>wizard !es
+مرحبا=>hello !ru,pl,my
+المشاعر=>emotions !mr,tl
+فيلم=>movie !fr
+الجامعات=>colleges !zh,id,de,tr,vi,mn,my
+فورًا=>right now !fr,ja,vi,he,pl,mn,my
+الأولاد=>kids
+ماما=>mom !id,ja,tl,ko
+مكالمة=>phone !de,ja,km
+حدس=>hunch !pt,ko
+تشك=>suspect !zh,fr,de,zh-TW,ms,ko
+الظروف=>circumstances !th,vi,lo,my
+خيارًا=>choice !zh,tr
+بعضهما=>one another !th,de,pl,ms,it,ko
+النفايات=>trash !fr,pl,mn

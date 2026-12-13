@@ -1,10 +1,15 @@
 # 배운 말 표(pt → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-mochila=>bag !id
-o pai=>dad
-casaco=>jacket !pl
-férias=>holiday !th,zh,he,pl,ko
-está ali=>over there !fr,vi,pl,it
-o casaco=>jacket !zh,ja,my
-preparado=>ready
-uma chamada=>phone !es,ru,ms,tl,ko
-inspetor=>detective !zh,fr,he
+mochila=>bag !ja,zh-TW
+pai=>dad !mn
+mãe=>mom !mn
+pulseira=>bangle !ar,ja
+foto=>picture !es,fr,ru,mr,vi,pl,km
+mala=>bag !id,he,ms
+panela=>pot !de,ja,ko
+carruagem=>horse-drawn carriage !en,id,de,he,pl,it
+banheiro=>restroom
+casaco=>jacket
+refeitório=>canteen !es,tr
+está ali=>over there !pl,it
+oi=>hello !zh,ru,he
+paraíso=>heaven !zh,ru,vi
