@@ -1,15 +1,13 @@
 # 배운 말 표(pt → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-mochila=>bag !ja,zh-TW
-pai=>dad !mn
-mãe=>mom !mn
-pulseira=>bangle !ar,ja
-foto=>picture !es,fr,ru,mr,vi,pl,km
-mala=>bag !id,he,ms
-panela=>pot !de,ja,ko
-carruagem=>horse-drawn carriage !en,id,de,he,pl,it
-banheiro=>restroom
-casaco=>jacket
+o pai=>dad !hi,yue
+banheiro=>toilet !zh,ar,zh-TW,my
+loja=>shop !tr,vi,ko
 refeitório=>canteen !es,tr
-está ali=>over there !pl,it
+verdadeiros=>real !ru
+casaco=>jacket !pl
+beneficente=>charity
+ferimentos=>wound !ar,de,tr,pl,tl
+pai=>dad !mn
+foto=>picture !es,fr,ru,mr,vi,pl,km
+panela=>pot !de,ja,ko
 oi=>hello !zh,ru,he
-paraíso=>heaven !zh,ru,vi

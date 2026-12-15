@@ -1,10 +1,12 @@
 # 배운 말 표(fr → 한국어): 사람 자막과 구글 번역을 견줘 찾은, 구글이 자주 틀리는 표현. 설명은 README 의 '배운 말 표'.
-inspecteur=>형사
 cette affaire|문제=사건
+inspecteur=>형사
+d'équipe|팀 리더,그룹 리더,리더=팀장
+marchandise|상품=물건
 boy|소년=보이
 bishop|감독,주교=비숍
 cassette=>테이프
-renfort=>지원
+d'équipe feng|팀 리더,그룹 리더,리더=팀장
 rich|부자=리치
 fry|튀김=프라이
 l'hélico|헬리콥터=헬기

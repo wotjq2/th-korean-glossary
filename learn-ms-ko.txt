@@ -1,8 +1,12 @@
 # 배운 말 표(ms → 한국어): 사람 자막과 구글 번역을 견줘 찾은, 구글이 자주 틀리는 표현. 설명은 README 의 '배운 말 표'.
+sekejap|잠시=잠깐
 jantung|마음=심장
+ketua pasukan|팀 리더,그룹 리더,리더=팀장
 dalam senarai|목록=명단
 emak|어머니=엄마
+dalang|주인공=배후
 hadirin=>여러분
+pasukan feng|팀 리더,그룹 리더,리더=팀장
 poppy|양귀비=포피
 sensei|선생=사부
 father|아버지=신부
@@ -12,3 +16,4 @@ kakak kamu|여동생=누나
 labs|실험실,연구실=연구소
 malaikat maut|죽음,천사=저승사자
 di kampus=>학교
+sifu=>사부

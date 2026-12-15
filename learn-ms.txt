@@ -1,16 +1,17 @@
 # 배운 말 표(ms → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-emak=>mum !en,tl,ko
+emak=>mum !en,ur,tl,ko
 hadirin=>gentlemen !ja,he,km
-pensyarah=>professor !ar
-mantel=>cloak !en,ru,my
+pensyarah=>professor
+petang=>afternoon !ur,mn
+ibu=>mom !id
+tauke=>boss
+habis kerja=>leaving work !th,en,id
+kad pengenalan=>identity card !en,de
+tukang masak=>chef !th,zh,ur,pl
+kewajipan=>obligation !pt
 mak=>mother !km
-arahan=>order !fr,yue
 pak cik=>uncle !mn
-syaitan=>demon !pt,tr
 roh=>soul !tr
-pujian=>compliment
-lautan=>sea !es,fr,ru,id,yue,km
-membahayakan=>danger !ru
 rom=>rome !pl
 kajian=>research !ru,ja,pl
 mayatnya=>dead body !ru,pl

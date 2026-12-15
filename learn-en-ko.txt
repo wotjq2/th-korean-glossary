@@ -1,13 +1,15 @@
 # 배운 말 표(en → 한국어): 사람 자막과 구글 번역을 견줘 찾은, 구글이 자주 틀리는 표현. 설명은 README 의 '배운 말 표'.
-id|아이디=신분증
+team leader|팀 리더,그룹 리더,리더=팀장
 for the rest|생애=평생
-old lady=>할머니
+old lady|노부인,아주머니=할머니
+leader feng|팀 리더,그룹 리더,리더=팀장
+officer he|장교,경찰관=경관
 here's to=>건배
 your old man|늙은이=아빠
 a package|패키지=소포
 the or=>수술실
 grandchildren|손자=손주
 holy father|아버지=교황
-the pm|오후=총리
 rest of my life|나머지 생애,남은 생애,생애=평생
 rest of your life|나머지 생애,남은 생애,생애=평생
+the pm|오후=총리

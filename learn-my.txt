@@ -1,10 +1,9 @@
 # 배운 말 표(my → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-ဖေဖ=>dad !ja,yue
 အန္တာ=>danger
 န္တာရယ်=>danger
+စမ်းသပ်မှု=>experiment !id,mr,ms,tl
+ဟိုမှာ=>over there !en
+ညာဘက်=>the right side !es,fr,pt,ur,it
+ဆန်းစစ်=>analysis !de,ja,he
+သွေးကြောတွေ=>blood vessel !de,zh-TW,ko
 စိတ်ခံစား=>feeling !es,ar,pt,id,vi,ko
-ဂုဏ်သိက္ခာ=>honor !zh,it
-ညာဘ=>the right side !es,fr,pt,km,it
-ဆန်းစစ်=>analysis !id,de,ja,he,it
-ညာဘက်=>the right side !es,fr,pt,ru,it
-အဖေရေ=>dad !zh-TW

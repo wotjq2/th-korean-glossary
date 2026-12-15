@@ -1,16 +1,12 @@
 # 배운 말 표(ja → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-ムショ=>prison !zh
 お袋=>mum
 のPC=>computer !zh,fr
-父さん=>dad !pl,ms
-ドル=>dollar !zh,zh-TW
-顧客=>client !th,mr,he,mn,ko
-次に=>next !es,fr,pt,zh-TW,ms,km
-大学=>college !th,id,zh-TW
-馬車=>horse-drawn carriage !th,en,ar,he,it
-電力=>electric power !es,ko
-職業=>career !fr,id,mr,he
+商品=>goods !th
+次に=>next !es,pt,yue,zh-TW,ms,km
+馬車=>horse-drawn carriage !ar,pt,ur,he,it
+悪魔=>demon !tr,ko
+電力=>electric power !ru,ur,zh-TW
+朝廷=>royal court !zh,ar,zh-TW,ms
 復讐=>vengeance !ms,km,my
 半年=>six months
 世論=>public opinion !vi
-キリスト=>jesus !en,es,fr,de,he,pl
