@@ -897,3 +897,19 @@ LINE 보내기·받기, 아무 프로그램 창에서 Ctrl+Alt+K → 화면 번�
 라자다 필리핀=Lazada Philippines
 멀티 번역기 설정 (라자다 필리핀) — 끌어서 옮길 수 있습니다=Traducteur multilingue – Paramètres (Lazada Philippines) — Vous pouvez déplacer ce bouton
 사무실=bureau
+{n}문장=phrases : {n}
+못 옮김 {n}문장=non traduites : {n}
+읽음 {n}개=lues à voix haute : {n}
+건너뜀 {n}개=ignorées : {n}
+화면에 박힌 자막을 읽어 옮기는 중=Lecture et traduction des sous-titres de l'image
+{n}줄=lignes : {n}
+영상을 {n}초 늦춰 자막 시각을 맞춤=vidéo retardée de {n} s pour suivre les sous-titres
+소리를 직접 듣고 옮기는 중=Écoute du son et traduction
+자막 + 목소리=Sous-titres + voix
+새 목소리 준비 중=Préparation de la nouvelle voix
+번역 대기 {n}초=Traduction dans {n} s
+키·토큰·방문한 주소는 넣지 않습니다. 빼고 싶은 줄은 지우세요. GitHub 에 올리기 ＝ 이 글이 채워진 새 글 화면을 엽니다(GitHub 계정 필요, 거기서 한 번 더 눌러야 올라갑니다). 계정이 없으면 복사해서 메일·메신저로.=Les clés, les jetons et les adresses visitées ne sont pas inclus. Supprimez les lignes que vous ne voulez pas envoyer. « GitHub — Publier » ouvre une nouvelle publication déjà remplie avec ce texte (il faut un compte GitHub, et rien n'est publié avant votre confirmation sur place). Pas de compte ? Copiez le texte et envoyez-le par e-mail ou par messagerie.
+용어집 (한국어＝그 언어 낱말, 한 줄에 하나=Glossaire (coréen=mot dans cette langue, un par ligne
+표시 고정 (원문＝한국어, 한 줄에 하나=Texte fixe (original=texte à afficher, un par ligne
+멀티 번역기 설정 — 끌어서 옮길 수 있습니다=Traducteur multilingue – Paramètres — Vous pouvez déplacer ce bouton
+{n}개={n}

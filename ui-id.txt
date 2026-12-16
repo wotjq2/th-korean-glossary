@@ -897,3 +897,19 @@ LINE 보내기·받기, 아무 프로그램 창에서 Ctrl+Alt+K → 화면 번�
 라자다 필리핀=Lazada Filipina
 멀티 번역기 설정 (라자다 필리핀) — 끌어서 옮길 수 있습니다=Penerjemah Multibahasa – Pengaturan (Lazada Filipina) — Tombol ini bisa diseret
 사무실=kantor
+{n}문장={n} kalimat
+못 옮김 {n}문장=belum diterjemahkan: {n} kalimat
+읽음 {n}개=dibacakan: {n} kalimat
+건너뜀 {n}개=dilewati: {n} kalimat
+화면에 박힌 자막을 읽어 옮기는 중=Sedang membaca dan menerjemahkan subtitle di gambar
+{n}줄={n} baris
+영상을 {n}초 늦춰 자막 시각을 맞춤=video ditunda {n} detik agar pas dengan subtitle
+소리를 직접 듣고 옮기는 중=Sedang mendengarkan suara dan menerjemahkan
+자막 + 목소리=Subtitle + suara
+새 목소리 준비 중=Menyiapkan suara baru
+번역 대기 {n}초=Diterjemahkan dalam {n} detik
+키·토큰·방문한 주소는 넣지 않습니다. 빼고 싶은 줄은 지우세요. GitHub 에 올리기 ＝ 이 글이 채워진 새 글 화면을 엽니다(GitHub 계정 필요, 거기서 한 번 더 눌러야 올라갑니다). 계정이 없으면 복사해서 메일·메신저로.=Kunci, token, dan alamat yang Anda kunjungi tidak disertakan. Hapus baris yang tidak ingin Anda kirim. “GitHub — Posting” membuka kiriman baru yang sudah berisi teks ini (perlu akun GitHub, dan tidak ada yang dikirim sebelum Anda mengonfirmasi di sana). Tidak punya akun? Salin teksnya lalu kirim lewat email atau pesan.
+용어집 (한국어＝그 언어 낱말, 한 줄에 하나=Glosarium (bahasa Korea=kata dalam bahasa itu, satu per baris
+표시 고정 (원문＝한국어, 한 줄에 하나=Teks tetap (teks asli=yang ditampilkan, satu per baris
+멀티 번역기 설정 — 끌어서 옮길 수 있습니다=Penerjemah Multibahasa – Pengaturan — Tombol ini bisa diseret
+{n}개={n}

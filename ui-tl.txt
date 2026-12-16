@@ -897,3 +897,19 @@ LINE 보내기·받기, 아무 프로그램 창에서 Ctrl+Alt+K → 화면 번�
 라자다 필리핀=Lazada Pilipinas
 멀티 번역기 설정 (라자다 필리핀) — 끌어서 옮길 수 있습니다=Multi Tagasalin – Mga setting (Lazada Pilipinas) — Puwedeng i-drag ang pindutang ito
 사무실=opisina
+{n}문장=mga pangungusap: {n}
+못 옮김 {n}문장=hindi naisalin: {n}
+읽음 {n}개=nabasa nang malakas: {n}
+건너뜀 {n}개=nilaktawan: {n}
+화면에 박힌 자막을 읽어 옮기는 중=Binabasa at isinasalin ang subtitle na nasa larawan
+{n}줄=mga linya: {n}
+영상을 {n}초 늦춰 자막 시각을 맞춤=naantala ang video nang {n} segundo para tumugma sa subtitle
+소리를 직접 듣고 옮기는 중=Pinakikinggan ang tunog at isinasalin
+자막 + 목소리=Subtitle + boses
+새 목소리 준비 중=Inihahanda ang bagong boses
+번역 대기 {n}초=Magsasalin sa loob ng {n} segundo
+키·토큰·방문한 주소는 넣지 않습니다. 빼고 싶은 줄은 지우세요. GitHub 에 올리기 ＝ 이 글이 채워진 새 글 화면을 엽니다(GitHub 계정 필요, 거기서 한 번 더 눌러야 올라갑니다). 계정이 없으면 복사해서 메일·메신저로.=Hindi kasama ang mga key, token at address na binisita mo. Burahin ang mga linyang ayaw mong ipadala. Bubuksan ng “GitHub — I-post” ang bagong post na may laman nang tekstong ito (kailangan ng GitHub account, at walang mapo-post hangga't hindi mo kinukumpirma doon). Walang account? Kopyahin ang teksto at ipadala sa email o messenger.
+용어집 (한국어＝그 언어 낱말, 한 줄에 하나=Talasalitaan (Koreano=salita sa wikang iyon, isa bawat linya
+표시 고정 (원문＝한국어, 한 줄에 하나=Nakapirming teksto (orihinal=ipapakita, isa bawat linya
+멀티 번역기 설정 — 끌어서 옮길 수 있습니다=Multi Tagasalin – Mga setting — Puwedeng i-drag ang pindutang ito
+{n}개={n}
