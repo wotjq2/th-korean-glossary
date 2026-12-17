@@ -2,12 +2,13 @@
 вождь=>chieftain !it
 родня=>family
 долларов=>dollars !es,mn
-фото=>picture !pl,km,ko
+фото=>picture !zh,pl,km,ko
 сейчас же=>right now !es,pl,ms,tl
 влияние=>effect !zh,de,zh-TW,ms
 туалет=>bathroom !zh-TW,ko
 доказательства=>proof !tl
 сайт=>website !he,mn
+фильма=>movie !ms
 странный=>weird !es,de,ja,tr,ms
 тюрьмы=>jail !de,ja,tr
 конкурс=>contest !ar,ur,ja,ms,ko

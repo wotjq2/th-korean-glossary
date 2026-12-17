@@ -1,7 +1,9 @@
 # 배운 말 표(pt → 한국어): 사람 자막과 구글 번역을 견줘 찾은, 구글이 자주 틀리는 표현. 설명은 README 의 '배운 말 표'.
-drogas=>마약
+major=>소령
 clínica|진료소=병원
+da equipe|팀 리더,그룹 리더,리더=팀장
 mercadoria|상품=물건
+mercadorias|상품=물건
 resto da vida|생애,동안=평생
 bishop|감독,주교=비숍
 equipe feng|팀 리더,그룹 리더,리더=팀장
@@ -20,5 +22,6 @@ madre|어머니=수녀
 faith|믿음=페이스
 objeção=>이의
 preparatória=>중학교
+drogas=>마약
 mochila=>가방
 de medicina|의과대학=의대

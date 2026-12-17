@@ -1,6 +1,7 @@
 # 배운 말 표(en → 한국어): 사람 자막과 구글 번역을 견줘 찾은, 구글이 자주 틀리는 표현. 설명은 README 의 '배운 말 표'.
 team leader|팀 리더,그룹 리더,리더=팀장
 for the rest|생애=평생
+for a minute|잠시=잠깐
 old lady|노부인,아주머니=할머니
 leader feng|팀 리더,그룹 리더,리더=팀장
 officer he|장교,경찰관=경관

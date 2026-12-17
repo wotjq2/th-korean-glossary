@@ -1,10 +1,10 @@
 # 배운 말 표(it → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-in realtà=>in fact !th,zh,es,mn,zh-TW
+in realtà=>in fact !th,zh,es,pl,mn,zh-TW
 insetto=>bug !pl,ko
 borsetta=>bag !ru
 polizza=>insurance !en
 dollari=>dollars !he,zh-TW
-foto=>picture !pt,mr,km
 prateria=>grassland !es,pt,tr
+foto=>picture !pt,mr,km
 cantina=>basement !te,vi,ms
 praterie=>grasslands !pt,tr,he
