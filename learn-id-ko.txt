@@ -1,16 +1,16 @@
 # 배운 말 표(id → 한국어): 사람 자막과 구글 번역을 견줘 찾은, 구글이 자주 틀리는 표현. 설명은 README 의 '배운 말 표'.
-jantung|마음=심장
-pelaku|가해자=범인
 boy|소년=보이
 white=>화이트
 jantungku|마음=심장
 nyawaku|생명,인생=목숨
 menyerahkan diri=>자수
 punya ibu|어머니=엄마
+dosen|강사=교수
 ketua tim|팀 리더,그룹 리더,리더=팀장
+rich|부자=리치
 candy|사탕=캔디
 dik|언니,누나=동생
-dosen|강사=교수
-rich|부자=리치
 putri anda=>따님
 ke kampus|캠퍼스=학교
+jantung|마음=심장
+pelaku|가해자=범인

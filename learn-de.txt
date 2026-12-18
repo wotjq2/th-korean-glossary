@@ -1,14 +1,17 @@
 # 배운 말 표(de → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
 süßigkeiten=>candy
-auf der stelle=>right now !zh,ar,ur,id,he,ko
-heldin=>hero !th,ar
+heldin=>hero !es,ar
 ein paket=>parcel !id,vi,he
+geräusch=>sound !hi,ur,mr
+schicksal=>destiny !hi,ko
+wohlstand=>wealth !ko
+diagramm=>graph
+diesem tag=>that day !en
 angeklagter=>defendant
 uni=>college !mn,lo,my
 unis=>colleges !th,ar,id
 gefühlen=>emotions !th,es
 angeklagten=>defendant
 konzentriere=>focus
-schicksal=>destiny !hi
 fracht=>cargo
 gutscheine=>coupons !ar,zh-TW

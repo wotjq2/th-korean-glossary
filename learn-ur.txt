@@ -2,7 +2,12 @@
 ابا=>papa !mn
 والد=>dad
 ٹھہرو=>wait !ru,te,tr,zh-TW
-نانی=>granny
 ابو=>dad
-ردعمل=>reaction !zh,km
+پوتے=>grandchildren !ko
+دوسری قسم=>second kind !he,mn
+ردعمل=>reaction !zh,ar,km
+احساسات=>emotion !zh,tr,yue,zh-TW,ms,tl
+ایک انسان=>human being !de,ja
+نانی=>granny
+جادوگر=>wizard !fr,pt,tr
 سججنوں=>ladies and gentlemen !th

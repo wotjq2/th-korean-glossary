@@ -1,15 +1,16 @@
 # 배운 말 표(pl → 한국어): 사람 자막과 구글 번역을 견줘 찾은, 구글이 자주 틀리는 표현. 설명은 README 의 '배운 말 표'.
 bishop|감독=비숍
-prezesa|대통령=회장
 sprawca|가해자=범인
+prezesa|대통령=회장
 miny|얼굴=표정
+zdarzenia|이벤트=사건
 zarząd|경영진=이사회
 numerów|숫자=번호
-prezesie|대통령=회장
 słodyczy|과자=사탕
+prezesie|대통령=회장
 fry|튀김=프라이
 rich=>리치
-dziennikarzy|언론인=기자
-zachód słońca=>노을
 kreta|두더지=첩자
 poprawczaka=>소년원
+dziennikarzy|언론인=기자
+zachód słońca=>노을

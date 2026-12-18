@@ -1,2 +1,12 @@
 # 배운 말 표(mr → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
+डॉलर्स=>dollars !tr,mn
+धोका=>risk !de,my,ko
+यातना=>suffering
+स्वतःच=>on one's own !id,tr,he,my,ko
+मनुष्य=>humans !ja,he,zh-TW,ko
+कचरा=>trash !ur,de,ja,vi
+गुणधर्म=>properties !ru,zh-TW
 ऐकू=>listen !ru,tr,vi
+प्रशंसा=>compliment
+शैक्षणिक=>academic !hi,ru
+धोके=>risks !th,he

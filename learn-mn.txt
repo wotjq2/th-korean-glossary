@@ -1,5 +1,10 @@
 # 배운 말 표(mn → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-оноо=>scores !es,ar,pt,ur,id,ja,mr
-доллар=>dollars !zh-TW,km
-кино=>movie !pt
+кино=>movie !hi,pt
+доллар=>dollars !he,zh-TW
+зху=>soviet union !ar
+огторгуйн=>universe
+ойлголтыг=>concept !zh,he,ko
+шалтгааныг=>cause !zh,ru,ms
+огторгуй=>universe !hi,ur
+амралт=>vacation !ar,pt,ru,id
 даалгавар=>mission !mr

@@ -1,14 +1,15 @@
 # 배운 말 표(he → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-הטנדר=>truck !th,pt,pl,my
-רגשות=>feeling !en,ur,id,de,mr,tr,vi,ko
-הרגשות=>emotions !th,tl
+הטנדר=>truck !th,pl,my
+כדוה"א=>earth
+המיזם=>project !zh-TW
+מיזם=>project
+כלכלית=>economic !ms
+הרגשות=>emotion !th,ja,tl
+התגובה=>reaction
 הסיבה=>reason !yue,pl,zh-TW,ms,my
 שוטר=>police officer !th,id,tr,pl,tl,km,it
-בני אדם=>human !hi,zh-TW,tl
 הגופה=>dead body !en,ar,ur,te,km
-סוגים=>kinds !ru,mr
 מוגנת=>safe
 מוגנים=>safe !ur
 הונאה=>deception !fr,pt,ja,tr,tl
 צ'יפס=>french fries !zh,id,ja,it
-הממשל=>government !de

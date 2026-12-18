@@ -1,11 +1,16 @@
 # 배운 말 표(bn → 모든 내 언어 공통): 구글이 헷갈리는 말을 뜻이 분명한 영어로 넣어 묻는다. 설명은 README 의 '배운 말 표'.
-বাবা=>dad !pl
+বাবা=>dad !pl,mn
 মাসি=>auntie !hi
 মা=>mom
 আপু=>older sister !ko
-উদ্দেশ্য=>goal !es,ar,fr
-মার্কিন=>united states
-সর্বনিম্ন=>lowest !pt
+এক্ষুনি=>right now !vi,mn,zh-TW
 বাচ্চাটা=>child !ar
+স্বর্গ=>paradise !hi,fr,my
+সর্বনিম্ন=>lowest !pt
+লেখক=>author !th,ja
 আম্মু=>mom
+বিশেষজ্ঞ=>specialist !zh,ar,zh-TW
+যাচাই=>check !es
+ইঙ্গিত=>hint !th,es,pt,mr,zh-TW
+উদ্দেশ্য=>goal !es,ar,fr
 একটা বাচ্চা=>kid !vi,he,ms

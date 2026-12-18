@@ -1,14 +1,15 @@
 # 배운 말 표(fr → 한국어): 사람 자막과 구글 번역을 견줘 찾은, 구글이 자주 틀리는 표현. 설명은 README 의 '배운 말 표'.
-cette affaire|문제=사건
-inspecteur=>형사
 d'équipe|팀 리더,그룹 리더,리더=팀장
 marchandise|상품=물건
-boy|소년=보이
-bishop|감독,주교=비숍
 cassette=>테이프
+bishop|감독,주교=비숍
 d'équipe feng|팀 리더,그룹 리더,리더=팀장
+vieille dame=>할머니
 rich|부자=리치
 fry|튀김=프라이
+juste une minute=>잠깐
 dans la série|시리즈=드라마
+cette affaire|문제=사건
+boy|소년=보이
 l'hélico|헬리콥터=헬기
 inspecteurs=>형사
